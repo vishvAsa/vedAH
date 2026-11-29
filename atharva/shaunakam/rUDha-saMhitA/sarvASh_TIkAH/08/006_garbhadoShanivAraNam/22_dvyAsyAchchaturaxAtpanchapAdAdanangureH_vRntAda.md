@@ -54,7 +54,8 @@ From the five-footed, fingerless, from the four-eyed, the double- faced, From th
 - स᳓र्पतः (*TS*-1, *TB*-1)
 - प᳓रि (*TS*-222, *RV*-506, *TB*-102, *TK*-1, *AV*-297, *SB-M*-446, *SB-K*-389, *VS-M*-84, *VS-K*-77, *KS*-53, *MS*-219)
 - पाहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-69, *RV*-65, *TB*-13, *AV*-37, *SB-M*-42, *SB-K*-41, *VS-M*-43, *VS-K*-36, *KS*-14, *MS*-78)
-- वरीवृता᳓त् (*AV*-1)</details>
+- वरीवृता᳓त् (*AV*-1)
+</details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
