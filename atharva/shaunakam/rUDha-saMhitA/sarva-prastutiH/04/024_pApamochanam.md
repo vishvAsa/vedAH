@@ -701,7 +701,7 @@ distressed, I praise Indra, I call upon him repeatedly: may he release us from d
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.7.15)
 
 - यः᳓
 - सं-ग्राम᳓म् (*MS*-25/41, *TS*-15/20, *TB*-1, *SB-M*-4/11, *SB-K*-3/10)

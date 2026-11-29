@@ -144,7 +144,7 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.52)
 
 - व᳓नस्पते
 - वीड्व᳙ङ्गः (*MS*-1, *TS*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1)
@@ -165,7 +165,7 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.52)
 
 - व᳓नस्पते
 - वीड्व᳙ङ्गः (*TS*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1, *MS*-1)

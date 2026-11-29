@@ -4947,7 +4947,7 @@ those who, sitting on the sacrificial grass, partake of the pressed drink accord
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-19.57)
 
 - उ᳓प-हूताः
 - पित᳓रः

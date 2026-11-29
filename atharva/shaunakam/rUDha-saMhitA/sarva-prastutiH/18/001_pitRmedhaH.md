@@ -4062,7 +4062,7 @@ Those who have gone to spirit-life, not harmers, knowing the cosmic order—may 
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-19.49)
 
 - उ᳓त्
 - ईरताम्
@@ -5238,7 +5238,7 @@ Having come with most beneficent help, then bestow on us welfare, blessing, and 
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-19.55)
 
 - ब᳓र्हि-सदः (*TS*-1, *RV*-1, *TB*-1, *AV*-1, *KS*-1)
 - पितरः
