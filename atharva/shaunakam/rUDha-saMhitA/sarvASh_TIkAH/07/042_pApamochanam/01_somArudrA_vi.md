@@ -67,7 +67,7 @@ Whatever sin we have done remove from us.
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.8.22)
 
 - सो᳓मा-रुद्रा
 - वि᳓

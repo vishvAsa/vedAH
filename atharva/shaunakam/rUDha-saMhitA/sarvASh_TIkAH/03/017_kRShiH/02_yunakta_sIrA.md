@@ -94,7 +94,7 @@ And by our song may there be hearing, full of yield for us; nearer indeed let th
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.5)
 
 - युन᳓क्त
 - सी᳓रा

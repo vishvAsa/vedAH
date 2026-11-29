@@ -76,7 +76,7 @@ Indra, with his powers, [held back] you, the divine [waters]; therefore the name
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-5.6.1)
 
 - अप-काम᳓म्
 - स्य᳓न्दमानाः

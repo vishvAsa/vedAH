@@ -86,7 +86,7 @@ may all that be clarified butter for you; relish that, O youngest one!
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-11.73)
 
 - य᳓त्
 - अग्ने
@@ -108,7 +108,7 @@ may all that be clarified butter for you; relish that, O youngest one!
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-11.73)
 
 - य᳓त्
 - अग्ने

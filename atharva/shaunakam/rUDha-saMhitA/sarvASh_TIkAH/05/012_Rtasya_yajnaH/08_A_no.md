@@ -103,7 +103,7 @@ let the three goddesses, Sarasvatī, of good works, sit upon this comfortable sa
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.33)
 
 - आ᳓
 - नः

@@ -86,7 +86,7 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.3.11)
 
 - प᳓ञ्च
 - व्यु᳙ष्टीः (*MW*)
@@ -110,7 +110,7 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.3.11)
 
 - प᳓ञ्च
 - व्यु᳙ष्टीः (*MW*, *MS*-4)

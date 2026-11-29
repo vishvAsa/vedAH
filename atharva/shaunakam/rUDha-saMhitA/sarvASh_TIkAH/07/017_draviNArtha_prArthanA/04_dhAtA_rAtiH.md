@@ -65,7 +65,7 @@ Wealth with offspring to the sacrificer.
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-1.4.46)
 
 - धाता᳓
 - रातिः᳓

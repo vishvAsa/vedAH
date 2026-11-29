@@ -64,7 +64,7 @@ Those who have gone to spirit-life, not harmers, knowing the cosmic order—may 
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-19.49)
 
 - उ᳓त्
 - ईरताम्
