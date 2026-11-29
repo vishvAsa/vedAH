@@ -99,7 +99,7 @@ An eagle found thee: with his snout a wild boar dug thee from the earth. Harm th
 - दि᳓प्सन्तम् (*TS*-0/1, *RV*-0/4, *AV*-1/4, *KS*-0/1)
 - प्र᳓ति (*TS*-334, *RV*-247, *TB*-218, *TK*-11, *AV*-196, *SB-M*-524, *SB-K*-569, *VS-M*-1, *VS-K*-1, *KS*-46, *MS*-250)
 - कृत्या-कृ᳓तः (*AV*-8/26)
-- द᳓ह (*TS*-1, *RV*-1, *TB*-1, *AV*-5, *SB-M*-4, *SB-K*-2, *MS*-1)
+- दह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *TB*-1, *AV*-5, *SB-M*-4, *SB-K*-2, *MS*-1)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -622,7 +622,7 @@ Agni, victorious in fight, subdue the armies of our foes! Back on the sorcerer w
 - कृत्या᳓म् (*RV*-0/2, *AV*-20/44, *SB-M*-12/15, *SB-K*-14/16, *VS-M*-2, *VS-K*-1, *MS*-1/3)
 - कृत्या-कृ᳓ते (*AV*-5/26)
 - प्रति-ह᳓रणेन (*AV*-1)
-- ह᳓रामसि (*AV*-0/1)
+- हरामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *AV*-0/1)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

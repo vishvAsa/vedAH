@@ -270,7 +270,7 @@ Thou art the peer of Soma, yea, thou art the equal of the Sun, The peer of all t
 - त᳓था (*TS*-11, *RV*-15, *TB*-15, *TK*-2, *AV*-43, *SB-M*-700, *SB-K*-814, *VS-M*-3, *VS-K*-2, *KS*-7, *MS*-37)
 - त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-215, *TK*-46, *AV*-539, *SB-M*-711, *SB-K*-678, *VS-M*-615, *VS-K*-519, *KS*-247, *MS*-760)
 - अच्छा᳓ (समानान्तर-पाठः (AV))
-- व᳓दामसि (*RV*-1)
+- वदामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -93,7 +93,7 @@ O Plant, thy fame is spread abroad as best of all the herbs that grow. Unman for
 - पू᳓रुषम् (*TS*-1/2, *AV*-0/3, *SB-M*-0/1, *SB-K*-0/2, *VS-M*-2/5, *VS-K*-1/2, *MS*-1/2)
 - क्लीब᳓म् (*TS*-0/2, *TB*-2/4, *AV*-3, *SB-M*-0/5, *SB-K*-0/4, *VS-M*-1, *VS-K*-1/2, *MS*-0/2)
 - ओपशि᳓नम् (*AV*-2)
-- कृधि᳓ (*Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -177,7 +177,7 @@ Homage to thee, Child of the Flood whence thou collectest fer- vent heat! Be gra
 - श᳓म् (*Whitney*, *MW*, *TS*-33, *RV*-159, *TB*-17, *TK*-1, *AV*-185, *SB-M*-27, *SB-K*-29, *VS-M*-39, *VS-K*-23, *KS*-6, *MS*-45)
 - नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-140, *TK*-10, *AV*-1014, *SB-M*-518, *SB-K*-545, *VS-M*-441, *VS-K*-377, *KS*-115, *MS*-537)
 - तोके᳓भ्यः (*TS*-0/7, *RV*-0/61, *TB*-0/6, *AV*-2/7, *SB-M*-0/2, *SB-K*-0/3, *VS-M*-0/6, *VS-K*-0/10, *KS*-0/3, *MS*-0/13)
-- कृधि᳓ (*Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

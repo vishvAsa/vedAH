@@ -189,7 +189,7 @@ From all the hundred vessels spread throughout the members of thy frame. From al
 - साक᳓म् (*TS*-9, *RV*-56, *TB*-3, *AV*-30, *SB-K*-3, *VS-M*-6, *VS-K*-6, *KS*-1, *MS*-18)
 - निः᳓ (*TS*-292, *RV*-113, *TB*-149, *TK*-12, *AV*-144, *SB-M*-340, *SB-K*-333, *VS-M*-22, *VS-K*-16, *KS*-46, *MS*-280)
 - विषा᳓णि (*RV*-0/15, *TB*-0/1, *AV*-1/62, *SB-M*-0/8, *SB-K*-0/9, *MS*-0/3)
-- ह्व᳓यामसि (*RV*-3, *TB*-1)
+- ह्वयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-3, *TB*-1)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

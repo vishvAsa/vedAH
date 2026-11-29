@@ -548,7 +548,7 @@ These flames of Brahmanaspati borne to all quarters in the- wind, Turn them all 
 - कृत्वा᳓ (*Whitney*, *TS*-40, *TB*-24, *TK*-7, *AV*-43, *SB-M*-141, *SB-K*-153, *VS-M*-4, *VS-K*-4, *KS*-4, *MS*-34)
 - म᳓ह्यम् (*TS*-19/566, *RV*-35/1308, *TB*-6/211, *TK*-0/66, *AV*-47/1252, *SB-M*-16/723, *SB-K*-19/758, *VS-M*-11/315, *VS-K*-8/274, *KS*-13/135, *MS*-23/587)
 - शिव᳓-तमाः (*TS*-0/7, *RV*-1/4, *AV*-2/5, *SB-M*-1, *SB-K*-1, *VS-M*-1/4, *VS-K*-1/4, *KS*-0/1, *MS*-0/6)
-- कृधि᳓ (*Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

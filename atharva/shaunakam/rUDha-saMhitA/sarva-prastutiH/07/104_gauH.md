@@ -100,7 +100,7 @@ Who will prepare the dappled Cow, good milker, ne'er without calf, whom Varuna g
 - दु᳓हानः (*TS*-0/1, *RV*-0/1, *AV*-1, *SB-M*-0/1, *SB-K*-0/1, *VS-M*-0/1, *VS-K*-0/1)
 - यथा-वश᳓म् (*TS*-1, *RV*-6, *AV*-3, *VS-M*-1, *VS-K*-1, *MS*-1)
 - तन्वः᳙ (*RV*-44, *AV*-25, *SB-M*-18, *SB-K*-18, *VS-M*-14, *VS-K*-11, *KS*-6, *MS*-32)
-- कल्प᳓याति (*TS*-1, *RV*-1, *MS*-1)
+- कल्पयाति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *MS*-1)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

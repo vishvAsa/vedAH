@@ -525,7 +525,7 @@ O Kushtha, bring thou hitherward this man of mine, restore his health, Yes, free
 - उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
 - मे (अनुदात्तम्, पा॰ ८.१.१८, *TS*-585, *RV*-303, *TB*-143, *TK*-30, *AV*-402, *SB-M*-455, *SB-K*-435, *VS-M*-503, *VS-K*-332, *KS*-324, *MS*-480)
 - अगद᳓म् (*TS*-3, *RV*-2, *TB*-2/5, *AV*-3/7, *SB-M*-2/5, *SB-K*-4/7, *MS*-1)
-- कृधि᳓ (*Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

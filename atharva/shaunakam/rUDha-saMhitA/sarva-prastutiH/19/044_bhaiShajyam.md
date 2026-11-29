@@ -890,7 +890,7 @@ Mitra and Varuna, O Salve have closely followed after thee May they, when they h
 - अनु-ग᳓त्य (*TS*-1)
 - दूर᳓म् (*TS*-1/8, *RV*-10/47, *TB*-0/1, *AV*-18/30, *SB-M*-6/16, *SB-K*-9/16, *VS-M*-3/9, *VS-K*-3/7, *KS*-1, *MS*-1/8)
 - भोगा᳓य (*MW*, *Macdonell*, *TS*-0/5, *RV*-0/2, *AV*-0/1, *SB-M*-0/1, *VS-M*-0/1, *VS-K*-0/1, *MS*-0/10)
-- पु᳓नः (फिषोऽन्त उदात्तः फि॰ १.१)
+- पु᳓नः (निपाता आद्युदात्ताः फि॰ ४.१२)
 - रोहतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 

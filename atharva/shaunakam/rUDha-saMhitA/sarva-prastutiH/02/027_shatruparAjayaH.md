@@ -546,7 +546,7 @@ Indra, defeat the speech of him who meets us with hostility. Comfort us with thy
 - आशि᳓ (समानान्तर-पाठः (AV), *TS*-0/18, *RV*-0/4, *TB*-0/1, *AV*-0/5, *SB-M*-0/24, *SB-K*-0/19, *MS*-0/16)
 - मा᳓म् (*MW*, *TS*-31/566, *RV*-50/1308, *TB*-24/211, *TK*-16/66, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/758, *VS-M*-8/315, *VS-K*-7/274, *KS*-7/135, *MS*-36/587)
 - उ᳓त्तरम् (*TS*-20/88, *RV*-7/59, *TB*-9/51, *TK*-0/5, *AV*-12/38, *SB-M*-65/258, *SB-K*-65/239, *VS-M*-6/12, *VS-K*-5/12, *KS*-0/9, *MS*-22/76)
-- कृधि᳓ (*Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
+- कृधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *Whitney*, *TS*-1, *RV*-24, *AV*-1, *SB-M*-7, *SB-K*-7, *VS-K*-1, *MS*-0/2)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
