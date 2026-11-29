@@ -42,13 +42,15 @@ Bhava and Sarva cast the flash of lightning, the weapon of the Gods, against the
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-- भवाशर्वौ᳓ (*AV*-4)
-- अस्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *AV*-2, *VS-M*-1, *VS-K*-1, *MS*-2)
+(Non-differing pada-s from the almost identical AV-10.1.23)
+
+- भवाशर्वौ᳓
+- अस्यताम्
 - पाप-कृत्वने᳓ (समासस्य पा॰ ६.१.२२३)
-- कृत्या-कृ᳓ते (*AV*-5/26)
-- दुः-कृ᳓ते (*RV*-2/7, *TB*-0/1, *AV*-3/5, *MS*-0/1)
-- वि-द्यु᳓तम् (*TS*-3/8, *RV*-2/29, *TB*-0/1, *TK*-0/2, *AV*-3/23, *SB-M*-4/31, *SB-K*-3/25, *VS-M*-2/6, *VS-K*-2/6, *MS*-3/7)
-- देव-हेति᳓म् (*AV*-2/4)
+- कृत्या-कृ᳓ते
+- दुः-कृ᳓ते
+- वि-द्यु᳓तम्
+- देव-हेति᳓म्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
