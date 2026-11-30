@@ -26,6 +26,13 @@ A hundred autumns may we thrive.
 पूषे॑म। श॒रदः॑। श॒तम्। ६७.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पू᳓षेम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः

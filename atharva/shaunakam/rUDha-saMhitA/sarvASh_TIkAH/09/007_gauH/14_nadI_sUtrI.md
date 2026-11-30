@@ -29,6 +29,17 @@ The river is the womb, the Lords of the Rain are the breasts,. the thunder is th
 न॒दी। सू॒त्री। व॒र्षस्य॑। पत॑यः। स्तनाः॑। स्त॒न॒यि॒त्नुः। ऊधः॑। १२.१४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नदी᳓
+- सूत्री᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
+- वर्ष᳓स्य
+- प᳓तयः
+- स्त᳓नाः
+- स्तनयित्नुः᳓
+- ऊ᳓धः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

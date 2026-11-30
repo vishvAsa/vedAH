@@ -18,6 +18,12 @@ Hither hath come a stallion: he is known by droppings on his way, (with previous
 सः। इच्छक॒म्। सघा॑घते। १२९.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- स᳓घाघते
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

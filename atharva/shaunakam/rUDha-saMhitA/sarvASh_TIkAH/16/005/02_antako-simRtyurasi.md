@@ -27,6 +27,14 @@ We know thine origin, O Sleep. Thou art the son of Destruction, the minister of 
 अन्त॑कः। अ॒सि॒। मृ॒त्युः। अ॒सि॒। ५.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓न्तकः
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- मृत्युः᳓
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्राजापत्या गायत्री

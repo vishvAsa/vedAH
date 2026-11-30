@@ -18,6 +18,11 @@ leaf taken from the Aratu.
 अर॑दुपरम्। १३१.१५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓रदुपरम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

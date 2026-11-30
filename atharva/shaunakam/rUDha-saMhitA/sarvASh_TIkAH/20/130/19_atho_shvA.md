@@ -18,6 +18,13 @@ Then not defective be our steeds!
 अथो॑। श्वा। अस्थि॑रः। भवन्। १३०.१९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
+- श्वा᳓
+- अ᳓स्थिरः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

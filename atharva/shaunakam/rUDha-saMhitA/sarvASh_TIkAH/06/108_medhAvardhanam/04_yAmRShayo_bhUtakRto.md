@@ -32,6 +32,12 @@ Do thou, O Agni, make me wise this day with that Intelligence. Which the creativ
 याम्। ऋषयः। भूतऽकृतः। मेधाम्। मेधाविनः। विदुः। तया। माम्। अद्य। मेधया। अग्ने। मेधाविनम्। कृणु। १०८.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- या᳓म्
+- मा᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अग्निः

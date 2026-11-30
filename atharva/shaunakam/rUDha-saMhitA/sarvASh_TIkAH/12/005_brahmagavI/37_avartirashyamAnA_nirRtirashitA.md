@@ -26,6 +26,14 @@ Poverty while she is being eaten. Destruction when eaten.
 अव॑र्तिः। अ॒श्यमा॑ना। निःऽऋ॑तिः। अ॒शि॒ता। ८.१०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓वर्तिः
+- अश्य᳓माना (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+- निः᳓-ऋतिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- अशिता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

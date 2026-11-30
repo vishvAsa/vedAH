@@ -18,6 +18,11 @@ Not to the belly comes the grain.
 यवा॑नः। यति॒ष्वभिः॑। कुभिः। १३०.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓वानः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

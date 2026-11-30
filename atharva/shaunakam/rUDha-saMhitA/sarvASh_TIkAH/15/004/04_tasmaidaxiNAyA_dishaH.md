@@ -31,6 +31,13 @@ They made the two Autumn months his protectors from the northern region, and Sya
 तस्मै॑। दक्षि॑णायाः। दि॒शः। ४.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्मै
+- द᳓क्षिणायाः
+- दिशः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्राजापत्या गायत्री

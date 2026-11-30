@@ -18,6 +18,11 @@ As the big serpent feeds on sheep. Cow's hoof and horse's tail hast thou, (with 
 अजा॑गार॒। केवि॒का। १२९.१७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓जागार
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

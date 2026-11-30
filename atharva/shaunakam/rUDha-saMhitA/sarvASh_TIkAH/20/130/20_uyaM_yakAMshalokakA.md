@@ -18,6 +18,11 @@ A splinter so diminutive!
 उ॒यम्। य॒कांशलोक॒का। १३०.२०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उय᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

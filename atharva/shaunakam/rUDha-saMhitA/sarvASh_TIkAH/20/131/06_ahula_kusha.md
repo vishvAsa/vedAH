@@ -18,6 +18,11 @@ Lover of Kusa grass, Unploughed!
 अह॑ल। कुश। वर्त्तक। १३१.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓हल
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

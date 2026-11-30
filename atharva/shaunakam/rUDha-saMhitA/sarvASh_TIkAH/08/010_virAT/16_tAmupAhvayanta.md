@@ -26,6 +26,13 @@ For him who knoweth this, Rathantara poureth out Plants, and Brihat yieldeth wid
 ताम्। उप॑। अ॒ह्व॒य॒न्त॒। ११.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ता᳓म्
+- उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- अह्वयन्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - विराट्

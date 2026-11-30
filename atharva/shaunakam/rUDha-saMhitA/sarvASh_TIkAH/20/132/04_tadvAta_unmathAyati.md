@@ -18,6 +18,13 @@ this the wind stirs and agitates.
 तत्। वातः॒। उन्म॑थायति। १३२.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓त्
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- उ᳓न्मथायति
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

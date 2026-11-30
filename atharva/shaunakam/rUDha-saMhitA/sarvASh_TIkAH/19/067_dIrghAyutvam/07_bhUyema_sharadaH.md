@@ -26,6 +26,13 @@ A hundred autumns may we bide.
 भूये॑म। श॒रदः॑। श॒तम्। ६७.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भू᳓येम
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः

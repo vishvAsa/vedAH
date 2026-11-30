@@ -18,6 +18,13 @@ lies on the ground as he were slain.
 शयः॑। ह॒तः। इ॒व। १३१.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓यः
+- हतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- इव᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

@@ -31,6 +31,12 @@ Hail to the two Vratya hymns!
 व्रा॒त्याभ्या॑म्। स्वाहा॑। २३.२५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व्रात्या᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

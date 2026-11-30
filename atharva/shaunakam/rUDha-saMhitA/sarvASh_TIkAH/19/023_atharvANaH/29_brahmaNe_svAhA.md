@@ -29,6 +29,12 @@ Hail to Brahma!
 ब्र॒ह्मणे॑। स्वाहा॑। २३.२९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्रह्म᳓णे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

@@ -51,6 +51,13 @@ A hundred, yea, and even more.
 भूय॑सीः। श॒रदः॑। श॒तात्। ६७.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भू᳓यसीः
+- शर᳓दः
+- शता᳓त्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः

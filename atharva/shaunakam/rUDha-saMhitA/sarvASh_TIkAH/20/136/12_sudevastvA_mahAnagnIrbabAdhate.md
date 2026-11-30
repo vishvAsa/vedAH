@@ -19,6 +19,18 @@ Fortunatus, Arnica, te opprimit. Bona est magni viri fututio, Macrum pinguis. fe
 सुदे॑वः। त्वा। म॒हान्। अ॑ग्नीः॒। बबाध॑ते॒। मह॒तः। सा॑धु। खो॒दन॑म्। कु॒सम्। पीव॒रः। नव॑त्। १३६.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सु᳓देवः
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- महा᳓न्
+- अ᳓ग्नीः
+- सा᳓धु
+- खोद᳓नम्
+- कुस᳓म्
+- न᳓वत्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

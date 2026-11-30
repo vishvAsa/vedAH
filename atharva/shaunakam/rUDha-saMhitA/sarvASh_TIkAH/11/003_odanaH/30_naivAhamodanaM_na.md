@@ -26,6 +26,17 @@ I indeed have not eaten the Odana, nor has the Odana eaten me.
 न। ए॒व। अ॒हम्। ओ॒द॒नम्। न। माम्। ओ॒द॒नः। ३.३०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अह᳓म्
+- ओदन᳓म्
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- मा᳓म्
+- ओदनः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

@@ -27,6 +27,15 @@ Whatever we have gained, etc. Let him not be freed from the noose of misery, etc
 सः। ग्राह्याः॑। पाशा॑त्। मा। मो॒चि॒। ८.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- ग्रा᳓ह्याः (यत् यतोऽनावः पा॰ ६.१.२१३)
+- पा᳓शात्
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- मोचि
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्राजापत्या गायत्री

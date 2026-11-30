@@ -18,6 +18,13 @@ Asvattha, Dhava, Khadira,
 अश्व॑त्थ॒। खदि॑रः। ध॒वः। १३१.१४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓श्वत्थ
+- ख᳓दिरः
+- धवः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

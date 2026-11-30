@@ -18,6 +18,12 @@ the bottle-gourd dug from the earth,
 अला॑बुक॒म्। निखा॑तकम्। १३२.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓लाबुकम्
+- नि᳓खातकम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

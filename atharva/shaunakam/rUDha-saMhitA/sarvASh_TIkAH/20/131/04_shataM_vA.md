@@ -18,6 +18,14 @@ the Wind God hath a hundred reins.
 श॒तम्। वा॒। भार॑ती॒। शवः॑। १३१.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शत᳓म्
+- वा (अनुदात्तम्, पा॰ ८.१.१८)
+- भा᳓रती
+- श᳓वः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

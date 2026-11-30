@@ -18,6 +18,13 @@ Who took the black cow s milk away?
 कः। का॒र्ष्ण्याः। पयः॑। १३०.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कः᳓
+- कार्ष्ण्याः᳓
+- प᳓यः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

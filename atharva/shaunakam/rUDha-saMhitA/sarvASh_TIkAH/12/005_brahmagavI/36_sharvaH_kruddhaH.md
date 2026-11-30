@@ -26,6 +26,15 @@ Wrathful Sarva while being carved. Simida when cut up:
 श॒र्वः। क्रु॒ध्दः। पि॒श्यमा॑ना। शिमि॑दा। पि॒शि॒ता। ८.९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शर्वः᳓
+- क्रुध्दः᳓
+- पिश्य᳓माना (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+- शि᳓मिदा
+- पिशिता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

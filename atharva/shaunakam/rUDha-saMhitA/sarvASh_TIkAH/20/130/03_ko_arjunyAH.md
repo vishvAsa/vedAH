@@ -18,6 +18,13 @@ Who took away the white cow's milk?
 कः। अर्जु॑न्या॒। पयः॑। १३०.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कः᳓
+- अ᳓र्जुन्या
+- प᳓यः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

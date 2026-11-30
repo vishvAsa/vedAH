@@ -28,6 +28,12 @@ More immortality!
 अक्षि॑तिम्। भूय॑सीम्। ४.२७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓क्षितिम्
+- भू᳓यसीम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - याजुषी गायत्री

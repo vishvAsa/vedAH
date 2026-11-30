@@ -26,6 +26,19 @@ The swiftly-moving songs of praise pour on thee streams of vital strength As mot
 अ॒भि। त्वा॒। वर्च॑सा। गिरः॒। सिञ्च॑न्तीः। आच॑र॒ण्यवः॑। अ॒भि। व॒त्सम्। न। धे॒नवः॑। ४८.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- व᳓र्चसा
+- गि᳓रः
+- सि᳓ञ्चन्तीः
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
+- वत्स᳓म्
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- धेन᳓वः
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
 (Non-differing pada-s from the almost identical AV-20.48.1)

@@ -29,6 +29,16 @@ Hunger is the belly, refreshing drink is the rectum, mountains. are the inward p
 क्षुत्। कु॒क्षिः। इरा॑। व॒नि॒ष्ठुः। पर्व॑ताः। प्ला॒शयः॑। १२.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्षु᳓त्
+- कुक्षिः᳓
+- इ᳓रा (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- वनिष्ठुः᳓
+- प᳓र्वताः
+- प्लाश᳓यः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

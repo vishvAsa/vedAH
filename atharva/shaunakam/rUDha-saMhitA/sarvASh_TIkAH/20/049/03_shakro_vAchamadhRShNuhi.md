@@ -26,6 +26,20 @@ Praise with the voice the Mighty: he rules in each realm. In transport he Hath s
 श॒क्रः। वाच॒म्। अधृ॑ष्णुहि। धाम॑। धर्म॑न्। वि। रा॑जति। विम॑दन्। ब॒र्हिः। आ॒सर॑न्। ४९.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शक्रः᳓
+- वा᳓चम्
+- अ᳓धृष्णुहि
+- धा᳓म (ग्रामादीनां च फि॰ २.१५)
+- ध᳓र्मन्
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- रा᳓जति (शप् अनुदात्त पा॰ ३.१.४)
+- वि᳓मदन्
+- बर्हिः᳓
+- आस᳓रन्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
 (Non-differing pada-s from the almost identical AV-20.49.3)

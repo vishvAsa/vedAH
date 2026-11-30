@@ -29,6 +29,16 @@ Of that Odana Brihaspati is the head, Brahma the mouth.
 तस्य॑। ओ॒द॒नस्य॑। बृह॒स्पतिः॑। शिरः॑। ब्रह्म॑। मुख॑म्। ३.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्य
+- ओदन᳓स्य
+- बृ᳓हस्प᳓तिः
+- शि᳓रः
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- मु᳓खम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

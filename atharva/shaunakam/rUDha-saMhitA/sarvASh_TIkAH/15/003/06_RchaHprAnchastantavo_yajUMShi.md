@@ -28,6 +28,15 @@ Holy verses were the strings lengthwise, and Yajus formulas the cross-tapes.
 ऋचः॑। प्राञ्चः॑। तन्त॑वः। यजूं॑षि। ति॒र्यञ्च॑। ३.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋ᳓चः
+- प्रा᳓ञ्चः
+- त᳓न्तवः (उणा॰ १.६९ तुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- य᳓जूंषि
+- तिर्य᳓ञ्च
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुर्यनुष्टुप्

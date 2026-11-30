@@ -18,6 +18,13 @@ He shall not gain it unspread out.
 न। व॑निष॒त्। अना॑ततम्। १३२.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- व᳓निषत्
+- अ᳓नाततम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

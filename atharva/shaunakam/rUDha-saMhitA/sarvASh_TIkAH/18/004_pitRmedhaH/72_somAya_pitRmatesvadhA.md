@@ -38,6 +38,14 @@ To Soma connected with the Fathers Hail! and homage!
 सोमा॑य। पि॒तृ॒ऽम॑ते। स्व॒धा। नमः॑। ४.७२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सो᳓माय (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- पितृ-म᳓ते (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- स्वधा᳓
+- न᳓मः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी पङ्क्ति

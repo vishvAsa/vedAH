@@ -28,6 +28,12 @@ Hail to the triplets!
 तृ॒चेभ्यः॑। स्वाहा॑। २३.१९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तृचे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

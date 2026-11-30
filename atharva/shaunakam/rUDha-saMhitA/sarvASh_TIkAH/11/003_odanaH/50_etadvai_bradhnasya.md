@@ -29,6 +29,16 @@ The comm. explains *bradhna* as *sūryamaṇḍalamadhyavartī ”śvaraḥ*, an
 ए॒तत्। वै। ब्र॒ध्नस्य॑। वि॒ष्टप॑म्। यत्। ओ॒द॒नः। ५.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एत᳓त्
+- वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- ब्रध्न᳓स्य
+- विष्ट᳓पम्
+- य᳓त्
+- ओदनः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

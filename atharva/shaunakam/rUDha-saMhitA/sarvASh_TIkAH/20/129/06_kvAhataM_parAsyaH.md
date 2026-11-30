@@ -18,6 +18,13 @@ The excellent, the golden son: where now hast thou aban- doned him? (with previo
 क्व। आह॑त॒म्। परा॑स्यः। १२९.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्व᳓
+- आ᳓हतम् (गतिरनन्तरः पा॰ ६.२.४९)
+- प᳓रास्यः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

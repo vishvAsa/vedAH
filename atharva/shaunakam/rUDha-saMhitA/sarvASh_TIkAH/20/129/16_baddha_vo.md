@@ -18,6 +18,14 @@ Barley and ripened rice I seek. On rice and barley hast thou fed, (with previous
 बद्ध॑। वः॒। अघाः॒। इति॑। १२९.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब᳓द्ध
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- अ᳓घाः
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

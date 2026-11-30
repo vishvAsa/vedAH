@@ -28,6 +28,14 @@ Sitting he is Agni, when he hath stood up he is the Asvins.
 अ॒ग्निः। आसी॑नः। उत्थि॑तः। अ॒श्विना॑। १२.१९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- आ᳓सीनः
+- उ᳓त्थितः (गतिरनन्तरः पा॰ ६.२.४९)
+- अश्वि᳓ना
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

@@ -18,6 +18,13 @@ These mares come springing forward to Pratipa Pratisutvana. (with previous verse
 प्र॒ती॒पम्। प्राति॑। सु॒त्वन॑म्। १२९.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रतीप᳓म्
+- प्रा᳓ति (पा॰ ६.१.१८६)
+- सुत्व᳓नम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

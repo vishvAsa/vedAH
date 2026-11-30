@@ -18,6 +18,13 @@ Fat is not reckoned in the hoof.
 श॒फेन॑। इ॒व। ओ॑हते। १३१.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शफे᳓न
+- इव᳓
+- ओ᳓हते (शतृ पा॰ ३.१.४ / ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

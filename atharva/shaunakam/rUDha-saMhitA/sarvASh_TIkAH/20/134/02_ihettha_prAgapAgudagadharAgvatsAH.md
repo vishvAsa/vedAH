@@ -18,6 +18,18 @@ Here east and west and north and south sit the calves sprinkling Curds and oil.
 इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। व॒त्साः। पुरु॑षन्त। आसते। १३४.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इह᳓
+- इ᳓त्थ
+- प्रा᳓क्
+- अ᳓पाक्
+- उ᳓दक्
+- अधरा᳓क्
+- वत्साः᳓
+- पु᳓रुषन्त
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

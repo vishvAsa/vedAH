@@ -18,6 +18,13 @@ Hither hath come a stallion: he is known by droppings on his way, (with next ver
 अ॒यत्। म॒हा। ते॒। अर्वा॒हः। १२९.११।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अय᳓त्
+- महा᳓
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

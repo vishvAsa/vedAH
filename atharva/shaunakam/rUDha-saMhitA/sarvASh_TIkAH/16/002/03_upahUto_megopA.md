@@ -29,6 +29,15 @@ I have invoked the Protector; I have invoked his protection.
 उप॑ऽहूतः। मे॒। गो॒पाः। उप॑ऽहूतः। गो॒पी॒थः। २.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उ᳓प-हूतः (गतिरनन्तरः पा॰ ६.२.४९)
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- गोपाः᳓
+- उ᳓प-हूतः (गतिरनन्तरः पा॰ ६.२.४९)
+- गोपीथः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - साम्नी उष्णिक्

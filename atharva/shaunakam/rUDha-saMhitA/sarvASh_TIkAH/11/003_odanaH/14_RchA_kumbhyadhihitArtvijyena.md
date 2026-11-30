@@ -23,6 +23,15 @@ The jar covered with the Rich has been solemnly directed by the priestly office.
 ऋ॒चा। कु॒म्भी। अधि॑ऽहिता। आर्त्वि॑ज्येन। प्रऽइ॑षिता। ३.१४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋचा᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- कुम्भी᳓
+- अ᳓धि-हिता (गतिरनन्तरः पा॰ ६.२.४९)
+- आ᳓र्त्विज्येन
+- प्र᳓-इषिता (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

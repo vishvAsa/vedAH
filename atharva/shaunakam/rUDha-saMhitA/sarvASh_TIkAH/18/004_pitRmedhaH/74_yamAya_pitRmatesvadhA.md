@@ -35,6 +35,14 @@ To Yama connected with the Fathers Hail! and homage!
 य॒माय॑। पि॒तृऽम॑ते। स्व॒धा। नमः॑। ४.७४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यमा᳓य
+- पितृ᳓-मते (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- स्वधा᳓
+- न᳓मः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी पङ्क्ति

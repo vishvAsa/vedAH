@@ -18,6 +18,18 @@ Here east and west and north and south the offering of rice clings on. The leaf 
 इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। स्थाली॑पा॒कः। वि। ली॑यते। १३४.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इह᳓
+- इ᳓त्थ
+- प्रा᳓क्
+- अ᳓पाक्
+- उ᳓दक्
+- अधरा᳓क्
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ली᳓यते (दिवादिभ्यः श्यन् पा॰ ३.१.६९, पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -18,6 +18,13 @@ Then too the single bottle-gourd,
 आत्। अला॑बुक॒म्। एक॑कम्। १३२.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अ᳓लाबुकम्
+- ए᳓ककम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

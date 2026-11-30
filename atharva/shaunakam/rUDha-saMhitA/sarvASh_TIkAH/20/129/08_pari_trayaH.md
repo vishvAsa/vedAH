@@ -18,6 +18,11 @@ There where around those distant trees, three Sisus that are standing there, (wi
 परि॑। त्रयः। १२९.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -18,6 +18,11 @@ beat again again about the house?
 परिऽआ॑गारम्। पुनः॑ऽपुनः। १३२.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पु᳓नः-पुनः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

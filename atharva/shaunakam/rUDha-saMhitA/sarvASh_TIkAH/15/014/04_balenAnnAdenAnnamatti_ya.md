@@ -24,6 +24,16 @@ He who hath this knowledge eats food with strength as food-eater.
 बले॑न। अ॒न्न॒ऽअ॒देन॑। अन्न॑म्। यः। ए॒वम्। वेद॑। १४.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब᳓लेन
+- अन्न-अदे᳓न (समासस्य पा॰ ६.१.२२३)
+- अ᳓न्नम्
+- यः᳓
+- एव᳓म् (एवादीनामन्तः फि॰ ४.१४)
+- वे᳓द (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - द्विपदासुरी गायत्री

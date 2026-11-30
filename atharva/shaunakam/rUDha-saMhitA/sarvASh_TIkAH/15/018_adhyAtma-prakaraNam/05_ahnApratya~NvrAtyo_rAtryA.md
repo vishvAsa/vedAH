@@ -31,6 +31,17 @@ By day the Vratya is turned westward, by night he is turned eastward. Worship to
 अह्ना॑। प्र॒त्यङ्। व्रात्यः॑। रात्र्या॑। प्राङ्। नमः॑। व्रात्या॑य। १८.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓ह्ना
+- प्रत्य᳓ङ्
+- व्रा᳓त्यः
+- रा᳓त्र्या (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- प्रा᳓ङ्
+- न᳓मः
+- व्रा᳓त्याय
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - साम्नी उष्णिक्

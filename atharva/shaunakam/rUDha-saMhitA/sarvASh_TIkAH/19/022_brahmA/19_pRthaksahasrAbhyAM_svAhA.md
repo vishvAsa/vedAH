@@ -26,6 +26,12 @@ To those two with separate thousands, Hail!
 पृ॒थ॒क्ऽस॒ह॒स्राभ्या॑म्। स्वाहा॑। २२.१९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृथक्-सहस्रा᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

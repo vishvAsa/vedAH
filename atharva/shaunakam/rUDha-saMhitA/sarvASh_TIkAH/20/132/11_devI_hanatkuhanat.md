@@ -18,6 +18,13 @@ Where beating will the Goddess
 दे॒वी। ह॑न॒त्। कुह॑नत्। १३२.११।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवी᳓
+- ह᳓नत्
+- कु᳓हनत्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

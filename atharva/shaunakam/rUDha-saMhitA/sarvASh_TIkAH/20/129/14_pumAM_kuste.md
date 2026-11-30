@@ -18,6 +18,12 @@ As by their dung the course of kine. What wouldst thou in the home of men? (with
 कु॒स्ते। निमि॑च्छसि। १२९.१४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कुस्ते᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+- नि᳓मिच्छसि
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

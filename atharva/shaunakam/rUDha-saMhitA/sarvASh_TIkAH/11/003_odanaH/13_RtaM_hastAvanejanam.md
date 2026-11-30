@@ -23,6 +23,14 @@ Law is its water for the hands and family custom its aspersion.
 ऋ॒तम्। ह॒स्त॒ऽअ॒व॒नेज॑नम्। कुल्या᳡। उ॒प॒ऽसेच॑नम्। ३.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- हस्त-अवने᳓जनम्
+- कु᳓ल्या
+- उप-से᳓चनम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

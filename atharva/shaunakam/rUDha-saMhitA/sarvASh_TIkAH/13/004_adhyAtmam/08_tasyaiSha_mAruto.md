@@ -29,6 +29,17 @@ His are these banded Maruts: they move gathered close like porters' thongs.
 तस्य॑। ए॒षः। मारु॑तः। ग॒णः। सः। ए॒ति॒। शि॒क्याऽकृ॑तः। ४.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्य
+- एषः᳓
+- मा᳓रुतः
+- गणः᳓
+- सः᳓
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- शिक्या᳓-कृतः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अध्यात्मम्

@@ -26,6 +26,12 @@ Of that Vratya.
 तस्य॑। व्रात्य॑स्य। १८.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्य
+- व्रा᳓त्यस्य
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - दैवी पङ्क्ति

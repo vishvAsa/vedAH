@@ -27,6 +27,14 @@ Rakshasas are the blood, the Other Folk are the contents of the Stomach.
 रक्षां॑सि। लोहि॑तम्। इ॒त॒र॒ऽज॒नाः। ऊब॑ध्यम्। १२.१७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- र᳓क्षांसि
+- लो᳓हितम्
+- इतर-जनाः᳓ (समासस्य पा॰ ६.१.२२३)
+- ऊ᳓बध्यम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

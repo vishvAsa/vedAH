@@ -31,6 +31,11 @@ from the Old Anukr. is *ekādaśāi ’vo "’pamitām" iti syuḥ*.⌋
 दि॒शःऽदि॑शः। शालायाः। नमः। महिम्ने। स्वाहा। देवेभ्यः। स्वाह्येभ्यः᳡। ३.३१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दिशः᳓-दिशः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - शाला

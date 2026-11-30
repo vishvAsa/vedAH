@@ -18,6 +18,13 @@ Thy trees are standing in a clump.
 ते। वृ॒क्षाः। स॒ह। तिष्ठति। १३१.११।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓
+- वृक्षाः᳓
+- सह᳓ (एवादीनामन्तः फि॰ ४.१४)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

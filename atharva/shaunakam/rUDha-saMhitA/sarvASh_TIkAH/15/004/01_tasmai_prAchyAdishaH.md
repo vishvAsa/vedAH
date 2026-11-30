@@ -37,6 +37,13 @@ For him they made the two Spring months protectors from the eastern region, and 
 तस्मै॑। प्राच्याः॑। दि॒शः। ४.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्मै
+- प्रा᳓च्याः
+- दिशः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - दैवी जगती

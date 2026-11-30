@@ -18,6 +18,12 @@ Undecked with gems, and decked with gems:
 आम॑णकः॒। मण॑त्सकः। १३०.९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आ᳓मणकः
+- म᳓णत्सकः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

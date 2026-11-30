@@ -18,6 +18,12 @@ Libation hath rejoiced the God.
 इरा॑वेदुमयम्। द॒त। १३०.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इ᳓रावेदुमयम्
+- दत᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -29,6 +29,12 @@ Hail, twenty!
 विं॒श॒तिः। स्वाहा॑। २३.१७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- विंशतिः᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

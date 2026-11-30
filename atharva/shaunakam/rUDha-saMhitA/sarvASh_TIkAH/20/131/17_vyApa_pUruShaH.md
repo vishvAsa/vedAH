@@ -18,6 +18,12 @@ The man pervaded thoroughly
 व्याप॒। पूरु॑षः। १३१.१७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व्या᳓प (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- पू᳓रुषः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

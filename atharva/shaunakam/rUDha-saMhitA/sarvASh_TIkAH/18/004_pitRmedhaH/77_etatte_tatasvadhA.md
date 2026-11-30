@@ -44,6 +44,14 @@ To thee, O Fathers, be this cry of Hail!
 ए॒तत्। ते॒। त॒त॒। स्व॒धा। ४.७७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एत᳓त्
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- तत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स्वधा᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - दैवी जगती

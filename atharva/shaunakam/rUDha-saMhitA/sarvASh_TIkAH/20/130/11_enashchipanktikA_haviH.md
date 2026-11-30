@@ -18,6 +18,11 @@ Dapple, Harinika, and Bay
 एन॑श्चिपङ्क्त‍ि॒का। ह॒विः। १३०.११।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हविः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

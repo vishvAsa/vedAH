@@ -29,6 +29,16 @@ Thou art the grass whereon our Fathers seat them.
 ये। अ॒स्माक॑म्। पि॒तरः॑। तेषा॑म्। ब॒र्हिः। अ॒सि॒। ४.६८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ये᳓
+- अस्मा᳓कम्
+- पित᳓रः
+- ते᳓षाम्
+- बर्हिः᳓
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी अनुष्टुप्

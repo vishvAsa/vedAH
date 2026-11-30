@@ -23,6 +23,14 @@ The Brihat is, the stirring-spoon, the Rathantara the ladle.
 बृ॒हत्। आ॒ऽयव॑नम्। र॒थ॒म्ऽत॒रम्। दर्विः॑। ३.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बृह᳓त्
+- आ-य᳓वनम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- रथम्-तर᳓म् (समासस्य पा॰ ६.१.२२३)
+- द᳓र्विः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

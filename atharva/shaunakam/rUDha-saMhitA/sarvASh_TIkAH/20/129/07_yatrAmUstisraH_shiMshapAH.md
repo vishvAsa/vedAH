@@ -18,6 +18,13 @@ There where around those distant trees, three Sisus that are standing there, (wi
 यत्र॑। अ॒मूः। तिस्रः॑। शिंश॒पाः। १२९.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अमूः᳓
+- ति᳓स्रः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -26,6 +26,14 @@ A missile when milking, pain in the head when milked;
 मे॒निः। दु॒ह्यमा॑ना। शी॒र्ष॒क्तिः। दु॒ग्धा। ७.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मेनिः᳓
+- दुह्य᳓माना (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+- शीर्षक्तिः᳓
+- दुग्धा᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

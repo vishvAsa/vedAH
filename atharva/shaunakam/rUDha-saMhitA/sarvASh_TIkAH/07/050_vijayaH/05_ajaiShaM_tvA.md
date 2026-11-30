@@ -40,6 +40,12 @@ I have completely cleaned thee out, won from thee what thou keptest back. As a w
 अजैषम्। त्वा। सम्ऽलिख‍ितम्। अजैषम्। उत। सम्ऽरुधम्। अविम्। वृकः। यथा। मथत्। एव। मथ्नामि। ते। कृतम्। ५२.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- ते᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - इन्द्रः

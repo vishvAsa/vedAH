@@ -28,6 +28,18 @@ His second downward breath is the eighth day after Full Moon.
 तस्य॑। व्रात्य॑स्य। यः। अ॒स्य॒। द्वि॒तीयः॑। अ॒पा॒नः। सा। अष्ट॑का। १६.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्य
+- व्रा᳓त्यस्य
+- यः᳓
+- अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- द्विती᳓यः
+- अपानः᳓
+- सा᳓
+- अ᳓ष्टका
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्राजापत्या उष्णिक्

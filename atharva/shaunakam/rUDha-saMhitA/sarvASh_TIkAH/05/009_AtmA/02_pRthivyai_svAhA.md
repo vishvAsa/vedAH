@@ -26,9 +26,21 @@ All hail to Earth!
 पृ॒थि॒व्यै। स्वाहा॑। ९.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृथिव्यै᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>पदपाठः</summary>
 
 पृ॒थि॒व्यै। स्वाहा॑। ९.२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृथिव्यै᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -18,6 +18,12 @@ He minishes, he splits in twain:
 आऽअमि॑नोन्। इ॒ति। भ॑द्यते। १३१.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इति᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+- भ᳓द्यते
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

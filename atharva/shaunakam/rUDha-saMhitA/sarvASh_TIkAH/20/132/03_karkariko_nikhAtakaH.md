@@ -18,6 +18,12 @@ The lute dug up from out the ground:
 क॒र्क॒रि॒कः। निखा॑तकः। १३२.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कर्करिकः᳓
+- नि᳓खातकः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

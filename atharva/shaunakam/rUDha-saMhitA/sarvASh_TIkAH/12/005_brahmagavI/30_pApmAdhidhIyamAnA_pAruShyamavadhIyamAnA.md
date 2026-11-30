@@ -26,6 +26,13 @@ Misery while being additionally acquired, contumely and abuse while being put in
 पा॒प्मा। अ॒धि॒ऽधी॒यमा॑ना। पारु॑ष्यम्। अ॒व॒ऽधीयमा॑ना। ९.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पाप्मा᳓
+- अधि-धीय᳓माना (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+- पा᳓रुष्यम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

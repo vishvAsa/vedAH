@@ -27,6 +27,14 @@ The taking away of strength when she approacheth, a hand-to- hand fighter when r
 से॒दिः। उ॒प॒ऽतिष्ठ॑न्ती। मि॒थः॒ऽयो॒धः। परा॑ऽसृष्टा। ७.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सेदिः᳓
+- उप-ति᳓ष्ठन्ती (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७))
+- मिथः-योधः᳓ (समासस्य पा॰ ६.१.२२३)
+- प᳓रा-सृष्टा (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

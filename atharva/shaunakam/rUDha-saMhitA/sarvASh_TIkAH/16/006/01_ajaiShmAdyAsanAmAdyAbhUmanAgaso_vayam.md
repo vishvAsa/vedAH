@@ -34,6 +34,17 @@ Now have we conquered and obtained: we have been freed from sin to-day.
 अजै॑ष्म। अ॒द्य। अस॑नाम। अ॒द्य। अभू॑म। अना॑गसः। व॒यम्। ६.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓जैष्म (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१)
+- अद्य᳓
+- अ᳓सनाम
+- अद्य᳓
+- अ᳓भूम (पा॰ ६.४.७१)
+- अ᳓नागसः
+- वय᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्राजापत्या अनुष्टुप्

@@ -27,6 +27,14 @@ Running she is a thunderbolt, when driven away she is Vaisva- nara;
 वज्रः॑। धाव॑न्ती। वै॒श्वा॒न॒रः। उत्ऽवी॑ता। ७.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓ज्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- धा᳓वन्ती (शतृ पा॰ ३.१.४ / ६.१.१९७)
+- वैश्वानरः᳓
+- उ᳓त्-वीता (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

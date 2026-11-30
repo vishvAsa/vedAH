@@ -18,6 +18,13 @@ crush it and let it be destroyed.
 तस्य॑। अनु॒। निभ॑ञ्जनम्। १३१.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्य
+- अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- नि᳓भञ्जनम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

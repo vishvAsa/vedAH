@@ -30,6 +30,15 @@ Thus or otherwise let her swallow him up.
 ए॒व। अने॑व। अव॑। सा। ग॒र॒त्। ७.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अ᳓नेव
+- अ᳓व (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- सा᳓
+- गरत्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्राजापत्या गायत्री

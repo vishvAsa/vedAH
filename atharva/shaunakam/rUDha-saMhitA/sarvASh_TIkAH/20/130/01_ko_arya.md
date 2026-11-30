@@ -18,6 +18,13 @@ Who carried off these stores of milk?
 कः। अ॒र्य॒। बहु॒लिमा॒। इषू॑निः। १३०.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कः᳓
+- अर्य
+- इ᳓षूनिः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

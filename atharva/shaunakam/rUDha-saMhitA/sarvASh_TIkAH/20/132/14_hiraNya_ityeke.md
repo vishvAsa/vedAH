@@ -23,6 +23,13 @@ These incantations are said to be the mysterious "prattle" of my ancient clansma
 हि॒र॒ण्यः। इति॑। एके॑। अब्रवीत्। १३२.१४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हिरण्यः᳓
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- ए᳓के (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -18,6 +18,12 @@ Who among these will beat the drum?
 कः। एषाम्। दु॒न्दुभि॑म्। हनत्। १३२.९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कः᳓
+- दुन्दु᳓भिम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

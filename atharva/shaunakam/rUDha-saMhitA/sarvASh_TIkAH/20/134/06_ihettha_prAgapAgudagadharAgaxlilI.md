@@ -18,6 +18,15 @@ Here east and west and north and south fain would it clasp what would not clasp.
 इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्ऽअक्ष्लि॑ली। पुच्छिली॑यते। १३४.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इह᳓
+- इ᳓त्थ
+- प्रा᳓क्
+- अ᳓पाक्
+- उ᳓दक्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

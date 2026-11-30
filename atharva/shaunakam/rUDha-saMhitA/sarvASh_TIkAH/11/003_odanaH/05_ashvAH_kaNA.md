@@ -27,6 +27,16 @@ Horses are the grains, oxen the winnowed ricegrains, gnats the husks.
 अश्वाः॑। कणाः॑। गावः॑। त॒ण्डु॒लाः। म॒शकाः॑। तुषाः॑। ३.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓श्वाः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- क᳓णाः
+- गा᳓वः
+- तण्डुलाः᳓
+- मश᳓काः
+- तु᳓षाः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

@@ -18,6 +18,13 @@ These mares come springing forward to Pratipa Pratisutvana. (with next verse)
 ए॒ताः। अश्वाः॒। प्ल॑वन्ते। १२९.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एताः᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
+- अ᳓श्वाः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- प्ल᳓वन्ते (शप् अनुदात्त पा॰ ३.१.४)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

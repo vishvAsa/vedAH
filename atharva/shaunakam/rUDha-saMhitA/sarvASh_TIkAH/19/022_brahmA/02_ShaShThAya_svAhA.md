@@ -26,6 +26,12 @@ To the sixth, Hail!
 ष॒ष्ठाय॒। स्वाहा॑। २२.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- षष्ठा᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

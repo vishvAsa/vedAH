@@ -27,6 +27,15 @@ There are seven vital airs, seven downward breaths, seven diff- used breaths.
 स॒प्त। प्रा॒णाः। स॒प्त। अ॒पा॒नाः। स॒प्त। वि॒ऽआनाः। १५.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सप्त᳓
+- प्राणाः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- सप्त᳓
+- अपानाः᳓
+- सप्त᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी बृहती

@@ -18,6 +18,12 @@ Let him prepare a nest, they say:
 कुला॑यन्। कृणवा॒त्। इति॑। १३२.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कु᳓लायन्
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

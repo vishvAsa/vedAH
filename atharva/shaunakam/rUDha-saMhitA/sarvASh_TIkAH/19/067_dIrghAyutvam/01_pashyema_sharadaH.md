@@ -26,6 +26,13 @@ A hundred autumns may we see.
 पश्ये॑म। श॒रदः॑। श॒तम्। ६७.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓श्येम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः

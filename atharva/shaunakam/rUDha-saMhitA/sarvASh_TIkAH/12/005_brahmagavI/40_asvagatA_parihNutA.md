@@ -28,6 +28,12 @@ Homelessness is she when denied her rights.
 अ॒स्व॒गता॑। परि॑ऽह्नुता। ९.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अस्वग᳓ता
+- प᳓रि-ह्नुता (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

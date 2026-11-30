@@ -19,6 +19,15 @@ Praise with the voice the Mighty, praise the awful with the voice: in heaven He,
 श॒क्रः। वा॒च॒म्। अधृ॑ष्टा॒य। उरु॑वा॒चः। अधृ॑ष्णुहि। मंहि॑ष्ठः॒। आ। म॑द॒र्दिवि॑। ४९.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शक्रः᳓
+- वाचम्
+- अ᳓धृष्णुहि
+- मं᳓हिष्ठः
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - इन्द्रः

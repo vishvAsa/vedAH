@@ -26,9 +26,21 @@ All hail to Air!
 अ॒न्तरि॑क्षाय। स्वाहा॑। ९.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अन्त᳓रिक्षाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>पदपाठः</summary>
 
 अ॒न्तरि॑क्षाय। स्वाहा॑। ९.३।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अन्त᳓रिक्षाय
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

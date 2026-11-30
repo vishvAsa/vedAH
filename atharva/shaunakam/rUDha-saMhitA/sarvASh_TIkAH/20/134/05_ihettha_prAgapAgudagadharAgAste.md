@@ -18,6 +18,18 @@ Here east and west and north and south in iron mayst thou not be caught. The cup
 इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। आष्टे॑। लाहणि॒। लीशा॑थी। १३४.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इह᳓
+- इ᳓त्थ
+- प्रा᳓क्
+- अ᳓पाक्
+- उ᳓दक्
+- अधरा᳓क्
+- आ᳓ष्टे (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- ली᳓शाथी
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

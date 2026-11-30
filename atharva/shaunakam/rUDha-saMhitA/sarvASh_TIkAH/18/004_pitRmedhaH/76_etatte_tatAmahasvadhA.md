@@ -27,6 +27,18 @@ To thee, Great-grandfather, and to those with thee be this cry of Hail!
 ए॒तत्। ते॒। त॒ता॒म॒ह॒। स्व॒धा। ये। च॒। त्वाम्। अनु॑। ४.७६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एत᳓त्
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- ततामह
+- स्वधा᳓
+- ये᳓
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- त्वा᳓म्
+- अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी गायत्री

@@ -26,6 +26,13 @@ He, having been invited hath been invited.
 सः। उप॑ऽहूतः। उप॑हूतः। ११.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- उ᳓प-हूतः (गतिरनन्तरः पा॰ ६.२.४९)
+- उ᳓पहूतः (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अतिथिः, विद्या

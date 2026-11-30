@@ -29,6 +29,14 @@ He is Mitra when he looks about him, and when he hath turned round he is joy.
 मि॒त्रः। ईक्ष॑माणः। आऽवृ॑त्तः। आ॒ऽन॒न्दः। १२.२३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मित्रः᳓
+- ई᳓क्षमाणः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- आ᳓-वृत्तः (गतिरनन्तरः पा॰ ६.२.४९)
+- आ-नन्दः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

@@ -18,6 +18,12 @@ The patient ones are angry now.
 अकु॑प्यन्तः॒। कुपा॑यकुः। १३०.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓कुप्यन्तः
+- कु᳓पायकुः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -29,6 +29,14 @@ Loss of power while sacrificially presented, humiliation when she hath been offe
 अभू॑तिः। उ॒प॒ऽह्रि॒यमा॑णा। परा॑ऽभूतिः। उप॑ऽहृता। ८.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓भूतिः
+- उप-ह्रिय᳓माणा (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
+- प᳓रा-भूतिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- उ᳓प-हृता (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

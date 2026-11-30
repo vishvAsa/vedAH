@@ -28,6 +28,14 @@ The rain-cloud is her fat, her resting-place her marrow.
 अ॒भ्रम्। पीबः॑। म॒ज्जा। नि॒ऽधन॑म्। १२.१८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभ्र᳓म्
+- पी᳓बः
+- मज्जा᳓
+- नि-ध᳓नम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

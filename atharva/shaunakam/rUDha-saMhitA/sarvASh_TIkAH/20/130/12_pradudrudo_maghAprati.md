@@ -18,6 +18,11 @@ ran forward to the liberal gifts.
 प्रदुद्रु॑दः॒। मघा॑प्रति। १३०.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- म᳓घाप्रति
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

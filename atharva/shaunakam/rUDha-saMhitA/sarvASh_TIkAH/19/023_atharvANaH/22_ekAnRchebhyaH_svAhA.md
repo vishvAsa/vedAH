@@ -31,6 +31,12 @@ Hail to the single non-Rich-versed ones!
 ए॒क॒ऽअ॒नृ॒चेभ्यः॑। स्वाहा॑। २३.२२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एक-अनृचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

@@ -26,6 +26,14 @@ To the Fathers connected with Soma Hail! and homage!
 पि॒तृऽभ्यः॑। सोम॑वत्ऽभ्यः। स्व॒धा। नमः॑। ४.७३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पितृ᳓-भ्यः
+- सो᳓मवत्-भ्यः
+- स्वधा᳓
+- न᳓मः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी पङ्क्ति

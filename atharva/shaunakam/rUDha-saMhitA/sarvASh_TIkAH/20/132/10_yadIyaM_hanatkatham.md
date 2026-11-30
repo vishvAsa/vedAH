@@ -18,6 +18,13 @@ How, if he beat it, will he beat?
 यदि॑। इ॒यम्। ह॑न॒त्। कथम्। हनत्। १३२.१०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓दि (निपाता आद्युदात्ताः फि॰ ४.१२)
+- इय᳓म्
+- ह᳓नत्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

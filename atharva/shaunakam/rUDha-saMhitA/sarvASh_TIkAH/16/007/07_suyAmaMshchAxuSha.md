@@ -28,6 +28,12 @@ Suyaman son of Chakshus.
 सुऽया॑मन्। चा॒क्षु॒षः॒। ७.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सु᳓-यामन् (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- चाक्षुषः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - याजुषी गायत्री

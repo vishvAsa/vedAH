@@ -18,6 +18,13 @@ Varuna with the Vasus goes:
 वरू॑णः॒। याति॒। वस्व॑भिः। १३१.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व᳓रूणः
+- या᳓ति (पा॰ ६.१.१८६)
+- व᳓स्वभिः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

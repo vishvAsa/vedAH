@@ -29,6 +29,12 @@ Hail to the hymn of victory!
 वि॒ऽस॒स॒ह्यै। स्वाहा॑। २३.२७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि-ससह्यै᳓ (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

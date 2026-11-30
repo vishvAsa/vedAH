@@ -26,6 +26,18 @@ When voices, fain to win mid-air, ascended to the Mighty One, The vigorous God w
 यत्। श॒क्राः। वाच॒म्। आरु॑हन्। अ॒न्तरि॑क्षम्। सिषासथः। सम्। दे॒वाः। अ॑म॒दन्। वृषा॑। ४९.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- शक्राः᳓
+- वा᳓चम्
+- आ᳓रुहन्
+- अन्त᳓रिक्षम्
+- स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- वृ᳓षा (वृषादीनां च पा॰ ६.१.२०३)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
 (Non-differing pada-s from the almost identical AV-20.49.1)

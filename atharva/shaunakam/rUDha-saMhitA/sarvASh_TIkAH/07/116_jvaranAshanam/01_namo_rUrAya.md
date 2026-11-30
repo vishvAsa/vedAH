@@ -40,6 +40,18 @@ Homage to him the burning one, shaker, exciter, violent! Homage to him the cold 
 नमः॑। रू॒राय॑। च्यव॑नाय। नोद॑नाय। धृ॒ष्णवे॑। नमः॑। शी॒ताय॑। पू॒र्व॒का॒म॒ऽकृत्व॑ने। १२१.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- रूरा᳓य
+- च्य᳓वनाय
+- नो᳓दनाय
+- धृष्ण᳓वे
+- न᳓मः
+- शीता᳓य
+- पूर्वकाम-कृ᳓त्वने
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - चन्द्रमाः

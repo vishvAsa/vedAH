@@ -26,6 +26,12 @@ Hail to the single-versed hymns!
 ए॒क॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.२०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एक-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

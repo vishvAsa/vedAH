@@ -18,6 +18,12 @@ Three are the names the camel bears,
 त्रीणि। उ॒ष्ट्र॒स्य॒। नामा॑नि। १३२.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उष्ट्रस्य
+- ना᳓मानि (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

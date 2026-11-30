@@ -26,6 +26,14 @@ To Agni, bearer of oblation to the Manes, be Hail! and homage!
 अ॒ग्नये॑। क्र॒व्य॒ऽवाह॑नाय। स्व॒धा। नमः॑। ४.७१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्न᳓ये (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- क्रव्य-वा᳓हनाय
+- स्वधा᳓
+- न᳓मः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी अनुष्टुप्

@@ -18,6 +18,12 @@ One of them is Hariknika. Hariknika, what seekest thou? (with previous verse)
 हरि॑क्नि॒के। क‍िम्। इ॑च्छस‍ि। १२९.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कि᳓म्
+- इ᳓च्छसि
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

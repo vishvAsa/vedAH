@@ -35,6 +35,16 @@ Homage to you Fathers! Hail to you, Fathers!
 नमः॑। वः॒। पि॒त॒रः॒। स्व॒धा। वः॒। पि॒त॒रः॒। ४.८५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- न᳓मः
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+- स्वधा᳓
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- पितरः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी बृहती

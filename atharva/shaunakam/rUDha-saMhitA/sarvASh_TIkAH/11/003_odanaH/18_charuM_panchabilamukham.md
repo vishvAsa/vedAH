@@ -27,6 +27,16 @@ The caldron flames round the oblation (charu) whose mouth consists of five openi
 च॒रुम्। पञ्च॑ऽबिलम्। उ॒खम्। घ॒र्मः। अ॒भि। इ॒न्धे॒। ३.१८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चरु᳓म्
+- प᳓ञ्च-बिलम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- उख᳓म्
+- घर्मः᳓
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
+- इन्धे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

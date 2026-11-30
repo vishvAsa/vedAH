@@ -18,6 +18,12 @@ the entrails and the clotted blood.
 आऽअय॑। व॒नेन॑ती॒। जनी॑। १३१.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वने᳓नती
+- ज᳓नी
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

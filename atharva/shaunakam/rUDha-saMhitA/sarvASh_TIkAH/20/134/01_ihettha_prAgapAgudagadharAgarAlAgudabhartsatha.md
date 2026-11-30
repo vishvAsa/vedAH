@@ -18,6 +18,16 @@ Here are we sitting east and west and north and south, with waters. Bottle-gourd
 इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। अरा॑लअ॒गुदभर्त्सथ। १३४.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इह᳓
+- इ᳓त्थ
+- प्रा᳓क्
+- अ᳓पाक्
+- उ᳓दक्
+- अधरा᳓क्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

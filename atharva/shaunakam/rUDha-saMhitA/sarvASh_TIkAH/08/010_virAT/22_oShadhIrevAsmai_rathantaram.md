@@ -35,6 +35,16 @@ She rose, approached the Asuras: they called her: their cry was, Come, O Maya, c
 ओष॑धीः। ए॒व। अ॒स्मै॒। र॒थ॒मऽत॒रम्। दु॒हे॒। व्यचः॑। बृ॒हत्। ११.९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ओ᳓षधीः
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- दुहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- व्य᳓चः
+- बृह᳓त्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - विराट्

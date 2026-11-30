@@ -33,6 +33,13 @@ Hail to the Fathers who dwell in heaven!
 स्व॒धा। पि॒तृऽभ्यः॑। दि॒वि॒सत्ऽभ्यः॑। ४.८०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वधा᳓
+- पितृ᳓-भ्यः
+- दिविस᳓त्-भ्यः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी जगती

@@ -18,6 +18,13 @@ Who among these will touch the lute?
 कः। ए॑षा॒म्। कर्क॑री। लिखत्। १३२.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कः᳓
+- ए᳓षाम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- क᳓र्करी
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

@@ -30,6 +30,14 @@ Kabru is the husked grain, the rain cloud is the reed.
 कब्रु॑। फ॒ली॒ऽकर॑णाः। शरः॑। अ॒भ्रम्। ३.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क᳓ब्रु
+- फली-क᳓रणाः
+- श᳓रः
+- अभ्र᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

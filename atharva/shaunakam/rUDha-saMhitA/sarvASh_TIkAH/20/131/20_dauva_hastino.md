@@ -18,6 +18,13 @@ And two hides of an elephant.
 दौव॑। ह॒स्तिनः॑। दृ॒ती। १३१.२०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दौ᳓व
+- हस्ति᳓नः
+- दृती᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

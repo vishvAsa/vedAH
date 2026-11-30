@@ -28,6 +28,12 @@ Hail to the two Surya hymns!
 सू॒र्याभ्या॑म्। स्वाहा॑। २३.२४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सूर्या᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

@@ -26,6 +26,13 @@ Kumbhikas, Dushikas, and Piyakas,
 कु॒म्भीकाः॑। दू॒षीकाः॑। पीय॑कान्। ६.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कुम्भी᳓काः
+- दूषी᳓काः
+- पी᳓यकान्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी जगती

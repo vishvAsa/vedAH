@@ -18,6 +18,11 @@ The biestings only have they milked:
 अदू॑हमि॒त्याम्। पूष॑कम्। १३१.१८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पू᳓षकम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

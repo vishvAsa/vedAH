@@ -30,6 +30,16 @@ The hosts of Gods are her entrails, man are her bowels, and demons her abdomen.
 दे॒व॒ऽज॒नाः। गुदाः॑। म॒नु॒ष्याः᳡। आ॒न्त्राणि॑। अ॒त्राः। उ॒दर॑म्। १२.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देव-जनाः᳓ (समासस्य पा॰ ६.१.२२३)
+- गु᳓दाः
+- मनुष्याः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- आन्त्रा᳓णि
+- अत्राः᳓
+- उद᳓रम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

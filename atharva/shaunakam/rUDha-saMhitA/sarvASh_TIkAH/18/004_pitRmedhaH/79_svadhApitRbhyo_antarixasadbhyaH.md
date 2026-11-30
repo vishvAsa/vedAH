@@ -26,6 +26,13 @@ Hail to the Fathers who inhabit the firmament!
 स्व॒धा। पि॒तृऽभ्यः॑। अ॒न्त॒र‍ि॒क्ष॒सत्ऽभ्यः॑। ४.७९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स्वधा᳓
+- पितृ᳓-भ्यः
+- अन्तरिक्षस᳓त्-भ्यः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी पङ्क्ति

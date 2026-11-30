@@ -19,6 +19,16 @@ Quum parvum, admodum parvum, Ziziphi Jujubae quasi granum in eam incidit, ventri
 यत्। अल्पि॑का॒सु। अ॑ल्पिका॒। कर्क॑ऽधू॒के। अव॒ऽसद्यते। वास॑न्ति॒कम्ऽइ॑व॒। तेज॑न॒म्। यन्ति॒। अ॒वाता॑य॒। वित्प॑ति। १३६.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓त्
+- अ᳓ल्पिका
+- ते᳓जनम्
+- य᳓न्ति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.१.१८६)
+- अवा᳓ताय
+- वि᳓त्पति
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

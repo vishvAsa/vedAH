@@ -18,6 +18,11 @@ When the horn s blast hath sounded forth
 शृङ्गः॑। उत्पन्न। १३०.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शृ᳓ङ्गः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

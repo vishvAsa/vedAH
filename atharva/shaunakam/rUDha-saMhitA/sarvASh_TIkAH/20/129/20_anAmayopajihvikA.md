@@ -18,6 +18,11 @@ Winged with a falcon's pinion is that harmless swelling of thy tongue. (with pre
 अ॒ना॒म॒या। उप॑जि॒ह्विका॑। १२९.२०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अनामया᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

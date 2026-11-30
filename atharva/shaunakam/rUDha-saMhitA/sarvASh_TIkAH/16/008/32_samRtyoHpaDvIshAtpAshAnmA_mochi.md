@@ -29,6 +29,16 @@ Let him not be freed from the fetter and noose of Death.
 सः। मृ॒त्योः। पड्वी॑शात्। पाशा॑त्। मा। मो॒चि॒। ८.३२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सः᳓
+- मृत्योः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+- प᳓ड्वीशात्
+- पा᳓शात्
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- मोचि
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - आसुरी पङ्क्ति

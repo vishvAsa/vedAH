@@ -30,6 +30,16 @@ Discord by her smell, grief when she is being eviscerated: ser- pent with poison
 अस॑म्ऽज्ञा। ग॒न्धेन॑। शुक्। उ॒ध्द्रि॒यमा॑णा। आ॒शी॒वि॒षः। उध्दृ॑ता। ८.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सम्-ज्ञा
+- गन्धे᳓न
+- शु᳓क्
+- उध्द्रिय᳓माणा
+- आशीविषः᳓
+- उ᳓ध्दृता
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

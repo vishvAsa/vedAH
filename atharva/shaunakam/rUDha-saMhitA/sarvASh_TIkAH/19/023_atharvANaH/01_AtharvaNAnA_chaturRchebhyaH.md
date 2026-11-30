@@ -26,6 +26,13 @@ Hail to the four-verse strophes of the Atharvanas!
 आ॒थ॒र्व॒णाना॑म्। च॒तुः॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आथर्वणा᳓नाम्
+- चतुः-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

@@ -28,6 +28,15 @@ The consorts of the Gods are the ribs, the attendants are ribs.
 दे॒वाना॑म्। पत्नीः॑। पृ॒ष्टयः॑। उ॒प॒ऽसदः॑। पर्श॑वः। १२.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवा᳓नाम् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- प᳓त्नीः
+- पृष्ट᳓यः
+- उप-स᳓दः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- प᳓र्शवः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

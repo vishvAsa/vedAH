@@ -26,6 +26,14 @@ Breaking, breaking down, crushing, crushing to pieces,
 रु॒जन्। प॒रि॒ऽरु॒जन्। मृ॒णन्। प्र॒ऽमृ॒णन्। १.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रुज᳓न्
+- परि-रुज᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- मृण᳓न्
+- प्र-मृण᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - याजुषी त्रिष्टुप्

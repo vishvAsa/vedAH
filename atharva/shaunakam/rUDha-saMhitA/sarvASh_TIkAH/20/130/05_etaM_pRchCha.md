@@ -18,6 +18,14 @@ Question this man, Where do I ask?
 ए॒तम्। पृच्छ॒। कुह॑म्। पृ॑च्छ। १३०.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एत᳓म् (क्त प्रत्ययस्वरः पा॰ ३.१.३)
+- पृ᳓च्छ
+- कु᳓हम्
+- पृ᳓च्छ
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

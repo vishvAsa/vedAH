@@ -23,6 +23,14 @@ Furrows are its ribs, sandy soils the undigested contents of its stomach.
 सीताः॑। पर्श॑वः। सिक॑ताः। ऊब॑ध्यम्। ३.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सी᳓ताः
+- प᳓र्शवः
+- सि᳓कताः
+- ऊ᳓बध्यम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

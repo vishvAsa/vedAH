@@ -27,6 +27,16 @@ Wrath is the kidneys, anger the testes, offspring the generative organ.
 क्रोधः॑। वृ॒क्कौ। म॒न्युः। आ॒ण्डौ। प्र॒ऽजा। शेपः॑। १२.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्रो᳓धः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- वृक्कौ᳓
+- मन्युः᳓
+- आण्डौ᳓
+- प्र-जा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
+- शे᳓पः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

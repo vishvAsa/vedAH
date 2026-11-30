@@ -18,6 +18,12 @@ The plain domestic sacrifice,
 पाक॑। ब॒लिः। १३१.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पा᳓क (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- बलिः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

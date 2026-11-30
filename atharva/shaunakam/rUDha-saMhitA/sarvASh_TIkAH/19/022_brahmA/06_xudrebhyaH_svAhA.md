@@ -26,6 +26,12 @@ To the small ones, Hail!
 क्षु॒द्रेभ्यः॑। स्वाहा॑। २२.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्षुद्रे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

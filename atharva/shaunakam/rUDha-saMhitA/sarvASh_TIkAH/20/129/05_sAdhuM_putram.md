@@ -18,6 +18,12 @@ The excellent, the golden son: where now hast thou aban- doned him? (with next v
 सा॒धुम्। पु॒त्रम्। हि॑र॒ण्यय॑म्। १२९.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- साधु᳓म्
+- पुत्र᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

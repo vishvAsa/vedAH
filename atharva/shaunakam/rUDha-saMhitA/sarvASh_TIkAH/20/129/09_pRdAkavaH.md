@@ -18,6 +18,11 @@ Three adders, breathing angrily, are blowing loud the threatening horn. (with ne
 पृदा॑कवः। १२९.।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृ᳓दाकवः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

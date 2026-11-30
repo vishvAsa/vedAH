@@ -31,6 +31,18 @@ The Syena ceremony is the breast, Air is the region of the belly,. Brihaspati is
 श्ये॒नः। क्रो॒डः। अ॒न्तर‍ि॑क्षम्। पा॒ज॒स्य᳡म्। बृह॒स्पतिः॑। क॒कुत्। बृ॒ह॒तीः। कीक॑साः। १२.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श्येनः᳓
+- क्रोडः᳓
+- अन्त᳓रिक्षम्
+- पाजस्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- बृ᳓हस्प᳓तिः
+- ककु᳓त्
+- बृहतीः᳓
+- की᳓कसाः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

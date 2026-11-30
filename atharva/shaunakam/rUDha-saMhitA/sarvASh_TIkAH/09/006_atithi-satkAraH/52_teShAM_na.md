@@ -31,6 +31,15 @@ Not one of them is incompetent to sacrifice.
 तेषा॑म्। न। कः। च॒न। अहो॑ता। ११.४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ते᳓षाम्
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- कः᳓
+- चन᳓
+- अ᳓होता
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अतिथिः, विद्या

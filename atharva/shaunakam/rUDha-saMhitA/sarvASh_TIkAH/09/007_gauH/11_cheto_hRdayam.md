@@ -29,6 +29,16 @@ Thought is the heart, intelligence is the liver, law the pericar- dium.
 चेतः॑। हृद॑यम्। यकृ॑त्। मे॒धा। व्र॒तम्। पु॒रि॒ऽतत्। १२.११।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चे᳓तः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- हृ᳓दयम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
+- य᳓कृत्
+- मेधा᳓
+- व्रत᳓म्
+- पुरि-त᳓त् (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

@@ -23,6 +23,14 @@ Collar-bones are its entrails, straps its intestines.
 आ॒न्त्राणि॑। ज॒त्रवः॑। गुदाः॑। व॒र॒त्राः। ३.१०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आन्त्रा᳓णि
+- जत्र᳓वः
+- गु᳓दाः
+- वरत्राः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

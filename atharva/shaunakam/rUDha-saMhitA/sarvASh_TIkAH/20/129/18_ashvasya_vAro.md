@@ -18,6 +18,12 @@ As the big serpent feeds on sheep. Cow's hoof and horse's tail hast thou, (with 
 अश्व॑स्य॒। वारः॑। गोशपद्य॒के। १२९.१८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓श्वस्य (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- वा᳓रः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

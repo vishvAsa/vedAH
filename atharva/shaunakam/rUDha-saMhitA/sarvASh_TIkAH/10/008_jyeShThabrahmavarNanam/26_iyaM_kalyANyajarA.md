@@ -41,6 +41,24 @@ This fair one is untouched by age, immortal in a mortal's house. He for whom she
 इ॒यम्। क॒ल्या॒णी। अ॒जरा॑। मर्त्य॑स्य। अ॒मृता॑। गृ॒हे। यस्मै॑। कृ॒ता। शये॑। सः। यः। च॒कार॑। ज॒जार॑। सः। ८.२६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इय᳓म्
+- कल्याणी᳓
+- अज᳓रा
+- म᳓र्त्यस्य
+- अमृ᳓ता
+- गृहे᳓
+- य᳓स्मै
+- कृता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- श᳓ये
+- सः᳓
+- यः᳓
+- चका᳓र
+- जजा᳓र
+- सः᳓
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
 (Non-differing pada-s from the almost identical AV-10.8.26)

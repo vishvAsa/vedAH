@@ -18,6 +18,13 @@ Hither to the cow's son they come.
 वशायाः॑। पु॒त्रम्। आ। य॑न्ति। १३०.१५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पुत्र᳓म्
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- य᳓न्ति (पा॰ ६.१.१८६)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

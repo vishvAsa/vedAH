@@ -18,6 +18,12 @@ Where, whom that knoweth do I ask?
 कुहा॑कम्। पक्व॒कम्। पृ॑च्छ। १३०.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कु᳓हाकम्
+- पृ᳓च्छ
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

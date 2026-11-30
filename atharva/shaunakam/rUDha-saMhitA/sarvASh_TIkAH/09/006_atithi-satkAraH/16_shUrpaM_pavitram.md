@@ -32,6 +32,16 @@ The winnowing-basket is the filter, the chaff the Soma dregs, the water, the pre
 शूर्प॑म्। प॒वित्र॑म्। तुषाः॑। ऋ॒जी॒षाः। अ॒भि॒ऽसव॑नीः। आपः॑। ६.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शू᳓र्पम्
+- पवि᳓त्रम्
+- तु᳓षाः
+- ऋजीषाः᳓
+- अभि-स᳓वनीः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अतिथिः, विद्या

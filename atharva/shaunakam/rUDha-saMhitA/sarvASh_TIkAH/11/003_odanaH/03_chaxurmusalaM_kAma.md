@@ -26,6 +26,14 @@ Vision is the pestle, Desire the mortar.
 चक्षुः॑। मुस॑लम्। कामः॑। उ॒लूख॑लम्। ३.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- च᳓क्षुः
+- मु᳓सलम्
+- का᳓मः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- उलू᳓खलम्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - बार्हस्पत्यौदनः

@@ -18,6 +18,12 @@ he shall obtain it strong and stretched.
 उ॒ग्रम्। व॑नि॒षत्। आ॑ततम्। १३२.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उग्र᳓म्
+- आ᳓ततम् (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

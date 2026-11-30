@@ -27,6 +27,17 @@ Priestly rank and princely power are the hips, and strength is. the thigh.
 ब्रह्म॑। च॒। क्ष॒त्रम्। च॒। श्रोणी॒ इति॑। बल॑म्। ऊ॒रू इति॑। १२.९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- क्षत्र᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- श्रो᳓णी
+- ब᳓लम्
+- ऊरू᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - गौः

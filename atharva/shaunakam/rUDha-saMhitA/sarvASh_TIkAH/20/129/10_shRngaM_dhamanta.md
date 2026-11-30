@@ -18,6 +18,12 @@ Three adders, breathing angrily, are blowing loud the threatening horn. (with pr
 शृङ्ग॑म्। ध॒मन्तः॑। आसते। १२९.१०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शृ᳓ङ्गम्
+- धम᳓न्तः
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

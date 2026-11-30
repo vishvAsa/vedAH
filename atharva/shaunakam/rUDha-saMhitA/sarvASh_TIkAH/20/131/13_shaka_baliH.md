@@ -18,6 +18,12 @@ the sacrifice with burning dung.
 शक॑। ब॒लिः। १३१.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- श᳓क
+- बलिः᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिर्वरुणो वा

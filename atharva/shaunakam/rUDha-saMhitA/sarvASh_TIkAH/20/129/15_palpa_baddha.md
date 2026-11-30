@@ -18,6 +18,14 @@ Barley and ripened rice I seek. On rice and barley hast thou fed, (with next ver
 पल्प॑। बद्ध॒। वयः॒। इति॑। १२९.१५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓ल्प
+- ब᳓द्ध
+- व᳓यः
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - प्रजापतिः

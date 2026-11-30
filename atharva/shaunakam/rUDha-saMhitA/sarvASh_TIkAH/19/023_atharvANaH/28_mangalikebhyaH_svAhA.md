@@ -39,6 +39,12 @@ Hail to the hymns for happiness!
 म॒ङ्ग॒लि॒केभ्यः॑। स्वाहा॑। २३.२८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मङ्गलिके᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः

@@ -27,6 +27,15 @@ Quickly the wolves are howling in the habitation where he lived:
 तस्य॑। वास्तु॑षु। वृकाः॑। कु॒र्व॒ते॒। ऐ॒ल॒बम्। १०.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त᳓स्य
+- वा᳓स्तुषु
+- वृ᳓काः
+- कुर्वते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ऐलब᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

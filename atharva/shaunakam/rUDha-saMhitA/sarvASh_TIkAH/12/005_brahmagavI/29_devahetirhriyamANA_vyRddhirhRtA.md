@@ -32,6 +32,14 @@ A destructive missile of Gods when she is being seized, misfortune when carried 
 दे॒व॒ऽहे॒तिः। ह्रि॒यमा॑णा। विऽऋ॑ध्दिः। हृ॒ता। ८.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देव-हेतिः᳓ (समासस्य पा॰ ६.१.२२३)
+- ह्रिय᳓माणा (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
+- वि᳓-ऋध्दिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- हृता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - ब्रह्मगवी

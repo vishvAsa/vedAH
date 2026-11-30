@@ -28,6 +28,15 @@ The pestle and mortar are really the stones of the Soma press.
 यानि॑। उ॒लू॒ख॒ल॒ऽमु॒स॒लानि॑। ग्रावा॑णः। ए॒व। ते। ६.१५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- या᳓नि
+- उलूखल-मुसला᳓नि (समासस्य पा॰ ६.१.२२३)
+- ग्रा᳓वाणः
+- एव᳓ (एवादीनामन्तः फि॰ ४.१४)
+- ते᳓
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अतिथिः, विद्या
