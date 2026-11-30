@@ -69,6 +69,13 @@ A hundred autumns may we see.
 पश्ये॑म। श॒रदः॑। श॒तम्। ६७.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प᳓श्येम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः
@@ -129,6 +136,13 @@ A hundred autumns may we live.
 <details><summary>पदपाठः</summary>
 
 जीवे॑म। श॒रदः॑। श॒तम्। ६७.२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- जी᳓वेम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -193,6 +207,13 @@ A hundred autumns may we know.
 बुध्ये॑म। श॒रदः॑। श॒तम्। ६७.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बु᳓ध्येम
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः
@@ -253,6 +274,13 @@ A hundred autumns may we grow.
 <details><summary>पदपाठः</summary>
 
 रोहे॑म। श॒रदः॑। श॒तम्। ६७.४।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रो᳓हेम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -317,6 +345,13 @@ A hundred autumns may we thrive.
 पूषे॑म। श॒रदः॑। श॒तम्। ६७.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पू᳓षेम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः
@@ -379,6 +414,13 @@ A hundred autumns may we be.
 भवे॑म। श॒रदः॑। श॒तम्। ६७.६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भ᳓वेम (पादादावनिघातः पा॰ ८.१.२८; शप् अनुदात्त पा॰ ३.१.४)
+- शर᳓दः
+- शत᳓म्
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - सूर्यः
@@ -439,6 +481,13 @@ A hundred autumns may we bide.
 <details><summary>पदपाठः</summary>
 
 भूये॑म। श॒रदः॑। श॒तम्। ६७.७।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भू᳓येम
+- शर᳓दः
+- शत᳓म्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -526,6 +575,13 @@ A hundred, yea, and even more.
 <details><summary>पदपाठः</summary>
 
 भूय॑सीः। श॒रदः॑। श॒तात्। ६७.८।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भू᳓यसीः
+- शर᳓दः
+- शता᳓त्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

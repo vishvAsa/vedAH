@@ -73,6 +73,15 @@ With the first five chapters of the Angirases, Hail!
 आ॒ङ्गि॒र॒साना॑म्। आ॒द्यैः। पञ्च॑। अ॒नु॒ऽवा॒कैः। स्वाहा॑। २२.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आङ्गिरसा᳓नाम्
+- आद्यैः᳓
+- प᳓ञ्च
+- अनु-वाकैः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -133,6 +142,12 @@ To the sixth, Hail!
 <details><summary>पदपाठः</summary>
 
 ष॒ष्ठाय॒। स्वाहा॑। २२.२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- षष्ठा᳓य
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -197,6 +212,12 @@ To the seventh and eight, Hail!
 स॒प्त॒म॒ऽअ॒ष्ट॒माभ्या॑म्। स्वाहा॑। २२.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सप्तम-अष्टमा᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -257,6 +278,12 @@ The black-clawed ones, Hail!
 <details><summary>पदपाठः</summary>
 
 नी॒ल॒ऽन॒खेभ्यः॑। स्वाहा॑। २२.४।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नील-नखे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -324,6 +351,12 @@ To the golden-hued ones, Hail!
 ह॒रि॒तेभ्यः॑। स्वाहा॑। २२.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हरिते᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -384,6 +417,12 @@ To the small ones, Hail!
 <details><summary>पदपाठः</summary>
 
 क्षु॒द्रेभ्यः॑। स्वाहा॑। २२.६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्षुद्रे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -448,6 +487,12 @@ To those composed in strophes, Hail!
 प॒र्या॒यि॒केभ्यः॑। स्वाहा॑। २२.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पर्यायिके᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -510,6 +555,13 @@ To the first shells, Hail!
 प्र॒थ॒मेभ्यः॑। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्रथमे᳓भ्यः
+- शङ्खे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -570,6 +622,13 @@ To the second shells, Hail!
 <details><summary>पदपाठः</summary>
 
 द्वि॒ती॒येभ्यः॑। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द्वितीये᳓भ्यः
+- शङ्खे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -640,6 +699,13 @@ To the third shells, Hail!
 तृ॒ती॒येभ्यः॑। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.१०।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तृतीये᳓भ्यः
+- शङ्खे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -700,6 +766,12 @@ To the penultimates, Hail.
 <details><summary>पदपाठः</summary>
 
 उ॒प॒ऽउ॒त्त॒मेभ्यः॑। स्वाहा॑। २२.११।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उप-उत्तमे᳓भ्यः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -764,6 +836,12 @@ To the last ones, Hail!
 उ॒त्ऽत॒मेभ्यः॑। स्वाहा॑। २२.१२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उत्-तमे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -826,6 +904,12 @@ To the latter ones, Hail!
 <details><summary>पदपाठः</summary>
 
 उ॒त्ऽत॒रेभ्यः॑। स्वाहा॑। २२.१३।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उत्-तरे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -894,6 +978,12 @@ To the Rishis, Hail!
 ऋ॒षिऽभ्यः॑। स्वाहा॑। २२.१४।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋषि᳓-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -955,6 +1045,12 @@ To those with hair in tufts, Hail!
 <details><summary>पदपाठः</summary>
 
 शि॒खिऽभ्यः॑। स्वाहा॑। २२.१५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शिखि᳓-भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1019,6 +1115,12 @@ To the Ganas, Hail!
 ग॒णेभ्यः॑। स्वाहा॑। २२.१६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- गणे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1079,6 +1181,12 @@ To the great Ganas, Hail!
 <details><summary>पदपाठः</summary>
 
 म॒हा॒ऽग॒णेभ्यः॑। स्वाहा॑। २२.१७।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- महा-गणे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1146,6 +1254,14 @@ To all the Vidagana Angirases, Hail!
 सर्वे॑भ्यः। अङ्गि॑रःऽभ्यः। वि॒द॒ऽग॒णेभ्यः॑। स्वाहा॑। २२.१८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- स᳓र्वेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- अ᳓ङ्गिरः-भ्यः
+- विद-गणे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1206,6 +1322,12 @@ To those two with separate thousands, Hail!
 <details><summary>पदपाठः</summary>
 
 पृ॒थ॒क्ऽस॒ह॒स्राभ्या॑म्। स्वाहा॑। २२.१९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पृथक्-सहस्रा᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1291,6 +1413,12 @@ To Brahma, Hail!
 <details><summary>पदपाठः</summary>
 
 ब्र॒ह्मणे॑। स्वाहा॑। २२.२०।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्रह्म᳓णे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1381,6 +1509,29 @@ Collected manly powers are topped by Brahma. Brahma at first spread out the loft
 <details><summary>पदपाठः</summary>
 
 ब्रह्म॑ऽज्येष्ठा। सम्ऽभृ॑ता। वी॒र्या᳡णि। ब्रह्म॑। अग्रे॑। ज्येष्ठ॑म्। दिव॑म्। आ। त॒ता॒न। भू॒ताना॑म्। ब्र॒ह्मा। प्र॒थ॒मः। उ॒त। ज॒ज्ञे॒। तेन॑। अ॒र्ह॒ति॒। ब्रह्म॑णा। स्पर्धि॑तुम्। कः। २२.२१।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्र᳓ह्म-ज्येष्ठा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- स᳓म्-भृता (गतिरनन्तरः पा॰ ६.२.४९)
+- वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓ग्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- ज्ये᳓ष्ठम्
+- दि᳓वम्
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ततान᳓
+- भूता᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- ब्रह्मा᳓
+- प्रथमः᳓
+- उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- जज्ञे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ते᳓न
+- अर्हति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ब्र᳓ह्मणा (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- स्प᳓र्धितुम् (नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- कः᳓
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

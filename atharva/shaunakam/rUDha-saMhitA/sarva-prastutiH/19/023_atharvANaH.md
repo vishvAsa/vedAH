@@ -66,6 +66,13 @@ Hail to the four-verse strophes of the Atharvanas!
 आ॒थ॒र्व॒णाना॑म्। च॒तुः॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- आथर्वणा᳓नाम्
+- चतुः-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -126,6 +133,12 @@ Hail to the five-versed!
 <details><summary>पदपाठः</summary>
 
 प॒ञ्च॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पञ्च-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -196,6 +209,12 @@ Hail to the six-versed!
 <details><summary>पदपाठः</summary>
 
 ष॒ट्ऽऋ॒चेभ्यः॑। स्वाहा॑ । २३.३।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- षट्-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -322,6 +341,12 @@ Hail to the eight-versed!
 अ॒ष्ट॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अष्ट-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -382,6 +407,12 @@ Hail to the nine-versed!
 <details><summary>पदपाठः</summary>
 
 न॒व॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- नव-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -446,6 +477,12 @@ Hail to the ten-versed!
 द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.७।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- दश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -506,6 +543,12 @@ Hail to the eleven-versed!
 <details><summary>पदपाठः</summary>
 
 ए॒का॒द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.८।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एकादश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -570,6 +613,12 @@ Hail to the twelve-versed!
 द्वा॒द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- द्वादश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -630,6 +679,12 @@ Hail to the thirteen-versed
 <details><summary>पदपाठः</summary>
 
 त्र॒यो॒द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१०।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्रयोदश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -694,6 +749,12 @@ Hail to the fourteen-versed!
 च॒तु॒र्द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.११।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- चतुर्दश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -754,6 +815,12 @@ Hail to the fifteen-versed!
 <details><summary>पदपाठः</summary>
 
 प॒ञ्च॒द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पञ्चदश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -818,6 +885,12 @@ Hail to the sixteen-versed!
 षो॒ड॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- षोडश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -878,6 +951,12 @@ Hail to the seventeen-versed!
 <details><summary>पदपाठः</summary>
 
 स॒प्त॒द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१४।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सप्तदश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -942,6 +1021,12 @@ Hail to the eighteen-versed!
 अ॒ष्टा॒द॒श॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.१५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अष्टादश-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1002,6 +1087,12 @@ Hail, nineteen!
 <details><summary>पदपाठः</summary>
 
 ए॒को॒ना॒विं॒श॒तिः। स्वाहा॑। २३.१६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एकोनाविंशतिः᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1067,6 +1158,12 @@ Hail, twenty!
 <details><summary>पदपाठः</summary>
 
 विं॒श॒तिः। स्वाहा॑। २३.१७।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- विंशतिः᳓
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1139,6 +1236,12 @@ Hail to the Great Section!
 म॒ह॒त्ऽका॒ण्डाय॑। स्वाहा॑। २३.१८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- महत्-काण्डा᳓य (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1203,6 +1306,12 @@ Hail to the triplets!
 तृ॒चेभ्यः॑। स्वाहा॑। २३.१९।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- तृचे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1263,6 +1372,12 @@ Hail to the single-versed hymns!
 <details><summary>पदपाठः</summary>
 
 ए॒क॒ऽऋ॒चेभ्यः॑। स्वाहा॑। २३.२०।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एक-ऋचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1327,6 +1442,12 @@ Hail to the little ones!
 <details><summary>पदपाठः</summary>
 
 क्षु॒द्रेभ्यः॑। स्वाहा॑। २३.२१।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- क्षुद्रे᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1396,6 +1517,12 @@ Hail to the single non-Rich-versed ones!
 ए॒क॒ऽअ॒नृ॒चेभ्यः॑। स्वाहा॑। २३.२२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- एक-अनृचे᳓भ्यः (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1462,6 +1589,12 @@ Hail to the Rohitas!
 रो॒हि॒तेभ्यः॑। स्वाहा॑। २३.२३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- रोहिते᳓भ्यः (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1524,6 +1657,12 @@ Hail to the two Surya hymns!
 <details><summary>पदपाठः</summary>
 
 सू॒र्याभ्या॑म्। स्वाहा॑। २३.२४।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सूर्या᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1591,6 +1730,12 @@ Hail to the two Vratya hymns!
 <details><summary>पदपाठः</summary>
 
 व्रा॒त्याभ्या॑म्। स्वाहा॑। २३.२५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- व्रात्या᳓भ्याम्
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1663,6 +1808,12 @@ Hail to the two Prajapati hymns!
 प्रा॒जा॒ऽप॒त्याभ्या॑म्। स्वाहा॑। २३.२६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्राजा-पत्या᳓भ्याम् (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1726,6 +1877,12 @@ Hail to the hymn of victory!
 <details><summary>पदपाठः</summary>
 
 वि॒ऽस॒स॒ह्यै। स्वाहा॑। २३.२७।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वि-ससह्यै᳓ (समासस्य पा॰ ६.१.२२३)
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1803,6 +1960,12 @@ Hail to the hymns for happiness!
 म॒ङ्ग॒लि॒केभ्यः॑। स्वाहा॑। २३.२८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मङ्गलिके᳓भ्यः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - मन्त्रोक्ताः
@@ -1866,6 +2029,12 @@ Hail to Brahma!
 <details><summary>पदपाठः</summary>
 
 ब्र॒ह्मणे॑। स्वाहा॑। २३.२९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्रह्म᳓णे
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1943,6 +2112,28 @@ Collected manly powers are topped by Brahma. Brahma at first spread out the loft
 <details><summary>पदपाठः</summary>
 
 ब्रह्म॑ऽज्येष्ठा। सम्ऽभृ॑ता। वी॒र्या᳡णि। ब्रह्म॑। अग्रे॑। ज्येष्ठ॑म्। दिव॑म्। आ। त॒ता॒न॒। भू॒ताना॑म्। ब्र॒ह्मा। प्र॒थ॒मः। उ॒त। ज॒ज्ञे॒। तेन॑। अ॒र्ह॒ति॒। ब्रह्म॒णा। स्पर्धि॑तुम्। कः। २३.३०।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्र᳓ह्म-ज्येष्ठा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- स᳓म्-भृता (गतिरनन्तरः पा॰ ६.२.४९)
+- वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓ग्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- ज्ये᳓ष्ठम्
+- दि᳓वम्
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- ततान (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- भूता᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- ब्रह्मा᳓
+- प्रथमः᳓
+- उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- जज्ञे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- ते᳓न
+- अर्हति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- स्प᳓र्धितुम् (नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- कः᳓
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>

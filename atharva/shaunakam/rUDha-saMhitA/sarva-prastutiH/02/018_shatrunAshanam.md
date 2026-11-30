@@ -77,6 +77,16 @@ Destruction of the foe art thou, give me the scaring of my foes. All hail!
 भ्रा॒तृ॒व्य॒ऽक्षय॑णम्। अ॒सि॒। भ्रा॒तृ॒व्य॒ऽचात॑नम्। मे। दाः॒। स्वाहा॑। १८.१।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- भ्रातृव्य-क्ष᳓यणम्
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- भ्रातृव्य-चा᳓तनम्
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- दाः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अग्निः
@@ -137,6 +147,16 @@ The rival's ruiner art thou, give me to drive my rivals off. All hail!
 <details><summary>पदपाठः</summary>
 
 स॒प॒त्न॒ऽक्षय॑णम्। अ॒सि॒। स॒प॒त्न॒ऽचात॑नम्। मे॒। दाः॒। स्वाहा॑। १८.२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सपत्न-क्ष᳓यणम्
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सपत्न-चा᳓तनम्
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- दाः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -202,6 +222,16 @@ Arayis' ruiner art thou, give me to drive Arayis off. All hail!
 अ॒रा॒य॒ऽक्षय॑णम्। अ॒सि॒। अ॒रा॒य॒ऽचात॑नम्। मे॒। दाः॒। स्वाहा॑। १८.३।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अराय-क्ष᳓यणम्
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अराय-चा᳓तनम्
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- दाः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - अग्निः
@@ -263,6 +293,16 @@ Pisa-chas' ruiner art thou, give me to drive Pisachas off. All hail!
 <details><summary>पदपाठः</summary>
 
 पि॒शा॒च॒ऽक्षय॑णम्। अ॒सि॒। पि॒शा॒च॒ऽचात॑नम्। मे॒। दाः॒। स्वाहा॑। १८.४।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- पिशाच-क्ष᳓यणम्
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पिशाच-चा᳓तनम्
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- दाः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -327,6 +367,16 @@ Sadanvas' ruiner art thou, give me to drive Sadanvas off. All hail!
 <details><summary>पदपाठः</summary>
 
 स॒दा॒न्वा॒ऽक्षय॑णम्। अ॒सि॒। स॒दा॒न्वा॒ऽचात॑नम्। मे॒। दाः॒। स्वाहा॑। १८.५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सदान्वा-क्ष᳓यणम्
+- असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- सदान्वा-चा᳓तनम्
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- दाः
+- स्वा᳓हा (निपाता आद्युदात्ताः फि॰ ४.१२)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
