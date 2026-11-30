@@ -36,6 +36,15 @@ also, most ungrammatically, takes *enā́* at the beginning as ends "those
 These, compassing the tiger, rouse the lion to great joy and bliss. As strong floods purify the standing ocean, so men adorn the leopard in the waters
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+hear that, O Aśvins, you two who bring good fortune!  
+\[I have removed\] your wrath; lift up the highest \[plank\].  
+Clasping the tiger with this \[formula\],  
+they urge the lion toward great good fortune;  
+like the easily invoked sea standing firm,
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 ए॒ना व्या॒घ्रं प॑रिषस्वजा॒नाः सिं॒हं हि॑न्वन्ति मह॒ते सौभ॑गाय।  

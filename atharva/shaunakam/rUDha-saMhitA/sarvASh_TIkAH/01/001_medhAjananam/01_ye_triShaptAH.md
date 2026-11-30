@@ -98,6 +98,26 @@ may the lord of speech place their strength of bodies in me today.
 - मे
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-1.1.1)
+
+- ये᳓
+- त्रि-सप्ताः᳓
+- परि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-23, *SB-M*-113, *SB-K*-97, *VS-K*-1)
+- य᳓न्ति (*TS*-13/39, *RV*-19/39, *TB*-9/17, *TK*-1/2, *AV*-28/36, *SB-M*-82/106, *SB-K*-89/123, *VS-M*-0/9, *VS-K*-1/8)
+- वि᳓श्वा
+- रूपा᳓णि
+- बि᳓भ्रतः
+- वाच᳓स्-प᳓तिः (*TB*-1, *TK*-1, *VS-K*-1/2)
+- ब᳓ला
+- ते᳓षाम्
+- तन्वः᳙ (*RV*-44, *AV*-25, *SB-M*-18, *SB-K*-18, *VS-M*-14, *VS-K*-11)
+- अद्य᳓
+- दधातु
+- मे
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - वाचस्पतिः

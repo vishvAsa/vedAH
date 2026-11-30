@@ -24,6 +24,14 @@ the end; Ppp. *śeṣima*.
 With ladle full of fatness we, worshippers, pouring holy oil, Striving, have failed, O all ye Gods, against our will, to offer it.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+though seeking to serve you, we have not been capable.  
+Sacrificing with fatty oblation,  
+offering with the ladle with clarified butter,  
+involuntarily, O All-Gods,
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 मेद॑स्वता॒ यज॑मानाः स्रु॒चाज्या॑नि॒ जुह्व॑तः।  

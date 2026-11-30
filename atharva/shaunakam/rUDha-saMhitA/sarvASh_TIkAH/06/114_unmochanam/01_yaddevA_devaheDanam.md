@@ -32,6 +32,14 @@ ii. 6. 6⌋. ⌊In **b**, MS. iv. 14. 17 has *yád vācā́ ’nṛtam ódima*
 Whatever God-provoking wrong we priests have done, O Deities. Therefrom do ye deliver us, Adityas! by the right of Law.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Whatever wrath of god against god,  
+O gods, we have committed,  
+from that, O Ādityas,  
+release me through the cosmic order of the cosmic order!
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 यद्दे॑वा देव॒हेड॑नं॒ देवा॑सश्चकृमा व॒यम्।  

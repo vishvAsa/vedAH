@@ -29,6 +29,15 @@ combines *anṛṇā ’smin* in **a**, and has the readings of TB. etc. in
 May we be free in this world and that yonder, in the third world may we be unindebted. May we, debt-free, abide in all the pathways, in all the worlds which Gods and Fathers visit.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may we be debt-free in the third world!  
+The paths that are of the gods and that are of the ancestors,
+
+debt-free may we dwell along all the paths!  
+We have just now come to this better homestead;
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 अ॑नृ॒णा अ॒स्मिन्न॑नृ॒णाः पर॑स्मिन्तृ॒तीये॑ लो॒के अ॑नृ॒णाः स्या॑म।  
@@ -114,4 +123,18 @@ May we be free in this world and that yonder, in the third world may we be unind
 <details><summary>भट्टभास्कर-टीका</summary>
 
 अस्मिन् मनुष्यलोके परस्मिन् प्रेत्य भोक्तव्ये लोके तृतीये द्युलोके च अनृणाः स्याम । ततश्च ये देवयानाः पन्थानः यैः देवाः प्राप्यन्ते ये च पितृयाणाः तान् सर्वानपि अनृणाः आक्षीयेम आभिमुख्येन प्रतिबन्धरहिताः गच्छेम ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अथ तृतीयं मन्त्रम् आह—  
+अनृ॒णा अ॒स्मिन्न्-अ॑कृ॒णाः पर॑स्मिन् ।  
+तृतीयें लोके अ॑नु॒णाः स्या॑म ।  
+ये दे॑व॒याना॑ उ॒त पि॑तू॒यार्णाः ( ८ ) ।  
+सर्वा॑न्प॒थो अ॑नु॒णा आक्षयेम, इति ।  
+अस्मिन्वर्तमाने मनुष्यजन्मन्यनृणा ऋणरहिताः स्याम ।  
+परस्मिन्नेतदपे- क्षया भविष्येऽपि मनुष्यजन्मन्यनृणाः स्याम ।  
+उभयापेक्षया तृतीये लोके त्रिसं- ख्यापूरके स्वर्गजन्मन्यनृणाः स्याम ।  
+ततश्च ये देवयाना देवगमनयोग्याः पन्थान उतापि च पितृयाणाः पितृगमनयोग्या ये पन्थानः सन्ति तान्सर्वा- न्पथो वयमनृणा एवाऽऽक्षीयेमाऽऽभिमुख्येन प्राप्य निवसाम ।  
+यद्वा मन्त्रद्वय- मिदमवभृथादागमने द्रष्टव्यम्।
 </details>

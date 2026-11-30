@@ -21,6 +21,20 @@ for **c** the others give *mā́ ca riṣad upasattā́ te agne.*
 Kindle thee, Agni, and make this man prosper: rise up erect for high and happy fortune. Agni, be those uninjured who adore thee, and may thy priests be glorious and no others.
 </details>
 
+<details><summary>Keith</summary>
+
+Be kindled, O Agni, and awake him;  
+Arise for great good fortune;  
+May he that waiteth on thee, O Agni, be not harmed;  
+May thy priests be famous, not the others.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Be kindled together, O Agni, and awake him; stand upright for great good fortune;  
+and may not your attendant come to harm, O Agni; may your priests be glorious, not others.
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 सं चे॒ध्यस्वा॑ग्ने॒ प्र च॑ वर्धये॒ममुच्च॑ तिष्ठ मह॒ते सौभ॑गाय।  
@@ -90,6 +104,11 @@ Kindle thee, Agni, and make this man prosper: rise up erect for high and happy f
 - सन्तु
 - मा᳓म् (*MW*, *TS*-31/566, *RV*-50/1308, *TB*-24/211, *TK*-16/66, *AV*-47/1252, *SB-M*-42/723, *SB-K*-47/758, *VS-M*-8/315, *VS-K*-7/274, *KS*-7/135, *MS*-36/587)
 - ये᳓ (*TS*-213/3401, *RV*-445/4011, *TB*-55/1608, *TK*-16/227, *AV*-448/3120, *SB-M*-317/8331, *SB-K*-319/8549, *VS-M*-104/651, *VS-K*-88/599, *KS*-44/602, *MS*-183/3602)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+समिति॑ । च॒ । इ॒ध्यस्व॑ । अ॒ग्ने॒ । प्रेति॑ । च॒ । बो॒ध॒य॒ । ए॒न॒म् । उदिति॑ । च॒ । ति॒ष्ठ॒ । म॒ह॒ते । सौभ॑गाय ॥ मा । च॒ । रि॒ष॒त् । उ॒प॒स॒त्तेत्यु॑प-स॒त्ता । ते॒ । अ॒ग्ने॒ । ब्र॒ह्माणः॑ । ते॒ । य॒शसः॑ । स॒न्तु॒ । मा । अ॒न्ये ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -191,6 +210,22 @@ Kindle thee, Agni, and make this man prosper: rise up erect for high and happy f
 “व्यवहिताश् च" (पा. १.४ ८२) इति पाणिन्य् उक्तर्-उपसर्गे क्रिययोर् व्यवधानेऽप्यन्वय-काले संनिधा-तव्यम् । हे अग्ने, त्वं समिध्यस्व च दीप्यस्व । व्यत्ययेन श्यन् । एनं यजमानं
 । "प्रबोधय च ज्ञानिनं कुरु । अग्निश् चेतव्य इति । किं च। "महते सौभगाय ऐश्वर्याय उत्तिष्ठ च । यजमानायैश्वर्यं दातुम् उद्यमं कुर्वित्यर्थः । अपि च । हे अग्ने, "ते तव "उपसत्ता । उपसीदतीत्युपसत्ता त्वत्-सेवकः। "मा "रिषत् च मा नश्यतु । रुष रिष हिंसायाम् । किं च ते तव ब्रह्मणः ब्राह्मणा ऋत्विग्-यजमानाः 'यशसः यशो रूपाः । यद् वा यशस्विनः सन्तु । मत्व्-अर्थीय-प्रत्यय-लोपः । 'माऽन्ये'। 'अन्ये अयज्वानः 'मा यशसः सन्तु ॥ २॥
 ४५४ .
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हेऽग्ने त्वं समिध्यस्व च स्वयमपि दीप्तो भव ।  
+एनं प्रबोधय च यजमानं कर्मानुष्ठानाय प्रबुद्धं कुरु ।  
+महते सौभगायोत्तिष्ठ  
+१८१४ च यजमानस्यात्यन्तसौभाग्यार्थमुद्युक्तोऽपि भव ।  
+हेऽग्ने ते तवोपसत्ता परिचारकश्च मत्परिषन्मा हिंस्यताम् ।  
+किंच ते त्वदीया ब्रह्माणो ब्राह्मणा ऋत्विग्यजमाना यशसः सन्तु यशरिवनो भवन्तु ।  
+अन्ये त्वत्परिचर्याविमुका यशस्विनो मा भूवन् ।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[273_3]** Ch यशस्सन्तु.
 </details>
 
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>

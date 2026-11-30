@@ -105,6 +105,30 @@ let the three goddesses, Sarasvatī, of good works, sit upon this comfortable sa
 - सदन्तु
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/18 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical VS-M-29.33)
+
+- आ᳓
+- नः
+- यज्ञ᳓म्
+- भा᳓रती
+- तू᳓यम्
+- एतु
+- इ᳓डा
+- मनुष्व᳓त्
+- इह᳓
+- चेत᳓यन्ती
+- तिस्रः᳓
+- देवीः᳓
+- बर्हिः᳓
+- ए᳓द᳓म् → **ए᳓दम्** (अनेकोदात्त-दोषः पा॰ ६.१.१५८, *SB-M*-0/5, *SB-K*-0/5)
+- स्योन᳓म्
+- स᳓रस्वती
+- स्व᳓पसः (*TS*-0/2, *TB*-1, *VS-K*-1/2)
+- सदन्तु
+</details>
+
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - जातवेदा अग्निः

@@ -41,6 +41,13 @@ Take hold, O Agni, with your own dominion; strive in alliance with a friend, O A
 shine here, O Agni, to be invoked by many for the central position among kinsmen and kings.
 </details>
 
+<details><summary>Keith</summary>
+
+With good life, O Agni, unite thee with the lordly power; O Agni, vie with Mitra in friendlihood;  
+Be thou the midmost of thine equals;  
+O Agni, shine forth here to be invoked by kings.
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 क्ष॒त्रेणा॑ग्ने॒ स्वेन॒ सं र॑भस्व मि॒त्रेणा॑ग्ने मित्र॒धा य॑तस्व।  
@@ -77,6 +84,12 @@ shine here, O Agni, to be invoked by many for the central position among kinsmen
 मित्रेणाग्ने मित्रधेयं यतस्व ।  
 सजातानां मध्यमेष्ठेयम् अस्या  
 राज्ञाम् अग्ने विहव्यो दीदिहीह ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+क्ष॒त्रेणा॑ग्ने॒ स्वायु॒स्सँ र॑भस्व मि॒त्रेणा॑ग्ने मित्र॒धेये॑ यतस्व ।  
+स॒जा॒ताना॑म्मध्यम॒स्था ए॑धि॒ राज्ञा॑मग्ने विह॒व्यो॑ दीदिही॒ह ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -159,6 +172,11 @@ shine here, O Agni, to be invoked by many for the central position among kinsmen
 - वि-ह᳓व्यः
 - दीदिहि
 - इह᳓
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+क्ष॒त्रेण॑ । अ॒ग्ने॒ । स्वायु॒रिति॑ सु-आयुः॑ । समिति॑ । र॒भ॒स्व॒ । मि॒त्रेण॑ । अ॒ग्ने॒ । मि॒त्र॒धेय॒ इति॑ मित्र-धेये॑ । य॒त॒स्व॒ ॥ स॒जा॒ताना॒मिति॑ स-जा॒ताना॑म् । म॒ध्य॒म॒स्था इति॑ मध्यम-स्थाः । ए॒धि॒ । राज्ञा॑म् । अ॒ग्ने॒ । वि॒ह॒व्य॑ इति॑ वि-ह॒व्यः॑ । दी॒दि॒हि॒ । इ॒ह ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -336,6 +354,16 @@ shine here, O Agni, to be invoked by many for the central position among kinsmen
 कर्तरि षष्ठी ।
 
 राजाभिर् विविधं हूयते आहूयते वा विहव्यः ॥५॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हेऽग्ने क्षत्रेण त्वदीयेन बलेन स्वायुरस्मदीयं शोभनमायुः संरभस्व संरक्षाऽऽयुःसंरक्षणेऽप्रमत्तो भव ।  
+हेऽग्ने मित्रधेये मित्राणामस्माकं धारणे मित्रेणानुग्रहयुक्तेन चित्तेन यतस्व प्रतस्व प्रयत्नं कुरु ।  
+अग्निना सह प्रजापतेर्मुखतो जातत्वाद्ब्राह्मणा अग्नेः सजातास्तेषां मध्यमस्था एधि मध्यमे प्रदेशेऽवस्थितो भव ।  
+सर्वदा ब्राह्मणान्पूजयेत्यर्थः ।  
+हूयतेऽत्रेति हवा यज्ञा विविधाश्च ते हवाश्च विहवाः विहवानर्हतीति विहव्यः ।  
+हेऽग्ने त्वमिह भूमौ राज्ञां विहव्यो विविधयज्ञप्रवर्तकः सन्दीदिहि, अतिशयेन दीप्यस्व ।
 </details>
 
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>

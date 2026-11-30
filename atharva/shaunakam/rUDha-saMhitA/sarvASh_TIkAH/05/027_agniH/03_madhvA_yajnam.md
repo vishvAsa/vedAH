@@ -30,6 +30,13 @@ With store of mead to sacrifice comes Agni, comes Narasansa Agni, friendly-minde
 Tanûnapât the Asura, all-possessing, God among Gods, the God with mead and butter shall bedew the paths. 13 With mead to sacrifice thou comest, Agni, earnest as friendly- minded Narâsamsa, and Savitar righteous God who brings all blessings.
 </details>
 
+<details><summary>Keith</summary>
+
+With mead thou attainest the sacrifice,  
+Delighting, as Naraśansa, O Agni,  
+The kindly god Savitr, with every boon.
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 मध्वा॑ य॒ज्ञं न॑क्षति प्रैणा॒नो नरा॒शंसो॑ अ॒ग्निः सु॒कृद्दे॒वः स॑वि॒ता वि॒श्ववा॑रः ॥
@@ -39,6 +46,12 @@ Tanûnapât the Asura, all-possessing, God among Gods, the God with mead and but
 
 मध्वा॑ य॒ज्ञं न॑क्षसे प्रीणा॒नो नरा॒शँसो॑ऽ अग्ने।  
 सु॒कृद्दे॒वः स॑वि॒ता वि॒श्ववा॑रः ॥१३ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+मध्वा॑ य॒ज्ञन्न॑क्षसे प्रीणा॒नो नरा॒शँसो॑ अग्ने ।  
+सु॒कृद्दे॒वस्स॑वि॒ता वि॒श्ववा॑रः ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -54,6 +67,11 @@ Tanûnapât the Asura, all-possessing, God among Gods, the God with mead and but
 <details><summary>पदपाठः - काण्वः</summary>
 
 मध्वा॑। य॒ज्ञम्। न॒क्ष॒से॒। प्री॒णा॒नः। नरा॒शँसः॑। अ॒ग्ने॒। सु॒कृदिति॑ सु॒ऽकृत्। दे॒वः। स॒वि॒ता। वि॒श्ववा॑र॒ इति॑ वि॒श्वऽवा॑रः। ३।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+मध्वा॑ । य॒ज्ञम् । न॒क्ष॒से॒ । प्री॒णा॒नः । नरा॒शँसः॑ । अ॒ग्ने॒ ॥ सु॒कृदिति॑ सु-कृत् । दे॒वः । स॒वि॒ता । वि॒श्ववा॑र॒ इति॑ वि॒श्व-वा॒रः॒ ॥
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -151,6 +169,17 @@ Tanûnapât the Asura, all-possessing, God among Gods, the God with mead and but
 
 विश्वेन व्रियते सेव्यते सः 'विश्व-वारः, विश्वं वृणोत्य् अङ्गीकरोतीति वा । तथा कर्मण्यण् ॥३॥
 ... विश्व-वार इति for 'मध्वा यज्ञं नक्षसे' ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+नरैः शंसनीयो नरशंसः ।  
+एतन्नामकः कश्चिदग्निवि-शेषः।  
+हेऽग्ने त्वं नराशंसो भूत्वा मध्वा मधुरेण घृतेन प्रीणानस्तृप्यन्निमं यज्ञं नक्षसे प्राप्नोषि निर्वर्तयसीत्यर्थः ।  
+कीदृशो नराशंसः ।  
+सुष्ठु करोति वैकल्यं परिहरतीति सुकृत् ।  
+देवो द्योतनात्मकः सविता कर्मण्यस्माकं प्रेरकः ।  
+विश्वानि दुरितानि वार-यतीवि विश्ववारः ।
 </details>
 
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
