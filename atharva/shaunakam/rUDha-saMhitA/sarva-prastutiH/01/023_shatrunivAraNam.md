@@ -316,6 +316,14 @@ explains *dūṣi* as *śatrūtpāditā kṛtyā*. Ppp. has at the end *anenaśa
 I with my spell have chased away the pallid sign of leprosy, Caused by infection, on the skin, sprung from the body, from the bones.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+What is born of the bone, the leprosy,  
+and what is born of the body upon the skin,  
+what was made by sorcery—by brahman  
+I have destroyed the white mark.
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 अ॑स्थि॒जस्य॑ कि॒लास॑स्य तनू॒जस्य॑ च॒ यत्त्व॒चि।  

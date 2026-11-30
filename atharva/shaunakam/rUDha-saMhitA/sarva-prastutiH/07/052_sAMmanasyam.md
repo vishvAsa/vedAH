@@ -65,6 +65,14 @@ to RV. x. 191; TB. reads *svāís* and *áraṇāis* in **a, b**; MS. and the
 Give us agreement with our own, with strangers give us unity: Do ye, O Asvins, in this place join us in sympathy and love.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agreement with our own kin,  
+agreement with strangers,  
+agreement, O Aśvins,  
+do you two establish here among us!
+</details>
+
 <details><summary>मूलम् - शौनकम्</summary>
 
 सं॒ज्ञानं॑ नः॒ स्वेभिः॑ सं॒ज्ञान॒मर॑णेभिः।  

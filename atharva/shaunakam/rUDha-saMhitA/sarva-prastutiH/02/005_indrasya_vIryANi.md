@@ -734,6 +734,14 @@ by *tadanantaram*, and *tatarda* by *jihiṅsa!* also *vakṣáṇās* in **d**
 by *nadyas.*
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Now I will proclaim the heroic deeds of Indra,  
+which the vajra-wielder performed as the first ones.
+
+He slew the serpent; he drilled through following the waters;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Jetzt will ich Indra's Heldenthaten singen, die ersten, die des Blitzes Herr vollbracht hat; Er schlug den Drachen, liess die Wasser strömen und spaltete der Wolkenberge Bäuche.
@@ -1132,6 +1140,15 @@ explains *svaryà* as *suṣṭhu preraṇīya* (from *su* + root *ṛ*), and
 
 He slew the serpent resting on the mountain; Tvaṣṭṛ fashioned for him the resonant thunderbolt.  
 Flowing like lowing cows, the waters went straight down to the sea.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+he split open the bellies of the mountains.  
+He slew the serpent lying upon the mountain;  
+Tvaṣṭṛ fashioned for him the heavenly vajra;  
+like lowing cows flowing,  
+the waters went straight down to the sea.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1547,6 +1564,14 @@ one.⌋
 In the first anuvaka, ending here, are included 5 hymns, of 29 verses;  
 the old Anukr. says: *pañcarcādye* (i.e. 'in the first division of the  
 5-verse book') *viṅśateḥ syur navo ”rdhvam.*
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Acting like a bull, he chose the soma;  
+he drank of the pressed \[soma\] in the Trikadruka \[rites\];  
+the generous one took the vajra missile;  
+he slew him, the first-born of the serpents.
 </details>
 
 <details><summary>Grassmann</summary>

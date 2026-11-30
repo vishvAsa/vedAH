@@ -364,6 +364,13 @@ The verse is, without variation, RV. x. 17. 6 (also TB. ii. 8. 5³, and
 MS. iv. 14. 16, the latter with *ájaniṣṭa* accented).
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+towards both most beloved dwelling-places  
+he travels to and fro, knowing well:  
+Pūṣan, the good kinsman of heaven and earth,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Erzeugt ist Puschan auf der Bahn der Pfade auf Himmels Bahn und auf der Bahn der Erde, Zu beiden Stätten, zu den liebsten Sitzen geht hin er und zurück, des Weges kundig.
@@ -1143,6 +1150,13 @@ authorities as reading *nā́* at beginning of **b**.
 <details><summary>Griffith (शौनकम्)</summary>
 
 We are thy praisers here, O Pushan: never let us be injured under thy protection.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Pūṣan, under your ordinance may we  
+never come to harm;  
+here we are your praisers.
 </details>
 
 <details><summary>Grassmann</summary>
