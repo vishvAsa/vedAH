@@ -234,32 +234,105 @@ From every side, from hale and sick, impotent to defend them- selves, May all th
 र᳓थैरिव प्र᳓ भरे वाज᳓यद्भिः प्रदक्षिणं᳓ मरु᳓तां स्तो᳓ममृध्याम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/03_IDe_agnim.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/060/01_ILe_agniM.md">
 <details open><summary><h3>०३ ईडे अग्निम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. I praise Agni, who owns good things, with acts of homage; here,  
-attached, may he divide (*vi-ci*) our winnings; I am borne forward as it  
-were by booty-winning chariots; forward to the right may I further the  
-praise of the Maruts.
-
-##### Notes
-The verse is RV. v. 60. 1, found also in TB. (ii. 7. 12⁴) and MS. (iv.  
-14. 11). All these texts give *sv-ávasam* in **a**, of which our reading  
-seems an awkward corruption; in **b** they have *prasattás* (but TB.  
-*prasaptás*); in **c** they accent *vājayádbhis;* in **d** they (also  
-Ppp.) read *pradakṣiṇít;* at the end MS. has *aśyām*. Some of our mss.  
-(Bp.R.T.) give *ṛndhyām*. The comm. explains *ví cayat* as simply =  
-*karotu* ⌊*karotu* itself may be used technically; cf. *Ved. Stud.* i.  
-119⌋. *Kṛtam* he understands throughout as the winning die  
-(*kṛtaśabdavācyaṁ lābhahetumayam*). The verse is brought in here only on  
-account of the comparison in **b**.
+- देवता - मरुतो मरुतो वाग्निश्च
+- ऋषिः - श्यावाश्व आत्रेयः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-I pray to Agni, him who guards his treasure: here, won by homage, may he pile our winnings. As 'twere with racing cars I bring my presents: duly with reverence, let me laud the Maruts.
+ई᳓ळे अग्निं᳓ सुअ᳓वसं न᳓मोभिर्  
+इह᳓ प्रसत्तो᳓ वि᳓ चयत् कृतं᳓ नः  
+र᳓थैर् इव प्र᳓ भरे वाजय᳓द्भिः  
+प्रदक्षिणि᳓न् मरु᳓तां स्तो᳓मम् ऋध्याम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ī́ḷe ← √īḍ- ~ √īḷ- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+námobhiḥ ← námas- (nominal stem)  
+{case:INS, gender:N, number:PL}
+
+svávasam ← svávas- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+cayat ← √ci- 1 (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+kr̥tám ← √kr̥- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+prasattáḥ ← √sad- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+ví ← ví (invariable)  
+{}
+
+bhare ← √bhr̥- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+iva ← iva (invariable)  
+{}
+
+prá ← prá (invariable)  
+{}
+
+ráthaiḥ ← rátha- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+vājayádbhiḥ ← √vājay- 2 (root)  
+{case:INS, gender:M, number:PL, tense:PRS, voice:ACT}
+
+marútām ← marút- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+pradakṣiṇít ← pradakṣiṇít (invariable)  
+{}
+
+r̥dhyām ← √r̥dh- (root)  
+{number:SG, person:1, mood:OPT, tense:AOR, voice:ACT}
+
+stómam ← stóma- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+ईळे॑ अ॒ग्निं स्वव॑सं॒ नमो॑भिरि॒ह प्र॑स॒त्तो वि च॑यत्कृ॒तं नः॑ ।  
+रथै॑रिव॒ प्र भ॑रे वाज॒यद्भिः॑ प्रदक्षि॒णिन्म॒रुतां॒ स्तोम॑मृध्याम् ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+ई᳓डे अग्निँ᳓ स्व᳓वसं न᳓मोभिर् इह᳓ प्रसत्तो᳓ वि᳓चयत् कृतं᳓ नः  
+र᳓थैर् इव प्र᳓भरे वाजय᳓द्भिः प्रदक्षिणि᳓न् मरु᳓ताँ स्तो᳓मम् अश्याम्
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -268,12 +341,179 @@ I pray to Agni, him who guards his treasure: here, won by homage, may he pile ou
 रथै॑रिव॒ प्र भ॑रे वा॒जय॑द्भिः प्रदक्षि॒णं म॒रुतां॒ स्तोम॑मृध्याम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+ईळे॑ । अ॒ग्निम् । सु॒ऽअव॑सम् । नमः॑ऽभिः । इ॒ह । प्र॒ऽस॒त्तः । वि । च॒य॒त् । कृ॒तम् । नः॒ ।  
+रथैः॑ऽइव । प्र । भ॒रे॒ । वा॒ज॒यत्ऽभिः॑ । प्र॒ऽद॒क्षि॒णित् । म॒रुता॑म् । स्तोम॑म् । ऋ॒ध्या॒म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-5.60.1)
+
+- ई᳓डे
+- अग्नि᳓म्
+- स्व᳓वसम् (*TB*-1)
+- न᳓मोभिः (*TS*-3/315, *RV*-45/182, *TB*-5/60, *TK*-0/4, *AV*-4/248, *SB-M*-3/105, *SB-K*-2/102, *VS-M*-4/244, *VS-K*-3/167, *KS*-7/305)
+- इह᳓
+- प्र-सत्तः᳓
+- वि᳓
+- चयत्
+- कृत᳓म्
+- नः
+- र᳓थैः (*TS*-1/36, *RV*-2/393, *TB*-1/36, *TK*-0/3, *AV*-0/57, *SB-M*-0/50, *SB-K*-0/53, *VS-M*-0/16, *VS-K*-0/12, *KS*-0/12)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-93, *TK*-3, *AV*-2, *SB-M*-810, *SB-K*-741, *VS-M*-2, *VS-K*-2, *KS*-68)
+- प्र᳓
+- भरे
+- वाजय᳓द्भिः (*RV*-1, *TB*-1)
+- प्र-दक्षिणि᳓त्
+- मरु᳓ताम्
+- स्तो᳓मम्
+- अश्याम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-11, *TB*-3, *KS*-1)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 ईडे॑। अ॒ग्निम्। स्वऽव॑सुम्। नमः॑ऽभिः। इ॒ह। प्र॒ऽस॒क्तः। वि। च॒य॒त्। कृ॒तम्। नः॒। रथैः॑ऽइव। प्र। भ॒रे॒। वा॒जय॑त्ऽभिः। प्र॒ऽद॒क्षि॒णम्। म॒रुता॑म्। स्तोम॑म्। ऋ॒ध्या॒म्। ५२.३।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *īﾱe* ← *īḍ*
+- \[verb\], singular, Present indikative
+- “praise; invite; raise.”
+
+_________
+
+- *agniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *svavasaṃ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *svavasaṃ* ← *avasam* ← *avas*
+- \[noun\], accusative, singular, masculine
+- “aid; favor; protection.”
+
+_________
+
+- *namobhir* ← *namobhiḥ* ← *namas*
+- \[noun\], instrumental, plural, neuter
+- “adoration; court; namas \[word\]; bow; salute.”
+
+_________
+
+- *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *prasatto* ← *prasattaḥ* ← *prasad* ← *√sad*
+- \[verb noun\], nominative, singular
+- “calm; clear up; forgive; feel for.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *cayat* ← *ci*
+- \[verb\], singular, Aorist inj. (proh.)
+- “cover; accumulate; pile up; pick; cover.”
+
+_________
+
+- *kṛtaṃ* ← *kṛtam* ← *kṛta*
+- \[noun\], accusative, singular, neuter
+- “Kṛta; action; throw; work; production; work; kindness; four; kṛta
+    \[word\].”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *rathair* ← *rathaiḥ* ← *ratha*
+- \[noun\], instrumental, plural, masculine
+- “chariot; warrior; ratha \[word\]; Dalbergia oojeinensis; rattan.”
+
+_________
+
+- *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *bhare* ← *bhṛ*
+- \[verb\], singular, Present indikative
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+
+- *vājayadbhiḥ* ← *vājay* ← *√vaj*
+- \[verb noun\], instrumental, plural
+- “incite.”
+
+_________
+
+- *pradakṣiṇin* ← *pradakṣiṇit*
+- \[adverb\]
+
+_________
+
+- *marutāṃ* ← *marutām* ← *marut*
+- \[noun\], genitive, plural, masculine
+- “Marut; vāta; wind; Vayu.”
+
+_________
+
+- *stomam* ← *stoma*
+- \[noun\], accusative, singular, masculine
+- “hymn; Stoma; stoma \[word\].”
+
+_________
+
+- *ṛdhyām* ← *ṛdh*
+- \[verb\], singular, Aorist optative
+- “boom; stick to.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+प्रसक्तः- भवदासक्तियुक्तः सन्। इह- अत्र। नमोभिः- वन्दनैः। स्ववसम्- शोभनरक्षकम्।  अग्निम्। ईळे- स्तौमि। नः- अस्माकम्। कृतम्- रचितं यज्ञम्। वि- विशेषेण। चयत्- जानातु।  रथैरिव। वाजयद्भिः- सद्गतिकामैर्भावनैः। प्र- प्रकर्षेण। भरे- सम्पादयामि। प्रदक्षिणित्-  प्रादक्षिण्येन। मरुताम्- प्राणविशेषणानाम्। स्तोमम्- मन्त्रम्। ऋध्याम्- सम्पन्नं करोमि॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अहं श्यावाश्वः **अग्निं** **स्ववसं** स्वायत्तरक्षणं **नमोभिः** स्तोत्रैः **ईळे** स्तौमि । तत्स्तोत्रं **कृतम्** **इह** इदानीं **प्रसत्तः** प्रसन्नः प्रकर्षेण यज्ञं प्राप्तो वा सन् **नः** अस्मदर्थं **वि** **चयत्** विजानातु । **वाजयद्भिः** अन्नमिच्छद्भिः स्तोत्रैः **रथैरिव** रथैर्यथाभिमतं प्राप्नुवन्ति तद्वद्रंहणसाधनैः **प्र** **भरे** प्रकर्षेण संपादयाम्यभिमतम् । प्रदक्षिणित् प्रादक्षिण्येन गच्छन् **मरुतां** **स्तोमं** स्तोत्रम् **ऋध्यां** वर्धयेयम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - अङ्गिराः
@@ -300,6 +540,139 @@ I pray to Agni, him who guards his treasure: here, won by homage, may he pile ou
 
 टिप्पणी:   ३−(ईडे) अन्विच्छामि। ईडिरध्येषणकर्मा पूजाकर्मा वा-निरु० ७।१५। (अग्निम्) विद्वांसं राजानम् (स्ववसुम्) स्वेभ्यो बन्धुभ्यो धनं यस्य तम् (नमोभिः) सत्कारैः (इह) अत्र (प्रसक्तः) षञ्ज सङ्गे-क्त। सन्तुष्टः (विचयत्) विचिनुयात्। विवेकेन प्राप्नुयात् (कृतम्) कर्म (नः) अस्माकम् (रथैः) (इव) यथा (प्र) प्रकर्षेण (भरे) धरामि (वाजयद्भिः) वाजशब्दात् करोत्यर्थे णिच्। वाजं वेगं कुर्वद्भिः (प्रदक्षिणम्) तिष्ठद्गुप्रभृतीनि च। पा० २।१।१७। इत्यव्ययीभावसमासः। प्रगतं दक्षिणमिति। दक्षिणावर्त्तेन पूज्यमुद्दिश्य भ्रमणम् (मरुताम्) शूराणां मध्ये-अ० १।२०।१। (स्तोमम्) स्तुतिम् (ऋध्याम्) अर्धयेयम्। वर्धयेयम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I adore the protecting **Agni** with hymns; may he, propitiated on this occasion, approve of our acts; offer (worship with praises), intended to obtain food; as if (proceeding) with cars (to the goal), circumambulating (the fire); may I exalt the praise of the **maruts**.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+I solemnly invoke helpful Agni with reverences. Seated in front, he will  pull out a perfect (“hand” of dice) for us.  
+I press forward as if with chariots seeking prizes. With respectful  
+circumambulation (of Agni) might I bring to fulfillment the praise of  the Maruts.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The opening of the hymn, ī́ḷe agním, is a flipping of the opening of the first hymn in the RV, I.1.1 agním īḷe, but this phrase, in both orders, is found a number of times in the RV. However, it’s worth noting that this is the only other place where it opens a hymn. This is the only occurrence of the ppl. prasattá- ‘seated to the fore/in front’, and it here seems a substitute for the standard puróhita- ‘placed in front’, of Agni as the offering fire on the ritual ground. If ī́ḷe agním is a conscious evocation of RV I.1.1 (or a templatic Agni hymn), then prasattáḥ could be evoking the third word of I.1.1 (agním īḷe) puróhitam.
+
+However, the gambling phrase that follows goes off in a very different direction; as is recognized by all standard tr., the phrase ví cayat kṛtám is dicing vocabulary. For the VP see I.132.1 and Falk (1986, Bruderschaft und Würfelspiel, pp.
+
+126-28).
+</details>
+
+<details><summary>Griffith</summary>
+
+I LAUD with reverence the gracious Agni: here may he sit and part our meed among us.  
+     As with spoil-seeking cars I bring oblation: turned rightward I will swell the Marut's, praise-song.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+I praise Agni possessing good aid with reverent words; seated here, may he attend to our deed.  
+As with prize-winning chariots I bring forth; may I, circumambulating, attain the praise of the Maruts!
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni, den gnädigen, rufe ich unter Verbeugungen an. Hierher gesetzt möge er für uns den großen Wurf treffen. Wie mit wettkämpfenden Wagen eile ich voraus; mit ihm zu meiner Rechten will ich das Loblied auf die Marut recht machen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. I praise Agni, who owns good things, with acts of homage; here,  
+attached, may he divide (*vi-ci*) our winnings; I am borne forward as it  
+were by booty-winning chariots; forward to the right may I further the  
+praise of the Maruts.
+
+##### Notes
+The verse is RV. v. 60. 1, found also in TB. (ii. 7. 12⁴) and MS. (iv.  
+14. 11). All these texts give *sv-ávasam* in **a**, of which our reading  
+seems an awkward corruption; in **b** they have *prasattás* (but TB.  
+*prasaptás*); in **c** they accent *vājayádbhis;* in **d** they (also  
+Ppp.) read *pradakṣiṇít;* at the end MS. has *aśyām*. Some of our mss.  
+(Bp.R.T.) give *ṛndhyām*. The comm. explains *ví cayat* as simply =  
+*karotu* ⌊*karotu* itself may be used technically; cf. *Ved. Stud.* i.  
+119⌋. *Kṛtam* he understands throughout as the winning die  
+(*kṛtaśabdavācyaṁ lābhahetumayam*). The verse is brought in here only on  
+account of the comparison in **b**.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+I pray to Agni, him who guards his treasure: here, won by homage, may he pile our winnings. As 'twere with racing cars I bring my presents: duly with reverence, let me laud the Maruts.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Den güt'gen Agni preis' ich mit Verehrung, hierher gesetzt vertheil er unser Opfer; Ich spende wie mit gutbeladnem Wagen; der Maruts Lob vollführ ich rechtsgewendet.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Я призываю Агни, удачно помогающего, с поклонениями.  
+Усевшись здесь, пусть он различит счастливый бросок для нас!  
+Я отправляюсь, словно на колесницах, стремящихся к добыче.  
+(С Агни) с правой стороны я хочу дать процветание хвале Марутов!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मरुतः
+- श्यावाश्व आत्रेयः
+- स्वराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब मनुष्यों को क्या करना चाहिये, इस विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जैसे (प्रसत्तः) प्रसन्न (इह) इस संसार में मैं (नमोभिः) सत्कारों से हूँ वैसे सत्कारों से (स्ववसम्) उत्तम रक्षण जिससे उस (अग्निम्) बिजुली की (ईळे) अधिक इच्छा करता और (कृतम्) किये काम को (वि, चयत्) विवेक करता हूँ और जो (मरुताम्) मनुष्यों के समूह (वाजयद्भिः) वेगवाले (रथैरिव) वाहनों के सदृश पदार्थों से (नः) हम लोगों को पहुँचाते हैं उनको मैं (प्र, भरे) धारण करता हूँ और (प्रदक्षिणित्) प्रदक्षिणा को प्राप्त करानेवाला मैं मनुष्यों की (स्तोमम्) प्रशंसा को (ऋध्याम्) बढ़ाऊँ ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में उपमालङ्कार है । विद्वान् जन को चाहिये कि विद्वानों के सङ्ग से अग्नि आदि विद्या को प्रकट करा के प्रसन्नता सम्पादित करे ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  यथा प्रसत्त इहाहं नमोभिरस्मि तथा नमोभिः स्ववसमग्निमीळे कृतं वि चयत्। ये मरुतां गणा वाजयद्भी रथैरिव नोऽस्मान् वहन्ति तानहं प्र भरे प्रदक्षिणिदहं मरुतां स्तोममृध्याम् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ मनुष्यैः किं साधनीयमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ईळे) अधीच्छामि (अग्निम्) विद्युतम् (स्ववसम्) सुष्ठ्ववो रक्षणं यस्मात्तम् (नमोभिः) सत्कारैः (इह) अस्मिन् संसारे (प्रसत्तः) प्रसन्नः (वि) (चयत्) विचिनोमि (कृतम्) (नः) अस्मान् (रथैरिव) (प्र) (भरे) (वाजयद्भिः) वेगवद्भिः (प्रदक्षिणित्) यः प्रदक्षिणां नयति (मरुताम्) मनुष्याणाम् (स्तोमम्) श्लाघाम् (ऋध्याम्) वर्धयेयम् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालङ्कारः । विदुषा विदुषां सङ्गेनाग्न्यादिविद्यामाविर्भाव्य प्रसन्नता सम्पादनीया ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात वायू, अग्नी व विद्वानांच्या गुणांचे वर्णन असल्यामुळे या सूक्ताच्या अर्थाची पूर्वसूक्तार्थाबरोबर संगती जाणावी.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. विद्वान लोकांनी विद्वानांच्या संगतीने अग्नी इत्यादी विद्या प्रकट करून प्रसन्नतेने राहावे. ॥ १ ॥
+</details>
 </details>
 </div>
 
@@ -311,25 +684,110 @@ I pray to Agni, him who guards his treasure: here, won by homage, may he pile ou
 अस्म᳓भ्यमिन्द्र व᳓रीयः सुगं᳓ कृधि प्र᳓ श᳓त्रूणां मघवन्वृ᳓ष्ण्या रुज ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/04_vayaM_jayema.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/102/04_vayaM_jayema.md">
 <details open><summary><h3>०४ वयं जयेम ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-4. May we, with thee as ally, conquer the troop (? *vṛt*) do thou help  
-upward our side in every conflict; for us, O Indra, make thou wide  
-space, easy-going; do thou break up the virilities of our foes, O  
-bounteous one.
-
-##### Notes
-The verse is RV. i. 102. 4, where *várivas* is read in **c** instead of  
-*várīyas*. The comm. explains *vṛt* as antagonist at play, *aṅśa* as  
-victory (*jayalakṣaṇa*), and *bhara* as the contest with dice.
+- देवता - इन्द्रः
+- ऋषिः - कुत्स आङ्गिरसः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-With thee to aid us may we win the treasure: do thou assist our side in every battle. Give us wide room and easy way, O Indra; break down, O Maghavan, the foemen's valour.
+वयं᳓ जयेम तुव᳓या युजा᳓ वृ᳓तम्  
+अस्मा᳓कम् अं᳓शम् उ᳓द् अवा भ᳓रे-भरे  
+अस्म᳓भ्यम् इन्द्र व᳓रिवः सुगं᳓ कृधि  
+प्र᳓ श᳓त्रूणाम् मघवन् वृ᳓ष्णिया रुज
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+jayema ← √ji- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
+
+tváyā ← tvám (pronoun)  
+{case:INS, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, number:PL}
+
+vŕ̥tam ← vŕ̥t- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+yujā́ ← yúj- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+áṁśam ← áṁśa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+asmā́kam ← ahám (pronoun)  
+{case:GEN, number:PL}
+
+ava ← √avⁱ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+bháre-bhare ← bhára- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+út ← út (invariable)  
+{}
+
+asmábhyam ← ahám (pronoun)  
+{case:DAT, number:PL}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+kr̥dhi ← √kr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:AOR, voice:ACT}
+
+sugám ← sugá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+várivaḥ ← várivas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+maghavan ← maghávan- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+ruja ← √ruj- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+śátrūṇām ← śátru- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+vŕ̥ṣṇyā ← vŕ̥ṣṇya- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+व॒यं ज॑येम॒ त्वया॑ यु॒जा वृत॑म॒स्माक॒मंश॒मुद॑वा॒ भरे॑भरे ।  
+अ॒स्मभ्य॑मिन्द्र॒ वरि॑वः सु॒गं कृ॑धि॒ प्र शत्रू॑णां मघव॒न्वृष्ण्या॑ रुज ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+वयं जयेम त्वायुजा भृतो  
+अस्माकम् अंशम् उद् अवा भरेभरे ।  
+अस्मभ्यम् इन्द्र वरिवः सुगं कृधि  
+प्र शत्रूणां मघवन् वृष्णिया रुज ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -338,12 +796,201 @@ With thee to aid us may we win the treasure: do thou assist our side in every ba
 अ॒स्मभ्य॑मिन्द्र॒ वरी॑यः सु॒गं कृ॑धि॒ प्र शत्रू॑णां मघव॒न्वृष्ण्या॑ रुज ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+व॒यम् । ज॒ये॒म॒ । त्वया॑ । यु॒जा । वृत॑म् । अ॒स्माक॑म् । अंश॑म् । उत् । अ॒व॒ । भरे॑ऽभरे ।  
+अ॒स्मभ्य॑म् । इ॒न्द्र॒ । वरि॑वः । सु॒ऽगम् । कृ॒धि॒ । प्र । शत्रू॑णाम् । म॒घ॒ऽव॒न् । वृष्ण्या॑ । रु॒ज॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-1.102.4)
+
+- वय᳓म्
+- जयेम
+- त्वा (अनुदात्तम्, पा॰ ८.१.१८, *TS*-814, *RV*-590, *TB*-215, *TK*-46, *AV*-539, *SB-M*-711, *SB-K*-678, *VS-M*-615, *VS-K*-519, *KS*-247, *MS*-760)
+- युजा᳓
+- भृतः᳓ (*TB*-0/1, *SB-M*-1/3, *SB-K*-1/3, *VS-M*-0/2, *VS-K*-0/2)
+- अस्मा᳓कम्
+- अं᳓शम्
+- उ᳓त्
+- अवाः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- भ᳓रे-भरे
+- अस्म᳓-भ्यम्
+- इन्द्र
+- व᳓रिवः
+- सु-ग᳓म्
+- कृधि
+- प्र᳓
+- श᳓त्रूणाम्
+- मघ-वन्
+- वृ᳓ष्णि (*RV*-3/9, *AV*-2/6, *SB-M*-2/5, *SB-K*-1/2, *VS-M*-1, *VS-K*-2, *MS*-0/1)
+- या᳓ (*TS*-96/3401, *RV*-159/4011, *TB*-41/1608, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8331, *SB-K*-228/8549, *VS-M*-37/651, *VS-K*-29/599, *KS*-53/602, *MS*-165/3602)
+- रुज
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 व॒यम्। ज॒ये॒म॒। त्वया॑। यु॒जा। वृत॑म्। अ॒स्माक॑म्। अंश॑म्। उत्। अ॒व॒। भरे॑ऽभरे। अ॒स्मभ्य॑म्। इ॒न्द्र॒। वरी॑यः। सु॒ऽगम्। कृ॒धि॒। प्र। शत्रू॑णाम्। म॒घ॒ऽव॒न्। वृष्ण्या॑। रु॒ज॒। ५२.४।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *vayaṃ* ← *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *jayema* ← *ji*
+- \[verb\], plural, Present optative
+- “overcome; cure; win; conquer; control; win; succeed; remove; beat;
+    govern; surpass; suppress.”
+
+_________
+
+- *tvayā* ← *tvad*
+- \[noun\], instrumental, singular
+- “you.”
+
+_________
+
+- *yujā* ← *yuj*
+- \[noun\], instrumental, singular, masculine
+- “ally; friend; pair; two; companion.”
+
+_________
+
+- *vṛtam* ← *vṛ*
+- \[verb noun\], accusative, singular
+- “surround; accompany; cover; cover; obstruct; check; spread;
+    envelop.”
+
+_________
+
+- *asmākam* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *aṃśam* ← *aṃśa*
+- \[noun\], accusative, singular, masculine
+- “part; part; share; part; volume; parcel; part; Aṃśa; aṃśa \[word\];
+    fraction.”
+
+_________
+
+- *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *avā* ← *av*
+- \[verb\], singular, Present imperative
+- “support; help; prefer; prefer; like.”
+
+_________
+
+- *bhare* ← *bhara*
+- \[noun\], locative, singular, masculine
+- “battle; weight; foray; bhṛ; load.”
+
+_________
+
+- *bhare* ← *bhara*
+- \[noun\], locative, singular, masculine
+- “battle; weight; foray; bhṛ; load.”
+
+_________
+
+- *asmabhyam* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *varivaḥ* ← *varivas*
+- \[noun\], accusative, singular, neuter
+- “room; varivas \[word\]; space; escape.”
+
+_________
+
+- *sugaṃ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sugaṃ* ← *gam* ← *ga*
+- \[noun\], accusative, singular, neuter
+- “located; moving; flowing; passable; ga \[word\]; accordant.”
+
+_________
+
+- *kṛdhi* ← *kṛ*
+- \[verb\], singular, Aorist imperative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *śatrūṇām* ← *śatru*
+- \[noun\], genitive, plural, masculine
+- “enemy; foe; enemy; Asura.”
+
+_________
+
+- *maghavan*
+- \[noun\], vocative, singular, masculine
+- “Indra; maghavan \[word\].”
+
+_________
+
+- *vṛṣṇyā* ← *vṛṣṇya*
+- \[noun\], accusative, plural, neuter
+- “manfulness; virility.”
+
+_________
+
+- *ruja* ← *ruj*
+- \[verb\], singular, Present imperative
+- “break; bend.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्वया युजा- त्वद्योगेन। वयम्। जयेम। भरेभरे- प्रतिभरणम्। वृतम्- अस्माभिर्वृतम्। अस्माकम्।  अंशम्- भवदंशम्। उदव- रक्ष। इन्द्र। वरिवः- अस्मद्वृतं भवदंशम्। अस्मभ्यम्- नः। सुगम्-  सुगम्यम्। कृधि- कुरु। मघवन्- सम्पद्वन्। शत्रूणाम्। वृष्ण्या- वीर्याणि। प्र- प्रकर्षेण। रुज-  बाधस्व। रुजो भङ्गे॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे इन्द्र **युजा** अस्माभिर्युक्तेन सहायभूतेन **त्वया** **वृतं** आवृण्वन्तं शत्रुं **वयं** स्तोतारः **जयेम** अभिभवेम । अपि च **भरेभरे** संग्रामेसंग्रामे **अस्माकम्** **अंशम्** अस्मदीयं भागम् **उदव** शत्रुकृतपीडापरिहारेणोत्कृष्टं रक्ष । तथा हे **इन्द्र** **वरिवः** धनम् **अस्मभ्यं** **सुगं** सुगमं सुप्रापं **कृधि** कुरु । तथा हे **मघवन्** **शत्रूणाम्** अस्मदुपद्रवकारिणां **वृष्ण्या** वृष्ण्यानि वीर्याणि **प्र** **रुज** प्रभङ्न्धि बाधस्वेत्यर्थः ॥ वृतम् ।' वृञ् वरणे'।' क्विप् च ' इति क्विप् । तुगागमः । सुगम् । सुदुरोरधिकरणे ' इति गमेः डप्रत्ययः । कृधि । ' श्रुशृणुपॄकृवृभ्यः' इति हेर्धिः । रुज । ' रुजो भङ्गे' । तौदादिकः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - अङ्गिराः
@@ -369,6 +1016,117 @@ With thee to aid us may we win the treasure: do thou assist our side in every ba
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ४−(वयम्) योद्धारः (जयेम) अभिभवेम (त्वया) (युजा) सहायेन ध्यानिना वा (वृतम्) वृणोतेः-क्विप्। आवरकं शत्रुम् (अस्माकम्) (अंशम्) धनजनविभागम् (उत्) उत्कर्षेण (अव) रक्ष (भरेभरे) सर्वस्मिन् संग्रामे (इन्द्र) हे परमैश्वर्यवन् राजन् (वरीयः) उरु-ईयसुन्, वरादेशः। उरुतरम्। विस्तीर्णतरं देशम् (सुगम्) सुगमम् (कृधि) कुरु (प्र) (शत्रूणाम्) (मघवन्) हे बहुधनवन् (वृष्ण्या) वृष्णि भवानि। सामर्थ्यानि (रुज) रुजो भङ्गे। भङ्ग्धि ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May we, having you for our ally, overcome our adversaries in every encounter; defend our portion; render riches easily attained by us; enfeeble **Maghavan**, the vigour of our enemies.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Nāma** bibhrat: nāma, strength, that which is the bender or prostrator of foes; from nam, to bwo down; or, processing a name; manuṣema yugāni = these mortal **yugas**, **kṛta**, **treta** etc., which **Indra** successively evolves, in the character of the sun
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Might we conquer their defense with you as yokemate. For us uphold our  stake in every raid;  
+for us, Indra, create wide space and easy passage. Break the bullish  
+powers of our rivals, bounteous one.
+</details>
+
+<details><summary>Griffith</summary>
+
+Encourage thou our side in every fight: may we, with thee for our ally, conquer the foeman's host.  
+     Indra, bestow on us joy and felicity break down, O Maghavan, the vigour of our foes.
+</details>
+
+<details><summary>Geldner</summary>
+
+Wir möchten mit dir im Bunde das feindliche Heer besiegen. Laß unseren Einsatz in jedem Kampf gewinne! Mach uns, Indra, frei Bahn, gute Fahrt! Zerbrich der Feinde Kräfte, du Gabenreicher!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+4. May we, with thee as ally, conquer the troop (? *vṛt*) do thou help  
+upward our side in every conflict; for us, O Indra, make thou wide  
+space, easy-going; do thou break up the virilities of our foes, O  
+bounteous one.
+
+##### Notes
+The verse is RV. i. 102. 4, where *várivas* is read in **c** instead of  
+*várīyas*. The comm. explains *vṛt* as antagonist at play, *aṅśa* as  
+victory (*jayalakṣaṇa*), and *bhara* as the contest with dice.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+With thee to aid us may we win the treasure: do thou assist our side in every battle. Give us wide room and easy way, O Indra; break down, O Maghavan, the foemen's valour.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Mit dir im Bunde lass besiegen uns den Feind, in jedem Kampfe unterstütze unsern Stamm, Verschaffe uns, o Indra, freie, weite Bahn, zerbrich der Feinde Heldenkraft, o mächtiger!
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Мы хотели б победить (вражеское) войско с тобою как с союзником!  
+Помоги нам захватить нашу долю в каждой битве!  
+Создай нам, о Индра, широкое пространство, легкий путь!  
+Сломи силы мужества врагов, о щедрый!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- कुत्स आङ्गिरसः
+- स्वराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसके साथ क्या करना चाहिये, इस विषय को अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (इन्द्र) शत्रुओं के दल को विदीर्ण करनेवाले सेना आदि के अधीश ! तुम (भरेभरे) प्रत्येक संग्राम में (अस्माकम्) हम लोगों के (वृतम्) स्वीकार करने योग्य (अंशम्) सेवाविभाग को (अव) रक्खो, चाहो, जानो, प्राप्त होओ, अपने में रमाओ, माँगो, प्रकाशित करो, उससे आनन्दित होने आदि क्रियाओं से स्वीकार करो वा भोजन, वस्त्र, धन, यान, कोश को बाँट लेओ तथा (अस्मभ्यम्) हम लोगों के लिये (वरिवः) अपना सेवन (सुगम्) (कृधि) करो। हे (मघवन्) प्रशंसित बलवाले ! तुम (वृष्ण्या) शस्त्र वर्षानेवालों की शस्त्रवृष्टि के लिये हितरूप अपनी सेना से (शत्रूणाम्) शत्रुओं की सेनाओं को (प्र, रुज) अच्छी प्रकार काटो और ऐसे साथी (त्वया, युजा) जो आप उनके साथ (वयम्) युद्ध करनेवाले हम लोग शत्रुओं के बलों को (उत् जयेम) उत्तम प्रकार से जीतें ॥ ४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  राजपुरुष जब-जब युद्ध करने को प्रवृत्त होवें तब-तब धन, शस्त्र, यान, कोश, सेना आदि सामग्री को पूरी कर और प्रशंसित सेना के अधीश से रक्षा को प्राप्त होकर, प्रशंसित विचार और युक्ति से शत्रुओं के साथ युद्ध कर, उनकी सेनाओं को सदा जीतें। ऐसे पुरुषार्थ के विना किये किसी की जीत होने योग्य नहीं, इससे इस वर्त्ताव को सदा वर्त्तें ॥ ४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे इन्द्र त्वं भरे भरेऽस्माकं वृतमंशमवास्मभ्यं वरिवः सुगं कृधि। हे मघवंस्त्वं वृष्ण्या स्वसेनया शत्रूणां सेनाः प्ररुज। एवंभूतेन त्वया युजा सह वर्त्तमाना वयं शत्रून् उज्जयेम ॥ ४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तेन सह किं कर्तव्यमित्युपदिश्यते ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वयम्) योद्धारः (जयेम) शत्रून् विजयेमहि (त्वया) सेनाधिपतिना सह वर्त्तमानाः (युजा) युक्तेन (वृतम्) स्वीकर्त्तव्यम् (अस्माकम्) (अंशम्) सेवाविभागम्। भोजनाच्छादनधनयानशस्त्रकोशविभागं वा (उत्) उत्कृष्टे (अव) रक्षादिकं कुर्याः। अत्र द्व्यचोऽतस्तिङ इति दीर्घः। (भरे-भरे) संग्रामे संग्रामे (अस्मभ्यम्) (इन्द्र) शत्रुदलविदारक (वरिवः) सेवनम् (सुगम्) सुष्ठु गच्छन्ति प्राप्नुवन्ति यस्मिँस्तत् (कृधि) कुरु (प्र) (शत्रूणाम्) वैरिणां सेनाः (मघवन्) प्रशस्तबल (वृष्ण्या) वृष्णां वर्षकाणां शस्त्रवृष्टये हितया सेनया (रुज) भङ्ग्धि ॥ ४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  राजपुरुषा यदा यदा युद्धाऽनुष्ठानाय प्रवर्त्तेरन् तदा तदा धनशस्त्रकोशयानसेनासामग्रीः पूर्णाः कृत्वा प्रशस्तेन सेनापतिना रक्षिता भूत्वा प्रशस्तविचारेण युक्त्या च शत्रुभिः सह युद्ध्वा शत्रुपृतनाः सदा विजयेरन्। नैवं पुरुषार्थेन विना कस्यचित् खलु विजयो भवितुमर्हति तस्मादेतत्सदाऽनुतिष्ठेयुः ॥ ४ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  राजपुरुष जेव्हा जेव्हा युद्ध करण्यास प्रवृत्त होतात तेव्हा तेव्हा धन, शस्त्र, यान, कोश, सेना इत्यादी सामग्री पूर्ण करून प्रशंसित सेनाधीशांकडून रक्षण घेऊन प्रशंसित विचाराने व युक्तीने शत्रूंबरोबर युद्ध करावे व त्यांच्या सेनेवर नेहमी विजय प्राप्त करावा. अशा पुरुषार्थाखेरीज कुणालाही विजय प्राप्त होणार नाही. त्यामुळे या प्रकारचे वर्तन सदैव ठेवावे. ॥ ४ ॥
 </details>
 </details>
 </div>
@@ -458,8 +1216,336 @@ I have completely cleaned thee out, won from thee what thou keptest back. As a w
 यो᳓ देव᳓कामो न᳓ ध᳓नं रुण᳓द्धि स᳓मि᳓त्तं᳓ रायः᳓ सृजति स्वधा᳓भिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/06_uta_prahAmatidIvA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/042/09_uta_prahAmatidIvyA.md">
 <details open><summary><h3>०६ उत प्रहामतिदीवा ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्रः
+- ऋषिः - कृष्णः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+उत᳓ प्रहा᳓म् अतिदी᳓व्या जयाति  
+कृतं᳓ य᳓च् छ्वघ्नी᳓ विचिनो᳓ति काले᳓  
+यो᳓ देव᳓कामो न᳓ ध᳓ना रुणद्धि  
+स᳓म् इ᳓त् तं᳓ राया᳓ सृजति स्वधा᳓वान्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+atidī́vya ← √dīv- (root)  
+{non-finite:CVB}
+
+jayāti ← √ji- 1 (root)  
+{number:SG, person:3, mood:SBJV, tense:PRS, voice:ACT}
+
+prahā́m ← prahā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+utá ← utá (invariable)  
+{}
+
+kālé ← kālá- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+kr̥tám ← √kr̥- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+śvaghnī́ ← śvaghnín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vicinóti ← √ci- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+devákāmaḥ ← devákāma- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dhánā ← dhána- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+ná ← ná (invariable)  
+{}
+
+ruṇaddhi ← √rudh- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+ít ← ít (invariable)  
+{}
+
+rāyā́ ← rayí- ~ rāy- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+sr̥jati ← √sr̥j- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+svadhā́vān ← svadhā́vant- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tám ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उ॒त प्र॒हाम॑ति॒दीव्या॑ जयाति कृ॒तं यच्छ्व॒घ्नी वि॑चि॒नोति॑ का॒ले ।  
+यो दे॒वका॑मो॒ न धना॑ रुणद्धि॒ समित्तं रा॒या सृ॑जति स्व॒धावा॑न् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+उ॒त प्र॒हामति॑दीवा जयति कृ॒तमि॑व श्व॒घ्नी वि चि॑नोति का॒ले।  
+यो दे॒वका॑मो॒ न धनं॑ रु॒णद्धि॒ समित्तं रा॒यः सृ॑जति स्व॒धाभिः॑ ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+उ॒त । प्र॒ऽहाम् । अ॒ति॒ऽदीव्य॑ । ज॒या॒ति॒ । कृ॒तम् । यत् । श्व॒ऽघ्नी । वि॒ऽचि॒नोति॑ । का॒ले ।  
+यः । दे॒वऽका॑मः । न । धना॑ । रु॒ण॒द्धि॒ । सम् । इत् । तम् । रा॒या । सृ॒ज॒ति॒ । स्व॒धाऽवा॑न् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उ॒त। प्र॒ऽहाम्। अति॑ऽदीवा। ज॒य॒ति॒। कृ॒तम्ऽइ॑व। श्व॒ऽघ्नी। वि। चि॒नो॒ति॒। का॒ले। यः। दे॒वऽका॑मः। न। धन॑म्। रु॒णध्दि॑। सम्। इत्। तम्। रा॒यः। सृ॒ज॒ति॒। स्व॒धाभिः॑। ५२.६।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *prahām* ← *prahā*
+- \[noun\], accusative, singular, feminine
+
+_________
+
+- *ati*
+- \[adverb\]
+- “very; excessively; beyond; excessively.”
+
+_________
+
+- *dīvyā* ← *dīvya* ← *dīv*
+- \[verb noun\]
+- “gamble; play; Aṣṭādhyāyī 4.4.2.”
+
+_________
+
+- *jayāti* ← *ji*
+- \[verb\], singular, Present conjunctive (subjunctive)
+- “overcome; cure; win; conquer; control; win; succeed; remove; beat;
+    govern; surpass; suppress.”
+
+_________
+
+- *kṛtaṃ* ← *kṛtam* ← *kṛta*
+- \[noun\], accusative, singular, neuter
+- “Kṛta; action; throw; work; production; work; kindness; four; kṛta
+    \[word\].”
+
+_________
+
+- *yac* ← *yat*
+- \[adverb\]
+- “once \[when\]; because; that; if; how.”
+
+_________
+
+- *chvaghnī* ← *śvaghnī* ← *śvaghnin*
+- \[noun\], nominative, singular, masculine
+- “gambler.”
+
+_________
+
+- *vicinoti* ← *vici* ← *√ci*
+- \[verb\], singular, Present indikative
+
+_________
+
+- *kāle* ← *kāla*
+- \[noun\], locative, singular, masculine
+- “time; moment; time; duration; death; timing; span; season; Pralaya;
+    kāla \[word\]; seasonableness; time; age; temporal property;
+    duration; tense; time; time of life; Yuga; meal.”
+
+_________
+
+- *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *devakāmo* ← *deva*
+- \[noun\], masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *devakāmo* ← *kāmaḥ* ← *kāma*
+- \[noun\], nominative, singular, masculine
+- “wish; desire; sexual love; sexual desire; desire; Kama; sensuality;
+    love; purpose; sexual arousal; pleasure; enjoyment; licentiousness;
+    kāma \[word\]; sexual intercourse; thorn apple; wish.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *dhanā* ← *dhana*
+- \[noun\], accusative, plural, neuter
+- “wealth; property; money; treasure; prize; dhana \[word\]; valuable;
+    dhan; capital; fight.”
+
+_________
+
+- *ruṇaddhi* ← *rudh*
+- \[verb\], singular, Present indikative
+- “fill into; close; insert; put; enclose; obstruct; seal; besiege;
+    cover; blockade; stop; lock in; plug; withhold; extinguish;
+    connect.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *it* ← *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *taṃ* ← *tam* ← *tad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *rāyā* ← *rai*
+- \[noun\], instrumental, singular, masculine
+- “wealth; possession; rai \[word\]; gold.”
+
+_________
+
+- *sṛjati* ← *sṛj*
+- \[verb\], singular, Present indikative
+- “create; shoot; discharge; free; cause; throw; emit; send; produce;
+    use; be born; make.”
+
+_________
+
+- *svadhāvān* ← *svadhāvat*
+- \[noun\], nominative, singular, masculine
+- “autonomous; independent.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+उत- अपि च। यत्- यथा। श्वघ्नी- शुना शत्रुबाधकः। काले। कृतम्- विरोधिनमपराधकृतम्।  विचिनोति- प्रहर्तुं रन्ध्रमपेक्षते तथा। प्रहाम्- प्रहर्तारम्। अतिदीव्य- लीलया। जयाति- जयति।  यः। देवकामः- उपासकः। तस्मै। धना- संपदः। न रुणद्धि- नावृणोति। स्वधावान्-  आत्मवानिन्द्रः। तम्। राया- संपदा। सं सृजति॥९॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**उत** अपि चेन्द्रः **प्रहां** प्रहन्तारम् **अतिदीव्य** । अतिरभिपूजितार्थे वर्तते । दीव्यतिर्गत्यर्थे । अभिपूजितं गमयित्वा **जयाति** जयति । किंच **यत्** यथा । अत्र प्रकारवचनप्रत्ययस्य लोपो द्रष्टव्यः। **श्वघ्नी** कितवः **कृतं** कृतसमयं प्रतिकितवं कितवानां मध्ये **विचिनोति** परीक्ष्य गृह्णाति तद्वदिन्द्रः **काले** युद्धकाले बलवन्तं शत्रुं परीक्ष्य वधार्थं गृह्णातीत्यर्थः । किंच **यः** मनुष्यः **देवकामः** देवान् यष्टुं स्तोतुं वा अभिलाषवान् भवति तस्यार्थाय **धना** धनानि **न** **रुणद्धि** नावृणोति । नाच्छादयतीत्यर्थः । किंतु **स्वधावान्** बलवानिन्द्रः **तं** देवकामं **राया** धनेन **सं** **सृजति** संयोजयत्येव ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अङ्गिराः
+- भुरिक्त्रिष्टुप्
+- विजय सूक्त  
+- इन्द्रः
+- कृष्णः
+- त्रिष्टुप्
+- सूक्त-८९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्यों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत्) और (अतिदीवा) बड़ा व्यवहारकुशल पुरुष (प्रहाम्) उपद्रवी शत्रु को (जयति) जीत लेता है, (श्वघ्नी) धन नाश करनेवाला जुआरी (काले) [हार के] समय पर (इव) ही (कृतम्) अपने काम का (वि चिनोति) विवेक करता है। (यः) जो (देवकामः) शुभगुणों का चाहनेवाला (धनम्) धन को [शुभ काम में] (न) नहीं (रुणद्धि) रोकता है, (रायः) अनेक धन (तम्) उसको (इत्) ही (स्वधाभिः) आत्मधारण शक्तियों के साथ (सम् सृजति) मिलते हैं ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  प्रतापी पुरुष दुष्ट को जीतकर उसे उसके दोष का निश्चय करा देता है, शुभगुण चाहनेवाला उदारचित्त मनुष्य अनेक धन और आत्मबल पाता है ॥६॥ मन्त्र ६, ७ कुछ भेद से ऋग्वेद में हैं-१०।४२।९, १० ॥  
+भावार्थभाषाः -  प्रतापी पुरुष दुष्ट को जीतकर उसे उसके दोष का निश्चय करा देता है, शुभ गुण चाहनेवाला उदारचित्त मनुष्य अनेक धन और आत्मबल पाता है ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६−(उत) अपि च (प्रहाम्) जनसनखन०। पा० ३।२।६७। इति बाहुलकात् हन्तेर्विट्। विड्वनोरनुनासिकस्यात्। पा० ६।४।४१। नस्य आत्वम्। प्रहन्तारम्। उपद्रविणम् (अतिदीवा) कनिन् युवृषितक्षि०। उ० १।१५६। दिवु क्रीडाव्यवहारादिषु-कनिन्, दीर्घश्च। अतिव्यवहारकुशलः (जयति) (कृतम्) कर्म (इव) अवधारणे (श्वघ्नी) अ० ४।१६।५। धनहन्ता कितवः (वि चिनोति) विवेकेन प्राप्नोति (काले) पराजयकाले (यः) (देवकामः) शुभगुणान् कामयमानः (न) निषेधे (धनम्) (रुणद्धि) वर्जयति (इत्) एव (तम्) देवकामम् (रायः) धनानि (सम् सृजति) बहुवचनस्यैकवचनम्। सं सृजन्ति। संयोजयन्ति (स्वधाभिः) आत्मधारणशक्तिभिः ॥  
+टिप्पणी:   मन्त्र ९, १० आ चुके हैं-अ० ७।०।६।७ ॥  ९−मन्त्रौ ९, १० व्याख्यातौ-अ० ७।०।६, ७ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Having driven away the assailant, he triumphs; at the time (of battle) he selects his antagonist as doesa gambler. The man who, desirous of gratifying the gods, withholds not his riches, him the powerful Indraassociates with wealth.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+And having overplayed his hand, he will win the jackpot, when the  (gambler) with the best throw pulls out the perfect (“hand” of dice)  at the right time.  
+Whoever has desire for the gods, he does not withhold the stakes; just  him does the autonomous one [=Indra] unite with wealth.
+</details>
+
+<details><summary>Griffith</summary>
+
+Yea, by superior play he wins advantage, when he, a gambler, piles his gains in season.  
+     Celestial-natured, he o'erwhelms with riches the devotee who keeps not back his treasure.
+</details>
+
+<details><summary>Geldner</summary>
+
+Und den Vorsprung des Gegners überspielend wird er gewinnen, indem er wie der Spieler, wenn er an der Reihe ist, der verschließt seine Schätze nicht. Der Eigenmächtige macht ihn des Reichtums teilhaft.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -481,48 +1567,45 @@ sthāpayati kiṁ tu devatārthaṁ viniyun̄kte*. The Anukr. distinctly refuses
 the contraction to *kṛtaṁ ’va* in **b**.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
 Yea, by superior play one gains advantage: in time he piles his spoil as doth a gambler. He overwhelms with wealth's inherent powers the devotee who keeps not back his riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-उ॒त प्र॒हामति॑दीवा जयति कृ॒तमि॑व श्व॒घ्नी वि चि॑नोति का॒ले।  
-यो दे॒वका॑मो॒ न धनं॑ रु॒णद्धि॒ समित्तं रा॒यः सृ॑जति स्व॒धाभिः॑ ॥
+Der Spieler auch gewinnt im Spiel den Vorsprung, wenn den Gewinnst zur rechten Zeit er einstreicht; Wer götterliebend nicht mit Gaben knausert, den überströmt mit Gut der allgewalt'ge.
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-उ॒त। प्र॒ऽहाम्। अति॑ऽदीवा। ज॒य॒ति॒। कृ॒तम्ऽइ॑व। श्व॒ऽघ्नी। वि। चि॒नो॒ति॒। का॒ले। यः। दे॒वऽका॑मः। न। धन॑म्। रु॒णध्दि॑। सम्। इत्। तम्। रा॒यः। सृ॒ज॒ति॒। स्व॒धाभिः॑। ५२.६।
+И, делая ставку на счастливую игру, он должен победить,  
+Как удачливый игрок в должное время раскладывает счастливый бросок.  
+Кто стремится к богам, не удерживает богатства.  
+Его самосущий соединяет с богатством.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- इन्द्रः
-- अङ्गिराः
-- भुरिक्त्रिष्टुप्
-- विजय सूक्त
+- इन्द्र:
+- कृष्णः
+- त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-मनुष्यों के कर्तव्य का उपदेश।
+पदार्थान्वयभाषाः -  (उत) तथा (अतिदीव्य प्रहां जयाति) जीतने की इच्छा करके प्रबल घातक शत्रु को जीतता है (यत् कृतं श्वघ्नी विचिनोति काले) जैसे प्रहार किये हुए को भेड़िया समय पर स्वाधीन करता है, वैसे ही शत्रु को विजेता स्वाधीन करता है, परन्तु (यः-देवकामः) जो तो देव अर्थात् मोद या शान्त भाव को चाहता है, उसके (धना न रुणद्धि) धनों को नहीं रोकता है-नहीं ग्रहण करता है, अपितु (स्वधावान् तम्-इत् राया सं सृजति) धनान्नवाला राजा उसको तो धन से संयुक्त करता है ॥९॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
 
-पदार्थान्वयभाषाः -  (उत्) और (अतिदीवा) बड़ा व्यवहारकुशल पुरुष (प्रहाम्) उपद्रवी शत्रु को (जयति) जीत लेता है, (श्वघ्नी) धन नाश करनेवाला जुआरी (काले) [हार के] समय पर (इव) ही (कृतम्) अपने काम का (वि चिनोति) विवेक करता है। (यः) जो (देवकामः) शुभगुणों का चाहनेवाला (धनम्) धन को [शुभ काम में] (न) नहीं (रुणद्धि) रोकता है, (रायः) अनेक धन (तम्) उसको (इत्) ही (स्वधाभिः) आत्मधारण शक्तियों के साथ (सम् सृजति) मिलते हैं ॥६॥
+भावार्थभाषाः -  राजा को चाहिए कि जोविनाशकारी विरोधी शत्रु हो, उसे साधनों से स्वाधीन करेऔर जो शान्तिप्रिय हो, उसे धनादि की सहायता दे ॥९॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-भावार्थभाषाः -  प्रतापी पुरुष दुष्ट को जीतकर उसे उसके दोष का निश्चय करा देता है, शुभगुण चाहनेवाला उदारचित्त मनुष्य अनेक धन और आत्मबल पाता है ॥६॥ मन्त्र ६, ७ कुछ भेद से ऋग्वेद में हैं-१०।४२।९, १० ॥
-</details>
-
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
-
-टिप्पणी:   ६−(उत) अपि च (प्रहाम्) जनसनखन०। पा० ३।२।६७। इति बाहुलकात् हन्तेर्विट्। विड्वनोरनुनासिकस्यात्। पा० ६।४।४१। नस्य आत्वम्। प्रहन्तारम्। उपद्रविणम् (अतिदीवा) कनिन् युवृषितक्षि०। उ० १।१५६। दिवु क्रीडाव्यवहारादिषु-कनिन्, दीर्घश्च। अतिव्यवहारकुशलः (जयति) (कृतम्) कर्म (इव) अवधारणे (श्वघ्नी) अ० ४।१६।५। धनहन्ता कितवः (वि चिनोति) विवेकेन प्राप्नोति (काले) पराजयकाले (यः) (देवकामः) शुभगुणान् कामयमानः (न) निषेधे (धनम्) (रुणद्धि) वर्जयति (इत्) एव (तम्) देवकामम् (रायः) धनानि (सम् सृजति) बहुवचनस्यैकवचनम्। सं सृजन्ति। संयोजयन्ति (स्वधाभिः) आत्मधारणशक्तिभिः ॥
+पदार्थान्वयभाषाः -  (उत) अपि च (अतिदीव्य प्रहां जयाति) अतिजेतुमिच्छां कृत्वा “दिवु क्रीडाविजिगीषा……” [दिवा०] प्रबलहन्तारं शत्रुं जयति (यत् कृतं श्वघ्नी विचिनोति काले) यथा कृतं प्रहारकृतं प्रहृतं शुनो हन्ता वृकः “श्वघ्नी शुनो हन्ति” [ऋ० २।१२।४ दयानन्दः] काले स्वाधीनीकरोति तथा स्वाधीनीकरोति, परन्तु (यः देव कामः) यस्तु देवं मोदं शान्तभावं कामयते तस्य (धना न रुणद्धि) धनानि नावरोधयति न गृह्णाति, अपि तु (स्वधावान् तम्-इत् राया सं सृजति) धनान्नवान् राजा तं तु धनेन संयोजयति ॥९॥
 </details>
 </details>
 </div>

@@ -45,27 +45,78 @@ A charm to secure the supremacy of a dethroned King
 ते᳓नास्मा᳓न्ब्रह्मणस्पते ऽभि᳓ राष्ट्रा᳓य वर्धय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/01_abhIvartena_maNinA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/01_abhIvartena_haviShA.md">
 <details open><summary><h3>०१ अभीवर्तेन मणिना ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. With an over-rolling amulet (*maṇí*), wherewith Indra  
-increased—therewith, O Brahmaṇaspati, make us increase unto royalty  
-(*rāṣṭrá*).
-
-##### Notes
-*Abhi*, literally 'on to,' so as to overwhelm. Our version spoils the  
-consistency of the verse by reading *-vāvṛdhé* and *vardhaya* in **b**  
-and **d** for RV. (x. 174. i) *-vāvṛte* and *vartaya*, which Ppp. also  
-gives (Ppp. *vartayaḥ*). Ppp. further has *imam* for *asmān* in **c**.  
-RV. reads *havíṣā* for *maṇínā* in **a**. The long *ī* of *abhīvarta*  
-(p. *abhi॰v-*) is noted by Prāt. iii. 12.
+- देवता - राज्ञस्तुतिः
+- ऋषिः - अभीवर्तः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-With that victorious Amulet which strengthened Indra's power- and might Do thou, O Brahmanaspati, increase our strength for kingly sway.
+अभीवर्ते᳓न हवि᳓षा  
+ये᳓ने᳓न्द्रो अभिवावृते᳓  
+ते᳓नास्मा᳓न् ब्रह्मणस् पते  
+अभि᳓ राष्ट्रा᳓य वर्तय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)
+_________
+**Morph**  
+abhīvarténa ← abhīvartá- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+havíṣā ← havís- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+abhivāvr̥té ← √vr̥t- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:MED}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+yéna ← yá- (pronoun)  
+{case:INS, gender:M, number:SG}
+
+asmā́n ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+brahmaṇaḥ ← bráhman- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+pate ← páti- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+téna ← sá- ~ tá- (pronoun)  
+{case:INS, gender:M, number:SG}
+
+abhí ← abhí (invariable)  
+{}
+
+rāṣṭrā́ya ← rāṣṭrá- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+vartaya ← √vr̥t- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒भी॒व॒र्तेन॑ ह॒विषा॒ येनेन्द्रो॑ अभिवावृ॒ते ।  
+तेना॒स्मान्ब्र॑ह्मणस्पते॒ऽभि रा॒ष्ट्राय॑ वर्तय ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -82,14 +133,20 @@ With that victorious Amulet which strengthened Indra's power- and might Do thou,
 अभि राष्ट्राय वर्तय ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अ॒भि॒ऽव॒र्तेन॑ । ह॒विषा॑ । येन॑ । इन्द्रः॑ । अ॒भि॒ऽव॒वृ॒ते ।  
+तेन॑ । अ॒स्मान् । ब्र॒ह्म॒णः॒ । प॒ते॒ । अ॒भि । रा॒ष्ट्राय॑ । व॒र्त॒य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अ॒भि॒ऽव॒र्तेन॑। म॒णिना॑। येन॑। इन्द्रः॑। अ॒भि॒ऽव॒वृ॒धे। तेन॑। अ॒स्मान्। ब्र॒ह्म॒णः॒। प॒ते॒। अ॒भि। रा॒ष्ट्राय॑। व॒र्ध॒य॒।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-1.29.1)
+(Non-differing pada-s from the almost identical RV-10.174.1)
 
 - अभीवर्ते᳓न (*MW*)
 - मणि᳓ना
@@ -102,10 +159,94 @@ With that victorious Amulet which strengthened Indra's power- and might Do thou,
 - ब्र᳓ह्मणस्पते (*SB-K*-1, *MS*-5)
 - अभि᳓
 - राष्ट्रा᳓य
-- वर्तय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-9, *TB*-1, *AV*-3, *MS*-2)
+- वर्तय
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *abhīvartena* ← *abhīvarta*
+- \[noun\], instrumental, singular, neuter
+- “victorious.”
+
+_________
+
+- *haviṣā* ← *havis*
+- \[noun\], instrumental, singular, neuter
+- “Havya; offering; ghee; havis \[word\].”
+
+_________
+
+- *yenendro* ← *yena* ← *yad*
+- \[noun\], instrumental, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *yenendro* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *abhivāvṛte* ← *abhivṛt* ← *√vṛt*
+- \[verb\], singular, Perfect indicative
+- “attack; approach; overcome; originate; meet; prevail; happen;
+    become.”
+
+_________
+
+- *tenāsmān* ← *tena* ← *tad*
+- \[noun\], instrumental, singular, neuter
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *tenāsmān* ← *asmān* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *brahmaṇaspate* ← *brahmaṇaspati*
+- \[noun\], vocative, singular, masculine
+- “Brahmaṇaspati.”
+
+_________
+
+- *'bhi* ← *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *rāṣṭrāya* ← *rāṣṭra*
+- \[noun\], dative, singular, neuter
+- “kingdom; kingdom; kingship; rāṣṭra \[word\]; citizenry.”
+
+_________
+
+- *vartaya* ← *vartay* ← *√vṛt*
+- \[verb\], singular, Present imperative
+- “pound; tell; exist; bring; spill; mix; survive; melt; roll;
+    explain; perform; turn; chop; sustain; spend; roll up; produce.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+येन। अभीवर्तेन- अभिगमनाख्येन। हविषा। इन्द्रः- ईशनाधिदेवता। अभिवावृते-  त्वामभिगच्छति। तेन। अस्मान्- नः। ब्रह्मणस्पते- मेधाधिदैवत। राष्ट्राय- राष्ट्रक्षेमाय। अभि  वर्तय- अभिगमय॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अभीवर्तेनेति पञ्चर्चं त्रयोविंशं सूक्तमाङ्गिरसस्याभीवर्ताख्यस्यार्षमानुष्टुभम्। पूर्ववद्राजस्तुतिर्देवता। तथा चानुक्रान्तम्। अभीवर्तेन पञ्चाभीवर्त इति। पुरोहित इदं सूक्तं राजानं युद्धाय कृतसन्नाहं वाचयीत। सूत्र्यते हि। अथैनं सारयमाणमुपारुह्याभीवर्तं वाचयति। आ. गृ. ३-१२-१२। इति॥अभीवर्तेन अभिगच्छत्यनेनेत्यभीवत्रः। करने घञ्। थाथादिस्वरेणोत्तरपदान्तोदात्तत्वम्। उपसर्गस्य घञ्यमनुष्ये बहुलम्। पा. ६-३-१२२। इति दीर्घः। ईदृशेन येन हविषा साधनेनेन्द्रोऽभिववृते सर्वमभिजगाम तेन हविषेष्टवतोऽस्मान् हे ब्रह्मणस्पते राष्ट्राय राज्यं प्राप्तुमभिवर्तय। अभिगमय॥१॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अभीवर्तमणिः, ब्रह्मणस्पतिः
 - वसिष्ठः
@@ -132,6 +273,97 @@ With that victorious Amulet which strengthened Indra's power- and might Do thou,
 
 टिप्पणी:   १−अभि-वर्तेन। अकर्तरि च कारके संज्ञायाम्। पा० ३।३।१९। इति अभि+वृतु वर्तने भवने−घञ् छान्दसो दीर्घः। अभिवर्तते अभिभवति शत्रून् स अभिवर्तः। अभिभवनशीलेन, जयशीलेन। मणिना। सर्वधातुभ्य इन्। उ० ४।११८। मण कूजे−इन्। रत्नेन, प्रशंसनीयसामर्थ्येन धनेन, वा राजचिह्नेन। इन्द्रः। १।२।३। परमैश्वर्यवान् पुरुषो जीवः। अभि-ववृधे। वृधु वृद्धौ−लिट्। तुजादीनां दीर्घोऽभ्यासस्य। पा० ६।१।७। इति दीर्घः। अभितः सर्वतः प्रवृद्धो बभूव। तेन। मणिना। ब्रह्मणः+पते। १।८।४।, १।१।१। षष्ठ्याः पतिपुत्र०। पा० ८।३।५३। इति विसर्जनीयस्य सत्त्वम्। हे ब्रह्मणो वेदस्य विप्रस्य वा पालक परमेश्वर ! राष्ट्राय। सर्वधातुभ्यः ष्ट्रन्। उ० ४।१५९। इति राजृ दीप्तौ ऐश्वर्ये च ष्ट्रन्। राजति ऐश्वर्यकर्मा−निघ० २।२१। व्रश्चभ्रस्जसृज०। पा० ८।२।३६। इति षः। राज्यवर्धनाय वर्धय। वृधु वृद्धौ−णिच् लोट्। समर्धय, समृद्धान् कुरु ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“By the abhivarta oblation, whereby **Indra** has conquered (everything), do you, O **Brahmaṇaspati**, bringname is suggested by the repetition of the derivatives of abhivṛti\].”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The Over-rolling oblation with which Indra rolled over (his enemies), with that, o Brahmaṇaspati, make us roll to kingship.
+</details>
+
+<details><summary>Griffith</summary>
+
+WITH offering for success in fight whence Indra was victorious.  
+     With this, O Brahmanaspati, let us attain to royal sway.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit dem Oberhandopfer durch das Indra die Oberhand bekam, mit dem gib uns, Brahmanaspati, zur Herrschaft die Oberhand!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. With an over-rolling amulet (*maṇí*), wherewith Indra  
+increased—therewith, O Brahmaṇaspati, make us increase unto royalty  
+(*rāṣṭrá*).
+
+##### Notes
+*Abhi*, literally 'on to,' so as to overwhelm. Our version spoils the  
+consistency of the verse by reading *-vāvṛdhé* and *vardhaya* in **b**  
+and **d** for RV. (x. 174. i) *-vāvṛte* and *vartaya*, which Ppp. also  
+gives (Ppp. *vartayaḥ*). Ppp. further has *imam* for *asmān* in **c**.  
+RV. reads *havíṣā* for *maṇínā* in **a**. The long *ī* of *abhīvarta*  
+(p. *abhi॰v-*) is noted by Prāt. iii. 12.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+With that victorious Amulet which strengthened Indra's power- and might Do thou, O Brahmanaspati, increase our strength for kingly sway.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Durch Opfer, welches Sieg verleiht, durch das auch Indra Sieg gewann, Durch das lass, o Gebetes Herr, zur Herrschaft siegreich kommen uns.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+(Все)превосходящей жертвой,  
+С помощью которой Индра (все) превзошел,  
+Ею сделай нас, о Брахманаспати,  
+Превосходящими (все) – для господства!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- राज्ञःस्तुतिः
+- अभीवर्तः
+- निचृदनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में शत्रुनाशार्थ विषययुक्तगन्धकधूमास्त्र प्रयोग करना चाहिए, अपनी प्रजाओं में विरोधी जनों को दण्ड दे, प्रजा के प्रमुख जनों का सहयोग प्राप्त करे, इत्यादि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ब्रह्मणस्पते) हे पुरोहित !(येन-अभीवर्तेन हविषा)जिस शत्रु के प्रति आक्रमण साधन धुँआ देनेवाले विषमिश्रित गन्धक योग से (इन्द्रः) राजा (अभिवावृते) इधर-उधर से समृद्धि को प्राप्त करता है तथा आगे प्रगति करता है (तेन) उसके द्वारा (राष्ट्राय) राष्ट्रहित के लिए (अस्मान्) हमें (अभि वर्तय) समृद्ध कर ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  पुरोहित को चाहिये कि राजा शत्रु पर आक्रमण कर सके और प्रगति कर सके, उसे गुप्त प्रयोग धूम देनेवाला बताना चाहिये, जो अवसर पर काम आ सके ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अस्मिन् सूक्ते शत्रुनाशार्थं विषययुक्तगन्धकधूमास्त्रप्रयोगः कर्तव्यः, स्वप्रजासु विरोधिनो दण्डनीयाः, प्रजाप्रमुखजनानां सहयोगो ग्राह्य इत्येवंविधा विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ब्रह्मणस्पते) हे पुरोहित ! (येन-अभीवर्तेन हविषा) येन शत्रुं प्रति खल्वाक्रमणसाधनेन विषमिश्रितगन्धयोगेन धूमप्रदेन (इन्द्रः) राजा (अभिवावृते) अभितः समृद्धिं प्राप्नोति तथाग्रे प्रगच्छति (तेन राष्ट्राय) तेन राष्ट्रहिताय (अस्मान्-अभिवर्तय) अस्मान् समृद्धान् कुरु ॥१॥
+</details>
 </details>
 </div>
 
@@ -143,23 +375,81 @@ With that victorious Amulet which strengthened Indra's power- and might Do thou,
 अभि᳓ पृतन्य᳓न्तं तिष्ठाभि᳓ यो᳓ नो दुरस्य᳓ति ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/02_abhivRtya_sapatnAnabhi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/02_abhivRtya_sapatnAnabhi.md">
 <details open><summary><h3>०२ अभिवृत्य सपत्नानभि ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. Rolling over our rivals, over them that are niggards to us, do thou  
-trample on him who fights—on whoever abuses (*durasy-*) us.
-
-##### Notes
-RV. (x. 174. 2) has in **d** *irasyáti;* Ppp., by a not infrequent  
-blunder, reads *durasyatu.* Pāda **a** lacks a syllable, unless we  
-resolve *-patnān* into three syllables.
+- देवता - राज्ञस्तुतिः
+- ऋषिः - अभीवर्तः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Subduing those who rival us, subduing all malignities, Withstand the man who menaces, and him who seeks to injure- us.
+अभिवृ᳓त्य सप᳓त्नान्  
+अभि᳓ या᳓ नो अ᳓रातयः  
+अभि᳓ पृतन्य᳓न्तं तिष्ठ  
+अभि᳓ यो᳓ न इरस्य᳓ति
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)
+_________
+**Morph**  
+abhivŕ̥tya ← √vr̥t- (root)  
+{non-finite:CVB}
+
+sapátnān ← sapátna- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+abhí ← abhí (invariable)  
+{}
+
+árātayaḥ ← árāti- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+yā́ḥ ← yá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+abhí ← abhí (invariable)  
+{}
+
+pr̥tanyántam ← √pr̥tany- (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+tiṣṭha ← √sthā- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+abhí ← abhí (invariable)  
+{}
+
+irasyáti ← √irasy- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒भि॒वृत्य॑ स॒पत्ना॑न॒भि या नो॒ अरा॑तयः ।  
+अ॒भि पृ॑त॒न्यन्तं॑ तिष्ठा॒भि यो न॑ इर॒स्यति॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -176,14 +466,20 @@ Subduing those who rival us, subduing all malignities, Withstand the man who men
 -अभि यो नो दुरस्यति ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अ॒भि॒ऽवृत्य॑ । स॒ऽपत्ना॑न् । अ॒भि । याः । नः॒ । अरा॑तयः ।  
+अ॒भि । पृ॒त॒न्यन्त॑म् । ति॒ष्ठ॒ । अ॒भि । यः । नः॒ । इ॒र॒स्यति॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अ॒भि॒ऽवृत्य॑। स॒ऽपत्ना॑न्। अ॒भि। याः। नः॒। अरा॑तयः। अ॒भि। पृ॒त॒न्यन्त॑म्। ति॒ष्ठ॒। अ॒भि। यः। नः॒। दु॒र॒स्यति॑।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-1.29.2)
+(Non-differing pada-s from the almost identical RV-10.174.2)
 
 - अभि᳓-वृत्तः (गतिरनन्तरः पा॰ ६.२.४९, *MS*-0/1)
 - सप᳓त्नाः (*TS*-2/15, *RV*-2/4, *TB*-3/10, *TK*-0/1, *AV*-11/67, *SB-M*-9/73, *SB-K*-6/74, *VS-M*-2/7, *VS-K*-3/8, *KS*-0/2, *MS*-2/27)
@@ -202,7 +498,101 @@ Subduing those who rival us, subduing all malignities, Withstand the man who men
 - अ᳓स्यति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *Lanman*, *MW*, *RV*-1, *TB*-1, *SB-M*-4, *SB-K*-2, *MS*-7)
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *abhivṛtya* ← *abhivṛt* ← *√vṛt*
+- \[verb noun\]
+- “attack; approach; overcome; originate; meet; prevail; happen;
+    become.”
+
+_________
+
+- *sapatnān* ← *sapatna*
+- \[noun\], accusative, plural, masculine
+- “rival; enemy; foe.”
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *yā* ← *yāḥ* ← *yad*
+- \[noun\], nominative, plural, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *arātayaḥ* ← *arāti*
+- \[noun\], nominative, plural, feminine
+- “hostility; adversity; foe; envy; stinginess.”
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *pṛtanyantaṃ* ← *pṛtanyantam* ← *pṛtany*
+- \[verb noun\], accusative, singular
+- “attack.”
+
+_________
+
+- *tiṣṭhābhi* ← *tiṣṭhā* ← *sthā*
+- \[verb\], singular, Present imperative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *tiṣṭhābhi* ← *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *na* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *irasyati* ← *irasy*
+- \[verb\], singular, Present indikative
+- “envy.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+याः- ये। नः- अस्माकम्। अरातयः- अदातारस्तान्। सपत्नान्- दैत्यान्। अभिवृत्य- वशीकृत्य।  यः। नः- अस्मान्। इरस्यति- ईर्ष्यति तम्। पृतन्यन्तम्- अस्माभिर्युद्धकामम्। अभि तिष्ठ॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे राजन् सपत्नान् शत्रून् अभिवृत्य अभितो गमयित्वा नः अस्माकं याः अरातयः अदानशीलाः प्रजाः सन्ति त अपि अभि तिष्थ अभिभव। पृतन्यन्तं पृतनाः सेना आत्मन इच्छन्तं युयुत्सुं च अभि तिष्ठ। पृतनाशब्दात् क्यचि कव्यध्वरपृतनस्य इत्यन्तलोपः। यः च नः अस्मभ्यं इरस्यति ईर्ष्यति। इरस् तिरस् ईर्ष्यायां कण्ड्वादिः। तमपि अभि तिष्ठ। यद्वा। प्रकृतो ब्रह्मणस्पतिरेवात्रापि सम्बोध्यः॥२॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अभीवर्तमणिः, ब्रह्मणस्पतिः
 - वसिष्ठः
@@ -229,6 +619,79 @@ Subduing those who rival us, subduing all malignities, Withstand the man who men
 
 टिप्पणी:   टिप्पणी−(अरातयः) शब्द का अर्थ ऋ० १०।१७४।२। में सायणाचार्य ने भी अदानशील प्रजा किया है ॥२−अभि-वृत्य। अभि+वृतु−ल्यप्। अभिभूय, पराजित्य। सपत्नान्। १।९।१। प्रतियोगिनः स्वदेशिनः शत्रून्। अभि। अभितः। सर्वथा। याः। ताः याः। अरातयः। १।२।२। अदानशीलाः प्रजाः। इति सायणोऽपि ऋ० १०।१७४।२। अभि+तिष्ठ। अभिभव, पराजय, त्वं ब्रह्मणस्पते। पृतन्यन्तम्। १।३१।२। सुप आत्मनः क्यच्। पा० ३।१।८। इति पृतना क्यच्−शतृ। पृतनाः सेना आत्मानमिच्छन्तं युयुत्सुम्। यः=तम् यः। नः। अस्मान्। दुरस्यति। दुरस्युर्द्रविणस्युर्वृषण्यति रिषण्यति। पा० ७।४।३६। इति क्यचि दुष्टशब्दस्य दुरस् भावो निपात्यते। दुष्टीयति दुष्टम्। अनिष्टं कर्तुमिच्छति ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Having overcome our rivals, and those who are our enemies, do you attack him who assails us, andhim who behaves insolently towards us.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Having rolled over the rivals, over those who are hostile to us,  
+stand over the one who gives battle, over the one who is envious of us.
+</details>
+
+<details><summary>Griffith</summary>
+
+Subduing those who rival us, subduing all malignities,  
+     Withstand the man who menaces, withstand the man who angers us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Den Nebenbuhlern über, denen über, die unsere Neider sind, übermeistere den Feindseligen, den der auf uns eifersüchtig ist.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. Rolling over our rivals, over them that are niggards to us, do thou  
+trample on him who fights—on whoever abuses (*durasy-*) us.
+
+##### Notes
+RV. (x. 174. 2) has in **d** *irasyáti;* Ppp., by a not infrequent  
+blunder, reads *durasyatu.* Pāda **a** lacks a syllable, unless we  
+resolve *-patnān* into three syllables.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Besiege, die uns feindlich sind und unsre Nebenbuhler auch; Dem, der uns angreift, widersteh, besiege jeden, der uns zürnt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Превзойдя соперников,  
+Пре(взойдя тех,) кто наши неприятели,  
+Покори сопротивляющегося,  
+По(кори того,) кто нам завидует!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- राज्ञःस्तुतिः
+- अभीवर्तः
+- विराडनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सपत्नान्) शत्रुओं पर (अभिवृत्य) आक्रमण करके (नः) हमारे (याः-अरातयः) जो शत्रुता करनेवाली-हमारी धन सम्पत्तिका हरण करनेवाली जो शत्रुसेना है, उस पर आक्रमण करके (पृतन्यन्तम्) हमारे साथ संग्राम करते हुए शत्रुगण पर (अभि०) आक्रमण करकेतथा (यः) जो (नः) हम पर (इरस्यति) ईर्ष्या करता है, उस पर (अभि तिष्ठ)आक्रमण करके स्वाधीन कर, स्ववश कर ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा को इस बात का ध्यान रखना चाहिये कि शत्रु कौन है, परसेना क्या-क्या अपहरण कर रही है और संग्राम करता हुआ शत्रुगण कितना है और कौन-कौन राष्ट्र के अन्दर इर्ष्या करनेवाले हैं, उन सबको अपने अधीन करे ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सपत्नान्) शत्रून् (अभिवृत्य) आक्रम्य (नः याः-अरातयः) अस्माकं या खलु अदानवृत्तिकाः, अपि तु हरणकर्त्र्यः परसेनाः (अभि०) अभिवृत्य-आक्रम्य (पृतन्यन्तम्) संङ्ग्रामं कुर्वन्तं गणम् (अभि०) अभिवृत्य आक्रम्य (यः-नः) योऽस्मान् (इरस्यति) ईर्ष्यति “इरस् ईर्ष्यायाम्” [कण्ड्वादि०] तम् (अभितिष्ठं) स्वाधीनी कुरु ॥२॥
+</details>
 </details>
 </div>
 
@@ -240,25 +703,84 @@ Subduing those who rival us, subduing all malignities, Withstand the man who men
 अभि᳓ त्वा वि᳓श्वा भूता᳓न्यभीवर्तो᳓ य᳓था᳓ससि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/03_abhi_tvA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/03_abhi_tvA.md">
 <details open><summary><h3>०३ अभि त्वा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. Thee hath god Savitar, hath Soma made to increase, thee have all  
-existences (*bhūtá*) \[made to increase\], that thou mayest be  
-over-rolling.
-
-##### Notes
-The connection is again spoiled in our text by the substitution of  
-*avīvṛdhat* in **b** for *avīvṛtat* (which is read by RV. x. 174. 3);  
-with the former it is impossible to render the prefix *abhi.* This time  
-Ppp. gives *abhībhṛśat* instead, doubtless a mere corruption.
+- देवता - राज्ञस्तुतिः
+- ऋषिः - अभीवर्तः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Soma and Savitar the God have strengthened and exalted thee: All elements have aided thee, to make thee general conqueror.
+अभि᳓ त्वा देवः᳓ सविता᳓  
+अभि᳓ सो᳓मो अवीवृतत्  
+अभि᳓ त्वा वि᳓श्वा भूता᳓नि  
+अभीवर्तो᳓ य᳓था᳓ससि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)
+_________
+**Morph**  
+abhí ← abhí (invariable)  
+{}
+
+deváḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+savitā́ ← savitár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+abhí ← abhí (invariable)  
+{}
+
+avīvr̥tat ← √vr̥t- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+sómaḥ ← sóma- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+abhí ← abhí (invariable)  
+{}
+
+bhūtā́ni ← √bhū- (root)  
+{case:ACC, gender:N, number:PL, non-finite:PPP}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+víśvā ← víśva- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+abhīvartáḥ ← abhīvartá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ásasi ← √as- 1 (root)  
+{number:SG, person:2, mood:SBJV, tense:PRS, voice:ACT}
+
+yáthā ← yáthā (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒भि त्वा॑ दे॒वः स॑वि॒ताभि सोमो॑ अवीवृतत् ।  
+अ॒भि त्वा॒ विश्वा॑ भू॒तान्य॑भीव॒र्तो यथास॑सि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -275,14 +797,20 @@ Soma and Savitar the God have strengthened and exalted thee: All elements have a
 अभीवर्तो यथाससि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अ॒भि । त्वा॒ । दे॒वः । स॒वि॒ता । अ॒भि । सोमः॑ । अ॒वी॒वृ॒त॒त् ।  
+अ॒भि । त्वा॒ । विश्वा॑ । भू॒तानि॑ । अ॒भि॒ऽव॒र्तः । यथा॑ । अस॑सि ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अ॒भि। त्वा॒। दे॒वः। स॒वि॒ता। अ॒भि। सोमः॑। अ॒वी॒वृ॒ध॒त्। अ॒भि। त्वा॒। विश्वा॑। भू॒तानि॑। अ॒भि॒ऽव॒र्तः। यथा॑। अस॑सि।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-1.29.3)
+(Non-differing pada-s from the almost identical RV-10.174.3)
 
 - अभि᳓
 - त्वा
@@ -290,7 +818,7 @@ Soma and Savitar the God have strengthened and exalted thee: All elements have a
 - सविता᳓
 - अभि᳓
 - सो᳓मः
-- अवीवृतत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1)
+- अवीवृतत्
 - अभि᳓
 - त्वा
 - वि᳓श्वा
@@ -301,7 +829,110 @@ Soma and Savitar the God have strengthened and exalted thee: All elements have a
 - अ᳓ससि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *devaḥ* ← *deva*
+- \[noun\], nominative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *savitābhi* ← *savitā* ← *savitṛ*
+- \[noun\], nominative, singular, masculine
+- “Savitar; sun; Surya; Savitṛ.”
+
+_________
+
+- *savitābhi* ← *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *somo* ← *somaḥ* ← *soma*
+- \[noun\], nominative, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *avīvṛtat* ← *vṛt*
+- \[verb\], singular, Redupl. Aorist (Ind.)
+- “behave; happen; exist; return; dwell; die; roll; continue; act;
+    exist; feed on; issue; move; travel; proceed; turn; situate; drive;
+    account for; begin; do; inhere; revolve.”
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *viśvā* ← *viśva*
+- \[noun\], accusative, plural, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *bhūtāny* ← *bhūtāni* ← *bhūta*
+- \[noun\], accusative, plural, neuter
+- “being; ghost; mahābhūta; monster; past; Bhūta; world; bhūta
+    \[word\]; being; mythical monster; animal; entity.”
+
+_________
+
+- *abhīvarto* ← *abhīvartaḥ* ← *abhīvarta*
+- \[noun\], nominative, singular, masculine
+- “victorious.”
+
+_________
+
+- *yathāsasi* ← *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+
+- *yathāsasi* ← *asasi* ← *as*
+- \[verb\], singular, Present conjunctive (subjunctive)
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्वा- त्वाम्। देवः सविता- सूर्यः। सोमः। अभि अवीवृतत्- अभिगमयतु। त्वा- त्वाम्। विश्वा  भूतानि- सर्वे प्राणिनः। अभीवर्तः- सर्वत्र वर्तमानः। यथा अससि- यथा भवसि तथा कुर्वन्तु॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे राजन् देवो दानादिगुणयुक्तः सविता त्वा त्वामभ्यवीवृतत्। अभिवर्तयतु। अभिगमयतु राष्ट्रम्। सोमश्चाभिवर्तयतु। विश्वा विश्वानि सर्वाण्यपि भूतानि पृथिव्यादीनि त्वामभि वर्तयन्तु। यथा येन प्रकारेण त्वमभीवर्तोऽसि। अभितः सर्वत्र वर्तमानो भवसि। अस्तेश्छान्दसः शपो लुगभावः॥३॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अभीवर्तमणिः, ब्रह्मणस्पतिः
 - वसिष्ठः
@@ -327,6 +958,81 @@ Soma and Savitar the God have strengthened and exalted thee: All elements have a
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ३−अभि। अभितः सर्वतः। त्वा। त्वाम् ब्रह्मणस्पतिम्। देवः। प्रकाशमयः। सविता। १।१८।२। सूर्यः। सोमः। १।६।२। सवति अमृतम्। चन्द्रः। अवीवृधत्। वृधु वृद्धौ, णिच्−लुङ्। वर्धितवान्, अस्तावीत् अभि=अभि अवीवृधन् अस्तुवन्। विश्वा। शेर्लुक्। विश्वानि सर्वाणि। भूतानि। प्राणिजातानि, चराचरात्मकानि वस्तूनि, तत्त्वानि। अभिवर्तः-। म० १। वृतु-घञ्। अभिभविता, शत्रुजेता। यथा। यस्मात् कारणात्। अससि। अस भुवि−लट्। बहुलं छन्दसि। पा० २।४।७३। इति शपोऽलुक्। असि भवसि ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May te divine **Savitā**, may **Soma** establish you, (**rājā**), may all beings establish you, so that youmay be supreme.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+God Savitar has made you—Soma has made you roll over—  
+made you roll over all creatures, so that you will be an Over-roller.
+</details>
+
+<details><summary>Griffith</summary>
+
+Soma and Savitar the God have made thee a victorious King  
+     All elements have aided thee, to make thee general conqueror.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dir hat Gott Savitri, dir Soma die Oberhand gegeben, dir über alle Geschöpfe, auf das du die Oberhand behaltest.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. Thee hath god Savitar, hath Soma made to increase, thee have all  
+existences (*bhūtá*) \[made to increase\], that thou mayest be  
+over-rolling.
+
+##### Notes
+The connection is again spoiled in our text by the substitution of  
+*avīvṛdhat* in **b** for *avīvṛtat* (which is read by RV. x. 174. 3);  
+with the former it is impossible to render the prefix *abhi.* This time  
+Ppp. gives *abhībhṛśat* instead, doubtless a mere corruption.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Zum Sieg hat dich Gott Savitar, zum Siege Soma dich geführt, Zum Siege alle Wesen dich damit du ganz der Sieger seist.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Превосходящий (все) тебя сделал  
+Бог Савитар, пре(восходящим все) – сома,  
+Тебя – пре(восходящим) все существа,  
+Чтобы было у тебя превосходство!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- राज्ञःस्तुतिः
+- अभीवर्तः
+- विराडनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा) हे अभीवर्त हवि ! विजय का साधन गन्धमय धूम तुझे (सविता देवः) अग्निदेव (अभि-अवीवृतत्) शत्रुओं के प्रति पुनः-पुनः प्रवृत्त करता है-फैलाता है (सोमः) वायु (अभि) शत्रुओं के प्रति प्रेरित करता है (विश्वा भूतानि) सारी वस्तुओं को (यया-अभीवर्तः) जिससे कि आक्रमण साधनभूत प्रयोग (अससि) तू सफल होवे ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  इस गन्धकयुक्तधूमप्रयोग को अग्नि प्रज्वलित करता है और वायु फैलाता है, उसका प्रभाव सभी वस्तुओं तक जाता है, ये साधन संग्राम में सफल होने के लिए हैं ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा) हे अभीवर्त हविः ! त्वाम् (सविता देवः) अग्निर्देवः “अग्निरेव सविता” [गो० पू० १।३३] (अभि-अवीवृतत्) शत्रून् प्रति पुनः पुनर्वर्तेत (सोमः) वायुः “योऽयं वायुः पवते एष सोमः” [श० ७।३।१।१] (अभि) शत्रून्-अभिगच्छति (विश्वा भूतानि) सर्वाणि वस्तूनि (यथा-अभीवर्तः) आक्रमणसाधनभूतः प्रयोगः (अससि) भवेः ॥३॥
 </details>
 </details>
 </div>

@@ -45,8 +45,389 @@ A hymn to the New Moon
 वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓रन्यो᳓ विद᳓धज्जायसे न᳓वः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/01_pUrvAparaM_charato.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
 <details open><summary><h3>०१ पूर्वापरं चरतो ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सोमार्कौ
+- ऋषिः - सावित्री सूर्या ऋषिका
+- छन्दः - जगती
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+पूर्वापरं᳓ चरतो माय᳓यैतउ᳓  
+शि᳓शू क्री᳓ळन्तौ प᳓रि यातो अध्वर᳓म्  
+वि᳓श्वानि अन्यो᳓ भु᳓वनाभिच᳓ष्ट  
+ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+carataḥ ← √carⁱ- (root)  
+{number:DU, person:3, mood:IND, tense:PRS, voice:ACT}
+
+etaú ← eṣá (pronoun)  
+{case:NOM, gender:M, number:DU}
+
+māyáyā ← māyā́- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+pūrvāparám ← pūrvāpará- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+adhvarám ← adhvará- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+krī́ḷantau ← √krīḍ- (root)  
+{case:NOM, gender:M, number:DU, tense:PRS, voice:ACT}
+
+pári ← pári (invariable)  
+{}
+
+śíśū ← śíśu- (nominal stem)  
+{case:NOM, gender:M, number:DU}
+
+yātaḥ ← √yā- 1 (root)  
+{number:DU, person:3, mood:IND, tense:PRS, voice:ACT}
+
+abhicáṣṭe ← √cakṣ- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+anyáḥ ← anyá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+bhúvanā ← bhúvana- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+víśvāni ← víśva- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+anyáḥ ← anyá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jāyate ← √janⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+púnar ← púnar (invariable)  
+{}
+
+r̥tū́n ← r̥tú- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+vidádhat ← √dhā- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+पू॒र्वा॒प॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीळ॑न्तौ॒ परि॑ यातो अध्व॒रम् ।  
+विश्वा॑न्य॒न्यो भुव॑नाभि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायते॒ पुनः॑ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+पू॒र्वा॒प॒रञ्च॑रतो मा॒ययै॒तौ ।   
+शिशू॒ क्रीड॑न्तौ॒ परि॑ यातो अध्व॒रम् ।  
+विश्वा॑न्य॒न्यो भुव॑नाऽभि॒ चष्टे॑ ।  
+ऋ॒तून॒न्यो वि॒दध॑ज्जायते॒ पुनः॑ ।
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+पूर्वापरं᳓ चरतो माय᳓यैतौ᳓ शि᳓शू क्रीडन्तौ प᳓रियातो अध्वर᳓म्  
+वि᳓श्वान्य् अन्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
+विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥  
+पू॑र्वाप॒रंच॑रतो मा॒ययैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
+विश्वा॒न्यो भुव॑नावि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+पू॒र्व॒ऽअ॒प॒रम् । च॒र॒तः॒ । मा॒यया॑ । ए॒तौ । शिशू॒ इति॑ । क्रीळ॑न्तौ । परि॑ । या॒तः॒ । अ॒ध्व॒रम् ।  
+विश्वा॑नि । अ॒न्यः । भुव॑ना । अ॒भि॒ऽचष्टे॑ । ऋ॒तून् । अ॒न्यः । वि॒ऽदध॑त् । जा॒य॒ते॒ । पुन॒रिति॑ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+पूर्वापर᳓म् । चरतः । माय᳓या । एतौ᳓ । शि᳓शू । क्री᳓डन्तौ । प᳓रियातः । अध्वर᳓म् । वि᳓श्वानि । अन्यः᳓ । भु᳓वना । अभि । च᳓ष्टे । ऋतू᳓न् । अन्यः᳓ । वि-द᳓धत् । जायते । पु᳓नः ।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.85.18)
+
+- पूर्वापर᳓म् (*TB*-1)
+- चरतः
+- माय᳓या
+- एतौ᳓
+- शि᳓शू (*TS*-0/9, *RV*-1/44, *TB*-1, *AV*-3/6, *SB-M*-0/11, *SB-K*-0/12, *VS-M*-0/8, *VS-K*-0/11, *KS*-0/5)
+- क्रीडन्तौ (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- प᳓रि
+- यातः
+- अध्वर᳓म्
+- वि᳓श्वानि
+- अन्यः᳓
+- भु᳓वना
+- वि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-45, *TK*-3, *AV*-1, *SB-M*-424, *SB-K*-339, *VS-M*-2, *VS-K*-2, *KS*-33)
+- च᳓ष्टे (*RV*-5, *TB*-1, *AV*-1, *SB-M*-3, *KS*-1)
+- ऋतू᳓न्
+- अन्यः᳓
+- वि-द᳓धत्
+- जायते
+- पु᳓नः
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+पू॒र्व॒ऽअ॒प॒रम्। च॒र॒तः॒। मा॒यया॑। ए॒तौ। शिशू॒ इति॑। क्रीड॑न्तौ। परि॑। या॒तः॒। अ॒र्ण॒वम्। विश्वा॑। अ॒न्यः। भुव॑ना। वि॒ऽचष्टे॑। ऋ॒तून्। अ॒न्यः। वि॒ऽदध॑त्। जा॒य॒से॒। नवः॑। ८६.१।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *pūrvāparaṃ* ← *pūrva*
+- \[noun\]
+- “aforesaid(a); antecedent; previous(a); first; eastern; former(a);
+    pūrva \[word\]; age-old; anterior; bygone; fore(a); predictive;
+    firstborn; easterly; instrumental.”
+
+_________
+
+- *pūrvāparaṃ* ← *aparam* ← *apara*
+- \[noun\], accusative, singular, neuter
+- “other; another(a); following; western; future; apara \[word\];
+    elder; remaining; some(a); later(a); back(a).”
+
+_________
+
+- *carato* ← *carataḥ* ← *car*
+- \[verb\], dual, Present indikative
+- “car; wander; perform; travel; bore; produce; make; dwell; dig; act;
+    observe; enter (a state); observe; cause; crop; behave; practice;
+    heed; process; administer.”
+
+_________
+
+- *māyayaitau* ← *māyayā* ← *māyā*
+- \[noun\], instrumental, singular, feminine
+- “magic trick; Māyā; deception; illusion; māyā \[word\]; disguise;
+    trick.”
+
+_________
+
+- *māyayaitau* ← *etau* ← *etad*
+- \[noun\], nominative, dual, masculine
+- “this; he,she,it (pers. pron.); etad \[word\].”
+
+_________
+
+- *śiśū* ← *śiśu*
+- \[noun\], nominative, dual, masculine
+- “child; young; baby; śiśu \[word\]; Śiśu; male child; fetus.”
+
+_________
+
+- *krīḍantau* ← *krīḍ*
+- \[verb noun\], nominative, dual
+- “frolic; love; play; amuse.”
+
+_________
+
+- *pari*
+- \[adverb\]
+- “from; about; around.”
+
+_________
+
+- *yāto* ← *yātaḥ* ← *yā*
+- \[verb\], dual, Present indikative
+- “go; enter (a state); travel; disappear; reach; come; campaign;
+    elapse; arrive; drive; reach; leave; run; depart; ride.”
+
+_________
+
+- *adhvaram* ← *adhvara*
+- \[noun\], accusative, singular, masculine
+- “yajña; ceremony; adhvara \[word\].”
+
+_________
+
+- *viśvāny* ← *viśvāni* ← *viśva*
+- \[noun\], accusative, plural, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *anyo* ← *anyaḥ* ← *anya*
+- \[noun\], nominative, singular, masculine
+- “other; another(a); remaining; different; anya \[word\]; other than;
+    more(a); fresh; any(a).”
+
+_________
+
+- *bhuvanābhicaṣṭa* ← *bhuvanā* ← *bhuvana*
+- \[noun\], accusative, plural, neuter
+- “Earth; being; world; bhuvana \[word\].”
+
+_________
+
+- *bhuvanābhicaṣṭa* ← *abhicaṣṭe* ← *abhicakṣ* ← *√cakṣ*
+- \[verb\], singular, Present indikative
+
+_________
+
+- *ṛtūṃr* ← *ṛtūn* ← *ṛtu*
+- \[noun\], accusative, plural, masculine
+- “season; turn; menstruation; ṛtu \[word\]; time period; order; six.”
+
+_________
+
+- *anyo* ← *anyaḥ* ← *anya*
+- \[noun\], nominative, singular, masculine
+- “other; another(a); remaining; different; anya \[word\]; other than;
+    more(a); fresh; any(a).”
+
+_________
+
+- *vidadhaj* ← *vidadhat* ← *vidhā* ← *√dhā*
+- \[verb noun\], nominative, singular
+- “produce; perform; administer; cause; shape; use; make; dig;
+    describe; construct; teach; bore; fill into; prepare; ignite;
+    regulate; add; arrange; create; dress; inject; process; think of;
+    order; name; breed; raise; write; produce; grant; appoint; do; put
+    on.”
+
+_________
+
+- *jāyate* ← *jan*
+- \[verb\], singular, Present indikative
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *punaḥ* ← *punar*
+- \[adverb\]
+- “again; further; now; over and over; subsequently; repeatedly;
+    however; besides.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+पूर्वापरम्- पौर्वापर्येण। एतौ। शिशू- सूर्याचन्द्रौ। क्रीळन्तौ- विहरन्तौ। मायया- लीलया।  चरतः। अध्वरम्- उपासनम्। परि यातः- परितो गच्छतः। अन्यः- एकः सूर्यः। विश्वानि-  सर्वाणि। भुवनानि। अचष्ट- पश्यति। अन्यः- इतरश्चन्द्रः। ऋतून्- कालान्। विदधत्- कुर्वन्।  पुनः- पुनः पुनः। जायते॥१८॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+कश्चित्पूर्वं गच्छति सूर्यः । अन्यस्तमनुचरति चन्द्रमाः। एवं पूर्वापरं पौर्वापर्येण **मायया** स्वप्रज्ञानेन **एतौ** आदित्यचन्द्रौ **चरतः** गच्छतो दिवि । तौ **शिशू** । शिशुवद्भ्रमणाज्जायमानत्वाद्वा शिशू इत्युच्येते । शिशू सन्तौ **क्रीळन्तौ** अन्तरिक्षे विहरन्तौ **अध्वरं** **परि** **यातः** यज्ञं प्रतिगच्छतः । तयोः **अन्यः** आदित्यः **विश्वानि** **भुवना** भुवनानि **अभिचष्टे** अभिपश्यति । **ऋतून्** वसन्तादीन् **अन्यः** चन्द्रमाः **विदधत्** कुर्वन् मासानर्धमासांश्च कुर्वन् **पुनः** **जायते** । यद्यप्युभयोरपि पुनर्जनिरस्ति तथापि सूर्यस्य सर्वदा प्रवृद्धेरुदयो नाभिप्रेतः । चन्द्रस्य तु हासवृद्धि सद्भावात्पुनःपुनर्जायत इत्युक्तिर्युक्ता।' चन्द्रमा वै जायते पुनः' (तै. ब्रा. ३. ९. ५. ४) इत्यादिश्रुतेः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+**एतौ** सूर्याचन्द्रमसौ **मायया** परमेश्वरस्य शक्त्याऽनुगृहीतौ **पूर्वापरं** भूमेः प्राक्पश्चिमभागौ प्रति **चरतः** परिभ्रमणं कुरुतः । **शिशू** बालकाविव **क्रीडन्तौ अध्वरं** कस्यापि हिंसा यथा न भवति तथा परियातः ।  
+अथवा अध्वरमस्माभिरनुष्ठीयमानं यज्ञं प्राप्नुतः ।  
+उभयोर्मध्येऽन्य एक आदित्यो विश्वानि भुवनानिअभिचष्टे सर्वतः प्रकाशयति । अन्यश्चन्द्रः प्रतिपदादितिथिशुक्लकृष्णपक्षचैत्रादिमासद्वारा ऋतून्विदधत्पुनः पुनर्जायत उदयं गच्छतीत्यर्थः ॥
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+एतौ सूर्याचन्द्रमोरूपौ मातृस्थनीयाया दिवः शिशू बालकौ पूर्वभागमपरभागं च प्रति संचरतः । उदयाय पूर्वभागोऽस्तमयाय पश्चिमभागः । एवंविधसंचारे पारमेश्वरी मायैव साधनम् । सा हि पारमेश्वरी शक्तिः सूर्याचन्द्रमसौ निर्माय स्वस्वव्यापारे स्थापितवती । तौ च शिशू स्वकीयलीलया क्रीडन्तावस्मदीयमध्वरं परियातः प्राप्नुतः । तयोर्मध्येऽन्यः सूर्यो विश्वानि भुवनानि सर्वान् लोकानभिचष्टे सर्वतः प्रकाशयति । अन्यश्चन्द्रमाः ऋतून्वसन्तादीन्विदधत् निष्पादयन्पुनर्जायते तत्तच्छुक्लप्रतिपदि पुनः पुनरुत्पद्यते । एवंविधचन्द्ररूपोऽयं मन्थिग्रहः । तथाच श्रुतम् - 'असौ वा आदित्यः शुक्रश्चन्द्रमा मन्थी' इति ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- सावित्री, सूर्यः, चन्द्रमाः
+- अथर्वा
+- त्रिष्टुप्
+- सूर्य-चन्द्र सूक्त  
+- बृहती गर्भा त्रिष्टुप्
+- सोमार्क
+- सवित्री, सूर्या
+- विवाह प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सूर्य, चन्द्रमा के लक्षणों का उपदेश।  
+विवाह संस्कार का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (एतौ) यह दोनों [सूर्य, चन्द्रमा] (पूर्वापरम्) आगे-पीछे (मायया) बुद्धि से [ईश्वरनियम से] (चरतः) विचरते हैं, (क्रीडन्तौ) खेलते हुए (शिशू) [माता-पिता के दुःख हटानेवाले] दो बालक [जैसे] (अर्णवम्) अन्तरिक्ष में (परि) चारों ओर (यातः) चलते हैं। (अन्यः) एक [सूर्य] (विश्वा) सब (भुवना) भुवनों को (विचष्टे) देखता है, (अन्यः) दूसरा तू [चन्द्रमा] (ऋतून्) ऋतुओं को [अपनी गति से] (विदधत्) बनाता हुआ [शुक्ल पक्ष में] (नवः) नवीन (जायसे) प्रगट होता है ॥१॥  
+पदार्थान्वयभाषाः -  (एतौ) यह दोनों [सूर्य, चन्द्रमा] (पूर्वापरम्) आगे-पीछे (मायया) बुद्धि से [ईश्वरनियम से] (चरतः) विचरते हैं, (क्रीडन्तौ) खेलते हुए (शिशू) दो बालक [जैसे] (अर्णवम्)अन्तरिक्ष में (परि) सब ओर (यातः) चलते हैं। (अन्यः) एक [सूर्य] (विश्वा) सब (भुवना) भुवनों को (विचष्टे) देखता है, (अन्यः) दूसरा तू [चन्द्रमा] (ऋतून्)ऋतुओं को [अपनी गति से] (विदधत्) बनाता हुआ [शुक्ल पक्ष में] (नवः) नवीन (जायसे)प्रकट होता है ॥२३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सूर्य और चन्द्रमा ईश्वरनियम से आकाश में घूमते हैं और सूर्य, चन्द्र आदि लोकों को प्रकाश पहुँचाता है। चन्द्रमा शुक्लपक्ष के आरम्भ से एक-एक कला बढ़कर वसन्त आदि ऋतुओं को बनाता है ॥१॥ मन्त्र १, २ कुछ भेद से ऋग्वेद में हैं-म० १०।८५।१८, १९ ॥  
+भावार्थभाषाः -  सूर्य और चन्द्रमाआकाश में घूमते हैं। चन्द्र आदि लोकों को सूर्य प्रकाश पहुँचाता है। चन्द्रमाशुक्लपक्ष में एक-एक कला बढ़ता और वसन्त आदि ऋतुओं को बनाता है। हे स्त्री-पुरुषो ! जैसे यह सूर्य-चन्द्रमा ईश्वरनियम पर चलकर संसार का उपकार करते हैं, वैसे ही तुम दोनों उपकार करो ॥२३॥मन्त्र २३, २४ कुछ भेद से ऋग्वेद में हैं−१०।८५।१८, १९ और ऊपर आ चुके हैं-अ० ७।८१।१, २, तथा मन्त्र २३ के तीन पद फिर आयेहैं-अ० १३।२।११ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(पूर्वापरम्) यथा तथा, पूर्वापरपर्य्यायेण (चरतः) विचरतः (मायया) ईश्वरप्रज्ञया (एतौ) सूर्य्याचन्द्रमसौ (शिशू) शिशुः शंसनीयो भवति शिशीतेर्वा स्याद् दानकर्मणश्चिरलब्धो गर्भो भवति-निरु० १०।३९। शः कित् सन्वच्च। उ० १।२०। शो तनूकरणे-उ प्रत्ययः, श्यति पित्रोर्दुखानीति शिशुः। बालकौ यथा (क्रीडन्तौ) विहरन्तौ (परि) सर्वतः (यातः) गच्छतः (अर्णवम्) अ० १।१०।४। समुद्रम्। अन्तरिक्षम् (विश्वा) सर्वाणि (अन्यः) सूर्यः (भुवना) चन्द्रादिलोकान् (विचष्टे) विविधं पश्यति। प्रकाशयति (ऋतून्) वसन्तादिकालान् (अन्यः) चन्द्रमाः (विदधत्) कुर्वन् (जायसे) प्रादुर्भवसि (नवः) नवीनः शुक्लपक्षे ॥  
+टिप्पणी:   २३−अयं मन्त्रोव्याख्यातः-अ० ७।८१।१ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“These two (the sun and moon) wandering in thought one after the other, youthful, sportive, approachthe sacrifice; one (of them) looks over all worlds, the other regulating the seasons is born repeatedly.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+First in front, then behind, these two roam by their magic power. As  two playful children, they travel around their ceremonial course.  
+The one [=Sun] watches over all creatures; the other [=Moon] is born  again (and again) as he portions out the seasons.
+</details>
+
+<details><summary>Griffith</summary>
+
+By their own power these Twain in close succession move;  
+     They go as playing children round the sacrifice.  
+     One of the Pair beholdeth all existing things; the other ordereth seasons and is born again.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+These two children wander front and back by their wondrous craft; playing, they go around the sacrifice;  
+the one looks upon all creatures, the other, appointing the seasons, is born again.
+</details>
+
+<details><summary>Macdonell</summary>
+
+These two speed on with mystic power alternately; Like playful children they go round the sacrifice. One of the two surveys the whole created world; The other, seasons meting out, is born again.
+</details>
+
+<details><summary>Geldner</summary>
+
+Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunststück; zwei spielende Jungen umwandeln sie das Opfer. Der eine beschaut alle Geschöpfe, der andere wird wieder geboren, indem er die Zeiten ordnet.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -71,51 +452,55 @@ Henry has an elaborate comment, *Les Hymnes Rohitas*, p. 38-40⌋. ⌊As for
 the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.  
 5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
 *triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
-of **c**.⌋
+of **c**.⌋  
+##### Translation
+23. These two move on one after the other by magic; two sporting young  
+ones go about the ocean; the one looks abroad upon all beings; thou, the  
+other, disposing the seasons art born new.
+
+##### Notes
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
-Forward and backward by their wondrous power move these two youths, disporting, round the ocean. One views all living things, and thou, the other, art born again arranging times and seasons.
+Forward and backward by their wondrous power move these two youths, disporting, round the ocean. One views all living things, and thou, the other, art born again arranging times and seasons.  
+Moving by magic power from east to westward, these children twain go sporting round the ocean. The one beholds all creatures: thou, the other, art born anew, duly arranging seasons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+Nacheinander umwandern mit ihrer Zaubermacht diese beiden munteren Kinder [Sonne und Mond] das Opfer; der eine beschaut alle Wesen, der andere, die Zeiten vertheilend, wird wieder und wieder geboren.
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-पू॒र्व॒ऽअ॒प॒रम्। च॒र॒तः॒। मा॒यया॑। ए॒तौ। शिशू॒ इति॑। क्रीड॑न्तौ। परि॑। या॒तः॒। अ॒र्ण॒वम्। विश्वा॑। अ॒न्यः। भुव॑ना। वि॒ऽचष्टे॑। ऋ॒तून्। अ॒न्यः। वि॒ऽदध॑त्। जा॒य॒से॒। नवः॑। ८६.१।
+Эти двое движутся взад-вперед благодаря чудесной силе.  
+Как двое играющих детей, обходят они место жертвоприношения.  
+Один озирает все существа,  
+Другой рождается снова, распределяя времена.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- सावित्री, सूर्यः, चन्द्रमाः
-- अथर्वा
-- त्रिष्टुप्
-- सूर्य-चन्द्र सूक्त
+- सोमार्कौ
+- सूर्या सावित्री
+- पादनिचृज्ज्गती
+- निषादः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-सूर्य, चन्द्रमा के लक्षणों का उपदेश।
+पदार्थान्वयभाषाः -  (एतौ) ये दोनों वर वधू (मायया) बुद्धि से-स्नेहबुद्धि से (पूर्वापरं चरतः) आगे-पीछे के क्रम से गृहस्थ में विचरण करते हैं (शिशू क्रीडन्तौ) प्रशंसनीय अथवा दो बालकों के समान क्रीड़ा करते हुए (अध्वरं परि यातः) गृहस्थयज्ञ को परिप्राप्त होते हैं (अन्यः) उनमें से वर (विश्वानि भुवना) सब आवश्यक वस्तुओं-कर्मों को (अभिचष्टे)दृष्टिपथ लाता है, एकत्र करता है (अन्यः) वधू (ऋतून् विदधत्)ऋतुधर्मों का सेवन करती हुई (पुनः-जायते)पुनः-पुनः सन्तान उत्पन्न करती है ॥१८॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
 
-पदार्थान्वयभाषाः -  (एतौ) यह दोनों [सूर्य, चन्द्रमा] (पूर्वापरम्) आगे-पीछे (मायया) बुद्धि से [ईश्वरनियम से] (चरतः) विचरते हैं, (क्रीडन्तौ) खेलते हुए (शिशू) [माता-पिता के दुःख हटानेवाले] दो बालक [जैसे] (अर्णवम्) अन्तरिक्ष में (परि) चारों ओर (यातः) चलते हैं। (अन्यः) एक [सूर्य] (विश्वा) सब (भुवना) भुवनों को (विचष्टे) देखता है, (अन्यः) दूसरा तू [चन्द्रमा] (ऋतून्) ऋतुओं को [अपनी गति से] (विदधत्) बनाता हुआ [शुक्ल पक्ष में] (नवः) नवीन (जायसे) प्रगट होता है ॥१॥
+भावार्थभाषाः -  वर-वधू गृहस्थजीवन में परस्पर स्नेह से बढ़ते हैं। एक-दूसरे के सहारे गृहस्थ आश्रम को श्रेष्ठ बनाएँ, वर या पति गृहस्थ की आवश्यक वस्तुओं तथा कार्यों पर दृष्टिपात कर उन्हें जुटावे, वधू या पत्नी ऋतु के अनुसार सन्तानों के उत्पादन-रक्षण आदि पर ध्यान दे ॥१८॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-भावार्थभाषाः -  सूर्य और चन्द्रमा ईश्वरनियम से आकाश में घूमते हैं और सूर्य, चन्द्र आदि लोकों को प्रकाश पहुँचाता है। चन्द्रमा शुक्लपक्ष के आरम्भ से एक-एक कला बढ़कर वसन्त आदि ऋतुओं को बनाता है ॥१॥ मन्त्र १, २ कुछ भेद से ऋग्वेद में हैं-म० १०।८५।१८, १९ ॥
-</details>
-
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
-
-टिप्पणी:   १−(पूर्वापरम्) यथा तथा, पूर्वापरपर्य्यायेण (चरतः) विचरतः (मायया) ईश्वरप्रज्ञया (एतौ) सूर्य्याचन्द्रमसौ (शिशू) शिशुः शंसनीयो भवति शिशीतेर्वा स्याद् दानकर्मणश्चिरलब्धो गर्भो भवति-निरु० १०।३९। शः कित् सन्वच्च। उ० १।२०। शो तनूकरणे-उ प्रत्ययः, श्यति पित्रोर्दुखानीति शिशुः। बालकौ यथा (क्रीडन्तौ) विहरन्तौ (परि) सर्वतः (यातः) गच्छतः (अर्णवम्) अ० १।१०।४। समुद्रम्। अन्तरिक्षम् (विश्वा) सर्वाणि (अन्यः) सूर्यः (भुवना) चन्द्रादिलोकान् (विचष्टे) विविधं पश्यति। प्रकाशयति (ऋतून्) वसन्तादिकालान् (अन्यः) चन्द्रमाः (विदधत्) कुर्वन् (जायसे) प्रादुर्भवसि (नवः) नवीनः शुक्लपक्षे ॥
+पदार्थान्वयभाषाः -  (एतौ मायया पूर्वापरं चरतः) एतौ वरवध्वौ प्रज्ञया परस्परं पूर्वापरक्रमेण वर्तमानौ विचरतः (शिशू क्रीडन्तौ-अध्वरं परि यातः) प्रशंसनीयौ यद्वा शिशू इव क्रीडन्तौ गृहस्थयज्ञं परिप्राप्नुतः (अन्यः) एको वरः (विश्वानि भुवना-अभिचष्टे) सर्वाणि खल्वावश्यकवस्तूनि कार्याणि चाभिपश्यति पुनस्तानि सङ्गृह्णाति (अन्यः) वधूरित्यर्थः (ऋतून् विदधत्) ऋतुधर्मान् सेवमाना (पुनः-जायते) पुनः पुनः पुत्रं जनयति ॥१८॥
 </details>
 </details>
 </div>
@@ -128,8 +513,419 @@ Forward and backward by their wondrous power move these two youths, disporting, 
 भागं᳓ देवे᳓भ्यो वि᳓ दधास्याय᳓न्प्र᳓ चन्द्रमस्तिरसे दीर्घ᳓मा᳓युः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/02_navonavo_bhavasi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/19_navonavo_bhavati.md">
 <details open><summary><h3>०२ नवोनवो भवसि ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - चन्द्रमाः
+- ऋषिः - सावित्री सूर्या ऋषिका
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+न᳓वो-नवो भवति जा᳓यमानो  
+अ᳓ह्नां केतु᳓र् उष᳓साम् एति अ᳓ग्रम्  
+भागं᳓ देवे᳓भ्यो वि᳓ दधाति आय᳓न्  
+प्र᳓ चन्द्र᳓मास् तिरते दीर्घ᳓म् आ᳓युः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+bhavati ← √bhū- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+jā́yamānaḥ ← √janⁱ- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:MED}
+
+návo-navaḥ ← náva- 2 (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ágram ← ágra- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+áhnām ← áhar ~ áhan- (nominal stem)  
+{case:GEN, gender:N, number:PL}
+
+eti ← √i- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ketúḥ ← ketú- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+uṣásām ← uṣás- (nominal stem)  
+{case:GEN, gender:F, number:PL}
+
+āyán ← √i- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+bhāgám ← bhāgá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+dadhāti ← √dhā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+devébhyaḥ ← devá- (nominal stem)  
+{case:DAT, gender:M, number:PL}
+
+ví ← ví (invariable)  
+{}
+
+ā́yuḥ ← ā́yus- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+candrámāḥ ← candrámas- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dīrghám ← dīrghá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+tirate ← √tr̥̄- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+नवो॑नवो भवति॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒त्यग्र॑म् ।  
+भा॒गं दे॒वेभ्यो॒ वि द॑धात्या॒यन्प्र च॒न्द्रमा॑स्तिरते दी॒र्घमायुः॑ ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+न᳓वोनवो भवति जा᳓यमानो ऽह्नां केतु᳓र् उष᳓साम् एत्य् अ᳓ग्रम्  
+भागं᳓ देवे᳓भ्यो वि᳓दधात्य् आय᳓न् प्र᳓ चन्द्र᳓मास् तिरते दीर्घ᳓म् आ᳓युः
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+नवो नवो भवति जायमानो ऽह्नां केतुरुषसामेत्यग्रम्।  
+भागं देवेभ्यो विदधात्यायन्प्र चन्द्रमास्तिरते दीर्घम्मायुः
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+नवो॑नवो भवसि॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।  
+भा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे दी॒र्घमायुः॑ ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+नवः॑ऽनवः । भ॒व॒ति॒ । जाय॑मानः । अह्ना॑म् । के॒तुः । उ॒षसा॑म् । ए॒ति॒ । अग्र॑म् ।  
+भा॒गम् । दे॒वेभ्यः॑ । वि । द॒धा॒ति॒ । आ॒ऽयन् । प्र । च॒न्द्रमाः॑ । ति॒र॒ते॒ । दी॒र्घम् । आयुः॑ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.85.19)
+
+- न᳓वः (*MS*-0/6, *TS*-0/2, *RV*-3/31, *TB*-2/19, *AV*-2/11, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-0/2, *VS-K*-0/2)
+- न᳓वः (*MS*-0/6, *TS*-0/2, *RV*-3/31, *TB*-2/19, *AV*-2/11, *SB-M*-0/3, *SB-K*-0/3, *VS-M*-0/2, *VS-K*-0/2)
+- भवति
+- जा᳓यमानः
+- अ᳓ह्नाम्
+- केतुः᳓
+- उष᳓साम्
+- एति
+- अ᳓ग्रम्
+- भाग᳓म्
+- देवे᳓भ्यः
+- वि᳓
+- दधाति
+- आ᳓-यन् (*MS*-7, *TS*-2, *RV*-7, *TB*-2/3, *AV*-7, *SB-M*-24, *SB-K*-20, *VS-M*-3, *VS-K*-3)
+- प्र᳓
+- चन्द्र᳓माः
+- तिरते
+- दीर्घ᳓म्
+- मायुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+नवः॑ऽनवः। भ॒व॒सि॒। जाय॑मानः। अह्ना॑म्। के॒तुः। उ॒षसा॑म्। ए॒षि॒। अग्र॑म्। भा॒गम्। दे॒वेभ्यः॑। वि। द॒धा॒सि॒। आ॒ऽयन्। प्र। च॒न्द्र॒मः॒। ति॒र॒से॒। दी॒र्घम्। आयुः॑। ८६.२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *navo* ← *navaḥ* ← *nava*
+- \[noun\], nominative, singular, masculine
+- “new; fresh; young; matutinal; recent; nava \[word\]; modern;
+    fresh.”
+
+_________
+
+- *navo* ← *navaḥ* ← *nava*
+- \[noun\], nominative, singular, masculine
+- “new; fresh; young; matutinal; recent; nava \[word\]; modern;
+    fresh.”
+
+_________
+
+- *bhavati* ← *bhū*
+- \[verb\], singular, Present indikative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *jāyamāno* ← *jāyamānaḥ* ← *jan*
+- \[verb noun\], nominative, singular
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *'hnāṃ* ← *ahnām* ← *ahar*
+- \[noun\], genitive, plural
+- “day; day; ahar \[word\]; day; day.”
+
+_________
+
+- *ketur* ← *ketuḥ* ← *ketu*
+- \[noun\], nominative, singular, masculine
+- “banner; ketu; sunbeam; enemy; sign; Premna spinosa Roxb.; comet;
+    signal; signal; luminosity.”
+
+_________
+
+- *uṣasām* ← *uṣas*
+- \[noun\], genitive, plural, feminine
+- “Ushas; dawn; uṣas \[word\]; morning.”
+
+_________
+
+- *ety* ← *eti* ← *i*
+- \[verb\], singular, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *agram* ← *agra*
+- \[noun\], accusative, singular, neuter
+- “tip; beginning; peak; end; front; top; beginning; battlefront; agra
+    \[word\]; acme; fingertip; top; best; optimum; climax; matter;
+    glans.”
+
+_________
+
+- *bhāgaṃ* ← *bhāgam* ← *bhāga*
+- \[noun\], accusative, singular, masculine
+- “part; part; part; parcel; quarter; body part; location; region;
+    allotment; part; numerator; division; application; function;
+    outside; bhāga \[word\]; volume; helping.”
+
+_________
+
+- *devebhyo* ← *devebhyaḥ* ← *deva*
+- \[noun\], dative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *dadhāty* ← *dadhāti* ← *dhā*
+- \[verb\], singular, Present indikative
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *āyan* ← *e* ← *√i*
+- \[verb noun\], nominative, singular
+- “come; travel.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *candramās* ← *candramāḥ* ← *candramas*
+- \[noun\], nominative, singular, masculine
+- “moon; Candra; candramas.”
+
+_________
+
+- *tirate* ← *tṛ*
+- \[verb\], singular, Present indikative
+- “traverse; overcome; float; rescue; reach; satisfy.”
+
+_________
+
+- *dīrgham* ← *dīrgha*
+- \[noun\], accusative, singular, neuter
+- “long; long; long; large; far; deep; dīrgha \[word\].”
+
+_________
+
+- *āyuḥ* ← *āyus*
+- \[noun\], accusative, singular, neuter
+- “life; longevity; āyus; life; āyus \[word\]; Āyus.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+जायमानः- प्रतिदिनमुत्पन्नः। नवोनवो भवति- प्रतिदिनं नूतनो भवति। अह्नाम्- दिवसानां  प्रतिपदादीनाम्। केतुः- प्रज्ञापकः। उषसाम्- प्रभातीनाम्। अग्रम्- अग्रे। एति- गच्छति। आयन्-  गच्छन्। देवेभ्यः- देवताभ्यः। भागम्। वि दधाति। चन्द्रमाः- सोमः। दीर्घमायुः। प्र तिरते-  प्रकर्षेण वर्धयति॥१९॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अयं चन्द्रमाः **जायमानः** प्रतिदिनं जायमान एकैककलाधिक्येनोत्पद्यमानः सन् **नवोनवो** **भवति** प्रतिदिनं नूतन एव भवति । एतत्पूर्वपक्षाद्यभिप्रायम् । तथा **अह्नां** दिवसानां **केतुः** प्रज्ञापकः प्रतिपदादीनां तिथीनां चन्द्रकलाहासवृद्ध्यधीनत्वात् । तादृशश्चन्द्रमाः **उषसां** प्रभातीनाम् **अग्रम्** **एति**। एतत्कृष्णपक्षान्ताभिप्रायम् । केचनैतं पादमादित्यदैवत्यमाहुः । तस्मिन् पक्षेऽह्नां केतुत्वमुषसामग्रगतिश्च प्रसिद्धे । **देवेभ्यः** **भागं** हविर्भागं **वि** **दधाति** करोति उभयपक्षान्ते । किं कुर्वन् । **आयन** प्रतिदिनं हासवृद्ध्या पक्षान्तमभिगच्छन्। एतदर्धमासाभिप्रायम्। **चन्द्रमाः** उक्तलक्षणो देवः **दीर्घमायुः** **तिरते** वर्धयति ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+अत्र चन्द्रगुणकीर्तनेनादित्य एव स्तूयते, तेषां चन्द्रगुणानामादित्याधीनत्वात् । तथा हि - चन्द्रो नामायं भास्वरः सलिलकटाहात्मा । यथाहुः -
+सूर्योग्निमयो गोळः चन्द्रोम्बुमयस्स्वभावतस्स्वच्छः । इति ।  
+तस्मादस्य दिवसकररुचिसमाश्लेषेण भास्वरत्वं भवति । यथाहुः -  
+भूग्रहभानां गोलार्धानि स्वच्छायया विवर्णानि ।  
+अर्धानि यथासारं सूर्याभिमुखानि दीप्यन्ते ॥ इति ।
+
+तस्माच्चन्द्रमसो बिम्बं गोळार्धं सूर्याभिमुखं सदा चकास्ति । किं सर्वदा चकास्ति? किमिति नोपलभ्यते?   
+
+श्रूयताम् - अमावास्यायां चन्द्रमस उपर्यादित्यः ; तदा चन्द्रमस उपरि यद्बिम्बार्धं तदशेषमवभासयति सविता । चन्द्रस्यामावास्योपलक्षितोपरिबिम्बे केन्द्राद्यथायथा पश्चादादित्योवलम्बते तथातथा चन्द्रमसो बिम्बं केन्द्रस्य परतोवलम्बते । तत्केन्द्रवशात् चन्द्रमसो बिम्बार्धशेषं आभासयति सविता । यावदेवास्योपलक्षितबिम्बपरिध्यवधेरधोवलम्बते तावत् चन्द्रमसो बिम्बस्या[स्यार्धम]स्माभिरुपलक्ष्यते, शेषमुपरिस्थितत्वान्नोपलभ्यते सूर्याभिमुखं भास्वरमपि, भूगोळविशेषवर्तिभिरस्माभिरुपलब्धुमयोग्यत्वात् । तस्माद्यावद्यावत्सवितृकराश्लिष्टमवलम्बते तावत्तावत्तिथिभेदेन शुक्लचन्द्र उपलभ्यते । तेनामी ज्योत्स्नावितानावभासिनः चन्द्रकराः तत्तत्क्षितितलावभासिनो भवन्ति । यथा दर्पणोदरे जले वा दिवाकरकरास्सम्मूर्छितास्सन्तो गृहान्तर्गतं तमः क्षपयन्ति एवं सवितृमरीचयोम्बुमये स्वभावश्यामेपि चन्द्रबिम्बे सम्मूर्छिता नैशं ध्वान्तमपध्वंसयन्ति ।
+
+तत्रायं विशेषः - यो यश्चन्द्रबिम्बप्रदेशः सवितृमार्गे ऋजुत्वेन व्यवस्थितः स एव शुक्लः उपलभ्यते ; तेन दक्षिणोत्तरयोश्शृङ्गयोः कालविशेषेणोन्नतिविशेषः । तत्र यावद्यावत्सवित्रा विश्लिष्टो भवति तावत्तावच्छुक्लप्रतिपत्प्रभृति चन्द्रमसि सविता संवर्धते । कृष्णप्रतिपत्प्रभृति असितिमा संवर्धते । एतावता जायमान आप्यायमानः क्षीयमाणः चन्द्रमा उपलभ्यते ।
+
+उक्तं च निरुक्ते - 'तस्यैको रश्मिश्चन्द्रमसं प्रति दीप्यते' इति,   
+श्रूयते च - 'सुषुम्नस्शूर्यरस्मिश्चन्द्रमा गन्धर्वः' इति ।
+
+ननु कथं अस्तमिते सवितरि चन्द्रश्चकास्ति? नैष दोषः - भूमेर्दूरेण सूर्यमार्गः ; तेनोपरिमुखानां सूर्यमरीचीनां न व्यवधात्री भूतधात्री भवति । कृष्णपक्षप्रतिपदादिषु चन्द्रमसो बिम्बपूर्वभागं प्रत्यासन्नः सवितेति परमुच्छुक्लमुपपद्यते । अत्र यदुक्तं सौगतैः स्वत एव शुक्लस्य चन्द्रमसः सुर्यसन्निकर्षणाद्वैवर्ण्यं भवतीति, तदयुक्तम् । स्वभावतश्शुक्लस्य सूर्यसन्निकर्षस्स्याच्चेत्तदा शुक्लप्रतिपदादिषु चन्द्रमसो बिम्बस्यापरभागे वैवर्ण्यं स्यात्, सन्निकृष्टत्वात् तस्यापरभागस्य । ततश्चावाङ्मुखश्च[खं च]न्द्रबिम्बमुपलभ्येतेत्यलमतिप्रसङ्गेन ॥
+
+एवं यश्चन्द्रमसा जायमानः प्रादुर्भवन् शुक्लप्रतिपदादिषु आदित्यस्यार्चिषा प्रकाशमानो नवोनवो भवति पुनःपुनः अभिनव एव भवति प्रजानामाह्लादहेतुर्भवति । 'अनुदात्तं च' इति द्वितीयो नवशब्दः अनुदात्तः । किं च – अह्नां तिथीनां केतुः तद्वत्केतयिता ज्ञापयिता । कित ज्ञाने । तिथिविभागहेतुत्वात् । उषसां रात्रीणां अग्रे गच्छति अग्रणीः भवति, रजनीनां कर्तृत्वात् । यद्वा - अह्नां केतुः अहरवसाने शुक्लपक्षे प्रतीच्यां दृश्यते, कृष्णपक्षे तु रत्रीणामवसाने प्राच्यां दृश्यते । एवमायन्नागच्छन् अयं देवेभ्यो भागं विदधाति तिथिविशेषनिबन्धनत्वात्सर्वयागानां, आदित्यसन्निकर्षविप्रकर्षनिबन्धनत्वात्सर्वतिथीनाम् । सूर्याचन्द्रमसोर्हि परस्परसन्निकर्षोमावास्या, विप्रकर्षः पौर्णमासीति । इत्थं महाप्रभावोयं चन्द्रमाः दीर्घमायुरस्य प्रतिरति वर्धयतु ॥
+
+यद्वा - आदित्य एव चन्द्रमा उच्यते, चन्द्रस्य माता निर्माता उत्पादक इति । 'गतिकारकयोरपि' इत्यसिः, डित्वाट्टिलोपः । स जायमानो दिनेदिने प्राच्यामुद्यन् नवोनवो भवति सदोद्यन्नप्यपूर्व इव भवति । अह्नां केतुः दिवसकरत्वात् । उषसां रात्रीणां अग्रे अग्रतो गच्छति रात्रय एनमनुधावन्ति । एवमायन् उद्यन् देवेभ्यो भागं विदधाति, आदित्यगत्यधीनत्वात्सर्वकर्मणाम् । एवं महानुभावश्चन्द्रमसोप्युक्तवन्निर्माता आदित्यः दीर्घमायुर्वर्धयत्विति ॥
+_______________________
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[141_6]** Ch दात्या॰
+
+**टिप्पणी (अनङ्किता 7)**
+
+- **7.** D दिवाः
+
+**समानान्तराणि:** cf. Mâitr. S. 2. 2, 4. 6; TBr. 2, 4, 4 flg. (cf. Mâitr. S. 2. 2, 4. 6; TBr. 2, 4, 4 ff.)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- सावित्री, सूर्यः, चन्द्रमाः
+- अथर्वा
+- त्रिष्टुप्
+- सूर्य-चन्द्र सूक्त  
+- त्रिष्टुप्
+- चन्द्रमा
+- सवित्री, सूर्या
+- विवाह प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सूर्य, चन्द्रमा के लक्षणों का उपदेश।  
+विवाह संस्कार का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (चन्द्रमः) हे चन्द्रमा ! तू [शुक्लपक्ष में] (नवोनवः) नया-नया (जायमानः) प्रकट होता हुआ (भवसि) रहता है, और (अह्नाम्) दिनों का (केतुः) जतानेवाला तू (उषसाम्) उषाओं [प्रभातवेलाओं] के (अग्रम्) आगे (एषि) चलता है। और (आयन्) आता हुआ तू (देवेभ्यः) उत्तम पदार्थों को (भागम्) सेवनीय उत्तम गुण (वि दधासि) विविध प्रकार देता है, और (दीर्घम्) लम्बे (आयुः) जीवनकाल को (प्र) अच्छे प्रकार (तिरसे) पार लगाता है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  चन्द्रमा शुक्लपक्ष में एक-एक कला बढ़कर नया-नया होता है और दिनों, अर्थात् प्रतिप्रदा आदि चान्द्र तिथियों को बनाता है। और पृथिवी के पदार्थों में जीवनशक्ति देकर पुष्टिकारक होता है ॥२॥ भगवान् यास्क का मत है-निरु० ११।६।नया-नया प्रकट होता हुआ-यह शुक्लपक्ष के आरम्भ से अभिप्राय है। दिनों को जतानेवाला उषाओं के आगे चलता है, यह कृष्णपक्ष की समाप्ति से अभिप्राय है। कोई कहते हैं कि दूसरा पाद सूर्य देवता का है ॥  
+भावार्थभाषाः -  चन्द्रमा शुक्लपक्षमें एक-एक कला बढ़कर नया-नया होता है, और दिनों अर्थात् प्रतिपदा आदि चान्द्रतिथियों को बनाता, और पृथिवी के पदार्थों में पुष्टि देकर प्राणियों का जीवनबढ़ाता है, इसी प्रकार स्त्री-पुरुष संसार में उपकार करके अपना जीवन सुफल करें॥२४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(नवोनवः) पुनःपुनरभिनवः शुक्लपक्षप्रतिपदादिषु, एकैककलावृद्ध्या (भवसि) (जायमानः) प्रादुर्भवन् (अह्नाम्) चान्द्रतिथीनाम् (केतुः) केतयिता ज्ञापयिता (उषसाम्) प्रभातवेलानाम् (एषि) प्राप्नोषि (अग्रम्) पुरोगतिम् (भागम्) सेवनीयमुत्तमं गुणम् (देवेभ्यः) दिव्यपदार्थेभ्यः (वि) विविधम् (दधासि) ददासि (आयन्) आगच्छन् प्रादुर्भवन् (प्र) प्रकर्षेण (चन्द्रमः) अ० ५।२४।१०। हे चन्द्र (तिरसे) पारयसे (दीर्घम्) अ० १।३५।२। लम्बमानम् (आयुः) जीवनकालम् ॥  
+टिप्पणी:   २४-अयं मन्त्रो व्याख्यातः-अ० ७।८१।२ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“New every day (the moon) is born; the manifester of days he goes on front of the Dawns; hedistributes their portion to the gods as he goes; the moon protracts a long existence.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The first half othe verse isaddressed to the sun; but, the moon is the manifester of days in regulating the time of **tithis** (lunar days)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+He becomes ever new as he is born; as beacon of the days he goes at the  forefront of the dawns.  
+He portions out their share to the gods as he comes here. The Moon  extends his lifetime long.
+</details>
+
+<details><summary>Griffith</summary>
+
+He, born afresh, is new and new for ever ensign of days he goes before the Mornings  
+     Coming, he orders f6r the Gods their portion. The Moon prolongs the days of our existence.
+</details>
+
+<details><summary>Keith</summary>
+
+He is born ever new;  
+The banner of the days goeth before the dawns.  
+He appointeth their portion to the gods as he advanceth  
+The moon extendeth length of days.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Ever new he becomes as he is born; the banner of the days, he goes at the head of the dawns;  
+arriving, he apportions their share to the gods; the moon lengthens long life.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Becoming new and new, he is born, the banner of days, he goes before the dawns;  
+arriving, he distributes their share to the gods; the moon extends long life.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Ever anew, being born again, he rises; He goes before the dawns as daylight's token. He, coming, to the gods their share apportions: The moon draws out the span of man's existence.
+</details>
+
+<details><summary>Geldner</summary>
+
+Immer wieder wird er neu geboren, als das Wahrzeichen der Tage geht er der Usas voran. Durch sein Kommen bestimmt er den Göttern ihren Anteil: der Mond zieht sein Leben in die Länge.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -143,51 +939,67 @@ third person, and we have *candrámās* nom. in **d**. Further, TS. reads
 *ágre* at end of **b**, and *tirati* in **d**. The application of **b**  
 to the moon is obscure. The absence of any allusion to the asterisms is  
 not without significance. ⌊Over "stretchest" W. interlines "extendest."⌋  
-⌊Vss. 1-2 are repeated below as xiv. i. 23-24.⌋
+⌊Vss. 1-2 are repeated below as xiv. i. 23-24.⌋  
+##### Translation
+24. Ever new art thou, being born; sign of the days, thou goest to the  
+apex of the dawns; thou disposest to the gods their share as thou  
+comest; thou extendest, O moon, a long life-time.
+
+##### Notes
+These two verses are repeated here from vii. 81. 1, 2; ⌊see the notes to  
+those verses: also the Anukr. extracts at p. 739, ¶4. which refer vs. 23  
+to sun and moon and vs. 24 to the moon⌋. Most of verse 23 we had also as  
+xiii. 2. 11. In order to make sure that the two right ones are  
+reproduced, all our mss. read here *pūrvāparáṁ návonavaḥ* (instead of,  
+as usual, *pūrvāparám íti dvé*). They are RV. x. 85. 18, 19, and are  
+found also in other texts, as to which and the various readings see the  
+notes to vii. 81. 1, 2. Ppp. has in 23 **d** (with RV.) *jāyate punaḥ*,  
+and in 24 (also with RV.) *bhavati*, *eti*, and *dadhāti* (but  
+apparently *tirase*). In Kāuś. 75. 6, vs. 23 (according to the comm.,  
+both 23 and 24) is used with vs. 1; in 79. 28, vs. 64 is allowed instead  
+of vs. 24, in case the latter is not known.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
-Thou art re-born for ever new: thou marchest, ensign of days, in forefront of the mornings. Marching thou dealest to the Gods their portion. Thou lengthe- nest, Moon! the days of man's existence.
+Thou art re-born for ever new: thou marchest, ensign of days, in forefront of the mornings. Marching thou dealest to the Gods their portion. Thou lengthe- nest, Moon! the days of man's existence.  
+Thou, born afresh, art new and new for ever; ensign of days, before the Dawns thou goest. Coming, thou orderest for Gods their portion. Thou lengthenest, Moon, the days of our existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-नवो॑नवो भवसि॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।  
-भा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे दी॒र्घमायुः॑ ॥
+Immer wieder neu wird er geboren, als der Tage Banner geht er den Morgenröthen voran; indem er ankommt vertheilt er den Göttern ihren Antheil; lange lässt der Mond das Leben fortdauern.
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-नवः॑ऽनवः। भ॒व॒सि॒। जाय॑मानः। अह्ना॑म्। के॒तुः। उ॒षसा॑म्। ए॒षि॒। अग्र॑म्। भा॒गम्। दे॒वेभ्यः॑। वि। द॒धा॒सि॒। आ॒ऽयन्। प्र। च॒न्द्र॒मः॒। ति॒र॒से॒। दी॒र्घम्। आयुः॑। ८६.२।
+Рождаясь, он возникает каждый раз новым,  
+Как символ дней он идет впереди утренних зорь.  
+Приходя, он устанавливает долю богам.  
+Далеко простирает месяц (свою) жизнь.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- सावित्री, सूर्यः, चन्द्रमाः
-- अथर्वा
-- त्रिष्टुप्
-- सूर्य-चन्द्र सूक्त
+- चन्द्रमाः
+- सूर्या सावित्री
+- पादनिचृत्त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-सूर्य, चन्द्रमा के लक्षणों का उपदेश।
+पदार्थान्वयभाषाः -  (चन्द्रमाः) (नवः-नवः-जायमानः-भवति) प्रतिरात्रि नया-नया कलाओं से उदय होता है (अह्नाम्-उषसां केतुः) दिनों और उषाओं का प्रज्ञानभूत (अग्रम्-एति) कृष्णपक्ष में आगे चलता है (देवेभ्यः) देवों के लिए (भागं वि दधाति) हविर्भाग नियत करता है कालसूचना से, (दीर्घम्-आयुः-प्र तिरते) सदुपयोग से दीर्घ आयु को देता है। यह चन्द्र के पक्ष में निरुक्त के अनुसार आधिदैविक अर्थ है॥ प्रस्तुत गृहस्थपक्ष में तो−(जायमानः)पुत्ररूप से उत्पन्न हुआ (नवः नवः भवति) नया-नया होता है (अह्नाम्-उषसां केतुः) प्रतिदिन और प्रति उषा वेला में साक्षात् हुआ (अग्रम्-एति) आगे जाता है (आयन्) गृहस्थाश्रम में आते हुए (देवेभ्यः) विद्वानों के लिए और अग्नि आदि के लिए (भागं विदधाति) भोजनभाग तथा हविर्भाग नियत करता है (चन्द्रमाः) स्वजीवन में आह्लादकारी होता हुआ (दीर्घम्-आयुः) दीर्घ आयु का (प्र तिरते) विस्तार करता है ॥१९॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
 
-पदार्थान्वयभाषाः -  (चन्द्रमः) हे चन्द्रमा ! तू [शुक्लपक्ष में] (नवोनवः) नया-नया (जायमानः) प्रकट होता हुआ (भवसि) रहता है, और (अह्नाम्) दिनों का (केतुः) जतानेवाला तू (उषसाम्) उषाओं [प्रभातवेलाओं] के (अग्रम्) आगे (एषि) चलता है। और (आयन्) आता हुआ तू (देवेभ्यः) उत्तम पदार्थों को (भागम्) सेवनीय उत्तम गुण (वि दधासि) विविध प्रकार देता है, और (दीर्घम्) लम्बे (आयुः) जीवनकाल को (प्र) अच्छे प्रकार (तिरसे) पार लगाता है ॥२॥
+भावार्थभाषाः -  चन्द्रमा प्रतिरात्रि कृष्णपक्ष में दिनों और उषावेलाओं से प्रथम आकाश में दृष्टिगोचर होता है, उसे देखकर यागों का निर्णय करते हैं देवताओं के प्रति हवि देने के लिए, चन्द्रमा के सदुपयोग से आयु बढ़ता है एवं गृहस्थाश्रम में वर पुत्ररूप से पुन:-पुन: जन्म पाता है। प्रतिदिन प्रति उषावेला में साक्षात् जागृत हो विद्वानों के लिए भोजन-भाग और अग्नि आदि के लिए हविर्भाग उसे देना चाहिए, ऐसा करते रहने से अपने जीवन में प्रसन्न रहते हुए आयु का विस्तार करे ॥१९॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-भावार्थभाषाः -  चन्द्रमा शुक्लपक्ष में एक-एक कला बढ़कर नया-नया होता है और दिनों, अर्थात् प्रतिप्रदा आदि चान्द्र तिथियों को बनाता है। और पृथिवी के पदार्थों में जीवनशक्ति देकर पुष्टिकारक होता है ॥२॥ भगवान् यास्क का मत है-निरु० ११।६।नया-नया प्रकट होता हुआ-यह शुक्लपक्ष के आरम्भ से अभिप्राय है। दिनों को जतानेवाला उषाओं के आगे चलता है, यह कृष्णपक्ष की समाप्ति से अभिप्राय है। कोई कहते हैं कि दूसरा पाद सूर्य देवता का है ॥
-</details>
-
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
-
-टिप्पणी:   २−(नवोनवः) पुनःपुनरभिनवः शुक्लपक्षप्रतिपदादिषु, एकैककलावृद्ध्या (भवसि) (जायमानः) प्रादुर्भवन् (अह्नाम्) चान्द्रतिथीनाम् (केतुः) केतयिता ज्ञापयिता (उषसाम्) प्रभातवेलानाम् (एषि) प्राप्नोषि (अग्रम्) पुरोगतिम् (भागम्) सेवनीयमुत्तमं गुणम् (देवेभ्यः) दिव्यपदार्थेभ्यः (वि) विविधम् (दधासि) ददासि (आयन्) आगच्छन् प्रादुर्भवन् (प्र) प्रकर्षेण (चन्द्रमः) अ० ५।२४।१०। हे चन्द्र (तिरसे) पारयसे (दीर्घम्) अ० १।३५।२। लम्बमानम् (आयुः) जीवनकालम् ॥
+पदार्थान्वयभाषाः -  (चन्द्रमाः-नवः-नवः-जायमानः-भवति) चन्द्रमाः खलु प्रतिरात्रि नवो नवः कलाश उद्यन् भवति (अह्नां केतुः-उषसाम्-अग्रम्-एति) दिवसानामुषसां च प्रज्ञानभूतोऽग्रमेति कृष्णपक्षे (देवेभ्यः-भागं विदधाति) उद्यन् देवेभ्यो यागकालसूचनया हविर्भागं समर्पयति (दीर्घम्-आयुः प्रतिरते) एवमुपयोगेन दीर्घमायुर्वर्धयति इति चन्द्रपक्षे निरुक्तमनुसृत्याधिदैविकोऽर्थः॥ प्रस्तुतगृहस्थपक्षे तु−(जायमानः) पुत्ररूपेणोत्पद्यमानः (नवः-नवः-भवति) नवो नवः पुत्ररूपो भवति (अह्नाम्-उषसां-केतुः-अग्रम्-एति) प्रतिदिनं प्रत्युषोवेलं च साक्षाद्भूतोऽग्रमेव गच्छति (आयन्) गृहाश्रममागच्छन्नेव (देवेभ्यः-भागं विदधाति) विद्वद्भ्योऽग्निप्रभृतिभ्यश्च भोजनभागं हविर्भागं च नियतं करोति (चन्द्रमाः-दीर्घम्-आयुः प्रतिरते) स्वजीवने खल्वाह्लादकारी सन् दीर्घमायुर्वर्धयति ॥१९॥
 </details>
 </details>
 </div>

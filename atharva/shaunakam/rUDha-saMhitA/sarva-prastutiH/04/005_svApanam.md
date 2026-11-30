@@ -45,24 +45,75 @@ A lover's sleep-charm
 ते᳓ना सहस्ये᳙ना वयं᳓ नि᳓ ज᳓नान्त्स्वापयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/01_sahasrashRngo_vRShabho.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/07_sahasrashRngo_vRShabho.md">
 <details open><summary><h3>०१ सहस्रशृङ्गो वृषभो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. The thousand-horned bull that came up from the ocean—with him, the  
-powerful one, do we put the people to sleep.
-
-##### Notes
-The verse is RV. vii. 55. 7, without variant. Ppp. reads at the  
-beginning *hiraṇyaśṛn̄gas*. The comm. takes the "bull" to be the sun with  
-his thousand rays—but that is nothing to make people sleep; the moon is  
-more likely, but even that only as typifying the night.
+- देवता - इन्द्रः
+- ऋषिः - वसिष्ठः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-The Bull who hath a thousand horns, who rises up from out the sea, By him the strong and mighty one we lull the folk to rest and. sleep.
+सह᳓स्रशृङ्गो वृषभो᳓  
+यः᳓ समुद्रा᳓द् उदा᳓चरत्  
+ते᳓ना सहस्ये᳙ना वयं᳓  
+नि᳓ ज᳓नान् स्वापयामसि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)
+_________
+**Morph**  
+sahásraśr̥ṅgaḥ ← sahásraśr̥ṅga- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vr̥ṣabháḥ ← vr̥ṣabhá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+samudrā́t ← samudrá- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+udā́carat ← √carⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+sahasyèna ← sahasyà- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+téna ← sá- ~ tá- (pronoun)  
+{case:INS, gender:M, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, number:PL}
+
+jánān ← jána- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+ní ← ní (invariable)  
+{}
+
+svāpayāmasi ← √svap- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+स॒हस्र॑शृङ्गो वृष॒भो यः स॑मु॒द्रादु॒दाच॑रत् ।  
+तेना॑ सह॒स्ये॑ना व॒यं नि जना॑न्त्स्वापयामसि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -79,14 +130,20 @@ The Bull who hath a thousand horns, who rises up from out the sea, By him the st
 नि जनान्त् स्वापयामसि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+स॒हस्र॑ऽशृङ्गः । वृ॒ष॒भः । यः । स॒मु॒द्रात् । उ॒त्ऽआच॑रत् ।  
+तेन॑ । स॒ह॒स्ये॑न । व॒यम् । नि । जना॑न् । स्वा॒प॒या॒म॒सि॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 स॒हस्र॑ऽशृङ्गः। वृ॒ष॒भः। यः। स॒मु॒द्रात्। उ॒त्ऽआच॑रत्। तेन॑। स॒ह॒स्ये᳡न। व॒यम्। नि। जना॑न्। स्वा॒प॒या॒म॒सि॒। ५.१।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-4.5.1)
+(Non-differing pada-s from the almost identical RV-7.55.7)
 
 - हि᳓रण्य-शृङ्गः (*TS*-1, *AV*-1, *VS-M*-1)
 - वृषभः᳓
@@ -104,7 +161,95 @@ The Bull who hath a thousand horns, who rises up from out the sea, By him the st
 - स्वापयामसि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *sahasraśṛṅgo* ← *sahasra*
+- \[noun\], neuter
+- “thousand; one-thousandth; sahasra \[word\].”
+
+_________
+
+- *sahasraśṛṅgo* ← *śṛṅgaḥ* ← *śṛṅga*
+- \[noun\], nominative, singular, masculine
+- “peak; horn; tusk; śṛṅga \[word\].”
+
+_________
+
+- *vṛṣabho* ← *vṛṣabhaḥ* ← *vṛṣabha*
+- \[noun\], nominative, singular, masculine
+- “bull; Vṛṣabha; Vṛṣabha; best.”
+
+_________
+
+- *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *samudrād* ← *samudrāt* ← *samudra*
+- \[noun\], ablative, singular, masculine
+- “ocean; Samudra; sea; samudra \[word\]; four.”
+
+_________
+
+- *udācarat* ← *udācar* ← *√car*
+- \[verb\], singular, Imperfect
+- “come out.”
+
+_________
+
+- *tenā* ← *tena* ← *tad*
+- \[noun\], instrumental, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *sahasyenā* ← *sahasyena* ← *sahasya*
+- \[noun\], instrumental, singular, masculine
+- “mighty.”
+
+_________
+
+- *vayaṃ* ← *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *ni*
+- \[adverb\]
+- “back; down.”
+
+_________
+
+- *janān* ← *jana*
+- \[noun\], accusative, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *svāpayāmasi* ← *svāpay* ← *√svap*
+- \[verb\], plural, Present indikative
+- “put to sleep.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सहस्रशृङ्गः- अनन्तरश्मिः। वृषभः- वर्षकः सूर्यः। यः। समुद्रात्- अर्णवादन्तरिक्षाद्वा। उदाचरत्-  उदागच्छति। तेन। सहस्येन- शक्तिमता। वयम्। जनान्। नि- नितराम्। स्वापयामसि-  स्वापयामः॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**सहस्रशृङ्गः** सहस्रकिरणः **वृषभः** कामानां वर्षिता **यः** सूर्यः **समुद्रात्** अम्बुधेः सकाशात् **उदाचरत्** उदागच्छति सहस्येन अभिभवित्रा **तेन** सूर्येण **वयं** स्तोतारः **जनान्** सर्वान् **नि** **ष्वापयामसि** नितरां स्वापयामः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - वृषभः, स्वापनम्
 - ब्रह्मा
@@ -130,6 +275,110 @@ The Bull who hath a thousand horns, who rises up from out the sea, By him the st
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   १−(सहस्रशृङ्गः) सहो बलम्-निघ० २।९। रो मत्वर्थे। सहस्रं बहुनाम-निघ० ३।१। शृणातेर्ह्रस्वश्च। उ० १।१२६। इति शॄ हिंसायाम्-गन्, स च कित्, नुडागमः। शृङ्गाणि ज्वलतोनामसु-निघ० १।१७। शृङ्गं श्रयतेर्वा शृणातेर्वा शम्नातेर्वा शरणायोद्गतमिति वा शिरसो निर्गतमिति वा निरु० २।७। सहस्राणि बहूनि शृङ्गाणि तेजांसि नक्षत्राणि किरणा वा यस्य स बहुतेजाः। अंसख्यातनक्षत्रः। चन्द्रः। सूर्यः (वृषभः) ऋषिवृषिभ्यां कित् उ० ३।१२३। इति वृषु सेचने-अभच्। यद्वा, वृह वृद्धौ-अभच, हस्य षकारः। वृषभः प्रजां वर्षतीति वातिवृहति रेत इति वा तद् वृषकर्मा वर्षणाद् वृषभः-निरु० ९।२२। किरणद्वारा सुखस्य वर्षकः (यः) (समुद्रात्) अ० १।३।८। अन्तरिक्षात्-निघ० १।३। (उत्+आ+अचरत्) उदागात् (तेन) प्रसिद्धेन तादृशेन (सहस्येन) तस्मै हितम्। पा० ५।१।५। इति सहस्-यत् सहसे बलाय हितेन चन्द्रेण (वयम्) (नि) नित्यम्। सर्वथा (जनान्। गृहस्थप्राणिनः (स्वापयामसि) स्वापयामः। निद्रापयामः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“We put men to sleep through the irresisible might or the bull with a thousand horns, who rises out of theocean.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The bull: saharaśṛṅgo vṛṣabho yaḥ samudrād udācarat, the sun with a thousand rays; through theworship of the sun, at a later date, **Kumāra** was the patron of house-breakers
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The thousand-horned bull who rises up from the sea [=moon],  
+with this mighty one we make the folks sleep.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Bull who hath a thousand horns, who rises up from out the sea,-  
+     By him the Strong and Mighty One we lull and make the people sleep.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der tausendhörnige Stier, der aus dem Meere aufging, mit diesem Mächtigen schläfern wir die Leute ein.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. The thousand-horned bull that came up from the ocean—with him, the  
+powerful one, do we put the people to sleep.
+
+##### Notes
+The verse is RV. vii. 55. 7, without variant. Ppp. reads at the  
+beginning *hiraṇyaśṛn̄gas*. The comm. takes the "bull" to be the sun with  
+his thousand rays—but that is nothing to make people sleep; the moon is  
+more likely, but even that only as typifying the night.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Der Stier, der tausend Strahlen wirft, der aus dem Meere stieg empor, durch diesen allgewaltigen versenken wir das Volk in Schlaf.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Тысячерогий бык,  
+Который поднялся из моря, –  
+С помощью этого могущественного  
+Мы усыпляем людей.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- वसिष्ठः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर कैसे घर में सोना आदि करना चाहिये, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! (यः) जो (सहस्रशृङ्गः) हजारों किरणवाला (वृषभः) वृष्टि कारण सूर्य (समुद्रात्) अन्तरिक्ष से जैसे (उदाचरत्) ऊपर जाता है, वैसे (तेन) उस के साथ (सहस्येन) बल में उत्तम घर से (वयम्) हम लोग (जनान्) मनुष्यों को (नि, स्वापयामसि) निरन्तर सुलावें ॥७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्यो ! जहाँ सूर्य की किरणों का स्पर्श सब ओर से हो और जो बल का अधिक बढ़ानेवाला घर हो, उसके शुद्ध होने में सब को सुलावें और हम लोग भी सोवें ॥७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! यस्सहस्रशृङ्गो वृषभः सूर्यः समुद्राद्यथोदाचरत् तथा तेन सहस्येन गृहेण सह वयं जनान् तत्र नि स्वापयामसि ॥७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः कीदृशे गृहे गृहस्थैः शयनादिव्यवहाराः कर्तव्य इत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सहस्रशृङ्गः) सहस्राणि शृङ्गाणि तेजांसि किरणा यस्य सूर्यस्य सः (वृषभः) वृष्टिकरः (यः) (समुद्रात्) अन्तरिक्षात्। समुद्र इत्यन्तरिक्षनाम। (निघं०१.३)। (उदाचरत्) ऊर्ध्वं गच्छति (तेना) अत्र संहितायामिति दीर्घः। (सहस्येना) सहसि बले साधुना। अत्रापि संहितायामिति दीर्घः। (वयम्) (नि) नित्यम् (जनान्) (स्वापयामसि) ॥७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्याः ! यत्र सूर्यस्य किरणानां स्पर्शस्सर्वतः स्यात् यच्च बलाधिवर्धकं गृहं भवेत् तत्र शुद्धे सर्वान् स्वापयेम वयं च शयीमहि ॥७॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे माणसांनो ! जेथे सूर्यकिरणांचा सगळीकडून स्पर्श होईल व बल अधिक वाढेल अशा घराला शुद्ध करून त्यात सर्वांना शयन करवावे व स्वतः ही शयन करावे. ॥ ७ ॥
 </details>
 </details>
 </div>
@@ -214,28 +463,75 @@ Over the surface of the earth there breathes no wind, there looks. no eye. Lull 
 स्त्रि᳓यो याः᳓ पु᳓ण्यगन्धयस्ताः᳓ स᳓र्वाः स्वापयामसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/03_proShTheshayAstalpeshayA_nArIryA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/08_proShTheshayA_vahyeshayA.md">
 <details open><summary><h3>०३ प्रोष्ठेशयास्तल्पेशया नारीर्या ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. The women that are lying on a bench, lying on a couch, lying in a  
-litter; the women that are of pure odor—all of them we make to sleep.
-
-##### Notes
-  
-  
-  
-  
-  
-For *talpeśayā́s* in **a**, Ppp. has *puṣṭiś-*, and RV. (vii. 55.8)  
-*vahyeś-*; both give *talpaśī́varīs* (Ppp. *-rī*) at end of **b**. RV.  
-further mars the meter of **c** by giving *-gandhās*.
+- देवता - इन्द्रः
+- ऋषिः - वसिष्ठः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-The woman sleeping in the court, lying without, or stretched on beds, The matrons with their odorous sweets--these, one and all, we lull to sleep.
+प्रोष्ठेशया᳓ वह्येशया᳓  
+ना᳓रीर् या᳓स् तल्पशी᳓वरीः  
+स्त्रि᳓यो याः᳓ पु᳓ण्यगन्धास्  
+ताः᳓ स᳓र्वाः स्वापयामसि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)
+_________
+**Morph**  
+proṣṭheśayā́ḥ ← proṣṭheśayá- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+vahyeśayā́ḥ ← vahyeśayá- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+nā́rīḥ ← nā́rī- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+talpaśī́varīḥ ← talpaśī́van- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+yā́ḥ ← yá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+púṇyagandhāḥ ← púṇyagandha- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+stríyaḥ ← strī́- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+yā́ḥ ← yá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+sárvāḥ ← sárva- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+svāpayāmasi ← √svap- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:ACT}
+
+tā́ḥ ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+प्रो॒ष्ठे॒श॒या व॑ह्येश॒या नारी॒र्यास्त॑ल्प॒शीव॑रीः ।  
+स्त्रियो॒ याः पुण्य॑गन्धा॒स्ताः सर्वाः॑ स्वापयामसि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -244,12 +540,114 @@ The woman sleeping in the court, lying without, or stretched on beds, The matron
 स्त्रियो॒ याः पुण्य॑गन्धय॒स्ताः सर्वाः॑ स्वापयामसि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+प्रो॒ष्ठे॒ऽश॒याः । व॒ह्ये॒ऽश॒याः । नारीः॑ । याः । त॒ल्प॒ऽशीव॑रीः ।  
+स्रियः॑ । याः । पुण्य॑ऽगन्धाः । ताः । सर्वाः॑ । स्वा॒प॒या॒म॒सि॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 प्रो॒ष्ठे॒ऽश॒याः। त॒ल्पे॒ऽश॒याः। नारीः॑। याः। व॒ह्य॒ऽशीव॑रीः। स्रियः॑। याः। पुण्य॑ऽगन्धयः। ताः। सर्वाः॑। स्वा॒प॒या॒म॒सि॒। ५.३।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *proṣṭheśayā* ← *proṣṭheśayāḥ* ← *proṣṭheśaya*
+- \[noun\], nominative, plural, feminine
+
+_________
+
+- *vahyeśayā* ← *vahyeśayāḥ* ← *vahyeśaya*
+- \[noun\], nominative, plural, feminine
+
+_________
+
+- *nārīr* ← *nārīḥ* ← *nārī*
+- \[noun\], nominative, plural, feminine
+- “woman; wife; female.”
+
+_________
+
+- *yās* ← *yāḥ* ← *yad*
+- \[noun\], nominative, plural, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *talpaśīvarīḥ* ← *talpa*
+- \[noun\], masculine
+- “bed; adultery.”
+
+_________
+
+- *talpaśīvarīḥ* ← *śīvarīḥ* ← *śīvan*
+- \[noun\], nominative, plural, feminine
+- “lying.”
+
+_________
+
+- *striyo* ← *striyaḥ* ← *strī*
+- \[noun\], nominative, plural, feminine
+- “woman; wife; feminine; strīvajra; sexual activity; strī \[word\];
+    daughter; female.”
+
+_________
+
+- *yāḥ* ← *yad*
+- \[noun\], nominative, plural, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *puṇyagandhās* ← *puṇya*
+- \[noun\]
+- “auspicious; holy; pleasant; good; right; puṇya \[word\]; good;
+    consecrated; correct.”
+
+_________
+
+- *puṇyagandhās* ← *gandhāḥ* ← *gandha*
+- \[noun\], nominative, plural, feminine
+- “sulfur; smell; perfume; olfactory property; bouquet; myrrh; aroma;
+    myrrh; gandha \[word\]; elādi.”
+
+_________
+
+- *tāḥ* ← *tad*
+- \[noun\], accusative, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *sarvāḥ* ← *sarva*
+- \[noun\], accusative, plural, feminine
+- “all(a); whole; complete; sarva \[word\]; every(a); each(a); all;
+    entire; sāṃnipātika; manifold; complete; all the(a); different;
+    overall.”
+
+_________
+
+- *svāpayāmasi* ← *svāpay* ← *√svap*
+- \[verb\], plural, Present indikative
+- “put to sleep.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+प्रोष्ठेशयाः- प्राङ्गणे शयानाः। वह्येशयाः- वाहने शयानाः। याः। तल्पशीवरीः- तल्पशयाः। ताः।  नारीः- नार्यः। स्त्रियः। याः। पुण्यगन्धाः- सुगन्धाः। ताः। सर्वाः। स्वापयामसि-  स्वापयामः॥८॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**याः** यादृश्यः **नारीः** नार्यः स्त्रियः **प्रोष्ठेशयाः** प्राङ्कणे' शयानाः । याः **वह्येशयाः** । वह्यं वाहनम् । तस्मिन् शयानाः । याः **तल्पशीवरी:** तल्पशयाः। **याः** **स्त्रियः** पुण्यगन्धाः मङ्गल्यगन्धाः। **ताः** तादृशीः **सर्वाः** स्त्रीः **स्वापयामसि** वयं निद्रां कारयामः ॥ ॥ २२ ॥ ॥ ३ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - वृषभः, स्वापनम्
 - ब्रह्मा
@@ -275,6 +673,118 @@ The woman sleeping in the court, lying without, or stretched on beds, The matron
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ३−(प्रोष्ठेशयाः) उषिकुषिगर्त्तिभ्यस्थन्। उ० २।४। इति उष दाहे-थन्। इति ओष्ठः। एङि पररूपम्। पा० ६।१।९४। अत्र वार्त्तिकम्। ओत्वोष्ठयोः समासे वा। इति पररूपम्। अधिकरणे शेतेः। पा० ३।२।१५। इति प्रोष्ठे+शीङ् शयने-अच्। शयवासवासिष्वकालात्। पा० ६।३।१८। इति सप्तम्या अलुक्। प्रोष्ठे अतिशयेन प्रौढे गृहे प्राङ्गणे वा शयानाः (तल्पेशयाः) खष्पशिल्पशष्प०। उ० ३।२८। इति तल प्रतिष्ठायाम्-प प्रत्ययः। शेषे पूर्ववत् सिद्धिः। खट्वासु शयानाः। (नारीः) नार्यः। (वह्यशीवरीः) वह्यं करणम्। पा० ३।१।१०२। इति वह प्रापणे-यत्। अन्येभ्योऽपि दृश्यन्ते। पा० ३।२।७५। इति वह्य+शीङ्-क्वनिप्। वनो र च। पा० ४।१।७। इति ङीब्रेफौ। वा छन्दसि। पा० ६।१।१०१। इति जसि पूर्वसवर्णदीर्घः। वह्ये वहनसाधने आन्दोलिकादौ शयनस्वभावाः (पुण्यगन्धयः) पूञो यण् णुग्घ्रस्वश्च। उ० ५।१५। इति पूञ् शोधे-यत्, णुक् च। सर्वधातुभ्य इन्। उ० ४।११८। इति गन्ध गतिहिंसायाचनेषु-इन्। पुण्यं पवित्रं गन्धिगमनं यासां ताः पवित्रगतयः। अन्यद् गतम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“We put to sleep all those women are lying in the courtyard in litter on the bed, the wom who aredecorated with holiday perfumes.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Striyo yāḥ puṇyagandhāḥ **maṅgalya** **gandhāḥ**, wearing garlands offragrant flowers on festival occasions, as at marriages
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The ladies lying on benches, those lying on litters, those lying on beds, the women of pleasant scent—all these do we make sleep.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Note the two hapax cmpds with loc. 1st member, proṣṭḥe-śayá- and vahyeśayá- versus talpa-śī́van- (-śī́varī-), with stem form in 1st member and a different 2nd member belonging to the same root √śi ‘lie’.
+</details>
+
+<details><summary>Griffith</summary>
+
+The women sleeping in the court, lying without, or stretched on beds,  
+     The matrons with their odorous sweetsthese, one and all, we lull to sleep.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die Frauen, die auf der Bank, die auf dem Sessel, die im Bette liegen, die wohlduftenden Weiber, die schläfern wir alle ein.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. The women that are lying on a bench, lying on a couch, lying in a  
+litter; the women that are of pure odor—all of them we make to sleep.
+
+##### Notes
+  
+  
+  
+  
+  
+For *talpeśayā́s* in **a**, Ppp. has *puṣṭiś-*, and RV. (vii. 55.8)  
+*vahyeś-*; both give *talpaśī́varīs* (Ppp. *-rī*) at end of **b**. RV.  
+further mars the meter of **c** by giving *-gandhās*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die Frauen, die auf Bänken ruhn, auf Sänften und auf weichem Bett, Die Jungfrau'n reinen Duftes voll, die alle senken wir in Schlaf.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Жены, что лежат на скамье, лежат в паланкине,  
+(Те,) что лежат в постели,  
+Благоуханные женщины –  
+Всех их мы усыпляем.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- वसिष्ठः
+- निचृदनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर स्त्री जनों के घर उत्तम बनावें, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे हम लोग (याः) जो (प्रोष्ठेशयाः) अतीव सब प्रकार उत्तम सुखों की प्राप्ति करानेवाले घर में सोती हैं (वह्येशयाः) वा जो प्राप्ति करानेवाले घर में सोतीं वा जो (तल्पशीवरीः) पलंग पर सोनेवाली उत्तम (नारीः) स्त्री (स्त्रियः) विवाहित तथा (पुण्यगन्धाः) जिन का शुद्धगन्ध हो (ताः) उन (सर्वाः) सभों को हम लोग उत्तम घर में (स्वापयामसि) सुलावें, वैसे तुम भी उत्तम घर में सुलाओ ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे गृहस्थो ! जिस घर में स्त्री बसें वह घर अतीव उत्तम रखना चाहिये, जिससे निज सन्तान उत्तम हों ॥८॥ इस सूक्त में गृहस्थों के काम का और गुणों का वर्णन होने से इस सूक्त के अर्थ की इससे पूर्व सूक्त के अर्थ के साथ सङ्गति जाननी चाहिये ॥ यह ऋग्वेद के सातवें मण्डल में तीसरा अनुवाक, पचपनवाँ सूक्त और पञ्चम अष्टक के चौथे अध्याय में बाईसवाँ वर्ग पूरा हुआ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे गृहस्था ! यथा वयं याः प्रोष्ठेशया वह्येशया तल्पशीवरीर्नारीः स्त्रियः याः पुण्यगन्धाः स्युस्ताः सर्वा वयं उत्तमे गृहे स्वापयामसि यूयमप्येता उत्तमे गृहे स्वापयत ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः स्त्रीणां गृहाणि उत्तमानि कार्याणीत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (प्रोष्ठेशयाः) या प्रोष्ठे अतिशयेन प्रौढे गृहे शेरते ताः (वह्येशयाः) या वह्ये प्रापणीये शेरते ताः (नारीः) नरस्य स्त्रियः (याः) (तल्पशीवरीः) यास्तल्पेषु शेरते ताः (स्त्रियः) (याः) (पुण्यगन्धाः) पुण्यः शुद्धो गन्धो यासां ताः (ताः) (सर्वाः) (स्वापयामसि) ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे गृहस्था ! यत्र गृहे स्त्रियो वसेयुस्तद्गृहमतीवोत्तमं रक्षणीयं यतः स्वसन्ताना उत्तमा भवेयुः ॥८॥ अत्र गृहस्थकृत्यगुणवर्णनादेतदर्थस्य पूर्वसूक्तार्थेन सह सङ्गतिर्वेद्या ॥ इति ऋग्वेदे सप्तमे मण्डले तृतीयोऽनुवाकः पञ्चपञ्चाशत्तमं सूक्तं पञ्चमेऽष्टके चतुर्थेऽध्याये द्वाविंशो वर्गश्च समाप्तः ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे गृहस्थांनो ! ज्या घरात स्त्रीचा निवास असतो ते घर अति उत्तम ठेवले पाहिजे. ज्यामुळे आपले संतान उत्तम निर्माण होईल. ॥ ८ ॥
 </details>
 </details>
 </div>

@@ -415,30 +415,120 @@ the allied friend of Indra, [purified by] Vāyu."
 उ᳓द् इ᳓द् आभ्यः शु᳓चिर् आ᳓ पूत᳓ एमि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/051_enonAshanam/02_Apo_asmAnmAtaraH.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/10_Apo_asmAnmAtaraH.md">
 <details open><summary><h3>०२ आपो अस्मान्मातरः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. Let the mother waters further (*sūd*) us; let the ghee-purifying ones  
-purify us with ghee; since the heavenly ones carry forth all evil  
-(*riprá*), forth from them, indeed, I come clean, purified.
-
-##### Notes
-The verse is found also as RV. x. 17. 10, with the single variant  
-*śundhayantu* at end of **a**; the comm. gives to *sūd-* the same  
-meaning (*kṣālayantu pāparahitān śuddhān kurvantu*). VS. (iv. 2) also  
-has it, precisely in the RV. version; and MS. (i. 2. 1), with *mā* for  
-*asmā́n* and *nas* in **a** and **b**, and with *-váhantu* in **c**. Ppp.  
-has *-vahantu* likewise, and at the end it reads *pūtay emi*, which,  
-curiously enough, Schröder notes as read by two of his mss. and by the  
-Kapiṣṭhala text. Ppp. has further the phonetic ⌊? graphic⌋ variant  
-*ghṛtapuvas* in **b**.
+- देवता - आपः
+- ऋषिः - देवश्रवा यामायनः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-May the maternal Waters make us ready: cleanse us with fat- ness they who cleanse with fatness! The Goddesses bear off each blot and tarnish: I come forth from the waters cleansed and stainless.
+आ᳓पो अस्मा᳓न् मात᳓रः शुन्धयन्तु  
+घृते᳓न नो घृतपु᳓वः पुनन्तु  
+वि᳓श्वं हि᳓ रिप्र᳓म् प्रव᳓हन्ति देवी᳓र्  
+उ᳓द् इ᳓द् आभ्यः शु᳓चिर् आ᳓ पूत᳓ एमि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ā́paḥ ← áp- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+asmā́n ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+mātáraḥ ← mātár- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+śundhayantu ← √śudh- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+ghr̥tapvàḥ ← ghr̥tapū́- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ghr̥téna ← ghr̥tá- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+punantu ← √pū- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+devī́ḥ ← devī́- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+hí ← hí (invariable)  
+{}
+
+praváhanti ← √vah- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+riprám ← riprá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+víśvam ← víśva- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+ābhyaḥ ← ayám (pronoun)  
+{case:DAT, gender:F, number:PL}
+
+emi ← √i- 1 (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:ACT}
+
+ít ← ít (invariable)  
+{}
+
+pūtáḥ ← √pū- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+śúciḥ ← śúci- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+út ← út (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+आपो॑ अ॒स्मान्मा॒तरः॑ शुन्धयन्तु घृ॒तेन॑ नो घृत॒प्वः॑ पुनन्तु ।  
+विश्वं॒ हि रि॒प्रं प्र॒वह॑न्ति दे॒वीरुदिदा॑भ्यः॒ शुचि॒रा पू॒त ए॑मि ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+आपो अस्मान्मातरस्सूदयन्तु घृतेन मा घृतप्वः पुनन्तु।  
+विश्वँ ह रिप्रं प्रवहन्ति देवीरुदिदाभ्यः शुचिरा पूत एमि
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+आपो अस्मान् मातरः सूदयन्तु  
+घृतेन नो घृतपुवः पुनन्तु ।  
+विश्वं हि रिप्रं प्रवहन्ति देवीर्  
+उद् इद् आभ्यः शुचिर् आ पूत एमि ॥  
+आपो अस्मान् मातरः सूदयन्तु  
+घृतेन नो घृतपवः पुनन्तु । +++(Bhatt. pava (⟨ puvaḥ))+++  
+विश्वं हि रिप्रं प्रवहन्ति देवीर्  
+उद् इद् आभ्यः शुचिर् आ पूत एमि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -447,12 +537,219 @@ May the maternal Waters make us ready: cleanse us with fat- ness they who cleans
 विश्वं॒ हि रि॒प्रं प्र॒वह॑न्ति दे॒वीरुदिदा॑भ्यः॒ शुचि॒रा पू॒त ए॑मि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आपः॑ । अ॒स्मान् । मा॒तरः॑ । शु॒न्ध॒य॒न्तु॒ । घृ॒तेन॑ । नः॒ । घृ॒त॒ऽप्वः॑ । पु॒न॒न्तु॒ ।  
+विश्व॑म् । हि । रि॒प्रम् । प्र॒ऽवह॑न्ति । दे॒वीः । उत् । इत् । आ॒भ्यः॒ । शुचिः॑ । आ । पू॒तः । ए॒मि॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.17.10)
+
+- आ᳓पः
+- अस्मा᳓न्
+- मात᳓रः
+- सूदयन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-2, *TS*-1, *RV*-2, *AV*-1, *VS-M*-1, *VS-K*-1)
+- घृते᳓न
+- मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
+- घृत-प्वः᳙
+- पुनन्तु
+- वि᳓श्वम्
+- ह (अनुदात्तम्, पा॰ ८.१.१८, *MS*-176, *TS*-61, *RV*-184, *TB*-124, *TK*-116, *AV*-70, *SB-M*-3472, *SB-K*-3779, *VS-M*-9, *VS-K*-6)
+- रिप्र᳓म्
+- प्र᳓ (*MS*-829, *TS*-780, *RV*-1193, *TB*-401, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1602, *VS-M*-203, *VS-K*-195)
+- वहन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-6, *TS*-6, *RV*-14, *TB*-5, *AV*-15, *SB-M*-25, *SB-K*-24)
+- देवीः᳓
+- उ᳓त्
+- इ᳓त्
+- आभ्यः
+- शु᳓चिः
+- आ᳓
+- पूतः᳓
+- एमि
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.17.10)
+
+- आ᳓पः
+- अस्मा᳓न्
+- मात᳓रः
+- सूदयन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *AV*-1, *VS-M*-1, *VS-K*-1, *MS*-2)
+- घृते᳓न
+- नः
+- घृत-पु᳓वः (*TS*-1)
+- पुनन्तु
+- वि᳓श्वम्
+- हि᳓
+- रिप्र᳓म्
+- प्र (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-5, *TB*-67, *TK*-6, *AV*-2, *SB-M*-335, *SB-K*-370, *VS-M*-8, *VS-K*-8, *KS*-30, *MS*-224)
+- व᳓हन्ति (हि च पा॰ ८.१.३४, *TS*-5, *RV*-18, *TB*-2, *AV*-6, *SB-M*-9, *SB-K*-9, *MS*-2)
+- देवीः᳓
+- उ᳓त्
+- इ᳓त्
+- आभ्यः
+- शु᳓चिः
+- आ᳓
+- पूतः᳓
+- एमि
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आपः॑। अ॒स्मान्। मा॒तरः॑। सू॒द॒य॒न्तु॒। घृ॒तेन॑। नः॒। घृ॒त॒ऽप्वः᳡। पु॒न॒न्तु॒। विश्व॑म्। हि। रि॒प्रम्। प्र॒ऽवह॑न्ति। दे॒वीः। उत्। इत्। आ॒भ्यः॒। शुचिः॑। आ। पू॒तः। ए॒मि॒। ५१.२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *āpo* ← *āpaḥ* ← *ap*
+- \[noun\], nominative, plural, feminine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *asmān* ← *mad*
+- \[noun\], accusative, plural, masculine
+- “I; mine.”
+
+_________
+
+- *mātaraḥ* ← *mātṛ*
+- \[noun\], nominative, plural, feminine
+- “mother; mātṛkā; mātṛ \[word\]; parent; Salvinia cucullata Roxb.;
+    Citrullus colocynthis Schrad.; cow.”
+
+_________
+
+- *śundhayantu* ← *śundhay* ← *√śudh*
+- \[verb\], plural, Present imperative
+- “purify.”
+
+_________
+
+- *ghṛtena* ← *ghṛta*
+- \[noun\], instrumental, singular, neuter
+- “ghee; fat.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *ghṛtapvaḥ* ← *ghṛta*
+- \[noun\], neuter
+- “ghee; fat.”
+
+_________
+
+- *ghṛtapvaḥ* ← *pvaḥ* ← *pu*
+- \[noun\], nominative, plural, feminine
+- “purifying.”
+
+_________
+
+- *punantu* ← *pū*
+- \[verb\], plural, Present imperative
+- “purify; filter; blow; purify; purge; sift.”
+
+_________
+
+- *viśvaṃ* ← *viśvam* ← *viśva*
+- \[noun\], accusative, singular, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *hi*
+- \[adverb\]
+- “because; indeed; for; therefore; hi \[word\].”
+
+_________
+
+- *ripram* ← *ripra*
+- \[noun\], accusative, singular, neuter
+- “impurity.”
+
+_________
+
+- *pravahanti* ← *pravah* ← *√vah*
+- \[verb\], plural, Present indikative
+- “take away; issue.”
+
+_________
+
+- *devīr* ← *devīḥ* ← *devī*
+- \[noun\], nominative, plural, feminine
+- “Parvati; queen; goddess; Devi.”
+
+_________
+
+- *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *ābhyaḥ* ← *idam*
+- \[noun\], ablative, plural, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *śucir* ← *śuciḥ* ← *śuci*
+- \[noun\], nominative, singular, masculine
+- “clean; clean; pure; bright; clear; honest; śuci \[word\]; clear;
+    impeccant.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *pūta* ← *pūtaḥ* ← *pū*
+- \[verb noun\], nominative, singular
+- “purify; filter; blow; purify; purge; sift.”
+
+_________
+
+- *emi* ← *i*
+- \[verb\], singular, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+आपः- मूलशक्तिधाराः। मातरः- जनन्यः। अस्मान्- नः। शुन्धयन्तु- पुनन्तु। घृतेन- दीप्त्या।  नः- अस्मान्। घृतप्वः- दीप्त्या पुनन्त्यः। पुनन्तु। देवीः- देव्यः। विश्वं रिप्रम्- सर्वं दोषम्।  प्रवहन्ति- अपगमयन्ति। शुचिः- शुद्धः। पूतः- ताभिः पवित्रितः सन्। आभ्यः- अपां सकाशम्।  एमि- गच्छामि॥१०॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**मातरः** जगतो मातृस्थानीयाः **आपः** **अस्मान्** **शुन्धयन्तु** प्रोक्षणेन शोधयन्तु। तथा **घृतप्वः**। घृतमुदकम् । तेनान्यान् पुनन्तीति । तास्तथोक्ता आपः। यद्वा घृतप्वः । घृतं गव्यम् । तेन पुनन्ति । तथा ब्राह्मणं-- घृतेन नो घृतप्वः पुनन्तीति तद्वै सुपूतं यद्घृतेन पूयते' (श. ब्रा. ३.१.२.११ ) इति । ता आपः **घृतेन** प्रत्यक्षेणोदकेन **नः** अस्मान् **पुनन्तु** । **हि** यस्मात् देवीः देव्यो देवनशीला आपः **विश्वं** सर्वं **रिप्रं** पापं **प्रवहन्ति** पुरुषसकाशात् प्रगमयन्ति । अपनयन्तीति यावत् । अनन्तरम् **आभ्यः** अद्भ्यः **आ** **पूतः** अभिमुख्येन शुद्धः सन् स्तोताहम् **उत्** **एमि** उद्गच्छामि । ऊर्ध्वं स्वर्गं गच्छामीत्यर्थः ॥ ॥ २४ ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[11_3]** So corr. Ch रिम्प्रम्प्रवहन्ति (Thus emended; Ch reads रिम्प्रम्प्रवहन्ति)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - आपः
 - शन्ताति
@@ -479,6 +776,109 @@ May the maternal Waters make us ready: cleanse us with fat- ness they who cleans
 
 टिप्पणी:   २−(आपः) जलानि (अस्मान्) मनुष्यादीन् (मातरः) मातृवत्पालिकाः (सूदयन्तु) षूद क्षरणे। सिञ्चन्तु। शुन्धयन्तु (घृतेन) आज्येन (नः) अस्मान् (घृतप्वः) घृत+पूञ् पवने−क्विप्। घृतं पुनन्ति यास्ता आपः (पुनन्तु) पवित्रयन्तु (विश्वम्) सर्वम् (हि) खलु (रिप्रम्) लीरीङोर्ह्रस्वः पुट् च तरौ श्लेषणकुत्सनयोः। उ० ५।५५। इति रीङ् श्रवणे−र प्रत्ययः, ह्रस्वः पुट् च। रपो रिप्रमिति पापनामनी भवतः−निरु० ४।२१। कुत्सितं मलम् (प्रवहन्ति) प्रकर्षेण क्षालयन्ति, अपगमयन्ति (देवीः) देव्यः। दिव्यगुणयुक्ताः (उत्) उदित्य (इत्) एव (आभ्यः) अद्भ्यः (शुचिः) शुद्धः (आ) समन्तात् (पूतः) पवित्रः (एमि) गच्छामि ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the maternal waters, purify us; may the shedders of water purify us with the effusion; for thedivine (waters) bear away all sin; I come away from them purified (to heaven).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Shedders of wateṛ..with effusioṅghṛtena no ghṛtapvaḥ punantu: waters which purify others by water;
+
+**Ghṛta** = effused water;
+
+Ghṛtapvaḥ =divinities presiding over effused water; or, ghṛta = oiled butter (**Yajus**. 4.2);
+
+Udemi = I go to heaven (**ŚatapathaBrāhmaṇa** 3.1.2.11)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Let the waters, the mothers cleanse us; let them, ghee-pure, purify us  with their ghee,  
+for the goddesses carry forth every defilement. I rise up from them  
+gleaming, purified.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Mother Floods shall make us bright and shining, cleansers of holy oil, with oil shall cleanse us:  
+     For, Goddesses, they bear off all defilement: I, rise up from them purified and brightened.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the waters, our mothers, purify us; may those that purify with ghee cleanse me with ghee;  
+for the goddesses carry away all defilement; I emerge from them bright and purified.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die mütterlichen Gewässer sollen uns reinigen, sie sollen uns mit Schmalz läutern, die wie Schmalz Geläuterten, denn alles Unreine führen die Göttinnen fort, aus ihnen komme ich rein und lauter heraus.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. Let the mother waters further (*sūd*) us; let the ghee-purifying ones  
+purify us with ghee; since the heavenly ones carry forth all evil  
+(*riprá*), forth from them, indeed, I come clean, purified.
+
+##### Notes
+The verse is found also as RV. x. 17. 10, with the single variant  
+*śundhayantu* at end of **a**; the comm. gives to *sūd-* the same  
+meaning (*kṣālayantu pāparahitān śuddhān kurvantu*). VS. (iv. 2) also  
+has it, precisely in the RV. version; and MS. (i. 2. 1), with *mā* for  
+*asmā́n* and *nas* in **a** and **b**, and with *-váhantu* in **c**. Ppp.  
+has *-vahantu* likewise, and at the end it reads *pūtay emi*, which,  
+curiously enough, Schröder notes as read by two of his mss. and by the  
+Kapiṣṭhala text. Ppp. has further the phonetic ⌊? graphic⌋ variant  
+*ghṛtapuvas* in **b**.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+May the maternal Waters make us ready: cleanse us with fat- ness they who cleanse with fatness! The Goddesses bear off each blot and tarnish: I come forth from the waters cleansed and stainless.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die Gewässer, die Mütter, mögen uns reinigen, die Butter läuternden mögen uns mit Butter läutern; denn sie, die Göttinnen, führen jede Unreinigkeit hinweg; aus ihnen gehe ich rein geklärt hervor.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Воды-матери пусть сделают нас чистыми!  
+Пусть очистят нас жиром (эти) очищающие жиром!  
+Ведь все грязное увозят богини,  
+И выхожу я из них очищенный и чистый!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- आपः
+- देवश्रवा यामायनः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मातरः-आपः-अस्मान् शुन्धयन्तु) माता के समान स्नेह शान्तिप्रद, जीवनकला निमार्ण करनेवाले जन या आप्त विद्वान् हमें पवित्र करते हैं (घृतप्वः-घृतेन नः पुनन्तु) घृत से सींचते हुए जैसे पवित्र करते हुए जल अथवा तेज से पवित्र करनेवाले आप्त विद्वान् हमें पवित्र करें (विश्वं रिप्रं देवीः प्रवहन्ति) सारे मल दोष को दिव्यगुणवाले जल तथा आप्त विद्वान् पाप को दूर बहाते हैं-दूर करते हैं (इत्) अनन्तर (आभ्यः-“आपूतः शुचिः-उत्-एमि) इनके साथ भलीभाँति सङ्गत होकर पवित्र निर्मल या निष्पाप होता हुआ उन्नत हूँ ॥१०॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  जल अपने स्नेह से तथा आप्त विद्वान् अपने तेज-ज्ञान से हमें पवित्र किया करते हैं। उनसे यथोचित लाभ लेकर मानव निर्मल व निष्पाप हो जाते हैं और उन्नति  के पथ को प्राप्त करते हैं ॥१०॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मातरः-आपः-अस्मान् शुन्धयन्तु) मातृवत् स्नेहशान्तिप्रदाः, जीवनकलानिर्मात्र्यः-आपः-आप्तविद्वांसो वा “मनुष्या वा आपश्चन्द्राः” [श०७।३।१।२७] “आपः-आप्ताः” [यजु०६।२७ दयानन्दः] अस्मान् शोधयन्तु-पवित्रीकुर्वन्तीति भावः “शुन्ध शौचकर्मणि” [चुरादिः] (घृतप्वः-घृतेन नः पुनन्तु) सेचनेन पवित्रीकुर्वत्य आपः, यद्वा तेजसा पवित्रीकुर्वन्त आप्तविद्वांसः “तेजौ वै घृतम्” [मै०१।६।८] सेचनधर्मेण “घृ सेचने” [भ्वादिः] “नपुंसके भावे क्तः” [अष्टा०३।३।११४] तेजसा वाप्तजनाः पवित्रीकुर्वन्त्वस्मान् (विश्वं हि रिप्रं देवीः प्रवहन्ति) सर्वं ह्यमेध्यं मलं “तद्यदमेध्यं रिप्रं तत्” [श०३।१।२।११] दिव्यगुणा आपो दूरीकुर्वन्ति, उपदेशेन सर्वपापान् पृथक् कुर्वन्त्याप्ता दिव्यगुणाः “रिप्रं पापनाम” [निरु०४।२१] (इत्) अनन्तरम् (आभ्यः “आभिः” आपूतः शुचिः-उत्-एमि) एतैः सह सङ्गत्य समन्तात् प्रगतिप्राप्तः पवित्रो निर्मलो निष्पापो वा सन्नुत्सहे-उच्चत्वं प्राप्नोमि वा ॥१०॥
+</details>
 </details>
 </div>
 
@@ -490,30 +890,111 @@ May the maternal Waters make us ready: cleanse us with fat- ness they who cleans
 अ᳓चित्त्या चे᳓त्त᳓व ध᳓र्मं युयोपिम᳓ मा᳓ नस्त᳓स्मादे᳓नसो देव रीरिषः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/051_enonAshanam/03_yatkiM_chedam.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/089/05_yatkiM_chedaM.md">
 <details open><summary><h3>०३ यत्किं चेदम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. Whatever, O Varuṇa, that is hateful to the people of the gods human  
-beings practise here, if without intention we have obstructed thine  
-ordinances (*dhármān*), do not, O god, harm us for that sin.
-
-##### Notes
-The verse is RV. vii. 89. 5, which, however, reads at end of **b**  
-*cárāmasi*, and at beginning of **c** *ácittī yát táva* etc. TS. (iii.  
-4. 11⁶) and MS. (iv. 12. 6) agree precisely with RV.  
-  
-The fifth *anuvāka*, 10 hymns with 30 verses, ends here; the Anukr.  
-quotation, *pan̄cama*, has to be combined with that to the next  
-*anuvāka*.  
-  
-Here ends also the thirteenth *prapāṭhaka*.
+- देवता - वरुणः
+- ऋषिः - वसिष्ठः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-O Varuna, whatever the offence may be, the sin which men commit against the heavenly folk-- When, through our want of thought we violate thy laws, punish us not, O God, for that iniquity.
+य᳓त् किं᳓ चेदं᳓ वरुण दइ᳓विये ज᳓ने  
+अभिद्रोह᳓म् मनुषि᳓याश् च᳓रामसि  
+अ᳓चित्ती य᳓त् त᳓व ध᳓र्मा युयोपिम᳓  
+मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ca ← ca (invariable)  
+{}
+
+daívye ← daívya- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+idám ← ayám (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+jáne ← jána- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+kím ← ká- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+varuṇa ← váruṇa- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+abhidrohám ← abhidrohá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+cárāmasi ← √carⁱ- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:ACT}
+
+manuṣyā̀ḥ ← manuṣyà- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ácittī ← ácitti- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+dhárma ← dhárman- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+táva ← tvám (pronoun)  
+{case:GEN, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+yuyopimá ← √yup- (root)  
+{number:PL, person:1, mood:IND, tense:PRF, voice:ACT}
+
+deva ← devá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+énasaḥ ← énas- (nominal stem)  
+{case:ABL, gender:N, number:SG}
+
+mā́ ← mā́ (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+rīriṣaḥ ← √riṣ- (root)  
+{number:SG, person:2, mood:INJ, tense:AOR, voice:ACT}
+
+tásmāt ← sá- ~ tá- (pronoun)  
+{case:ABL, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
+अचि॑त्ती॒ यत्तव॒ धर्मा॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+य᳓त् किं᳓चेदँ᳓ वरुण दै᳓व्ये ज᳓ने ऽभिद्रोहं᳓ मनुष्या᳙श् च᳓रामसि  
+अ᳓चित्ती य᳓त् त᳓व ध᳓र्मा युयोपिम᳓ मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -530,7 +1011,13 @@ O Varuna, whatever the offence may be, the sin which men commit against the heav
 मा नस् तस्माद् एनसो देव रीरिषः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यत् । किम् । च॒ । इ॒दम् । व॒रु॒ण॒ । दैव्ये॑ । जने॑ । अ॒भि॒ऽद्रो॒हम् । म॒नु॒ष्याः॑ । चरा॑मसि ।  
+अचि॑त्ती । यत् । तव॑ । धर्म॑ । यु॒यो॒पि॒म । मा । नः॒ । तस्मा॑त् । एन॑सः । दे॒व॒ । रि॒रि॒षः॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यत्। किम्। च॒। इ॒दम्। व॒रु॒ण॒। दैव्ये॑। जने॑। अ॒भि॒ऽद्रो॒हम्। म॒नु॒ष्याः᳡। चर॑न्ति। अचि॑त्त्या। च॒। इत्। तव॑। धर्म॑। यु॒यो॒पि॒म। मा। नः॒। तस्मा॑त्। एन॑सः। दे॒व॒। री॒रि॒षः॒। ५१.३।
 </details>
@@ -562,7 +1049,162 @@ O Varuna, whatever the offence may be, the sin which men commit against the heav
 - रीरिषः
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yat* ← *yad*
+- \[noun\], accusative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *kiṃ* ← *kim* ← *ka*
+- \[noun\], accusative, singular, neuter
+- “what; who; ka \[pronoun\].”
+
+_________
+
+- *cedaṃ* ← *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *cedaṃ* ← *idam*
+- \[noun\], accusative, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *varuṇa*
+- \[noun\], vocative, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *daivye* ← *daivya*
+- \[noun\], locative, singular, masculine
+- “divine; divine; celestial.”
+
+_________
+
+- *jane* ← *jana*
+- \[noun\], locative, singular, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *'bhidroham* ← *abhidroham* ← *abhidroha*
+- \[noun\], accusative, singular, masculine
+- “misdemeanor.”
+
+_________
+
+- *manuṣyāś* ← *manuṣyāḥ* ← *manuṣya*
+- \[noun\], nominative, plural, masculine
+- “man; people; man; manuṣya \[word\].”
+
+_________
+
+- *carāmasi* ← *car*
+- \[verb\], plural, Present indikative
+- “car; wander; perform; travel; bore; produce; make; dwell; dig; act;
+    observe; enter (a state); observe; cause; crop; behave; practice;
+    heed; process; administer.”
+
+_________
+
+- *acittī* ← *acitti*
+- \[noun\], instrumental, singular, feminine
+- “ignorance.”
+
+_________
+
+- *yat*
+- \[adverb\]
+- “once \[when\]; because; that; if; how.”
+
+_________
+
+- *tava* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *dharmā* ← *dharman*
+- \[noun\], accusative, plural, neuter
+- “regulation; Dharma; law; property.”
+
+_________
+
+- *yuyopima* ← *yup*
+- \[verb\], plural, Perfect indicative
+
+_________
+
+- *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *nas* ← *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *tasmād* ← *tasmāt* ← *tad*
+- \[noun\], ablative, singular, neuter
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *enaso* ← *enasaḥ* ← *enas*
+- \[noun\], ablative, singular, neuter
+- “sin; calamity; blame.”
+
+_________
+
+- *deva*
+- \[noun\], vocative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *rīriṣaḥ* ← *riṣ*
+- \[verb\], singular, Aorist inj. (proh.)
+- “suffer; harm.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वरुण- ऋताधिदैवत। यत्किं चेदम्- यत्किञ्च। दैव्ये- दिव्ये। जने। अभिद्रोहम्। मनुष्या वयम्।  चरामसि- चरामः। अचित्ती- अज्ञानेन। तव- ते। धर्म- धर्मम्। युयोपिम- विमोहितवन्तः। देव-  हे द्योतनशील। नः- अस्मान्। तस्मात्। एनसः- पापात्। मा। रीरिषः- हिंसीः॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **वरुण** **दैव्ये** देवसमूहरूपे **जने** **यत्** **इदं** किंचन **अभिद्रोहम** अपकारजातं **मनुष्याः** वयं **चरामसि** चरामः निर्वर्तयामः । तथा **अचित्ती** अचित्त्याज्ञानेन **तव** त्वदीयं **यत्** **धर्म** धारकं कर्म **युयोपिम** वयं विमोहितवन्तः । हे **देव** **तस्मादेनसः** पापात् **नः** अस्मान **मा** **रीरिषः** मा हिंसीः ॥ ॥ ११ ॥ ॥५॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+यत्किं चेदमिति जगती - हे वरुण देव दैव्ये देवप्रभवे जने । 'देवाद्यञञौ इति यञ् । तद्विषये किंचित् स्वल्पमपि वा अभिद्रोहं अभितो द्रोहं मनुष्या वयं मनुष्यस्वभावात्संभाव्यमानप्रमादाः यदिदं चरामसि चरामः 'इदन्तो मसि' । इद्मिति क्रियाविशेषणम् । किंच - यत्तव धर्मा धर्माणि । 'शेश्छन्दसि' इति लोपः । अचित्ती अचित्त्या अज्ञानेन । 'सुपां सुलुक्' इति पूर्वसवर्णः । युयोपिम विनाशयामः । युपु विमोहने, ण्यन्ताच्छान्दसः आर्धधातुकत्वाण्णिलोपः । तस्मादेनसः पापादभिद्रोहलक्षणाद्धर्मविलोपलक्षणाच्च हेतुभूतान्नः अस्मान्मा रीरिषः, अपि तु अनुगृहाणैव ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[367_1]** cf, RV 7, 89, 5.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - वरुणः
 - शन्ताति
@@ -588,6 +1230,108 @@ O Varuna, whatever the offence may be, the sin which men commit against the heav
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ३−(यत्) (किम् च इदम्) किञ्चिदपि (वरुण) हे अत्युत्तम परमेश्वर (दैव्ये) अ० २।२।२। देवेषु विद्वत्सु जाते विदुषि (जने) मनुष्ये (अभिद्रोहम्) अपराधम् (मनुष्याः) पुरुषाः (चरन्ति) अनुतिष्ठन्ति (अचित्त्या) अ० ५।१७।१२। अज्ञानेन (च) (इत्) अपि (धर्म) सर्वधातुभ्यो मनिन्। उ० ४।१४५। इति धृ धारणे−मनिन्। धारणसामर्थ्यम्। नियमम् (युयोपिम) युप विमोहने−लिट्। विमोहितवन्तः। नाशितवन्तः (न) अस्मान् (तस्मात्) (एनसः) अ० २।१०।८। पापात् (देव) हे प्रकाशमय परमात्मन् (मा रीरिषः) रिष हिंसायाम्, ण्यन्ताद् माङि लुङि चङि रूपम्। मा हिंसीः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Whatever the offence which we men commit **Varuṇa** against divine beings, whatever law of yours wemay through ignorance violate, do not you, divine Varuṇa, punish us on account of that iniquity.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Whatever this deceit that we humans practice against the divine race, o  Varuṇa,  
+if by inattention we have erased your ordinances, do not harm us  
+because of that guilt, o god.
+</details>
+
+<details><summary>Griffith</summary>
+
+O Varuna, whatever the offence may be which we as men commit against the heavenly host,  
+     When through our want of thought we violate thy laws, punish us not, O God, for that iniquity.
+</details>
+
+<details><summary>Keith</summary>
+
+Whatever wrong we mortals here do  
+Against the host divine,
+Whatever breach of thy laws we make through lack of thought,  
+For that sin, O god, harm us not.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Whatever offense we mortals commit here against the divine people, O Varuṇa,  
+if through lack of thought we have disrupted thy laws, do not harm us for that sin, O god!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Whatever treachery against the divine folk we humans commit here, O Varuṇa,  
+whatever law of yours we have disturbed through thoughtlessness, do not harm us, O god, on account of that sin!  
+What cheatings they have done, like gamblers,
+</details>
+
+<details><summary>Geldner</summary>
+
+Was wir Menschen auch als Frevel am göttlichen Volke hier begehen, o Varuna, wenn wir unwissentlich deine Gesetze gestört haben, so sollst du um dieser Sünde willen uns nicht zu Schaden bringen, o Gott.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. Whatever, O Varuṇa, that is hateful to the people of the gods human  
+beings practise here, if without intention we have obstructed thine  
+ordinances (*dhármān*), do not, O god, harm us for that sin.
+
+##### Notes
+The verse is RV. vii. 89. 5, which, however, reads at end of **b**  
+*cárāmasi*, and at beginning of **c** *ácittī yát táva* etc. TS. (iii.  
+4. 11⁶) and MS. (iv. 12. 6) agree precisely with RV.  
+  
+The fifth *anuvāka*, 10 hymns with 30 verses, ends here; the Anukr.  
+quotation, *pan̄cama*, has to be combined with that to the next  
+*anuvāka*.  
+  
+Here ends also the thirteenth *prapāṭhaka*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Was wir auch hier, o Varuna, nach Menschen Art für Unrecht üben am Geschlecht der Himmlischen, wenn wir verletzten dein Gesetz aus Unverstand, so strafe nicht um diese Sünde uns, o Gott.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Если против божественного рода, о Варуна, какой-нибудь  
+Проступок мы, люди, здесь совершаем,  
+Или если по неразумению нарушили твои законы,  
+Не карай нас, о бог, за этот грех!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- वरुणः
+- वसिष्ठः
+- पादनिचृज्ज्गती
+- निषादः
+</details>
+
+<details><summary>आर्यमुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वरुण) हे परमात्मन् ! (दैव्ये, जने) मनुष्यसमुदाय में (यत्, किञ्च) जो कुछ (इदं) यह (अभिद्रोहं) द्वेष का भाव (मनुष्याः) हम मनुष्य लोग (चरामसि) करते हैं और (अचित्ती) अज्ञानी होकर (यत्) जो (तव) तुम्हारे (धर्म्मा) धर्म्मों को (युयोपिम) त्यागते हैं, (तस्मादेनसः) उन पापों से (देव) हे देव ! (नः) हमको (मा, रीरिषः) मत त्यागिये॥५॥
+</details>
+
+<details><summary>आर्यमुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में उन पापों से क्षमा माँगी गई है, जो अज्ञान से किये जाते हैं अथवा यों कहो कि जो प्रत्यवायरूप पाप हैं, उनके विषय में यह क्षमा की प्रार्थना है। परमात्मा ऐसे पाप को क्षमा नहीं करता, जिससे उसके न्यायरूपी नियम पर दोष आवे, किन्तु यदि कोई पुरुष परमात्मा के सम्बन्ध-विषयक अपने कर्त्तव्य को पूरा नहीं करता, उस पुरुष को अपने सम्बन्धविषयक परमात्मा क्षमा कर देता है। अन्यविषयक किये हुए पाप को क्षमा करने से परमात्मा अन्यायी ठहरता है। वैदिक धर्म्म में यह विशेषता है कि इसमें अन्य धर्म्मों के समान सब पापों की क्षमा करने से परमात्मा अन्यायकारी ठहरता है, इसी अभिप्राय से मन्त्र में ‘तव धर्म्मा’ यह कथन किया है कि परमात्मा के सम्बन्ध में सन्ध्या-वन्दनादि जो कर्म्म हैं, उनमें त्रुटि होने से भी परमात्मा क्षमा कर देता है, अन्यों से नहीं ॥ जो लोग आर्य्यधर्म्म में यह दोष लगाया करते हैं कि वैदिक धर्म्म में परमात्मा सर्वथा निर्दयी है, वह किसी विषय में भी दया नहीं करता। यह उनकी अत्यन्त भूल है और अज्ञान से किये हुए पाप में भी परमात्मा क्षमा कर देता है, इस बात को मन्त्र में स्पष्ट रीति से वर्णन किया है। कई एक टीकाकारों ने इस प्रकरण को वरुण देवता की उपासना करने में और जल में डूबते हुए पुरुष के बचाने के विषय में लगाया है और ऐसे अर्थ करने में उन्होंने अत्यन्त भूल की है। जब इस प्रकरण में ऐसी-ऐसी दर्शन की उच्च बातों का वर्णन है कि परमात्मा किन-किन पापों को क्षमा करता है और किन-किन को नहीं, तो इस में जल में डूबनेवाले पुरुष की क्या कथा ? इसलिये पूर्व मन्त्र में ‘अपां मध्ये’ के अर्थ प्राणमयकोष के हैं अथवा ‘अपां’ के अर्थ कर्मों में बद्ध जीव के हैं क्योंकि यह संगति इस ११ वें मन्त्र से है और इस वर्ग की समाप्ति तक यही प्रकरण है। जो लोग यह कहा करते हैं वि वेदों में कर्त्तव्य कर्म्मों का विधान नहीं, वेद प्राकृत बातों का वर्णन करते हैं, उनको ऐसे सूक्तों का ध्यान रखना अत्यन्त आवश्यक है ॥५॥ यह ८९वाँ सूक्त, ५वाँ अनुवाक और ११वाँ वर्ग समाप्त हुआ ॥
+</details>
+
+<details><summary>आर्यमुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वरुण) हे परमात्मन् ! (दैव्ये, जने) सतां समुदाये (यत्, किञ्च) यत् किञ्चिदपि (इदम्) एतत् (अभि, द्रोहम्) द्वेषभावं (मनुष्याः) वयं नरः (चरामसि) कुर्मः, तथा (अचित्ती) ज्ञानरहितः सन् (यत्) यत्किञ्चित् (तव) ते (धर्मा) धर्मं (युयोपिम) त्यजामि (तस्मात्, एनसः) ततोऽपराधात् (देव) हे दिव्यात्मन् ! (नः) अस्मान् (मा, रीरिषः) मा हिंसीः ॥५॥ एकोननवतितमं सूक्तं पञ्चमोऽनुवाक एकादशो वर्गश्च समाप्तः।
 </details>
 </details>
 </div>

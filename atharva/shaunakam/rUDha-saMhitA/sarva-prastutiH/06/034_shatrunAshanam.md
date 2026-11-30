@@ -45,20 +45,73 @@ To Agni for protection from enemies
 स᳓ नः पर्षद᳓ति द्वि᳓षः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/01_prAgnaye_vAchamIraya.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/01_prAgnaye_vAchamIraya.md">
 <details open><summary><h3>०१ प्राग्नये वाचमीरय ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. Send thou forth the voice for Agni, bull of people (*kṣití*): may he  
-pass us over our haters.
-
-##### Notes
+- देवता - अग्निः
+- ऋषिः - वत्स आग्नेयः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Send forth thy voice to Agni, to the manly hero of our homes, So may he bear us past our foes.
+प्रा᳓ग्न᳓ये वा᳓चम् ईरय  
+वृषभा᳓य क्षितीना᳐᳓म्  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular
+_________
+**Morph**  
+agnáye ← agní- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+īraya ← √īr- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+prá ← prá (invariable)  
+{}
+
+vā́cam ← vā́c- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+kṣitīnā́m ← kṣití- (nominal stem)  
+{case:GEN, gender:F, number:PL}
+
+vr̥ṣabhā́ya ← vr̥ṣabhá- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+áti ← áti (invariable)  
+{}
+
+dvíṣaḥ ← dvíṣ- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+parṣat ← √pr̥- (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+प्राग्नये॒ वाच॑मीरय वृष॒भाय॑ क्षिती॒नाम् ।  
+स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -67,12 +120,105 @@ Send forth thy voice to Agni, to the manly hero of our homes, So may he bear us 
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+प्र । अ॒ग्नये॑ । वाच॑म् । ई॒र॒य॒ । वृ॒ष॒भाय॑ । क्षि॒ती॒नाम् ।  
+सः । नः॒ । प॒र्ष॒त् । अति॑ । द्विषः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 प्र। अ॒ग्नये॑। वाच॑म्। ई॒र॒य॒। वृ॒ष॒भाय॑। क्षि॒ती॒नाम्। सः। नः॒। प॒र्ष॒त्। अति॑। द्विषः॑। ३४.१।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *prāgnaye* ← *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *prāgnaye* ← *agnaye* ← *agni*
+- \[noun\], dative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *vācam* ← *vāc*
+- \[noun\], accusative, singular, feminine
+- “speech; statement; voice; voice; speech; language; vāc \[word\];
+    word; literary composition; conversation; sound; Sarasvati; cry;
+    assurance; spell.”
+
+_________
+
+- *īraya* ← *īray* ← *√īr*
+- \[verb\], singular, Present imperative
+- “name; describe; propel; shoot; state; call; raise; expel; tell;
+    enumerate.”
+
+_________
+
+- *vṛṣabhāya* ← *vṛṣabha*
+- \[noun\], dative, singular, masculine
+- “bull; Vṛṣabha; Vṛṣabha; best.”
+
+_________
+
+- *kṣitīnām* ← *kṣiti*
+- \[noun\], genitive, plural, feminine
+- “floor; Earth; earth; pṛthivī; people; dwelling; battlefield; Earth;
+    estate; colony; house.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *parṣad* ← *parṣat* ← *pṛ*
+- \[verb\], singular, Aorist conj./subj.
+- “protect; promote; rescue; help.”
+
+_________
+
+- *ati*
+- \[adverb\]
+- “very; excessively; beyond; excessively.”
+
+_________
+
+- *dviṣaḥ* ← *dviṣ*
+- \[noun\], accusative, plural, masculine
+- “hostile; hating.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्नये- सर्वभूतहितक्रतवे। क्षितीनाम्- भूमिकानाम्। वृषभाय- स्वामिने। वाचम्- मन्त्रम्। ईरय-  प्रेरय। सः। नः- अस्मान्। द्विषः- द्वेषभावनातः। अति पर्षत्- पारयतु॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे स्तोतः **अग्नये** स्तुतिरूपां **वाचं** **प्र** **ईरय** उच्चारय । कथंभूताय । **क्षितीनां** मनुष्याणां यजमानानां **वृषभाय** कामानां वर्षित्रे । किं प्रयोजनमिति चेत् । **सः** अग्निः **नः** अस्मान् **द्विषः** द्वेष्टॄन् **अति** **पर्षत्** अतिपारयेत् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - चातन
@@ -98,6 +244,90 @@ Send forth thy voice to Agni, to the manly hero of our homes, So may he bear us 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   १−(अग्नये) ज्ञानस्वरूपाय परमेश्वराय (वाचम्) वाणीम्। स्तुतिम् (प्र ईरय) उच्चारय (वृषभाय) अ० ४।५।१। बलिष्ठाय (क्षितीनाम्) वसेस्तिः। उ० ४।१८०। क्षि निवासगत्योः−ति। क्षितिः। पृथिवीनाम−निघ० १।१। पृथिव्यादिलोकानां मध्ये (सः) अग्निः (नः) अस्मान् (पर्षत्) पॄ पालनपूरणयोः−लेटि अडागमः। सिब् बहुलं लेटि। पा० ३।१।३४। इति सिप्। पालयेत्। पूर्णान् कुर्य्यात् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Raise the hymn to **Agni**, the benefactor of mankind; may he bear us (safe) beyond (the reach of) thosewho hate us.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Rouse forth speech for Agni, for the bull of the settlements.  
+He will carry us across hatreds.
+</details>
+
+<details><summary>Griffith</summary>
+
+To Agni send I forth my song, to him the Bull of all the folk:  
+     So may he bear us past our foes.
+</details>
+
+<details><summary>Geldner</summary>
+
+Auf Agni heb die Rede an, auf den Bullen der Stämme; er helfe uns über die Feinde hinweg!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. Send thou forth the voice for Agni, bull of people (*kṣití*): may he  
+pass us over our haters.
+
+##### Notes
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Send forth thy voice to Agni, to the manly hero of our homes, So may he bear us past our foes.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Uns wehe Arzenei der Wind, die Heil und Lust dem Herzen sei, Er dehne unser Leben aus.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Приведи в движение речь для Агни,  
+Быка поселений!  
+Да перевезет он нас через проявления ненависти!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- वत्स आग्नेयः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में परमात्मा सब लोकलोकान्तरों प्राणियों के बाह्य भीतर स्वरूपों को जानता है, दुष्टों को दूर करता है, इत्यादि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (क्षितीनाम्) मनुष्यों के (वृषभाय) सुखवर्षक परमात्मा के लिए (वाचम्) स्तुति को (प्र-ईरय) प्रेरित कर-समर्पित कर (सः) वह (नः) हमारे (द्विषः) द्वेष करनेवालों को (अतिपर्षत्) अत्यन्त दूर कर दे ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वर मनुष्यों का सुखवर्षक-सुख देनेवाला है और हमारे शत्रुओं को हमसे दूर भगानेवाला है, उसकी स्तुति अवश्य करनी चाहिये ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते सर्वलोकलोकान्तराणां प्राणिनां च बाह्याभ्यन्तर-स्वरूपाणि परमात्मा जानाति दुष्टान् दूरीकरोतीत्येवमादयो विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (क्षितीनां वृषभाय-अग्नये) मनुष्याणाम् “क्षितयः-मनुष्यनाम” [निघ० २।३] सुखवर्षकाय परमात्मने (वाचं प्र-ईरय) स्तुतिं प्रेरय समर्पय (सः-नः-द्विषः-अतिपर्षत्) सोऽस्माकं द्वेष्टॄन्-अति पारयेत् दूरं कुर्यात् ॥१॥
 </details>
 </details>
 </div>
@@ -169,28 +399,88 @@ That Agni who with sharpened flame of fire consumes the Rakshasas, So may he bea
 </div>
 
 ## ०३ यः परस्याः
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/034_shatrunAshanam/03_yaH_parasyAH.md">
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/187/02_yaH_parasyAH.md">
 <details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
 
-यः᳓ प᳓रस्याः पराव᳓तस्तिरो᳓ ध᳓न्वातिरो᳓चते।  
-स᳓ नः पर्षद᳓ति द्वि᳓षः ॥
+यः᳓ प᳓रस्याः पराव᳓तस्  
+तिरो᳓ ध᳓न्वातिरो᳓चते  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/03_yaH_parasyAH.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/02_yaH_parasyAH.md">
 <details open><summary><h3>०३ यः परस्याः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. He who from distant distance shines over across the wastes: may he  
-etc. etc.
-
-##### Notes
-Ppp. reads, for **c**, *tiro viśvā ’dhirocate*.
+- देवता - अग्निः
+- ऋषिः - वत्स आग्नेयः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-He who from distance far remote shineth across the tracts of land, May he transport us past our foes.
+यः᳓ प᳓रस्याः पराव᳓तस्  
+तिरो᳓ ध᳓न्वातिरो᳓चते  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular;; repeated line
+_________
+**Morph**  
+párasyāḥ ← pára- (nominal stem)  
+{case:ABL, gender:F, number:SG}
+
+parāvátaḥ ← parāvát- (nominal stem)  
+{case:ABL, gender:F, number:SG}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+atirócate ← √ruc- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+dhánva ← dhánvan- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+tirás ← tirás (invariable)  
+{}
+
+áti ← áti (invariable)  
+{}
+
+dvíṣaḥ ← dvíṣ- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+parṣat ← √pr̥- (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यः पर॑स्याः परा॒वत॑स्ति॒रो धन्वा॑ति॒रोच॑ते ।  
+स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+यः परस्याः परावतस्  
+तिरो विश्वाभिरोचते ।  
+स नः पर्षद् अति द्विषः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -199,12 +489,118 @@ He who from distance far remote shineth across the tracts of land, May he transp
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यः । पर॑स्याः । प॒रा॒ऽवतः॑ । ति॒रः । धन्व॑ । अ॒ति॒ऽरोच॑ते ।  
+सः । नः॒ । प॒र्ष॒त् । अति॑ । द्विषः॑ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.187.2)
+
+- यः᳓
+- प᳓रस्याः
+- परा-व᳓तः
+- तिरः᳓
+- वि᳓श्वा (*TS*-39/282, *RV*-273/1116, *TB*-5/73, *TK*-2/123, *AV*-80/353, *SB-M*-20/248, *SB-K*-17/220, *VS-M*-32/225, *VS-K*-35/224, *KS*-4/40, *MS*-51/261)
+- अभि (तिङि चोदात्तवति पा॰ ८.१.७१, *TB*-36, *TK*-9, *AV*-3, *SB-M*-549, *SB-K*-513, *VS-K*-2, *KS*-25, *MS*-215)
+- रो᳓चते (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *Lanman*, *TS*-6, *RV*-5, *TB*-1, *AV*-1, *SB-M*-7, *SB-K*-6, *VS-M*-1, *VS-K*-1, *MS*-2)
+- सः᳓
+- नः
+- पर्षत्
+- अ᳓ति
+- द्वि᳓षः
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यः। पर॑स्याः। प॒रा॒ऽवतः॑। ति॒रः। धन्व॑। अ॒ति॒ऽरोच॑ते। सः। नः॒। प॒र्ष॒त्। अति॑। द्विषः॑। ३४.३।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *parasyāḥ* ← *para*
+- \[noun\], ablative, singular, feminine
+- “best; other; following; devoted(p); extreme; highest; otherwordly;
+    better; hostile; maximal; distant; another(a); para \[word\]; upper;
+    concluding; foreign; earlier; worse; longer; finest; excessive.”
+
+_________
+
+- *parāvatas* ← *parāvataḥ* ← *parāvat*
+- \[noun\], ablative, singular, feminine
+- “distance; distance; distance.”
+
+_________
+
+- *tiro* ← *tiras*
+- \[adverb\]
+- “tiras \[word\]; away; secretly.”
+
+_________
+
+- *dhanvātirocate* ← *dhanva* ← *dhanvan*
+- \[noun\], accusative, singular, neuter
+- “bow; desert; steppe; barren.”
+
+_________
+
+- *dhanvātirocate* ← *atirocate* ← *atiruc* ← *√ruc*
+- \[verb\], singular, Present indikative
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *parṣad* ← *parṣat* ← *pṛ*
+- \[verb\], singular, Aorist conj./subj.
+- “protect; promote; rescue; help.”
+
+_________
+
+- *ati*
+- \[adverb\]
+- “very; excessively; beyond; excessively.”
+
+_________
+
+- *dviṣaḥ* ← *dviṣ*
+- \[noun\], accusative, plural, masculine
+- “hostile; hating.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यः। परस्याः परावतः- परात्परात्। धन्व- शुष्कभावनम्। तिरः- तिरस्कृत्य। अतिरोचते- अतीव  प्रकाशते। स नः पर्षदति द्विषः॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यः** अग्निः **परस्याः** **परावतः** अतिशयिताद्दूरदेशात् **तिरः** । प्राप्तनामैतत् । प्राप्तसंबन्धं **धन्व** मरुभूमिं जलवर्जितं देशम् **अतिरोचते** अतिक्रम्य प्रज्वलति । यद्वा । धन्व अन्तरिक्षम् । धन्वन्यन्तरिक्षे तिरस्तिर्यगतिरोचते भृशं प्रकाशते । गतमन्यत् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - चातन
@@ -231,32 +627,173 @@ He who from distance far remote shineth across the tracts of land, May he transp
 
 टिप्पणी:   ३−(यः) परमेश्वरः (परस्या) दूरदिशायाः (परावतः) अ० ३।४।५। दूरगतात् स्थानात् (तिरः) तिरस्कृत्य, अन्तर्धाय (धन्व) अ० ४।४।७। अन्तरिक्षम्−निघ० १।३। (अतिरोचते) अतिशयेन दीप्यते। अन्यद् गतम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May (**Agni**), who from a great distance shines fiercely upon the desert tract that he has attained, bearus (safe) beyond (the reach of) those who hate us.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Desert tract: tiro **dhanva** = across the desert;
+
+**Tiras** =prāptam
 </details>
-</div>
 
-## ०४ यो विश्वाभि
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/034_shatrunAshanam/04_yo_vishvAbhi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Jamison Brereton</summary>
 
-यो᳓ वि᳓श्वाभि᳓ विप᳓श्यति भु᳓वना सं᳓ च प᳓श्यति।  
-स᳓ नः पर्षद᳓ति द्वि᳓षः ॥
-</details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/04_yo_vishvAbhi.md">
-<details open><summary><h3>०४ यो विश्वाभि ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
-
-##### Translation
-4. Who looks forth upon and beholds together all beings: may he etc.  
-etc.
-
-##### Notes
-Ppp. reads *nipaśyati* in **a**.
+Who from the distant distance shines across the wastelands,  
+he will carry us across hatreds.
 </details>
 
 <details><summary>Griffith</summary>
 
-He who beholds all creatures, who observes them with a careful eye, May he transport us past our foes.
+Who from the distance far away shines brilliantly across the wastes:  
+     So may he bear us past our foes.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der aus fernster Ferne über die Steppe hinweg leuchtet, der helfe uns über die Feinde hinweg!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. He who from distant distance shines over across the wastes: may he  
+etc. etc.
+
+##### Notes
+Ppp. reads, for **c**, *tiro viśvā ’dhirocate*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+He who from distance far remote shineth across the tracts of land, May he transport us past our foes.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Und du, o Wind, bist Vater uns, du bist uns Bruder, bist uns Freund, Drum schaffe langes Leben uns.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Кто из дальней дали  
+Сверкает через пустыню,  
+Да перевезет он нас через проявления ненависти!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- वत्स आग्नेयः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जो परमेश्वर (परस्याः) परदिशा से (परावतः) दूर देश से (धन्व) अन्तरिक्ष में (तिरः) विस्तीर्ण हुआ (अतिरोचते) बहुत प्रकाशित हो रहा है, (स-नः०) पूर्ववत् ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमात्मा के लिए कोई दिशा या देश दूर नहीं है, वह हृदयाकाश में अत्यन्त प्रकाशित रहता है, द्वेष करनेवाले शत्रुओं को दूर रखता है ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः परस्याः परावतः) यः परमेश्वरः परस्यादिशो दूरदेशाच्च (धन्व तिरः-अतिरोचते) अन्तरिक्षे “धन्व-अन्तरिक्षनाम” [निघ० १।३] “सुपां सुलुक्” [अष्टा० ७।१।३९] इति ङिविभक्तेर्लुक्, विस्तीर्णः सन् बहु प्रकाशते (स नः० ) पूर्ववत् ॥२॥
+</details>
+</details>
+</div>
+
+## ०४ यो विश्वाभि
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/187/04_yo_vishvAbhi.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+यो᳓ वि᳓श्वाभि᳓ विप᳓श्यति  
+भु᳓वना सं᳓ च प᳓श्यति  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/04_yo_vishvAbhi.md">
+<details open><summary><h3>०४ यो विश्वाभि ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्निः
+- ऋषिः - वत्स आग्नेयः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+यो᳓ वि᳓श्वाभि᳓ विप᳓श्यति  
+भु᳓वना सं᳓ च प᳓श्यति  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; repeated line  
+popular;; repeated line  
+popular;; repeated line
+_________
+**Morph**  
+abhí ← abhí (invariable)  
+{}
+
+vipáśyati ← √paś- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+víśvā ← víśva- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+bhúvanā ← bhúvana- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+ca ← ca (invariable)  
+{}
+
+páśyati ← √paś- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+sám ← sám (invariable)  
+{}
+
+áti ← áti (invariable)  
+{}
+
+dvíṣaḥ ← dvíṣ- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+parṣat ← √pr̥- (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यो विश्वा॒भि वि॒पश्य॑ति॒ भुव॑ना॒ सं च॒ पश्य॑ति ।  
+स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -265,12 +802,113 @@ He who beholds all creatures, who observes them with a careful eye, May he trans
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यः । विश्वा॑ । अ॒भि । वि॒ऽपश्य॑ति । भुव॑ना । सम् । च॒ । पश्य॑ति ।  
+सः । नः॒ । प॒र्ष॒त् । अति॑ । द्विषः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यः। विश्वा॑। अ॒भि। वि॒ऽपश्य॑ति। भुव॑ना। सम्। च॒। पश्य॑ति। सः। नः॒। प॒र्ष॒त्। अति॑। द्विषः॑। ३४.४।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *viśvābhi* ← *viśvā* ← *viśva*
+- \[noun\], accusative, plural, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *viśvābhi* ← *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *vipaśyati* ← *vipaś* ← *√paś*
+- \[verb\], singular, Present indikative
+- “look around.”
+
+_________
+
+- *bhuvanā* ← *bhuvana*
+- \[noun\], accusative, plural, neuter
+- “Earth; being; world; bhuvana \[word\].”
+
+_________
+
+- *saṃ* ← *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *paśyati* ← *paś*
+- \[verb\], singular, Present indikative
+- “see; view; watch; meet; observe; think of; look; examine; behold;
+    visit; understand.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *parṣad* ← *parṣat* ← *pṛ*
+- \[verb\], singular, Aorist conj./subj.
+- “protect; promote; rescue; help.”
+
+_________
+
+- *ati*
+- \[adverb\]
+- “very; excessively; beyond; excessively.”
+
+_________
+
+- *dviṣaḥ* ← *dviṣ*
+- \[noun\], accusative, plural, masculine
+- “hostile; hating.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यः। विश्वा- सर्वाणि। भुवना- भुवनानि। विपश्यते- विशेषेण पश्यति। भुवनेषु यद्यत्तत्त्वमस्ति  तत्सर्वं विभज्य पश्यतीति भावः। सं च पश्यति- सम्यक् च पश्यति। सर्वाणि क्रमेण संयोज्यापि  पश्यतीति भावः। स नः पर्षदति द्विषः॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यः** अग्निः सूर्यरूपेण **विश्वा** विश्वानि सर्वाणि भूतजातानि **अभि** अभिमुखं **विपश्यति** विशेषेण तेजसा प्रेक्षते । प्रकाशयतीत्यर्थः । **भुवना** भुवनानि भूतजातानि **सं** **पश्यति** **च** सम्यग्जानाति च । अन्यत्सिद्धम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - चातन
@@ -297,39 +935,158 @@ He who beholds all creatures, who observes them with a careful eye, May he trans
 
 टिप्पणी:   ४−(यः) परमेश्वरः (विश्वा) सर्वाणि (अभि) सर्वतः (विपश्यति) पृथक् पृथगवलोकयति (भुवना) भुवनानि (च) (सम् पश्यति) संगतानि निरीक्षते ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The **Agni** that glances at all the **lokas**, should protect us from the ill-will of enemies.”
 </details>
-</div>
 
-## ०५ यो अस्य
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/034_shatrunAshanam/05_yo_asya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Jamison Brereton</summary>
 
-यो᳓ अस्य᳓ पारे᳓ र᳓जसः शुक्रो᳓ अग्नि᳓र᳓जायत।  
-स᳓ नः पर्षद᳓ति द्वि᳓षः ॥
-</details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/05_yo_asya.md">
-<details open><summary><h3>०५ यो अस्य ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
-
-##### Translation
-5. Who, the bright Agni, was born on the further shore of this firmament  
-(*rájas*): may he etc. etc.
-
-##### Notes
-Nearly all our mss. (all save O.D.K.), and the great majority of SPP's,  
-read *ajāyata*, without accent, at end of **b**; both editions give  
-*áj-*. RV. has *asya*, unaccented, in **a**. The verse is also found in  
-TS. (iv. 2. 52), TB. (iii. 7. 8¹), and MS. (ii. 7. 12\*), all beginning  
-**a** with *yát* and **c** with *tát*, and having, instead of *śukró  
-agnír*, *śukráṁ jyótir* (but MS. *maháś citráṁ jyótir*); all accent  
-*ájāyata*, and TB.MS. accent *asyá* with our text. \*⌊Also at iii. 2. 4,  
-with the same reading, save *pariṣad*.⌋
+Who looks at all creatures separately and sees them whole,  
+he will carry us across hatreds.
 </details>
 
 <details><summary>Griffith</summary>
 
-That brilliant Agni who was born beyond this region of the air, May he transport us past our foes!
+Who looks on all existing things and comprehends them with his view:  
+     So may he bear us past our foes.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der nach allen Geschöpfen ausschaut und sie überschaut, der helfe uns über die Feinde hinweg!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+4. Who looks forth upon and beholds together all beings: may he etc.  
+etc.
+
+##### Notes
+Ppp. reads *nipaśyati* in **a**.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+He who beholds all creatures, who observes them with a careful eye, May he transport us past our foes.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Кто смотрит на все существа поотдельности  
+И смотрит (на них) вместе взятых,  
+Да переведет он нас через проявления ненависти!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- वत्स आग्नेयः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जो परमेश्वर (विश्वा) सब (भुवना) लोकलोकान्तरोंप्राणियों को (अभिविपश्यति) सम्मुखबाह्यदेखता है जानता है (च) और (सं पश्यति) अन्दर स्वरूप को देखता है (स नः०) पूर्ववत् ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वर सब लोकलोकान्तरों प्राणियों को बाहिर भीतर से जानता है, दुष्टों को दूर करता है, स्तुति करने योग्य है ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः-विश्वा भुवना) यः परमेश्वरः सर्वाणि लोकलोकान्तराणि भूतानि च (अभिविपश्यति) सम्मुखं बाह्यं पश्यति-जानाति (च) तथा (सम्पश्यति) अन्तस्तः पश्यति जानाति (स नः०) पूर्ववत् ॥४॥
+</details>
+</details>
+</div>
+
+## ०५ यो अस्य
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/187/05_yo_asya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+यो᳓ अस्य᳓ पारे᳓ र᳓जसः  
+शुक्रो᳓ अग्नि᳓र् अ᳓जायत  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/05_yo_asya.md">
+<details open><summary><h3>०५ यो अस्य ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्निः
+- ऋषिः - वत्स आग्नेयः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+यो᳓ अस्य᳓ पारे᳓ र᳓जसः  
+शुक्रो᳓ अग्नि᳓र् अ᳓जायत  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular;; repeated line
+_________
+**Morph**  
+asyá ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+pāré ← pārá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+rájasaḥ ← rájas- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ájāyata ← √janⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:MED}
+
+śukráḥ ← śukrá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+áti ← áti (invariable)  
+{}
+
+dvíṣaḥ ← dvíṣ- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+parṣat ← √pr̥- (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यो अ॒स्य पा॒रे रज॑सः शु॒क्रो अ॒ग्निरजा॑यत ।  
+स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -338,12 +1095,110 @@ That brilliant Agni who was born beyond this region of the air, May he transport
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यः । अ॒स्य । पा॒रे । रज॑सः । शु॒क्रः । अ॒ग्निः । अजा॑यत ।  
+सः । नः॒ । प॒र्ष॒त् । अति॑ । द्विषः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यः। अ॒स्य। पा॒रे। रज॑सः। शु॒क्रः। अ॒ग्निः। अजा॑यत। सः। नः॒। प॒र्ष॒त्। अति॑। द्विषः॑। ३४.५।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *pāre* ← *pāra*
+- \[noun\], locative, singular, masculine
+- “shore; pāra \[word\]; end; excellence.”
+
+_________
+
+- *rajasaḥ* ← *rajas*
+- \[noun\], genitive, singular, neuter
+- “powder; menorrhea; dust; Rajas; atmosphere; rajas; pollen; passion;
+    rajas \[word\]; sindūra; rust; tin; impurity; dark; sky.”
+
+_________
+
+- *śukro* ← *śukraḥ* ← *śukra*
+- \[noun\], nominative, singular, masculine
+- “bright; clear; white; light; pure.”
+
+_________
+
+- *agnir* ← *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *ajāyata* ← *jan*
+- \[verb\], singular, Imperfect
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *parṣad* ← *parṣat* ← *pṛ*
+- \[verb\], singular, Aorist conj./subj.
+- “protect; promote; rescue; help.”
+
+_________
+
+- *ati*
+- \[adverb\]
+- “very; excessively; beyond; excessively.”
+
+_________
+
+- *dviṣaḥ* ← *dviṣ*
+- \[noun\], accusative, plural, masculine
+- “hostile; hating.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यः। अस्य- एतस्य। रजसः- अन्तरिक्षस्य प्राणमयकोशस्य। पारे। विज्ञानमयकोशे। शुक्रः-  ज्योतिष्मान्। अग्निः- क्रतुः। अजायत- प्रादुर्भूतः। स नः पर्षदति द्विषः॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अस्य** **रजसः** लोकस्यान्तरिक्षस्य **पारे** उपरिदेशे **शुक्रः** शुभ्रवर्णः **यः** **अग्निः** विद्युदात्मना सूर्यात्मना वा **अजायत** प्रादुर्भवति **सः** **नः** अस्मान् **द्विषः** द्वेष्टॄन् **अति** **पर्षत्** अतिपारयतु ॥ ॥ ४५ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - चातन
@@ -369,6 +1224,82 @@ That brilliant Agni who was born beyond this region of the air, May he transport
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ५−(यः) परमेश्वरः (अस्य) प्रत्यक्षस्य (पारे) अन्ते (रजसः) अन्तरिक्षलोकस्य−निघ० १।७। (शुक्रः) शुद्धस्वभावः (अजायत) प्रादुरभवत्। अन्यत्पूर्ववत् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The **Agni** that appears in the celestial sphere above us in the form of illumined light, should protect usfrom all kinds of sorrows and troubles.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Who on the far shore of this airy realm was born as flaming Agni, he will carry us across hatreds.
+</details>
+
+<details><summary>Griffith</summary>
+
+Resplendent Agni, who was born in farthest region of the air:  
+     So may he bear us past our foes.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der am anderen Ende dieses Luftraumes als der helle Agni geboren wird, der helfe uns über die Feinde hinweg!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. Who, the bright Agni, was born on the further shore of this firmament  
+(*rájas*): may he etc. etc.
+
+##### Notes
+Nearly all our mss. (all save O.D.K.), and the great majority of SPP's,  
+read *ajāyata*, without accent, at end of **b**; both editions give  
+*áj-*. RV. has *asya*, unaccented, in **a**. The verse is also found in  
+TS. (iv. 2. 52), TB. (iii. 7. 8¹), and MS. (ii. 7. 12\*), all beginning  
+**a** with *yát* and **c** with *tát*, and having, instead of *śukró  
+agnír*, *śukráṁ jyótir* (but MS. *maháś citráṁ jyótir*); all accent  
+*ájāyata*, and TB.MS. accent *asyá* with our text. \*⌊Also at iii. 2. 4,  
+with the same reading, save *pariṣad*.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+That brilliant Agni who was born beyond this region of the air, May he transport us past our foes!
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Кто родился по ту сторону  
+Этого пространства, светлый Агни,  
+Да переведет он нас через проявления ненависти!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- वत्स आग्नेयः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जो परमेश्वर (अस्य) इस (रजसः) अन्तरिक्ष के (पारे) ऊपर स्वामी रूप से (शुक्रः) शुभ्र (अग्निः) अग्रणायक (अजायत) प्रसिद्ध है (स नः०) पूर्ववत् ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वर इस महान् आकाश के भी ऊपर स्वामी रूप से प्रकाशमान अग्रणायक है, दुष्टों को दूर करता है, वह स्तुति करने योग्य है ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः-अस्य रजसः पारे) यः परमेश्वरोऽस्यान्तरिक्षस्योपरि स्वामिरूपेण (शुक्रः-अग्निः-अजायत) शुभ्रोऽग्रणायकः प्रसिद्धो भवति (स नः० ) पूर्ववत् ॥५॥
 </details>
 </details>
 </div>

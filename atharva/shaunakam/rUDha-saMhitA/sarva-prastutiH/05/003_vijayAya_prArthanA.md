@@ -41,35 +41,96 @@ A prayer to Agni, Indra, and other deities for victory and prosperity
 म᳓ह्यं नमन्तां प्रदि᳓शश्च᳓तस्रस्त्व᳓या᳓ध्यक्षेण पृ᳓तना जयेम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/01_mamAgne_varcho.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/01_mamAgne_varcho.md">
 <details open><summary><h3>०१ ममाग्ने वर्चो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. Be splendor mine, O Agni, in rival invocations (*vihavá*); may we,  
-kindling thee, adorn ourselves; let the four directions bow to me; with  
-thee as overseer may we conquer the fighters.
-
-##### Notes
-The other texts (with MS. i. 4. 1) have no variants in this verse. Ppp.  
-appears to read *prathema* for *puṣema* in **b**.
+- देवता - विश्वेदेवाः
+- ऋषिः - विहव्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Let strength be mine while I invoke thee, Agni! enkindling thee may we support our bodies. May the four regions bend and bow before me: with thee for guardian may we win the combat.
+म᳓माग्ने व᳓र्चो विहवे᳓षु अस्तु  
+वयं᳓ त्वे᳓न्धानास् तनु᳓वम् पुषेम  
+म᳓ह्यं नमन्ताम् प्रदि᳓शश् च᳓तस्रस्  
+त्व᳓या᳓ध्यक्षेण पृ᳓तना जयेम
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Mine, O Agni, be the splendor in rival invocations; kindling you, may we nourish the body!  
-To me let the four quarters bow; with you as overseer may we conquer armies!
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+astu ← √as- 1 (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+máma ← ahám (pronoun)  
+{case:GEN, number:SG}
+
+várcaḥ ← várcas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+vihavéṣu ← vihavá- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+índhānāḥ ← √idh- 1 (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:MED}
+
+puṣema ← √puṣ- (root)  
+{number:PL, person:1, mood:OPT, tense:AOR, voice:ACT}
+
+tanvàm ← tanū́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, number:PL}
+
+cátasraḥ ← catúr- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+máhyam ← ahám (pronoun)  
+{case:DAT, number:SG}
+
+namantām ← √nam- 1 (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:MED}
+
+pradíśaḥ ← pradíś- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ádhyakṣeṇa ← ádhyakṣa- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+jayema ← √ji- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
+
+pŕ̥tanāḥ ← pŕ̥tanā- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+tváyā ← tvám (pronoun)  
+{case:INS, number:SG}
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-Mine, O Agni, be brilliance in conflicting invocations; kindling you, may we nourish ourselves!  
-May the four quarters bow down to me; with you as overseer, may we conquer the armies!
+ममा॑ग्ने॒ वर्चो॑ विह॒वेष्व॑स्तु व॒यं त्वेन्धा॑नास्त॒न्वं॑ पुषेम ।  
+मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्र॒स्त्वयाध्य॑क्षेण॒ पृत॑ना जयेम ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -84,14 +145,20 @@ May the four quarters bow down to me; with you as overseer, may we conquer the a
 म᳓ह्यं नमन्तां प्रदि᳓शश् च᳓तस्रस् त्व᳓या᳓ध्यक्षेण पृतना जयेम
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+मम॑ । अ॒ग्ने॒ । वर्चः॑ । वि॒ऽह॒वेषु॑ । अ॒स्तु॒ । व॒यम् । त्वा॒ । इन्धा॑नाः । त॒न्व॑म् । पु॒षे॒म॒ ।  
+मह्य॑म् । न॒म॒न्ता॒म् । प्र॒ऽदिशः॑ । चत॑स्रः । त्वया॑ । अधि॑ऽअक्षेण । पृत॑नाः । ज॒ये॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 मम॑। अ॒ग्ने॒। वर्चः॑। वि॒ऽह॒वेषु॑। अ॒स्तु॒। व॒यम्। त्वा॒। इन्धा॑नः। त॒न्व᳡म्। पु॒षे॒म॒। मह्य॑म्। न॒म॒न्ता॒म्। प्र॒ऽदिशः॑। चत॑स्रः। त्वया॑। अधि॑ऽअक्षेण। पृत॑नाः। ज॒ये॒म॒। ३.१।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/18 व्यत्यस्त-स्वराः)</summary>
 
-(Non-differing pada-s from the almost identical AV-5.3.1)
+(Non-differing pada-s from the almost identical RV-10.128.1)
 
 - म᳓म
 - अग्ने
@@ -100,7 +167,7 @@ May the four quarters bow down to me; with you as overseer, may we conquer the a
 - अस्तु
 - वय᳓म्
 - त्वा
-- इ᳓न्धानाः (*TS*-5/9, *RV*-2/8, *TB*-0/1, *AV*-2/3, *SB-M*-3/4, *SB-K*-3/4, *VS-M*-2/3, *VS-K*-2/4, *KS*-2)
+- इ᳓न्धानाः
 - तन्व᳙म्
 - पुषेम
 - म᳓ह्यम्
@@ -113,7 +180,139 @@ May the four quarters bow down to me; with you as overseer, may we conquer the a
 - जयेम
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *mamāgne* ← *mama* ← *mad*
+- \[noun\], genitive, singular
+- “I; mine.”
+
+_________
+
+- *mamāgne* ← *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *varco* ← *varcaḥ* ← *varcas*
+- \[noun\], nominative, singular, neuter
+- “shininess; vigor; fecal matter; glare; magnificence; energy;
+    prestige; energy; glory; luster; light; varcas \[word\]; glory; body
+    waste; droppings; color.”
+
+_________
+
+- *vihaveṣv* ← *vihaveṣu* ← *vihava*
+- \[noun\], locative, plural, masculine
+- “invocation.”
+
+_________
+
+- *astu* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *vayaṃ* ← *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *tvendhānās* ← *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *tvendhānās* ← *indhānāḥ* ← *indh*
+- \[verb noun\], nominative, plural
+- “kindle; ignite; set ablaze.”
+
+_________
+
+- *tanvam* ← *tanū*
+- \[noun\], accusative, singular
+- “body; self; own(a); person; form.”
+
+_________
+
+- *puṣema* ← *puṣ*
+- \[verb\], plural, Aorist optative
+- “boom; grow; promote; foster.”
+
+_________
+
+- *mahyaṃ* ← *mahyam* ← *mad*
+- \[noun\], dative, singular
+- “I; mine.”
+
+_________
+
+- *namantām* ← *nam*
+- \[verb\], plural, Present imperative
+- “bow; bend; condescend; worship; bend; lower.”
+
+_________
+
+- *pradiśaś* ← *pradiśaḥ* ← *pradiś*
+- \[noun\], nominative, plural, feminine
+- “quarter; direction; command; region; indication.”
+
+_________
+
+- *catasras* ← *catasraḥ* ← *catur*
+- \[noun\], nominative, plural, feminine
+- “four; catur \[word\].”
+
+_________
+
+- *tvayādhyakṣeṇa* ← *tvayā* ← *tvad*
+- \[noun\], instrumental, singular
+- “you.”
+
+_________
+
+- *tvayādhyakṣeṇa* ← *adhyakṣeṇa* ← *adhyakṣa*
+- \[noun\], instrumental, singular, masculine
+- “overseer; adhyakṣa \[word\]; mayor; head.”
+
+_________
+
+- *pṛtanā* ← *pṛtanāḥ* ← *pṛtanā*
+- \[noun\], accusative, plural, feminine
+- “army; battle; pṛtanā \[word\]; pṛtanā.”
+
+_________
+
+- *jayema* ← *ji*
+- \[verb\], plural, Present optative
+- “overcome; cure; win; conquer; control; win; succeed; remove; beat;
+    govern; surpass; suppress.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने- पावक सर्वभूतहितरत्युद्भूतसङ्कल्प। विवहेषु- विविधहवनेषु। मम- मे। वर्चः- तेजः। अस्तु-  भवतु। वयम्। त्वा- भवन्तम्। इन्धानाः- दीपयन्तः। तन्वम्- भवद्रूपम्। पुषेम- पोषणं कुर्मः।  प्रदिशः चतस्रः- प्राच्याद्याः। मह्यम्- मे। नमन्ताम्- अनुकूला भवन्तु। त्वया। अध्यक्षेण- नेत्रा।  पृतनाः- शत्रुसेनाः। जयेम॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** । विविधमाहूयन्ते येषु शूरा इति विहवाः संग्रामाः । यद्वा । विविधं यागार्थं देवा आहूयन्त एष्विति विहवा यज्ञाः ॥ ‘ ह्वः संप्रसारणं व न्यभ्युपविषु ' (पा. सू. ३. ३. ७२) इत्यधिकरणेऽप संप्रसारणं च । थाथादिनीत्तरपदान्तोदात्तत्वम् । संग्रामेषु यज्ञेषु वा **वर्चः** दीप्तिः त्वदनुग्रहात् **मम** **अस्तु** अवतु । **वयं** च **त्वा** त्वाम् **इन्धानाः** समिद्भिर्दीपयन्तः **तन्वं** तब शरीरं **पुषेम** हविर्भिर्वर्धयेम ॥ इन्धेः शानचि श्नसोरल्लोप उदात्तनिवृत्तिस्वरेण शानच आद्युदात्तत्वे प्राप्ते  विभाषा वेण्विन्धानयोः  (पा. सू. ६, ६, २१५) इत्याद्युदात्तत्वम् ॥ तन्वं पुषेम ॥ पुषेर्लिङि लिङ्याशिष्यङ् ॥ अपि च **मह्यं** मदर्थम् ।  ‘ ङयि च ' ( पा. सू. ६, ६, २१२ ) इत्यमद्   आद्युदात्तत्वम् ॥ **चतस्रः** **प्रदिशः** प्रकृष्टा दिशः । तद्वासिनो जना इत्यर्थः । **नमन्तां** स्वत एव प्रह्वीभवन्तु । नमतेः कर्मकर्तरि लोटि न दुहस्नुनमाम् ' इति यक्प्रतिषेधः ॥ **त्वया** अस्माभिर्हविर्भिः प्रवर्धितेन **अध्यक्षेण** ईश्वरेण सता **पृतनाः** शत्रुसेनाः **जयेम** अभिभवेम ॥
+_________________
+हेऽग्ने विहवेषु यज्ञेषु यद्वर्चः फलं तन्ममास्तु।  
+वयमृत्विग्यजमानास्त्वामग्निमिन्धानाः प्रज्वलयन्तस्तनुवं त्वदीयं शरीरं पुषेम पुष्टं कुर्मः।  
+मह्यं यजमानाय प्राच्याद्याश्चतस्त्रः प्रदिशो नमन्तां वश्या भवन्तु, तत्रत्या जना मदधीना भवन्तु।  
+अध्यक्षेण स्वामिना त्वया सहिता वयं पृतना विरोधि सेना जयेम।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - बृहद्दिवोऽथर्वा
@@ -139,6 +338,107 @@ May the four quarters bow down to me; with you as overseer, may we conquer the a
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   १−(मम) (अग्ने) हे सर्वव्यापक परमात्मन् (वर्चः) प्रकाशः (विहवेषु) ह्वः सम्प्रसारणं च न्यभ्युपविषु। पा० ३।३।७२। इति वि+ह्वेञ् आह्वाने−अप्। शूराणामाह्वानस्थानेषु संग्रामेषु (अस्तु) (वयम्) (त्वा) त्वाम् (इन्धानाः) इन्धेः−शानच्। दीपयन्तः (तन्वम्) स्वशरीरम् (पुषेम) पोषयेम (मह्यम्) मदर्थम् (नमन्ताम्) प्रह्वीभवन्तु (प्रदिशः) प्रकृष्टा दिशाः। तद्वासिनो जना इत्यर्थः (चतस्रः) (त्वया) (अध्यक्षेण) अधि+अक्षू व्याप्तौ−अच्। ईश्वरेण (पृतनाः) संग्रामान्−निघ०−२।१७। (जयेम) अभिभवेम ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May glory **Agni**, be mine in battle, may we, kindling you, cherish your person n, may the (inhabitants ofthe) four quarters bow down before me, may we with you for our leader overcome (hostile) armies.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Mine be the luster at the competing invocations, o Agni. Might we thrive  in our body as we kindle you in your body.  
+To me let the four quarters bow. With you as our overseer might we win  battles.
+</details>
+
+<details><summary>Griffith</summary>
+
+LET me win glory, Agni, in our battles: enkindling thee, may we support our bodies.  
+     May the four regions bend and bow before me: with thee for guardian may we win in combat.
+</details>
+
+<details><summary>Keith</summary>
+
+May radiance be mine, O Agni, in rival invocations, May we, kindling thee, make ourselves to prosper; To me let the four quarters bow;  
+With thee as overseer may we conquer the fighters.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mein soll in den Wettanrufungen der Götter der Glanz sein, o Agni; wir wollen dich anzünden und deinen Leib pflegen. Vor mir sollen sich die vier Weltgegenden neigen. Mit dir als Aufseher wollen wir die Kämpfe gewinnen!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. Be splendor mine, O Agni, in rival invocations (*vihavá*); may we,  
+kindling thee, adorn ourselves; let the four directions bow to me; with  
+thee as overseer may we conquer the fighters.
+
+##### Notes
+The other texts (with MS. i. 4. 1) have no variants in this verse. Ppp.  
+appears to read *prathema* for *puṣema* in **b**.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Mine, O Agni, be the splendor in rival invocations; kindling you, may we nourish the body!  
+To me let the four quarters bow; with you as overseer may we conquer armies!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Mine, O Agni, be brilliance in conflicting invocations; kindling you, may we nourish ourselves!  
+May the four quarters bow down to me; with you as overseer, may we conquer the armies!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Glück werde mir, wenn ich dich, Agni, rufe, Heil sei den Leibern, wenn wir dich entzünden; Die vier Welträume mögen mir sich beugen, durch deinen Schutz lass uns in Schlachten siegen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+У меня, о Агни, пусть будет блеск во время призывов-состязаний!  
+Мы пусть взращиваем (твое) тело, зажигая тебя!  
+Мне пусть поклоняться четыре стороны света!  
+С тобою как с надзирателем пусть мы выиграем сражения!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- विहव्यः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में सेनाध्यक्ष शत्रुओं का नाशक राष्ट्र में भ्रमण करके शत्रुओं को प्राप्त कर दण्ड दे, विद्वान् जन राजा को प्रोत्साहित करें, सूर्यादि धारकों का धारक परमात्मा उपास्य है, आदि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) हे अग्रणी सेनानायक ! या ब्रह्मा ! (विहवेषु) विविध आह्वान-स्थान संग्रामों में या यज्ञों में (मम) मेरे में (वर्चः) तेज (अस्तु) हो (वयम्) हम (त्वा) तुझे (इन्धानाः) दीप्त करते हुए या प्रबल शब्दों से प्रोत्साहित करते हुए (तन्वम्) अपने आत्मा को (पुषेम) पुष्ट करें (प्रदिशः-चतस्रः) प्रमुख चार दिशाएँ-वहाँ स्थित मनुष्य-प्रजाजन या सामन्यजन (मह्यम्) मेरे लिए (नमन्ताम्) अपने आत्मा को समर्पित करें (त्वया-अध्यक्षेण) तुझ सेनाध्यक्ष के द्वारा या विद्याध्यक्ष के द्वारा (पृतनाः)संग्रामों को या मनुष्यों को (जयेम) जीतें या अभिभूत करें-स्वाधीन करें ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा का सेनाध्यक्ष तेजस्वी चारों दिशाओं में रहनेवाले शत्रु पर विजय पानेवाला हो एवं उसका पुरोहित महान् विद्वान् अपने शब्दों से प्रोत्साहित करनेवाला होना चाहिये ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते सेनाध्यक्षः शत्रूणां नाशकः राष्ट्रे भ्रमणं कृत्वा दुष्टान् प्राप्य दण्डयेत्, विद्वांसो राजानं प्रोत्साहयेयुः, परमात्मा सर्वसूर्यादीनां धारकाणामपि धारकस्तस्योपासना कर्त्तव्येत्येवमादयो विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) हे अग्रणी ! सेनानायक ! ब्रह्मन् ! वा (विहवेषु) विविधह्वानस्थानेषु सङ्ग्रामेषु यज्ञेषु वा (मम वर्चः-अस्तु) मयि ‘सप्तम्यर्थे षष्ठी’ वर्चस्तेजो भवतु (वयं त्वा-इन्धानाः-तन्वं पुषेम) वयं त्वां दीपयन्तो बलवच्छब्दैः प्रोत्साहयन्तः स्वात्मानं पुष्येम “आत्मा वै तनूः” [श० ६।७।२।६] (प्रदिशः-चतस्रः) प्रमुखदिशश्चतस्रस्तत्रस्थाः-मनुष्याः प्रजाजना यद्वा सामान्यजनाः (मह्यं नमन्ताम्) मह्यं स्वात्मानं समर्पयन्तु (त्वया-अध्यक्षेण) त्वया सेनाध्यक्षेण यद्वा विद्याध्यक्षेण (पृतनाः-जयेम) सङ्ग्रामान् “पृतनाः सङ्ग्रामनाम” [निघ० २।१७] जयेम यद्वा मनुष्यान् “पृतनाः मनुष्यनाम” [निघ० २।३] अभिभवेम ॥१॥
 </details>
 </details>
 </div>
@@ -371,32 +671,102 @@ For me let them present all mine oblations, and let my mind's intention be accom
 दैवा᳓ हो᳓तारः सनिषन्न एत᳓द᳓रिष्टाः स्याम तन्वा᳙ सुवी᳓राः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/05_mayi_devA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/03_mayi_devA.md">
 <details open><summary><h3>०५ मयि देवा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-5. On me let the gods bestow (*ā-yaj*) property; with me be blessing  
-(*āśís*), with me divine invocation; may the divine invokers (*hótar*)  
-win that for us; may we be unharmed with our self (*tanū́*), rich in  
-heroes.
-
-##### Notes
-RV. has for **c** *dāivyā́ hótāro vanuṣanta pū́rve;* and TS. the same,  
-except *hótārā* and *vaniṣanta*. One or two of our mss. (Bp.H.) read  
-*saniṣam* in **c**. Ppp. begins **a** with *mahyam*, and has *mama* for  
-*mayi* both times in **b**.
+- देवता - विश्वेदेवाः
+- ऋषिः - विहव्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-May the Gods grant me riches, may the blessing and invocation of the Gods assist me. This boon shall the celestial Hotars win us: may we, unwound- ed, have brave heroes round us.
+म᳓यि देवा᳓ द्र᳓विणम् आ᳓ यजन्ताम्  
+म᳓य्य् आशी᳓र् अस्तु म᳓यि देव᳓हूतिः  
+दइ᳓व्या हो᳓तारो वनुषन्त पू᳓र्वे  
+अ᳓रिष्टाः स्याम तनु᳓वा सुवी᳓राः
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-In me may the gods sacrifice for wealth; mine be the benediction, mine the invocation of the gods!  
-May the divine Hotṛs win this for us; uninjured in body, may we be blessed with good heroes!
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+dráviṇam ← dráviṇa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+máyi ← ahám (pronoun)  
+{case:LOC, number:SG}
+
+yajantām ← √yaj- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:MED}
+
+āśī́ḥ ← āśís- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+astu ← √as- 1 (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+deváhūtiḥ ← deváhūti- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+máyi ← ahám (pronoun)  
+{case:LOC, number:SG}
+
+máyi ← ahám (pronoun)  
+{case:LOC, number:SG}
+
+daívyāḥ ← daívya- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+hótāraḥ ← hótar- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+pū́rve ← pū́rva- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+vanuṣanta ← √vanuṣ(y)- (root)  
+{number:PL, person:3, mood:SBJV, tense:AOR, voice:MED}
+
+áriṣṭāḥ ← áriṣṭa- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+suvī́rāḥ ← suvī́ra- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+syāma ← √as- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
+
+tanvā̀ ← tanū́- (nominal stem)  
+{case:INS, gender:F, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+मयि॑ दे॒वा द्रवि॑ण॒मा य॑जन्तां॒ मय्या॒शीर॑स्तु॒ मयि॑ दे॒वहू॑तिः ।  
+दैव्या॒ होता॑रो वनुषन्त॒ पूर्वेऽरि॑ष्टाः स्याम त॒न्वा॑ सु॒वीराः॑ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+मयि॑ दे॒वा द्रवि॑ण॒मा य॑जन्ता॒म्मय्या॒शीर॑स्तु॒ मयि॑ दे॒वहू॑तिः ।   
+दैव्या॒ होता॑रा वनिषन्त [29]  पूर्वेऽरि॑ष्टास्स्याम त॒नुवा॑ सु॒वीराः॑ ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -419,7 +789,18 @@ May the divine Hotṛs win this for us; uninjured in body, may we be blessed wit
 अरिष्टाः स्याम तन्वा सुवीराः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+मयि॑ । दे॒वाः । द्रवि॑णम् । आ । य॒ज॒न्ता॒म् । मयि॑ । आ॒ऽशीः । अ॒स्तु॒ । मयि॑ । दे॒वऽहू॑तिः ।  
+दैव्याः॑ । होता॑रः । व॒नु॒ष॒न्त॒ । पूर्वे॑ । अरि॑ष्टाः । स्या॒म । त॒न्वा॑ । सु॒ऽवीराः॑ ॥
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+मयि॑ । दे॒वाः । द्रवि॑णम् । एति॑ । य॒ज॒न्ता॒म् । मयि॑ । आ॒शीरित्या॑-शीः । अ॒स्तु॒ । मयि॑ । दे॒वहू॑ति॒रिति॑ दे॒व-हू॒तिः॒ ॥ दैव्या॑ । होता॑रा । व॒नि॒ष॒न्त॒ । पूर्वे॑ । अरि॑ष्टाः । स्या॒म॒ । त॒नुवा॑ । सु॒वीरा॒ इति॑ सु-वीराः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 मयि॑। दे॒वाः। द्रवि॑णम्। आ। य॒ज॒न्ता॒म्। मयि॑। आ॒ऽशीः। अ॒स्तु॒। मयि॑। दे॒वऽहू॑तिः। दै॒वाः। होता॑रः। स॒नि॒ष॒न्। नः॒। ए॒तत्। अरि॑ष्टाः। स्या॒म॒। त॒न्वा᳡। सु॒ऽवीराः॑। ३.५।
 </details>
@@ -474,7 +855,154 @@ May the divine Hotṛs win this for us; uninjured in body, may we be blessed wit
 - सु-वी᳓राः
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *mayi* ← *mad*
+- \[noun\], locative, singular
+- “I; mine.”
+
+_________
+
+- *devā* ← *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *draviṇam* ← *draviṇa*
+- \[noun\], accusative, singular, neuter
+- “wealth; property; money; jewel.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *yajantām* ← *yaj*
+- \[verb\], plural, Present imperative
+- “sacrifice; worship; worship.”
+
+_________
+
+- *mayy* ← *mayi* ← *mad*
+- \[noun\], locative, singular
+- “I; mine.”
+
+_________
+
+- *āśīr* ← *āśīḥ* ← *āśī*
+- \[noun\], nominative, singular, feminine
+
+_________
+
+- *astu* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *mayi* ← *mad*
+- \[noun\], locative, singular
+- “I; mine.”
+
+_________
+
+- *devahūtiḥ* ← *deva*
+- \[noun\], masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *devahūtiḥ* ← *hūtiḥ* ← *hūti*
+- \[noun\], nominative, singular, feminine
+- “invocation.”
+
+_________
+
+- *daivyā* ← *daivyāḥ* ← *daivya*
+- \[noun\], nominative, plural, masculine
+- “divine; divine; celestial.”
+
+_________
+
+- *hotāro* ← *hotāraḥ* ← *hotṛ*
+- \[noun\], nominative, plural, masculine
+- “Hotṛ.”
+
+_________
+
+- *vanuṣanta* ← *\_* ← *√\_*
+- \[?\]
+- “\_”
+
+_________
+
+- *pūrve* ← *pūrva*
+- \[noun\], nominative, plural, masculine
+- “aforesaid(a); antecedent; previous(a); first; eastern; former(a);
+    pūrva \[word\]; age-old; anterior; bygone; fore(a); predictive;
+    firstborn; easterly; instrumental.”
+
+_________
+
+- *'riṣṭāḥ* ← *ariṣṭāḥ* ← *ariṣṭa*
+- \[noun\], nominative, plural, masculine
+- “safe; unharmed.”
+
+_________
+
+- *syāma* ← *as*
+- \[verb\], plural, Present optative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *tanvā* ← *tanū*
+- \[noun\], instrumental, singular, feminine
+- “body; self; own(a); person; form.”
+
+_________
+
+- *suvīrāḥ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suvīrāḥ* ← *vīrāḥ* ← *vīra*
+- \[noun\], nominative, plural, masculine
+- “hero; man; Vīra; vīra; vīra \[word\]; Vīra.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+मयि। देवाः- देवताः। द्रविणम्- सम्पदम्। आ यजन्ताम्- आभिमुख्येन यच्छन्तु। मयि।  आशीः। अस्तु- भवतु। मयि। देवहूतिः- देवाह्वानं भवतु। पूर्वे- सनातनकालतः। दैव्याः-  दिव्याः। होतारः- उपासकाः। वनुषन्त- सम्भजन्ताम्। अरिष्टाः- अहिंसिताः। तन्वा- रूपेण।  सुवीराः- शोभनवीर्यसम्पन्नाः। स्याम- भवेम॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**देवाः** सर्वे **द्रविणं** धनं **मयि** स्तोतरि **आ** **यजन्तां** गमयन्तु । मह्यं ददत्वित्यर्थः । तथा **आशीः** आशंसनीयं यज्ञफलं च **मयि** एव **अस्तु** । देवानां हूतिराह्वानमस्मिन्निति **देवहूतिः** यज्ञः । स च **मयि** अस्तु । अपि च देवानामिमे **दैव्याः** । देवाद्यञञौ ' इति यञ्  । तादृशाः **होतारः** साधुहोमनिष्पादका मदीया ऋत्विजः **पूर्वे** अन्यदीयेभ्य ऋत्विग्भ्यः प्रथमभाविनः सन्तः **वनुषन्त** देवान् संभजन्ताम् ॥ बनतेश्छान्दसे लङि  ‘ व्यत्ययो बहुलम् ' इति त्रयो विकरणा उप्रत्ययः सिष्शपौ च । अडभावश्छान्दमः । वयं च **तन्वा** शरीरेण **अरिष्टाः** अहिंसिताः **सुवीरा:** सुपुत्राश्च **स्याम** भवेम ॥  ‘ वीरवीर्यौ च ' इत्युत्तर पदाद्युदात्तत्वम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+एते देवा मयि यजमाने द्रविणं धनमायजन्तां सर्वतः संपादयन्तु।  
+आशीराशास्यमानं फलं मय्यस्तु यजमाने सिद्धं भवतु।  
+तथा देवहूतिर्देवानामाह्वानं च मयि भवतु।  
+दैव्या **होतारा** देवसंबन्धिन ऋत्विजः पूर्वे त्वनादिसिद्धा वनिषन्तास्मद्यज्ञं संभजन्तु।  
+वयं च तनुवा शरीरेणारिष्टा हिंसा रहिताः सुवीराः शोभनपुत्रयुक्ताः स्याम भवाम।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - द्रविणोदाः
 - बृहद्दिवोऽथर्वा
@@ -507,6 +1035,94 @@ May the divine Hotṛs win this for us; uninjured in body, may we be blessed wit
 - **[608_1]** Vgl. RV 10, 128, 3 म᳓य्या॰ म᳓यि; desgl. AV 5, 3, 5, TS 4, 7, 14, 1. (Cf. RV 10, 128, 3 म᳓य्या॰ म᳓यि; likewise AV 5, 3, 5, TS 4, 7, 14, 1.)
 
 - **[608_2]** Ch वन्निषन्न एत॰ ; vgl. AV 5, 3, 5 सनिषन्न एत॰; RV 10, 128, 3 वनुषन्त पू᳓र्वे ; TS 4, 7, 14, 1, 2 वनिषन्त पू᳓र्वे (Ch वन्निषन्न एत॰; cf. AV 5, 3, 5 सनिषन्न एत॰; RV 10, 128, 3 वनुषन्त पू᳓र्वे; TS 4, 7, 14, 1, 2 वनिषन्त पू᳓र्वे)
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the gods bestow wealth upon me, may (their) blessing be upon me, may the sacrifice in which thegods are invoked be (beneficial) to me, may my invokers of the gods be the first to propitiate them; may we beunharmed in body and blessed with **male** offspring.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+To me let the gods bring material wealth through sacrifice. In me be the  prayer; in me the invocation to the gods.  
+The ancient divine Hotars acted with zeal. Might we be free from harm  in our body and possessed of good heroes.
+</details>
+
+<details><summary>Griffith</summary>
+
+May the Gods grant me riches; may the blessing and invocation of the Gods assist me.  
+     Foremost in fight be the divine Invokers: may we, unwounded, have brave heroes round us.
+</details>
+
+<details><summary>Keith</summary>
+
+May the gods bestow wealth upon me through sacrifice; May blessing be mine, and mine divine invocation; The divine sacrificers of old shall win for us [1];  
+Unharmed may we be in ourselves, rich in heroes.
+</details>
+
+<details><summary>Geldner</summary>
+
+Für mich sollen sich die Götter um Reichtum bitten lassen, bei mir soll das Gebet, bei mir die Götteranrufung in Erfüllung gehen. Die ersten göttlichen Opferpriester sollen Partei nehmen; wir wollen am Leib unversehrt die Meister sein.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. On me let the gods bestow (*ā-yaj*) property; with me be blessing  
+(*āśís*), with me divine invocation; may the divine invokers (*hótar*)  
+win that for us; may we be unharmed with our self (*tanū́*), rich in  
+heroes.
+
+##### Notes
+RV. has for **c** *dāivyā́ hótāro vanuṣanta pū́rve;* and TS. the same,  
+except *hótārā* and *vaniṣanta*. One or two of our mss. (Bp.H.) read  
+*saniṣam* in **c**. Ppp. begins **a** with *mahyam*, and has *mama* for  
+*mayi* both times in **b**.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+In me may the gods sacrifice for wealth; mine be the benediction, mine the invocation of the gods!  
+May the divine Hotṛs win this for us; uninjured in body, may we be blessed with good heroes!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die Götter mögen Reichthum mir gewähren, bei mir sei Bitte und der Götter Anruf; Mir seien hold die alten Götterpriester, wir seien reich an Helden, ungefährdet.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Мне пусть боги дадут богатство за жертву!  
+У меня пусть будет молитва (удачной), у меня – призыв богов!  
+Пусть первые божественные хотары добьются (этого для меня)!  
+Пусть будем мы невредимы телами, с прекрасными сыновьями!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- विहव्यः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवाः) यज्ञ में आये हुए विद्वान् जन (मयि) मेरे-निमित्त (द्रविणम्) ज्ञानधन को (आ यजन्ताम्) भलीभाँति प्राप्त करावें (मयि) मेरे निमित्त (आशीः)कामपूर्ति (अस्तु) हो (मयि) मेरे निमित्त (देवहूतिः) देवों का सत्कार फल हो (पूर्वे दैव्याः-होतारः) श्रेष्ठ, परमात्मदेवसम्बन्धी उपदेश देनेवाले अध्यात्मयज्ञ के साधक (वनुषन्त) मुझे सम्भागी बनावें-स्वीकार करें (तन्वा-अरिष्टाः) यज्ञसेवन द्वारा शरीर से दुःखतापरहित (सुवीराः) सुष्ठु प्राणवाले (स्याम) होवें ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  यज्ञ में आये विद्वान् के द्वारा ज्ञान धन को प्राप्त करना चाहिये और अपनी कामनाओं की पूर्ति के साधन जानना चाहिये, परमात्मसम्बन्धी उपदेश के अपने को भागी बनावें तथा शरीर से स्वस्थ अच्छे प्राणवाले यज्ञ के सेवन से होना चाहिये ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवाः-मयि द्रविणम्-आ यजन्ताम्) विद्वांसो यज्ञे समागताः-मयि ‘निमित्तसप्तमी’ मन्निमित्तं ज्ञानधनम्-“द्रविणम्-विद्यादिकम्” [यजु० ८।६० दयानन्दः] आसङ्गमयन्तु समन्तात् प्रापयन्तु (मयि-आशीः-अस्तु) मन्निमित्तं कामपूर्तिर्भवतु, (मयि देवहूतिः) मन्निमित्तं देवानां सत्कारफलं भवतु (पूर्वे दैव्याः-होतारः-वनुषन्त) देवं परमात्मानं ये खलूपदिशन्ति ते पूर्वे श्रेष्ठाः दैव्या होतारोऽध्यात्मयज्ञसाधकाः मां सम्भजन्तु-स्वीकुर्वन्तु ‘वनधातोर्विकरणत्रयमत्र उ सिप्-शप्’ (तन्वा-अरिष्टाः-सुवीराः स्याम) यज्ञसेवनेन खलु वयं शरीरेण दुःखतापरहिता सुष्ठु प्राणवन्तश्च भवेम “प्राणा वै दशवीराः” [श० १२।८।१।२२] ॥३॥
 </details>
 </details>
 </div>
@@ -674,27 +1290,119 @@ Do ye three Goddesses give ample shelter and all success to us ourselves and chi
 स᳓ नः प्रजा᳓यै हर्यश्व मृडे᳓न्द्र मा᳓ नो रीरिषो मा᳓ प᳓रा दाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/08_uruvyachA_no.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/08_uruvyachA_no.md">
 <details open><summary><h3>०८ उरुव्यचा नो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-8. Let the bull (*mahiṣá*) of wide expanse grant us protection, having  
-much food (*-kṣú*), \[he\] the much-invoked in this invocation; do thou  
-be gracious unto our progeny, O thou of the bay horses; O Indra, harm us  
-not, do not abandon us.
-
-##### Notes
-RV. and TS. read *yaṁsad* at end of **a**, and *mṛḍaya* at end of **c**  
-(also our O.); at end of **b**, RV. and Ppp. have *-kṣúḥ*, while TS.  
-agrees with our text. In **d** the *pada*-text has *ririṣaḥ*, by Prāt.  
-iv. 86. The Anukr. takes no notice of the two redundant syllables in  
-**a**.
+- देवता - विश्वेदेवाः
+- ऋषिः - विहव्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Foodful and much-invoked, at this our calling may the far- reaching Bull grant us wide shelter. Lord of bay coursers, Indra, bless our children: harm us not, give us not as prey to others.
+उरुव्य᳓चा नो महिषः᳓ श᳓र्म यंसद्  
+अस्मि᳓न् ह᳓वे पुरुहूतः᳓ पुरुक्षुः᳓  
+स᳓ नः प्रजा᳓यै हरिअश्व मॄळय+  
+इ᳓न्द्र मा᳓ नो रीरिषो मा᳓ प᳓रा दाः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; 12 = 5+7, ending LHX  
+popular  
+popular  
+popular
+_________
+**Morph**  
+mahiṣáḥ ← mahiṣá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+śárma ← śárman- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+uruvyácā ← uruvyáñc- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+yaṁsat ← √yam- (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+asmín ← ayám (pronoun)  
+{case:LOC, gender:M, number:SG}
+
+háve ← háva- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+puruhūtáḥ ← puruhūtá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+purukṣúḥ ← purukṣú- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+haryaśva ← háryaśva- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+mr̥ḷaya ← √mr̥ḍ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+prajā́yai ← prajā́- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+dāḥ ← √dā- 1 (root)  
+{number:SG, person:2, mood:INJ, tense:AOR, voice:ACT}
+
+índra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+mā́ ← mā́ (invariable)  
+{}
+
+mā́ ← mā́ (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+párā ← párā (invariable)  
+{}
+
+rīriṣaḥ ← √riṣ- (root)  
+{number:SG, person:2, mood:INJ, tense:AOR, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उ॒रु॒व्यचा॑ नो महि॒षः शर्म॑ यंसद॒स्मिन्हवे॑ पुरुहू॒तः पु॑रु॒क्षुः ।  
+स नः॑ प्र॒जायै॑ हर्यश्व मृळ॒येन्द्र॒ मा नो॑ रीरिषो॒ मा परा॑ दाः ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+उरुव्यचा नो महिषश्शर्म यँसदस्मिन्हवे पुरुहूतः पुरुक्षुः।  
+स नः प्रजायै हर्यश्व मृडेन्द्र मा नो रीरधो मा परा दाः
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+उरुव्यचा नो महिषः शर्म यच्छाद्  
+अस्मिन् वाजे पुरुहूतः पुरुक्षुः ।  
+स नः प्रजायै हर्यश्व मृड-  
+-इन्द्र मा नो रीरिषो मा परा दाः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -703,12 +1411,244 @@ Foodful and much-invoked, at this our calling may the far- reaching Bull grant u
 स नः॑ प्र॒जायै॑ हर्यश्व मृ॒डेन्द्र॒ मा नो॑ रीरिषो॒ मा परा॑ दाः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+उ॒रु॒ऽव्यचाः॑ । नः॒ । म॒हि॒षः । शर्म॑ । यं॒स॒त् । अ॒स्मिन् । हवे॑ । पु॒रु॒ऽहू॒तः । पु॒रु॒ऽक्षुः ।  
+सः । नः॒ । प्र॒ऽजायै॑ । ह॒रि॒ऽअ॒श्व॒ । मृ॒ळ॒य॒ । इन्द्र॑ । मा । नः॒ । रि॒रि॒षः॒ । मा । परा॑ । दाः॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.128.8)
+
+- उरु-व्य᳓चा (*TS*-1, *RV*-1/5, *TB*-1, *AV*-2/3)
+- नः
+- महिषः᳓
+- श᳓र्म
+- यंसत्
+- अस्मि᳓न्
+- ह᳓वे
+- पुरु-हूतः᳓
+- पुरु-क्षुः᳓
+- सः᳓
+- नः
+- प्र-जा᳓यै
+- ह᳓र्यश्व (*MW*)
+- मृड᳓ (*MS*-2, *TS*-2, *RV*-11, *AV*-1, *VS-M*-1, *VS-K*-1)
+- इ᳓न्द्र
+- मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
+- नः
+- रीरधः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-4)
+- मा (अनुदात्तम्, पा॰ ८.१.१८, *MS*-192, *TS*-202, *RV*-110, *TB*-80, *TK*-13, *AV*-302, *SB-M*-252, *SB-K*-264, *VS-M*-69, *VS-K*-60)
+- परा᳓ (*TS*-2, *TB*-1, *SB-M*-60, *SB-K*-74, *MS*-13)
+- दाः
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.128.8)
+
+- उरु-व्य᳓चा (*TS*-1, *RV*-1/5, *AV*-2/3)
+- नः
+- महिषः᳓
+- श᳓र्म
+- य᳓च्छात् (*VS-K*-0/1)
+- अस्मि᳓न्
+- वा᳓जे (*TS*-1/92, *RV*-14/350, *TB*-0/26, *TK*-0/1, *AV*-5/49, *SB-M*-2/73, *SB-K*-0/71, *VS-M*-2/71, *VS-K*-4/73, *KS*-1/24, *MS*-1/101)
+- पुरु-हूतः᳓
+- पुरु-क्षुः᳓
+- सः᳓
+- नः
+- प्र-जा᳓यै
+- ह᳓र्यश्व (*MW*)
+- मृड (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-4, *RV*-8, *TB*-3, *AV*-13, *VS-M*-1, *VS-K*-1, *MS*-3)
+- इन्द्र (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-19/21, *RV*-226/237, *TB*-12/14, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30, *KS*-4, *MS*-18/21)
+- मा᳓
+- नः
+- रीरिषः᳓ (*SB-M*-1, *SB-K*-1)
+- मा᳓
+- प᳓रा
+- दाः
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 उ॒रु॒ऽव्यचाः॑। नः॒। म॒हि॒षः। शर्म॑। य॒च्छ॒तु॒। अ॒स्मिन्। हवे॑। पु॒रु॒ऽहू॒तः पु॒रु॒ऽक्षु। सः। नः॒। प्र॒ऽजायै॑। ह॒रि॒ऽअ॒श्व॒। मृ॒ड॒। इन्द्र॑। मा। नः॒। रि॒रि॒षः॒। मा। परा॑। दाः॒। ३.८।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *uruvyacā* ← *uru*
+- \[noun\]
+- “wide; broad; great; uru \[word\]; much(a); excellent.”
+
+_________
+
+- *uruvyacā* ← *vyacāḥ* ← *vyacas*
+- \[noun\], nominative, singular, masculine
+- “area; capacity.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *mahiṣaḥ* ← *mahiṣa*
+- \[noun\], nominative, singular, masculine
+- “Old World buffalo; Mahiṣa; Mahiṣa.”
+
+_________
+
+- *śarma* ← *śarman*
+- \[noun\], accusative, singular, neuter
+- “protection; protective covering; refuge; joy.”
+
+_________
+
+- *yaṃsad* ← *yaṃsat* ← *yam*
+- \[verb\], singular, Aorist conj./subj.
+- “concentrate; grant; restrain; cause; control; offer; cover; raise.”
+
+_________
+
+- *asmin* ← *idam*
+- \[noun\], locative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *have* ← *hava*
+- \[noun\], locative, singular, masculine
+- “invocation.”
+
+_________
+
+- *puruhūtaḥ* ← *puru*
+- \[noun\]
+- “many; much(a); very.”
+
+_________
+
+- *puruhūtaḥ* ← *hūtaḥ* ← *hvā*
+- \[verb noun\], nominative, singular
+- “raise; call on; call; summon.”
+
+_________
+
+- *purukṣuḥ* ← *puru*
+- \[noun\]
+- “many; much(a); very.”
+
+_________
+
+- *purukṣuḥ* ← *kṣuḥ* ← *kṣu*
+- \[noun\], nominative, singular, masculine
+- “food.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *prajāyai* ← *prajā*
+- \[noun\], dative, singular, feminine
+- “people; offspring; being; national; man; prajā \[word\]; creature;
+    child; descendants; population; race; animal.”
+
+_________
+
+- *haryaśva*
+- \[noun\], vocative, singular, masculine
+- “Indra; Haryaśva.”
+
+_________
+
+- *mṛḍayendra* ← *mṛḍaya* ← *mṛḍay* ← *√mṛḍ*
+- \[verb\], singular, Present imperative
+- “pardon.”
+
+_________
+
+- *mṛḍayendra* ← *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *rīriṣo* ← *rīriṣaḥ* ← *riṣ*
+- \[verb\], singular, Aorist inj. (proh.)
+- “suffer; harm.”
+
+_________
+
+- *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *parā*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *dāḥ* ← *dā*
+- \[verb\], singular, Aorist conj./subj.
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+उरुव्यचाः- विस्तीर्णव्याप्तः। महिषः- महान्। पुरुक्षुः- बहुभिः साहाय्याय शब्दितः। पुरुहूतः-  बहुभिराहूत इन्द्रः। अस्मिन्- एतस्मिन्। हवे- आह्वाने। नः- अस्मभ्यम्। शर्म- मङ्गळम्। यंसत्-  यच्छतु। हर्यश्व- आकर्षकप्राणयुक्त। इन्द्र- ईशनाधिदैवत। सः- तादृशस्त्वम्। नः- अस्माकम्।  प्रजायै- सन्तत्यै। मृळय- आनन्दय। नः- अस्मान्। मा रीरिषः- मा हिंसीः। मा परा दाः- मा  त्यज॥८॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**उरुव्यचाः** विस्तीर्णव्यापनः **महिषः** महान् पूज्यो वा **पुरुहूतः** बहुभिर्यजमानैराहूतः **पुरुक्षुः** बहुनिवासः ॥ क्षियतेः ‘मितद्र्वादिभ्य उपसंख्यानम् ' (पा. सू. ३. २. १८०. १ ) इति डुप्रत्ययः ॥ यद्वा । पुरुभिर्बहुभिः शब्द्यमानः स्तूयमानः ॥ पूर्ववत् डुप्रत्ययः । औणादिके कर्मणि क्विपि वा  ‘ अनित्यमागमशासनम् ' इति तुगभावः ॥ ईदृशः इन्द्रः **अस्मिन्** **हवे** यज्ञे । हूयन्ते अस्मिन् हवींषीति हवो यज्ञः । जुहोतेरधिकरणेऽप् ॥ यद्वा । अस्मिन् हवे त्वद्विषये आह्वाने ॥  ‘ भावेऽनुपसर्गस्य ' इति ह्वयतेरप् संप्रसारणं च ॥ **नः** अस्मभ्यं **शर्म** सुखं **यंसत्** यच्छतु ददात्वित्यर्थः॥ यमेर्लेट्यडागमः ।  ‘ सिब्बहुलम् ' इति सिप् ॥ हे **हर्यश्व** हरी अश्वौ यस्य तादृश हे **इन्द्र** **सः** त्वं **नः** अस्माकं **प्रजायै** । द्वितीयार्थे चतुर्थी। प्रजां पुत्रपौत्रादिकां **मृळय** सुखय । **नः** अस्मान्  **मा** **रीरिषः** मा हिंसीः । **मा** च **परा** **दाः** । परादानं परित्यागः । मा परित्याक्षीरित्यर्थः ॥
+
+________________
+   पुरुभिर्बहुभिर्यजमानेर्हूत आहूतः पुरुहूत इन्द्रः।   हुयतेऽ–स्मिन्निति ह वो यज्ञस्तस्मिन्यज्ञे स इन्द्रो नोऽस्मार्क शमं सुखं यं सद्यच्छतु।   कीदृश इन्द्रः, उरव्यचा अत्यन्तं व्याप्तो बहुदेशाधिपतिरित्यर्थः।   महिषो महाञ्शोर्यादिगुणसंपन्नः।   पुरुक्षु पुरुषु बहुमन्त्रेषु क्षूयते शब्द्यते प्रतिपाद्यत् इति पुरुक्षुः पुरुक्षुरेव पुरुक्षु।   हरिनामानावश्वौ यस्यासौ हर्यश्वः।   तादृश हे इन्द्र प्रजायै पुत्रा दिप्रजासिद्ध्यर्थं स त्वं नोऽस्मान्मृडय सुखय, नोऽस्मान्मा रीरिपो मा हिंसीर्मा परादा मा च तिरस्कुरु।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[608_11]** Vgl. RV 10, 128, 8; AV 5, 3, 8; TS 4, 7, 14, 3. 4. (Cf. RV 10, 128, 8; AV 5, 3, 8; TS 4, 7, 14, 3. 4)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - सोमः
 - बृहद्दिवोऽथर्वा
@@ -734,6 +1674,95 @@ Foodful and much-invoked, at this our calling may the far- reaching Bull grant u
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ८−(उरुव्यचाः) अञ्चु गतौ−असुन्। विस्तीर्णव्यापनः (नः) अस्मभ्यम् (महिषः) अ० २।३५।४। पूजनीयः। महान् (शर्म) गृहम्−निघ० ३।४। (यच्छतु) ददातु (अस्मिन्) (हवे) आह्वाने (पुरुहूतः) बहुप्रकारेणाहूतः (पुरुक्षु) आङ्परयोः खनिशॄभ्यां डिच्च। उ० १।३३। इति टुक्षु शब्दे, यद्वा क्षि निवासगत्योः−कु, स च डित्। क्षु=अन्नम्−निघ० २।७। बह्वन्नयुक्तम् (सः) सः त्वम् (नः) अस्माकम् (प्रजायै) प्रजाहिताय (हर्यश्व) हृपिषिरुहि० उ० ४।११९। इति हृञ् हरणे−इन्। हरणं प्रापणं स्वीकारः स्तेयं नाशनं च। अशूप्रुषिलटि०। उ० १।१५१। इति अशू व्याप्तौ−क्वन्। हरी इन्द्रस्य निघ० २।१५। [उपयोजनानि साहचर्यज्ञानस्य−निरु० २।२८] हे हरिभ्यामाकर्षणविकर्षणाभ्यां व्यापनशील (मृड) सुखी भव (इन्द्र) परमेश्वर (नः) अस्मान् (मा रीरिषः) रिष हिंसायां लुङि छान्दसं रूपम्। मा हिंसीः (मा परा दाः) डुदाञ् दाने−लुङ्। परादानं परित्यागः। मा परित्याक्षीः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the omnipresent (**Indra**), the mighty one, who is invoked by many, and lauded by many, bestow ablessing on this our sacrifice; be gracious to our offspring, Indra, lord of bay horses; harm us not, desert us not.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The buffalo of broad expanse will offer shelter to us at this invocation— he who is invoked by many, who provides many cattle.  
+Show mercy to our offspring, o you of the fallow bays. Do not harm us  nor hand us over.
+</details>
+
+<details><summary>Griffith</summary>
+
+Foodful, and much-invoked, at this our calling may the great Bull vouchsafe us wide protection.  
+     Lord of Bay Coursers, Indra, blew our children: harm us not, give us riot as prey to others.
+</details>
+
+<details><summary>Keith</summary>
+
+May the bull, wide extending, afford us protection rich in food, He much invoked in this invocation;  
+O thou of the bay steeds, be gracious unto our progeny; Harm us not [3], abandon not us.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the wide-extending buffalo grant us protection in this invocation, he who is invoked by many, rich in cattle!  
+Show mercy to our offspring, O lord of bay steeds; O Indra, do not surrender us, do not hand us over!
+</details>
+
+<details><summary>Geldner</summary>
+
+Der umfängliche Büffel soll uns Zuflucht gewähren bei diesem Anruf, der Vielgerufene, Viehreiche. Sei unseren Kindern gnädig, o Falbenherr; schädige uns nicht, Indra, gib uns nicht preis!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+8. Let the bull (*mahiṣá*) of wide expanse grant us protection, having  
+much food (*-kṣú*), \[he\] the much-invoked in this invocation; do thou  
+be gracious unto our progeny, O thou of the bay horses; O Indra, harm us  
+not, do not abandon us.
+
+##### Notes
+RV. and TS. read *yaṁsad* at end of **a**, and *mṛḍaya* at end of **c**  
+(also our O.); at end of **b**, RV. and Ppp. have *-kṣúḥ*, while TS.  
+agrees with our text. In **d** the *pada*-text has *ririṣaḥ*, by Prāt.  
+iv. 86. The Anukr. takes no notice of the two redundant syllables in  
+**a**.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Der umfangsreiche Stier verleihe Schutz uns, bei diesem Ruf der vielgerufne Nährer, Sei unsern Kindern hold, o Füchselenker, verletz uns nicht, o Indra, noch gib preis uns.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Огромный буйвол пусть дарует нам защиту  
+При этом призыве (богов), (он), многопризываемый, богатый скотом!  
+Будь милостив к нашему потомству, о хозяин буланых коней!  
+О Индра, не причини нам вреда, не выдай нас!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- विहव्यः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उरुव्यचाः)बहुत व्याप्त (महिषः) महान्-अनन्त (पुरुहूतः) बहुत आमन्त्रण करने योग्य (पुरुक्षुः)बहुत अन्न देनेवाला परमात्मा (अस्मिन् हवे) इस यज्ञ में (नः) हमें (शर्म यंसत्) सुख देवे (सः) वह (हर्यश्व) हरणशील व्यापन स्वभाववाले (इन्द्र) परमात्मन् ! (नः) हमें (प्रजायै)प्रजा प्राप्ति के लिए (मृळय)सुखी कर (नः) हमें (मा-रीरिषः) मत पीड़ित कर (मा परादाः) न हमें त्याग ॥८॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमात्मा बहुव्यापी अनन्त अनेक प्रकार से आमन्त्रण करने योग्य बहुत अन्नभोग देनेवाला है, वह सन्तानप्राप्ति के द्वारा सुखी करता है, वह न हमें पीड़ा देता है, न त्यागता है, उस ऐसे परमात्मा की स्तुति करनी चाहिए ॥८॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उरुव्यचाः) बहुव्याप्तः (महिषः) महान्-अनन्तः (पुरुहूतः) बहुह्वातव्यः (पुरुक्षुः) बह्वन्नप्रदः परमात्मा (अस्मिन् हवे नः शर्म यंसत्) अत्र यज्ञेऽस्मभ्यं सुखं यच्छतु ददातु (सः) स खलु (हर्यश्व-इन्द्र) हरणशील व्यापनस्वभाववन् “हर्यश्व हरणशीला व्यापनस्वभावा यस्य तत्सम्बुद्धौ” [ऋ० ३।३२।५ दयानन्दः] ऐश्वर्यवन् परमात्मन् ! (नः प्रजायै मृडय) अस्मान् प्रजायै-प्रजाप्राप्तये सुखय (नः-मा रीरिषः) अस्मान् न पीडय (मा परादाः) नास्मान् त्यज ॥८॥
 </details>
 </details>
 </div>

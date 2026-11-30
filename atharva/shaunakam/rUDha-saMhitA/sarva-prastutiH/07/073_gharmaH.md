@@ -659,26 +659,108 @@ Come hither, quickly come, thou milker of the kine; into the caldron pour milk o
 श्रे᳓ष्ठं सवं᳓ सविता᳓ साविषन्नोऽभी᳙द्धो घर्म᳓स्त᳓दु षु᳓ प्र᳓ वोचत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/07_upa_hvaye.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/26_upa_hvaye.md">
 <details open><summary><h3>०७ उप ह्वये ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-7. I call upon that easy-milking milch-cow; a skilful-handed milker also  
-shall milk her; may the impeller (*savitár*) impel us the best impulse;  
-the hot drink is kindled upon—that may he kindly proclaim.
-
-##### Notes
-This and the following verse are also two successive verses in RV. (i.  
-164. 26, 27; they are repeated below as ix. 10. 4, 5, where the whole  
-RV. hymn is given). RV. has at the end the better reading *vocam*. The  
-comm. declares the verse to be used in the calling up of the cow that  
-furnishes the *gharma* drink, that she may be milked.
+- देवता - विश्वेदेवाः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-I invocate this milch-cow good for milking, so that the milker, deft of hand, may milk her. May Savitar give goodliest stimulation. The caldron hath been warmed. Let him proclaim it.
+उ᳓प ह्वये सुदु᳓घां धेनु᳓म् एतां᳓  
+सुह᳓स्तो गोधु᳓ग् उत᳓ दोहद् एनाम्  
+श्रे᳓ष्ठं सवं᳓ सविता᳓ साविषन् नो  
+अभी᳓द्धो घर्म᳓स् त᳓द् उ षु᳓ प्र᳓ वोचम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+dhenúm ← dhenú- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+etā́m ← eṣá (pronoun)  
+{case:ACC, gender:F, number:SG}
+
+hvaye ← √hvā- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+sudúghām ← sudúgha- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+úpa ← úpa (invariable)  
+{}
+
+dohat ← √duh- (root)  
+{number:SG, person:3, mood:SBJV, tense:PRS, voice:ACT}
+
+enām ← ena- (pronoun)  
+{case:ACC, gender:F, number:SG}
+
+godhúk ← godúh- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+suhástaḥ ← suhásta- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+utá ← utá (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+savám ← savá- 1 (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sāviṣat ← √sū- 1 (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+savitā́ ← savitár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+śréṣṭham ← śréṣṭha- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+abhī̀ddhaḥ ← √idh- 1 (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+gharmáḥ ← gharmá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+sú ← sú (invariable)  
+{}
+
+tát ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+u ← u (invariable)  
+{}
+
+vocam ← √vac- (root)  
+{number:SG, person:1, mood:INJ, tense:AOR, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उप॑ ह्वये सु॒दुघां॑ धे॒नुमे॒तां सु॒हस्तो॑ गो॒धुगु॒त दो॑हदेनाम् ।  
+श्रेष्ठं॑ स॒वं स॑वि॒ता सा॑विषन्नो॒ऽभी॑द्धो घ॒र्मस्तदु॒ षु प्र वो॑चम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -695,50 +777,202 @@ I invocate this milch-cow good for milking, so that the milker, deft of hand, ma
 नो ऽभीद्धो घर्मस् तद् उ षु प्र वोचम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+उप॑ । ह्व॒ये॒ । सु॒ऽदुघा॑म् । धे॒नुम् । ए॒ताम् । सु॒ऽहस्तः॑ । गो॒ऽधुक् । उ॒त । दो॒ह॒त् । ए॒ना॒म् ।  
+श्रेष्ठ॑म् । स॒वम् । स॒वि॒ता । सा॒वि॒ष॒त् । नः॒ । अ॒भिऽइ॑द्धः । घ॒र्मः । तत् । ऊं॒ इति॑ । सु । प्र । वो॒च॒म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 उप॑। ह्व॒ये॒। सु॒ऽदुघा॑म्। धे॒नुम्। ए॒ताम्। सु॒ऽहस्तः॑। गो॒ऽधुक्। उ॒त। दो॒ह॒त्। ए॒ना॒म्। श्रेष्ठ॑म्। स॒वम्। स॒वि॒ता। सा॒वि॒ष॒त्। नः॒। अ॒भिऽइ॑ध्दः। घ॒र्मः। तत्। ऊं॒ इति॑। सु। प्र। वो॒च॒त्। ७७.७।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+<details><summary>Hellwig Grammar</summary>
 
-(Non-differing pada-s from the almost identical AV-7.73.7)
+-   *upa*
+- \[adverb\]
+- “towards; on; next.”
 
-- उ᳓प
-- ह्वये
-- सु-दु᳓घाम्
-- धेनु᳓म्
-- एता᳓म्
-- सु-ह᳓स्तः
-- गो-धु᳓क्
-- उत᳓
-- दोहत्
-- एनाम्
-- श्रे᳓ष्ठम्
-- सव᳓म्
-- सविता᳓
-- साविषत्
-- नः
-- अभी᳓द्धः (*RV*-0/1, *MS*-1)
-- घर्मः᳓
-- त᳓त्
-- उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
-- सु᳓
-- प्र᳓
-- वो᳓चम् (*RV*-0/3)
+_________
+
+- *hvaye* ← *hvā*
+- \[verb\], singular, Present indikative
+- “raise; call on; call; summon.”
+
+_________
+
+- *sudughāṃ* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sudughāṃ* ← *dughām* ← *dugha*
+- \[noun\], accusative, singular, feminine
+- “yielding.”
+
+_________
+
+- *dhenum* ← *dhenu*
+- \[noun\], accusative, singular, feminine
+- “cow; dhenu \[word\]; milk.”
+
+_________
+
+- *etāṃ* ← *etām* ← *etad*
+- \[noun\], accusative, singular, feminine
+- “this; he,she,it (pers. pron.); etad \[word\].”
+
+_________
+
+- *suhasto* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suhasto* ← *hastaḥ* ← *hasta*
+- \[noun\], nominative, singular, masculine
+- “hand; hand; proboscis; hasta \[word\]; autograph.”
+
+_________
+
+- *godhug* ← *go*
+- \[noun\], masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *godhug* ← *duh*
+- \[noun\], nominative, singular, masculine
+- “duh.”
+
+_________
+
+- *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *dohad* ← *dohat* ← *duh*
+- \[verb\], singular, Present conjunctive (subjunctive)
+- “milk.”
+
+_________
+
+- *enām* ← *enad*
+- \[noun\], accusative, singular, feminine
+- “this; he,she,it (pers. pron.).”
+
+_________
+
+- *śreṣṭhaṃ* ← *śreṣṭham* ← *śreṣṭha*
+- \[noun\], accusative, singular, masculine
+- “best; better; chief(a); beautiful.”
+
+_________
+
+- *savaṃ* ← *savam* ← *sava*
+- \[noun\], accusative, singular, masculine
+- “yajña; command; impulse; direction; momentum.”
+
+_________
+
+- *savitā* ← *savitṛ*
+- \[noun\], nominative, singular, masculine
+- “Savitar; sun; Surya; Savitṛ.”
+
+_________
+
+- *sāviṣan* ← *sāviṣat* ← *sū*
+- \[verb\], singular, Aorist conj./subj.
+- “give birth; urge; bestow; cause.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *'bhīddho* ← *abhīddhaḥ* ← *abhīndh* ← *√indh*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *gharmas* ← *gharmaḥ* ← *gharma*
+- \[noun\], nominative, singular, masculine
+- “sunlight; heat; summer; Gharma; Gharma; boiler; perspiration;
+    caldron.”
+
+_________
+
+- *tad* ← *tat* ← *tad*
+- \[noun\], accusative, singular, neuter
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *u*
+- \[adverb\]
+- “ukāra; besides; now; indeed; u.”
+
+_________
+
+- *ṣu* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *vocam* ← *vac*
+- \[verb\], singular, Aorist inj. (proh.)
+- “say; describe; name; tell; address; enumerate; call; state; teach;
+    explain; say; declare; speak; define; declare; order; address;
+    recommend; answer; deem; recite; approve; proclaim; indicate;
+    determine; mention; designate.”
+
+_________
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>रङ्गनाथः</summary>
+
+सुदुघाम्- शोभनदोग्ध्रीम्। एताम्- एनाम्। धेनुम्- गाम्। उप ह्वये- आह्वयामि। सुहस्तः-  शोभनहस्तः अविहिंसन् दोहनकुशल इति भावः। गोधुक्- गोदोहकः। एनाम्- एतां धेनुम्। दोहत्-  दोग्धि। उपासकः पृथिवीं दोग्धीति भावः। नः- अस्मदर्थम्। सविता- सूर्यः। श्रेष्ठम्- उत्तमम्।  सवम्- निष्पादितरसम्। साविषत्- अनुजानातु। घर्मः- अग्निः। अभीद्धः- आभिमुख्येनेद्धः। तत्-  अग्नीन्धनविषये। सु- सुष्ठु। प्र- प्रकर्षेण। वोचम्- वदामि॥२६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अहं होता उप **ह्वये** उपेत्याह्वयामि । किम् । **एतां** **धेनुम्** आगच्छन्तीं क्षीरेण प्रीणयित्रीं गां प्रवर्ग्यार्थम् । पुनः कीदृशीम् । **सुदुघां** सुष्ठु दोग्ध्रीम् । **उत** अपि च **एनाम्** उक्तलक्षणां गां **सुहस्तः** शोभनहस्तो दोहनकुशलः **गोधुक्** गोदोग्धा अध्वर्युः **दोहत्** दोग्धि यस्मादेवं तस्मादुप ह्वये इत्यर्थः । तदर्थं **सविता** सर्वस्यानुज्ञाता परमेश्वरः **नः** अस्मदीयं **श्रेष्ठं** प्रशस्यं **सवं** सोमयागं क्षीरं वा **साविषत्** अनुजानातु । कथमेवम् । तच्छब्दश्रुतेर्यच्छब्दध्याहारः । यद्यस्मात् **घर्मः** प्रवर्ग्यः ।  ‘यद्घ्राँ ३ इत्यपतत्तद्घर्मस्य घर्मत्वम् ' (तै. आ. ५, १.५ ) इति तैत्तिरीयकम् । तत्तादृशः **अभीद्धः** अभिदीप्तः। तदुशब्द एवकारार्थः । तस्मादेव कारणात् **सु** **प्र** **वोचं** सुष्ठु ब्रवीमि उपह्वये इति । यद्वा । एतां पुरतः दृश्यमानां धेनुं वृष्ट्या प्रीणयित्रीं मेघलक्षणां धेनुम् उपह्वये आह्वयामि वर्षदोहाय। किंच एनां धेनुं सुहस्तः शोभनदोहनकुशलहस्तोपेतो गोधुक् गोदोग्धा आदित्यो वा वायुर्वा दोहत् दोग्धि । तदधीनत्वात् वर्षणस्य । किंच तदर्थं सविता प्रेरकः परमेश्वरोऽस्मदर्थमस्मदुपभोगादृष्टमपेक्ष्य साविषत् अनुजानातु । प्रतिबन्धं मा करोत्वित्यर्थः । किमितीदमुच्यते इति उच्यते । घर्मो ग्रीष्मः अवर्षणजनितः सस्यशोषः अभीद्धः प्रवृद्धः। तदु षु प्र वोचं तस्मादेव कारणात् ब्रवीमि ॥ ब्रवीतेर्लुङि वच्यादेशे अस्यतिवक्ति' इत्यादिना च्लेः अङ्। छान्दसः अडभावः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - घर्मः, अश्विनौ
 - अथर्वा
 - त्रिष्टुप्
-- धर्म सूक्त
+- धर्म सूक्त  
+- गौः, विराट्, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- आत्मा सूक्त
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
-मनुष्य के कर्तव्य का उपदेश।
+मनुष्य के कर्तव्य का उपदेश।  
+जीवात्मा और परमात्मा के लक्षणों का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
@@ -748,12 +982,129 @@ I invocate this milch-cow good for milking, so that the milker, deft of hand, ma
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  सब मनुष्य कल्याणी वेदवाणी का पठन-पाठन करके ऐश्वर्य प्राप्त करें। जिस प्रकार परमेश्वर ने उसका उपदेश किया है ॥७॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−१।१६४।२६ ॥
+भावार्थभाषाः -  सब मनुष्य कल्याणी वेदवाणी का पठन-पाठन करके ऐश्वर्य प्राप्त करें। जिस प्रकार परमेश्वर ने उसका उपदेश किया है ॥७॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−१।१६४।२६ ॥  
+भावार्थभाषाः -  सब मनुष्य कल्याणी वेदवाणी का पठन-पाठन करके ऐश्वर्य प्राप्त करें। जिस प्रकार परमेश्वर ने उसका उपदेश किया है ॥४॥ यह मन्त्र आ चुका है-अ० ७।७३।३। (वोचत्) के स्थान पर [वोचम्] है, ऋग्वेद १।१६४।२६। तथा निरुक्त ११।४३ ॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   ७−(उप) सादरम् (ह्वये) स्वीकरोमि (सुदुघाम्) दुहः कब्घश्च। पा० ३।२।७०। सु+दुह प्रपूरणे-कप्, हस्य घः। सुष्ठु कामप्रपूरिकाम् (धेनुम्) वाचम्। विद्याम्-म० २। (एताम्) (सुहस्तः) अत्यन्तहस्तक्रियाकुशलः (गोधुक्) विद्यादोहकः (उत्) (दोहत्) लेटि रूपम्। दोग्धु (एनाम्) वाचम् (श्रेष्ठम्) (सवम्) ऐश्वर्यम् (सविता) सर्वप्रेरकः परमेश्वरः (साविषत्) अ० ६।१।३। उत्पादयेत् (नः) अस्मभ्यम् (अभीद्धः) सर्वतः दीप्तः (घर्मः) प्रकाशमानः परमेश्वरः (तत्) पूर्वोक्तं सर्वम् (उ) (सु) (प्र) (वोचत्) ब्रूञ्-लुङ्, अडभावश्छान्दसः। उपदिष्टवान् ॥
+टिप्पणी:   ७−(उप) सादरम् (ह्वये) स्वीकरोमि (सुदुघाम्) दुहः कब्घश्च। पा० ३।२।७०। सु+दुह प्रपूरणे-कप्, हस्य घः। सुष्ठु कामप्रपूरिकाम् (धेनुम्) वाचम्। विद्याम्-म० २। (एताम्) (सुहस्तः) अत्यन्तहस्तक्रियाकुशलः (गोधुक्) विद्यादोहकः (उत्) (दोहत्) लेटि रूपम्। दोग्धु (एनाम्) वाचम् (श्रेष्ठम्) (सवम्) ऐश्वर्यम् (सविता) सर्वप्रेरकः परमेश्वरः (साविषत्) अ० ६।१।३। उत्पादयेत् (नः) अस्मभ्यम् (अभीद्धः) सर्वतः दीप्तः (घर्मः) प्रकाशमानः परमेश्वरः (तत्) पूर्वोक्तं सर्वम् (उ) (सु) (प्र) (वोचत्) ब्रूञ्-लुङ्, अडभावश्छान्दसः। उपदिष्टवान् ॥  
+टिप्पणी:   ४-अयं मन्त्रः पूर्वं व्याख्यातः-अ० ७।७३।३। तत्रैव द्रष्टव्यः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I invoke the cow that is easily milked, that the handy milker may milk her; may **Savitā** accept this our excellent libation, that his heat may (thereby) increase; it is for this, verily, that I earnestly invoke him.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The cow is the cloud, the milk is the rain; **Vāyu** or win, is the milker; the metaphor is continued in the following three hymns, where the calf is the world or mankind anxious for the rain, as the cause of abundance
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+I summon this milk-cow giving good milk, and the deft-handed milker  will milk her.  
+Savitar will impel the most excellent impetus in us. The gharma pot has  been heated: this shall I proclaim.
+</details>
+
+<details><summary>Griffith</summary>
+
+I invocate the milch-cow good for milking so that the milker, deft of hand, may drain her.  
+     May Savitar give goodliest stimulation. The caldron is made hot; I will proclaim it.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ich locke diese gutmelkende Kuh heran und der Melker mit geschickter Hand soll sie melken. Die beste Weisung soll uns Savitri geben. Der Milchkessel steht am Feuer. Dies melde ich fein.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+7. I call upon that easy-milking milch-cow; a skilful-handed milker also  
+shall milk her; may the impeller (*savitár*) impel us the best impulse;  
+the hot drink is kindled upon—that may he kindly proclaim.
+
+##### Notes
+This and the following verse are also two successive verses in RV. (i.  
+164. 26, 27; they are repeated below as ix. 10. 4, 5, where the whole  
+RV. hymn is given). RV. has at the end the better reading *vocam*. The  
+comm. declares the verse to be used in the calling up of the cow that  
+furnishes the *gharma* drink, that she may be milked.  
+##### Translation
+4. I invite that well-milking milch-cow; a skilful-handed milker also  
+shall milk her; may the impeller impel us the best impulse; the hot  
+drink is kindled about: that may he kindly proclaim.
+
+##### Notes
+We had this verse above as vii. 73. 7. The only variant in RV. ⌊vs. 26⌋  
+is the better *vocam* at the end. ⌊Oldenberg discusses verses 4-7, IFA.  
+vi. 182.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Ich rufe herbei diese schönmilchende Kuh und der schönhändige Kuhmelker [der Priester] möge sie melken; die heilsamste Erquickung möge uns Savitar schaffen; der Kessel ist ans Feuer gesetzt, das will ich verkünden.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Я подзываю эту хорошо доящуюся корову,  
+А доильщик умелой рукой пусть подоит ее!  
+Пусть Савитар возбудит в нас лучшее возбуждение!  
+Раскален котелок с молоком. Я это громко провозглашаю.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- दीर्घतमा औचथ्यः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब विद्वान् के विषय को अगले मन्त्र में कहा है ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जैसे (सुहस्तः) सुन्दर जिसके हाथ वह (गोधुक्) गौ को दुहता हुआ मैं (एताम्) इस (सुदुघाम्) अच्छे दुहाती अर्थात् कामों को पूरा करती हुई (धेनुम्) दूध देनेवाली गौरूप विद्या को (उप, ह्वये) स्वीकार करूँ (उत) और (एनाम्) इस विद्या को आप भी (दोहत्) दुहते वा जिस (श्रेष्ठम्) उत्तम (सवम्) ऐश्वर्य को (सविता) ऐश्वर्य का देनेवाला (नः) हमारे लिये (साविषत्) उत्पन्न करे वा जैसे (अभीद्धः) सब ओर से प्रदीप्त अर्थात् अति तपता हुआ (घर्मः) घाम वर्षा करता है (तदु) उसी सबको जैसे मैं (सु, प्र, वोचम्) अच्छे प्रकार कहूँ वैसे तुम भी इसको अच्छे प्रकार कहो ॥ २६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में रूपकालङ्कार है। अध्यापक विद्वान् जन पूरी विद्या से भरी हुई वाणी को अच्छे प्रकार देवें। जिससे उत्तम ऐश्वर्य को शिष्य प्राप्त हों। जैसे सविता समस्त जगत् को प्रकाशित करता है, वैसे उपदेशक लोग सब विद्याओं को प्रकाशित करें ॥ २६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  यथा सुहस्तो गोधुगहमेतां सुदुघां धेनुमुपह्वये। उताप्येनां भवानपि दोहत्। यं श्रेष्ठं सर्वं सविता नोऽस्मभ्यं साविषद्यथाऽभीद्धो घर्मो वर्षाः करोति तदु यथाहं सु प्रवोचं तथा त्वमप्येतत्सुप्रवोचेः ॥ २६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ विद्वद्विषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उप) (ह्वये) स्वीकरोमि (सुदुघाम्) सुष्ठुकामप्रपूरिकाम् (धेनुम्) दुग्धदात्री गोरूपाम् (एताम्) (सुहस्तः) शोभनौ हस्तौ यस्य सः (गोधुक्) यो गां दोग्धि (उत) अपि (दोहत्) दोग्धि (एनाम्) विद्याम् (श्रेष्ठम्) उत्तमम् (सवम्) ऐश्वर्यम् (सविता) ऐश्वर्यप्रदः (साविषत्) उत्पादयेत् (नः) अस्मभ्यम् (अभीद्धः) सर्वतः प्रदीप्तः (घर्मः) प्रतापः (तत्) पूर्वोक्तं सर्वम् (उ) (सु) (प्र) (वोचम्) उपदिशेयम् ॥ २६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र रूपकालङ्कारः। अध्यापका विद्वांसः पूर्णविद्यां वाणीं प्रदद्युः येनोत्तममैश्वर्यं शिष्याः प्राप्नुयुः। यथा सविता सर्वं जगत् प्रकाशयति तथोपदेशकाः सर्वा विद्याः प्रकाशयेयुः ॥ २६ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात रूपकालंकार आहे. अध्यापक विद्वान लोकांनी विद्यायुक्त वाणी वापरावी. त्यामुळे उत्तम ऐश्वर्ययुक्त शिष्य प्राप्त होतील. जसा सूर्य संपूर्ण जगाला प्रकाशित करतो तसे उपदेशक लोकांनी विद्या प्रकट करावी. ॥ २६ ॥
 </details>
 </details>
 </div>
@@ -766,8 +1117,305 @@ I invocate this milch-cow good for milking, so that the milker, deft of hand, ma
 दुहा᳓मश्वि᳓भ्यां प᳓यो अघ्न्ये᳓यं᳓ सा᳓ वर्धतां महते᳓ सौ᳓भगाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/08_hinkRNvatI_vasupatnI.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/27_hinkRNvatI_vasupatnI.md">
 <details open><summary><h3>०८ हिङ्कृण्वती वसुपत्नी ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+हिङ्कृण्वती᳓ वसुप᳓त्नी व᳓सूनां  
+वत्स᳓म् इछ᳓न्ती म᳓नसाभि आ᳓गात्  
+दुहा᳓म् अश्वि᳓भ्याम् प᳓यो अघ्निये᳓यं᳓  
+सा᳓ वर्धताम् महते᳓ सउ᳓भगाय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+hiṅkr̥ṇvatī́ ← hiṅkr̥ṇvant- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+vásūnām ← vásu- (nominal stem)  
+{case:GEN, gender:N, number:PL}
+
+vasupátnī ← vasupátnī- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+abhí ← abhí (invariable)  
+{}
+
+agāt ← √gā- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+ichántī ← √iṣ- 2 (root)  
+{case:NOM, gender:F, number:SG, tense:PRS, voice:ACT}
+
+mánasā ← mánas- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+vatsám ← vatsá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+aghnyā́ ← aghnyá- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+aśvíbhyām ← aśvín- (nominal stem)  
+{case:INS, gender:M, number:DU}
+
+duhā́m ← √duh- (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:MED}
+
+iyám ← ayám (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+páyaḥ ← páyas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+mahaté ← mahā́nt- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+sā́ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+saúbhagāya ← saúbhaga- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+vardhatām ← √vr̥dh- (root)  
+{number:SG, person:3, mood:IMP, tense:PRS, voice:MED}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+हि॒ङ्कृ॒ण्व॒ती व॑सु॒पत्नी॒ वसू॑नां व॒त्समि॒च्छन्ती॒ मन॑सा॒भ्यागा॑त् ।  
+दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+हि॑ङ्कृण्व॒ती व॑सु॒पत्नी॒ वसू॑नां व॒त्समि॒छन्ती॒ मन॑सा॒ न्याग॑न्।  
+दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥  
+हि॑ङ्कृण्व॒ती व॑सु॒पत्नी॒ वसू॑नां व॒त्समि॒च्छन्ती॒ मन॑सा॒भ्यागा॑त्।  
+दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+हि॒ङ्ऽकृ॒ण्व॒ती । व॒सु॒ऽपत्नी॑ । वसू॑नाम् । व॒त्सम् । इ॒च्छन्ती॑ । मन॑सा । अ॒भि । आ । अ॒गा॒त् ।  
+दु॒हाम् । अ॒श्विऽभ्या॑म् । पयः॑ । अ॒घ्न्या । इ॒यम् । सा । व॒र्ध॒ता॒म् । म॒ह॒ते । सौभ॑गाय ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+हि॒ङ्ऽकृ॒ण्व॒ती। व॒सु॒ऽपत्नी॑। वसू॑नाम्। व॒त्सम्। इ॒च्छन्ती॑। मन॑सा। नि॒ऽआग॑न्। दु॒हाम्। अ॒श्व‍िऽभ्या॑म्। पयः॑। अ॒घ्न्या। इ॒यम्। सा। व॒र्ध॒ता॒म्। म॒ह॒ते। सौभ॑गाय। ७७.८।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *hiṃkṛṇvatī* ← *hiṃkṛ* ← *√kṛ*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *vasupatnī* ← *vasu*
+- \[noun\], neuter
+- “wealth; property; gold; vasu \[word\]; ruby; treasure; jewel.”
+
+_________
+
+- *vasupatnī* ← *patnī*
+- \[noun\], nominative, singular, feminine
+- “wife; mistress; queen.”
+
+_________
+
+- *vasūnāṃ* ← *vasūnām* ← *vasu*
+- \[noun\], genitive, plural, neuter
+- “wealth; property; gold; vasu \[word\]; ruby; treasure; jewel.”
+
+_________
+
+- *vatsam* ← *vatsa*
+- \[noun\], accusative, singular, masculine
+- “calf; child; Vatsa; vatsa \[word\]; juvenile; Vatsa; Vatsa; Vatsa;
+    son; male child.”
+
+_________
+
+- *icchantī* ← *iṣ*
+- \[verb noun\], nominative, singular
+- “desire; recommend; approve; seek; call; search; try; prefer; love;
+    commend; assent; permit; choose.”
+
+_________
+
+- *manasābhy* ← *manasā* ← *manas*
+- \[noun\], instrumental, singular, neuter
+- “mind; Manas; purpose; idea; attention; heart; decision; manas
+    \[word\]; manas \[indecl.\]; spirit; temper; intelligence.”
+
+_________
+
+- *manasābhy* ← *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *āgāt* ← *āgā* ← *√gā*
+- \[verb\], singular, Root aorist (Ind.)
+- “come; arrive.”
+
+_________
+
+- *duhām* ← *duh*
+- \[verb\], singular, Present imperative
+- “milk.”
+
+_________
+
+- *aśvibhyām* ← *aśvin*
+- \[noun\], dative, dual, masculine
+- “Asvins; two.”
+
+_________
+
+- *payo* ← *payaḥ* ← *payas*
+- \[noun\], accusative, singular, neuter
+- “milk; milky juice; water; fluid; juice; payas \[word\]; drink.”
+
+_________
+
+- *aghnyeyaṃ* ← *aghnyā*
+- \[noun\], nominative, singular, feminine
+- “cow.”
+
+_________
+
+- *aghnyeyaṃ* ← *iyam* ← *idam*
+- \[noun\], nominative, singular, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *sā* ← *tad*
+- \[noun\], nominative, singular, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *vardhatām* ← *vṛdh*
+- \[verb\], singular, Present imperative
+- “increase; grow; vṛdh; increase; succeed; strengthen; grow up;
+    spread.”
+
+_________
+
+- *mahate* ← *mahat*
+- \[noun\], dative, singular, neuter
+- “large; eminent; great; loud; dangerous; strong; long; high;
+    much(a); mahant \[word\]; ample; very; great; adult; important;
+    dark; high; abundant; violent; remarkable; mighty; big; long.”
+
+_________
+
+- *saubhagāya* ← *saubhaga*
+- \[noun\], dative, singular, neuter
+- “well-being.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+हिङ्कृण्वती- हिङ्कारोपलक्षितसाम गायन्ती। वसुपत्नी- विष्णुजाया। वसूनाम्- विष्णुवीर्यैर्जातम्।  वत्सम्- सूनुमुपासकम्। इच्छन्ती- वात्सल्येन इच्छन्ती। मनसा- तं स्वचित्तेन। अभ्यागात्-  कृपया प्राप्नोति। अश्विभ्याम्- प्राणापानेशनशक्तिभ्याम्। पयः- ज्ञानम्। दुहाम्- दोहन्ती। इयम्- एषा अदित्याख्या धेनुः। अघ्न्या- अहिंसार्हा। सा। महते सौभगाय- विपुलसौभाग्याय।  वर्धताम्॥२७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+यथा आहूता गौः **हिङ्कृण्वती** वत्सं प्रति हिङ्कारं कुर्वती **वसूनां** **वसुपत्नी** क्षीरदध्याज्यादिबहुधनानां सर्वदा पालयित्री । वृत्यवृत्तिभ्यां वसुनः पालयितृत्वं तस्यैवाधिक्यं च प्रतिपाद्यते । पुनः कीदृशी । **मनसा** **वत्सम्** इच्छन्ती । ईदृशी सा **अभ्यागात्** अभ्यागमत् । **इयम्** आगता **अघ्न्या** । गोनामैतत् । अहननीया गौः **अश्विभ्यां** ताभ्यामर्थाय **पयः** क्षीरं **दुहां** दुग्धाम् । **सा** तादृशी **महते** **सौभगाय** प्रवृद्धाय सौभाग्याय **वर्धतां** प्रवृद्धा भवतु । यद्वा । अस्मै सौभगाय क्षीरं वर्धयताम् । अत्रापि वृष्टिपरत्वेन यथायोगं योज्यम् । हिङ्कृण्वती वर्षणाय शब्दयन्ती वसूनां गोसस्यादिधनानां बहूनां वसुपत्नी तेषामेव पालयित्री वत्सं लोकं वत्सवत्पोषणीयं मनसा इच्छन्ती प्रीणयितुम् अभ्यागात् अभिगच्छति मेघरूपा । सा च अघ्न्या अहन्तव्या । प्रस्तुत्या इत्यर्थः । पयः उदकमश्विभ्यां व्याप्ताभ्यां स्थावरजङ्गमाभ्यामर्थाय । यद्वा । अश्विनौ वाय्वादिद्यौ । ताभ्यां सकाशात् दुहां दुग्धाम् । तौ हि वृष्टेर्मोचयितारौ । शिष्टमविशिष्टम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- घर्मः, अश्विनौ
+- अथर्वा
+- त्रिष्टुप्
+- धर्म सूक्त  
+- गौः, विराट्, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- आत्मा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य के कर्तव्य का उपदेश।  
+जीवात्मा और परमात्मा के लक्षणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (हिङ्कृण्वती) गति वा वृद्धि करनेवाली, (वसुपत्नी) धन की रक्षा करनेवाली, (वसूनाम्) श्रेष्ठों के बीच (वत्सम्) उपदेशक पुरुष को (इच्छन्ती) चाहनेवाली [वेदवाणी] (मनसा) विज्ञान के साथ (न्यागन्) निश्चय करके प्राप्त हुई है। (इयम्) यह (अघ्न्या) हिंसा न करनेवाली विद्या (अश्विभ्याम्) दोनों चतुर स्त्री-पुरुषों के लिये, (पयः) विज्ञान को (दुहाम्) परिपूर्ण करे, (सा) वही [विद्या] (महते) अत्यन्त (सौभाग्य) सुन्दर ऐश्वर्य के लिये (वर्धताम्) बढ़े ॥८॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यह जो वेदवाणी संसार का उपकार करती है, उसको सब स्त्री-पुरुष प्राप्त होकर यथावत् वृद्धि करें ॥८॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−१।१६४।२७ ॥  
+भावार्थभाषाः -  यह जो वेदवाणी संसार का उपकार करती है, उसको सब स्त्री-पुरुष प्राप्त होकर यथावत् वृद्धि करें ॥५॥ यह मन्त्र आ चुका है-अ० ७।७३।८। (अभ्यागात्) के स्थान पर वहाँ [न्यागन्] पद है। पदपाठ में (अभि-आगात्) के स्थान पर [अभि। आ। अगात्] हैं−ऋग्वेद १।१६४।२७। तथा निरु० ११।४५ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ८−(हिङ्कृण्वती) हि गतिवृद्ध्योः−डि। गतिं वृद्धिं वा कुर्वती (वसुपत्नी) धनां पालिका (वसूनाम्) श्रेष्ठानां मध्ये (वत्सम्) अ० ३।१२।३। वद कथने-स प्रत्ययः। उपदेशकम् (इच्छन्ती) कामयमाना (मनसा) विज्ञानेन (न्यागन्) गमेर्लुङि रूपम्। निश्चयेनागतवती (दुहाम्) दुर्हुलोटि, आत्मनेपदम्, तलोपः। दुग्धाम्। प्रपूरयेत्। (अश्विभ्याम्) स्त्रीपुरुषयोर्हिताय (पयः) विज्ञानम् (अघ्न्या) अ० ३।३०।१। अहिंसिका वेदविद्या (इयम्) प्रसिद्धा (सा) (वर्धताम्) समृद्धा भवतु (महते) प्रभूताय (सौभगाय) शौभनैश्वर्य्याणां भावाय ॥  
+टिप्पणी:   ५−(अभ्यागात्) आभिमुख्येन आगतवती, प्राप्तवती। अन्यद् व्याख्यातम्-अ० ७।७३।८ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“She comes lowing, abounding in rich (products), desiring her calf in her mind;may this cow grant her milk to the **Aśvins**; may she thrive for our great advantage.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Making the sound hiṅ, the goods-mistress of goods, seeking her calf,  has come near through (my) thinking.  
+Let this inviolable cow give milk to the Aśvins. Let her increase for our  great good fortune.
+</details>
+
+<details><summary>Griffith</summary>
+
+She, lady of all treasure, is come hither yearning in spirit for her calf and lowing.  
+     May this cow yield her milk for both the Asvins, and may she prosper to our high advantage.
+</details>
+
+<details><summary>Geldner</summary>
+
+Schnüffelnd und ihr Kalb im Gedanken suchend ist die Herrin der Schätze herzugekommen. Diese Kuh soll ihre Milch für die Asvin geben; sie soll sich zu großem Glücke mehren.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -781,51 +1429,78 @@ The RV. *pada*-text divides *hin̄॰kṛṇvatī́* at the beginning, and SPP.
 gives the same reading; but our *pada*-mss. (with the doubtful  
 exception of D.) read here *hin̄kṛ-*, without division; at ix. 10. 5 they  
 agree with RV. The verse accompanies, says the comm., the coming up of  
-the cow for milking.
+the cow for milking.  
+##### Translation
+5. Lowing, mistress of good things, seeking her calf with her mind,  
+hath she come unto \[it\]; let this inviolable one yield milk for the  
+Aśvins; let her increase unto great good-fortune.
+
+##### Notes
+This verse, again, is vii. 73. 8, above, excepting that the latter reads  
+*nyā́gan* at end of **b**. Our *pada*-text has here *abhi॰ā́gāt*, while  
+that of RV. ⌊vs. 27⌋ gives *abhí: ā́: agāt;* both yield the same  
+*saṁhitā*-reading.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-She, sovran of all treasures, is come hither yearning in spirit for her calf, and lowing. May this cow yield her milk for both the Asvins, and may she prosper to our great advantage.
+Die Schatzherrin der Schätze, beim Suchen des Kalbes ihr »Hing« ertönen lassend, kam willig her; es möge diese Milchkuh für die beiden Açvinen ihre Milch strömen lassen; sie möge wachsen zu grossem Glücke.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-हि॑ङ्कृण्व॒ती व॑सु॒पत्नी॒ वसू॑नां व॒त्समि॒छन्ती॒ मन॑सा॒ न्याग॑न्।  
-दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-हि॒ङ्ऽकृ॒ण्व॒ती। व॒सु॒ऽपत्नी॑। वसू॑नाम्। व॒त्सम्। इ॒च्छन्ती॑। मन॑सा। नि॒ऽआग॑न्। दु॒हाम्। अ॒श्व‍िऽभ्या॑म्। पयः॑। अ॒घ्न्या। इ॒यम्। सा। व॒र्ध॒ता॒म्। म॒ह॒ते। सौभ॑गाय। ७७.८।
+Вышла навстречу со (звуком) Хин!  
+Повелительница добра, мыслью ища теленка.  
+Пусть эта невредимая даст надоить молока для Ашвинов!  
+Пусть возрастет она на великое благо!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- घर्मः, अश्विनौ
-- अथर्वा
-- त्रिष्टुप्
-- धर्म सूक्त
+- विश्वेदेवा:
+- दीर्घतमा औचथ्यः
+- विराट्त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-मनुष्य के कर्तव्य का उपदेश।
+अब गौ और पृथिवी के विषय को अगले मन्त्र में कहते हैं ।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (हिङ्कृण्वती) गति वा वृद्धि करनेवाली, (वसुपत्नी) धन की रक्षा करनेवाली, (वसूनाम्) श्रेष्ठों के बीच (वत्सम्) उपदेशक पुरुष को (इच्छन्ती) चाहनेवाली [वेदवाणी] (मनसा) विज्ञान के साथ (न्यागन्) निश्चय करके प्राप्त हुई है। (इयम्) यह (अघ्न्या) हिंसा न करनेवाली विद्या (अश्विभ्याम्) दोनों चतुर स्त्री-पुरुषों के लिये, (पयः) विज्ञान को (दुहाम्) परिपूर्ण करे, (सा) वही [विद्या] (महते) अत्यन्त (सौभाग्य) सुन्दर ऐश्वर्य के लिये (वर्धताम्) बढ़े ॥८॥
+पदार्थान्वयभाषाः -  जैसे (हिङ्कृण्वती) हिंकारती और (मनसा) मन से (वत्सम्) बछड़े को (इच्छन्ती) चाहती हुई (इयम्) यह (अघ्न्या) मारने को न योग्य गौ (अभि, आ, अगात्) सब ओर से आती वा जो (अश्विभ्याम्) सूर्य और वायु से (पयः) जल वा दूध को (दुहाम्) दुहते हुए पदार्थों में वर्त्तमान पृथिवी है (सो) वह (वसूनाम्) अग्नि आदि वसुसञ्ज्ञकों में (वसुपत्नी) वसुओं की पालनवाली (महते) अत्यन्त (सौभगाय) सुन्दर ऐश्वर्य के लिये (वर्द्धताम्) बढ़े, उन्नति को प्राप्त हो ॥ २७ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  यह जो वेदवाणी संसार का उपकार करती है, उसको सब स्त्री-पुरुष प्राप्त होकर यथावत् वृद्धि करें ॥८॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−१।१६४।२७ ॥
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जैसे पृथिवी महान् ऐश्वर्य को बढ़ाती है, वैसे गौएँ अत्यन्त सुख देती हैं, इससे ये गौएँ कभी किसीको मारनी न चाहियें ॥ २७ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   ८−(हिङ्कृण्वती) हि गतिवृद्ध्योः−डि। गतिं वृद्धिं वा कुर्वती (वसुपत्नी) धनां पालिका (वसूनाम्) श्रेष्ठानां मध्ये (वत्सम्) अ० ३।१२।३। वद कथने-स प्रत्ययः। उपदेशकम् (इच्छन्ती) कामयमाना (मनसा) विज्ञानेन (न्यागन्) गमेर्लुङि रूपम्। निश्चयेनागतवती (दुहाम्) दुर्हुलोटि, आत्मनेपदम्, तलोपः। दुग्धाम्। प्रपूरयेत्। (अश्विभ्याम्) स्त्रीपुरुषयोर्हिताय (पयः) विज्ञानम् (अघ्न्या) अ० ३।३०।१। अहिंसिका वेदविद्या (इयम्) प्रसिद्धा (सा) (वर्धताम्) समृद्धा भवतु (महते) प्रभूताय (सौभगाय) शौभनैश्वर्य्याणां भावाय ॥
+अन्वय:  यथा हिङ्कृण्वती मनसा वत्समिच्छन्तीयमघ्न्या गौरभ्यागात्। याऽश्विभ्यां पयो दुहां वर्त्तमाना भूरस्ति सा वसूनां वसुपत्नी महते सौभगाय वर्द्धताम् ॥ २७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ गोः पृथिव्याश्च विषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (हिङ्कृण्वती) हिमिति शब्दयन्ती (वसुपत्नी) वसूनां पालिका (वसूनाम्) अग्न्यादीनाम् (वत्सम्) (इच्छन्ती) (मनसा) (अभि) (आ) (अगात्) अभ्यागच्छति (दुहाम्) (अश्विभ्याम्) सूर्यवायुभ्याम् (पयः) जलं दुग्धं वा (अघ्न्या) हन्तुमयोग्या (इयम्) (सा) (वर्द्धताम्) (महते) (सौभगाय) शोभनानामैश्वर्याणां भावाय ॥ २७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यथा पृथिवी महदैश्वर्यं वर्धयति तथा गावो महत्सुखं प्रयच्छन्ति तस्मादेताः केनापि कदाचिन्नैव हिंस्याः ॥ २७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जशी पृथ्वी महान ऐश्वर्य वाढविते तशा गाई अत्यंत सुख देतात त्यासाठी कुणीही कधीही गाईंचा वध करता कामा नये. ॥ २७ ॥
 </details>
 </details>
 </div>
@@ -838,27 +1513,96 @@ She, sovran of all treasures, is come hither yearning in spirit for her calf, an
 वि᳓श्वा अग्ने अभियु᳓जो विह᳓त्य शत्रूयता᳓मा᳓ भरा भो᳓जनानि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/09_juShTo_damUnA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/05_juShTo_damUnA.md">
 <details open><summary><h3>०९ जुष्टो दमूना ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-9. As enjoyable (*júṣṭa*) household guest in our home (*duroṇá*), do  
-thou come, knowing, unto this our sacrifice; smiting away, O Agni, all  
-assaulters (*abhiyúj*), do thou bring in the enjoyments of them that  
-play the foe.
-
-##### Notes
-This verse and the following one are found in RV. (v. 4. 5; 28. 3), and  
-also occur together in TB. ii. 4. 1¹ and MS. iv. 11. 1. RV.MS. read at  
-end of **c** *vihátyā*, p. *vi॰hátya;* there is no other variant. The  
-comm. paraphrases *abhiyujas* in **c** by *abhiyoktrīḥ parasenāḥ*. ⌊For  
-**d**, cf. iv. 22. 7 **d**.⌋
+- देवता - अग्निः
+- ऋषिः - वसुश्रुत आत्रेयः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-As dear house-friend, guest welcome in the dwelling, to this our sacrifice come thou who knowest. And, Agni, having scattered all assailants, bring to us the posses- sions of our foemen.
+जु᳓ष्टो द᳓मूना अ᳓तिथिर् दुरोण᳓  
+इमं᳓ नो यज्ञ᳓म् उ᳓प याहि विद्वा᳓न्  
+वि᳓श्वा अग्ने अभियु᳓जो विह᳓त्या  
+शत्रूयता᳓म् आ᳓ भरा भो᳓जनानि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+átithiḥ ← átithi- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dámūnāḥ ← dámūnas- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+duroṇé ← duroṇá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+júṣṭaḥ ← júṣṭa- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+imám ← ayám (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+úpa ← úpa (invariable)  
+{}
+
+vidvā́n ← √vid- 2 (root)  
+{case:NOM, gender:M, number:SG, tense:PRF, voice:ACT}
+
+yāhi ← √yā- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+yajñám ← yajñá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+abhiyújaḥ ← abhiyúj- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vihátya ← √han- (root)  
+{non-finite:CVB}
+
+víśvāḥ ← víśva- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ā́ ← ā́ (invariable)  
+{}
+
+bhara ← √bhr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+bhójanāni ← bhójana- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+śatrūyatā́m ← √śatrūy- (root)  
+{case:GEN, gender:M, number:PL, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+जुष्टो॒ दमू॑ना॒ अति॑थिर्दुरो॒ण इ॒मं नो॑ य॒ज्ञमुप॑ याहि वि॒द्वान् ।  
+विश्वा॑ अग्ने अभि॒युजो॑ वि॒हत्या॑ शत्रूय॒तामा भ॑रा॒ भोज॑नानि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -883,14 +1627,20 @@ As dear house-friend, guest welcome in the dwelling, to this our sacrifice come 
 शत्रूयताम् आ भरा भोजनानि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+जुष्टः॑ । दमू॑नाः । अति॑थिः । दु॒रो॒णे । इ॒मम् । नः॒ । य॒ज्ञम् । उप॑ । या॒हि॒ । वि॒द्वान् ।  
+विश्वा॑ । अ॒ग्ने॒ । अ॒भि॒ऽयुजः॑ । वि॒ऽहत्य॑ । श॒त्रु॒ऽय॒ताम् । आ । भ॒र॒ । भोज॑नानि ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 जुष्टः॑। दमू॑नाः। अति॑थिः। दु॒रो॒णे। इ॒मम्। नः॒। य॒ज्ञम्। उप॑। या॒हि॒। वि॒द्वान्। विश्वाः॑। अ॒ग्ने॒। अ॒भि॒ऽयुजः॑। वि॒ऽहत्य॑। श॒त्रु॒ऽय॒ताम्। आ। भ॒र॒। भोज॑नानि। ७७.९।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-7.73.9)
+(Non-differing pada-s from the almost identical RV-5.4.5)
 
 - दृष्टः᳓ (*TS*-1, *TK*-0/2, *AV*-1/4, *SB-M*-0/1, *SB-K*-0/3, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-1)
 - द᳓मूनाः
@@ -902,7 +1652,7 @@ As dear house-friend, guest welcome in the dwelling, to this our sacrifice come 
 - उ᳓प
 - याहि
 - विद्वा᳓न्
-- वि᳓श्वा (*TS*-39/282, *RV*-273/1116, *TB*-5/73, *TK*-2/123, *AV*-80/353, *SB-M*-20/248, *SB-K*-17/220, *VS-M*-32/225, *VS-K*-35/224, *KS*-4/40, *MS*-51/261)
+- वि᳓श्वा
 - हि᳓ (*TS*-456, *RV*-662, *TB*-201, *TK*-7, *AV*-155, *SB-M*-2665, *SB-K*-2823, *VS-M*-48, *VS-K*-43, *KS*-58, *MS*-707)
 - अग्ने
 - अभि-यु᳓जः
@@ -913,7 +1663,145 @@ As dear house-friend, guest welcome in the dwelling, to this our sacrifice come 
 - भो᳓जनानि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *juṣṭo* ← *juṣṭaḥ* ← *juṣ*
+- \[verb noun\], nominative, singular
+- “enjoy; endow; possess; frequent; accompany; induce; consume;
+    approve; affect; attend; befit; blend; contract.”
+
+_________
+
+- *damūnā* ← *damūnāḥ* ← *damūnas*
+- \[noun\], nominative, singular, masculine
+- “master.”
+
+_________
+
+- *atithir* ← *atithiḥ* ← *atithi*
+- \[noun\], nominative, singular, masculine
+- “guest; atithi \[word\]; Atithi.”
+
+_________
+
+- *duroṇa* ← *duroṇe* ← *duroṇa*
+- \[noun\], locative, singular, neuter
+- “home; dwelling.”
+
+_________
+
+- *imaṃ* ← *imam* ← *idam*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *yajñam* ← *yajña*
+- \[noun\], accusative, singular, masculine
+- “yajña; religious ceremony; Vishnu; yajña \[word\]; Yajña; Shiva.”
+
+_________
+
+- *upa*
+- \[adverb\]
+- “towards; on; next.”
+
+_________
+
+- *yāhi* ← *yā*
+- \[verb\], singular, Present imperative
+- “go; enter (a state); travel; disappear; reach; come; campaign;
+    elapse; arrive; drive; reach; leave; run; depart; ride.”
+
+_________
+
+- *vidvān* ← *vid*
+- \[verb noun\], nominative, singular
+- “know; diagnose; perceive; know; accord; notice; deem; mind; learn;
+    specify; watch; recognize; detect; call.”
+
+_________
+
+- *viśvā* ← *viśvāḥ* ← *viśva*
+- \[noun\], accusative, plural, feminine
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *abhiyujo* ← *abhiyujaḥ* ← *abhiyuj*
+- \[noun\], accusative, plural, feminine
+- “attack; attack.”
+
+_________
+
+- *vihatyā* ← *vihan* ← *√han*
+- \[verb noun\]
+- “obstruct; cancel out; restrict.”
+
+_________
+
+- *śatrūyatām* ← *śatrūy*
+- \[verb noun\], genitive, plural
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *bharā* ← *bhara* ← *bhṛ*
+- \[verb\], singular, Present imperative
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+
+- *bhojanāni* ← *bhojana*
+- \[noun\], accusative, plural, neuter
+- “food; eating; foodstuff; meal; property; sevana; enjoyment.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+जुष्टः- प्रीतः। दमूनाः- दमान्वितः। दुरोणे- साधकसदने। अतिथिः। इमम्- एतम्। नः-  अस्माकम्। यज्ञम्। विद्वान्- ज्ञानी सन्। उप याहि- आगच्छ। अग्ने। शत्रूयताम्- शत्रूणाम्।  विश्वाः- सर्वान्। अभियुजः- योगान्। विहत्य- नाशयित्वा। भोजनानि- भोगान्। आभर-  अस्मदर्थं सम्पादय॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**जुष्टः** पर्याप्तः **दमूनाः** दानमना दान्तमन वा **अतिथिः** तद्वत् **दुरोणे** गृहे पूज्यः सन् **इमं** **नः** अस्मदीयं **यज्ञम्** **उप** **याहि** उपागच्छ । **विद्वान्** जानन् हे **अग्ने** **विश्वाः** **अभियुजः** सर्वानभियोक्तॄन् **विहत्य** **शत्रूयतां** तेषां **भोजनानि** अन्नानि धनानि **आ** **भर** आहर । ‘ अतिथिरभ्यतितो गृहान्भवति' (निरु. ४. ५) इत्यादिनिरुक्तं द्रष्टव्यम् ॥ ॥ १८ ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[23_1]** Dies Kap. accent. nach T1 und Brl. (This chap. is accented according to T1 and Brl.)
+
+- **[23_2]** Brl वि᳓श्वाग्ने ; desgl. Ch, ohie Accent; W1 hat das Richtige. (Brl वि᳓श्वाग्ने; likewise Ch, without accent; W1 has the correct reading.)
+
+- **[23_3]** So W 1, ohne Accent ; Brl und T1 सासह ; Ch सासहा (Thus W1, without accent; Brl and T1 सासह; Ch सासहा)
+
+- **[23_4]** W 1 अग्निरत्यै
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - घर्मः, अश्विनौ
 - अथर्वा
@@ -945,6 +1833,124 @@ As dear house-friend, guest welcome in the dwelling, to this our sacrifice come 
 
 जुष्टः प्रीतः 'नित्यं मन्त्रे' इत्याद्युदात्तत्वम् । दमूनाः दान्तमनाः दान्तेषु वा मनो यस्य । पृषोदरादिः । अतिथिः सततगमः 'अत सातत्ये' अतेरिथिन्प्रत्ययः । अतिथिवत्पूज्यो वा दुरोणे यज्ञगृहे दुःखेनावितव्ये औणादिके न प्रत्यये ओर्गुणः । हे अग्ने! इमं आस्माकीनं यज्ञं उपयाहि उपगच्छ विद्वान् सर्वार्थज्ञः । आगत्य च विश्वा अभियुजः अभियोक्तॄन् । कर्तरि संपदादिलक्षणः क्विप् । विहत्य विनिवार्य शत्रूयतां अस्मासु शत्रुत्वमिच्छताम् । 'छन्दसि परेच्छायामपि' इति क्यच् । 'शतुरनुमः' इति विभक्तेरुदात्तत्वम् । भोजनानि भोज्यानि धनानि अस्मभ्यं आभर आहर । 'हृग्रहोर्भश्छन्दसि' डति भत्वम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Proppitiated, lowly-minded, a guest in the dwelling, come, you who are wise, to this our sacrifice; having destroyed **Agni**, all our adversaries, bring off the possessions of those who bear us enmity.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Guest: atithirabhyatito gṛhān **bhavati** (**Nirukta** 4.5)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+As the pleasing lord of the house and the guest in the home, journey to  this our sacrifice since you are the knowing one.  
+Having smashed to pieces all attacks, o Agni, bring here the sustenance  of those challenging us.
+</details>
+
+<details><summary>Griffith</summary>
+
+As dear House-Friend, guest welcome in the dwelling, to this our sacrifice come thou who knowest.  
+     And, Agni, having scattered all assailants, bring to us the possessions of our foemen.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Welcome as a guest in the home, the master of the house, approach this our sacrifice, knowing [all].  
+Having struck down all hostile assaults, O Agni, bring here the riches of those acting as enemies!
+</details>
+
+<details><summary>Oldenberg</summary>
+
+Welcome, as our household-god and the guest in our dwelling, come to this our sacrifice as the knowing one. Dispelling, O Agni, all (hostile) attempts, bring to us the possessions of those who are at enmity with us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Gern gesehen als Hausherr, als Gast im Hause komm her zu diesem Opfer von uns als Kenner! Alle Angriffe zerschlagend bringe den Wohlstand der Feindseligen her, o Agni!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+9. As enjoyable (*júṣṭa*) household guest in our home (*duroṇá*), do  
+thou come, knowing, unto this our sacrifice; smiting away, O Agni, all  
+assaulters (*abhiyúj*), do thou bring in the enjoyments of them that  
+play the foe.
+
+##### Notes
+This verse and the following one are found in RV. (v. 4. 5; 28. 3), and  
+also occur together in TB. ii. 4. 1¹ and MS. iv. 11. 1. RV.MS. read at  
+end of **c** *vihátyā*, p. *vi॰hátya;* there is no other variant. The  
+comm. paraphrases *abhiyujas* in **c** by *abhiyoktrīḥ parasenāḥ*. ⌊For  
+**d**, cf. iv. 22. 7 **d**.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Als lieber Hausfreund und als Gast im Hause komm kundig her zu diesem unsern Opfer, Vertilgend alle Gegner bring, o Agni, zu uns herbei der feindgesinnten Nahrung.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Насладившись как домашний (бог), гость в доме,  
+Приди на эту нашу жертву как знаток!  
+О Агни, отбив все нападки,  
+Принеси (жертвенные) блюда враждующих (с нами)!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- वसुश्रुत आत्रेयः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर राजविषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (अग्ने) बिजुली के सदृश श्रेष्ठ गुणों से सम्पन्न राजन् ! (जुष्टः) सेवित वा प्रसन्न किये गये (दमूनाः) शम, दम आदि से युक्त (अतिथिः) अकस्मात् आये (दुरोणे) गृह में प्राप्त हुए से (विद्वान्) विद्वान् आप (नः) हम लोगों के (इमम्) इस प्रत्यक्ष (यज्ञम्) अन्न आदि उत्तम पदार्थों के दान को (उप, याहि) प्राप्त हूजिये और (शत्रूयताम्) शत्रुओं के सदृश आचरण करते हुओं की (विश्वाः) सम्पूर्ण (अभियुजः) सम्मुख प्राप्त हुई शत्रुसेनाओं का (विहत्या) अनेक प्रकार के वधों से नाश करके (भोजनानि) प्रजापालन वा खाने योग्य अन्नों को (आ, भरा) धारण कीजिये ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो राजा दुष्टों का नाश करके न्याय से प्रजाओं का पालन करता है, वह बहुत ही प्रजा का प्रिय होता है ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे अग्ने ! जुष्टो दमूना अतिथिर्दुरोणे प्राप्त इव विद्वांस्त्वं न इमं यज्ञमुप याहि शत्रूयतां विश्वा अभियुजो विहत्या भोजनान्या भरा ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुना राजविषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (जुष्टः) सेवितः प्रीतो वा (दमूनाः) शमदमादियुक्तः (अतिथिः) अकस्मादागतः (दुरोणे) गृहे (इमम्) प्रत्यक्षम् (नः) अस्माकम् (यज्ञम्) अन्नाद्युत्तमपदार्थदानम् (उप) (याहि) (विद्वान्) (विश्वाः) समग्राः (अग्ने) विद्युदिव शुभगुणाढ्य राजन् (अभियुजः) या आभिमुख्यं युञ्जते ताः शत्रुसेनाः (विहत्या) विविधवधैर्हत्वा। अत्र संहितायामिति दीर्घः। (शत्रूयताम्) शत्रूणामिवाचरताम् (आ) (भरा) धर। अत्र द्व्यचोऽतस्तिङ इति दीर्घः। (भोजनानि) प्रजापालनानि भोक्तव्यान्यन्नानि वा ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यो राजा दुष्टान् हत्वा न्यायेन प्रजाः पालयति सोऽत्यन्तं प्रजाप्रियो भवति ॥५॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो राजा दुष्टांचा नाश करून प्रजेचे पालन करतो तो प्रजेला अत्यंत प्रिय असतो. ॥ ५ ॥
+</details>
 </details>
 </div>
 
@@ -956,41 +1962,93 @@ As dear house-friend, guest welcome in the dwelling, to this our sacrifice come 
 सं᳓ जास्पत्यं᳓ सुय᳓ममा᳓ कृणुष्व शत्रूयता᳓मभि᳓ तिष्ठा म᳓हांसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/10_agne_shardha.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/028/03_agne_shardha.md">
 <details open><summary><h3>१० अग्ने शर्ध ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-10. O Agni, be bold unto great good-fortune; let thy brightnesses  
-(*dyumná*) be highest; put together a well-ordered house-headship;  
-trample on the greatnesses of them that play the foe.
-
-##### Notes
-The verse is (as noted above) RV. v. 28. 3, and found also in TB. and  
-MS., and further in VS. xxxiii. 12 and ĀpśS. iii. 15. 5—everywhere  
-without variant. Our comm. explains *śardha* as = *ārdrahṛdayo bhava*.  
-The Prāt. iv. 64, 83 prescribes *jāḥpatyám* as *pada*-reading in **c**,  
-but all the *pada*-mss. read *jāḥ॰patyám*, divided, and SPP. accordingly  
-gives that form in his *pada*-text. The RV. *pada* reads *jāḥpatyám* and  
-*jāḥpátiḥ*, but, strangely, *jā́ḥ॰patim* (the two latter occurring only  
-once each). ⌊Winternitz, *Hochzeitsrituell*, p. 57, cites the verse.⌋
+- देवता - अग्निः
+- ऋषिः - विश्ववारात्रेयी
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Show thyself strong for mighty bliss, O Agni! Most excellent be thine effulgent splendours! Make easy to maintain our household lordship, and overcome the might of those who hate us.
+अ᳓ग्ने श᳓र्ध महते᳓ सउ᳓भगाय  
+त᳓व द्युम्ना᳓नि उत्तमा᳓नि सन्तु  
+सं᳓ जास्पत्यं᳓ सुय᳓मम् आ᳓ कृणुष्व  
+शत्रूयता᳓म् अभि᳓ तिष्ठा म᳓हांसि
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-O Agni, show your power for great good fortune; let your splendors be supreme;  
-make lord of the settlement well-controlled; trample down the powers of those acting as enemies.
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ágne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+mahaté ← mahā́nt- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+śárdha ← √śardh- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+saúbhagāya ← saúbhaga- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+dyumnā́ni ← dyumná- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+santu ← √as- 1 (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+táva ← tvám (pronoun)  
+{case:GEN, number:SG}
+
+uttamā́ni ← uttamá- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+ā́ ← ā́ (invariable)  
+{}
+
+jāspatyám ← jāspatyá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+kr̥ṇuṣva ← √kr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+sám ← sám (invariable)  
+{}
+
+suyámam ← suyáma- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+abhí ← abhí (invariable)  
+{}
+
+máhāṁsi ← máhas- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+śatrūyatā́m ← √śatrūy- (root)  
+{case:GEN, gender:M, number:PL, tense:PRS, voice:ACT}
+
+tiṣṭha ← √sthā- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
 </details>
 
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-O Agni, be bold for great fortune; may your splendors be supreme.  
-Render the marital state well-governed; tread down the powers of those acting as enemies!
+अग्ने॒ शर्ध॑ मह॒ते सौभ॑गाय॒ तव॑ द्यु॒म्नान्यु॑त्त॒मानि॑ सन्तु ।  
+सं जा॑स्प॒त्यं सु॒यम॒मा कृ॑णुष्व शत्रूय॒ताम॒भि ति॑ष्ठा॒ महां॑सि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1019,7 +2077,13 @@ Render the marital state well-governed; tread down the powers of those acting as
 श॒त्रू॒य॒ताम॒भि ति॑ष्ठा॒ महाँ॑ सि ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अग्ने॑ । शर्ध॑ । म॒ह॒ते । सौभ॑गाय । तव॑ । द्यु॒म्नानि॑ । उ॒त्ऽत॒मानि॑ । स॒न्तु॒ ।  
+सम् । जः॒ऽप॒त्यम् । सु॒ऽयम॑म् । आ । कृ॒णु॒ष्व॒ । श॒त्रु॒ऽय॒ताम् । अ॒भि । ति॒ष्ठ॒ । महां॑सि ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अग्ने॑। शर्ध॑। म॒ह॒ते। सौभ॑गाय। तव॑। द्यु॒म्नानि॑। उ॒त्ऽत॒मानि॑। स॒न्तु॒। सम्। जाः॒ऽप॒त्यम्। सु॒ऽयम॑म्। आ। कृ॒णु॒ष्व॒। श॒त्रु॒यऽय॒ताम्। अ॒भि। ति॒ष्ठ॒। महां॑सि। ७७.१०।
 </details>
@@ -1034,7 +2098,141 @@ Render the marital state well-governed; tread down the powers of those acting as
 अग्ने॑। शर्द्ध॑। म॒ह॒ते। सौभ॑गाय। तव॑। द्यु॒म्नानि॑। उ॒त्त॒मानीत्यु॑त्ऽत॒मानि॑। स॒न्तु॒। सम्। जा॒स्प॒त्यम्। जा॒स्प॒त्यमिति॑ जाःऽप॒त्य॑म्। सु॒यम॒मिति॑ सु॒ऽयम॑म्। आ। कृ॒णु॒ष्व॒। श॒त्रू॒य॒तामिति॑ शत्रूऽयताम्। अ॒भि। ति॒ष्ठ॒। महाँ॑सि। १२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *śardha* ← *śṛdh*
+- \[verb\], singular, Present imperative
+
+_________
+
+- *mahate* ← *mahat*
+- \[noun\], dative, singular, neuter
+- “large; eminent; great; loud; dangerous; strong; long; high;
+    much(a); mahant \[word\]; ample; very; great; adult; important;
+    dark; high; abundant; violent; remarkable; mighty; big; long.”
+
+_________
+
+- *saubhagāya* ← *saubhaga*
+- \[noun\], dative, singular, neuter
+- “well-being.”
+
+_________
+
+- *tava* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *dyumnāny* ← *dyumnāni* ← *dyumna*
+- \[noun\], nominative, plural, neuter
+- “magnificence.”
+
+_________
+
+- *uttamāni* ← *uttama*
+- \[noun\], nominative, plural, neuter
+- “best; excellent; highest; better; extreme; last; first; topmost;
+    chief(a); higher; highest; maximal; uttama \[word\]; prevailing;
+    finest.”
+
+_________
+
+- *santu* ← *as*
+- \[verb\], plural, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *saṃ* ← *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *jāspatyaṃ* ← *jāspatyam* ← *jāspatya*
+- \[noun\], accusative, singular, neuter
+
+_________
+
+- *suyamam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suyamam* ← *yamam* ← *yama*
+- \[noun\], accusative, singular, neuter
+- “Yama; yama; twin; yam; Yama; two; bridle; yama \[word\]; Asvins.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *kṛṇuṣva* ← *kṛ*
+- \[verb\], singular, Present imperative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *śatrūyatām* ← *śatrūy*
+- \[verb noun\], genitive, plural
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *tiṣṭhā* ← *sthā*
+- \[verb\], singular, Present imperative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *mahāṃsi* ← *mahas*
+- \[noun\], accusative, plural, neuter
+- “greatness; festival; glory; reward; gladness.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने। शर्ध- बलवन्। महते। सौभगाय- सौभाग्याय। तव- ते। द्युम्नानि- दीप्तयः। उत्तमानि-  श्रेष्ठाः। सन्तु- भवन्तु। जास्पत्यम्- त्वदुपासकं दाम्पत्यम्। सुयमम्- सुष्ठु नियमितम्। सम्-  सम्यक्। आ- आभिमुख्येन। कृणुष्व- कुरु। शत्रूयताम्- शत्रूणाम्। महांसि- महान्ति वीर्याणि।  अभि तिष्ठ- अभिभव॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** त्वं **महते** प्रभूताय **सौभगाय** अस्माकं शोभनधनत्वाय **शर्ध** शत्रून् सहस्व । तथा **तव** संबन्धीनि **द्युम्नानि** धनानि तेजांसि वा **उत्तमानि** उत्कृष्टानि **सन्तु** भवन्तु । किंच हे अग्ने त्वं **जास्पत्यम्** । जा जाया च पतिश्च जायापती । तयोः कर्म जास्पत्यम् । तत् **सुयमं** सुष्ठु नियमनोपेतम् । अन्योन्यसंश्लिष्टमित्यर्थः । **सम्** **आ** **कृणुष्व** सम्यक् कुरुष्व । अपि च **शत्रूयतां** शत्रुमात्मन इच्छतां सपत्नानां **महांसि** तेजांसि **अभि** **तिष्ठ** आक्रमस्व ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - घर्मः, अश्विनौ
 - अथर्वा
@@ -1142,17 +2340,17 @@ Render the marital state well-governed; tread down the powers of those acting as
 इति तैत्तिरयिब्राह्मणभाष्ये द्वितीयकाण्डे पञ्चमप्रपाठके द्वितीयोऽनुवाकः ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - विषयः</summary>
 
 फिर विद्वानों को क्या करना चाहिये, इस विषय को अगले मन्त्र में कहा है ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  हे (अग्ने) विद्वान् वा राजन् ! आप (महते) बड़े (सौभगाय) सौभाग्य के अर्थ (शर्द्ध) दुष्ट गुणों और शत्रुओं के नाशक बल को (आकृणुष्व) अच्छे प्रकार उन्नत कीजिये, जिससे (तव) आपके (द्युम्नानि) धन वा यश (उत्तमानि) श्रेष्ठ (सन्तु) हों, आप (जास्पत्यम्) स्त्री-पुरुष के भाव को (सुयमम्) सुन्दर नियमयुक्त शास्त्रानुकूल ब्रह्मचर्ययुक्त (सम्, आ) सम्यक् अच्छे प्रकार कीजिये और आप (शत्रूयताम्) शत्रु बनने की इच्छा करते हुए मनुष्यों के (महांसि) तेजों को (अभि, तिष्ठ) तिरस्कृत कीजिये ॥१२ ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - भावार्थः</summary>
 
 भावार्थभाषाः -  जो अच्छे संयम में रहनेवाले मनुष्य हैं, उनके बड़ा ऐश्वर्य, बल, कीर्ति, उत्तम स्वभाववाली स्त्री और शत्रुओं का पराजय होता है ॥१२ ॥
 </details>
@@ -1176,6 +2374,132 @@ Render the marital state well-governed; tread down the powers of those acting as
 
 भावार्थभाषाः -  जे लोक संयमी असतात त्यांना ऐश्वर्य, बल, कीर्ती, उत्तम स्वभावाची स्री प्राप्त होते व ते शत्रूंचा पराभव करू शकतात.
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Repress, **Agni**, (our foes to ensure our) exceeding prosperity; may your riches ever be excellent; preserve in concord the relation of man and wife, and overpower the energies of the hostile.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Yajus**. 33.12; preserve in concord: sam jāspatyam suyamam kṛṇuṣva, make perfect the well-connected duty of wife and husband
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+O Agni, show yourself off for the sake of great good fortune. Let your  brilliance be very high.  
+Let our united household be easy to control. Surmount the great powers  of those who act as our rivals.
+</details>
+
+<details><summary>Griffith</summary>
+
+Show thyself strong for mighty bliss, O Agni, most excellent be thine effulgent splendours.  
+     Make easy to maintain our household lordship, and overcome the might of those who hate us.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+Agni, show thy prowess for the sake of great bliss. May thy splendours be highest. Make our householdership easy to conduct 1. Set thy foot on the greatness of those who show enmity to us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni, sei stark zu großem Glücke, dein Glanz soll der höchste sein! Bring eine Haushaltung zustande, die leicht zu lenken ist; überbiete die Herrlichkeiten der Feindseligen!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+10. O Agni, be bold unto great good-fortune; let thy brightnesses  
+(*dyumná*) be highest; put together a well-ordered house-headship;  
+trample on the greatnesses of them that play the foe.
+
+##### Notes
+The verse is (as noted above) RV. v. 28. 3, and found also in TB. and  
+MS., and further in VS. xxxiii. 12 and ĀpśS. iii. 15. 5—everywhere  
+without variant. Our comm. explains *śardha* as = *ārdrahṛdayo bhava*.  
+The Prāt. iv. 64, 83 prescribes *jāḥpatyám* as *pada*-reading in **c**,  
+but all the *pada*-mss. read *jāḥ॰patyám*, divided, and SPP. accordingly  
+gives that form in his *pada*-text. The RV. *pada* reads *jāḥpatyám* and  
+*jāḥpátiḥ*, but, strangely, *jā́ḥ॰patim* (the two latter occurring only  
+once each). ⌊Winternitz, *Hochzeitsrituell*, p. 57, cites the verse.⌋
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, show your power for great good fortune; let your splendors be supreme;  
+make lord of the settlement well-controlled; trample down the powers of those acting as enemies.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+O Agni, be bold for great fortune; may your splendors be supreme.  
+Render the marital state well-governed; tread down the powers of those acting as enemies!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Erweise kühn zu hohem Glück dich, Agni; es seien dein die höchsten Herrlichkeiten; Verschaffe du uns leichtgelenkten Hausstand, der Feindgesinnten Kräfte überwinde.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+О Агни, крепчай для великого благополучия!  
+Да будут твои вспышки самыми высокими!  
+Создай (этому человеку) положение главы семьи, которой легко управляешь!  
+Превзойди силы тех, кто враждует (с нами)!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- विश्वावारात्रेयी
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर उसी विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (शर्ध) प्रशंसित बल से युक्त (अग्ने) विद्वन् ! (तव) आपके (महते) बड़े (सौभगाय) सुन्दर ऐश्वर्य्य के लिये (उत्तमानि) श्रेष्ठ (द्युम्नानि) यश वा धन (सन्तु) हों और तुम (सुयमम्) सुन्दर सत्य आचरणों का ग्रहण जिसमें ऐसे (जास्पत्यम्) स्त्री के पतिपने को (आ, कृणुष्व) अच्छे प्रकार करिये और (शत्रूयताम्) शत्रु के सदृश आचरण करते हुओं की (महांसि) बड़ी सेनाओं के (सम्, अभि, तिष्ठा) सन्मुख स्थित हूजिये ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे धर्मिष्ठो ! हम लोग आपके लिये बड़े ऐश्वर्य्य की इच्छा करें और आप दोनों स्त्री और पुरुष जितेन्द्रिय, धर्म्मात्मा, बलवान् और पुरुषार्थी होकर सम्पूर्ण दुष्टों की सेना को जीतिये ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे शर्धाग्ने ! तव महते सौभगायोत्तमानि द्युम्नानि सन्तु त्वं सुयमं जास्पत्यमा कृणुष्व शत्रूयतां महांसि समभितिष्ठा ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनस्तमेव विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) विद्वन् (शर्ध) प्रशंसितबलयुक्त (महते) (सौभगाय) शोभनैश्वर्य्याय (तव) (द्युम्नानि) यशांसि धनानि वा (उत्तमानि) (सन्तु) (सम्) (जास्पत्यम्) जायायाः पतित्वम् (सुयमम्) शोभनो यमः सत्याचरणनिग्रहो यस्मिँस्तम् (आ) (कृणुष्व) (शत्रूयताम्) शत्रूणामिवाचरताम् (अभि) आभिमुख्ये (तिष्ठा) (महांसि) महान्ति सैन्यानि ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे धर्मिष्ठौ ! वयं त्वदर्थं महदैश्वर्य्यमिच्छेम युवां स्त्रीपुरुषौ जितेन्द्रियौ धर्म्मात्मानौ बलिष्ठौ पुरुषार्थिनो भूत्वा सर्वां दुष्टसेनां विजयेथाम् ॥३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे धार्मिकांनो! आम्ही तुमच्यासाठी महाऐश्वर्याची इच्छा करतो. तुम्ही दोघे स्त्री-पुरुष जितेन्द्रिय, धर्मात्मा, बलवान व पुरुषार्थी बनून संपूर्ण दुष्टांच्या सेनेला जिंका. ॥ ३ ॥
+</details>
 </details>
 </div>
 
@@ -1187,8 +2511,305 @@ Render the marital state well-governed; tread down the powers of those acting as
 अद्धि᳓ तृ᳓णमघ्न्ये विश्वदा᳓नीं पिब शुद्ध᳓मुदक᳓माच᳓रन्ती ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/11_sUyavasAdbhagavatI_hi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/40_sUyavasAdbhagavatI_hi.md">
 <details open><summary><h3>११ सूयवसाद्भगवती हि ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+सूयवसा᳓द् भ᳓गवती हि᳓ भूया᳓  
+अ᳓थो वय᳓म् भ᳓गवन्तः सियाम  
+अद्धि᳓ तृ᳓णम् अघ्निये विश्वदा᳓नीम्  
+पि᳓ब शुद्ध᳓म् उदक᳓म् आच᳓रन्ती
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+bhágavatī ← bhágavant- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+bhūyā́ḥ ← √bhū- (root)  
+{number:SG, person:2, mood:OPT, tense:AOR, voice:ACT}
+
+hí ← hí (invariable)  
+{}
+
+sūyavasā́t ← sūyavasā́d- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+átha ← átha (invariable)  
+{}
+
+bhágavantaḥ ← bhágavant- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+syāma ← √as- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
+
+u ← u (invariable)  
+{}
+
+vayám ← ahám (pronoun)  
+{case:NOM, gender:M, number:PL}
+
+addhí ← √ad- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+aghnye ← ághnya- (nominal stem)  
+{case:VOC, gender:F, number:SG}
+
+tŕ̥ṇam ← tŕ̥ṇa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+viśvadā́nīm ← viśvadā́nīm (invariable)  
+{}
+
+ācárantī ← √carⁱ- (root)  
+{case:NOM, gender:F, number:SG, tense:PRS, voice:ACT}
+
+píba ← √pā- 2 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+śuddhám ← √śudh- (root)  
+{case:NOM, gender:N, number:SG, non-finite:PPP}
+
+udakám ← udaká- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सू॒य॒व॒साद्भग॑वती॒ हि भू॒या अथो॑ व॒यं भग॑वन्तः स्याम ।  
+अ॒द्धि तृण॑मघ्न्ये विश्व॒दानीं॒ पिब॑ शु॒द्धमु॑द॒कमा॒चर॑न्ती ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+सूयवसाद् भगवती हि भूया  
+अथो वयं भगवन्तः स्याम ।  
+अद्धि तृणम् अघ्न्ये विश्वदानीं  
+पिब शुद्धम् उदकम् आचरन्ती ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+सू॑यव॒साद्भग॑वती॒ हि भू॒या अधा॑ व॒यं भग॑वन्तः स्याम।  
+अ॒द्धि तृण॑मघ्न्ये विश्व॒दानीं॑ पिब शु॒द्धमु॑द॒कमा॒चर॑न्ती ॥  
+सू॑यव॒साद्भग॑वती॒ हि भू॒या अधा॑ व॒यं भग॑वन्तः स्याम।  
+अ॒द्धि तृण॑मघ्न्ये विश्व॒दानीं॒ पिब॑ शु॒द्धमु॑द॒कमा॒चर॑न्ती ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+सु॒य॒व॒स॒ऽअत् । भग॑ऽवती । हि । भू॒याः । अथो॒ इति॑ । व॒यम् । भग॑ऽवन्तः । स्या॒म॒ ।  
+अ॒द्धि । तृण॑म् । अ॒घ्न्ये॒ । वि॒श्व॒ऽदानी॑म् । पिब॑ । शु॒द्धम् । उ॒द॒कम् । आ॒ऽचर॑न्ती ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सु॒य॒व॒स॒ऽअत्। भग॑ऽवती। हि। भू॒याः। अध॑। व॒यम्। भग॑ऽवन्तः। स्या॒म॒। अ॒ध्दि। तृण॑म्। अ॒घ्न्ये॒। वि॒श्व॒ऽदानी॑म्। पिब॑। शु॒ध्दम्। उ॒द॒कम्। आ॒ऽचर॑न्ती। ७७.११।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sūyavasād* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sūyavasād* ← *yavasāt* ← *yavasa*
+- \[noun\], ablative, singular, masculine
+- “eatage; pasture; fodder.”
+
+_________
+
+- *bhagavatī* ← *bhagavat*
+- \[noun\], nominative, singular, feminine
+- “honorable; divine; fortunate; holy; adorable; happy; august;
+    favored.”
+
+_________
+
+- *hi*
+- \[adverb\]
+- “because; indeed; for; therefore; hi \[word\].”
+
+_________
+
+- *bhūyā* ← *bhūyāḥ* ← *bhū*
+- \[verb\], singular, Prekativ
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *atho*
+- \[adverb\]
+- “now; but; furthermore.”
+
+_________
+
+- *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *bhagavantaḥ* ← *bhagavat*
+- \[noun\], nominative, plural, masculine
+- “honorable; divine; fortunate; holy; adorable; happy; august;
+    favored.”
+
+_________
+
+- *syāma* ← *as*
+- \[verb\], plural, Present optative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *addhi* ← *ad*
+- \[verb\], singular, Present imperative
+- “eat; devour.”
+
+_________
+
+- *tṛṇam* ← *tṛṇa*
+- \[noun\], accusative, singular, neuter
+- “grass; tṛṇa \[word\]; herb.”
+
+_________
+
+- *aghnye* ← *aghnyā*
+- \[noun\], vocative, singular, feminine
+- “cow.”
+
+_________
+
+- *viśvadānīm*
+- \[adverb\]
+- “always.”
+
+_________
+
+- *piba* ← *pā*
+- \[verb\], singular, Present imperative
+- “drink; gulp; soak; drink; suck; inhale.”
+
+_________
+
+- *śuddham* ← *śudh*
+- \[verb noun\], accusative, singular
+- “become pure; purify; wash; expiate; clean; cleanse.”
+
+_________
+
+- *udakam* ← *udaka*
+- \[noun\], accusative, singular, neuter
+- “water; Udaka; juice; body of water; solution; udaka \[word\];
+    decoction; udakaprameha; washing water; kaṣāya; tear; ablution.”
+
+_________
+
+- *ācarantī* ← *ācar* ← *√car*
+- \[verb noun\], nominative, singular
+- “perform; prowl; administer; make; frequent; treat; cause; approach;
+    heed; treat; act; produce; behave; put on; do; undertake.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सूयवसात्- शोभनयवसं खादित्वा। भगवती भूयाः- सौभाग्यवती भव। अथो- ततः। वयम्।  भगवन्तः- त्वया सौभाग्यवन्तः। स्याम- भवाम। विश्वदानीम्- सदा। तृणम्। अद्धि- भक्षय। अघ्न्ये- अहिंसार्हे। आचरन्ती- इतस्ततः सञ्चरन्ती। शुद्धम्- अदुष्टम्। उदकम्- जलम्।  पिब॥४०॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अघ्न्ये** । गोनामैतत् । अहननीये हे गौः त्वं **सूयवसात्** शोभनयवसस्य तृणादिकस्य अत्त्री सती **भगवती** । भग इति धननाम । सर्वैर्भजनीयप्रभूतक्षीरादिधनवती **भूयाः** भव । हिः पूरणः प्रसिद्धौ वा । लोके यवसादिभक्षणेन क्षीरादिसमृद्धिः प्रसिद्धा । **अथो** अनन्तरमेव **वयं** यजमाना अपि **भगवन्तः** प्रभूतेन धनेन तद्वन्तः **स्यामः** । अथ एकवारं पूर्वमुक्तमिदानीं सर्वदा कर्तव्यमिति प्रार्थयते । **विश्वदानीं** विश्वकालं सर्वदा **तृणम्** **अद्धि** भक्षय। **आचरन्ती** सर्वतो निर्गच्छन्ती **शुद्धं** निर्मलम् **उदकं** **पिब** । अयं मन्त्रो यास्केनैवं व्याख्यातः- ‘ सूयवसादिनी भगवती हि भवाथेदानीं वयं भगवन्तः स्यामाद्धि तृणमघ्न्ये सर्वदा पिब च शुद्धमुदकमाचरन्ती' (निरु. ११. ४४ ) इति ॥ ॥ २१ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- घर्मः, अश्विनौ
+- अथर्वा
+- त्रिष्टुप्
+- धर्म सूक्त  
+- गौः, विराट्, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- आत्मा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य के कर्तव्य का उपदेश।  
+जीवात्मा और परमात्मा के लक्षणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे प्रजा, सब स्त्री-पुरुषो !] (सूयवसात्) सुन्दर अन्न आदि भोगनेवाली और (भगवती) बहुत ऐश्वर्यवाली (हि) ही (भूयाः) हो, (अध) फिर (वयम्) हमलोग (भगवन्तः) बड़े ऐश्वर्यवाले (स्याम) होवें। (अघ्न्ये) हे हिंसा न करनेवाली प्रजा ! (विश्वदानीम्) समस्त दानों की क्रिया का (आचरन्ती) आचरण करती हुई तू [हिंसा न करनेवाली गौ के समान] (तृणम्) घास [अल्प मूल्य पदार्थ] को (अद्धि) खा और (शुद्धम्) शुद्ध (उदकम्) जल को (पिब) पी ॥११॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे गौ अल्प मूल्य घास खाकर और शुद्ध जल पीकर दूध घी आदि देकर उपकार करती है, वैसे ही मनुष्य थोड़े व्यय से शुद्ध आहार-विहार करके संसार का सदा उपकार करें ॥११॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−१।१६४।४० ॥  इति षष्ठोऽनुवाकः ॥  
+भावार्थभाषाः -  जैसे गौ अल्पमूल्य घास खाकर और शुद्ध जल पीकर दूध-घी आदि देकर उपकार करती है, वैसे ही मनुष्य थोड़े व्यय से शुद्ध आहार-विहार करके संसार का सदा उपकार करें ॥२०॥ यह मन्त्र ऊपर आ चुका है-अ० ७।७३।११। और (अध) के स्थान पर ऋग्वेद में [अथो] है−१।१६४।४०। तथा नि० ११।४४ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ११−(सूयवसात्) अदोऽनन्ने। पा० ३।२।६८। सुयवस+अद भक्षणे-विट्। शोभनानि यवसानि अन्नादीनि अदन्ती प्रजा (भगवती) बह्वैश्वर्ययुक्ता (हि) अवधारणे (भूयाः) (अध) अथ। अनन्तरम् (भगवन्तः) बह्वैश्वर्ययुक्ताः (स्याम) भवेम (अद्धि) अशान (तृणम्) घासम् (अघ्न्ये) अहिंसिके (विश्वदानीम्) दानीं च। पा० ५।३।१८। विश्व-दानीं प्रत्ययः सप्तम्यर्थे। विश्वदानीम्=सर्वदा-निरु० ११।४४। विश्वानि समग्राणि दानानि यस्यास्तां क्रियाम्, यथा दयानन्दभाष्ये ऋक्० १।१६४।४०। (पिब) (शुद्धम्) पवित्रम् (उदकम्) जलम् (आचरन्ती) अनुतिष्ठन्ती ॥  
+टिप्पणी:   २०-अयं मन्त्रो व्याख्यातः-अ० ७।७३।११ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Cow, may you be rich in milk through abundant fodder; that we also may be rich (in abundance); eat grass at all seasons, and, roaming (at will), drink pure water.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Because you would become blessed, feeding upon good pasturage, so  then we would also be blessed.  
+Feed on grass always, o inviolable cow [=Speech]! Coming here, drink  pure water!
+</details>
+
+<details><summary>Griffith</summary>
+
+Fortunate mayst thou be with goodly pasture, and may we also be exceeding wealthy.  
+     Feed on the grass, O Cow, at every season, and coming hitherward drink limpid water.
+</details>
+
+<details><summary>Geldner</summary>
+
+So mögest du denn auf guter Weide grasend glücklich sein und auch wir möchten glücklich sein. Friß allezeit Gras, o Kuh, trink reines Wasser, zur Tränke kommend!
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -1204,51 +2825,75 @@ misprint).
   
 The sixth *anuvāka*, with 14 (or 16) hymns and 42 verses, finishes here.  
 The quoted Anukr. says of the verses *dvir ekaviṅśatiḥ ṣaṣṭhaḥ*, and, of  
-the hymns, *ṣaṣṭhaś caturdaśa*.
+the hymns, *ṣaṣṭhaś caturdaśa*.  
+##### Translation
+20. Mayest thou be well-portioned, feeding in excellent meadows; so also  
+may we be well-portioned; eat thou grass, O inviolable one, at all  
+times; drink clear water, moving hither.
+
+##### Notes
+We had this verse ⌊RV. vs. 40⌋ above, as vii. 73. 11.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-Fortunate mayst thou be with goodly pasture, and may we also be exceeding wealthy. Feed on the grass, O Cow, at every season, and, coming hither, drink the limpid water.
+Gute Weide geniessend mögest du, o Kuh, beglückt sein; auch wir seien beglückt; friss das Gras zu allen Zeiten, trinke herwandernd das reine Wasser. [Dieser Vers gehört wol ursprünglich einem andern Liede an, und hat wol mit der vâc nichts zu thun].
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-सू॑यव॒साद्भग॑वती॒ हि भू॒या अधा॑ व॒यं भग॑वन्तः स्याम।  
-अ॒द्धि तृण॑मघ्न्ये विश्व॒दानीं॑ पिब शु॒द्धमु॑द॒कमा॒चर॑न्ती ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-सु॒य॒व॒स॒ऽअत्। भग॑ऽवती। हि। भू॒याः। अध॑। व॒यम्। भग॑ऽवन्तः। स्या॒म॒। अ॒ध्दि। तृण॑म्। अ॒घ्न्ये॒। वि॒श्व॒ऽदानी॑म्। पिब॑। शु॒ध्दम्। उ॒द॒कम्। आ॒ऽचर॑न्ती। ७७.११।
+Да будешь ты счастлива, пасясь на тучном пастбище!  
+Да будем счастливы также и мы!  
+Ешь траву постоянно, о невредимая!  
+Пей чистую воду, приходя (на водопой)!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- घर्मः, अश्विनौ
-- अथर्वा
-- त्रिष्टुप्
-- धर्म सूक्त
+- विश्वेदेवा:
+- दीर्घतमा औचथ्यः
+- विराट्त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-मनुष्य के कर्तव्य का उपदेश।
+अब विदुषी स्त्री के विषय में कहा है ।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  [हे प्रजा, सब स्त्री-पुरुषो !] (सूयवसात्) सुन्दर अन्न आदि भोगनेवाली और (भगवती) बहुत ऐश्वर्यवाली (हि) ही (भूयाः) हो, (अध) फिर (वयम्) हमलोग (भगवन्तः) बड़े ऐश्वर्यवाले (स्याम) होवें। (अघ्न्ये) हे हिंसा न करनेवाली प्रजा ! (विश्वदानीम्) समस्त दानों की क्रिया का (आचरन्ती) आचरण करती हुई तू [हिंसा न करनेवाली गौ के समान] (तृणम्) घास [अल्प मूल्य पदार्थ] को (अद्धि) खा और (शुद्धम्) शुद्ध (उदकम्) जल को (पिब) पी ॥११॥
+पदार्थान्वयभाषाः -  हे (अध्न्ये) न हनने योग्य गौ के समान वर्त्तमान विदुषी ! तू (सुयवसात्) सुन्दर सुखों को भोगनेवाली (भगवती) बहुत ऐश्वर्यवती (भूयाः) हो कि (हि) जिस कारण (वयम्) हम लोग (भगवन्तः) बहुत ऐश्वर्ययुक्त (स्याम) हों। जैसे गौ (तृणम्) तृण को खा (शुद्धम्) शुद्ध (उदकम्) जल को पी और दूध देकर बछड़े आदि को सुखी करती है वैसे (विश्वदानीम्) समस्त जिसमें दान उस क्रिया का (आचरन्ती) सत्य आचरण करती हुई (अथो) इसके अनन्तर सुख को (अद्धि) भोग और विद्यारस को (पिब) पी ॥ ४० ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  जैसे गौ अल्प मूल्य घास खाकर और शुद्ध जल पीकर दूध घी आदि देकर उपकार करती है, वैसे ही मनुष्य थोड़े व्यय से शुद्ध आहार-विहार करके संसार का सदा उपकार करें ॥११॥ यह मन्त्र कुछ भेद से ऋग्वेद में है−१।१६४।४० ॥  इति षष्ठोऽनुवाकः ॥
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जबतक माताजन वेदवित् न हों तबतक उनमें सन्तान भी विद्यावान् नहीं होते हैं। जो विदुषी हो स्वयंवर विवाह कर सन्तानों को उत्पन्न कर उनको अच्छी शिक्षा देकर उन्हें विद्वान् करती हैं, वे गौओं के समान समस्त जगत् को आनन्दित करती हैं ॥ ४० ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   ११−(सूयवसात्) अदोऽनन्ने। पा० ३।२।६८। सुयवस+अद भक्षणे-विट्। शोभनानि यवसानि अन्नादीनि अदन्ती प्रजा (भगवती) बह्वैश्वर्ययुक्ता (हि) अवधारणे (भूयाः) (अध) अथ। अनन्तरम् (भगवन्तः) बह्वैश्वर्ययुक्ताः (स्याम) भवेम (अद्धि) अशान (तृणम्) घासम् (अघ्न्ये) अहिंसिके (विश्वदानीम्) दानीं च। पा० ५।३।१८। विश्व-दानीं प्रत्ययः सप्तम्यर्थे। विश्वदानीम्=सर्वदा-निरु० ११।४४। विश्वानि समग्राणि दानानि यस्यास्तां क्रियाम्, यथा दयानन्दभाष्ये ऋक्० १।१६४।४०। (पिब) (शुद्धम्) पवित्रम् (उदकम्) जलम् (आचरन्ती) अनुतिष्ठन्ती ॥
+अन्वय:  हे अध्न्ये त्वं सुयवासाद्भगवती भूया हि यतो वयं भगवन्तस्स्याम। यथा गौस्तृणं जग्ध्वा शुद्धमुदकं पीत्वा दुग्धं दत्वा वत्सादीन् सुखयति तथा विश्वदानीमाचरन्ती सत्यथो सुखमद्धि विद्यारसं पिब ॥ ४० ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ विदुषीविषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सुयवसात्) या शोभनानि यवसानि सुखानि अत्ति सा (भगवती) बह्वैश्वर्ययुक्ता विदुषी (हि) किल (भूयाः) (अथो) (वयम्) (भगवन्तः) बह्वैश्वर्ययुक्ताः (स्याम) भवेम (अद्धि) अशान (तृणम्) (अघ्न्ये) गौरिव वर्त्तमाने (विश्वदानीम्) विश्वं समग्रं दानं यस्यास्ताम् (पिब) (शुद्धम्) पवित्रम् (उदकम्) जलम् (आचरन्ती) सत्याचरणं कुर्वती। अयं निरुक्ते व्याख्यातः। निरु० ११। ४४ ॥ ४० ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यावन्मातरो वेदविदो न स्युस्तावत्तदपत्यान्यपि विद्यावन्ति न भवन्ति। या विदुष्यो भूत्वा स्वयंवरं विवाहं कृत्वा सन्तानानुत्पाद्य सुशिक्ष्य विदुषः कुर्वन्ति ता गाव इव सर्वे जगदाह्लादयन्ति ॥ ४० ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जोपर्यंत माता वेद जाणत नाहीत तोपर्यंत त्यांची संतती ही विद्यायुक्त होत नाही. ज्या स्त्रिया विदूषी बनून स्वयंवर विवाह करून संतती उत्पन्न करतात व त्यांना सुशिक्षण देऊन विद्वान बनवितात त्या गाईप्रमाणे संपूर्ण जगाला आनंदित करतात. ॥ ४० ॥
 </details>
 </details>
 </div>

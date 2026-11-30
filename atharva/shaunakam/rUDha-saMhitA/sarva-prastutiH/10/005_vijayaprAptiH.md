@@ -3722,10 +3722,337 @@ Celestial Waters have I sought: with juice have I besprinkled them. With milk, O
 विद्यु᳓र्मे अस्य᳓ देवा᳓ इ᳓न्द्रो विद्यात्सह᳓ ऋ᳓षिभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/47_saM_mAgne.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
 <details open><summary><h3>४७ सं माग्ने ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्निः
+- ऋषिः - मेधातिथिः काण्वः
+- छन्दः - अनुष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+स᳓म् माग्ने व᳓र्चसा सृज  
+स᳓म् प्रज᳓या स᳓म् आ᳓युषा  
+विद्यु᳓र् मे अस्य देवा᳐᳓  
+इ᳓न्द्रो विद्यात् सह᳓ ऋ᳓षिभिः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)
+_________
+**Morph**  
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+mā ← ahám (pronoun)  
+{case:ACC, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+sr̥ja ← √sr̥j- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+várcasā ← várcas- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+ā́yuṣā ← ā́yus- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+prajáyā ← prajā́- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+sám ← sám (invariable)  
+{}
+
+asya ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+me ← ahám (pronoun)  
+{case:DAT, number:SG}
+
+vidyúḥ ← √vid- 2 (root)  
+{number:PL, person:3, mood:OPT, tense:PRF, voice:ACT}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ŕ̥ṣibhiḥ ← ŕ̥ṣi- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+sahá ← sahá (invariable)  
+{}
+
+vidyāt ← √vid- 2 (root)  
+{number:SG, person:3, mood:OPT, tense:PRF, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सं मा॑ग्ने॒ वर्च॑सा सृज॒ सं प्र॒जया॒ समायु॑षा ।  
+वि॒द्युर्मे॑ अस्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+सं मा॑ग्ने॒ वर्च॑सा सृज॒ सं प्र॒जया॒ समायु॑षा।  
+वि॒द्युर्मे॑ अ॒स्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+सम् । मा॒ । अ॒ग्ने॒ । वर्च॑सा । सृ॒ज॒ । सम् । प्र॒ऽजया॑ । सम् । आयु॑षा ।  
+वि॒द्युः । मे॒ । अ॒स्य॒ । दे॒वाः । इन्द्रः॑ । वि॒द्या॒त् । स॒ह । ऋषि॑ऽभिः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सम्। मा॒। अ॒ग्ने॒। वर्च॑सा। सृ॒ज॒। सम्। प्र॒ऽजया॑। सम्। आयु॑षा। वि॒द्युः। मे॒। अ॒स्य। दे॒वाः। इन्द्रः॑। वि॒द्या॒त्। स॒ह। ऋषि॑ऽभिः। ९४.२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *māgne* ← *mā* ← *mad*
+- \[noun\], accusative, singular
+- “I; mine.”
+
+_________
+
+- *māgne* ← *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *varcasā* ← *varcas*
+- \[noun\], instrumental, singular, neuter
+- “shininess; vigor; fecal matter; glare; magnificence; energy;
+    prestige; energy; glory; luster; light; varcas \[word\]; glory; body
+    waste; droppings; color.”
+
+_________
+
+- *sṛja* ← *sṛj*
+- \[verb\], singular, Present imperative
+- “create; shoot; discharge; free; cause; throw; emit; send; produce;
+    use; be born; make.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *prajayā* ← *prajā*
+- \[noun\], instrumental, singular, feminine
+- “people; offspring; being; national; man; prajā \[word\]; creature;
+    child; descendants; population; race; animal.”
+
+_________
+
+- *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *āyuṣā* ← *āyus*
+- \[noun\], instrumental, singular, neuter
+- “life; longevity; āyus; life; āyus \[word\]; Āyus.”
+
+_________
+
+- *vidyur* ← *vidyuḥ* ← *vid*
+- \[verb\], plural, Present optative
+- “know; diagnose; perceive; know; accord; notice; deem; mind; learn;
+    specify; watch; recognize; detect; call.”
+
+_________
+
+- *me* ← *mad*
+- \[noun\], dative, singular
+- “I; mine.”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *devā* ← *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *indro* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *vidyāt* ← *vid*
+- \[verb\], singular, Present optative
+- “know; diagnose; perceive; know; accord; notice; deem; mind; learn;
+    specify; watch; recognize; detect; call.”
+
+_________
+
+- *saha*
+- \[adverb\]
+- “together; together; with; jointly; together; saha \[word\]; along.”
+
+_________
+
+- *ṛṣibhiḥ* ← *ṛṣi*
+- \[noun\], instrumental, plural, masculine
+- “Ṛṣi; spiritual teacher; ascetic; Mantra.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने- सर्वभूतहितक्रतो। मा- माम्। वर्चसा- शोभनगुणैः। सम्- सम्यक्। सृज- योजय। प्रजया।  सम्- संयोजय। आयुषा- जीवनेन। सम्- संयोजय। अस्य- तादृशस्य। मे- मम हृदयं  साधनभूमिकां वा। देवाः- द्योतनशक्तयः। विद्युः- जानीयुः। ऋषिभिः- सूक्ष्मदर्शिभिः। सह।  इन्द्रः- परमेश्वरः। मे- मद्धृदयम्। विद्यात्- जानीयात्॥२४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** वर्चःप्रजायुर्भिः मां संयोजय । **देवाः** सोमपातारः **अस्य** **मे** यजमानस्य **विद्युः** अनुष्ठानं जानीयुः । किंच **इन्द्रः** च ऋषिगणैः सह ममानुष्ठानं **विद्यात्** जानीयात् ॥ विद्युः ।  ‘ विद ज्ञाने'। लिङि झेर्जुस्' ( पा सू. ३. ४. १०८ ) । यासुट् ।  ‘ लिङः सलोपः' इति सकारलोपः ।  ‘ उस्यपदान्तात् ' ( पा. सू. ६. १. ९६ ) इति पररूपत्वम् । यासुट उदात्तत्वेन एकादेश उकारोऽपि उदात्तः । अस्य । इदमोऽन्वादेशे° ' इति अशनुदात्तः । विभक्तिरपि सुप्त्वेन अनुदात्ता । सह ऋषिभिः इत्यत्र ‘ऋत्यकः' (पा. सू. ६. १. १२८) इति प्रकृतिभावः ॥ ॥१२॥ ॥५॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- सिन्धुद्वीपः
+- त्रिपदा निचृत्परोष्णिक्
+- दिव्यआपः सूक्त  
+- मधु, अश्विनौ
+- अथर्वा
+- अनुष्टुप्
+- मधु विद्या सूक्त  
+- प्रजापतिः
+- सिन्धुद्वीपः
+- अनुष्टुप्
+- विजय प्राप्ति सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्वानों की संगति का उपदेश।  
+ब्रह्म की प्राप्ति का उपदेश।  
+शत्रुओं के नाश का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) हे विद्वान् ! (मा) मुझको (वर्चसा) [ब्रह्म विद्या के] तेज से (सम्) अच्छे प्रकार (प्रजया) प्रजा से (सम्) अच्छे प्रकार और (आयुषा) जीवन से (सम् सृज) अच्छी प्रकार संयुक्त कर। (देवाः) विद्वान् लोग (अस्य) इस (मे) मुझको (विद्युः) जानें, (इन्द्रः) ऐश्वर्यवान् आचार्य (ऋषिभिः सह) ऋषियों के साथ [मुझे] (विद्यात्) जानें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरु जनों में प्रतिष्ठा पावें ॥२॥  
+भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरु जनों में प्रतिष्ठा पावें ॥१५॥ यह मन्त्र ऋग्वेद में है−१।२३।२४। और पहिले आ चुका है-अ० ७।८९।२ ॥  
+भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरुजनों में प्रतिष्ठा पावें ॥४७॥  यह मन्त्र आचुका है-अ० ७।८९।२ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(सम्) सम्यक् (मा) माम् (अग्ने) विद्वन् (वर्चसा) वेदाध्ययनादितेजसा (सृज) संयोजय (सम्) (प्रजया) (सम्) (आयुषा) जीवनेन (विद्युः) जानीयुः (मे) द्वितीयार्थे षष्ठी। माम् (अस्य) एनम् (देवाः) विद्वांसः (इन्द्रः) ऐश्वर्यवान्। आचार्यः (विद्यात्) जानीयात् (ऋषिभिः) अ० २।६।१। आप्तैः। मुनिभिः ॥  
+टिप्पणी:   १५-अयं मन्त्रो व्याख्यातः-अ० ७।८९।२ ॥  
+टिप्पणी:   ४७−अयं मन्त्रो व्याख्यातः-अ० ७।८९।२ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Agni**, confer upon me vigour, progeny and life, so that the gods may know the (sacrifice) of this my (employer), and **Indra** with the Ṛṣis, may know it.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Merge me with luster, Agni, with offspring, with long life.  
+The gods should know this (hymn?) of mine; Indra should know it  
+along with the seers.  
+As Oldenberg (1888: 225) observes, I.24–30, the Śunaḥśepa hymns, like the preced ing Medhātithi hymns (I 12–23), generally follow the organization of the hymns of  Maṇḍala VIII. He argues that irregularities in the placement of I.25, 27, and 30 can  be explained if these hymns are composites of several hymns.  
+The story of Śunaḥśepa, the putative poet of these hymns, appears in Aitareya  Brāhmaṇa VII 13–18 and Śāṅkhāyana Śrauta Sūtra XV 17–27. According to the  story, King Hariścandra had begged Varuṇa for a son and promised that if Varuṇa  gave him one, he would sacrifice his son to the god. A boy, Rohita, was born to  Hariścandra, but the king managed to delay the sacrifice of his son until Rohita  reached adulthood. When the king could no longer avoid the inevitable sacrifice,  he told Rohita that he was to be sacrificed to Varuṇa. But Rohita refused to be the  sacrificial victim and departed the kingdom. As a result Hariścandra was struck by  dropsy in punishment for not performing the sacrifice.  
+In his travels Rohita eventually came upon a poor brahmin named Ajīgarta, who  sold his son Śunaḥśepa to Rohita to be a substitute sacrificial victim. Rohita returned  with Śunaḥśepa and Varuṇa accepted the substitution of Śunaḥśepa for Rohita. But  when Śunaḥśepa was bound to the stake and was about to be killed, he appealed to  the gods by reciting I.24.1 to Prajāpati, the god Ka (cf. 1a kásya “of which (god)?”  and 1c káḥ “who?”), 24.2 to Agni, 24.3–5 to Savitar, 24.6–15 and I.25 to Varuṇa,  I.26 and 27.1–12 to Agni, 27.13 to the All Gods, I.29 and 30.1–16 to Indra, 30.17–19  to the Aśvins, and 30.20–22 to Dawn. Each time Śunaḥśepa recited a verse, one of  his bonds was loosened and Hariścandra’s belly became smaller. With the last verse  Śunaḥśepa was free of his bonds and Hariścandra was free of disease. Although I.24 refers directly to Śunaḥśepa and to his rescue by Varuṇa, the story  of Śunaḥśepa in the form in which it told in the Aitareya Brāhmaṇa does not fully  correspond to that at the basis of any of the hymns in this collection. Probably  closer to the R̥gvedic version is that alluded to in the Yajurveda. Taittirīya Saṃhitā  
+V 2.1.3 and Kāṭhaka Saṃhitā XIX 11 say simply that Śunaḥśepa had been seized by  Varuṇa but then rescued himself from Varuṇa’s bonds.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+It is difficult to know what, if anything, is the referent of asya. I have tentatively supplied ‘hymn’, but the poet may simply be calling upon the gods to witness the general situation (so Geldner). The same expression √VID me asya is found in the refrain of I.105, except with accented asyá, for which reason I more confidently supply ‘speech’ there.
+
+[I.24-25 JPB]
+</details>
+
+<details><summary>Griffith</summary>
+
+Fill me with splendour, Agni; give offspring and length of days; the Gods  
+     Shall know me even as I am, and Indra with the Rsis, know.
+</details>
+
+<details><summary>Geldner</summary>
+
+Begab mich, Agni, mit Ansehen, mit Nachkommenschaft und langem Leben! Die Götter mögen mir dessen Zeuge sein, Indra möge mit den Rishi´s Zeuge sein.
+</details>
+
 <details><summary>Whitney</summary>
 
+##### Translation
+2. Unite me, O Agni, with splendor, with progeny, with life-time; may  
+the gods know me as such; may Indra know, together with the seers  
+(*ṛ́ṣi*).
+
+##### Notes
+The verse is repeated below as ix. i. 15 and x. 5. 47. It is RV. i. 23.  
+24; RV. reads, in **c**, *asya* unaccented, as the comm. also defines  
+our word to be; and one or two of our mss. (Bp.K.R.s.m.) so give it. The  
+comm. explains *me asya* by *enam mām* (supplying *pūtam*), or,  
+alternatively, *etādṛśasya me* (supplying *abhimataphalaṁ sādhayitum*).  
+Ppp. reads, for **b**, *prajayā ca bahuṁ kṛdhi*, and combines in **d**  
+*saharṣ-*. ⌊Perhaps the Anukr. scans **c, d** as 7 + 9.⌋  
+##### Translation
+15. Unite me, O Agni, with splendor, with progeny, with life-time; may  
+the gods know me as such; may Indra know, together with the seers.
+
+##### Notes
+We had the verse above, as vii. 89. 2.  
 ##### Translation
 47. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers.
@@ -3735,24 +4062,344 @@ These two verses we had above, as vii. 89. 1, 2. Neither they nor the
 two that follow are found in Ppp. here.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
+Endow me with the gift of strength, with children, and a length- ened life. May the Gods mark this prayer of mine, may Indra with the Rishis mark.  
+Grant me, O Agni, splendid strength, and progeny, and length- ened life. May the Gods know me as I am, may Indra with the Rishis know.  
 Give me the boon of splendid strength; give, Agni! progeny and life. May the Gods know this prayer of mine, may Indra with the Rishis know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-सं मा॑ग्ने॒ वर्च॑सा सृज॒ सं प्र॒जया॒ समायु॑षा।  
-वि॒द्युर्मे॑ अ॒स्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
+Benetze, Agni, mich mit Glanz, mit Alter und mit Kinderschar, Dess sei'n die Götter Zeugen mir und Indra nebst den Sehern auch.
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-सम्। मा॒। अ॒ग्ने॒। वर्च॑सा। सृ॒ज॒। सम्। प्र॒ऽजया॑। सम्। आयु॑षा। वि॒द्युः। मे॒। अ॒स्य। दे॒वाः। इन्द्रः॑। वि॒द्या॒त्। स॒ह। ऋषि॑ऽभिः। ५.४७।
+С блеском меня соедини,  
+С потомством, с долгой жизнью!  
+Да подтвердят мне это боги!  
+Да подтвердит Индра вместе с риши!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
+- अग्निः
+- मेधातिथिः काण्वः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+वह अग्नि किस प्रकार का है, इस विषय का उपदेश अगले मन्त्र में किया है-
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  मनुष्यों को योग्य है कि जो (ऋषिभिः) वेदार्थ जाननेवालों के (सह) साथ (देवाः) विद्वान् लोग और (इन्द्रः) परमात्मा (अग्ने) भौतिक अग्नि (वर्चसा) दीप्ति (प्रजया) सन्तान आदि पदार्थ और (आयुषा) जीवन से (मा) मुझे (संसृज) संयुक्त करता है, उस और (मे) मेरे (अस्य) इस जन्म के कारण को जानते और (विद्यात्) जानता है, इससे उनका संग और उसकी उपासना नित्य करें॥२४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जब जीव पिछले शरीर को छोड़कर अगले शरीर को प्राप्त होता है, तब उसके साथ जो स्वाभाविक मानस अग्नि जाता है, वही फिर शरीर आदि पदार्थों को प्रकाशित करता है, जो जीवों के पाप-पुण्य और जन्म का कारण है, उसको वे (ऋषि और विद्वान्) ही परमेश्वर के सिवाय जानते हैं, किन्तु परमेश्वर तो निश्चय के साथ यथायोग्य जीवों के पाप वा पुण्य को जानकर, उनके कर्म के अनुसार शरीर देकर, सुख दुःख का भोग कराता ही है॥२४॥पूर्व सूक्त से कहे हुए अश्वि आदि पदार्थों के अनुषङ्गी जो वायु आदि पदार्थ हैं, उनके वर्णन से पिछले बाईसवें सूक्त के अर्थ के साथ इस तेईसवें सूक्त के अर्थ की सङ्गति जाननी चाहिये॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  मनुष्यैर्ऋषिभिः सह देवाः विद्वांसः परमात्मा च यदग्ने अग्निर्वर्चसा प्रजयाऽऽयुषा मा मां सृजति संयुनक्ति, यन्मे मम पापपुण्यात्मकं कर्म जन्मनः कारणं विद्युर्विदन्ति विद्यात् वेत्ति च तस्मान्मया तत्सङ्गस्तदुपासना च नित्यं कार्य्या॥२४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+सोऽग्निः कीदृश इत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सम्) योगार्थे (मा) माम् (अग्ने) विद्युदाख्यः (वर्चसा) दीप्त्या (सृज) सृजति। अत्र व्यत्ययो लडर्थे लोट् च। (सम्) मेलनार्थे (प्रजया) सन्तानादिना (सम्) एकीभावे (आयुषा) जीवनेन (विद्युः) विदन्ति। अत्र लडर्थे लिङ्। (मे) मम जीवस्य (अस्य) मनुष्यपशुवृक्षादिस्थस्य (देवाः) विद्वांसः (इन्द्रः) परमेश्वरः (विद्यात्) वेत्ति। अत्र लडर्थे लिङ्। (सह) सङ्गार्थे (ऋषिभिः) विचारशीलैर्मन्त्रार्थदृष्टिभिः॥२४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यदा जीवः पूर्व शरीरं त्यक्त्वोत्तरं प्राप्नोति तदा तेन सह यः स्वाभाविको मानसोऽग्निर्गच्छति स एव पुनः शरीरादिकं प्रकाशयति जीवानां यत्पापं पुण्यं च जन्मकारणमस्ति तदृषिसहिता विद्वांसो जानन्ति नेतरे, परमेश्वरस्तु खलु यथार्थतया सर्वं विदित्वा स्वस्वकर्मानुसारेण जीवान् शरीरसंयुक्तान् कृत्वा फलं भोजयतीति॥२४॥पूर्वसूक्तेनोक्तैरश्व्यादिभिर्वाय्वादीनामनुषङ्गिणामत्रोक्तत्वाद् द्वाविंशेनातीतेन सूक्तार्थेन सहास्य त्रयोविंशस्य सूक्तोक्तार्थस्य सङ्गतिरस्तीति बोध्यम्॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जेव्हा जीव पूर्वीचे शरीर सोडून पुढचे शरीर प्राप्त करतो तेव्हा त्याच्याबरोबर स्वाभाविक मानस अग्नी जातो तोच पुन्हा शरीर इत्यादी पदार्थांना प्रकाशित करतो. जो जीवाचे पाप व पुण्य आणि जन्माचे कारण आहे, त्यांना परमेश्वरानंतर विद्वान जाणतात; परंतु परमेश्वर निश्चयपूर्वक जीवांच्या पाप-पुण्यांना जाणून त्यांच्या कर्मानुसार शरीर देतो व सुखदुःखांचा भोग करवितो. ॥ २४ ॥
+</details>
+</details>
+</div>
+
+## ४८ यदग्ने अद्य
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/087/13_yadagne_adya.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+य᳓द् अग्ने अद्य᳓ मिथुना᳓ श᳓पातो  
+य᳓द् वाच᳓स् तृष्टं᳓ जन᳓यन्त रेभाः᳓  
+मन्यो᳓र् म᳓नसः शरव्या᳙ जा᳓यते या᳓  
+त᳓या विध्य हृ᳓दये यातुधा᳓नान्
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/13_yadagne_adya.md">
+<details open><summary><h3>४८ यदग्ने अद्य ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - अग्नी रक्षोहा
+- ऋषिः - पायुः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+य᳓द् अग्ने अद्य᳓ मिथुना᳓ श᳓पातो  
+य᳓द् वाच᳓स् तृष्टं᳓ जन᳓यन्त रेभाः᳓  
+मन्यो᳓र् म᳓नसः शरव्या᳙ जा᳓यते या᳓  
+त᳓या विध्य हृ᳓दये यातुधा᳓नान्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular;; 12 = 5+7, ending LHX  
+popular
+_________
+**Morph**  
+adyá ← adyá (invariable)  
+{}
+
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+mithunā́ ← mithuná- (nominal stem)  
+{case:NOM, gender:M, number:DU}
+
+śápātaḥ ← √śap- (root)  
+{number:DU, person:3, mood:SBJV, tense:PRS, voice:ACT}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+janáyanta ← √janⁱ- (root)  
+{number:PL, person:3, mood:INJ, tense:PRS, voice:MED}
+
+rebhā́ḥ ← rebhá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+tr̥ṣṭám ← tr̥ṣṭá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+vācáḥ ← vā́c- (nominal stem)  
+{case:GEN, gender:F, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+jā́yate ← √janⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+mánasaḥ ← mánas- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+manyóḥ ← manyú- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+śaravyā̀ ← śaravyā̀- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+yā́ ← yá- (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+hŕ̥daye ← hŕ̥daya- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+táyā ← sá- ~ tá- (pronoun)  
+{case:INS, gender:F, number:SG}
+
+vidhya ← √vyadh- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+yātudhā́nān ← yātudhā́na- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॑तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः ।  
+म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॑तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः।  
+म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥  
+यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॒तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः।  
+म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+यत् । अ॒ग्ने॒ । अ॒द्य । मि॒थु॒ना । शपा॑तः । यत् । वा॒चः । तृ॒ष्टम् । ज॒नय॑न्त । रे॒भाः ।  
+म॒न्योः । मन॑सः । श॒र॒व्या॑ । जाय॑ते । या । तया॑ । वि॒ध्य॒ । हृद॑ये । या॒तु॒ऽधाना॑न् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यत्। अ॒ग्ने॒। अ॒द्य। मि॒थु॒ना। शपा॑तः। यत्। वा॒चः। तृ॒ष्टम्। ज॒नय॑न्तः। रे॒भाः। म॒न्योः। मन॑सः। श॒र॒व्या᳡। जाय॑ते। या। तया॑। वि॒ध्य॒। हृद॑ये। या॒तु॒ऽधाना॑न्। ३.१२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *yad* ← *yat* ← *yad*
+- \[noun\], accusative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *adya*
+- \[adverb\]
+- “now; today; then; nowadays; adya \[word\].”
+
+_________
+
+- *mithunā* ← *mithuna*
+- \[noun\], nominative, dual, masculine
+- “twin; couple; couple; coupling; sexual intercourse; Gemini.”
+
+_________
+
+- *śapāto* ← *śapātaḥ* ← *śap*
+- \[verb\], dual, Present conjunctive (subjunctive)
+- “curse; swear; affirm; promise.”
+
+_________
+
+- *yad* ← *yat* ← *yad*
+- \[noun\], accusative, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *vācas* ← *vācaḥ* ← *vāc*
+- \[noun\], genitive, singular, feminine
+- “speech; statement; voice; voice; speech; language; vāc \[word\];
+    word; literary composition; conversation; sound; Sarasvati; cry;
+    assurance; spell.”
+
+_________
+
+- *tṛṣṭaṃ* ← *tṛṣṭam* ← *tṛṣṭa*
+- \[noun\], accusative, singular, neuter
+- “harsh; harsh.”
+
+_________
+
+- *janayanta* ← *janay* ← *√jan*
+- \[verb\], plural, Present injunctive
+- “cause; give birth; produce; beget; generate; originate; create;
+    create; make.”
+
+_________
+
+- *rebhāḥ* ← *rebha*
+- \[noun\], nominative, plural, masculine
+- “bard; eulogist.”
+
+_________
+
+- *manyor* ← *manyoḥ* ← *manyu*
+- \[noun\], genitive, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *manasaḥ* ← *manas*
+- \[noun\], ablative, singular, neuter
+- “mind; Manas; purpose; idea; attention; heart; decision; manas
+    \[word\]; manas \[indecl.\]; spirit; temper; intelligence.”
+
+_________
+
+- *śaravyā*
+- \[noun\], nominative, singular, feminine
+- “arrow; fusillade.”
+
+_________
+
+- *jāyate* ← *jan*
+- \[verb\], singular, Present indikative
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *yā* ← *yad*
+- \[noun\], nominative, singular, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *tayā* ← *tad*
+- \[noun\], instrumental, singular, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *vidhya* ← *vyadh*
+- \[verb\], singular, Present imperative
+- “pierce; vedhay; pierce; transfix; bleed; pierce; cut off; injure.”
+
+_________
+
+- *hṛdaye* ← *hṛdaya*
+- \[noun\], locative, singular, neuter
+- “heart; heart; mind; hṛdaya \[word\]; science; thorax;
+    Aṣṭāṅgahṛdayasaṃhitā; soul.”
+
+_________
+
+- *yātudhānān* ← *yātudhāna*
+- \[noun\], accusative, plural, masculine
+- “sorcerer; Rākṣasa; Yātudhāna; rākṣasavaktravant.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने। अद्य- इदानीम्। यत्- येन वाक्येन। मिथुना- द्वन्द्वयुद्धमागतौ। शपातः- परस्परमाक्रोशतः।  रेभाः- शब्दायमाना विरोधिनः। वाचः। यत् तृष्टम्- यत् कटु। जनयन्त- उत्पादयन्ति। या।  शरव्या- इषुः। मन्योः- रुद्रस्य। मनसः- चित्ततः। जायते- उत्पन्ना। तया। यातुधानान्-  यातनाधारिणः। हृदये। विध्य- मारय॥१३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** **यत्** यदा **अद्य** अस्मिन्नहनि **मिथुना** स्त्रीपुंसौ **शपातः** परस्परमाक्रोशतः **यत्** यदा **रेभाः** स्तोतारः **वाचः** संबन्धि **तृष्टं** कटुकं परस्पराक्रोशलक्षणमधरं वा **जनयन्त**। परस्परमाक्रोशन्तीत्यर्थः । तदा **मन्योः** दीप्तस्य क्रुद्धस्य वा तव । तथा च यास्कः - ‘ मन्युर्मन्यतेर्दीप्तिकर्मणः क्रोधकर्मणो वधकर्मणो वा ' ( निरु. १०. २९) इति । **मनसः** सकाशात् **या** **शरव्या** इषुः **जायते** **तया** शरव्यया **यातुधानान्** राक्षसान् **हृदये** 'विध्य ताडय। मारयेत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- चातनः
+- भुरिक्त्रिष्टुप्
+- शत्रुनाशन सूक्त  
 - प्रजापतिः
 - सिन्धुद्वीपः
 - अनुष्टुप्
@@ -3761,38 +4408,68 @@ Give me the boon of splendid strength; give, Agni! progeny and life. May the God
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
+राजा के धर्म का उपदेश।  
 शत्रुओं के नाश का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (अग्ने) हे विद्वान् ! (मा) मुझको (वर्चसा) [ब्रह्मविद्या के] तेज से (सम्) अच्छे प्रकार, (प्रजया) प्रजा से (सम्) अच्छे प्रकार, और (आयुषा) जीवन से (सम् सृज) अच्छी प्रकार संयुक्त कर। (देवाः) विद्वान् लोग (अस्य) इस (मे) मुझको (विद्युः) जानें, (इन्द्रः) बड़ा ऐश्वर्यवान् आचार्य (ऋषिभिः सह) ऋषियों के साथ [मुझे] (विद्यात्) जाने ॥४७॥
+पदार्थान्वयभाषाः -  (अग्ने) हे अग्नि [समान तेजस्वी राजन् !] (यत्) जो (अद्य) आज (मिथुना) दो हिंसक मनुष्य [सत्पुरुषों से] (शपातः) कुवचन बोलते हैं, और (यत्) जो (रेभाः) शब्द करनेवाले [शत्रु लोग] (वाचः) वाणी की (तृष्टम्) कठोरता (जनयन्त) उत्पन्न करते हैं (मन्योः) क्रोध से (मनसः) मन की (या) जो (शरव्या) बाणों की झड़ी (जायते) उत्पन्न होती है, (तया) उससे (यातुधानान्) दुःखदायियों को (हृदये) हृदय में (विध्य) वेध ले ॥१२॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरुजनों में प्रतिष्ठा पावें ॥४७॥  यह मन्त्र आचुका है-अ० ७।८९।२ ॥
+भावार्थभाषाः -  राजा दुर्वचनभाषियों को विचारपूर्वक दण्ड देता रहे ॥१२॥  
+भावार्थभाषाः -  राजा दुर्वचनभाषियों को विचारपूर्वक दण्ड देता रहे ॥४८॥ यह मन्त्र आचुका है-अ० ८।३।१२ ॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   ४७−अयं मन्त्रो व्याख्यातः-अ० ७।८९।२ ॥
+टिप्पणी:   १२−(यत्) (अग्ने) (अद्य) अस्मिन् दिने (मिथुना) अ० ६।१४१।२। मिथृ वधे-उनन्। हिंसकौ (शपातः) शपतः (यत्) (वाचः) वाण्याः (तृष्टम्) ञितृषा पिपासायाम्-भावे क्त। तृष्णाम्। कटुत्वमित्यर्थः (जनयन्त) जनयन्ति। उत्पादयन्ति (रेभाः) रेभृ शब्दे-अच्। शब्दायमानाः शत्रवः (मन्योः) क्रोधात् (मनसः) अन्तःकरणस्य (शरव्या) अ० १।१९।१। शरु-यत्। बाणसंहतिः (जायते) उत्पद्यते (या) (तया) (विध्य) ताडय (हृदये) (यातुधानान्) पीडाप्रदान् ॥  
+टिप्पणी:   ४८−अयं मन्त्रो व्याख्यातः-अ० ८।३।१२ ॥
 </details>
-</details>
-</div>
 
-## ४८ यदग्ने अद्य
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/005_vijayaprAptiH/48_yadagne_adya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Wilson</summary>
 
-य᳓दग्ने अद्य᳓ मिथुना᳓ श᳓पातो य᳓द्वाच᳓स्तृष्टं᳓ जन᳓यन्त रेभाः᳓।  
-मन्यो᳓र्म᳓नसः शरव्या᳙ जा᳓यते या᳓ त᳓या विध्य हृ᳓दये यातुधा᳓नान् ॥
+_________
+**English translation:**  
+
+“Today, **Agni**, when the married pair curse each other, then the praisers produce bitter words (in angeragainst each other), do you pierce the **Yātudhānas** through the heart with your arrow, which is genitive rated fromyour wrathful mind.”
 </details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/005_vijayaprAptiH/48_yadagne_adya.md">
-<details open><summary><h3>४८ यदग्ने अद्य ...{Loading}...</h3></summary>
+
+<details><summary>Jamison Brereton</summary>
+
+What today two opponents will utter as curses (at each another), o Agni,  what harshness of speech those with hoarse voices will give birth to,  
+what missile is born from the mind’s fury, with that pierce the sorcerers  in the heart.
+</details>
+
+<details><summary>Griffith</summary>
+
+Agni, what curse the pair this day have uttered, what heated word the worshippers have spoken,  
+     Each arrowy taunt sped from the angry spirit,-pierce to the heart therewith the Yatudhanas.
+</details>
+
+<details><summary>Geldner</summary>
+
+Was heute, Agni, ein streitendes Paar flucht, was Giftiges an Rede die Barden vorbringen, was als Pfeilregen des Zorns aus dem Geiste geboren wird, damit triff die Zauberer ins Herz!
+</details>
+
 <details><summary>Whitney</summary>
 
+##### Translation
+12. What, O Agni, the pair utter in curses today, what harshness  
+(*tṛṣṭá*) of speech the reciters (*rebhá*) produce: the shaft that is  
+born of fury of the mind—with that pierce thou the sorcerers in the  
+heart.
+
+##### Notes
+'That' in **d** is fem., as if referring to the 'shaft' alone; and the  
+comm. regards **a** and **b** as describing faults caused by the  
+sorcerers, which Agni is to requite—which is doubtless the true  
+connection. *Mithunā* is explained as = *strīpuṅsāu*, and *śapātas* as =  
+*parasparam ākrośatas*. The verse is RV. vs. 13, its vs. 12 being found  
+much further on, as our vs. 21. Ppp. again reads *viddhi* for *vidhya*  
+in **d**.  
 ##### Translation
 48. What, O Agni, the pair utter in curses today, what harshness of  
 speech the reciters produce: the shaft that is born of fury of the  
@@ -3801,48 +4478,45 @@ mind—with that pierce thou the sorcerers in the heart.
 ##### Notes
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
 What curse soever couples launch against us, whatever bitter speech the chatterers utter, With Manyu's arrow, offspring of the spirit, transfix thou to the heart the Yatudhanas,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॒तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः।  
-म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
+Wenn paarweis' heut die Bösen fluchen, Agni, wenn redend rauhe Worte sie erzeugen, Dann mit dem Pfeilschuss, der dem Zorn entstammet, durchbohr der bösen Zaubergeister Herzen.
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-यत्। अ॒ग्ने॒। अ॒द्य। मि॒थु॒ना। शपा॑तः। यत्। वा॒चः। तृ॒ष्टम्। ज॒नय॑न्त। रे॒भाः। म॒न्योः। मन॑सः। श॒र॒व्या᳡। जाय॑ते। या। तया॑। वि॒ध्य॒। हृद॑ये। या॒तु॒ऽधाना॑न्। ५.४८।
+Что, о Агни, сегодня проклинают пары,  
+Что грубого в речи порождают певцы,  
+Что, как град стрел, рождается из мысли в гневе,  
+Пронзи колдунов этим в сердце!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- प्रजापतिः
-- सिन्धुद्वीपः
-- अनुष्टुप्
-- विजय प्राप्ति सूक्त
+- अग्नी रक्षोहा
+- पायुः
+- भुरिक्त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-शत्रुओं के नाश का उपदेश।
+पदार्थान्वयभाषाः -  (अग्ने)हे तेजस्वी नायक ! (यत्-अद्य) जब आज-इस समय (मिथुना शपातः) दो परस्पर शब्द करते हैं (यत्) या जब (रेभाः) बहुत शब्दायमान (वाचः तृष्टं जनयन्त) वाणी के तृष्णाजनक वचन कटु वचन को उत्पन्न करते हैं, उस अवसर पर जो मन्यु उत्पन्न होता है (मन्योः-मनसः) मन्युरूप मन से (शरव्या या जायते) जो इषु-बाण तैयार होता है, (तया यातुधानान् हृदये विध्य) उससे पीड़ा देनेवालों को हृदय में ताड़ित कर ॥१३॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
 
-पदार्थान्वयभाषाः -  (अग्ने) हे अग्नि [समान तेजस्वी राजन् !] (यत्) जो (अद्य) आज (मिथुना) दो हिंसक मनुष्य [सत्पुरुषों से] (शपातः) कुवचन बोलते हैं, और (यत्) जो (रेभाः) शब्द करनेवाले [शत्रु लोग] (वाचः) वाणी की (तृष्टम्) कठोरता (जनयन्त) उत्पन्न करते हैं, (मन्योः) क्रोध से (मनसः) मन की (या) जो (शरच्याः) बाणों की झड़ी (जायते) उत्पन्न होती है, (तया) उस से (यातुधानान्) दुःखदायिओं को (हृदये) हृदय में (विध्य) तू बेध ले ॥४८॥
+भावार्थभाषाः -  कटु वचन बोलनेवालों के हृदय में शस्त्र के द्वारा बींध देना चाहिये ॥१३॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-भावार्थभाषाः -  राजा दुर्वचनभाषियों को विचारपूर्वक दण्ड देता रहे ॥४८॥ यह मन्त्र आचुका है-अ० ८।३।१२ ॥
-</details>
-
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
-
-टिप्पणी:   ४८−अयं मन्त्रो व्याख्यातः-अ० ८।३।१२ ॥
+पदार्थान्वयभाषाः -  (अग्ने) हे तेजस्विन् नायक ! (यत्-अद्य) यदास्मिन् समये (मिथुना शपातः) द्वौ परस्परमपशब्दं ब्रूतः (यत्) यदा वा (रेभाः) बहुशब्दायमानाः “रेभृ शब्दे” [भ्वादि०] (वाचः तृष्टं जनयन्त) वाण्या तृष्णाजनकं वचनं कटुवचनं जनयन्ति तदवसरे यो मन्युर्जायते (मन्योः-मनसः) मन्युभूतस्य मनसः (शरव्या या जायते) या शरव्येषुर्जायते (तया यातुधानान् हृदये विध्य) तया यातनाधारकान् हृदये ताडय ॥१३॥
 </details>
 </details>
 </div>

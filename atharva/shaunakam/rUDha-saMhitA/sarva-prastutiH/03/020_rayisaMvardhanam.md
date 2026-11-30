@@ -550,27 +550,102 @@ _______
 प्र᳓ णो यच्छ विशां पते धनदा᳓ असि नस्त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/02_agne_achChA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/01_agne_achChA.md">
 <details open><summary><h3>०२ अग्ने अच्छा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. O Agni, speak unto us here; be turned toward us with good-will;  
-bestow upon us, O lord of the people (*víś*); giver of riches art thou  
-to us.
-
-##### Notes
-RV. x. 141 begins with this verse, and it is found also in VS. (ix. 28),  
-TS. (i. 7. 10²), MS. (i. 11. 4), and K. (xiv. 2). RV.VS.MS.K. have *prá  
-no y-* in **c**, and, for *viśām pate*, RV.MS.K. read *viśas pate*, TS.  
-*bhuvas p-*, and VS. *sahasrajit;* VS. goes on with *tváṁ hí dhanadā́  
-ási* for **d**; VS.TS. further have *práti* for *pratyán̄* in **b**. Ppp.  
-combines in **d** *dhanadā ’si.*
+- देवता - विश्वेदेवाः
+- ऋषिः - अग्निस्तापसः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Turn hither, Agni, speak to us, come to us with a friendly mind. Enrich us, Sovran of the Tribes! Thou art the giver of our wealth.
+अ᳓ग्ने अ᳓छा वदेह᳓ नः  
+प्रत्य᳓ङ् नः सुम᳓ना भव  
+प्र᳓ नो यछ विशस् पते  
+धनदा᳓ असि नस् तुव᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for non-linguistic reasons
+
+_________
+**Pāda-label**  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)
+_________
+**Morph**  
+ácha ← ácha (invariable)  
+{}
+
+ágne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+ihá ← ihá (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+vada ← √vadⁱ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+bhava ← √bhū- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+pratyáṅ ← pratyáñc- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sumánāḥ ← sumánas- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+pate ← páti- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+viśaḥ ← víś- (nominal stem)  
+{case:VOC, gender:F, number:PL}
+
+yacha ← √yam- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+asi ← √as- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+dhanadā́ḥ ← dhanadā́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+tvám ← tvám (pronoun)  
+{case:NOM, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अग्ने॒ अच्छा॑ वदे॒ह नः॑ प्र॒त्यङ्नः॑ सु॒मना॑ भव ।  
+प्र नो॑ यच्छ विशस्पते धन॒दा अ॑सि न॒स्त्वम् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+अग्ने अच्छा वदेह नः प्रत्यङ् नस्सुमना भव।  
+प्र नो रास्व विशस्पते धनदा असि नस्त्वम्
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -579,12 +654,185 @@ Turn hither, Agni, speak to us, come to us with a friendly mind. Enrich us, Sovr
 प्र णो॑ यच्छ विशां पते धन॒दा अ॑सि न॒स्त्वम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अग्ने॑ । अच्छ॑ । व॒द॒ । इ॒ह । नः॒ । प्र॒त्यङ् । नः॒ । सु॒ऽमनाः॑ । भ॒व॒ ।  
+प्र । नः॒ । य॒च्छ॒ । वि॒शः॒ । प॒ते॒ । ध॒न॒ऽदाः । अ॒सि॒ । नः॒ । त्वम् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.141.1)
+
+- अ᳓ग्ने
+- अ᳓च्छा (*TS*-3, *TB*-7, *SB-M*-2, *SB-K*-18, *VS-K*-9, *MS*-1)
+- वद
+- इह᳓
+- नः
+- प्रत्य᳓ङ्
+- नः
+- सु-म᳓ना (*MS*-4/7, *TS*-6/10, *RV*-27, *TB*-1/2, *AV*-1, *SB-M*-1/4, *SB-K*-1/4, *VS-M*-9, *VS-K*-4/8)
+- भव
+- प्र᳓
+- नः
+- रा᳓स्व (*Whitney*, *MS*-3, *TS*-4, *RV*-13, *SB-M*-4, *SB-K*-3, *VS-M*-1, *VS-K*-1)
+- विशः
+- पते
+- धन-दाः᳓
+- असि
+- नः
+- त्व᳓म्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अग्ने॑। अच्छ॑। व॒द॒। इ॒ह। नः॒। प्र॒त्यङ्। नः॒। सु॒ऽमनाः॑। भ॒व॒। प्र। नः॒। य॒च्छ॒। वि॒शा॒म्। प॒ते॒। ध॒न॒ऽदाः। अ॒सि॒। नः॒। त्वम्। २०.२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *acchā*
+- \[adverb\]
+- “towards; accha \[prefix\].”
+
+_________
+
+- *vadeha* ← *vada* ← *vad*
+- \[verb\], singular, Present imperative
+- “describe; teach; speak; tell; say; call; name; enumerate; declare;
+    diagnose; address; say; pronounce; express; instruct; order.”
+
+_________
+
+- *vadeha* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], accusative, plural
+- “I; mine.”
+
+_________
+
+- *pratyaṅ* ← *pratyañc*
+- \[noun\], nominative, singular, masculine
+- “western; facing; westbound; backward; pratyañc \[word\]; inverted.”
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *sumanā* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sumanā* ← *manāḥ* ← *manas*
+- \[noun\], nominative, singular, masculine
+- “mind; Manas; purpose; idea; attention; heart; decision; manas
+    \[word\]; manas \[indecl.\]; spirit; temper; intelligence.”
+
+_________
+
+- *bhava* ← *bhū*
+- \[verb\], singular, Present imperative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *yaccha* ← *yam*
+- \[verb\], singular, Present imperative
+- “concentrate; grant; restrain; cause; control; offer; cover; raise.”
+
+_________
+
+- *viśas* ← *viśaḥ* ← *viś*
+- \[noun\], genitive, singular, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *pate* ← *pati*
+- \[noun\], vocative, singular, masculine
+- “husband; overlord; king; deity; īśvara; ruler; pati \[word\];
+    commanding officer; leader; owner; mayor; lord.”
+
+_________
+
+- *dhanadā* ← *dhana*
+- \[noun\], neuter
+- “wealth; property; money; treasure; prize; dhana \[word\]; valuable;
+    dhan; capital; fight.”
+
+_________
+
+- *dhanadā* ← *dāḥ* ← *dā*
+- \[noun\], nominative, singular, masculine
+- “giving.”
+
+_________
+
+- *asi* ← *as*
+- \[verb\], singular, Present indikative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *nas* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *tvam* ← *tvad*
+- \[noun\], nominative, singular
+- “you.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने- पावक सर्वभूतहितक्रतो। इह- अत्र। नः- अस्मान्। अच्छ- अभिलक्ष्य। वद- ब्रूहि।  प्रत्यङ्- प्रत्यञ्चन्। नः- अस्माकम्। सुमनाः- सुचित्तः। भव। विशस्पते- प्रजापते। नः-  अस्मभ्यम्। प्र यच्छ- देहि। नः- अस्माकम्। त्वम्। धनदाः- धनदाता। असि- भवसि॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** **इह** अस्मिन् देशे **नः** अस्मान् **अच्छ** **वद** आभिमुख्येन प्रियं ब्रूहि । तथा **प्रत्यङ्** **नः** अस्मान् प्रत्यञ्चन् **सुमनाः** शोभनमनस्को **भव** । हे **विशस्पते** यजमानलक्षणायाः प्रजायाः पालयितः **नः** अस्मभ्यं **प्र** **यच्छ** धनानि प्रदेहि यतः **त्वं** **नः** अस्माकं **धनदाः** **असि** धनानां दाता भवसि ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - वसिष्ठः
@@ -610,6 +858,99 @@ Turn hither, Agni, speak to us, come to us with a friendly mind. Enrich us, Sovr
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   २−(अग्ने) हे विद्वन् ! (अच्छ) सम्यक्। (वद) ब्रूहि। उपदिश। (इह) अत्र समाजे। (प्रत्यङ्) प्रत्यञ्चन् अभिमुखं गच्छन्। (नः) अस्मान्। अस्मभ्यम्। (सुमनाः) प्रीतिमनाः। (प्र यच्छ) दानं कुरु। (विशांपते) हे प्रजानां पालक। (धनदाः) धन+दा-विच्। ऐश्वर्यस्य दाता। अन्यत् सुगमम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Agni**, speak to us here, be favourably disposed towards us; bestow upon us (riches), lord of men, foryou are the giver of wealth to us.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+O Agni, address us here; facing us, become well-disposed to us.  
+Provide for us, Lord of the Clan. You are a prize-giver to us.
+</details>
+
+<details><summary>Griffith</summary>
+
+TURN hither, Agni, speak to us: come to us with a gracious mind.  
+     Enrich us, Master of the house: thou art the Giver of our wealth.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, speak favorably here to us; be turned toward us, well-minded!  
+Bestow on us, O lord of the clan; thou art our giver of wealth!
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni, heiß uns hier willkommen, wende dich uns zu, sei wohlgesinnt! Schenke uns, du Clanherr; du bist uns der Schatzgeber!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. O Agni, speak unto us here; be turned toward us with good-will;  
+bestow upon us, O lord of the people (*víś*); giver of riches art thou  
+to us.
+
+##### Notes
+RV. x. 141 begins with this verse, and it is found also in VS. (ix. 28),  
+TS. (i. 7. 10²), MS. (i. 11. 4), and K. (xiv. 2). RV.VS.MS.K. have *prá  
+no y-* in **c**, and, for *viśām pate*, RV.MS.K. read *viśas pate*, TS.  
+*bhuvas p-*, and VS. *sahasrajit;* VS. goes on with *tváṁ hí dhanadā́  
+ási* for **d**; VS.TS. further have *práti* for *pratyán̄* in **b**. Ppp.  
+combines in **d** *dhanadā ’si.*
+</details>
+
+<details><summary>Grassmann</summary>
+
+Sprich hold, o Agni, hier uns zu, sei freundlich gegen uns gesinnt; Und schenk uns Gut, o Stammes Herr, du bist es, der uns Reichthum gibt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+О Агни, приветствуй нас здесь,  
+Обращенный к нам, будь благожелателен!  
+Дари нам, о господин племен –  
+Ты наш даритель богатства!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- अग्निस्तापसः
+- निचृदनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में प्रजाजन सभाध्यक्ष, सेनाध्यक्ष व वैश्य को आमन्त्रित करें, परस्पर विचारें कि न्यायाधीश न्याय दे, धनाधिकारी धन दे, विद्वान् ज्ञान दे इत्यादि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने-इह) हे अग्रणेता परमात्मन् ! तू इस जगत् में (नः) हमें लक्ष्य कर (अच्छ वद) अच्छे मन्त्रप्रवचन कर (सुमनाः) शोभन मनवाला-शोभन मन सम्पादक होता हुआ तू (नः प्रत्यङ् भव) हमें साक्षात् हो-हमारे में साक्षात् हो (विशः-पते) हे प्राणिमात्रप्रजा के पालक ! (नः प्र यच्छ) हमारे लिए जीवनार्थ साधन प्रदान कर (त्वं नः-धनदाः-असि) तू हमारा धनदाता है ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमात्मा से अच्छे ज्ञान का उपदेश प्रेरित करने और उसके साक्षात् करने के लिए प्रार्थना करनी चाहिए, वह अच्छे मन का बनानेवाला और जीवनार्थ साधनों का देनेवाला तथा धनदाता है ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते प्रजाजनाः सभासेनाध्यक्षौ वैश्यं चामन्त्र्य परस्परं राष्ट्ररक्षणस्योपायान् चिन्त्येरन् न्यायाधीशो न्यायं प्रयच्छेद्धनाध्यक्षो धनं दद्यात्, विद्वान् विद्यां चेत्यादयो विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने-इह नः-अच्छ वद) हे अग्रणेतः परमात्मन् ! त्वमस्मिन्-जगति खल्वस्मान्-अभिलक्ष्य वद-प्रवद-मन्त्रं प्रवद (सुमनाः-नः-प्रत्यङ् भव) शोभनमनस्कः-शोभनमनः सम्पादकः सन्-अस्मान् साक्षाद्भव (विशः-पते) हे प्राणिमात्रप्रजायाः पालक ! (नः प्र यच्छ) अस्मभ्यं जीवनार्थसाधनं प्रदेहि (त्वं नः-धनदा असि) त्वमस्माकं धनदाताऽसि ॥१॥
 </details>
 </details>
 </div>
@@ -725,26 +1066,78 @@ Let Aryaman vouchsafe us, wealth, and Bhaga, and Brihaspati, The Goddesses grant
 आदित्यं᳓ वि᳓ष्णुं सू᳓र्यं ब्रह्मा᳓णं च बृ᳓हस्प᳓तिम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/04_somaM_rAjAnamavase-gnim.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/03_somaM_rAjAnamavase_agniM.md">
 <details open><summary><h3>०४ सोमं राजानमवसेऽग्निम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-4. King Soma \[and\] Agni we call to aid with \[our\] songs (*gír*);  
-\[also\] Āditya, Vishṇu, Sūrya, and the priest (*brahmán*) Brihaspati.
-
-##### Notes
-Found in RV. (x. 141. 3), SV. (i. 91), VS. (ix. 26), and TS.MS.K. (as  
-above). The only variant in RV. is the preferable *ādityā́n* in **c**; it  
-is read also by the other texts except SV.K.; but SV. TS.MS.K. give  
-*váruṇam* for *ávase* in **a**; and they and VS. have *anv ā́ rabhāmahe*  
-for *gīrbhír havāmahe* in **b**. The comm. takes *brahmā́ṇam* in **d** as  
-"Prajapati, creator of the gods."
+- देवता - विश्वेदेवाः
+- ऋषिः - अग्निस्तापसः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-We call King Soma to our aid, and Agni with our songs and. hymn, The Adityas, Vishnu, Surya, and the Brahman-priest Brihaspati.
+सो᳓मं रा᳓जानम् अ᳓वसे  
+अग्निं᳓ गीर्भि᳓र् हवामहे  
+आदित्या᳓न् वि᳓ष्णुं सू᳓रियम्  
+ब्रह्मा᳓णं च बृ᳓हस्प᳓तिम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for non-linguistic reasons
+
+_________
+**Pāda-label**  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292);; repeated line  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)
+_________
+**Morph**  
+ávase ← ávas- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+rā́jānam ← rā́jan- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sómam ← sóma- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+agním ← agní- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+gīrbhíḥ ← gír- ~ gīr- (nominal stem)  
+{case:INS, gender:F, number:PL}
+
+havāmahe ← √hū- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:MED}
+
+ādityā́n ← ādityá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+sū́ryam ← sū́rya- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+víṣṇum ← víṣṇu- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+brahmā́ṇam ← brahmán- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+bŕ̥haspátim ← bŕ̥haspáti- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ca ← ca (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सोमं॒ राजा॑न॒मव॑से॒ऽग्निं गी॒र्भिर्ह॑वामहे ।  
+आ॒दि॒त्यान्विष्णुं॒ सूर्यं॑ ब्र॒ह्माणं॑ च॒ बृह॒स्पति॑म् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -753,12 +1146,108 @@ We call King Soma to our aid, and Agni with our songs and. hymn, The Adityas, Vi
 आ॑दि॒त्यं विष्णुं॒ सूर्यं॑ ब्र॒ह्माणं॑ च॒ बृह॒स्पति॑म् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+सोम॑म् । राजा॑नम् । अव॑से । अ॒ग्निम् । गीः॒ऽभिः । ह॒वा॒म॒हे॒ ।  
+आ॒दि॒त्यान् । विष्णु॑म् । सूर्य॑म् । ब्र॒ह्माण॑म् । च॒ । बृह॒स्पति॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 सोम॑म्। राजा॑नम्। अव॑से। अ॒ग्निम्। गीः॒ऽभिः। ह॒वा॒म॒हे॒। आ॒दि॒त्यम्। विष्णु॑म्। सूर्य॑म्। ब्र॒ह्माण॑म्। च॒। बृह॒स्पति॑म्। २०.४।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *somaṃ* ← *somam* ← *soma*
+- \[noun\], accusative, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *rājānam* ← *rājan*
+- \[noun\], accusative, singular, masculine
+- “king; Kshatriya; rājan \[word\]; best; rājāvarta; Yakṣa.”
+
+_________
+
+- *avase* ← *av*
+- \[verb noun\]
+- “support; help; prefer; prefer; like.”
+
+_________
+
+- *'gniṃ* ← *agnim* ← *agni*
+- \[noun\], accusative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *gīrbhir* ← *gīrbhiḥ* ← *gir*
+- \[noun\], instrumental, plural
+- “hymn; praise; voice; words; invocation; command; statement; cry;
+    language.”
+
+_________
+
+- *havāmahe* ← *hvā*
+- \[verb\], plural, Present indikative
+- “raise; call on; call; summon.”
+
+_________
+
+- *ādityān* ← *āditya*
+- \[noun\], accusative, plural, masculine
+- “sun; Aditya; Surya; āditya \[word\].”
+
+_________
+
+- *viṣṇuṃ* ← *viṣṇum* ← *viṣṇu*
+- \[noun\], accusative, singular, masculine
+- “Vishnu; Krishna; Viṣṇu; Om; Shiva.”
+
+_________
+
+- *sūryam* ← *sūrya*
+- \[noun\], accusative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+
+- *brahmāṇaṃ* ← *brahmāṇam* ← *brahman*
+- \[noun\], accusative, singular, masculine
+- “Brahma; Brahmin; dhak; Brahman; brahman \[word\]; Brahman; Brahmin;
+    Brahmapurāṇa; Vishnu; Brihaspati.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *bṛhaspatim* ← *bṛhaspati*
+- \[noun\], accusative, singular, masculine
+- “Brihaspati; Jupiter; Bṛhaspati.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+राजानम्- रञ्जकम्। सोमम्- रसाधिदैवतम्। अग्निम्- पावकं सर्वभूतहितक्रतुम्। अवसे- रक्षायै।  गीर्भिः- वाग्भिः। हवामहे- आह्वयामः। आदित्यान्- अखण्डप्रकृतिसम्बन्धिनः। विष्णुम्-  सर्वव्यापिनं परमात्मानम्। सूर्यं- तदंशमात्मसूर्यम्। ब्रह्माणम्- महत्तत्त्वाधिदैवतं हिरण्यगर्भम्।  च। बृहस्पतिम्- तदंशं मेधाधिदैवतम्। हवामहे॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**राजानं** राजमानमीश्वरं वा **सोमम्** **अग्निं** च **गीर्भिः** स्तुतिभिः **अवसे** रक्षणार्थं **हवामहे** आह्वयामहे । तथा **आदित्यान्** अदितेः पुत्रान् मित्रादीन् **विष्णुं** **सूर्यं** **ब्रह्माणं** प्रजापति **बृहस्पतिं** **च** रक्षणार्थमाह्वयामहे । ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - सोमः, अग्निः, आदित्यः, विष्णुः, ब्रह्मा, बृहस्पतिः
 - वसिष्ठः
@@ -785,6 +1274,82 @@ We call King Soma to our aid, and Agni with our songs and. hymn, The Adityas, Vi
 
 टिप्पणी:   ४−(सोमम्) अ० १।६।२। ऐश्वर्यहेतुम्। (राजानम्) अ० १।१०।१। सर्वशासकम्। (अवसे) रक्षणाय। (अग्निम्) विद्वांसम्। (गीर्भिः) वाणीभिः। स्तुतिभिः। (हवामहे) आह्वयामः। (आदित्यम्) अ० १।९।१। आदीप्यमानम्। (विष्णुम्) विषेः किच्च। उ० ३।३९। इति विष्लृ, व्याप्तौ-नु। विष्णुः, यज्ञः। निघ० ३।१७। पदनाम, निघ० ४।२। यद्विषितो भवति तद्विष्णुर्भवति विष्णुर्विशतेर्वा-निरु० १२।१८। व्यापकम्। (सूर्यम्) अ० १।३।५। सर्वप्रेरकम्। (ब्रह्माणम्) अ० २।६।२। सर्ववृद्धम्। वेदप्रकाशकम्। (बृहस्पतिम्)। अ० १।८।२। बृहतां महतां पालकम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“We invoke for our protection the royal **Soma**, (we invoke) **Agni** with praises, (we invoke) the **Ādityas**,**Viṣṇu**, **Sūrya**, **Brahmā** and **Bṛhaspati**.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+On King Soma for help, on Agni we call with hymns,  
+on the Ādityas, on Viṣṇu, on Sūrya, and on Br̥haspati the formulator.
+</details>
+
+<details><summary>Griffith</summary>
+
+We call King Soma to our aid, and Agni with our songs and hymns,  
+     Adityas, Visnu, Surya, and the Brahman Priest Brhaspati.
+</details>
+
+<details><summary>Geldner</summary>
+
+König Soma rufen wir zum Beistand, Agni mit Lobreden an, die Aditya´s, Vishnu, Surya und den Hohenpriester Brihaspati.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+4. King Soma \[and\] Agni we call to aid with \[our\] songs (*gír*);  
+\[also\] Āditya, Vishṇu, Sūrya, and the priest (*brahmán*) Brihaspati.
+
+##### Notes
+Found in RV. (x. 141. 3), SV. (i. 91), VS. (ix. 26), and TS.MS.K. (as  
+above). The only variant in RV. is the preferable *ādityā́n* in **c**; it  
+is read also by the other texts except SV.K.; but SV. TS.MS.K. give  
+*váruṇam* for *ávase* in **a**; and they and VS. have *anv ā́ rabhāmahe*  
+for *gīrbhír havāmahe* in **b**. The comm. takes *brahmā́ṇam* in **d** as  
+"Prajapati, creator of the gods."
+</details>
+
+<details><summary>Grassmann</summary>
+
+Den König Soma rufen wir zur Huld den Agni durch Gesang, Aditja's, Vischnu, Suria, der betenden Gebetes Herrn.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Сому-царя на помощь,  
+Агни хвалебными песнями мы призываем,  
+Адитьев, Вишну, Сурью  
+И брахмана Брихаспати.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- अग्निस्तापसः
+- विराडनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सोमं राजानम्)सोम्य गुणवाले राजा को (अग्निम्) अग्रणायक को (अवसे) रक्षा के लिए (गीर्भिः-हवामहे) प्रशस्त वाणियों से आमन्त्रित करते हैं तथा (आदित्यान्) अखण्ड ब्रह्मचर्यवाले ब्रह्मचारी बलवालों को (विष्णुम्) सकल गुणव्यापी महात्मा को (सूर्यम्) विद्यासूर्य विद्वान् आचार्य को (ब्रह्माणम्) ब्रह्मज्ञानी को (बृहस्पतिम्) वाणी के रक्षक वक्ता को रक्षा के लिए आमन्त्रित करते हैं ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  राष्ट्र के प्रजाजनों को अपनी रक्षा के लिए सोम्यगुणवाले राजा को, अग्रणेता मुख्य जन को, सकल गुणव्यापक महात्मा को, विद्यासूर्य आचार्य को, अखण्डित ब्रह्मचर्यवाले ब्रह्मचारी को ब्रह्मज्ञानी को, ज्ञानवक्ता को रक्षा के लिए आमन्त्रित करके रक्षा के उपायों पर विचार करना चाहिये ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सोमं राजानम्) सोम्यगुणवन्तं राजानम् (अग्निम्) अग्रणायकं (अवसे) रक्षायै (गीर्भिः-हवामहे) प्रशस्तवाग्भिरामन्त्रयामहे (आदित्यान्) अखण्डब्रह्मचर्यवतो ब्रह्मचारिणो बलवतः (विष्णुम्) सकलगुणव्यापिनम् “विष्णुः सर्वगुणेषु व्यापनशीलः” [ऋ० १।९०।९ दयानन्दः] (सूर्यम्) प्रेरकं विद्यासूर्यमाचार्यम् “सूर्येण प्रेरकेण” [यजु० ३७।१५ दयानन्दः] (ब्रह्माणम्) ब्रह्मज्ञानिनं (बृहस्पतिम्) वाग्रक्षकं वक्तारम्-आमन्त्रयामहे ॥३॥
+</details>
 </details>
 </div>
 
@@ -796,27 +1361,84 @@ We call King Soma to our aid, and Agni with our songs and. hymn, The Adityas, Vi
 त्वं᳓ नो देव दा᳓तवे रयिं᳓ दा᳓नाय चोदय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/05_tvaM_no.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/06_tvaM_no.md">
 <details open><summary><h3>०५ त्वं नो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-5. Do thou, O Agni, with the fires (*agní*), increase our worship  
-(*bráhman*) and sacrifice; do thou, O god, stir us up to give, unto  
-giving wealth.
-
-##### Notes
-The second half-verse is of doubtful meaning—perhaps 'impel to us wealth  
-for giving' etc.—being evidently corrupted from the better text of RV.  
-(x. 141. 6; also SV. ii. 855), which reads in **c** *devátātaye* for  
-*deva dā́tave*, and in **d** *rāyás* for *rayím;* even Ppp. has  
-*devatātaye*. The comm. has *dānave* (rendering it "to the sacrificer  
-who has given oblations") for *dātave*, also *nodaya* for *codaya*.
+- देवता - विश्वेदेवाः
+- ऋषिः - अग्निस्तापसः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Do thou, O Agni, with thy fires strengthen our prayer and. sacrifice. Incite thou us, O God, to give, and send us riches to bestow.
+तुवं᳓ नो अग्ने अग्नि᳓भिर्  
+ब्र᳓ह्म यज्ञं᳓ च वर्धय  
+तुवं᳓ नो देव᳓तातये  
+रायो᳓ दा᳓नाय चोदय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for non-linguistic reasons
+
+_________
+**Pāda-label**  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)
+_________
+**Morph**  
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+agníbhiḥ ← agní- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+tvám ← tvám (pronoun)  
+{case:NOM, number:SG}
+
+bráhma ← bráhman- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+vardhaya ← √vr̥dh- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+yajñám ← yajñá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+devátātaye ← devátāti- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+tvám ← tvám (pronoun)  
+{case:NOM, number:SG}
+
+codaya ← √cud- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+dā́nāya ← dā́na- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+rāyáḥ ← rayí- ~ rāy- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+त्वं नो॑ अग्ने अ॒ग्निभि॒र्ब्रह्म॑ य॒ज्ञं च॑ वर्धय ।  
+त्वं नो॑ दे॒वता॑तये रा॒यो दाना॑य चोदय ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -833,7 +1455,13 @@ Do thou, O Agni, with thy fires strengthen our prayer and. sacrifice. Incite tho
 रयिं दानाय चोदय ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+त्वम् । नः॒ । अ॒ग्ने॒ । अ॒ग्निऽभिः॑ । ब्रह्म॑ । य॒ज्ञम् । च॒ । व॒र्ध॒य॒ ।  
+त्वम् । नः॒ । दे॒वऽता॑तये । रा॒यः । दाना॑य । चो॒द॒य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 त्वम्। नः॒। अ॒ग्ने॒। अ॒ग्निऽभिः॑। ब्रह्म॑। य॒ज्ञम्। च॒। व॒र्ध॒य॒। त्वम्। नः॒। दे॒व॒। दात॑वे। र॒यिम्। दाना॑य। चो॒द॒य॒। २०.५।
 </details>
@@ -860,7 +1488,110 @@ Do thou, O Agni, with thy fires strengthen our prayer and. sacrifice. Incite tho
 - चोदय
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *tvaṃ* ← *tvam* ← *tvad*
+- \[noun\], nominative, singular
+- “you.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *agnibhir* ← *agnibhiḥ* ← *agni*
+- \[noun\], instrumental, plural, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *brahma* ← *brahman*
+- \[noun\], accusative, singular, neuter
+- “brahman; mantra; prayer; spell; Veda; Brahmin; sacred text; final
+    emancipation; hymn; brahman \[word\]; Brāhmaṇa; study.”
+
+_________
+
+- *yajñaṃ* ← *yajñam* ← *yajña*
+- \[noun\], accusative, singular, masculine
+- “yajña; religious ceremony; Vishnu; yajña \[word\]; Yajña; Shiva.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *vardhaya* ← *vardhay* ← *√vṛdh*
+- \[verb\], singular, Present imperative
+- “increase; strengthen; promote; rear; add; greet; laud.”
+
+_________
+
+- *tvaṃ* ← *tvam* ← *tvad*
+- \[noun\], nominative, singular
+- “you.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *devatātaye* ← *devatāti*
+- \[noun\], dative, singular, feminine
+- “deity; Deva.”
+
+_________
+
+- *rāyo* ← *rāyaḥ* ← *rai*
+- \[noun\], genitive, singular
+- “wealth; possession; rai \[word\]; gold.”
+
+_________
+
+- *dānāya* ← *dāna*
+- \[noun\], dative, singular, neuter
+- “giving; gift; bribery; performance; addition; yajña; fueling;
+    teaching.”
+
+_________
+
+- *codaya* ← *coday* ← *√cud*
+- \[verb\], singular, Present imperative
+- “impel; drive; incite; command; drive; arouse; propel.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अग्ने। त्वम्। नः- अस्माकम्। ब्रह्म- मन्त्रं मेधां वा। यज्ञं। च। अग्निभिः- भवत्प्रणालीभिः।  वर्धय। त्वम्। नः- अस्मान् प्रति। देवतातये- यज्ञाय देवपूजायै। दानाय। इष्टापूर्ताभ्यामिति भावः।  रायः- सम्पदम्। चोदय॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अग्ने** **त्वम्** **अग्निभिः** त्वद्विभूतिभूतैरन्यैरग्निभिः सार्धं **नः** अस्माकं **ब्रह्म** स्तोत्रं **यज्ञं** **च** **वर्धय** । तथा **त्वं** **नः** अस्माकं **देवतातये** । यज्ञनामैतत् । यागार्थं **रायः** धनस्य **दानाय** प्रदानाय **चोदय** दातॄन् प्रेरय ॥ ॥ २९ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अग्निः
 - वसिष्ठः
@@ -886,6 +1617,88 @@ Do thou, O Agni, with thy fires strengthen our prayer and. sacrifice. Incite tho
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ५−(नः) अस्माकम्। अस्माकं मध्ये। (अग्ने) हे विद्वन् परमेश्वर राजन् वा (अग्निभिः) म० १। विद्वद्भिः सह। (ब्रह्म) वेदज्ञानम्। ब्रह्मचर्यम्। (यज्ञम्) देवपूजनम्। पदार्थसंगतिकरणम्। विद्यादिदानम् (वर्धय) उन्नय। (देव) देवो दानाद्वा दीपनाद्वा-निरु० ७।१५। हे दानशील (दातवे) सितनिगमिमसि०। उ० १।६९। इति डुदाञ्-दाने-तुन्। दात्रे पुरुषाय। (रयिम्) धनम्। (दानाय) त्यागाय। (चोदय) प्रेरय ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Augment our prayer and sacrifice, **Agni**, with your fires; do you at our sacrifice stimulate (the gods) togive us wealth.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+You, Agni, with your fires, strengthen our sacred formulation and the  sacrifice.  
+You, spur on the divine assemblage to give wealth to us.
+</details>
+
+<details><summary>Griffith</summary>
+
+Do thou, O Agni, with thy fires strengthen our prayer and sacrifice:  
+     Urge givers to bestow their wealth to aid our service of the Gods.
+</details>
+
+<details><summary>Geldner</summary>
+
+Du, Agni, mache mit den anderen Agni´s Segensspruch und Opfer gedeihlich! Schärfe du der Götterschaft ein, uns Reichtum zu schenken.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. Do thou, O Agni, with the fires (*agní*), increase our worship  
+(*bráhman*) and sacrifice; do thou, O god, stir us up to give, unto  
+giving wealth.
+
+##### Notes
+The second half-verse is of doubtful meaning—perhaps 'impel to us wealth  
+for giving' etc.—being evidently corrupted from the better text of RV.  
+(x. 141. 6; also SV. ii. 855), which reads in **c** *devátātaye* for  
+*deva dā́tave*, and in **d** *rāyás* for *rayím;* even Ppp. has  
+*devatātaye*. The comm. has *dānave* (rendering it "to the sacrificer  
+who has given oblations") for *dātave*, also *nodaya* for *codaya*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Do thou, O Agni, with thy fires strengthen our prayer and. sacrifice. Incite thou us, O God, to give, and send us riches to bestow.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Gebet und Opfer stärke du mit deinen Flammen, Agni, uns Und treibe du die Götterschar uns reiches Gut zu schenken an.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Ты нам, о Агни, вместе с (другими) Агни  
+Укрепи священное слово и жертву!  
+Ты нас подвигни для службы богам,  
+(А их -) для дарения богатства!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- अग्निस्तापसः
+- विराडनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) हे अग्रणायक परमात्मन् ! (त्वम्) तू (अग्निभिः) विद्वानों के द्वारा (नः-ब्रह्म यज्ञं च वर्धय) हमारे वेदज्ञान और श्रेष्ठकर्म को बढ़ा (त्वं देवतातये) तू देवों के-विद्वानों के सत्कार के लिए (नः) हमको (रायः) धन के (दानाय) देने के लिए (चोदय) प्रेरित कर ॥६॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  परमात्मा विद्वानों के द्वारा ब्रह्मयज्ञ और श्रेष्ठकर्म को बढ़ाता है तथा विद्वानों को देने के लिए धनों को बढ़ाता है ॥६॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने त्वम्) हे अग्रणायक परमात्मन् ! त्वं (अग्निभिः) विद्वद्भिः (नः-ब्रह्म यज्ञं च वर्धय) अस्माकं वेदज्ञानं श्रेष्ठकर्म च वर्धय (त्वं देवतातये) त्वं देवानां विदुषां सत्काराय “देवतातये-देवानां विदुषामेव सत्काराय” [ऋ० १।१३७।९ दयानन्दः] (नः-रायः-दानाय चोदय) धनस्य दानायास्मान् प्रेरय ॥६॥
 </details>
 </details>
 </div>
@@ -966,31 +1779,84 @@ Both Indra here and Vayu we invoke with an auspicious call, That in assembly all
 </div>
 
 ## ०७ अर्यमणं बृहस्पतिमिन्द्रम्
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/020_rayisaMvardhanam/07_aryamaNaM_bRhaspatimindram.md">
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/141/05_aryamaNaM_bRhaspatimindraM.md">
 <details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
 
-अर्यम᳓णं बृ᳓हस्प᳓तिमि᳓न्द्रं दा᳓नाय चोदय।  
-वा᳓तं वि᳓ष्णुं स᳓रस्वतीं सविता᳓रं च वाजि᳓नम् ॥
+अर्यम᳓णम् बृ᳓हस्प᳓तिम्  
+इ᳓न्द्रं दा᳓नाय चोदय  
+वा᳓तं वि᳓ष्णुं स᳓रस्वतीं  
+सविता᳓रं च वाजि᳓नम्
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/07_aryamaNaM_bRhaspatimindram.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/05_aryamaNaM_bRhaspatimindraM.md">
 <details open><summary><h3>०७ अर्यमणं बृहस्पतिमिन्द्रम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-7. Do thou stir up Aryaman, Brihaspati, Indra, unto giving; \[also\]  
-Vāta (wind), Vishṇu, Sarasvatī, and the vigorous (*vājín*) Savitar.
-
-##### Notes
-Found also in RV. (x. 141. 5), VS. (ix. 27), and TS.MS.K. (as above).  
-All save RV. read *vā́cam* instead of *vā́tam* in **c**, and so does the  
-comm.; K. puts *vācam* after *viṣṇum* ⌊and for **a** it has our vs. 4  
-**a**⌋.
+- देवता - विश्वेदेवाः
+- ऋषिः - अग्निस्तापसः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Urge Aryaman to send us gifts, and Indra, and Brihaspati, Vata, Vishnu, Sarasvati, and the strong courser Savitar.
+अर्यम᳓णम् बृ᳓हस्प᳓तिम्  
+इ᳓न्द्रं दा᳓नाय चोदय  
+वा᳓तं वि᳓ष्णुं स᳓रस्वतीं  
+सविता᳓रं च वाजि᳓नम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for non-linguistic reasons
+
+_________
+**Pāda-label**  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)  
+genre D;; epic anuṣṭubh (292)
+_________
+**Morph**  
+aryamáṇam ← áryaman- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+bŕ̥haspátim ← bŕ̥haspáti- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+codaya ← √cud- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+dā́nāya ← dā́na- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+índram ← índra- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+sárasvatīm ← sárasvant- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+vā́tam ← vā́ta- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+víṣṇum ← víṣṇu- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+savitā́ram ← savitár- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vājínam ← vājín- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒र्य॒मणं॒ बृह॒स्पति॒मिन्द्रं॒ दाना॑य चोदय ।  
+वातं॒ विष्णुं॒ सर॑स्वतीं सवि॒तारं॑ च वा॒जिन॑म् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -999,12 +1865,101 @@ Urge Aryaman to send us gifts, and Indra, and Brihaspati, Vata, Vishnu, Sarasvat
 वातं॒ विष्णुं॒ सर॑स्वतीं सवि॒तारं॑ च वा॒जिन॑म् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अ॒र्य॒मण॑म् । बृह॒स्पति॑म् । इन्द्र॑म् । दाना॑य । चो॒द॒य॒ ।  
+वात॑म् । विष्णु॑म् । सर॑स्वतीम् । स॒वि॒तार॑म् । च॒ । वा॒जिन॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अ॒र्य॒मण॑म्। बृह॒स्पति॑म्। इन्द्र॑म्। दाना॑य। चो॒द॒य॒। वात॑म्। विष्णु॑म्। सर॑स्वतीम्। स॒वि॒तार॑म्। च॒। वा॒जिन॑म्। २०.७।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *aryamaṇam* ← *aryaman*
+- \[noun\], accusative, singular, masculine
+- “Aryaman; aryaman \[word\]; sun.”
+
+_________
+
+- *bṛhaspatim* ← *bṛhaspati*
+- \[noun\], accusative, singular, masculine
+- “Brihaspati; Jupiter; Bṛhaspati.”
+
+_________
+
+- *indraṃ* ← *indram* ← *indra*
+- \[noun\], accusative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *dānāya* ← *dāna*
+- \[noun\], dative, singular, neuter
+- “giving; gift; bribery; performance; addition; yajña; fueling;
+    teaching.”
+
+_________
+
+- *codaya* ← *coday* ← *√cud*
+- \[verb\], singular, Present imperative
+- “impel; drive; incite; command; drive; arouse; propel.”
+
+_________
+
+- *vātaṃ* ← *vātam* ← *vāta*
+- \[noun\], accusative, singular, masculine
+- “vāta; wind; fart; Vayu; air; draft; vāta \[word\]; Vāta;
+    rheumatism; Marut.”
+
+_________
+
+- *viṣṇuṃ* ← *viṣṇum* ← *viṣṇu*
+- \[noun\], accusative, singular, masculine
+- “Vishnu; Krishna; Viṣṇu; Om; Shiva.”
+
+_________
+
+- *sarasvatīṃ* ← *sarasvatīm* ← *sarasvatī*
+- \[noun\], accusative, singular, feminine
+- “Sarasvati; Sarasvatī; language; voice; speech; eloquence; balloon
+    vine; river.”
+
+_________
+
+- *savitāraṃ* ← *savitāram* ← *savitṛ*
+- \[noun\], accusative, singular, masculine
+- “Savitar; sun; Surya; Savitṛ.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *vājinam* ← *vājin*
+- \[noun\], accusative, singular, masculine
+- “victorious; triumphant; strong; gainful.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+२    अर्यमणम्- सौशील्याधिदैवतम्। बृहस्पतिम्- मेधाधिदैवतम्। इन्द्रम्- ईशनाधिदैवतम्। वातम्-  प्राणाधिदैवतम्। विष्णुम्- सर्वव्यापिनं परमात्मानम्। सरस्वतीम्- रसचोदयित्रीम्। वाजिनम्-  गतिमन्तम्। सवितारम्- प्रेरकमात्मानम्। दानाय। चोदय॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे स्तोतः अर्यमादीन् देवान् **दानाय** धनप्रदानाय **चोदय** स्तुत्या प्रेरय । तथा **वातं** वायुं **विष्णुं** **सरस्वतीं** **वाजिनम्** अन्नवन्तं बलवन्तं वा **सवितारं** **च** दानाय प्रेरय ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अर्यमा, बृहस्पतिः, इन्द्रः, वातः, विष्णुः, सरस्वती, सविता, वाजी
 - वसिष्ठः
@@ -1030,6 +1985,80 @@ Urge Aryaman to send us gifts, and Indra, and Brihaspati, Vata, Vishnu, Sarasvat
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ७−(अर्यमणम्) म० ३। अरिनियन्तारम्। (बृहस्पतिम्) म०। बृहतां पालकम्। (इन्द्रम्) ऐश्वर्यवन्तं पुरुषम्। (दानाय) त्यागाय। (चोदय) नय। प्रवर्त्तय। अस्य धातोः-णीञ् इत्यतेन सह अर्थनिबन्धनायां द्विकर्मकत्वम्। अकथितं च। पा० १।४।५१। इति अर्यमणमादीनां सप्तपदानाम् अपादाने कर्मत्वम्। (वातम्) पवनम्। (विष्णुम्) म० ४। यज्ञम्। (सरस्वतीम्) सरोभिर्विज्ञानैर्युक्तां वेदविद्याम्। (सवितारम्) अ० १।१८।२। लोकानां प्रेरकम् (वाजिनम्) अ० १।४।४। वाज-इनि। वेगवन्तम्। अन्नवन्तम्। बलवन्तम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Stimulate to liberality **Aryaman**, **Bṛhaspati**, **Indra**, **Vāta**, **Viṣṇu**, **Sarasvatī**, and the food-bestowingSavitā.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Spur on Aryaman, Br̥haspati, and Indra to give—  
+Wind, Viṣṇu, Sarasvatī, and Savitar the prizewinner.
+</details>
+
+<details><summary>Griffith</summary>
+
+Urge Aryaman to send us gifts, and Indra, and Brhaspati,  
+     Vata, Visnu, Sarasvati and the Strong Courser Savitar.
+</details>
+
+<details><summary>Geldner</summary>
+
+Eifere Aryaman, Brihaspati, Indra zum Geben an, den Vata, Vishnu, die Sarasvati und den Savitri, der den Preis davonträgt.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+7. Do thou stir up Aryaman, Brihaspati, Indra, unto giving; \[also\]  
+Vāta (wind), Vishṇu, Sarasvatī, and the vigorous (*vājín*) Savitar.
+
+##### Notes
+Found also in RV. (x. 141. 5), VS. (ix. 27), and TS.MS.K. (as above).  
+All save RV. read *vā́cam* instead of *vā́tam* in **c**, and so does the  
+comm.; K. puts *vācam* after *viṣṇum* ⌊and for **a** it has our vs. 4  
+**a**⌋.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Den Arjaman, Brihaspati und Indra treib' zum Schenken an; Den Wind, Vischnu, Sarasvati, den starken Helden Savitar.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Арьямана, Брихаспати,  
+Индру подвигни к дарению,  
+Вату, Вишну, Сарасвати  
+И Савитара, приносящего награду!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- अग्निस्तापसः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अर्यमणम्) हे अग्ने परमात्मन्!तू सूर्य को (दानाय) स्वप्रकाशदान करने के लिए (चोदय) प्रेरित कर (बृहस्पतिम्)ऊर्ध्वदिग्वर्तीविद्युद्रूप अग्नि को वृष्टिदान के लिए प्रेरित कर (इन्द्रम्) अन्तरिक्षवाले वायु को विमान चलाने-गति देने के लिए प्रेरित कर (वातम्) पृथिवी के वायु को श्वास प्रदान के लिए प्रेरित कर (विष्णुम्) पृथिवी के अन्दर व्यापक उसे पिण्डीभूत कर ओषधि देने के लिए प्रेरित कर (सरस्वतीम्) नदी को स्वजलप्रवाह देने के लिए प्रेरित कर (च) और (वाजिनं सवितारम्) बलवान् जीवनसंचार करनेवाले उदय होनेवाले सूर्य को जीवन देने के लिए प्रेरित कर ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  आदित्य, बृहस्पति-आकाश की विद्युत् अन्तरिक्ष की वायु, पृथिवी की वायु, पृथिवी के अन्दर के विष्णु-व्यापक अग्नि तत्त्व, नदी और प्रातःकाल उदय होनेवाले सूर्य को अपने-अपने लाभ देने के लिए प्रेरित करता है, वह स्तुति करने योग्य है ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (दानाय चोदय) हे अग्ने परमात्मन् ! “उत्तरमन्त्रात् ‘अग्ने’ पदं गृह्यते” स्वलाभदानाय प्रेरय यथा (अर्यमणम्) सूर्यम् “अर्यमाऽदित्यः” [निरु० ११।२३] प्रकाशदानाय प्रेरय (बृहस्पतिम्) ऊर्ध्वदिग्वर्तिनं विद्युद्रूपाग्निं-वृष्टिकर्त्तारम् “बृहस्पतिः-बृहतां पालको विद्युद्रूपोऽग्निः” [यजु० २८।१० दयानन्दः] वृष्टिदानाय प्रेरय (इन्द्रम्) आन्तरिक्ष्यवायुम् “यौ वै वायुः स इन्द्रः” [श० ४।१।३।९] विमानचालनार्थं गतिदानाय प्रेरय (वातम्) पार्थिववायुं श्वासप्रदानाय प्रेरय (विष्णुम्) पृथिव्यां व्यापकं पृथिव्याः पिण्डीभूतत्वस्य कारणमोषधिदानाय प्रेरय “ध्रुवा दिग्विष्णुरधिपति...वीरुध...इषवः” [अथर्व० ३।२७।५] उक्तत्वात् (सरस्वतीम्) नदीम् “सरस्वत्यो नद्यः” [निघ० १।१३] स्वजलप्रवाहदानाय प्रेरय (च) तथा (वाजिनं सवितारम्) बलवन्तं जीवनसञ्चारकर्त्तारं प्रातरुदयन्तं सूर्यं जीवनदानाय प्रेरय ॥५॥
 </details>
 </details>
 </div>

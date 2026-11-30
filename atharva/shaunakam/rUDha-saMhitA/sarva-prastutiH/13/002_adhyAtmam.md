@@ -1398,8 +1398,401 @@ He finishes his race with speed and never turns his thought aside, Thereby he ke
 दृ᳓शे᳓ वि᳓श्वाय सू᳓र्यम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/16_udu_tyam.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/01_udu_tyaM.md">
 <details open><summary><h3>१६ उदु त्यम् ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+उ᳓द् उ त्यं᳓ जात᳓वेदसं  
+देवं᳓ वहन्ति केत᳓वः  
+दृशे᳓ वि᳓श्वाय सू᳓रियम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+jātávedasam ← jātávedas- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+tyám ← syá- ~ tyá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+u ← u (invariable)  
+{}
+
+út ← út (invariable)  
+{}
+
+devám ← devá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ketávaḥ ← ketú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+vahanti ← √vah- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+dr̥śé ← √dr̥ś- (root)  
+{case:DAT, number:SG}
+
+sū́ryam ← sū́rya- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+víśvāya ← víśva- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑ ।  
+दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+उदु॒त्यञ्जा॒तवे॑दसन्दे॒वव्ँव॑हन्ति के॒तवः॑ ।    
+दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
+दृशे विश्वा॑य॒ सूर्य॑म् ॥  
+उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
+दृ॒शे विश्वा॑य॒ सूर्य॑म् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+उत् । ऊं॒ इति॑ । त्यम् । जा॒तऽवे॑दसम् । दे॒वम् । व॒ह॒न्ति॒ । के॒तवः॑ ।  
+दृ॒शे । विश्वा॑य । सूर्य॑म् ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+उँ॒ऽइत्युँ॑त्। उ। त्यम्। जा॒तवे॑दस॒मिति॑ जा॒तऽवे॑दसम्। दे॒वम्। व॒ह॒न्ति॒। के॒तवः॑। दृ॒शे। विश्वा॑य। सूर्य्य॑म्। ३१।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+उत्। ऊँ॒ऽइत्यूँ॑। त्यम्। जा॒तवे॑दस॒मिति॑ जा॒तऽवे॑दसम्। दे॒वम्। व॒ह॒न्ति॒। के॒तवः॑। दृ॒शे। विश्वा॑य। सूर्य्य॑म्।
+
+दृ॒शे। विश्वा॑य। सूर्य्य॑म्। १।
+
+उत्। उ। त्यम्। जातवेदसम्। देवम्। वहन्ति। केतवः। दृ॒शे। विश्वा॑य। सूर्य्य॑म्। २।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+उदिति॑ । उ॒ । त्यम् । जा॒तवे॑दस॒मिति॑ जा॒त-वे॒द॒स॒म् । दे॒वम् । व॒ह॒न्ति॒ । के॒तवः॑ ॥   
+दृ॒शे । विश्वा॑य । सूर्य॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। ऊं॒ इति॑। त्यम्। जा॒तऽवे॑दसम्। दे॒वम्। व॒ह॒न्त‍ि॒। के॒तवः॑। दृ॒शे। विश्वा॑य। सूर्य॑म्। २.१६।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *u*
+- \[adverb\]
+- “ukāra; besides; now; indeed; u.”
+
+_________
+
+- *tyaṃ* ← *tyam* ← *tya*
+- \[noun\], accusative, singular, masculine
+- “that.”
+
+_________
+
+- *jātavedasaṃ* ← *jātavedasam* ← *jātavedas*
+- \[noun\], accusative, singular, masculine
+- “Agni; fire.”
+
+_________
+
+- *devaṃ* ← *devam* ← *deva*
+- \[noun\], accusative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *vahanti* ← *vah*
+- \[verb\], plural, Present indikative
+- “transport; bring; marry; run; drive; vāhay; drive; run; pull;
+    nirvāpay; blow; transport; discharge; assume; remove.”
+
+_________
+
+- *ketavaḥ* ← *ketu*
+- \[noun\], nominative, plural, masculine
+- “banner; ketu; sunbeam; enemy; sign; Premna spinosa Roxb.; comet;
+    signal; signal; luminosity.”
+
+_________
+
+- *dṛśe* ← *dṛś*
+- \[verb noun\]
+- “see; observe; view; visit; look; learn; meet; read; teach; examine;
+    watch; see; notice; perceive; diagnose; travel to; show; detect;
+    know; know; understand; understand; follow.”
+
+_________
+
+- *viśvāya* ← *viśva*
+- \[noun\], dative, singular, neuter
+- “ginger; myrrh; universe.”
+
+_________
+
+- *sūryam* ← *sūrya*
+- \[noun\], accusative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्यम्- तम्। जातवेदसम्- जातविद्यमग्निभूतम्। सूर्यं- सवितारम्। देवम्- द्योतनशीलम्। विश्वाय-  सर्वेषाम्। दृशे- दर्शनाय। केतवः- प्रज्ञाः। उद्वहन्ति॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**केतवः** प्रज्ञापकाः सूर्याश्वाः यद्वा सूर्यरश्मयः **सूर्यं** सर्वस्य प्रेरकमादित्यम् **उदु** **वहन्ति** ऊर्ध्वं वहन्ति । उ इति पादपूरणः । उक्तं च - ‘ मिताक्षरेष्वनर्थकाः कमीमिद्विति' (निरु. १. ९)। किमर्थम् । **विश्वाय** विश्वस्मै भुवनाय **दृशे** द्रष्टुम् । यथा सर्वे जनाः सूर्यं पश्यन्ति तथोर्ध्वं वहन्तीत्यर्थः । कीदृशं सूर्यम् । **त्यं** प्रसिद्धं **जातवेदसं** जातानां प्राणिनां वेदितारं जातप्रज्ञं जातधनं वा **देवं** द्योतमानम् । अत्र निरुक्तम् - उद्वहन्ति तं जातवेदसं देवमश्वाः केतवो रश्मयो वा सर्वेषां भूतानां संदर्शनाय सूर्यम् ' ( निरु. १२. १५) इति ॥ जातवेदसम् । जातानि वेत्तीति जातवेदाः ।  ‘ गतिकारकयोरपि पूर्वपदप्रकृतिस्वरत्वं च ' इति असुन् पूर्वपदप्रकृतिस्वरत्वं च । दृशे । 'दृशे विख्ये च (पा. सू. ३. ४. ११ ) इति तुमर्थे निपातितः । सूर्यम् ।  ‘ राजसूयसूर्यं ' इत्यादिना 'षू प्रेरणे इत्यस्मात् क्यपि रुडागमसहितो निपातितः । अतः प्रत्ययस्य पित्त्वानुदात्तत्वे धातुस्वरेणाद्युदात्तत्वम् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+त्यं तं जातवेदसं जातानां वेदितारम् । 'गतिकारकयोरपि' इत्यसुन्प्रत्ययः । जातप्रज्ञानं वा सूर्यं देवं देवनादिगुणयुक्तं उद्वहन्ति ऊर्ध्वं वहन्ति केतवो रश्मयः दृशे द्रष्टुम् । 'दृशे विख्ये च' इति निपात्यते । विश्वाय विश्वार्थं विश्वं लोको यथा एनं पश्येत् तदनुरूपमुद्वहन्ति । स्मैभावाभावश्छान्दंसः ।
+
+____________
+**त्यं** तं इमं **देवं जातवेदसं** जातप्रज्ञं जातानां वेदितारं **केतवो** रश्मय **उद्वहन्ति** ऊर्ध्वं वहन्ति **दृशे** द्रष्टुं **विश्वाय** विश्वार्थं, विश्वो लोको यथैनं पश्येदिति ।
+___________
+देवं सूर्यं जातवेदसं जातानां वेदितारं देवं केतवो रश्मयः उद्वहन्ति विस्वस्य लोकस्य दृशे दर्शनार्थमिति ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+केतवो रश्मयस् त्यं तं परोक्षं जातवेदसम् उत्पन्नस्य सर्वस्य जगतो वेत्तारं सूर्यं देवम् उद् वहन्ति ऊर्ध्व-प्रदेशं प्रापयन्ति। किम् अर्थं, विश्वाय दृशे सर्वस्य जगतो दर्शनार्थम्।
+
+सौर्य-मन्त्रेण रक्षांसि निवार्यन्त इत्य् आह —
+
+> 'उद् उ त्यं जातवेदसम्' इति सौर्य्-ऋचा कृष्णाजिनं प्रत्यानह्यति रक्षसाम् अपहत्यै (सं. का. ६ प्र. १ अ. ११) 
+
+इति।
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+उद् उ त्यम् इति व्याख्यातम्॥ ३१॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+ऐन्द्रवायवस्य द्वितीया पुरोरुक्।  
+व्याख्याता (७.४१)॥ ३१॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+पञ्चदशे ऽनुवाके [[तृतीयाति ग्राह्य ग्रहण भक्षण मन्त्रायुक्तौ|तृतीयातिग्राह्य-ग्रहण-भक्षण-मन्त्रा उक्ताः]] ।  
+षोडशे गवामयनाख्यस्य संवत्सर-सत्रस्य [[विपुवन्नामके|विषुवन्नामके]] मध्यमे ऽहनि सौर्य-पशू-पालम्भाद् ऊर्ध्वम् अतिग्राह्य-ग्रहणम् उच्यते ।
+
+> "उदु कात्यायनः सौर्य उपालम्भ्यः ।  
+> उदु त्यम् इति ग्रह-ग्रहणम् " ([[काश्रौ १३.२.११|काश्रौ १३.१०.११]]) इति ।
+
+पाठस् तु — ‘उदु त्यं जात-वेदसं देवं [[वदन्ति|वहन्ति]] केतवः ।  
+दृशे विश्वाय सूर्यम् ।  
+उपयाम-गृहीतो ऽसि सूर्याय त्वा जात-वेदसं जातानां वेदितारं [[ज्ञात-प्रशं वा प्रज्ञापका|जात-प्रज्ञं वा प्रज्ञापका]] रश्मयः अश्वा इव उद्वहन्ति भ्राज एष ते योनिः सूर्याय त्वा भ्राजे' इति ।  
+'त्यं' तं प्रसिद्धं देवं देवन-शीलम् ।  
+'उदु त्यं' सूर्यं जात-वेदसं जात-प्रज्ञं जात-धनं वा देवं केतवः प्रज्ञान-साधनाः उत् ऊर्ध्वं प्रापयन्ति ।  
+किमर्थम् ?  
+विश्वाय दृशे सर्वस्य दर्शनाय ।  
+षष्ठ्य्-अर्थे
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+इन्द्र-देवत्या गायत्री ।  
+त्रिशोक ऋषिः ।  
+तृतीयः पादः [[पूर्वे|पूर्वं]] व्याख्यायते, [[यच्छन्द- योगात्|यच्छब्द-योगात्]] ।  
+येषाम् इन्द्रो युवा (सखा) ।  
+सर्व-कर्म-क्षम इन्द्रो येषां सखा भवति तेषां यजमानानाम् ।  
+बृहन् इत् एव महान् एव इध्मः ।  
+(इध्मः) यज्ञ-साधनानां सर्वेषाम् उपलक्षणम्, यज्ञ-साधनं [[सर्व|सर्वं]] सिद्धम् इत्य् अर्थः ।  
+यद् वा तेषां श्री-भगवद्-आराधनार्थे कर्म कुर्वतां यजमानानाम् ।  
+[[वृहन्|बृहन्]] [[बृहत्स्त्रम्|??]] ।  
+तच् च भूरि अति-बृहत् ।  
+तच् च शस्तम् आत्मत्वेन सर्वेषां प्रशस्तम् ।  
+तद् ब्रह्मैवात्मत्वेन सखा, ब्रह्मापरोक्षं भवतीत्य् अर्थः ।  
+इन्द्रस्य सखित्वे कर्मणां फल-सिद्धिः किम् उतेत्य् अभिप्रायः ।  
+स चेन्द्रः पृथुः स्वरुः ।  
+प्रथनात् पृथुः प्रथमत्वाद् वा पृथुः ।  
+स्वरुः ।  
+'शब्दोपतापयोः' [६३२ [[म्वादिः|भ्वादिः]]] ।  
+स्वरति स्वरयतीति स्वरुः पर-तत्त्व-प्रकाशक-शब्द-प्रदाता इन्द्रः सखा चेत् किं न्व् असाध्यम् इत्य् अर्थः ॥ २४ ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
+
+क्रियमाणेन का सङ्गतिः? उच्यते - एतस्य कर्मणस्सामर्थ्यादेतदेवं भवतीति ॥
+
+'उदायुषा' इत्यत्र व्याख्याता । …  'सुवर्गाय वा एतानि लोकाय हूयन्ते यद्दाक्षिणानि' इत्यादि ब्राह्मणम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (केतवः) किरणें (त्यम्) उस (जातवेदसम्) उत्पन्न पदार्थों को प्राप्त करनेवाले, (देवम्) चलते हुए (सूर्यम्) रविमण्डल को (विश्वाय दृशे) सबके देखने के लिये (उ) अवश्य (उत् वहन्ति) ऊपर ले चलती हैं ॥१६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१६॥यह मन्त्र ऋग्वेद में है−१।५०।१, यजु० ७।४१, ३३।३१ तथा सामवेद पू० १।३।५। तथा निरु० १२।१५। में व्याख्यात है ॥  
+भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १६−(उत्) ऊर्ध्वम् (उ) निश्चये (त्यम्) तम् (जातवेदसम्) यो जातान् पदार्थान् विन्दति तम् (देवम्) गच्छन्तम् (वहन्ति) गमयन्ति (केतवः) किरणाः (दृशे) द्रष्टुम् (विश्वाय) सर्वस्मै जगते (सूर्यम्) रविमण्डलम् ॥  
+टिप्पणी:   मन्त्र १३-२१ आ चुके हैं-अ० १३।२।१६-२४ ॥  १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+अब सूर्यमण्डल कैसा है, इस विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जिस (जातवेदसम्) उत्पन्न हुए पदार्थों में विद्यमान (देवम्) चिलचिलाते हुए (सूर्य्यम्) सूर्य्यमण्डल को (विश्वाय) संसार को (दृशे) देखने के लिये (केतवः) किरणें (उत्, वहन्ति) ऊपर को आश्चर्यरूप प्राप्त करती हैं (त्यम्) उस (उ) ही को तुम लोग जानो ॥३१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जैसे सूर्य्य किरणों से संसार को दिखाता और आप सुशोभित होता, वैसे विद्वान् लोग सब विद्या और शिक्षाओं को दिखाकर सुन्दर शोभायमान हों ॥३१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+अथ सूर्य्यमण्डलं कीदृशमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! यं जातवेदसं देवं सूर्य्यं विश्वाय दृशे केतव उद्वहन्ति त्यमु यूयं विजानीत ॥३१ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। यथा किरणैः सूर्य्यः संसारं दर्शयति, स्वयं सुशोभते तथा विद्वांसोऽखिला विद्याः शिक्षा दर्शयित्वा सुशोभेरन् ॥३१ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसा सूर्य आपल्या किरणांद्वारे जगाला प्रकाश देतो तसे विद्वान लोक सर्व विद्या व शिक्षणाचा प्रसार करून शोभिवंत होतात.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“His coursers bear on high the divine all-knowing Sun, that he may be seen by all (the worlds).”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Up do the beacons convey this god Jātavedas,  
+the Sun, for all to see.
+</details>
+
+<details><summary>Griffith</summary>
+
+HIS bright rays bear him up aloft, the God who knoweth all that lives,  
+     Surya, that all may look on him.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Aloft his beams now bring the god Who knows all creatures that are born, That all may look upon the Sun.
+</details>
+
+<details><summary>Keith</summary>
+
+Thee, all-knowing god,
+Thy rays bear upwards,
+The sun for all to see.
+_________
+His rays bear up the god  
+Who knoweth all,  
+The sun for all to see.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Upward carry the banners that god who knows all beings,  
+Sūrya, for all to see.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Up do the rays bear that god, Jātavedas,  
+the Sun, for all to see!
+
+Upward do the rays bear that god who knows all beings,  
+the sun, that everyone may behold him.
+</details>
+
+<details><summary>Geldner</summary>
+
+Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt den Sonnengott schaue.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -1420,48 +1813,74 @@ frequency of the citation or occurrence of the verse may be judged by
 consulting MGS. Index, p. 148.⌋
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-His heralds bear him up aloft, the God who knoweth all that live, Surya, that all may look on him.
+Den Wesenkenner führen schon empor die Strahlen, ihn, den Gott, Dass jedermann die Sonne schau.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-उदु॒ त्यं जा॒तवे॑दसं दे॒वं व॑हन्ति के॒तवः॑।  
-दृशे विश्वा॑य॒ सूर्य॑म् ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-उत्। ऊं॒ इति॑। त्यम्। जा॒तऽवे॑दसम्। दे॒वम्। व॒ह॒न्त‍ि॒। के॒तवः॑। दृ॒शे। विश्वा॑य। सूर्य॑म्। २.१६।
+Вот лучи везут вверх  
+Того бога, Джатаведаса,  
+Чтобы все (существа) увидели солнце.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- रोहितः, आदित्यः, अध्यात्मम्
-- ब्रह्मा
-- आर्षी गायत्री
-- अध्यात्म सूक्त
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- निचृद्गायत्री
+- षड्जः
+
+- सूर्यो देवता
+- प्रस्कण्व ऋषिः
+- निचृद्गायत्री
+- षड्जः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+अब पचासवें सूक्त का आरम्भ है। उसके पहिले मंत्र में कैसे लक्षण वाला सूर्य है,इस विषय का उपदेश अगले मंत्र में किया है।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (केतवः) किरणें (त्यम्) उस (जातवेदसम्) उत्पन्न पदार्थों को प्राप्त करनेवाले, (देवम्) चलते हुए (सूर्यम्) रविमण्डल को (विश्वाय दृशे) सबके देखने के लिये (उ) अवश्य (उत् वहन्ति) ऊपर ले चलती हैं ॥१६॥
+पदार्थान्वयभाषाः -  हे मनुष्यो ! तुम जैसे (केतवः) किरणें (विश्वाय) सबके (दृशे) दीखने (उ) और दिखलाने के योग्य व्यवहार के लिये (त्यम्) उस (जातवेदसम्) उत्पन्न किये हुए पदार्थों को प्राप्त करनेवाले (देवम्) प्रकाशमान (सूर्य्यम्) रविमंडल को (उद्वहन्ति) ऊपर वहती हैं वैसे ही गृहाश्रम का सुख देने के लिये सुशोभित स्त्रियों को विवाह विधि से प्राप्त होओ ॥१॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  जिस प्रकार सूर्य किरणों के आकर्षण से ऊँचा होकर सब पदार्थों को प्रकट करता है, वैसे ही मनुष्य विद्या और धर्म से उन्नति करके सबका उपकार करें ॥१६॥यह मन्त्र ऋग्वेद में है−१।५०।१, यजु० ७।४१, ३३।३१ तथा सामवेद पू० १।३।५। तथा निरु० १२।१५। में व्याख्यात है ॥
+भावार्थभाषाः -  धार्मिक माता पिता आदि विद्वान् लोग जैसे घोड़े रथ को और किरणें सूर्य्य को प्राप्त करती हैं ऐसे ही विद्या और धर्म के प्रकाशयुक्त अपने तुल्य स्त्रियों से सब पुरुषों का विवाह करावें ॥१॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   १६−(उत्) ऊर्ध्वम् (उ) निश्चये (त्यम्) तम् (जातवेदसम्) यो जातान् पदार्थान् विन्दति तम् (देवम्) गच्छन्तम् (वहन्ति) गमयन्ति (केतवः) किरणाः (दृशे) द्रष्टुम् (विश्वाय) सर्वस्मै जगते (सूर्यम्) रविमण्डलम् ॥
+अन्वय:  तत्रादिमे मंत्रे कीदृग्लक्षणः सूर्योऽस्तीत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(उत्) ऊर्ध्वार्थे (उ) वितर्के (त्यम्) अमुम् (जातवेदसम्) यो जातान् पदार्थान् विंदति तम् (देवम्) देदीप्यमानम् (वहन्ति) प्राप्नुवन्ति (केतवः) किरणाः (दृशे) द्रष्टुं दर्शयितुं वा। इदं #केन्प्रत्ययान्तं निपातनम् (विश्वाय) सर्वेषां दशनव्यवहाराय (सूर्य्यम्) सवितृलोकम्। यास्कमुनिरिमं मंत्रमेवं व्याख्यातवान्। उद्वहन्ति तं जातवेदसं देवमश्वाः केतवो रश्मयो वा सर्वेषां भूतानां संदर्शनाय सूर्य्यम्। निरु० १२।१५। ॥१॥ #[‘दृशे विख्येच’ अ० ३।४।११। इत्यनने सूत्रेण। सं०।]
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्या ! यूयं यथा केतवो रश्मयो विश्वाय दृश उदुत्यं जातवेदसं देवं सूर्य्यमुद्वहन्ति तथा गृहाश्रमसुखदर्शनाय सुशोभनाः स्त्रिय उद्वहत ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  धार्मिका जना यथाश्वा रथं किरणाश्च सूर्यं वहंत्येवं विद्याधर्मप्रकाशयुक्ताः स्वसदृशाः स्त्रियः सर्वान्पुरुषानुद्वाहयेयुः ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात परमेश्वर व अग्नीच्या कार्यकारण दृष्टान्ताद्वारे राजाचे गुणवर्णन केल्याने या सूक्तार्थाची पूर्वसूक्तार्थाबरोबर संगती जाणली पाहिजे.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  धार्मिक माता पिता इत्यादी विद्वान लोकांनी जसे घोडे रथाला व किरणे सूर्याला वहन करतात तसेच विद्या व धर्माने प्रकाशित असलेल्या त्यांच्या सारख्याच स्त्रियांशी पुरुषांचा विवाह करवावा. ॥ १ ॥
 </details>
 </details>
 </div>
@@ -1474,8 +1893,230 @@ His heralds bear him up aloft, the God who knoweth all that live, Surya, that al
 सू᳓राय विश्व᳓चक्षसे ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/17_apa_tye.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/02_apa_tye.md">
 <details open><summary><h3>१७ अप त्ये ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अ᳓प त्ये᳓ ताय᳓वो यथा  
+न᳓क्षत्रा यन्ति अक्तु᳓भिः  
+सू᳓राय विश्व᳓चक्षसे
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ápa ← ápa (invariable)  
+{}
+
+tāyávaḥ ← tāyú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+tyé ← syá- ~ tyá- (pronoun)  
+{case:NOM, gender:M, number:PL}
+
+yathā ← yathā (invariable)  
+{}
+
+aktúbhiḥ ← aktú- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+nákṣatrā ← nákṣatra- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+yanti ← √i- 1 (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+sū́rāya ← sū́ra- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+viśvácakṣase ← viśvácakṣas- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अप॒ त्ये ता॒यवो॑ यथा॒ नक्ष॑त्रा यन्त्य॒क्तुभिः॑ ।  
+सूरा॑य वि॒श्वच॑क्षसे ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+अप॒ त्ये ता॒यवो॑ यथा॒ नक्ष॑त्रा यन्त्य॒क्तुभिः॑।  
+सूरा॑य वि॒श्वच॑क्षसे ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अप॑ । त्ये । ता॒यवः॑ । य॒था॒ । नक्ष॑त्रा । य॒न्ति॒ । अ॒क्तुऽभिः॑ ।  
+सूरा॑य । वि॒श्वऽच॑क्षसे ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अप॑। त्ये। ता॒यवः॑। य॒था॒। नक्ष॑त्रा। य॒न्ति॒। अ॒क्तुऽभिः॑। सूरा॑य। वि॒श्वऽच॑क्षसे। २.१७।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *apa*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *tye* ← *tya*
+- \[noun\], nominative, plural, masculine
+- “that.”
+
+_________
+
+- *tāyavo* ← *tāyavaḥ* ← *tāyu*
+- \[noun\], nominative, plural, masculine
+- “thief.”
+
+_________
+
+- *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+
+- *nakṣatrā* ← *nakṣatra*
+- \[noun\], nominative, plural, neuter
+- “Nakṣatra; celestial body; nakṣatra \[word\]; pearl.”
+
+_________
+
+- *yanty* ← *yanti* ← *i*
+- \[verb\], plural, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *aktubhiḥ* ← *aktu*
+- \[noun\], instrumental, plural, masculine
+- “night; dark; beam.”
+
+_________
+
+- *sūrāya* ← *sūra*
+- \[noun\], dative, singular, masculine
+- “sun.”
+
+_________
+
+- *viśvacakṣase* ← *viśva*
+- \[noun\]
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *viśvacakṣase* ← *cakṣase* ← *cakṣas*
+- \[noun\], dative, singular, masculine
+- “eye; look; radiance.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्ये- भवदागमने। विश्वचक्षसे- सर्वदर्शिने। सूराय- ज्ञानिने। अक्तुभिः- निशाभिः। नक्षत्रा-  नक्षत्राणि। यथा तायवः- यथा तस्करास्तथा। तायुशब्दस्तस्करनामसु पठितः। अप यन्ति-  अपगच्छन्ति। दैवप्रज्ञाऽऽविर्भावानन्तरं मनुष्यप्रज्ञान्तर्धानमत्रोच्यते। अत्र सनक्षत्रा निशा  मनुष्यप्रज्ञा॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**त्ये** तायवो **यथा** प्रसिद्धास्तस्करा इव **नक्षत्रा** नक्षत्राणि देवगृहरूपाणि । देवगृहा वै नक्षत्राणि ' (तै. ब्रा. १. ५. २. ६) इति श्रुत्यन्तरात् । यद्वा । इह लोके कर्मानुष्ठाय' ये स्वर्गं प्राप्नुवन्ति ते नक्षत्ररूपेण दृश्यन्ते । तथा च श्रूयते - यो वा इह यजतेऽमुँ स लोकं नक्षते तन्नक्षत्राणां नक्षत्रत्वम् ' (तै. ब्रा. १. ५. २. ५) इति । यद्वा । तेषां सुकृतिनां ज्योतींषि नक्षत्राण्युच्यन्ते, 'सुकृतां वा एतानि ज्योतीँषि यन्नक्षत्राणि ' ( तै. सं. ५. ४. १. ३) इत्याम्नानात् । यास्कस्त्वाह ‘ नक्षत्राणि नक्षतेर्गतिकर्मणो नेमानि क्षत्राणीति च ब्राह्मणम् ' ( निरु. ३, २० ) इति । तथाविधानि नक्षत्राणि **अक्तुभिः** रात्रिभिः सह **अप** **यन्ति** अपगच्छन्ति । **विश्वचक्षसे** विश्वस्य सर्वस्य प्रकाशकस्य **सूराय** सूर्यस्यागमनं दृष्ट्वेति शेषः। तस्करा नक्षत्राणि च रात्रिभिः सह सूर्य आगमिष्यतीति भीत्या पलायन्ते इत्यर्थः । तायुरिति स्तेननाम, ‘तायुः तस्करः ' (नि. ३. २४. ७ ) इति तन्नामसु पाठात् । अतुरिति रात्रिनाम, शर्वरी अक्तुः ' ( नि. १. ७. ४) इति तत्र पाठात् ॥ यथा ।  ‘ यथेति पादान्ते ' इति सर्वांनुदात्तत्वम् । नक्षत्रा ।  ‘ नक्ष गतौ ।' अमिनक्षियजिबन्धिपतिभ्योऽत्रन् ' ( उ. सू. ३. ३८५) इति अत्रन्प्रत्ययः । नित्त्वादाद्युदात्तत्वम् । नभ्राण्नपात्' इत्यत्र वृत्तौ त्वेवमुक्तं -- न क्षरति न क्षीयत इति वा नक्षत्रम् । क्षीयतेः क्षरतेर्वा नक्षत्रमिति निपात्यते । (का. ६. ३. ७५ ) इति ।  ‘ शेश्छन्दसि बहुलम् ' इति शेर्लोपः । यन्ति ।  ‘ इण् गतौ ।  ‘ इणो यण् ' इति यणादेशः । सुराय विश्वचक्षसे । विश्वं चष्टे प्रकाशयतीति विश्वचक्षाः । चक्षेर्बहुलं शिञ्च ' (उ. सू. ४. ६७२ ) इति असुन्प्रत्ययः । शित्त्वेन सार्वधातुकत्वात् ख्याञादेशाभावः। उभयत्र  ‘ षष्ठ्यर्थे चतुर्थी वक्तव्या' (पा. म. २. ३. ६२. १ ) इति चतुर्थी ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (विश्वचक्षसे) सबके दिखानेवाले (सूराय) सूर्य के लिये (अक्तुभिः) रात्रियों के साथ (नक्षत्रा) चलनेवाले तारागण (अप यन्ति) भाग जाते हैं, (यथा) जैसे (त्ये) वे (तायवः) चोर [भाग जाते हैं] ॥१७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सूर्य के प्रकाश से रात्रि का अन्धकार मिट जाता है, मन्द चमकनेवाले नक्षत्र छिप जाते हैं और चोर लोग भाग जाते हैं, वैसे ही वेदविज्ञान फैलने से अधर्म का नाश और धर्म की वृद्धि होती है ॥१७॥यह मन्त्र ऋग्वेद में है−१।५०।२, और सामवेद में पू० ६।१४।७ ॥  
+भावार्थभाषाः -  सूर्य के प्रकाश से रात्रि का अन्धकार मिट जाता है, मन्द चमकनेवाले नक्षत्र छिप जाते हैं, और चोर लोग भाग जाते हैं, वैसे ही वेदविज्ञान फैलने से अधर्म का नाश और धर्म की वृद्धि होती है ॥१४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १७−(अप) दूरीभावे (त्ये) ते (तायवः) तायृ सन्तानपालनयोः यद्वा तसु उपक्षये-उण् सस्य यः। चोराः। स्तेनाः-निघ० ३।२४। (यथा) (नक्षत्रा) अमिनक्षियजि०। उ० ३।१०५। णक्ष गतौ-अत्रन्। नक्षत्राणि नक्षतेर्गतिकर्मणः-निरु० ३।२०। गतिशीलास्तारकाः (यन्ति) गच्छन्ति (अक्तुभिः) पः किच्च। उ० १।७१। अञ्जू व्यक्तिम्रक्षणकान्तिगतिषु-तुन्, कित्, नलोपः। रात्रिभिः सह-निरु० १२।२३। (सूराय) सूर्याय (विश्वचक्षसे) विश्वस्य चक्षो दर्शनं यस्मात् तस्मै। सर्वदर्शकाय ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“(At the approach) of the all-illuminating Sun, the constellations depart with the night, like thieves.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Nakṣatrāṇi** = lunar asterims or stars, in genitive ral, which are abodes of the gods or the visible forms of pious person ns after death: **devagṛha** vai nakṣatrāṇi, the constellations are verily the abodes of the gods; yo vā iha yajate amum. lokam. nakṣate = he who performs worship here obtains the next world; sukṛtam. vā etāni jyotiṃṣi yan nakṣatrāṇi = those constellations are the luminaries of those who practise religious acts, i.e. those who by attending to religious duties in this world attain **svarga**, are beheld in the form of constellations: iha loke karmānuṣṭhāya yi svargam prāpnuvanti te nakṣatrarūpeṇa dṛṣyante
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Away like thieves go these heavenly bodies with the night,  
+before the Sun, who has his gaze on all.
+</details>
+
+<details><summary>Griffith</summary>
+
+The constellations pass away, like thieves, together with their beams,  
+     Before the all-beholding Sun.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Away like thieves the stars depart, By the dark nights accompanied, At the all-seeing Sun's approach.
+</details>
+
+<details><summary>Geldner</summary>
+
+Wie Diebe schleichen jene Gestirne mit dem nächtlichen Dunkel davon vor dem allschauenden Surya.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -1489,48 +2130,64 @@ in the Nāigeya appendix to the first book; this one (i. 634) has no
 variant. Henry renders *aktúbhis* 'with the night.'
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-The Constellations pass away, like thieves, departing in the night. Before the all-beholding Sun.
+Wie Diebe schleichen sich davon die Sterne schon mit ihrem Schein Vor dem allsehnden Sonnengott.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-अप॒ त्ये ता॒यवो॑ यथा॒ नक्ष॑त्रा यन्त्य॒क्तुभिः॑।  
-सूरा॑य वि॒श्वच॑क्षसे ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-अप॑। त्ये। ता॒यवः॑। य॒था॒। नक्ष॑त्रा। य॒न्ति॒। अ॒क्तुऽभिः॑। सूरा॑य। वि॒श्वऽच॑क्षसे। २.१७।
+Прочь, как воры, спешат  
+Вместе с ночами звезды  
+От всевидящего солнца.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- रोहितः, आदित्यः, अध्यात्मम्
-- ब्रह्मा
-- आर्षी गायत्री
-- अध्यात्म सूक्त
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- पिपीलिकामध्यानिचृद्गायत्री
+- षड्जः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+फिर कौन किसके लिये क्या करें, इस विषय का उपदेश अगले मंत्र में किया है।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (विश्वचक्षसे) सबके दिखानेवाले (सूराय) सूर्य के लिये (अक्तुभिः) रात्रियों के साथ (नक्षत्रा) चलनेवाले तारागण (अप यन्ति) भाग जाते हैं, (यथा) जैसे (त्ये) वे (तायवः) चोर [भाग जाते हैं] ॥१७॥
+पदार्थान्वयभाषाः -  हे स्त्री पुरुषो ! तुम (यथा) जैसे (अक्तुभिः) रात्रियों के साथ (नक्षत्रा) नक्षत्र आदि क्षय रहित लोक और (तायवः) वायु (विश्वचक्षसे) विश्व के दिखानेवाले (सूराय) सूर्य्य लोक के अर्थ (अपयन्ति) संयुक्त वियुक्त होते हैं वैसे ही विवाहित स्त्रियों के साथ संयुक्त वियुक्त हुआ करो ॥२॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  सूर्य के प्रकाश से रात्रि का अन्धकार मिट जाता है, मन्द चमकनेवाले नक्षत्र छिप जाते हैं और चोर लोग भाग जाते हैं, वैसे ही वेदविज्ञान फैलने से अधर्म का नाश और धर्म की वृद्धि होती है ॥१७॥यह मन्त्र ऋग्वेद में है−१।५०।२, और सामवेद में पू० ६।१४।७ ॥
+भावार्थभाषाः -  इस मन्त्र में उपमालंकार है। जैसे रात्रि में नक्षत्र लोक चन्द्रमा के साथ और प्राण शरीर के साथ वर्त्तते हैं वैसे विवाह करके स्त्री और पुरुष आपस में वर्त्ता करें ॥२॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   १७−(अप) दूरीभावे (त्ये) ते (तायवः) तायृ सन्तानपालनयोः यद्वा तसु उपक्षये-उण् सस्य यः। चोराः। स्तेनाः-निघ० ३।२४। (यथा) (नक्षत्रा) अमिनक्षियजि०। उ० ३।१०५। णक्ष गतौ-अत्रन्। नक्षत्राणि नक्षतेर्गतिकर्मणः-निरु० ३।२०। गतिशीलास्तारकाः (यन्ति) गच्छन्ति (अक्तुभिः) पः किच्च। उ० १।७१। अञ्जू व्यक्तिम्रक्षणकान्तिगतिषु-तुन्, कित्, नलोपः। रात्रिभिः सह-निरु० १२।२३। (सूराय) सूर्याय (विश्वचक्षसे) विश्वस्य चक्षो दर्शनं यस्मात् तस्मै। सर्वदर्शकाय ॥
+अन्वय:  पुनः के कस्मै किं कुर्युरित्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(अप) पृथग्भावे (त्ये) अमी (तायवः) सूर्य्यपालका वायवः (यथा) येत प्रकारेण (नक्षत्रा) नक्षत्राणि क्षयरहिता लोकाः (यन्ति) (अक्तुभिः) रात्रिभिः (सूराय) सूर्य्यलोकाय (विश्वचक्षसे) विश्वस्य चक्षुर्दर्शनं यस्मात्तस्मै ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे स्त्री पुरुषा ! यूयं यथाऽक्तुभिः सह वर्त्तमानानि नक्षत्रा नक्षत्राणि लोकास्त्ये तायवो वायवश्च विश्वचक्षसे सूरायापयन्ति तथा विवाहिताभिः स्त्रीभिः सह संयोगवियोगान्कुरुत ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालंकारः। यथा रात्रौ नक्षत्राणि चन्द्रेण प्राणश्च शरीरेण सह वर्त्तन्ते तथा विवाहितस्त्रीपुरुषौ वर्त्तेयाताम् ॥२॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जसे रात्री नक्षत्रलोक चंद्राबरोबर व प्राण शरीराबरोबर असतात तसे विवाह करून स्त्री-पुरुषांनी आपापसात वागावे. ॥ २ ॥
 </details>
 </details>
 </div>
@@ -1543,29 +2200,76 @@ The Constellations pass away, like thieves, departing in the night. Before the a
 भ्रा᳓जन्तो अग्न᳓यो यथा ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/18_adRshrannasya_ketavo.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/03_adRshramasya_ketavo.md">
 <details open><summary><h3>१८ अदृश्रन्नस्य केतवो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-18. The lights (*ketú*), the rays of him have been seen abroad among the  
-peoples, like shining fires.
-
-##### Notes
-Of the other texts, only VS. (viii. 40) follows RV. in reading at the  
-beginning *ádṛśram;* the others (SV. i. 635; MS. i. 3. 33) agree with  
-our text.
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-His herald rays are seen afar refulgent o'er the world of men, Like flames of fire that burn and blaze.
+अ᳓दृश्रम् अस्य केत᳓वो  
+वि᳓ रश्म᳓यो ज᳓नाँ अ᳓नु  
+भ्रा᳓जन्तो अग्न᳓यो यथा
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-His banners have appeared, his rays across among the people,  
-blazing like fires.
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ádr̥śram ← √dr̥ś- (root)  
+{number:PL, person:3, mood:IND, tense:AOR, voice:MED}
+
+asya ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+ketávaḥ ← ketú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ánu ← ánu (invariable)  
+{}
+
+jánān ← jána- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+raśmáyaḥ ← raśmí- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ví ← ví (invariable)  
+{}
+
+agnáyaḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+bhrā́jantaḥ ← √bhrāj- (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:ACT}
+
+yathā ← yathā (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अदृ॑श्रमस्य के॒तवो॒ वि र॒श्मयो॒ जनाँ॒ अनु॑ ।  
+भ्राज॑न्तो अ॒ग्नयो॑ यथा ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+अदृ॑श्रमस्य के॒तवो॒ वि र॒श्मयो॒ जनाँ॒३ अनु॑ । 
+भ्राज॑न्तो अ॒ग्नयो॑ यथा ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1586,7 +2290,18 @@ blazing like fires.
 भ्रा᳓जन्तो अग्न᳓यो यथा
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अदृ॑श्रम् । अ॒स्य॒ । के॒तवः॑ । वि । र॒श्मयः॑ । जना॑न् । अनु॑ ।  
+भ्राज॑न्तः । अ॒ग्नयः॑ । य॒था॒ ॥
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अदृ॑श्रम्। अ॒स्य॒। के॒तवः॑। वि। र॒श्मयः॑। जना॑न्। अनु॑। भ्राज॑न्तः। अ॒ग्नयः॑। य॒था॒।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अदृ॑श्रन्। अ॒स्य॒। के॒तवः॑। वि। र॒श्मयः॑। जना॑न्। अनु॑। भ्राज॑न्तः। अ॒ग्नयः॑। य॒था॒। २.१८।
 </details>
@@ -1609,7 +2324,7 @@ blazing like fires.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-13.2.18)
+(Non-differing pada-s from the almost identical RV-1.50.3)
 
 - अ᳓दृशन् (*TS*-4)
 - अस्य
@@ -1623,17 +2338,122 @@ blazing like fires.
 - यथा
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *adṛśram* ← *dṛś*
+- \[verb\], plural, Root aorist (Ind.)
+- “see; observe; view; visit; look; learn; meet; read; teach; examine;
+    watch; see; notice; perceive; diagnose; travel to; show; detect;
+    know; know; understand; understand; follow.”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *ketavo* ← *ketavaḥ* ← *ketu*
+- \[noun\], nominative, plural, masculine
+- “banner; ketu; sunbeam; enemy; sign; Premna spinosa Roxb.; comet;
+    signal; signal; luminosity.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *raśmayo* ← *raśmayaḥ* ← *raśmi*
+- \[noun\], nominative, plural, masculine
+- “beam; rein; sunbeam; shininess; cord.”
+
+_________
+
+- *janāṃ* ← *jana*
+- \[noun\], accusative, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *bhrājanto* ← *bhrājantaḥ* ← *bhrāj*
+- \[verb noun\], nominative, plural
+- “shine; glitter; look.”
+
+_________
+
+- *agnayo* ← *agnayaḥ* ← *agni*
+- \[noun\], nominative, plural, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *yathā*
+- \[adverb\]
+- “equally; as; so that; like; how; yathā \[word\]; that; wherein.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अस्य- आत्मसूर्यस्य। केतवो रश्मयः- चिद्रश्मयः। जनान्। अनु- अनुक्रमेण। अदृश्रम्- प्रेक्षन्ते।  दृशिर् प्रेक्षणे। यथा अग्नयः- पावका इव। भ्राजन्ते- शोभन्ते॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अस्य** सूर्यस्य **केतवः** प्रज्ञापकाः **रश्ययः** दीप्तयः **जनान्** **अनु** **वि** **अदृश्रं** जातान् सर्वान् अनुक्रमेण प्रेक्षन्ते । सर्वं जगत्प्रकाशयन्तीत्यर्थः। तत्र दृष्टान्तः। **भ्राजन्तः** दीप्यमानाः **अग्नयो** **यथा** अग्नय इव ॥ अदृश्रम् ।' दृशिर प्रेक्षणे ' । वर्तमाने लुङ् ।  ‘ इरितो वा' (पा. सू. ३. १. ५७ ) इति च्लेः अङादेशः ।  ‘ ' इत्यनुवृत्तौ  ‘ बहुलं छन्दसि ' ( पा. सू. ७. १.८) इति रुडागमः । अत एव बहुलवचनात् ऋदृशोऽङि गुणः' इति गुणाभावः इत्युक्तम् । तिङां तिङो भवन्ति ' इति प्रथमपुरुषबहुवचनस्योत्तमपुरुषैकवचनादेशः। प्रथमपुरुषान्त एवं शाखान्तरे श्रूयते -अदृश्रन्नस्य केतवः (अ. सं. १३. २. १८) इति । जनान् इत्यस्य नकारस्य संहितायां रुत्वयत्वादि पूर्ववत् । भ्राजन्तः । शपः पित्त्वादनुदात्तत्वम् । शतुश्च लसार्वधातुकस्वरेण धातुस्वर एव शिष्यते ॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+चतुर्दशे द्वितीयातिग्राह्य-ग्रहण-भक्षण-मन्त्राव् उक्तौ ।  
+पञ्चदशे त्व् अनुवाके तृतीयातिग्राह्यस्य ग्रहण-भक्षण-मन्त्राव् उच्येते ।  
+तयोः पाठस् तु — 'अदृश्रमस्य केतवो वि रश्मयो [[जना|जनाँ]]३ अनु ।  
+भ्राजन्तो अग्नयो यथा' ।
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+प्रस्कण्वः सौरी गायत्री यजुर्-अन्ता ।  
+दृशिर् प्रेक्षणे ।  
+अदृश्रम् इति प्रथम-पुरुषस्य बहु-वचन-स्थाने छान्दसं रूपम् ।  
+अदृश्यन्त ।  
+केतुर् इति प्रज्ञा-नाम ।  
+अस्य सूर्यस्य केतवः प्रज्ञा-लक्षणाः रश्मयः मयूखाः अनुगताः ।  
+केतवस् त्व् इन्द्रिय-रूपेण प्राणिनः अनुगताः ।  
+रश्मयस् तु चक्षु दृष्टान्तः जनान् अनु प्राणिनः कश्वेन (?) अनुगताः इति विभागः ।  
+अस्यैवं-रूपाः केतवो, रश्मयश् च सर्व-जनान् अनुगता व्यदृश्यन्तेति संबन्धः ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - रोहितः, आदित्यः, अध्यात्मम्
 - ब्रह्मा
 - आर्षी गायत्री
-- अध्यात्म सूक्त
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
@@ -1643,12 +2463,127 @@ blazing like fires.
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जैसे सूर्य की किरणें धूप, बिजुली और अग्नि के रूप से संसार में फैलती हैं, वैसे ही सब मनुष्य शुभ गुण कर्म और स्वभाव से प्रकाशमान होकर आत्मा और समाज की उन्नति करें ॥१८॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।३। यजु० ८।४०। और साम० पू० ६।१४।८ ॥
+भावार्थभाषाः -  जैसे सूर्य की किरणें धूप, बिजुली और अग्नि के रूप से संसार में फैलती हैं, वैसे ही सब मनुष्य शुभ गुण कर्म और स्वभाव से प्रकाशमान होकर आत्मा और समाज की उन्नति करें ॥१८॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।३। यजु० ८।४०। और साम० पू० ६।१४।८ ॥  
+भावार्थभाषाः -  जैसे सूर्य की किरणें धूप, बिजुली और अग्नि के रूप से संसार में फैलती हैं, वैसे ही सब मनुष्य शुभ गुण कर्म और स्वभाव से प्रकाशमान होकर आत्मा और समाज की उन्नति करें ॥१॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   १८−(अदृश्रन्) दृष्टा अभूवन् (अस्य) सूर्यस्य (केतवः) ज्ञापकाः (वि) विविधम् (रश्मयः) किरणाः (जनान् अनु) जातान् प्राणिनः प्रति (भ्राजन्तः) प्रकाशमानाः (अग्नयः) पावकाः (यथा) ॥
+टिप्पणी:   १८−(अदृश्रन्) दृष्टा अभूवन् (अस्य) सूर्यस्य (केतवः) ज्ञापकाः (वि) विविधम् (रश्मयः) किरणाः (जनान् अनु) जातान् प्राणिनः प्रति (भ्राजन्तः) प्रकाशमानाः (अग्नयः) पावकाः (यथा) ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“His illuminating rays behold men in succession, like blazing fires.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+His beacons have appeared; his rays (extend) widely throughout the  peoples,  
+flashing like fires.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+I separate pādas a and b and supply a verb of extension with b. Most tr. take ádṛśram as the main verb of the whole verse. Although my interpretation requires more machinery, it takes account of the fact that ví is vanishingly rare with the root √dṛś (though it must be admitted that there’s an example in the nearby Praskaṇva hymn I.46.11), while it is common with roots like √tan ‘stretch’, which also appears regularly with raśmí-. Cf. X.129.5 vítato raśmíḥ. However, the standard tr. is certainly possible. Elizabeth Tucker also suggests that since ví is fairly common with √bhrāj, that might be the verb to understand with bc: “… his rays flashing widely through the peoples like fires.” Of course, ordinarily participles with preverbs are univerbated, but not always.
+</details>
+
+<details><summary>Griffith</summary>
+
+His herald rays are seen afar refulgent o'er the world of men,  
+     Like flames of fire that burn and blaze.
+</details>
+
+<details><summary>Macdonell</summary>
+
+His beams, his rays, have shone afar Athwart the many homes of men, Flaming aloft like blazing fires.
+</details>
+
+<details><summary>Geldner</summary>
+
+Seine Vorzeichen, die Strahlen sind unter den Menschen weit sichtbar geworden, wie Feuer erglänzend.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+18. The lights (*ketú*), the rays of him have been seen abroad among the  
+peoples, like shining fires.
+
+##### Notes
+Of the other texts, only VS. (viii. 40) follows RV. in reading at the  
+beginning *ádṛśram;* the others (SV. i. 635; MS. i. 3. 33) agree with  
+our text.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+His banners have appeared, his rays across among the people,  
+blazing like fires.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Es zeigten seine Lichter sich, die Strahlen durch die Völker hin, Wie Feuerflammen glänzendhell.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Далеко стали видны его знаки –  
+Лучи среди людей,  
+Сверкающие, как огни.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वे कैसे हों, इस विषय का उपदेश अगले मंत्र में किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यथा) जैसे (अस्य) इस सविता के (भ्राजन्तः) प्रकाशमान (अग्नयः) प्रज्वलित (केतवः) जनानेवाली (रश्मयः) किरणें (जनान) मनुष्यादि प्राणियों को (अनु) अनुकूलता से प्रकाश करती हैं वैसे मैं अपनी विवाहित स्त्री और अपने पति ही को समागम के योग्य देखूं अन्य को नहीं ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में उपमालंकार है। जैसे प्रज्वलित हुए अग्नि और सूर्य्यादिक बाहर सब में प्रकाशमान हैं वैसे ही अन्तरात्मा में ईश्वर का प्रकाश वर्त्तमान है इसके जानने के लिये सब मनुष्यों को प्रयत्न करना योग्य है उस परमात्मा की आज्ञा से परस्त्री के साथ पुरुष और परपुरुष के संग स्त्री व्यभिचार को सब प्रकार छोड़ के पाणिगृहीत अपनी-२ स्त्री और अपने-२ पुरुष के साथ ऋतुगामी ही होवें ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  पुनस्ते कीदृशा भवेयुरित्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(अदृश्रम्) प्रेक्षेयम्। अत्र लिङर्थे लङ् शपो लुक् रुडागमश्च। (अस्य) सूर्य्यस्य (केतवः) ज्ञापकाः (वि) विशेषार्थे (रश्मयः) किरणाः (जनान्) मनुष्यादीन्प्राणिनः (अनु) पश्चात् (भ्राजन्तः) प्रकाशमानाः (अग्नयः) प्रज्वलिता वह्नयः (यथा) येन प्रकारेण ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  यथाऽस्य सूर्य्यस्य भ्राजन्तोऽग्नयः केतवो रश्मयो जनाननुभ्राजन्तः सन्ति तथाहं स्वस्त्रियं स्वपुरुषञ्चैव गम्यत्वेन व्यदृश्रं नान्यथेति यावत् ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालंकारः। यथा प्रदीप्ता अग्नयः सूर्य्यादयो वहिः सर्वेषु प्रकाशन्ते तथैवांतरात्मनीश्वरस्य प्रकाशो वर्त्तते। एतद्विज्ञानाय सर्वेषां मनुष्याणां प्रयत्नः कर्त्तुं योग्योस्ति तदाज्ञया परस्त्रीपुरुषैः सह व्यभिचारं सर्वथा विहाय विवाहिताः स्व स्व स्त्रीपुरुषा ऋतुगामिन एव स्युः ॥३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जसा प्रज्वलित झालेला अग्नी व सूर्य इत्यादी बाहेर सर्वात प्रकाशमान असतात. तसेच अंतरात्म्यात ईश्वराचा प्रकाश वर्तमान आहे हे जाणण्यासाठी सर्व माणसांनी प्रयत्न करावेत. त्या परमेश्वराच्या आज्ञेने परस्त्रीबरोबर पुरुष व परपुरुषाबरोबर स्त्रीने व्यभिचार सोडून पाणिग्रहीत आपापल्या स्त्रीबरोबर व आपापल्या पुरुषाबरोबर ऋतुगामी व्हावे. ॥ ३ ॥
 </details>
 </details>
 </div>
@@ -1661,25 +2596,67 @@ blazing like fires.
 वि᳓श्वमा᳓ भासि रोचन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/19_taraNirvishvadarshato_jyotiShkRdasi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/04_taraNirvishvadarshato_jyotiShkRdasi.md">
 <details open><summary><h3>१९ तरणिर्विश्वदर्शतो ज्योतिष्कृदसि ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-19. Speedy, conspicuous to all, light-making art thou, O sun; thou  
-shinest unto everything, O bright space (*rocaná*).
-
-##### Notes
-All our mss. read at the end *rocana*, save Bs., which has *rocanam*,  
-and M., *rocanám* and the translation follows them, although the word is  
-a senseless variant of *rocanám*, which is given by RV., and by all the  
-other texts: SV. (i. 636), VS. (xxxiii. 36), TS. (i. 4. 31¹), TA. (iii.  
-16. 1), and MS. (iv. 10. 6). Ppp. has *rocanā*.
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Swift and all-beautiful art thou, O Surya, maker of the light, Illuming all the radiant realm.
+तर᳓णिर् विश्व᳓दर्शतो  
+ज्योतिष्कृ᳓द् असि सूरिय  
+वि᳓श्वम् आ᳓ भासि रोचन᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+taráṇiḥ ← taráṇi- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+viśvádarśataḥ ← viśvádarśata- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+asi ← √as- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+jyotiṣkŕ̥t ← jyotiṣkŕ̥t- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sūrya ← sū́rya- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+bhāsi ← √bhā- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+rocanám ← rocaná- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+víśvam ← víśva- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+त॒रणि॑र्वि॒श्वद॑र्शतो ज्योति॒ष्कृद॑सि सूर्य ।  
+विश्व॒मा भा॑सि रोच॒नम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1695,22 +2672,208 @@ Swift and all-beautiful art thou, O Surya, maker of the light, Illuming all the 
 विश्वम् आ भासि रोचनः ॥ +++(Bhatt. rocanaḥ (⟨ rocanam*?))+++
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+त॒रणिः॑ । वि॒श्वऽद॑र्शतः । ज्यो॒तिः॒ऽकृत् । अ॒सि॒ । सू॒र्य॒ ।  
+विश्व॑म् । आ । भा॒सि॒ । रो॒च॒नम् ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+त॒रणिः॑। वि॒श्वद॑र्शत॒ इति॑ वि॒श्वऽद॑र्शतः। ज्यो॒ति॒ष्कृत्। ज्यो॒तिः॒कृदिति॑ ज्योतिः॒ऽकृत्। अ॒सि॒। सू॒र्य्य॒। विश्व॑म्। आ। भा॒सि॒। रो॒च॒नम्। ३६।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+तरणिः। विश्वदर्शतः। ज्योतिष्कृत्। असि। सूर्य। विश्व॑म्। आ। भा॒सि॒। रो॒च॒नम्। ७।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 त॒रणिः॑। वि॒श्वऽद॑र्शतः। ज्यो॒तिः॒ऽकृत्। अ॒सि॒। सू॒र्य॒। विश्व॑म्। आ। भा॒सि॒। रो॒च॒न॒। २.१९।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *taraṇir* ← *taraṇiḥ* ← *taraṇi*
+- \[noun\], nominative, singular, masculine
+- “energetic; agile.”
+
+_________
+
+- *viśvadarśato* ← *viśva*
+- \[noun\]
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *viśvadarśato* ← *darśataḥ* ← *darśata*
+- \[noun\], nominative, singular, masculine
+- “beautiful; visible; beautiful.”
+
+_________
+
+- *jyotiṣkṛd* ← *jyotiṣkṛt*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *asi* ← *as*
+- \[verb\], singular, Present indikative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *sūrya*
+- \[noun\], vocative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+
+- *viśvam* ← *viśva*
+- \[noun\], accusative, singular, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *bhāsi* ← *bhā*
+- \[verb\], singular, Present indikative
+- “look; shine; show; look like; glitter; reflect.”
+
+_________
+
+- *rocanam* ← *rocana*
+- \[noun\], accusative, singular, neuter
+- “light; celestial sphere.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सूर्य- आत्मन्। तरणिः- त्वं तारयिता। विश्वदर्शतः- विश्वस्य दर्शनीयः। दर्शनस्य  विद्यार्थत्त्वादध्येतव्य इति भावः। ज्योतिष्कृदसि- द्योतकोसि। विश्वम्- सर्वम्। रोचनम्- यथा  प्रकाशमानं भवति तथा। आभासि- समन्तात् प्रकाशयसि॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **सूर्य** त्वं **तरणिः** तरिता अन्येन गन्तुमशक्यस्य महतोऽध्वनो गन्ता **असि** । तथा च स्मर्यते- ‘ योजनानां सहस्रे द्वे द्वे शते द्वे च योजने । एकेन निमिषार्धेन क्रममाण नमोऽस्तु ते' इति । यद्वा । उपासकानां रोगात् तारयितासि ।  ‘ आरोग्यं भास्करादिच्छेत् ' इति स्मरणात् । 
+
+तथा **विश्वदर्शतः** विश्वैः सर्वैः प्राणिभिर् दर्शनीयः । आदित्यदर्शनस्य चण्डालादिदर्शनजनितपापनिर्हरणहेतुत्वात् । तथा च आपस्तम्बः - ‘ दर्शने ज्योतिषां दर्शनम्' इति ।  
+यद्वा । **विश्वं** सकलं भूतजातं **दर्शतं** द्रष्टव्यं प्रकाश्यं येन स तथोक्तः ।
+
+तथा **ज्योतिष्कृत्** ज्योतिषः प्रकाशस्य कर्ता । सर्वस्य वस्तुनः प्रकाशयितेत्यर्थः । यद्वा । चन्द्रादीनां रात्रौ प्रकाशयिता । रात्रौ हि अम्मयेषु चन्द्रादिबिम्बेषु सूर्यकिरणाः प्रतिफलिताः सन्तोऽन्धकार निवारयन्ति यथा द्वारस्थदर्पणोपरि निपतिताः सूर्यरश्मयो गृहान्तर्गतं तमो निवारयन्ति तद्वदित्यर्थः । यस्मादेवं तस्मात् **विश्वं** व्याप्तं **रोचनं** रोचमानमन्तरिक्षम् **आ** समन्तात् **भासि** प्रकाशयसि । यद्वा । 
+
+हे सूर्य अन्तर्यामितया सर्वस्य प्रेरक परमात्मन् **तरणिः** संसाराब्धेस्तारकः असि । यस्मात् त्वं **विश्वदर्शतः** विश्वैः सर्वैर्मुमुक्षुभिः **दर्शतः** द्रष्टव्यः साक्षात्कर्तव्यः इत्यर्थः । अधिष्ठानसाक्षात्कारे ह्यारोपितं निवर्तते । **ज्योतिष्कृत्** ज्योतिषः सूर्यादेः कर्ता। तथा चाम्नायते - चन्द्रमा मनसो जातश्चक्षोः सूर्यो अजायत' (तै. आ. ३. १२.६) इति । ईदृशस्त्वं चिद्रूपतया विश्वं सर्वं दृश्यजातं रोचनं रोचमानं दीप्यमानं यथा भवति तथा आ भासि प्रकाशयसि। चैतन्यस्फुरणे हि सर्वं जगत् दृश्यते । तथा चाम्नायते- तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ( क. उ. ५. १५ ) इति ॥ 
+
+**तरणिः** ।  ‘ तॄ प्लवनतरणयोः । अस्मादन्तर्भावितण्यर्थात् “ अर्तिसृभृधृधम्यश्यवितॄभ्योऽनिः' इति अनिप्रत्ययः । प्रत्ययाद्युदात्तत्वम् । 
+
+ज्योतिः करोतीति **ज्योतिष्कृत्** । 'क्विप् च इति क्विप् ।  ‘ नित्यं समासेऽनुत्तरपदस्थस्य ' इति विसर्जनीयस्य षत्वम्। 
+
+**भासि**।  ‘भा दीप्तौ । अन्तर्भावितण्यर्थात् लटि अदादित्वात् शपो लुक् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+तरणिः क्षिप्रगामी पापानां तारयिता वा । तरतेरनिप्रत्ययः । विश्वदर्शतः विश्वं दर्शयितव्यं यस्य सः विश्वदर्शतः । दृशेरौणादिकोतच्प्रत्ययः, 'बहुव्रीहौ विश्वं संज्ञायाम्' इति विश्वशब्दस्यान्तोदात्तत्वम् । यद्वा - विश्वस्य दर्शयिता विश्वदर्शतः । व्यत्ययेन पूर्वपदान्तोदात्तत्वम् । ज्योतिष्कृत् ज्योतिषः प्रकाशस्य कर्ता उत्पादयिता । यद्वा - ज्योतिषां ग्रहनक्षत्रादीनां कर्ता उद्भावयिता, त्वदधीनप्रकाशत्वात्तेषाम् । यथाहुः - 'सूर्याभिमुखानि दीप्यन्ते' इति । हे सूर्य ईदृशस्त्वमसि सत्वं विश्वां रोचनं प्रकाशकं ग्रहनक्षत्रादिकं सुषुम्नाख्येन रश्मिनानुप्रविश्य आभासि दृश्यसे लोकेन, तानि वा प्रकाशयसि, तस्मादुच्यते 'ज्योतिष्कृदसि' इति ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+तरणिर् विश्व-दर्शतः।  
+यस् त्वं तरणिर् असि तूर्णं वर्तसे विश्व-दर्शतः सर्व-दर्शनीयश् चासि।  
+ज्योतिष्-कृत् ज्योतिषश् च कर्तासि हे सूर्य, तं त्वां प्रति तथा ब्रूमः त्वम् एव विश्वं सर्वम् आभासि दीपयसि।  
+रोचनं दीप्तम् अग्नि-विद्युद्-ग्रह-तारका-रूपं त्वदीयम् एवैकं ज्योतिः सर्वत्राभातीत्य् अर्थः॥ ३६॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+प्रस्कण्व-दृष्टा गायत्री वैश्वदेव-पुरोरुक्।  
+हे सूर्य, त्वं ज्योतिष्कृत् तेजसः कर्तासि।  
+विश्वम् आभासि प्रकाशयसि च।  
+अग्नि-विद्युन्-नक्षत्र-चन्द्र-ग्रह-तारकादिषु त्वदीयं तेज इत्य् अर्थः।  
+कीदृशं विश्वम्।  
+रोचनं दीप्यमानं त्वत्-प्रकाशेनेति भावः।  
+कीदृशस् त्वम्।  
+तरणिः तरत्य् अतिक्रामति नभो-वर्त्मेति तरणिः ‘अश्यवितृभ्यो ऽनिः’ (उणा॰ २। ९८) इति तरतेर् अनि-प्रत्ययः।  
+विश्वदर्शतः विश्वस्य दर्शतो दर्शनीयः।  
+दृशेर् अतच्॥३६॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+हे सूर्य!  
+प्रसव-कर्तः आदित्य, तरणिः तारकः सर्वस्य निर्वाहकः, विश्व-दर्शतः विश्व-दृष्टिः विश्वैः दृष्टो वा, त्वं ज्योतिष्-कृद् असि प्रकाश-कर्ता भवसि  
+अतः बाढं तव रुचिभिः रोचनं रोचमानं विश्वं सर्वम् आभासि सर्वतः प्रकाशयसि।
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+१ [[इन्द्रागस् त्यमस्तां|इन्द्रागस्त्य-मरुतां]] संवादे मरुतां वाक्यम् इदं कुतस् त्वम् इति ।  
+इन्द्र-देवत्यस् त्रैष्टुभः । प्रमाथः । अगस्त्य ऋषिः ।  
+हे इन्द्र, कुतः कस्माद् धेतोः ।  
+त्वं [[माद्दिनः|माहिनः]] महनीयः पूज्यः सर्वस्य पूज्यः सन् ।  
+एकः असहायः यासि ।  
+हे सत्पते, श्रुति-स्मृत्य्-अनुष्ठानानां पालयितः ।  
+किं त इत्था ।  
+ते तव इत्था इत्थं-भावे किं प्रयोजनम् अस्ति येन एकाकी असि ।  
+तत् किम् इति नः अस्माकं वोचेः ब्रूहि, अस्मान् वा संपृच्छसे संपृच्छस्व ।  
+समराणः संगच्छमानः अस्माभिः सह संगच्छमानः संपृच्छसे ।  
+[[शुभानै·|शुभानैः]] शोभमानैर् मार्गैः समराणः संगच्छमानः [[किमेत्रमवोचः|किम् एवम् अवोचः]] ।  
+तर्हि तद् ब्रूमः ।  
+नो हरिवो यत् ते अस्मे ।  
+हे हरिवः अश्व-सम्पन्न इन्द्र, नः अस्माकम् इन्द्र ।  
+यत् ते तव प्रवृत्ति-कारणं आ
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[142_5]** Ch दर्शितो
+</details>
+
+<details><summary>त्रिभुवनः</summary>
+
+O Sūrya (sun), you are moving one, seer of the world and maker of the light; you cause the world shine splendourly;
+</details>
+
+<details><summary>भट्टभास्कर-टीका (आरण्यकम्)</summary>
+
+हे सूर्य! तरणिस् तरणशीलः गत्वरस् तारयिता वा दुरितानां विश्वदर्शतः विश्वस्य साक्षाद्द्रष्टा । दासी भारादिर्द्रष्टव्यः ।  
+यद्वा - विश्वं दर्शतं द्रष्टव्यं यस्य । 'बहुव्रीहौ विश्वं सञ्ज्ञायाम्' इति विश्वशब्दस्य अन्तोदात्तत्वम् ।  
+ज्योतिष्कृज् ज्योतिषां ग्रहनक्षत्राणां कर्ता एवं महानुभावस्त्वम् असि ।  
+त्वं विश्वं रोचनं रोचनशीलम् आभासि त्वमेव वा आभासयस्य् आत्मज्योतिस्त्वमसीति ।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हे सूर्य त्वं तरणिरन्धकारोत्तरणहेतुः, विश्वदर्शतो विश्वैः सर्वैः प्राणिभिर्दर्शनीयः ज्योतिष्कृत्सर्वस्मिल्ँ लोके प्रकाशकृच्चासि । विश्वं सर्वं जगद्रोचनं दीप्यमानं यथा भवति तथाऽऽभासि सर्वतः प्रकाशयसि ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - रोहितः, आदित्यः, अध्यात्मम्
 - ब्रह्मा
 - आर्षी गायत्री
-- अध्यात्म सूक्त
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
@@ -1720,12 +2883,158 @@ Swift and all-beautiful art thou, O Surya, maker of the light, Illuming all the 
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जैसे यह सूर्य अग्नि, बिजुली, चन्द्रमा, नक्षत्र आदि पर अपना प्रकाश डालकर उन्हें चमकीला बनाता है, वैसे ही परमात्मा अपने सामर्थ्य से सब सूर्य आदि को रचता है और वैसे ही विद्वान् लोग विद्या के प्रकाश से संसार को आनन्द देते हैं ॥१९॥इस मन्त्र पर ऋग्वेद में सायणाचार्य का लेख इस प्रकार है−“रात्रि में जलमय चन्द्र आदि बिम्बों पर सूर्य की किरणें लौटकर अन्धकार को हटाती हैं, जैसे द्वार पर रक्खे दर्पण पर गिरायी गयी सूर्य की किरणें घर के भीतर के अन्धकार को हटाती हैं ॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।४, यजुर्वेद ३३।३६, और सामवेद पू० ६।१४।९ ॥
+भावार्थभाषाः -  जैसे यह सूर्य अग्नि, बिजुली, चन्द्रमा, नक्षत्र आदि पर अपना प्रकाश डालकर उन्हें चमकीला बनाता है, वैसे ही परमात्मा अपने सामर्थ्य से सब सूर्य आदि को रचता है और वैसे ही विद्वान् लोग विद्या के प्रकाश से संसार को आनन्द देते हैं ॥१९॥इस मन्त्र पर ऋग्वेद में सायणाचार्य का लेख इस प्रकार है−“रात्रि में जलमय चन्द्र आदि बिम्बों पर सूर्य की किरणें लौटकर अन्धकार को हटाती हैं, जैसे द्वार पर रक्खे दर्पण पर गिरायी गयी सूर्य की किरणें घर के भीतर के अन्धकार को हटाती हैं ॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।४, यजुर्वेद ३३।३६, और सामवेद पू० ६।१४।९ ॥  
+भावार्थभाषाः -  जैसे यह सूर्य, अग्नि, बिजुली, चन्द्रमा, नक्षत्र आदि पर अपना प्रकाश डालकर उन्हें चमकीला बनाता है, वैसे ही परमात्मा अपने सामर्थ्य से सब सूर्य आदि को रचता है और वैसे ही विद्वान् लोग विद्या के प्रकाश से संसार को आनन्द देते हैं ॥१६॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   १९−(तरणिः) अन्धकारात् तारकः (विश्वदर्शतः) सर्वस्य दर्शयिता (ज्योतिष्कृत्) चन्द्रादिलोकेषु प्रकाशस्य कर्ता (असि) (सूर्य) (विश्वम्) सर्वं दृश्यमानम् (आ) समन्तात् (भासि) प्रकाशयसि (रोचन) हे प्रकाशमान ॥
+टिप्पणी:   १९−(तरणिः) अन्धकारात् तारकः (विश्वदर्शतः) सर्वस्य दर्शयिता (ज्योतिष्कृत्) चन्द्रादिलोकेषु प्रकाशस्य कर्ता (असि) (सूर्य) (विश्वम्) सर्वं दृश्यमानम् (आ) समन्तात् (भासि) प्रकाशयसि (रोचन) हे प्रकाशमान ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“You, **Sūrya**, outstrip all in speed; you are visible to all; you are the source of light; you shine throughout the entire firmament.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Smṛti** states that the sun moves 2,202 **yojanas** in a half a winkle of the eye;
+
+Jyotiṣkṛt = giving light to all things, even to the moon and the plural nets, by night; for, they are of a watery substance from which the rays of the sun are reflected (like a mirror in a door-way reflecting sun's rays, to light up a chamber); metaphysical explanation: sun is the **supreme spirit**, who enables all beings to pass over the ocean of existence, who is beheld by all desiring final emancipation, who authors true light, and who illuminates everything through the light of the mind
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Transiting, visible to all, a light-maker are you, o Sun.  
+You illuminate the whole luminous realm.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+I don't understand Geldner’s “pünktlich” for taráṇiḥ, which does not seem to reflect any of the possible meanings of √tṝ ‘cross over, surpass, etc.’. Here the idea is clearly that the Sun crosses the sky.
+</details>
+
+<details><summary>Griffith</summary>
+
+Swift and all beautiful art thou, O Surya, maker of the light,  
+     Illuming all the radiant realm.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Swift-moving, visible to all, Maker of light thou art, O Sun, Illuming all the shining space.
+</details>
+
+<details><summary>Keith</summary>
+
+Overcoming, seen of all,  
+Light-making art thou, Surya;  
+Thou dost illumine all the firmament.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Swift, visible to all, maker of light art thou, O Sūrya;  
+thou shinest upon all the luminous realm.  
+#### Other recensions (1)  
+- [Maitrāyaṇīsaṃhitā (unaccented copy of M. Fushimi's input)](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani*unaccented.4.10.1) — Sanskrit  
+#### Linked texts (1)  
+- [Maitrāyaṇīsaṃhitā](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani.4.10.1) — Sanskrit
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Crossing over, visible to all, maker of light are you, O Sūrya;  
+you illumine the entire bright realm!
+</details>
+
+<details><summary>Geldner</summary>
+
+Pünktlich, allsichtbar, lichtmachend bist du Surya; du bescheinst den ganzen Lichthimmel.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+19. Speedy, conspicuous to all, light-making art thou, O sun; thou  
+shinest unto everything, O bright space (*rocaná*).
+
+##### Notes
+All our mss. read at the end *rocana*, save Bs., which has *rocanam*,  
+and M., *rocanám* and the translation follows them, although the word is  
+a senseless variant of *rocanám*, which is given by RV., and by all the  
+other texts: SV. (i. 636), VS. (xxxiii. 36), TS. (i. 4. 31¹), TA. (iii.  
+16. 1), and MS. (iv. 10. 6). Ppp. has *rocanā*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Für alle sichtbar, schnellen Laufs erzeugst du Licht, o Sonnengott, Den ganzen Raum erhellest du.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пересекающий (пространство), всем видный,  
+Создающий свет – (вот каков) ты, Сурья.  
+Ты даруешь все светлое пространство.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- पिपीलिकामध्यानिचृद्गायत्री
+- षड्जः
+
+- सूर्यो देवता
+- प्रस्कण्व ऋषिः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह कैसा है, इस विषय का उपदेश अगले मंत्र में किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (सूर्य्य) चराचर के आत्मा ईश्वर ! जिससे (विश्वदर्शतः) विश्व के दिखाने और (तरणिः) शीघ्र सबका आक्रमण करने (ज्योतिष्कृत्) स्वप्रकाश स्वरूप आप ! (रोचनम्) रुचिकारक (विश्वम्) सब जगत् को प्रकाशित करते हैं इसीसे आप स्वप्रकाशस्वरूप हैं ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालंकार है। जैसे सूर्य्य और बिजुली बाहर भीतर रहने वाले सब स्थूल पदार्थों को प्रकाशित करते हैं वैसे ही ईश्वर भी सब वस्तु मात्र को प्रकाशित करता है ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  पुनः स कीदृशइत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(तरणिः) क्षिप्रतया संप्लविता (विश्वदर्शतः) यो विश्वस्य दर्शयिता (ज्योतिष्कृत्) यो ज्योतिः प्रकाशात्मकैः सूर्यादिलोकं करोति सः (असि) (सूर्य) सर्वप्रकाशक सर्वात्मन् (विश्वम्) सर्वं जगत् (आ) समन्तात् (भासि) प्रकाशयसि (रोचनम्) अभिप्रेतं रुचिकरम् ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे सूर्य्येश्वर ! यतो विश्वदर्शतस्तरणिर्ज्योतिष्कृत् त्वं रोचनं विश्वमाभासि तस्मात्स्वयं प्रकाशोऽसि ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालंकारः। यथा सूर्य्यविद्युतौ बाह्याभ्यन्तरस्थान्मूर्त्तान् पदार्थान् प्रकाशेतान्तथेश्वरः सर्वमखिलं जगत् प्रकाशयति ॥४॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जसा सूर्य व विद्युत आत बाहेर राहणाऱ्या सर्व स्थूल पदार्थांना प्रकाशित करतात तसेच ईश्वरही सर्व वस्तूंना प्रकाशित करतो. ॥ ४ ॥
 </details>
 </details>
 </div>
@@ -1738,8 +3047,245 @@ Swift and all-beautiful art thou, O Surya, maker of the light, Illuming all the 
 प्रत्य᳓ङ्वि᳓श्वं स्व᳙र्दृशे᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/20_pratya~NdevAnAM_vishaH.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/05_pratya~NdevAnAM_vishaH.md">
 <details open><summary><h3>२० प्रत्यङ्देवानां विशः ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+प्रत्य᳓ङ् देवा᳓नां᳐ वि᳓शः  
+प्रत्य᳓ङ्ङ् उ᳓द् एषि मा᳓नुषान्  
+प्रत्य᳓ङ् वि᳓श्वं सु᳓वर् दृशे᳓
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+devā́nām ← devá- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+pratyáṅ ← pratyáñc- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+víśaḥ ← víś- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+eṣi ← √i- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+mā́nuṣān ← mā́nuṣa- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+pratyáṅ ← pratyáñc- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+út ← út (invariable)  
+{}
+
+dr̥śé ← √dr̥ś- (root)  
+{case:DAT, number:SG}
+
+pratyáṅ ← pratyáñc- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+svàr ← svàr- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+víśvam ← víśva- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+प्र॒त्यङ्दे॒वानां॒ विशः॑ प्र॒त्यङ्ङुदे॑षि॒ मानु॑षान् ।  
+प्र॒त्यङ्विश्वं॒ स्व॑र्दृ॒शे ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्र॒त्यङ्दे॒वानां॒ विशः॑ प्र॒त्यङ्ङुदे॑षि॒ मानु॑षीः।  
+प्र॒त्यङ्विश्वं॒ स्व᳡र्दृ॒शे ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+प्र॒त्यङ् । दे॒वाना॑म् । विशः॑ । प्र॒त्यङ् । उत् । ए॒षि॒ । मानु॑षान् ।  
+प्र॒त्यङ् । विश्व॑म् । स्वः॑ । दृ॒शे ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्र॒त्यङ्। दे॒वाना॑म्। विशः॑। प्र॒त्यङ्। उत्। ए॒षि॒। मानु॑षीः। प्र॒त्यङ्। विश्व॑म्। स्वः᳡। दृ॒शे। २.२०।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *pratyaṅ* ← *pratyañc*
+- \[noun\], nominative, singular, masculine
+- “western; facing; westbound; backward; pratyañc \[word\]; inverted.”
+
+_________
+
+- *devānāṃ* ← *devānām* ← *deva*
+- \[noun\], genitive, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *viśaḥ* ← *viś*
+- \[noun\], accusative, plural, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *pratyaṅṅ* ← *pratyaṅ* ← *pratyañc*
+- \[noun\], nominative, singular, masculine
+- “western; facing; westbound; backward; pratyañc \[word\]; inverted.”
+
+_________
+
+- *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *eṣi* ← *i*
+- \[verb\], singular, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *mānuṣān* ← *mānuṣa*
+- \[noun\], accusative, plural, masculine
+- “man; man.”
+
+_________
+
+- *pratyaṅ* ← *pratyañc*
+- \[noun\], nominative, singular, masculine
+- “western; facing; westbound; backward; pratyañc \[word\]; inverted.”
+
+_________
+
+- *viśvaṃ* ← *viśvam* ← *viśva*
+- \[noun\], accusative, singular, neuter
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *svar*
+- \[adverb\]
+- “sun; sky; sunlight.”
+
+_________
+
+- *dṛśe* ← *dṛś*
+- \[verb noun\]
+- “see; observe; view; visit; look; learn; meet; read; teach; examine;
+    watch; see; notice; perceive; diagnose; travel to; show; detect;
+    know; know; understand; understand; follow.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+प्रत्यक्। देवानां विशः- देवप्रजाः प्रति। उदेषि। मानुषान्- मनुष्यान् प्रति। प्रत्यक्। विश्वं स्वदृ᐀्शे-  व्याप्तस्वर्दर्शनाय। उदेषि॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे सूर्य त्वं **देवानां** **विशः** मरुन्नामकान देवान् । मरुतो वै देवानां विशः ' (तै. सं. २. २. ५. ७) इति श्रुत्यन्तरात् । तान् मरुत्संज्ञकान देवान् **प्रत्यङ्** **उदेषि** तान्प्रतिगच्छन्नुदयं प्राप्नोषि । तेषामभिमुखं यथा भवति तथेत्यर्थः । तथा **मानुषान्** मनुष्यान् प्रत्यङ्ङुदेषि । तेऽपि यथा अस्मदभिमुख एव सूर्य उदेतीति मन्यन्ते । तथा **विश्वं** व्याप्तं **स्वः** स्वर्लोकं **दृशे** द्रष्टुं **प्रत्यङ्** उदेषि । यथा स्वर्लोकवासिनो जनाः स्वस्वाभिमुख्येन पश्यन्ति तथोदेषीत्यर्थः । एतदुक्तं भवति । लोकत्रयवर्तिनो जनाः सर्वेऽपि स्वस्वाभिमुख्येन सूर्यं पश्यन्तीति । तथा चाम्नायते -‘तस्मात्सर्वं एव मन्यते मां प्रत्युदगात्' (तै. सं. ६. ५. ४. २) इति । प्रत्यङ् । प्रति अञ्चतीति प्रत्यङ्। 'अञ्चु गति पूजनयोः ।  ‘ ऋत्विक् ' इत्यादिना क्विन्। अनिदिताम्' इति नलोपः। उगिदचाम्' इति नुम् ॥ हल्ङ्यादिसंयोगान्तलोपौ। संयोगान्तलोपस्यासिद्धत्वात् उपधादीर्घनलोपयोरभावः। 'क्विन्प्रत्ययस्य कुः ( पा. सू. ८. २. ६२ ) इति कुत्वम्। **अनिगन्तोऽञ्चतौ** ' ( पा. सू. ६. २. ५२ ) इति अनिगन्तः इति पर्युदासात् पूर्वपदप्रकृतिस्वराभावे कृदुत्तरपदप्रकृतिस्वरत्वम् । एषि । इण् गतौ । सिपि अदादित्वात् शपो लुक् । आदेशप्रत्यययोः' इति षत्वम् । स्वः । सुपूर्वात् अर्तेः विच् । गुणे यणादेशः। न्यङ्स्वरौ स्वरितौ च' इति स्वरितत्वम्। दृशे । दृशिर् प्रेक्षणे' इत्यस्मात् ‘दृशे विख्ये च' इति तुमर्थे निपातितः ॥ ॥ ७ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे सूर्य !] (देवानाम्) गतिशील [चन्द्र आदि लोकों] की (विशः) प्रजाओं को (प्रत्यङ्) सन्मुख होकर, (मानुषीः) मानुषी मनुष्य संबन्धी [पार्थिव प्रजाओं] को (प्रत्यङ्) सन्मुख होकर और (विश्वम्) सब जगत् को (प्रत्यङ्) सन्मुख होकर (स्वः) सुख से (दृशे) देखने के लिये (उत्) ऊँचा होकर (एषि) तू प्राप्त होता है ॥२०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सूर्य गोल आकार बहुत बड़ा पिण्ड है, इसलिये वह सब लोकों को सन्मुख दीखता है, और सब लोक उसके आकर्षण प्रकाशन आदि से सुख पाते हैं, ऐसे ही परमात्मा के सर्वव्यापी और सर्वशक्तिमान् होने से उसके नियम पर चलकर सब सुखी रहते हैं ॥२०॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।५, और सामवेद−पू० ६।१४।१० ॥  
+भावार्थभाषाः -  सूर्य गोल आकार बहुत बड़ा पिण्ड है, इसलिये वह सब लोकों के सन्मुख दीखता है, और सब लोक उसके आकर्षण प्रकाशन आदि से सुख पाते हैं, ऐसे ही परमात्मा के सर्वव्यापी और सर्वशक्तिमान् होने से उसके नियम पर चलकर सब सुखी रहते हैं ॥१७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २०−(प्रत्यङ्) अभिमुखः सन् (देवानाम्) गतिशीलानां चन्द्रादिलोकानाम् (विशः) प्रजाः (प्रत्यङ्) (उत्) ऊर्ध्वः सन् (एषि) प्राप्नोषि (मानुषीः) मनुष्यसम्बन्धिनीः पार्थिवप्रजाः (प्रत्यङ्) (विश्वम्) सर्वम् (स्वः) सुखेन (दृशे) द्रष्टुम् ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“You rise in the presence of the **Maruts**, you rise in the presence of mankind, and so as to be seen in the presence of the whole (region) of heaven.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Prayam devānām **viśaḥ** = before the men or people of the gods, i.e. the Maruts (who are elsewhere designated: maruto vai devānām viśaḥ)
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Facing the clans of the gods, facing the descendants of Manu do  you go up,  
+facing all, (for them) to see the sun—
+</details>
+
+<details><summary>Griffith</summary>
+
+Thou goest to the hosts of Gods, thou comest hither to mankind,  
+     Hither all light to be beheld.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Thou risest toward the host of gods And toward the race of men: toward all. That they may see the heavenly light.
+</details>
+
+<details><summary>Geldner</summary>
+
+Den Clanen der Götter zugewandt, den Menschen zugewandt, gehst du auf, der ganzen Welt zugewandt, auf daß sie das Sonnenlicht sehe.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -1750,48 +3296,64 @@ risest; in front of every one, for seeing the sky (*svàr*).
 RV. reads at end of **b** *mā́nuṣān*, and SV. (i. 637) has the same.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-Thou goest to the hosts of Gods, thou comest hither to mankind, Hither, all light to behold.
+Hin zu der Götter Stämmen und hin zu den Menschen steigst du auf, Zu allem hin, als Licht zu schaun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-प्र॒त्यङ्दे॒वानां॒ विशः॑ प्र॒त्यङ्ङुदे॑षि॒ मानु॑षीः।  
-प्र॒त्यङ्विश्वं॒ स्व᳡र्दृ॒शे ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-प्र॒त्यङ्। दे॒वाना॑म्। विशः॑। प्र॒त्यङ्। उत्। ए॒षि॒। मानु॑षीः। प्र॒त्यङ्। विश्व॑म्। स्वः᳡। दृ॒शे। २.२०।
+Обращенный к родам богов,  
+Обращенный к людям, ты восходишь,  
+Обращенный ко всему – чтобы видели солнечный свет!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- रोहितः, आदित्यः, अध्यात्मम्
-- ब्रह्मा
-- आर्षी गायत्री
-- अध्यात्म सूक्त
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- यवमध्याविराड्गायत्री
+- षड्जः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+फिर वह जगदीश्वर कैसा है, इस विषय का उपदेश अगले मंत्र में किया है।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  [हे सूर्य !] (देवानाम्) गतिशील [चन्द्र आदि लोकों] की (विशः) प्रजाओं को (प्रत्यङ्) सन्मुख होकर, (मानुषीः) मानुषी मनुष्य संबन्धी [पार्थिव प्रजाओं] को (प्रत्यङ्) सन्मुख होकर और (विश्वम्) सब जगत् को (प्रत्यङ्) सन्मुख होकर (स्वः) सुख से (दृशे) देखने के लिये (उत्) ऊँचा होकर (एषि) तू प्राप्त होता है ॥२०॥
+पदार्थान्वयभाषाः -  हे जगदीश्वर ! जो आप (देवानाम्) दिव्य पदार्थों वा विद्वानों के (विशः) प्रजा (मानुषान्) मनुष्यों को (प्रत्यङ्ङुदेषि) अच्छे प्रकार प्राप्त हो और सब के आत्माओं में (प्रत्यङ्) प्राप्त होते हो इससे (विश्वस्वर्दृशे) सब सुखों के देखने के अर्थ सबों के (प्रत्यङ्) प्रत्यगात्मरूप से उपासनीय हो ॥५॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  सूर्य गोल आकार बहुत बड़ा पिण्ड है, इसलिये वह सब लोकों को सन्मुख दीखता है, और सब लोक उसके आकर्षण प्रकाशन आदि से सुख पाते हैं, ऐसे ही परमात्मा के सर्वव्यापी और सर्वशक्तिमान् होने से उसके नियम पर चलकर सब सुखी रहते हैं ॥२०॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।५, और सामवेद−पू० ६।१४।१० ॥
+भावार्थभाषाः -  जिससे ईश्वर सब कहीं व्यापक सबके आत्मा का जाननेवाला और सब कर्मों का साक्षी है इसलिये यही सब सज्जन लोगों को नित्य उपासना करने के योग्य है ॥५॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   २०−(प्रत्यङ्) अभिमुखः सन् (देवानाम्) गतिशीलानां चन्द्रादिलोकानाम् (विशः) प्रजाः (प्रत्यङ्) (उत्) ऊर्ध्वः सन् (एषि) प्राप्नोषि (मानुषीः) मनुष्यसम्बन्धिनीः पार्थिवप्रजाः (प्रत्यङ्) (विश्वम्) सर्वम् (स्वः) सुखेन (दृशे) द्रष्टुम् ॥
+अन्वय:  पुनः स जगदीश्वरः कीदृशइत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(प्रत्यङ्) यः प्रत्यञ्चति सः (देवानाम्) दिव्यानां पदार्थानां विदुषां वा (विशः) प्रजाः (प्रत्यङ्) प्रत्यञ्चतीति (उत्) ऊर्ध्वे (एषि) (मानुषान्) मनुष्यान् (प्रत्यङ्) यत्प्रत्यञ्चति तत् (विश्वम्) सर्वम् (स्वः) सुखम् (दृशे) द्रष्टुम् ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे जगदीश्वर ! यस्त्वं देवानां विशो मानुषान् प्रत्यङ्ङुदेष्युत्कृष्टतया प्राप्तोसि सर्वेषामात्मसु प्रत्यङ्ङसि तस्माद्विश्वं स्वर्दृशे प्रत्यङ्ङुपासनीयोऽसि ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यत ईश्वरः सर्वव्यापकः सकलान्तर्यामी समस्तकर्मसाक्षी वर्त्तते तस्मादयमेव सर्वैः सज्जनैरुपासनीयोऽस्ति ॥५॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  ईश्वर सर्वत्र व्यापक सर्वांच्या आत्म्याला जाणणारा व सर्व कर्मांचा साक्षीदार आहे तोच सर्व सज्जन लोकांनी नित्य उपासना करावी असा आहे. ॥ ५ ॥
 </details>
 </details>
 </div>
@@ -1804,27 +3366,67 @@ Thou goest to the hosts of Gods, thou comest hither to mankind, Hither, all ligh
 त्वं᳓ वरुण प᳓श्यसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/21_yenA_pAvaka.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/06_yenA_pAvaka.md">
 <details open><summary><h3>२१ येना पावक ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-21. With whom \[as\] eye thou, O purifying Varuṇa, seest him that busies  
-himself among the people (*jánān*).
-
-##### Notes
-SV. (i. 638) reads at the beginning *yéna;* VS. (xxxiii. 32) agrees with  
-RV. and our text.
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-With that same eye of thine wherewith thou seest, brilliant Varuna. The active one among mankind,
+ये᳓ना पवाक+ च᳓क्षसा  
+भुरण्य᳓न्तं ज᳓नाँ अ᳓नु  
+तुवं᳓ वरुण प᳓श्यसि
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirring mid the folk—
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+cákṣasā ← cákṣas- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+pāvaka ← pāvaká- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+yéna ← yá- (pronoun)  
+{case:INS, gender:M, number:SG}
+
+ánu ← ánu (invariable)  
+{}
+
+bhuraṇyántam ← √bhuraṇy- (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+jánān ← jána- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+páśyasi ← √paś- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+tvám ← tvám (pronoun)  
+{case:NOM, number:SG}
+
+varuṇa ← váruṇa- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+येना॑ पावक॒ चक्ष॑सा भुर॒ण्यन्तं॒ जनाँ॒ अनु॑ ।  
+त्वं व॑रुण॒ पश्य॑सि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -1846,7 +3448,13 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 त्वं वरुण पश्यसि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+येन॑ । पा॒व॒क॒ । चक्ष॑सा । भु॒र॒ण्यन्त॑म् । जना॑न् । अनु॑ ।  
+त्वम् । व॒रु॒ण॒ । पश्य॑सि ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 येन॑। पा॒व॒क॒। चक्ष॑सा। भु॒र॒ण्यन्त॑म्। जना॑न्। अनु॑। त्वम्। व॒रु॒ण॒। पश्य॑सि। २.२१।
 </details>
@@ -1863,7 +3471,7 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-13.2.21)
+(Non-differing pada-s from the almost identical RV-1.50.6)
 
 - ये᳓ना (*TS*-2/38, *RV*-0/119, *TB*-0/17, *TK*-0/5, *AV*-0/103, *SB-M*-0/101, *SB-K*-0/96, *VS-M*-0/23, *VS-K*-1/23, *KS*-0/8, *MS*-1/32)
 - पावक
@@ -1876,7 +3484,77 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 - प᳓श्यसि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yenā* ← *yad*
+- \[noun\], instrumental, singular, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *pāvaka*
+- \[noun\], vocative, singular, masculine
+- “pure; purifying; pure; āgneya; clear; bright; bright.”
+
+_________
+
+- *cakṣasā* ← *cakṣas*
+- \[noun\], instrumental, singular, neuter
+- “eye; look; radiance.”
+
+_________
+
+- *bhuraṇyantaṃ* ← *bhuraṇyantam* ← *bhuraṇy*
+- \[verb noun\], accusative, singular
+- “be active.”
+
+_________
+
+- *janāṃ* ← *jana*
+- \[noun\], accusative, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *tvaṃ* ← *tvam* ← *tvad*
+- \[noun\], nominative, singular
+- “you.”
+
+_________
+
+- *varuṇa*
+- \[noun\], vocative, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *paśyasi* ← *paś*
+- \[verb\], singular, Present indikative
+- “see; view; watch; meet; observe; think of; look; examine; behold;
+    visit; understand.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+पावक- शोधक। वरुण- वरणीय। त्वम्। येन- यया। चक्षसा- दृष्ट्या। जनान्- मनुष्यान्।  भुरण्यन्तम्- पोषयन्तम्। अनु पश्यसि। तां दृष्टिं स्तुमः॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **पावक** सर्वस्य शोधक **वरुण** अनिष्टनिवारक सूर्य **त्वं** **जनान्** जातान् प्राणिनः **भुरण्यन्तं** धारयन्तं पोषयन्तं वा इमं लोकं **येन** **चक्षसा** प्रकाशेन **अनु** **पश्यसि** अनुक्रमेण प्रकाशयसि तं प्रकाशं स्तुम इति शेषः । यद्वा । उत्तरस्यामृचि संबन्धः। तेन चक्षसा व्येषीति। तथा च यास्केनोक्तं -- तत्ते वयं स्तुम इति वाक्यशेषोऽपि वोत्तरस्यामन्वयस्तेन व्येषि ' ( निरु. १२. २३) इति । भुरण्यन्तम् । भुरण धारणपोषणयोः' । कण्वाि दित्वात् यक् । ततः शतरि कर्तरि शप् । अदुपदेशात् लसार्वधातुकानुदात्तत्वे यक एव स्वरः शिष्यते । वरुण । वृञ् वरणे । अस्मादन्तर्भावितण्यर्थात्  ‘ कॄवृदारिभ्य उनन् ' ( उ. सू. ३. ३३३ ) इति उनन्प्रत्ययः । अत्र वरुणशब्देनादित्य एवोच्यते । तथा चान्यत्राम्नातं- तस्यै मित्रश्च वरुणश्चाजायेताम् ' (तै. ब्रा. १. १. ९. २) इति ।  ‘ मित्रश्च वरुणश्च धाता चार्यमा च' ( तै. आ. १. १३. ३ ) इति च ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - रोहितः, आदित्यः, अध्यात्मम्
 - ब्रह्मा
@@ -1886,27 +3564,35 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 - सूर्यो देवता
 - प्रस्कण्व ऋषिः
 - निचृद्गायत्री
-- षड्जः
+- षड्जः  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (पावक) हे पवित्र करनेवाले ! (वरुण) हे उत्तम गुणवाले ! [सूर्य, रविमण्डल] (येन) जिस (चक्षसा) प्रकाश से (भुरण्यन्तम्) धारण और पोषण करते हुए [पराक्रम] को (जनान् अनु) उत्पन्न प्राणियों में (त्वम्) तू (पश्यसि) दिखाता है ॥२१॥यह मन्त्र ऋग्वेद में है−१।५०।६, यजु० ३३।३२, और साम पू० ६।१४।११ ॥
+पदार्थान्वयभाषाः -  (पावक) हे पवित्र करनेवाले ! (वरुण) हे उत्तम गुणवाले ! [सूर्य, रविमण्डल] (येन) जिस (चक्षसा) प्रकाश से (भुरण्यन्तम्) धारण और पोषण करते हुए [पराक्रम] को (जनान् अनु) उत्पन्न प्राणियों में (त्वम्) तू (पश्यसि) दिखाता है ॥२१॥यह मन्त्र ऋग्वेद में है−१।५०।६, यजु० ३३।३२, और साम पू० ६।१४।११ ॥  
+पदार्थान्वयभाषाः -  (पावक) हे पवित्र करनेवाले ! (वरुण) हे उत्तम गुणवाले ! [सूर्य रविमण्डल] (येन) जिस (चक्षसा) प्रकाश से (भुरण्यन्तम्) धारण और पोषण करते हुए [पराक्रम] को (जनान् अनु) उत्पन्न प्राणियों में (त्वम्) तू (पश्यसि) दिखाता है ॥१८॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जैसे सूर्य अपने प्रकाश से वृष्टि आदि द्वारा अपने घेरे के सब प्राणियों और लोकों को धारण-पोषण करता है, वैसे ही मनुष्य सर्वोपरि विराजमान परमात्मा के ज्ञान से परस्पर सहायक होकर सुखी होवें ॥२१, २२॥मन्त्र २२ कुछ भेद से ऋग्वेद में है−१।५०।७। और साम० पू० ६।१४।१२ ॥
+भावार्थभाषाः -  जैसे सूर्य अपने प्रकाश से वृष्टि आदि द्वारा अपने घेरे के सब प्राणियों और लोकों को धारण-पोषण करता है, वैसे ही मनुष्य सर्वोपरि विराजमान परमात्मा के ज्ञान से परस्पर सहायक होकर सुखी होवें ॥२१, २२॥मन्त्र २२ कुछ भेद से ऋग्वेद में है−१।५०।७। और साम० पू० ६।१४।१२ ॥  
+भावार्थभाषाः -  जैसे सूर्य अपने प्रकाश से वृष्टि आदि द्वारा अपने घेरे के सब प्राणियों और लोकों का धारण-पोषण करता है, वैसे ही मनुष्य सर्वोपरि विराजमान परमात्मा के ज्ञान से परस्पर सहायक होकर सुखी होवें ॥१८, १९॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   २१−(येन) (पावक) शोधक (चक्षसा) प्रकाशेन (भुरण्यन्तम्) भुरण धारणपोषणयोः-शतृ। धरन्तं पोषयन्तं च (जनान् अनु) उत्पन्नान् प्राणिनः प्रति (त्वम्) (वरुण) उत्तमगुणविशिष्ट (पश्यसि) दर्शयसि ॥
+टिप्पणी:   २१−(येन) (पावक) शोधक (चक्षसा) प्रकाशेन (भुरण्यन्तम्) भुरण धारणपोषणयोः-शतृ। धरन्तं पोषयन्तं च (जनान् अनु) उत्पन्नान् प्राणिनः प्रति (त्वम्) (वरुण) उत्तमगुणविशिष्ट (पश्यसि) दर्शयसि ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -1957,17 +3643,17 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 ओजसा बलेन त्वं महान् अभिष्टिः अभ्येषण-शीलो ऽभिष्टः, अतो मत्सीति सम्बन्धः [[।। ।।|॥ ॥]]
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - विषयः</summary>
 
 फिर राजधर्मविषय को अगले मन्त्र में कहा है ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  हे (पावक) पवित्रकर्त्ता (वरुण) श्रेष्ठ विद्वन् वा राजन् ! (त्वम्) आप (येन) जिस (चक्षसा) प्रकट दृष्टि वा उपदेश से (भुरण्यन्तम्) रक्षा करते हुए (अनु, पश्यसि) अनुकूल देखते हो, उससे (जनान्) हम आदि मनुष्यों को देखिये और आपके अनुकूल हम वर्त्तें ॥३२ ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - भावार्थः</summary>
 
 भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। राजा और राजपुरुष जिस प्रकार के व्यवहार से प्रजाओं में वर्त्तें, वैसे ही भाव से इनमें प्रजा लोग भी वर्त्तें ॥३२ ॥
 </details>
@@ -1991,6 +3677,119 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. राजा व राजपुरुष प्रजेबरोबर ज्याप्रमाणे वागतात त्याप्रमाणेच प्रजेनेही त्यांच्याबरोबर वागावे.
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“With that light with which you, the purifier and defender from evil, look upon this creature-bearing world.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+With which as your eye, o purifying Varuṇa, you look upon  
+the one bustling throughout the peoples.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+The first mention of any divine being but the Sun. The question here is whether we have two additional gods or one. The two vocatives pāvaka and varuṇa are in two different pādas (a, c), and the former is almost exclusively used elsewhere of Agni. However, already in the hymn (vs. 1) another standard epithet of Agni, jātávedas-, has been applied to a different god (Sūrya), and so it may be that aspects of Agni, an alter ego of the Sun in some sense, are being distributed to other gods in this hymn. Moreover, the sun is regularly considered Varuṇa’s eye, but not, I think, Agni’s. Renou, however, takes pāvaka as Agni.
+
+The other question is the identity of the “bustling one” (bhuraṇyánt-). The root √bhur and its derivatives are sometimes used of Agni and this referent is possible here, but I think it more likely that it refers to the human ritualist, who is active at the dawn sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+With that same eye of thine wherewith thou lookest brilliant Varuna,  
+     Upon the busy race of men,
+</details>
+
+<details><summary>Geldner</summary>
+
+Er ist das Auge, mit dem du lauterer Varuna unter den Menschen Wandelnden beschaust.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+21. With whom \[as\] eye thou, O purifying Varuṇa, seest him that busies  
+himself among the people (*jánān*).
+
+##### Notes
+SV. (i. 638) reads at the beginning *yéna;* VS. (xxxiii. 32) agrees with  
+RV. and our text.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirring mid the folk—
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Thou with that eye of thine wherewith thou seest, brilliant. Varuna, The active one throughout mankind.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Mit welchem Aug', o flammender, o Varuna, den eifrigen Im Menschenvolke du beschaust,
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+(Он – тот) глаз, которым, о чистый,  
+Ты смотришь, о Варуна,  
+На деятельного среди людей.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह ईश्वर कैसा है, इस विषय का उपदेश अगले मंत्र में किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (पावक) पवित्रकारक (वरुण) सबसे उत्तम जगदीश्वर ! आप (येन) जिस (चक्षसा) विज्ञान प्रकाश से (भुरण्यन्तम्) धारण वा पोषण करते हुए लोकों वा (जनान्) मनुष्यादि को (अनुपश्यसि) अच्छे प्रकार देखते हो उस ज्ञान प्रकाश से हम लोगों को संयुक्त कृपापूर्वक कीजिये ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वर की उपासना के विना किसी मनुष्य को विज्ञान वा पवित्रता होने का संभव नहीं हो सकता इससे सब मनुष्यों को एक पमेश्वर ही की उपासना करनी चाहिये ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  पुनः स कीदृशइत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(येन) वक्ष्यमाणेन (पावक) पवित्रकारकेश्वर (चक्षसा) प्रकाशेन (भुरण्यन्तम्) धरन्तम् (जनान्) मनुष्यादीन् (अनु) पश्चादर्थे (त्वम्) उक्तार्थः (वरुण) सर्वोत्कृष्ट (पश्यसि) संप्रेक्षसे ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे पावक वरुण जगदीश्वर ! त्वं येन चक्षसा विज्ञानप्रकाशेन भुरण्यन्तं लोकं जनाँश्चानुपश्यसि तेन युक्तानस्मान् कृपया संपादय ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  नहि परमेश्वरोपासनेन विना कस्यचिद्विज्ञानं पवित्रता च संभवति तस्मात्सर्वैर्मनुष्यैरेक एवेश्वर उपासनीयः ॥६॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  परमेश्वराच्या उपासनेशिवाय एखाद्या माणसाला विज्ञान व पवित्रता प्राप्त करणे अशक्य आहे. त्यासाठी सर्व माणसांनी एकाच परमेश्वराची उपासना केली पाहिजे. ॥ ६ ॥
+</details>
 </details>
 </div>
 
@@ -2002,8 +3801,248 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 प᳓श्यञ्ज᳓न्मानि सूर्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/22_vi_dyAmeShi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/07_vi_dyAmeShi.md">
 <details open><summary><h3>२२ वि द्यामेषि ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+वि᳓ द्या᳓म् एषि र᳓जस् पृथु᳓  
+अ᳓हा मि᳓मानो अक्तु᳓भिः  
+प᳓श्यञ् ज᳓न्मानि सूरिय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+dyā́m ← dyú- ~ div- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+eṣi ← √i- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+pr̥thú ← pr̥thú- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+rájaḥ ← rájas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ví ← ví (invariable)  
+{}
+
+áhā ← áhar ~ áhan- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+aktúbhiḥ ← aktú- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+mímānaḥ ← √mā- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:MED}
+
+jánmāni ← jánman- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+páśyan ← √paś- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+sūrya ← sū́rya- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वि द्यामे॑षि॒ रज॑स्पृ॒थ्वहा॒ मिमा॑नो अ॒क्तुभिः॑ ।  
+पश्य॒ञ्जन्मा॑नि सूर्य ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+वि द्यामे॑षि॒ रज॑स्पृ॒थ्वह॒र्मिमा॑नो अ॒क्तुभिः॑।  
+पश्य॒ञ्जन्मा॑नि सूर्य ॥  
+वि द्या॑मेषि॒ रज॑स्पृ॒थ्वह॒र्मिमा॑नो अ॒क्तुभिः॑।  
+पश्यं॒ जन्मा॑नि सूर्य ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+वि द्याम् एषि रजस् पृथ्व्  
+अहर् मिमानो अक्तुभिः ।  
+पश्यन् जन्मानि सूर्य ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+वि । द्याम् । ए॒षि॒ । रजः॑ । पृ॒थु । अहा॑ । मिमा॑नः । अ॒क्तुऽभिः॑ ।  
+पश्य॑न् । जन्मा॑नि । सू॒र्य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+वि। द्याम्। ए॒षि॒। रजः॑। पृ॒थु। अहः॑। मिमा॑नः। अ॒क्तुऽभिः॑। पश्य॑न्। जन्मा॑नि। सू॒र्य॒। २.२२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *dyām* ← *div*
+- \[noun\], accusative, singular, masculine
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *eṣi* ← *i*
+- \[verb\], singular, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *rajas*
+- \[noun\], accusative, singular, neuter
+- “powder; menorrhea; dust; Rajas; atmosphere; rajas; pollen; passion;
+    rajas \[word\]; sindūra; rust; tin; impurity; dark; sky.”
+
+_________
+
+- *pṛthv* ← *pṛthū* ← *pṛthu*
+- \[noun\], accusative, plural, neuter
+- “broad; wide; great; flat; pṛthu \[word\]; far.”
+
+_________
+
+- *ahā* ← *aha*
+- \[noun\], accusative, plural, neuter
+- “day; aha \[word\]; day.”
+
+_________
+
+- *mimāno* ← *mimānaḥ* ← *mā*
+- \[verb noun\], nominative, singular
+- “weigh; measure; total; last; weigh; measure; give away; transform.”
+
+_________
+
+- *aktubhiḥ* ← *aktu*
+- \[noun\], instrumental, plural, masculine
+- “night; dark; beam.”
+
+_________
+
+- *paśyañ* ← *paśyan* ← *paś*
+- \[verb noun\], nominative, singular
+- “see; view; watch; meet; observe; think of; look; examine; behold;
+    visit; understand.”
+
+_________
+
+- *janmāni* ← *janman*
+- \[noun\], accusative, plural, neuter
+- “birth; reincarnation; lineage; origin; race; metempsychosis;
+    parentage; descent; appearance; age; birthplace; beginning; being.”
+
+_________
+
+- *sūrya*
+- \[noun\], vocative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सूर्य- आत्मसूर्य। अक्तुभिः- निशाभिः मनुष्यप्रज्ञाभिः। अहा- दैवप्रज्ञाः। वि- विशेषेण। मिमानः-  निर्माणं कुर्वन्। जन्मानि- जातानि। पश्यन्। द्याम्- चिदाकाशम्। एषि- गच्छसि॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **सूर्य** त्वं **पृथु** विस्तीर्णं **रजः** लोकम् । ‘लोका रजांस्युच्यन्ते' (निरु. ४. १९) इति यास्कः । कं लोकम् । **द्याम्** अन्तरिक्षलोकं **वि** **एषि** विशेषेण गच्छसि । किं कुर्वन् । **अहा** अहानि **अक्तुभिः** रात्रिभिः सह **मिमानः** उत्पादयन् । आदित्यगत्यधीनत्वात् अहोरात्रविभागस्य । तथा **जन्मानि** जननवन्ति भूतजातानि **पश्यन्** प्रकाशयन् ॥ रजस्पृथु इत्यत्र ‘छन्दसि वाप्राम्रेडितयोः' ( पा. सू. ८. ३. ४९ ) इति विसर्जनीयस्य सत्वम् । अहा। ‘शेश्छन्दसि बहुलम्' इति शेर्लोपः। मिमानः । माङ् माने ' । जौहोत्यादिकः । शानचि श्लौ द्विर्भावे भृञामित्' इति अभ्यासस्य इत्वम् । आभ्यस्तयोरातः' इति आकारलोपः ।  ‘ अभ्यस्तानामादिः' इति अभ्यस्तस्याद्युदात्तत्वम् । जन्मानि । जनी प्रादुर्भावे'। अन्येभ्योऽपि दृश्यन्ते ' इति मनिन् । नित्त्वादाद्युदात्तत्वम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [उस प्रकाश से] (सूर्य) हे सूर्य ! [रविमण्डल] (अहः) दिन को (अक्तुभिः) रात्रियों के साथ (मिमानः) बनाता हुआ और (जन्मानि) उत्पन्न वस्तुओं को (पश्यन्) दिखाता हुआ तू (द्याम्) आकाश में (पृथु) फैले हुए (रजः) लोक को (वि) विविध प्रकार (एषि) प्राप्त होता है ॥२२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे सूर्य अपने प्रकाश से वृष्टि आदि द्वारा अपने घेरे के सब प्राणियों और लोकों को धारण-पोषण करता है, वैसे ही मनुष्य सर्वोपरि विराजमान परमात्मा के ज्ञान से परस्पर सहायक होकर सुखी होवें ॥२१, २२॥मन्त्र २२ कुछ भेद से ऋग्वेद में है−१।५०।७। और साम० पू० ६।१४।१२ ॥  
+भावार्थभाषाः -  जैसे सूर्य अपने प्रकाश से वृष्टि आदि द्वारा अपने घेरे के सब प्राणियों और लोकों का धारण-पोषण करता है, वैसे ही मनुष्य सर्वोपरि विराजमान परमात्मा के ज्ञान से परस्पर सहायक होकर सुखी होवें ॥१८, १९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २२−(वि) विविधम् (द्याम्) कालाध्वनोरत्यन्तसंयोगे। पा० २।३।५। इति द्वितीया। आकाशे (एषि) प्राप्नोषि (रजः) लोकम् (पृथु) विस्तृतम् (अहः) दिनम् (मिमानः) रचयन् सन् (अक्तुभिः) रात्रिभिः (पश्यन्) दर्शयन् (जन्मानि) उत्पन्नानि वस्तूनि (सूर्य) लोकप्रेरक रविमण्डल ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“You traverse the vast ethereal space, measuring days and nights, and contemplating all that have birth.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Across heaven you go, the broad realm, measuring the days with the nights, looking upon the races, o Sun.
+</details>
+
+<details><summary>Griffith</summary>
+
+Traversing sky and wide mid-air, thou metest with thy beams our days,  
+     Sun, seeing all things that have birth.
+</details>
+
+<details><summary>Macdonell</summary>
+
+The broad air traversing, the sky, Thou metest, Sun, the days with nights, Seeing all creatures that are born.
+</details>
+
+<details><summary>Geldner</summary>
+
+Du durchläufst den Himmel, den weiten Luftraum, indem du die Tage durch die Nächte bemissest und die Geschöpfe beschaust, o Surya.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -2017,55 +4056,69 @@ RV. reads *áhā* in **b**. S V. (i. 639) has the same, and also *úd* for
 'with the night.'
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
-Traversing sky and wide mid-air, thou metest with thy beams our days, Sun, seeing all things that have life.
+Pervadest heaven and wide mid-air, melting the days out with. thy beams, Sun, seeing all things that have birth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-वि द्यामे॑षि॒ रज॑स्पृ॒थ्वह॒र्मिमा॑नो अ॒क्तुभिः॑।  
-पश्य॒ञ्जन्मा॑नि सूर्य ॥
+Mit dem gehst Wesen schauend du zum Himmel und zum weiten Raum, Die Tag' erhellend, Sonnengott!
 </details>
 
-<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+<details><summary>Elizarenkova</summary>
 
-वि द्याम् एषि रजस् पृथ्व्  
-अहर् मिमानो अक्तुभिः ।  
-पश्यन् जन्मानि सूर्य ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-वि। द्याम्। ए॒षि॒। रजः॑। पृ॒थु। अहः॑। मिमा॑नः। अ॒क्तुऽभिः॑। पश्य॑न्। जन्मा॑नि। सू॒र्य॒। २.२२।
+Проходишь небо, широкое темное пространство,  
+Меряя дни ночами,  
+Глядя на (все) поколения (людей), о Сурья.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- रोहितः, आदित्यः, अध्यात्मम्
-- ब्रह्मा
-- आर्षी गायत्री
-- अध्यात्म सूक्त
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- विराड्गायत्री
+- षड्जः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+फिर वह क्या करता है, इस विषय का उपदेश अगले मंत्र में किया है।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  [उस प्रकाश से] (सूर्य) हे सूर्य ! [रविमण्डल] (अहः) दिन को (अक्तुभिः) रात्रियों के साथ (मिमानः) बनाता हुआ और (जन्मानि) उत्पन्न वस्तुओं को (पश्यन्) दिखाता हुआ तू (द्याम्) आकाश में (पृथु) फैले हुए (रजः) लोक को (वि) विविध प्रकार (एषि) प्राप्त होता है ॥२२॥
+पदार्थान्वयभाषाः -  हे (सूर्य्य) चराचराऽत्मन् परमेश्वर ! आप, जैसे सूर्य्य लोक (अक्तुभिः) प्रसिद्ध रात्रियों से (पृथु) विस्तारयुक्त (रजः) लोकसमूह और (अहा) दिनों को (विमानः) निर्माण करता हुआ (पृथु) बड़े-२ (रजः) लोकों को प्राप्त होके नियम व्यवस्था करता है वैसे हम लोगों के (जन्मानि) पहिले पिछले और वर्त्तमान जन्मों को (पश्यन्) देखते हुए (व्येषि) अनेक प्रकार से जानने और प्राप्त होनेवाले हो ॥७॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  जैसे सूर्य अपने प्रकाश से वृष्टि आदि द्वारा अपने घेरे के सब प्राणियों और लोकों को धारण-पोषण करता है, वैसे ही मनुष्य सर्वोपरि विराजमान परमात्मा के ज्ञान से परस्पर सहायक होकर सुखी होवें ॥२१, २२॥मन्त्र २२ कुछ भेद से ऋग्वेद में है−१।५०।७। और साम० पू० ६।१४।१२ ॥
+भावार्थभाषाः -  जिसने सूर्य्य आदि लोक बनाये और सब जीवों के पाप-पुण्य को देख के ठीक-२ उनके सुख-दुःख रूप फलों को देता है वही सबका सत्य-२ न्यायाकारी राजा हैं ऐसा सब मनुष्य जानें ॥७॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   २२−(वि) विविधम् (द्याम्) कालाध्वनोरत्यन्तसंयोगे। पा० २।३।५। इति द्वितीया। आकाशे (एषि) प्राप्नोषि (रजः) लोकम् (पृथु) विस्तृतम् (अहः) दिनम् (मिमानः) रचयन् सन् (अक्तुभिः) रात्रिभिः (पश्यन्) दर्शयन् (जन्मानि) उत्पन्नानि वस्तूनि (सूर्य) लोकप्रेरक रविमण्डल ॥
+अन्वय:  पुनः स किं करोतीत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(वि) विशेषार्थे (द्याम्) प्रकाशम् (एषि) (रजः) लोकसमूहम् (पृथु) विस्तीर्णम् (अहा) अहानि दिनानि (मिमानः) प्रक्षिपन् विभजन् (अक्तुभिः) रात्रिभिः (पश्यन्) समीक्षमाणः (जन्मानि) पूर्वापरवर्त्तमानानि (सूर्य्य) चराऽचरात्मन् ॥७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे सूर्य्य जगदीश्वर ! त्वं यथा सविताऽक्तुभिः पृथुरजोऽहा मिमानः सन् पृथुरजः प्राप्य व्यवस्थापयति तथा सर्वतः पश्यन् सर्वेषां जन्मानि व्येषि ॥७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  येन सूर्यादि जगद्रच्यते सर्वेषां जीवानां पापपुण्यानि कर्म्माणि दृष्ट्वा यथायोग्यं तत्फलानि प्रदीयन्ते स एव सर्वेषां सत्यो न्यायधीशो राजास्तीति सर्वैर्मनुष्यैर्मन्तव्यम् ॥७॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  ज्याने सूर्य इत्यादी गोल निर्माण केलेले आहेत व जीवांच्या पापपुण्याप्रमाणे यथायोग्य सुखदुःखरूपी फळ देतो तोच सर्वांचा खराखुरा न्यायी राजा आहे, हे माणसांनी जाणावे. ॥ ७ ॥
 </details>
 </details>
 </div>
@@ -2078,8 +4131,255 @@ Traversing sky and wide mid-air, thou metest with thy beams our days, Sun, seein
 शोचि᳓ष्केशं विचक्षण᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/23_sapta_tvA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/08_sapta_tvA.md">
 <details open><summary><h3>२३ सप्त त्वा ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+सप्त᳓ त्वा हरि᳓तो र᳓थे  
+व᳓हन्ति देव सूरिय  
+शोचि᳓ष्केशं विचक्षण
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+harítaḥ ← harít- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ráthe ← rátha- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+saptá ← saptá- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+deva ← devá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sūrya ← sū́rya- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+váhanti ← √vah- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+śocíṣkeśam ← śocíṣkeśa- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vicakṣaṇa ← vicakṣaṇá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+स॒प्त त्वा॑ ह॒रितो॒ रथे॒ वह॑न्ति देव सूर्य ।  
+शो॒चिष्के॑शं विचक्षण ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+स॒प्त त्वा॑ ह॒रितो॒ रथे॒ वह॑न्ति देव सूर्य।  
+शो॒चिष्के॑शं विचक्ष॒णम् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+स॒प्त । त्वा॒ । ह॒रितः॑ । रथे॑ । वह॑न्ति । दे॒व॒ । सू॒र्य॒ ।  
+शो॒चिःऽके॑शम् । वि॒ऽच॒क्ष॒ण॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+स॒प्त। त्वा॒। ह॒रितः॑। रथे॑। वह॑न्ति। दे॒व॒। सू॒र्य॒। शो॒चिःऽके॑शम्। वि॒ऽच॒क्ष॒णम्। २.२३।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sapta* ← *saptan*
+- \[noun\], nominative, singular, neuter
+- “seven; seventh.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *harito* ← *haritaḥ* ← *harit*
+- \[noun\], nominative, plural, feminine
+- “mare; quarter.”
+
+_________
+
+- *rathe* ← *ratha*
+- \[noun\], locative, singular, masculine
+- “chariot; warrior; ratha \[word\]; Dalbergia oojeinensis; rattan.”
+
+_________
+
+- *vahanti* ← *vah*
+- \[verb\], plural, Present indikative
+- “transport; bring; marry; run; drive; vāhay; drive; run; pull;
+    nirvāpay; blow; transport; discharge; assume; remove.”
+
+_________
+
+- *deva*
+- \[noun\], vocative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *sūrya*
+- \[noun\], vocative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+
+- *śociṣkeśaṃ* ← *śociṣkeśam* ← *śociṣkeśa*
+- \[noun\], accusative, singular, masculine
+- “Agni.”
+
+_________
+
+- *vicakṣaṇa*
+- \[noun\], vocative, singular, masculine
+- “expert; wise; discerning; clear-sighted; conversant(p); bright.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+विचक्षण- विशेषेण प्रकाशयितः। सूर्य। शोचिष्केशम्- दीप्तकेशम्। त्वा- भवन्तम्। सप्त हरितः-  सप्ताकर्षणशक्तिसंपन्ना वर्णाः। रथे- लक्ष्यप्रापकगतिप्रतीकवाहने। वहन्ति- प्रापयन्ति॥८॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **सूर्य** **देव** द्योतमान **विचक्षण** सर्वस्य प्रकाशयितः **सप्त** सप्तसंख्याकाः **हरितः** अश्वाः रसहरणशीला रश्मयो वा **त्वा** त्वां **वहन्ति** प्रापयन्ति। कीदृशम् । **रथे** अवस्थितमिति शेषः । तथा **शोचिष्केशम्** । शोचींषि तेजांस्येव यस्मिन् केशा इव दृश्यन्ते स तथोक्तः तम् । हरितः इति आदित्याश्वानां संज्ञा,  ‘ हरित आदित्यस्य ' (नि. १. १५. ३) इति निघण्टावुक्तत्वात् ॥ शोचिष्केशम् ।  ‘ शुच दीप्तौ ।' अर्चिशुचिहुसृपि ' इत्यादिना इसिप्रत्ययान्तः अन्तोदात्तः । स एव बहुव्रीहौ पूर्वपदप्रकृतिस्वरत्वेन शिष्यते । नित्यं समासेऽनुत्तरपदस्थस्य ' इति विसर्जनीयस्य षत्वम् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे देव सूर्य त्वां सप्त सर्पणशीलाः हरितः रसभरणा रश्मयः रथे रंहसो रमन्तेऽस्मिन्नाप इति वा रथे मण्डले वहन्ति शोचिष्केशं दीप्तरश्मिं केशस्थानीया रश्मयः केशाः । हे विचक्षण प्रकाशक । चष्टिर्दर्शनकर्मा । विविधं चष्टे पश्यतीति विचचक्षणः । 'अनुदात्तेतश्च हलादेः' इति युच् । स त्वमस्मभ्यं चक्षुर्देहीति ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- आर्षी गायत्री
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देव) हे चलनेवाले (सूर्य) सूर्य ! [रविमण्डल] (सप्त) सात [शुक्ल, नील, पीत आदि-म० ४] (हरितः) आकर्षक किरणें (शोचिष्केशम्) पवित्र प्रकाशवाले (विचक्षणम्) विविध प्रकार दिखानेवाले (त्वाम्) तुझको (रथे) रथ [गमन विधान] में (वहन्ति) ले चलती हैं ॥२३॥  
+पदार्थान्वयभाषाः -  (देव) हे चलनेवाले (सूर्य) सूर्य ! [रविमण्डल] (सप्त) सात [शुक्ल, नील, पीत, रक्त, हरित, कपिश, चित्र वर्ण वाली] (हरितः) आकर्षक किरणें (शोचिष्केशम्) पवित्र प्रकाशवाले (विचक्षणम्) विविध प्रकार दिखानेवाले (त्वा) तुझको (रथ) रथ [गमन विधान] में (वहन्ति) ले चलती हैं ॥२०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यह प्रकाशमान सूर्यलोक शुक्ल, नील, पीत आदि सात किरणों द्वारा अपनी धुरी पर अपने घेरे में घूमता है। इस नियम का बनानेवाला वह परमेश्वर है ॥२३॥यह मन्त्र ऋग्वेद में है−१।५०।८, और साम० पू० ६।१४।१४ ॥  
+भावार्थभाषाः -  यह प्रकाशमान सूर्यलोक, शुक्ल, नील, पीत आदि सात किरणों द्वारा अपनी धुरी पर अपने घेरे में घूमता है। इस नियम का बनानेवाला वह परमेश्वर है ॥२०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २३−(सप्त) नीलपीतादिसप्तवर्णाः-म० ४ (त्वा) (हरितः) आकर्षकाः किरणाः (रथे) म० ६। गमनविधाने (वहन्ति) गमयन्ति (देव) हे गमनशील (सूर्य) रविमण्डल (शोचिष्केशम्) शोचिषः शुचयः केशाः प्रकाशा यस्य तम् (विचक्षणम्) विविधं दर्शकम् ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Divine and light-diffusing **Sūrya**, your seven coursers bear you, bright-haired, in your car.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Sapta **haritaḥ** = seven rays; seven horses = seven days of the week; or, is there an allusion to seven scattered prismatic rays?
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Seven fallow bay mares convey you, the flame-haired, in your chariot— o wide-gazing god Sun.
+</details>
+
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/050/08-09.md">
+<details><summary><h2>08-09 ...{Loading}...</h2></summary>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+I assume that the seven mares of vs. 8 are the same as the sleek daughters (śundhyúvaḥ … naptyàḥ) (or granddaughters) of the chariot, but I do not know why the rare word naptī́- is used of them. Thieme (KlSch: 220), on the basis of śundhyúvaḥ, thinks they are wild geese (“…hat sich sieben Wildgänse als Tochter des Wagens angeschirrt”), but this seems to introduce an unnecessary complication since śundhyú- can be taken in its literal meaning.
+</details>
+
+</details>
+</div>
+
+<details><summary>Griffith</summary>
+
+Seven Bay Steeds harnessed to thy car bear thee, O thou farseeing One,  
+     God, Surya, with the radiant hair.
+</details>
+
+<details><summary>Keith</summary>
+
+Seven bays in thy chariot  
+Bear thee, O god Surya,  
+With hair of light, O wise one.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Seven bay mares bear you in the chariot, O divine Sūrya,  
+flame-haired, far-seeing.
+</details>
+
+<details><summary>Macdonell</summary>
+
+The seven bay mares that draw thy car, Bring thee to us, far-seeing god, O Sūrya of the gleaming hair.
+</details>
+
+<details><summary>Geldner</summary>
+
+Sieben Falbinnen fahren dich zu Wagen, Gott Surya, den Flammenhaarigen, du Weitschauender.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -2092,48 +4392,64 @@ agree with it. MS. (iv. 10. 6) has instead *purupriya*, and, in the
 preceding word, *śocíḥk-*.
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-Seven bay steeds harnessed to thy car bear thee, O thou far- seeing One, God, Surya, with the radiant hair.
+Es fahren sieben Stuten dich, o Sonnengott, weitschauender, Im Wagen dich lichthaarigen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-स॒प्त त्वा॑ ह॒रितो॒ रथे॒ वह॑न्ति देव सूर्य।  
-शो॒चिष्के॑शं विचक्ष॒णम् ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-स॒प्त। त्वा॒। ह॒रितः॑। रथे॑। वह॑न्ति। दे॒व॒। सू॒र्य॒। शो॒चिःऽके॑शम्। वि॒ऽच॒क्ष॒णम्। २.२३।
+Семь рыжих кобылиц везут тебя,  
+Пламенновласого, на колеснице,  
+О Сурья, бог, видящий издалека.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- रोहितः, आदित्यः, अध्यात्मम्
-- ब्रह्मा
-- आर्षी गायत्री
-- अध्यात्म सूक्त
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- पिपीलिकामध्यानिचृद्गायत्री
+- षड्जः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+फिर वह कैसा है, इस विषय का उपदेश अगले मंत्र में किया है।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (देव) हे चलनेवाले (सूर्य) सूर्य ! [रविमण्डल] (सप्त) सात [शुक्ल, नील, पीत आदि-म० ४] (हरितः) आकर्षक किरणें (शोचिष्केशम्) पवित्र प्रकाशवाले (विचक्षणम्) विविध प्रकार दिखानेवाले (त्वाम्) तुझको (रथे) रथ [गमन विधान] में (वहन्ति) ले चलती हैं ॥२३॥
+पदार्थान्वयभाषाः -  हे (विचक्षण) सबको देखने (देव) सुख देने हारे (सूर्य्य) ज्ञानस्वरूप जगदीश्वर जैसे (सप्त) हरितादि सात (हरितः) जिनसे रसों को हरता है वे किरणें (शोचिष्केशम्) पवित्र दीप्ति वाले सूर्य्यलोक को (रथे) रमणीय सुन्दरस्वरूप रथ में (वहन्ति) प्राप्त करते हैं वैसे (त्वा) आपको गायत्री आदि वेदस्थ सात छन्द प्राप्त कराते हैं ॥८॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  यह प्रकाशमान सूर्यलोक शुक्ल, नील, पीत आदि सात किरणों द्वारा अपनी धुरी पर अपने घेरे में घूमता है। इस नियम का बनानेवाला वह परमेश्वर है ॥२३॥यह मन्त्र ऋग्वेद में है−१।५०।८, और साम० पू० ६।१४।१४ ॥
+भावार्थभाषाः -  इस मंत्र में वाचकलुप्तोपमालंकार है। हे मनुष्यो ! जैसे रश्मियों के विना सूर्य्य का दर्शन नहीं हो सकता वैसे ही वेदों को ठीक-२ जाने विना परमेश्वर का दर्शन नहीं हो सकता ऐसा निश्चय जानो ॥८॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   २३−(सप्त) नीलपीतादिसप्तवर्णाः-म० ४ (त्वा) (हरितः) आकर्षकाः किरणाः (रथे) म० ६। गमनविधाने (वहन्ति) गमयन्ति (देव) हे गमनशील (सूर्य) रविमण्डल (शोचिष्केशम्) शोचिषः शुचयः केशाः प्रकाशा यस्य तम् (विचक्षणम्) विविधं दर्शकम् ॥
+अन्वय:  पुनः स कीदृश इत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(सप्त) सप्तविधाः किरणाः (त्वा) त्वाम् (हरितः) यैः किरणै रसान् हरति त आदित्यरश्मयः। हरितइत्यादिष्टोपयोजनना०। निघं० १।१५। (रथे) रमणीये लोके (वहन्ति) (देव) दातः (सूर्य्य) ज्ञानस्वरूप ज्ञानप्रापक वा (शोचिष्केशम्) शोचींषि केशा दीप्तयो रश्मयो यस्य तं सूर्य्यलोकम् (विचक्षण) विविधान् दर्शक ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विचक्षण देव सूर्य जगदीश्वर ! यथा सप्त हरितः शोचिष्केशं रथे वहन्ति तथा त्वा सप्त छन्दांसि प्रापयन्ति ॥८॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालंकारः। हे मनुष्या यथा किरणैर्विना सूर्य्यस्य दर्शनं न भवति तथैव वेदाभ्यासमन्तरा परमात्मनो दर्शनं नैव जायत इति बोध्यम् ॥८॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे माणसांनो ! जसे किरणांशिवाय सूर्याचे दर्शन होऊ शकत नाही. तसेच वेदांना ठीक ठीक जाणल्याशिवाय परमेश्वराचे दर्शन होऊ शकत नाही, हे निश्चयपूर्वक जाणावे. ॥ ८ ॥
 </details>
 </details>
 </div>
@@ -2146,34 +4462,74 @@ Seven bay steeds harnessed to thy car bear thee, O thou far- seeing One, God, Su
 ता᳓भिर्याति स्व᳓युक्तिभिः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/24_ayukta_sapta.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/09_ayukta_sapta.md">
 <details open><summary><h3>२४ अयुक्त सप्त ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-24. The sun hath yoked the seven neat (*śundhyú*) daughters of the  
-chariot; with them, \[who are\] self-yoked, he goeth.
-
-##### Notes
-SV. (i. 640) reads in **b** *naptryàḥ*, and TB. (ii. 4. 5⁴), according  
-to its commentary, has ⌊*naptriyaḥ*⌋, although *ná príyaḥ* is printed  
-instead in the text ⌊of Calcutta, and *naptríyaḥ* in the Poona text, p.  
-518⌋. So also in **c**, ⌊the Calc. ed.⌋ the printed text has *yāsi*, but  
-the comm. *yāti;* ⌊while in the Poona ed. both text and comm. give  
-*yāti*⌋.
+- देवता - सूर्यः
+- ऋषिः - प्रस्कण्वः काण्वः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Surya, hath yoked the pure bright seven, the daughters of the car, with these, His own dear team, he travelleth.
+अ᳓युक्त सप्त᳓ शुन्ध्यु᳓वः  
+सू᳓रो र᳓थस्य नप्ति᳓यः  
+ता᳓भिर् याति स्व᳓युक्तिभिः
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Up that […]  
-The bright [face] of the gods […]  
-The Sun has yoked the seven bright daughters of the chariot;  
-with them, self-yoked, he goes.
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+áyukta ← √yuj- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:MED}
+
+saptá ← saptá- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+śundhyúvaḥ ← śundhyú- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+naptyàḥ ← naptī́- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+ráthasya ← rátha- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+sū́raḥ ← sū́ra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sváyuktibhiḥ ← sváyukti- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+tā́bhiḥ ← sá- ~ tá- (pronoun)  
+{case:INS, gender:F, number:PL}
+
+yāti ← √yā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अयु॑क्त स॒प्त शु॒न्ध्युवः॒ सूरो॒ रथ॑स्य न॒प्त्यः॑ ।  
+ताभि॑र्याति॒ स्वयु॑क्तिभिः ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+अयु॑क्त स॒प्त शु॒न्ध्युवः॑ ।
+सूरो॒ रथ॑स्य न॒प्त्रियः॑ ।
+ताभि॑र्याति॒ स्वयु॑क्तिभिः ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -2195,14 +4551,25 @@ with them, self-yoked, he goes.
 तभिर् याति स्वयुक्तिभिः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अयु॑क्त । स॒प्त । शु॒न्ध्युवः॑ । सूरः॑ । रथ॑स्य । न॒प्त्यः॑ ।  
+ताभिः॑ । या॒ति॒ । स्वयु॑क्तिऽभिः ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+अ᳓युक्त । सप्त᳓ । शुन्ध्यु᳓वः । सू᳓रः । र᳓थस्य । नप्त्रि᳓ । यः । ता᳓भिः । याति । स्व᳓युक्तिभिः ।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अयु॑क्त। स॒प्त। शु॒न्ध्युवः॑। सूरः॑। रथ॑स्य। न॒प्त्यः᳡। ताभिः॑। या॒ति॒। स्वयु॑क्तिऽभिः। २.२४।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-13.2.24)
+(Non-differing pada-s from the almost identical RV-1.50.9)
 
 - अ᳓युक्त
 - सप्त᳓
@@ -2215,17 +4582,110 @@ with them, self-yoked, he goes.
 - स्व᳓युक्तिभिः
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ayukta* ← *yuj*
+- \[verb\], singular, Root aorist (Ind.)
+- “mix; use; endow; yoke; accompany; to practice Yoga; connect; hire;
+    administer; compound; affect; add; concentrate; unite; join;
+    prosecute; combine; supply; compound; attach to; appoint; fill;
+    process; mobilize; mount; complement; eat; join; treat; coincide;
+    affect; challenge.”
+
+_________
+
+- *sapta* ← *saptan*
+- \[noun\], accusative, plural, masculine
+- “seven; seventh.”
+
+_________
+
+- *śundhyuvaḥ* ← *śundhyu*
+- \[noun\], accusative, plural, feminine
+- “fine-looking; beautiful.”
+
+_________
+
+- *sūro* ← *sūraḥ* ← *sūra*
+- \[noun\], nominative, singular, masculine
+- “sun.”
+
+_________
+
+- *rathasya* ← *ratha*
+- \[noun\], genitive, singular, masculine
+- “chariot; warrior; ratha \[word\]; Dalbergia oojeinensis; rattan.”
+
+_________
+
+- *naptyaḥ* ← *naptī*
+- \[noun\], accusative, plural, feminine
+- “daughter; granddaughter.”
+
+_________
+
+- *tābhir* ← *tābhiḥ* ← *tad*
+- \[noun\], instrumental, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *yāti* ← *yā*
+- \[verb\], singular, Present indikative
+- “go; enter (a state); travel; disappear; reach; come; campaign;
+    elapse; arrive; drive; reach; leave; run; depart; ride.”
+
+_________
+
+- *svayuktibhiḥ* ← *sva*
+- \[noun\]
+- “own(a); respective(a); akin(p); sva \[word\]; individual;
+    present(a); independent.”
+
+_________
+
+- *svayuktibhiḥ* ← *yuktibhiḥ* ← *yukti*
+- \[noun\], instrumental, plural, feminine
+- “method; moderation; caution; reason; magic trick; proof; reasoning;
+    suitability; application; trick; reason; standard; intelligence;
+    consideration; addition.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सूरः- सूर्यः। रथस्य- स्ववाहनस्य। नप्त्यः- अपातयित्र्यः। शुन्ध्यवः- शोधिकाः। शुन्ध विशुद्धौ।  सप्त। अयुक्त- योजितवान्। स्वयुक्तिभिः- स्वकीययोजनसंबद्धाभिः। ताभिः। याति- गच्छति॥९॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**सूरः** सर्वस्य प्रेरकः सूर्यः **शुन्ध्युवः** शोधिका अश्वस्त्रियः तादृशीः **सप्त** सप्तसंख्याकाः **अयुक्त** स्वरथे योजितवान् । कीदृश्यः। **रथस्य** **नप्त्यः** न पातयित्र्यः । याभिर्युक्ताभिः रथो याति न पतति तादृशीभिरित्यर्थः । एवंभूताभिः **ताभिः** अश्वस्त्रीभिः **स्वयुक्तिभिः** स्वकीययोजनेन रथे संबद्धाभिः **याति** यज्ञगृहं प्रत्यागच्छति । अतस्तस्मै हविर्दातव्यमिति वाक्यशेषः ॥ अयुक्त । ‘युजिर योगे ' । स्वरितेत्त्वात् कर्त्रभिप्राये आत्मनेपदम् । लुङि च्लेः सिच् । ' एकाचः' इति इट्प्रतिषेधः । ‘‘लिङ्सिचावात्मनेपदेषु' ( पा. सू. १. २. ११ ) इति सिचः कित्त्वात् लघूपधगुणाभावः ।  ‘ झलो झलि' इति सिचः सकारलोपः । चोः कुः' इति कुत्वम् । शुन्ध्युवः । शुन्ध विशुद्धौ'। यजिमनिशुन्धिदसिजनिभ्यो युः ' ( उ. सू. ३. ३०० ) इति युप्रत्ययः । शसि  ‘ तन्वादीनां छन्दसि बहुलमुपसंख्यानम् ' ( पा. सू. ६. ४. ७७. १ ) इति उवङादेशः । सूरः ।  ‘ षू प्रेरणे'। “ सुसूधागृधिभ्यः क्रन्' ( उ. सू. २. १८२ ) इति क्रन्प्रत्ययः । नित्त्वादाद्युदात्तत्वम् । नप्त्यः । न पातयतीत्यर्थे ' नप्तृनेष्ट्ट' (उ. सू. २. २५२ ) इत्यादिना उणादिषु नप्तृशब्दस्तृजन्तो निपातितः।  ‘ ऋन्नेभ्यो ङीप्' इति ङीप् । यणादेशे  ‘ उदात्तयणो हल्पूर्वात्' इति ङीप उदात्तत्वम् ।  ‘ सुपां सुपो भवन्ति । इति शसो जसादेशः । ततो यणादेशे • उदात्तस्वरितयोर्यणः०' इति स्वरितत्वम् । रेफलोपश्छान्दसः । उक्तं च - ‘ द्वौ चापरौ वर्णविकारनाशौ ' ( का. ६. ३. १०९ ) इति ।  ‘ शाखान्तरे तु नप्त्र्यः इत्येव पठ्यते । स्वयुक्तिभिः । स्वकीयाः सूर्यसंबन्धिन्यो युक्तयो योजनानि यासाम् । बहुव्रीहौ पूर्वपदप्रकृतिस्वरत्वम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+सूरः सूर्यो रथस्य स्वकीयस्य नप्त्रियः अपातनहेतून्रथमविनाशयितॄन् शुन्ध्युवः शुद्धान् सप्तसंख्याकान् अयुक्त रथे योजितवान् । स्वयुक्तिभिः स्वेन योजिताभिस्सह याति प्रतिदिनं गच्छति ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - रोहितः, आदित्यः, अध्यात्मम्
 - ब्रह्मा
 - आर्षी गायत्री
-- अध्यात्म सूक्त
+- अध्यात्म सूक्त  
+- सूर्यः
+- प्रस्कण्वः
+- गायत्री
+- सूक्त-४७
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+१३-२१। परमात्मा और जीवात्मा के विषय का उपदेश।
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
@@ -2235,17 +4695,148 @@ with them, self-yoked, he goes.
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जो सूर्य अपनी परिधि के लोकों को अपने आकर्षण में रखकर चलाता है और जिसकी किरणें रोगों को हटाकर प्रकाश और वृष्टि आदि से संसार को धनी बनाती हैं, उस सूर्य को जगदीश्वर परमात्मा ने बनाया है ॥२४॥मन्त्र ४ से इस मन्त्र तक सूर्य के गुणों का वर्णन करके परमेश्वर की महिमा का वर्णन किया है। अब फिर वही प्रकरण परमेश्वरविषयक चलता है ॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।९, और सामवेद−पू० ६।१४।१३ ॥
+भावार्थभाषाः -  जो सूर्य अपनी परिधि के लोकों को अपने आकर्षण में रखकर चलाता है और जिसकी किरणें रोगों को हटाकर प्रकाश और वृष्टि आदि से संसार को धनी बनाती हैं, उस सूर्य को जगदीश्वर परमात्मा ने बनाया है ॥२४॥मन्त्र ४ से इस मन्त्र तक सूर्य के गुणों का वर्णन करके परमेश्वर की महिमा का वर्णन किया है। अब फिर वही प्रकरण परमेश्वरविषयक चलता है ॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।५०।९, और सामवेद−पू० ६।१४।१३ ॥  
+भावार्थभाषाः -  जो सूर्य अपनी परिधि के लोकों को अपने आकर्षण में रखकर चलाता है और जिसकी किरणें रोगों को हटाकर प्रकाश और वृष्टि आदि से संसार को धनी बनाती हैं, उस सूर्य को जगदीश्वर परमात्मा ने बनाया है ॥२१॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
-टिप्पणी:   २४−(अयुक्त) योजितवान् (सप्त) सप्तसंख्याकाः-म० ४ (शुन्ध्युवः) यजिमनिशुन्धि०। उ० ३।२०। शुन्ध विशुद्धौ-युच्। शोधिका (सूरः) षू प्रेरणे−क्रन्। लोकप्रेरकः सूर्यः (रथस्य) गमनविधानस्य (नप्त्यः) इक् कृष्यादिभ्यः। वा० पा० ३।३।१०८। नञ्+पत्लृ पतने-इक्। तनिपत्योश्छन्दसि। पा० ६।४।९९। इत्युपधालोपः, शसो जस्। नप्तीः। अपातनशीलाः। न पातयित्रीः (ताभिः) (याति) गच्छति (स्वयुक्तिभिः) स्वस्य धनस्य योजनशक्तिभिः ॥
+टिप्पणी:   २४−(अयुक्त) योजितवान् (सप्त) सप्तसंख्याकाः-म० ४ (शुन्ध्युवः) यजिमनिशुन्धि०। उ० ३।२०। शुन्ध विशुद्धौ-युच्। शोधिका (सूरः) षू प्रेरणे−क्रन्। लोकप्रेरकः सूर्यः (रथस्य) गमनविधानस्य (नप्त्यः) इक् कृष्यादिभ्यः। वा० पा० ३।३।१०८। नञ्+पत्लृ पतने-इक्। तनिपत्योश्छन्दसि। पा० ६।४।९९। इत्युपधालोपः, शसो जस्। नप्तीः। अपातनशीलाः। न पातयित्रीः (ताभिः) (याति) गच्छति (स्वयुक्तिभिः) स्वस्य धनस्य योजनशक्तिभिः ॥  
+टिप्पणी:   १३-२१−एते मन्त्रा व्याख्याताः-अ० १३।२।१६-२४ ॥
 </details>
 
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[124_8]** Ch गन्ध्यबस्सूरो
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The Sun has yoked the seven mares that safely draw his chariot, and comes with them self-harnessed.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Sapta śundhyuvaḥ; **aśva**-stṛyaḥ = mares; they are also naptyaḥ, since the car does not fall because of them, yābhir na patati **rathaḥ**
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+He has yoked the seven sleek daughters of the Sun’s chariot.  
+With these of his own yoking he drives.
+</details>
+
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/050/08-09.md">
+<details><summary><h2>08-09 ...{Loading}...</h2></summary>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+I assume that the seven mares of vs. 8 are the same as the sleek daughters (śundhyúvaḥ … naptyàḥ) (or granddaughters) of the chariot, but I do not know why the rare word naptī́- is used of them. Thieme (KlSch: 220), on the basis of śundhyúvaḥ, thinks they are wild geese (“…hat sich sieben Wildgänse als Tochter des Wagens angeschirrt”), but this seems to introduce an unnecessary complication since śundhyú- can be taken in its literal meaning.
+</details>
+
+</details>
+</div>
+
+<details><summary>Griffith</summary>
+
+Surya hath yoked the pure bright Seven, the daughters of the car; with these,  
+     His own dear team, he goeth forth.
+</details>
+
+<details><summary>Macdonell</summary>
+
+The Sun has yoked the seven bright mares, The shining daughters of his car: With that self-yoking team he speeds.
+</details>
+
+<details><summary>Geldner</summary>
+
+Surya hat die sieben sauberen Töchter des Wagens angeschirrt. Mit diesen, die sich selbst anschirren, fährt er.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+24. The sun hath yoked the seven neat (*śundhyú*) daughters of the  
+chariot; with them, \[who are\] self-yoked, he goeth.
+
+##### Notes
+SV. (i. 640) reads in **b** *naptryàḥ*, and TB. (ii. 4. 5⁴), according  
+to its commentary, has ⌊*naptriyaḥ*⌋, although *ná príyaḥ* is printed  
+instead in the text ⌊of Calcutta, and *naptríyaḥ* in the Poona text, p.  
+518⌋. So also in **c**, ⌊the Calc. ed.⌋ the printed text has *yāsi*, but  
+the comm. *yāti;* ⌊while in the Poona ed. both text and comm. give  
+*yāti*⌋.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Up that […]  
+The bright [face] of the gods […]  
+The Sun has yoked the seven bright daughters of the chariot;  
+with them, self-yoked, he goes.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die Sonn' hat sieben glänzende, des Wagens Töchter sich geschirrt, Mit selbst geschirrten fähret er.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Запряг (Сурья) семь чистых  
+Дочерей колесницы солнца.  
+На них, самозапрягающихся, ездит он.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- सूर्यः
+- प्रस्कण्वः काण्वः
+- पिपीलिकामध्यानिचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह कैसा है, इस विषय का उपदेश अगले मंत्र में किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे ईश्वर ! जैसे (सूरः) सबका प्रकाशक जो (सप्त) पूर्वोक्त सात (नप्तः) नाश से रहित (शुन्ध्युवः) शुद्धि करनेवाली किरणें हैं उनको (रथस्य) रमणीयस्वरूप में (अयुक्त) युक्त करता और उनसे सहित प्राप्त होता है वैसे आप (ताभिः) उन (स्वयुक्तिभिः) अपनी युक्तियों से सब संसार को संयुक्त रखते हो ऐसा हमको दृढ़ निश्चय है ॥९॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मंत्र में वाचकलुप्तोपमालंकार है। जो सूर्य के समान आपही आपसे प्रकाश स्वरूप आकाश के तुल्य सर्वत्र व्यापक उपासकों को पवित्रकर्त्ता परमात्मा है वही सब मनुष्यों का उपास्यदेव है ॥९॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  पुनः सा #कीदृशीत्युपदिश्यते। *[हिन्दी लेखानुसार सः कीदृश इत्यु०। सं०]
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(अयुक्त) योजयति (सप्त) पूर्वोक्ताः (शुन्ध्युवः) पवित्रहेतवो रश्मयोऽश्वाः। अत्र तन्वादीनां छन्दसि बहुलमुपसंख्यानम्। अ० ६।४।७७। अनेन वार्त्तिकेनोवङादेशः। (सूरः) यः सरति प्राप्नोति स सूर्यः (रथस्य) रमणाधिकरणस्य जगतो मध्ये (नप्तः) पातेन नाशेन रहिताः। अत्र सुपां सुलुग् इति जसः स्थाने सुः। नञुपपदात् पतधातोरिक्कृषादिभ्यः। अ० *३।१।८। इतीक्। तनिपत्योश्छन्दसि अ० ६।४।९९। अनेनोपधालोपः। इकारस्याकारादेशश्च। (ताभिः) व्याप्तिभिः (याति) प्राप्नोति (स्वयुक्तिभिः) स्वा युक्तयो योजनानि यासु ताभिः ॥९॥ #[अ० ३।३।१०८ इति सूत्र स्थवार्तिकेनेक् प्र०। सं०।]
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे ईश्वर ! यथा सूरो याः सप्त नप्तः शुन्ध्युवः सन्ति ता रथस्य मध्येऽयुक्त तैः सह याति प्राप्नोति तथा त्वं स्वयुक्तिभिः सर्वं विश्वं जगत्संयोजयसीति वयं विजानीमः ॥९॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालंकारः। यः सूर्यवत् स्वयं प्रकाश आकाशमिव व्याप्त उपासकानां शुद्धिकरः परमेश्वरोस्ति स खलु सर्वैर्मनुष्यैरुपासनीयो वर्त्तते ॥९॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जो सूर्याप्रमाणे स्वतःचा स्वतःच प्रकाशस्वरूप, आकाशाप्रमाणे सर्वत्र व्यापक, उपासकांना पवित्र करणारा, असा परमेश्वर आहे, तोच सर्व माणसांचा उपास्य देव आहे. ॥ ९ ॥
 </details>
 </details>
 </div>
@@ -3196,8 +5787,479 @@ Bright presence of the Gods, the luminous herald Surya hath mounted the celestia
 आ᳓प्राद्द्या᳓वापृथिवी᳓ अन्त᳓रिक्षं सू᳓र्य आत्मा᳓ ज᳓गतस्तस्थु᳓षश्च ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/35_chitraM_devAnAmudagAdanIkam.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/115/01_chitraM_devAnAmudagAdanIkaM.md">
 <details open><summary><h3>३५ चित्रं देवानामुदगादनीकम् ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - सूर्यः
+- ऋषिः - कुत्स आङ्गिरसः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+चित्रं᳓ देवा᳓नाम् उ᳓द् अगाद् अ᳓नीकं  
+च᳓क्षुर् मित्र᳓स्य व᳓रुणस्य अग्नेः᳓  
+आ᳓प्रा द्या᳓वापृथिवी᳓ अन्त᳓रिक्षं  
+सू᳓र्य आत्मा᳓ ज᳓गतस् तस्थु᳓षश् च
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre D  
+genre D  
+genre D  
+genre D
+_________
+**Morph**  
+agāt ← √gā- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+ánīkam ← ánīka- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+citrám ← citrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+devā́nām ← devá- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+út ← út (invariable)  
+{}
+
+agnéḥ ← agní- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+cákṣuḥ ← cákṣus- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+mitrásya ← mitrá- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+váruṇasya ← váruṇa- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+antárikṣam ← antárikṣa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+aprāḥ ← √prā- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+dyā́vāpr̥thivī́ ← dyā́vāpr̥thivī́- (nominal stem)  
+{case:NOM, gender:F, number:DU}
+
+ātmā́ ← ātmán- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+jágataḥ ← jágat- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+sū́ryaḥ ← sū́rya- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tasthúṣaḥ ← √sthā- (root)  
+{case:GEN, gender:M, number:SG, tense:PRF, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः ।  
+आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
+आ प्रा॒ द्यावा॑पृथि॒वीऽ अ॒न्तरि॑क्षँ॒ सूर्य्य॑ऽ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥४६ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+चि॒त्रन्दे॒वाना॒मुद॑गा॒दनी॑कम् ।   
+चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः ॥ 51 ॥  
+आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षम् ।  
+सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ।
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
+
+"चि॒त्रन्दे॒वाना॒मुद॑गा॒द् अनी॑क॒ञ् चक्षु॑र् मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः । आप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षँ॒ सूर्य॑ आ॒त्मा जग॑तस् त॒स्थुष॒श्" चेति॑।
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
+आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+चि॒त्रम् । दे॒वाना॑म् । उत् । अ॒गा॒त् । अनी॑कम् । चक्षुः॑ । मि॒त्रस्य॑ । वरु॑णस्य । अ॒ग्नेः ।  
+आ । अ॒प्राः॒ । द्यावा॑पृथि॒वी इति॑ । अ॒न्तरि॑क्षम् । सूर्यः॑ । आ॒त्मा । जग॑तः । त॒स्थुषः॑ । च॒ ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्राः॒। द्यावा॑पृथि॒वीऽइति॒ द्यावा॑पृथि॒वी। अ॒न्तरि॑क्षम्। सूर्य्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। ४६।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+चित्र॒म्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः।
+
+चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्राः॒। द्यावा॑पृथि॒वीऽइति॒ द्यावा॑पृथि॒वी। अ॒न्तरि॑क्षम्। सूर्य्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। ९।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्रा॒त्। द्यावा॑पृथि॒वी इति॑। अ॒न्तरि॑क्षम्। सूर्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। २.३५।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *citraṃ* ← *citram* ← *citra*
+- \[noun\], nominative, singular, neuter
+- “manifold; extraordinary; beautiful; divers(a); varicolored; bright;
+    bright; bright; outstanding; agitated; aglitter(p); brilliant;
+    painted; obvious; patched; bizarre.”
+
+_________
+
+- *devānām* ← *deva*
+- \[noun\], genitive, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *agād* ← *agāt* ← *gā*
+- \[verb\], singular, Root aorist (Ind.)
+- “go; enter (a state); arrive.”
+
+_________
+
+- *anīkaṃ* ← *anīkam* ← *anīka*
+- \[noun\], nominative, singular, neuter
+- “army; face; battalion; battlefront; point; appearance.”
+
+_________
+
+- *cakṣur* ← *cakṣuḥ* ← *cakṣus*
+- \[noun\], nominative, singular, neuter
+- “eye; look; visual perception; cakṣus \[word\]; sight.”
+
+_________
+
+- *mitrasya* ← *mitra*
+- \[noun\], genitive, singular, masculine
+- “friend; Mitra; mitra \[word\]; sun; ally.”
+
+_________
+
+- *varuṇasyāgneḥ* ← *varuṇasya* ← *varuṇa*
+- \[noun\], genitive, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *varuṇasyāgneḥ* ← *agneḥ* ← *agni*
+- \[noun\], genitive, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *āprā* ← *āprāḥ* ← *āprā* ← *√prā*
+- \[verb\], singular, Root aorist (Ind.)
+
+_________
+
+- *dyāvāpṛthivī*
+- \[noun\], accusative, dual, feminine
+- “heaven and earth; dyāvāpṛthivī \[word\].”
+
+_________
+
+- *antarikṣaṃ* ← *antarikṣam* ← *antarikṣa*
+- \[noun\], accusative, singular, neuter
+- “sky; atmosphere; air; abhra.”
+
+_________
+
+- *sūrya* ← *sūryaḥ* ← *sūrya*
+- \[noun\], nominative, singular, masculine
+- “sun; Surya; sūrya \[word\]; right nostril; twelve; Calotropis
+    gigantea Beng.; sūryakānta; sunlight; best.”
+
+_________
+
+- *ātmā* ← *ātman*
+- \[noun\], nominative, singular, masculine
+- “self; nature; Ātman; mind; soul; self; body; character; ātman
+    \[word\]; person; life; peculiarity.”
+
+_________
+
+- *jagatas* ← *jagataḥ* ← *jagat*
+- \[noun\], genitive, singular, neuter
+- “movable; Jagatī; moving.”
+
+_________
+
+- *tasthuṣaś* ← *tasthuṣaḥ* ← *sthā*
+- \[verb noun\], genitive, singular
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+देवानाम्- द्योतनशक्तीनाम्। अनीकम्- समूहभूतम्। चित्रम्- आश्चर्यम्। उदगात्- उदेति।  मित्रस्य- स्नेहाधिदेवतस्य। वरुणस्य- ऋताधिदैवतस्य। अग्नेः- सर्वभूतहितक्रतोः। चक्षुः-   दृष्टिभूतः। द्यावापृथिवी। अन्तरिक्षम्। आ- समन्तात्। अप्राः- अपूरयत्। सूर्यः। जगतः- चरतः।  तस्थुषश्च- अचरतश्च। आत्मा॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**देवानाम्** । दीव्यन्तीति देवा रश्मयः तेषाम् । देवजनानामेव वा । **अनीकं** समूह रूपं **चित्रम्** आश्चर्यकरं सूर्यस्य मण्डलम् **उदगात्** उदयाचलं प्राप्तमासीत्। कीदृशम् । **मित्रस्य** **वरुणस्य** **अग्नेः** च । उपलक्षणमेतत् । तदुपलक्षितानां जगतां **चक्षुः** प्रकाशकं चक्षुरिन्द्रियस्थानीयं वा । उदयं प्राप्य च **द्यावापृथिवी** दिवं पृथिवीमन्तरिक्षं च **अप्राः** । स्वकीयेन तेजसा **आ** समन्तात् अपूरयत् । ईदृग्भूतमण्डलान्तर्वर्ती **सूर्यः** अन्तर्यामितया सर्वस्य प्रेरकः परमात्मा **जगतः** जङ्गमस्य **तस्थुषः** स्थावरस्य **च** आत्मा स्वरूपभूतः । स हि सर्वस्य स्थावरजङ्गमात्मकस्य कार्यवर्गस्य कारणम् । कारणाच्च कार्यं नातिरिच्यते । तथा च पारमर्षं सूत्र - ‘ तदनन्यत्वमारम्भणशब्दादिभ्यः ( ब्र. सू. २. १. १४) इति । यद्वा । स्थावरजङ्गमात्मकस्य सर्वस्य प्राणिजातस्य जीवात्मा । उदिते हि सूर्ये मृतप्रायं सर्वं जगत् पुनश्चेतनयुक्तं सदुपलभ्यते । तथा च श्रूयते - योऽसौ तपन्नुदेति स सर्वेषां भूतानां प्राणानादायोदेति ' ( तै. आ. १. १४. १ ) इति ॥ आप्राः ।  ‘ प्रा पूरणे'। लडिः पुरुषव्यत्ययः । अदादित्वात् शपो लुक् । जगतः ।  ‘ गमेर्द्वे च ' ( पा. सू. ३. २. १७८.३) इति क्विप् द्विर्वचनम् । गमः क्वौ ' इति अनुनासिकलोपः । तस्थुषः । तिष्ठतेर्लिटः क्वसुः । द्विर्वचने०  ‘ शर्पूर्वाः खयः । षष्ठ्येकवचने  ‘ वसोः संप्रसारणम्' इति संप्रसारणम् । अतो लोप इटि च । इति आकारलोपः ।  ‘ शासिवसि° ' इति षत्वम् ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+चित्रं चायनीयं देवानामनीकं सङ्घातरूपम्मण्डलम् । यद्वा - देवानां रश्मीनां अनीकं मुखं समुदायस्थानं वा । मित्रादीनां देवानामपि चक्षुस्स्थानं , तेपि हि तेन प्रकाशितं पश्यन्ति । यद्वा - मित्रत्वादिपदप्राप्तिहेतुत्वाच्चक्षुरित्युपचर्यते । उपलक्षणं चैतत्, सर्वदेवतापदलाभहेतुत्वात्; भवति मण्डलोपासनमिति । इर्दृशमण्डलमुदगात् उदेति । छान्दसो लुङ्, 'गातिस्था' इति सिचो लुक् । यदा ईदृशम्मण्डलमुदेति तदा तन्मण्डलान्तर्गतो भगवान् सूर्यः जगतो जङ्गमस्य तस्थुषः स्थावरस्य च विश्वस्यात्मा द्यावापृथिवी द्यावापृथिव्यौ अन्तरिक्षं च रश्मिभिराप्राः आपूरयति । प्रा पूरणे पुरुषव्यत्ययः, अदादित्वाच्छपो लुक् । द्यौश्च पृथिवी च द्यावापृथिव्यौ । 'दिवो द्यावा' इति द्यावादेशः, 'वा छन्दसि' इति पूर्वसवर्णदीर्घः', 'देवताद्वन्द्वे च' इति पूर्वोत्तरयोर्युगपत्प्रकृतिस्वरत्वम्, पृथिवीशब्दो ङीषन्तोन्तोदात्तः ।
+
+_____________
+चित्रं चायनीयं सर्वलोकपूजितं देवानां रश्मीनामिन्द्रादीनां वा ऋत्विजां अनीकं मुखस्थानीयं समूहस्थानीयं वा उदगादुद्गच्छति सर्वात्मकसमष्टिरूपत्वात् । किं च – चक्षुस्थानीयं ख्यातिकरं वा मित्रादीनां । अयं देवो द्यावापृथिवी द्यावापृथिव्यौ अन्तरिक्षं च आप्राः आ (प्रागाः) पूरयति तेजसा । प्रा पूरणे, पूरुषव्यत्ययः । जगतः जङ्गमस्य सर्वस्य तस्थुषः स्थावरस्य सर्वस्यात्मा सूर्यः एकः प्रेरको वा सर्वस्य तस्मादात्मा ; सर्वोपकारकत्वात् । यद्वा - 'स यश्चायं पूरुषे । यश्चासावादित्ये । स एकः' इति दर्शनात् आत्मा सर्वस्य । अत्राचार्येण 'समानी याज्यानुवाक्ये भवतः' इत्येतदनुसारेण 'उदग्ने शुचयस्तव' 'विज्योतिषा' 'उदु त्यं जातवेदसम्' 'चित्रं देवानाम्' इति हविषां याज्यानुवाक्याः 'उदुत्यं जातवेदसम्' 'सप्त त्वा हरितो रथे' 'चित्रं देवानाम्' इति पिण्डान् प्रयच्छति इति ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+चित्रं देवानाम्।  
+होमे व्याख्यातम्॥ ४६॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+‘चित्रं देवानाम् इत्य् अर्धर्चशः स्रुवाहुती मध्यमे’ [[(का. । १७. ५. १८)|(का॰ १७। ५। १८)]]।  
+अर्धर्च-द्वयेन पुरुष-शिरस्य् आहुति-द्वयं जुहोतीत्य् अर्थः।  
+व्याख्याता (अ॰ ७ क॰ ४२)॥ ४६॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+"उदु त्यम्" इति यथा [[प्रथम्|प्रथमा]] आहुतिः शाला-मुखीये हुता तद्-अपेक्षयैषा ऽऽहुतिर् द्वितीया।  
+तां तस्मिन्न् एवानौ जुहुयाद् इति शेषः।  
+पाठस् तु- "चित्रं देवानाम् उदगाद् अनीकं चक्षुर् मित्रस्य [[वरुणस्यानेः|वरुणस्याग्नेः]]। आप्रा [[द्यावा पृथिवी अन्तरिक्ष|द्यावा-पृथिवी अन्तरिक्षं]] सूर्य आत्मा जगतस् तस्थुषश् च" इति।  
+"चित्रं" रक्त-श्वेतादि-विविध-वर्णं देवानां रश्मीनाम् अनीकं सैन्य-सदृशं मण्डलम् उदगात् उदगच्छत्।  
+कीदृशम्?  
+मित्रादि-देवोपलक्षितस्य कृत्स्नस्य [[प्राणिजातस्येन्द्रिया धिष्ठातृत्वाच् चक्षुः स्थानीयं तन् मण्डस्थः|प्राणि-जातस्येन्द्रिया-धिष्ठातृत्वाच् चक्षुः-स्थानीयं, तन्-मण्डल-स्थः]] सूर्यः जगतः जगन्-मण्डलस्य तस्थुषः स्थावरस्य च आत्मा सन् लोक-त्रयम् आप्राः सर्वतः पूरितवान् ॥ २ ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+सूर्यश् चात्र परापर-रूपेण स्तूयते ।  
+चित्रम् इति क्रिया-विशेषणम् ।  
+चित्रं विचित्रं यथा भवति तथा [[उद्गात्|उद् अगात्]] ।  
+आश्चर्यं हि [ यः ] स्वकीयेन ज्योतिषा शार्वरं तमो ऽपहत्यान्येषां ज्योतिर् आदाय गच्छतीति ।  
+यद् वा- चित्रं चायनीयं दर्शनाय [[उद्गात्|उद् अगात्]] ।  
+देवानां रश्मीनाम् अनीकं मुखं प्रथमम् [[उद्गात्|उद् अगात्]] ।  
+ततो देवानां रश्मीनाम् अनीकं रश्मि-संघातः, आदित्य-मण्डलम् इति यावत् ।  
+देवानाम् अनीकं रश्मि-संघातः चित्रं विचित्रं चायनीयम् आदित्य-मण्डलम् उद् अगाद् इत्य् अर्थः ।  
+यच् च मित्रस्य वरुणस्य अग्नेः इत्य् एषां चक्षुः दृष्टिः ।  
+स देव-मनुष्यस्य जगतो यच् चक्षुस् तच् च आदित्य-मण्डलम् ।  
+' आ ऽप्राः द्यावा-पृथिवी अन्तरिक्षम् ।  
+प्रा पूरणे ।  
+द्यावा-पृथिव्यौ तन्-मध्यम् अन्तरिक्षं च [[स्वकयेन|स्वकीयेन]] प्रकाशेन "आ आसमन्तात् "अप्राः ।  
+पुरुष-व्यत्ययः ।  
+अप्रात् आपूरितवान् ।  
+सूर्योदये हि रूपादयो ऽभिव्यज्यन्ते ।  
+कालस्याऽपि विशिष्ट-क्रिया-हेतुत्वं यजमानानां च विशिष्ट-क्रिया-कर्तृत्वं देवानां च विशिष्ट-पूजा-विषयत्वम् इत्य् एवम्-आदिकं सर्वं सूर्योदयायत्तम् इत्य् अर्थः ।  
+स एव सूर्यः " आत्मा जगतः तस्थुषः च, अस्य जगतः [[। ।|।]]  
+गच्छतीति जगत् ।  
+तस्य जगतो [[जङ्गम् अस्य|जङ्गमस्य]] तस्थुषः स्थिति-शीलस्य स्थावरस्य सूर्यः सर्व-प्रेरको भगवान् आत्मा सर्वस्य प्रत्यग्-आत्म-भूतः परमात्म-दृष्ट्या सूर्यः स्तूयते ।  
+' उपयाम-गृहीतो ऽसि ' इत्य् आदिर् व्याख्यात-समानार्थः ॥ १ ॥
+</details>
+
+<details><summary>भट्टभास्कर-टीका (तैत्तिरीया)</summary>
+
+ईदृशो भगवाननेन होमेनास्माकमभिमतं साधयत्विति ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+चित्रं ताम्रारुणबभ्रुत्वादिरूपेण विचित्रं सूर्यमण्डलं उदगात् उदयं प्राप्नोत् । तदेव वैचित्र्यमन्यत्राम्नातम् - 'असौ यस्ताम्रो अरुण उत बभ्रुः सुमङ्गलः' इति । कीदृशं मण्डलं? देवानामनीकं दीप्यमानबहुरश्मिरूपाणां देवानां सैन्यसदृशम् । तथा मित्रावरुणाग्न्यादीनां सर्वेषां दृष्ट्यनुग्राहकत्वेन चक्षुस्स्थानीयम् । जगतो जङ्गमस्य प्राणिजातस्य तस्थुषश्च स्थावरस्यापि आत्मा प्रत्यगात्मत्वेन हृदयेऽवस्थितः सूर्यो लोकत्रयं आप्राः सर्वतः स्वचैतन्येन स्वरश्मिना च पूरितवान् ॥
+</details>
+
+<details><summary>त्रिभुवनः</summary>
+
+2\. Wonderful army of the divine ones, the eye of Mitra, Varuna and Agni has risen up. He fulfils the heaven, the earth and Surya (sun) is the soul of all the moving and the fixed ones.
+</details>
+
+<details><summary>भट्टभास्कर-टीका (आरण्यकम्)</summary>
+
+तद् एतदादित्यमाहात्म्यं पुरुषैकत्वलक्षणमभिलक्ष्य एषा वक्ष्यमाणा ऋक् उक्ता । चित्रं देवानामिति त्रिष्टुप् । व्याख्यातेयं 'उदु त्यं' इत्यत्र । चित्रं चायनीयं देवानामनीकं सङ्घम् आदित्यमण्डलात्मकम् उदगाद् उद्गच्छति मित्रादीनां चक्षुस्स्थानीयम् । अयं सूर्यो जगतस्तस्थुषश्च आत्मा आत्मभूतः । द्यावापृथिवी द्यावापृथिव्यौ अन्तरिक्षं च आप्रास् तेजसा आपूरयतीति ॥
+</details>
+
+<details><summary>सायण-टीका (आरण्यकी)</summary>
+
+सेयं दक्षिणा गृह एव न चारण्य इत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- रोहितः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- अध्यात्म सूक्त  
+- सूर्यः
+- ब्रह्मा
+- त्रिष्टुप्
+- सूक्त-१०७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमात्मा और जीवात्मा के विषय का उपदेश।  
+मन्त्र १३-१ परमात्मा और जीवात्मा के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवानाम्) गतिमान् लोकों का (चित्रम्) अद्भुत (अनीकम्) जीवनदाता, (मित्रस्य) सूर्य [वा प्राण] का, (वरुणस्य) चन्द्रमा [अथवा जल वा अपान] का और (अग्नेः) बिजुली का (चक्षुः) दिखानेवाला [ब्रह्म] (उत्) सर्वोपरि (अगात्) व्यापा है। (सूर्यः) सर्वप्रेरक, (जगतः) जङ्गम (च) और (तस्थुषः) स्थावर संसार के (आत्मा) आत्मा [निरन्तर व्यापक परमात्मा] ने (द्यावापृथिवी) सूर्य भूमि [प्रकाशमान अप्रकाशमान लोकों] और (अन्तरिक्षम्) अन्तरिक्ष को (आ) सब प्रकार से (अप्रात्) पूर्ण किया है ॥३५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥३५॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।११५।१। यजुः० ७।४२। तथा १३।४३, और साम पू० ६।१४।३ ॥  
+भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥१४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३५−(चित्रम्) अद्भुतस्वरूपम् (देवानाम्) गतिमतां लोकानाम् (उत्) सर्वोपरि (अगात्) व्यापत् (अनीकम्) म० ३४। जीवनप्रदम् (चक्षुः) दर्शकं ब्रह्म (मित्रस्य) सूर्यस्य प्राणस्य (वरुणस्य) चन्द्रस्य। जलस्य अपानस्य (अग्नेः) विद्युतः (आ) समन्तात् (अप्रात्) प्रा पूरणे-लङ्। पूरितवान् (द्यावापृथिवी) प्रकाशमानाप्रकाशमानलोकौ (अन्तरिक्षम्) (सूर्यः) सर्वप्रेरकः परमेश्वरः (आत्मा) अतति सततं गच्छति व्याप्नोतीति। अन्तर्यामी परमात्मा (जगतः) जङ्गमस्य (तस्थुषः) ष्ठा गतिनिवृत्तौ-क्वसु। स्थावरस्य (च) ॥  
+टिप्पणी:   १३, १४−मन्त्रौ व्याख्यातौ-अथर्व० १३।२।३४, ३ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+अब ईश्वर कैसा है, यह यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! आप लोग जो जगदीश्वर (देवानाम्) पृथिवी आदि दिव्य पदार्थों के बीच (चित्रम्) आश्चर्य्यरूप (अनीकम्) सेना के समान किरणों से युक्त (मित्रस्य) प्राण (वरुणस्य) उदान और (अग्नेः) प्रसिद्ध अग्नि के (चक्षुः) दिखानेवाले (सूर्य्यः) सूर्य्य के समान (उदगात्) उदय को प्राप्त हो रहा है, उस के समान (जगतः) चेतन (च) और (तस्थुषः) जड़ जगत् का (आत्मा) अन्तर्य्यामी हो के (द्यावापृथिवी) प्रकाश-अप्रकाशरूप जगत् और (अन्तरिक्षम्) आकाश को (आ) अच्छे प्रकार (अप्राः) व्याप्त हो रहा है, उसी जगत् के रचने, पालन करने और संहार-प्रलय करनेहारे व्यापक ब्रह्म की निरन्तर उपासना किया करो ॥४६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। यह जगत् ऐसा नहीं कि जिसका कर्त्ता, अधिष्ठाता वा ईश्वर कोई न होवे। जो ईश्वर सब का अन्तर्य्यामी, सब जीवों के पाप-पुण्यों के फलों की व्यवस्था करने हारा और अनन्त ज्ञान का प्रकाश करने हारा है, उसी की उपासना से धर्म्म, अर्थ, काम और मोक्ष के फलों को सब मनुष्य प्राप्त होवें ॥४६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+अथेश्वरः कीदृशोऽस्तीत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! भवन्तो यद् ब्रह्म देवानां चित्रमनीकं मित्रस्य वरुणस्याग्नेश्चक्षुः सूर्य इवोदगात्, जगतस्तस्थुषश्चात्मा सद् द्यावापृथिवी अन्तरिक्षं चाप्राः, तज्जगन्निर्मातृ पातृ संहतृ व्यापकं सततमुपासीरन् ॥४६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः। न खल्विदं निष्कर्तृकमनधिष्ठातृकमनीश्वरं जगदस्ति। यद् ब्रह्म सर्वान्तर्य्यामि सर्वेषां जीवानां पापपुण्यफलदानव्यवस्थापकमनन्तज्ञानप्रकाशं वर्त्तते, तदेवोपास्य धर्मार्थकाममोक्षफलानि मनुष्यैराप्तव्यानि ॥४६ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे जग आपोआप बनलेले नाही. ज्याचा अधिष्ठाता व कर्ता निर्माता ईश्वरच आहे. तो सर्व जीवांच्या पापपुण्याच्या फळाची व्यवस्था करणारा व अनंत ज्ञानाचा प्रकाश करणारा आहे. त्या ईश्वराची उपासना करून धर्म, अर्थ, काम, मोक्ष यांचे फळ सर्व माणसांनी प्राप्त करावे.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Thewonderful hostof rays has risen; th eye of **Mitra**, **Varuṇa** and **Agni**; the sun, the **soul** of all that moves or is immoveable, has filled (with his glory) the heaven, the earth, and the firmament.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Agni: cākṣus = the enlightener. Mitra, Varuṇa and Agni are typical of the world, or of the seasons, perhaps, over which they preside. **ātmā** jagataḥ = the soul of the world, from his pervading and animating all things; jagataḥ, of what is moveable; tathuṣaḥ, of that which is fixed. The sun is the cause of all effects, whether moveableor immoveable: sa hi sarvasya sthāvarajaṅgamātmakasya kāryavargasya kāraṇam
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The brilliant face of the gods has arisen, the eye of Mitra, Varuṇa,  and Agni;  
+he has filled heaven, earth, and the space between: the Sun is the  
+life-breath of both the moving and the still.
+</details>
+
+<details><summary>Griffith</summary>
+
+THE brilliant presence of the Gods hath risen, the eye of Mitra, Varuna and Agni.  
+     The soul of all that moveth not or moveth, the Sun hath filled the air and earth and heaven.
+</details>
+
+<details><summary>Macdonell</summary>
+
+The gods' refulgent countenance has risen, The eye of Mitra, Varuṇa and Agni. He has pervaded air, and earth, and heaven: The soul of all that moves and stands is Sūrya.
+</details>
+
+<details><summary>Keith</summary>
+
+The radiant countenance of the gods hath risen,  
+The eye of Mitra, Varuna, Agni;  
+He hath filled the sky and earth and atmosphere;  
+The sun is the self of all that moveth and standeth.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The wondrous face of the gods has arisen, the eye of Mitra, of Varuṇa, of Agni;  
+he has filled heaven, earth, and the intermediate space—the Sun, the soul of what moves and what stands!  
+Go to heaven!  
+Go to the light!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+The wondrous face of the gods has arisen, the eye of Mitra, Varuṇa, and Agni;  
+he has filled heaven and earth and the atmosphere, the sun, the soul of what moves and stands.
+</details>
+
+<details><summary>Geldner</summary>
+
+Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Agni. Er hat Himmel und Erde und die Luft erfüllt; Surya ist die Seele von allem was geht und steht.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -3218,48 +6280,80 @@ quotation in Vāit. 33. 6 evidently applies to the verse as AV. xx. 107.
 interesting instance of most modern haplography.⌋
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Griffith (शौनकम्)</summary>
 
 He hath gone up on high, the Gods' bright presence, the eye of Mitra, Varuna and Agni. The soul of all that moveth not or moveth, Surya hath filled the earth and air and heaven,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Grassmann</summary>
 
-चि॒त्रं दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः।  
-आप्रा॒द्द्यावा॑पृथि॒वी अ॒न्तरि॑क्षं॒ सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥
+Es stieg empor der Götter lichtes Antlitz, das Auge Mitra's, Varuna's und Agni's; Es füllte Himmel, Erde, Luft die Sonne, der Lebenshauch des stehenden und gehnden.
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>Elizarenkova</summary>
 
-चि॒त्रम्। दे॒वाना॑म्। उत्। अ॒गा॒त्। अनी॑कम्। चक्षुः॑। मि॒त्रस्य॑। वरु॑णस्य। अ॒ग्नेः। आ। अ॒प्रा॒त्। द्यावा॑पृथि॒वी इति॑। अ॒न्तरि॑क्षम्। सूर्यः॑। आ॒त्मा। जग॑तः। त॒स्थुषः॑। च॒। २.३५।
+Взошел яркий лик богов,  
+Глаз Митры, Варуны, Агни.  
+Он заполнил собой небо и землю, воздушное пространство.  
+Сурья – дыхание жизни движущегося и неподвижного (мира).
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- रोहितः, आदित्यः, अध्यात्मम्
-- ब्रह्मा
-- त्रिष्टुप्
-- अध्यात्म सूक्त
+- सूर्यः
+- कुत्स आङ्गिरसः
+- निचृत्त्रिष्टुप्
+- धैवतः
+
+- सूर्यो देवता
+- विरूप ऋषिः
+- निचृत्त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-परमात्मा और जीवात्मा के विषय का उपदेश।
+अब ६ छः ऋचावाले एकसौ पन्द्रहवें सूक्त का आरम्भ है। उसके प्रथम मन्त्र में ईश्वर के गुणों का उपदेश किया है ।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (देवानाम्) गतिमान् लोकों का (चित्रम्) अद्भुत (अनीकम्) जीवनदाता, (मित्रस्य) सूर्य [वा प्राण] का, (वरुणस्य) चन्द्रमा [अथवा जल वा अपान] का और (अग्नेः) बिजुली का (चक्षुः) दिखानेवाला [ब्रह्म] (उत्) सर्वोपरि (अगात्) व्यापा है। (सूर्यः) सर्वप्रेरक, (जगतः) जङ्गम (च) और (तस्थुषः) स्थावर संसार के (आत्मा) आत्मा [निरन्तर व्यापक परमात्मा] ने (द्यावापृथिवी) सूर्य भूमि [प्रकाशमान अप्रकाशमान लोकों] और (अन्तरिक्षम्) अन्तरिक्ष को (आ) सब प्रकार से (अप्रात्) पूर्ण किया है ॥३५॥
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जो (अनीकम्) नेत्र से नहीं देखने में आता तथा (देवानाम्) विद्वान् और अच्छे-अच्छे पदार्थों वा (मित्रस्य) मित्र के समान वर्त्तमान सूर्य वा (वरुणस्य) आनन्द देनेवाले जल, चन्द्रलोक और अपनी व्याप्ति आदि पदार्थों वा (अग्नेः) बिजुली आदि अग्नि वा और सब पदार्थों का (चित्रम्) अद्भुत (चक्षुः) दिखानेवाला है, वह ब्रह्म (उदगात्) उत्कर्षता से प्राप्त है। जो जगदीश्वर (सूर्य्यः) सूर्य्य के समान ज्ञान का प्रकाश करनेवाला विज्ञान से परिपूर्ण (जगतः) जङ्गम (च) और (तस्थुषः) स्थावर अर्थात् चराचर जगत् का (आत्मा) अन्तर्यामी अर्थात् जिसने (अन्तरिक्षम्) आकाश (द्यावापृथिवी) प्रकाश और भूमिलोक को (आ, अप्राः) अच्छे प्रकार परिपूर्ण किया अर्थात् उनमें आप भर रहा है, उसी परमात्मा की तुम लोग उपासना करो ॥ १ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  जो अद्भुतस्वरूप परमात्मा सूर्य, चन्द्र, वायु आदि द्वारा सब प्राणियों को सुख देता है, मनुष्य उसको उपासना द्वारा जानकर आत्मोन्नति करें ॥३५॥यह मन्त्र कुछ भेद से ऋग्वेद में है−१।११५।१। यजुः० ७।४२। तथा १३।४३, और साम पू० ६।१४।३ ॥
+भावार्थभाषाः -  जो देखने योग्य परिमाणवाला पदार्थ है वह परमात्मा होने को योग्य नहीं। न कोई भी उस अव्यक्त सर्वशक्तिमान् जगदीश्वर के विना समस्त जगत् को उत्पन्न कर सकता है और न कोई सर्वव्यापक, सच्चिदानन्दस्वरूप, अनन्त, अन्तर्यामी, चराचर जगत् के आत्मा परमेश्वर के विना संसार के धारण करने, जीवों को पाप और पुण्यों को साक्षीपन और उनके अनुसार जीवों को सुख-दुःख रूप फल देने को योग्य है। न इस परमेश्वर की उपासना के विना धर्म, अर्थ, काम और मोक्ष के पाने को कोई जीव समर्थ होता है, इससे यही परमेश्वर उपासना करने योग्य इष्टदेव सबको मानना चाहिये ॥ १ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   ३५−(चित्रम्) अद्भुतस्वरूपम् (देवानाम्) गतिमतां लोकानाम् (उत्) सर्वोपरि (अगात्) व्यापत् (अनीकम्) म० ३४। जीवनप्रदम् (चक्षुः) दर्शकं ब्रह्म (मित्रस्य) सूर्यस्य प्राणस्य (वरुणस्य) चन्द्रस्य। जलस्य अपानस्य (अग्नेः) विद्युतः (आ) समन्तात् (अप्रात्) प्रा पूरणे-लङ्। पूरितवान् (द्यावापृथिवी) प्रकाशमानाप्रकाशमानलोकौ (अन्तरिक्षम्) (सूर्यः) सर्वप्रेरकः परमेश्वरः (आत्मा) अतति सततं गच्छति व्याप्नोतीति। अन्तर्यामी परमात्मा (जगतः) जङ्गमस्य (तस्थुषः) ष्ठा गतिनिवृत्तौ-क्वसु। स्थावरस्य (च) ॥
+अन्वय:  हे मनुष्या यदनीकं देवानां मित्रस्य वरुणस्याग्नेश्चित्रं चक्षुरुदगाद्यो जगदीश्वरः सूर्य इव विज्ञानमयो जगतस्तस्थुषश्चात्मा योऽन्तरिक्षं द्यावापृथिवी चाप्राः परिपूरितवानस्ति तमेव यूयमुपाध्वम् ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+तत्रादावीश्वरगुणा उपदिश्यन्ते ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (चित्रम्) अद्भुतम् (देवानाम्) विदुषां दिव्यानां पदार्थानां वा (उत्) उत्कृष्टतया (अगात्) प्राप्तमस्ति (अनीकम्) चक्षुरादीन्द्रियैरप्राप्तम् (चक्षुः) दर्शकं ब्रह्म (मित्रस्य) सुहृद इव वर्त्तमानस्य सूर्यस्य (वरुणस्य) आह्लादकस्य जलचन्द्रादेः (अग्नेः) विद्युदादेः (आ) समन्तात् (अप्राः) पूरितवान् (द्यावापृथिवी) प्रकाशभूमी (अन्तरिक्षम्) आकाशम् (सूर्यः) सवितेव ज्ञानप्रकाशः (आत्मा) अतति सर्वत्र व्याप्नोति सर्वान्तर्यामी (जगतः) जङ्गमस्य (तस्थुषः) स्थावरस्य (च) सकलजीवसमुच्चये ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  न खलु दृश्यं परिच्छिन्नं वस्तु परमात्मा भवितुमर्हति, नो कश्चिदप्यव्यक्तेन सर्वशक्तिमता जगदीश्वरेण विना सर्वस्य जगत उत्पादनं कर्त्तुं शक्नोति, नैव कश्चित् सर्वव्यापकसच्चिदानन्दस्वरूपमनन्तमन्तर्यामिणं सर्वात्मानं परमेश्वरमन्तरा जगद्धर्त्तुं जीवानां पापपुण्यानां साक्षित्वं फलदानं च कर्त्तमर्हति, नह्येतस्योपासनया विना धर्मार्थकाममोक्षान् लब्धुं कोऽपि जीवः शक्नोति, तस्मादयमेवोपास्य इष्टदेवः सर्वैर्मन्तव्यः ॥ १ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात सूर्य शब्दाने ईश्वर व सूर्यलोकाच्या अर्थाचे वर्णन असल्यामुळे या सूक्ताच्या अर्थाची मागच्या सूक्ताच्या अर्थाबरोबर संगती आहे, हे जाणले पाहिजे. ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो दृश्यमान परिमाणयुक्त पदार्थ असतो तो परमात्मा नसतो. कोणीही त्या अव्यक्त सर्वशक्तिमान जगदीश्वराखेरीज संपूर्ण जगाला उत्पन्न करू शकत नाही. सर्वव्यापक, सच्चिदानंदस्वरूप अनंत, अंतर्यामी, चराचर जगाचा आत्मा अशा परमेश्वराखेरीज संसार धारण करणे, जीवांच्या पापपुण्याच्या साक्षी असणे, त्यानुसार जीवांना सुख दुःखरूपी फळ देणे, हे कोणी करू शकत नाही. परमेश्वराच्या उपासनेशिवाय धर्म, अर्थ, काम, मोक्ष प्राप्त करण्यास जीव समर्थ बनू शकत नाही. त्यासाठी सर्वांनी परमेश्वरच उपासना करण्यायोग्य इष्टदेव आहे, हे मानले पाहिजे. ॥ १ ॥
 </details>
 </details>
 </div>
@@ -4065,38 +7159,99 @@ Blazing with light his majesty hath compassed ocean and earth and heaven and air
 यह्वा᳓ इव प्र᳓ वया᳓मुज्जि᳓हानाः प्र᳓ भान᳓वः सिस्रते ना᳓कम᳓च्छ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/002_adhyAtmam/46_abodhyagniH_samidhA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/001/01_abodhyagniH_samidhA.md">
 <details open><summary><h3>४६ अबोध्यग्निः समिधा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-46. Agni hath been awakened by the kindling of men to meet the dawn  
-coming like a milch-cow; like young (*yahvá*) \[birds?\] rising forth to  
-a branch, the lights (*bhānú*) go forth unto the firmament (*nā́ka*).
-
-##### Notes
-Ppp. reads in **d** *sasṛje*. The verse is RV. v. 1. 1, and is found  
-also in other texts: SV. (i. 73; ii. 1096), VS. (xv. 24), TS. (iv. 4.  
-4¹), and MS. (ii. 13. 7), everywhere without a variant. ⌊SV. (both  
-occurrences) reads *sasrate* in **d**; TS. accents *achá* at the end.⌋  
-It is quoted in Vāit. 29. 8, apparently in connection with the verses  
-that follow it in RV. (*iti trāiṣṭubhīḥ*).  
-  
-⌊Here ends the second *anuvāka*, with 1 hymn and 46 verses. The quoted  
-Anukr. says *ṣaṭ śatvāriṅśat*.⌋
+- देवता - अग्निः
+- ऋषिः - बुधगविष्ठिरावात्रेयौ
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Agni is weakened by the people's fuel to meet the Dawn who cometh like a milch-cow, Like young trees shooting up on high their branches, his flames are mounting to the vault of heaven.
+अ᳓बोधि अग्निः᳓ समि᳓धा ज᳓नानाम्  
+प्र᳓ति धेनु᳓म् इवायती᳓म् उषा᳓सम्  
+यह्वा᳓ इव प्र᳓ वया᳓म् उज्जि᳓हानाः  
+प्र᳓ भान᳓वः सिस्रते ना᳓कम् अ᳓छ
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Agni hath been awakened by the kindling-stick of men  
-To meet the dawn that cometh on like a cow;  
-Like young ones rising up to a branch,  
-The rays rise towards the vault.
+_________
+**Strata**  
+Normal
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ábodhi ← √budh- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:PASS}
+
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jánānām ← jána- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+samídhā ← samídh- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+āyatī́m ← √i- 1 (root)  
+{case:ACC, gender:F, number:SG, tense:PRS, voice:ACT}
+
+dhenúm ← dhenú- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+práti ← práti (invariable)  
+{}
+
+uṣā́sam ← uṣás- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+prá ← prá (invariable)  
+{}
+
+ujjíhānāḥ ← √hā- 1 (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:MED}
+
+vayā́m ← vayā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+yahvā́ḥ ← yahvá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ácha ← ácha (invariable)  
+{}
+
+bhānávaḥ ← bhānú- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+nā́kam ← nā́ka- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+sisrate ← √sr̥- 2 (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:MED}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अबो॑ध्य॒ग्निः स॒मिधा॒ जना॑नां॒ प्रति॑ धे॒नुमि॑वाय॒तीमु॒षास॑म् ।  
+य॒ह्वा इ॑व॒ प्र व॒यामु॒ज्जिहा॑नाः॒ प्र भा॒नवः॑ सिस्रते॒ नाक॒मच्छ॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -4123,7 +7278,13 @@ The rays rise towards the vault.
 य॒ह्वा इ॑व॒ प्र व॒यामु॒ज्जिहा॑ना॒ᳶ प्र भा॒नव॑स्सिस्रते॒ नाक॒मच्छ॑ ।
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अबो॑धि । अ॒ग्निः । स॒म्ऽइधा॑ । जना॑नाम् । प्रति॑ । धे॒नुम्ऽइ॑व । आ॒ऽय॒तीम् । उ॒षस॑म् ।  
+य॒ह्वाःऽइ॑व । प्र । व॒याम् । उ॒त्ऽजिहा॑नाः । प्र । भा॒नवः॑ । सि॒स्र॒ते॒ । नाक॑म् । अच्छ॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अबो॑धि। अ॒ग्निः। स॒म्ऽइधा॑। जना॑नाम्। प्रति॑। धे॒नुम्ऽइ॑व। आ॒ऽय॒तीम्। उ॒षस॑म‌्। य॒ह्वाःऽइ॑व। प्र। व॒याम्। उ॒त्ऽजिहा॑नाः। प्र। भा॒नवः॑। सि॒स्र॒ते॒। नाक॑म्। अच्छ॑। २.४६।
 </details>
@@ -4138,7 +7299,138 @@ The rays rise towards the vault.
 अबो॑धि। अ॒ग्निः। स॒मिधेति॑ स॒म्ऽइधा॑। जना॑नाम्। प्रति॑। धे॒नुमि॒वेति॑ धे॒नुम्ऽइ॑व। आ॒य॒तीमित्या॑ऽय॒तीम्। उ॒षास॑म्। उ॒षस॒मित्यु॒षस॑म्। य॒ह्वा इ॒वेति॑ य॒ह्वाःऽइ॑व। प्र। व॒याम्। उ॒ज्जिहा॑ना॒। इत्यु॒त्ऽजिहा॑नाः। प्र। भा॒नवः॑। सि॒स्र॒ते॒। नाक॑म्। अच्छ॑। ५।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *abodhy* ← *abodhi* ← *budh*
+- \[verb\], singular, Aorist passive
+- “understand; notice; wake up; observe; detect; attend to; awaken;
+    attend.”
+
+_________
+
+- *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *samidhā* ← *samidh*
+- \[noun\], instrumental, singular, feminine
+- “firewood; kindling; fuel; fire.”
+
+_________
+
+- *janānām* ← *jana*
+- \[noun\], genitive, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *prati*
+- \[adverb\]
+- “towards; per; regarding; respectively; according to; until.”
+
+_________
+
+- *dhenum* ← *dhenu*
+- \[noun\], accusative, singular, feminine
+- “cow; dhenu \[word\]; milk.”
+
+_________
+
+- *ivāyatīm* ← *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *ivāyatīm* ← *āyatīm* ← *e* ← *√i*
+- \[verb noun\], accusative, singular
+- “come; travel.”
+
+_________
+
+- *uṣāsam* ← *uṣas*
+- \[noun\], accusative, singular, feminine
+- “Ushas; dawn; uṣas \[word\]; morning.”
+
+_________
+
+- *yahvā* ← *yahvāḥ* ← *yahva*
+- \[noun\], nominative, plural, masculine
+- “youngest; youthful; active.”
+
+_________
+
+- *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *vayām* ← *vayā*
+- \[noun\], accusative, singular, feminine
+- “branch; branchlet.”
+
+_________
+
+- *ujjihānāḥ* ← *ujjhā* ← *√hā*
+- \[verb noun\], nominative, plural
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *bhānavaḥ* ← *bhānu*
+- \[noun\], nominative, plural, masculine
+- “sun; Surya; Calotropis gigantea Beng.; sunbeam; beam; luminosity;
+    copper; light; twelve; appearance; Bhānu; flare.”
+
+_________
+
+- *sisrate* ← *sṛ*
+- \[verb\], plural, Present indikative
+- “sṛ; liquefy; run; spread; stretch out.”
+
+_________
+
+- *nākam* ← *nāka*
+- \[noun\], accusative, singular, masculine
+- “sky; celestial sphere; Svarga; nāka \[word\].”
+
+_________
+
+- *accha* ← *acchā*
+- \[adverb\]
+- “towards; accha \[prefix\].”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+धेनुमिव- गामिव स्थिताम्। आयतीम्- विस्तृताम्। उषासम्- प्रभातीमित्याधिभौतिके।  आध्यात्मिके त्वध्यात्मविद्याम्। प्रति। अग्निः- पावक इत्याधिभौतिके। सर्वभूतहितरत्युद्भूतसङ्कल्प  इत्याध्यात्मिके। समिधा- समिद्भिरित्याधिभौतिके। उद्दीपकभावनाभिरित्याध्यात्मिके। जनानाम्-  उपासकानां हृद्यभवत्। यह्वाः- अग्नेर्महत्यः। भानवः- ज्वालाः। वयाम्- शाखाम्। प्रोज्जिहानाः-  प्रोद्गमयन्तो वृक्षाः। इव। नाकम्- आनन्दम्। अच्छ- अभिलक्ष्य। प्र- प्रकर्षेण। सिस्रते-  सरन्ति॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अयं **अग्निः** **जनानाम्** अध्वर्य्वादीनां **समिधा** समिद्भिः **अबोधि** प्रबुद्धोऽभूत् । **धेनुमिव** । अग्निहोत्रार्थधेनुं प्रति यथा प्रातर्बुध्यते तद्वत् **आयतीम्** आगच्छन्तीम् **उषसं** **प्रति** । उषःकाले इत्यर्थः । अथ प्रबुद्धस्याग्नेः **भानवः** ज्वालाः **यह्वाः** महान्तः **वयां** शाखां **प्र** **उज्जिहानाः** प्रोद्गमयन्तो वृक्षाः इव प्रोज्जिहानाः स्वाधिष्ठानं त्यजन्तः **नाकम्** अन्तरिक्षम् **अच्छ** आभिमुख्येन **प्र** **सिस्रते** प्रसरन्ति ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - रोहितः, आदित्यः, अध्यात्मम्
 - ब्रह्मा
@@ -4244,17 +7536,17 @@ The rays rise towards the vault.
 तत्र दृष्टान्तः—आयतीमुषास प्रति धेनुमुषःकाले समागते सति दोहनार्थं शनाद्धेनुं यथोत्थापयति तद्वत्।   बुध्यमानस्याग्नेर्बानवे रश्मयः प्रोज्जिहानाः प्रकर्षेणोद्गच्छन्तो नाकमच्छ स्वर्गमबिप्राप्तुं प्रसिस्रतेऽतिश येन प्रसरन्ति।   तत्र दृष्टान्तः वयां यह्वा इव वयां वीनां पक्षिणां मध्ये यह्महान्तः पक्षिणो यथा प्रकर्षेणोत्षतन्ति तद्वत्।
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - विषयः</summary>
 
 फिर वह कैसा हो, यह विषय अगले मन्त्र में कहा है ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे (समिधा) प्रज्वलित करने के साधनों से यह (अग्निः) अग्नि (अबोधि) प्रकाशित होता है, (आयतीम्) प्राप्त होते हुए (उषासम्) प्रभात समय के (प्रति) समीप (जनानाम्) मनुष्यों की (धेनुमिव) दूध देनेवाली गौ के समान है। जिस अग्नि के (यह्वा इव) महान् धार्मिक जनों के समान (प्र) उत्कृष्ट (वयाम्) व्यापक सुख की नीति को (उज्जिहानाः) अच्छे प्रकार प्राप्त करते हुए (प्र) उत्तम (भानवः) किरण (नाकम्) सुख को (अच्छ) अच्छे प्रकार (सिस्रते) प्राप्त करते हैं, उस को तुम लोग सुखार्थ संयुक्त करो ॥२४ ॥
 </details>
 
-<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - भावार्थः</summary>
 
 भावार्थभाषाः -  इस मन्त्र में उपमा और वाचकलुप्तोपमालङ्कार हैं। जैसे दुग्ध देनेवाली सेवन की हुई गौ दुग्धादि पदार्थों से प्राणियों को सुखी करती है और जैसे आप्त विद्वान् विद्यादान से अविद्या का निवारण कर मनुष्यों की उन्नति करते हैं, वैसे ही यह अग्नि है, ऐसा जानना चाहिये ॥२४ ॥
 </details>
@@ -4277,6 +7569,134 @@ The rays rise towards the vault.
 <details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  या मंत्रात उपमा व वाचकलुप्तोपमालंकार आहेत जशा दूध देणाऱ्या गाई, दूध वगैरे पदार्थांनी प्राण्यांना सुखी करतात व जसे आप्त विद्वान अविद्येचे निवारण करून विद्येने माणसांची उन्नती करतात तसाच हा अग्नी उन्नती करणारा आहे हे जाणा.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Agni** is awakened by the fuel (supplied) by the priests at the dawn, approaching like a cow (to pasture); his flames rise up to the sky like stately (trees) throwing aloft their branches.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Yajus**. 15.24; alternative explanations: **prati** **dhenu** āyatim uṣāsam = as the cow awakenedin the morning by the calf, and men by day-break; yahva iva pra vayam ujjihānaḥ = as large (birds) springing from the branches of the trees, or as the largest birds from their nests
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Agni has awakened by the kindling wood of the peoples in response to  Dawn, approaching like a milk-cow.  
+Like young (birds) rising toward a branch, his radiant beams leap forth  to heaven’s vault.
+</details>
+
+<details><summary>Griffith</summary>
+
+Agni is wakened by the people's fuel to meet the Dawn who cometh like a milch-cow.  
+     Like young trees shooting up on high their branches, his flames are rising to the vault of heaven.
+</details>
+
+<details><summary>Oldenberg</summary>
+
+Agni has been wakened by the fuel of men, in face of the Dawn who approaches like a milch-cow. His flames stream forward to the sky like quick (birds) that fly up to a branch.
+</details>
+
+<details><summary>Geldner</summary>
+
+Agni ist durch das Brennholz der Menschen wach geworden in Erwartung der Usas, die wie eine Kuh sich naht. Wie die jüngsten Vögel, die zum Zweig auffliegen, eilen seine Strahlen zum Himmel empor.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+46. Agni hath been awakened by the kindling of men to meet the dawn  
+coming like a milch-cow; like young (*yahvá*) \[birds?\] rising forth to  
+a branch, the lights (*bhānú*) go forth unto the firmament (*nā́ka*).
+
+##### Notes
+Ppp. reads in **d** *sasṛje*. The verse is RV. v. 1. 1, and is found  
+also in other texts: SV. (i. 73; ii. 1096), VS. (xv. 24), TS. (iv. 4.  
+4¹), and MS. (ii. 13. 7), everywhere without a variant. ⌊SV. (both  
+occurrences) reads *sasrate* in **d**; TS. accents *achá* at the end.⌋  
+It is quoted in Vāit. 29. 8, apparently in connection with the verses  
+that follow it in RV. (*iti trāiṣṭubhīḥ*).  
+  
+⌊Here ends the second *anuvāka*, with 1 hymn and 46 verses. The quoted  
+Anukr. says *ṣaṭ śatvāriṅśat*.⌋
+</details>
+
+<details><summary>Keith</summary>
+
+Agni hath been awakened by the kindling-stick of men  
+To meet the dawn that cometh on like a cow;  
+Like young ones rising up to a branch,  
+The rays rise towards the vault.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Erweckt ist Agni durch der Menschen Brennholz und Uschas naht ihm, einer Milchkuh gleichend; Wie Vögel, die empor zum Aste fliegen, so dringen hin zum Himmel seine Strahlen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пробудился Агни благодаря дровам людей  
+Навстречу Ушас, приближающейся, как дойная корова.  
+Словно юные (птенцы), взлетающие на ветку,  
+Лучи спешат вперед к небосводу.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- बुद्धगविष्ठरावात्रेयी
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब बारह ऋचावाले प्रथम सूक्त का आरम्भ है, उसके प्रथम मन्त्र में उपदेश देने योग्य और उपदेश देनेवाले के गुणों को कहते हैं ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वन्! जैसे (समिधा) ईन्धन और घृत आदि से (अग्निः) अग्नि (अबोधि) जाना जाता अर्थात् प्रज्वलित किया जाता है (भानवः) कान्तियें (जनानाम्) मनुष्यों की (आयतीम्) आती हुई (धेनुमिव) दुग्ध देनेवाली गौ के तुल्य (उषासम्) प्रातर्वेला के (प्रति) (प्र, सिस्रते) प्राप्त होती और (वयाम्) शाखा को (प्र, उज्जिहानाः) अच्छे प्रकार त्यागते हुए (यह्वा इव) बड़े वृक्षों के सदृश (नाकम्) दुःख से रहित अन्तरिक्ष को (अच्छ) उत्तम प्रकार प्राप्त होती है, वैसे आप हूजिये ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में उपमा और वाचकलुप्तोपमालङ्कार है। जो अग्न्यादि पदार्थों की विद्या को ग्रहण कर कार्य्यों में अच्छे प्रकार युक्त करते हैं, वे दुःखरहित हुए वृक्षों के समान बढ़ते हैं ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे विद्वन्! यथा समिधाग्निरबोधि भानवो जनानामायतीं धेनुमिवोषासं प्रति प्र सिस्रते वयां प्रोज्जिहाना यह्वा इव नाकमच्छ सिस्रते तथा त्वं भव ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथोपदेश्योपदेशकगुणानाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अबोधि) बुध्यते (अग्निः) पावकः (समिधा) इन्धनैर्घृतादिना (जनानाम्) मनुष्याणाम् (प्रति) (धेनुमिव) दुग्धप्रदां गामिव (आयतीम्) आगच्छन्तीम् (उषासम्) उषसम्। अत्रान्येषामपीति दीर्घः। (यह्वाइव) महान्तो वृक्षा इव (प्र) (वयाम्) शाखाम् (उज्जिहानाः) त्यजन्तः (प्र) (भानवः) दीप्तयः (सिस्रते) सरन्ति गच्छन्ति (नाकम्) अविद्यमानदुःखमन्तरिक्षम् (अच्छ) सम्यक् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमावाचकलुप्तोपमालङ्कारौ। येऽग्न्यादिविद्यां गृहीत्वा कार्य्येषु प्रयुञ्जते दुःखविरहाः सन्तो वृक्षा इव वर्द्धन्ते ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात उपदेश ऐकणारे व उपदेश ऐकविणारे यांच्या गुणांचे वर्णन केल्याने या सूक्ताच्या अर्थाची या पूर्वीच्या सूक्ताच्या अर्थाबरोबर संगती जाणावी.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमा व वाचकलुप्तोपमालंकार आहेत. जे अग्नी इत्यादी पदार्थांची विद्या ग्रहण करून तिचा कार्यात उपयोग करतात ते दुःखरहित बनतात व त्यांची वृक्षाप्रमाणे वाढ होते. ॥ १ ॥
 </details>
 </details>
 </div>

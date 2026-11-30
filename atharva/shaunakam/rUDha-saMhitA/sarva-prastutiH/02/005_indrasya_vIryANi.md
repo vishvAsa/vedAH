@@ -383,29 +383,112 @@ O Indra, let the juices enter thee. Fill full thy belly, sate thee, mighty one! 
 अ᳓हन्न᳓हिम᳓न्वप᳓स्ततर्द प्र᳓ वक्ष᳓णा अभिनत्प᳓र्वतानाम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/05_indrasya_nu.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/01_indrasya_nu.md">
 <details open><summary><h3>०५ इन्द्रस्य नु ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-5. Now will I proclaim the heroisms of Indra, which first he of the  
-thunderbolt (*vajrín*) did; he slew the dragon (*áhi*); he penetrated to  
-the waters; he split ⌊forth⌋ the bellies (*vakṣáṇā*) of the mountains.
-
-##### Notes
-Verses 5-7 are RV. 1. 32. 1-3; and found also in TB. (11. 5. 4¹⁻²); vss.  
-5 and 6 further in MS. iv. 14. 13, and vs. 5 in SV. (i. 613): in these  
-texts without any variant from the RV. reading; they all have in 5 **a**  
-*prá*, and put *vīryā̀ṇi* before it. Ppp. also offers no variants from  
-our text. SPP. reads *prā́* in **a**, with all the mss. ⌊except our O.⌋,  
-and our text should have done the same. The comm. renders *ánu* in **c**  
-by *tadanantaram*, and *tatarda* by *jihiṅsa!* also *vakṣáṇās* in **d**  
-by *nadyas.*
+- देवता - इन्द्रः
+- ऋषिः - हिरण्यस्तूप आङ्गिरसः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Now will I tell the manly deeds of Indra, the first that he achieved, the thunder-wielder. He slew the Dragon, then disclosed the waters, and cleft the channels of the mountain torrents.
+इ᳓न्द्रस्य नु᳓ वीरि᳓याणि प्र᳓ वोचं  
+या᳓नि चका᳓र प्रथमा᳓नि वज्री᳓  
+अ᳓हन्न् अ᳓हिम् अ᳓नु अप᳓स् ततर्द  
+प्र᳓ वक्ष᳓णा अभिनत् प᳓र्वतानाम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+índrasya ← índra- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+nú ← nú (invariable)  
+{}
+
+prá ← prá (invariable)  
+{}
+
+vīryā̀ṇi ← vīryà- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+vocam ← √vac- (root)  
+{number:SG, person:1, mood:INJ, tense:AOR, voice:ACT}
+
+cakā́ra ← √kr̥- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+prathamā́ni ← prathamá- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+vajrī́ ← vajrín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+yā́ni ← yá- (pronoun)  
+{case:NOM, gender:N, number:PL}
+
+áhan ← √han- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+áhim ← áhi- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ánu ← ánu (invariable)  
+{}
+
+apáḥ ← áp- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+tatarda ← √tr̥d- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+abhinat ← √bhid- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+párvatānām ← párvata- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+prá ← prá (invariable)  
+{}
+
+vakṣáṇāḥ ← vakṣáṇā- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इन्द्र॑स्य॒ नु वी॒र्या॑णि॒ प्र वो॑चं॒ यानि॑ च॒कार॑ प्रथ॒मानि॑ व॒ज्री ।  
+अह॒न्नहि॒मन्व॒पस्त॑तर्द॒ प्र व॒क्षणा॑ अभिन॒त्पर्व॑तानाम् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+इन्द्र॑स्य॒ नु वी॒र्या॑णि॒ प्रवो॑चम् ।  
+यानि॑ च॒कार॑ प्रथ॒मानि॑ व॒ज्री ॥12॥  
+अह॒न्नहि॒मन्व॒पस्त॑तर्द ।  
+प्रव॒क्षणा॑ अभिन॒त्पर्व॑तानाम् ।
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इन्द्रस्य नु वीर्याणि प्र वोचं  
+यानि चकार प्रथमानि वज्री ।  
+अहन्न् अहिम् अन्व् अपस् ततर्द  
+प्र वक्षणा अभिनत् पर्वतानाम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -414,12 +497,163 @@ Now will I tell the manly deeds of Indra, the first that he achieved, the thunde
 अह॒न्नहि॒मन्व॒पस्त॑तर्द॒ प्र व॒क्षणा॑ अभिन॒त्पर्व॑तानाम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+इन्द्र॑स्य । नु । वी॒र्या॑णि । प्र । वो॒च॒म् । यानि॑ । च॒कार॑ । प्र॒थ॒मानि॑ । व॒ज्री ।  
+अह॑न् । अहि॑म् । अनु॑ । अ॒पः । त॒त॒र्द॒ । प्र । व॒क्षणाः॑ । अ॒भि॒न॒त् । पर्व॑तानाम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 इन्द्र॑स्य॒। नु। प्र। वो॒च॒म्। वी॒र्या᳡णि। यानि॑। च॒कार॑। प्र॒थ॒मानि॑। व॒ज्री। अह॑न्। अहि॑म्। अनु॑। अ॒पः। त॒त॒र्द॒। प्र। व॒क्षणाः॑। अ॒भि॒न॒त्। पर्व॑तानाम्। ५.५।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *indrasya* ← *indra*
+- \[noun\], genitive, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *nu*
+- \[adverb\]
+- “now; already.”
+
+_________
+
+- *vīryāṇi* ← *vīrya*
+- \[noun\], accusative, plural, neuter
+- “potency; vīrya; heroism; potency; strength; semen; power; deed;
+    active agent; efficacy; vīryapāramitā; gold; vigor; vīrya \[word\];
+    virility; manfulness; jewel; force.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *vocaṃ* ← *vocam* ← *vac*
+- \[verb\], singular, Aorist inj. (proh.)
+- “say; describe; name; tell; address; enumerate; call; state; teach;
+    explain; say; declare; speak; define; declare; order; address;
+    recommend; answer; deem; recite; approve; proclaim; indicate;
+    determine; mention; designate.”
+
+_________
+
+- *yāni* ← *yad*
+- \[noun\], accusative, plural, neuter
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *cakāra* ← *kṛ*
+- \[verb\], singular, Perfect indicative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *prathamāni* ← *prathama*
+- \[noun\], accusative, plural, neuter
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *vajrī* ← *vajrin*
+- \[noun\], nominative, singular, masculine
+- “Indra; vajra; Euphorbia neriifolia L.; abhra; Buddha.”
+
+_________
+
+- *ahann* ← *ahan* ← *han*
+- \[verb\], singular, Root aorist (Ind.)
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *ahim* ← *ahi*
+- \[noun\], accusative, singular, masculine
+- “snake; lead; nāga; Nāga; ahi \[word\]; Vṛtra.”
+
+_________
+
+- *anv* ← *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *apas* ← *apaḥ* ← *ap*
+- \[noun\], accusative, plural, masculine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *tatarda* ← *tṛd*
+- \[verb\], singular, Perfect indicative
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *vakṣaṇā* ← *vakṣaṇāḥ* ← *vakṣaṇā*
+- \[noun\], accusative, plural, feminine
+- “abdomen; udder; inside.”
+
+_________
+
+- *abhinat* ← *bhid*
+- \[verb\], singular, Imperfect
+- “break; incise; burst; divide; cut; cleave; destroy; cure; disturb;
+    lance; break; distinguish; disclose; pierce; tear; separate;
+    transgress; break open; scratch; penetrate; sever; bribe; grind;
+    betray; fester; strike.”
+
+_________
+
+- *parvatānām* ← *parvata*
+- \[noun\], genitive, plural, masculine
+- “mountain; Parvata; parvata \[word\]; Parvata; Parvata; rock;
+    height.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+नु- क्षिप्रम्। इन्द्रस्य- आत्मावरणवशीकरणाख्यबलाधिदैवतस्य परमेश्वरस्य। वीर्याणि-  विक्रमकथाः। प्र- प्रकर्षेण। वोचम्- वदामि। यानि। वज्री- वज्रबाहुः। प्रथमानि- प्रथमतया।  चकार- अकरोत्। अहिम्- अहिरूपं वृत्रम्। अहन्- अवधीत्। वृत्रः आवरणशक्तिः। आधिभौतिके  पर्वते मेघे वा पिहितानां गवां जलानां वा आवारकशक्तिः वृत्रः। आध्यात्मिके तु जडे  पिहितचिद्रसस्यावारकशक्तिः पिहितचित्ताधारशक्तिप्रवाहस्य वा। तं वृत्रं बलाधिदेवता इन्द्रः  अवधीत्। अनु- अनन्तरम्। अपः- जलानि। ततर्द- हिंसितवान्। उतृदिर् हिंसानादरयोः।  पातयामासेति ध्वनिः। आपः श्रुतौ आध्यात्मिकदृष्ट्या चित्तस्य जगतो वा आधारशक्तिप्रवाहः।  पर्वतानाम्- गिरीणां जडानां शरीराणां। वक्षणाः- अन्तः पिहिताः प्रवाहशीलाः। अपः-  आधारशक्तिप्रवाहभूताः। अभिनत्- बिभेद। प्रावाहयदिति ध्वनिः॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वज्री** वज्रयुक्तः इन्द्रः **प्रथमानि** पूर्वसिद्धानि मुख्यानि वा **यानि** **वीर्याणि** पराक्रमयुक्तानि कर्माणि **चकार** तस्य **इन्द्रस्य** तानि **वीर्याणि** **नु** क्षिप्रं प्रब्रवीमि । कानि वीर्याणीति तदुच्यते । **अहिं** मेघम् **अहन्** हतवान् । तदेतदेकं वीर्यम् । **अनु** पश्चात् **अपः** जलानि **ततर्द** हिंसितवान् भूमौ पातितवानित्यर्थः । इदं द्वितीयं वीर्यम् । **पर्वतानां** संबन्धिनीः **वक्षणाः** प्रवहणशीलाः नदीः **प्र** **अभिनत्** भिन्नवान् कूलद्वयकर्षणेन प्रवाहितवानित्यर्थः । इदं तृतीयं वीर्यम् । एवमुत्तरत्रापि द्रष्टव्यम् ॥ वीर्याणि ।  ‘ शूर वीर विक्रान्तौ । ण्यन्तात् ' अचो यत्' इति यत् ।' णेरनिटि ' इति णिलोपः । **तित्स्वरितम्'** इति स्वरितत्वम् । यतोऽनावः' इत्याद्युदात्तत्वं न भवति । आद्युदात्तत्वे हि सुशब्देन बहुव्रीहौ ‘आद्युदात्तं द्व्यच्छन्दसि' इत्यनेनैवोत्तरपदाद्युदात्तत्वस्य सिद्धत्वात् ' वीरवीर्यौ च इति पुनस्तद्विधानमनर्थकं स्यात् । अतोऽवगम्यते यतोऽनावः' इत्याद्युदात्तत्वं वीरशब्दे न प्रवर्तते । इति । अतः परिशेषात् “ तित्स्वरितम्' इति प्रत्ययस्य स्वरितत्वमेव । वोचम् । अस्यतिवक्तिख्यातिभ्योऽङ्' इति च्लेः अङादेशः । ‘बहुलं छन्दस्यमाङयोगेऽपि' इति अडभावः । चकार । णलि लित्स्वरेण प्रत्ययात् पूर्वस्योदात्तत्वम् । यद्वृत्तयोगादनिघातः । अहन् । लङि ‘इतश्च' इति इकारलोपे  ‘ हल्ङ्याब्भ्यः' इति तकारलोपः । अहिम् । आङ्पूर्वात् हन्तेः ‘आङि श्रिहनिभ्यां ह्रस्वश्च' (उ. सू. ४. ५७७ ) इति इप्रत्ययः; आङो ह्रस्वत्वं च । चशब्देन ‘वेञो डित् , समाने ख्यश्चोदात्तः' इति डित्त्वं पूर्वपदोदात्तत्वं चानुकृष्यते। ततः टिलोपे पूर्वपदस्योदात्तत्वम् । ततर्द।  ‘ उतृदिर् हिंसानादरयोः ।  ‘ तिङ्ङतिङः' इति निघातः । वक्षणाः । वक्ष रोषे'। ‘क्रुधमण्डार्थेभ्यश्च' (पा. सू. ३. २. १५१) इति युच् । चित्स्वरं बाधित्वा व्यत्ययेन प्रत्ययस्वरः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+वज्री वज्रहस्त इन्द्रः प्रथमानि यानि वीर्याणि शौर्याणि चकार, इन्द्रस्य संबन्धीनि तानि वीर्याणि नु क्षिप्रं प्रवोचं प्रवक्ष्यामि ॥ प्रथमं तावत् अहिं वृत्राख्यमसुरमहन् हतवात् ॥ अनु तदनन्तरं अपस्ततर्द मेघस्थितं नलं मेघभेदेन पृथिव्यां व्यापितवान् ॥ अथ पर्वतानां वक्षणा पक्षान् प्राभिनत् प्रकर्षेण भिन्नवान् ॥॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - भृगुराथर्वणः
@@ -446,6 +680,125 @@ Now will I tell the manly deeds of Indra, the first that he achieved, the thunde
 
 टिप्पणी:   ५–इन्द्रस्य। ऐश्वर्यवतः पुरुषस्य। नु। क्षिप्रम्–निघ० २।१५। प्रा। निपातस्य च। पा० ६।३।१३६। इति दीर्घः। ऋग्वेदे तु (प्र) इति पाठः। प्रकर्षेण। वोचम्। वच्, वा ब्रूञ् व्यक्तायां वाचि। आशीर्लिङि छान्दसं रूपम्। अहम् उच्यासम्। वीर्याणि। अ० १।७।५। वीरकर्माणि। पराक्रमान्। प्रथमानि। अ० १।१२।१। प्रथितानि। प्रख्यातानि। सुप्रसिद्धानि। अन्यैः पूर्वकृतानि। वज्री। ऋज्रेन्द्राग्रवज्र०। उ० २।२८। इति वज गतौ–रन् प्रत्ययान्तो निपात्यते। अत इनिठनौ। पा० ५।२।११५। इति वज्र–इनि। वज्रविशिष्टः। कुलिशयुक्तः। दण्डवान्। अहन्। हन हिंसागत्योः–लङ्। हतवान्। अहिम्। आङि श्रिहनिभ्यां ह्रस्वश्च। उ० ४।१३८। इति आङ्+हन हिंसागत्योः–इण्, स च डित्। आङो ह्रस्वत्वम्। धार्मिकाणाम्। आहन्तारम्। सर्पम्। सर्पवत् क्लेशप्रदम्। अहिः, मेघनाम–निघ० १।१०। मेघवत् प्रकाशनिरोधकं पुरुषम्। अनु। अनुक्रमेण। अपः। आपः कर्माख्यायां ह्रस्वो नुट् च वा।। उ० ४।२०८। इति आप्लृ व्याप्तौ–असुन्। कर्मनाम–निघ० ३।१। तस्य अहेर्दृष्टकर्म, इत्यर्थः। ततर्द। उतृदिर् हिंसानादरयोः–लिट्। जिहिंस। अनादृतवान्। तिरस्कृतवान्। वक्षणाः। क्रुधमण्डार्थेभ्यश्च। पा० ३।२।१५१। इति वक्ष रोषे–युच्। चित्स्वरं बाधित्वा प्रत्ययस्वरः। रुष्टाः क्रुद्धाः सेनाः। प्र–अभिनत्। भिदिर् विदारणे–लङ्। भिन्नवान्। विदारितवान्। पर्वतानाम्। भृमृदृशियजिपर्वि०। उ० ३।११०। इति पर्व पूरणे–अतच्। पर्वति पूरयतीति पर्वतः। यद्वा, स्नामदिपद्यर्त्तिपॄशकिभ्यो वनिप्। उ० ४।११३। इति पॄ पालनपूरणयोः–वनिप्। पृणन्ति पालयन्ति अवयविनमिति पर्वाणि। तन् पर्वमरुद्भ्यां वक्तव्यः। वा० पा० ५।२।१२२। इति पर्व–तन् मत्वर्थे। पर्वतः, मेघनाम–निघ० १।१०। मेघवद् अन्धकारस्य वर्धकानाम्। यद्वा। शैलवद् दृढस्वभावान्। यद्वा। शैलानां मध्ये स्थितानाम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I declare the former valorous deeds of **Indra**, which the thunderer has achieved; he clove the cloud; he cast the waters down (to earth); he broke (a way) for the torrents of the mountain.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Vṛtra**, also called Ahi, is alluded to as condensed accusative ulation of vapour figuratively **shut** up or obstructed by a cloud; Indra, with his thunderbolt or atmospheric prowess divides up the augmented mass yielding a vent for the rain to descend on the earth and moisten the fields
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Now I shall proclaim the heroic deeds of Indra, those foremost deeds  that the mace-wielder performed:  
+He smashed the serpent. He bored out the waters. He split the bellies of  the mountains.
+</details>
+
+<details><summary>Griffith</summary>
+
+I WILL declare the manly deeds of Indra, the first that he achieved, the Thunder-wielder.  
+     He slew the Dragon, then disclosed the waters, and cleft the channels of the mountain torrents.
+</details>
+
+<details><summary>Macdonell</summary>
+
+I will proclaim the manly deeds of Indra, The first that he performed, the lightning-wielder. He slew the serpent, then discharged the waters, And cleft the caverns of the lofty mountains.
+</details>
+
+<details><summary>Geldner</summary>
+
+Des Indra Heldentaten will ich nun verkünden, die ersten, die der Keulenträger getan hat: Er erschlug den Drachen, erbrach die Gewässer; er spaltete die Weichen der Berge.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. Now will I proclaim the heroisms of Indra, which first he of the  
+thunderbolt (*vajrín*) did; he slew the dragon (*áhi*); he penetrated to  
+the waters; he split ⌊forth⌋ the bellies (*vakṣáṇā*) of the mountains.
+
+##### Notes
+Verses 5-7 are RV. 1. 32. 1-3; and found also in TB. (11. 5. 4¹⁻²); vss.  
+5 and 6 further in MS. iv. 14. 13, and vs. 5 in SV. (i. 613): in these  
+texts without any variant from the RV. reading; they all have in 5 **a**  
+*prá*, and put *vīryā̀ṇi* before it. Ppp. also offers no variants from  
+our text. SPP. reads *prā́* in **a**, with all the mss. ⌊except our O.⌋,  
+and our text should have done the same. The comm. renders *ánu* in **c**  
+by *tadanantaram*, and *tatarda* by *jihiṅsa!* also *vakṣáṇās* in **d**  
+by *nadyas.*
+</details>
+
+<details><summary>Grassmann</summary>
+
+Jetzt will ich Indra's Heldenthaten singen, die ersten, die des Blitzes Herr vollbracht hat; Er schlug den Drachen, liess die Wasser strömen und spaltete der Wolkenberge Bäuche.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Индры героические деяния сейчас я хочу провозгласить:  
+Те первые, что совершил громовержец,  
+Он убил змея, он просверлил (русла) вод,  
+Он рассек недра гор.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- हिरण्यस्तूप आङ्गिरसः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब बतीसवें सूक्त का प्रारम्भ है। उसके पहिले मन्त्र में इन्द्र शब्द से सूर्यलोक की उपमा करके राजा के गुणों का प्रकाश किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वान् मनुष्यो ! तुम लोग जैसे (इन्द्रस्य) सूर्य्य के (यानि) जिन (प्रथमानि) प्रसिद्ध (वीर्य्याणि) पराक्रमों को कहो उनको मैं भी। (नु) (प्रवोचम्) शीघ्र कहूँ जैसे वह (वज्री) सब पदार्थों के छेदन करनेवाले किरणों से युक्त सूर्य्य (अहिम्) मेघ को (अहन्) हनन करके वर्षाता उस मेघ के अवयव रूप (अपः) जलों को नीचे ऊपर (चकार) करता उसको (ततर्द) पृथिवी पर गिराता और (पर्वतानाम्) उन मेघों के सकाश से (प्रवक्षणाः) नदियों को छिन्न-भिन्न करके वहाता है। वैसे मैं शत्रुओं को मारूँ उनको इधर-उधर फेंकूँ और उनको तथा किला आदि स्थानों से युद्ध करने के लिये आई सेनाओं को छिन्न-भिन्न करूँ ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मंत्र में उपमालङ्कार है। ईश्वर का उत्पन्न किया हुआ यह अग्निमय सूर्यलोक जैसे अपने स्वाभाविक गुणों से युक्त अनादि प्रकाश आकर्षण दाह छेदन और वर्षा की उत्पत्ति के निमित्त कामों को दिन-रात करता है वैसे जो प्रजा के पालन में तत्पर राजपुरुष हैं उनको भी नित्य करना चाहिये ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  तत्रादाविन्द्रशब्देन सूर्यलोकदृष्टान्तेन राजगुणा उपदिश्यन्ते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(इन्द्रस्य) सर्वपदार्थविदारकस्य सूर्य्यलोकस्येव सभापते राज्ञः (नु) क्षिप्रम् (वीर्य्याणि) आकर्षणप्रकाशयुक्तादिवत् कर्माणि (प्र) प्रकृष्टार्थे (वोचम्) उपदिशेयम्। अत्र लिङर्थे लुङडभावश्च। (यानि) (चकार) कृतवान् करोति करिष्यति वा। अत्र सामान्यकाले लिट्। (प्रथमानि) प्रख्यातानि (वज्री) सर्वपदार्थविच्छेदक किरणवानिव शत्रूच्छेदी (अहन्) हन्ति। अत्र लडर्थे लङ्। (अहिम्) मेघम्। अहिरिति मेघनामसु पठितम। निघं० १।१०। (अनु) पश्चादर्थे (अपः) जलानि (ततर्द) तर्दति हिनस्ति। अत्र लडर्थे लिट्। (प्रवक्षणाः) वहन्ति जलानि यास्ता नद्यः (अभिनत्) विदारयति। अत्र लडर्थे लङन्तर्गतो ण्यर्थश्च। (पर्वतानाम्) मेघानां गिरीणां वा पर्वत इति मेघनामसु पठितम्। निघं० १।१०। ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वांसो मनुष्या यूयं यथा यस्येन्द्रस्य सूर्य्यस्य यानि प्रथमानि वीर्य्याणि पराक्रमान् प्रवक्ततान्यहं नु प्रवोचम् यथा स वज्र्यहिमहन् तदवयवा अपोधऊर्ध्वं चकार तं ततर्द पर्वतानां सकाशात्प्रवक्षणा अभिनत्तथाऽहं शत्रून् हन्याम् तानऽधऊर्ध्वम् नुतर्देयम् दुर्गादीनां सकाशाद्युद्धायागताः सेना भिन्द्याम् ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालङ्कारः। ईश्वरेणोत्पादितोयमग्निमयः सूर्य्यलोको यथा स्वकीयानि स्वाभाविकगुणयुक्तान्यन्नादीनि प्रकाशाकर्षणदाहछेदनवर्षोत्पत्ति निमित्तानिकर्माण्यहर्निशं करोति तथैव प्रजापालनतत्परैराजपुरुषैरपि भवितव्यम् ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात सूर्य व मेघांच्या युद्धाचे वर्णन केल्यामुळे या सूक्ताची मागच्या सूक्तातील अग्नी शब्दाच्या अर्थाबरोबर संगती जाणली पाहिजे. ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. ईश्वराने उत्पन्न केलेला अग्निमय सूर्यलोक जसा आपल्या स्वाभाविक गुणांनी युक्त अनादी प्रकाश, आकर्षण, दाह, छेदन व पर्जन्याची उत्पत्ती इत्यादी काम दिवस-रात्र करतो तसे प्रजापालन करण्यास तत्पर राजपुरुषांनीही आपले कार्य नित्य करावे. ॥ १ ॥
+</details>
 </details>
 </div>
 
@@ -457,30 +810,104 @@ Now will I tell the manly deeds of Indra, the first that he achieved, the thunde
 वाश्रा᳓ इव धेन᳓वः स्य᳓न्दमाना अ᳓ञ्जः समुद्र᳓म᳓व जग्मुरा᳓पः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/06_ahannahiM_parvate.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/02_ahannahiM_parvate.md">
 <details open><summary><h3>०६ अहन्नहिं पर्वते ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-6. He slew the dragon that had resorted (*śri*) to the mountain;  
-Tvashṭar fashioned for him the whizzing (?) thunderbolt; like lowing  
-kine, flowing (*syand*), at once the waters went down to the ocean.
-
-##### Notes
-The text is precisely the same as in the other passages. The comm.  
-explains *svaryà* as *suṣṭhu preraṇīya* (from *su* + root *ṛ*), and  
-*tatakṣa* as *tikṣṇaṁ cakāra!*
+- देवता - इन्द्रः
+- ऋषिः - हिरण्यस्तूप आङ्गिरसः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-He slew the Dragon lying on the mountain: his heavenly bolt of thunder Tvashtar fashioned. Like lowing kine in rapid flow descending the waters glided downward to the ocean.
+अ᳓हन्न् अ᳓हिम् प᳓र्वते शिश्रियाणं᳓  
+त्व᳓ष्टास्मै व᳓ज्रं स्वरि᳓यं ततक्ष  
+वाश्रा᳓ इव धेन᳓वः स्य᳓न्दमाना  
+अ᳓ञ्जः समुद्र᳓म् अ᳓व जग्मुर् आ᳓पः
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>Vedaweb annotation</summary>
 
-He slew the serpent resting on the mountain; Tvaṣṭṛ fashioned for him the resonant thunderbolt.  
-Flowing like lowing cows, the waters went straight down to the sea.
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+áhan ← √han- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+áhim ← áhi- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+párvate ← párvata- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+śiśriyāṇám ← √śri- (root)  
+{case:ACC, gender:M, number:SG, tense:PRF, voice:MED}
+
+asmai ← ayám (pronoun)  
+{case:DAT, gender:M, number:SG}
+
+svaryàm ← svaryà- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+tatakṣa ← √takṣ- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+tváṣṭā ← tváṣṭar- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vájram ← vájra- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+dhenávaḥ ← dhenú- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+iva ← iva (invariable)  
+{}
+
+syándamānāḥ ← √syand- (root)  
+{case:NOM, gender:F, number:PL, tense:PRS, voice:MED}
+
+vāśrā́ḥ ← vāśrá- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+áñjas ← áñjas (invariable)  
+{}
+
+ā́paḥ ← áp- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+áva ← áva (invariable)  
+{}
+
+jagmuḥ ← √gam- (root)  
+{number:PL, person:3, mood:IND, tense:PRF, voice:ACT}
+
+samudrám ← samudrá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अह॒न्नहिं॒ पर्व॑ते शिश्रिया॒णं त्वष्टा॑स्मै॒ वज्रं॑ स्व॒र्यं॑ ततक्ष ।  
+वा॒श्रा इ॑व धे॒नवः॒ स्यन्द॑माना॒ अञ्जः॑ समु॒द्रमव॑ जग्मु॒रापः॑ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+अह॒न्नहि॒म्पर्व॑ते शिश्रिया॒णम् ।  
+त्वष्टा॑ऽस्मै॒ वज्रँ॑ स्व॒र्य॑न्ततक्ष ।  
+वा॒श्रा इ॑व धे॒नव॒स्स्यन्द॑मानाः ।  
+अञ्ज॑स्समु॒द्रमव॑ जग्मु॒रापः॑ ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -489,12 +916,149 @@ Flowing like lowing cows, the waters went straight down to the sea.
 वा॒श्रा इ॑व धे॒नवः॒ स्यन्द॑माना॒ अञ्जः॑ समु॒द्रमव॑ जग्मु॒रापः॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अह॑न् । अहि॑म् । पर्व॑ते । शि॒श्रि॒या॒णम् । त्वष्टा॑ । अ॒स्मै॒ । वज्र॑म् । स्व॒र्य॑म् । त॒त॒क्ष॒ ।  
+वा॒श्राःऽइ॑व । धे॒नवः॑ । स्यन्द॑मानाः । अञ्जः॑ । स॒मु॒द्रम् । अव॑ । ज॒ग्मुः॒ । आपः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अह॑न्। अहि॑म्। पर्व॑ते। शि॒श्रि॒या॒णम्। त्वष्टा॑। अ॒स्मै॒। वज्र॑म्। स्व॒र्य᳡म्। त॒त॒क्ष॒। वा॒श्राःऽइ॑व। धे॒नवः॑। स्यन्द॑मानाः। अञ्जः॑। स॒मु॒द्रम्। अव॑। ज॒ग्मुः॒। आपः॑। ५.६।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ahann* ← *ahan* ← *han*
+- \[verb\], singular, Root aorist (Ind.)
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *ahim* ← *ahi*
+- \[noun\], accusative, singular, masculine
+- “snake; lead; nāga; Nāga; ahi \[word\]; Vṛtra.”
+
+_________
+
+- *parvate* ← *parvata*
+- \[noun\], locative, singular, masculine
+- “mountain; Parvata; parvata \[word\]; Parvata; Parvata; rock;
+    height.”
+
+_________
+
+- *śiśriyāṇaṃ* ← *śiśriyāṇam* ← *śri*
+- \[verb noun\], accusative, singular
+- “situate; dwell; go; lurk; reach; rear; repose; cling to.”
+
+_________
+
+- *tvaṣṭāsmai* ← *tvaṣṭā* ← *tvaṣṭṛ*
+- \[noun\], nominative, singular, masculine
+- “Tvaṣṭṛ; Viśvakarman; sun.”
+
+_________
+
+- *tvaṣṭāsmai* ← *asmai* ← *idam*
+- \[noun\], dative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *vajraṃ* ← *vajram* ← *vajra*
+- \[noun\], accusative, singular, masculine
+- “vajra; Vajra; vajra; vajra; lightning; abhra; vajramūṣā; diamond;
+    vajra \[word\]; vajrakapāṭa; vajra; vaikrānta.”
+
+_________
+
+- *svaryaṃ* ← *svaryam* ← *svarya*
+- \[noun\], accusative, singular, masculine
+- “good for the voice.”
+
+_________
+
+- *tatakṣa* ← *takṣ*
+- \[verb\], singular, Perfect indicative
+- “produce; shape; fashion; chisel; invent.”
+
+_________
+
+- *vāśrā* ← *vāśrāḥ* ← *vāśra*
+- \[noun\], nominative, plural, feminine
+
+_________
+
+- *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *dhenavaḥ* ← *dhenu*
+- \[noun\], nominative, plural, feminine
+- “cow; dhenu \[word\]; milk.”
+
+_________
+
+- *syandamānā* ← *syandamānāḥ* ← *syand*
+- \[verb noun\], nominative, plural
+- “run.”
+
+_________
+
+- *añjaḥ* ← *añjas*
+- \[adverb\]
+
+_________
+
+- *samudram* ← *samudra*
+- \[noun\], accusative, singular, masculine
+- “ocean; Samudra; sea; samudra \[word\]; four.”
+
+_________
+
+- *ava*
+- \[adverb\]
+- “down.”
+
+_________
+
+- *jagmur* ← *jagmuḥ* ← *gam*
+- \[verb\], plural, Perfect indicative
+- “go; situate; enter (a state); travel; disappear; \[in\]; elapse;
+    leave; reach; vanish; love; walk; approach; issue; hop on; gasify;
+    get; come; die; drain; spread; transform; happen; discharge; ride;
+    to be located; run; detect; refer; go; shall; drive.”
+
+_________
+
+- *āpaḥ* ← *ap*
+- \[noun\], nominative, plural, feminine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+पर्वते- जडप्रतीकगिरिम् । शिश्रियाणम्- आश्रितम्। अहिम्- अहिभूतं वृत्रम्। यथा अहिर्बिलस्थः  तथा वृत्रः अस्मन्मनसि अन्तर्गते अन्धे तमसि अस्मत्प्रज्ञाविरहितस्थाने वसति। तस्मात् वृत्रस्य  अहिरूपकल्पनं युक्तम्। अस्मै- इन्द्राय। त्वष्टा- तनूकरणदेवता। शिल्पदेवता वा। त्वक्षू तनूकरणे। स्वर्यं- मन्त्रभूतम्। स्वृ शब्दोपतापयोः। वज्रम्- अहिभेदनाय आयुधं। ततक्ष- निर्ममे। धेनवः-  गावः।  वाश्रा इव- वत्सानिव। आपः- आधारशक्तयः। स्यन्दमानाः- प्रस्रवणसंपन्नाः। अञ्जः-  सम्यक्। समुद्रम्- हृदयसमुद्रं प्रति। अव जग्मुः- अगच्छन्॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**पर्वते** **शिश्रियाणम्** आश्रितम् **अहिं** मेघम् **अहन्** हतवान् । **अस्मै** इन्द्राय **स्वर्यं** सुष्ठु प्रेरणीयं यद्वा शब्दनीयं स्तुत्यं **त्वष्टा** विश्वकर्मा **वज्रं** **ततक्ष** तनूकृतवान् । तेन वज्रेण मेघे भिन्ने सति **स्यन्दमानाः** प्रस्रवणयुक्ताः **आपः** **समुद्रम्** **अञ्जः** सम्यक् **अव** **जग्मुः** प्राप्ताः । तत्र दृष्टान्तः । **वाश्राः** वत्सान्प्रति हम्भारवोपेताः **धेनवः** **इव** । यथा धेनवः सहसा वत्सगृहे गच्छन्ति तद्वत् ॥ शिश्रियाणम् ।' श्रिञ् सेवायाम्'। लिटः कानच् । द्विर्भावहलादिशेषेयङादेशाः । 'चितः ' इत्यन्तोदात्तत्वम् । स्वर्यम् । ऋ गतौ ' । अस्मात् सुपूर्वात्  ‘ ऋहलोर्ण्यत्' इति ण्यत् ।' संज्ञापूर्वको विधिरनित्यः' इति वृद्ध्यभावः । यद्वा । ' स्वृ शब्दोपतापयोः' इत्यस्मात् ण्यति पूर्ववत् वृद्धयभावः ।  ‘ तित्स्वरितम्' इति स्वरितत्वम् । वाश्यन्ते इति वाश्राः। ‘वाशृ शब्दे'।  ‘ स्फायितञ्चि°! इत्यादिना रक् । जग्मुः । उसि • गमहन ' इति उपधालोपः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+पर्वते पर्वतसमाने मेघे शिश्रियाणं आश्रितमहिं जलनिरोधकमहिनामानमसुरं अहन् हतवान् ॥ त्वष्टा देवोऽस्मा इन्द्राय स्वर्यं स्वर्गाय हितं वज्रं ततक्ष तीक्ष्णीकृतवान् ॥ ततो वज्रेण वृष्टिनिरोधके शत्रौ हते सति स्यन्दमाना आपः समुद्रं समुद्रसमानं भूप्रदेशं अञ्जः समञ्जसं यथा भवति तथा अवजग्मुः प्राप्ताः ॥ अपां दृष्टान्तः - वाश्रा धेनव इव यथा वत्समाकारयितुं शब्दं कुर्वत्यो धेनवो दुहन्ति तद्वत् ॥॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - भृगुराथर्वणः
@@ -521,42 +1085,225 @@ Flowing like lowing cows, the waters went straight down to the sea.
 
 टिप्पणी:   ६–अहन्। म० ५। हतवान्। अहिम्। म० ५। सर्वतो हननशीलम्। सर्पसमानहिंसकम्। मेघसमानप्रकाशनिरोधकं पुरुषम्। पर्वते। म० ५। जातावेकवचनम्। पर्वतेषु। मेघसमानान्धकारवर्धकेषु पुरुषेषु। यद्वा, शैलप्रदेशे स्थितम्। शिश्रियाणम्। श्रिञ् सेवायां–लिटः कानच्। चित्त्वाद् अन्तोदात्तः। आश्रितम्। त्वष्टा। त्वष्टा तूर्णमश्नुत इति नैरुक्तास्त्विषेर्वास्याद् दीप्तिकर्मणस्त्वक्षतेर्वा स्याद् करोतिकर्मणः–निरु० ८।१३। नप्तृनेष्टृत्वष्टृक्षतृहोतृपोतृ०। उ० २।९६। इति त्वक्षू तनूकरणे–तृन्। नित्त्वाद् आद्युदात्तः। व्यवहाराणां तनूकर्ता। सूक्ष्मदर्शी। विश्वकर्मा। इन्द्रः पुरुषः। अस्मै। अस्मै प्रयोजनाय। अहेर्हननायेत्यर्थः। वज्रम्। म० ५। कुलिशम्। स्वर्यम्। पुंसि संज्ञायां घः प्रायेण। पा० ३।३।११८। इति स्वृ शब्दोपतापयोः–घ। यद्वा। नन्दिग्रहिपचादि०। पा० ३।१।१३४। इति स्वर आक्षेपे–अच्। ततः। तत्र साधुः। पा० ४।४।११८। इति स्वरे उपतापे पीडने यद्वा, शत्रूणाम् आक्षेपे। तिरस्करणे साधुं योग्यम्। ततक्ष। तक्षू तनूकरणे–लिट्। तनूकृतवान्। तीक्ष्णं चकार। वाश्राः। स्फायितञ्चिवञ्चिशकि०। उ० २।१३। इति वाशृ शब्दे–रक्। शब्दायमानाः। वत्सान् प्रति हंभारवयुक्ताः। धेनवः। धेट इच्च। उ० ३।३४। इति धेट् पाने–नु। नवप्रसूता गावः। स्यन्दमानाः। स्यन्दू प्रस्रवणे–लटः शानच्। प्रस्रवन्त्यः। प्रवहन्त्यः। अञ्जः। अञ्जू व्यक्तिगतिम्रक्षणेषु–क्विप्। व्यक्ताः। गमनशीलाः। समुद्रम्। अ० १।१३।३। इति सम्+उन्दी क्लेदने–रक्। जलाधारम्। सागरम्। अन्तरिक्षम्। अव। नीचैः। अधस्तात्। अनायासेन। जग्मुः। गम्लृ–लिट्। प्रापुः। आपः। अ० १।५।१। जलानि ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“He clove the cloud, seeking refuge on the mountain; **Tvaṣṭa**) sharpened his far-whirling bolt; the flowing waters quickly hastened to the ocean, like cows (hastening) to their calves.”
 </details>
-</div>
 
-## ०७ वृषायमाणो अवृणीत
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/005_indrasya_vIryANi/07_vRShAyamANo_avRNIta.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Jamison Brereton</summary>
 
-वृषाय᳓माणो अवृणीत सो᳓मं त्रि᳓कद्रुकेषु अपिबत्सुत᳓स्य।  
-आ᳓ सा᳓यकं मघ᳓वादत्त व᳓ज्रम᳓हन्नेनं प्रथमजा᳓म᳓हीनाम् ॥
-</details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/07_vRShAyamANo_avRNIta.md">
-<details open><summary><h3>०७ वृषायमाणो अवृणीत ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
-
-##### Translation
-7. Acting like a bull, he chose the soma; he drank of the pressed  
-\[draught\] in the *tríkadrukas;* the bounteous one (*maghávan*) took  
-his missile thunderbolt; he slew that first-born of dragons.
-
-##### Notes
-RV. (and TB.) combines in **a** *-ṇo ‘vṛṇīta*, and some of the mss.  
-(including our O.) do the same. The comm. understands the *trikadrukas*  
-as the three *abhiplava* days. ⌊For **d**, rather, 'smote him, the  
-first-born of dragons.' The difference is, to be sure, only a rhetorical  
-one.⌋  
-  
-    
-In the first anuvaka, ending here, are included 5 hymns, of 29 verses;  
-the old Anukr. says: *pañcarcādye* (i.e. 'in the first division of the  
-5-verse book') *viṅśateḥ syur navo ”rdhvam.*
+He smashed the serpent resting on the mountain—for him Tvaṣṭar had  fashioned the resounding [/sunlike] mace. Like bellowing milk-cows, streaming out, the waters went straight down  to the sea.
 </details>
 
 <details><summary>Griffith</summary>
 
-Impetuous as a bull he chose the Soma, and quaffed the juices in three sacred beakers. Maghavan grasped the thunder for his weapon, and smote to death this first-born of the dragons.
+He slew the Dragon lying on the mountain: his heavenly bolt of thunder Tvastar fashioned.  
+     Like lowing kine in rapid flow descending the waters glided downward to the ocean.
+</details>
+
+<details><summary>Macdonell</summary>
+
+He slew the serpent lying on the mountain: For him the whizzing bolt has Tvaṣṭar fashioned. Like lowing cows, with rapid current flowing, The waters to the ocean down have glided.
+</details>
+
+<details><summary>Geldner</summary>
+
+Er erschlug den Drachen, der sich auf dem Berge gelagert hatte. Tvastri hatte ihm die sausende Keule geschmiedet. Wie die brüllenden Kühe zu den Kälbern eilend liefen die Gewässer stracks zum Meere.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+6. He slew the dragon that had resorted (*śri*) to the mountain;  
+Tvashṭar fashioned for him the whizzing (?) thunderbolt; like lowing  
+kine, flowing (*syand*), at once the waters went down to the ocean.
+
+##### Notes
+The text is precisely the same as in the other passages. The comm.  
+explains *svaryà* as *suṣṭhu preraṇīya* (from *su* + root *ṛ*), and  
+*tatakṣa* as *tikṣṇaṁ cakāra!*
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He slew the serpent resting on the mountain; Tvaṣṭṛ fashioned for him the resonant thunderbolt.  
+Flowing like lowing cows, the waters went straight down to the sea.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Er schlug den Drachen, welcher auf dem Berg lag; die Waffe saust, die Tvaschtar ihm gezimmert, Wie Kühe brüllend eilten flugs die Wasser in Fluten strömend zu dem Meere nieder.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Он убил, змея, покоившегося на горе.  
+Тваштар ему выточил шумную дубину.  
+Как мычащие коровы, устремившись (к телятам),  
+Прямо к морю сбегают воды.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- हिरण्यस्तूप आङ्गिरसः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह सूर्य्य तथा सभापति क्या करता है। इस विषय का उपदेश अगले मन्त्र में किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जैसे यह (त्वष्टा) सूर्य्यलोक (पर्वते) मेघमण्डल में (शिश्रियाणम्) रहनेवाले (स्वर्य्यम्) गर्जनशील (अहिम्) मेघ को (अहन्) मारता है (अस्मै) इस मेघ के लिये (वज्रम्) काटने के स्वभाववाले किरणों को (ततक्ष) छोड़ता है। इस कर्म से (वाश्रा धेनव इव) बछरो को प्रीतिपूर्वक वा चाहती हुई गौओं के समान (स्यन्दमानाः) चलते हुए (अंजः) प्रकट (आपः) जल (समुद्रम्) जल से पूर्ण समुद्र को (अवजग्मुः) नदियों के द्वारा जाते हैं। वैसे ही सभाध्यक्ष राजा को चाहिये कि किला में रहनेवाले दुष्ट शत्रु को मारे इस शत्रु के लिये उत्तम शस्त्र छोड़े इस प्रकार उसके बछरों को चाहनेवाली गौओं के समान चलते हुए प्रसिद्ध प्राणों को अन्तरिक्ष में प्राप्त करे उन कण्टक शत्रुओं को मार के प्रजा को सुख देवे ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मंत्र में उपमालङ्कार है। जैसे सूर्य्य अपनी किरणों से अन्तरिक्ष में रहनेवाले मेघ को भूमि पर गिराकर जगत् को जिआता है वैसे ही सेनापति किला पर्वत आदि में रहनेवाले भी शत्रु को पृथिवी में गिरा के प्रजा को निरन्तर सुखी करता है ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  पुनः स किं करोतीत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(अहन्) हतवान् हन्ति हनिष्यति वा (अहिम्) मेघमिवशत्रुम् (पर्वते) मेघमण्डले इव गिरौ। पर्वत इति मेघनामसु पठितम्। निघं० १।१०। (शिश्रियाणम्) विविधाश्रयम्। (त्वष्टा) स्वकिरणैः छेदनसूक्ष्मकर्त्ता स्वतेजोभिःशचुविदारको वा। (अस्मै) मेघाय दुष्टाय वा (वज्रम्) छेदनस्वभावं किरणसमूहं शस्त्रवृन्दं वा (स्वर्यम्) स्वरे गर्जने वाचि वा साधुस्तम्। स्वर इति वाङ्नामसु पठितम्। निघं० १।११। इदं पदं सायणाचार्येण मिथ्यैव व्याख्यातम्। (ततक्ष) छिनत्ति। (वाश्रा इव) वत्सप्राप्तिमुत्कंठिताःशब्दायमाना इव (धेनवः) गावः। (स्यन्दमानाः) प्रस्रवन्त्यः (अञ्जः) व्यक्तागमनशीला वा। अञ्जूव्यक्तिकरण इत्यस्य प्रयोगः। (समुद्रम्) जलेन पूर्णं सागरमन्तरिक्षं वा (अव) नीचार्थे (जग्मुः) गच्छन्ति (आपः) जलानि शत्रुप्राणा वा ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  यथा ऽयं त्वष्टा सूर्य्यलोकः पर्वते शिश्रियाणं स्वर्य्यमहिमहन् हन्ति। अस्मै मेधाय वज्रं ततक्ष तक्षति। एतेन कर्मणा वाश्रा धेनव इव स्यन्दमाना अंज आपः समुद्रमवजग्मुरवगच्छन्ति। तथैव सभाध्यक्षो राजा दुर्गमाश्रितं शत्रुं हन्यादस्मै शत्रवे वज्रं तक्षेत्तेन वाश्रा धेनव इव स्यन्दमाना अंज आपः समुद्रमवगमयेत् ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालङ्कारः। यथा सूर्यःस्वकिरणैरंतरिक्षस्थं मेघं भूमौ निपात्य जगज्जीवयति तथा सेनेशोदुर्गपर्वताद्याश्रितमपि शत्रुं पृथिव्यां संपात्य प्रजाः सततं सुखयति ॥२॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. सूर्य आपल्या किरणांनी अंतरिक्षात राहणाऱ्या मेघाला भूमीवर उतरवून जगाला जीवित ठेवतो तसेच सेनापती किल्ला, पर्वत इत्यादीमध्ये राहणाऱ्या शत्रूंचा निःपात करतो व प्रजेला निरन्तर सुख देतो. ॥ २ ॥
+</details>
+</details>
+</div>
+
+## ०७ वृषायमाणो अवृणीत
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/032/03_vRShAyamANo_avRNIta_somaM.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+वृषाय᳓माणो अवृणीत सो᳓मं  
+त्रि᳓कद्रुकेषु अपिबत् सुत᳓स्य  
+आ᳓ सा᳓यकम् मघ᳓वादत्त व᳓ज्रम्  
+अ᳓हन्न् एनम् प्रथमजा᳓म् अ᳓हीनाम्
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/03_vRShAyamANo_avRNIta_somaM.md">
+<details open><summary><h3>०७ वृषायमाणो अवृणीत ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - इन्द्रः
+- ऋषिः - हिरण्यस्तूप आङ्गिरसः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+वृषाय᳓माणो अवृणीत सो᳓मं  
+त्रि᳓कद्रुकेषु अपिबत् सुत᳓स्य  
+आ᳓ सा᳓यकम् मघ᳓वादत्त व᳓ज्रम्  
+अ᳓हन्न् एनम् प्रथमजा᳓म् अ᳓हीनाम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+avr̥ṇīta ← √vr̥- ~ vr̥̄- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:MED}
+
+sómam ← sóma- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vr̥ṣāyámāṇaḥ ← √vr̥ṣāy- 2 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:MED}
+
+apibat ← √pā- 2 (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+sutásya ← √su- (root)  
+{case:GEN, gender:M, number:SG, non-finite:PPP}
+
+tríkadrukeṣu ← tríkadruka- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+ā́ ← ā́ (invariable)  
+{}
+
+adatta ← √dā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:MED}
+
+maghávā ← maghávan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sā́yakam ← sā́yaka- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vájram ← vájra- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+áhan ← √han- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+áhīnām ← áhi- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+enam ← ena- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+prathamajā́m ← prathamajā́- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वृ॒षा॒यमा॑णोऽवृणीत॒ सोमं॒ त्रिक॑द्रुकेष्वपिबत्सु॒तस्य॑ ।  
+आ साय॑कं म॒घवा॑दत्त॒ वज्र॒मह॑न्नेनं प्रथम॒जामही॑नाम् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+वृ॒षा॒यमा॑णोऽवृणीत॒ सोम॑म् ।  
+त्रिक॑द्रुकेष्वपिबत्सु॒तस्य॑ ।  
+आ साय॑कम्म॒घवा॑ दत्त॒ वज्र॑म् ।  
+अह॑न्नेनम्प्रथम॒जा मही॑नाम् ॥13॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+वृषायमाणो ऽवृणीत सोमं  
+त्रिकद्रुकेष्व् अपिबत् सुतस्य ।  
+आ सायकं मघवादत्त वज्रम्  
+अहन्न् एनं प्रथमजाम् अहीनम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -565,12 +1312,161 @@ Impetuous as a bull he chose the Soma, and quaffed the juices in three sacred be
 आ साय॑कं म॒घवा॑दत्त॒ वज्र॒मह॑न्नेनं प्रथम॒जामही॑नाम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+वृ॒ष॒ऽयमा॑णः । अ॒वृ॒णी॒त॒ । सोम॑म् । त्रिऽक॑द्रुकेषु । अ॒पि॒ब॒त् । सु॒तस्य॑ ।  
+आ । साय॑कम् । म॒घवा॑ । अ॒द॒त्त॒ । वज्र॑म् । अह॑न् । ए॒न॒म् । प्र॒थ॒म॒ऽजाम् । अही॑नाम् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-1.32.3)
+
+- वृ᳓षा (*TS*-21/51, *RV*-156/366, *TB*-11/21, *AV*-39/71, *SB-M*-65/81, *SB-K*-60/76, *VS-M*-7/30, *VS-K*-6/27, *KS*-3/7, *MS*-19/50)
+- यमा᳓ (*TS*-1/39, *RV*-3/52, *TB*-1/7, *AV*-2/92, *SB-M*-0/28, *SB-K*-0/25, *VS-M*-0/17, *VS-K*-0/12, *KS*-0/7, *MS*-3/39)
+- नः (णत्वम् पा॰ ८.४.२७, अनुदात्तम्, पा॰ ८.१.१८, *TS*-8, *TB*-3, *SB-M*-3, *VS-K*-5, *KS*-4, *MS*-14)
+- अवृणीत
+- सो᳓मम्
+- त्रि᳓-कद्रुकेषु
+- अपिबत्
+- सुत᳓स्य
+- आ᳓
+- सा᳓यकम्
+- मघ᳓-वा
+- दत्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-7, *RV*-3, *TB*-3, *AV*-3, *SB-M*-33, *SB-K*-3, *VS-M*-29, *VS-K*-27, *KS*-1, *MS*-11)
+- व᳓ज्रम्
+- अ᳓हन्
+- एनम्
+- प्रथम-जा᳓म्
+- अ᳓-हीनम् (*MW* ŚBr., *Macdonell*, *RV*-0/2, *TK*-0/1, *AV*-0/7)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 वृ॒ष॒ऽयमा॑नः। अ॒वृ॒णी॒त॒। सोम॑म्। त्रिऽक॑द्रुकेषु। अ॒पि॒ब॒त्। सु॒तस्य॑। आ। साय॑कम्। म॒घऽवा॑। अ॒द॒त्त॒। वज्र॑म्। अह॑न्। ए॒न॒म्। प्र॒थ॒म॒ऽजाम्। अही॑नाम्। ५.७।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *vṛṣāyamāṇo* ← *vṛṣāyamāṇaḥ* ← *vṛṣāy*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *'vṛṇīta* ← *avṛṇīta* ← *vṛ*
+- \[verb\], singular, Imperfect
+- “choose; ask.”
+
+_________
+
+- *somaṃ* ← *somam* ← *soma*
+- \[noun\], accusative, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *trikadrukeṣv* ← *trikadrukeṣu* ← *trikadruka*
+- \[noun\], locative, plural, masculine
+- “Trikadruka.”
+
+_________
+
+- *apibat* ← *pā*
+- \[verb\], singular, Imperfect
+- “drink; gulp; soak; drink; suck; inhale.”
+
+_________
+
+- *sutasya* ← *suta*
+- \[noun\], genitive, singular, masculine
+- “Soma.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *sāyakam* ← *sāyaka*
+- \[noun\], accusative, singular, masculine
+- “arrow; munj.”
+
+_________
+
+- *maghavādatta* ← *maghavā* ← *maghavan*
+- \[noun\], nominative, singular, masculine
+- “Indra; maghavan \[word\].”
+
+_________
+
+- *maghavādatta* ← *adatta* ← *dā*
+- \[verb\], singular, Imperfect
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *vajram* ← *vajra*
+- \[noun\], accusative, singular, masculine
+- “vajra; Vajra; vajra; vajra; lightning; abhra; vajramūṣā; diamond;
+    vajra \[word\]; vajrakapāṭa; vajra; vaikrānta.”
+
+_________
+
+- *ahann* ← *ahan* ← *han*
+- \[verb\], singular, Root aorist (Ind.)
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *enam* ← *enad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.).”
+
+_________
+
+- *prathamajām* ← *prathama*
+- \[noun\]
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *prathamajām* ← *jām* ← *jā*
+- \[noun\], accusative, singular, masculine
+- “born.”
+
+_________
+
+- *ahīnām* ← *ahi*
+- \[noun\], genitive, plural, masculine
+- “snake; lead; nāga; Nāga; ahi \[word\]; Vṛtra.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+वृषायमाणः- वर्षकः। सोमम्- रसम्। अवृणीत- अवृणोत्। सुतस्य- अभिषुतं निष्पन्नं रसम्।  त्रिकद्रुकेषु- त्रिस्थानेषु भूर्भुवःसुवर्लोकाख्यमनःप्राणशरीरेषु। अपिबत्- अनुबभूव। मघवा- इन्द्रः।  सायकम्- बन्धकम्। षि बन्धने। वज्रम्- स्वमायुधम्। आदत्त- अग्रहीत्। अहीनाम्-  बिलस्थाहिवदस्मद्वासनासु अस्मदप्रज्ञास्थाने तमस्यन्धे निवसतां चित्तवृत्तीनां मध्ये। प्रथमजाम्-  आद्याम्। अहन्- नाशितवान्॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**वृषायमाणः** वृष इवाचरन् इन्द्रः **सोमम्** **अवृणीत** वृतवान् । **त्रिकद्रुकेषु** ज्योतिः गौः आयुः इत्येतन्नामकाः त्रयो यागाः त्रिकद्रुकाः उच्यन्ते । तेषु **सुतस्य** अभिषुतस्य सोमस्यांशम् **अपिबत्** पीतवान् । **मघवा** धनवान् इन्द्रः **सायकं** बन्धकं वज्रम् **आ** **अदत्त** स्वीकृतवान् । तेन च वज्रेण **अहीनां** **मेघानां** मध्ये **प्रथमजां** प्रथमोत्पन्नं मेघम् **अहन्** हतवान् ॥ वृषायमाणः । वृष इवाचरन् । ‘ कर्तुः क्यङ् सलोपश्च' (पा. सू. ३. १. ११ ) इति क्यङ्।  ‘ अकृत्सार्वधातुकयोः' इति दीर्घः । अदुपदेशात् धातोः अन्तोदात्तत्वे क्यङन्तात् धातोः अन्तोदात्तत्वम् (?)। सायकम् ।' षिञ् बन्धने । सिनोतीति सायकः । ण्वुल्। लित्स्वरेणाद्युदात्तत्वम् । प्रथमजाम् । प्रथमं जायते इति प्रथमजाः ।  ‘ जनसनखनक्रमगमो विट्'। विड्वनोः' इति आत्वम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+वृषायमाणो घासं जिघत्सुर्वृषभ इव बलवान् देवानां पानार्थमिन्द्रः सोममवृणीत ॥ ततः त्रिकद्रुकेषु 'ज्योतिर्गौरायुः' इत्येतेषु त्रिकद्रुकनामकेषु यज्ञेषु सुतस्य अभिषुतस्य सोमस्य रसं अयमिन्द्रोऽपिबत् ॥ तथा मघवा इन्द्रः सायकं बाणवत्तीक्ष्णं वज्रमादत्त स्वीकृतवान् ॥ आदाय च अहीनामसुराणां मध्ये प्रथमजां प्रथमोत्पन्नमेनं वृत्रमहन् हतवान् ॥॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - भृगुराथर्वणः
@@ -596,6 +1492,122 @@ Impetuous as a bull he chose the Soma, and quaffed the juices in three sacred be
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ७–वृषायमाणः। इगुपधज्ञाप्रीकिरः कः। पा० ३।१।१३५। इति वृषु सेचनप्रजननैश्वर्येषु–क। कर्तुः क्यङ् सलोपश्च। पा० ३।१।११। इति आचारे क्यङ्। अकृत्सार्वधातुकयोर्दीर्घः। पा० ७।४।२५। इति दीर्घः। शानच्। वृष इव ऐश्वर्यवानिवाचरन् पुरुषः। अवृणीत। वृञ् संभक्तौ लङ्। वृतवान्, स्वीकृतवान्। सोमम्। अ० १।६।२। षु प्रसवैश्वर्ययोः–मन्। ऐश्वर्यम्। अमृतम्। कीर्त्तिम्। त्रिकद्रुकेषु। रुशातिभ्यां क्रुन्। उ० ४।१०३। इति त्रि+कदि आह्वाने–क्रुन्। समासान्तः कप् च। त्रयाणां संसारोत्पत्तिस्थितिविनाशानाम्, अथवा, शारीरिकात्मिकसामाजिकवृद्धीणां कद्रुकेषु आह्वानेषु विधानेषु निमित्तेषु। अपिबत्। पीतवान्। अनुभूतवान्। सुतस्य। षु प्रसवैश्वर्ययोः–क्त। उत्पन्नस्य संसारस्य। सायकम्। स्यति नाशयतीति सायकः। ण्वुल्तृचौ। पा० ३।१।१३३। इति षो अन्तकर्मणि–ण्वुल्, युक् आगमः। शत्रूणां घातकं वाणं खड्गं वा। मघवा। मह्यते पूज्यतेऽसौ। श्वन्नुक्षन्पूषन्०। उ० १।१५९। इति मह पूजायाम्–कनिन्। निपातनात् हस्य घः, अवुक् आगमश्च। पूज्यः पुरुषः। आ–अदत्त। लङि–रूपम्। आङो दोऽनास्यविहरणे। पा० १।३।२०। इत्यात्मनेपदम्। अगृह्णात्। स्वीकृतवान्। एनम्। समीपवर्तिनम् आत्मनि स्थितम्। प्रथमजाम्। अ० २।१।४। जन–विट्, आत्त्वं च। प्रथमेन प्रधानतया जातं प्रसिद्धम्। अहीनाम्। म० ५। आहन्तॄणाम् असुराणां मध्ये। अन्यद् गतमस्मिन्नेव सूक्ते ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Impetuous as a bull, he quaffed the **Soma** juice, he drank of the libation at the triple sacrifice. Maghvan took his shaft, the thunderbolt, and with it struck the first born of the clouds.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Triple sacrifice: at the trikadrukas, three sacrifices termed **jyotiṣ**, gauḥ and āyu
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Acting the bull, he chose for his own the soma. He drank of the pressed  soma among the Trikadrukas [=the Maruts?].  
+The generous one took up his missile, the mace. He smashed him, the  first-born of serpents.
+</details>
+
+<details><summary>Griffith</summary>
+
+Impetuous as a bull, he chose the Soma and in three sacred beakers drank the juices.  
+     Maghavan grasped the thunder for his weapon, and smote to death this firstborn of the dragons.
+</details>
+
+<details><summary>Macdonell</summary>
+
+Impetuous like a bull he chose the Soma, And drank in threefold vessels of its juices. The bounteous god grasped lightning for his missile; He struck down dead that first-born of the serpents.
+</details>
+
+<details><summary>Geldner</summary>
+
+Gierig wie ein Stier erwählte er sich den Soma; in den Trikadruka´s trank er vom ausgepreßten. Der Gabenreiche ergriff das Wurfgeschoß, die Keule; er erschlug ihn, den Erstgeborenen der Drachen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+7. Acting like a bull, he chose the soma; he drank of the pressed  
+\[draught\] in the *tríkadrukas;* the bounteous one (*maghávan*) took  
+his missile thunderbolt; he slew that first-born of dragons.
+
+##### Notes
+RV. (and TB.) combines in **a** *-ṇo ‘vṛṇīta*, and some of the mss.  
+(including our O.) do the same. The comm. understands the *trikadrukas*  
+as the three *abhiplava* days. ⌊For **d**, rather, 'smote him, the  
+first-born of dragons.' The difference is, to be sure, only a rhetorical  
+one.⌋  
+  
+    
+In the first anuvaka, ending here, are included 5 hymns, of 29 verses;  
+the old Anukr. says: *pañcarcādye* (i.e. 'in the first division of the  
+5-verse book') *viṅśateḥ syur navo ”rdhvam.*
+</details>
+
+<details><summary>Grassmann</summary>
+
+Als brünst'ger Stier ersah er sich den Soma, aus den drei Eimern trank er den gebrauten, Als Waffe nahm den Blitz der allgewalt'ge, und tödtete der Drachen erstgebornen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Разъяренный, как бык, он выбрал себе сому,  
+Он напился (сомы), выжатого в трех сосудах.  
+Щедрый схватил метательный снаряд – ваджру.  
+Он убил его, перворожденного из змеев.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- हिरण्यस्तूप आङ्गिरसः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर वह कैसा है, इस विषय का उपदेश अगले मन्त्र में किया है।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  जो (वृषायमाणः) वीर्य्यवृद्धि का आचरण करता हुआ सूर्य्यलोक मेघ के समान (सुतस्य) इस उत्पन्न हुए जगत् के (त्रिकद्रुकेषु) जिनकी उत्पत्ति स्थिरता और विनाश ये तीन कला व्यवहार में वर्त्तानेवाले हैं उन पदार्थों में (सोमम्) उत्पन्न हुए रस को (अवृणीत) स्वीकार करता (अपिबत्) उसको अपने ताप में भर लेता और (मघवा) यह बहुत सा धन दिलानेवाला सूर्य (सायकम्) शस्त्ररूप (वज्रम्) किरण समूह को (आदत्त) लेते हुए के समान (अहीनाम्) मेघों में (प्रथमजाम्) प्रथम प्रगट हुए (एनम्) इस मेघ को (अहन्) मारता है। वैसे गुण, कर्म, स्वभाव युक्त पुरुष सेनापति का अधिकार पाने योग्य होता है ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मंत्र में उपमालङ्कार है। जैसे बैल वीर्य को बढ़ा बलवान् हो सुखी होता है वैसे सेनापति दूध आदि पीकर बलवान् हो के सुखी होवे और जैसे सूर्य्य रस को पी अच्छे प्रकार वरसाता है वैसै शत्रुओं के बल कों खींच अपना बल बढ़ा के प्रजा में सुखों की वृष्टि करे ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  पुनः स कीदृश इत्युपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+(वृषायमाणः) वृष इवाचरन् (अवृणीत) स्वीकरोति। अत्र लडर्थे लङ (सोमम्) सूयत उत्पद्यते यस्तं रसम्। (त्रिकद्रु केषु) त्रय उत्पत्तिस्थितिप्रलयाख्याः कद्रवोविविधकला येषां तेषु कार्यपदार्थेषु। अत्र कदिधातोरौणादिकः क्रुन्प्रत्ययः। पुनः समासान्तः कप् च। (अपिबत्) स्वप्रकाशेन पिबति। अत्र लडर्थे लङ् (सुतस्य) उत्पन्नस्य जगतो मध्ये (आ) क्रियायोगे। (सायकम्) शस्त्रविशेषम् (मघवा) मघं बहुविधं पूज्यं धनं यस्य सः। अत्र भूम्न्यर्थे मतुप्। (अदत्त्) ददाति वा। अत्र वर्त्तमाने लङ्। (वज्रम्) किरणसमूहमिवास्त्रम् (अहन्) हन्ति। अत्र वर्त्तमाने लङ्। (एनम्) मेघम् (प्रथमजाम) प्रथमं जायते तम्। अत्र जनसन०। अ० ३।२।६७। अनेन जनधातोर्विट् प्रत्ययः। (अहीनाम्) मेघानाम् ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  यथा वृषायमाण इन्द्रः सूर्य्यलोको मेघ इव सुतस्य त्रिकद्रु केषु सोमं रसमवृणीत स्वीकरोति अपिबत् पिबति मधवा सायकं वज्रमादत्ते वाहिनां प्रथमज्जमेनं मेघमहन् हन्ति। एतादृशगुणकर्मस्वभावपुरुषः सैनापत्यमर्हति ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्रोपमालङ्कारः। यथा वृषभो वीर्य्यवृद्धिं कृत्वा बलिष्ठो भूत्वा सुखी जायते तथैवायं सेनापतिः रसं पीत्वा बलीभूत्वा सुखी जायेत यथा सूर्यःस्वकिरणैर्जलमाकृष्यान्तरिक्षे स्थापयित्वा वर्षयति तथा शत्रुबलान्याकृष्य स्वबलमुन्नीय प्रजासुखान्यभिवर्षयेत् ॥३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात उपमालंकार आहे. जसा बैल वीर्यवृद्धी करून बलवान होतो व सुखी होतो तसेच सेनापतीने दुग्धपान इत्यादी करून बलवान व्हावे आणि सुखी व्हावे. जसे सूर्य जल प्राशन करून वृष्टी करतो तसे शत्रूचे बल कमी करून आपले बल वाढवून प्रजेच्या सुखाची वृद्धी करावी. ॥ ३ ॥
 </details>
 </details>
 </div>

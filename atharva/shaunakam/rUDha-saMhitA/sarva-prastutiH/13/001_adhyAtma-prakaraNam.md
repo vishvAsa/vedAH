@@ -3743,10 +3743,409 @@ A God, thou injurest the Gods: thou movest in the ocean's depth. Men kindle comm
 सा᳓ कद्री᳓ची कं᳓ स्विद᳓र्धं प᳓रागात्क्व᳙ स्वित्सूते नहि᳓ यूथे᳓ अस्मि᳓न् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/41_avaH_pareNa.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/17_avaH_pareNa.md">
 <details open><summary><h3>४१ अवः परेण ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - दीर्घतमा औचथ्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+अवः᳓ प᳓रेण पर᳓ एना᳓वरेण  
+पदा᳓ वत्स᳓म् बि᳓भ्रती गउ᳓र् उ᳓द् अस्थात्  
+सा᳓ कद्री᳓ची कं᳓ स्विद् अ᳓र्धम् प᳓रागात्  
+कु᳓व स्वित् सूते नहि᳓ यूथे᳓ अन्तः᳓
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; 12 = 5+7, ending LHX  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ávareṇa ← ávara- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+avás ← avás (invariable)  
+{}
+
+enā́ ← ayám (pronoun)  
+{case:INS, gender:M, number:SG}
+
+parás ← parás (invariable)  
+{}
+
+páreṇa ← pára- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+asthāt ← √sthā- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+bíbhratī ← √bhr̥- (root)  
+{case:NOM, gender:F, number:SG, tense:PRS, voice:ACT}
+
+gaúḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+padā́ ← pád- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+út ← út (invariable)  
+{}
+
+vatsám ← vatsá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+agāt ← √gā- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+árdham ← árdha- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+kadrī́cī ← kadryáñc- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+kám ← ká- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+párā ← párā (invariable)  
+{}
+
+sā́ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+svit ← svit (invariable)  
+{}
+
+antár ← antár (invariable)  
+{}
+
+kvà ← kvà (invariable)  
+{}
+
+nahí ← nahí (invariable)  
+{}
+
+sūte ← √sū- 2 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+svit ← svit (invariable)  
+{}
+
+yūthé ← yūthá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒वः परे॑ण प॒र ए॒नाव॑रेण प॒दा व॒त्सं बिभ्र॑ती॒ गौरुद॑स्थात् ।  
+सा क॒द्रीची॒ कं स्वि॒दर्धं॒ परा॑गा॒त्क्व॑ स्वित्सूते न॒हि यू॒थे अ॒न्तः ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+अ॒वः परे॑ण प॒र ए॒नाव॑रेण प॒दा व॒त्सं बिभ्र॑ती॒ गौरुद॑स्थात्।  
+सा क॒द्रीची॒ कं स्वि॒दर्धं॒ परा॑गा॒त्क्व᳡ स्वित्सूते न॒हि यू॒थे अ॒स्मिन् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+अवः परेण पर एनावरेण  
+पदा वत्सं बिभ्रती गौर् उद् अस्थात् ।  
+सा कद्रीची कं स्विद् अर्धं परागात्  
+सा क्व स्वित् सूते नहि यूथे अस्मिन् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+अ॒वः । परे॑ण । प॒रः । ए॒ना । अव॑रेण । प॒दा । व॒त्सम् । बिभ्र॑ती । गौः । उत् । अ॒स्था॒त् ।  
+सा । क॒द्रीची॑ । कम् । स्वि॒त् । अर्ध॑म् । परा॑ । अ॒गा॒त् । क्व॑ । स्वि॒त् । सू॒ते॒ । न॒हि । यू॒थे । अ॒न्तरिति॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अ॒वः। परे॑ण। प॒रः। ए॒ना। अव॑रेण। प॒दा। व॒त्सम्। बिभ्र॑ती। गौः। उत्। अ॒स्था॒त्। सा। क॒द्रीची॑। कम्। स्वि॒त्। अर्ध॑म्। परा॑। अ॒गा॒त्। क्व᳡। स्वि॒त्। सू॒ते॒। न॒हि। यू॒थे। अ॒स्मिन्। १४.१७।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-9.9.17)
+
+- अवः᳓
+- प᳓रेण
+- परः᳓
+- एनाः (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४, *TS*-25, *RV*-9, *TB*-21, *TK*-2, *AV*-3, *SB-M*-63, *SB-K*-67, *KS*-18, *MS*-60)
+- अ᳓वरेण
+- पदा᳓
+- वत्स᳓म्
+- बि᳓भ्रती
+- गौः᳓
+- उ᳓त्
+- अस्थात्
+- सा᳓
+- कद्री᳓ची
+- क᳓म्
+- स्वित्
+- अ᳓र्धम्
+- प᳓रा
+- अगात्
+- सा᳓ (*TS*-167/4765, *RV*-89/3136, *TB*-109/2598, *TK*-6/357, *AV*-179/3165, *SB-M*-701/20461, *SB-K*-649/20301, *VS-M*-30/780, *VS-K*-28/650, *KS*-60/996, *MS*-268/5417)
+- क्व᳙
+- स्वित्
+- सूते
+- नहि᳓
+- यूथे᳓
+- अस्मि᳓न्
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *avaḥ* ← *avas*
+- \[adverb\]
+- “down.”
+
+_________
+
+- *pareṇa* ← *para*
+- \[noun\], instrumental, singular, neuter
+- “best; other; following; devoted(p); extreme; highest; otherwordly;
+    better; hostile; maximal; distant; another(a); para \[word\]; upper;
+    concluding; foreign; earlier; worse; longer; finest; excessive.”
+
+_________
+
+- *para* ← *paras*
+- \[adverb\]
+- “beyond; away; farther.”
+
+_________
+
+- *enāvareṇa* ← *enā* ← *idam*
+- \[noun\], instrumental, singular, neuter
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *enāvareṇa* ← *avareṇa* ← *avara*
+- \[noun\], instrumental, singular, neuter
+- “worst; avara \[word\]; lower; nearer; base; short; low; abject;
+    later(a); worse; antecedent.”
+
+_________
+
+- *padā* ← *pad*
+- \[noun\], instrumental, singular, masculine
+- “foot; pad \[word\].”
+
+_________
+
+- *vatsam* ← *vatsa*
+- \[noun\], accusative, singular, masculine
+- “calf; child; Vatsa; vatsa \[word\]; juvenile; Vatsa; Vatsa; Vatsa;
+    son; male child.”
+
+_________
+
+- *bibhratī* ← *bhṛ*
+- \[verb noun\], nominative, singular
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+
+- *gaur* ← *gauḥ* ← *go*
+- \[noun\], nominative, singular, feminine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *asthāt* ← *sthā*
+- \[verb\], singular, Root aorist (Ind.)
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *sā* ← *tad*
+- \[noun\], nominative, singular, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *kadrīcī* ← *kadryañc*
+- \[noun\], nominative, singular, feminine
+
+_________
+
+- *kaṃ* ← *kam* ← *ka*
+- \[noun\], accusative, singular, masculine
+- “what; who; ka \[pronoun\].”
+
+_________
+
+- *svid*
+- \[adverb\]
+- “svid \[word\].”
+
+_________
+
+- *ardham* ← *ardha*
+- \[noun\], accusative, singular, masculine
+- “one-half; ardha \[word\].”
+
+_________
+
+- *parāgāt* ← *parāgā* ← *√gā*
+- \[verb\], singular, Root aorist (Ind.)
+
+_________
+
+- *kva*
+- \[adverb\]
+- “wherein; how; kva \[word\].”
+
+_________
+
+- *svit* ← *svid*
+- \[adverb\]
+- “svid \[word\].”
+
+_________
+
+- *sūte* ← *sū*
+- \[verb\], singular, Present indikative
+- “give birth; urge; bestow; cause.”
+
+_________
+
+- *nahi*
+- \[adverb\]
+
+_________
+
+- *yūthe* ← *yūtha*
+- \[noun\], locative, singular, masculine
+- “herd; troop; battalion.”
+
+_________
+
+- *antaḥ* ← *antar*
+- \[adverb\]
+- “inside; in; antar \[word\]; midmost; between; among.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+परः- उपरिदेशे। परेण पदा- उत्कृष्टपदेन निःश्रेयसाख्येन। अवः- अधस्तात्। एन- अनेन।  अवरेण पदा- निकृष्टपदेनाभ्युदयाख्येन। वत्सम्- वत्सवत्स्थितं स्वोपासकम्। गौः-  गोरूपिण्यदितिः। बिभ्रती- धारयन्ती। उदस्थात्- उद्गच्छति। निःश्रेयसमेव गच्छतीति भावः। सा।  कद्रीची- क्व गता। कं स्वित् परा अर्धमगात्- कीदृशं परार्धं गता। क्व स्वित् सूते- कुत्रानुगृह्णातीति  वक्तुं न शक्यते वाचामगोचरत्त्वात्। नहि यूथे अन्तः- नास्या गमनं दानं वा केवलं  साधारणयूथगमिति भावः॥१७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अत्र अग्नौ हूयमानाहुतिरूपेण स्तूयते । **गौः** गोरूपा गमनशीला एषा आहुतिसंघेन पोष्यं **वत्सं** वत्सस्थानीयमग्निम् **अवः** अवस्तात् अधोदेशे **परेण** **पदा** पादद्वयेन स्वावयवेन आकृष्य **बिभ्रती** धारयन्ती तथा **परः** परस्तात् उपरिदेशे **एना** अनेन **अवरेण** च पदा पादद्वयेन आकृष्य तमेव वत्सं बिभ्रती **उदस्थात्** सूर्यं प्रति उत्तिष्ठति । अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते ' (मनु. ३. ७६ ) इति स्मृतेः । अथैवं कृतवती **सा** आहुतिः **कद्रीची** क्व गतेत्यनिश्चयगमना ॥ आदित्यं प्राप्तवतीत्यर्थः । **कं** **स्वित्** कं फलभाजं पुरुषं प्रति **अर्धम्** अर्धमार्गम् आगत्य। यद्वा । अर्धमृद्धम् । **परागात्** परागच्छति । आगत्य च **क्व** **स्वित्** सूते कुत्र प्रदेशे फलमुत्पादयति । **नहि** इतरगोवत् इयं **यूथे** **अन्तः** सजातीयगोमध्ये सूते । साधारण्येन यत्र क्वचिन्न सूते अपि तु कस्मिंश्चिदनुष्ठातरि । अतः स महान् को नु खल्विति । यद्वा । आदित्यरश्मिसमूहः एव गोरूपेण स्तूयते । गौः उक्तलक्षणा रश्मिरूपा गौः वत्सं वत्सवद्रक्षणीयं यजमानम् उक्तक्रमेण बिभ्रती उदस्थात् । अथ तथा कृत्वा सा कद्रीची अदृश्यगमना सती कं स्वित् अर्धम् ऋद्धम् अर्धस्थानभाजं वा कं स्वित् पुरुषम् आदित्यं परागात् अप्रतिनिवृत्ता गता।  ‘ तं नयन्त्येताः सूर्यस्य रश्मयो यत्र देवानां पतिरेकोऽधिवासः ( मु. उ. १. २. ५) इति श्रुतेः । तथा कृत्वा च क्व स्वित्सूते कस्मिन् इन्द्रादिलोके जनयति न सर्वत्र । शिष्टं समानम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- वामः, आदित्यः, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- आत्मा सूक्त  
+- अध्यात्मम्, रोहितः, आदित्यः
+- ब्रह्मा
+- त्रिष्टुप्
+- अध्यात्म प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+जीवात्मा और परमात्मा के ज्ञान का उपदेश।  
+जीवात्मा और परमात्मा का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वत्सम्) [निवासस्थान] देह को (बिभ्रती) धारण करती हुई (गौः) गौ [गतिशील जीवरूप शक्ति] (परेण) ऊँचे (पदा) पद [अधिकार वा मार्ग] से (अवः) नीचे को, और (एना) इस (अवरेण) नीचे [पद] से (परः) ऊपर को (उत् अस्थात्) उठी है। (सा) वह [जीवरूप शक्ति] (कद्रीची) किस ओर चलती हुई, (कं स्वित्) कौन से (अर्धम्) ऋद्धिवाले [अर्थात् परमेश्वर] को (परा) पराक्रम से (अगात्) पहुँची है, (क्व स्वित्) कहाँ पर (सूते) उत्पन्न होती है, (अस्मिन्) इस [देहधारी] (यूथे) समूह में तो (नहि) नहीं [उत्पन्न होती] ॥१७॥  
+पदार्थान्वयभाषाः -  (परेण) दूर स्थान से (अवः) इधर और (एना) इस (अवरेण) अवर [समीप स्थान] से (परः) परे [दूर वर्तमान] (वत्सम्) सबके निवास देनेवाले वा उपदेश करनेवाले [परमेश्वर] को (पदा) पद [अधिकार] के साथ (बिभ्रती) धारण करती हुई (गौः) वेदवाणी (उत् अस्थात्) ऊँची उठी है। (सा) वह [वेदवाणी] (कद्रीची) किस ओर चलती हुई, (कं स्वित्) कौन से (अर्धम्) ऋद्धिवाले परमेश्वर को (परा) पराक्रम से (अगात्) पहुँची है, (क्व स्वित्) कहाँ पर (सूते) उत्पन्न होती है, (अस्मिन्) इस [देहधारी] (यूथे) समूह में (नहि) नहीं [उत्पन्न होती है] ॥४१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य को सदा विचारना चाहिये कि हमारे पूर्वज कैसे उच्च गति से नीच गति को और नीच गति से उच्च गति को पहुँचे। आत्मा किस उत्तम मार्ग पर चलकर समृद्धिशाली परमात्मा को पहुँचता है, यह सूक्ष्म आत्मा देह से नहीं उत्पन्न होता, फिर कहाँ से आता है ॥१७॥ (अस्मिन्) के स्थान पर ऋग्वेद मन्त्र १७ में [अन्तः] पद है ॥  
+भावार्थभाषाः -  विद्वान् लोग परमेश्वर के सर्वव्यापकता आदि गुणों को विचारते हुए अपौरुषेय वेदवाणी को उसके ज्ञान का आधार समझ कर उसके विषय में जो प्रश्न करें, उसका उत्तर आगे के मन्त्र में है ॥४१॥यह मन्त्र ऊपर आ चुका है-अ० ९।९।१७। और ऋग्वेद में भी कुछ भेद से है-म० १।१६४।१७ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १७−(अवः) अवस्तात्। अधोदेशे (परेण) श्रेष्ठेन (परः) परस्तात् उपरिदेशे (एना) एनेन। अनेन (अवरेण) अधमेन (पदा) पदेन, अधिकारेण, मार्गेण (वत्सम्) वृतॄवदिवचिवसि०। उ० ३।६२। वस निवासे-स। निवासस्थानं देहम् (बिभ्रती) धरन्ती (गौः) गाव इन्द्रियाणि-निरु० १४।१५। गतिशीला जीवरूपा शक्तिः (उत्) उत्कर्षेण (अस्थात्) स्थितवती (सा) गौः (कद्रीची) ऋत्विग्दधृक्०। पा० ३।२।५९। किम्+अञ्चु गतिपूजनयोः−क्विन्। छन्दसि स्त्रियां बहुलम्। वा० पा० ६।३।९२। किं शब्दस्य टेरद्र्यादेशः। उगितश्च। पा० ४।१।६। ङीप्। अचः। पा० ६।४।१३८। अकारलोपः। चौ। पा० ६।३।१३८। इति दीर्घः। क्व गता सती (कं स्वित्) (अर्धम्) ऋधु वृद्धौ-घञ्। ऋद्धिशालिनं परमेश्वरम् (परा) पराक्रमेण (अगात्) अगमत्। गच्छति-द० (क्व) कुत्र (स्वित्) (सूते) सूयते, उत्पद्यते (नहि) निषेधे (यूथे) समूहे (अस्मिन्) ॥  
+टिप्पणी:   ४१-अयं मन्त्रो व्याख्यातः-अ० ९।९।१७। (अवः) अवस्तात्। समीपदेशे (परेण) दूरदेशेन (परः) परस्तात्। दूरदेशे (एना) एनेन। अनेन (अवरेण) समीपस्थेन (पदा) पदेन। अधिकारेण (वत्सम्) वस निवासे, वद व्यक्तायां वाचि-स प्रत्ययः। सर्वनिवासकम्। सर्वोपदेशकम् (बिभ्रती) धरन्ती (गौः) वेदवाणी (उत्) उत्कर्षेण (अस्थात्) स्थितवती (सा) वेदवाणी (कद्रीची) क्व गच्छन्ती (कं स्वित्) (अर्धम्) ऋधु वृद्धौ-घञ्। वृद्धिशीलं परमेश्वरम् (परा) पराक्रमेण (अगात्) अगमत् (क्व) कुत्र (स्वित्) (सूते) सूयते। उत्पद्यते (नहि) निषेधे (यूथे) समूहे (अस्मिन्) ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The cow, holding her calf underneath with her fore-feet, and then above with her hind-feet, has risen up; whither is she gone; to whom has she turned back when half-way; where does she bear young; it is not amidst the herd.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+The cow is the burnt-offering and the calf is **Agni** and the positions of the two indicate the station of the offerer with respect to the sun; or, the cow may typify the solar rays collectively and the calf the worshipper
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Below the upper (realm), above the lower here [=at the horizon], the  cow [=Dawn] carrying her calf [=the Sun] has stood up by her foot. In which direction is she? Toward which side did she go away? Where  does she give birth, for it is not within the fold?
+</details>
+
+<details><summary>Griffith</summary>
+
+Beneath the upper realm, above this lower, bearing her calf at foot the Cow hath risen.  
+     Witherward, to what place hath she departed? Where calves she? Not amid this herd of cattle.
+</details>
+
+<details><summary>Geldner</summary>
+
+Unterhalb des jenseitigen Raumes, jenseits dieses unteren hat sich die Kuh erhoben, die mit ihrem Fuß ein Kalb trägt. Wohin hat sie sich gewendet? Nach welcher Seite ist sie verzogen? Wo gebiert sie denn? Denn sie ist nicht in der Herde.
+</details>
+
 <details><summary>Whitney</summary>
 
+##### Translation
+17. Below the distant (*pára*), thus beyond the lower, bearing (*bhṛ*)  
+her calf with her foot, the cow hath stood up; whitherwards, to what  
+quarter (*árdha*) hath she forsooth gone away? where giveth she birth?  
+for \[it is\] not in this herd.
+
+##### Notes
+The Anukr. takes no notice of the redundant syllable in **a**; we may  
+suppose *pará enā́-* to be combined to *parāí ’nā́-*. ⌊The verse is  
+repeated below as xiii. 1. 41. RV. ends with *antáḥ* for *asmín*. The  
+Kaṭha variant *párākāt* for *párāgāt* (WZKM. xii. 282) shows an exchange  
+of surd and sonant, the reverse of that noted at ii. 13. 3.⌋  
 ##### Translation
 41. Below the distant, thus beyond the lower, bearing her calf with her  
 foot, the cow hath stood up; whitherwards, to what quarter, hath she  
@@ -3761,48 +4160,65 @@ doubtless balances the extra syllable in **a** by counting *kúa* as one
 syllable in **d**.⌋
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-Beneath the upper realm, above this lower, bearing her Calf at foot, the Cow hath risen Whitherward, to what place hath she departed? Where doth she calve? Not in this herd of cattle.
+Unter dem höheren Raum [Himmel] über diesem niederen [der Erde], am Fusse das Kalb [die Sonne] führend, ist die Kuh [die Morgenröthe] emporgestiegen; wohin hat sie sich gewandt? nach welcher Gegend hin ist sie fortgegangen? wo gebiert sie? denn nicht geschieht es innerhalb der Heerde.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-अ॒वः परे॑ण प॒र ए॒नाव॑रेण प॒दा व॒त्सं बिभ्र॑ती॒ गौरुद॑स्थात्।  
-सा क॒द्रीची॒ कं स्वि॒दर्धं॒ परा॑गा॒त्क्व᳡ स्वित्सूते न॒हि यू॒थे अ॒स्मिन् ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-अ॒वः। परे॑ण। प॒रः। ए॒ना। अव॑रेण। प॒दा। व॒त्सम्। बिभ्र॑ती। गौः। उत्। अ॒स्था॒त्। सा। क॒द्रीची॑। कम्। स्वि॒त्। अर्ध॑म्। परा॑। अ॒गा॒त्। क्व᳡। स्वि॒त्। सू॒ते॒। न॒हि। यू॒थे। अ॒स्मिन्। १.४१।
+Ниже дальнего (пространства), дальше этого нижнего  
+Поднялась корова, ногой несущая теленка.  
+Куда обращена она? В какую сторону направится?  
+Где ж она отелится? Ведь она не в стаде.
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- अध्यात्मम्, रोहितः, आदित्यः
-- ब्रह्मा
+- विश्वेदेवा:
+- दीर्घतमा औचथ्यः
 - त्रिष्टुप्
-- अध्यात्म प्रकरण सूक्त
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-जीवात्मा और परमात्मा का उपदेश।
+फिर पृथिव्यादिकों के कार्यकारण विषय को कहा है ।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (परेण) दूर स्थान से (अवः) इधर और (एना) इस (अवरेण) अवर [समीप स्थान] से (परः) परे [दूर वर्तमान] (वत्सम्) सबके निवास देनेवाले वा उपदेश करनेवाले [परमेश्वर] को (पदा) पद [अधिकार] के साथ (बिभ्रती) धारण करती हुई (गौः) वेदवाणी (उत् अस्थात्) ऊँची उठी है। (सा) वह [वेदवाणी] (कद्रीची) किस ओर चलती हुई, (कं स्वित्) कौन से (अर्धम्) ऋद्धिवाले परमेश्वर को (परा) पराक्रम से (अगात्) पहुँची है, (क्व स्वित्) कहाँ पर (सूते) उत्पन्न होती है, (अस्मिन्) इस [देहधारी] (यूथे) समूह में (नहि) नहीं [उत्पन्न होती है] ॥४१॥
+पदार्थान्वयभाषाः -  जो (वत्सम्) उत्पन्न हुए मनुष्यादि संसार को (बिभ्रती) धारण करती हुई (गौः) गमन करनेवाली जिस (परेण) परले वा (अवरेण) उरले (पदा) प्राप्त करनेवाले गमनरूप चरण से (अवः) नीचे से (उदस्थात्) उठती है (एना) इससे (परः) पीछे से उठती है जो (यूथे) समूह के (अन्तः) बीच में (कम्, स्वित्) किसीको (अर्द्धम्) आधा (सूते) उत्पन्न करती है (सा) वह (कद्रीची) अप्रत्यक्ष गमन करनेवाली (क्व, स्वित्) किसी में (नहि) नहीं (परा, आगात्) पर को लौट जाती ॥ १७ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  विद्वान् लोग परमेश्वर के सर्वव्यापकता आदि गुणों को विचारते हुए अपौरुषेय वेदवाणी को उसके ज्ञान का आधार समझ कर उसके विषय में जो प्रश्न करें, उसका उत्तर आगे के मन्त्र में है ॥४१॥यह मन्त्र ऊपर आ चुका है-अ० ९।९।१७। और ऋग्वेद में भी कुछ भेद से है-म० १।१६४।१७ ॥
+भावार्थभाषाः -  यह पृथिवी सूर्य से नीचे ऊपर और उत्तर दक्षिण को जाती है। इसकी गति विद्वानों के विना न देखी जाती। इसके परले आधे भाग में सदा अन्धकार और उरले आधे भाग में प्रकाश वर्त्तमान है बीच में सब पदार्थ वर्त्तमान हैं, सो यह पृथिवी माता के तुल्य सबकी रक्षा करती है ॥ १७ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   ४१-अयं मन्त्रो व्याख्यातः-अ० ९।९।१७। (अवः) अवस्तात्। समीपदेशे (परेण) दूरदेशेन (परः) परस्तात्। दूरदेशे (एना) एनेन। अनेन (अवरेण) समीपस्थेन (पदा) पदेन। अधिकारेण (वत्सम्) वस निवासे, वद व्यक्तायां वाचि-स प्रत्ययः। सर्वनिवासकम्। सर्वोपदेशकम् (बिभ्रती) धरन्ती (गौः) वेदवाणी (उत्) उत्कर्षेण (अस्थात्) स्थितवती (सा) वेदवाणी (कद्रीची) क्व गच्छन्ती (कं स्वित्) (अर्धम्) ऋधु वृद्धौ-घञ्। वृद्धिशीलं परमेश्वरम् (परा) पराक्रमेण (अगात्) अगमत् (क्व) कुत्र (स्वित्) (सूते) सूयते। उत्पद्यते (नहि) निषेधे (यूथे) समूहे (अस्मिन्) ॥
+अन्वय:  या वत्सं बिभ्रती गौर्येन परेणाऽवरेण च पदाऽव उदस्थात्। एना परः परस्ताच्चोद्गच्छति या यूथेऽन्तः कं स्विदर्द्धं सूते सा कद्रीची क्व स्विन्नहि पराऽगात् ॥ १७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः पृथिव्यादीनां कार्यकारणविषयमाह ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अवः) अधस्तात् (परेण) (परः) (एना) एनेन (अवरेण) अर्वाचीनेन (पदा) प्रापकेन गमनरूपेण (वत्सम्) प्रसूतं मनुष्यादिकं संसारम् (बिभ्रती) धरन्ती (गौः) गच्छतीतिः गौः पृथिवी (उत्) (अस्थात्) तिष्ठति (सा) (कद्रीची) अचाक्षुष्यगमना (कम्) (स्वित्) (अर्द्धम्) भागम् (परा) (आगात्) गच्छति (क्व) कस्मिन् (स्वित्) (सूते) उत्पादयति (नहि) निषेधे (यूथे) समूहे (अन्तः) मध्ये ॥ १७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इयं पृथिवी सूर्यादध ऊर्ध्वं दक्षिणमुत्तरतश्च गच्छति। अस्या गतिर्विदुषोऽन्तरा न लक्ष्यते। अस्याः परेऽर्द्धे सदाऽन्धकारः पूर्वेऽर्द्धे प्रकाशश्च वर्त्तते मध्ये सर्वे पदार्था वर्त्तन्ते, सेयं पृथिवी जननीव सर्वान् पाति ॥ १७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  ही पृथ्वी सूर्याच्या खाली, वर व उत्तर-दक्षिणेकडे जाते. तिची गती विद्वानाशिवाय कोणी जाणू शकत नाही. तिच्या एका बाजूला सदैव अंधार व दुसऱ्या अर्ध्या बाजूला प्रकाश असतो. मध्यभागी सर्व पदार्थ विद्यमान असतात. त्यामुळे ही पृथ्वी मातेप्रमाणे सर्वांचे रक्षण करते. ॥ १७ ॥
 </details>
 </details>
 </div>
@@ -5206,32 +5622,90 @@ Whoe'er he be who, Surya, God! comes between thee and me to-day, On him we wipe 
 </div>
 
 ## ५९ मा प्र
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/001_adhyAtma-prakaraNam/59_mA_pra.md">
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/057/01_mA_pra.md">
 <details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
 
-मा᳓ प्र᳓ गाम पथो᳓ वयं᳓ मा᳓ यज्ञा᳓दिन्द्र सोमि᳓नः।  
-मा᳓न्त᳓ स्थुर्नो अ᳓रातयः ॥
+मा᳓ प्र᳓ गाम पथो᳓ वय᳓म्  
+मा᳓ यज्ञा᳓द् इन्द्र सोमि᳓नः  
+मा᳓न्त᳓ स्थुर् नो अ᳓रातयः
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/59_mA_pra.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/01_mA_pra.md">
 <details open><summary><h3>५९ मा प्र ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-59. Let us not go forth from the road, nor, O Indra, from the sacrifice  
-with soma; let not the niggards stand between us.
-
-##### Notes
-That is, between us and something else, so as to cut us off from our  
-desire or object. The verse is, without variant, RV. x. 57. 1, and found  
-also in JB. iii. 168. It is used once in Vāit. (18. 8), and several  
-times in Kāuś. (54. 18; 82. 6; 89. 11; also by the schol. under 42. 15;  
-58. 17).
+- देवता - विश्वेदेवाः
+- ऋषिः - बन्धुः श्रुतबन्धुर्विप्रबन्धुर्गौपायनाः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Let us not, Indra, leave the path, the Soma-presser's sacrifice. Let not malignities dwell with us.
+मा᳓ प्र᳓ गाम पथो᳓ वय᳓म्  
+मा᳓ यज्ञा᳓द् इन्द्र सोमि᳓नः  
+मा᳓न्त᳓ स्थुर् नो अ᳓रातयः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular
+_________
+**Morph**  
+gāma ← √gā- (root)  
+{number:PL, person:1, mood:INJ, tense:AOR, voice:ACT}
+
+mā́ ← mā́ (invariable)  
+{}
+
+patháḥ ← pánthā- ~ path- (nominal stem)  
+{case:ABL, gender:M, number:SG, tense:PRF, voice:MED}
+
+prá ← prá (invariable)  
+{}
+
+vayám ← ahám (pronoun)  
+{case:NOM, gender:M, number:PL}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+mā́ ← mā́ (invariable)  
+{}
+
+somínaḥ ← somín- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+yajñā́t ← yajñá- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+antár ← antár (invariable)  
+{}
+
+árātayaḥ ← árāti- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+mā́ ← mā́ (invariable)  
+{}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+sthuḥ ← √sthā- (root)  
+{number:PL, person:3, mood:INJ, tense:AOR, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+मा प्र गा॑म प॒थो व॒यं मा य॒ज्ञादि॑न्द्र सो॒मिनः॑ ।  
+मान्तः स्थु॑र्नो॒ अरा॑तयः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -5240,12 +5714,117 @@ Let us not, Indra, leave the path, the Soma-presser's sacrifice. Let not maligni
 मान्त स्थु॑र्नो॒ अरा॑तयः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+मा । प्र । गा॒म॒ । प॒थः । व॒यम् । मा । य॒ज्ञात् । इ॒न्द्र॒ । सो॒मिनः॑ ।  
+मा । अ॒न्तरिति॑ । स्थुः॒ । नः॒ । अरा॑तयः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 मा। प्र। गा॒म॒। प॒थः। व॒यम्। मा। य॒ज्ञात्। इ॒न्द्र॒। सो॒मिनः॑। मा। अ॒न्तः। स्थुः॒। नः॒। अरा॑तयः। १.५९।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *gāma* ← *gā*
+- \[verb\], plural, Aorist inj. (proh.)
+- “go; enter (a state); arrive.”
+
+_________
+
+- *patho* ← *pathaḥ* ← *pathin*
+- \[noun\], ablative, singular, masculine
+- “way; road; path \[word\]; journey; method.”
+
+_________
+
+- *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *yajñād* ← *yajñāt* ← *yajña*
+- \[noun\], ablative, singular, masculine
+- “yajña; religious ceremony; Vishnu; yajña \[word\]; Yajña; Shiva.”
+
+_________
+
+- *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *sominaḥ* ← *somin*
+- \[noun\], genitive, singular, masculine
+
+_________
+
+- *mānta* ← *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *mānta* ← *antar*
+- \[adverb\]
+- “inside; in; antar \[word\]; midmost; between; among.”
+
+_________
+
+- *sthur* ← *sthuḥ* ← *sthā*
+- \[verb\], plural, Aorist inj. (proh.)
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *arātayaḥ* ← *arāti*
+- \[noun\], nominative, plural, feminine
+- “hostility; adversity; foe; envy; stinginess.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+पथः- शोभनमार्गात्। वयम्। मा प्र गाम- मा परागच्छाम। इन्द्र- परमेश्वर। सोमिनः-  रससम्बन्धिनः। यज्ञात्- भवत्पूजातः दानात् सङ्गतिकरणात्। मा परागच्छाम। नः- अस्माकम्।  अरातयः- शत्रवः दस्युवृत्रादयः। अन्तः- अस्माकं मनसि। मा- मा भवन्तु॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+अत्रोक्ताख्याने शाट्यायनकम् - असमातिं राथप्रौष्ठं गौपायना अभ्यगमंस्ते खाण्डवे सत्रमासताथ हासमातौ राथप्रौष्ठे किलाताकुली ऊषतुरसुरमायौ तं ह स्मानग्नौ निधायौदनं पचतोऽग्नौ मांसमथासुरान्नं दग्ध्वेक्ष्वाकवः पराबभूवुः । तमसमातिं राथप्रौष्ठं गौपायनानामाहुतयोऽभ्यतपन् सोऽब्रवीदिमौ किलाताकुली इमा वै मा गौपायनानामाहुतयोऽभितपन्तीति तावब्रूतां तस्य वा आवामेव भिषजौ स्व आवां प्रायश्चित्तिरावां तथा करिष्यावो यथा न्वेता नाभितपन्तीति । तौ परेत्य सुबन्धोर्गौपायनस्य स्वपतः प्रमत्तस्यासुमाहुत्यान्तःपरिधि न्यधत्ताम् ' इत्यादि । तं सुबन्धोरसुमादातुं खाण्डवादसमातिं प्रतिगच्छन्तो गौपायना वदन्ति । हे **इन्द्र** **वयं** गौपायनाः **पथः** समीचीनान्मार्गात् **मा** **प्र** **गाम** मा परागच्छाम । असमातिगृहमेव गच्छाम । **मा** च **सोमिनः** असमातेः **यज्ञात्** मा प्र गाम । **मा** **स्थुः** मा तिष्ठन्तु **नः** अस्माकम् **अन्तः** मार्गमध्ये **अरातयः** शत्रवः । यद्वा । सोमिनः सोमवतो यागान्मा प्र गाम ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अध्यात्मम्, रोहितः, आदित्यः
 - ब्रह्मा
@@ -5272,6 +5851,95 @@ Let us not, Indra, leave the path, the Soma-presser's sacrifice. Let not maligni
 
 टिप्पणी:   ५९−(मा प्र गाम) नैव दूरे गच्छेम (पथः) वैदिकमार्गात् (वयम्) धार्मिकाः (मा) निषेधे (यज्ञात्) देवपूजासंगतिकरणदानव्यवहारात् (इन्द्र) हे परमैश्वर्यवन्, जगदीश्वर (सोमिनः) ऐश्वर्ययुक्तात् (अन्तः) मध्ये (मा स्थुः) न तिष्ठेयुः (नः) अस्माकम् (अरातयः) अदानशीलाः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Let us not depart, **Indra**, from the path; let us not (depart) from the sacrifice of the offerer of thelibation; let not our adversaries remain (in our plural ce).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+A legend explains the origin of the **sūkta**: there were fourbrothers, **purohitas** of the **rājā** Asamāti: **Bandhu**, **Subandhu**, Śrutabandhu and Viprabandhu. The king havingdismissed them, appointed to others, Māgavins (magicians), at which the brothers being offended, instrumental tutedmagic ceremonies for the rājā's destruction; hearing of this, the Māgavins put Subandhu to death; on whichthe other three composed this sūkta for their own safety. The offerer of the libation: i.e., king Asamāti; or,taking sominaḥ as nominative plural, may we the offerers of the **Soma** not depart from the sacrifice
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Let us not depart from the path, nor from the sacrifice of the one who  has soma, Indra.  
+Let hostilities not stand between us.
+</details>
+
+<details><summary>Griffith</summary>
+
+LET us not, Indra, leave the path, the Soma-presser's sacrifice:  
+     Let no malignity dwell with us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Wir wollen uns nicht vom rechten Wege entfernen, nicht von dem Opfer des Somaspenders, o Indra. Nicht sollen uns Feinde dazwischen treten.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+59. Let us not go forth from the road, nor, O Indra, from the sacrifice  
+with soma; let not the niggards stand between us.
+
+##### Notes
+That is, between us and something else, so as to cut us off from our  
+desire or object. The verse is, without variant, RV. x. 57. 1, and found  
+also in JB. iii. 168. It is used once in Vāit. (18. 8), and several  
+times in Kāuś. (54. 18; 82. 6; 89. 11; also by the schol. under 42. 15;  
+58. 17).
+</details>
+
+<details><summary>Grassmann</summary>
+
+Lass, Indra, nicht vom rechten Pfad, vom Somaopfer weichen uns; Nicht seien Böse unter uns.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Да не удалимся мы ни от (праведного) пути.  
+Ни от жертвы того, кто приносит сому, о Индра!  
+Да не окажутся у нас недруги на пути!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- बन्धुः सुबन्धुः श्रुतबन्धुर्विप्रबन्धुश्च गौपयाना लौपयाना वा
+- गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में ‘विश्वेदेवाः’ से विद्यानिष्णात विद्वान् गृहीत हैं। उनसे शिक्षाप्राप्ति, वेदाध्ययन से व्यवहारज्ञानग्रहण, और संयमपूर्वक परमात्मा का श्रवणमनननिदिध्यासनसाक्षात्कार श्रवणचतुष्टय करना कहा है।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे ऐश्वर्यवन् परमात्मन् ! (वयं सोमिनः पथः-मा प्रगाम) हम तेरेअध्यात्मैश्वर्यवाले मार्ग से-उपदेशरूप मार्ग से कभी पृथक् न चलें (मा यज्ञात्) तथा न तेरे यजन से-सङ्गमसम्बन्ध से पृथक्हों (अरातयः-मा नः-अन्तः स्थुः) रसरक्तादि धातुओं को क्षीण करनेवाले कामादि शत्रु हमारे अन्दर या मध्य में न रहें ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य को परमात्मा के उपदिष्ट वेद आदेश से पृथक् आचरण नहीं करना चाहिए। वही जीवन का सच्चा मार्ग है। आन्तरिक जीवन का शोषण करनेवाले जो कामादि दोष हैं, उनसे बचने का भी वेद द्वारा उपदिष्टअध्यात्ममार्ग है ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते ‘विश्वेदेवाः’ विद्यायां निष्णाता विद्वांसो गृह्यन्ते। तेभ्यः शिक्षाग्रहणं वेदाध्ययनेन व्यवहारज्ञानप्रापणं संयमपूर्वकं परमात्मनः श्रवणमनननिदिध्यासनसाक्षात्काराश्चेति श्रवणचतुष्टयादिकमुपदिश्यते।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे ऐश्वर्यवन् परमात्मन् ! (वयं सोमिनः पथः मा प्रगाम) वयं तवाध्यात्मैश्वर्यवतो मार्गात्-उपदेशरूपात् कदापि न प्रच्यवाम, तथा (मा यज्ञात्) न हि यजनात्-सङ्गमरूपात् प्रच्यवाम (अरातयः-मा नः-अन्तः स्थुः) कामादयो रसरक्तादिधातूनामादातारो गृहीतारोऽस्माकं मध्ये न तिष्ठन्तु ॥१॥
+</details>
 </details>
 </div>
 
@@ -5283,26 +5951,67 @@ Let us not, Indra, leave the path, the Soma-presser's sacrifice. Let not maligni
 त᳓मा᳓हुतमशीमहि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/001_adhyAtma-prakaraNam/60_yo_yajnasya.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/057/02_yo_yajnasya.md">
 <details open><summary><h3>६० यो यज्ञस्य ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-60. What line, accomplisher of the sacrifice, is stretched clear to the  
-gods, that, sacrificed unto, may we attain.
-
-##### Notes
-The verse is RV. x. 57. 2, which reads at the end *naśīmahi*. It is used  
-by the schol. to Kāuś. 58. 17, with vs. 59, in the ceremony of  
-name-giving.  
-  
-⌊Here ends the first *anuvāka*, 1 hymn and 60 verses. The quoted Anukr.  
-says *ṣaṣṭiḥ*.⌋
+- देवता - विश्वेदेवाः
+- ऋषिः - बन्धुः श्रुतबन्धुर्विप्रबन्धुर्गौपायनाः
+- छन्दः - गायत्री
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-May we obtain, completely wrought, the thread spun out tc reach the Gods, That perfecteth our sacrifice.
+यो᳓ यज्ञ᳓स्य प्रसा᳓धनस्  
+त᳓न्तुर् देवे᳓षु आ᳓ततः  
+त᳓म् आ᳓हुतं नशीमहि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular
+_________
+**Morph**  
+prasā́dhanaḥ ← prasā́dhana- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+yajñásya ← yajñá- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+ā́tataḥ ← √tan- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+devéṣu ← devá- (nominal stem)  
+{case:LOC, gender:M, number:PL}
+
+tántuḥ ← tántu- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ā́hutam ← √hu- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+naśīmahi ← √naś- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:AOR, voice:MED}
+
+tám ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यो य॒ज्ञस्य॑ प्र॒साध॑न॒स्तन्तु॑र्दे॒वेष्वात॑तः ।  
+तमाहु॑तं नशीमहि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -5311,12 +6020,88 @@ May we obtain, completely wrought, the thread spun out tc reach the Gods, That p
 तमाहु॑तमशीमहि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यः । य॒ज्ञस्य॑ । प्र॒ऽसाध॑नः । तन्तुः॑ । दे॒वेषु॑ । आऽत॑तः ।  
+तम् । आऽहु॑तम् । न॒शी॒म॒हि॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यः। य॒ज्ञस्य॑। प्र॒ऽसाध॑नः। तन्तुः॑। दे॒वेषु॑। आऽत॑तः। तम्। आऽहु॑तम्। अ॒शी॒म॒हि॒। १.६०।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yo* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *yajñasya* ← *yajña*
+- \[noun\], genitive, singular, masculine
+- “yajña; religious ceremony; Vishnu; yajña \[word\]; Yajña; Shiva.”
+
+_________
+
+- *prasādhanas* ← *prasādhanaḥ* ← *prasādhana*
+- \[noun\], nominative, singular, masculine
+- “accomplishing; curative.”
+
+_________
+
+- *tantur* ← *tantuḥ* ← *tantu*
+- \[noun\], nominative, singular, masculine
+- “thread; fiber; lineage; cobweb; fibril; stalk.”
+
+_________
+
+- *deveṣv* ← *deveṣu* ← *deva*
+- \[noun\], locative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *ātataḥ* ← *ātan* ← *√tan*
+- \[verb noun\], nominative, singular
+- “expand; prolong; chant; inflate.”
+
+_________
+
+- *tam* ← *tad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *āhutaṃ* ← *āhutam* ← *āhu* ← *√hu*
+- \[verb noun\], accusative, singular
+- “sacrifice; sprinkle.”
+
+_________
+
+- *naśīmahi* ← *naś*
+- \[verb\], plural, Aorist inj. (proh.)
+- “reach; achieve; enter (a state); reach.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यः। यज्ञस्य। प्रसाधनः- प्रकर्षेण साधकः। तन्तुः- विस्तृतः। देवेषु आततः- द्योतनशक्तिषु  विस्तारभावं गतः। तम्- तमग्निम्। आहुतम्- समन्ताद्धूयमानम्। नशीमहि- व्याप्नुमः॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यः** अयमग्न्याख्यः **तन्तुः** आहवनीयादिरूपेण विस्तृतः **यज्ञस्य** **प्रसाधनः** प्रकर्षेण साधयिता **देवेष्वाततः** देवैः स्तोतृभिर्ऋत्विग्भिर्विस्तारितो वर्तते वेद्यां **तमाहुतं** सर्वतो हूयमानं **नशीमहि** प्राप्नुयाम । नशतिर्व्यप्तिकर्मा ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अध्यात्मम्, रोहितः, आदित्यः
 - ब्रह्मा
@@ -5342,6 +6127,81 @@ May we obtain, completely wrought, the thread spun out tc reach the Gods, That p
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ६०−(यः) परमात्मा (यज्ञस्य) देवपूजासंगतिकरणदानव्यवहारस्य (प्रसाधनः) प्रकर्षेण साधकः (तन्तुः) सूत्रात्मा यथा (देवेषु) इन्द्रियेषु लोकेषु विद्वत्सु च (आततः) समन्ताद्विस्तृतः (तम्) परमात्मानम् (आहुतम्) समन्ताद् गृहीतम् (अशीमहि) प्राप्नुयाम ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May we obtain (the favour of) him to whom burnt offerings are presented, (**Agni**), who is the thread, theperfecter of sacrifice, drawn out (by the priests) to the gods.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+He who assures the success of the sacrifice, who is the thread stretched to  the gods,  
+him [=Agni], bepoured, might we attain.
+</details>
+
+<details><summary>Griffith</summary>
+
+May we obtain, completely wrought, the thread spun out to reach the Gods,  
+     That perfecteth the sacrifice.
+</details>
+
+<details><summary>Geldner</summary>
+
+Möchten wir den schmalzbeopferten Agni gewinnen, der der Ausrichter des Opfers, der zu den Göttern gespannter Faden ist.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+60. What line, accomplisher of the sacrifice, is stretched clear to the  
+gods, that, sacrificed unto, may we attain.
+
+##### Notes
+The verse is RV. x. 57. 2, which reads at the end *naśīmahi*. It is used  
+by the schol. to Kāuś. 58. 17, with vs. 59, in the ceremony of  
+name-giving.  
+  
+⌊Here ends the first *anuvāka*, 1 hymn and 60 verses. The quoted Anukr.  
+says *ṣaṣṭiḥ*.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Erreichen möchten wir den Gott, der selbst beopfert Opfer bringt, Als Aufzug zu den Göttern reicht.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Кто приводит жертву к цели,  
+(Кто) нить, протянутую к богам,  
+Его, политого (жиром), мы хотели бы достигнуть!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- बन्धुः सुबन्धुः श्रुतबन्धुर्विप्रबन्धुश्च गौपयाना लौपयाना वा
+- निचृद्गायत्री
+- षड्जः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जो (यज्ञस्य साधनः-तन्तुः) अध्यात्मयज्ञ का साधक क्रम अर्थात् श्रवण, मनन, निदिध्यासन और साक्षात्कार है (देवेषु-आततः) मुमुक्षु जनों में परिपूर्ण होता है-आचरितहोता है (तम्-आहुतं प्र नशीमहि) उस ही प्रसिद्ध को हम प्राप्त हों॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  अध्यात्मयज्ञ के साधन श्रवण, मनन और निदिध्यासन तथा साक्षात्कार को आचरण में लाना चाहिए ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) यः खलु (यज्ञस्य साधनः-तन्तुः) अध्यात्मयज्ञस्य साधकः क्रमः श्रवणमनननिदिध्यासनसाक्षात्काररूपः (देवेषु-आततः) मुमुक्षुषु परिपूर्णो भवति आचरितो भवति (तम्-आहुतं प्र नशीमहि) तमेव प्रसिद्धं प्राप्नुयाम ॥२॥
 </details>
 </details>
 </div>

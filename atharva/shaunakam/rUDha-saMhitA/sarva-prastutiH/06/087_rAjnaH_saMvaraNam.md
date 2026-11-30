@@ -45,43 +45,101 @@ A benediction addressed to a newly elected King
 वि᳓शस्त्वा स᳓र्वा वाञ्छन्तु मा᳓ त्व᳓द्राष्ट्र᳓म᳓धि भ्रशत् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/01_A_tvAhArShamantarabhUrdhruvastiShThAvichAchalat.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
 <details open><summary><h3>०१ आ त्वाहार्षमन्तरभूर्ध्रुवस्तिष्ठाविचाचलत् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. I have taken thee; thou hast become within; stand thou fixed, not  
-unsteady; let all the people (*víśas*) want thee; let not the kingdom  
-fall away from thee.
-
-##### Notes
-The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
-xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
-though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  
-*bhraśat*⌋; while MS. (ii. 7. 8) agrees with our text in **a, b, c**,  
-but gives for **d** *asmé rāṣṭrā́ṇi dhāraya*. The comm. explains *antar  
-abhūs* by *asmākam madhye ‘dhipatir abhavaḥ*, which reminds us of  
-*madhyameṣṭhā* and *madhyamaśī* ⌊see note to iv. 9. 4⌋. ⌊Our **c** is  
-the **c** of iv. 8. 4 (see the note thereon), of which the TB. version  
-has our **d** here as its **d**.⌋
+- देवता - राज्ञस्तुतिः
+- ऋषिः - ध्रुवः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Here art thou: I have chosen thee. Stand stedfast and immov- able. Let all the clans desire thee: let not thy kingdom fall away.
+आ᳓ त्वाहार्षम् अन्त᳓र् एधि  
+ध्रुव᳓स् तिष्ठा᳓विचाचलिः  
+वि᳓शस् त्वा स᳓र्वा वाञ्छन्तु  
+मा᳓ त्व᳓द् राष्ट्र᳓म् अ᳓धि भ्रशत्
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-I have drawn thee, thou hast become within,  
-Be thou firm and motionless,  
-Lot all the folk desire thee;  
-In him establish the kingship.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+ahārṣam ← √hr̥- 1 (root)  
+{number:SG, person:1, mood:IND, tense:AOR, voice:ACT}
+
+antár ← antár (invariable)  
+{}
+
+edhi ← √as- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+ávicācaliḥ ← ávicācali- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dhruváḥ ← dhruvá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tiṣṭha ← √sthā- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+sárvāḥ ← sárva- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+vāñchantu ← √vanⁱ- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+víśaḥ ← víś- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+ádhi ← ádhi (invariable)  
+{}
+
+bhraśat ← √bhraś- (root)  
+{number:SG, person:3, mood:INJ, tense:PRS, voice:ACT}
+
+mā́ ← mā́ (invariable)  
+{}
+
+rāṣṭrám ← rāṣṭrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tvát ← tvám (pronoun)  
+{case:ABL, number:SG}
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the people long for thee. Let not thy kingship fall away.
+आ त्वा॑हार्षम॒न्तरे॑धि ध्रु॒वस्ति॒ष्ठावि॑चाचलिः ।  
+विश॑स्त्वा॒ सर्वा॑ वाञ्छन्तु॒ मा त्वद्रा॒ष्ट्रमधि॑ भ्रशत् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+आत्वा॑ऽहार्षम॒न्तर॑भूः ।
+ध्रु॒वस्ति॒ष्ठावि॑चाचलिः ।
+विश॑स्त्वा॒ सर्वा॑ वाञ्छन्तु ।
+मा त्वद्रा॒ष्ट्रमधि॑भ्रशत् ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -110,7 +168,13 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 मा त्वद् राष्ट्रम् अधि भ्रशत् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आ । त्वा॒ । अ॒हा॒र्ष॒म् । अ॒न्तः । ए॒धि॒ । ध्रु॒वः । ति॒ष्ठ॒ । अवि॑ऽचाचलिः ।  
+विशः॑ । त्वा॒ । सर्वाः॑ । वा॒ञ्छ॒न्तु॒ । मा । त्वत् । रा॒ष्ट्रम् । अधि॑ । भ्र॒श॒त् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आ। त्वा॒। अ॒हा॒र्ष॒म्। अ॒न्तः। अ॒भूः॒। ध्रु॒वः। ति॒ष्ठ॒। अवि॑ऽचाचलत्। विशः॑। त्वा॒। सर्वाः॑। वा॒ञ्छ॒न्तु॒। मा। त्वत्। रा॒ष्ट्रम्। अधि॑। भ्र॒श॒त्। ८७.१।
 </details>
@@ -155,7 +219,135 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 - भ्रशत्
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *tvāhārṣam* ← *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *tvāhārṣam* ← *ahārṣam* ← *hṛ*
+- \[verb\], singular, Athematic s aor. (Ind.)
+- “cure; remove; kidnap; rob; take away; get; destroy; take; extract;
+    collect; seize; clean; offer; drain; pick; take out; bring; accept;
+    sever; produce; conquer; steal; deprive; press out.”
+
+_________
+
+- *antar*
+- \[adverb\]
+- “inside; in; antar \[word\]; midmost; between; among.”
+
+_________
+
+- *edhi* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *dhruvas* ← *dhruvaḥ* ← *dhruva*
+- \[noun\], nominative, singular, masculine
+- “certain; fixed; permanent; changeless; firm; safe; resident;
+    immovable; fixed; fixed; vital; faithful.”
+
+_________
+
+- *tiṣṭhāvicācaliḥ* ← *tiṣṭhā* ← *sthā*
+- \[verb\], singular, Present imperative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *tiṣṭhāvicācaliḥ* ← *avicācaliḥ* ← *avicācali*
+- \[noun\], nominative, singular, masculine
+- “firm; fast.”
+
+_________
+
+- *viśas* ← *viśaḥ* ← *viś*
+- \[noun\], nominative, plural, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *sarvā* ← *sarvāḥ* ← *sarva*
+- \[noun\], nominative, plural, feminine
+- “all(a); whole; complete; sarva \[word\]; every(a); each(a); all;
+    entire; sāṃnipātika; manifold; complete; all the(a); different;
+    overall.”
+
+_________
+
+- *vāñchantu* ← *vāñch*
+- \[verb\], plural, Present imperative
+- “desire; recommend.”
+
+_________
+
+- *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *tvad* ← *tvat* ← *tvad*
+- \[noun\], ablative, singular
+- “you.”
+
+_________
+
+- *rāṣṭram* ← *rāṣṭra*
+- \[noun\], nominative, singular, neuter
+- “kingdom; kingdom; kingship; rāṣṭra \[word\]; citizenry.”
+
+_________
+
+- *adhi*
+- \[adverb\]
+- “on; from; accordingly.”
+
+_________
+
+- *bhraśat* ← *bhraṃś*
+- \[verb\], singular, Aorist inj. (proh.)
+- “fall; decay; fail; lose; apostatize; disappear.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+त्वा- त्वाम्। आ अहार्षं- राष्ट्रस्य नृपत्वेनानैषम्। अन्तः- जनानां हृदये मध्ये वा। एधि- वृद्धो  भव। ध्रुवः- स्थिरः। अविचाचलिः- अकम्प्यः। तिष्ठ। त्वा- त्वाम्। सर्वाः। विशः- प्रजाः।  वाञ्छन्तु- कामयन्ताम्। त्वद्राष्ट्रम्- तव राष्ट्रम्। मा अधि भ्रशत्- मा भ्रश्यतु। मा त्वद्वियुक्तं  भवतु॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+आ त्वेति षडृचं द्वाविंशं सूक्तमाङ्गिरसस्य ध्रुवस्यार्षमानुष्टुभम्। अभिषिक्तस्य राज्ञः स्तुतिरूपोऽर्थो देवता। तथा चानुक्रान्तम्। अ त्वा षट् ध्रुवो राज्ञः स्तुतिस्त्वानुष्टुभं त्विति। राज्ञो युद्धाय सम्नहनेऽनेन सूक्तेनाभिमन्त्रणम् पुरोधसा कर्तव्यम्। सूत्रितं च। आ त्वाहार्षमन्तरेधीति पश्चाद्रथस्यावस्थाय। आ. गृ. ३-१२-२। इति॥हे राजन् त्वा त्वामाहार्षम्। अस्मद्राष्ट्रस्य स्वामित्वेनानैषम्। स त्वमन्तरस्मासु मध्य एधि। स्वामी भव। ध्रुवो नित्यः सन्नविचाचलिरतिशयेन चलनरहित एव संस्तिष्ठ। राष्ट्रमधितिष्ठ। सर्वाश्च विशः प्रजास्त्वां वान्छन्तु। अयमेवास्माकं राजास्त्विति कामयन्तु। वाछि इच्छायाम्। त्वत् त्वत्तः सकाशाद्राष्ट्रं राज्यं माधिभ्रशत्। मा भ्रश्यतु। मा वियुक्तं भवतु। भन्यु अधः पतने॥१॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+व्याख्याता 'विष्णोः क्रमोसि' इत्यत्र । पुरोहितो राजानं प्रत्याह - **त्वां** अहं **आहार्षं** स्थानाच्च्युतमाहरामि । आहृतश्च त्वं **अन्तर् अभूः** राष्ट्रस्य मध्ये भव । अविचाचलिः विचालयितुमशक्यः ध्रुवश्च तिष्ठ । विशो राष्ट्रवर्तिन्यः प्रजाः त्वामेव राजानं वाञ्छन्तु राष्ट्रं च त्वत्तो माऽधिभ्रशत् । अधिरत्र पञ्चम्यर्थानुवादी । भ्रष्टं मा मृत् ।।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ध्रुवः
 - अथर्वा
@@ -248,7 +440,7 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 यतः द्यु-लोकात् वा अन्नं [[वाम्|त्वाम्]] 'आहार्षम्' आहृतवान् अस्मि । त्वं च 'अन्तः अभूः' अन्तर् नाभ्याम् उपरि शरीर-मध्ये अभूः स्याः । अतस् त्वां ब्रवीमि - 'ध्रुवस् तिष्ठाविचाचलिः' । ध्रुवः स्थिरः सन् तिष्ठ । 'अविचाचलिः' स्व-कार्ये चलन-रहितो भव । किं च - 'विशस् त्वा सर्वा वाञ्छन्तु' । 'सर्वाः' 'विशः' प्रजाः 'वाञ्छन्तु' अन्नं वा त्वाम् । आसदास्मासु [[??]] तिष्ठत्व् इति । अन्नं वाञ्छन्ति । 'मा त्वद् राष्ट्रम् अधि भ्रशत्' । जन-पद-समूहः राष्ट्रं मा भ्रश्य[तु] । भ्रंशु अधः-पतने । [[वत्|त्वत्]] त्वत्तः अन्नात् इदं राष्ट्रं मा अधि भ्रशत् मा विनश्येत् । अन्न-शून्यं मा [[भूदित्यर्थः ए|भूद् इत्य् अर्थः]] ॥ १२ ॥
 </details>
 
-<details><summary>सायण-टीका</summary>
+<details><summary>सायण-टीका (शौनकीया)</summary>
 
 हेऽग्ने त्वामाहार्षमाहृतवानस्मि ।   त्वं चोखाया अन्तर भृरवस्थितोऽसि ।   अविचाचलिरत्यन्तं चलनरहितो घ्रुवस्तिष्ठ स्थिरस्तिष्ठ ।   सवां विशः प्रजास्त्वां वाञ्छन्तु ।   अस्मिन्यजमाने राष्ट्रमधिश्रयाधिकं स्थापय ।  
 अस्य मन्त्रस्य प्रथमपादे वह्नेराहरणं प्रसिद्धमेव प्रतीयत इति दर्शयति— “आ त्वाऽहार्षमित्याहाऽऽ ह्येनँ हरति” (सं. का. ५ प्र. २ अ. १) इति।   द्वितीयपादेऽन्वयव्यतिरेकाम्यां प्रतिष्ठा सिध्यतीत्याह— “घ्रुवस्तिष्ठाविचाचलिरित्याह प्रतिष्ठित्यै” (सं. का. ५ प्र. २ अ. १) इति।   तृतीयपादे प्रजासमृद्धिं चतुर्थपादे राज्यस्थैर्यं च क्रमेण दर्शयति— “विशस्त्वा सर्वा वाञ्छन्त्वित्याह विशैवैनँ समर्धत्यस्मिन्नाष्ट्रमधि श्रयेत्याह राष्ट्रमेवास्मिन्ध्रुवमकः” [सं. का. ५ प्र. २ अ. १] इति।  
@@ -291,6 +483,113 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 
 भावार्थभाषाः -  उत्तम प्रजेने सर्वात उत्तम पुरुषाला राजा मानून त्याला असा उपदेश करावा की त्याने जितेन्द्रिय बनून सर्वकाळी धार्मिक व पुरुषार्थी बनावे. त्याच्या वाईट वर्तनाने राज्य कधीही नष्ट होता कामा नये. सर्व प्रजेने राजाच्या अनुकूल वर्तन करावे.
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I have consecrated you, (**Rasa**); come among us, be steady and unvacillating, may all your subjectsdesire you (for their king), may the kingdom never fall from you.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+A plural y on the words: rasa and **rājā**, as thedevatā
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+I have brought you here: be among (us). Stand firm, without wavering. Let all the clans want you. Let kingship not fall away from you.
+</details>
+
+<details><summary>Griffith</summary>
+
+BE with us; I have chosen thee: stand stedfast and immovable.  
+     Let all the people wish for thee let not thy kingship fall away.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ich habe dich geholt, bleibe unter uns; steh fest ohne zu wanken! Alle Clane sollen dich wünschen; die Herrschaft soll dir nicht entfallen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. I have taken thee; thou hast become within; stand thou fixed, not  
+unsteady; let all the people (*víśas*) want thee; let not the kingdom  
+fall away from thee.
+
+##### Notes
+The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
+xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
+though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  
+*bhraśat*⌋; while MS. (ii. 7. 8) agrees with our text in **a, b, c**,  
+but gives for **d** *asmé rāṣṭrā́ṇi dhāraya*. The comm. explains *antar  
+abhūs* by *asmākam madhye ‘dhipatir abhavaḥ*, which reminds us of  
+*madhyameṣṭhā* and *madhyamaśī* ⌊see note to iv. 9. 4⌋. ⌊Our **c** is  
+the **c** of iv. 8. 4 (see the note thereon), of which the TB. version  
+has our **d** here as its **d**.⌋
+</details>
+
+<details><summary>Keith</summary>
+
+I have drawn thee, thou hast become within,  
+Be thou firm and motionless,  
+Lot all the folk desire thee;  
+In him establish the kingship.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the people long for thee. Let not thy kingship fall away.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst du allen Stämmen sein, die Herrschaft weiche nie von dir.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Тебя я привел. Будь среди (нас)!  
+Твердо стой непоколебимый!  
+Да пожелают тебя все племена!  
+Да не отпадет от тебя господство!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- राज्ञःस्तुतिः
+- ध्रुवः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+स सूक्त में राजा शासन अधिकार प्राप्त करके प्रजा को सुखी करे, राष्ट्र को दृढ़ समृद्ध करे, उस में अन्य राज्याधिकारियों विद्वानों के साथ सुराज्य बनावे, इत्यादि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा) हे राजन् ! मैं पुरोहित राजसूययज्ञ में तुझे राष्ट्र के स्वामी होने के लिये राजसूयवेदी पर (आहार्षम्)लाया हूँ-लाता हूँ (अन्तः-एधि) हमारे मध्य में स्वामी हो (ध्रुवः) ध्रुव (अविचाचलिः-तिष्ठ) राजपद पर नियत-अविचलित हुआ प्रतिष्ठित हो (सर्वाः-विशः) सारी प्रजाएँ (त्वा वाञ्छन्तु) तुझे चाहें चाहती हैं (त्वत्-राष्ट्रम्) तुझसे-तेरे शासन से राष्ट्र (मा-भ्रशत्) नष्ट न हो ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  पुरोहित राजा को राजसूययज्ञ में वेदी पर प्रतिष्ठित करता है और सारी प्रजाएँ उसे चाहें, राजा को इस प्रकार शासन करना चाहिये कि प्रजाएँ सब सुखी रहें, प्रसन्न रहें और राष्ट्र विपत्ति को प्राप्त न हो ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते राजा शासनाधिकारं प्राप्य प्रजाः सुखयेत् राष्ट्रं दृढं समृद्धं कुर्यात् तत्रान्यै राज्याधिकारिभिः विद्वद्भिः सह च सुराज्यं कुर्यादित्येवं विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा-आहार्षम्) हे राजन् ! अहं पुरोहितो राजसूये यज्ञे त्वां राष्ट्रस्य स्वामित्वाय राजसूयवेद्यामानयम्-आनयामि (अन्तः-एधि) अस्माकं मध्ये स्वामी भव (ध्रुवः-अविचाचलिः-तिष्ठ) ध्रुवराजपदे नियतः प्रतिष्ठितो भव “यद्वै स्थिरं यत्प्रतिष्ठितं तद्ध्रुवम्” [श० ८।२।१।४] भृशमविचलः “चल धातोर्यङ्लुगन्तादौणादिक इ प्रत्ययः” राष्ट्रमधितिष्ठ (सर्वाः-विशः-त्वा वाञ्छन्तु) सर्वाः प्रजास्त्वां कामयन्ते लडर्थे लोट् व्यत्ययेन (त्वत्-राष्ट्रं मा-भ्रशत्) त्वत्तो त्वच्छासनाद्राष्ट्रं न भ्रश्येत-भ्रष्टं न भवतु ॥१॥
+</details>
 </details>
 </div>
 
@@ -302,31 +601,96 @@ I brought thee: thou hast entered in. Stand stedfast and immovable. Lot all the 
 इ᳓न्द्र इवेह᳓ ध्रुव᳓स्तिष्ठेह᳓ राष्ट्र᳓मु धारय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/02_ihaivaidhi_mApa.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
 <details open><summary><h3>०२ इहैवैधि माप ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. Be thou just here; be not moved away; like a mountain, not unsteady;  
-O Indra, stand thou fixed just here; here do thou maintain royalty.
-
-##### Notes
-RV.TB. have again *-cācalis* at end of **b**, and TB. has *vyathiṣṭhās*  
-for *ápa cyoṣṭhās* in **a**. The metrical contraction *parvate ’va* is  
-not opposed by the Anukr. At beginning of **c**, RV.TB.Āp. have the  
-better reading *índra ive ’há* (to be read *índre ’ve ’há:* whence,  
-doubtless, the AV. version); and, as the comm. gives the same, SPP. has  
-adopted it in his text, against all his authorities as well as ours. The  
-AV. version (found also in Ppp.) is not to be rejected as impossible;  
-the person is himself addressed in it as Indra: i.e., as chief. Ppp. has  
-*ni* for *u* in **d**. ĀpśS. (xiv. 27. 7) has the RV. version, except  
-*yajñam* for *rāṣṭram* in **d**. In our text an accent-sign has dropped  
-out under the *ṣṭhe* of *-ṣṭhe ’há* in **c-d**.
+- देवता - राज्ञस्तुतिः
+- ऋषिः - ध्रुवः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Be even here: fall not away: be like a mountain unremoved. Stand stedfast here like Indra's self, and hold the kingship in the grasp.
+इहइ᳓वइ᳓धि मा᳓प च्योष्ठाः  
+प᳓र्वत ऽवा᳓विचाचलिः°  
+इ᳓न्द्र ऽवेह᳓° ध्रुव᳓स् तिष्ठ  
+इह᳓ राष्ट्र᳓म् उ धारय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)  
+popular;; epic anuṣṭubh (380)
+_________
+**Morph**  
+ápa ← ápa (invariable)  
+{}
+
+cyoṣṭhāḥ ← √cyu- (root)  
+{number:SG, person:2, mood:INJ, tense:AOR, voice:MED}
+
+edhi ← √as- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+evá ← evá (invariable)  
+{}
+
+ihá ← ihá (invariable)  
+{}
+
+mā́ ← mā́ (invariable)  
+{}
+
+ávicācaliḥ ← ávicācali- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+párvataḥ ← párvata- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dhruváḥ ← dhruvá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ihá ← ihá (invariable)  
+{}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+tiṣṭha ← √sthā- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+dhāraya ← √dhr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+rāṣṭrám ← rāṣṭrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+u ← u (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इ॒हैवैधि॒ माप॑ च्योष्ठाः॒ पर्व॑त इ॒वावि॑चाचलिः ।  
+इन्द्र॑ इवे॒ह ध्रु॒वस्ति॑ष्ठे॒ह रा॒ष्ट्रमु॑ धारय ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -351,7 +715,13 @@ Be even here: fall not away: be like a mountain unremoved. Stand stedfast here l
 -इह राष्ट्रं नि धारय ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+इ॒ह । ए॒व । ए॒धि॒ । मा । अप॑ । च्यो॒ष्ठाः॒ । पर्व॑तःऽइव । अवि॑ऽचाचलिः ।  
+इन्द्रः॑ऽइव । इ॒ह । ध्रु॒वः । ति॒ष्ठ॒ । इ॒ह । रा॒ष्ट्रम् । ऊं॒ इति॑ । धा॒र॒य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 इ॒ह। ए॒व। ए॒धि॒। मा। अप॑। च्यो॒ष्ठाः॒। पर्व॑तःऽइव। अवि॑ऽचाचलत्। इन्द्रः॑ऽइव। इ॒ह। ध्रु॒वः। ति॒ष्ठ॒। रा॒ष्ट्रम्। ऊं॒ इति॑। धारय। ८७.२।
 </details>
@@ -379,7 +749,138 @@ Be even here: fall not away: be like a mountain unremoved. Stand stedfast here l
 - धारय
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ihaivaidhi* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *ihaivaidhi* ← *evā* ← *eva*
+- \[adverb\]
+- “indeed; merely; thus; even; surely; same; eva \[word\];
+    successively; immediately; in truth.”
+
+_________
+
+- *ihaivaidhi* ← *edhi* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *māpa* ← *mā*
+- \[adverb\]
+- “not.”
+
+_________
+
+- *māpa* ← *apa*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *cyoṣṭhāḥ* ← *cyu*
+- \[verb\], singular, Aorist inj. (proh.)
+- “fall down; issue; shoot; ejaculate; deviate; banish; drop;
+    dislodge; miss; deprive.”
+
+_________
+
+- *parvata* ← *parvataḥ* ← *parvata*
+- \[noun\], nominative, singular, masculine
+- “mountain; Parvata; parvata \[word\]; Parvata; Parvata; rock;
+    height.”
+
+_________
+
+- *ivāvicācaliḥ* ← *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *ivāvicācaliḥ* ← *avicācaliḥ* ← *avicācali*
+- \[noun\], nominative, singular, masculine
+- “firm; fast.”
+
+_________
+
+- *indra* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *iveha* ← *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *iveha* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *dhruvas* ← *dhruvaḥ* ← *dhruva*
+- \[noun\], nominative, singular, masculine
+- “certain; fixed; permanent; changeless; firm; safe; resident;
+    immovable; fixed; fixed; vital; faithful.”
+
+_________
+
+- *tiṣṭheha* ← *tiṣṭhā* ← *sthā*
+- \[verb\], singular, Present imperative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *tiṣṭheha* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *rāṣṭram* ← *rāṣṭra*
+- \[noun\], accusative, singular, neuter
+- “kingdom; kingdom; kingship; rāṣṭra \[word\]; citizenry.”
+
+_________
+
+- *u*
+- \[adverb\]
+- “ukāra; besides; now; indeed; u.”
+
+_________
+
+- *dhāraya* ← *dhāray* ← *√dhṛ*
+- \[verb\], singular, Present imperative
+- “keep; sustain; put; hold; wear; hold; carry; keep alive; suppress;
+    preserve; remember; stow; stop; have; fill into; endure; support;
+    understand; fixate; govern; restrain.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इह- अत्र। एव। एधि- वृद्धो भव। माप च्योष्ठाः- मा अपच्युतो भव। पर्वत इवाविचाचलिः-  गिरिरिवाकम्प्यो भव। इन्द्र इव- ईशनाधिदेवतेव। इह- अत्र। ध्रुवः- नित्यः। तिष्ठ। इह- अत्र।  राष्ट्रम्। धारय॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे राजन् इहास्मिन्नेव राज्य एधि। स्वामित्त्वेन सर्वदा वर्तमानो भव। मापच्योष्ठाः। अपच्युतो मा भूः। मापगमः। पर्वत इव यथा पर्वतो नैश्चल्येनावतिष्ठते एवमचिचाचलिश्चलनरहितो भव। इन्द्र इव यथा स्वर्ग इन्द्रः एवमिह लोके त्वं ध्रुवस्तिष्ठ। स्थिरो भव। राष्ट्रस्य् राष्ट्रं चेह लोके धारय। स्वे स्वे कर्मण्यवस्थापय॥२॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ध्रुवः
 - अथर्वा
@@ -418,6 +919,87 @@ Grow right here, don't be distressed.
 Like a mountain un-fickle.  
 Like Indra, stand firm here.  
 Bear the nation here.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Come into this (kingdom), may you never be deposed, unvacillating as a mountain; stand firm here likeIndra; establish your kingdom in this world.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Be only here; do not budge—unwavering like a mountain.  
+Like Indra, stand firm here; here uphold your kingship.
+</details>
+
+<details><summary>Griffith</summary>
+
+Be even here; fall not away be like a mountain unremoved.  
+     Stand stedfast here like Indra's self, and hold the kingship in the grasp.
+</details>
+
+<details><summary>Geldner</summary>
+
+Hier bleibe ich, weiche nicht, wie der Berg nie wankend! Wie Indra bleibe hier fest, hier behaupte deine Herrschaft!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. Be thou just here; be not moved away; like a mountain, not unsteady;  
+O Indra, stand thou fixed just here; here do thou maintain royalty.
+
+##### Notes
+RV.TB. have again *-cācalis* at end of **b**, and TB. has *vyathiṣṭhās*  
+for *ápa cyoṣṭhās* in **a**. The metrical contraction *parvate ’va* is  
+not opposed by the Anukr. At beginning of **c**, RV.TB.Āp. have the  
+better reading *índra ive ’há* (to be read *índre ’ve ’há:* whence,  
+doubtless, the AV. version); and, as the comm. gives the same, SPP. has  
+adopted it in his text, against all his authorities as well as ours. The  
+AV. version (found also in Ppp.) is not to be rejected as impossible;  
+the person is himself addressed in it as Indra: i.e., as chief. Ppp. has  
+*ni* for *u* in **d**. ĀpśS. (xiv. 27. 7) has the RV. version, except  
+*yajñam* for *rāṣṭram* in **d**. In our text an accent-sign has dropped  
+out under the *ṣṭhe* of *-ṣṭhe ’há* in **c-d**.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe fest dem Indra gleich, und fest bewahre hier dein Reich.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Будь только здесь, не отступай,  
+Непоколебимый, как гора!  
+Твердо стой здесь, как Индра!  
+Здесь установи свое господство!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- राज्ञःस्तुतिः
+- ध्रुवः
+- भुरिगनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इह-एव) इस राष्ट्र में ही (एधि) स्वामी होकर हे राजन् ! वर्त्तमान हो (मा-अप च्योष्ठाः) तूराजपद से च्युत नहीं होगा (पर्वतः-इव) पर्वत के समान (अविचाचलिः) अत्यन्त अविचलित हो (इन्द्रः-इव) ऐश्वर्यवान् परमेश्वर के समान (इह ध्रुवः तिष्ठ) यहाँ-इस राष्ट्र में स्थिर रह (इह राष्ट्रम्-उ धारय) इस राजसूययज्ञ के अवसर पर प्रजाजनों के समक्ष राष्ट्र को धारण कर ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा को चाहिये कि वह राष्ट्र को दृढ़ता से सँभाले, पर्वत के समान दृढ़ अविचलित रहे, प्रजा का कल्याण सिद्ध करे ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इह-एव-एधि) अस्मिन् राष्ट्रे हि स्वामित्वेन वर्तमानो भव (मा-अपच्योष्ठाः) न त्वं राजपदादपच्युतो भविष्यतीति-आश्वासनम् (पर्वतः-इव-अविचाचलिः) पर्वत इवातिशयेनाविचलो भव-भविष्यति (इन्द्रः-इव-इह ध्रुवः-तिष्ठ) ऐश्वर्यवान् परमेश्वर इवास्मिन् राष्ट्रे ध्रुवः स्थिरो भव (इह राष्ट्रम्-उ धारय) अस्मिन् राजसूयप्रसङ्गे प्रजानां समक्षे राष्ट्रं खलु धारय ॥२॥
 </details>
 </details>
 </div>

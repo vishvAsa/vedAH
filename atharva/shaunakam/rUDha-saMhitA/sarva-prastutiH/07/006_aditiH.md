@@ -41,28 +41,127 @@ A prayer to Aditi for help and protection
 वि᳓श्वे देवा᳓ अ᳓दितिर्प᳓ञ्च ज᳓ना अ᳓दितिर्जात᳓म᳓दितिर्ज᳓नित्वम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/01_aditirdyauraditirantarixamaditirmAtA_sa.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/10_aditirdyauraditirantarixamaditirmAtA_sa.md">
 <details open><summary><h3>०१ अदितिर्द्यौरदितिरन्तरिक्षमदितिर्माता स ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. Aditi \[is\] heaven, Aditi atmosphere, Aditi mother, she father, she  
-son; all the gods \[are\] Aditi, the five races (jána); Aditi \[is\]  
-what is born, Aditi what is to be born.
-
-##### Notes
-This verse is, without variation, RV. i. 89. 10 (also VS. xxv. 23; TA.  
-i. 13. 2; MS. iv. 14. 4); only RV. (in F. M. Müller's editions: but  
-probably by an error) divides the last word *jáni-tvam* in the  
-*pada*-text, while AV., more correctly, leaves it undivided.
+- देवता - विश्वेदेवाः
+- ऋषिः - गोतमो राहूगणः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Aditi is sky, and air's mid-region, Aditi is the father, son, and
-mother,
-Aditi all the Gods and the Five Nations, Aditi what is now and
-what is future.
+अ᳓दितिर् द्यउ᳓र् अ᳓दितिर् अन्त᳓रिक्षम्  
+अ᳓दितिर् माता᳓ स᳓ पिता᳓ स᳓ पुत्रः᳓  
+वि᳓श्वे देवा᳓ अ᳓दितिः प᳓ञ्च ज᳓ना  
+अ᳓दितिर् जात᳓म् अ᳓दितिर् ज᳓नित्वम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for non-linguistic reasons
+
+_________
+**Pāda-label**  
+genre D  
+genre D  
+genre D  
+genre D
+_________
+**Morph**  
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+antárikṣam ← antárikṣa- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+dyaúḥ ← dyú- ~ div- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+mātā́ ← mātár- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+pitā́ ← pitár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+putráḥ ← putrá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+jánāḥ ← jána- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+páñca ← páñca- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+víśve ← víśva- (nominal stem)  
+{}
+
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+áditiḥ ← áditi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+jánitvam ← jánitva- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+jātám ← √janⁱ- (root)  
+{case:NOM, gender:N, number:SG, non-finite:PPP}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अदि॑ति॒र्द्यौरदि॑तिर॒न्तरि॑क्ष॒मदि॑तिर्मा॒ता स पि॒ता स पु॒त्रः ।  
+विश्वे॑ दे॒वा अदि॑तिः॒ पञ्च॒ जना॒ अदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+अदि॑ति॒र्द्यौरदितिर॒न्तरि॑क्ष॒मदि॑तिर्मा॒ता स पि॒ता स पु॒त्रः।  
+विश्वे॑ दे॒वाऽअदि॑तिः॒ पञ्च॒ जना॒ऽअदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ॥२३ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+अदि॑ति॒र्द्यौरदि॑तिर॒न्तरि॑क्ष॒मदि॑तिर्मा॒ता स पि॒ता स पु॒त्रः । 
+विश्वे॑ दे॒वा अदि॑तिः॒ पञ्च॒ जना॒ अदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ॥१०॥ ॥ (११) २७ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
+
+अदि॑ति॒र्द्यौरदि॑तिर॒न्तरि॑क्षम् ।  
+अदि॑तिर्मा॒ता स पि॒ता स पु॒त्रः ।  
+विश्वे॑ दे॒वा अदि॑तिः॒ पञ्च॒जनाः॑ ।  
+अदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ।
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(PSK 20.1.5)+++अदितिर् द्यौर् अदितिर् अन्तरिक्षम्  
+अदितिर् माता स पिता स पुत्रः ।  
+विश्वे देवा अदितिः पञ्च जना  
+अदितिर् जातम् अदितिर् जनित्वम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -71,12 +170,244 @@ what is future.
 विश्वे॑ दे॒वा अदि॑ति॒र्पञ्च॒ जना॒ अदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अदि॑तिः । द्यौः । अदि॑तिः । अ॒न्तरि॑क्षम् । अदि॑तिः । मा॒ता । सः । पि॒ता । सः । पु॒त्रः ।  
+विश्वे॑ । दे॒वाः । अदि॑तिः । पञ्च॑ । जनाः॑ । अदि॑तिः । जा॒तम् । अदि॑तिः । जनि॑ऽत्वम् ॥
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+अदि॑तिः। द्यौः। अदि॑तिः। अ॒न्तरि॑क्षम्। अदि॑तिः। मा॒ता। सः। पि॒ता। सः। पु॒त्रः। विश्वे॑। दे॒वाः। अदि॑तिः। पञ्च॑। जनाः॑। अदि॑तिः। जा॒तम्। अदि॑तिः। जनि॑त्व॒मिति॒ जनि॑ऽत्वम्। २३।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अदि॑तिः। द्यौः। अदि॑तिः। अ॒न्तरि॑क्षम्। अदि॑तिः। मा॒ता। सः। पि॒ता। सः। पु॒त्रः। विश्वे॑। दे॒वाः। अदि॑तिः। पञ्च॑। जनाः॑। अदि॑तिः। जा॒तम्। अदि॑तिः। जनि॑त्व॒मिति॒ जनि॑ऽत्वम्। १०।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अदि॑तिः। द्यौः। अदि॑तिः। अ॒न्तरि॑क्षम्। अदि॑तिः। मा॒ता। सः। पि॒ता। स। पु॒त्रः। विश्वे॑। दे॒वाः। अदि॑तिः। पञ्च॑। जनाः॑। अदि॑तिः। जा॒तम्। अदि॑तिः। जनि॑त्वम्। ६.१।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *aditir* ← *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *dyaur* ← *dyauḥ* ← *div*
+- \[noun\], nominative, singular, masculine
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *aditir* ← *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *antarikṣam* ← *antarikṣa*
+- \[noun\], nominative, singular, neuter
+- “sky; atmosphere; air; abhra.”
+
+_________
+
+- *aditir* ← *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *mātā* ← *mātṛ*
+- \[noun\], nominative, singular, feminine
+- “mother; mātṛkā; mātṛ \[word\]; parent; Salvinia cucullata Roxb.;
+    Citrullus colocynthis Schrad.; cow.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *pitā* ← *pitṛ*
+- \[noun\], nominative, singular, masculine
+- “father; Pitṛ; ancestor; parent; paternal ancestor; pitṛ \[word\];
+    forefather.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *putraḥ* ← *putra*
+- \[noun\], nominative, singular, masculine
+- “son; putra \[word\]; male child; Putra; Bodhisattva.”
+
+_________
+
+- *viśve* ← *viśva*
+- \[noun\], nominative, plural, masculine
+- “all(a); whole; complete; each(a); viśva \[word\]; completely;
+    wholly.”
+
+_________
+
+- *devā* ← *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *pañca* ← *pañcan*
+- \[noun\], nominative, plural, neuter
+- “five; fifth; pañcan \[word\].”
+
+_________
+
+- *janā* ← *janāḥ* ← *jana*
+- \[noun\], nominative, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *aditir* ← *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *jātam* ← *jan*
+- \[verb noun\], nominative, singular
+- “become; originate; be born; transform; happen; result; grow; beget;
+    produce; create; conceive; separate; cause; give birth; grow;
+    produce; generate; be; become; arise; come on.”
+
+_________
+
+- *aditir* ← *aditiḥ* ← *aditi*
+- \[noun\], nominative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *janitvam* ← *janitva*
+- \[noun\], nominative, singular, neuter
+- “future.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अदितिः- अखण्डप्रकृतिः। द्यौः- सैव व्योम मनोमयकोशो वा। अन्तरिक्षम्- द्यावापृथिव्योरन्तरा  यद्व्योम तत्। प्राणमयकोशो वा। माता। पिता। पुत्रः। सर्वे बान्धवा अदितिरेव। विश्वे देवाः- सर्वे  देवाः सैव। पञ्चजनाः- ब्राह्मणक्षत्रियवैश्यशूद्रनिषादाः सैव। जातं जनित्वम्- उत्पन्नमुत्पत्स्यमानं  सर्वं सैव॥१०॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अदितिः** अदीना अखण्डनीया वा पृथिवी देवमाता वा सैव **द्यौः** द्योतनशीलो नाकः । सैव **अन्तरिक्षम्** अन्तरा द्यावापृथिव्योर्मध्ये ईक्ष्यमाणं व्योम । सैव **माता** निर्मात्री जगतो जननी। सैव **पिता** उत्पादकः । ततश्च **सः** **पुत्रः** मातापित्रौर्जातः पुत्रोऽपि सैव । **विश्वे** **देवाः** सर्वेऽपि देवाः **अदितिः** एव। **पञ्च** **जनाः** निषादपञ्चमाश्चत्वारो वर्णाः । यद्वा गन्धर्वाः पितरो देवा असुरा रक्षांसि। तदुक्तं यास्केन- गन्धर्वाः पितरो देवा असुरा रक्षांसीत्येके चत्वारो वर्णा निषादः पञ्चम इत्यौपमन्यवः । ( निरु. ३. ८) इति । ब्राह्मणे त्वेवमाम्नातं-’ सर्वेषां वा एतत्पञ्चजनानामुक्थं देवमनुष्याणां गन्धर्वाप्सरसां सर्पाणां च पितॄणां च ' ( ऐ. ब्रा. ३. ३१ ) इति । तत्र गन्धर्वाप्सरसामैक्यात्पञ्चजनत्वम् । एवंविधाः पञ्च जना अपि **अदितिः** एव ।"जातं जननं प्रजानामुत्पत्तिः सा अपि **अदितिः** एव । **जनित्वं** जन्माधिकरणं तदपि **अदितिः** एव । एवं सकलजगदात्मनादितिः स्तूयते । उक्तं यास्केन-' इत्यदितेर्विभूतिमाचष्टे ' ( निरु. ४. २३) इति ॥ अदितिः । दो अवखण्डने ' । अस्मात् कर्मणि क्तिनि ' द्यतिस्यतिमास्थाम् ' ( पा. सू. ७. ४. ४० ) इति इत्वम् । यास्कपक्षे तु • दीङ् क्षये ' इत्यस्मात् क्तिनि व्यत्ययेन ह्रस्वत्वम् । नञ्समासे अव्ययपूर्वपदप्रकृतिस्वरत्वम् । स पिता । निर्दिश्यमानप्रतिनिर्दिश्यमानयोरेकतामापादयन्ति सर्वनामानि पर्यायेण तल्लिङ्गतामुपाददते इत्युद्देश्यलिङ्गतया पुंलिङ्गत्वम् । जनित्वम् । जनेरौणादिकः त्वन्प्रत्ययः ॥ ॥ १६ ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+सर्वात्मकत्वेनादितिं मन्त्र-दृक् स्तौति।  
+अदितिश् च द्यौः अदितिश् च अन्तरिक्षम् अदितिश् च माता स च पिता स च पुत्रः स इति छान्दसो लिङ्ग-व्यत्ययः।  
+विश्वे च देवाः पञ्च-जनाः मनुष्याश् च अदितिः।  
+किं बहुनोक्तेन अदितिर् एव जातं भूतम्।  
+[[अदितिरे|अदितिर् एव]] जनित्वं जनिष्यमाणम्।  
+अथवा नैवादितिर् अनेनोच्यते किं पुनः एतान्य् एव द्यौः-प्रभृतीनि [[अदानानि|अदीनानि]] महा-भाग्य-युक्तानीति॥ २३॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+मन्त्र-दृक् सर्वात्मकत्वेनादितिं स्तौति।  
+द्यौः स्वर्गो ऽदितिः तद्-अधिष्ठातृत्वात्।  
+एवम् अग्रे ऽपि।  
+अन्तरिक्षम् अदितिः माता पुत्रश् च सः सादितिर् एव लिङ्ग-व्यत्ययः।  
+विश्वे सर्वे देवाः अदितिः।  
+पञ्च-जनाः मनुष्या अप्य् अदितिः।  
+किं बहुना जातम् उत्पन्नं प्राणि-जातं जनित्वं जनिष्यमाणं च सर्वम् अदितिर् एव।  
+यद् वा ऽदितिर् मन्त्रेण नोच्यते [[द्योरित्यादीनि|द्यौर् इत्यादीनि]] सर्वाणि जनित्वान्तानि अदितिः अदितीनि अदीनानि महा-भाग्य-युक्तानि सन्तु॥ २३॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ दशमी —  
+अनया देव-मातुः अदितेः सार्वात्म्यं प्रतिपाद्यते।  
+अदितिः देव-माता सा एव द्यौः द्यु-लोकः।  
+अदितिर् एव अन्तरिक्षम् अन्तरिक्ष-लोकः।  
+माता सर्व-जनस्य भूत-मात्रस्य निर्मात्री पृथिव्य् अपि अदितिर् एव।  
+स एव अदितिः पिता वृष्टि-प्रदानेन पालकः पर्जन्यः, स [[एवादितिः|एव अदितिः]] पुत्रः माध्यमिकायाः वाचः पुत्रः।  
+यद् वा लोके ये मातृ-पितृ-पुत्र-रूपतया प्रसिद्धाः जनास् ते सर्वे अपि अदितिर् एव।  
+तथा विश्वे सर्वे देवाः पञ्च-जनाः निषाद-पञ्चमाश् चत्वारो वर्णाः पञ्च-जना आख्यायन्ते।  
+अथवा गन्धर्वाप्सरसो देवा असुरा रक्षांसि इति एते सर्वे ऽपि अदितिर् एव।  
+किं बहुना, यत् इतः पूर्वं जातं लब्धात्मकं प्राणि-जातं तत् सर्वम् अदितिर् एव।  
+तथा च जनित्वं जनितव्यं जनिष्यमाणं [[भूत जातम्|भूत-जातंम्]] अदितिर् एव।  
+अत एवाहुर् नैरुक्ताः — "[[इत्य् अदिते|इत्य्-अदितेर्]] विभूतिम् आचष्टे" (नि॰, खं॰ २२) इति।
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+मन्त्र-दृक् स्तौति अदितिम् - 'अदितिर् द्यौः' इति । वैश्वदेवी त्रिष्टुप् ।  
+'द्यौः अदितिः' । 'दो अवखण्डने' ।  
+अखण्डिता अस्तु । अन्तरिक्षम् अदितिः अस्तु । माता पृथिवी च अदितिः अस्तु ।  
+पिता सः द्यु-लोकः अदितिर् अस्तु ।  
+सः पुत्रः उभयोर् मध्य-वर्ती प्रपञ्चः अदितिर् अस्तु ।  
+विश्वे देवाः अदितिः अदितयो भवन्तु । पञ्च जनाः इति मनुष्य-नाम । अथवा [[पज्ज-जना|पञ्च-जना]] नाम केचन देवाः [[৺अदितिः|अदितिः]] अदितयः अखण्डिता भवन्तु । किं बहुनोक्तेन । 'अदितिर् [[जातमदितिर्जनित्वम्ं|जातम् अदितिर् जनित्वम्]]' ।  
+[[Vजातं|जातं]] जायमानं जनिष्यमाणं सर्वम् अदितिः अस्त्व् इति ।  
+अथवा [[अनेनः|अनेन]] मन्त्रेण अदितिर् नोच्यते ।  
+किंतु द्यौ-प्रभृतीन्य् एतानि अदितीनि [[महाभाग्य युक्तानीति अ|महा-भाग्य-युक्तानीति]] ॥ २७ ॥
+
+'[[अदितिद्यः|अदितिर् द्यौः]]' ।  
+मन्त्र-दृक् सर्वात्मकत्वेन अदितिं स्तौति ।  
+“[[अदितिंरखण्डनात्|अदितिर् अखण्डनात्]]” इत्य् उक्तेर् अदितिः परमात्मैव ।  
+द्यौः स्वर्गः अदितिः ।  
+तद्-उत्पन्नत्वात् तद्-आधारत्वाच् च ।  
+एवम् अग्रे ऽपि ।  
+अन्तरिक्षम् अदितिः । माता जननी [[अद् इतिः|अदितिः]] । सः अदितिर् एव पिता । सः एव पुत्रः । विश्वे देवाः ब्रह्मादि सर्वे देवाश् च अदितिः । पञ्च-जनाः मनुष्या असुरा वा ते ऽपि अदितिः । यद् वा पञ्च-जनाः प्राणादयः पञ्च अदितिर् एव । “यस्मिन् पञ्च पञ्च-जना आकाशश् च प्रतिष्ठितस् तम् एव मन्य आत्मानं विद्वान् ब्रह्माऽमृतो ऽमृतम् ॥ प्राणस्य प्राणम् उत चक्षुषश् चक्षुर् उत श्रोत्रस्य श्रोत्रम् अन्नस्यान्नं मनसो ये मनो विदुः ॥” ([[बृह दारण्यको°|बृहद्-आरण्यको°]] ४.४.१७-१८) बृहद्-आरण्यकात् । किं बहुना । जातम् उत्पन्नं प्राणि-जातं जनित्वं जनिष्यमाणं सर्वं च अदितिः एव । “ब्रह्मैवेदं सर्वम्” (छांउ ७.२५.१) इति श्रुतेः । यद् वा - द्यौः लोको ऽस्माकम् अदितिर् अखण्डितो ऽस्तु इति योज्यम् । विश्वे देवा अदितिर् अदितयः सन्तु । वचन-व्यत्ययः ॥ १० ॥
+
+इति सप्त-विंशे एकादशो ऽनुवाकः ॥ ११ ॥
+
+(द्वादशो ऽनुवाकः ।)
+</details>
+
+<details><summary>त्रिभुवनः</summary>
+
+4\. Aditi is the heaven, Aditi is the mid-region, Aditi is the mother, she is the father, she is the son; Aditi is Visvedevas (all gods), Aditi is the five Janas (castes); Aditi is the born (world); Aditi is the generating essence.
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+अदितिर्द्यौरिति ॥ अदितिर् अदीना पृथिवी देवमाता वा सैव द्यौर् द्योतनशीलो नाकः । सैव अन्तरिक्षम् अन्तरा ईक्ष्यमाणं व्योम । सैव माता निर्मात्री जगतः । सैव पिता पात्री । सैव पुत्रः दुःखत्रात्री । सैव विश्वे अपि देवाः । सैव पञ्चजनाश् चत्वारो वर्णा निषादपञ्चमास् तेऽप्यदितिः । सैव जातं जननं प्रजानाम् उत्पत्तिः । सैव जनित्वं जन्मादिकारणं तत्रैव सर्वमुत्पद्यत इति । औणादिक इकप्रत्ययः । एवं विश्वात्मत्वेन अदितिस्तूयते ॥६॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+माता पृथिवी, अतो लोकत्रयात्मकांशदेवताविशेषोऽदित्याख्यः सर्वस्य जगतः पिता स एव पुत्रश्च । ये विश्वेदेवाः सर्वेऽपि देवाः, ये च पञ्चजना निषादपञ्चमा ब्राह्मणक्षत्रियवैश्यशूद्रास्ते सर्वेऽप्यदितिरेव, जातं यत्पूर्वमुत्पन्नं जगत्, जनित्वं जननरूपो व्यापारस्तत्सर्वमप्यदितिरेव ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अदितिः
 - अथर्वा
@@ -103,6 +434,165 @@ what is future.
 
 टिप्पणी:   १−(अदितिः) अ० २।२८।४। दीङ् क्षये, दो अवखण्डने, दाप् लवने-क्तिन्। अदितिरदीना देवमाता-निरु० ४।२२। सुपां सुलुक्०। पा० ७।१।३९। इति पञ्चम्याः सुः। अदितेः। प्रकृतेः। जगत्कारणात् (द्यौः) प्रकाशमानः सूर्यः (अदितिः) (अन्तरिक्षम्) मध्यवर्त्याकाशः (माता) अस्माकं जननी (सः) प्रसिद्धः (पिता) जनकः (सः) (पुत्रः) सन्तानः (विश्वे) सर्वे (देवाः) दिव्यगुणाः पदार्थाः (पञ्च) अ० ६।७५।३। सप्यशूभ्यां तुट् च। उ० १।१५७। इति पचि व्यक्तीकरणे-कनिन्। पञ्चानः। विस्तृताः। पञ्चभूतनिर्मिता वा (जनाः) प्राणिनः (जातम्) उत्पन्नम् (जनित्वम्) जनिदाच्यु०। उ० ४।१०४। इति जनी प्रादुर्भावे-इत्वन्। उत्पत्स्यमानं जगत् ॥
 </details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
+
+अब अदिति शब्द के अनेक अर्थ हैं, इस विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! तुम को (द्यौः) कारणरूप से जो प्रकाश वह (अदितिः) अखण्डित (अन्तरिक्षम्) अन्तरिक्ष (अदितिः) अविनाशी (माता) सब जगत् की उत्पन्न करनेवाली प्रकृति (सः) वह परमेश्वर (पिता) नित्य पालन करने हारा और (सः) वह (पुत्रः) ईश्वर के पुत्र के समान वर्त्तमान (अदितिः) कारणरूप से अविनाशी संसार (विश्वे) समस्त (देवाः) दिव्यगुणवाले पृथिवी आदि पदार्थ (अदितिः) कारणरूप से विनाशरहित (पञ्च) पाँच (जनाः) मनुष्य वा प्राण (अदितिः) कारणरूप से अविनाशी तथा (जातम्) जो कुछ उत्पन्न हुआ कार्यरूप जगत् और (जनित्वम्) जो उत्पन्न होनेवाला वह सब (अदितिः) कारणरूप से नित्य है, यह जानना चाहिये ॥२३ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, मा.) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्यो ! आप लोग जितने कुछ कार्यरूप जगत् को देखते हो, वह अदृष्ट कारण रूप जानो जगत् का बनानेवाला परमात्मा, जीव, पृथिवी आदि तत्त्व जो उत्पन्न हुआ वा जो होगा और जो प्रकृति वह सब स्वरूप से नित्य है, कभी इस का अभाव नहीं होता और यह भी जानना चाहिये कि अभाव से भाव की उत्पत्ति कभी नहीं होती ॥२३ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+अथादितिशब्दस्यानेकाऽर्था सन्तीत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! युष्माभिर्द्यौदितिरन्तरिक्षमदितिर्माता स पिता सा पुत्रश्चादितिर्विश्वे देवा अदितिः पञ्च जना अदितिर्जातञ्जनित्वञ्चादितिरस्तीति वेद्यम् ॥२३ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्या ! भवन्तो यत्किंचित्कार्यं जगत्पश्यन्ति, तददृष्टकारणं विजानन्तु। जगन्निर्मातारं परमात्मानं जीवं पृथिव्यादीनि तत्त्वानि यज्जातं यच्च जनिष्यते या च प्रकृतिस्तत्सर्वं स्वरूपेण नित्यमस्ति, न कदाप्यस्याभावो भवति, न चाऽभावाद् भावोत्पत्तिर्भवतीति विज्ञेयम् ॥२३ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे माणसांनो ! जेवढे कार्य जगात तुम्ही पाहात आहात त्याचे अदृश्य कारणरूप जाणा. जगाचा निर्माता परमेश्वर, जीव, प्रकृती (पृथ्वी इत्यादी तत्त्व जे उत्पन्न झाले व होईल) स्वरूपाने नित्य आहेत त्यांचा कधी अभाव होत नाही व अभावाने भावाची कधी उत्पत्ती होत नाही हे ही जाणा.
+</details>
+
+<details><summary>Wilson</summary>
+
+#### English translation:
+
+“**Aditi** is heaven; Aditi is the firmament; Aditi is mother, father and son; Aditi is all the gods; Aditi is the five classes of people; Aditi is genitive ration and birth.”
+
+#### Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+
+Aditi = lit. independent or indivisible, may signify the earth or the mother of the gods. Aditi is hymned as the same with the universe. aditer vibhutim ācaṣṭe, the hymn declares the might of Aditi (**Nirukta** 4,23); five classes of people: **gandharvas** (including apsarāsas, serpents), **pitṛs** (ancestors), gods, **asuras** and **rākṣasas**;
+
+Janitvam = faculty of being born, hence, genitive ration
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Aditi is heaven. Aditi is the midspace. Aditi is the mother; she is the  father, she the son.  
+Aditi is the All Gods, the five peoples. Aditi is what has been born,  
+Aditi what is to be born.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Pāda b is a textbook example of gender attraction of the pronoun in equational clauses. Since the referent of the pronoun is feminine Aditi, we might expect *sā́pitā́*sā́putraḥ, but the gender of the predicated noun is transferred to the pronoun.
+</details>
+
+<details><summary>Griffith</summary>
+
+Aditi is the heaven, Aditi is mid-air, Aditi is the Mother and the Sire and Son.  
+     Aditi is all Gods, Aditi five-classed men, Aditi all that hath been born and shall be born.
+</details>
+
+<details><summary>Geldner</summary>
+
+Aditi ist der Himmel, Aditi das Luftreich, Aditi die Mutter, dieselbe auch Vater und Sohn, Aditi alle Götter, die fünf Völker, Aditi das Geborene, Aditi das Zukünftige.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. Aditi \[is\] heaven, Aditi atmosphere, Aditi mother, she father, she  
+son; all the gods \[are\] Aditi, the five races (jána); Aditi \[is\]  
+what is born, Aditi what is to be born.
+
+##### Notes
+This verse is, without variation, RV. i. 89. 10 (also VS. xxv. 23; TA.  
+i. 13. 2; MS. iv. 14. 4); only RV. (in F. M. Müller's editions: but  
+probably by an error) divides the last word *jáni-tvam* in the  
+*pada*-text, while AV., more correctly, leaves it undivided.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Aditi is sky, and air's mid-region, Aditi is the father, son, and
+mother,
+Aditi all the Gods and the Five Nations, Aditi what is now and
+what is future.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Aditi ist der Himmel, Aditi die Luft; Aditi ist Mutter, ist Vater, ist Sohn; Aditi sind alle Götter, Aditi die fünf Menschenstämme, Aditi ist was geboren ist, Aditi was geboren werden wird.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Адити – небо, Адити – воздушное пространство,  
+Адити – мать, она – отец, она – сын.  
+Все-Боги – Адити, Адити – пять родов (людей),  
+Адити – то, что рождено, Адити – то, что должно родиться.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- गोतमो राहूगणः
+- त्रिष्टुप्
+- धैवतः
+
+- द्यौरित्यादयो देवताः
+- प्रजापतिर्ऋषिः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब इन विद्वानों के संग से क्या-क्या सेवने और जानने योग्य है, यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! तुमको चाहिये कि (द्यौः) प्रकाशयुक्त परमेश्वर वा सूर्य्य आदि प्रकाशमय पदार्थ (अदितिः) अविनाशी (अन्तरिक्षम्) आकाश (अदितिः) अविनाशी (माता) माँ वा विद्या (अदितिः) अविनाशी (सः) वह (पिता) उत्पन्न करने वा पालनेहारा पिता (सः) वह (पुत्रः) औरस अर्थात् निज विवाहित पुरुष से उत्पन्न वा क्षेत्रज अर्थात् नियोग करके दूसरे से क्षेत्र में हुआ विद्या से उत्पन्न पुत्र (अदितिः) अविनाशी है तथा (विश्वे) समस्त (देवाः) विद्वान् वा दिव्य गुणवाले पदार्थ (अदितिः) अविनाशी हैं (पञ्च) पाँचों ज्ञानेन्द्रिय और (जनाः) जीव भी (अदितिः) अविनाशी हैं, इस प्रकार जो कुछ (जातम्) उत्पन्न हुआ वा (जनित्वम्) होनेहारा है, वह सब (अदितिः) अविनाशी अर्थात् नित्य है ॥ १० ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में परमाणुरूप वा प्रवाहरूप से सब पदार्थ नित्य मानकर दिव् आदि पदार्थों की अदिति संज्ञा की है। जहाँ-जहाँ वेद में अदिति शब्द पढ़ा है, वहाँ-वहाँ प्रकरण की अनुकूलता से दिव् आदि पदार्थों में से जिस-जिस की योग्यता हो उस-उस का ग्रहण करना चाहिये। ईश्वर, जीव और प्रकृति अर्थात् जगत् का कारण इनके अविनाशी होने से उसकी भी अदिति संज्ञा है ॥ १० ॥ इस सूक्त में विद्वान्, विद्यार्थी और प्रकाशमय पदार्थों का विश्वेदेव पद के अन्तर्गत होने से वर्णन किया है। इससे इस सूक्त के अर्थ की पिछले सूक्त के अर्थ के साथ संगति है, ऐसा जानना चाहिये ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! युष्माभिर्द्यौरदितिरन्तरिक्षमदितिर्माताऽदितिः स पिता स पुत्रश्चादितिर्विश्वे देवा अदितिः पञ्चेन्द्रियाणि जनाश्च तथा एवं जातमात्रं कार्य्यं जनित्वं जन्यञ्च सर्वमदितिरेवेति वेदितव्यम् ॥ १० ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+एतेषां सङ्गेन किं किं सेवितुं विज्ञातुं च योग्यमित्युपदिश्यते ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अदितिः) विनाशरहिता (द्यौः) प्रकाशमानः परमेश्वरः सूर्य्यादिर्वा (अदितिः) (अन्तरिक्षम्) (अदितिः) (माता) मान्यहेतुर्जननी विद्या वा (सः) (पिता) जनकः पालको वा (सः) (पुत्रः) औरसः क्षेत्रजादिर्विद्याजो वा (विश्वे) सर्वे (देवाः) विद्वांसो दिव्यगुणाः पदार्था वा (अदितिः) (पञ्च) इन्द्रियाणि (जनाः) जीवाः (अदितिः) उत्पत्तिनाशरहिता (जातम्) यत्किञ्चिदुत्पन्नम् (अदितिः) (जनित्वम्) उत्पत्स्यमानम् ॥ १० ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र द्यौः इत्यादीनां कारणरूपेण प्रवाहरूपेण वाऽविनाशित्वं मत्वा दिवादीनामदितिसंज्ञा क्रियते। अत्र यत्र वेदेष्वदितिशब्दः पठितस्तत्र प्रकरणाऽनुकूलतया दिवादीनां मध्याद्यस्य यस्य योग्यता भवेत्तस्य तस्य ग्रहणं कार्य्यम्। ईश्वरस्य जीवानां कारणस्य प्रकृतेश्चाविनाशित्वाददितिसंज्ञा वर्त्तत एव ॥ १० ॥ अत्र विदुषां विद्यार्थिनां प्रकाशादीनां च विश्वे देवान्तर्गतत्वाद्वर्णनं कृतमत एतदुक्तार्थस्य सूक्तस्य पूर्वसूक्तार्थेन सह सङ्गतिरस्तीति वेद्यम् ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात परमाणूरूप (कारणरूप) किंवा प्रवाहरूपाने सर्व पदार्थ नित्य मानून दिव (दिव्य) इत्यादी पदार्थांची अदिती ही संज्ञा आहे. वेदामध्ये जेथे जेथे अदिती शब्द आलेला आहे तेथे तेथे प्रकरणानुसार दिव इत्यादी पदार्थातून जो योग्य असेल तो अर्थ ग्रहण केला पाहिजे. ईश्वर जीव व प्रकृती अर्थात जगाचे कारण हे अविनाशी असल्यामुळे त्याची अदिती ही संज्ञा आहे. ॥ १० ॥
+</details>
 </details>
 </div>
 
@@ -115,7 +605,7 @@ what is future.
 तुवि+++(=प्रवृद्ध)+++-क्षत्त्रा᳓म् अज᳓रन्तीम् उरूचीँ᳓+++(=उरुगमनां)+++  
 सुश᳓र्माणम् अ᳓दितिँ+++(=अखण्डनीयां)+++ सुप्र᳓णीतिम् ॥
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md"  newLevelForH1="2" includeTitle="false"> </div>
+<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md" newLevelForH1="4" includeTitle="false"> </div>
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
@@ -410,8 +900,291 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/03_sutrAmANaM_pRthivIm.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/063/10_sutrAmANaM_pRthivIM.md">
 <details open><summary><h3>०३ सुत्रामाणं पृथिवीम् ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - गयः प्लातः
+- छन्दः - जगती
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+सुत्रा᳓माणम् पृथिवीं᳓ द्या᳓म् अनेह᳓सं  
+सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम्  
+दइ᳓वीं ना᳓वं सुअरित्रा᳓म् अ᳓नागसम्  
+अ᳓स्रवन्तीम् आ᳓ रुहेमा सुअस्त᳓ये
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+anehásam ← anehás- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+dyā́m ← dyú- ~ div- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+pr̥thivī́m ← pr̥thivī́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+sutrā́māṇam ← sutrā́man- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+áditim ← áditi- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+supráṇītim ← supráṇīti- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+suśármāṇam ← suśárman- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+ánāgasam ← ánāgas- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+daívīm ← daívī- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+nā́vam ← naú- ~ nā́v- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+svaritrā́m ← svaritrá- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+ásravantīm ← ásravant- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+ruhema ← √ruh- (root)  
+{number:PL, person:1, mood:OPT, tense:AOR, voice:ACT}
+
+svastáye ← svastí- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसं॑ सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम् ।  
+दैवीं॒ नावं॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसं॑ सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम्।  
+दैवीं॒ नावं॑ स्वरि॒त्रामना॑गसो॒ अस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसँ॑ सु॒शर्मा॑ण॒मदि॑तिँ सु॒प्रणी॑तिम्।  
+दै॒वीं नावँ॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥६ ॥
+</details>
+
+<details><summary>मूलम् - काण्वम्</summary>
+
+सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसँ॑ सु॒शर्मा॑ण॒मदि॑तिँ सु॒प्रणी॑तिम् । 
+दे॒वीं नावँ॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥६॥ ६
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+सुत्रामाणं पृथिवीं द्यामनेहसँ सुशर्माणमदितिँ सुप्रणीतम्।  
+दैवीं नावँ स्वरित्रामनागसमस्रवन्तीमारुहेम स्वस्तये
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
++++(PSK 20.1.9)+++सुत्रामाणं पृथिवीं द्याम् अनेहसं  
+सुशर्माणम् अदितिं सुप्रणीतिम् ।  
+दैवीं नावं स्वरित्राम् अनागसो  
+अस्रवन्तीम् आ रुहेमा स्वस्तये ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+सु॒ऽत्रामा॑णम् । पृ॒थि॒वीम् । द्याम् । अ॒ने॒हस॑म् । सु॒ऽशर्मा॑णम् । अदि॑तिम् । सु॒ऽप्रनी॑तिम् ।  
+दैवी॑म् । नाव॑म् । सु॒ऽअ॒रि॒त्राम् । अना॑गसम् । अस्र॑वन्तीम् । आ । रु॒हे॒म॒ । स्व॒स्तये॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सु॒ऽत्रामा॑णम्। पृ॒थि॒वीम्। द्याम्। अ॒ने॒हस॑म्। सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒ऽप्रणी॑तिम्। दैवी॑म्। नाव॑म्। सु॒ऽअ॒रि॒त्राम्। अना॑गसः। अस्र॑वन्तीम्। आ। रु॒हे॒म॒। स्व॒स्तये॑। ७.१।
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+सु॒त्रामा॑ण॒मिति॑ सु॒ऽत्रामा॑णम्। पृ॒थि॒वीम्। द्याम्। अ॒ने॒हस॑म्। सु॒शर्म्मा॑ण॒मिति॑ सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒प्रणी॑तिम्। सु॒प्रनी॑ति॒मिति॑ सु॒ऽप्रनी॑तिम्। दैवी॑म्। नाव॑म्। स्व॒रि॒त्रामिति॑ सुऽअरि॒त्राम्। अना॑गसम्। अस्र॑वन्तीम्। आ। रु॒हे॒म॒। स्व॒स्तये॑। ६।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+सु॒त्रामा॑ण॒मति॑। सु॒ऽत्रामा॑ण॒म्। पृथि॒वीम्। द्याम्। अने॒हस॑म्। सु॒शर्म॑ण॒मिति॑ सु॒ऽशमा॑ण॒म्। अदि॑तिम्। सु॒प्रणी॑तिम्। स॒ऽप्रनी॑ति॒मति॑ सु॒ऽप्रनी॑तिम्। दैवी॑म्। नाव॑म्। स्व॒रि॒त्रामिति॑ सु॒ऽअ॑रि॒त्राम्। अना॑ग॒सम्। अस्र॑वन्तम्। आ। रु॒हेम। स्व॒स्तये॑। ६।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.63.10)
+
+- सु-त्रा᳓माणम्
+- पृथिवी᳓म्
+- द्या᳓म्
+- अनेह᳓सम्
+- सु-श᳓र्माणम्
+- अ᳓दितिम्
+- सु᳓ (*MS*-29, *TS*-24, *RV*-265, *TB*-7, *AV*-42, *SB-M*-15, *SB-K*-31, *VS-M*-20, *VS-K*-21)
+- प्र᳓-णीतम् (*Lanman*, *MS*-0/2, *TS*-0/2, *RV*-1/4, *SB-M*-0/12, *SB-K*-0/14, *VS-M*-0/2, *VS-K*-0/2)
+- दै᳓वीम्
+- ना᳓वम्
+- स्वरित्रा᳓म् (*MW*, *MS*-1, *VS-K*-1)
+- अ᳓नागसम्
+- अ᳓स्रवन्तीम्
+- आ᳓
+- रुहेम
+- स्वस्त᳓ये
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sutrāmāṇam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sutrāmāṇam* ← *trāmāṇam* ← *trāman*
+- \[noun\], accusative, singular, feminine
+- “protection.”
+
+_________
+
+- *pṛthivīṃ* ← *pṛthivīm* ← *pṛthivī*
+- \[noun\], accusative, singular, feminine
+- “Earth; pṛthivī; floor; Earth; earth; pṛthivī \[word\]; land.”
+
+_________
+
+- *dyām* ← *div*
+- \[noun\], accusative, singular
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *anehasaṃ* ← *anehasam* ← *anehas*
+- \[noun\], accusative, singular, masculine
+- “faultless; anehas \[word\]; incomparable.”
+
+_________
+
+- *suśarmāṇam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suśarmāṇam* ← *śarmāṇam* ← *śarman*
+- \[noun\], accusative, singular, feminine
+- “protection; protective covering; refuge; joy.”
+
+_________
+
+- *aditiṃ* ← *aditim* ← *aditi*
+- \[noun\], accusative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *supraṇītim* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *supraṇītim* ← *praṇītim* ← *praṇīti*
+- \[noun\], accusative, singular, feminine
+- “guidance; guidance.”
+
+_________
+
+- *daivīṃ* ← *daivīm* ← *daiva*
+- \[noun\], accusative, singular, feminine
+- “divine; religious.”
+
+_________
+
+- *nāvaṃ* ← *nāvam* ← *nau*
+- \[noun\], accusative, singular
+- “ship; boat; nau \[word\].”
+
+_________
+
+- *svaritrām* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *svaritrām* ← *aritrām* ← *aritra*
+- \[noun\], accusative, singular, feminine
+- “oar.”
+
+_________
+
+- *anāgasam* ← *anāgas*
+- \[noun\], accusative, singular, feminine
+- “blameless; impeccant.”
+
+_________
+
+- *asravantīm* ← *asravat*
+- \[noun\], accusative, singular, feminine
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *ruhemā* ← *ruhema* ← *ruh*
+- \[verb\], plural, Aorist optative
+- “heal; grow; cicatrize; climb; board; ascend; grow.”
+
+_________
+
+- *svastaye* ← *svasti*
+- \[noun\], dative, singular, feminine
+- “prosperity; well-being; fortune; benediction; svasti \[word\];
+    well; luck.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+सुत्रामाणम्- सुष्ठु त्रायन्तीम्। पृथिवीम्- पृथुलाम्। द्याम्- दीप्ताम्। अनेहसम्- अदोषाम्।  सुशर्माणम्- मङ्गळाम्। सुप्रणीतिम्- सुष्ठु नयनशीलाम्। अनागसम्- अपापाम्। अस्रवन्तीम्-  अपतिताम्। स्वरित्रां अदितिं दैवीं नावम्- अखण्डप्रकृत्याख्यदिव्यनौकाम्। स्वस्तये- मङ्गळाय।  आरुहेम॥१०॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+द्युलोको नौरूपकतया स्तूयते । **सुत्रामाणं** सुष्ठु त्रायन्तीं **पृथिवीं** विस्तृताम् **अनेहसं** पापरहितां **सुशर्माणं** शोभनसुखयुक्ताम् **अदितिम्** अदीनां **सुप्रणीतिं** सुप्रणयनां सुष्ठु प्रणेत्रीं **दैवीं** देवसंबन्धिनीं **स्वरित्रां** शोभनारित्रां जलाहरणशीलदारुयुक्ताम् **अनागसं** पापरहिताम् **अस्रवन्तीं** अगच्छन्तीमविनश्वरीं **नावं** नावमिव स्थितां **द्यां** **स्वस्तये** अविनाशाय देवत्वप्राप्तये **आ** **रुहेम** वयमारोहेम । रोहतेर्लिङि  ‘ लिङयाशिष्यङ् ' इत्यङ्प्रत्ययः ॥ ॥ ४ ॥
+</details>
+
 <details><summary>भट्टभास्कर-टीका</summary>
 
 **सुत्रामाणं** सुष्ठु त्रात्रीं रक्षित्रीम् । 'आतो मनिन्' इति मनिन् ।  
@@ -528,114 +1301,7 @@ _____________
 भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. हे माणसांनो ! ज्यामध्ये अनेक खोल्या, दरवाजे, अनेक साधने, रक्षक व विद्वान आहेत अशा प्रकाशयुक्त छिद्ररहित जहाजात बसून समुद्रातून देशदेशांतरी, द्वीपद्वीपांतरी जा ये करावी व या भूगोलातील निरनिराळ्या देशात आणि द्वीपात जाऊन धनवान बनावे.
 </details>
 
-<details><summary>Whitney</summary>
-
-3 (7. 1). The well-preserving earth, the unenvious sky, the  
-well-sheltering, well-conducting Aditi, the well-oared ship of the gods,  
-unleaking, may we, guiltless, embark on in order to well-being.
-
-This verse is also RV. x. 63. 10 (and VS. xxi. 6; TS. i. 5. 11⁵; MS. iv.
-10. 1; K. ii. 3 ⌊cf. MGS. i. 13. 16, and p. 157⌋), which (as also the  
-    others) reads *ánāgasam* at end of **c**. It and the preceding verse are  
-    associated in VS.TS.MS., and are so closely kindred in application and  
-    expression that, numbered as they are as successive verses in Bp., and  
-    lacking the usual sign of the end of a hymn after vs. 2, we naturally  
-    enough regarded them as belonging to one continuous hymn. The verse  
-    lacks but one syllable of a full *jagatī*. ⌊In **c**, Ppp. has  
-    *suvidatrām* (a faulty reminiscence of *sv-aritrām*) *anāgasam.*⌋
-</details>
-
-<details><summary>Keith</summary>
-
-Earth strong to save, sky unrivalled,  
-Aditi who giveth good protection and good guidance,  
-The divine ship with good oars, the blameless,  
-Which leaketh not, let us mount for prosperity.
-</details>
-
-<details><summary>Griffith</summary>
-
-Sinless may we ascend, for weal, the vessel, rowed with good
-oars, divine, that never leaketh,
-Earth, our strong guard, incomparable Heaven, Aditi wisely leading, well protecting.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Heaven and Earth providing good protection, blameless, providing good shelter, Aditi who leads well—  
-may we mount the divine boat with good oars, guiltless, unswerving, for well-being.
-</details>
-
-<details><summary>मूलम् - शौनकम्</summary>
-
-सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसं॑ सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम्।  
-दैवीं॒ नावं॑ स्वरि॒त्रामना॑गसो॒ अस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
-</details>
-
-<details><summary>मूलम् - माध्यन्दिनम्</summary>
-
-सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसँ॑ सु॒शर्मा॑ण॒मदि॑तिँ सु॒प्रणी॑तिम्।  
-दै॒वीं नावँ॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥६ ॥
-</details>
-
-<details><summary>मूलम् - काण्वम्</summary>
-
-सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसँ॑ सु॒शर्मा॑ण॒मदि॑तिँ सु॒प्रणी॑तिम् । 
-दे॒वीं नावँ॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥६॥ ६
-</details>
-
-<details><summary>मूलम् - काठकम्</summary>
-
-सुत्रामाणं पृथिवीं द्यामनेहसँ सुशर्माणमदितिँ सुप्रणीतम्।  
-दैवीं नावँ स्वरित्रामनागसमस्रवन्तीमारुहेम स्वस्तये
-</details>
-
-<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
-
-+++(PSK 20.1.9)+++सुत्रामाणं पृथिवीं द्याम् अनेहसं  
-सुशर्माणम् अदितिं सुप्रणीतिम् ।  
-दैवीं नावं स्वरित्राम् अनागसो  
-अस्रवन्तीम् आ रुहेमा स्वस्तये ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-सु॒ऽत्रामा॑णम्। पृ॒थि॒वीम्। द्याम्। अ॒ने॒हस॑म्। सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒ऽप्रणी॑तिम्। दैवी॑म्। नाव॑म्। सु॒ऽअ॒रि॒त्राम्। अना॑गसः। अस्र॑वन्तीम्। आ। रु॒हे॒म॒। स्व॒स्तये॑। ७.१।
-</details>
-
-<details><summary>पदपाठः - दयानन्दादि</summary>
-
-सु॒त्रामा॑ण॒मिति॑ सु॒ऽत्रामा॑णम्। पृ॒थि॒वीम्। द्याम्। अ॒ने॒हस॑म्। सु॒शर्म्मा॑ण॒मिति॑ सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒प्रणी॑तिम्। सु॒प्रनी॑ति॒मिति॑ सु॒ऽप्रनी॑तिम्। दैवी॑म्। नाव॑म्। स्व॒रि॒त्रामिति॑ सुऽअरि॒त्राम्। अना॑गसम्। अस्र॑वन्तीम्। आ। रु॒हे॒म॒। स्व॒स्तये॑। ६।
-</details>
-
-<details><summary>पदपाठः - काण्वः</summary>
-
-सु॒त्रामा॑ण॒मति॑। सु॒ऽत्रामा॑ण॒म्। पृथि॒वीम्। द्याम्। अने॒हस॑म्। सु॒शर्म॑ण॒मिति॑ सु॒ऽशमा॑ण॒म्। अदि॑तिम्। सु॒प्रणी॑तिम्। स॒ऽप्रनी॑ति॒मति॑ सु॒ऽप्रनी॑तिम्। दैवी॑म्। नाव॑म्। स्व॒रि॒त्रामिति॑ सु॒ऽअ॑रि॒त्राम्। अना॑ग॒सम्। अस्र॑वन्तम्। आ। रु॒हेम। स्व॒स्तये॑। ६।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical VS-M-21.6)
-
-- सु-त्रा᳓माणम्
-- पृथिवी᳓म्
-- द्या᳓म्
-- अनेह᳓सम्
-- सु-श᳓र्माणम्
-- अ᳓दितिम्
-- सु᳓ (*MS*-29, *TS*-24, *RV*-265, *TB*-7, *AV*-42, *SB-M*-15, *SB-K*-31, *VS-M*-20, *VS-K*-21)
-- प्र᳓-णीतम् (*Lanman*, *MS*-0/2, *TS*-0/2, *RV*-1/4, *SB-M*-0/12, *SB-K*-0/14, *VS-M*-0/2, *VS-K*-0/2)
-- दै᳓वीम्
-- ना᳓वम्
-- स्वरित्रा᳓म् (*MW*, *MS*-1, *VS-K*-1)
-- अ᳓नागसम्
-- अ᳓स्रवन्तीम्
-- आ᳓
-- रुहेम
-- स्वस्त᳓ये
-</details>
-
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - अदितिः
 - अथर्वा
@@ -666,6 +1332,105 @@ may we mount the divine boat with good oars, guiltless, unswerving, for well-bei
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ३−(सुत्रामाणम्) सुरक्षित्रीम् (पृथिवीम्) अ० १।२।१। विस्तृताम् (द्याम्) गमेर्डोः। उ० २।६७। द्यु अभिगमने−डो। अभिगन्तव्याम् (अनेहसम्) नञि हन एह च। उ० ४।२२४। अ+हन-असि। एन एतेः-निरु० ११।२४। अहिंसनीयाम् (सुशर्म्माणम्) बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां वेदवाचम्। अदितिः=वाक्-निघ० १।११। (सुप्रणीतिम्) म० २ (दैवीम्) देव अञ्। विद्वद्भिनिर्मिताम् (नावम्) नोदनीयां नौकाम् (स्वरित्राम्) अशित्रादिभ्य इत्रोत्रौ। उ० ४।१७३। ऋ गतौ-इत्र। शोभननौकाचालनकाष्ठयुक्ताम् (अनागसः) अ० २।१०।१। इण आगोऽपराधे च। उ० ४।११२। इण् गतौ असुन्, आगादेशः। अनागस्त्वमनपराधत्वम्। आग आङ्पूर्वाद् गमेः-निरु० ११।२४। अनपराधाः (अस्रवन्तीम्) स्रवणरहिताम् (आ रुहेम) आरूढा भूयास्म (स्वस्तये) क्षेमाय ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May we for our well-being ascend the well-oared, defectless, unyielding, divine vessel, thesafe-sheltering expansive heaven, exempt from evil, replete with happiness, exalted and right-directing.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Allepithets, e.g. pṛthivīm are read with dyām;
+
+Nāvam = nāvam iva; heaven is praised in the form of a ship; or,the cause of heaven
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Upon Earth of good protection and faultless Heaven, upon Aditi of  good shelter, of good guidance,  
+(as) upon a divine boat with good oars, without defect, not leaking,  
+may we mount—for well-being.
+</details>
+
+<details><summary>Griffith</summary>
+
+Mightily-saving Earth, incomparable Heaven the good guide Aditi who gives secure defence  
+     The well-oared heavenly Ship that lets no waters in, free from defect, will we ascend for happiness.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die gutschützende Erde, den fehlerlosen Himmel, die wohlbehütende, wohlführende Aditi. Das göttliche Schiff mit schönen Rudern, das sündlose, nicht lecke möchten wir besteigen zum Heile!
+</details>
+
+<details><summary>Whitney</summary>
+
+3 (7. 1). The well-preserving earth, the unenvious sky, the  
+well-sheltering, well-conducting Aditi, the well-oared ship of the gods,  
+unleaking, may we, guiltless, embark on in order to well-being.
+
+This verse is also RV. x. 63. 10 (and VS. xxi. 6; TS. i. 5. 11⁵; MS. iv.
+10. 1; K. ii. 3 ⌊cf. MGS. i. 13. 16, and p. 157⌋), which (as also the  
+    others) reads *ánāgasam* at end of **c**. It and the preceding verse are  
+    associated in VS.TS.MS., and are so closely kindred in application and  
+    expression that, numbered as they are as successive verses in Bp., and  
+    lacking the usual sign of the end of a hymn after vs. 2, we naturally  
+    enough regarded them as belonging to one continuous hymn. The verse  
+    lacks but one syllable of a full *jagatī*. ⌊In **c**, Ppp. has  
+    *suvidatrām* (a faulty reminiscence of *sv-aritrām*) *anāgasam.*⌋
+</details>
+
+<details><summary>Keith</summary>
+
+Earth strong to save, sky unrivalled,  
+Aditi who giveth good protection and good guidance,  
+The divine ship with good oars, the blameless,  
+Which leaketh not, let us mount for prosperity.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Sinless may we ascend, for weal, the vessel, rowed with good
+oars, divine, that never leaketh,
+Earth, our strong guard, incomparable Heaven, Aditi wisely leading, well protecting.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Heaven and Earth providing good protection, blameless, providing good shelter, Aditi who leads well—  
+may we mount the divine boat with good oars, guiltless, unswerving, for well-being.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Den hohen Himmel und die Erde reich an Schutz, die Aditi, die herrlich leitet und beschirmt, Der Götter Schiff, das ohne Fehl ist, ohne Leck, mit schönen Rudern, woll'n besteigen wir zum Heil.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- गयः प्लातः
+- पादनिचृज्ज्गती
+- निषादः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सुत्रामाणम्) सुखपूर्वक संसारसागर से रक्षा करनेवाली (पृथिवीम्) प्रथित (द्याम्) ज्ञान से दीप्त (अनेहसम्) पापरहित- (सुशर्माणम्) उत्तम सुखरूप (अदितिम्) अखण्डित (सुप्रणीतिम्) आत्मा का सुप्रणयन करनेवाली (स्वरित्राम्) शोभन अरित्रोंवाली जैसी सुरक्षित (अस्रवन्तीम्) छिद्ररहित दृढ़ (दैवीं नावम्) दैवी नौका को-उत्तम स्तुतियोग्य मुक्तिरूप नौका को (स्वस्तये-आरुहेम) कल्याण के लिए प्राप्त करें ॥१०॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  मुक्ति संसारसागर से त्राण करनेवाली, उत्तम सुख देनेवाली, आत्मा को अपने स्वरूप में लानेवाली आदि सद्गुणों से युक्त दिव्य नौका के समान है। उसे हमें प्राप्त करना चाहिए ॥१०॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सुत्रामाणम्) सुखेन संसारसागरत्रात्रीं (पृथिवीम् ) प्रथितां (द्याम्) ज्ञानदीप्तां (अनेहसम्) निवृत्तपापं (सुशर्माणम्) सुसुखाम् (अदितिम्) अखण्डिताम् (सुप्रणीतिम्) आत्मनः सुप्रणयनकर्त्रीं (स्वरित्राम्) शोभनारित्रामिव सुरक्षिताम् (अस्रवन्तीम्) अछिद्रां दृढाम् (दैवीं नावम्) अलौकिकीं नावं स्तुत्यां मुक्तिरूपां नौकां (आरुहेम-स्वस्तये) प्राप्नुयाम कल्याणाय ॥१०॥
 </details>
 </details>
 </div>

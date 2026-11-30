@@ -41,25 +41,87 @@ The abduction and restoration of a Brahman's wife
 वीडु᳓हरास्त᳓प उग्रं᳓ मयोभू᳓रा᳓पो देवीः᳓ प्रथमजा᳓ ऋत᳓स्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/01_te-vadanprathamA_brahmakilbiShe-kUpAraH.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/01_te_avadanprathamA_brahmakilbiShe_akUpAraH.md">
 <details open><summary><h3>०१ तेऽवदन्प्रथमा ब्रह्मकिल्बिषेऽकूपारः ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. These spoke first at the offense against the Brahman (*bráhman-*):  
-the boundless sea, Mātariśvan, he of stout rage (*-háras*), formidable  
-fervor, the kindly one, the heavenly waters, first-born of right  
-(*ṛtá*).
-
-##### Notes
-RV. reads *ugrás* in **c**, and *ṛténa* at the end. Ppp. reads *-haras*  
-and *-bhuvas* in **c**, and *apas* in **d**. The first pāda is properly  
-*jagatī*, though the Anukr. takes no notice of the fact.
+- देवता - विश्वेदेवाः
+- ऋषिः - जुहूर्ब्रह्मजायोर्ध्वनाभा वा ब्राह्मः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-These first, the boundless Sea, and Matarisvan, fierce glowing Fire, the Strong, the Bliss-bestower, And heavenly Floods, first-born by holy Order, exclaimed against the outrage on a Brahman.
+ते᳓ अवदन् प्रथमा᳓ ब्रह्मकिल्बिषे᳓  
+अ᳓कूपारः सलिलो᳓ मातरि᳓श्वा  
+वीळु᳓हरास् त᳓प उग्रो᳓ मयोभू᳓र्  
+आ᳓पो देवीः᳓ प्रथमजा᳓ ऋते᳓न
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+avadan ← √vadⁱ- (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+brahmakilbiṣé ← brahmakilbiṣá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+prathamā́ḥ ← prathamá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+té ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:PL}
+
+ákūpāraḥ ← ákūpāra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+mātaríśvā ← mātaríśvan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+saliláḥ ← salilá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+mayobhū́ḥ ← mayobhū́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tápaḥ ← tápas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ugráḥ ← ugrá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vīḷúharāḥ ← vīḷúharas- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ā́paḥ ← áp- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+devī́ḥ ← devī́- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+prathamajā́ḥ ← prathamajā́- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+r̥téna ← r̥tá- (nominal stem)  
+{case:INS, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+ते॑ऽवदन्प्रथ॒मा ब्र॑ह्मकिल्बि॒षेऽकू॑पारः सलि॒लो मा॑त॒रिश्वा॑ ।  
+वी॒ळुह॑रा॒स्तप॑ उ॒ग्रो म॑यो॒भूरापो॑ दे॒वीः प्र॑थम॒जा ऋ॒तेन॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -76,7 +138,13 @@ These first, the boundless Sea, and Matarisvan, fierce glowing Fire, the Strong,
 आपो देवीः प्रथमजा ऋतस्य ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+ते । अ॒व॒द॒न् । प्र॒थ॒माः । ब्र॒ह्म॒ऽकि॒ल्बि॒षे । अकू॑पारः । स॒लि॒लः । मा॒त॒रिश्वा॑ ।  
+वी॒ळुऽह॑राः । तपः॑ । उ॒ग्रः । म॒यः॒ऽभूः । आपः॑ । दे॒वीः । प्र॒थ॒म॒ऽजाः । ऋ॒तेन॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 ते। अ॒व॒दन्। प्र॒थ॒माः। ब्र॒ह्म॒ऽकि॒ल्बि॒षे। अकू॑पारः। स॒लि॒लः। मा॒त॒रिश्वा॑। वी॒डुऽह॑राः। तपः॑। उ॒ग्रम्। म॒यः॒ऽभूः। आपः॑। दे॒वीः। प्र॒थ॒म॒ऽजाः। ऋ॒तस्य॑। १७.१।
 </details>
@@ -102,7 +170,144 @@ These first, the boundless Sea, and Matarisvan, fierce glowing Fire, the Strong,
 - ऋत᳓स्य
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *te* ← *tad*
+- \[noun\], nominative, plural, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *'vadan* ← *avadan* ← *vad*
+- \[verb\], plural, Imperfect
+- “describe; teach; speak; tell; say; call; name; enumerate; declare;
+    diagnose; address; say; pronounce; express; instruct; order.”
+
+_________
+
+- *prathamā* ← *prathamāḥ* ← *prathama*
+- \[noun\], nominative, plural, masculine
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *brahmakilbiṣe* ← *brahma* ← *brahman*
+- \[noun\], masculine
+- “Brahma; Brahmin; dhak; Brahman; brahman \[word\]; Brahman; Brahmin;
+    Brahmapurāṇa; Vishnu; Brihaspati.”
+
+_________
+
+- *brahmakilbiṣe* ← *kilbiṣe* ← *kilbiṣa*
+- \[noun\], locative, singular, neuter
+- “sin; fault; misdemeanor.”
+
+_________
+
+- *'kūpāraḥ* ← *akūpāraḥ* ← *akūpāra*
+- \[noun\], nominative, singular, masculine
+- “turtle.”
+
+_________
+
+- *salilo* ← *salilaḥ* ← *salila*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *mātariśvā* ← *mātariśvan*
+- \[noun\], nominative, singular, masculine
+- “wind; Mātariśvan; Vayu; vāta.”
+
+_________
+
+- *vīḍuharās* ← *vīḍu*
+- \[noun\]
+- “hard; firm.”
+
+_________
+
+- *vīḍuharās* ← *harāḥ* ← *hara*
+- \[noun\], nominative, plural, masculine
+- “curative; removing; destroying; killing; destructive.”
+
+_________
+
+- *tapa* ← *tapaḥ* ← *tapas*
+- \[noun\], nominative, singular, neuter
+- “penance; heat; Tapoloka; tapas \[word\]; ardor; austerity; summer;
+    heat.”
+
+_________
+
+- *ugro* ← *ugraḥ* ← *ugra*
+- \[noun\], nominative, singular, masculine
+- “powerful; awful; dangerous; intense; mighty; potent; colicky;
+    atrocious.”
+
+_________
+
+- *mayobhūr* ← *mayaḥ* ← *mayas*
+- \[noun\], neuter
+- “pleasure; refreshment.”
+
+_________
+
+- *mayobhūr* ← *bhūḥ* ← *bhū*
+- \[noun\], nominative, singular, feminine
+- “Earth; floor; earth; bhū; Earth; one; saurāṣṭrā; three; land; land;
+    place; world; bhū \[word\]; soil; pṛthivī; being; bhūja; floor;
+    bhūnāga; sphaṭikā; beginning; birth; estate.”
+
+_________
+
+- *āpo* ← *āpaḥ* ← *ap*
+- \[noun\], nominative, plural, neuter
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *devīḥ* ← *devī*
+- \[noun\], nominative, plural, feminine
+- “Parvati; queen; goddess; Devi.”
+
+_________
+
+- *prathamajā* ← *prathama*
+- \[noun\]
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *prathamajā* ← *jāḥ* ← *ja*
+- \[noun\], nominative, plural, masculine
+- “produced; caused; born; located; growing; descended from;
+    consisting of; ja \[word\]; living; written; flourishing.”
+
+_________
+
+- *ṛtena* ← *ṛta*
+- \[noun\], instrumental, singular, neuter
+- “truth; order; fixed order; ṛta \[word\]; law; custom; custom.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अकूपारः- अकुत्सितगतिः सूर्यः। सलिलः- वरुणः। मातरिश्वा- वायुः। तपः- तपसा। उग्रः-  उद्गूर्णोग्निः। मयोभूः- सोमः। देवीः- दिव्याः। आपः। प्रथमजाः- आद्या मूलशक्तिधाराः।  वीळुहराः- दृढगिरिभेदकाः। ऋतेन- सत्येन प्रकृतिनियत्याख्यसत्येन। ते- अमी। प्रथमाः-  मुख्याः। ब्रह्मकिल्बिषे- बृहस्पतेर्मेधाधिदेवताया दौर्भाग्यविषये। अवदन्- अब्रुवन्। विचारमकुर्वन्।  बृहस्पतेर्मेधाधिदैवतस्य जाया वाग्देवता पणिभी रक्षोभिर्भौमधनैकलक्ष्यभावनप्रतीकैर्हृता  गिर्युपलक्षितजडे पिहिता च। इदमेव बृहस्पतेर्दौर्भाग्यम्॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+तेऽवदन्निति सप्तर्चं दशमम् सूक्तम्। जुहुर्नाम ब्रह्मवादिन्यृषिः। ब्रह्मपुत्र ऊर्ध्वनाभा नाम वा। षष्ठी सप्तम्यावनुष्ठुभौ। शिष्थाः पञ्च त्रिष्टुभः। विश्वे देवा देवता। तथा चानुक्रान्तम्। तेऽवदन्सप्त जुहूर्ब्रह्मजाया ब्राह्मोवोर्ध्वनाभा वैश्वदेवं द्व्यनुष्टुबन्तमिति। गतो विनियोगः॥अत्रेतिहासमाचक्षते। जुहूरिति वाग्नाम। सा ब्रह्मणो जाया च। बृहस्पतेर्वाचस्पतित्वाद्बृहस्पतेर्जुहूर्नाम भार्या बभूव। कदाचिदस्य किल्बिषमस्या दौर्भाग्यरूपेणासाञ्चक्रे। अत एव स एनां पर्यत्याक्षीत्। अनन्तरमादित्यादयो देवा मिथो विचार्यैनामकिल्बिषां कृत्वा पुनर्बृहस्पतये प्रादुरिति। तदत्र वर्ण्यते। प्रथमा मुख्यास्ते देवा ब्रह्मकिल्बिषे। षष्ठीसमासः। समासस्वरः। ब्रह्मणो बृहस्पतेः किल्बिषे पापे जुहूर्दौभाग्यरूपे विषयेऽवदन्। निश्कृत्युपायमवोचन्। वकारपरत्वादत्र प्रकृतिभावाभावः। केते। अकूपारः। अत्र यास्कः। आदित्योऽप्यकूपार उच्यतेऽकूपारो भवति दूरपारः। नि. ४-१८। इति। अकुत्सितपारो महगतिरादित्यः सलिलोऽब्देवता वरुनो मातरिश्वा वायुर्वीळुहराः। हरतेरसुनि रूपं हर इति। हरति विनाशयति तमांसीति हरस्तेजः। प्रभूततेजस्कः। तपः। तृतीयायाः सुः। तपसा तापनेनोग्र उद्गूर्णोऽग्निर्मयो भूः सुखस्य भावयिता सोमो देवीर्देव्य आपः। कीदृश्यः। ऋतेन सत्य भूतेन ब्रह्मणा प्रथमजा आदित एवोत्पादिताः। एत उपायमुक्त्वा प्रायश्चित्तमप्यकारयन्निति भावः॥१॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ब्रह्मजाया
 - मयोभूः
@@ -129,35 +334,197 @@ These first, the boundless Sea, and Matarisvan, fierce glowing Fire, the Strong,
 
 टिप्पणी:   १−(ते) प्रसिद्धा देवाः (अवदन्) अकथयन् (प्रथमाः) मुख्याः (ब्रह्मकिल्विषे) किलेर्बुक् च। उ० १।५०। इति किल श्वैत्यक्रीडनयोः−टिषच्, बुक् च। किल्विषं किल्भिदं सुकृतकर्मणो भयं कीर्तिमस्य भिनत्तीति वा−निरु० ११।२४। ब्रह्मणो ब्रह्मवादिनः पुरुषस्य अपराधविषये (अकूपारः) अ+कु+पॄ पालनपूरणयोः−घञ्। पारः पालनं पूरणं वा। आदित्योऽप्यकूपार उच्यतेऽकूपारो भवति दूरपारः समुद्रगोऽप्यकूपार उच्यतेऽकूपारो भवति महापारः−निरु० ४।१८। अकुत्सितपारो महागतिरादित्यः (सलिलः) सलिलम् उदकनाम−निघ० १।१२। अर्शआद्यच्। जलवान् समुद्रः (मातरिश्वा) अ० ५।१०।८। आकाशे गमनशीलो वायुः (विडुहराः) वीलयति संस्तम्भकर्मा−निरु० ५।१६। भृमृशीङ्०। उ० १।७। इति वील−उ। वीलु बलनाम−निघ० २।९। हृञ् हरणे−असुन्। हरो हरतेर्ज्योतिः−निरु० ४।१९। दृढतेजस्कः (तपः) तप−असुन्। अग्निः (उग्रम्) प्रचण्डम् (मयोभूः) मयसः सुखस्य भावयिता (आपः) आप् आप्नोतेः−निरु० ९।२४। व्यापिकाः सृष्ट्यः (देवीः) देव्यः। दिव्यगुणाः (प्रथमजाः) प्रथमोत्पन्ना (ऋतस्य) सत्यस्वरूपस्य परमात्मनः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“These spoke first about **Brahmā**'s sin, the boundless (sun), the water- god (**Varuṇa**), the wind-god(**Vāyu**), the fierce, wide-consuming fire, the source of happiness, (**Soma**), the divine waters, the first-born sonsof the truthful (Brahmā).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Legend: **Juhū** is vāc, speech, the wife of Brahmā. **Vācaspati**, the lord of speech,who is **Bṛhaspati**, is also said to be the husband of Juhū or Vāc. On some occasion, Bṛhaspati's sin resultedin her losing her husband's affections, and he deserted her. Afterwards the gods consulted together as to themeans of expiation of Bṛhaspati's sin, and restorred her to her husband
 </details>
-</div>
 
-## ०२ सोमो राजा
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/017_brahmajAyA/02_somo_rAjA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Jamison Brereton</summary>
 
-सो᳓मो रा᳓जा प्रथमो᳓ ब्रह्मजायां᳓ पु᳓नः प्रा᳓यच्छद᳓हृणीयमानः।  
-अन्वर्तिता᳓ व᳓रुणो मित्र᳓ आसीदग्नि᳓र्हो᳓ता हस्तगृ᳓ह्या᳓ निनाय ॥
-</details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/02_somo_rAjA.md">
-<details open><summary><h3>०२ सोमो राजा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
-
-##### Translation
-2. King Soma first gave (*pra-yam*) back the Brahman's wife, not bearing  
-enmity; he who went after \[her\] was Varuṇa, Mitra; Agni, invoker,  
-conducted \[her\] hither, seizing her hand.
-
-##### Notes
-Ppp. reads *mitro ā-* in **c**. *Anvartitár* ⌊*Gram.* §233 a⌋ is  
-doubtful; perhaps 'one who disputes possession': cf. MS. iii. 7. 3 (p.  
-78. 1).
+These were the first to speak at the offense against the  
+Brahmin: boundless Ocean, Mātariśvan,  
+powerful ascetic Fervor, staunch in rage but joy itself, the divine Waters,  first born by their truth.
 </details>
 
 <details><summary>Griffith</summary>
 
-King Soma first of all, without reluctance, made restitution of the Brahman's consort. Mitra and Varuna were the inviters: Agni as Hotar took her hand and led her.
+THESE first, the boundless Sea, and Matarisvan, fierce-glowing Fire, the Strong, the Bliss-bestower.  
+     And heavenly Floods, first-born by holy Order, exclaimed against the outrage on a Brahman.
+</details>
+
+<details><summary>Geldner</summary>
+
+Diese besprachen sich zuerst über die Versündigung an dem Brahmanen: der flutende Ozean, Matarisvan, das Tapas von strenger Brunst, der gewaltige wohltätige Gott, die göttlichen Gewässer, die Erstgeborenen nach dem Gesetz.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. These spoke first at the offense against the Brahman (*bráhman-*):  
+the boundless sea, Mātariśvan, he of stout rage (*-háras*), formidable  
+fervor, the kindly one, the heavenly waters, first-born of right  
+(*ṛtá*).
+
+##### Notes
+RV. reads *ugrás* in **c**, and *ṛténa* at the end. Ppp. reads *-haras*  
+and *-bhuvas* in **c**, and *apas* in **d**. The first pāda is properly  
+*jagatī*, though the Anukr. takes no notice of the fact.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Diese sprachen zuerst, als das Vergehen gegen den Brahmanen ausgeführt war: das unbegrenzte Meer, Mātariçvan, der mit starker Flammenschärfe versehene [Agni], die Glut, der gewaltige [Indra], der erquickende [Soma], die göttlichen Wasser, sie die zuerstgeborenen nach der Ordnung.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Они обсуждали первыми преступление против брахмана:  
+Безграничный океан, Матаришван,  
+Крепко охватывающий жар, грозный, подкрепляющий;  
+Божественные воды, перворожденные по закону.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- जुहूर्ब्रह्मजाया, ऊर्ध्वनाभा वा ब्राह्मः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में वेदत्रयी ब्रह्मचारी की जाया उसके द्वारा आक्रमण होने योग्य सृष्टि के आदि में अग्नि आदि महर्षियों द्वारा प्रकाशित हुई संसार मोक्ष का सुख देनेवाली है, इत्यादि विषय हैं।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ते प्रथमाः) वे प्रमुख देव (अकूपारः) आदित्य या आरम्भ सृष्टि का एक वैदिक ऋषि (सलिलः) सलिलवाला वरुणदेव आदि सृष्टि का अङ्गिरा वैदिक ऋषि (मातरिश्वा) वायु या प्रथम वैदिक ऋषि वायु (वीळुहराः-तपः-उग्रः) बलिष्ठ तेजवाला प्रतापी तीक्ष्ण अग्नि या अग्नि प्रथम सृष्टि का वैदिक ऋषि (ऋतेन) सत्यस्वरूप से सत्यज्ञान से (प्रथमजाः) प्रथम उत्पन्न प्रसिद्ध (देवीः) दिव्य (आपः) आप्तजन ब्रह्मा आदि (ब्रह्मकिल्बिषे) ब्रह्म-ब्राह्मण-ब्रह्मचारी के पापनिमित्त या पास से पृथक् रहे, इसीलिये अथवा ब्रह्म परमात्मा के क्रीडन समान रचे वेदज्ञान में (अवदन्) बोलते हैं-वर्णन करते हैं-साक्षात् उपदेश करते हैं ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  सृष्टि में प्रथम उत्पन्न देव आदित्य वायु,अङ्गिरा, अग्नि, तथा व्याप्त जल अपनी रचना से परमात्मा को दर्शाते हैं तथा आरम्भ सृष्टि में प्रथम उत्पन्न आदित्य, वायु, अङ्गिरा, अग्नि वेदप्रकाशक परमर्षि और ब्रह्मा आदि आप्त ऋषि कैसे अज्ञान पाप से बच सकते हैं,ऐसे परमात्मा द्वारा वेदज्ञान के विषय में उपदेश करते हैं, लेते हैं ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अस्मिन् सूक्ते वेदत्रयी ब्रह्मचारिणो जाया तेनाक्रमणीया, सृष्टेरादावाग्निप्रभृतमहर्षिभ्यः सकाशादुत्पन्नेति सा चाध्येतव्या संसारमोक्षयोः सुखदायिनीत्येवमादयो विषयाः सन्ति।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ते प्रथमाः) ते प्रमुखा देवाः (अकूपारः) आदित्यः “आदित्योऽप्यकूपार उच्यतेऽकूपारो दूरपारः” [निरु० ४।१८] आरम्भसृष्टौ वैदिकर्षिरेको वा (सलिलः) सलिलवान् ‘अकारो मत्वर्थीयश्छान्दसः’ वरुणः-अङ्गिराः प्रथमो वैदिकर्षिः (मातरिश्वा) मातरि-अन्तरिक्षे श्वसिति श्वनिति वा वायुः “मातरिश्वा वायुर्मातर्यन्तरिक्षे श्वसिति मातर्यन्तरिक्षे श्वनितीति वा” [निरु० ७।२६] प्रथमो वैदिकर्षिर्वा (वीळुहराः-तपः-उग्रः) वीळूनि हरांसि तेजांसि-यस्य सः, तपस्वी-तापवान् “मतुब्लोपश्छान्दसः” उग्रस्तीक्ष्णोऽग्निः प्रथमो वैदिकर्षिर्वा (ऋतेन) सत्यस्वरूपेण (प्रथमजाः) प्रथमोत्पन्नाः (देवीः) दिव्याः (आपः) प्राथमिका आप्तजना ब्रह्मादयः “मनुष्या वा आपश्चन्द्रमाः” [श० ७।३।१।२०] (ब्रह्मकिल्बिषे अवदन्) ब्रह्मणो ब्राह्मणस्य ब्रह्मचारिणः किल्बिषे पापनिमित्तं यद्वा पापात् पृथक् स्यादिति तदर्थं यद्वा ब्रह्मणः परमात्मनः क्रीडनवद्रचनं वेदज्ञानं तस्मिन् वेदज्ञाने “किले बुक् च” [उणादि० १।५०] “लीलैव केवलम्” [वेदान्त० ] किल श्वैत्यक्रीडनयोः’ [तुदादि०] वदन्ति वर्णयन्तीव यद्वा साक्षादुपदिशन्ति ॥१॥
+</details>
+</details>
+</div>
+
+## ०२ सोमो राजा
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/109/02_somo_rAjA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+सो᳓मो रा᳓जा प्रथमो᳓ ब्रह्मजाया᳓म्  
+पु᳓नः प्रा᳓यछद् अ᳓हृणीयमानः  
+अन्वर्तिता᳓ व᳓रुणो मित्र᳓ आसीद्  
+अग्नि᳓र् हो᳓ता हस्तगृ᳓ह्या᳓ निनाय
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/02_somo_rAjA.md">
+<details open><summary><h3>०२ सोमो राजा ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - जुहूर्ब्रह्मजायोर्ध्वनाभा वा ब्राह्मः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+सो᳓मो रा᳓जा प्रथमो᳓ ब्रह्मजाया᳓म्  
+पु᳓नः प्रा᳓यछद् अ᳓हृणीयमानः  
+अन्वर्तिता᳓ व᳓रुणो मित्र᳓ आसीद्  
+अग्नि᳓र् हो᳓ता हस्तगृ᳓ह्या᳓ निनाय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+brahmajāyā́m ← brahmajāyā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+prathamáḥ ← prathamá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+rā́jā ← rā́jan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sómaḥ ← sóma- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+áhr̥ṇīyamānaḥ ← áhr̥ṇīyamāna- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ayachat ← √yam- (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+prá ← prá (invariable)  
+{}
+
+púnar ← púnar (invariable)  
+{}
+
+anvartitā́ ← anvartitár- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+āsīt ← √as- 1 (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+mitráḥ ← mitrá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+váruṇaḥ ← váruṇa- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+hastagŕ̥hya ← hastagŕ̥hya (invariable)  
+{non-finite:CVB}
+
+hótā ← hótar- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+nināya ← √nī- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सोमो॒ राजा॑ प्रथ॒मो ब्र॑ह्मजा॒यां पुनः॒ प्राय॑च्छ॒दहृ॑णीयमानः ।  
+अ॒न्व॒र्ति॒ता वरु॑णो मि॒त्र आ॑सीद॒ग्निर्होता॑ हस्त॒गृह्या नि॑नाय ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -166,12 +533,149 @@ King Soma first of all, without reluctance, made restitution of the Brahman's co
 अ॑न्वर्ति॒ता वरु॑णो मि॒त्र आ॑सीद॒ग्निर्होता॑ हस्त॒गृह्या नि॑नाय ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+सोमः॑ । राजा॑ । प्र॒थ॒मः । ब्र॒ह्म॒ऽजा॒याम् । पुन॒रिति॑ । प्र । अ॒य॒च्छ॒त् । अहृ॑णीयमानः ।  
+अ॒नु॒ऽअ॒र्ति॒ता । वरु॑णः । मि॒त्रः । आ॒सी॒त् । अ॒ग्निः । होता॑ । ह॒स्त॒ऽगृह्य॑ । आ । नि॒ना॒य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 सोमः॑। राजा॑। प्र॒थ॒मः। ब्र॒ह्म॒ऽजा॒याम्। पुनः॑। प्र। अ॒य॒च्छ॒त्। अहृ॑णीयमानः। अ॒नु॒ऽअ॒र्ति॒ता। वरु॑णः। मि॒त्रः। आ॒सी॒त्। अ॒ग्निः। होता॑। ह॒स्त॒ऽगुह्य॑। आ। नि॒ना॒य॒। १७.२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *somo* ← *somaḥ* ← *soma*
+- \[noun\], nominative, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *rājā* ← *rājan*
+- \[noun\], nominative, singular, masculine
+- “king; Kshatriya; rājan \[word\]; best; rājāvarta; Yakṣa.”
+
+_________
+
+- *prathamo* ← *prathamaḥ* ← *prathama*
+- \[noun\], nominative, singular, masculine
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *brahmajāyām* ← *brahma* ← *brahman*
+- \[noun\], masculine
+- “Brahma; Brahmin; dhak; Brahman; brahman \[word\]; Brahman; Brahmin;
+    Brahmapurāṇa; Vishnu; Brihaspati.”
+
+_________
+
+- *brahmajāyām* ← *jāyām* ← *jāyā*
+- \[noun\], accusative, singular, feminine
+- “wife; jāyā \[word\].”
+
+_________
+
+- *punaḥ* ← *punar*
+- \[adverb\]
+- “again; further; now; over and over; subsequently; repeatedly;
+    however; besides.”
+
+_________
+
+- *prāyacchad* ← *prāyacchat* ← *prayam* ← *√yam*
+- \[verb\], singular, Imperfect
+- “give; emit; send; transmit.”
+
+_________
+
+- *ahṛṇīyamānaḥ* ← *a*
+- \[adverb\]
+- “not; akāra; a \[taddhita\]; a \[word\]; a; a.”
+
+_________
+
+- *ahṛṇīyamānaḥ* ← *hṛṇīyamānaḥ* ← *hṛṇīy*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *anvartitā* ← *anvartitṛ*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *varuṇo* ← *varuṇaḥ* ← *varuṇa*
+- \[noun\], nominative, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *mitra* ← *mitraḥ* ← *mitra*
+- \[noun\], nominative, singular, masculine
+- “friend; Mitra; mitra \[word\]; sun; ally.”
+
+_________
+
+- *āsīd* ← *āsīt* ← *as*
+- \[verb\], singular, Imperfect
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *agnir* ← *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *hotā* ← *hotṛ*
+- \[noun\], nominative, singular, masculine
+- “Hotṛ.”
+
+_________
+
+- *hastagṛhyā* ← *hasta*
+- \[noun\], masculine
+- “hand; hand; proboscis; hasta \[word\]; autograph.”
+
+_________
+
+- *hastagṛhyā* ← *gṛhyā* ← *grah*
+- \[verb noun\]
+- “take; grasp; take out; extract; perceive; pick; assume; include;
+    accept; understand; use; learn; possess; keep; choose; accept;
+    afflict; suck; paralyze; mention; mistake; eat; wear; embrace; fill
+    into; capture; eclipse; get; collect; hand down; marry; heed;
+    touch.”
+
+_________
+
+- *nināya* ← *nī*
+- \[verb\], singular, Perfect indicative
+- “bring; lead; spend; decant; enter (a state); remove; take out; take
+    away; enforce; marry; carry; fill into; bring; learn; go out; add.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अहृणीयमानः- अनाच्छादयन्ती। राजा सोमः- रसाधिदेवता। पुनः। प्रथमः- मुख्या सती।  ब्रह्मजायाम्- बृहस्पतिपत्नीभूतां वाग्देवताम्। प्रायच्छत्- पणीन् विजित्य बृहस्पतये प्रददौ। वरुणः-  ऋताधिदेवता। मित्रः- स्नेहाधिदेवता। अन्वर्तिता- अनुमोदयित्र्यौ अभवताम्। होता- देवाह्वाता।  अग्निः। हस्तगृह्या- तस्या हस्तं गृहीत्वा बृहस्पतये। आ निनाय- आनयत्॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+प्रथमो मुख्यः सोमो राजाहृणीयमाणः। पापापगमनेनालज्जमानः। संस्तामेनामकिल्बिशां ब्रह्मजायां पुनर्बृहस्पतये प्रायच्छत्॥ ततो वरुणोऽन्वर्तिता। ऋतिः सौत्रो धातुर्घृणायां वर्तते। तस्य तृचि रूपम्। सोममनुमोदयितासित्। सर्वथा त्वं परिग्रुहाणेति दयामकार्षीत्। तथा मित्रश्च। अनन्तरं होता देवानामाह्वाता मनुष्याणां होमनिष्पादको वाग्निर्हस्तग्रुह्य तां हस्ते ग्रुहित्वा निनाय। आनैशीत्। प्रादादित्यर्थः। हस्तग्रुह्य। नित्यं हस्ते पाणावुपयमने। पा. १-४-७७। इति हस्त शब्दस्य गतिसञ्ज्ञायां ग्रहिना समासेल्यप्। एकारलोपश्छान्दसः। यद्वा। हस्तशब्दात्परस्य ग्रुहेश्छान्दसौ समासल्यपौ॥२॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ब्रह्मजाया
 - मयोभूः
@@ -198,6 +702,84 @@ King Soma first of all, without reluctance, made restitution of the Brahman's co
 
 टिप्पणी:   २−(सोमः) परमैश्वर्यवान् परमात्मा (राजा) शासकः (प्रथमः) मुख्यः (ब्रह्मजायाम्) जनेर्यक्। उ० ५।१११। इति जन जनने−यक् आत्वम्, टाप् च। यद्वा। जायतिर्गतिकर्मा−निघ० २।१४। जै गतौ−घञ्, टाप्। ये धातवो गत्यर्थास्ते ज्ञानार्थाः। जनयति उत्पादयति सुखानि या, यद्वा, जायति जानाति यया सा जाया विद्या। ब्रह्मणः परमेश्वरस्य जायां वेदविद्याम् (पुनः) अवश्यम् (प्र) प्रकर्षेण (अयच्छत्) अदात् (अहृणीयमानः) हृणीङ् रोषे लज्जायां च−शानच्। अक्रुध्यन् (अन्वर्तिता) ऋत गतौ−तृच्। अनुकूलं गन्ता (वरुणः) श्रेष्ठः (मित्रः) प्रेरकः (आसीत्) अभवत् (अग्निः) ज्ञानवान् पुरुषः (होता) आदाता (हस्तगृह्य) नित्यं हस्ते पाणावुपयमने। पा० १।४।७७। इति हस्ते शब्दस्य गतिसंज्ञायां ग्रह−ल्यप्, एकारलोपश्छान्दसः। हस्ते गृहीत्वा (आ निनाय) आनीतवान् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“First, the royal **Soma**, without being ashamed, restored **Brahmā**'s wife (to **Bṛhaspati**), **Varuṇa** wasthe inviter, and **Mitra**, **Agni** as the ministrant priest taking her by the **hand**, led her (to her husband).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Varuṇa wasthe inviter: he was the rejoicer of the Soma: **somam** anumodayitā; or, he showed pity, saying, always take her towife
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Soma the king first gave back the Brahmin’s wife, without being angry. Varuṇa as ally was her escort; Agni, the Hotar, having grasped (her) by  the hand, led (her) here.
+</details>
+
+<details><summary>Griffith</summary>
+
+King Soma first of all, without reluctance, made restitution of the Brahman's consort.  
+     Mitra and Varuna were the inviters: Agni as Hota; took her hand and led her.
+</details>
+
+<details><summary>Geldner</summary>
+
+König Soma gab zuerst ohne Groll des Brahmanen Weib zurück, Varuna und Mitra waren Zurückforderer, Agni, der Hotri, faßte sie an der Hand und führte sie ihm zu.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. King Soma first gave (*pra-yam*) back the Brahman's wife, not bearing  
+enmity; he who went after \[her\] was Varuṇa, Mitra; Agni, invoker,  
+conducted \[her\] hither, seizing her hand.
+
+##### Notes
+Ppp. reads *mitro ā-* in **c**. *Anvartitár* ⌊*Gram.* §233 a⌋ is  
+doubtful; perhaps 'one who disputes possession': cf. MS. iii. 7. 3 (p.  
+78. 1).
+</details>
+
+<details><summary>Grassmann</summary>
+
+König Soma gab zuerst die Gattin des Brahmanen zurück, ohne Zürnen, Brautwerber waren Varuna und Mitra, Agni als Priester führte sie herbei, nachdem er sie bei der Hand ergriffen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Царь Сома первым отдал обратно  
+Жену брахмана, не сердясь.  
+Требующими обратно были Варуна, Митра.  
+Агни-хотар, повел (ее), взяв за руку.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- जुहूर्ब्रह्मजाया, ऊर्ध्वनाभा वा ब्राह्मः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ब्रह्मजायाम्)ब्रह्म-परमात्मा की कन्यारूप या ब्राह्मपुत्र ब्रह्मचारी की जाया विद्यात्रयी-वेदत्रयी में (राजा सोमः) उसमें प्रकाशमान सोम्य गुणवाला वायु ऋषि (अहृणीयमानः) शान्त हुआ (पुनः प्र अयच्छत्) प्रथम स्वयं ग्रहण करके पश्चात् ब्रह्मा नामक ब्रह्मचारी को देता है-उपदेश करता है (अन्वर्तिता) अनुसरणकर्ता (वरुणः)अङ्गिरा ऋषि (मित्रः) आदित्य ऋषि (होता-अग्निः) होता बना अग्नि ऋषि देता है (हस्त-गृह्य) साक्षात् जैसेहाथसे पकडहाथ में देता है,वैसे विद्यात्रयी को प्राप्त कराता है ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  ब्रह्म से उत्पन्न हुई वेदत्रयी या ब्रह्मचारी की जायारूप वेदत्रयी को वायु ऋषि देता है, ब्रह्मा के लिए आदित्य ऋषि देता है, अङ्गिरा देता है, अग्नि ऋषि देता है, वह ब्रह्मा चतुर्वेदवेत्ता बन जाता है ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (ब्रह्मजायाम्) जायते सा जाया “जनेर्युक्” [उणादि० ४।१११ ‘या जायते’ दयानन्दः] ब्रह्मण परमात्मनः कन्याभूता यद्वा ब्रह्मचारिणो जाया विद्यात्रयी वेदरूपा सा हि तस्य जाया नान्या, तां (राजा सोमः) तत्र वेदत्रय्यां विद्यायां राजमानः प्रकाशमानः सोमः सोम्यगुणो वायुर्ऋषिः “योऽयं वायुः पवते ह्येष सोमः” [श० ७।३।१।१] (अहृणीयमानः) शान्तः सन् (पुनः प्र अयच्छत्) प्रथमं स्वयं गृहीतवान् पश्चात् ब्रह्मणे “ब्रह्मा” इति नामकाय ब्रह्मचारिणे प्रयच्छति ददाति-उपदिशति (अन्वर्तिता) अनुसरणकर्त्ता (वरुणः) अङ्गिराः-ऋषिः (मित्रः) “आदित्यः” मित्रो दाधार पृथिवीमुत द्याम् (होता-अग्निः) होतृभूतोऽग्निर्ऋषिः (हस्तगृह्य-आ निनाय) साक्षाद् यथा हस्तेन गृहीत्वा हस्ते प्रयच्छति कञ्चित् तथा विद्यात्रयी समन्तात् खलु नयति प्रापयति ॥२॥
+</details>
 </details>
 </div>
 
@@ -209,31 +791,102 @@ King Soma first of all, without reluctance, made restitution of the Brahman's co
 न᳓ दूता᳓य प्रहे᳓या तस्थ एषा᳓ त᳓था राष्ट्रं᳓ गुपितं᳓ क्षत्रि᳓यस्य ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/03_hastenaiva_grAhya.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/03_hastenaiva_grAhya.md">
 <details open><summary><h3>०३ हस्तेनैव ग्राह्य ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. To be seized by the hand indeed is the pledge (? *ādhí*) of her, if  
-one has said "\[she is\] the Brahman's wife"; she stood not to be sent  
-forth for a messenger: so is made safe (*gupitá*) the kingdom of the  
-Kshatriya.}}
-
-##### Notes
-The sense of **a** and **c** is obscure; perhaps we ought to read  
-*háste* (or *-tena*) *nāí ’vá* in **a**, 'nothing of hers is to be  
-meddled with, when once she is declared the Brahman's.' The mss. vary  
-between *grāhyás* (B.), *grā́hyas* (E.), and *grāhyàs* (the rest). RV.  
-reads *ávocan* in **b**, and adds *iyám* before *íti*, by omitting which  
-our text damages the meter (but the Anukr. does not notice it). RV. also  
-has in **c** *prahyè* for *prahéyā;* the two readings are of virtually  
-identicjil meaning; emendation to *dūtyā̀ya* is desirable. Ppp. reads  
-*ādir* in **a**.
+- देवता - विश्वेदेवाः
+- ऋषिः - जुहूर्ब्रह्मजायोर्ध्वनाभा वा ब्राह्मः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-The man, her pledge, must by the hand be taken when he hath cried, She is a Brahman's consort. She stayed not for a herald to conduct her: thus is the kingdom of a ruler guarded.
+ह᳓स्तेनैव᳓ ग्राहि᳓य आधि᳓र् अस्या  
+ब्रह्मजाये᳓य᳓म् इ᳓ति चे᳓द् अ᳓वोचन्  
+न᳓ दूता᳓य प्रहि᳓ये तस्थ एषा᳓  
+त᳓था राष्ट्रं᳓ गुपितं᳓ क्षत्रि᳓यस्य
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ādhíḥ ← ādhí- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+asyāḥ ← ayám (pronoun)  
+{case:ABL, gender:F, number:SG}
+
+evá ← evá (invariable)  
+{}
+
+grāhyàḥ ← grāhyà- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+hástena ← hásta- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+ávocan ← √vac- (root)  
+{number:PL, person:3, mood:IND, tense:AOR, voice:ACT}
+
+brahmajāyā́ ← brahmajāyā́- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+ít ← ít (invariable)  
+{}
+
+íti ← íti (invariable)  
+{}
+
+iyám ← ayám (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+dūtā́ya ← dūtá- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+eṣā́ ← eṣá (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+ná ← ná (invariable)  
+{}
+
+prahyè ← √hi- (root)  
+{case:DAT, number:SG}
+
+tasthe ← √sthā- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:MED}
+
+gupitám ← √gup- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+kṣatríyasya ← kṣatríya- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+rāṣṭrám ← rāṣṭrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+táthā ← táthā (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+हस्ते॑नै॒व ग्रा॒ह्य॑ आ॒धिर॑स्या ब्रह्मजा॒येयमिति॒ चेदवो॑चन् ।  
+न दू॒ताय॑ प्र॒ह्ये॑ तस्थ ए॒षा तथा॑ रा॒ष्ट्रं गु॑पि॒तं क्ष॒त्रिय॑स्य ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -250,7 +903,13 @@ The man, her pledge, must by the hand be taken when he hath cried, She is a Brah
 तथा राष्ट्रं गुपितं क्षत्रियस्य ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+हस्ते॑न । ए॒व । ग्रा॒ह्यः॑ । आ॒ऽधिः । अ॒स्याः॒ । ब्र॒ह्म॒ऽजा॒या । इ॒यम् । इति॑ । च॒ । इत् । अवो॑चन् ।  
+न । दू॒ताय॑ । प्र॒ऽह्ये॑ । त॒स्थे॒ । ए॒षा । तथा॑ । रा॒ष्ट्रम् । गु॒पि॒तम् । क्ष॒त्रिय॑स्य ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 हस्ते॑न। ए॒व। ग्रा॒ह्यः᳡। आ॒ऽधिः। अ॒स्याः॒। ब्र॒ह्म॒ऽजा॒या। इति॑। च॒। इत्। अवो॑चत्। न। दू॒ताय॑। प्र॒ऽहेया॑। त॒स्थे॒। ए॒षा। तथा॑। रा॒ष्ट्रम्। गु॒पि॒तम्। क्ष॒त्रिय॑स्य। १७.३।
 </details>
@@ -279,7 +938,152 @@ The man, her pledge, must by the hand be taken when he hath cried, She is a Brah
 - क्षत्रि᳓यस्य
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *hastenaiva* ← *hastena* ← *hasta*
+- \[noun\], instrumental, singular, masculine
+- “hand; hand; proboscis; hasta \[word\]; autograph.”
+
+_________
+
+- *hastenaiva* ← *eva*
+- \[adverb\]
+- “indeed; merely; thus; even; surely; same; eva \[word\];
+    successively; immediately; in truth.”
+
+_________
+
+- *grāhya* ← *grāhyaḥ* ← *grah*
+- \[verb noun\], nominative, singular
+- “take; grasp; take out; extract; perceive; pick; assume; include;
+    accept; understand; use; learn; possess; keep; choose; accept;
+    afflict; suck; paralyze; mention; mistake; eat; wear; embrace; fill
+    into; capture; eclipse; get; collect; hand down; marry; heed;
+    touch.”
+
+_________
+
+- *ādhir* ← *ādhiḥ* ← *ādhi*
+- \[noun\], nominative, singular, masculine
+- “deposit; mortgage; pawn; pledge; rent.”
+
+_________
+
+- *asyā* ← *asyāḥ* ← *idam*
+- \[noun\], genitive, singular, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *brahmajāyeyam* ← *brahma* ← *brahman*
+- \[noun\], masculine
+- “Brahma; Brahmin; dhak; Brahman; brahman \[word\]; Brahman; Brahmin;
+    Brahmapurāṇa; Vishnu; Brihaspati.”
+
+_________
+
+- *brahmajāyeyam* ← *jāyā*
+- \[noun\], nominative, singular, feminine
+- “wife; jāyā \[word\].”
+
+_________
+
+- *brahmajāyeyam* ← *iyam* ← *idam*
+- \[noun\], nominative, singular, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *iti*
+- \[adverb\]
+- “thus; so; iti \[word\].”
+
+_________
+
+- *ced*
+- \[adverb\]
+- “if; once \[when\].”
+
+_________
+
+- *avocan* ← *vac*
+- \[verb\], plural, Thematic aorist (Ind.)
+- “say; describe; name; tell; address; enumerate; call; state; teach;
+    explain; say; declare; speak; define; declare; order; address;
+    recommend; answer; deem; recite; approve; proclaim; indicate;
+    determine; mention; designate.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *dūtāya* ← *dūta*
+- \[noun\], dative, singular, masculine
+- “messenger; emissary; dūta \[word\].”
+
+_________
+
+- *prahye* ← *prahi* ← *√hi*
+- \[verb noun\]
+- “send; hurl; shoot; supply.”
+
+_________
+
+- *tastha* ← *tasthe* ← *sthā*
+- \[verb\], singular, Perfect indicative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *eṣā* ← *etad*
+- \[noun\], nominative, singular, feminine
+- “this; he,she,it (pers. pron.); etad \[word\].”
+
+_________
+
+- *tathā*
+- \[adverb\]
+- “and; thus; besides; very well; so; then; in that manner; now;
+    therefore; however; so.”
+
+_________
+
+- *rāṣṭraṃ* ← *rāṣṭram* ← *rāṣṭra*
+- \[noun\], nominative, singular, neuter
+- “kingdom; kingdom; kingship; rāṣṭra \[word\]; citizenry.”
+
+_________
+
+- *gupitaṃ* ← *gupitam* ← *gup*
+- \[verb noun\], nominative, singular
+- “protect; hide; guard; defend; cover.”
+
+_________
+
+- *kṣatriyasya* ← *kṣatriya*
+- \[noun\], genitive, singular, masculine
+- “Kshatriya.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अस्याः- एतस्या वाग्देवतायाः। आधिः- रूपम्। हस्तेनैव- करेणैव। ग्राह्यः- गृहीतव्यम्। इयम्-  एषा। ब्रह्मजाया- बृहस्पतिपत्नी वाग्देवता। इति- एवम्। अवोचन्- बृहस्पतिमब्रुवन्। प्रह्ये-  प्रहिताय। दूताय। एषा- इयम्। न तस्थे- न तिष्ठति। बृहस्पतिप्रेषितदूतेनापि सा यत्र २    बद्धेत्यन्विष्यापि ज्ञातुं न शक्ताभवत्। तथा। क्षत्रियस्य- पणेः शासकस्य। राष्ट्रम्- राज्यम्।  गुपितम्- गुप्तम्॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+देवा बृहस्पतिमूचुः। हे ब्रुहस्पते अस्या आधिः। आधीयन्त आभरण्यान्यत्रेत्याधिः शरीरम् । उपसर्गे घोः किः। पा. ३-३-९२। इति किप्रत्ययः। अस्याः शरीरं हस्तेनैव ग्राह्यो ग्रुहीतव्यमेव। पुनस्ते देवा इदानीमियं ब्रह्मजायेत्येवावोचन्। अवादिषुः। चशब्दश्चेदर्थे। अत एव निपातैर्य्यद्यदिहन्तेति तिङो निघाताभावः। बॄञ् व्यक्तायां वाचि। लुङि बृवो वचिः। अस्यतिवक्तिख्यातिभ्योऽङ्गिति च्लेरङादेशः। वच उमित्युमागमः। अडागमस्व्वरः। इदवधारणे। एषा ब्रह्मजाया पुरा प्रह्ये। हि गतौ व्रुद्धौ च। कर्मण्यौणादिकः क्विप्। तुगभवश्छान्दसः। ङिद्वचने सञ्ज्ञापूर्वकस्य विधेरनित्यत्वाद्गुनाभावः। उदात्तस्वरितयोर्यण इति सुपः स्वरितत्वम्। प्रहिताय त्वया भार्यान्वॆषणार्थं प्रेशिताय दुताय तथा न तस्थे। स्वात्मानम् न प्रकाशयति। तिष्ठतेर्लिटि प्रकाशनस्थेयाख्ययोश्च। पा. १-३-२३। इत्यात्मनेपदम्। श्लाघह्नुङ् स्थाशपाम्। पा. १-४-३४। इति दूतस्य सम्प्रदानसञ्ज्ञा। तत्र दृष्टान्तः। यथा क्षत्रियस्य राज्ञो गुपितं रक्षितं राष्ट्रं राज्यं शत्रवे यथा न प्रकाशयति तद्वदसौ दौर्भाग्ययुक्ततया तस्मै स्वात्मानं न प्रकाशितवती। इदानीं तु तद्राहित्येन प्रकाशमानेयं ब्रह्मजायैवेत्यब्रुवन्॥३॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ब्रह्मजाया
 - मयोभूः
@@ -305,6 +1109,86 @@ The man, her pledge, must by the hand be taken when he hath cried, She is a Brah
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ३−(हस्तेन) पाणिना दृढतया, इत्यर्थः (एव) अवश्यम् (ग्राह्यः) ग्रह-ण्यत्। ग्रहीतव्यः (आधिः) उपसर्गे घोः किः। पा० ३।३।९२। इति आङ्+डुधाञ् धारणपोषणयोः−कि। आधारः। आश्रयः (अस्याः) ब्रह्मविद्यायाः (ब्रह्मजाया) म० २ ब्रह्मविद्या। वेदविद्या (इति) एवं प्रकारेण (च) (इत्) एव (अवोचत्) अवर्ण्यत् (न) निषेधे (दूताय) अ० १।७।६। टुदु उपतापे−कर्त्तरि क्त। उपतापकाय मनुष्याय (प्रहेया) ओहाक् त्यागे−यत् प्रकर्षेण त्याज्या दातव्या (तस्थे) तिष्ठतेर्लिटि। स्थिता बभूव (एषा) ब्रह्मविद्या (तथा) तस्मात्कारणात् (राष्ट्रम्) स० १।२९।१। राज्यम् (गुपितम्) रक्षितम् (क्षत्रियस्य) राज्ञः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“And (the gods) said (to **Bṛhaspati**), "This plural dge of hers is to be taken by the **hand**, this is the wife ofBrahmā; she has not made herself known to the messenger sent (to seek her), so is the kingdom of a kṣatriyaprotected".”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The deposit is to be grasped only by her hand, just when they have  announced: “Here is the Brahmin’s wife.”  
+She does not stand for sending a messenger. In this way is the kingship  of the ruler protected.
+</details>
+
+<details><summary>Griffith</summary>
+
+The man, her pledge, must by her hand be taken when they have cried, She is a Brahman's consort.  
+     She stayed not for a herald to conduct her: thus is the kingdom of a ruler guarded.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit der eigenen Hand muß er ihr Pfand fassen, wenn sie entschieden haben: Dies ist des Brahmanen Weib. Nicht gestattete sie einen Boten zu schicken. So ist das Reich des Fürsten behütet.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. To be seized by the hand indeed is the pledge (? *ādhí*) of her, if  
+one has said "\[she is\] the Brahman's wife"; she stood not to be sent  
+forth for a messenger: so is made safe (*gupitá*) the kingdom of the  
+Kshatriya.}}
+
+##### Notes
+The sense of **a** and **c** is obscure; perhaps we ought to read  
+*háste* (or *-tena*) *nāí ’vá* in **a**, 'nothing of hers is to be  
+meddled with, when once she is declared the Brahman's.' The mss. vary  
+between *grāhyás* (B.), *grā́hyas* (E.), and *grāhyàs* (the rest). RV.  
+reads *ávocan* in **b**, and adds *iyám* before *íti*, by omitting which  
+our text damages the meter (but the Anukr. does not notice it). RV. also  
+has in **c** *prahyè* for *prahéyā;* the two readings are of virtually  
+identicjil meaning; emendation to *dūtyā̀ya* is desirable. Ppp. reads  
+*ādir* in **a**.
+</details>
+
+<details><summary>Grassmann</summary>
+
+»Mit der Hand ist ihr Unterpfand zu ergreifen, sie ist eines Brahmanen Gattin«, als sie so gesprochen hatten, so harrte sie nicht eines Boten, der sie beförderte; so blieb des Kriegers [ksatríyasya] Herrschaft bewahrt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Собственной рукой следует взять, что принадлежит ей,  
+Если провозгласили: Она жена брахмана.  
+Она не была расположена, чтобы отправили вестника.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- जुहूर्ब्रह्मजाया, ऊर्ध्वनाभा वा ब्राह्मः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अस्याः) इस वेदत्रयी का (आधिः) भलीभाँतिधारण करने योग्य या आत्मा में आधान करने योग्य ज्ञानविषय (हस्तेन-एव ग्राह्यः) साक्षात् अध्ययन से ही हस्तगत करना चाहिए (इयं ब्रह्मजाया) यह ब्रह्म परमात्मा से जायमान कन्या है या ब्रह्म-ब्राह्मण के प्रथम अवस्था में ब्रह्मचारी की जाया पत्नी है सहयोगिनी है (इति च-इत्-अवोचन्) औरऐसा ही ऋषि कहते उपदेश देते हैं (एषा दूताय प्रह्ये न तस्थे) यह वेदत्रयी प्रेरित-भेजे दूत के लिए अपने को प्रकाशित नहीं करती, जैसे कोई राजा अपने स्थान पर दूत को भेजे कि तुम मेरे लिये वेदकथा सुन आओ यज्ञ करो (तथा क्षत्रियस्य राष्ट्रं गुपितम्) ऐसा करने पर स्वयं पढ़ने पर राजा का राष्ट्र रक्षित होता है ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  वेद का अध्ययन स्वयं साक्षात् करने से प्रकाशित होता है, प्रतिनिधि द्वारा नहीं। राजा का राष्ट्र भी स्वयं ज्ञानी होने से सुरक्षित होता है ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अस्याः-आधिः) अस्याः खलु वेदत्रय्याः-आधातव्यः समन्ताद् धारणीयं आधानकरणीयो वा ज्ञानविषयः (हस्तेन-एव ग्राह्यः) साक्षादध्ययनेनैव ग्राह्यो हस्तगतः कर्त्तव्यः (ब्रह्मजाया इयम्-इति च-इत्-अवोचन्) इयं ब्रह्मणः परमात्मनो जायमाना कन्या तस्माज्जायमानत्वाद् यद्वा ब्राह्मणस्य प्रथमवयसि ब्रह्मचारिणो जायेति ह्यृषयो वदन्ति-उपदिशन्ति (एषा दूताय प्रह्ये न तस्थे) इयं वेदत्रयी प्रेरिताय दूताय न तिष्ठति यथा कश्चिद् राजा स्वयं नाधीत्य दूतं प्रेष्यति त्वं मम स्थाने वेदश्रवणं कुरु यजस्व वा तथा कारिताय राज्ञे नात्मानं प्रकाशयति “प्रकाशन-स्थेयाख्ययोश्च” [अष्टा० १।३।२३] इत्यात्मनेपदं तथा (क्षत्रियस्य राष्ट्रं गुपितम्) तथा राज्ञो राष्ट्रं गुपितं रक्षितं भवति वेदज्ञानश्रवणेनेत्यर्थः ॥३॥
 </details>
 </details>
 </div>
@@ -421,24 +1305,99 @@ She whom they call the star with loosened tresses, descending as. misfortune on 
 ते᳓न जाया᳓म᳓न्वविन्दद्बृ᳓हस्प᳓तिः सो᳓मेन नीतां᳓ जुह्वं᳙ न᳓ देवाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/05_brahmachArI_charati.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/05_brahmachArI_charati.md">
 <details open><summary><h3>०५ ब्रह्मचारी चरति ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-5. The Vedic student (*brahmacārin*) goes about serving (*viṣ*) much  
-service; he becomes one limb of the gods; by him Brihaspati discovered  
-the wife, conducted by Soma, like the sacrificial spoon, O gods.
-
-##### Notes
-In **d** RV. has the doubtless better reading *devā́s*, 'as the gods  
-\[discovered\] the sacrificial spoon.' For *nītā́m* Ppp. reads *nihatām*.  
-Though called a *triṣṭubh*, the verse has two *jagatī* pādas.
+- देवता - विश्वेदेवाः
+- ऋषिः - जुहूर्ब्रह्मजायोर्ध्वनाभा वा ब्राह्मः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Active in duty serves the Brahmachari: he is a member of the Gods' own body. Through him Brihaspati obtained his consort, as the Gods gained the ladle brought by Soma.
+ब्रह्मचारी᳓ चरति वे᳓विषद् वि᳓षः  
+स᳓ देवा᳓नाम् भवति ए᳓कम् अ᳓ङ्गम्  
+ते᳓न जाया᳓म् अ᳓न्व् अविन्दद् बृ᳓हस्प᳓तिः  
+सो᳓मेन नीतां᳓ जुहु᳓वं न᳓ देवाः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+brahmacārī́ ← brahmacārín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+carati ← √carⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+véviṣat ← √viṣ- 2 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+víṣaḥ ← víṣ- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+áṅgam ← áṅga- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+bhavati ← √bhū- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+devā́nām ← devá- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+ékam ← éka- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+ánu ← ánu (invariable)  
+{}
+
+avindat ← √vid- 1 (root)  
+{number:SG, person:3, mood:IND, tense:IPRF, voice:ACT}
+
+bŕ̥haspátiḥ ← bŕ̥haspáti- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+jāyā́m ← jāyā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+téna ← sá- ~ tá- (pronoun)  
+{case:INS, gender:M, number:SG}
+
+devāḥ ← devá- (nominal stem)  
+{case:VOC, gender:M, number:PL}
+
+juhvàm ← juhū́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+ná ← ná (invariable)  
+{}
+
+nītā́m ← √nī- (root)  
+{case:ACC, gender:F, number:SG, non-finite:PPP}
+
+sómena ← sóma- (nominal stem)  
+{case:INS, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+ब्र॒ह्म॒चा॒री च॑रति॒ वेवि॑ष॒द्विषः॒ स दे॒वानां॑ भव॒त्येक॒मङ्ग॑म् ।  
+तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -447,12 +1406,158 @@ Active in duty serves the Brahmachari: he is a member of the Gods' own body. Thr
 तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+ब्र॒ह्म॒ऽचा॒री । च॒र॒ति॒ । वेवि॑षत् । विषः॑ । सः । दे॒वाना॑म् । भ॒व॒ति॒ । एक॑म् । अङ्ग॑म् ।  
+तेन॑ । जा॒याम् । अनु॑ । अ॒वि॒न्द॒त् । बृह॒स्पतिः॑ । सोमे॑न । नी॒ताम् । जु॒ह्व॑म् । न । दे॒वाः॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 ब्र॒ह्म॒ऽचा॒री। च॒र॒ति॒। वेवि॑षत्। विषः॑। सः। दे॒वाना॑म्। भ॒व॒ति॒। एक॑म्। अङ्ग॑म्। तेन॑। जा॒याम्। अनु॑। अ॒वि॒न्द॒त्। बृह॒स्पतिः॑। सोमे॑न। नी॒ताम्। जु॒ह्व᳡म्। न। दे॒वाः॒। १७.५।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *brahmacārī* ← *brahmacārin*
+- \[noun\], nominative, singular, masculine
+- “Brahmacārin; brahmacārin \[word\]; Skanda; Shiva.”
+
+_________
+
+- *carati* ← *car*
+- \[verb\], singular, Present indikative
+- “car; wander; perform; travel; bore; produce; make; dwell; dig; act;
+    observe; enter (a state); observe; cause; crop; behave; practice;
+    heed; process; administer.”
+
+_________
+
+- *veviṣad* ← *veviṣat* ← *veviṣ* ← *√viṣ*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *viṣaḥ* ← *viṣ*
+- \[noun\], accusative, plural, feminine
+- “fecal matter; droppings; body waste.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *devānām* ← *deva*
+- \[noun\], genitive, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *bhavaty* ← *bhavati* ← *bhū*
+- \[verb\], singular, Present indikative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *ekam* ← *eka*
+- \[noun\], nominative, singular, neuter
+- “one; single(a); alone(p); some(a); single(a); eka \[word\];
+    alone(p); excellent; each(a); some(a); one; same; alone(p); some(a);
+    consistent; any(a); undifferentiated; disjunct.”
+
+_________
+
+- *aṅgam* ← *aṅga*
+- \[noun\], nominative, singular, neuter
+- “body part; body; part; limb; extremity; Vedāṅga; section; root;
+    army unit; aṅga \[word\]; subsection; aṅgamantra; part; body;
+    ingredient.”
+
+_________
+
+- *tena*
+- \[adverb\]
+- “therefore; thereby; there.”
+
+_________
+
+- *jāyām* ← *jāyā*
+- \[noun\], accusative, singular, feminine
+- “wife; jāyā \[word\].”
+
+_________
+
+- *anv* ← *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *avindad* ← *avindat* ← *vid*
+- \[verb\], singular, Imperfect
+- “find; detect; marry; get; think.”
+
+_________
+
+- *bṛhaspatiḥ* ← *bṛhaspati*
+- \[noun\], nominative, singular, masculine
+- “Brihaspati; Jupiter; Bṛhaspati.”
+
+_________
+
+- *somena* ← *soma*
+- \[noun\], instrumental, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *nītāṃ* ← *nītām* ← *nī*
+- \[verb noun\], accusative, singular
+- “bring; lead; spend; decant; enter (a state); remove; take out; take
+    away; enforce; marry; carry; fill into; bring; learn; go out; add.”
+
+_________
+
+- *juhvaṃ* ← *juhvam* ← *juhū*
+- \[noun\], accusative, singular, feminine
+- “tongue; fire; ladle.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+देवाः- हे देवताः। विषः- विषवदपहारकैरजीर्यमाणः। वेविषत्- व्याप्नुवन्। विष्लृ व्याप्तौ।  ब्रह्मचारी- पत्न्यभावाद्ब्रह्मचर्येण। चरति- अचरत्। सः- असौ बृहस्पतिः। देवानाम्। एकमङ्गम्-  प्रतिनिधिः। भवति- अस्ति। तेन- अमुना ब्रह्मचर्येण। बृहस्पतिः- मेधाधिदेवता। सोमेन नीताम्-  रसाधिदैवतेन दस्युभ्यः पणिभ्यो बृहस्पतिसकाशं पुनर्नीताम्। जायाम्- भार्यां वाचम्। जुह्वं न-  दानमिव। हू दानादानयोः। अन्वविन्दत्- लेभे॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+एवं सप्ततिर्मामलभतेति जुहूः परोक्षतया वद्ति। हे देवाः पूर्वं स ब्रह्मचारी जायाभावेन ब्रह्मचारी चरति। अत एव विषः सर्वेशु यज्ञेषु व्याप्तवान्देवान्वेविशत् स्तुतिभिर्हविभिश्च व्याप्नुवन् देवानामेकमङ्गं भवति। जायापती यज्ञस्य द्वे अङ्गे खलु। वेविषत्। विष्लृव्याप्तौ जौहोतादिकः। निजां त्रयाणां गुणः श्लौ। पा. ७-४-७५। इत्यभ्यासस्य गुणः। शतुर्नाभ्यस्ताच्छतुरिति नुमागमप्रतिषेधः। अभ्यस्तानामादिरित्याद्युदात्तत्वम्। तेन देवानां परिचरणेन ब्रुहस्पतिर्जायां जुहूनामिकां मामन्वविन्दत्। अनुगम्यालभत। नशब्द उपमार्थे। पूर्वं यथा सोमेन नीतां सोमो ददद्गन्धर्वाय। ऋ. १०-८५-४१। इत्यादि क्रमेण नीतां जुहूं जुहूं यथा लब्धवान् तद्वदिदानीमपि। जुहूम् । हु दानादनयोः। अन्येभ्योऽपि दृश्यत इति क्विप्। जुहोतेर्द्वे चेति द्विर्वचनं दीर्घश्च। उदात्तयणो यल्पूर्वादिति विभक्त्युदात्तत्वे प्राप्ते नोङ् धात्वोरिति प्रतिषेध उदात्त स्वरितयोर्यण इति स्वरितत्वम्॥५॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ब्रह्मजाया
 - मयोभूः
@@ -479,6 +1584,85 @@ Active in duty serves the Brahmachari: he is a member of the Gods' own body. Thr
 
 टिप्पणी:   ५−(ब्रह्मचारी) ब्रह्म+चर−आवश्यके णिनिः। ब्रह्मणे वेदाय तद्ग्रहणाय चरणशीलः पुरुषः (चरति) विचरति (वेविषत्) विष्लृ व्याप्तौ−शतृ। व्याप्नुवन् (विषः) श्रयतेः स्वाङ्गेः शिरः किच्च। उ० ४।१९४। इति विष्लृ−असुन्, स च कित्। व्याप्तव्यं कर्म (सः) (देवानाम्) विदुषाम् (भवति) (एकम्) मुख्यम् (अङ्गम्) अवयवः (तेन) कारणेन (जायाम्) म० २। सुखजनयित्रीं विद्याम् (अनु) अनुगम्य (अविन्दत्) अलभत (बृहस्पतिः) बृहतीनां वाचां पतिः। पालकः। ब्रह्मचारी (सोमेन) परमेश्वरेण (नीताम्) प्रापिताम् (जुह्वम्) जुहोतिर्दानकर्मा−निघ० १०।१२। हुवः श्लुवच्च। उ० २।६०। इति हु−क्विप्, द्वित्वं दीर्घश्च। जुहूम्। दानशीलाम् (न) सम्प्रत्यर्थे−निरु० ७।३१। (देवाः) हे विद्वांसः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“He leads the life of a **Brahmacārin**, even adoring all the gods; he becomes a portion of the gods;therefore, **Bṛhaspati** obtained his wife (formerly) brought him by **Soma**, as the gods receive an offering.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Brahmacārin: i.e., being without a wife
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The one who practices formulations keeps constantly laboring at his  labors. He becomes (just) one limb of the gods.  
+With him Br̥haspati discovered the (Brahmin’s) wife, who was led by  Soma, as (you found) the sacrificial ladle [/tongue (=Agni)], o gods.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Brahmacari goes engaged in duty: he is a member of the Gods' own body.  
+     Through him Brhaspati obtained his consort, as the Gods gained the ladle brought by Soma.
+</details>
+
+<details><summary>Geldner</summary>
+
+Er lebt als Brahmanschüler seine Dienste verrichtend, er wird ein Glied der Götter. Dadurch bekam Brihaspati seine Frau wieder, die vom Soma entführt war, so wie ihr Götter die Juhu.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. The Vedic student (*brahmacārin*) goes about serving (*viṣ*) much  
+service; he becomes one limb of the gods; by him Brihaspati discovered  
+the wife, conducted by Soma, like the sacrificial spoon, O gods.
+
+##### Notes
+In **d** RV. has the doubtless better reading *devā́s*, 'as the gods  
+\[discovered\] the sacrificial spoon.' For *nītā́m* Ppp. reads *nihatām*.  
+Though called a *triṣṭubh*, the verse has two *jagatī* pādas.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Der, welcher das Brahmanengelübde abgelegt hat, geht als geschäftiger Diener wirkend, er allein ist ein Glied der Götterschar; durch ihn hat Brihaspati seine Gattin gefunden, die von Soma heimgeführt war wie die Dschuhû (?), o Götter.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Он живет как ученик брахмана, делая (многие) дела.  
+Он становится одним из членов богов.  
+Благодаря ему Брихаспати нашел жену,  
+Увиденную Сомой, как Джуху, о боги.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- जुहूर्ब्रह्मजाया, ऊर्ध्वनाभा वा ब्राह्मः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवाः) हे विद्वानों ! (ब्रह्मचारी विषः) ब्रह्मचारी ब्रह्मयज्ञ में व्याप्त होकर (वेविषत्) परमात्मा की अर्चना करता हुआ (चरति) विचरता है (सः-देवानाम्) वह विद्वानों के मध्य में (एकम्-अङ्गं भवति) केवल एकअङ्ग होता है (तेन बृहस्पतिः) इस हेतु वेदवाणी का स्वामी होता हुआ (न) और-अब (सोमेन नीतां जुह्वम्) ब्राह्मण वेदाचार्य से प्राप्त कराई वेदवाणीरूप (जायाम्-अनु अविन्दत्) जाया-पत्नी को प्राप्त करता है, यज्ञ बिना पत्नी के सफलनहीं होता है, ऐसे ब्रह्मयज्ञ भी वेदवाणीरूप पत्नी के बिना सफल नहीं होता है, इसलिए यज्ञ का दोअङ्गों द्वारा होना बन जाता है ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  ब्रह्मचारी ब्रह्मयज्ञ मेंप्रविष्ट होने को परमात्मा की स्तुति करता हुआ विद्वानों की दृष्टि मेंएकाङ्ग होता है, पुनः गुरु से अध्ययन करके वेदवाणीरूप जाया को प्राप्त करता है, पुनः ब्रह्मयज्ञ करने में सफल हो जाता है, जैसे होमयज्ञ करने में पत्नी के साथ सफल हो जाता है ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवाः) हे विद्वांसः ! (ब्रह्मचारी-विषः-वेविषत्-चरति) ब्रह्मचारी ब्रह्मयज्ञे विषः-व्याप्तः-सन् परमात्मानं स्तुवन् “वेवेष्टि-अर्चतिकर्मा” [निघ० २।८] विचरति (सः-देवानाम्-एकम्-अङ्गम्-भवति) स देवानां विदुषां मध्ये केवलमेकमङ्गं भवति (तेन-बृहस्पतिः) तेन हेतुना स बृहती वाक् तस्याः पतिर्भवन् (न) अथ च “न सम्प्रत्यर्थे” [निरु० ६।८] (सोमेन नीतां जुह्वं जायाम्-अन्वविन्दत्) ब्राह्मणेन वेदाचार्येण गुरुणा “सोमो ब्राह्मणः” [तां० २३।१६।५] प्रापितां वेदवाचम् “वाग्जुहूः” [तै० आ० २।१७।२] जायां पत्नीं लभते यज्ञो न पत्न्या विना सफलो भवति ब्रह्मयज्ञोऽपि वेदवाचा पत्न्या विना न सफलो भवतीति द्व्यङ्गता यज्ञस्य भवति ॥५॥
+</details>
 </details>
 </div>
 
@@ -490,35 +1674,98 @@ Active in duty serves the Brahmachari: he is a member of the Gods' own body. Thr
 भीमा᳓ जाया᳓ ब्राह्मण᳓स्यो᳓पनीता दुर्धां᳓ दधाति परमे᳓ व्योमन् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/06_devA_vA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/04_devA_etasyAmavadanta.md">
 <details open><summary><h3>०६ देवा वा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-6. The gods of old verily spoke about her, the seven seers who sat down  
-with penance (*tápas*); fearful \[is\] the wife of the Brahman when led  
-away; she makes (*dhā*) discomfort (*durdhā́*) in the highest firmament  
-(*vyòman*).
-
-##### Notes
-  
-  
-  
-  
-  
-Our mss. (except P.M.W., which often agree in a misreading) give  
-*ápanītā* (instead of *úp-*) in **c** and this is to be regarded as the  
-proper AV. text, and is implied in the translation; our edition reads  
-*úpan-*, with RV. RV. differs also in having *tápase*, an easier  
-reading, in **b**; and it has no *vāí* in **a**, the intrusion of which  
-defaces the meter, though unnoticed by the Anukr. Ppp. has *ajayanta*  
-(for *avad-*) in **a**, combines *saptarṣ-* in **b**, and gives  
-*brāhmaṇasyā ’pinihitā* in **c**.
+- देवता - विश्वेदेवाः
+- ऋषिः - जुहूर्ब्रह्मजायोर्ध्वनाभा वा ब्राह्मः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Thus spake of her those Gods of old, Seven Rishis, who sate them down to their austere devotion: Dire is a Brahman's wife led home by others: in the supremest heaven she plants confusion.
+देवा᳓ एत᳓स्याम् अवदन्त पू᳓र्वे  
+सप्तर्ष᳓यस् त᳓पसे ये᳓ निषेदुः᳓  
+भीमा᳓ जाया᳓ ब्राह्मण᳓स्यो᳓पनीता  
+दुर्धां᳓ दधाति परमे᳓ वि᳓ओमन्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+avadanta ← √vadⁱ- (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:MED}
+
+devā́ḥ ← devá- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+etásyām ← eṣá (pronoun)  
+{case:LOC, gender:F, number:SG}
+
+pū́rve ← pū́rva- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+niṣedúḥ ← √sad- (root)  
+{number:PL, person:3, mood:IND, tense:PRF, voice:ACT}
+
+saptar̥ṣáyaḥ ← saptar̥ṣí- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+tápase ← tápas- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+yé ← yá- (pronoun)  
+{}
+
+bhīmā́ ← bhīmá- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+brāhmaṇásya ← brāhmaṇá- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+jāyā́ ← jāyā́- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+úpanītā ← √nī- (root)  
+{case:NOM, gender:F, number:SG, non-finite:PPP}
+
+dadhāti ← √dhā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+durdhā́m ← durdhā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+paramé ← paramá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+vyòman ← vyòman- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+दे॒वा ए॒तस्या॑मवदन्त॒ पूर्वे॑ सप्तऋ॒षय॒स्तप॑से॒ ये नि॑षे॒दुः ।  
+भी॒मा जा॒या ब्रा॑ह्म॒णस्योप॑नीता दु॒र्धां द॑धाति पर॒मे व्यो॑मन् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+देवा एतस्याम् अवदन्त पूर्वे  
+सप्तर्षयस् तपसे ये निषेदुः ।  
+भीमा जाया ब्राह्मणस्यापनीता  
+दुर्धां दधाति परमे व्योमन् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -527,12 +1774,163 @@ Thus spake of her those Gods of old, Seven Rishis, who sate them down to their a
 भी॒मा जा॒या ब्रा॑ह्म॒णस्योप॑नीता दु॒र्धां द॑धाति पर॒मे व्यो॑मन् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+दे॒वाः । ए॒तस्या॑म् । अ॒व॒द॒न्त॒ । पूर्वे॑ । स॒प्त॒ऽऋ॒षयः॑ । तप॑से । ये । नि॒ऽसे॒दुः ।  
+भी॒मा । जा॒या । ब्रा॒ह्म॒णस्य॑ । उप॑ऽनीता । दुः॒ऽधाम् । द॒धा॒ति॒ । प॒र॒मे । विऽओ॑मन् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.109.4)
+
+- देवाः᳓
+- एत᳓स्याम्
+- अवदन्त
+- पू᳓र्वे
+- सप्त-र्ष᳓यः (*TS*-0/1, *TB*-0/1, *AV*-0/4, *SB-M*-3/5, *SB-K*-1/3, *KS*-0/1)
+- त᳓पसे
+- ये᳓
+- नि (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-1, *TB*-42, *TK*-2, *SB-M*-134, *SB-K*-132, *VS-M*-2, *VS-K*-2, *KS*-16, *MS*-49)
+- सेदुः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *Lanman*, *TK*-1, *SB-M*-1, *SB-K*-1)
+- भीमा᳓
+- जाया᳓
+- ब्राह्मण᳓स्य
+- अ᳓प-नीता (*AV*-1)
+- दुः-धा᳓म्
+- दधाति
+- परमे᳓
+- व्यो᳙मन् (*TB*-5, *TK*-1, *SB-M*-12, *SB-K*-12, *MS*-5)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 दे॒वाः। वै। ए॒तस्या॑म्। अ॒व॒द॒न्त॒। पूर्वे॑। स॒प्त॒ऽऋ॒षयः॑। तप॑सा। ये। नि॒ऽसे॒दुः। भी॒मा। जा॒या। ब्रा॒ह्म॒णस्य॑। अप॑ऽनीता। दुः॒ऽधाम्। द॒धा॒ति॒। प॒र॒मे। विऽओ॑मन्। १७.६।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *devā* ← *devāḥ* ← *deva*
+- \[noun\], nominative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *etasyām* ← *etad*
+- \[noun\], locative, singular, feminine
+- “this; he,she,it (pers. pron.); etad \[word\].”
+
+_________
+
+- *avadanta* ← *vad*
+- \[verb\], plural, Imperfect
+- “describe; teach; speak; tell; say; call; name; enumerate; declare;
+    diagnose; address; say; pronounce; express; instruct; order.”
+
+_________
+
+- *pūrve* ← *pūrva*
+- \[noun\], nominative, plural, masculine
+- “aforesaid(a); antecedent; previous(a); first; eastern; former(a);
+    pūrva \[word\]; age-old; anterior; bygone; fore(a); predictive;
+    firstborn; easterly; instrumental.”
+
+_________
+
+- *saptaṛṣayas* ← *sapta* ← *saptan*
+- \[noun\], nominative, plural, masculine
+- “seven; seventh.”
+
+_________
+
+- *saptaṛṣayas* ← *ṛṣayaḥ* ← *ṛṣi*
+- \[noun\], nominative, plural, masculine
+- “Ṛṣi; spiritual teacher; ascetic; Mantra.”
+
+_________
+
+- *tapase* ← *tapas*
+- \[noun\], dative, singular, neuter
+- “penance; heat; Tapoloka; tapas \[word\]; ardor; austerity; summer;
+    heat.”
+
+_________
+
+- *ye* ← *yad*
+- \[noun\], nominative, plural, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *niṣeduḥ* ← *niṣad* ← *√sad*
+- \[verb\], plural, Perfect indicative
+- “sit down; sit; put.”
+
+_________
+
+- *bhīmā* ← *bhīma*
+- \[noun\], nominative, singular, feminine
+- “awful; amazing; terrific; enormous; bhīma \[word\]; fearful.”
+
+_________
+
+- *jāyā*
+- \[noun\], nominative, singular, feminine
+- “wife; jāyā \[word\].”
+
+_________
+
+- *brāhmaṇasyopanītā* ← *brāhmaṇasya* ← *brāhmaṇa*
+- \[noun\], genitive, singular, masculine
+- “Brahmin; Brahmin; brāhmaṇa \[word\]; Brahma.”
+
+_________
+
+- *brāhmaṇasyopanītā* ← *upanītā* ← *upanī* ← *√nī*
+- \[verb noun\], nominative, singular
+- “bring; put; put on the fire.”
+
+_________
+
+- *durdhāṃ* ← *durdhām* ← *durdhā*
+- \[noun\], accusative, singular, feminine
+- “discomfort.”
+
+_________
+
+- *dadhāti* ← *dhā*
+- \[verb\], singular, Present indikative
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *parame* ← *parama*
+- \[noun\], locative, singular, neuter
+- “extreme; best; excellent; highest; highest; devoted(p); maximal;
+    distant; parama \[word\]; very; farthermost.”
+
+_________
+
+- *vyoman*
+- \[noun\], locative, singular, neuter
+- “abhra; sky; ākāśa; Svarga; Vyoman.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+ये तपसे निषेदुः- तपस्विनः। पूर्वे- पुराणाः। सप्त ऋषयः- सप्तभूमिकोपासकाः। देवाः। एतस्याम्-  एतस्या विषये। अवदन्त- अब्रुवन्। ब्राह्मणस्य- बृहस्पतेः। उपनीता- समीपे स्थिता। जाया-  पत्नी वाग्देवी। भीमा- शत्रुभयङ्करी। परमे व्योमन्- चिदाकाशे। दुर्धां- अन्यैर्दुर्धराम्। दधाति-  बृहस्पतिर्मेधाधिदेवता धारयति। वाचं चिदुन्मुखं धारयतीति भावः॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+पूर्वे चिरन्तना देवा आदित्यादय एतस्यां विषयेऽवदन्त। इयं पापरहितत्येत्यवादिषु। तथा ये सप्तर्षयः। अमासस्वरः। सप्तसङ्ख्याका ऋशयस्तपसे तपश्चरणाय निषेदुः निषण्णा बभूवुः। सदेर्लिटि रूपम्। उपसर्गेण समासः। यद्योगादनिघातः। तेऽप्यवादिषु। ततो भीमा शत्रुरूपाणां पापानां भयङ्करी सुकृतवत्येषा जाया ब्राह्मणस्य बृहस्पतेरुपनिता। समीपे देवैः स्थापिता। णीञ् प्रापणे। कर्मणि क्तः। गतिरन्त्न्तर इति गतेः प्रकृतिस्वरत्वम्। तथा हि। तपः प्रभावो दुर्धां दुर्धानामपि परमे व्योमन् व्योमन्युत्तमे स्थाने दधाति। विदधाति खलु। तस्मादेनामपि देवतापरिग्रहरूपस्तपोमहिमा बृहस्पतेरन्तिके स्थापयति॥४॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ब्रह्मजाया
 - मयोभूः
@@ -558,6 +1956,91 @@ Thus spake of her those Gods of old, Seven Rishis, who sate them down to their a
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ६−(देवाः) दिव्यगुणा विद्वांसः (वै) निश्चयेन (एतस्याम्) ब्रह्मविद्यायाम् (अवदन्त) अवदन्। अवोचन् (पूर्वे) पूर्वस्मिन् काले (सप्त ऋषयः) अ० ४।११।९। सप्त ऋषयः पडिन्द्रियाणि विद्या सप्तमी−निरु०। १२।३७। ऋषिर्दर्शनात्−१।२०। सप्तभिस्त्वक्चक्षुःश्रवणरसनाघ्राणमनोबुद्धिभिः दर्शकाः (तपसा) तपश्चरणेन (ये) देवाः (निषेदुः) निषण्णा बभूव (भीमाः) भयङ्करा सती (जाया) म० २। जायतिर्गतिकर्मा−निघ० २।१४। जायति जानाति यया सा। विद्या (ब्राह्मणस्य) ब्रह्मन्−अण्। वेदाधिपतेः परमेश्वरस्य (अपनीता) अपनीतिं कुनीतिं खण्डनं वा गता (दुर्धाम्) दुर्+डुधाञ् धारणपोषणयोः−अङ्, टाप्। कष्टेन धरणीयाम्। दुर्व्यवस्थाम् (दधाति) धरति। स्थापयति (परमे) उत्तमे (व्योमन्) वि+अव−मनिन्। सप्तमीलोपः। व्यवने−निरु० ११।४०। विविधं रक्षणीये स्थाने ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The ancient deities spoke about her, the seven Ṛṣis who were engaged in penance. The terrible wifeof **Brahma** has been brought back (to her husband); (penance) elevates into the highest heaven.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The ancient gods and the seven seers, who settled down to ascetic fervor,  conversed about her:  
+“Fearsome is the wife of the Brahmin, when she is led close [/initiated];  she places what is difficult to place in the highest distant heaven.”
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus spake of her those Gods of old, Seven Rsis who sate them down to their austere devotion:  
+     Dire is a Brahman's wife led home by others: in the supremest heaven she plants confusion.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die Götter, die sieben Rishi´s, die sich zur Kasteiung niedergesetzt hatten, besprachen sich vormals über diese: Furchtbar wird des Brahmanen Weib, wenn es von einem anderen heimgeführt wird; es schafft Unordnung im höchsten Himmel.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+6. The gods of old verily spoke about her, the seven seers who sat down  
+with penance (*tápas*); fearful \[is\] the wife of the Brahman when led  
+away; she makes (*dhā*) discomfort (*durdhā́*) in the highest firmament  
+(*vyòman*).
+
+##### Notes
+  
+  
+  
+  
+  
+Our mss. (except P.M.W., which often agree in a misreading) give  
+*ápanītā* (instead of *úp-*) in **c** and this is to be regarded as the  
+proper AV. text, and is implied in the translation; our edition reads  
+*úpan-*, with RV. RV. differs also in having *tápase*, an easier  
+reading, in **b**; and it has no *vāí* in **a**, the intrusion of which  
+defaces the meter, though unnoticed by the Anukr. Ppp. has *ajayanta*  
+(for *avad-*) in **a**, combines *saptarṣ-* in **b**, and gives  
+*brāhmaṇasyā ’pinihitā* in **c**.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die Götter und die sieben alten Sänger, welche sich zur Busse niedergesetzt hatten, sagten von ihr: Furchtbar ist des Brahmanen Gattin, wenn sie [von einem andern] heimgeführt ist, Verwirrung erregt sie auch im höchsten Himmel.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+О ней говорили некогда боги  
+(И) семеро риши, что уселись для аскезы:  
+Страшно жена брахмана, приведенная (другим),  
+Она вызывает беспорядок на высшем небе.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- जुहूर्ब्रह्मजाया, ऊर्ध्वनाभा वा ब्राह्मः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (पूर्वे देवाः) पूर्व विद्वान् अग्नि आदि वेदप्रकाशक ऋषि (एतस्याम्) इस वेदत्रयी में निष्णात (अवदन्त) इसका उपदेश करते हैं (सप्त ऋषयः) सप्त जिसमें प्रविष्ट मन्त्रद्रष्टा विद्वान् (ये तपसे निषेदुः) जो ब्रह्मचर्यरूप तप के लिए स्थिर रहते हैं (ब्राह्मणस्य) ब्रह्मचारी की (भीमा जाया)भयङ्करी पाप नष्ट करनेवाली जायारूपी वेदत्रयी (उपनीता) उपनयन संस्कार से प्राप्त गुरु सेपढ़ी हुई (दुर्धाम्) दुर्धा-दुर्धारणा-तप से धारण करनेयोग्य (परमे व्योमन्) ब्रह्मचारी को परम व्यापक परमेश्वर में या मोक्ष में (दधाति) धारण कराती है-स्थापित करती है ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  वेदत्रयी का उपदेश अग्नि आदि परम ऋषियों द्वारा मिलता है, ब्रह्मचर्य का पालनकरनेवाले ब्रह्मचर्यनिष्ठ होकर मन्त्रार्थों को जाननेवाले ऋषि इसे जानते हैं और जनाते हैं, यह ब्रह्मचारी के पाप नष्ट करनेवाली उपनयन संस्कार द्वारा गुरु से प्राप्त होती है, उसे वह परमात्मा में या मोक्ष में पहुँचाती है ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (पूर्वे देवाः-एतस्याम्-अवदन्त) पूर्वे विद्वांसः-अग्निप्रभृतयः-एतस्यां वेदत्रय्यां निष्णाताः खल्वेतां वेदत्रयीमुपदिशन्ति (सप्त ऋषयः) सृप्ताः-अस्यां प्रविष्टा मन्त्रद्रष्टारो विद्वांसः (ये तपसे निषेदुः) ये ब्रह्मचर्यव्रताय निषीदन्ति “ब्रह्मचर्येण तपसा” (ब्राह्मणस्य भीमा जाया) ब्राह्मणस्य ब्रह्मचारिणो भयङ्करी पापनाशिनी जाया वेदत्रयी (उपनीता) उपनयनसंस्कारेण प्राप्ता गुरोः सकाशादधीता (दुर्धाम्) दुर्धा सुस्थाने “अम् विभक्तिव्यत्ययेन” दुर्धारणा तपसा धारणीया सा (परमे व्योमन् दधाति) तं ब्राह्मणं ब्रह्मचारिणं परमे खलूत्कृष्टे व्यापके ब्रह्मणि मोक्षे वा “ऋचो अक्षरे परमे व्योमन्” [ऋ० १।१६४।३९] “व्योमनि व्योमवद् व्यापके-ब्रह्मणि” [ऋ० १।१४३।२ दयानन्दः] धारयति-स्थापयति ॥४॥
 </details>
 </details>
 </div>
@@ -931,23 +2414,75 @@ So then the Gods restored her, so men gave the woman back again. Princes who kep
 ऊ᳓र्जं पृथिव्या᳓ भक्त्वो᳓रुगाय᳓मु᳓पासते ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/11_punardAya_brahmajAyAm.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/07_punardAya_brahmajAyAM.md">
 <details open><summary><h3>११ पुनर्दाय ब्रह्मजायाम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-11. Having given back the Brahman's wife, having brought about (*kṛ*)  
-freedom of offense with the gods, sharing (*bhaj*) the refreshment  
-(*ū́rj*) of the earth, they occupy (*upa-ās*) broad space (*urugyá*).
-
-##### Notes
-RV. has the more antique forms *kṛtvī́* and *bhaktvā́ya* in **b** and  
-**c**. P.M.W. read *nakilb-* in **b**.
+- देवता - विश्वेदेवाः
+- ऋषिः - जुहूर्ब्रह्मजायोर्ध्वनाभा वा ब्राह्मः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Having restored the Brahman's wife, and freed them, with Gods' aid, from sin, They shared the fulness of the earth and worn themselves ex- tended sway.
+पुनर्दा᳓य ब्रह्मजायां᳓  
+कृत्वी᳓ देवइ᳓र् निकिल्बिष᳓म्  
+ऊ᳓र्जम् पृथिव्या᳓ भक्त्वा᳓य  
+उरुगाय᳓म् उ᳓पासते
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)
+_________
+**Morph**  
+brahmajāyā́m ← brahmajāyā́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+punardā́ya ← punardā́ya (invariable)  
+{non-finite:CVB}
+
+devaíḥ ← devá- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+kr̥tvī́ ← √kr̥- (root)  
+{}
+
+nikilbiṣám ← nikilbiṣá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+bhaktvā́ya ← √bhaj- (root)  
+{non-finite:CVB}
+
+pr̥thivyā́ ← pr̥thivī́- (nominal stem)  
+{case:GEN, gender:F, number:SG}
+
+ū́rjam ← ū́rj- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+āsate ← √ās- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:MED}
+
+úpa ← úpa (invariable)  
+{}
+
+urugāyám ← urugāyá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+पु॒न॒र्दाय॑ ब्रह्मजा॒यां कृ॒त्वी दे॒वैर्नि॑किल्बि॒षम् ।  
+ऊर्जं॑ पृथि॒व्या भ॒क्त्वायो॑रुगा॒यमुपा॑सते ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -964,18 +2499,24 @@ Having restored the Brahman's wife, and freed them, with Gods' aid, from sin, Th
 -उरुगायम् उपासते ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+पु॒नः॒ऽदाय॑ । ब्र॒ह्म॒ऽजा॒याम् । कृ॒त्वी । दे॒वैः । नि॒ऽकि॒ल्बि॒षम् ।  
+ऊर्ज॑म् । पृ॒थि॒व्याः । भ॒क्त्वाय॑ । उ॒रु॒ऽगा॒यम् । उप॑ । आ॒स॒ते॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 पु॒नः॒ऽदाय॑। ब्र॒ह्म॒ऽजा॒याम्। कृ॒त्वा। दे॒वैः। नि॒ऽकि॒ल्बि॒षम्। ऊर्ज॑म्। पृ॒थि॒व्याः। भ॒क्त्वा। उ॒रु॒ऽगा॒यम्। उप॑। आ॒स॒ते॒। १७.११।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-5.17.11)
+(Non-differing pada-s from the almost identical RV-10.109.7)
 
 - पुनर्-दा᳓य (समासस्य पा॰ ६.१.२२३, *RV*-1, *AV*-1)
 - ब्रह्म-जाया᳓म्
-- कृत्वी᳓ (*Whitney*, *RV*-6/16, *TB*-1, *VS-M*-2, *VS-K*-1, *MS*-1)
+- कृत्वी᳓
 - देवैः᳓
 - नि-किल्बिष᳓म्
 - ऊ᳓र्जम्
@@ -986,7 +2527,104 @@ Having restored the Brahman's wife, and freed them, with Gods' aid, from sin, Th
 - आसते
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *punardāya* ← *punar*
+- \[adverb\]
+- “again; further; now; over and over; subsequently; repeatedly;
+    however; besides.”
+
+_________
+
+- *punardāya* ← *dāya* ← *dā*
+- \[verb noun\]
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *brahmajāyāṃ* ← *brahma* ← *brahman*
+- \[noun\], masculine
+- “Brahma; Brahmin; dhak; Brahman; brahman \[word\]; Brahman; Brahmin;
+    Brahmapurāṇa; Vishnu; Brihaspati.”
+
+_________
+
+- *brahmajāyāṃ* ← *jāyām* ← *jāyā*
+- \[noun\], accusative, singular, feminine
+- “wife; jāyā \[word\].”
+
+_________
+
+- *kṛtvī* ← *kṛ*
+- \[verb noun\]
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *devair* ← *devaiḥ* ← *deva*
+- \[noun\], instrumental, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *nikilbiṣam* ← *nikilbiṣa*
+- \[noun\], accusative, singular, neuter
+
+_________
+
+- *ūrjam* ← *ūrj*
+- \[noun\], accusative, singular, feminine
+- “strength; refreshment; vigor; food; strengthening.”
+
+_________
+
+- *pṛthivyā* ← *pṛthivyāḥ* ← *pṛthivī*
+- \[noun\], genitive, singular, feminine
+- “Earth; pṛthivī; floor; Earth; earth; pṛthivī \[word\]; land.”
+
+_________
+
+- *bhaktvāyorugāyam* ← *bhaktvāya* ← *bhaj*
+- \[verb noun\]
+- “eat; enjoy; enter (a state); worship; love; flee; possess; fall to
+    one's share; partake; share; get; approach; love; use.”
+
+_________
+
+- *bhaktvāyorugāyam* ← *urugāyam* ← *urugāya*
+- \[noun\], accusative, singular, masculine
+
+_________
+
+- *upāsate* ← *upās* ← *√ās*
+- \[verb\], singular, Present indikative
+- “worship; attend; serve; get; approach; obtain; perform; expect.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+३    ब्रह्मजायाम्- बृहस्पतिपत्नीं वाचम्। देवैः। निकिल्बिषम्- अदोषाम्। कृत्वी- कृत्वा। पुनः। दाय-  दत्त्वा। पृथिव्याः- भूम्याः। ऊर्जं- शक्तिम्। भत्तवाय- विभज्य। उरुगायम्- विष्णुम्।  उपासते॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+देवैः। सुपां सुपो भवन्तीति जसस्तृतीयादेशः। देवा निकिल्बिशं अर्थाभावेऽव्ययीभावः। समासस्वरः। तस्याः किल्बिशाभावं कृत्वी। स्नात्व्यादयश्चेति निपातितः। क्रुत्वा ब्रह्मजायां ब्रह्मणो ब्रुहस्पतेर्भार्यां पुनर्दाय पुनर्दत्वा। पुनश्चनसोश्छन्दसि गतिसञ्ज्ञा वक्तव्येति। पा. १-४-६०-२। पुनः शब्दस्य गतिसञ्ज्ञायां समासल्यपौ। न ल्यपि। पा. ६-४-६९। इतीत्वप्रतिषेधः। क्रुदुत्तरपदप्रकृतिस्वरत्वम् । प्रुथिव्या ऊर्जं रसभूतमन्नं हवीरूपम् भक्त्वाय। क्त्वो यक्। पा. ७-१-४७। इति यगागमः। भक्त्वा विभज्योरुगायम् बहुकीर्तिं बहुभिः स्तोतव्यं वा बार्हस्पत्यं यज्ञमुपासते। सेवन्ते॥७॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - ब्रह्मजाया
 - मयोभूः
@@ -1012,6 +2650,79 @@ Having restored the Brahman's wife, and freed them, with Gods' aid, from sin, Th
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ११−(पुनर्दाय) अवश्यं दत्वा (ब्रह्मजायाम्) म० २। वेदविद्याम् (कृत्वा) विधाय (देवैः) दिव्यगुणैः (निकिल्विषम्) म० २। पापराहित्यम् (ऊर्जम्) बलकरमन्नम् (पृथिव्याः) भूमेः (भक्त्वा) भज भागे सेवायां च। विभज्य (उरुगायम्) अ० २।१२।१। उरु+गै गाने−घञ् बहुगीयमानं परमात्मानम् (उपासते) सेवन्ते ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The gods having given back **Brahmā**'s wife, and made her free from sin, having partaken of the foodof the earth, sat down to (the sacrifice of) the widely hymned **Bṛhaspati**.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Having given back the Brahmin’s wife, having made expiation of offense  along with the gods,  
+having shared in the nourishment of the earth, they reverently approach  wide-ranging (space).
+</details>
+
+<details><summary>Griffith</summary>
+
+Having restored the Brahman's wife, and freed them, with Gods' aid, from sin,  
+     They shared the fulness of the earth, and won themselves extended sway.
+</details>
+
+<details><summary>Geldner</summary>
+
+Nachdem sie des Brahmanen Weib zurückgegeben und durch die Götter Entsühnung erwirkt und das Mark der Erde genossen haben, machen sie dem weitschreitenden Vishnu ihre Aufwartung.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+11. Having given back the Brahman's wife, having brought about (*kṛ*)  
+freedom of offense with the gods, sharing (*bhaj*) the refreshment  
+(*ū́rj*) of the earth, they occupy (*upa-ās*) broad space (*urugyá*).
+
+##### Notes
+RV. has the more antique forms *kṛtvī́* and *bhaktvā́ya* in **b** and  
+**c**. P.M.W. read *nakilb-* in **b**.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Wenn sie des Brahmanen Gattin zurückgegeben und durch die Götter ihre Entsündigung bewirkt haben, so gelangen sie, die Nahrung der Erde empfangend, zu weiter Herrschaft.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Отдав обратно жену брахмана  
+(И) с помощью богов совершив искупление греха,  
+Вкусив питательную силу земли,  
+Они приобщаются к широкому простору для движения.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- विश्वेदेवा:
+- जुहूर्ब्रह्मजाया, ऊर्ध्वनाभा वा ब्राह्मः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवैः) विद्वान्जन (ब्रह्मजायाम्) वेदवाणी को (पुनर्दाय) स्वयं ग्रहण करके फिर अन्यों के लिए देकर (निकिल्बिषम्) अपने आत्मा को निष्पाप अथवा परमात्मा के क्रीडारूप वेदज्ञान में अपने को निविष्ट (कृत्वी) करके(पृथिव्याः)प्रथित-फैली हुई सृष्टि में (ऊर्जं भक्त्वाय) अन्न रस भाग का सेवन करके (उरुगायम्) बहुत स्तुति करने योग्य परमात्मा की (उप आसते) उपासना करते हैं ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्वान् जन वेदवाणी को ग्रहण करके दूसरों को ग्रहण कराया करते हैं, इससे वह-अपनेको निष्पाप अथवा परमात्मा के वेदज्ञान में अपने को निविष्ट करके सृष्टि के अन्नरस का सेवन करते हैं और महान् स्तोतव्य परमात्मा की उपासना करते हैं ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवैः) देवाः ‘व्यत्ययेन तृतीया प्रथमायाः स्थाने’ (ब्रह्मजाया पुनर्दाय) वेद्वाचं स्वयं गृहीत्वा पुनरन्येभ्यो दत्त्वा ‘पुनर्दाय’ इति “पुनश्चनसोश्छन्दसि गतिसंज्ञा वक्तव्या” [अष्टा० १।४।६० इत्यत्र वार्तिकेन] (निकिल्बिषं कृत्वी) स्वात्मानं निष्पापं यद्वा परमात्मनः क्रीडारूपे वेदज्ञाने निगतं-निविष्टं कृत्वा-“स्नात्व्यादयश्च” [अष्टा० ७।१।४९] (पृथिव्याः-ऊर्जं भक्त्वाय) प्रथितायां सृष्टावन्नरसं भागं सेवित्वा “क्त्वो यक्” [अष्टा० ७।१।४७] इति छन्दसि यक् स चान्ते “आद्यन्तौ टकितौ” [अष्टा० १।१।४५] (उरुगायम्-उप आसते) बहुस्तोतव्यं परमात्मानमुपासते ॥७॥
 </details>
 </details>
 </div>

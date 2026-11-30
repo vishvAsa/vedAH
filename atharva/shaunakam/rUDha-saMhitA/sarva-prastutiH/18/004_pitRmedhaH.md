@@ -2404,59 +2404,105 @@ More immortality!
 समानं᳓यो᳓निम᳓नु संच᳓रन्तं द्रप्सं᳓ जुहोम्य᳓नु सप्त᳓ हो᳓त्राः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/004_pitRmedhaH/28_drapsashchaskanda_pRthivImanu.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/11_drapsashchaskanda_prathamA_N.md">
 <details open><summary><h3>२८ द्रप्सश्चस्कन्द पृथिवीमनु ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-28. The drop leaped (*skand*) toward the earth, the sky (*dív*), toward  
-both this lair (*yóni*) and the one that was of old; of the drop that  
-goes about toward the same lair do I make oblation, after seven  
-invocations (*hótrā*).
-
-##### Notes
-The verse is RV. x. 17. 11, and found also in several other texts: VS.  
-(xiii. 5), TS. (iv. 2. 8², 9⁵), TA. (vi. 6. 1), MS. (ii. 5. 10), śB.  
-(vii. 4. 1²⁰). RV. differs from our text by reading in **a** *prathamā́ṅ  
-ánu dyū́n;* all the rest agree throughout with AV., save that TS.TA. have  
-*tṛtī́yam* for *samānám* in **c**. ⌊In MS. this verse stands between our  
-ix. 4. 5 and 4. 4, as already noted under ix. 4. 5.⌋ Kāuś. does not  
-apply the verse, but it is found (as above) in the funeral ceremony of  
-TA., next after our 4. 35 below, being addressed to any overflow of the  
-offered dish of curds and honey. The comm. explains *drapsa* by  
-*somarasasthitodakakaṇa*, and teaches that such a drop, or the soma  
-itself, is here praised, in view of the enjoyment of the fruit of their  
-soma-sacrifices by the Fathers in heaven; it also points out that in CB.  
-(vii. 4. 1²⁰) this drop is praised as the sun (*āditya*). In Vāit. (16.  
-17) the verse (with RV. x. 17. 12, 13 and one or two others) is used in  
-the *agniṣṭoma* ceremony, with offerings to the soma-drops (*vāipruṣa*),  
-on occasion of the overflow of soma.
+- देवता - आपः सोमो वा
+- ऋषिः - देवश्रवा यामायनः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-On all the earth, to heaven, the drop descended, on this place and on that which was before it. I offer up, throughout the seven oblations, the drop which still to one same place is moving.
+द्रप्स᳓श् चस्कन्द प्रथमाँ᳓ अ᳓नु द्यू᳓न्  
+इमं᳓ च यो᳓निम् अ᳓नु य᳓श् च पू᳓र्वः  
+समानं᳓ यो᳓निम् अ᳓नु संच᳓रन्तं  
+द्रप्सं᳓ जुहोमि अ᳓नु सप्त᳓ हो᳓त्राः
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>Vedaweb annotation</summary>
 
-The Drop leaped onward through the earth and heaven, along this place and that which was before it. I offer up, throughout the seven oblations, the Drop still moving to the common dwelling.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ánu ← ánu (invariable)  
+{}
+
+caskanda ← √skand- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+drapsáḥ ← drapsá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dyū́n ← dyú- ~ div- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+prathamā́n ← prathamá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+ánu ← ánu (invariable)  
+{}
+
+ca ← ca (invariable)  
+{}
+
+ca ← ca (invariable)  
+{}
+
+imám ← ayám (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+pū́rvaḥ ← pū́rva- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+yáḥ ← yá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+yónim ← yóni- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ánu ← ánu (invariable)  
+{}
+
+samānám ← samāná- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+saṁcárantam ← √carⁱ- (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+yónim ← yóni- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ánu ← ánu (invariable)  
+{}
+
+drapsám ← drapsá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+hótrāḥ ← hótrā- 1 (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+juhomi ← √hu- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:ACT}
+
+saptá ← saptá- (nominal stem)  
+{case:ACC, gender:F, number:PL}
 </details>
 
-<details><summary>Gemini 3.8 Flash</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-The drop leaped after the earth, after the heaven, and after this womb, and what was earlier;  
-the drop moving along the common womb do I sacrifice after the seven priestly offices."
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-The drop fell down upon the earth, upon heaven, and upon this womb, and what was earlier;  
-upon the common womb, I sacrifice the drop moving through, according to the seven hotras.  
-Homage be to the serpents, whichever are upon the earth;
-
-A drop has leaped upon the earth, along the sky, and along this womb, and what was earlier;  
-the drop moving along a common womb I offer, following the seven hotrās.
+द्र॒प्सश्च॑स्कन्द प्रथ॒माँ अनु॒ द्यूनि॒मं च॒ योनि॒मनु॒ यश्च॒ पूर्वः॑ ।  
+स॒मा॒नं योनि॒मनु॑ सं॒चर॑न्तं द्र॒प्सं जु॑हो॒म्यनु॑ स॒प्त होत्राः॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -2491,7 +2537,13 @@ the drop moving along a common womb I offer, following the seven hotrās.
 द्रप्सं जुहोम्य् अनु सप्त होत्राः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+द्र॒प्सः । च॒स्क॒न्द॒ । प्र॒थ॒मान् । अनु॑ । द्यून् । इ॒मम् । च॒ । योनि॑म् । अनु॑ । यः । च॒ । पूर्वः॑ ।  
+स॒मा॒नम् । योनि॑म् । अनु॑ । स॒म्ऽचर॑न्तम् । द्र॒प्सम् । जु॒हो॒मि॒ । अनु॑ । स॒प्त । होत्राः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 द्र॒प्सः। च॒स्क॒न्दः॒। पृ॒थि॒वीम्। अनु॑। द्याम्। इ॒मम्। च॒। योनि॑म्। अनु॑। यः॒। च॒। पूर्वः॑। स॒मा॒नम्। योनि॑म्। अनु॑। स॒म्ऽचर॑न्तम्। द्र॒प्सम्। जु॒हो॒मि॒। अनु॑। स॒प्त। होत्राः॑। ४.२८।
 </details>
@@ -2533,7 +2585,154 @@ the drop moving along a common womb I offer, following the seven hotrās.
 - हो᳓त्राः
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *drapsaś* ← *drapsaḥ* ← *drapsa*
+- \[noun\], nominative, singular, masculine
+- “drop; banner.”
+
+_________
+
+- *caskanda* ← *skand*
+- \[verb\], singular, Perfect indicative
+- “clot; ejaculate; spill; ride.”
+
+_________
+
+- *prathamāṃ* ← *prathama*
+- \[noun\], accusative, plural, masculine
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *dyūn* ← *div*
+- \[noun\], accusative, plural
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *imaṃ* ← *imam* ← *idam*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *yonim* ← *yoni*
+- \[noun\], accusative, singular, masculine
+- “vagina; vulva; uterus; beginning; origin; reincarnation;
+    birthplace; family; production; cause; race; grain; raw material;
+    birth; kind; caste; kinship; bed.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *yaś* ← *yaḥ* ← *yad*
+- \[noun\], nominative, singular, masculine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *pūrvaḥ* ← *pūrva*
+- \[noun\], nominative, singular, masculine
+- “aforesaid(a); antecedent; previous(a); first; eastern; former(a);
+    pūrva \[word\]; age-old; anterior; bygone; fore(a); predictive;
+    firstborn; easterly; instrumental.”
+
+_________
+
+- *samānaṃ* ← *samānam* ← *samāna*
+- \[noun\], accusative, singular, masculine
+- “like; identical; common; like; alike(p); same; samāna \[word\];
+    akin(p); comparable; identical; mutual; equal.”
+
+_________
+
+- *yonim* ← *yoni*
+- \[noun\], accusative, singular, masculine
+- “vagina; vulva; uterus; beginning; origin; reincarnation;
+    birthplace; family; production; cause; race; grain; raw material;
+    birth; kind; caste; kinship; bed.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *saṃcarantaṃ* ← *saṃcarantam* ← *saṃcar* ← *√car*
+- \[verb noun\], accusative, singular
+- “wander; approach; meet.”
+
+_________
+
+- *drapsaṃ* ← *drapsam* ← *drapsa*
+- \[noun\], accusative, singular, masculine
+- “drop; banner.”
+
+_________
+
+- *juhomy* ← *juhomi* ← *hu*
+- \[verb\], singular, Present indikative
+- “sacrifice; offer; pour; worship.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *sapta* ← *saptan*
+- \[noun\], accusative, singular, neuter
+- “seven; seventh.”
+
+_________
+
+- *hotrāḥ* ← *hotrā*
+- \[noun\], accusative, plural, feminine
+- “hotrā \[word\]; Hautra.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+प्रथमान्- मुख्यान्। द्यूननु- द्युलोकाननु। इमं च- एतं च। योनिमनु- पार्थिवं लोकमनु। यश्च पूर्वः-  पूर्वसृष्टलोकमनु च। द्रप्सः- रसः। चस्कन्द- स्कन्नवान्। सप्त होत्राः- सप्त  भूर्भुवःसुवरादिभूमिकासंबन्धिवाचः। होत्राशब्दो वाङ्नामसु पठितः। समानं योनिम्-  स्वसमानसदनम्। अनु सञ्चरन्तम्। द्रप्सम्- रसम्। अनु। जुहोमि॥११॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**द्रप्सः** अभिषूयमाणस्य सोमस्य रसः **प्रथमान्** पूर्वभाविनः पार्थिवाल्ँलोकान् **द्यून्** दीप्यमानान् द्युलोकांश्च **अनु** लक्षीकृत्य **चस्कन्द** स्कन्नवान् गतवान् । तदेवाह । **इमं** परिदृश्यमानं **योनिं** स्थानभूतं लोकं **च** **यश्च** अस्मात् **पूर्वः** अस्ति तम् **अनु** गतवान्। **समानं** साधारणं **योनिं** द्यावापृथिवीलक्षणं स्थानम् **अनु** **संचरन्तं** सम्यग्गच्छन्तं **द्रप्सं** सोमरसं विप्रुड्लक्षणं **सप्त** **होत्राः** सप्तसंख्याका विप्रुड्ढोमस्य कर्तारो होतृप्रभृतयो वयम् **अनु** आनुपूर्व्येण **जुहोमि** जुहुमः । यद्वा । **होत्राः** । सप्तहोतृभिः क्रियमाणा यागक्रिया होत्राः। ता अनु पश्चादध्वर्युरहं जुहोमि । यद्वा । द्रप्सः । द्रुतगामित्वाद्द्रप्स आदित्य उच्यते । स आदित्यः पृथिवीं च दिवं च गच्छति समानं योनिमन्तरिक्षं लक्षीकृत्य । सम्यक्चरन्तं तं द्रप्समादित्यमुद्दिश्य सप्त होत्राः सप्तसंख्याका दिशः । यस्यां दिशि सूर्यों वर्तते तद्व्यतिरिक्ताः सप्तसंख्याका दिशः । अनु पश्चाज्जुहोमि । यत्र यत्र वर्तते तां तां दिशं द्रव्यत्वेन प्रयच्छामि । प्रतिष्ठापयामीत्यर्थः । अत्र वाजसनेयकम्-' असौ वा आदित्यो द्रप्सः स दिवं च पृथिवीं च स्कन्दतीमं च योनिमनु यश्च पूर्वं इतीमं च लोकममुं चेत्येतत् समानं योनिमनु संचरन्तमिति समानं ह्येष एतं योनिमनु संचरति द्रप्सं जुहोम्यनु सप्त होत्रा इत्यसौ वा आदित्यो द्रप्सो दिशः सप्त होत्रा अमुं तदादित्यं दिक्षु प्रतिष्ठापयति' ( श. ब्रा. ७. ४. १. २०) इति ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - त्रिष्टुप्
 - यम, मन्त्रोक्त
@@ -2649,6 +2848,122 @@ the drop moving along a common womb I offer, following the seven hotrās.
 <details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
 
 भावार्थभाषाः -  हे माणसांनो ! ज्या जगदीश्वराच्या आनंदामुळे व स्वरूपामुळे सर्वांना सर्वत्र लाभ होतात त्याच्या प्राप्तीसाठी तुम्ही योगाभ्यास करा.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The **Soma** has risen to the earthly and heavenly (worlds), both this visible world, and that which(existed) before (it); I offer that Soma flowing through the common region (of heaven and earth) after the sacrifice(offered by the) seven (officiating priests).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Drapsam = a name of the Sun (**Śatapatha Brāhmaṇa**: 8.4.1.20);
+
+**Hotrāḥ** = ditaḥ, which are seven: zenith, nadir, centre and four cardinal points
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The drop spurted through the first days, both through this womb here  and the former one.  
+I offer the drop circling around through the same womb, according to  the seven priestly functions.
+</details>
+
+<details><summary>Griffith</summary>
+
+Through days of earliest date the Drop descended on this place and on that which was before it.  
+     I offer up, throughout the seven oblations, the Drop which still to one same place is moving.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der Tropfen fiel daneben an den ersten Tagen, in diesen Schoß und in den, der es vorher war. Den Tropfen, der dem gemeinsamen Schoße zustrebt, den opfere ich für jedes der sieben Priesterämter.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+28. The drop leaped (*skand*) toward the earth, the sky (*dív*), toward  
+both this lair (*yóni*) and the one that was of old; of the drop that  
+goes about toward the same lair do I make oblation, after seven  
+invocations (*hótrā*).
+
+##### Notes
+The verse is RV. x. 17. 11, and found also in several other texts: VS.  
+(xiii. 5), TS. (iv. 2. 8², 9⁵), TA. (vi. 6. 1), MS. (ii. 5. 10), śB.  
+(vii. 4. 1²⁰). RV. differs from our text by reading in **a** *prathamā́ṅ  
+ánu dyū́n;* all the rest agree throughout with AV., save that TS.TA. have  
+*tṛtī́yam* for *samānám* in **c**. ⌊In MS. this verse stands between our  
+ix. 4. 5 and 4. 4, as already noted under ix. 4. 5.⌋ Kāuś. does not  
+apply the verse, but it is found (as above) in the funeral ceremony of  
+TA., next after our 4. 35 below, being addressed to any overflow of the  
+offered dish of curds and honey. The comm. explains *drapsa* by  
+*somarasasthitodakakaṇa*, and teaches that such a drop, or the soma  
+itself, is here praised, in view of the enjoyment of the fruit of their  
+soma-sacrifices by the Fathers in heaven; it also points out that in CB.  
+(vii. 4. 1²⁰) this drop is praised as the sun (*āditya*). In Vāit. (16.  
+17) the verse (with RV. x. 17. 12, 13 and one or two others) is used in  
+the *agniṣṭoma* ceremony, with offerings to the soma-drops (*vāipruṣa*),  
+on occasion of the overflow of soma.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+The Drop leaped onward through the earth and heaven, along this place and that which was before it. I offer up, throughout the seven oblations, the Drop still moving to the common dwelling.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The drop leaped after the earth, after the heaven, and after this womb, and what was earlier;  
+the drop moving along the common womb do I sacrifice after the seven priestly offices."
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+The drop fell down upon the earth, upon heaven, and upon this womb, and what was earlier;  
+upon the common womb, I sacrifice the drop moving through, according to the seven hotras.  
+Homage be to the serpents, whichever are upon the earth;
+
+A drop has leaped upon the earth, along the sky, and along this womb, and what was earlier;  
+the drop moving along a common womb I offer, following the seven hotrās.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Der Tropfen ist wie in den ersten Tagen herabgefallen in diesen Schooss, und in den der früher war; die Tropfen, die nach dem gleichen Schoosse gemeinsam wandern, giesse ich aus gemäss den [üblichen] sieben Opfergüssen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Капля падала в первые дни  
+На это лоно и на (то,) что прежнее.  
+Стремящуюся присоединиться к общему лону каплю  
+Я возливаю в соответствии с семью обязанностями хотара.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- आपः सोमो वा
+- देवश्रवा यामायनः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (द्रप्सः) सूर्य या ओषधिरस (प्रथमान् द्यून्-अनु चस्कन्द) प्रकृष्टतम प्रकाशित लोकों को लक्ष्य करके प्राप्त होता है (यः-च पूर्वः)और जो पुरातन-शाश्वतिक या पूर्वभावी है, (इमं योनिं च-अनु) इस पृथिवीलोक को पीछे प्राप्त होता है (समानं योनिम्-अनु) समान अन्तरिक्षस्थान में प्राप्त होते हुए उस (द्रप्सम्) सूर्य और ओषधिरस को (सप्त होत्राः-अनु) सात रश्मियों को लक्ष्य करके (जुहोमि) स्वजीवनोत्कर्ष के लिए मैं ग्रहण करता हूँ-प्रयुक्त करता हूँ ॥११॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  द्युस्थानीय लोकों को सूर्य उनकी अपेक्षा पूर्वभावी रूप से प्राप्त होता है और इस पृथिवी पर पश्चात् प्राप्त होता है। सात रश्मियाँ उस सूर्य के साथ विचरण करती हैं। उनका उपयोग मनुष्यों को चिकित्सा के लिये करना चाहिए। इसी प्रकार पृथिवी पर ओषधिरस को भी चिकित्सा के लिए उपयोग में लाना चाहिये ॥११॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (द्रप्सः)आदित्यः “असौ वा आदित्यो द्रप्सः” [श०७।४।१।२०] रसो जलमोषधिरसो वा “यो वा अस्याः पृथिव्या रसः स द्रप्सः” [मै०४।१।१०] (प्रथमान् द्यून्-अनु चस्कन्द) प्रकृष्टतमान् द्योतमानान् लोकान् लक्ष्यीकृत्य प्राप्नोति (यः-च पूर्वः) यः खलु पुरातनः शाश्वतिकः पूर्वेभावी वा (इमं योनिं च-अनु) इमं पृथिवीलोकञ्च पश्चात् प्राप्नोति “योनिः इयं पृथिवी” [जै०१।५३] (समानं योनिं सञ्चरन्तं द्रप्सम्) समानमन्तरिक्षं स्थानं सञ्चरन्तं प्राप्नुवन्तं खलु तमादित्यं पृथिवीरसं वा (सप्त होत्राः-अनु) सप्त रश्मीन् अनुलक्ष्य “रश्मयो वाव होत्राः” [गो०२।६।६।] (जुहोमि) आददे-प्रयुञ्जे-स्वजीवनोत्कर्षाय खल्वोषधिरसम्, सूर्यचिकित्सापद्धत्या जलचिकित्सापद्धत्या वा ओषधिचिकित्सया वा ॥११॥
 </details>
 </details>
 </div>
@@ -4307,21 +4622,95 @@ This is the ancient, this the recent pathway, by which thy sires of olden time d
 स᳓रस्वतीं सुकृ᳓तो हवन्तेस᳓रस्वती दाशु᳓षे वा᳓र्यं दात् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/004_pitRmedhaH/45_sarasvatIndevayanto_havante.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/07_sarasvatIM_devayanto.md">
 <details open><summary><h3>४५ सरस्वतीन्देवयन्तो हवन्ते ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-45. On Sarasvatī do the pious call; on Sarasvatī, while the sacrifice is  
-being extended; on Sarasvatī do the well-doers call; may Sarasvatī give  
-what is desirable to the worshiper.
-
-##### Notes
+- देवता - सरस्वती
+- ऋषिः - देवश्रवा यामायनः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-The pious call Sarasvati: they worship Sarasvati while sacrifice proceedeth. The righteous doers of good deeds invoke her: Sarasvati send bliss to him who giveth!
+स᳓रस्वतीं देवय᳓न्तो हवन्ते  
+स᳓रस्वतीम् अध्वरे᳓ ताय᳓माने  
+स᳓रस्वतीं सुकृ᳓तो अह्वयन्त  
+स᳓रस्वती दाशु᳓षे वा᳓रियं दात्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+devayántaḥ ← √devay- (UNK_TYPE)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:ACT}
+
+havante ← √hū- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:MED}
+
+sárasvatīm ← sárasvant- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+adhvaré ← adhvará- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+sárasvatīm ← sárasvant- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+tāyámāne ← √tan- (root)  
+{case:LOC, gender:M, number:SG, tense:PRS, voice:PASS}
+
+ahvayanta ← √hvā- (root)  
+{number:PL, person:3, mood:IND, tense:IPRF, voice:MED}
+
+sárasvatīm ← sárasvant- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+sukŕ̥taḥ ← sukŕ̥t- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+dāśúṣe ← dāśváṁs- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+dāt ← √dā- 1 (root)  
+{number:SG, person:3, mood:INJ, tense:AOR, voice:ACT}
+
+sárasvatī ← sárasvant- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+vā́ryam ← vā́rya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सर॑स्वतीं देव॒यन्तो॑ हवन्ते॒ सर॑स्वतीमध्व॒रे ता॒यमा॑ने ।  
+सर॑स्वतीं सु॒कृतो॑ अह्वयन्त॒ सर॑स्वती दा॒शुषे॒ वार्यं॑ दात् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+सरस्वतीं देवयन्तो हवन्ते सरस्वतीमध्वरे तायमाने।  
+सरस्वतीँ सुकृतो अह्वयन्त सरस्वती दाशुषे वार्यं दात्
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+सरस्वतीं देवयन्तो हवन्ते  
+सरस्वतीम् अध्वरे तायमाने ।  
+सरस्वतीं सुकृतो ह्वयन्त +++(read 'hvayanta?)+++  
+सरस्वती दाशुषे वार्यं दात् ॥ +++(Bhatt. vāryan)+++
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -4330,13 +4719,154 @@ The pious call Sarasvati: they worship Sarasvati while sacrifice proceedeth. The
 सर॑स्वतीं सु॒कृतो॑ हवन्ते॒सर॑स्वती दा॒शुषे॒ वार्यं॑ दात् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
 
-सर॑स्वतीम्। दे॒व॒ऽयन्तः॑। ह॒व॒न्ते॒। सर॑स्वतीम्। अ॒ध्व॒रे। ता॒यमा॑ने। सर॑स्वतीम्। सु॒ऽकृतः॑। ह॒व॒न्ते॒। सर॑स्वती। दा॒शुषे॑। वार्य॑म्। दा॒त्। ४.४५।
+सर॑स्वतीम् । दे॒व॒ऽयन्तः॑ । ह॒व॒न्ते॒ । सर॑स्वतीम् । अ॒ध्व॒रे । ता॒यमा॑ने ।  
+सर॑स्वतीम् । सु॒ऽकृतः॑ । अ॒ह्व॒य॒न्त॒ । सर॑स्वती । दा॒शुषे॑ । वार्य॑म् । दा॒त् ॥
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
+(Non-differing pada-s from the almost identical RV-10.17.7)
+
+- स᳓रस्वतीम्
+- देव-य᳓न्तः
+- हवन्ते
+- स᳓रस्वतीम्
+- अध्वरे᳓
+- ताय᳓माने
+- स᳓रस्वतीम्
+- सु-कृ᳓तः
+- ह्व (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-2, *TB*-1, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-2, *KS*-2, *MS*-2)
+- य᳓न्त (*TS*-11, *RV*-1/4, *TB*-4, *TK*-1, *AV*-5, *SB-M*-1/2, *SB-K*-18, *VS-M*-2, *VS-K*-2, *KS*-2, *MS*-6)
+- स᳓रस्वती
+- दाशु᳓षे
+- वा᳓र्यम्
+- दात्
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सर॑स्वतीम्। दे॒व॒ऽयन्तः॑। ह॒व॒न्ते॒। सर॑स्वतीम्। अ॒घ्व॒रे। ता॒यमा॑ने। सर॑स्वतीम्। सु॒ऽकृतः॑। ह॒व॒न्ते॒। सर॑स्वती। दा॒शुषे॑। वार्य॑म्। दा॒त्। १.४१।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *sarasvatīṃ* ← *sarasvatīm* ← *sarasvatī*
+- \[noun\], accusative, singular, feminine
+- “Sarasvati; Sarasvatī; language; voice; speech; eloquence; balloon
+    vine; river.”
+
+_________
+
+- *devayanto* ← *devayantaḥ* ← *devay*
+- \[verb noun\], nominative, plural
+- “solicit.”
+
+_________
+
+- *havante* ← *hvā*
+- \[verb\], plural, Present indikative
+- “raise; call on; call; summon.”
+
+_________
+
+- *sarasvatīm* ← *sarasvatī*
+- \[noun\], accusative, singular, feminine
+- “Sarasvati; Sarasvatī; language; voice; speech; eloquence; balloon
+    vine; river.”
+
+_________
+
+- *adhvare* ← *adhvara*
+- \[noun\], locative, singular, masculine
+- “yajña; ceremony; adhvara \[word\].”
+
+_________
+
+- *tāyamāne* ← *tan*
+- \[verb noun\], locative, singular
+- “expand; perform; cause; increase; write; spread; produce; spread;
+    speak; propagate.”
+
+_________
+
+- *sarasvatīṃ* ← *sarasvatīm* ← *sarasvatī*
+- \[noun\], accusative, singular, feminine
+- “Sarasvati; Sarasvatī; language; voice; speech; eloquence; balloon
+    vine; river.”
+
+_________
+
+- *sukṛto* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *sukṛto* ← *kṛtaḥ* ← *kṛt*
+- \[noun\], nominative, plural, masculine
+- “causing; making; performing; promotive; producing; doing; acting;
+    writing; transforming; effecting.”
+
+_________
+
+- *ahvayanta* ← *hvā*
+- \[verb\], plural, Imperfect
+- “raise; call on; call; summon.”
+
+_________
+
+- *sarasvatī*
+- \[noun\], nominative, singular, feminine
+- “Sarasvati; Sarasvatī; language; voice; speech; eloquence; balloon
+    vine; river.”
+
+_________
+
+- *dāśuṣe* ← *dāś*
+- \[verb noun\], dative, singular
+- “sacrifice; give.”
+
+_________
+
+- *vāryaṃ* ← *vāryam* ← *vārya*
+- \[noun\], accusative, singular, neuter
+- “wealth.”
+
+_________
+
+- *dāt* ← *dā*
+- \[verb\], singular, Aorist conj./subj.
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+देवयन्तः- द्योतनकामा उपासकाः। सरस्वतीम्- सरणशीलां चोदयित्रीम्। हवन्ते- उपासते।  अध्वरे- ध्वररहिते कर्मणि। तायमाने- विस्तीर्यमाणे। सरस्वती आगच्छतीति शेषः। सरस्वतीम्।  सुकृतः- शोभनकर्मकर्तारः। अह्वयन्त- आह्वयन्ति। सरस्वती। दाशुषे- दात्रे। वार्यं- उत्तमम्।  दात्- प्रयच्छतु॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**देवयन्तः** देवान् यष्टुं स्तोतुं च कामयमाना यजमानाः **सरस्वतीम्** एतन्नामिकां मध्यमस्थानदेवतां **हवन्ते** कर्मावयवत्वाय आह्वयन्ति । तथा **तायमाने** स्तुतिभिर्हविभिश्च विस्तीर्यमाणे **अध्वरे** यज्ञे **सरस्वतीं** यजन्तीति शेषः। **सुकृतः** पुण्यकर्माणः **सरस्वतीम्** **अह्वयन्त** फलप्रदानाय ह्वयन्ते । यत एवमतः कारणात् **सरस्वती** देवी **दाशुषे** हवींषि दत्तवते यजमानाय **वार्यं** वरणीयं कर्मफलं **दात्** प्रयच्छतु ।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[259_4]** Ch मधुरे
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- त्रिष्टुप्
+- सरस्वती
+- अथर्वा
+- पितृमेध सूक्त  
 - त्रिष्टुप्
 - यम, मन्त्रोक्त
 - अथर्वा
@@ -4350,17 +4880,109 @@ The pious call Sarasvati: they worship Sarasvati while sacrifice proceedeth. The
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (सरस्वतीम्) सरस्वती [विज्ञानवती वेदविद्या] को (सरस्वतीम्) उसी सरस्वती को (देवयन्तः) दिव्य गुणोंको चाहनेवाले पुरुष (तायमाने) विस्तृत होते हुए (अध्वरे) हिंसारहित व्यवहार में (हवन्ते) बुलाते हैं। (सरस्वतीम्) सरस्वती को (सुकृतः) सुकृती लोग (हवन्ते)बुलाते हैं। (सरस्वती) सरस्वती (दाशुषे) अपने भक्त को (वार्यम्) श्रेष्ठ पदार्थ (दात्) देती है ॥४५॥
+पदार्थान्वयभाषाः -  (सरस्वतीम्) सरस्वती [विज्ञानवती वेदविद्या] को, (सरस्वतीम्) उसी सरस्वती को (देवयन्तः) दिव्यगुणोंको चाहनेवाले पुरुष (तायमाने) विस्तृत होते हुए (अध्वरे) हिंसारहित व्यवहारमें (हवन्ते) बुलाते हैं। (सरस्वतीम्) सरस्वती को (सुकृतः) सुकृती लोग (हवन्ते)बुलाते हैं, (सरस्वती) सरस्वती (दाशुषे) अपने भक्त को (वार्यम्) श्रेष्ठ पदार्थ (दात्) देती है ॥४१॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
+भावार्थभाषाः -  विज्ञानी लोग परिश्रमके साथ आदरपूर्वक वेदविद्या का अभ्यास करके पुण्य कर्म करते और मोक्ष आदि इष्टपदार्थ पाते हैं ॥४१॥ मन्त्र ४१-४३। कुछ भेद से ऋग्वेद में हैं १०।१७।७-९ ॥ इससूक्त का मिलान करो-अ० ७।६८।१-३ ॥ यह तीनों मन्त्र आगे भी हैं अ० १८।४।४५-४७॥  
 भावार्थभाषाः -  विज्ञानी लोग परिश्रमके साथ आदरपूर्वक वेदविद्या का अभ्यास करके पुण्य कर्म करते और मोक्ष आदि इष्टपदार्थ पाते हैं ॥४५॥मन्त्र ४५-४७ ऊपर आ चुके हैं-अ० १८।१।४१-४३ ॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
+टिप्पणी:   ४१−(सरस्वतीम्) विज्ञानवतीं वेदविद्याम् (देवयन्तः) देव-क्यच्। देवान्श्रेष्ठगुणान् आत्मन इच्छन्तः (हवन्ते) आह्वयन्ति (सरस्वतीम्) (अध्वरे)हिंसारहिते व्यवहारे (तायमाने) विस्तार्यमाणे (सरस्वतीम्) (सुकृतः) पुण्यकर्माणः (हवन्ते) (सरस्वती) (दाशुषे) आत्मानं दत्तवते स्वभक्ताय (वार्यम्) वरणीयंस्वीकरणीयं मोक्षादिपदार्थम् (दात्) अदात्। ददाति ॥  
 टिप्पणी:   ४५-४७−मन्त्राव्याख्याताः-अ० १८।१।४१-४३ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The devout invoke **Sarasvatī**; they worship Sarasvatī at the strewn sacrifice; the virtuous call uponSarasvatī; may Sarasvatī bestow blessings upon the donor (of the oblation).”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Sarasvatī do those seeking the gods invoke, Sarasvatī when the ceremony  is being extended.  
+Sarasvatī did those of good action invoke. Sarasvatī will give a thing of  value to the pious.
+</details>
+
+<details><summary>Griffith</summary>
+
+The pious call Sarasvati, they worship Sarasvati while sacrifice proceedeth.  
+     The pious called Sarasvati aforetime. Sarasvati send bliss to him who giveth.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+God-seekers invoke Sarasvatī while the sacrifice is stretched out;  
+the doers of good deeds invoked Sarasvatī; may Sarasvatī grant desirable wealth to the giver.
+</details>
+
+<details><summary>Geldner</summary>
+
+Sarasvati rufen die Gottverlangenden an, die Sarasvati, während die heilige Handlung vollzogen wird. Die Sarasvati riefen die Frommen, Sarasvati möge dem Opferspender Wünschenswertes geben.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+41. On Sarasvatī do the pious call; on Sarasvatī , while the sacrifice  
+is being extended; on Sarasvatī do the well-doers call: may Sarasvatī  
+give what is desirable to the worshiper (*dāśvā́ṅs*).
+
+##### Notes
+RV. x. 17. 7 is the same verse, but makes better meter by having  
+*ahvayanta* for *havante* in **c**; and the comm. agrees with it. Verses  
+41-43, with others to Sarasvatī (vii. 68. 1-2; also xviii. 3. 25), are  
+used by Kāuś. (81. 39) in the *pitṛmedha* ceremony, accompanying  
+offerings to Sarasvatī. ⌊And they recur below, as noted under vs. 43.⌋  
+The Anukr. takes no notice of the deficiency of a syllable in 41 **c**,  
+and 42 **a**, nor of the excess of two syllables in 43 **a**.  
+##### Translation
+45. On Sarasvatī do the pious call; on Sarasvatī, while the sacrifice is  
+being extended; on Sarasvatī do the well-doers call; may Sarasvatī give  
+what is desirable to the worshiper.
+
+##### Notes
+</details>
+
+<details><summary>Grassmann</summary>
+
+Sarasvati, sie rufen an die Frommen, Sarasvati, wenn sie das Opfer weben, Sarasvati rief einst die Schar der Sel'gen, Sarasvati verleihe Gut dem Opfrer.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Сарасвати зовут (люди,) стремящиеся к богам,  
+Сарасвати, когда тянется обряд.  
+Сарасвати позвали свершители благих деяний,  
+Сарасвати пусть даст почитателю избранный дар!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- सरस्वती
+- देवश्रवा यामायनः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवयन्तः) अपने इष्टदेव परमात्मा को चाहते हुए मुमुक्षुजन (सरस्वतीं हवन्ते) स्तुतिवाणी का सेवन करते हैं (तायमाने-अध्वरे सरस्वतीम्) विस्तृत किये हुये अध्यात्म-यज्ञ के निमित्त स्तुति वाणी को आश्रित करते हैं (सुकृतः सरस्वतीम्-अह्वयन्त) पुण्यकर्मी स्तुतिवाणी का स्मरण करते हैं (सरस्वती दाशुषे वार्यं दात्) स्तुतिवाणी आत्मसमर्पण करनेवाले के लिये रमणीय मोक्षपद देती है ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  स्तुतिवाणी के द्वारा पुण्यात्मा या मुमुक्षुजन अपना परमात्मा को समर्पण करके अभीष्ट मोक्ष पद को प्राप्त होते हैं ॥७॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (देवयन्तः) आत्मनो देवमिष्टदेवं परमात्मानमिच्छन्तो जना मुमुक्षवः (सरस्वतीं हवन्ते) स्तुतिवाचमनुतिष्ठन्ति (तायमाने-अध्वरे सरस्वतीम्) यज्ञेऽध्यात्मज्ञे विस्तार्यमाणे-विस्तार्यमाणाध्यात्मयज्ञनिमित्तं सरस्वतीं स्तुतिवाचमाश्रयन्ति मुमुक्षवः (सुकृतः सरस्वतीम्-अह्वयन्त) पुण्यकर्माणः स्तुतिवाचं स्मरन्ति (सरस्वती दाशुषे वार्यं दात्) स्तुतिवाणी खल्वात्मसमर्पणं कृतवते वरणीयं मोक्षपदं ददाति ॥७॥
 </details>
 </details>
 </div>
@@ -6744,70 +7366,102 @@ Thou art the grass whereon our Fathers seat them.
 अ᳓धा वय᳓मादित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितयेस्याम ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/004_pitRmedhaH/69_uduttamaMvaruNa_pAshamasmadavAdhamam.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
 <details open><summary><h3>६९ उदुत्तमंवरुण पाशमस्मदवाधमम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
-the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
-guiltless unto Aditi.
-
-##### Notes
-The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
-⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
-notices the repetition, yet goes on to give a full explication. In Kāuś.  
-(82. 8), it is used in the ceremony of the first day after cremation  
-(next before 3. 56), with the direction *iti jyeṣṭhaḥ*, apparently  
-implying that "the oldest" son of the deceased pours water on the  
-attendants; the comm. says that with this verse, immediately after the  
-cremation, all the Brahmans should take a bath (*snānaṁ kuryuḥ*).
+- देवता - वरुणः
+- ऋषिः - शुनःशेप आजीगर्तिः | कृत्रिमो वैश्वामित्रो देवरातः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Loosen, O Varuna, the bond that binds us; loosen the bond above, between, and under. Then under thy protection, O Aditya, may we be sinless and restored to freedom.
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द्  
+अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय  
+अ᳓था वय᳓म् आदितिय व्रते᳓ त᳓व  
+अ᳓नागसो अ᳓दितये सियाम
 </details>
 
-<details><summary>Keith</summary>
+<details><summary>Vedaweb annotation</summary>
 
-Unloose from us, O Varuna, the highest,  
-The lowest, the midmost knot [3];  
-Then may we, O Aditya, in thy rule,  
-Be guiltless before Aditi.
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+asmát ← ahám (pronoun)  
+{case:ABL, number:PL}
+
+pā́śam ← pā́śa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+út ← út (invariable)  
+{}
+
+uttamám ← uttamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+varuṇa ← váruṇa- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+adhamám ← adhamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+áva ← áva (invariable)  
+{}
+
+madhyamám ← madhyamá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+śrathāya ← √śrathⁱ- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ví ← ví (invariable)  
+{}
+
+āditya ← ādityá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+átha ← átha (invariable)  
+{}
+
+táva ← tvám (pronoun)  
+{case:GEN, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, number:PL}
+
+vraté ← vratá- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+áditaye ← áditi- (nominal stem)  
+{case:DAT, gender:F, number:SG}
+
+ánāgasaḥ ← ánāgas- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+syāma ← √as- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:PRS, voice:ACT}
 </details>
 
-<details><summary>Griffith (माध्यन्दिनम्)</summary>
+<details><summary>मूलम् - शाकलम्</summary>
 
-Varuna, from the upmost bond release us, let down the lowest and remove the midmost. So in thy holy law may we made sinless belong to Aditi, O thou Âditya.
-</details>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Loosen upward the highest noose from us, O Varuṇa, downward the lowest, away the middle one!  
-Then, O Āditya, in your vow may we be sinless for Aditi!
-</details>
-
-<details><summary>Gemini 3.8 Flash (मैत्रायणीयम्)</summary>
-
-Loosen the uppermost bond from us, O Varuṇa, [loosen] down the lowest, loosen apart the middle one;  
-then may we, O Āditya, in your ordinance, be sinless for Aditi!
-</details>
-
-<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
-
-Loosen the uppermost bond from us, O Varuṇa, the lowest downward, the middle one apart!  
-Then may we, O Āditya, in your observance, be guiltless before Aditi!
-
-Untie the highest fetter from us, o Varuṇa, the lowest, loosen the middle one;  
-then may we, o Āditya, in your vow, be sinless for Aditi.
-
-Loosen the highest bond from us, O Varuṇa, [loosen] down the lowest, cast apart the middle one!  
-Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
+उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय ।  
+अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
 
+उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
+अधा॑ व॒यमा॑दित्य व्र॒ते त॒वाना॑गसो॒ अदि॑तये स्याम ॥  
 उदु॑त्त॒मंव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
 अधा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तयेस्याम ॥
 </details>
@@ -6837,9 +7491,15 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 अ᳓था वय᳓मादित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
 
-उत्। उ॒त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒थ॒य॒। अध॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। ४.६९।
+उत् । उ॒त्ऽत॒मम् । व॒रु॒ण॒ । पाश॑म् । अ॒स्मत् । अव॑ । अ॒ध॒मम् । वि । म॒ध्य॒मम् । श्र॒थ॒य॒ ।  
+अथ॑ । व॒यम् । आ॒दि॒त्य॒ । व्र॒ते । तव॑ । अना॑गसः । अदि॑तये । स्या॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। उ॒त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒य॒थ॒। अध॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। ८८.३।
 </details>
 
 <details><summary>पदपाठः - दयानन्दादि</summary>
@@ -6898,37 +7558,142 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 - स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-28, *RV*-113, *TB*-9, *TK*-5, *AV*-47, *SB-M*-17, *SB-K*-13, *VS-M*-21, *VS-K*-18)
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
 
-- त्रिष्टुप्
-- यम, मन्त्रोक्त
-- अथर्वा
-- पितृमेध सूक्त
+-   *ud*
+- \[adverb\]
+- “up.”
 
-- वरुणो देवता
-- शुनःशेप ऋषिः
-- विराडार्षी त्रिष्टुप्
-- धैवतः
+_________
+
+- *uttamaṃ* ← *uttamam* ← *uttama*
+- \[noun\], accusative, singular, masculine
+- “best; excellent; highest; better; extreme; last; first; topmost;
+    chief(a); higher; highest; maximal; uttama \[word\]; prevailing;
+    finest.”
+
+_________
+
+- *varuṇa*
+- \[noun\], vocative, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *pāśam* ← *pāśa*
+- \[noun\], accusative, singular, masculine
+- “noose; shackle; eye; pāśa \[word\]; fetter.”
+
+_________
+
+- *asmad* ← *asmat* ← *mad*
+- \[noun\], ablative, plural
+- “I; mine.”
+
+_________
+
+- *avādhamaṃ* ← *ava*
+- \[adverb\]
+- “down.”
+
+_________
+
+- *avādhamaṃ* ← *adhamam* ← *adhama*
+- \[noun\], accusative, singular, masculine
+- “worst; bottom; despicable; worse; adhama \[word\]; last.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *madhyamaṃ* ← *madhyamam* ← *madhyama*
+- \[noun\], accusative, singular, masculine
+- “intermediate; middle; average; second; average; adult; central;
+    moderate; mean; center(a).”
+
+_________
+
+- *śrathāya* ← *śrathāy* ← *√śrath*
+- \[verb\], singular, Present imperative
+
+_________
+
+- *athā* ← *atha*
+- \[adverb\]
+- “now; then; furthermore; now; then.”
+
+_________
+
+- *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *āditya*
+- \[noun\], vocative, singular, masculine
+- “sun; Aditya; Surya; āditya \[word\].”
+
+_________
+
+- *vrate* ← *vrata*
+- \[noun\], locative, singular, neuter
+- “vrata (vote); commandment; law; oath; command; rule; custom; vrata
+    \[word\]; rule; behavior.”
+
+_________
+
+- *tavānāgaso* ← *tava* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *tavānāgaso* ← *anāgasaḥ* ← *anāgas*
+- \[noun\], nominative, plural, masculine
+- “blameless; impeccant.”
+
+_________
+
+- *aditaye* ← *aditi*
+- \[noun\], dative, singular, feminine
+- “Aditi; aditi \[word\].”
+
+_________
+
+- *syāma* ← *as*
+- \[verb\], plural, Present optative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>रङ्गनाथः</summary>
 
-ईश्वर के नियमों का उपदेश।
+वरुण- प्रकृतिनियत्यधिदैवत। अस्मत्- अस्मत्तः। उत्तमं पाशम्- सुवर्लोकाख्यमनसि यः  प्रकृतिनियतिविरोधकर्मफलभूतपाशो भवति तम्। उत् श्रथाय- उत्कृष्य दुर्बलं कुरु। अधमम्-  भूलोकाख्यशरीरे यः प्रकृतिनियतिविरोधकर्मफलभूतपाशो भवति तम्। अव श्रथाय- अधस्तादवकृष्य  शिथिलीकुरु। मध्यमम्- भुवर्लोकाख्यप्राणे यः प्रकृतिनियतिविरोधकर्मफलभूतपाशो भवति तम्। वि  श्रथाय- विशेषेण शिथिलीकुरु। अथ- विमोचनानन्तरम्। अनागसः-  प्रकृतिनियतिविरोधकर्मरहिताः। आदित्य- अखण्डप्रकृतिज वरुण। तव- भवतः। व्रते-  प्रकृतिनियतौ। अदितये- अखण्डप्रकृतिलब्ध्यर्थम्। स्याम- भवेम॥१५॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>सायण-भाष्यम्</summary>
 
-पदार्थान्वयभाषाः -  (वरुण) हे स्वीकारकरने योग्य ईश्वर ! (अस्मत्) हम से (उत्तमम्) ऊँचेवाले (पाशम्) पाश को (उत्) ऊपरसे, (अधमम्) नीचेवाले को (अव) नीचे से, और (मध्यमम्) बीचवाले को (वि) विविधप्रकार से (श्रथय) खोल दे। (आदित्य) हे सर्वत्र प्रकाशमान वा अखण्डनीय जगदीश्वर ! (अध) फिर (वयम्) हम लोग (ते) तेरे (व्रते) वरणीय नियम में (अदितये) अदीनापृथिवी के [राज्य के] लिये (अनागसः) निरपराधी (स्याम) होवें ॥६९॥
+हे **वरुण** **उत्तमम्** उत्कृष्टं शिरसि बद्धं **पाशम्** **अस्मत्** अस्मत्तः **उत्** **श्रथाय** उत्कृष्य शिथिलं कुरु । **अधमं** निकृष्टं पादेऽवस्थितं पाशम् **अव** श्रथाय अधस्तादवकृष्य शिथिलीकुरु । **मध्यमं** नाभिप्रदेशगतं पाशं **वि** श्रथाय वियुज्य शिथिलीकुरु । **अथ** अनन्तरं हे **आदित्य** अदितेः पुत्र वरुण **वयं** शुनःशेपाः **तव** **व्रते** त्वदीये कर्मणि **अदितये** खण्डनराहित्याय **अनागसः** अपराधरहिताः **स्याम** भवेम ॥ उत्तमम् । तमपः पित्त्वादनुदात्तत्वेन आद्युदात्तत्वे प्राप्ते उत्तमशश्वत्तमौ सर्वत्र' (पा. सू. ६. १. १६० ग. ) इति उञ्छादिषु पाठादन्तोदात्तत्वम् । अधमम् । अवद्यावमाधमार्वरेफाः कुत्सिते' (उ. सू. ५. ७३२ ) इति अवतेः अमच्; वस्य धः। श्रथाय। श्रथ दौर्बल्ये'। संहितायां छान्दसो दीर्घः । तव । युष्मदस्मदोर्ङसि' इत्याद्युदात्तत्वम् । अनागसः। बहुव्रीहौ पूर्वपदप्रकृतिस्वरत्वम्। ‘नञ्सुभ्याम्' इति तु व्यत्ययेन प्रवर्तते । यद्वा । आगस्शब्दात् ‘अस्मायामेधा ' ( पा. सू. ५, २. १२१ ) इति मत्वर्थीयो विनिः । तस्य ‘विन्मतोर्लुक्' ( पा. सू. ५. ३. ६५) इति लुक् । नञ्समासे अव्ययपूर्वपदप्रकृतिस्वरत्वम् ॥ ॥ १५ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>भट्टभास्कर-टीका</summary>
 
-भावार्थभाषाः -  मनुष्य परमेश्वर कीआज्ञा का यथावत् पालन कर के धर्माचरण से भूत, भविष्यत्, और वर्तमान क्लेशों कोअलग कर के सदा सुखी रहें ॥६९॥यह मन्त्र ऊपर आ चुका है-अ० ७।८३।३ ॥
-</details>
+हे वरुण उत्तमं पाशमस्मत्सकाशादुच्छ्रथाय ऊर्ध्वमुच्छ्रथय । अधममवश्रथय अधस्तादवकृष्य नाशय । मध्यमं विश्रथय विष्वक्कृत्य नाशय । श्रथ दौर्बल्ये चुरादिरदन्तः, वर्णव्यत्ययेनोपान्त्यस्य दीर्घत्वम् ।
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+अत्र केचित् - उद्भूतादिभूत-मध्यस्थ-शक्तितया धर्मपाशानां त्रैविध्यम् आहुः । उत्तमाधम-मध्यम-देह-प्रभवतया त्वन्ये ।  ऊर्ध्वाधोमध्यम-गतिहेतुत्वेनापरे ।
 
-टिप्पणी:   ६९-अयं मन्त्रोव्याख्यातः-अ० ७।८३।३ ॥
+अथानन्तरं वयमनागसः विमुक्तसर्वपापाः तव व्रते कर्मणि स्याम योग्या भवेम । अदितये अखण्डितत्वाय अदीनत्वाय वा स्यामेति । हे आदित्य अदितेः पुत्र । यद्वा - इत्थमनागसस्सन्तो वयमदितये अनभिशस्तये स्याम । किमर्थं? तव व्रते कर्मणि कर्मार्थं योग्यतार्थमिति । अनागस इति बहुव्रीहौ व्यत्ययेन 'नञ्सुभ्याम्' इति न प्रवर्तते, लुप्तमत्वर्थीयो वा अनागस्विन इति ॥
+
+_______________
+हे वरुण उत्तमं उत्तमफलप्राप्तिहेतुं ऊर्ध्वकर्षणं वा पाशं कर्मपाशं अस्मत्त उच्छ्रथाय ऊर्ध्वमुत्क्षिप्य उत्कृष्य नाशय । अधमं निकृष्टफलप्राप्तिहेतुं अधःपतनहेतुं वा कर्मपाशमवश्रथय अधस्तादपकृष्य नाशय । मध्यमं पाशं विश्रथय विष्वङ्नाना विकृष्य नाशय । अथैवं त्वया कृते वयमनागसः क्षालितसर्वकर्माणः तव व्रते कर्मणि उपासनात्मनि स्याम अदितये अखण्डितैश्वर्याय हे आदित्य देवानामादिभूत अदितेर्वा अपत्येति ॥
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -6970,6 +7735,211 @@ Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 <details><summary>Schroeder - टिप्पणी</summary>
 
 - **[610_9]** Dieser Vers findet sich so, d. h. vollständig gegeben, in Brl und G; desgl. W 1, ohne Accent. In Ch dagegen nur der Anfang उदुत्तमम्॥ vgl, RV 1, 24, 15. (This verse is found thus, i.e., given in full, in Brl and G; likewise W 1, without accent. In Ch, on the other hand, only the beginning उदुत्तमम्॥; cf. RV 1, 24, 15.)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- वरुणः
+- शुनःशेपः
+- त्रिष्टुप्
+- पाशमोचन सूक्त  
+- त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+
+- वरुणो देवता
+- शुनःशेप ऋषिः
+- विराडार्षी त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+ईश्वर के नियम का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वरुण) हे स्वीकार करने योग्य ईश्वर ! (अस्मत्) हमसे (उत्तमम्) ऊँचेवाले (पाशम्) पाश को (उत्) ऊपर से, (अधमम्) नीचेवाले को (अव) नीचे से, और (मध्यमम्) बीचवाले को (वि) विविध प्रकार से (श्रथाय) खोल दे। (आदित्य) हे सर्वत्र प्रकाशमान वा अखण्डनीय जगदीश्वर ! (अध) फिर (वयम्) हम लोग (ते) तेरे (व्रते) वरणीय नियम में (अदितये) अदीना पृथिवी के [राज्य के] लिये (अनागसः) निरपराधी (स्याम) होवें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य परमेश्वर की आज्ञा का यथावत् पालन करके धर्माचरण से भूत, भविष्यत् और वर्तमान क्लेशों को अलग करके सदा सुखी रहें ॥३॥ यह मन्त्र ऋग्वेद में है। १।२४।१५। और यजु० १२।१२। और अथर्ववेद में भी है−१८।४।६९ ॥  
+भावार्थभाषाः -  मनुष्य परमेश्वर कीआज्ञा का यथावत् पालन कर के धर्माचरण से भूत, भविष्यत्, और वर्तमान क्लेशों कोअलग कर के सदा सुखी रहें ॥६९॥यह मन्त्र ऊपर आ चुका है-अ० ७।८३।३ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(उत्) ऊर्ध्वम्। उत्कृष्य (उत्तमम्) ऊर्ध्वस्थिम् (पाशम्) बन्धनम् (अस्मत्) अस्मत्तः (अव) अधस्तात्। अवकृष्य (अधमम्) नीचस्थम् (वि) विविधम् (मध्यमम्) मध्यस्थम् (श्रथाय) श्रथ दौर्बल्ये, चुरादिः, छान्दसो दीर्घः। शिथीलीकुरु। विमोचय (अध) अथ। अनन्तरम् (आदित्य) अ० १।९।१। आ+दीपी दीप्तौ-यक्। यद्वा। नञ्−दो अव खण्डने-क्तिन्, ततो ण्य प्रत्ययः। सर्वतः प्रकाशमान। अदितिरखण्डनं यस्यास्ति आदित्यः। हे अखण्डनीय (व्रते) वरणीये नियमे (तव) (अनागसः) अ० ७।७।१। अनपराधिनः। (अदितये) अ० २।२८।४। अदीनायै पृथिव्यै, तद्राज्याय (स्याम) भवेम ॥  
+टिप्पणी:   ६९-अयं मन्त्रोव्याख्यातः-अ० ७।८३।३ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Varuṇa**, loosen for me the upper, the middle, the lower band; so, son of **Aditi**, shall we, through faultlessness in the worship, become freed from siṇ”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Reference to the ligature fastening the head, the feet, and the waist; resulting in loosening from the bonds of sin: anāgasaḥ **syāma**, may we be sinless
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Loosen above the uppermost fetter from us, o Varuṇa, below the lowest,  away the midmost.  
+Then under your commandment, o Āditya, we would be without  
+offense for Aditi [/Guiltlessness].
+</details>
+
+<details><summary>Griffith</summary>
+
+Loosen the bonds, O Varuna, that hold me, loosen the bonds above, between, and under.  
+     So in thy holy law may we made sinless belong to Aditi, O thou Aditya.
+</details>
+
+<details><summary>Keith</summary>
+
+Unloose from us, O Varuna, the highest,  
+The lowest, the midmost knot;  
+Then may we, O Aditya [3], in thy rule,  
+Be guiltless before Aditi.
+</details>
+
+<details><summary>Geldner</summary>
+
+Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die mittlere auf! Dann wollen wir, Sohn der Aditi, in deinem Dienste vor Aditi sündlos sein.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
+lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
+be guiltless unto Aditi.
+
+##### Notes
+The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
+(i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
+i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
+**c** instead of our *ádhā* (the comm. has *atha*), and SV. and MB.  
+further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
+in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
+verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
+##### Translation
+69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
+the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
+guiltless unto Aditi.
+
+##### Notes
+The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
+⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
+notices the repetition, yet goes on to give a full explication. In Kāuś.  
+(82. 8), it is used in the ceremony of the first day after cremation  
+(next before 3. 56), with the direction *iti jyeṣṭhaḥ*, apparently  
+implying that "the oldest" son of the deceased pours water on the  
+attendants; the comm. says that with this verse, immediately after the  
+cremation, all the Brahmans should take a bath (*snānaṁ kuryuḥ*).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Loosen the bonds, O Varuna, that hold us, loosen the bond. above, between, and under. So before Aditi may we be sinless under thy favouring auspices, Aditya!  
+Loosen, O Varuna, the bond that binds us; loosen the bond above, between, and under. Then under thy protection, O Aditya, may we be sinless and restored to freedom.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Varuna, from the upmost bond release us, let down the lowest and remove the midmost. So in thy holy law may we made sinless belong to Aditi, O thou Âditya.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Loosen upward the highest noose from us, O Varuṇa, downward the lowest, away the middle one!  
+Then, O Āditya, in your vow may we be sinless for Aditi!
+</details>
+
+<details><summary>Gemini 3.8 Flash (मैत्रायणीयम्)</summary>
+
+Loosen the uppermost bond from us, O Varuṇa, [loosen] down the lowest, loosen apart the middle one;  
+then may we, O Āditya, in your ordinance, be sinless for Aditi!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Loosen the uppermost bond from us, O Varuṇa, the lowest downward, the middle one apart!  
+Then may we, O Āditya, in your observance, be guiltless before Aditi!
+
+Untie the highest fetter from us, o Varuṇa, the lowest, loosen the middle one;  
+then may we, o Āditya, in your vow, be sinless for Aditi.
+
+Loosen the highest bond from us, O Varuṇa, [loosen] down the lowest, cast apart the middle one!  
+Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
+</details>
+
+<details><summary>Grassmann</summary>
+
+O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchsten, Dann mögen wir in deinem Dienst, Aditja, von Schuld befreit, der Aditi gehören.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Вверх – верхнюю петлю с нас, о Варуна,  
+Вниз – нижнюю, посреди среднюю сними!  
+Тогда сможем мы, о Адитья, пребывать  
+В твоем завете безгрешные перед Несвязанностью!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- वरुणः
+- शुनःशेप आजीगर्तिः स कृत्रिमो वैश्वामित्रो देवरातः
+- विराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर भी अगले मन्त्र में वरुण शब्द ही का प्रकाश किया है॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (वरुण) स्वीकार करने योग्य ईश्वर ! आप (अस्मत्) हम लोगों से (अधमम्) निकृष्ट (मध्यमम्) अर्थात् निकृष्ट से कुछ विशेष (उत्) और (उत्तमम्) अति दृढ़ अत्यन्त दुःख देनेवाले (पाशम्) बन्धन को (व्यवश्रथाय) अच्छे प्रकार नष्ट कीजिये (अथ) इसके अनन्तर हे (आदित्य) विनाशरहित जगदीश्वर ! (तव) उपदेश करनेवाले सब के गुरु आपके (व्रते) सत्याचरणरूपी व्रत को करके (अनागसः) निरपराधी होके हम लोग (अदितये) अखण्ड अर्थात् विनाशरहित सुख के लिये (स्याम) नियत होवें॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो ईश्वर की आज्ञा को यथावत् नित्य पालन करते हैं, वे ही पवित्र और सब दुःख बन्धनों से अलग होकर सुखों को निरन्तर प्राप्त होते हैं॥१५॥तेईसवें सूक्त के कहे हुए वायु आदि अर्थों के अनुकूल प्रजापति आदि अर्थों के कहने से इस चौबीसवें सूक्त की उक्त सूक्त के अर्थ के साथ सङ्गति जाननी चाहिये॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे वरुण ! त्वमस्मदधमं मध्यममुदुत्तमं पाशं व्यवश्रथाय दूरतो विनाशयाथेत्यनन्तरं हे आदित्य ! तव व्रत आचरिते सत्यनागसः सन्तो वयमदितये स्याम भवेम॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनः स एवार्थ उपदिश्यते।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत्) अपि (उत्तमम्) उत्कृष्टं दृढम् (वरुण) स्वीकर्त्तुमर्हेश्वर (पाशम्) बन्धनम् (अस्मत्) अस्माकं सकाशात् (अव) क्रियार्थे (अधमम्) निकृष्टम् (वि) विशेषार्थे (मध्यमम्) उत्तमाधमयोर्मध्यस्थम् (श्रथाय) शिथिलीकुरु। अत्र छन्दसि शायजपि। (अष्टा०३.१.८४) अनेन शायजादेशः। (अथ) अनन्तरार्थे। अत्र निपातस्य च इति दीर्घः। (वयम्) मनुष्यादयः प्राणिनः (आदित्य) विनाशरहित (व्रते) सत्याचरणादावाचरिते सति (तव) सत्योपदेष्टुस्सर्वगुरोः (अनागसः) अविद्यमान आगोऽपराधो येषां ते (अदितये) अखण्डितसुखाय (स्याम) भवेम॥१५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  य ईश्वराज्ञां यथावत्पालयन्ति ते पवित्रास्सन्तः सर्वेभ्यो दुःखबन्धनेभ्यः पृथग्भूत्वा नित्यं सुखं प्राप्नुवन्ति नेतर इति॥१५॥त्रयोविंशसूक्तोक्तार्थानां वाय्वादीनामनुयोगिनां प्राजापत्यादीनामर्थानामत्र कथनादेतस्य चतुर्विंशस्य पूर्वसूक्तार्थेन सह सङ्गतिरस्तीति बोध्यम्॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जे ईश्वराची आज्ञा यथायोग्य नित्य पाळतात, तेच पवित्र असतात व सर्व दुःखबंधनांतून पृथक होऊन निरंतर सुख प्राप्त करतात.
 </details>
 </details>
 </div>
@@ -8296,32 +9266,121 @@ All living fathers who are here are we here: let them follow us. May we be the m
 इ᳓षं स्तोतृ᳓भ्य आ᳓ भर ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/004_pitRmedhaH/88_A_tvAgnaidhImahi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/006/04_A_te.md">
 <details open><summary><h3>८८ आ त्वाग्नइधीमहि ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-88. Thee, O Agni, would we kindle, full of light (*dyumánt*), O god,  
-unwasting; as that very wondrous fuel of thine shall shine in the sky  
-(*dív*), bring thou food for thy praisers.
-
-##### Notes
-The verse is RV. v. 6. 4, and occurs also as SV. i. 419 and ii. 372, and  
-in TS. iv. 4. 4⁶ and MS. ii. 13. 7. All these agree together throughout,  
-reading in **a** *te agna idh-* for *tvā ’gna idh-*, and in **c** *syā́*  
-for *sā́*. SPP. reads in **c**, with the comm., *yád gha*, and makes no  
-note upon it, implying that his mss. have the same; ours, however, give  
-*yád dha* (p. *yát: ha*), in accordance with the other texts. All the  
-mss. put an an *avasāna* between **d** and **e** ⌊i.e. after *dyávi*⌋,  
-and the Anukr. supports it, whence SPP. has it in his edition; we left  
-it out as being uncalled for, and wanting in the parallel texts. For the  
-use of the verse in Kāuś. with 3. 42, see the note to the latter: cf. p.  
-871, ¶3.
+- देवता - अग्निः
+- ऋषिः - वसुश्रुत आत्रेयः
+- छन्दः - पङ्क्तिः
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Bright Agni, we will kindle thee, rich in thy splendour, fading. not. So that this glorious fuel may send forth to heaven its light for thee. Bring food to those who sing thy praise.
+आ᳓ ते अग्न इधीमहि  
+द्युम᳓न्तं देव अज᳓रम्  
+य᳓द् ध स्या᳓ ते प᳓नीयसी  
+समि᳓द् दीद᳓यति द्य᳓वि  
+इ᳓षं स्तोतृ᳓भ्य आ᳓ भर
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Archaic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M  
+genre M;; repeated line
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+agne ← agní- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+idhīmahi ← √idh- 1 (root)  
+{number:PL, person:1, mood:OPT, tense:AOR, voice:MED}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+
+ajáram ← ajára- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+deva ← devá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+dyumántam ← dyumánt- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ha ← ha (invariable)  
+{}
+
+pánīyasī ← pánīyaṁs- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+syā́ ← syá- ~ tyá- (pronoun)  
+{case:NOM, gender:F, number:SG}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+
+yát ← yá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+dīdáyati ← √dī- 1 (root)  
+{number:SG, person:3, mood:SBJV, tense:PRF, voice:ACT}
+
+dyávi ← dyú- ~ div- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+samít ← samídh- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+bhara ← √bhr̥- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+íṣam ← íṣ- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+stotŕ̥bhyaḥ ← stotár- (nominal stem)  
+{case:DAT, gender:M, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+आ ते॑ अग्न इधीमहि द्यु॒मन्तं॑ देवा॒जर॑म् ।  
+यद्ध॒ स्या ते॒ पनी॑यसी स॒मिद्दी॒दय॑ति॒ द्यवीषं॑ स्तो॒तृभ्य॒ आ भ॑र ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+आ ते॑ अग्न इधीमहि द्यु॒मन्त॑न्देवा॒जर॑म् ।    
+यद्ध॒ स्या ते॒ पनी॑यसी स॒मिद्दी॒दय॑ति॒ द्यवीषँ॑ स्तो॒तृभ्य॒ आ भ॑र ।
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+आ᳓ ते अग्न इधीमहि द्युम᳓न्तं देवाज᳓रम्  
+य᳓द् ध स्या᳓ ते प᳓नीयसी समि᳓द् दीद᳓यति द्य᳓वि  
+इ᳓षँ स्तोतृ᳓भ्या आ᳓भर
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+आ᳓ ते अग्न इधीमहि द्युम᳓न्तं देवाज᳓रम्।  
+य᳓द्ध स्या᳓ ते प᳓नीयसी समि᳓द्दीद᳓यति द्य᳓वि।  
+इषँ स्त्रोतृ᳓भ्य आ᳓भर
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -8331,12 +9390,211 @@ Bright Agni, we will kindle thee, rich in thy splendour, fading. not. So that th
 इषं॑ स्तो॒तृभ्य॒ आ भ॑र ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आ । ते॒ । अ॒ग्ने॒ । इ॒धी॒म॒हि॒ । द्यु॒ऽमन्त॑म् । दे॒व॒ । अ॒जर॑म् ।  
+यत् । ह॒ । स्या । ते॒ । पनी॑यसी । स॒म्ऽइत् । दी॒दय॑ति । द्यवि॑ । इष॑म् । स्तो॒तृऽभ्यः॑ । आ । भ॒र॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-5.6.4)
+
+- आ᳓
+- ते
+- अग्ने
+- इधीमहि
+- द्युम᳓न्तम्
+- देवाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-28, *RV*-72, *TB*-17, *TK*-1, *AV*-43, *SB-M*-12, *SB-K*-15, *VS-M*-19, *VS-K*-19, *KS*-24)
+- अ-ज᳓रम्
+- य᳓त्
+- ध (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *SB-M*-2)
+- स्या᳓
+- ते
+- प᳓नीयसी
+- सम्-इ᳓त्
+- दीद᳓यति
+- द्य᳓वि
+- इ᳓षम्
+- स्तोतृ᳓भ्यः
+- आ᳓
+- भर
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-5.6.4)
+
+- आ᳓
+- ते
+- अग्ने
+- इधीमहि
+- द्युम᳓न्तम्
+- देवाः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-36, *TS*-28, *RV*-72, *TB*-17, *TK*-1, *AV*-43, *SB-M*-12, *SB-K*-15, *VS-M*-19, *VS-K*-19)
+- अ-ज᳓रम्
+- य᳓त्
+- ह
+- स्या᳓
+- ते
+- प᳓नीयसी
+- सम्-इ᳓त्
+- दीद᳓यति
+- द्य᳓वि
+- इषन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *VS-K*-4, *MS*-1)
+- त्रा (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *RV*-5)
+- उत् (तिङि चोदात्तवति पा॰ ८.१.७१, *MS*-110, *TS*-2, *TB*-66, *TK*-2, *SB-M*-259, *SB-K*-258, *VS-M*-1, *VS-K*-1)
+- ऋ᳓भ्यः (*SB-K*-0/1, *MS*-1)
+- आ᳓
+- भर
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आ। त्वा॒। अ॒ग्ने॒। इ॒धी॒म॒हि॒। द्यु॒ऽमन्त॑म्। दे॒व॒। अ॒जर॑म्। यत्। घ॒। सा। ते॒। पनी॑यसी। स॒म्ऽइत्। दी॒दय॑ति। द्यवि॑। इष॑म्। स्तो॒तृऽभ्यः॑। आ। भ॒र॒। ४.८८।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *agna* ← *agne* ← *agni*
+- \[noun\], vocative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *idhīmahi* ← *indh*
+- \[verb\], plural, Present optative
+- “kindle; ignite; set ablaze.”
+
+_________
+
+- *dyumantaṃ* ← *dyumantam* ← *dyumat*
+- \[noun\], accusative, singular, masculine
+- “bright; brilliant; brilliant; loud.”
+
+_________
+
+- *devājaram* ← *deva*
+- \[noun\], vocative, singular, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *devājaram* ← *ajaram* ← *ajara*
+- \[noun\], accusative, singular, masculine
+- “undecaying; ageless.”
+
+_________
+
+- *yaddha* ← *yat*
+- \[adverb\]
+- “once \[when\]; because; that; if; how.”
+
+_________
+
+- *yaddha* ← *ha*
+- \[adverb\]
+- “indeed; ha \[word\].”
+
+_________
+
+- *syā* ← *tya*
+- \[noun\], nominative, singular, feminine
+- “that.”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *panīyasī* ← *panīyas*
+- \[noun\], nominative, singular, feminine
+- “admirable.”
+
+_________
+
+- *samid* ← *samidh*
+- \[noun\], nominative, singular, feminine
+- “firewood; kindling; fuel; fire.”
+
+_________
+
+- *dīdayati* ← *dīdī*
+- \[verb\], singular, Perfect conjunctive (subj.)
+- “shine; glitter.”
+
+_________
+
+- *dyavīṣaṃ* ← *dyavi* ← *div*
+- \[noun\], locative, singular, masculine
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *dyavīṣaṃ* ← *iṣam* ← *iṣ*
+- \[noun\], accusative, singular, feminine
+- “refreshment; enjoyment; stores.”
+
+_________
+
+- *stotṛbhya* ← *stotṛbhyaḥ* ← *stotṛ*
+- \[noun\], dative, plural, masculine
+- “laudatory; worshiping.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *bhara* ← *bhṛ*
+- \[verb\], singular, Present imperative
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+२    अग्ने- पावक सत्क्रतो। ते- त्वदर्थम्। अजरम्- जरारहितम्। द्युमन्तम्- दीप्तं सद्भावनम्। आ-  आभिमुख्येन। इधीमहि- उद्दीपयामः। ते- तव। स्या- सा। पनीयसी- स्तुतिमयी। समित्-  दीप्तिः। द्यवि- नभस्युद्दीपिते चित्ते। दिदयति- भ्राजते। इषं स्तोतृभ्य आभर॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे अग्ने **देव** **द्युमन्तं** दीप्तिमन्तम् **अजरम्** अजीर्णं **ते** त्वाम् **आ** सर्वतः **इधीमहि** दीपयामः । **यद्ध** खलु **स्या** सा **ते** तव **पनीयसी** स्तुत्या **समित्** दीप्तिः **दीदयति** दीप्यते द्यवि द्युलोके ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हेऽग्ने देवाजरं जरारहितं ते त्वां द्युमन्तं दीप्तिमन्तमिधीमाहि सर्वतः प्रज्वालयामः ।   यद्यास्मात्कारणात्पनीयस्यतिशयेन स्तुतियुक्ता सा [स्या] हृ समिदचेतनरूपा सा समिदपि द्यवि प्रतिदिनं दीदयति त्वां प्रक्राशयति, तस्माच्चेतना वयं दीपयाम इति किमु वक्तव्यम् ।   त्वं चेषमन्नं स्तोतृभ्य ऋत्विग्भ्य आभर संपादय ।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[110_7]** Ch दिवि
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - त्र्यवसाना पथ्यापङ्क्ति
 - अग्नि
@@ -8363,6 +9621,142 @@ Bright Agni, we will kindle thee, rich in thy splendour, fading. not. So that th
 
 टिप्पणी:   ८८−(आ) समन्तात् (त्वा)त्वाम् (अग्ने) हे प्रकाशस्वरूप परमात्मन् (इधीमहि) इन्धेर्लिङि रूपम्। दीपयेम (द्युमन्तम्) दीप्तिमन्तम् (देव) हे सुखप्रद (अजरम्) जरारहितम्। बलवन्तम् (यत्)विभक्तेर्लुक्। या (घ) निश्चयेन (सा) प्रसिद्धा (ते) तव (पनीयसी) पनतिःस्तुतिकर्मा। स्तुत्यतरा (समित्) सम्यग् दीप्तिः (दीदयति) दीप्यते (द्यवि)द्योतमाने सूर्यादौ (इषम्) इष्टं पदार्थम् (स्तोतृभ्यः) स्तावकेभ्यः (आ)समन्तात् (भर) धर ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“We kindle you, divine **Agni**, bright, undecaying so that your glorious blaze shines in heaven; do you bring food to your adorers.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Agni, here would we kindle your brilliant and unaging (flame), o god, so that this your kindling stick, admired more, will shine in heaven.  
+– Bring here refreshment for the praise singers.
+</details>
+
+<details><summary>Griffith</summary>
+
+God, Agni, we will kindle thee, rich in thy splendour, fading not,  
+     So that this glorious fuel may send forth by day its light for thee. Bring food to those who sing thy praise.
+</details>
+
+<details><summary>Keith</summary>
+
+May we kindle thee, O Agni,  
+Radiant, O god, and unaging;  
+When this most desirable  
+Kindling-stick maketh radiance for thee in the sky,  
+Do thou bear food to thy praisers.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we kindle your bright, ageless [flame], O god Agni;  
+when that most marvelous kindling stick of yours shines in heaven,  
+bring nourishment to the praisers.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+We would kindle you, O Agni, bright, divine, ageless;  
+when that most laudable firewood of yours shines in heaven,  
+bring refreshment to the praisers!
+</details>
+
+<details><summary>Oldenberg</summary>
+
+May we kindle thee 1, Agni, O god, the brilliant, never ageing, in order that yon highly miraculous fuel of thine 2 may shine in the sky. Bring food to thy praisers!
+</details>
+
+<details><summary>Geldner</summary>
+
+Wir möchten, Gott Agni, dein glänzendes, alterloses Feuer entzünden, auf daß dein kostbares Brennholz am Himmel leuchte. - Bring den Sängern gute Speise!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+88. Thee, O Agni, would we kindle, full of light (*dyumánt*), O god,  
+unwasting; as that very wondrous fuel of thine shall shine in the sky  
+(*dív*), bring thou food for thy praisers.
+
+##### Notes
+The verse is RV. v. 6. 4, and occurs also as SV. i. 419 and ii. 372, and  
+in TS. iv. 4. 4⁶ and MS. ii. 13. 7. All these agree together throughout,  
+reading in **a** *te agna idh-* for *tvā ’gna idh-*, and in **c** *syā́*  
+for *sā́*. SPP. reads in **c**, with the comm., *yád gha*, and makes no  
+note upon it, implying that his mss. have the same; ours, however, give  
+*yád dha* (p. *yát: ha*), in accordance with the other texts. All the  
+mss. put an an *avasāna* between **d** and **e** ⌊i.e. after *dyávi*⌋,  
+and the Anukr. supports it, whence SPP. has it in his edition; we left  
+it out as being uncalled for, and wanting in the parallel texts. For the  
+use of the verse in Kāuś. with 3. 42, see the note to the latter: cf. p.  
+871, ¶3.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Dir Agni zünden wir, o Gott, die helle, ew'ge Leuchte an, Dass diese lichte Flamme dir am Himmel glänze wunderschön; den Sängern bringe Labetrunk.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Мы хотим зажечь, о Агни, твое  
+Сверкающее нестареющее (пламя), о бог,  
+Чтобы те самые твои удивительные  
+Дрова засветились на небе.  
+Принеси восхвателям жертвенную усладу!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- अग्निः
+- वसुश्रुत आत्रेयः
+- स्वराट्बृहती
+- मध्यमः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब अग्निविद्या के जाननेवाले विद्वान् के विषय को कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (देव) सुख के देनेवाले (अग्ने) विद्वन् ! आप (द्युमन्तम्) प्रकाशित (अजरम्) जरावस्था से रहित अग्नि को प्रज्वलित करते हो और (यत्) जो (ते) आपकी (पनीयसी) अतीव प्रशंसा करने योग्य (समित्) समिध् है (स्या) वह (ते) आपके (द्यवि) प्रकाश में (दीदयति) प्रज्वलित की जाती है और जिससे (स्तोतृभ्यः) स्तुति करनेवालों के लिये (इषम्) अन्न आदि को (ह) निश्चय से हम लोग (आ, इधीमहि) प्रकाशित करें, उससे स्तुति करनेवालों के लिये अन्न आदि को आप (आ, भर) अच्छे प्रकार धारण कीजिये ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे विद्वन् ! जिस अग्नि आदि की विद्या को आप जानते हैं और जिस विद्या से आपकी प्रशंसा होती है, उसका हम लोगों को बोध दीजिये ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे देवाऽग्ने ! त्वं द्युमन्तमजरमग्निं प्रदीपयसि यद्या ते पनीयसी समित् स्या ते द्यवि दीदयति येन स्तोतृभ्य इषं ह वयमेधीमहि तया स्तोतृभ्य इषं त्वमा भर ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथाग्निविद्याविद्विद्वद्विषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (आ) (ते) तव (अग्ने) विद्वन् (इधीमहि) प्रदीपयेम (द्युमन्तम्) दीप्तिमन्तम् (देव) सुखप्रदातः (अजरम्) जरारहितम् (यत्) या (ह) किल (स्या) सा (ते) तव (पनीयसी) अतीव प्रशंसनीया (समित्) प्रदीप्ता (दीदयति) प्रदीप्यते (द्यवि) प्रकाशे (इषम्) अन्नादिकम् (स्तोतृभ्यः) (आ) (भर) ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे विद्वन् ! यामग्न्यादिविद्यां भवाञ्जानाति यया भवतः प्रशंसा जायते तामस्मान् बोधय ॥४॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे विद्वानांनो ! ज्या अग्नी इत्यादी विद्येला तुम्ही जाणता व ज्या विद्येने तुमची प्रशंसा होते त्याचा आम्हाला बोध होऊ दे ॥ ४ ॥
+</details>
 </details>
 </div>
 
@@ -8374,8 +9768,314 @@ Bright Agni, we will kindle thee, rich in thy splendour, fading. not. So that th
 न᳓ वो हिरण्यनेमयः पदं᳓ विन्दन्तिविद्युतो वित्तं᳓ मे अस्य᳓ रोदसी ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/004_pitRmedhaH/89_chandramAapsvantarA_suparNo.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/105/01_chandramA_apsva1ntarA.md">
 <details open><summary><h3>८९ चन्द्रमाअप्स्वन्तरा सुपर्णो ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - विश्वेदेवाः
+- ऋषिः - आप्त्यस्त्रितः कुत्स आङ्गिरसो वा
+- छन्दः - पङ्क्तिः
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+चन्द्र᳓मा अप्सु᳓ अन्त᳓र् आ᳓  
+सुपर्णो᳓ धावते दिवि᳓  
+न᳓ वो हिरण्यनेमयः  
+पदं᳓ विन्दन्ति विद्युतो  
+वित्त᳓म् मे अस्य᳓ रोदसी
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Cretic
+
+_________
+**Pāda-label**  
+genre M  
+genre M  
+genre M  
+genre M  
+genre M
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+antár ← antár (invariable)  
+{}
+
+apsú ← áp- (nominal stem)  
+{case:LOC, gender:F, number:PL}
+
+candrámāḥ ← candrámas- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+dhāvate ← √dhāv- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+diví ← dyú- ~ div- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+suparṇáḥ ← suparṇá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+hiraṇyanemayaḥ ← hiraṇyanemi- (nominal stem)  
+{case:VOC, gender:M, number:PL}
+
+ná ← ná (invariable)  
+{}
+
+vaḥ ← tvám (pronoun)  
+{case:ACC, number:PL}
+
+padám ← padá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+vidyutaḥ ← vidyút- (nominal stem)  
+{case:VOC, gender:M, number:PL}
+
+vindanti ← √vid- 1 (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+asyá ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+me ← ahám (pronoun)  
+{case:DAT, number:SG}
+
+rodasī ← ródasī- (nominal stem)  
+{case:VOC, gender:F, number:DU}
+
+vittám ← √vid- 2 (root)  
+{number:DU, person:2, mood:IMP, tense:PRF, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+च॒न्द्रमा॑ अ॒प्स्व१॒॑न्तरा सु॑प॒र्णो धा॑वते दि॒वि ।  
+न वो॑ हिरण्यनेमयः प॒दं वि॑न्दन्ति विद्युतो वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+च॒न्द्रमा॑अ॒प्स्व१॒॑न्तरा सु॑प॒र्णो धा॑वते दि॒वि।  
+न वो॑ हिरण्यनेमयः प॒दं वि॑न्दन्तिविद्युतो वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+च॒न्द्रमाः॑ । अ॒प्ऽसु । अ॒न्तः । आ । सु॒ऽप॒र्णः । धा॒व॒ते॒ । दि॒वि ।  
+न । वः॒ । हि॒र॒ण्य॒ऽने॒म॒यः॒ । प॒दम् । वि॒न्द॒न्ति॒ । वि॒ऽद्यु॒तः॒ । वि॒त्तम् । मे॒ । अ॒स्य । रो॒द॒सी॒ इति॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+च॒न्द्रमाः॑। अ॒प्ऽसु। अ॒न्तः। आ। सु॒ऽप॒र्णः। धा॒व॒ते॒। दि॒वि। न। वः॒। हि॒र॒ण्य॒ऽने॒म॒यः॒। प॒दम्। वि॒न्द॒न्ति॒। वि॒ऽद्यु॒तः॒। वि॒त्तम्। मे॒। अ॒स्य॒। रो॒द॒सी॒ इति॑। ४.८९।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *candramā* ← *candramāḥ* ← *candramas*
+- \[noun\], nominative, singular, masculine
+- “moon; Candra; candramas.”
+
+_________
+
+- *apsv* ← *apsu* ← *ap*
+- \[noun\], locative, plural, feminine
+- “water; body of water; water; ap \[word\]; juice; jala.”
+
+_________
+
+- *antar*
+- \[adverb\]
+- “inside; in; antar \[word\]; midmost; between; among.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *suparṇo* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suparṇo* ← *parṇaḥ* ← *parṇa*
+- \[noun\], nominative, singular, masculine
+- “leaf; feather; parṇa \[word\]; leaf; wing.”
+
+_________
+
+- *dhāvate* ← *dhāv*
+- \[verb\], singular, Present indikative
+- “run; run; wash.”
+
+_________
+
+- *divi* ← *div*
+- \[noun\], locative, singular, masculine
+- “sky; Svarga; day; div \[word\]; heaven and earth; day; dawn.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *vo* ← *vaḥ* ← *tvad*
+- \[noun\], genitive, plural
+- “you.”
+
+_________
+
+- *hiraṇyanemayaḥ* ← *hiraṇya*
+- \[noun\], neuter
+- “gold; jewelry; hiraṇya \[word\]; gold.”
+
+_________
+
+- *hiraṇyanemayaḥ* ← *nemayaḥ* ← *nemi*
+- \[noun\], vocative, plural, masculine
+- “rim; felloe.”
+
+_________
+
+- *padaṃ* ← *padam* ← *pada*
+- \[noun\], accusative, singular, neuter
+- “word; location; foot; footprint; pada \[word\]; verse; footstep;
+    metrical foot; situation; dwelling; state; step; mark; position;
+    trace; construction; animal foot; way; moment; social station;
+    topographic point; path; residence; site; topic.”
+
+_________
+
+- *vindanti* ← *vid*
+- \[verb\], plural, Present indikative
+- “find; detect; marry; get; think.”
+
+_________
+
+- *vidyuto* ← *vidyutaḥ* ← *vidyut*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *vittam* ← *vid*
+- \[verb\], dual, Present imperative
+- “know; diagnose; perceive; know; accord; notice; deem; mind; learn;
+    specify; watch; recognize; detect; call.”
+
+_________
+
+- *me* ← *mad*
+- \[noun\], genitive, singular
+- “I; mine.”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *rodasī* ← *rodas*
+- \[noun\], vocative, dual, neuter
+- “heaven and earth; Earth.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+दिवि- हृदयाकाशे। अप्सु अन्तः- जीवाधारशक्तिप्रवाहमध्ये। सुपर्णः- शोभनपतनः। चन्द्रमा-  चन्द्रोपलक्षितरसः। आ- मर्यादया। आङ् मर्यादायाम्। धावते- चलति।   विद्युतः- द्योतमानाः।  हिरण्यनेमयः- हितरमणीयधाराः। वः- युष्माकं। पदम्। न विन्दन्ति- न मे भावनानि लभन्ते।  मच्चित्तं रसधारां नानुभवतीति भावः। मे- मम। अस्य- एतस्य मन्त्रस्य रहस्यम्। रोदसी-  द्यावापृथिव्यौ शरीरमनसी वा। वित्तम्- जानीतम्॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**अप्सु** आन्तरिक्षासु’ उदकमये मण्डले **अन्तः** मध्ये वर्तमानः **सुपर्णः** शोभनपतनः । यद्वा । सुपर्ण इति रश्मिनाम । सुषुम्णाख्येन सूर्यरश्मिना युक्तः **चन्द्रमाः** **दिवि** द्युलोके **आ** **धावते** । आङ् मर्यादायाम् । एकेनैव प्रकारेण धावते शीघ्रं गच्छति । तादृशस्य चन्द्रमसः संबन्धिनो हे **हिरण्यनेमयः** सुवर्णसदृशपर्यन्ताः । यद्वा । हितरमणीयप्रान्ताः । **विद्युतः** विद्योतमाना रश्मयः **वः** युष्माकं **पदं** पादस्थानीयमग्रं **न** **विन्दन्ति** मदीयानीन्द्रियाणि कूपेनावृतत्वात् न लभन्ते । अतः इदमनुचितम् । तस्मात् कूपात् मामुत्तारयतेत्यर्थः । अपि च हे **रोदसी** द्यावापृथिव्यौ **मे** मदीयम् **अस्य** इदं स्तोत्रं **वित्तं** जानीतम्। यद्वा। मदीयं कूपपतनरूपं यदिदं दुःखं तदवगच्छतम् । मदीयं स्तोत्रं श्रुत्वा मदीयं दुःखं ज्ञात्वा वा अस्मात् कूपात् मामुत्तारयतमित्यर्थः ॥ चन्द्रमाः। चन्द्रमाह्लादनं सर्वस्य जगतो निर्मिमीते इति चन्द्रमाः । ‘चन्द्रे माङो डित् ( उ. सू. ४. ६६७) इति असुन्। दासीभारादिषु पाठात् पूर्वपदप्रकृतिस्वरत्वम् । धावते । ‘ सृ गतौ । ‘ पाघ्रा' इत्यादिना वेगितायां धावादेशः । व्यत्ययेन आत्मनेपदम् । वित्तम् । 'विद ज्ञाने'। लोटि अदादित्वात् शपो लुक् । पादादित्वात् ‘तिङ्ङतिङः ' इति निघातभावः । अस्य ।' क्रियाग्रहणं कर्तव्यम्' इति कर्मणः संप्रदानत्वात् चतुर्थ्यर्थे षष्ठी ।' उडिदम् ' इति विभक्तेरुदात्तवम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- पञ्चपदा पथ्यापङ्क्ति
+- चन्द्रमा
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सूर्यचन्द्र आदि के विषय का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सुपर्णः) सुन्दरपूर्त्ति करनेवाला (चन्द्रमाः) चन्द्रलोक (अप्सु अन्तः) [अपने] जलों के भीतर (दिवि) सूर्य के प्रकाश में (आ धावते) दौड़ता रहता है। (हिरण्यनेमयः) हेप्रकाशस्वरूप परमात्मा में सीमा रखनेवाले (विद्युतः) विविध प्रकाशमान [सब लोको !] (वः) तुम्हारे (पदम्) ठहराव को (न विन्दन्ति) वे [जिज्ञासु लोग] नहीं पातेहैं, (रोदसी) हे पृथिवी और सूर्य के समान स्त्री-पुरुषो ! (मे) मेरे (अस्य) इस [वचन] का (वित्तम्) तुम दोनों ज्ञान करो ॥८९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  चन्द्रमा अपने मण्डलके समुद्रों पर सूर्य की किरणों के पड़ने से प्रकाशित होकर अपनी जलमय शीतलकिरणों द्वारा पृथिवी के पदार्थों को पुष्ट करता है, इस के अतिरिक्त परमात्मा कीअनन्त रचनाओं, अनन्त सूर्य पृथिवी आदि लोकों को जिज्ञासु लोग खोजते जाते हैं औरअन्त नहीं पाते। उस जगदीश्वर की महिमा को जानकर सब स्त्री-पुरुष अपना सामर्थ्यबढ़ावें ॥८९॥यह मन्त्र ऋग्वेद में है−१।१०५।१ और सामवेद में पू० ५।३।९। औरपहिले दो पाद यजुर्वेद में हैं−३३।९० ॥ इति चतुर्थोऽनुवाकः ॥ इति चतुस्त्रिंशः प्रपाठकः ॥इत्यष्टादशंकाण्डम् ॥ इति श्रीमद्राजाधिराजप्रथितमहागुणमहिमश्रीसयाजीरावगायकवाड़ाधिष्ठितबड़ोदेपुरीगतश्रावणमासदक्षिणापरीक्षायाम् ऋक्सामाथर्ववेदभाष्येषुलब्धदक्षिणेन श्रीपण्डितक्षेमकरणदासत्रिवेदिना कृते अथर्ववेदभाष्ये अष्टादशंकाण्डं समाप्तम् ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ८९−(चन्द्रमाः) चन्द्रलोकः (अप्सु) स्वमण्डलस्थेषु जलेषु (अन्तः) मध्ये (आ) समन्तात् (सुपर्णः) धापॄवस्यज्यतिभ्यो नः। उ० ३।६। सु+पॄपालनपूरणयोः-न प्रत्ययः। सुष्ठु पूरयिता (धावते) शीघ्रं गच्छति (दिवि) सूर्यस्यप्रकाशे (न) निषेधे (वः) युष्माकम् (हिरण्यनेमयः) हर्यतेः कन्यन् हिर्च। उ०५।४४। हर्य गतिकान्त्योः-कन्यन्। नियो मिः। उ० ४।४३। णीञ् प्रापणे-मि प्रत्ययः।हिरण्ये कमनीये प्रकाशस्वरूपे परमात्मनि नेमिः सीमा येषां ते तथाभूतास्तत्सम्बुद्धौ (पदम्) स्थितिम् (विन्दन्ति) लभन्ते (विद्युतः) वि+द्युतदीप्तौ-क्विप्। हे विविधप्रकाशमानलोकाः (वित्तम्) जानीतम्। ज्ञानं कुरुतम् (मे)मम (अस्य) वचनस्य (रोदसी) हे द्यावापृथिव्याविव प्रजे स्त्रीपुरुषौ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“The graceful-movingmoonspeeds along the middle region in the sky; bright golden rays (my eyes) behold not your abidding-plural ce. Heaven and earth, be conscious of this (my affliction).”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+**Candramāḥ** **suparṇaḥ**: suparṇaiḥ = **śobhana**-**patana**, the elegantly-going; or, possibly connected with the ray of the sun called supraṇa, which gives the moon its light; your abiding plural ce: a reference to the supposed position of **Trita** at the bttom of the well, which, being covered over, **shuts** out from him all visible objects; be conscious of this: the text has, 'heaven and earth, know of this of me' (vittam me **asya** **rodasi**), i.e. 'be aware of this my affliction', or, 'attend to this my hymn'
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The moon is here in the waters; the fine-feathered one [=sun] runs in  heaven.  
+They do not find your track, o lightning bolts with golden fellies.  
+– Take heed of this (speech) of mine, you two world-halves.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+Most tr. take suparṇáḥ in b as referring to the moon (candrámāḥ) in a, but in fact when suparṇá- refers to a heavenly body, it is always the sun. In keeping with the depiction of cosmic and earthly order at the beginning of the hymn, the regular alternation of the journeys of sun and moon opens the verse.
+
+Most tr. take vidyutaḥ as referring not to the lightning flashes the word usually denotes, but to stars -- a departure that is simply incomprehensible to me.
+
+The point of this verse seems fairly clear: three different sources of light in heaven are mentioned: moon, sun, and lightning. The alternation and the courses of sun and moon are predictable and regular, but that of the lightning is not -- as “they do not find your track” announces.
+
+As stated in the published introduction, I think the refrain is calling on Heaven and Earth to bear witness to the poet’s musings. The double genitive (or dat.-gen.) me asyá, with accented demonstrative, contrasts with te asmai in the last hymn (by the same poet), I.104.7a. In that passage I take unaccented asmai as picking up a referent already in the discourse, indriyá- in 6d (in accord with the usual distribution of the accented and unaccented oblique forms of the demonstrative). Here I take it as referring to a referent not yet in the discourse, the poet’s speech, again in accord with the usual distribution. Geldner (/Witzel Gotō) oddly tr. as if it were a loc. (“in solcher Lage” / “in dieser Lage”; sim. Scarlatta). Renou takes it as coreferential with me: “moi tel (que je suis).” Oldenberg (ZDMG 61.826 [KlSch.257]) is closest to my interpr. For a somewhat similar expression see II.32.1ab, also X.10.5 in the Yama/Yamī hymn, in which Yama asserts that Heaven and Earth know “this” about them: véda nāv asyá prthivī́utá dyaúḥ.
+</details>
+
+<details><summary>Griffith</summary>
+
+WITHIN the waters runs the Moon, he with the beauteous wings in heaven.  
+     Ye lightnings with your golden wheels, men find not your abiding-place. Mark this my woe, ye Earth and Heaven.
+</details>
+
+<details><summary>Geldner</summary>
+
+Der Mond scheint im Wasser, der beschwingte läuft am Himmel. Nicht finden sie euren Standort, ihr goldreifigen, blitzenden Sterne. Seid in solcher Lage, meiner Eingedenk, Himmel und Erde!
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -8406,48 +10106,71 @@ Anukr. says *ekonanavatiś cāi ’va yameṣu vihitā ṛcaḥ:* cf. pages 814 
 ⌊Here also ends the thirty-fourth *prapāṭhaka*.⌋
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-Within the waters runs the Moon, the strong-winged Eagle soars. in heaven. Ye Lightnings with your golden wheels, men find not your abid- ing-place. Hear this my call, O Heaven and Earth.
+Es läuft der Mond im Meer der Luft am Himmel schöngeflügelt hin; Niemand erreichet euren Ort, o goldumkränzte Sterne ihr. Bezeugt mir, Erd' und Himmel, das.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-च॒न्द्रमा॑अ॒प्स्व१॒॑न्तरा सु॑प॒र्णो धा॑वते दि॒वि।  
-न वो॑ हिरण्यनेमयः प॒दं वि॑न्दन्तिविद्युतो वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-च॒न्द्रमाः॑। अ॒प्ऽसु। अ॒न्तः। आ। सु॒ऽप॒र्णः। धा॒व॒ते॒। दि॒वि। न। वः॒। हि॒र॒ण्य॒ऽने॒म॒यः॒। प॒दम्। वि॒न्द॒न्ति॒। वि॒ऽद्यु॒तः॒। वि॒त्तम्। मे॒। अ॒स्य॒। रो॒द॒सी॒ इति॑। ४.८९।
+Месяц в глубине вод:  
+Прекраснокрылый мчится по небу.  
+Не находят себе места  
+Златообручные, сверкающие (звезды).  
+О Небо и Земля, узнайте обо мне (в таком положении)!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- पञ्चपदा पथ्यापङ्क्ति
-- चन्द्रमा
-- अथर्वा
-- पितृमेध सूक्त
+- विश्वेदेवा:
+- आप्त्यस्त्रित आङ्गिरसः कुत्सो वा
+- निचृत्पङ्क्ति
+- पञ्चमः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
-सूर्यचन्द्र आदि के विषय का उपदेश।
+अब एकसौ पाँचवें सूक्त का आरम्भ है। उसके प्रथम मन्त्र में चन्द्रलोक कैसा है, इस विषय को कहा है ।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (सुपर्णः) सुन्दरपूर्त्ति करनेवाला (चन्द्रमाः) चन्द्रलोक (अप्सु अन्तः) [अपने] जलों के भीतर (दिवि) सूर्य के प्रकाश में (आ धावते) दौड़ता रहता है। (हिरण्यनेमयः) हेप्रकाशस्वरूप परमात्मा में सीमा रखनेवाले (विद्युतः) विविध प्रकाशमान [सब लोको !] (वः) तुम्हारे (पदम्) ठहराव को (न विन्दन्ति) वे [जिज्ञासु लोग] नहीं पातेहैं, (रोदसी) हे पृथिवी और सूर्य के समान स्त्री-पुरुषो ! (मे) मेरे (अस्य) इस [वचन] का (वित्तम्) तुम दोनों ज्ञान करो ॥८९॥
+पदार्थान्वयभाषाः -  हे (रोदसी) सूर्यप्रकाश वा भूमि के तुल्य राज और प्रजा जनसमूह ! (मे) मुझ पदार्थ विद्या जाननेवाले की उत्तेजना से जो (अप्सु) प्राणरूपी पवनों के (अन्तः) बीच (सुपर्णः) अच्छा गमन करने वा (चन्द्रमाः) आनन्द देनेवाला चन्द्रलोक (दिवि) सूर्य के प्रकाश में (आ, धावते) अति शीघ्र घूमता है और (हिरण्यनेमयः) जिनको सुवर्णरूपी चमक-दमक चिलचिलाहट है वे (विद्युतः) बिजुली लपट-झपट से दौड़ती हुई (वः) तुम लोगों की (पदम्) विचारवाली शिल्प चतुराई को (न) नहीं (विन्दन्ति) पाती हैं अर्थात् तुम उनको यथोचित काम में नहीं लाते हो (अस्य) इस पूर्वोक्त विषय को तुम (वित्तम्) जानो ॥ १ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
 
-भावार्थभाषाः -  चन्द्रमा अपने मण्डलके समुद्रों पर सूर्य की किरणों के पड़ने से प्रकाशित होकर अपनी जलमय शीतलकिरणों द्वारा पृथिवी के पदार्थों को पुष्ट करता है, इस के अतिरिक्त परमात्मा कीअनन्त रचनाओं, अनन्त सूर्य पृथिवी आदि लोकों को जिज्ञासु लोग खोजते जाते हैं औरअन्त नहीं पाते। उस जगदीश्वर की महिमा को जानकर सब स्त्री-पुरुष अपना सामर्थ्यबढ़ावें ॥८९॥यह मन्त्र ऋग्वेद में है−१।१०५।१ और सामवेद में पू० ५।३।९। औरपहिले दो पाद यजुर्वेद में हैं−३३।९० ॥ इति चतुर्थोऽनुवाकः ॥ इति चतुस्त्रिंशः प्रपाठकः ॥इत्यष्टादशंकाण्डम् ॥ इति श्रीमद्राजाधिराजप्रथितमहागुणमहिमश्रीसयाजीरावगायकवाड़ाधिष्ठितबड़ोदेपुरीगतश्रावणमासदक्षिणापरीक्षायाम् ऋक्सामाथर्ववेदभाष्येषुलब्धदक्षिणेन श्रीपण्डितक्षेमकरणदासत्रिवेदिना कृते अथर्ववेदभाष्ये अष्टादशंकाण्डं समाप्तम् ॥
+भावार्थभाषाः -  हे राजा और प्रजा के पुरुष ! जो चन्द्रमा की छाया और अन्तरिक्ष के जल के संयोग से शीतलता का प्रकाश है उसको जानो तथा जो बिजुली लपट-झपट से दमकती हैं वे आखों से देखने योग्य हैं और जो विलाय जाती हैं उनका चिह्न भी आँख से देखा नहीं जा सकता, इस सबको जानकर सुख को उत्पन्न करो ॥ १ ॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
 
-टिप्पणी:   ८९−(चन्द्रमाः) चन्द्रलोकः (अप्सु) स्वमण्डलस्थेषु जलेषु (अन्तः) मध्ये (आ) समन्तात् (सुपर्णः) धापॄवस्यज्यतिभ्यो नः। उ० ३।६। सु+पॄपालनपूरणयोः-न प्रत्ययः। सुष्ठु पूरयिता (धावते) शीघ्रं गच्छति (दिवि) सूर्यस्यप्रकाशे (न) निषेधे (वः) युष्माकम् (हिरण्यनेमयः) हर्यतेः कन्यन् हिर्च। उ०५।४४। हर्य गतिकान्त्योः-कन्यन्। नियो मिः। उ० ४।४३। णीञ् प्रापणे-मि प्रत्ययः।हिरण्ये कमनीये प्रकाशस्वरूपे परमात्मनि नेमिः सीमा येषां ते तथाभूतास्तत्सम्बुद्धौ (पदम्) स्थितिम् (विन्दन्ति) लभन्ते (विद्युतः) वि+द्युतदीप्तौ-क्विप्। हे विविधप्रकाशमानलोकाः (वित्तम्) जानीतम्। ज्ञानं कुरुतम् (मे)मम (अस्य) वचनस्य (रोदसी) हे द्यावापृथिव्याविव प्रजे स्त्रीपुरुषौ ॥
+अन्वय:  हे रोदसी मे मम सकाशाद् योप्स्वन्तः सुपर्णश्चन्द्रमा दिव्याधावते हिरण्यनेमयो विद्युतश्च धावत्यो वः पदं न विन्दन्त्यस्य पूर्वोक्तस्येमं पूर्वोक्तं विषयं युवां वित्तम् ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ चन्द्रलोकः कीदृश इत्युपदिश्यते ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (चन्द्रमाः) आह्लादकारक इन्दुलोकः (अप्सु) प्राणभूतेषु वायुषु (अन्तः) (आ) (सुपर्णः) शोभनं पर्णं पतनं गमनं यस्य (धावते) (दिवि) सूर्य्यप्रकाशे (न) निषेधे (वः) युष्माकम् (हिरण्यनेमयः) हिरण्यस्वरूपा नेमिः सीमा यासां ताः (पदम्) विचारमयं शिल्पव्यवहारम् (विन्दन्ति) लभन्ते (विद्युतः) सौदामिन्यः (वित्तम्) विजानीतम् (मे) मम पदार्थविद्याविदः सकाशात् (अस्य) (रोदसी) द्यावापृथिव्याविव राजप्रजे जनसमूहौ ॥ १ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे राजप्रजापुरुषौ यश्चन्द्रमसश्छायान्तरिक्षजलसंयोगेन शीतलत्वप्रकाशस्तं विजानीतम्। या विद्युतः प्रकाशन्ते ताश्चक्षुर्ग्राह्या भवन्ति याः प्रलीनास्तासां चिह्नं चक्षुषा ग्रहीतुमशक्यम्। एतत्सर्वं विदित्वा सुखं संपादयेतम् ॥ १ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात संपूर्ण विद्वानांचे गुण व कर्म यांच्या वर्णनाने या सूक्ताच्या अर्थाची मागच्या सूक्ताच्या अर्थाबरोबर संगती जाणावी. ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे राजा व प्रजाजनहो! चंद्राची छाया व अंतरिक्षातील जलाच्या संयोगाने शीतलता असते हे जाणा, तसेच विद्युत अग्निशिखेप्रमाणे चमकते ती डोळ्यानी पाहता येते व नष्ट होते. नंतर तिचे चिन्हही पाहता येत नाही हे सर्व जाणून सुख उत्पन्न करा. ॥ १ ॥
 </details>
 </details>
 </div>

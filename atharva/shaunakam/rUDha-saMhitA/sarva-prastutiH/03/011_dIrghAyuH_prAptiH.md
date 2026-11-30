@@ -45,8 +45,340 @@ A charm for the recovery of a dangerously sick man
 ग्रा᳓हिर्जग्रा᳓ह य᳓द्येत᳓देनं त᳓स्या इन्द्राग्नी प्र᳓ मुमुक्तमेनम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/01_munchAmi_tvA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/01_munchAmi_tvA.md">
 <details open><summary><h3>०१ मुञ्चामि त्वा ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - राजयक्ष्मघ्नं
+- ऋषिः - यक्ष्मनाशनः प्राजापत्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+मुञ्चा᳓मि त्वा हवि᳓षा जी᳓वनाय क᳓म्  
+अज्ञातयक्ष्मा᳓द् उत᳓ राजयक्ष्मा᳓त्  
+ग्रा᳓हिर् जग्रा᳓ह य᳓दि वैत᳓द् एनं  
+त᳓स्या इन्द्राग्नी प्र᳓ मुमुक्तम् एनम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+havíṣā ← havís- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+jī́vanāya ← jī́vana- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+
+kám ← kám (invariable)  
+{}
+
+muñcā́mi ← √muc- (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:ACT}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+ajñātayakṣmā́t ← ajñātayakṣmá- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+rājayakṣmā́t ← rājayakṣmá- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+utá ← utá (invariable)  
+{}
+
+enam ← ena- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+etát ← eṣá (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+grā́hiḥ ← grā́hi- (nominal stem)  
+{case:NOM, gender:F, number:SG}
+
+jagrā́ha ← √gr̥hⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+vā ← vā (invariable)  
+{}
+
+yádi ← yádi (invariable)  
+{}
+
+enam ← ena- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+indrāgnī ← indrāgní- (nominal stem)  
+{case:VOC, gender:M, number:DU}
+
+mumuktam ← √muc- (root)  
+{number:DU, person:2, mood:IMP, tense:PRF, voice:ACT}
+
+prá ← prá (invariable)  
+{}
+
+tásyāḥ ← sá- ~ tá- (pronoun)  
+{case:ABL, gender:F, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+मु॒ञ्चामि॑ त्वा ह॒विषा॒ जीव॑नाय॒ कम॑ज्ञातय॒क्ष्मादु॒त रा॑जय॒क्ष्मात् ।  
+ग्राहि॑र्ज॒ग्राह॒ यदि॑ वै॒तदे॑नं॒ तस्या॑ इन्द्राग्नी॒ प्र मु॑मुक्तमेनम् ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+मु॒ञ्चामि॑ त्वा ह॒विषा॒ जीव॑नाय॒ कम॑ज्ञातय॒क्ष्मादु॒त रा॑जय॒क्ष्मात्।  
+ग्राहि॑र्ज॒ग्राह॒ यद्ये॒तदे॑नं॒ तस्या॑ इन्द्राग्नी॒ प्र मु॑मुक्तमेनम् ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+मु॒ञ्चामि॑ । त्वा॒ । ह॒विषा॑ । जीव॑नाय । कम् । अ॒ज्ञा॒त॒ऽय॒क्ष्मात् । उ॒त । रा॒ज॒ऽय॒क्ष्मात् ।  
+ग्राहिः॑ । ज॒ग्राह॑ । यदि॑ । वा॒ । ए॒तत् । ए॒न॒म् । तस्याः॑ । इ॒न्द्रा॒ग्नी॒ इति॑ । प्र । मु॒मु॒क्त॒म् । ए॒न॒म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+मु॒ञ्चामि॑। त्वा॒। ह॒विषा॑। जीव॑नाय। कम्। अ॒ज्ञा॒त॒ऽय॒क्ष्मात्। उ॒त। रा॒ज॒ऽय॒क्ष्मात्। ग्राहिः॑। ज॒ग्राह॑। यदि॑। ए॒तत्। ए॒न॒म्। तस्याः॑। इ॒न्द्रा॒ग्नी॒ इति॑। प्र। मु॒मु॒क्त॒म्। ए॒न॒म्। ११.१।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *muñcāmi* ← *muc*
+- \[verb\], singular, Present indikative
+- “liberate; emit; get rid of; shoot; release; put; tousle; secrete;
+    fill into; shoot; spill; lose; ejaculate; exclude; free; remove;
+    loosen; let go of; add; shed; want; save; defecate; heal; fart;
+    open; abandon; discard; precipitate; reject; lay; unleash; exhale;
+    discharge.”
+
+_________
+
+- *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *haviṣā* ← *havis*
+- \[noun\], instrumental, singular, neuter
+- “Havya; offering; ghee; havis \[word\].”
+
+_________
+
+- *jīvanāya* ← *jīvana*
+- \[noun\], dative, singular, neuter
+- “animation; life; life; subsistence.”
+
+_________
+
+- *kam* ← *kaṃ*
+- \[adverb\]
+- “kaṃ \[word\].”
+
+_________
+
+- *ajñātayakṣmād* ← *ajñāta*
+- \[noun\]
+- “unknown; unexpected.”
+
+_________
+
+- *ajñātayakṣmād* ← *yakṣmāt* ← *yakṣma*
+- \[noun\], ablative, singular, masculine
+- “tuberculosis; disease; pulmonary tuberculosis.”
+
+_________
+
+- *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *rājayakṣmāt* ← *rājayakṣman*
+- \[noun\], ablative, singular, masculine
+- “kṣaya.”
+
+_________
+
+- *grāhir* ← *grāhiḥ* ← *grāhi*
+- \[noun\], nominative, singular, feminine
+- “seizure.”
+
+_________
+
+- *jagrāha* ← *grah*
+- \[verb\], singular, Perfect indicative
+- “take; grasp; take out; extract; perceive; pick; assume; include;
+    accept; understand; use; learn; possess; keep; choose; accept;
+    afflict; suck; paralyze; mention; mistake; eat; wear; embrace; fill
+    into; capture; eclipse; get; collect; hand down; marry; heed;
+    touch.”
+
+_________
+
+- *yadi*
+- \[adverb\]
+- “if; in case.”
+
+_________
+
+- *vaitad* ← *vā*
+- \[adverb\]
+- “or; optionally; either.”
+
+_________
+
+- *vaitad* ← *etat* ← *etad*
+- \[noun\], accusative, singular, neuter
+- “this; he,she,it (pers. pron.); etad \[word\].”
+
+_________
+
+- *enaṃ* ← *enam* ← *enad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.).”
+
+_________
+
+- *tasyā* ← *tasyāḥ* ← *tad*
+- \[noun\], ablative, singular, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *indrāgnī* ← *indra*
+- \[noun\], masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *indrāgnī* ← *agnī* ← *agni*
+- \[noun\], vocative, dual, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *mumuktam* ← *muc*
+- \[verb\], dual, Perfect imperative
+- “liberate; emit; get rid of; shoot; release; put; tousle; secrete;
+    fill into; shoot; spill; lose; ejaculate; exclude; free; remove;
+    loosen; let go of; add; shed; want; save; defecate; heal; fart;
+    open; abandon; discard; precipitate; reject; lay; unleash; exhale;
+    discharge.”
+
+_________
+
+- *enam* ← *enad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.).”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अज्ञातयक्ष्मात्- इदमित्थमिति निर्णेतुमशक्याद्रोगात्। उत- अपि च। राजयक्ष्मात्- दीप्तयक्ष्मणो  निर्णीताद्रोगादिति भावः। त्वा- त्वाम्। हविषा- देवतार्पितहव्येन। जीवनाय। मुञ्चामि-  विमोचयामि। यदि- यदा। ग्राहिः- रोगः। एतत्- एतस्मिन् समये। एनम्- एतम्। जग्राह-  गृहीतवान्। तदा। तस्याः- तस्मात्। एनम्- एतम्। इन्द्राग्नी। प्र मुमुक्तम्- प्रमुञ्चतम्॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे यक्ष्माभिभूत **हविषा** अनेन चरुणा साधनेन होमेन **त्वा** त्वाम् **अज्ञातयक्ष्मात्** । अयमेतत्संज्ञ इत्यप्रज्ञातः शरीरगतो रोगोऽज्ञातयक्ष्मः । तादृशाद्रोगात् **मुञ्चामि** विश्लेषयामि । किमर्थम् । **जीवनाय** **कं** जीवनार्थम् । इह लोके चिरकालावस्थानार्थमित्यर्थः । कमिति पूरकः ।
+“उत अपि च **राजयक्ष्मात्** । यक्ष्माणां राजा यक्ष्मरोगो राजयक्ष्मः । राजदन्तादित्वादुपसर्जनस्य परनिपातः (पा. सू. २, ३, ३१)। तस्मादपि त्वां मुञ्चामि। **यदि** **वा** यदि च **एतत्** एतस्मिन् समये **एनं** व्याधितं पुरुषं **ग्राहिः** ग्रहणशीला ग्रहरूपा देवता **जग्राह** गृहीतवती **तस्याः** देवतायाः सकाशाद्धे **इन्द्राग्नी** **एनं** **प्र** **मुमुक्तं** प्रमोचयतम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्राग्नी, आयुः, यक्ष्मनाशनम्
+- ब्रह्मा, भृग्वङ्गिराः
+- त्रिष्टुप्
+- दीर्घायुप्राप्ति सूक्त  
+- इन्द्राग्नी, यक्ष्मनाशनम्
+- पूरणः
+- त्रिष्टुप्
+- सूक्त-९६
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+रोग नाश करने के लिये उपदेश।  
+रोग नाश करने का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे प्राणी !] (त्वा) तुझको (हविषा) भक्ति के साथ (कम्) सुख से (जीवनाय) जीवन के लिए (अज्ञातयक्ष्मात्) अप्रकट रोग से (उत) और (राजयक्ष्मात्) राज रोग से (मुञ्चामि) मैं छुड़ाता हूँ। (यदि) जो (ग्राहिः) जकड़नेवाली पीड़ा [गठियारोग] ने (एतत्) इस समय में (एनम्) इस प्राणी को (जग्राह) पकड़ लिया है, (तस्याः) उस [पीड़ा] से (इन्द्राग्नी) हे सूर्य और अग्नि ! (एनम्) इस [प्राणी] को (प्र मुमुक्तम्) तुम छुड़ाओ ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सद्वैद्य गुप्त और प्रकट रोगों से विचारपूर्वक रोगी को अच्छा करता है, ऐसे ही प्रत्येक मनुष्य (इन्द्राग्नी) सूर्य और अग्नि अर्थात् सूर्य से लेकर अग्नि पर्यन्त अर्थात् दिव्य और पार्थिव सब पदार्थों से उपकार लेकर, अथवा सूर्य और अग्नि के समान तेजस्वी विद्वानों से मिलकर, अपने दोषों को मिटाकर यशस्वी होवे ॥१॥ इस मन्त्र का मिलान अथर्व० का० २ सू० ९ मं० १ से करो ॥ मन्त्र १-४ ऋग्वेद १०।१६१।१-४ में कुछ भेद से और फिर अथर्व० २०।९६।६-९ में हैं। ऋग्वेद में इस सूक्त का ऋषिप्राजापत्यो यक्ष्मनाशनः और देवताराजयक्ष्मघ्नम् है ॥  
+भावार्थभाषाः -  सद्वैद्य गुप्त और प्रकट रोगों से विचारपूर्वक रोगी को अच्छा करता है, ऐसे ही प्रत्येक मनुष्य (इन्द्राग्नी) सूर्य और अग्नि अर्थात् सूर्य से लेकर अग्निपर्यन्त अर्थात् दिव्य और पार्थिव सब पदार्थों से उपकार लेकर, अथवा सूर्य और अग्नि के समान तेजस्वी विद्वानों से मिलकर, अपने दोषों को मिटाकर यशस्वी होवें ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(मुञ्चामि)। विश्लेषयामि। (त्वा)। प्राणिनम्। (हविषा)। आत्मदानेन। भक्त्या। उपायेन। (जीवनाय)। प्राणधारणाय। चिरकालयशोधारणाय-इत्यर्थः। (कम्)। अव्ययम्। सुखेन। (अज्ञातयक्ष्मात्)। अर्त्तिस्तुसुहु०। उ० १।१४०। इति यक्ष पूजायाम्-मन्। अलक्षितमहारोगात्। (राजयक्ष्मात्)। राजदन्तादिषु परम्। पा० २।२।३१। इति उपसर्जनस्य परत्वम्। यक्ष्माणं राजा राजयक्ष्मः, तस्मात्। क्षयरोगात्। (ग्राहिः)। अ० २।९।१। ग्रहणशीला पीडा। (जग्राह)। गृहीतवती। (यदि)। चेत्। (तस्याः)। ग्राह्याः सकाशात्। (इन्द्राग्नी)। सूर्याग्नी। दिव्यपार्थिवपदार्थाः, यद्वा। तद्वत् तेजस्वी विद्वान् पुरुषः। (प्र मुमुक्तम्)। मुचेर्विकरणस्य श्लुः। प्रमोचयतम्। (एनम्)। शरीरस्थं प्राणिनम् ॥  
+टिप्पणी:   मन्त्र ६-९ आचुके हैं-अ० ३।११।१-४ ॥   ६-९−व्याख्याताः-अ० ३।११।१-४ ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“By means of the oblation I set you free to live safe from undeveloped consumption and from royalonsumption; and if the seizer has already seized him, then to you, **Indra**, and **Agni**, set him free.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Ṛṣiakṣmanāśana: the destroyer of **yakṣmā**, consumption or atrophy; the **sūkta** is recited with an offering to fireor the recovery of a person n from sickness: **Āśvalāyana Gṛhya Sūtra** 3.6\]. 0.161.02 If he be of wasted life, or already dead, or he is on the verge of death, I bring him back from the lap ofirṛti; I have made him strong enough to live for a hundred years. 0.161.03 I have rescued him with an oblation having a thousand eyes, conferring a hundred years, giving life for century, so that Indra may conduct him beyond all harm for a hundred years. 0.161.04 Regaining your strength, live for a hundred autumns, a hundred winters, a hundred springs; may Indra,gni, **Savitā**, and **Bṛhaspati**, (propitiated) by this century-yielding oblation, give this man back (to us) for aundred years. 0.161.05 I have rescued you, I have found you; come back again, you who are young again; sound in body, Iave obtained for you all your senses, your whole life.
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+I release you, with an oblation, to living, from the unknown disease, from  the kingly disease.  
+Or if a Grabber has truly grabbed him in this way, from her, o Indra and  Agni, release him.
+</details>
+
+<details><summary>Griffith</summary>
+
+FOR life I set thee free by this oblation from the unknown decline and from Consumption;  
+     Or, if the grasping demon have possessed him, free him from her, O Indra, thou and Agni.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ich befreie dich durch Opferspende, auf daß du lebest, von heimlicher Auszehrung und von der Königsauszehrung. Oder wenn ihn da die Grahi gepackt hat, so befreit ihn davon, Indra und Agni!
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -62,48 +394,50 @@ king Soma first," quoting for the latter TS. ii. 5. 6⁵ ⌊see references
 in Bloomfield's comment⌋. The first pāda is *jagatī.*
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-For life I set thee free by this oblation both from unmarked'. decline and from consumption: Or if the grasping demon have possessed him, free him from her,. O Indra, thou and Agni!
+Damit du lebest, lös' ich dich durch Opfer von unerkannter und von schwerer Krankheit, Und wenn ihn jetzt die Packerin erpackt hat, so macht ihn frei von der, o Indra-Agni!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-मु॒ञ्चामि॑ त्वा ह॒विषा॒ जीव॑नाय॒ कम॑ज्ञातय॒क्ष्मादु॒त रा॑जय॒क्ष्मात्।  
-ग्राहि॑र्ज॒ग्राह॒ यद्ये॒तदे॑नं॒ तस्या॑ इन्द्राग्नी॒ प्र मु॑मुक्तमेनम् ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-मु॒ञ्चामि॑। त्वा॒। ह॒विषा॑। जीव॑नाय। कम्। अ॒ज्ञा॒त॒ऽय॒क्ष्मात्। उ॒त। रा॒ज॒ऽय॒क्ष्मात्। ग्राहिः॑। ज॒ग्राह॑। यदि॑। ए॒तत्। ए॒न॒म्। तस्याः॑। इ॒न्द्रा॒ग्नी॒ इति॑। प्र। मु॒मु॒क्त॒म्। ए॒न॒म्। ११.१।
+Я освобождаю тебя с помощью жертвенного возлияния - чтобы (ты) жил –  
+От неизвестной якшмы, и от царской якшмы,  
+Или же, если это впилось в него Грахи,  
+Освободите его от нее, о Индра-Агни!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- इन्द्राग्नी, आयुः, यक्ष्मनाशनम्
-- ब्रह्मा, भृग्वङ्गिराः
-- त्रिष्टुप्
-- दीर्घायुप्राप्ति सूक्त
+- राजयक्ष्मघ्नम्
+- यक्ष्मनाशनः प्राजापत्यः
+- भुरिक्त्रिष्टुप्
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>ब्रह्ममुनि - विषयः</summary>
 
-रोग नाश करने के लिये उपदेश।
+इस सूक्त में होमयज्ञ द्वारा सर्व रोगों की चिकित्सा कही है, विशेषतः राजयक्ष्मा रोग की चिकित्सा का वर्णन है, आश्वासनचिकित्सा भी कही है।
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  [हे प्राणी !] (त्वा) तुझको (हविषा) भक्ति के साथ (कम्) सुख से (जीवनाय) जीवन के लिए (अज्ञातयक्ष्मात्) अप्रकट रोग से (उत) और (राजयक्ष्मात्) राज रोग से (मुञ्चामि) मैं छुड़ाता हूँ। (यदि) जो (ग्राहिः) जकड़नेवाली पीड़ा [गठियारोग] ने (एतत्) इस समय में (एनम्) इस प्राणी को (जग्राह) पकड़ लिया है, (तस्याः) उस [पीड़ा] से (इन्द्राग्नी) हे सूर्य और अग्नि ! (एनम्) इस [प्राणी] को (प्र मुमुक्तम्) तुम छुड़ाओ ॥१॥
+पदार्थान्वयभाषाः -  (त्वा) तुझे (अज्ञातयक्ष्मात्) गर्भ से या माता-पिता के पास से उत्पन्न हुए रोग से (उत) और (राजयक्ष्मात्) सकारण राजयक्ष्मा से (जीवनाय कम्) जीवन के लिए सुखपूर्वक (हविषा) हवन से (मुञ्चामि) छुड़ाता हूँ-पृथक्करता हूँ (यदि वा) यदि तो (एतत्-एनम्) इस रोगी को (ग्राहिः) वातव्याधि ने (जग्राह) पकड़ लिया (तस्याः) उससे (इन्द्राग्नी) वायु और होमाग्नि ये दोनों (एनं प्रमुमुक्तम्) इसको छुड़ा देवे ॥१॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
 
-भावार्थभाषाः -  सद्वैद्य गुप्त और प्रकट रोगों से विचारपूर्वक रोगी को अच्छा करता है, ऐसे ही प्रत्येक मनुष्य (इन्द्राग्नी) सूर्य और अग्नि अर्थात् सूर्य से लेकर अग्नि पर्यन्त अर्थात् दिव्य और पार्थिव सब पदार्थों से उपकार लेकर, अथवा सूर्य और अग्नि के समान तेजस्वी विद्वानों से मिलकर, अपने दोषों को मिटाकर यशस्वी होवे ॥१॥ इस मन्त्र का मिलान अथर्व० का० २ सू० ९ मं० १ से करो ॥ मन्त्र १-४ ऋग्वेद १०।१६१।१-४ में कुछ भेद से और फिर अथर्व० २०।९६।६-९ में हैं। ऋग्वेद में इस सूक्त का ऋषिप्राजापत्यो यक्ष्मनाशनः और देवताराजयक्ष्मघ्नम् है ॥
+भावार्थभाषाः -  रोगी को यदि जन्म से माता-पिता से आया हुआ रोग हो अथवा राजयक्ष्मा भारी रोग हो, मानसिक वातव्याधि रोग हो तो होम द्वारा दूर हो सकते हैं, उनका और कोई ओषध नहीं है ॥१॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+<details><summary>ब्रह्ममुनि - विषयः</summary>
 
-टिप्पणी:   १−(मुञ्चामि)। विश्लेषयामि। (त्वा)। प्राणिनम्। (हविषा)। आत्मदानेन। भक्त्या। उपायेन। (जीवनाय)। प्राणधारणाय। चिरकालयशोधारणाय-इत्यर्थः। (कम्)। अव्ययम्। सुखेन। (अज्ञातयक्ष्मात्)। अर्त्तिस्तुसुहु०। उ० १।१४०। इति यक्ष पूजायाम्-मन्। अलक्षितमहारोगात्। (राजयक्ष्मात्)। राजदन्तादिषु परम्। पा० २।२।३१। इति उपसर्जनस्य परत्वम्। यक्ष्माणं राजा राजयक्ष्मः, तस्मात्। क्षयरोगात्। (ग्राहिः)। अ० २।९।१। ग्रहणशीला पीडा। (जग्राह)। गृहीतवती। (यदि)। चेत्। (तस्याः)। ग्राह्याः सकाशात्। (इन्द्राग्नी)। सूर्याग्नी। दिव्यपार्थिवपदार्थाः, यद्वा। तद्वत् तेजस्वी विद्वान् पुरुषः। (प्र मुमुक्तम्)। मुचेर्विकरणस्य श्लुः। प्रमोचयतम्। (एनम्)। शरीरस्थं प्राणिनम् ॥
+अत्र सूक्ते होमयज्ञद्वारा सर्वरोगाणां चिकित्साविधानं विद्यते, विशेषतो राजयक्ष्मरोगस्य चिकित्सा प्रदर्श्यते तथाऽऽश्वासन-चिकित्साऽपि ज्ञाप्यते।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (त्वा) हे रोगिन् ! त्वाम् (अज्ञातयक्ष्मात्-उत राजयक्ष्मात्-हविषा जीवनाय कं मुञ्चामि) गर्भतो यदा मातापितृसकाशात् सम्भूता-द्रोगात् तथा सकारणाद्राजयक्ष्माद्-यक्ष्माणां यो राजा तस्मात्-हव्यद्रव्येण होमेन जीवनाय सुखपूर्वकं विमोचयामि पृथक् करोमि (यदि वा-एतत्-एनं ग्राहिः-जग्राह) यदि खलु एतदेनं ग्राहिः “गृह्णातीति ग्राहिः” गृह धातोरिन्-औणादिकः सा खलु ग्राहिः-वातव्याधिरूपा, शरीरं गृहीतवती तस्याः (इन्द्राग्नी) इन्द्रो वायुरग्निश्च “यः-इन्द्रः स वायुः” [श० ४।१।३] वायुरग्निश्च कुण्डस्थस्तौ खलूभौ (तस्याः-एतत्-एनं प्रमुमुक्तम्) अस्याः-विपत्तेरेतदेनं प्रमोचयतम् ॥१॥
 </details>
 </details>
 </div>
@@ -116,8 +450,308 @@ For life I set thee free by this oblation both from unmarked'. decline and from 
 त᳓मा᳓ हरामि नि᳓रृतेरुप᳓स्थाद᳓स्पार्षमेनं शत᳓शारदाय ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/02_yadi_xitAyuryadi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/02_yadi_xitAyuryadi.md">
 <details open><summary><h3>०२ यदि क्षितायुर्यदि ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - राजयक्ष्मघ्नं
+- ऋषिः - यक्ष्मनाशनः प्राजापत्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+य᳓दि क्षिता᳓युर् य᳓दि वा प᳓रेतो  
+य᳓दि मृत्यो᳓र् अन्तिकं᳓ नी᳓त एव᳓  
+त᳓म् आ᳓ हरामि नि᳓रृतेर् उप᳓स्थाद्  
+अ᳓स्पार्षम् एनं शत᳓शारदाय
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+kṣitā́yuḥ ← kṣitā́yus- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+páretaḥ ← √i- 1 (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+vā ← vā (invariable)  
+{}
+
+yádi ← yádi (invariable)  
+{}
+
+yádi ← yádi (invariable)  
+{}
+
+antikám ← antiká- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+evá ← evá (invariable)  
+{}
+
+mr̥tyóḥ ← mr̥tyú- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+nī̀taḥ ← √i- 1 (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+yádi ← yádi (invariable)  
+{}
+
+ā́ ← ā́ (invariable)  
+{}
+
+harāmi ← √hr̥- 1 (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:ACT}
+
+nírr̥teḥ ← nírr̥ti- (nominal stem)  
+{case:GEN, gender:F, number:SG}
+
+tám ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+upásthāt ← upástha- (nominal stem)  
+{case:ABL, gender:M, number:SG}
+
+áspārṣam ← √spr̥- (root)  
+{number:SG, person:1, mood:IND, tense:AOR, voice:ACT}
+
+enam ← ena- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+śatáśāradāya ← śatáśārada- (nominal stem)  
+{case:DAT, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यदि॑ क्षि॒तायु॒र्यदि॑ वा॒ परे॑तो॒ यदि॑ मृ॒त्योर॑न्ति॒कं नी॑त ए॒व ।  
+तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्षमेनं श॒तशा॑रदाय ॥
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+यदि॑ क्षि॒तायु॒र्यदि॑ वा॒ परे॑तो॒ यदि॑ मृ॒त्योर॑न्ति॒कं नी॑त ए॒व।  
+तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्षमेनं श॒तशा॑रदाय ॥  
+यदि॑ क्षि॒तायु॒र्यदि॑ वा॒ परे॑तो॒ यदि॑ मृ॒त्योर॑न्ति॒कं नी᳡त ए॒व।  
+तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्शमेनं श॒तशा॑रदाय ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+यदि॑ । क्षि॒तऽआ॑युः । यदि॑ । वा॒ । परा॑ऽइतः । यदि॑ । मृ॒त्योः । अ॒न्ति॒कम् । निऽइ॑तः । ए॒व ।  
+तम् । आ । ह॒रा॒मि॒ । निःऽऋ॑तेः । उ॒पऽस्था॑त् । अस्पा॑र्षम् । ए॒न॒म् । श॒तऽशा॑रदाय ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यदि॑। क्षि॒तऽआ॑युः। यदि॑। वा॒। परा॑ऽइतः। यदि॑। मृ॒त्योः। अ॒न्ति॒कम्। निऽइ॑तः। ए॒व। तम्। आ। ह॒रा॒मि॒। निःऽऋ॑तेः। उ॒पस्था॑त्। अस्पा॑र्शम्। ए॒न॒म्। श॒तऽशा॑रदाय। ११.२।
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *yadi*
+- \[adverb\]
+- “if; in case.”
+
+_________
+
+- *kṣitāyur* ← *kṣita* ← *kṣi*
+- \[verb noun\]
+- “decrease; emaciate; vanish; kill; wane; destroy; run down; elapse;
+    lose; lose; gasify; decline; decay; corrupt.”
+
+_________
+
+- *kṣitāyur* ← *āyuḥ* ← *āyus*
+- \[noun\], nominative, singular, masculine
+- “life; longevity; āyus; life; āyus \[word\]; Āyus.”
+
+_________
+
+- *yadi*
+- \[adverb\]
+- “if; in case.”
+
+_________
+
+- *vā*
+- \[adverb\]
+- “or; optionally; either.”
+
+_________
+
+- *pareto* ← *paretaḥ* ← *pare* ← *√i*
+- \[verb noun\], nominative, singular
+- “travel; depart; go; die.”
+
+_________
+
+- *yadi*
+- \[adverb\]
+- “if; in case.”
+
+_________
+
+- *mṛtyor* ← *mṛtyoḥ* ← *mṛtyu*
+- \[noun\], genitive, singular, masculine
+- “death; Yama; māraṇa; Mṛtyu.”
+
+_________
+
+- *antikaṃ* ← *antikam* ← *antika*
+- \[noun\], accusative, singular, neuter
+- “vicinity; proximity.”
+
+_________
+
+- *nīta* ← *nītaḥ* ← *nī*
+- \[verb noun\], nominative, singular
+- “bring; lead; spend; decant; enter (a state); remove; take out; take
+    away; enforce; marry; carry; fill into; bring; learn; go out; add.”
+
+_________
+
+- *eva*
+- \[adverb\]
+- “indeed; merely; thus; even; surely; same; eva \[word\];
+    successively; immediately; in truth.”
+
+_________
+
+- *tam* ← *tad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *harāmi* ← *hṛ*
+- \[verb\], singular, Present indikative
+- “cure; remove; kidnap; rob; take away; get; destroy; take; extract;
+    collect; seize; clean; offer; drain; pick; take out; bring; accept;
+    sever; produce; conquer; steal; deprive; press out.”
+
+_________
+
+- *nirṛter* ← *nirṛteḥ* ← *nirṛti*
+- \[noun\], genitive, singular, feminine
+- “destruction; Nirṛti; adversity.”
+
+_________
+
+- *upasthād* ← *upasthāt* ← *upastha*
+- \[noun\], ablative, singular, neuter
+- “genitalia; lap; sexual desire; anus.”
+
+_________
+
+- *aspārṣam* ← *spṛ*
+- \[verb\], singular, Athematic s aor. (Ind.)
+
+_________
+
+- *enaṃ* ← *enam* ← *enad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.).”
+
+_________
+
+- *śataśāradāya* ← *śata*
+- \[noun\], neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *śataśāradāya* ← *śāradāya* ← *śārada*
+- \[noun\], dative, singular, masculine
+- “Śārada; Śārada; dita.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यदि। क्षितायुः- क्षीणायुर्भवति। यदि। परेतः- अस्माल्लोकात् परागत इव भवति। यदि। मृत्योः-  मरणस्य। अन्तिकम्- समीपम्। नीत एव। तमेनम्। निर्ऋतेरुपस्थात्। शतशारदाय-  शतसंवत्सरेभ्यः। आ हरामि। एनम्- एतम्। अस्पार्षं- बलिनं करोमि। स्पॄ प्रीतिबलनयोः॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**यदि** स रोगग्रस्तः **क्षितायुः** क्षीणायुर्भवति **यदि** **वा** **परेतः** अस्माल्लोकात् परागतो भवति **यदि** च **मृत्योः** वैवस्वतस्य **अन्तिकं** निकटं **नीतः** नितरां प्राप्तः **एव** भवति एवंभूतमपि **तं** पुरुषं **निऋतेः** पापदेवताया आयुषः क्षयकारिण्याः **उपस्थात्** उपस्थानात **आ** **हरामि** आनाययामि आवर्तयामि । आहृत्य च **एनं** **शतशारदाय** शतसंवत्सरजीवनार्थम् **अस्पार्षं** प्रबलं करोमि ।' स्पृ प्रीतिबलनयोः ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्राग्नी, आयुः, यक्ष्मनाशनम्
+- ब्रह्मा, भृग्वङ्गिराः
+- त्रिष्टुप्
+- दीर्घायुप्राप्ति सूक्त  
+- इन्द्राग्नी, यक्ष्मनाशनम्
+- पूरणः
+- त्रिष्टुप्
+- सूक्त-९६
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+रोग नाश करने के लिये उपदेश।  
+रोग नाश करने का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यदि) चाहे [यह] (क्षितायुः) टूटी आयुवाला, (यदि वा) अथवा (परेतः) अङ्ग-भङ्ग है, (यदि) चाहे (मृत्योः) मृत्यु के (अन्तिकम्) समीप (एव) ही (नीतः=नि−इतः) आ चुका है। (तम्) उसको (निर्ऋतेः) महामारी की (उपस्थात्) गोद से (आ हरामि) लिये आता हूँ, (एनम्) इसको (शतशारदाय+जीवनाय) सौ शरद् ऋतुओंवाले [जीवन] के लिये (अस्पार्षम्) मैंने प्रबल किया है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे चतुर वैद्यरत्न यत्न करके भारी-२ रोगियों को चङ्गा करता है, ऐसे ही मनुष्य शारीरिक, आत्मिक और सामाजिक कठिन संकट पड़ने पर अपने आत्मा को प्रबल रक्खे ॥२॥ अथर्व० १।३५।१। में दीर्घायुत्वाय शतशारदाय पाठ है, यहाँ जीवनाय पद मन्त्र १ से लाया गया है ॥ अन्य दो संहिताओं, सायणभाष्य और ऋग्वेद में अस्पार्षम् पाठ है, परन्तु बम्बई गवर्नमेंट संहिता में शोधा हुआ और अथर्व० का० २० सू० ९६ म० ७ में अस्पार्शम् पाठ है। हमने अस्पार्षम् लिया है ॥  
+भावार्थभाषाः -  जैसे चतुर वैद्य यत्न करके भारी-भारी रोगियों को चंगा करता है, ऐसे ही मनुष्य शरीरिक, आत्मिक और सामाजिक कठिन संकट पड़ने पर अपने आत्मा को प्रबल रक्खे ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(यदि)। चेत्। (क्षितायुः)। क्षीणजीवनः। (यदि वा)। अथवा। (परेतः)। परा भङ्गे+इण् गतौ-क्त। भङ्गं प्राप्तः। (मृत्योः)। मरणस्य, (अन्तिकम्)। अन्त-मत्वर्थीयो ठन्, तस्य इकः। निकटम्। (नीतः)। नि+इतः। नीचैर्गतः। (एव)। अवश्यम्। (तम्)। रोगिणम्। (आ हरामि)। आ नयामि। (निर्ऋतेः)। अ० २।१०।१। निर्ऋतिः=कृच्छ्रापत्तिः-निरु० २।७। महारोगस्य। अलक्ष्म्याः। (उपस्थात्)। उपस्थानात्। अङ्कात्। (अस्पार्षम्)। स्पृ प्रीतिबलनयोः, छान्दसो लुङ्। प्रबलं कृतवानस्मि। (एनम्)। समीपस्थम्। आत्मानम्। (शतशारदाय)। अ० १।३५।१। शतशरदृतुयुक्ताय, जीवनाय, इति शेषः-म० १ ॥  
+टिप्पणी:   ७−(अस्पार्शम्) स्पृष्टवानस्मि। अन्यद् गतम् ॥
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+If his lifetime is exhausted, or he is (already) departed, or if he has just  gone down to the face of death,  
+I bring him here from the lap of Dissolution. I have redeemed him for a  hundred autumns.
+</details>
+
+<details><summary>Griffith</summary>
+
+Be his days ended, be he now departed, be he brought very near to death already,  
+     Out of Destruction's lap again I bring him, save him for life to last a hundred autumns.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ob sein Leben zur Neige ging, ob er schon hinüber ist, ob er schon in die Nähe des Todes eingegangen ist, ich hole ihn aus dem Schoße des Verderbens. Ich habe ihn losgekauft zu einem Leben von hundert Herbsten.
+</details>
+
 <details><summary>Whitney</summary>
 
 ##### Translation
@@ -136,48 +770,40 @@ with equal reason he might use it here for the *praśliṣṭa* of *nī̀ta* =
 *ní-ita.*⌋
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Grassmann</summary>
 
-Be his days ended, be he now departed, be he brought very near to death already, Out of Destruction's lap again I bring him, save him for life to last a hundred autumns.
+Wenn er halb todt ist oder heimgegangen, wenn er genaht ist schon dem Todesantlitz, Ich hol' ihn aus dem Schoosse der Verwesung, ich rett' ihn, dass er hundert Herbste alt wird.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>Elizarenkova</summary>
 
-यदि॑ क्षि॒तायु॒र्यदि॑ वा॒ परे॑तो॒ यदि॑ मृ॒त्योर॑न्ति॒कं नी॑त ए॒व।  
-तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्षमेनं श॒तशा॑रदाय ॥
-</details>
-
-<details><summary>पदपाठः</summary>
-
-यदि॑। क्षि॒तऽआ॑युः। यदि॑। वा॒। परा॑ऽइतः। यदि॑। मृ॒त्योः। अ॒न्ति॒कम्। निऽइ॑तः। ए॒व। तम्। आ। ह॒रा॒मि॒। निःऽऋ॑तेः। उ॒पस्था॑त्। अस्पा॑र्शम्। ए॒न॒म्। श॒तऽशा॑रदाय। ११.२।
+Если у него иссяк срок жизни, или если он ушел (туда) -  
+Если даже предстал перед лицом смерти,  
+Я забираю его из лона Небытия.  
+Я отвоевал его для жизни в сто осеней!
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
-- इन्द्राग्नी, आयुः, यक्ष्मनाशनम्
-- ब्रह्मा, भृग्वङ्गिराः
+- राजयक्ष्मघ्नम्
+- यक्ष्मनाशनः प्राजापत्यः
 - त्रिष्टुप्
-- दीर्घायुप्राप्ति सूक्त
+- धैवतः
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-रोग नाश करने के लिये उपदेश।
+पदार्थान्वयभाषाः -  (यदि क्षितायुः) यदि रोगाक्रान्त क्षीण आयु हो गया (यदि वा परेतः) यदि वर्त्तमान अवस्था से परे चला गया है, अधिक रोगी हो गया है (अन्तिकं नीतः-एव) यदि मृत्यु के समीप रोग ने पहुँचा दिया-मरणासन्न कर दिया (तं निर्ऋतेः) उस घोर आपत्ति के (उपस्थात्-आ हरामि) उत्सङ्गसे ले आता हूँ (एनं शतशारदाय) इसे सौ शरद् काल के लिए, सौ वर्ष-पर्यन्त जीवन के लिए (आस्पार्षम्) बलवान् करता हूँ ॥२॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
 
-पदार्थान्वयभाषाः -  (यदि) चाहे [यह] (क्षितायुः) टूटी आयुवाला, (यदि वा) अथवा (परेतः) अङ्ग-भङ्ग है, (यदि) चाहे (मृत्योः) मृत्यु के (अन्तिकम्) समीप (एव) ही (नीतः=नि−इतः) आ चुका है। (तम्) उसको (निर्ऋतेः) महामारी की (उपस्थात्) गोद से (आ हरामि) लिये आता हूँ, (एनम्) इसको (शतशारदाय+जीवनाय) सौ शरद् ऋतुओंवाले [जीवन] के लिये (अस्पार्षम्) मैंने प्रबल किया है ॥२॥
+भावार्थभाषाः -  रोगी घने रोग में पड़ जावे, तो चकित्सक ओषधि से चिकित्सा करता हुआ होमचिकित्सा करता हुआ साथ-साथ बलवान् शब्दों में आश्वासन दे कि मैं तुझे मृत्यु के समीप गये हुए को भी पूर्ण बलवान् बनाता हूँ ॥२॥
 </details>
 
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-भावार्थभाषाः -  जैसे चतुर वैद्यरत्न यत्न करके भारी-२ रोगियों को चङ्गा करता है, ऐसे ही मनुष्य शारीरिक, आत्मिक और सामाजिक कठिन संकट पड़ने पर अपने आत्मा को प्रबल रक्खे ॥२॥ अथर्व० १।३५।१। में दीर्घायुत्वाय शतशारदाय पाठ है, यहाँ जीवनाय पद मन्त्र १ से लाया गया है ॥ अन्य दो संहिताओं, सायणभाष्य और ऋग्वेद में अस्पार्षम् पाठ है, परन्तु बम्बई गवर्नमेंट संहिता में शोधा हुआ और अथर्व० का० २० सू० ९६ म० ७ में अस्पार्शम् पाठ है। हमने अस्पार्षम् लिया है ॥
-</details>
-
-<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
-
-टिप्पणी:   २−(यदि)। चेत्। (क्षितायुः)। क्षीणजीवनः। (यदि वा)। अथवा। (परेतः)। परा भङ्गे+इण् गतौ-क्त। भङ्गं प्राप्तः। (मृत्योः)। मरणस्य, (अन्तिकम्)। अन्त-मत्वर्थीयो ठन्, तस्य इकः। निकटम्। (नीतः)। नि+इतः। नीचैर्गतः। (एव)। अवश्यम्। (तम्)। रोगिणम्। (आ हरामि)। आ नयामि। (निर्ऋतेः)। अ० २।१०।१। निर्ऋतिः=कृच्छ्रापत्तिः-निरु० २।७। महारोगस्य। अलक्ष्म्याः। (उपस्थात्)। उपस्थानात्। अङ्कात्। (अस्पार्षम्)। स्पृ प्रीतिबलनयोः, छान्दसो लुङ्। प्रबलं कृतवानस्मि। (एनम्)। समीपस्थम्। आत्मानम्। (शतशारदाय)। अ० १।३५।१। शतशरदृतुयुक्ताय, जीवनाय, इति शेषः-म० १ ॥
+पदार्थान्वयभाषाः -  (यदि क्षितायुः) यदि रोगाक्रान्तः-क्षीणायुः (यदि वा परेतः) यदि चेतोऽवस्थातः परागतः (यदि-मृत्योः-अन्तिकं नीतः-एव) यदि मृत्योः समीपं रोगेण नीतो मरणासन्नः कृतोऽपि (तं निर्ऋतेः-उपस्थात्-आहरामि) तं घोरापत्तेरुपस्थानादुत्सङ्गादानयामि (एनं शतशारदाय-अस्पार्षम्) एनं शतशरत्कालाय शतवर्षपर्यन्तमित्यर्थः-बलिनं करोमि “स्पृ प्रीतिबलनयोः” ॥२॥
 </details>
 </details>
 </div>

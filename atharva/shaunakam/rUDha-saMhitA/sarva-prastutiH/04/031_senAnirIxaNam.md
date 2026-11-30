@@ -41,31 +41,95 @@ A hymn to Manyu or Wrath
 तिग्मे᳓षव आ᳓युधा संशि᳓शाना उ᳓प प्र᳓ यन्तु न᳓रो अग्नि᳓रूपाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/01_tvayA_manyo.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/01_tvayA_manyo.md">
 <details open><summary><h3>०१ त्वया मन्यो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. In alliance (*sarátham*) with thee, O fury, battering, feeling  
-excitement, excited, O companion of the Maruts, having keen arrows,  
-sharpening up their weapons, let \[our\] men go forward unto \[the  
-foe\], having forms of fire.
-
-##### Notes
-This verse is found further in TB. (in ii. 4. 1¹⁰). RV. and TB. read for  
-**b** *hárṣamāṇāso dhṛṣitā́*\* *marutvaḥ;* at beginning of **d**, RV. has  
-the decidedly preferable *abhí* for *úpa;* TB. gives in **d** *yanti*,  
-and this is also the reading of Ppp.—which moreover separates *tīkṣṇā  
-iṣ-* in **c**, and combines *-śāno ’pa* in **c-d**. Three of our mss.  
-(O.Op.K.) so far agree with RV. as to read *dhṛṣitāsas* in **b**; the  
-comm. has instead *ruṣitāsas*. The comm. explains *manyús* as  
-*krodhābhimānī devaḥ* 'wrath personified as a god.' \*⌊In both ed's, TB.  
-has the adverb *dhṛṣatā́*.⌋
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Borne on with thee, O Manyu girt by Maruts, let our brave men, impetuous, bursting forward, March on, like flames of fire in form, exulting, with pointed arrows, sharpening their weapons.
+त्व᳓या मन्यो सर᳓थम् आरुज᳓न्तो  
+ह᳓र्षमाणासो धृषिता᳓ मरुत्वः  
+तिग्मे᳓षव आ᳓युधा संशि᳓शाना  
+अभि᳓ प्र᳓ यन्तु न᳓रो अग्नि᳓रूपाः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ārujántaḥ ← √ruj- (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:ACT}
+
+manyo ← manyú- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sarátham ← sarátha- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tváyā ← tvám (pronoun)  
+{case:INS, number:SG}
+
+dhr̥ṣitā́ḥ ← √dhr̥ṣ- (root)  
+{case:NOM, gender:M, number:PL, non-finite:PPP}
+
+hárṣamāṇāsaḥ ← √hr̥ṣ- (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:MED}
+
+marutvaḥ ← marútvant- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+ā́yudhā ← ā́yudha- (nominal stem)  
+{case:ACC, gender:N, number:PL}
+
+saṁśíśānāḥ ← √śā- ~ śī- (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:MED}
+
+tigméṣavaḥ ← tigméṣu- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+abhí ← abhí (invariable)  
+{}
+
+agnírūpāḥ ← agnírūpa- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+náraḥ ← nár- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+prá ← prá (invariable)  
+{}
+
+yantu ← √i- 1 (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+त्वया॑ मन्यो स॒रथ॑मारु॒जन्तो॒ हर्ष॑माणासो धृषि॒ता म॑रुत्वः ।  
+ति॒ग्मेष॑व॒ आयु॑धा सं॒शिशा॑ना अ॒भि प्र य॑न्तु॒ नरो॑ अ॒ग्निरू॑पाः ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+त्वया॑ मन्यो स॒रथ॑मारु॒जन्तः॑ ।
+हर्ष॑माणासो धृष॒ता म॑रुत्वः ।
+ति॒ग्मेष॑व॒ आयु॑धा सँ॒शिशा॑नाः ।
+उप॒प्रय॑न्ति॒ नरो॑ अ॒ग्निरू॑पाः ॥10॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -82,7 +146,13 @@ Borne on with thee, O Manyu girt by Maruts, let our brave men, impetuous, bursti
 उप प्र यन्तु नरो अग्निरूपाः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+त्वया॑ । म॒न्यो॒ इति॑ । स॒ऽरथ॑म् । आ॒ऽरु॒जन्तः॑ । हर्ष॑मानासः । धृ॒षि॒ताः । म॒रु॒त्वः॒ ।  
+ति॒ग्मऽइ॑षवः । आयु॑धा । स॒म्ऽशिशा॑नाः । अ॒भि । प्र । य॒न्तु॒ । नरः॑ । अ॒ग्निऽरू॑पाः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 त्वया॑। म॒न्यो॒ इति॑। स॒ऽरथ॑म्। आ॒ऽरु॒जन्तः॑। हर्ष॑माणाः। हृ॒षि॒तासः॑। म॒रु॒त्व॒न्। ति॒ग्मऽइ॑षवः। आयु॑धा। स॒म्ऽशिशा॑नाः। उप॑। प्र। य॒न्तु॒। नरः॑। अ॒ग्निऽरू॑पाः। ३१.१।
 </details>
@@ -109,7 +179,131 @@ Borne on with thee, O Manyu girt by Maruts, let our brave men, impetuous, bursti
 - अग्नि᳓-रूपाः
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *tvayā* ← *tvad*
+- \[noun\], instrumental, singular
+- “you.”
+
+_________
+
+- *manyo* ← *manyu*
+- \[noun\], vocative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *saratham* ← *sa*
+- \[adverb\]
+- “with; little; together.”
+
+_________
+
+- *saratham* ← *ratham* ← *ratha*
+- \[noun\], accusative, singular, masculine
+- “chariot; warrior; ratha \[word\]; Dalbergia oojeinensis; rattan.”
+
+_________
+
+- *ārujanto* ← *ārujantaḥ* ← *āruj* ← *√ruj*
+- \[verb noun\], nominative, plural
+- “demolish; break up.”
+
+_________
+
+- *harṣamāṇāso* ← *harṣamāṇāsaḥ* ← *hṛṣ*
+- \[verb noun\], nominative, plural
+- “rejoice; bristle; thrill.”
+
+_________
+
+- *dhṛṣitā* ← *dhṛṣitāḥ* ← *dhṛṣ*
+- \[verb noun\], nominative, plural
+- “dare; attack.”
+
+_________
+
+- *marutvaḥ* ← *marutvas* ← *marutvat*
+- \[noun\], vocative, singular, masculine
+- “Marut(a).”
+
+_________
+
+- *tigmeṣava* ← *tigmeṣavaḥ* ← *tigmeṣu*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *āyudhā* ← *āyudha*
+- \[noun\], accusative, plural, neuter
+- “weapon; āyudha \[word\].”
+
+_________
+
+- *saṃśiśānā* ← *saṃśiśānāḥ* ← *saṃśā* ← *√śā*
+- \[verb noun\], nominative, plural
+- “sharpen.”
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *yantu* ← *i*
+- \[verb\], plural, Present imperative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *naro* ← *naraḥ* ← *nṛ*
+- \[noun\], nominative, plural, masculine
+- “man; man; nṛ \[word\]; crew; masculine.”
+
+_________
+
+- *agnirūpāḥ* ← *agni*
+- \[noun\], masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *agnirūpāḥ* ← *rūpāḥ* ← *rūpa*
+- \[noun\], nominative, plural, masculine
+- “form; appearance; beauty; look; shape; shape; symptom; feature;
+    nature; guise; rūpa \[word\]; one; appearance; likeness; color;
+    kind; vowel; type; disguise; aspect; form; derivative; omen;
+    vision.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+मन्यो- रुद्र। मरुत्वः- मरुतां प्राणविशेषाणां पितः। सरथम्- समानं रथमारुहन्तः। आरुजन्तः-  गच्छन्तः। हर्षमाणासः- हृष्टाः। धृषिताः- शत्रुधर्षकाः। तिग्मेषवः- तीक्ष्णबाणाः। आयुधा-  आयुधानि। संशिशानाः- तीक्ष्णीकुर्वन्तः। अग्निरूपाः- ज्वलन्तः। नराः- नेतारः। अभि प्र यन्तु-  प्रकर्षेणाभिगच्छन्तु॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **मन्यो** हे **मरुत्वः** **त्वया** **सरथं** समानमेकमेव रथमारुह्येति शेषः । **आरुजन्तः** गच्छन्तः **हर्षमाणासः** हृष्टाः **धृषिताः** धृष्टाः **तिग्मेषवः** तीक्ष्णबाणाः **आयुधा** आयुधानि **संशिशानाः** सम्यग्निश्यन्तः **नरः** युद्धस्य नेतार इन्द्रादयो देवास्त्वदनुचरा वा **अग्निरूपाः** अग्निवत्तीक्ष्णदाहादिकर्माणो यद्वा संनद्धाः कवचिनः **अभि** **प्र** **यन्तु** युद्धे सहायार्थम् । अत्र त्वया मन्यो सरथमारुह्य रुजन्तः' ( निरु. १०. ३०) इत्यादि निरुक्तमनुसंधेयम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+27त्वया मन्यो इति ॥ मन्युः देवताविशेषः .। हे! मन्यो! त्वया भीहेतुना सरथं महता रथेन सहितं आरुजन्तः भजन्तः । हर्षमाणासः हृष्यन्तः । व्यत्ययेनात्मनेपदम् । 'आज्जसेरसून्' । धृषता धर्षणशक्त्या इत्थंभूताः । हे! मरुत्वः! मरुत्वन्! तिग्मेषवः निशितायुधाः आयुधा आयुधानि संशिशानाः अग्निरूपाः तदावेशादग्निवज्ज्वलन्तः ईदृशा नरः मनुष्याः उपप्रयन्ति निगृह्य पार्श्वमुपगच्छन्ति । यद्वा - मन्युः दीप्तिः तद्वानिन्द्रो मन्युः । हे! मन्यो! इन्द्र! मरुत्वः मरुद्भिः तद्वान् सरथं समानं रथं आरुजन्तः आरूढवन्तः हर्षमाणासः हृष्टाः तिग्मेषवः आयुधानि संशिशानाः अग्निरूपाः ज्वलन्तः नरो नेतारः मरुतः त्वां उपगच्छन्ति । 'नयतेर्डिच्च' इति ऋप्रत्ययः, टिलोपश्च ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -136,6 +330,90 @@ Borne on with thee, O Manyu girt by Maruts, let our brave men, impetuous, bursti
 
 टिप्पणी:   १−(त्वया) मन्युना (मन्यो) यजिमनिशुन्धि०। उ० ३।२०। इति मन ज्ञाने गर्वे च-युच्, अनादेशाभावः। मन्युर्मन्यतेर्दीप्तिकर्मणः क्रोधकर्मणो वध-कर्मणो वा मन्यन्त्यस्मादिषवः-निरु० १०।२९। हे क्रोध-निघ० २।१३। (सरथम्) समानं रथमारुह्य। सरथमारुह्य-निरु० १०।३०। (आरुजन्तः) आभञ्जन्तः पीडयन्तः शत्रून् (हर्षमाणाः) हृष तुष्टौ-शानच्। हर्षं कुर्वाणाः (हृषितासः) संतुष्टाः सन्तः (मरुत्वन्) अ० १।२०।१। मरुद्भिः शूरैर्युक्त (तिग्मेषवः) तीक्ष्णशराः (आयुधा) आयुधानि खड्गादीनि शस्त्राणि (संशिशानाः) शो तनूकरणे−कानच्। संश्यन्तः। तीक्ष्णीकुर्वन्तः। (उप) व्याप्तौ (प्र यन्तु) प्रकर्षेण गच्छन्तु (नरः)। नयतेर्डिच्च। उ० २।१००। इति णीञ् प्रापणे-ऋ। नेतारः (अग्निरूपाः) अग्निवत्तीक्ष्णदाहादिकर्माणः। यद्वा सन्नद्धाः कवचिनः। अग्निरूपा अग्निकर्माणः सन्नद्धाः कवचिन इति वा-निरु० १०।३० ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the leaders (of rites) wearing the form of **Agni**, (ascending) the same car with you, **Manyu**, whoare accompanied by the **Maruts**, proceed to combat, advancing, exulting, indignant, armed with sharp arrow,whetting their weapons.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Let them go forth on attack on the same chariot with you, o Battle  Fury, you Marut-friend—doing damage, bristling with excitement,  
+emboldened,  
+possessing sharp arrows, having honed their weapons—the superior men  with fire’s form.
+</details>
+
+<details><summary>Griffith</summary>
+
+BORNE on with thee, O Manyu girt by Maruts, let our brave men, impetuous, bursting forward,  
+     March on, like flames of fire in form, exulting, with pointed arrows, sharpening their weapons.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit dir, Manyu, auf einem Wagen, zerschmetternd, kampffroh, mutig, du Marutfreund, mit spitzen Pfeilen, ihre Waffen schärfend sollen die Männer dem Feuer gleichend drauflos gehen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. In alliance (*sarátham*) with thee, O fury, battering, feeling  
+excitement, excited, O companion of the Maruts, having keen arrows,  
+sharpening up their weapons, let \[our\] men go forward unto \[the  
+foe\], having forms of fire.
+
+##### Notes
+This verse is found further in TB. (in ii. 4. 1¹⁰). RV. and TB. read for  
+**b** *hárṣamāṇāso dhṛṣitā́*\* *marutvaḥ;* at beginning of **d**, RV. has  
+the decidedly preferable *abhí* for *úpa;* TB. gives in **d** *yanti*,  
+and this is also the reading of Ppp.—which moreover separates *tīkṣṇā  
+iṣ-* in **c**, and combines *-śāno ’pa* in **c-d**. Three of our mss.  
+(O.Op.K.) so far agree with RV. as to read *dhṛṣitāsas* in **b**; the  
+comm. has instead *ruṣitāsas*. The comm. explains *manyús* as  
+*krodhābhimānī devaḥ* 'wrath personified as a god.' \*⌊In both ed's, TB.  
+has the adverb *dhṛṣatā́*.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Mit dir vereint, o Manju, mögen kommen die feuergleichen Männer, Freund der Maruts! Die hocherfreut mit Kühnheit Bahn sich brechen mit scharfen Pfeilen, ihre Waffen wetzend.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में स्वाभिमानरूप आत्मप्रभावसंग्राम में विजय प्राप्त करने के लिये तथा परमात्मा की स्तुति में आत्मबल प्राप्त करना भी विजय के लिए आवश्यक है।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मरुत्वः-मन्यो) हे सैनिकों सेयुक्तआत्मप्रभाव या स्वाभिमान ! (त्वया) तेरे साथ (सरथम्)समानरथ-शरीररथ में आरूढ़ होकर (हर्षमाणासः)हर्षित होते हुए (धृषिताः) दृढ़ बलवान् (आरुजन्तः) शत्रुओंका भली-भाँतिभञ्जन करते हुए (तिग्मेषवः) तीक्ष्ण बाणवाले (आयुधाः)शस्त्रों को (संशिशानाः) तीक्ष्ण करते हुए (अग्निरूपाः) अग्निकेसमान तापक (नरः) नेता (अभिप्रयन्तु) शत्रुओं के प्रति आक्रमण करें ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  आत्मप्रभाव या स्वाभिमान होने पर सैनिकों के साथ तीक्ष्ण शस्त्रास्त्रों से शत्रुओं का नाश किया जा सकता है, बिना आत्मप्रभाव या स्वाभिमान के सैनिक और शस्त्रास्त्र होते हुए भी शत्रुओं पर विजय नहीं पाया जा सकता ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अत्र सूक्ते स्वाभिमानरूप आत्मप्रभावः सङ्ग्रामे विजयं प्रापयति तथा परमात्मस्तवनेन चात्मबलप्रापणमपि विजयाय आवश्यकम्।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मरुत्वः-मन्यो) हे मरुत्वन् ! मरुद्भिः सह वीरसैनिकैः सह मन्यो-आत्मप्रभावः (त्वया) त्वया सह (सरथम्-हर्षमाणासः-धृषिताः आरुजन्तः)समानरथं शरीररथमारुह्य हृष्यन्तो दृढा बलवन्तः सन्तः नः शत्रून् समन्ताद् भञ्जन्तः (तिग्मेषवः-आयुधाः संशिशानाः) तीक्ष्णबाणवन्तः शस्त्राणि सम्यक् शिष्यन्तस्तीक्ष्णीकुर्वन्तः “शो तनूकरणे” [दिवादिः] (अग्निरूपाः-नरः-अभिप्रयन्तु) अग्निकर्माणो-ऽग्निवत्तापका नेतारः शत्रून् प्रतिगच्छन्तु ॥१॥
+</details>
 </details>
 </div>
 
@@ -147,27 +425,102 @@ Borne on with thee, O Manyu girt by Maruts, let our brave men, impetuous, bursti
 हत्वा᳓य श᳓त्रून्वि᳓ भजस्व वे᳓द ओ᳓जो मि᳓मानो वि᳓ मृ᳓धो नुदस्व ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/02_agniriva_manyo.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/02_agniriva_manyo.md">
 <details open><summary><h3>०२ अग्निरिव मन्यो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. Like fire, O fury, do thou, made brilliant, overpower; invoked, O  
-powerful one, do thou be our army-leader; having slain the foes, share  
-out their possession (*védas*); making (*mā*) force, thrust away the  
-scorners (*mṛ́dh*).
-
-##### Notes
-Many of our mss. (P.M.W.E.I.H.p.m.K.), with some of SPP's, accent  
-*sáhasva* in **a**; and in **b** some mss. (including our P.M.W.) read  
-*-nī́r ṇaḥ*. Ppp. has *jitvāya* for *hatvāya* in **c**. The abbreviation  
-of *iva* to *’va* in **a** would remove the *bhurij* character of the  
-verse. The comm. explains *tviṣita* in **a** by *pradīpta*.
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Flashing like fire, be thou, O conquering Manyu, invoked, O victor, as our army's leader. Slay thou our foes, distribute their possession: show forth thy vigour, scatter those who hate us.
+अग्नि᳓र् ऽव° मन्यो त्विषितः᳓ सहस्व  
+सेनानी᳓र् नः सहुरे हूत᳓ एधि  
+हत्वा᳓य श᳓त्रून् वि᳓ भजस्व वे᳓द  
+ओ᳓जो मि᳓मानो वि᳓ मृ᳓धो नुदस्व
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+agníḥ ← agní- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+manyo ← manyú- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sahasva ← √sah- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+tviṣitáḥ ← √tvíṣ- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+edhi ← √as- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+hūtáḥ ← √hū- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+sahure ← sáhuri- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+senānī́ḥ ← senānī́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+bhajasva ← √bhaj- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+hatvā́ya ← √han- (root)  
+{non-finite:CVB}
+
+śátrūn ← śátru- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+védaḥ ← védas- 1 (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ví ← ví (invariable)  
+{}
+
+mímānaḥ ← √mā- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:MED}
+
+mŕ̥dhaḥ ← mŕ̥dh- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+nudasva ← √nud- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+ójaḥ ← ójas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ví ← ví (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+अ॒ग्निरि॑व मन्यो त्विषि॒तः स॑हस्व सेना॒नीर्नः॑ सहुरे हू॒त ए॑धि ।  
+ह॒त्वाय॒ शत्रू॒न्वि भ॑जस्व॒ वेद॒ ओजो॒ मिमा॑नो॒ वि मृधो॑ नुदस्व ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -184,14 +537,20 @@ Flashing like fire, be thou, O conquering Manyu, invoked, O victor, as our army'
 ओजो मिमानो वि मृधो नुदस्व ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+अ॒ग्निःऽइ॑व । म॒न्यो॒ इति॑ । त्वि॒षि॒तः । स॒ह॒स्व॒ । से॒ना॒ऽनीः । नः॒ । स॒हु॒रे॒ । हू॒तः । ए॒धि॒ ।  
+ह॒त्वाय॑ । शत्रू॑न् । वि । भ॒ज॒स्व॒ । वेदः॑ । ओजः॑ । मिमा॑नः । वि । मृधः॑ । नु॒द॒स्व॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 अ॒ग्निःऽइ॑व। म॒न्यो॒ इति॑। त्वि॒षि॒तः। स॒ह॒स्व॒। से॒ना॒ऽनीः। नः॒। स॒हु॒रे॒। हू॒तः। ए॒धि॒। ह॒त्वाय॑। शत्रू॑न्। वि। भ॒ज॒स्व॒। वेदः॑। ओजः॑। मिमा॑नः। वि। मृधः॑। नु॒द॒स्व॒। ३१.२।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-4.31.2)
+(Non-differing pada-s from the almost identical RV-10.84.2)
 
 - अग्निः᳓ (*TS*-403/1200, *RV*-393/856, *TB*-202/476, *TK*-20/100, *AV*-219/419, *SB-M*-1226/2496, *SB-K*-1173/2312, *VS-M*-123/325, *VS-K*-118/349, *KS*-73/170, *MS*-506/1232)
 - इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-81, *TK*-3, *AV*-2, *SB-M*-812, *SB-K*-747, *VS-M*-2, *VS-K*-2, *KS*-48, *MS*-222)
@@ -216,7 +575,144 @@ Flashing like fire, be thou, O conquering Manyu, invoked, O victor, as our army'
 - नुदस्व
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *agnir* ← *agniḥ* ← *agni*
+- \[noun\], nominative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *manyo* ← *manyu*
+- \[noun\], vocative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *tviṣitaḥ* ← *tviṣ*
+- \[verb noun\], nominative, singular
+
+_________
+
+- *sahasva* ← *sah*
+- \[verb\], singular, Present imperative
+- “endure; overcome; habituate.”
+
+_________
+
+- *senānīr* ← *senānīḥ* ← *senānī*
+- \[noun\], nominative, singular, feminine
+
+_________
+
+- *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *sahure* ← *sahuri*
+- \[noun\], vocative, singular, masculine
+- “victorious; mighty; strong.”
+
+_________
+
+- *hūta* ← *hūtaḥ* ← *hvā*
+- \[verb noun\], nominative, singular
+- “raise; call on; call; summon.”
+
+_________
+
+- *edhi* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *hatvāya* ← *han*
+- \[verb noun\]
+- “kill; cure; māray; remove; destroy; hit; injure; damage; destroy;
+    paralyze; hurt; forge; beat; cut off; stop; overwhelm; kick; hunt;
+    affect; strike; hammer; love; obstruct; shoot.”
+
+_________
+
+- *śatrūn* ← *śatru*
+- \[noun\], accusative, plural, masculine
+- “enemy; foe; enemy; Asura.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *bhajasva* ← *bhaj*
+- \[verb\], singular, Present imperative
+- “eat; enjoy; enter (a state); worship; love; flee; possess; fall to
+    one's share; partake; share; get; approach; love; use.”
+
+_________
+
+- *veda* ← *vedaḥ* ← *vedas*
+- \[noun\], accusative, singular, neuter
+- “property.”
+
+_________
+
+- *ojo* ← *ojaḥ* ← *ojas*
+- \[noun\], accusative, singular, neuter
+- “strength; power; ojas; ojas \[word\]; potency; might.”
+
+_________
+
+- *mimāno* ← *mimānaḥ* ← *mā*
+- \[verb noun\], nominative, singular
+- “weigh; measure; total; last; weigh; measure; give away; transform.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *mṛdho* ← *mṛdhaḥ* ← *mṛdh*
+- \[noun\], accusative, plural, feminine
+- “enemy; adversary.”
+
+_________
+
+- *nudasva* ← *nud*
+- \[verb\], singular, Present imperative
+- “push; propel; expel; push; move.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+मन्यो- रुद्र। अग्निरिव- पावक इव। त्विषितः- दीप्तः। सहस्व- शत्रूनभिभव। सहुरे- सहनशील।  नः- अस्माकम्। सेनानीः- सेनापतिः सन्। हूतः- साहाय्यार्थमाहूतः सन्। एधि- वर्धस्व। शत्रून्-  आवरणानि। हत्वाय- हत्वा। वेदः- संपदं ज्ञानं वा। वि भजस्व- प्रयच्छ। ओजः- बलम्।  मिमानः- कुर्वन्। मृधः- शत्रुभूतवृत्राणि। वि- विशेषेण। नुदस्व- नाशय॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **मन्यो** **अग्निरिव** **त्विषितः** ज्वलितः **सहस्व** अभिभव शत्रून् । हे **सहुरे** सहनशील **सेनानीः** **एधि** भव **नः** अस्माकं संग्रामे **हूतः** सन् । किंच **हत्वाय** हत्वा **शत्रून्वि** **भजस्व** प्रयच्छास्माकं **वेदः** धनं शत्रुसंबन्धि। किंच **औजो** **मिमानः** अस्माकं बलं कुर्वन् **मृधः** शत्रून् **वि** **नुदस्व** घातयेत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -243,6 +739,76 @@ Flashing like fire, be thou, O conquering Manyu, invoked, O victor, as our army'
 
 टिप्पणी:   २−(अग्निरिव) मन्यो हे क्रोध ! (त्विषितः) प्रदीप्तः सन् (सहस्व) षह मर्षणे शक्तौ च। शक्तो भव (सेनानीः) सेनाया नेता सेनाधिपतिः (नः) अस्माकम् (सहुरे) जसिसहोरुरिन्। उ० २।७३। इति षह-उरिन्। हे शक्तिमन् (हूतः) आहूतः (एधि) अस भुवि-लोट्। भव (हत्वाय) छान्दसः क्त्वाल्यपोः प्रयोगः। हत्वा (शत्रून्) वैरिणः (विभजस्व) विभज्य देहि (वेदः) विद्लृ लाभे-असुन्। धनम्-निघ० २।१०। (ओजः) बलम् (मिमानः) माङ् माने-कानच्। आविष्कुर्वन् (मृधः) अ० १।२१।२। हिंसकान् शत्रून् (विनुदस्व) विविधं प्रेरय ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Manyu**, blazing like **Agni**, overthrow (our foes), come as our genitive ral, enduring (manyu) when invoked(by us) in battle; having slain the enemies divide (among us) the treasure; granting (us) strength, scatter (our)foes.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Flaring like fire, o Battle Fury, be victorious. Be our army-leader,  
+victorious one, when you are invoked.  
+On smiting our rivals, share out their possessions. Showing the measure  of your strength, shove aside the scorners.
+</details>
+
+<details><summary>Griffith</summary>
+
+Flashing like fire, be thou, O conquering Manyu, invoked, O Victor, as our army's leader.  
+     Slay thou our foes, distribute their possessions: show forth thy vigour, scatter those who hate us.
+</details>
+
+<details><summary>Geldner</summary>
+
+Wie Feuer funkelnd siege, o Manyu; sei aufgerufen unser Heerführer, du Überlegener! Erschlage die Feinde und verteile ihre Habe; deine Stärke erprobend jage die Verächter auseinander!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. Like fire, O fury, do thou, made brilliant, overpower; invoked, O  
+powerful one, do thou be our army-leader; having slain the foes, share  
+out their possession (*védas*); making (*mā*) force, thrust away the  
+scorners (*mṛ́dh*).
+
+##### Notes
+Many of our mss. (P.M.W.E.I.H.p.m.K.), with some of SPP's, accent  
+*sáhasva* in **a**; and in **b** some mss. (including our P.M.W.) read  
+*-nī́r ṇaḥ*. Ppp. has *jitvāya* for *hatvāya* in **c**. The abbreviation  
+of *iva* to *’va* in **a** would remove the *bhurij* character of the  
+verse. The comm. explains *tviṣita* in **a** by *pradīpta*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Wie Feuer bist du glühend, starker Manju; gerufen sei, siegreicher, wie ein Feldherr; Die Feinde schlage und ihr Gut vertheile, und Kraft erweisend stosse fort die Hasser.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- भुरिक्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो)हे आत्मप्रभाववाले या स्वाभिमानवाले ! (अग्निः इव-त्विषितः) अग्नि के समान प्रज्वलित तेजस्वी तू है (नः सेनानीः) हमारा सेनानायक हुआ (सहुरे) हे सहनशील ! (हूतः-एधि) आमन्त्रित किया हुआ हमारी ओर हो (सहस्व) शत्रुओं को बाधित कर (शत्रून् हत्वाय) शत्रुओं को मारकर (वेदः-विभजस्व) उनका धन बाँट दे (ओजः-मिमानः) बल का प्रदर्शन करता हुआ(मृधः-विनुदस्व)शत्रुओं को विनष्ट कर ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  आत्मप्रभाववाले य स्वाभिमानी जन को अग्नि के समान तेजस्वी सेनानीरूप में स्वीकार करना चाहिये, जो शत्रुओं पर आक्रमण करके उनको विनष्ट कर उनके धन को छीन ले ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो) हे आत्मप्रभाववन् ! “मतुब्लोपश्छान्दसः” (अग्निः इव-त्विषितः) अग्निसमानः प्रज्वलितस्तेजस्वी-असि (नः सेनानीः) अस्माकं सेनानायकः सन् (सहुरे) सहनशील ! (हूतः-एधि) आहूतः-आमन्त्रितोऽस्मदभिमुखो भव (सहस्व) शत्रून् बाधस्व (शत्रून् हत्वाय) शत्रून् हत्वा (वेदः-विभजस्व) तेषां धनं वितर (ओजः-मिमानः मृधः-विनुदस्व) बलं कुर्वन् शत्रून् विनाशय ॥२॥
+</details>
 </details>
 </div>
 
@@ -254,32 +820,105 @@ Flashing like fire, be thou, O conquering Manyu, invoked, O victor, as our army'
 उग्रं᳓ ते पा᳓जो नन्वा᳓ रुरुध्रे वशी᳓ व᳓शं नयासा एकज त्व᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/03_sahasva_manyo.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/03_sahasva_manyo.md">
 <details open><summary><h3>०३ सहस्व मन्यो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. Overpower for us (?), O fury, the hostile plotter; go forward  
-breaking, killing, slaughtering the foes; thy formidable rush (?  
-*pā́jas*) surely they have not impeded; thou, controlling, shalt bring  
-them under control, O sole-born one.
-
-##### Notes
-The translation given follows in **a** the RV. reading *asmé*, which was  
-also received by emendation into our text; all the mss. and the comm.  
-have instead *asmāí*, which SPP. retains. ⌊Ppp. has *abhimātim asmahe;*  
-our mss. R.T., *asmāi.*⌋ Our P.M.W. give in **c** *rarudhre* (or the  
-equivalent *-ddhre*, which is assumed under Prāt. i. 94); and SPP.  
-asserts that all his authorities have it, and therefore receives it into  
-his text, in spite of its evidently blundering character; the comm.  
-reads *rur-*. Several of our mss. (P.M.W.E.H.) read in **d** *vaśán;*  
-for *nayāsāi*, after it, RV. has *nayase*. The comm. explains *pā́jas* in  
-**c** by *balam*.
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-O Manyu, overcome those who assail us. On! breaking, slaying, crushing down the foemen. They have not hindered thine impetuous vigour: mighty! sole born! reduce them to subjection.
+स᳓हस्व मन्यो अभि᳓मातिम् अस्मे᳓  
+रुज᳓न् मृण᳓न् प्रमृण᳓न् प्रे᳓हि श᳓त्रून्  
+उग्रं᳓ ते पा᳓जो ननु᳓ आ᳓ रुरुध्रे  
+वशी᳓ व᳓शं नयस एकज त्व᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+abhímātim ← abhímāti- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+asmé ← ahám (pronoun)  
+{case:DAT, number:PL}
+
+manyo ← manyú- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sáhasva ← √sah- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:MED}
+
+ihi ← √i- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+mr̥ṇán ← √mr̥̄- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+prá ← prá (invariable)  
+{}
+
+pramr̥ṇán ← √mr̥̄- 1 (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+ruján ← √ruj- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+śátrūn ← śátru- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+ā́ ← ā́ (invariable)  
+{}
+
+nanú ← nanú (invariable)  
+{}
+
+pā́jaḥ ← pā́jas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+rurudhre ← √rudh- 1 (root)  
+{number:PL, person:3, mood:IND, tense:PRF, voice:MED}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+
+ugrám ← ugrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ekaja ← ekajá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+nayase ← √nī- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:MED}
+
+tvám ← tvám (pronoun)  
+{case:NOM, number:SG}
+
+váśam ← váśa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vaśī́ ← vaśín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+सह॑स्व मन्यो अ॒भिमा॑तिम॒स्मे रु॒जन्मृ॒णन्प्र॑मृ॒णन्प्रेहि॒ शत्रू॑न् ।  
+उ॒ग्रं ते॒ पाजो॑ न॒न्वा रु॑रुध्रे व॒शी वशं॑ नयस एकज॒ त्वम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -296,14 +935,20 @@ O Manyu, overcome those who assail us. On! breaking, slaying, crushing down the 
 वशी वशं नयासा एकज त्वम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+सह॑स्व । म॒न्यो॒ इति॑ । अ॒भिऽमा॑तिम् । अ॒स्मे इति॑ । रु॒जन् । मृ॒णन् । प्र॒ऽमृ॒णन् । प्र । इ॒हि॒ । शत्रू॑न् ।  
+उ॒ग्रम् । ते॒ । पाजः॑ । न॒नु । आ । रु॒रु॒ध्रे॒ । व॒शी । वश॑म् । न॒य॒से॒ । ए॒क॒ऽज॒ । त्वम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 सह॑स्व। म॒न्यो॒ इति॑। अ॒भिऽमा॑तिम् अ॒स्मै। रु॒जन्। मृ॒णन्। प्र॒ऽमृ॒णन्। प्र। इ॒हि॒। शत्रू॑न्। उ॒ग्रम्। ते॒। पाजः॑। न॒नु। आ। रु॒रु॒ध्रे॒। व॒शी। वश॑म्। न॒या॒सै॒। ए॒क॒ऽज॒। त्वम्। ३१.३।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-4.31.3)
+(Non-differing pada-s from the almost identical RV-10.84.3)
 
 - स᳓हस्व
 - म᳓न्यो (*RV*-1, *AV*-1, *SB-M*-1)
@@ -329,7 +974,160 @@ O Manyu, overcome those who assail us. On! breaking, slaying, crushing down the 
 - त्व᳓म्
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *sahasva* ← *sah*
+- \[verb\], singular, Present imperative
+- “endure; overcome; habituate.”
+
+_________
+
+- *manyo* ← *manyu*
+- \[noun\], vocative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *abhimātim* ← *abhimāti*
+- \[noun\], accusative, singular, feminine
+- “aggression; hostility.”
+
+_________
+
+- *asme* ← *mad*
+- \[noun\], locative, plural
+- “I; mine.”
+
+_________
+
+- *rujan* ← *ruj*
+- \[verb noun\], nominative, singular
+- “break; bend.”
+
+_________
+
+- *mṛṇan* ← *\_* ← *√\_*
+- \[?\]
+- “\_”
+
+_________
+
+- *pramṛṇan* ← *\_* ← *√\_*
+- \[?\]
+- “\_”
+
+_________
+
+- *prehi* ← *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *prehi* ← *ihi* ← *i*
+- \[verb\], singular, Present imperative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *śatrūn* ← *śatru*
+- \[noun\], accusative, plural, masculine
+- “enemy; foe; enemy; Asura.”
+
+_________
+
+- *ugraṃ* ← *ugram* ← *ugra*
+- \[noun\], accusative, singular, masculine
+- “powerful; awful; dangerous; intense; mighty; potent; colicky;
+    atrocious.”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *pājo* ← *pājaḥ* ← *pājas*
+- \[noun\], accusative, singular, neuter
+- “luminosity; look.”
+
+_________
+
+- *nanv* ← *nanu*
+- \[adverb\]
+- “never; nanu \[word\].”
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *rurudhre* ← *rudh*
+- \[verb\], plural, Perfect indicative
+- “fill into; close; insert; put; enclose; obstruct; seal; besiege;
+    cover; blockade; stop; lock in; plug; withhold; extinguish;
+    connect.”
+
+_________
+
+- *vaśī* ← *vaśin*
+- \[noun\], nominative, singular, masculine
+- “powerful; controlling; regnant; authoritative.”
+
+_________
+
+- *vaśaṃ* ← *vaśam* ← *vaśa*
+- \[noun\], accusative, singular, masculine
+- “control; dominion; influence; power; Vaśa; vaśa \[word\]; will;
+    authority; control; wish; supervision.”
+
+_________
+
+- *nayasa* ← *nayase* ← *nī*
+- \[verb\], singular, Present indikative
+- “bring; lead; spend; decant; enter (a state); remove; take out; take
+    away; enforce; marry; carry; fill into; bring; learn; go out; add.”
+
+_________
+
+- *ekaja* ← *eka*
+- \[noun\]
+- “one; single(a); alone(p); some(a); single(a); eka \[word\];
+    alone(p); excellent; each(a); some(a); one; same; alone(p); some(a);
+    consistent; any(a); undifferentiated; disjunct.”
+
+_________
+
+- *ekaja* ← *ja*
+- \[noun\], vocative, singular, masculine
+- “produced; caused; born; located; growing; descended from;
+    consisting of; ja \[word\]; living; written; flourishing.”
+
+_________
+
+- *tvam* ← *tvad*
+- \[noun\], nominative, singular
+- “you.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+मन्यो- रुद्र। अस्मे- अस्माकम्। अभिमातिम्- अभिमानाख्यं शत्रुम्। सहस्व- अभिभावय।  रुजन्- भञ्जन्। मृणन्- हिंसन्। प्रमृणन्- प्रकर्षेण हिंसन्। शत्रून्- शत्रुभूतावरणानि प्रति। प्रेहि-  तज्जयार्थं गच्छ। उग्रम्- उद्गूर्णम्। ते- तव। पाजः- बलम्। ननु। आ रुरुध्रे- आवरणानि  आरुन्धन्ति। एकज- हिरण्यगर्भज। त्वम्। वशी सन्। वशं नयसे- तान्यावरणानि वशं  प्रापयसि॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **मन्यो** **अस्मे** अस्माकम् **अभिमातिम्** अभिगन्तारं शत्रुं **सहस्व** अभिभव । **रुजन्** हिंसन् **मृणन्** **प्रमृणन्** प्रकर्षेण हिंसन् यथा पुनर्न जीवेत्तथा कुर्वंस्त्वं **शत्रून्** प्रति **प्रेहि**। **ते** तव **पाजः** बलम् **उग्रम्** उद्गूर्णं के **ननु** **आ** **रुरुध्रे** आरुन्धन्ति । न तथा संभवति हे **एकज** **त्वम्** असहायः **वशी** त्वं **वशं** **नयसे** प्रापयसि शत्रुम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -356,6 +1154,80 @@ O Manyu, overcome those who assail us. On! breaking, slaying, crushing down the 
 
 टिप्पणी:   ३−(सहस्व) अभिभव (मन्यो) म० १। हे क्रोध ! (अभिमातिम्) अ० २।६।३। अभिमन्तारं शत्रुम् (अस्मै) अस्य जनस्य हितार्थम् (रुजन्) भञ्जन् (मृणन्) हिंसन् (प्रमृणन्) प्रकर्षेण नाशयन् (प्रेहि) प्रगच्छ (शत्रून्) शातयितॄन् वैरिणः (उग्रम्) प्रचण्डम् (ते) त्वदीयम् (पाजः) पातेर्बले जुट् च। उ० ४।२०३। इति पा रक्षणे-असुन्, जुट् च। बलम्-निघ० २।९। (ननु) न नुदति, प्रेरयतीति। हरिमितयोर्द्रुवः। उ० १।३४। इति न+णुद प्रेरणे-कु, स च डित्। प्रश्नेनैव (आ) समन्तात् (रुरुध्रे) रुधिर् आवरणे लिटि छान्दसं रूपम्। रुरुधिरे। रुद्धवन्तः। आवृतवन्तः केचित्शत्रवः (वशी) वशयिता स्वतन्त्रः (वशम्) अधीनत्वम् (नयासै) लेटि रूपम्। नय। प्रापय शत्रून् (एकज) एकस्मात्परमेश्वराज्जात ! (त्वम्) ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Overthrow, **Manyu**, our assailant; advance against our foes, wounding, killing, annihilating them; (who)can resist your fierce might? O you who are without companion, subjecting them you lead them subject.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Vanquish hostility for us, Battle Fury. Breaking, crushing, crushing out,  advance on our rivals.  
+Formidable is your dimension: they have never confined it. Exerting your  will, you lead at will, you who are born alone.
+</details>
+
+<details><summary>Griffith</summary>
+
+O Manyu, overcome thou our assailant on! breaking, slaying, crushing down the foemen.  
+     They have not hindered thine impetuous vigour: Mighty, Sole born! thou makest them thy subjects.
+</details>
+
+<details><summary>Geldner</summary>
+
+Bewältige, Manyu, den feindlichen Anschlag gegen uns; zerschmetternd, malmend, zermalmend geh auf die Feinde los! Deine gewaltige Erscheinung halten sie niemals auf. Mächtig bringst du Einziggeborener sie in deine Macht.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. Overpower for us (?), O fury, the hostile plotter; go forward  
+breaking, killing, slaughtering the foes; thy formidable rush (?  
+*pā́jas*) surely they have not impeded; thou, controlling, shalt bring  
+them under control, O sole-born one.
+
+##### Notes
+The translation given follows in **a** the RV. reading *asmé*, which was  
+also received by emendation into our text; all the mss. and the comm.  
+have instead *asmāí*, which SPP. retains. ⌊Ppp. has *abhimātim asmahe;*  
+our mss. R.T., *asmāi.*⌋ Our P.M.W. give in **c** *rarudhre* (or the  
+equivalent *-ddhre*, which is assumed under Prāt. i. 94); and SPP.  
+asserts that all his authorities have it, and therefore receives it into  
+his text, in spite of its evidently blundering character; the comm.  
+reads *rur-*. Several of our mss. (P.M.W.E.H.) read in **d** *vaśán;*  
+for *nayāsāi*, after it, RV. has *nayase*. The comm. explains *pā́jas* in  
+**c** by *balam*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Besiege, Manju, unsre Widersacher; geh vor, den Feind zerbrechend, tödtend, tilgend; Er hemmte nimmer deine mächt'ge Stärke, du bringst, o einz'ger, streng' in deine Macht ihn.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो)हे आत्मप्रभाववाले सेनानी ! (अस्मे) हमारे (अभिमातिम्) अभिमानी शत्रु को (सहस्व) दबा (शत्रून्) शत्रुओं को (रुजन् मृणन् प्रमृणन्) पीड़ित करता हुआ, हिंसित करता हुआ और नष्ट करता हुआ (प्र इहि) परास्त कर परे धकेल (ते पाजः-उग्रम्) तेरा बल प्रतापकारी है (ननु-आ रुरुध्रे) अन्य जन क्या उसे रोक सकते हैं, यह सम्भव नहीं है (वशी) तू सब बलों का वश करनेवाला है, (एकज)हे अकेलेहीउत्पन्न हुए ! (त्वं वशं नयसे) तू शत्रुओं को वश में लेता है ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  सेनानायक ऐसा होना चाहिए, जो अभिमानी शत्रु को दबा दे, उसके बल पराक्रम को कोई न रोक सके, किन्तु वह ही शत्रु के बल को तथा शत्रु को अपने वश में लेनेवाला हो ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो) हे आत्मप्रभाववन् सेनानीः ! (अस्मे-अभिमातिम्-सहस्व) अस्माकमभिमानिनं शत्रुं बाधस्व (शत्रून् रुजन् मृणन् प्रमृणन्) शत्रून् पीडयन् हिंसन् नाशयन् (प्र इहि) परास्तान् कुरु (ते पाजः-उग्रम्) तव बलं प्रतापकारि (ननु-आ रुरुध्रे) किन्नु खल्वन्ये रुन्धन्ति-इति न सम्भवति (वशी) त्वं बलस्य वशी (एकज) हे एक एव जात ! तस्मादेकजः (त्वं वशं नयसे) शत्रून् वशं नयसि ॥३॥
+</details>
 </details>
 </div>
 
@@ -367,30 +1239,93 @@ O Manyu, overcome those who assail us. On! breaking, slaying, crushing down the 
 अ᳓कृत्तरुक्त्व᳓या युजा᳓ वयं᳓ द्युम᳓न्तं घो᳓षं विजया᳓य कृण्मसि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/04_eko_bahUnAmasi.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/04_eko_bahUnAmasi.md">
 <details open><summary><h3>०४ एको बहूनामसि ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-4. Thou art the one praised (?) of many, O fury; sharpen up clan on clan  
-(*víś*) unto fighting; with thee as ally (*yuj*), O thou of undivided  
-brightness (?), we make a clear noise unto victory.
-
-##### Notes
-RV. has at the end *kṛṇmahe*, as has also Ppp. The translation follows  
-in **a** the RV. reading *īḻitás*, given also by the comm., and by one  
-of SPP's authorities that follows him; *īḍitā́* would have to be  
-something like 'inciter, persuader to the conflict.' RV. further reads  
-*yudháye* for *yuddhā́ya* in **b**, and in **a** combines *manyav īḻ-*;  
-our *manya īḍ-* is quoted in the comment to Prāt. i. 81 as the AV.  
-reading. The obscure *ákṛttaruk* in **c** is explained by the comm. as  
-*acchinnadīpti*. Besides being *bhurij*, the verse (12 + 11: 10 + 12 =  
-45) is quite irregular.
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Alone of many thou art worshipped, Manyu: sharpen the spirit of each clan for combat. With thee to aid, O thou of perfect splendour, we raise the glorious battle-shout for conquest.
+ए᳓को बहूना᳓म् असि मन्यव् ईळितो᳓  
+वि᳓शं-विशं युध᳓ये सं᳓ शिशाधि  
+अ᳓कृत्तरुक् · तुव᳓या युजा᳓ वयं᳓  
+द्युम᳓न्तं घो᳓षं विजया᳓य कृण्महे
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+asi ← √as- 1 (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+bahūnā́m ← bahú- (nominal stem)  
+{case:GEN, gender:M, number:PL}
+
+ékaḥ ← éka- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+īḷitáḥ ← √īḍ- ~ √īḷ- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+manyo ← manyú- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+sám ← sám (invariable)  
+{}
+
+śiśādhi ← √śā- ~ śī- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+víśaṁ-viśam ← víś- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+yudháye ← √yudh- (root)  
+{case:DAT, number:SG}
+
+ákr̥ttaruk ← akr̥ttaruc- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+tváyā ← tvám (pronoun)  
+{case:INS, number:SG}
+
+vayám ← ahám (pronoun)  
+{case:NOM, number:PL}
+
+yujā́ ← yúj- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+dyumántam ← dyumánt- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ghóṣam ← ghóṣa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+kr̥ṇmahe ← √kr̥- (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:MED}
+
+vijayā́ya ← vijayá- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+एको॑ बहू॒नाम॑सि मन्यवीळि॒तो विशं॑विशं यु॒धये॒ सं शि॑शाधि ।  
+अकृ॑त्तरु॒क्त्वया॑ यु॒जा व॒यं द्यु॒मन्तं॒ घोषं॑ विज॒याय॑ कृण्महे ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -407,7 +1342,13 @@ Alone of many thou art worshipped, Manyu: sharpen the spirit of each clan for co
 द्युमन्तं घोषं विजयाय कृण्महे ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+एकः॑ । ब॒हू॒नाम् । अ॒सि॒ । म॒न्यो॒ इति॑ । ई॒ळि॒तः । विश॑म्ऽविशम् । यु॒धये॑ । सम् । शि॒शा॒धि॒ ।  
+अकृ॑त्तऽरुक् । त्वया॑ । यु॒जा । व॒यम् । द्यु॒ऽमन्त॑म् । घोष॑म् । वि॒ऽज॒याय॑ । कृ॒ण्म॒हे॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 एकः॑। ब॒हू॒नाम्। अ॒सि॒। म॒न्यो॒ इति॑। ई॒डि॒ता। विश॑म्ऽविशम्। यु॒ध्दाय॑। सम्। शि॒शा॒धि॒। अकृ॑त्तऽरुक्। त्वया॑। यु॒जा। व॒यम्। द्यु॒ऽमन्त॑म्। घोष॑म्। वि॒ऽज॒याय॑। कृ॒ण्म॒सि॒। ३१.४।
 </details>
@@ -437,7 +1378,145 @@ Alone of many thou art worshipped, Manyu: sharpen the spirit of each clan for co
 - कृण्महे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *AV*-1)
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *eko* ← *ekaḥ* ← *eka*
+- \[noun\], nominative, singular, masculine
+- “one; single(a); alone(p); some(a); single(a); eka \[word\];
+    alone(p); excellent; each(a); some(a); one; same; alone(p); some(a);
+    consistent; any(a); undifferentiated; disjunct.”
+
+_________
+
+- *bahūnām* ← *bahu*
+- \[noun\], genitive, plural, masculine
+- “many; much(a); bahu \[word\]; abundant; long; large; abounding
+    in(p); perennial.”
+
+_________
+
+- *asi* ← *as*
+- \[verb\], singular, Present indikative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *manyav* ← *manyo* ← *manyu*
+- \[noun\], vocative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *īḍito* ← *īḍitaḥ* ← *īḍ*
+- \[verb noun\], nominative, singular
+- “praise; invite; raise.”
+
+_________
+
+- *viśaṃ* ← *viśam* ← *viś*
+- \[noun\], accusative, singular, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *viśaṃ* ← *viśam* ← *viś*
+- \[noun\], accusative, singular, feminine
+- “people; tribe; Vaisya; national; viś; real property; Vaisya.”
+
+_________
+
+- *yudhaye* ← *yudh*
+- \[verb noun\]
+- “fight; overcome.”
+
+_________
+
+- *saṃ* ← *sam*
+- \[adverb\]
+- “sam; together; together; saṃ.”
+
+_________
+
+- *śiśādhi* ← *śā*
+- \[verb\], singular, Present imperative
+- “sharpen; whet; strengthen.”
+
+_________
+
+- *akṛttaruk* ← *akṛtta*
+- \[noun\]
+
+_________
+
+- *akṛttaruk* ← *ruc*
+- \[noun\], nominative, singular, masculine
+- “beam; radiance; color.”
+
+_________
+
+- *tvayā* ← *tvad*
+- \[noun\], instrumental, singular
+- “you.”
+
+_________
+
+- *yujā* ← *yuj*
+- \[noun\], instrumental, singular, masculine
+- “amalgamated; harnessed.”
+
+_________
+
+- *vayaṃ* ← *vayam* ← *mad*
+- \[noun\], nominative, plural
+- “I; mine.”
+
+_________
+
+- *dyumantaṃ* ← *dyumantam* ← *dyumat*
+- \[noun\], accusative, singular, masculine
+- “bright; brilliant; brilliant; loud.”
+
+_________
+
+- *ghoṣaṃ* ← *ghoṣam* ← *ghoṣa*
+- \[noun\], accusative, singular, masculine
+- “sound; noise; cry; voice; ghoṣa \[word\]; station; Ghoṣa; post;
+    twang.”
+
+_________
+
+- *vijayāya* ← *vijaya*
+- \[noun\], dative, singular, masculine
+- “victory; Arjuna; Vijaya; Vijaya; Vijaya; Vijaya; Vijaya.”
+
+_________
+
+- *kṛṇmahe* ← *kṛ*
+- \[verb\], plural, Present indikative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+बहूनाम्- अनेकेषाम्। एकः असि- एकः प्राणोसि। मन्यो- रुद्र। ईळितः- स्तुतः सन्।  विशंविशम्- प्रत्येकं भवदीयं मनुष्यम्। युधये- युद्धाय। सम्- सम्यक्। शिशाधि- तीक्ष्णीकुरु।  अकृत्तरुक्- अच्छिन्नप्रकाश। त्वया युजा- त्वद्योगेन। वयम्। द्युमन्तम्- दीप्तिमत्। घोषम्- हर  हर महादेवेत्यादिगर्जनम्। विजयाय। कृण्महे- कुर्मः॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **मन्यो** **ईळितः** स्तुतस्त्वम् **एकः** एव असहाय एव **बहूनां** शत्रूणाम् **असि** भवसि पर्याप्तो  हन्तुम् । अतः **विशंविशं** तां तामस्मद्विरोधिनीं प्रजां **युधये** युद्धाय **सं** **शिशाधि** सम्यक् । तीक्ष्णीकुरु । किंच हे **अकृत्तरुक्** अच्छिन्नदीप्ते **त्वया** **युजा** सहायेन **वयं** **द्युमन्तं** दीप्तिमन्तं **घोषं** सिंहनादवन्तं **विजयाय** विशिष्टजयार्थं **कृण्महे** कुर्मः ३ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -464,6 +1543,79 @@ Alone of many thou art worshipped, Manyu: sharpen the spirit of each clan for co
 
 टिप्पणी:   ४−(एकः) एकएव (बहूनाम्) अनेकानां शूराणाम् (असि) भवसि (मन्यो) हे क्रोध (ईडिता) ईड-तृच्। ईडिरध्येषणाकर्मा पूजाकर्मा वा-निरु० ७।१५। याचकः। पूजकः सत्कारकः (विशंविशम्) प्रत्येकप्रजाम्। मनुष्यं वा-निघ० २।३। (युद्धाय) संग्रामाय (सम्) सम्यक् (शिशाधि) शासु अनुशिष्टौ। यद्वा शो तनूकरणे। लोटि छान्दसं रूपम्। विकरणस्य श्लौ द्वित्वमभ्यासस्येत्वम्। हेर्धित्वम्। शाधि शिक्षय। श्य तीक्ष्णीकुरु (अकृत्तरुक्) हे अछिन्नदीप्ते। संपूर्णप्रकाश ! (त्वया) (युजा) मित्रेण (वयम्) (द्युमन्तम्) दिवु मोदे-क्विप्। हर्षवन्तम् (घोषम्) सिंहनादात्मकं ध्वनिम् (विजयाय) विजयार्थम् (कृण्मसि) कृण्मः कुर्मः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“You are praised, **Manyu**, as (the conqueror) alone of many; animate us to contend with all men; withyyou, O you of unshorn radiance, for our ally, we raise aloud shout for victory.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+You alone are reverently invoked by many, Battle Fury. Hone every clan  for battle.  
+O one of unbroken brilliance, with you as yokemate we raise our  
+heavenly cry for victory.
+</details>
+
+<details><summary>Griffith</summary>
+
+Alone or many thou art worshipped, Manyu: sharpen the spirit of each clan for battle.  
+     With thee to aid, O thou of perfect splendour, we will uplift the glorious shout for conquest.
+</details>
+
+<details><summary>Geldner</summary>
+
+Einzig du bist von vielen angerufen, Manyu; mache jeden Clan zum Kampfe scharf! Von ungeteiltem Glanze du, mit dir im Bunde wollen wir hellen Schlachtruf erheben zum Siege.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+4. Thou art the one praised (?) of many, O fury; sharpen up clan on clan  
+(*víś*) unto fighting; with thee as ally (*yuj*), O thou of undivided  
+brightness (?), we make a clear noise unto victory.
+
+##### Notes
+RV. has at the end *kṛṇmahe*, as has also Ppp. The translation follows  
+in **a** the RV. reading *īḻitás*, given also by the comm., and by one  
+of SPP's authorities that follows him; *īḍitā́* would have to be  
+something like 'inciter, persuader to the conflict.' RV. further reads  
+*yudháye* for *yuddhā́ya* in **b**, and in **a** combines *manyav īḻ-*;  
+our *manya īḍ-* is quoted in the comment to Prāt. i. 81 as the AV.  
+reading. The obscure *ákṛttaruk* in **c** is explained by the comm. as  
+*acchinnadīpti*. Besides being *bhurij*, the verse (12 + 11: 10 + 12 =  
+45) is quite irregular.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Du wirst, als einz'ger unter vielen, angefleht; begeistre du zum Kampf, o Manju, Stamm für Stamm; Mit dir vereinigt, dessen Glanz untilgbar ist, erheben wir zum Siege lauten Jubelsang.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- पादनिचृज्ज्गती
+- निषादः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो)हे आत्मप्रभाववाले सेनानायक ! (बहूनाम्-एकः-असि) तू बहुत शत्रुओं का भी अकेला अभिभव करनेवाला है (ईडितः) प्रेरित किया हुआ (विशं विशम्) प्रत्येक सैनिक प्रजा को (सं शिशाधि) उत्साहित करता है (अकृत्तरुक्) तू अच्छिन्न तेजवाला है (वयं त्वया युजा) हम तुझे योक्ता-प्रेरक से प्रेरित हुए (विजयाय) विजय के लिए(द्युमन्तं घोषम्)तेजस्वी नाद को(कृण्महे)करते हैं ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  सेनानायक बहुतेरे शत्रु को अपने वश में करनेवाला हो, प्रत्येक सैनिक को उभारनेवाले ऐसे नायक के साथ विजय प्राप्त किया जा सकता है ॥४॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो) हे आत्मप्रभाववन् सेनानायक ! (बहूनाम्-एकः-असि) बहूनां शत्रूणामप्येकोऽभिभवसि (ईडितः विशं विशं संशिशाधि) त्वमध्येषितः सन् प्रजामात्रं प्रत्येकं सैनिकजनमुत्साहयसि (अकृत्तरुक्) त्वमिच्छन्नतेजस्कोऽसि (त्वया युजा वयम्) त्वया योक्त्रा प्रेरयित्रा प्रेरिता वयं (द्युमन्तं घोषं विजयाय कृण्महे) तेजस्विनं नादं विजयाय कुर्मः ॥४॥
+</details>
 </details>
 </div>
 
@@ -475,24 +1627,107 @@ Alone of many thou art worshipped, Manyu: sharpen the spirit of each clan for co
 प्रियं᳓ ते ना᳓म सहुरे गृणीमसि विद्मा᳓ त᳓मु᳓त्सं य᳓त आबभू᳓थ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/05_vijeShakRdindra_ivAnavabravosmAkam.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/05_vijeShakRdindra_ivAnavabravo3_asmAkaM.md">
 <details open><summary><h3>०५ विजेषकृदिन्द्र इवानवब्रवोस्माकम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-5. Victory-making, like Indra, not to be talked down, do thou, O fury,  
-be our over-lord here; thy dear name we sing, O powerful one; we know  
-that fount whence thou camest (*ā-bhū*).
-
-##### Notes
-The comm. explains *anavabravá* as "speaking things—i.e. means of  
-victory—that are not new (*a-nava*)." The verses 5-7 are not full  
-*jagatīs*.
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Unyielding, bringing victory like Indra, O Manyu be thou here our sovran ruler. To thy dear name. O victor, we sing praises: we know the spring from which thou art come hither.
+विजेषकृ᳓द् इ᳓न्द्र इवानवब्रवो᳓  
+अस्मा᳓कम् मन्यो अधिपा᳓ भवेह᳓  
+प्रियं᳓ ते ना᳓म सहुरे गृणीमसि  
+विद्मा᳓ त᳓म् उ᳓त्सं य᳓त आबभू᳓थ
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+anavabraváḥ ← anavabravá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+iva ← iva (invariable)  
+{}
+
+vijeṣakŕ̥t ← vijeṣakŕ̥t- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+adhipā́ḥ ← adhipā́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+asmā́kam ← ahám (pronoun)  
+{case:GEN, number:PL}
+
+bhava ← √bhū- (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+manyo ← manyú- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+gr̥ṇīmasi ← √gr̥̄- 1 (root)  
+{number:PL, person:1, mood:IND, tense:PRS, voice:ACT}
+
+nā́ma ← nā́man- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+priyám ← priyá- (nominal stem)  
+{case:ACC, gender:N, number:SG}
+
+sahure ← sáhuri- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+te ← tvám (pronoun)  
+{case:DAT, number:SG}
+
+ābabhū́tha ← √bhū- (root)  
+{number:SG, person:2, mood:IND, tense:PRF, voice:ACT}
+
+tám ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+útsam ← útsa- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vidmá ← √vid- 2 (root)  
+{number:PL, person:1, mood:IND, tense:PRF, voice:ACT}
+
+yátas ← yátas (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+वि॒जे॒ष॒कृदिन्द्र॑ इवानवब्र॒वो॒३॒॑ऽस्माकं॑ मन्यो अधि॒पा भ॑वे॒ह ।  
+प्रि॒यं ते॒ नाम॑ सहुरे गृणीमसि वि॒द्मा तमुत्सं॒ यत॑ आब॒भूथ॑ ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+विजेषकृद् इन्द्र इवानवब्रवो  
+ऽस्माकं मन्यो अधिपा भवेह ।  
+प्रियं ते नाम सहुरे गृणीमसि  
+विद्मा तम् उत्सं यत आबभूविथ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -501,12 +1736,187 @@ Unyielding, bringing victory like Indra, O Manyu be thou here our sovran ruler. 
 प्रि॒यं ते॒ नाम॑ सहुरे गृणीमसि वि॒द्मा तमुत्सं॒ यत॑ आब॒भूथ॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+वि॒जे॒ष॒ऽकृत् । इन्द्रः॑ऽइव । अ॒न॒व॒ऽब्र॒वः । अ॒स्माक॑म् । म॒न्यो॒ इति॑ । अ॒धि॒ऽपाः । भ॒व॒ । इ॒ह ।  
+प्रि॒यम् । ते॒ । नाम॑ । स॒हु॒रे॒ । गृ॒णी॒म॒सि॒ । वि॒द्म । तम् । उत्स॑म् । यतः॑ । आ॒ऽब॒भूथ॑ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.84.5)
+
+- विजेष-कृ᳓त्
+- इ᳓न्द्रः (*TS*-179/497, *RV*-564/1345, *TB*-103/287, *TK*-5/8, *AV*-306/606, *SB-M*-291/535, *SB-K*-292/509, *VS-M*-97/392, *VS-K*-98/380, *KS*-45/110, *MS*-286/657)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-81, *TK*-3, *AV*-2, *SB-M*-812, *SB-K*-747, *VS-M*-2, *VS-K*-2, *KS*-48, *MS*-222)
+- अनव-ब्रवः᳓
+- अस्मा᳓कम्
+- म᳓न्यो (*RV*-1, *AV*-1, *SB-M*-1)
+- अधि-पा᳓ (*TS*-4, *RV*-2, *TB*-2, *AV*-1/10, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1/2, *MS*-1/5)
+- भव
+- इह᳓
+- प्रिय᳓म्
+- ते
+- ना᳓म
+- सहुरे
+- गृणीमसि
+- विद्मा᳓ (*TS*-3/10, *RV*-0/36, *AV*-0/24, *SB-M*-4/7, *SB-K*-4, *VS-M*-0/5, *VS-K*-0/4, *MS*-6/13)
+- त᳓म्
+- उ᳓त्सम्
+- य᳓तः
+- आ (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-6, *TB*-201, *TK*-32, *AV*-2, *SB-M*-601, *SB-K*-553, *VS-M*-6, *VS-K*-10, *KS*-99, *MS*-433)
+- बभू᳓विथ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *RV*-2, *AV*-2)
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 वि॒जे॒ष॒ऽकृत्। इन्द्रः॑ऽइव। अ॒न॒व॒ऽब्र॒वः। अ॒स्माक॑म्। म॒न्यो॒ इति॑। अ॒धि॒ऽपाः। भ॒व॒। इ॒ह। प्रि॒यम्। ते॒। नाम॑। स॒हु॒रे॒। गृ॒णी॒म॒सि॒। वि॒द्म। तम्। उत्स॑म्। यतः॑। आ॒ऽब॒भूथ॑। ३१.५।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *vijeṣakṛd* ← *vijeṣa*
+- \[noun\], masculine
+- “victory.”
+
+_________
+
+- *vijeṣakṛd* ← *kṛt*
+- \[noun\], nominative, singular, masculine
+- “causing; making; performing; promotive; producing; doing; acting;
+    writing; transforming; effecting.”
+
+_________
+
+- *indra* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *ivānavabravo* ← *iva*
+- \[adverb\]
+- “like; as it were; somehow; just so.”
+
+_________
+
+- *ivānavabravo* ← *anavabravaḥ* ← *anavabrava*
+- \[noun\], nominative, singular, masculine
+- “blameless.”
+
+_________
+
+- *'smākam* ← *asmākam* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *manyo* ← *manyu*
+- \[noun\], vocative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *adhipā* ← *adhipāḥ* ← *adhipā*
+- \[noun\], nominative, singular, masculine
+- “overlord.”
+
+_________
+
+- *bhaveha* ← *bhava* ← *bhū*
+- \[verb\], singular, Present imperative
+- “become; be; originate; transform; happen; result; exist; be born;
+    be; be; come to life; grow; elapse; come to mind; thrive; become;
+    impend; show; conceive; understand; stand; constitute; serve; apply;
+    behave.”
+
+_________
+
+- *bhaveha* ← *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *priyaṃ* ← *priyam* ← *priya*
+- \[noun\], accusative, singular, neuter
+- “beloved; pleasant; dear; fond(p); wanted; priya \[word\]; favorite;
+    good; liked; suitable; proper.”
+
+_________
+
+- *te* ← *tvad*
+- \[noun\], genitive, singular
+- “you.”
+
+_________
+
+- *nāma* ← *nāman*
+- \[noun\], accusative, singular, neuter
+- “name; appellation; nāman \[word\]; nāmakaraṇa; surname; noun;
+    word.”
+
+_________
+
+- *sahure* ← *sahuri*
+- \[noun\], vocative, singular, masculine
+- “victorious; mighty; strong.”
+
+_________
+
+- *gṛṇīmasi* ← *gṛ*
+- \[verb\], plural, Present optative
+- “praise.”
+
+_________
+
+- *vidmā* ← *vidma* ← *vid*
+- \[verb\], plural, Perfect indicative
+- “know; diagnose; perceive; know; accord; notice; deem; mind; learn;
+    specify; watch; recognize; detect; call.”
+
+_________
+
+- *tam* ← *tad*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *utsaṃ* ← *utsam* ← *utsa*
+- \[noun\], accusative, singular, masculine
+- “spring; fountain; utsa \[word\]; well.”
+
+_________
+
+- *yata* ← *yatas*
+- \[adverb\]
+- “from which; whence; wherein.”
+
+_________
+
+- *ābabhūtha* ← *ābhū* ← *√bhū*
+- \[verb\], singular, Perfect indicative
+- “originate.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इन्द्र इव- ईशनाधिदेवतेव। विजेषकृत्- जयशीलः। अनवब्रवः- अदूषणवचनः सन्। मन्यो- रुद्र।  अस्माकम्- नः। अधिपाः- पालकः स्वामी। इह- अत्र। भव। सहुरे- सहनशील। प्रियम्-  अस्मत्प्रेमपात्रम्। ते- तव। नाम। गृणीमसि- गृणीमः। यतः- यस्माद्धिरण्यगर्भात्। आबभूथ-  त्वमभवः। तमुत्सम्- तं बलं हिरण्यगर्भाख्यम्। विुद्म- वयं जानीमः॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **मन्यो** **इन्द्रइव** **विजेषकृत्** विजयकर्ता । तथा **अनवब्रवः** अनिन्दितवचनः ।  ‘ अनवब्रवोऽनवक्षिप्तवचनः ' (निरु. ६. २९) इति यास्कः । ईदृशस्त्वम् **अस्माकम्** **अधिपाः** अधिकं पाता रक्षिता **भव** **इह** अस्मिन्यज्ञे । हे **सहुरे** शत्रूणां सहनशील **ते** **प्रियं** **नाम** स्तोत्रं **गृणीमसि** गृणीमः स्तुमः । **यतः** नाम्नः स्तोत्रात् त्वम् **आबभूथ** आभवसि प्रवृद्धो भवसि **तमुत्सं** बलस्योद्गमयितारं **विद्म** जानीमः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -533,6 +1943,73 @@ Unyielding, bringing victory like Indra, O Manyu be thou here our sovran ruler. 
 
 टिप्पणी:   ५−(विजेषकृत्) वृतॄवदि०। उ० ३।६२। इति जि जये-स। विजेषस्य विजयस्य कर्ता (इन्द्रः इव) प्रतापी पुरुषो यथा (अनवब्रवः) अन्+अव+ब्रूञ् व्यक्तायां वाचि-पचाद्यच्। निपातनात्साधुः। अनवनतवचनः। उन्नतवचनः (अस्माकम्) (मन्यो) हे क्रोध (अधिपाः) पा रक्षणे-विच्। अधिकं पालकः (भव) (इह) अत्र संग्रामे (प्रियम्) प्रीतिकरम् (ते) तव (नाम) (सहुरे) म० २। हे शक्तिमन् (गृणीमसि) गॄ शब्दे। गृणीमः स्तुमः (विद्म) जानीमः (तम्) (उत्सम्) अ० ३।२४।४। निर्झरम्। कूपम्। परमेश्वरमित्यर्थः (यतः) यस्मात्स्थानात् (आ बभूथ) आगत्य प्रादुर्बभूविथ ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Manyu**, the giver of victory like **Indra**, irreproachable, be you our protector at this (sacrifice); enduringone, we sing to you acceptable praise; we know this to be the source whence you have become (mighty).”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Creating victory like Indra, without talking us down, Battle Fury,  become our overlord here.  
+We hymn your dear name, victorious one. We know the wellspring  
+whence you came to be ready to hand.
+</details>
+
+<details><summary>Griffith</summary>
+
+Unyielding bringing victory like Indra, O Manyu, be thou here our Sovran Ruler.  
+     To thy dear name, O Victor, we sing praises: we know the spring from which thou art come hither.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ein Siegbereiter gleich Indra, keine Absage gebend, sei du, Manyu, hier unser Schirmherr! Wir preisen deinen lieben Namen, du Überlegener; wir kennen den Quell, von wannen du entstammst.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. Victory-making, like Indra, not to be talked down, do thou, O fury,  
+be our over-lord here; thy dear name we sing, O powerful one; we know  
+that fount whence thou camest (*ā-bhū*).
+
+##### Notes
+The comm. explains *anavabravá* as "speaking things—i.e. means of  
+victory—that are not new (*a-nava*)." The verses 5-7 are not full  
+*jagatīs*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Wie Indra Sieg verschaffend und untadelhaft, sei du, o Manju, unser höchster Herrscher hier; O Sieger, deinen lieben Namen preisen wir; bekannt ist uns der Quell, dem du entsprungen bist.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- पादनिचृज्ज्गती
+- निषादः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो)हे आत्मप्रभाव! (विजेषकृत्)तू विजयकर्ता है (इन्द्रः-इव) विद्युत् के समान है, विद्युत् जैसी शक्ति रखता है (अनवब्रवः) अनुचित न कहनेवाला किन्तु उचित को सुझानेवाला है (इह) यहाँ (अस्माकम्-अधिपाः-भव) हमारा रक्षक हो (सहुरे) हे विरोधियों के बाधक ! (ते प्रियं नाम) तेरे प्रिय नाम को नमनस्थान को (गृणीमसि) प्रशंशित करते हैं (यतः-आबभूथ) जहाँ से तू आविर्भूत होता है, (तम्-उत्सं विद्म) उस स्यन्दनस्थान को हम जानते हैं-स्तुत करते हैं ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  आत्मप्रभाव विद्युत् जैसी शक्ति रखता है, बाधकों को दबाता है, उचित बात सुझाता है, इसका मूल स्रोत परमात्मा है, वह आत्मदा है, उसकी स्तुति प्रशंसा करनी चाहिए, जिससे कि वह उत्कृष्ट विचार सुझावे ॥५॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मन्यो) हे आत्मप्रभाव ! (विजेषकृत्) त्वं विजयस्य कर्तासि (इन्द्रः-इव) विद्युदिव यतस्त्वं विद्युच्छक्तिमानसि (अनवब्रवः) अनवक्षिप्तवचनः “अनवब्रवः-अनवक्षिप्तवचनः” [निरु० ६।२९] अननुचितवचनो नितान्तोचितवचनो यथार्थविचारवानसि (इह-अस्माकम्-अधिपाः-भव) अत्रास्माकमधीने सन् रक्षको भव (सहुरे) हे सर्वबाधक ! “जसिसहोरुरिन्” [उणा० २।७४] “सह धातोः उरिन् प्रत्ययः” (ते प्रियं नाम गृणीमसि) तव प्रियं नमनस्थानं यस्मिन् त्वं नमसि “य आत्मदाः” तद्गृणीमः-प्रशंसामः (यतः-आबभूथ) यस्मात् त्वमभिभवसि-आविर्भवसि (तम्-उत्सं विद्म) तमुत्स्यन्दनदेशं जानीमः-तं वयं स्तुमः ॥५॥
+</details>
 </details>
 </div>
 
@@ -544,26 +2021,93 @@ Unyielding, bringing victory like Indra, O Manyu be thou here our sovran ruler. 
 क्र᳓त्वा नो मन्यो सह᳓ मेद्ये᳙धि महाधन᳓स्य पुरुहूत संसृ᳓जि ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/06_AbhUtyA_sahajA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/06_AbhUtyA_sahajA.md">
 <details open><summary><h3>०६ आभूत्या सहजा ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-6. Born together with efficacy (? *ā́bhūti*), O missile (*sā́yaka*)  
-thunderbolt, thou bearest superior power, O associate; be thou allied  
-(*medín*) with our energy (*krátu*), O fury, much-invoked one, in the  
-mingling (*saṁsṛ́j*) of great riches.
-
-##### Notes
-RV. has in **b** *abhibhūte* instead of the difficult *sahabhūte;* and  
-Ppp. (*ebhibhūta utt-*) supports RV. The comm. explains *kratvā* in  
-**c** by *karmaṇā*. One is tempted to emend in **a** (also in 32. 1  
-**a**) to *vajrasāyaka* 'whose missile is the thunderbolt.'
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Twin-borne with power, destructive bolt of thunder the highest conquering might is thine, subduer! Be friendly to us in thy spirit, Manyu! O much-invoked, in shock of mighty battle!
+आ᳓भूतिया सहजा᳓ वज्र सायक  
+स᳓हो बिभर्षि अभिभूत उ᳓त्तरम्  
+क्र᳓त्वा नो मन्यो सह᳓ मेदी᳓ एधि  
+महाधन᳓स्य पुरुहूत संसृ᳓जि
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ā́bhūtyā ← ā́bhūti- (nominal stem)  
+{case:INS, gender:F, number:SG}
+
+sahajā́ḥ ← sahajā́- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+sāyaka ← sā́yaka- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vajra ← vájra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+abhibhūte ← abhíbhūti- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+bibharṣi ← √bhr̥- (root)  
+{number:SG, person:2, mood:IND, tense:PRS, voice:ACT}
+
+sáhaḥ ← sáhas- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+úttaram ← úttara- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+edhi ← √as- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+krátvā ← krátu- (nominal stem)  
+{case:INS, gender:M, number:SG}
+
+manyo ← manyú- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+medī́ ← medín- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+naḥ ← ahám (pronoun)  
+{case:ACC, number:PL}
+
+sahá ← sahá (invariable)  
+{}
+
+mahādhanásya ← mahādhaná- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+puruhūta ← puruhūtá- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+saṁsŕ̥ji ← saṁsŕ̥j- (nominal stem)  
+{case:LOC, gender:F, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+आभू॑त्या सह॒जा व॑ज्र सायक॒ सहो॑ बिभर्ष्यभिभूत॒ उत्त॑रम् ।  
+क्रत्वा॑ नो मन्यो स॒ह मे॒द्ये॑धि महाध॒नस्य॑ पुरुहूत सं॒सृजि॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -580,14 +2124,20 @@ Twin-borne with power, destructive bolt of thunder the highest conquering might 
 महाधनस्य पुरुहूत संसृजि ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आऽभू॑त्या । स॒ह॒ऽजाः । व॒ज्र॒ । सा॒य॒क॒ । सहः॑ । बि॒भ॒र्षि॒ । अ॒भि॒ऽभू॒ते॒ । उत्ऽत॑रम् ।  
+क्रत्वा॑ । नः॒ । म॒न्यो॒ इति॑ । स॒ह । मे॒दी । ए॒धि॒ । म॒हा॒ऽध॒नस्य॑ । पु॒रु॒ऽहू॒त॒ । स॒म्ऽसृजि॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आऽभू॑त्या। स॒ह॒ऽजाः। व॒ज्र॒। सा॒य॒क॒। सहः॑। बि॒भ॒र्षि॒। स॒ह॒ऽभू॒ते॒। उत्ऽत॑रम्। क्रत्वा॑। नः॒। म॒न्यो॒ इति॑। स॒ह। मे॒दी। ए॒धि॒। म॒हा॒ऽध॒नस्य॑। पु॒रु॒ऽहू॒त॒। स॒म्ऽसृजि॑। ३१.६।
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical AV-4.31.6)
+(Non-differing pada-s from the almost identical RV-10.84.6)
 
 - आ᳓-भूत्या
 - स᳓हसा (*TS*-8/35, *RV*-29/122, *TB*-4/17, *TK*-0/3, *AV*-10/50, *SB-M*-5/21, *SB-K*-10/24, *VS-M*-3/28, *VS-K*-3/40, *KS*-0/8, *MS*-8/37)
@@ -595,7 +2145,7 @@ Twin-borne with power, destructive bolt of thunder the highest conquering might 
 - सायक
 - स᳓हः
 - बिभर्षि
-- अभि᳓-भूते (*MW* ŚBr., *Macdonell*, *Lanman*, *RV*-0/3, *VS-M*-0/1, *VS-K*-0/1)
+- अभि-भूते
 - उ᳓त्तरम्
 - क्र᳓त्वा
 - नः
@@ -608,7 +2158,142 @@ Twin-borne with power, destructive bolt of thunder the highest conquering might 
 - सम्-सृ᳓जि
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ābhūtyā* ← *ābhūti*
+- \[noun\], instrumental, singular, feminine
+- “strength.”
+
+_________
+
+- *sahajā* ← *sahajāḥ* ← *sahajā*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *vajra*
+- \[noun\], vocative, singular, masculine
+- “vajra; Vajra; vajra; vajra; lightning; abhra; vajramūṣā; diamond;
+    vajra \[word\]; vajrakapāṭa; vajra; vaikrānta.”
+
+_________
+
+- *sāyaka*
+- \[noun\], vocative, singular, masculine
+- “arrow; munj.”
+
+_________
+
+- *saho* ← *sahaḥ* ← *sahas*
+- \[noun\], accusative, singular, neuter
+- “force; strength; might; sahas \[word\]; conquest.”
+
+_________
+
+- *bibharṣy* ← *bibharṣi* ← *bhṛ*
+- \[verb\], singular, Present indikative
+- “bring; hold; fill; support; wear; possess; carry; nourish; keep;
+    hire; have; satiate; follow; bear.”
+
+_________
+
+- *abhibhūta* ← *abhibhū* ← *√bhū*
+- \[verb noun\], vocative, singular
+- “overcome; overwhelm; contract; possess.”
+
+_________
+
+- *uttaram* ← *uttara*
+- \[noun\], accusative, singular, neuter
+- “northern; following; upper; additional; better; more(a); last;
+    concluding; superior; later(a); uttara \[word\]; prevailing; future;
+    left; northerly; northerly; higher; second; dominant; excellent;
+    chief(a).”
+
+_________
+
+- *kratvā* ← *kratu*
+- \[noun\], instrumental, singular, masculine
+- “yajña; decision; plan; deliberation; intelligence; Kratu; will;
+    kratu \[word\]; desire; resoluteness; ritual.”
+
+_________
+
+- *no* ← *naḥ* ← *mad*
+- \[noun\], genitive, plural
+- “I; mine.”
+
+_________
+
+- *manyo* ← *manyu*
+- \[noun\], vocative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *saha*
+- \[adverb\]
+- “together; together; with; jointly; together; saha \[word\]; along.”
+
+_________
+
+- *medy* ← *medī* ← *medin*
+- \[noun\], nominative, singular, masculine
+- “ally.”
+
+_________
+
+- *edhi* ← *as*
+- \[verb\], singular, Present imperative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *mahādhanasya* ← *mahā* ← *mahat*
+- \[noun\]
+- “large; eminent; great; loud; dangerous; strong; long; high;
+    much(a); mahant \[word\]; ample; very; great; adult; important;
+    dark; high; abundant; violent; remarkable; mighty; big; long.”
+
+_________
+
+- *mahādhanasya* ← *dhanasya* ← *dhana*
+- \[noun\], genitive, singular, neuter
+- “wealth; property; money; treasure; prize; dhana \[word\]; valuable;
+    dhan; capital; fight.”
+
+_________
+
+- *puruhūta* ← *puru*
+- \[noun\]
+- “many; much(a); very.”
+
+_________
+
+- *puruhūta* ← *hūta* ← *hvā*
+- \[verb noun\], vocative, singular
+- “raise; call on; call; summon.”
+
+_________
+
+- *saṃsṛji* ← *saṃsṛj*
+- \[noun\], locative, singular, feminine
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+आभूत्या- संहारशत्तया। सहजाः- सह जातस्त्वम्। वज्र- वज्रपाणे। सायक- सायकपाणे।  उत्तरम्- श्रेष्ठम्। सहः- बलम्। बिभर्षि- धारयसि। अभिभूते मन्यो- संहाररुद्र। नः- अस्मभ्यम्।  क्रत्वा सह- भवत्सङ्कल्पानुकूलेभ्यः। मेद्येधि- स्निग्धो भव। पुरुहूत- बहुभिर्हूत। महाधनस्य-  महाधनम्। संसृजि- सृज॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **वज्र** वज्रवत्सारभूत हे **सायक** शत्रूणामन्तकर **अभिभूते** शत्रूणामभिभावुक मन्यो **आभूत्या** । आभूतिरभिभवः । तेन **सहजाः** सहैवोत्पन्नस्त्वं **उत्तरम्** उत्कृष्टतरं **सहः** बलं **बिभर्षि** धारयसि । हे **मन्यो** **क्रत्वा** कर्मणा **सह** **नः** अस्माकं **मेद्येधि** स्निग्धो भव । कुत्रेति तदुच्यते । **महाधनस्य** । संग्रामनामैतत् । संग्रामस्य **संसृजि** सर्गे । हे **पुरुहूत** बहुभिराहूतेति मन्युसंबोधनम्॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -635,6 +2320,59 @@ Twin-borne with power, destructive bolt of thunder the highest conquering might 
 
 टिप्पणी:   ६−(आभूत्या) विभूत्या (सहजाः) जनसनखनक्रमगमो विट्। पा० ३।२।६७। इति जनी-विट्। विड्वनोरनुनासिकस्यात्। पा० ६।४।४१। सह जायते प्रादुर्भवतीति सहजाः (वज्र) अ० १।७।७। (सायक) षो अन्तकर्मणि-ण्वुल्, युक् च। हे अन्तकर (सहः) बलम् (बिभर्षि) धारयसि (सहभूते) आत्मना सह भूतिः सम्पत्तिर्यस्य तत्सबुद्धौ (उत्तरम्) उत्कृष्टतरम् (क्रत्वा) कृञः कतुः। उ० १।७६। क्रतुना कर्मणा-निघ० २।१। प्रज्ञया-निघ० ३।९। (नः) अस्माकम् (मन्वो) (सह) सार्धम् (मेदी) मेद-इनि। स्नेही (एधि) भव (महाधनस्य) महान्ति धनानि प्राप्यन्ते यस्मिन् तस्य महाधनस्य संग्रामस्य-निघ० २।१७। (पुरुहूत) हे बहुभिराहूत ! (संसृजि) सृज-क्विप्। संसर्गे संयोजने सति ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“(**Manyu**), your destructive thunderbolt, the over-powerer (of foes), twin-born with victory, you possessexceeding strength; be favourable to us, Manyu, in deeds, you who are invoked by many in the shock of battle.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Born together with readiness, you mace, you missile, you bear highest  victorious might, o overwhelming one.  
+(Born?) together with your resolve, share the fat with us, Battle Fury, at  the pouring in of great spoils, o much-invoked one.
+</details>
+
+<details><summary>Griffith</summary>
+
+Twin-born with power, destructive bolt of thunder, the highest conquering might is thine, Subduer!  
+     Be friendly to its in thy spirit, Manyu, O Much-invoked, in shock of mighty battle.
+</details>
+
+<details><summary>Geldner</summary>
+
+Mit dem Erfolg zugleich geboren, du Indrakeule, Geschoß, besitzest du, Überlegener, höhere Übermacht. Sei mit deinem Rat als unser Gefährte dabei, o Manyu, bei dem Zusammenraffen großer Beute, du Vielgerufener!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+6. Born together with efficacy (? *ā́bhūti*), O missile (*sā́yaka*)  
+thunderbolt, thou bearest superior power, O associate; be thou allied  
+(*medín*) with our energy (*krátu*), O fury, much-invoked one, in the  
+mingling (*saṁsṛ́j*) of great riches.
+
+##### Notes
+RV. has in **b** *abhibhūte* instead of the difficult *sahabhūte;* and  
+Ppp. (*ebhibhūta utt-*) supports RV. The comm. explains *kratvā* in  
+**c** by *karmaṇā*. One is tempted to emend in **a** (also in 32. 1  
+**a**) to *vajrasāyaka* 'whose missile is the thunderbolt.'
+</details>
+
+<details><summary>Grassmann</summary>
+
+Entsandter Blitz! mit Tüchtigkeit geboren schon besitzest, übermächt'ger, du die höchste Kraft; Mit deiner Kraft, o Manju, sei Genosse uns, o vielgerufner, im Zusammenstoss der Schlacht.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- स्वराडार्चीजगती
+- निषादः
+</details>
 </details>
 </div>
 
@@ -646,25 +2384,93 @@ Twin-borne with power, destructive bolt of thunder the highest conquering might 
 भि᳓यो द᳓धाना हृ᳓दयेषु श᳓त्रवः प᳓राजितासो अ᳓प नि᳓ लयन्ताम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/031_senAnirIxaNam/07_saMsRShTaM_dhanamubhayam.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/084/07_saMsRShTaM_dhanamubhayaM.md">
 <details open><summary><h3>०७ संसृष्टं धनमुभयम् ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-7. The mingled riches of both sides, put together, let Varuṇa and fury  
-assign to us; conceiving fears in their hearts, let the foes, conquered,  
-vanish away.
-
-##### Notes
-Instead of *dhattām*, RV. and the comm. have in **b** *dattām;* Ppp.  
-reads *dattaṁ varuṇaś ca manyo;* RV. gives *bhíyam* in **c**; Ppp. has a  
-peculiar **d**: *parājitā yantu paramāṁ parāvatam*. Certain of our mss.  
-(Bp.E.I.) accent at the end *láyantām*.
+- देवता - मन्युः
+- ऋषिः - मन्युस्तापसः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-For spoil let Varuna and Manyu give us the wealth of both sides gathered and collected; And let our enemies with stricken spirits, o'er-whelmed with. terror, sling away defeated.
+सं᳓सृष्टं ध᳓नम् उभ᳓यं समा᳓कृतम्  
+अस्म᳓भ्यं दत्तां व᳓रुणश् च मन्युः᳓  
+भि᳓यं द᳓धाना हृ᳓दयेषु श᳓त्रवः  
+प᳓राजितासो अ᳓प नि᳓ लयन्ताम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+dhánam ← dhána- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+samā́kr̥tam ← √kr̥- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+sáṁsr̥ṣṭam ← √sr̥j- (root)  
+{case:NOM, gender:M, number:SG, non-finite:PPP}
+
+ubháyam ← ubháya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+asmábhyam ← ahám (pronoun)  
+{case:DAT, number:PL}
+
+ca ← ca (invariable)  
+{}
+
+dattām ← √dā- 1 (root)  
+{number:DU, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+manyúḥ ← manyú- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+váruṇaḥ ← váruṇa- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+bhíyam ← bhī́- (nominal stem)  
+{case:ACC, gender:F, number:SG}
+
+dádhānāḥ ← √dhā- 1 (root)  
+{case:NOM, gender:M, number:PL, tense:PRS, voice:MED}
+
+hŕ̥dayeṣu ← hŕ̥daya- (nominal stem)  
+{case:LOC, gender:N, number:PL}
+
+śátravaḥ ← śátru- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ápa ← ápa (invariable)  
+{}
+
+layantām ← √lī- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:MED}
+
+ní ← ní (invariable)  
+{}
+
+párājitāsaḥ ← √ji- 1 (root)  
+{case:NOM, gender:M, number:PL, non-finite:PPP}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+संसृ॑ष्टं॒ धन॑मु॒भयं॑ स॒माकृ॑तम॒स्मभ्यं॑ दत्तां॒ वरु॑णश्च म॒न्युः ।  
+भियं॒ दधा॑ना॒ हृद॑येषु॒ शत्र॑वः॒ परा॑जितासो॒ अप॒ नि ल॑यन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -673,12 +2479,141 @@ For spoil let Varuna and Manyu give us the wealth of both sides gathered and col
 भियो॒ दधा॑ना॒ हृद॑येषु॒ शत्र॑वः॒ परा॑जितासो॒ अप॒ नि ल॑यन्ताम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+सम्ऽसृ॑ष्टम् । धन॑म् । उ॒भय॑म् । स॒म्ऽआकृ॑तम् । अ॒स्मभ्य॑म् । द॒त्ता॒म् । वरु॑णः । च॒ । म॒न्युः ।  
+भिय॑म् । दधा॑नाः । हृद॑येषु । शत्र॑वः । परा॑ऽजितासः । अप॑ । नि । ल॒य॒न्ता॒म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 सम्ऽसृ॑ष्टम्। धन॑म्। उ॒भय॑म्। स॒म्ऽआकृ॑तम्। अ॒स्मभ्य॑म्। ध॒त्ता॒म्। वरु॑णः। च॒। म॒न्युः। भियः॑। दधा॑नाः। हृद॑येषु। शत्र॑वः। परा॑जितासः। अप॑। नि। ल॒य॒न्ता॒म्। ३१.७।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *saṃsṛṣṭaṃ* ← *saṃsṛṣṭam* ← *saṃsṛj* ← *√sṛj*
+- \[verb noun\], accusative, singular
+- “mix; saṃsṛj; combine; accompany; blend; afflict; endow; consociate;
+    love; alloy.”
+
+_________
+
+- *dhanam* ← *dhana*
+- \[noun\], accusative, singular, neuter
+- “wealth; property; money; treasure; prize; dhana \[word\]; valuable;
+    dhan; capital; fight.”
+
+_________
+
+- *ubhayaṃ* ← *ubhayam* ← *ubhaya*
+- \[noun\], accusative, singular, neuter
+- “both(a).”
+
+_________
+
+- *samākṛtam* ← *samākṛ* ← *√kṛ*
+- \[verb noun\], accusative, singular
+- “gather; collect.”
+
+_________
+
+- *asmabhyaṃ* ← *asmabhyam* ← *mad*
+- \[noun\], dative, plural
+- “I; mine.”
+
+_________
+
+- *dattāṃ* ← *dattām* ← *dā*
+- \[verb\], dual, Present imperative
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *varuṇaś* ← *varuṇaḥ* ← *varuṇa*
+- \[noun\], nominative, singular, masculine
+- “Varuna; varuṇa \[word\]; Crataeva religiosa Forst.; Varuṇa;
+    varuṇādi.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *manyuḥ* ← *manyu*
+- \[noun\], nominative, singular, masculine
+- “anger; fury; rage; wrath.”
+
+_________
+
+- *bhiyaṃ* ← *bhiyam* ← *bhī*
+- \[noun\], accusative, singular, feminine
+- “fear; bhī; alarm.”
+
+_________
+
+- *dadhānā* ← *dadhānāḥ* ← *dhā*
+- \[verb noun\], nominative, plural
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *hṛdayeṣu* ← *hṛdaya*
+- \[noun\], locative, plural, neuter
+- “heart; heart; mind; hṛdaya \[word\]; science; thorax;
+    Aṣṭāṅgahṛdayasaṃhitā; soul.”
+
+_________
+
+- *śatravaḥ* ← *śatru*
+- \[noun\], nominative, plural, masculine
+- “enemy; foe; enemy; Asura.”
+
+_________
+
+- *parājitāso* ← *parājitāsaḥ* ← *parāji* ← *√ji*
+- \[verb noun\], nominative, plural
+- “overcome; overpower.”
+
+_________
+
+- *apa*
+- \[adverb\]
+- “away.”
+
+_________
+
+- *ni*
+- \[adverb\]
+- “back; down.”
+
+_________
+
+- *layantām* ← *lī*
+- \[verb\], plural, Present imperative
+- “disappear; repose; lie; adhere.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+संसृष्टम्- सम्यक् विसृष्टम्। समाकृतम्- सम्यगानीतम्। उभयम्- अभ्युदयनिःश्रेयसात्मकं धनम्।  वरुणश्च- ऋताधिदेवता च। मन्युः- रुद्रश्च। अस्मभ्यम्- नः। दत्ताम्- प्रयच्छताम्। शत्रवः- ३    आवरणाख्यरिपवः। हृदयेषु। भियम्- भयं। दधानाः- धारयन्तः। पराजितासः- पराजिताः। अप  नि लयन्ताम्- अपगच्छन्तु निलीना भवन्तु॥७॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**संसृष्टम्** अविभागमापन्नम् **उभयम्** उभयविधं **धनं** **समाकृतं** सम्यगानीतम् **अस्मभ्यं** **दत्ताम्** । कः । **वरुणश्च** देवः **मन्युः** च । **भियं** भयं **हृदयेषु** **दधानाः** **शत्रवः** अस्मद्विरोधिनः **पराजितासः** पराजिताः **अप** **नि** **लयन्तां** अपनिलीना भवन्तु ॥ ॥ १९॥ ॥ ६ ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - मन्युः
 - ब्रह्मास्कन्दः
@@ -704,6 +2639,60 @@ For spoil let Varuna and Manyu give us the wealth of both sides gathered and col
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ७−(संसृष्टम्) सृज विसर्गे-क्त। संगृहीतम् (धनम्) वित्तम् (उभयम्) संख्याया अवयवे तयप्। पा० ५।२।४२। इति उभ-तयप्। उभादुदात्तो नित्यम्। पा० ५।२।४४। इति तयपोऽयजादेशः। उभयविधम्। आत्मिकं समाजिकं चेत्यर्थः (समाकृतम्) समानीतम् (अस्मभ्यम्) (धत्ताम्) प्रयच्छताम्। दत्ताम् (वरुणः) वरणीयः स्वीकरणीयः शूरः (च) समुच्चये (मन्युः) म० १। क्रोधः (भियः) ञिभी भये-संपदादित्वात् क्विप्। भयानि (दधानाः) धारयन्तः (हृदयेषु) मनःसु (शत्रवः) अरयः (पराजितासः) पराजिताः। अभिभूताः (अप) अपक्रम्य (नि) नितराम्। नीचैः (लयन्ताम्) लीङ् श्लेषणे-लोट्। लयं प्रलयं विनाशं प्राप्नुवन्तु। प्रच्छन्नं वर्तन्ताम् ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May **Varuṇa** and **Manyu** bestow upon us wealth of both kinds, undivided and completely our own, andmay our enemies, bearing fear within their hearts, be overcome and utterly destroyed.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The spoils, both those that have poured in and those that have been  collected, let Battle Fury and Varuṇa give to us.  
+Let our rivals, having set fear in their own hearts, defeated, hide  
+themselves away.  
+With X.85 begins the series of individual hymns that will last to the end of the Xth  Maṇḍala.
+</details>
+
+<details><summary>Griffith</summary>
+
+For spoil let Varuna and Manyu give us the wealth of both sides gathered and collected;  
+     And let our enemies with stricken spirits, o'erwhelmed with terror, slink away defeated.
+</details>
+
+<details><summary>Geldner</summary>
+
+Beiderlei Beute, die zusammengeraffte und zusammengetriebene, sollen uns Varuna und Manyu geben. Die Feinde, Furcht im Herzen bekommen, sollen besiegt sich verkriechen!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+7. The mingled riches of both sides, put together, let Varuṇa and fury  
+assign to us; conceiving fears in their hearts, let the foes, conquered,  
+vanish away.
+
+##### Notes
+Instead of *dhattām*, RV. and the comm. have in **b** *dattām;* Ppp.  
+reads *dattaṁ varuṇaś ca manyo;* RV. gives *bhíyam* in **c**; Ppp. has a  
+peculiar **d**: *parājitā yantu paramāṁ parāvatam*. Certain of our mss.  
+(Bp.E.I.) accent at the end *láyantām*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Es mögen schenken Varuna und Manju uns das aufgehäufte beiderseits erlangte Gut; Von Furcht beschlichen in den Herzen mögen nun besiegt die Feinde sich verkriechen weit hinweg.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- मन्युः
+- मन्युस्तापसः
+- विराड्जगती
+- निषादः
 </details>
 </details>
 </div>

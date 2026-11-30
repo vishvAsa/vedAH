@@ -45,27 +45,81 @@ An invitation to Indra
 य᳓दि श्रातं᳓ जुहो᳓तन य᳓द्य᳓श्रातं मम᳓त्तन ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/072_indraH/01_uttiShThatAva_pashyatendrasya.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/01_uttiShThatAva_pashyatendrasya.md">
 <details open><summary><h3>०१ उत्तिष्ठताव पश्यतेन्द्रस्य ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. Stand ye up; look down at Indra's seasonable portion; if cooked, do  
-ye offer \[it\]: if uncooked, do ye wait (*mad*).
-
-##### Notes
-RV. makes the construction in the second half-verse more distinct by  
-reading *śrātás* and *áśrātas*, nominatives; the comm. regards our  
-*śrātám* (= *pakvam*) and *áśrātam* as made neuter to qualify a *havis*  
-understood; he explains *mamáttana* ⌊cf. BR. v. 471⌋ as = *pacata* or  
-*taptaṁ kuruta* (referring to the expression *madantīs* applied to  
-water), or, alternatively, as *indraṁ stutibhir madayata;* those  
-addressed are the priests (*he ṛtvijaḥ*).
+- देवता - इन्द्रः
+- ऋषिः - शिबिरौशीनरः
+- छन्दः - अनुष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Rise up and look upon the share of Indra fixt by ritual use. Whether ye poured libation dressed or took delight in it un- cooked.
+उ᳓त् तिष्ठता᳓व पश्यत  
+इ᳓न्द्रस्य भाग᳓म् ऋत्वि᳓यम्  
+य᳓दि श्रातो᳓ जुहो᳓तन  
+य᳓द्य् अ᳓श्रातो ममत्त᳓न
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)  
+popular;; epic anuṣṭubh (424)
+_________
+**Morph**  
+áva ← áva (invariable)  
+{}
+
+paśyata ← √paś- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+tiṣṭhata ← √sthā- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+út ← út (invariable)  
+{}
+
+bhāgám ← bhāgá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+índrasya ← índra- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+r̥tvíyam ← r̥tvíya- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+juhótana ← √hu- (root)  
+{number:PL, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+śrātáḥ ← √śrā- (root)  
+{case:NOM, gender:M, number:SG, voice:PASS}
+
+yádi ← yádi (invariable)  
+{}
+
+áśrātaḥ ← áśrāta- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+mamattána ← √mad- (root)  
+{number:PL, person:2, mood:IMP, tense:PRF, voice:ACT}
+
+yádi ← yádi (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+उत्ति॑ष्ठ॒ताव॑ पश्य॒तेन्द्र॑स्य भा॒गमृ॒त्विय॑म् ।  
+यदि॑ श्रा॒तो जु॒होत॑न॒ यद्यश्रा॑तो मम॒त्तन॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -74,12 +128,121 @@ Rise up and look upon the share of Indra fixt by ritual use. Whether ye poured l
 यदि॑ श्रा॒तं जु॒होत॑न॒ यद्यश्रा॑तं म॒मत्त॑न ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+उत् । ति॒ष्ठ॒त॒ । अव॑ । प॒श्य॒त॒ । इन्द्र॑स्य । भा॒गम् । ऋ॒त्विय॑म् ।  
+यदि॑ । श्रा॒तः । जु॒होत॑न । यदि॑ । अश्रा॑तः । म॒म॒त्तन॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 उत्। ति॒ष्ठ॒त॒। अव॑। प॒श्य॒त॒। इन्द्र॑स्य। भा॒गम्। ऋ॒त्विय॑म्। यदि॑। श्रा॒तम्। जु॒होत॑न। यदि॑। अश्रा॑तम्। म॒मत्त॑न। ७५.१।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ut* ← *ud*
+- \[adverb\]
+- “up.”
+
+_________
+
+- *tiṣṭhatāva* ← *tiṣṭhata* ← *sthā*
+- \[verb\], plural, Present imperative
+- “stay; stand; situate; exist; \[in\]; resist; endure; put; soak; be;
+    stop; adhere; get stale; concentrate; grow; trust; wake; consociate;
+    last; dwell; lie; stand; stop.”
+
+_________
+
+- *tiṣṭhatāva* ← *ava*
+- \[adverb\]
+- “down.”
+
+_________
+
+- *paśyatendrasya* ← *paśyata* ← *paś*
+- \[verb\], plural, Present imperative
+- “see; view; watch; meet; observe; think of; look; examine; behold;
+    visit; understand.”
+
+_________
+
+- *paśyatendrasya* ← *indrasya* ← *indra*
+- \[noun\], genitive, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *bhāgam* ← *bhāga*
+- \[noun\], accusative, singular, masculine
+- “part; part; part; parcel; quarter; body part; location; region;
+    allotment; part; numerator; division; application; function;
+    outside; bhāga \[word\]; volume; helping.”
+
+_________
+
+- *ṛtviyam* ← *ṛtviya*
+- \[noun\], accusative, singular, masculine
+- “regular; punctual; timely.”
+
+_________
+
+- *yadi*
+- \[adverb\]
+- “if; in case.”
+
+_________
+
+- *śrāto* ← *śrātaḥ* ← *śrī*
+- \[verb noun\], nominative, singular
+- “cook; boil; heat; cook; mix.”
+
+_________
+
+- *juhotana* ← *hu*
+- \[verb\], plural, Present imperative
+- “sacrifice; offer; pour; worship.”
+
+_________
+
+- *yady* ← *yadi*
+- \[adverb\]
+- “if; in case.”
+
+_________
+
+- *aśrāto* ← *a*
+- \[adverb\]
+- “not; akāra; a \[taddhita\]; a \[word\]; a; a.”
+
+_________
+
+- *aśrāto* ← *śrātaḥ* ← *śrī*
+- \[verb noun\], nominative, singular
+- “cook; boil; heat; cook; mix.”
+
+_________
+
+- *mamattana* ← *mad*
+- \[verb\], plural, Perfect imperative
+- “rut; intoxicate; delight; revel; rejoice; drink; ramp; exult.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+उत्तिष्ठत। ऋत्वियम्- कालोचितम्। भागम्- हविर्भागम्। इन्द्रस्य- ईशनाधिदैवतस्य। अव  पश्यत। यदि। श्रातः- पक्वमस्ति। श्रीञ् पाके। जुहोतन- तर्हि जुहुत। यदि। अश्रातः-  अपक्वमस्ति। ममत्तन- माद्यत मादयत वा॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे ऋत्विजः **उत्तिष्ठत** । आसनादूर्ध्वमुत्तिष्ठत । नोपविशत । ऊर्ध्वकर्मत्वादात्मनेपदाभावः (पा. सू. १. ३. २४ )। उत्थाय **ऋत्वियम्** ऋतौ वसन्तादिकाले भवम् **इन्द्रस्य** **भागं** भजनीयं दधिघर्मं पच्यमानम् **अव** **पश्यत** निरीक्षध्वम् ॥ ऋतुशब्दाद्भवार्थे छन्दसि घस् । 'सिति च ( पा. सू. १, ४, १६ ) इति पदसंज्ञया भसंज्ञाया बाधादोर्गुणाभावः। भजेः कर्मणि घञन्तो भागशब्दः ।  ‘ कर्षात्वतः०० इत्यन्तोदात्तत्वम् ॥ **यदि** स भागः **श्रातः** पक्वस्तर्हि **जुहोतन** । इन्द्रार्थमग्नौ जुहुत । तप्तनप्तनथनाश्च' इति तस्य तनबादेशः । ‘भीह्री' (पा. सू. ६. १. १९२ ) इत्यादिना पिति प्रत्ययात्पूर्वस्योदात्तत्वम् । **यद्यश्रातः** अपक्वः तर्हि **ममत्तन** माद्यत । यद्वा । स्तुतिभिर्मादयत । अत्र तेनैव सूत्रेण तनबादेशः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - अथर्वा
@@ -106,6 +269,97 @@ Rise up and look upon the share of Indra fixt by ritual use. Whether ye poured l
 
 टिप्पणी:   १−(उत्तिष्ठत) ऊर्ध्वं तिष्ठत। पौरुषं कुरुत (अवपश्यत) निरीक्षध्वम् (इन्द्रस्य) परमैश्वर्यवतो मनुष्यस्य, (भागम्) भग-अण् समूहे। ऐश्वर्यसमूहम् (ऋत्वियम्) अ० ३।२०।१। सर्वेषु ऋतुषु कालेषु भवम् (यदि) सम्भावनायाम् (श्रातम्) श्रीञ् पाके-क्त। अपस्पृधेथामानृचुः०। पा० ६।१।३६। इति श्राभावः। पक्वम्। निश्चितम् (जुहोतन) हु दानादानादनेषु। लोटि तस्य तनप्, जुहुत। गृह्णीत (यदि) (अश्रातम्) अपक्वम्। अनिश्चितम् (ममत्तन) मद तृप्तयोगे। लोटि शपः श्लु। मदयत। तर्पयत। समाधत्त ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Rise up, look to the portion of **Indra** suitable to the season; if it be cooked, offer it; if uncooked, gratifyhim (by praise).”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Stand up, (you priests)! Look down on Indra’s portion which is due. If it is cooked, pour it! If it is uncooked, wait!
+</details>
+
+<details><summary>Griffith</summary>
+
+Now lift ye up yourselves and look on Indra's seasonable share.  
+     If it be ready, offer it; unready, ye have been remise.
+</details>
+
+<details><summary>Geldner</summary>
+
+Erhebet euch, schaut rechtzeitig nach dem Opferanteil des Indra! Wenn er gar ist, so opfert ihn; wenn er nicht gar ist, so wartet noch!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. Stand ye up; look down at Indra's seasonable portion; if cooked, do  
+ye offer \[it\]: if uncooked, do ye wait (*mad*).
+
+##### Notes
+RV. makes the construction in the second half-verse more distinct by  
+reading *śrātás* and *áśrātas*, nominatives; the comm. regards our  
+*śrātám* (= *pakvam*) and *áśrātam* as made neuter to qualify a *havis*  
+understood; he explains *mamáttana* ⌊cf. BR. v. 471⌋ as = *pacata* or  
+*taptaṁ kuruta* (referring to the expression *madantīs* applied to  
+water), or, alternatively, as *indraṁ stutibhir madayata;* those  
+addressed are the priests (*he ṛtvijaḥ*).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Rise up and look upon the share of Indra fixt by ritual use. Whether ye poured libation dressed or took delight in it un- cooked.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Erhebet euch und blicket hin auf Indra's Theil, der ihm gebührt, Ist er gekocht, so giesst ihn hin, ist er nicht gar, so sputet euch.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Поднимайтесь, разглядите  
+Своевременно долю Индры!  
+Если (она) сварена, приносите в жертву!  
+Если не сварена, подождите!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- शिबिरौशीनरः
+- निचृदनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+इस सूक्त में राजा के लिए कररूप में खेती अन्न उद्यान का फल देना चाहिए, पका अन्न, उद्यान का रसीला फल, गौ के स्तन में दूध भी पका हुआ आहार कहलाता है, खेत का कच्चा अन्न भी खाया जाता है।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत् तिष्ठत) हे मनुष्यों ! उठो, कार्यतत्पर होवो (इन्द्रस्य) राजा का (ऋत्वियम्) ऋतु में होनेवाले (भागम्) भाग को (अव पश्यत) ध्यान से देखो और निर्धारित करो (यदि श्रातः) यदि वह भाग पक गया हो, खेती में सम्पन्न हो गया हो, तो उसे (जुहोतन) समर्पित करो (यदि-अश्रातः) यदि वह वैसा नहीं पका, तो (ममत्तन) उसके रस से हर्षित करो ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को चाहिए कि वे कर्मपरायण बने रहें, विशेषतः खेती करने और बगीचे लगाने में अधिक ध्यान दें। राजा या भूस्वामी को ऋतु पर पके अन्न का भाग दें, यदि उद्यान है, तो उसके रसीले फल प्रदान करने चाहिये ॥१॥
+</details>
+
+<details><summary>ब्रह्ममुनि - विषयः</summary>
+
+अस्मिन् सूक्ते राज्ञे कृषेरन्नानि खलूद्यानस्य रसमयानि फलानि शुल्करूपेण दातव्यानि। कृषौ पक्वमन्नमुद्यानं च रसमयं पक्वं गवि च दुग्धमपि पक्वं भवतीति साधितम्।
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत्तिष्ठत) हे मानवाः ! कार्यतत्परा भवत (इन्द्रस्य) राज्ञः (ऋत्वियं भागम्) ऋतौ भवं भागम् (अव-पश्यत) निर्धारयत (यदि श्रातः) यदि स भागः श्रातः-पक्वो जातः कृषौ सम्पन्नो जातस्तर्हि तम् (जुहोतन) दत्त समर्पयत (यदि-अश्रातः) यदि न तथा पक्वस्तर्हि (ममत्तन) तस्य रसेन हर्षयत ॥१॥
+</details>
 </details>
 </div>
 
@@ -117,26 +371,105 @@ Rise up and look upon the share of Indra fixt by ritual use. Whether ye poured l
 प᳓रि त्वासते निधि᳓भिः स᳓खायः कुलपा᳓ न᳓ व्राजपत᳓ च᳓रन्तम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/072_indraH/02_shrAtaM_haviro.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/02_shrAtaM_haviro.md">
 <details open><summary><h3>०२ श्रातं हविरो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. The oblation \[is\] cooked; hither, O Indra, please come forward; the  
-sun hath gone to the mid-point of his way; \[thy\] companions wait upon  
-(*pari-ās*) thee with treasures (*nidhí*), as heads of families on a  
-chieftain (*vrājapatí*) as he goes about.
-
-##### Notes
-RV. reads in **b** *vímadhyam*, for which our text is only a corruption,  
-and accents ⌊cf. *Gram*. § 1267 a⌋ *vrājápatim* in **d**. The comm.  
-explains *vimadhyam* as *vikalam madhyam, īṣadūnam madhyabhāgam;* he  
-calls the offering referred to the *dadhigharma* (as Vāit.).
+- देवता - इन्द्रः
+- ऋषिः - प्रतर्दनः काशिराजः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Libation is prepared. Come to us, Indra: the Sun hath travelled over half his journey. Friends with their treasures sit around thee, waiting like heads of houses for their wandering chieftain.
+श्रातं᳓ हवि᳓र् ओ᳓ षु᳓ इन्द्र प्र᳓ याहि  
+जगा᳓म सू᳓रो अ᳓ध्वनो वि᳓मध्यम्  
+प᳓रि त्वासते निधि᳓भिः स᳓खायः  
+कुलपा᳓ न᳓ व्राज᳓पतिं च᳓रन्तम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+havíḥ ← havís- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+prá ← prá (invariable)  
+{}
+
+śrātám ← √śrā- (root)  
+{case:NOM, gender:M, number:SG, voice:PASS}
+
+sú ← sú (invariable)  
+{}
+
+u ← u (invariable)  
+{}
+
+yāhi ← √yā- 1 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+ádhvanaḥ ← ádhvan- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+jagā́ma ← √gam- (root)  
+{number:SG, person:3, mood:IND, tense:PRF, voice:ACT}
+
+sū́raḥ ← sū́ra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+vímadhyam ← vímadhya- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+āsate ← √ās- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:MED}
+
+nidhíbhiḥ ← nidhí- (nominal stem)  
+{case:INS, gender:M, number:PL}
+
+pári ← pári (invariable)  
+{}
+
+sákhāyaḥ ← sákhi- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+tvā ← tvám (pronoun)  
+{case:ACC, number:SG}
+
+cárantam ← √carⁱ- (root)  
+{case:ACC, gender:M, number:SG, tense:PRS, voice:ACT}
+
+kulapā́ḥ ← kulapā́- (nominal stem)  
+{case:NOM, gender:M, number:PL}
+
+ná ← ná (invariable)  
+{}
+
+vrājápatim ← vrājápati- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+श्रा॒तं ह॒विरो ष्वि॑न्द्र॒ प्र या॑हि ज॒गाम॒ सूरो॒ अध्व॑नो॒ विम॑ध्यम् ।  
+परि॑ त्वासते नि॒धिभिः॒ सखा॑यः कुल॒पा न व्रा॒जप॑तिं॒ चर॑न्तम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -145,12 +478,171 @@ Libation is prepared. Come to us, Indra: the Sun hath travelled over half his jo
 परि॑ त्वासते नि॒धिभिः॒ सखा॑यः कुल॒पा न व्रा॑जप॒त चर॑न्तम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+श्रा॒तम् । ह॒विः । ओ इति॑ । सु । इ॒न्द्र॒ । प्र । या॒हि॒ । ज॒गाम॑ । सूरः॑ । अध्व॑नः । विऽम॑ध्यम् ।  
+परि॑ । त्वा॒ । आ॒स॒ते॒ । नि॒धिऽभिः॑ । सखा॑यः । कु॒ल॒ऽपाः । न । व्रा॒जऽप॑तिम् । चर॑न्तम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 श्रा॒तम्। ह॒विः। ओ इति॑। सु। इ॒न्द्र॒। प्र। या॒हि॒। ज॒गाम॑। सूरः॑। अध्व॑नः। वि। मध्य॑म्। परि॑। त्वा॒। आ॒स॒ते॒। नि॒धिऽभिः॑। सखा॑यः। कु॒ल॒ऽपाः। न। व्रा॒ज॒ऽप॒तिम्। चर॑न्तम्। ७५.२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *śrātaṃ* ← *śrātam* ← *śrī*
+- \[verb noun\], nominative, singular
+- “cook; boil; heat; cook; mix.”
+
+_________
+
+- *havir* ← *haviḥ* ← *havis*
+- \[noun\], nominative, singular, neuter
+- “Havya; offering; ghee; havis \[word\].”
+
+_________
+
+- *o* ← *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *o* ← *u*
+- \[adverb\]
+- “ukāra; besides; now; indeed; u.”
+
+_________
+
+- *ṣv* ← *ṣu* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *pra*
+- \[adverb\]
+- “towards; ahead.”
+
+_________
+
+- *yāhi* ← *yā*
+- \[verb\], singular, Present imperative
+- “go; enter (a state); travel; disappear; reach; come; campaign;
+    elapse; arrive; drive; reach; leave; run; depart; ride.”
+
+_________
+
+- *jagāma* ← *gam*
+- \[verb\], singular, Perfect indicative
+- “go; situate; enter (a state); travel; disappear; \[in\]; elapse;
+    leave; reach; vanish; love; walk; approach; issue; hop on; gasify;
+    get; come; die; drain; spread; transform; happen; discharge; ride;
+    to be located; run; detect; refer; go; shall; drive.”
+
+_________
+
+- *sūro* ← *sūraḥ* ← *sūra*
+- \[noun\], nominative, singular, masculine
+- “sun.”
+
+_________
+
+- *adhvano* ← *adhvanaḥ* ← *adhvan*
+- \[noun\], genitive, singular, masculine
+- “way; journey; adhvan \[word\]; time; path; method; road; time;
+    distance.”
+
+_________
+
+- *vimadhyam* ← *vimadhya*
+- \[noun\], accusative, singular, neuter
+- “middle.”
+
+_________
+
+- *pari*
+- \[adverb\]
+- “from; about; around.”
+
+_________
+
+- *tvāsate* ← *tvā* ← *tvad*
+- \[noun\], accusative, singular
+- “you.”
+
+_________
+
+- *tvāsate* ← *āsate* ← *ās*
+- \[verb\], plural, Present indikative
+- “sit; stay; sit down; dwell; lie; lie; exist.”
+
+_________
+
+- *nidhibhiḥ* ← *nidhi*
+- \[noun\], instrumental, plural, masculine
+- “hoard; receptacle; treasure; ocean; instrument.”
+
+_________
+
+- *sakhāyaḥ* ← *sakhi*
+- \[noun\], nominative, plural
+- “friend; companion; sakhi \[word\].”
+
+_________
+
+- *kulapā* ← *kulapāḥ* ← *kulapā*
+- \[noun\], nominative, plural, masculine
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *vrājapatiṃ* ← *vrāja*
+- \[noun\], masculine
+- “troop.”
+
+_________
+
+- *vrājapatiṃ* ← *patim* ← *pati*
+- \[noun\], accusative, singular, masculine
+- “husband; overlord; king; deity; īśvara; ruler; pati \[word\];
+    commanding officer; leader; owner; mayor; lord.”
+
+_________
+
+- *carantam* ← *car*
+- \[verb noun\], accusative, singular
+- “car; wander; perform; travel; bore; produce; make; dwell; dig; act;
+    observe; enter (a state); observe; cause; crop; behave; practice;
+    heed; process; administer.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+इन्द्र- ईशनाधिदैवत। श्रातम्- पक्वम्। हविः प्रति। सु- सुष्ठु। प्र आ याहि- प्रकर्षेण आगच्छ।  सूरः- सूर्यः। अध्वनः- मार्गस्य। विमध्यम्- मध्यम्। जगाम- आगतवान्। कुलपाः-  कुलपालकाः। न- यथा। चरन्तम्- सदाचारसम्पन्नम्। व्राजपतिम्- कुलपतिमुपासते तथा।  निधिभिः- सम्पद्भिः। सखायः- मित्राणि। त्वा- भवन्तम्। परि- परितः। आसते- उपासते॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **इन्द्र** **हविः** दधिघर्माख्यं त्वदीयं **श्रातं** पक्वम् ॥  ‘ श्रीञ् पाके' इत्यस्मान्निष्टायाम्  ‘ अपस्पृधेथाम्' इत्यादौ श्राभावो निपात्यते । **ओ** अ उ **सु** सुष्ठु **प्र** **याहि** प्रकर्षेण शीघ्रमागच्छ । **सूरः** सूर्यः **अध्वनः** गन्तव्यस्य मार्गस्य **विमध्यं** विकल मध्यमीषदूनं मध्यभागं **जगाम** गतवान् । तव यागार्थं मध्याह्नो जात इत्यर्थः । **सखायः** समानख्याना ऋत्विजश्च **निधिभिः** निहितैः अभिन्यासादितैः सोमैः सार्धं **त्वा** त्वां **परि** **आसते** पर्युपासते । तत्र दृष्टान्तः । **कुलपा** **न** कुलस्य वंशस्य रक्षकाः पुत्रा यथा **व्राजपतिम्** । व्राजा गन्तव्या गृहाः। तेषां पतिं **चरन्तं** गच्छन्तमुपासते तथेत्यर्थः ॥  ‘ व्रज गतौ । अस्मात्कर्मणि घञ् । 'अजिव्रज्योश्च' (पा. सू. ७.३.६०) । इति कुत्वनिषेधः । ‘कर्षांत्वतः” इत्यन्तोदात्तत्वे  ‘ पत्यावैश्वर्ये ' इति पूर्वपदप्रकृतिस्वरत्वम् ।
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - अथर्वा
@@ -177,6 +669,95 @@ Libation is prepared. Come to us, Indra: the Sun hath travelled over half his jo
 
 टिप्पणी:   २−(श्रातम्) म० १। पक्वम्। निश्चितम् (हविः) ग्राह्यं कर्म (ओ) अवश्यम् (सु) सुष्ठु (प्र याहि) प्राप्नुहि (जगाम) प्राप (सूरः) अ० ४।२।४। लोकप्रेरकः सूर्यः (अध्वनः) अ० १।४।१। मार्गस्य (वि) विशेषेण (मध्यम्) मध्याह्नकालम् (परि) व्याप्य (त्वा) इन्द्रम् (आसते) उपविशन्ति (निधिभिः) धनकोषैः (सखायः) सुहृदः (कुलपाः) वंशरक्षकाः (न) इव (व्राजपतिम्) व्रज गतौ-घञ्। गृहस्वामिनं प्रधानम् (चरन्तम्) गच्छन्तम्। उद्योगिनम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Go, **Indra**, quickly to the oblation which is cooked, the sun is advanced nearly to the middle of hisroad; your friends sit around you with their offerings as the protectors of a family (attend upon) the migrating lordof the mansion.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Protectors of a family: kulapāḥ = the sons;
+
+Uraja = **gantavya** gṛhāḥ, houses to be gone to, asif they were inns or caravanseries
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The oblation is (now) cooked. Indra, fare forth here; the sun has arrived  at the middle of its road.  
+Your comrades await you with servings (of food), as a housekeeper  
+awaits the master of the barnyard who is making his rounds.
+</details>
+
+<details><summary>Griffith</summary>
+
+Oblation is prepared: come to us, Indra; the Sun hath travelled over half his journey.  
+     Friends with their stores are sitting round thee waiting like lords of clans for the tribe's wandering chieftain.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die Opferspende ist gar, komm fein, Indra! Die Sonne ist in die Mitte ihres Weges gelangt. Auf dich warten die Genossen mit ihren Auftischungen wie eine Haushüterin auf den ausziehenden Wanderhäuptling.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. The oblation \[is\] cooked; hither, O Indra, please come forward; the  
+sun hath gone to the mid-point of his way; \[thy\] companions wait upon  
+(*pari-ās*) thee with treasures (*nidhí*), as heads of families on a  
+chieftain (*vrājapatí*) as he goes about.
+
+##### Notes
+RV. reads in **b** *vímadhyam*, for which our text is only a corruption,  
+and accents ⌊cf. *Gram*. § 1267 a⌋ *vrājápatim* in **d**. The comm.  
+explains *vimadhyam* as *vikalam madhyam, īṣadūnam madhyabhāgam;* he  
+calls the offering referred to the *dadhigharma* (as Vāit.).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Libation is prepared. Come to us, Indra: the Sun hath travelled over half his journey. Friends with their treasures sit around thee, waiting like heads of houses for their wandering chieftain.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Gar ist der Trank, nun, Indra, schreite vorwärts; die Sonne ist auf ihres Laufes Mitte; Die Freunde sitzen um dich mit den Speisen, wie Stammeshäupter, wenn der König ankommt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Сварена жертва – приходи же благополучно, о Индра!  
+Солнце достигло середины (своего) пути.  
+Опекают тебя друзья с поданными блюдами,  
+Как защитники семейной общины – странствующего владельца загона.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- प्रतर्दनः काशिराजः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे राजन् ! (श्रातं हविः-उ-सु) सुपक्व खाने योग्य अन्न तैयार है (प्र याहि) तू प्रकृष्टरूप से आजा (सूरः) सूर्य (अध्वनः) मार्ग का (वि मध्यम्) मार्ग के विशिष्ट मध्यम काल अर्थात् उत्तरायण के मध्य आषाढ़ मास में सूर्य (जगाम) प्राप्त हुआ (सखायः) समान राष्ट्रवासी जनों (निधिभिः) समर्पणयोग्य निधानों-अन्नों के द्वारा अर्थात्उन अन्नों को देने के लिए (त्वा परि-आसते) तेरे लिए बैठे हैं, तेरी प्रतीक्षा करते हैं (चरन्तं व्राजपतिम्) सेवन किये जाते हुए गृहपति को (कुलपाः-न) कुल के-वंश के रक्षक भावी वंशचालक पुत्रादि जैसे उसके पास-बैठते हैं ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  अच्छे राजा के लिये उसके प्रजाजन कृषि आदि का कर उपहार, अन्न देने के लिये उत्सुक रहते हैं और रहना चाहिये, वे इस प्रकार प्रतीक्षा करते और उत्सुक रहते हैं, जैसे गृहपति वृद्धजन को भोजन देने के लिए उसके पुत्रादि उत्सुक रहते हैं ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे राजन् ! (श्रातं हविः-उ सु) सुपक्वं हि खल्वदनीयमन्नं “हविः-अत्तव्यमन्नम्” [यजु० २९।११ दयानन्दः] (प्र-आयाहि) प्रकृष्टमागच्छ (सूरः-अध्वनः-वि मध्यं जगाम) सूर्यः “सूरः-यः सरति स सूर्यः” [ऋ० १।५०।९ दयानन्दः] “सूर उदिति” मार्गस्य विशिष्टमध्यमं कालमुत्तरायणस्य मध्यमाषाढमासं प्राप्तवान् (सखायः) समानख्यानाः समानराष्ट्राः प्रमुखप्रजाजनाः (निधिभिः) समर्पणयोग्यैर्निधानैरन्नैः सह तद्दानाय (त्वा परि-आसते) त्वां परित-उपविशन्ति प्रतीक्षन्ते, इत्यर्थः, (व्राजपतिं चरन्तं कुलपाः-न) व्रजन्ति यस्मिन् स व्राजः-“घञ्प्रत्ययोऽधिकरणे” व्राजस्य गृहस्य पतिं चरन्तं सेव्यमानम् ‘कर्मणि कर्तृप्रत्ययो व्यत्ययेन’ कुलस्य वंशस्य रक्षका भाविवंशचालकाः पुत्रादयः यथा तमुपविशन्ति ॥२॥
+</details>
 </details>
 </div>
 
@@ -188,24 +769,96 @@ Libation is prepared. Come to us, Indra: the Sun hath travelled over half his jo
 मा᳓ध्यन्दिनस्य स᳓वनस्य दध्नः᳓ पि᳓बेन्द्र वज्रिन्पुरुकृ᳓ज्जुषाणः᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/072_indraH/03_shrAtaM_manya.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/03_shrAtaM_manya.md">
 <details open><summary><h3>०३ श्रातं मन्य ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3 (76. 1). Cooked I think \[it\] in the udder, cooked in the fire; well  
-cooked I think \[it\], that newer rite (? *ṛtá*); of the curds of the  
-midday libation drink thou, O thunderbolt-bearing Indra, much-doing,  
-enjoying \[it\].
-
-##### Notes
-RV. reads *súśrātam* in **b**, and *purukṛd* (vocative) in **d**. ⌊For  
-**a**, cf. Aufrecht's *Rigveda*² i. p. xvii, preface.⌋
+- देवता - इन्द्रः
+- ऋषिः - वसुमना रौहिदश्वः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Dressed in the udder and on fire, I fancy; well dressed, I fancy, is this new oblation. Quaff thickened milk of noon's libation, Indra, well pleased, O Thunderer, famed for many an exploit!
+श्रात᳓म् मन्य ऊ᳓धनि श्रात᳓म् अग्नउ᳓  
+सु᳓श्रातम् मन्ये त᳓द् ऋतं᳓ न᳓वीयः  
+मा᳓ध्यंदिनस्य स᳓वनस्य दध्नः᳓  
+पि᳓बेन्द्र वज्रिन् पुरुकृज् जुषाणः᳓
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+agnaú ← agní- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+manye ← √man- 1 (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+śrātám ← √śrā- (root)  
+{case:NOM, gender:M, number:SG, voice:PASS}
+
+śrātám ← √śrā- (root)  
+{case:NOM, gender:M, number:SG, voice:PASS}
+
+ū́dhani ← ū́dhar- (nominal stem)  
+{case:LOC, gender:N, number:SG}
+
+manye ← √man- 1 (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:MED}
+
+návīyaḥ ← návīyaṁs- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+r̥tám ← r̥tá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+súśrātam ← súśrāta- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tát ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:N, number:SG}
+
+dadhnáḥ ← dadhán- (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+mā́dhyaṁdinasya ← mā́dhyaṁdina- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+sávanasya ← sávana- 1 (nominal stem)  
+{case:GEN, gender:N, number:SG}
+
+indra ← índra- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+juṣāṇáḥ ← √juṣ- (root)  
+{case:NOM, gender:M, number:SG, tense:AOR, voice:MED}
+
+píba ← √pā- 2 (root)  
+{number:SG, person:2, mood:IMP, tense:PRS, voice:ACT}
+
+purukr̥t ← purukŕ̥t- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+
+vajrin ← vajrín- (nominal stem)  
+{case:VOC, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+श्रा॒तं म॑न्य॒ ऊध॑नि श्रा॒तम॒ग्नौ सुश्रा॑तं मन्ये॒ तदृ॒तं नवी॑यः ।  
+माध्यं॑दिनस्य॒ सव॑नस्य द॒ध्नः पिबे॑न्द्र वज्रिन्पुरुकृज्जुषा॒णः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -214,12 +867,162 @@ Dressed in the udder and on fire, I fancy; well dressed, I fancy, is this new ob
 माध्य॑न्दिनस्य॒ सव॑नस्य द॒ध्नः पिबे॑न्द्र वज्रिन्पुरु॒कृज्जु॑षा॒णः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+श्रा॒तम् । म॒न्ये॒ । ऊध॑नि । श्रा॒तम् । अ॒ग्नौ । सुऽश्रा॑तम् । म॒न्ये॒ । तत् । ऋ॒तम् । नवी॑यः ।  
+माध्य॑न्दिनस्य । सव॑नस्य । द॒ध्नः । पिब॑ । इ॒न्द्र॒ । व॒ज्रि॒न् । पु॒रु॒ऽकृ॒त् । जु॒षा॒णः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 श्रा॒तम्। म॒न्ये॒। ऊध॑नि। श्रा॒तम्। अ॒ग्नौ। सुऽशृ॑तम्। म॒न्ये॒। तत्। ऋ॒तम्। नवी॑यः। माध्यं॑दिनस्य। सव॑नस्य। द॒ध्नः। पिब॑। इ॒न्द्र॒। व॒ज्रि॒न्। पु॒रु॒ऽकृत्। जु॒षा॒णः। ७६.१।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *śrātam* ← *śrī*
+- \[verb noun\], accusative, singular
+- “cook; boil; heat; cook; mix.”
+
+_________
+
+- *manya* ← *manye* ← *man*
+- \[verb\], singular, Present indikative
+- “think of; name; believe; teach; honor; deem; recommend; approve;
+    think; define; call; respect; believe; enumerate; understand; see;
+    describe.”
+
+_________
+
+- *ūdhani* ← *ūdhas*
+- \[noun\], locative, singular, neuter
+- “udder; ūdhas \[word\]; night.”
+
+_________
+
+- *śrātam* ← *śrī*
+- \[verb noun\], accusative, singular
+- “cook; boil; heat; cook; mix.”
+
+_________
+
+- *agnau* ← *agni*
+- \[noun\], locative, singular, masculine
+- “fire; Agni; sacrificial fire; digestion; cautery; Plumbago
+    zeylanica; fire; vahni; agni \[word\]; agnikarman; gold; three;
+    jāraṇa; pyre; fireplace; heating.”
+
+_________
+
+- *suśrātam* ← *su*
+- \[adverb\]
+- “very; well; good; nicely; beautiful; su; early; quite.”
+
+_________
+
+- *suśrātam* ← *śrātam* ← *śrī*
+- \[verb noun\], accusative, singular
+- “cook; boil; heat; cook; mix.”
+
+_________
+
+- *manye* ← *man*
+- \[verb\], singular, Present indikative
+- “think of; name; believe; teach; honor; deem; recommend; approve;
+    think; define; call; respect; believe; enumerate; understand; see;
+    describe.”
+
+_________
+
+- *tad* ← *tat* ← *tad*
+- \[noun\], accusative, singular, neuter
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *ṛtaṃ* ← *ṛtam* ← *ṛta*
+- \[noun\], accusative, singular, neuter
+- “truth; order; fixed order; ṛta \[word\]; law; custom; custom.”
+
+_________
+
+- *navīyaḥ* ← *navīyas*
+- \[noun\], accusative, singular, neuter
+- “new; fresh; up-to-the-minute.”
+
+_________
+
+- *mādhyandinasya* ← *mādhyaṃdina*
+- \[noun\], genitive, singular, neuter
+- “midday.”
+
+_________
+
+- *savanasya* ← *savana*
+- \[noun\], genitive, singular, neuter
+- “yajña; savana \[word\]; Snāna; Soma sacrifice; press.”
+
+_________
+
+- *dadhnaḥ* ← *dadhi*
+- \[noun\], genitive, singular, neuter
+- “sour milk; curd; dadhi \[word\].”
+
+_________
+
+- *pibendra* ← *pibā* ← *pā*
+- \[verb\], singular, Present imperative
+- “drink; gulp; soak; drink; suck; inhale.”
+
+_________
+
+- *pibendra* ← *indra*
+- \[noun\], vocative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *vajrin*
+- \[noun\], vocative, singular, masculine
+- “Indra; vajra; Euphorbia neriifolia L.; abhra; Buddha.”
+
+_________
+
+- *purukṛj* ← *puru*
+- \[noun\]
+- “many; much(a); very.”
+
+_________
+
+- *purukṛj* ← *kṛt*
+- \[noun\], vocative, singular, masculine
+- “causing; making; performing; promotive; producing; doing; acting;
+    writing; transforming; effecting.”
+
+_________
+
+- *juṣāṇaḥ* ← *juṣ*
+- \[verb noun\], nominative, singular
+- “enjoy; endow; possess; frequent; accompany; induce; consume;
+    approve; affect; attend; befit; blend; contract.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+ऊधनि- गोरसाख्यमन्नम्। गोरसश्चिद्रश्मिजज्ञानप्रतीकः। श्रातम्- पक्वम्। मन्ये- जाने। अग्नौ-  सर्वभूतहितक्रतौ पावके। श्रातम्- पक्वम्। नवीयः- अभिनवम्। ऋतम्-  प्रकृतिनियत्याख्यसत्यभूतम्। सुश्रातम्- सुष्ठु पक्वम्। मन्ये- जाने। माध्यंदिनस्य- मध्याह्नस्य।  आत्मसूर्यसुप्रकाशस्येत्याध्यात्मिके। सवनस्य- सम्भजनस्य। दध्नः- क्षीरविकारस्य। धारणाया  इत्याध्यात्मिके। इन्द्र- परमेश्वर। वज्रिन्- वज्रपाणे। पुरुकृत्- बहुकृत्। जुषाणः- प्रीतः सन्।  पिब- अनुभव॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**ऊधनि** गोरूधस्येतद्दधिघर्माख्यं हविः पयोरूपेण **श्रातं** पक्कमिति **मन्ये** जाने । पुनश्च दुग्धं पयः **अग्नौ** अपि **श्रातं** पक्वम् । इदानीं दध्यवस्थमप्यग्नौ पच्यते । अतः **सुश्रातं** सुपक्वमिति **मन्ये** जाने । अत एतद्धविः **ऋतं** सत्यभूतं **नवीयः** नवतरं प्रत्यग्रतरं भवति । हे **वज्रिन्** वज्रवन् हे **पुरुकृत्** बहुकर्मकृत् **इन्द्र** **जुषाणः** प्रीयमाणस्त्वं **माध्यंदिनस्य** मध्यंदिने भवस्य **सवनस्य** सोमस्य संबन्धिनः **दध्नः** । कर्मणि षष्ठी । दधिघर्माख्यं हविः “ पिब ॥ ॥ ३७॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - इन्द्रः
 - अथर्वा
@@ -245,6 +1048,85 @@ Dressed in the udder and on fire, I fancy; well dressed, I fancy, is this new ob
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ३−(श्रातम्)-म० १। भावे-क्त। परिपचनम् सुनिश्चयम् (मन्ये) अहं जाने (ऊधनि) अ० ४।११।४। श्वेः सम्प्रसारणं च। उ० ४।१९३। वह प्रापणे-असुन्। यद्वा। उन्दी क्लेदने-असुन्, इति ऊधस्, पृषोदरादि रूपम्। छन्दस्यपि दृश्यते। पा० ७।१।७६। ऊधस् शब्दस्यापि अनङ् आदेशः। यद्वा। ऊधसोऽनङ्। पा० ५।४।१३१। समासे विधीयमानोऽनङ् छन्दसि केवलादपि। ऊधसि। वहने नयने। सेचने (श्रातम्) (अग्नौ) पराक्रमे (सुशृतम्) शृतं पाके। पा० ६।१।२७। श्रा पाके-क्त। परिपक्वम्। निश्चितम् (मन्ये) (तत्) (ऋतम्) यत्सत्यं धर्मः (नवीयः) णु स्तुतौ-अप्+ईयसुन्। स्तुत्यनरम् (माध्यन्दिनस्य) अन्तःपूर्वपदात् ठञ्। पा० ४।३।६०। मध्यो मध्यं दिनण् चास्मात्। इति वार्तिकम्। मध्य-दिनण्प्रत्ययः। मध्ये भवस्य। यद्वा। उत्सादिभ्योऽञ्। पा० ४।१।८६। मध्यन्दिन-अञ्। मध्यदिने भवस्य (सवनस्य) षू प्रेरणे-ल्युट्। सवनानि स्थानानि-निरु० ५।२५। कालस्य स्थानस्य (दध्नः) भाषायां धाञ्कृञ्सृजनि। वा० पा० ३।२।१७१। डुधाञ् धारणपोषणयोः-कि। यद्वा। सर्वधातुभ्य इन्। उ० ४।११८। दध धारणे-इन्। अस्थिदधि०। पा० ७।१।७५। इत्यनङ्। धारणस्य। आलम्बनस्य (पिब) पानं कुरु। स्वीकुरु (इन्द्र) परमैश्वर्यवन् पुरुष (वज्रिन्) वज्रधारक (पुरुकृत्) हे बहुकर्मन् (जुषाणः) प्रीयमाणः ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“I consider (the oblation) as cooked in the udder (of the cow), I consider it cooked in the fire, I considerthis pure and fresh (oblation) well- cooked; **Indra**, wielder of the thunderbolt, doer of many deeds, drink wellpleased of the curd of the noon-day sacrifice.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+(The oblation) in the udder is cooked, I think, and the one in the fire is  cooked. Well cooked, I think, is also this newer truth [=hymn].  
+O mace-bearing Indra, you who do many deeds—drink of the sour milk  of the Midday Pressing, taking enjoyment of it.
+</details>
+
+<details><summary>Griffith</summary>
+
+Dressed in the udder and on fire, I fancy; well-dressed, I fancy, is this recent present.  
+     Drink, Indra, of the curd of noon's libation with favour, Thunderer, thou whose deeds are mighty.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ich meine, sie ist im Euter gekocht, sie ist am Feuer gekocht; ich meine, daß diese neueste Spende gut gekocht, recht ist. Trink mit Genuß von der sauren Milch des mittäglichen Trankopfers, tatenreicher Keulenträger Indra!
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3 (76. 1). Cooked I think \[it\] in the udder, cooked in the fire; well  
+cooked I think \[it\], that newer rite (? *ṛtá*); of the curds of the  
+midday libation drink thou, O thunderbolt-bearing Indra, much-doing,  
+enjoying \[it\].
+
+##### Notes
+RV. reads *súśrātam* in **b**, and *purukṛd* (vocative) in **d**. ⌊For  
+**a**, cf. Aufrecht's *Rigveda*² i. p. xvii, preface.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Dressed in the udder and on fire, I fancy; well dressed, I fancy, is this new oblation. Quaff thickened milk of noon's libation, Indra, well pleased, O Thunderer, famed for many an exploit!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Gekocht ist es im Kessel an dem Feuer, dies neue Opfer schön gekocht, so denk' ich; Als Mittagsspende trink die Molken, Indra, der viel du wirkst, erfreut, o blitzbewehrter.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Я думаю, (она) сварена (еще) в вымени, сварена на огне.  
+Я думаю, эта более новая (жертва) хорошо сварена, правильно.  
+О Индра-громовержец, многое свершивший, испей с удовольствием  
+Кислого молока из полуденного выжимания (сомы)!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- इन्द्र:
+- वसुमना रौहिदश्वः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (श्रातं मन्ये) मैं पके हुए मानता हूँ-जानता हूँ (ऊधनि श्रातम्) जो गौ के ऊधस् में दूध है, उसे पका हुआ मानता हूँ (अग्नौ सुश्रातं मन्ये) अग्नि में सुपक्व मानता हूँ (तत्-नवीयः-ऋतम्) जो अत्यन्त नवीन कृषिभूमि में होता है कोमलरूप, वह गौ के दूध के समान होता है, कठोर कृषिभूमि में कठोर अन्न पके अन्न को अग्नि में पका हुआ मानता हूँ, वह अन्न राजा के लिए देना चाहिये (वज्रिन्-इन्द्र) हे वज्रवाले राजा इन्द्र ! तू बहुत कार्य करनेवाला (जुषाणः) हमें सेवन करनेवाला और प्रेम करनेवला है (माध्यन्दिनस्य-सवनस्य) वसन्तवाले दिनों में उत्पन्न हुए (दध्नः-पिब) तू मृदु द्रवरस को नवान्न फलरस को पी ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  गौ के ऊधस् में दूध भी पके अन्न के समान निकलता हुआ सेवन करने योग्य है, अग्नि में पका हुआ सुपक्व कहलाता है, वह सेवन करने योग्य है, खेती का कठोर अन्न अग्नि में पका हुआ सेवन करने योग्य है, खेती का अत्यन्त मृदु अन्न भी गोदुग्ध की भाँति सेवन करने योग्य है, वसन्त ऋतु के दिनों में फलों के रस द्रव पदार्थ खाने योग्य हैं, इस प्रकार राजा पकी हुई कठोर वस्तु और द्रव वस्तु उपहार में प्राप्त करने का अधिकारी है ॥३॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (श्रातं मन्ये) पक्वं मन्ये जानामि (ऊधनि श्रातम्) गोरूधनि दुग्धाधानाङ्गे जातं दुग्धम् (अग्नौ-सुश्रातं मन्ये) अग्नौ पक्वं तु सुष्ठु पक्वं मन्ये (तत्-नवीयः-ऋतम्) तद्यत्खलु नवतरं कृषिभूमौ श्रातमन्नं तथैव मृदुजातं गोरूधसि जातं कठोरं कृषिभूमौ जातं खल्वग्नौ पक्वमिव भवति मन्ये वा तद्दातव्यं राज्ञे (वज्रिन्-इन्द्र) वज्रवन् राजन् ! त्वं बहुकार्यकृत् (जुषाणः) अस्मान् जुषाणः सेवमानः प्रीयमाणो वा (माध्यन्दिनस्य सवनस्य) वासन्तिकदिनेषु जातस्यावसरस्य (दध्नः-पिब) दधिं षष्ठी व्यत्ययेन द्वितीयायाम् दधिवन्मृदुद्रवरसं नवान्नफलरसं पिब “ऊर्ग्वाऽन्नाद्यं दधि” [तै० २।७।२।२] ॥३॥
 </details>
 </details>
 </div>

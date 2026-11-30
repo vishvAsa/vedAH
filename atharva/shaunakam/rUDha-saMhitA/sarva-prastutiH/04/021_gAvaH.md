@@ -45,26 +45,96 @@ Glorification and benediction of cows
 प्रजा᳓वतीः पुरुरू᳓पा इह᳓ स्युरि᳓न्द्राय पूर्वी᳓रुष᳓सो दु᳓हानाः ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/021_gAvaH/01_A_gAvo.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/01_A_gAvo.md">
 <details open><summary><h3>०१ आ गावो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-1. The kine have come, and have done what is excellent; let them stay  
-(*sad*) in the stall (*goṣṭhá*); let them take pleasure with us; may  
-they be rich in progeny here, many-formed, milking for Indra many dawns.
-
-##### Notes
-The other texts have no variants for this verse. The comm., after his  
-wont, turns the two aorists in **a** into imperatives; he renders  
-*raṇayantu* alternatively by *ramayantu* and *ramantām;* and he takes  
-"dawns" as equivalent to "days" (*divasān*). ⌊'Full many a morning  
-yielding milk for Indra.'⌋
+- देवता - गावः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-The kine have come and brought good fortune: let them rest in the cow-pen and be happy near us. Here let them stay prolific, many-coloured, and yield through many morns their milk for Indra.
+आ᳓ गा᳓वो अग्मन्न् उत᳓ भद्र᳓म् अक्रन्  
+सी᳓दन्तु गोष्ठे᳓ रण᳓यन्तु अस्मे᳓  
+प्रजा᳓वतीः पुरुरू᳓पा इह᳓ स्युर्  
+इ᳓न्द्राय पूर्वी᳓र् उष᳓सो दु᳓हानाः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ā́ ← ā́ (invariable)  
+{}
+
+agman ← √gam- (root)  
+{number:PL, person:3, mood:IND, tense:AOR, voice:ACT}
+
+akran ← √kr̥- (root)  
+{number:PL, person:3, mood:IND, tense:AOR, voice:ACT}
+
+bhadrám ← bhadrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+gā́vaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+utá ← utá (invariable)  
+{}
+
+asmé ← ahám (pronoun)  
+{case:DAT, number:PL}
+
+goṣṭhé ← goṣṭhá- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+raṇáyantu ← √ranⁱ- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+sī́dantu ← √sad- (root)  
+{number:PL, person:3, mood:IMP, tense:PRS, voice:ACT}
+
+ihá ← ihá (invariable)  
+{}
+
+prajā́vatīḥ ← prajā́vant- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+pururū́pāḥ ← pururū́pa- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+syuḥ ← √as- 1 (root)  
+{number:PL, person:3, mood:OPT, tense:PRS, voice:ACT}
+
+dúhānāḥ ← √duh- (root)  
+{case:NOM, gender:F, number:PL, tense:PRS, voice:MED}
+
+índrāya ← índra- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+pūrvī́ḥ ← purú- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+
+uṣásaḥ ← uṣás- (nominal stem)  
+{case:ACC, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+आ गावो॑ अग्मन्नु॒त भ॒द्रम॑क्र॒न्त्सीद॑न्तु गो॒ष्ठे र॒णय॑न्त्व॒स्मे ।  
+प्र॒जाव॑तीः पुरु॒रूपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -73,12 +143,168 @@ The kine have come and brought good fortune: let them rest in the cow-pen and be
 प्र॒जाव॑तीः पुरु॒रूपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+आ । गावः॑ । अ॒ग्म॒न् । उ॒त । भ॒द्रम् । अ॒क्र॒न् । सीद॑न्तु । गो॒ऽस्थे । र॒णय॑न्तु । अ॒स्मे इति॑ ।  
+प्र॒जाऽव॑तीः । पु॒रु॒ऽरूपाः॑ । इ॒ह । स्युः॒ । इन्द्रा॑य । पू॒र्वीः । उ॒षसः॑ । दुहा॑नाः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 आ। गावः॑। अ॒ग्म॒न्। उ॒त। भ॒द्रम्। अ॒क्र॒न्। सीद॑न्तु। गो॒ऽस्थे। र॒णय॑न्तु। अ॒स्मे इति॑। प्र॒जाऽव॑तीः। पु॒रु॒ऽरूषाः॑। इ॒ह। स्युः॒। इन्द्रा॑य। पू॒र्वीः। उ॒षसः॑। दुहा॑नाः। २१.१।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *gāvo* ← *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *agmann* ← *agman* ← *gam*
+- \[verb\], plural, Root aorist (Ind.)
+- “go; situate; enter (a state); travel; disappear; \[in\]; elapse;
+    leave; reach; vanish; love; walk; approach; issue; hop on; gasify;
+    get; come; die; drain; spread; transform; happen; discharge; ride;
+    to be located; run; detect; refer; go; shall; drive.”
+
+_________
+
+- *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *bhadram* ← *bhadra*
+- \[noun\], accusative, singular, neuter
+- “happiness; bhadra; deodar; Bhadra; Bhadra; bhadra \[word\]; Bhadra;
+    Bhadrāsana; prosperity; good fortune; benefit.”
+
+_________
+
+- *akran* ← *kṛ*
+- \[verb\], plural, Root aorist (Ind.)
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *sīdantu* ← *sad*
+- \[verb\], plural, Present imperative
+- “sit down; break down; slow; sink; crumble; fracture; perish; ride;
+    stop; besiege; tire.”
+
+_________
+
+- *goṣṭhe* ← *goṣṭha*
+- \[noun\], locative, singular, masculine
+- “cowbarn; dwelling; pen; forum.”
+
+_________
+
+- *raṇayantv* ← *raṇayantu* ← *raṇay* ← *√raṇ*
+- \[verb\], plural, Present imperative
+- “delight.”
+
+_________
+
+- *asme* ← *mad*
+- \[noun\], locative, plural
+- “I; mine.”
+
+_________
+
+- *prajāvatīḥ* ← *prajāvat*
+- \[noun\], nominative, plural, feminine
+- “prolific.”
+
+_________
+
+- *pururūpā* ← *puru*
+- \[noun\]
+- “many; much(a); very.”
+
+_________
+
+- *pururūpā* ← *rūpāḥ* ← *rūpa*
+- \[noun\], nominative, plural, feminine
+- “form; appearance; beauty; look; shape; shape; symptom; feature;
+    nature; guise; rūpa \[word\]; one; appearance; likeness; color;
+    kind; vowel; type; disguise; aspect; form; derivative; omen;
+    vision.”
+
+_________
+
+- *iha*
+- \[adverb\]
+- “here; now; in this world; now; below; there; here; just.”
+
+_________
+
+- *syur* ← *syuḥ* ← *as*
+- \[verb\], plural, Present optative
+- “be; exist; become; originate; happen; result; be; dwell; be born;
+    stay; be; equal; exist; transform.”
+
+_________
+
+- *indrāya* ← *indra*
+- \[noun\], dative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *pūrvīr* ← *pūrvīḥ* ← *puru*
+- \[noun\], accusative, plural, feminine
+- “many; much(a); very.”
+
+_________
+
+- *uṣaso* ← *uṣasaḥ* ← *uṣas*
+- \[noun\], accusative, plural, feminine
+- “Ushas; dawn; uṣas \[word\]; morning.”
+
+_________
+
+- *duhānāḥ* ← *duh*
+- \[verb noun\], nominative, plural
+- “milk.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+गावः- धेनव इत्याधिभौतिके। चिद्रश्मय इत्याध्यात्मिके। आ अग्मन्- आगच्छन्तु। उत- अपि  च। भद्रम्- मङ्गळम्। अक्रन्- कुर्वन्तु। गोष्ठे- स्वसमूहे। सीदन्तु- उपविशन्तु। अस्मे- अस्मासु।  रणयन्तु- रमन्ताम्। प्रजावतीः- सन्ततियुक्ताः। पुरुरूपाः- बहुरूपाः। इह- अत्र। स्युः- भवन्तु।  इन्द्राय- ईशनाधिदैवताय। पूर्वीः- पुराणीः। उषसः- प्रभातीर्विद्याः। दुहानाः- दुहन्तु। आधिभौतिके  तु उषःसु दुहाना इति गृह्यते॥१॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**गावः** **आ** **अग्मन्** । अस्मदीयं गृहमागच्छन्तु । **उत** अपि च **भद्रं** भजनीयं शुभम् **अक्रन्** कुर्वन्तु । तथा **गोष्ठे** अस्मदीये गवां स्थाने **सीदन्तु** उपविशन्तु । तदनन्तरम् **अस्मे** अस्मासु **रणयन्तु** रमन्ताम् । अपि च **इह** अस्मिन् गोष्ठे **पुरुरूपाः** नानावर्णा गावः **प्रजावतीः** प्रजावत्यः संततिसहिताः **पूर्वीः** बह्वयः **इन्द्राय** इन्द्रार्थम् **उषसः** उषःकालान् प्रति **दुहानाः** दोग्ध्र्यः **स्युः** भवेयुः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+या एता गावः सन्ति ता आग्मन् इहागच्छन्तु । उत अपिच भद्रं कल्याणं अक्रन् कुर्वन्तु । अस्मदीये गोष्ठे सीदन्तु तिष्ठन्तु । अस्मे अस्मान् रणयन्तु रमयन्तु । इह अस्मद्गृहे प्रजावतीः बहुवत्सोपेताः पुरुरूपाः श्वेतकृष्णादिरूपेण बहुरूपाः स्युः भवेयुः । उषसः उषःकालात् पूर्वीः पूर्वासु रात्रिष्विन्द्राय इन्द्रार्थं सान्नाय्यमाशिरं च दुहानास्तिष्ठन्तु ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - गोसमूहः
 - ब्रह्मा
@@ -105,6 +331,118 @@ The kine have come and brought good fortune: let them rest in the cow-pen and be
 
 टिप्पणी:   १−(गावः) गमेर्डोः। उ० २।६७। इति गम्लृ गतौ गाने वा-डो। गौरिति वाङ्नाम-निघ० १।११। प्रापणीया गानयोग्या वा वाचः। विद्याः (आ अग्मन्) मन्त्रे घसह्वर०। पा० २।४।८०। इति लुङि च्लेर्लुक्। अगमन् आगताः प्राप्ता अभवन् (उत) अपि च (भद्रम्) कल्याणम् (अक्रन्) पूर्ववत् लुङ्। अकार्षुः (सीदन्तु) षद्लृ गतौ। ताः प्राप्नुवन्तु (गोष्ठे) गावो वाचस्तिष्ठन्ति यत्र। विद्यासमाजे (रणयन्तु) रणाय रमणीयाय संग्रामाय-निरु० १०।४७। इति निर्देशात् मस्य णः। रमयन्तु सुखयन्तु (अस्मे) विभक्तेः शे। अस्मान् (प्रजावतीः) प्रजावत्यः। प्रशस्तजनवत्यः (पुरुरूपाः) बहुरूपाः। नानाविधाः (इह) अस्मिन् गोष्ठे (स्युः) भवेयुः (इन्द्राय) परमैश्वर्ययुक्ताय पुरुषाय (पूर्वीः) पुरु बहुनाम-निघ० ३।१। ततो ङीप्। पूर्वीः। बह्वीः (उषसः) कालाध्वनोरत्यन्तसंयोगे। पा० २।३।५। इति द्वितीया। उषः−कालोपलक्षितान् दिवसान्। सर्वकालम् (दुहानाः) दुह प्रपूरणे-शानच्। कामान् प्रपूरयन्त्यः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the cows come and bring good fortune; let them lie down in (our) stalls and be plural ased with us; may the many-coloured kine here be parboiled milk for **Indra** on many dawns.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+The cows have come here and have made (the house) blessed. Let them  find a place in the cow-stall; let them find enjoyment among us.  
+Here should those of many colors be, bearing offspring, as through  
+many dawns they give milk for Indra.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+In pāda a ‘house’ is supplied as obj. of bhadrám akran on the basis of 6c bhadráṃ gṛháṃ kṛṇutha. Geldner simply “haben Glück gebracht,” Whitney (AV IV.21.1) “have done what is excellent,” and this is certainly possible.
+</details>
+
+<details><summary>Griffith</summary>
+
+THE Kine have come and brought good fortune: let them rest in the cow-pen and be happy near us.  
+     Here let them stay prolific, many-coloured, and yield through many morns their milk for Indra.
+</details>
+
+<details><summary>Geldner</summary>
+
+Die Kühe sind angekommen und haben Glück gebracht. Sie sollen sich im Kuhstall niederlegen und sich bei uns wohl fühlen. Reich an Nachkommenschaft mögen die Buntfarbigen hier sein und viele Morgen für Indra Milch geben.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+1. The kine have come, and have done what is excellent; let them stay  
+(*sad*) in the stall (*goṣṭhá*); let them take pleasure with us; may  
+they be rich in progeny here, many-formed, milking for Indra many dawns.
+
+##### Notes
+The other texts have no variants for this verse. The comm., after his  
+wont, turns the two aorists in **a** into imperatives; he renders  
+*raṇayantu* alternatively by *ramayantu* and *ramantām;* and he takes  
+"dawns" as equivalent to "days" (*divasān*). ⌊'Full many a morning  
+yielding milk for Indra.'⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Gekommen sind die Kühe, Holdes wirkend, sie mögen ruhn im Stall, bei uns sich labend; Die bunten mögen reich hier sein an Kälbern, an vielen Morgen Milch dem Indra gebend.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Пришли коровы и сделали благо.  
+Пусть улягутся они в стойле и наслаждаются у нас!  
+Пусть будут они здесь богатыми потомством, многообразными,  
+Доящимися для Индры много зорь!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- गावः
+- भरद्वाजो बार्हस्पत्यः
+- निचृत्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब मनुष्य किरणों के गुणों को जानें, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे (इह) यहाँ (अस्मे) हम लोगों के लिये (गावः) किरणें (आ, अग्मन्) प्राप्त होती हैं (उत) और (रणयन्तु) शब्द करावें तथा (भद्रम्) कल्याण को (अक्रन्) करती हैं, वे (गोष्ठे) गौओं के बैठने के स्थान में (सीदन्तु) प्राप्त हों और जैसे (पुरुरूपाः) बहुत रूपवाली (पूर्वीः) प्राचीन (दुहानाः) मनोरथ को पूर्ण करती हुई (उषसः) प्रभात वेलाएँ (इन्द्राय) अत्यन्त ऐश्वर्य से युक्त के लिये (प्रजावतीः) बहुत प्रजाओंवाली (स्युः) होवें, वैसे आप लोगों के लिये भी हों ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो वृक्षों के लगाने और सुगन्ध आदि से युक्त धूम से पवन के किरणों को शुद्ध करें तो ये सब को सुखयुक्त करते हैं ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! यथेहाऽस्मे गाव आऽग्मन्नुत रणयन्तु भद्रमक्रंस्ता गोष्ठे सीदन्तु, यथा पुरुरूपाः पूर्वीर्दुहाना उषस इन्द्राय प्रजावतीः स्युस्तथा युष्मभ्यमपि भवन्तु ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ मनुष्याः किरणगुणान् विजानीयुरित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (आ) समन्तात् (गावः) किरणाः (अग्मन्) आगच्छन्ति (उत) (भद्रम्) कल्याणम् (अक्रन्) कुर्वन्ति (सीदन्तु) प्राप्नुवन्तु (गोष्ठे) गावस्तिष्ठन्ति यस्मिंत्स्थले (रणयन्तु) शब्दयन्तु (अस्मे) अस्मभ्यम् (प्रजावतीः) बहुप्रजाः विद्यन्ते यासु ताः (पुरुरूपाः) बहुरूपाः (इह) (स्युः) (इन्द्राय) परमैश्वर्याय (पूर्वीः) प्राचीनाः (उषसः) प्रभातवेलाः (दुहानाः) काममलंकुर्वाणाः ॥१॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  यदि वृक्षारोपणसुगन्धादियुक्तहोमधूमेन वायुकिरणाञ्छुन्धेयुस्तर्ह्येते सर्वान्त्सुखयन्ति ॥१॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - विषयः</summary>
+
+या सूक्तात गो, इंद्र, विद्या, प्रजा व राजाच्या धर्माचे वर्णन करण्याने या सूक्ताच्या अर्थाची या पूर्वीच्या सूक्तार्थाबरोबर संगती जाणावी.
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जर वृक्षारोपण करून सुगंधाने युक्त यज्ञाच्या धुराने वायू शुद्ध केले तर ते सर्वांना सुखी करतात. ॥ १ ॥
+</details>
 </details>
 </div>
 
@@ -116,30 +454,105 @@ The kine have come and brought good fortune: let them rest in the cow-pen and be
 भू᳓योभूयो रयि᳓मि᳓दस्य वर्ध᳓यन्नभिन्ने᳓ खिल्ये᳓ नि᳓ दधाति देवयु᳓म् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/021_gAvaH/02_indro_yajvane.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/02_indro_yajvane.md">
 <details open><summary><h3>०२ इन्द्रो यज्वने ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-2. To the sacrificer and singer, to the helpful one (?), Indra verily  
-gives further, steals not what is his; increasing more and more the  
-wealth of him, he sets the godly man (*devayú*) in an undivided domain  
-(? *khilyá*).
-
-##### Notes
-The other texts have in **a** the decidedly better reading *pṛṇaté ca  
-śikṣati* of which ours is simply a corruption; the comm., heedless of  
-the accent, takes our *śíkṣate* as a verb (= *gāḥ prayacchati*). In  
-**d** they have the better accent *ábhinne;* and TB. reads *khillé;*  
-most of our mss. could be better understood as *khilpé* than as  
-*khilyé;* the comm. defines *khila* as *aprahataṁ sthānam*, and *khilya*  
-as *tatrabhava;* R. conjectures "stonewall" for *khilya*. All our mss.,  
-and part of SPP's, read *mukhāyati* in **b**.
+- देवता - इन्द्रो गावो वा
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-Indra aids him who offers sacrifice and praise: he takes not what is his, and gives him more thereto. Increasing ever more and ever more his wealth, he makes the pious dwell within unbroken bounds.
+इ᳓न्द्रो य᳓ज्वने पृणते᳓ च शिक्षति  
+उ᳓पे᳓द् ददाति न᳓ सुव᳓म् मुषायति  
+भू᳓यो-भूयो रयि᳓म् इ᳓द् अस्य वर्ध᳓यन्न्  
+अ᳓भिन्ने खिल्ये᳓ नि᳓ दधाति देवयु᳓म्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+ca ← ca (invariable)  
+{}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+pr̥ṇaté ← √pr̥̄- 1 (root)  
+{case:DAT, gender:M, number:SG, tense:PRS, voice:ACT}
+
+śikṣati ← √śak- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT, mood:DES}
+
+yájvane ← yájvan- (nominal stem)  
+{case:DAT, gender:M, number:SG}
+
+dadāti ← √dā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ít ← ít (invariable)  
+{}
+
+muṣāyati ← √muṣⁱ- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ná ← ná (invariable)  
+{}
+
+svám ← svá- (pronoun)  
+{case:ACC, gender:N, number:SG}
+
+úpa ← úpa (invariable)  
+{}
+
+asya ← ayám (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+bhū́yo-bhūyaḥ ← bhū́yaṁs- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ít ← ít (invariable)  
+{}
+
+rayím ← rayí- ~ rāy- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+vardháyan ← √vr̥dh- (root)  
+{case:NOM, gender:M, number:SG, tense:PRS, voice:ACT}
+
+ábhinne ← ábhinna- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+dadhāti ← √dhā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+devayúm ← devayú- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+khilyé ← khilyá- (nominal stem)  
+{case:LOC, gender:M, number:SG}
+
+ní ← ní (invariable)  
+{}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+इन्द्रो॒ यज्व॑ने पृण॒ते च॑ शिक्ष॒त्युपेद्द॑दाति॒ न स्वं मु॑षायति ।  
+भूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॒न्नभि॑न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -148,12 +561,177 @@ Indra aids him who offers sacrifice and praise: he takes not what is his, and gi
 भूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॑न्नभि॒न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+इन्द्रः॑ । यज्व॑ने । पृ॒ण॒ते । च॒ । शि॒क्ष॒ति॒ । उप॑ । इत् । द॒दा॒ति॒ । न । स्वम् । मु॒षा॒य॒ति॒ ।  
+भूयः॑ऽभूयः । र॒यिम् । इत् । अ॒स्य॒ । व॒र्धय॑न् । अभि॑न्ने । खि॒ल्ये । नि । द॒धा॒ति॒ । दे॒व॒ऽयुम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 इन्द्रः॑। यज्व॑ने। गृ॒ण॒ते। च॒। शिक्ष॑ते। उप॑। इत्। द॒दा॒ति॒। न। स्वम्। मु॒षा॒य॒ति॒। भूयः॑ऽभूयः। र॒यिम्। इत्। अ॒स्य॒। व॒र्धय॑न्। अ॒भि॒न्ने। खि॒ल्ये। नि। द॒धा॒ति॒। दे॒व॒ऽयुम्। २१.२।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *indro* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *yajvane* ← *yajvan*
+- \[noun\], dative, singular, masculine
+
+_________
+
+- *pṛṇate* ← *pṛṇ*
+- \[verb noun\], dative, singular
+- “satisfy.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *śikṣaty* ← *śikṣati* ← *śikṣ*
+- \[verb\], singular, Present indikative
+- “help; give.”
+
+_________
+
+- *uped* ← *upa*
+- \[adverb\]
+- “towards; on; next.”
+
+_________
+
+- *uped* ← *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *dadāti* ← *dā*
+- \[verb\], singular, Present indikative
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *svam* ← *sva*
+- \[noun\], accusative, singular, neuter
+- “property; wealth.”
+
+_________
+
+- *muṣāyati* ← *muṣāy* ← *√muṣ*
+- \[verb\], singular, Present indikative
+- “steal; rob.”
+
+_________
+
+- *bhūyo* ← *bhūyas*
+- \[adverb\]
+- “again; further; further; repeatedly.”
+
+_________
+
+- *bhūyo* ← *bhūyas*
+- \[adverb\]
+- “again; further; further; repeatedly.”
+
+_________
+
+- *rayim* ← *rayi*
+- \[noun\], accusative, singular, feminine
+- “wealth; property.”
+
+_________
+
+- *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *asya* ← *idam*
+- \[noun\], genitive, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *vardhayann* ← *vardhayan* ← *vardhay* ← *√vṛdh*
+- \[verb noun\], nominative, singular
+- “increase; strengthen; promote; rear; add; greet; laud.”
+
+_________
+
+- *abhinne* ← *abhinna*
+- \[noun\], locative, singular, masculine
+- “uncut; unfestering; identical; unbroken.”
+
+_________
+
+- *khilye* ← *khilya*
+- \[noun\], locative, singular, masculine
+- “barren.”
+
+_________
+
+- *ni*
+- \[adverb\]
+- “back; down.”
+
+_________
+
+- *dadhāti* ← *dhā*
+- \[verb\], singular, Present indikative
+- “put; give; cause; get; hold; make; provide; lend; wear; install;
+    have; enter (a state); supply; hold; take; show.”
+
+_________
+
+- *devayum* ← *devayu*
+- \[noun\], accusative, singular, masculine
+- “devout; devoted.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+यज्वने- यजमानाय। पृणते- प्रीणयित्रे। इन्द्रः। शिक्षति- विद्यां यच्छति। उपददाति- सम्पदं  यच्छति। स्वम्- आत्मानम्। न। मुषायति- हरति। अस्य- एतस्य यजमानस्य। रयिम्-  दानयोग्यसम्पदम्। भूयोभूयः- पुनः पुनः। वर्धयन्। देवयुम्- देवकाममेनं यजमानम्। अभिन्ने।  खिल्ये- खिलेप्रतिहते स्थाने। नि दधाति- स्थापयति॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**इन्द्रो** **यज्वने** यजनशीलाय **पृणते** **च** स्तुतिभिः प्रीणयित्रे च स्तोत्रे **शिक्षति** अपेक्षितं धनं ददाति । न केवलं सकृदेव दानम् अपि तु सर्वदैवेत्याह **उपेद्ददाति** उपेत्य सर्वदा ददात्येव । यज्वनः स्तोतुश्च **स्वं** स्वभूतं धनं **न** **मुषायति** कदाचिदपि नापहरति । अपि च **अस्य** उभयविधस्य **रयिं** धनमात्मना दत्तं **भूयोभूयः** पुनः पुनः **वर्धयन्** **इत्** वृद्धिं प्रापयन्नेव **देवयुं** देवमिन्द्रमात्मन इच्छन्तं तं जनम् **अभिन्ने** शत्रुभिरभेद्ये **खिल्ये**। खिलमप्रतिहतं स्थानम् । तदेव खिल्यम् । स्वार्थिको यत् । अन्यैर्गन्तुमशक्ये स्थले **नि** **दधाति** निक्षिपति । निवासयतीत्यर्थः ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+योऽयं **यज्वा** यागानुष्ठायी, यश्च **पृणन्** यागकाले हविः पूरयन् वर्तते, अथवा गां ददाति  
+तयोर् उभयोर् अर्थे इन्द्रः **शिक्षति** फलं ददाति ।  
+**उपेत्** पुनर् अपि **ददाति** ।  
+**स्वं** आत्मानं **न मुषायति** न मुष्णाति ।  
+यजमानं प्रति भूयो भूयो ददानोऽपि कदाचिदपि न तिरोभवतीत्यर्थः ।  
+अस्य यजमानस्य **भूयो भूयः** पौनःपुन्येन **रयिमित्** धनमेव **वर्धयन् देवयुं** देवानात्मन इच्छन्तं यजमानं **अभिन्ने** स्वनिवासस्थाने भेदरहिते **खिल्ये** खिलीभूते यागरहितैरगम्ये निदधाति स्थापयति । स्यकीयलोक एव तं गमयतीत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - गोसमूहः
 - ब्रह्मा
@@ -180,6 +758,123 @@ Indra aids him who offers sacrifice and praise: he takes not what is his, and gi
 
 टिप्पणी:   २−(इन्द्रः) राजा (यज्वने) सुयजोर्ङ्वनिप्। पा० ३।२।१०३। इति यज देवपूजासङ्गतिकरणदानेषु-ङ्वनिप्। यज्ञकर्त्रे (गृणते) गॄ शब्दे-शतृ। उपदेशकाय जनाय (च) (शिक्षते) उपदिशति (उप) उपेत्य (इत्) अवधारणे (ददाति) सुपात्राय प्रयच्छति (न) निषेधे (स्वम्) धनम् (मुषायति) छन्दसि शायजपि। पा० ३।१।८४। इति मुष स्तेये श्नः शायच्। मुष्णाति, चोरयति (भूयोभूयो) बहुतरम् (रयिम्) धनम्, (इत्) (अस्य) संसारस्य (वर्धयन्) समर्धयन् (अभिन्ने) अच्छिन्ने। निरुपद्रवे (खिल्ये) खिल कणश आदाने-क। ततो यत्। कणश आदानस्थाने, अप्रहते देशे भवे सुरक्षिते लाभे (निदधाति) निधिरूपेण स्थापयति (देवयुम्) मृगय्वादयश्च। उ० १।३७। इति देव+या प्रापणे-कु। देवानां दिव्यगुणानां विदुषां वा प्रापकम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“**Indra** grants the desires of the man who offers to him sacrifice and praise; he ever bestows upon him wealth, and deprives him not of that which is his own; again and again increasing his riches, he plural ces the devout man in an inaccessible fortress.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Abhinna khilye: śatrubhirabhetavye, not to be breached by enemies;
+
+Khilye = **khila**, normally wasteland, but here it means apratihatasthānam, an unassailed or unassailable plural ce, one which is unapproachable by others, gantumaśakye sthale
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+Indra does his best for the man who sacrifices and delivers in full. He  gives more; he does not steal what belongs to him.  
+Making wealth increase more and more just for him, he establishes the  man devoted to the gods in undivided virgin land.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+What precise kind of land ábhinne khilyé refers to is unclear; see disc. by Oldenberg and Geldner n. 2d. The general opinion is that ábhinne (‘uncut, unsplit’) describes land that hasn’t been broken into parcels, but I wonder if it instead means ‘unploughed’ -- that is, unsplit by a plough.
+</details>
+
+<details><summary>Griffith</summary>
+
+Indra aids him who offers sacrifice and gifts: he takes not what is his, and gives him more thereto.  
+     Increasing ever more and ever more his wealth, he makes the pious dwell within unbroken bounds.
+</details>
+
+<details><summary>Geldner</summary>
+
+Indra will dem, der opfert und schenkt, nützlich sein; er gibt ihm noch dazu, aber raubt nicht seine Habe. Immer mehr seinen Reichtum vergrößernd setzt er den Gottergebenen in ein ungeteiltes Brachland.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+2. To the sacrificer and singer, to the helpful one (?), Indra verily  
+gives further, steals not what is his; increasing more and more the  
+wealth of him, he sets the godly man (*devayú*) in an undivided domain  
+(? *khilyá*).
+
+##### Notes
+The other texts have in **a** the decidedly better reading *pṛṇaté ca  
+śikṣati* of which ours is simply a corruption; the comm., heedless of  
+the accent, takes our *śíkṣate* as a verb (= *gāḥ prayacchati*). In  
+**d** they have the better accent *ábhinne;* and TB. reads *khillé;*  
+most of our mss. could be better understood as *khilpé* than as  
+*khilyé;* the comm. defines *khila* as *aprahataṁ sthānam*, and *khilya*  
+as *tatrabhava;* R. conjectures "stonewall" for *khilya*. All our mss.,  
+and part of SPP's, read *mukhāyati* in **b**.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Indra schenkt Gut dem opfernden und spendenden; er theilt ihm mit und entzieht ihm nicht das Seine; indem er stets aufs neue seinen Besitz mehrt, gibt er dem Frommen ungetrenntes Weideland.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Индра хочет стараться для жертвующего и дарящего.  
+Он ведь еще дает впридачу, своего не похищает.  
+Все больше и больше наращивая его богатство,  
+Он устраивает почитателя богов на неурезанном чистом поле.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- गाव इन्द्रो वा
+- भरद्वाजो बार्हस्पत्यः
+- स्वराट्त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर राजा क्या करे, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जो (इन्द्रः) राजा (अस्य) इस संसार के मध्य में (रयिम्) विद्यारूप धन को (इत्) (वर्धयन्) बढ़ाता हुआ (अभिन्ने) इकट्ठे हुए व्यवहार में और (खिल्ये) टुकड़ों में हुए के बीच (च) भी (देवयुम्) विद्वानों की कामना करते हुए विद्वान् को (भूयोभूयः) वारंवार (नि, दधाति) निरन्तर धारण करता है और (स्वम्) अपने ज्ञान को (न) नहीं (मुषायति) चुराता है और (यज्वने) यज्ञ के करनेवाले के लिये (उप, शिक्षति) विद्या देता है और (पृणते) सुखयुक्त करता है (च) और (ददाति) देता है, वह (इत्) ही सबको बढ़ा सकता है ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  वे ही विद्वान् यथार्थवक्ता हैं, जो निष्कपटता से वार-वार प्रतिदिन विद्याकोश को योग्य के लिये देते हैं ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! य इन्द्रोऽस्य संसारस्य मध्ये रयिमिद् वर्धयन्नभिन्ने खिल्ये च देवयुं भूयोभूयो नि दधाति स्वं न मुषायति यज्वन उपशिक्षति पृणते च ददाति स इदेव सर्वान् वर्धयितुं शक्नोति ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुना राजा किं कुर्यादित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्रः) राजा (यज्वने) यज्ञस्य कर्त्रे (पृणते) सुखयते (च) (शिक्षति) विद्यां ददाति। अत्र व्यत्ययेन परस्मैपदम् (उप) (इत्) (ददाति) (न) निषेधे (स्वम्) स्वकीयं बोधम् (मुषायति) चोरयति (भूयोभूयः) (रयिम्) विद्याधनम् (इत्) एव (अस्य) संसारस्य मध्ये (वर्धयन्) (अभिन्ने) एकीभूते व्यवहारे (खिल्ये) खण्डेषु भवे (नि) (दधाति) (देवयुम्) देवान् विदुषः कामयमानं विद्वांसम् ॥२॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  त एव विद्वांस आप्ताः सन्ति ये निष्कपटत्वेन पुनः पुनः प्रतिदिनं विद्यानिधिं योग्याय ददति ॥२॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जे निष्कपटीपणाने वारंवार व दररोज योग्य लोकांना विद्या निधी देतात तेच विद्वान असतात. ॥ २ ॥
+</details>
 </details>
 </div>
 
@@ -191,36 +886,122 @@ Indra aids him who offers sacrifice and praise: he takes not what is his, and gi
 देवां᳓श्च या᳓भिर्य᳓जते द᳓दाति च ज्यो᳓गि᳓त्ता᳓भिः सचते गो᳓पतिः सह᳓ ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/021_gAvaH/03_na_tA.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/03_na_tA.md">
 <details open><summary><h3>०३ न ता ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-3. They shall not be lost; no thief shall harm \[them\]; no hostile  
-\[person\] shall dare attack their track (?); with whom he both  
-sacrifices to the gods and gives, long verily with them does the  
-kine-lord go in company.
-
-##### Notes
-Both the other texts\* accent *vyáthis* in **b**, as does one of our  
-mss. (O.), and one of SPP's. Before this word TB. has *nāí ’nā amitró*.  
-The comm. explains *vyathis* as *vyathājanakam āyudham*. The pāda is  
-very obscure as it stands. ⌊An earlier draft of the translator's ms.  
-reads: "*Naśanti*, by its association, and its difference from  
-*naśyanti*, must be meant as subjunctive (aor.), notwithstanding its  
-ending." I am tempted to suggest *ná tā́ naśan; tā́* (acc. pl. fem.) *ná  
-dabhāti táskaras.*—BR., vi. 1438, take *vyáthis* as 'unbemerkt von,'  
-with genitive, *āsām*. But see Geldner's discussion of the combinations  
-of *vyáthis* with *ā-dhṛṣ*, *Ved. Stud.* ii. 29.—Note that TB's *ămitró*  
-(both ed's read so in the text and both have *ă-* in the comm.) is  
-neither *amítro* nor *āmitró*. \*⌊In TB., the *pratīkas* of vss. 3 and 4  
-stand in RV. order at ii. 8. 8¹¹; but the vss. are given in full at ii.  
-4. 6⁹.⌋
+- देवता - गावः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - जगती
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-These are ne'er lost, no robber ever injures them: no evil-minded foe attempts to harass them. The master of the kine lives a long life with these, the Cows whereby he pours his gifts and serves the Gods.
+न᳓ ता᳓ नशन्ति न᳓ दभाति त᳓स्करो  
+ना᳓साम् आमित्रो᳓ व्य᳓थिर् आ᳓ दधर्षति  
+देवां᳓श् च या᳓भिर् य᳓जते द᳓दाति च  
+ज्यो᳓ग् इ᳓त् ता᳓भिः सचते गो᳓पतिः सह᳓
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+dabhāti ← √dabh- (root)  
+{number:SG, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+ná ← ná (invariable)  
+{}
+
+ná ← ná (invariable)  
+{}
+
+naśanti ← √naś- 1 (root)  
+{number:PL, person:3, mood:SBJV, tense:AOR, voice:ACT}
+
+tā́ḥ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+táskaraḥ ← táskara- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ā́ ← ā́ (invariable)  
+{}
+
+āmitráḥ ← āmitrá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+āsām ← ayám (pronoun)  
+{case:GEN, gender:F, number:PL}
+
+dadharṣati ← √dhr̥ṣ- (root)  
+{number:SG, person:3, mood:SBJV, tense:PRF, voice:ACT}
+
+ná ← ná (invariable)  
+{}
+
+vyáthiḥ ← vyáthi- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ca ← ca (invariable)  
+{}
+
+ca ← ca (invariable)  
+{}
+
+dádāti ← √dā- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:ACT}
+
+devā́n ← devá- (nominal stem)  
+{case:ACC, gender:M, number:PL}
+
+yā́bhiḥ ← yá- (pronoun)  
+{case:INS, gender:F, number:PL}
+
+yájate ← √yaj- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+gópatiḥ ← gópati- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+ít ← ít (invariable)  
+{}
+
+jyók ← jyók (invariable)  
+{}
+
+sacate ← √sac- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+sahá ← sahá (invariable)  
+{}
+
+tā́bhiḥ ← sá- ~ tá- (pronoun)  
+{case:INS, gender:F, number:PL}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+न ता न॑शन्ति॒ न द॑भाति॒ तस्क॑रो॒ नासा॑मामि॒त्रो व्यथि॒रा द॑धर्षति ।  
+दे॒वाँश्च॒ याभि॒र्यज॑ते॒ ददा॑ति च॒ ज्योगित्ताभिः॑ सचते॒ गोप॑तिः स॒ह ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+न ता न॑शन्ति॒ न द॑भाति॒ तस्क॑रः ।  
+नैना॑ अमि॒त्रो व्यथि॒राद॑धर्षति ।  
+दे॒वाँश्च॒ याभि॒र्यज॑ते॒ ददा॑ति च ।  
+ज्योगित्ताभि॑स्सचते॒ गोप॑तिस्स॒ह ।
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -229,12 +1010,204 @@ These are ne'er lost, no robber ever injures them: no evil-minded foe attempts t
 दे॒वांश्च॒ याभि॒र्यज॑ते॒ ददा॑ति च॒ ज्योगित्ताभिः॑ सचते॒ गोप॑तिः स॒ह ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+न । ताः । न॒श॒न्ति॒ । न । द॒भा॒ति॒ । तस्क॑रः । न । आ॒सा॒म् । आ॒मि॒त्रः । व्यथिः॑ । आ । द॒ध॒र्ष॒ति॒ ।  
+दे॒वान् । च॒ । याभिः॑ । यज॑ते । ददा॑ति । च॒ । ज्योक् । इत् । ताभिः॑ । स॒च॒ते॒ । गोऽप॑तिः । स॒ह ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 न। ताः। न॒श॒न्ति॒। न। द॒भा॒ति॒। तस्क॑रः। न। आ॒सा॒म्। आ॒मि॒त्रः। व्य॒थिः। आ। द॒ध॒र्ष॒ति॒। दे॒वान्। च॒। याभिः॑। यज॑ते। ददा॑ति। च॒। ज्योक्। इत्। ताभिः॑। स॒च॒ते॒। गोऽप॑तिः। स॒ह। २१.३।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *tā* ← *tāḥ* ← *tad*
+- \[noun\], nominative, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *naśanti* ← *naś*
+- \[verb\], plural, Present indikative
+- “disappear; vanish; gasify; fail; perish; lose; bhasmībhū.”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *dabhāti* ← *dabh*
+- \[verb\], singular, Present conjunctive (subjunctive)
+
+_________
+
+- *taskaro* ← *taskaraḥ* ← *taskara*
+- \[noun\], nominative, singular, masculine
+- “thief; mugger.”
+
+_________
+
+- *nāsām* ← *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *nāsām* ← *āsām* ← *idam*
+- \[noun\], genitive, plural, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *āmitro* ← *āmitraḥ* ← *āmitra*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *vyathir* ← *vyathiḥ* ← *vyathis*
+- \[noun\], accusative, singular, neuter
+
+_________
+
+- *ā*
+- \[adverb\]
+- “towards; ākāra; until; ā; since; according to; ā \[suffix\].”
+
+_________
+
+- *dadharṣati* ← *dhṛṣ*
+- \[verb\], singular, Perfect conjunctive (subj.)
+- “dare; attack.”
+
+_________
+
+- *devāṃś* ← *devān* ← *deva*
+- \[noun\], accusative, plural, masculine
+- “Deva; Hindu deity; king; deity; Indra; deva \[word\]; God; Jina;
+    Viśvedevās; mercury; natural phenomenon; gambling.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *yābhir* ← *yābhiḥ* ← *yad*
+- \[noun\], instrumental, plural, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *yajate* ← *yaj*
+- \[verb\], singular, Present indikative
+- “sacrifice; worship; worship.”
+
+_________
+
+- *dadāti* ← *dā*
+- \[verb\], singular, Present indikative
+- “give; add; perform; put; administer; fill into; give; ignite; put
+    on; offer; use; fuel; pour; grant; feed; teach; construct; insert;
+    drip; wrap; pay; hand over; lend; inflict; concentrate; sacrifice;
+    splint; poultice; create.”
+
+_________
+
+- *ca*
+- \[adverb\]
+- “and; besides; then; now; even.”
+
+_________
+
+- *jyog* ← *jyok*
+- \[adverb\]
+- “long.”
+
+_________
+
+- *it* ← *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *tābhiḥ* ← *tad*
+- \[noun\], instrumental, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *sacate* ← *sac*
+- \[verb\], singular, Present indikative
+- “accompany; follow; company; obey; participate; enter.”
+
+_________
+
+- *gopatiḥ* ← *go*
+- \[noun\], masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *gopatiḥ* ← *patiḥ* ← *pati*
+- \[noun\], nominative, singular, masculine
+- “husband; overlord; king; deity; īśvara; ruler; pati \[word\];
+    commanding officer; leader; owner; mayor; lord.”
+
+_________
+
+- *saha*
+- \[adverb\]
+- “together; together; with; jointly; together; saha \[word\]; along.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+ताः- गावश्चिद्रश्मयः। न। नशन्ति- नश्यन्ति। तस्करः- स्तेनः। न। दभाति- हिंस्यात्। आसाम्-  गाश्चिद्रश्मीन्। अमित्रः- अमित्रस्य। व्यथिः- प्रहरणम्। न आदधर्षति- नाक्रमतु। याभिः।  देवांश्च। यजते- पूजयति। ददाति- यच्छति। च। सः। गोपतिः- धेनुस्वामी चिद्रश्मिपालकः।  ग्जोक्- दीर्घकालम्। ताभिः सह- गोभिः सह। चिद्रश्मिभिः सह। सचते- सङ्गच्छते॥३॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**ताः** गावः **न** **नशन्ति** । अस्मत्सकाशान्न नश्यन्तु । किंच **तस्करः** चोरोऽपि **न** **दभाति** । अस्मदीया गा न हिंस्यात् । तथा **आमित्रः** अमित्रस्य शत्रोः संबन्धि **व्यथिः** शस्त्रम् **आसाम्** इमा गाः **न** **आ** **दधर्षति** नाक्रामतु । **गोपतिः** एवंभूतानां गवां स्वामी यजमानः **याभिः** गोभिः **देवांश्च** इन्द्रादीनुद्दिश्य **यजते** यजनं करोति । या गा इन्द्रार्थं **ददाति** **च** प्रयच्छति **च** **ताभिः** तादृशीभिर्गोभिः **सह** **ज्योगित्** चिरकालमेव **सचते** संगच्छताम् ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+**याभिर्** गोभिर् **देवान्** उद्दिश्य **यजते च** यागमपि करोति,  
+**ददाति च** गवां दानमपि करोति,  
+**ताः** गावो **न नशन्ति** नैव नाशं प्राप्नुवन्ति ।  
+**तस्करश्** चोरोऽपि ता गा **न दभाति** न हिनस्ति ।  
+**व्यथिर्** व्यथाहेतुः अमित्रः शत्रुरप्येना गा **नादधर्षति** नैव धृष्टो भवति  
+ताडयितुं प्रगल्भो न भवति ।  
+ताभिर् गोभिस्सह गोपतिर्गवां स्वामी **ज्योगित्** चिरमेव **सचते** स्वर्गे समवेतो भवति ॥
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+'न ता अर्वा रेणुककाटोः' इति चतुर्थी । एतच्चोभयम् 'उत नः प्रिया' इत्यत्र व्याख्यातम् ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - गोसमूहः
 - ब्रह्मा
@@ -261,44 +1234,241 @@ These are ne'er lost, no robber ever injures them: no evil-minded foe attempts t
 
 टिप्पणी:   ३−(न) नहि (ताः) गावः। विद्याः (नशन्ति) णश अदर्शने, श्यनः शप्। नश्यन्ति (दभाति) दम्भु दम्भे=वञ्चने, छान्दसं रूपम्। दम्भयति दभ्नोति वञ्चति ताः तस्करः अ० ४।३।२। उपतापकरः। चोरः (आसाम्) गवाम्। विद्यानाम् (आमित्रः) अमेर्द्विषति चित्। उ० ४।१७४। इति आङ्+अम पीडने-इत्रच्। आ समन्ताद् आमयति पीडयतीति सः। शत्रुः (व्यथिः) सर्वधातुभ्य इन्। उ० ४।११८। इति व्यथ भयसंचलनयोः-इन्। व्यथाजनको दुष्टः (आ दधर्षति) धृष प्रहसने। आधर्षति आधर्षणं प्रहसनं तिरस्कारं करोति (देवान्) दिव्यगुणान् (च) (याभिः) गोभिः। विद्याभिः (यजते) पूजयति (ददाति) प्रयच्छति (च) (ज्योक्) निरन्तरम् (इत्) (ताभिः) गोभिः। विद्याभिः (सचते) समवैति (गोपतिः) गवां विद्यानां स्वामी। वाचस्पतिः (सह) सहितः ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Let not the cows be lost; let no thief carry them away; let no hostile weapon fall upon them; may the master of the cattle be long possessed of hose with which he sacrifices, and which he presents to the gods.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Let not the cows be lost: na tā naśanti = na naśyantu
 </details>
-</div>
 
-## ०४ न ता
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/021_gAvaH/04_na_tA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Jamison Brereton</summary>
 
-न᳓ ता᳓ अ᳓र्वा रेणु᳓ककाटोऽश्नुते न᳓ संस्कृतत्र᳓मु᳓प यन्ति ता᳓ अभि᳓।  
-उरुगाय᳓म᳓भयं त᳓स्य ता᳓ अ᳓नु गा᳓वो म᳓र्तस्य वि᳓ चरन्ति य᳓ज्वनः ॥
+These will not be lost, and no thief will take them by deception. No  enemy will venture against their meandering course.  
+Those (cows) with which he sacrifices and gives to the gods, he keeps  company with them as their cowherd for a very long time.
 </details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/021_gAvaH/04_na_tA.md">
-<details open><summary><h3>०४ न ता ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
 
-##### Translation
-4. No dust-raising horseman (? *árvan*) reaches them; not unto the  
-slaughter-house (?) do they go; those kine of that sacrificing mortal  
-roam over wide-going fearlessness.
+<details><summary>Jamison Brereton Notes</summary>
 
-##### Notes
-RV. differs only by retaining the *a* of *aśnute* in **a**, as do one or  
-two of our mss. (O.K.) and half of SPP's; and its *pada*-text divides  
-*saṁskṛta॰tra* in **b**, while the AV. *pada*-mss. (except our Op.)  
-leave the word undivided (by an oversight, the AV. *Index Verborum*  
-gives the RV. form). The comm. explains *arvā* by *hiṅsako vyāghrādiḥ*,  
-and *-kakāṭa* by *udbhedaka;* also *saṁskṛtatra* by *māṅsapācaka*  
-(because *viśasitaṁ trāyate pālayati*), quoting from an unknown source  
-the line *saṁskṛtaḥ syād viśasitaḥ saṁskṛtatraś ca pācakaḥ*. The comment  
-to Prāt. ⌊iv. 58⌋ makes the word come from the root *kṛ*. TB. ⌊also  
-retains the *a* of *aśnute* and it⌋ has in **d** *mártyasya*. In our  
-printed text, the upper accent-mark in *reṇúkakāṭo* is over the wrong  
-*k*.
+I do not understand what nuance the vṛddhi of ā́mitrá- adds to amítra-. Both seem simply to mean ‘enemy, foe’. Michael Weiss suggests that it might be a collective, a possible function for a vṛddhi deriv.
+
+Geldner takes vyáthiḥ as a “falsch Weg” upon which the enemy will lead the cows, requiring him to supply a complex verb phrase to √dhṛṣ, “wagen … den falschen Weg (zu führen)” (see also his n. 3b for an even more complex alternative). But vyáthis- ‘wavering or meandering course’ fits the normal aimless wandering of cows in pasture, and surely we wish to prevent cattle rustlers (or the like) from taking advantage of the cows’ wandering. Cf. Whitney, AV IV.21.3 “shall dare attack their track (?)”; Klein (DGRV I.219) “a hostile one shall not venture upon their way.” For the wandering habits of cows, see 4cd urugāyám … ví caranti “They wander far across wide-ranging (space).” Given the acc., it seems best, with Geldner et al., to take devā́n only with yájate, not, as in the published translation, also with dádāti. I therefore would emend the tr. to “With those (cows) that he sacrifices to the gods and (that) he gives …” The expression is compressed: the instr. yā́bhiḥ should of course only be construed with yájate, and we should have an acc. *yā́ḥ as obj. of dádāti. As a parallel to devā́n, Geldner supplies a datival “(den Sänger)” with dádāti (sim. Klein loc. cit.), but I see no reason to limit the recipient in this way. Cf. the open-ended 2b úpéd dadāti, which specifies neither gift nor recipient. The unstinting giver is rewarded.
 </details>
 
 <details><summary>Griffith</summary>
 
-The charger with his dusty brow o'ertakes them not, and never to the shambles do they take their way. These Cows, the cattle of the pious worshipper, roam over wide- spread pasture where no danger is.
+These are ne'er lost, no robber ever injures them: no evil-minded foe attempts to harass them.  
+     The master of the Kine lives many a year with these, the Cows whereby he pours his gifts and serves the Gods.
+</details>
+
+<details><summary>Geldner</summary>
+
+Nicht sollen sie verloren gehen, kein Räuber soll sie überrumpeln, kein Feindseliger soll es wagen sie den falschen Weg zu führen. Wer mit ihnen den Göttern opfert und den Sängern schenkt, der bleibt als ihr Besitzer recht lange mit ihnen zusammen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+3. They shall not be lost; no thief shall harm \[them\]; no hostile  
+\[person\] shall dare attack their track (?); with whom he both  
+sacrifices to the gods and gives, long verily with them does the  
+kine-lord go in company.
+
+##### Notes
+Both the other texts\* accent *vyáthis* in **b**, as does one of our  
+mss. (O.), and one of SPP's. Before this word TB. has *nāí ’nā amitró*.  
+The comm. explains *vyathis* as *vyathājanakam āyudham*. The pāda is  
+very obscure as it stands. ⌊An earlier draft of the translator's ms.  
+reads: "*Naśanti*, by its association, and its difference from  
+*naśyanti*, must be meant as subjunctive (aor.), notwithstanding its  
+ending." I am tempted to suggest *ná tā́ naśan; tā́* (acc. pl. fem.) *ná  
+dabhāti táskaras.*—BR., vi. 1438, take *vyáthis* as 'unbemerkt von,'  
+with genitive, *āsām*. But see Geldner's discussion of the combinations  
+of *vyáthis* with *ā-dhṛṣ*, *Ved. Stud.* ii. 29.—Note that TB's *ămitró*  
+(both ed's read so in the text and both have *ă-* in the comm.) is  
+neither *amítro* nor *āmitró*. \*⌊In TB., the *pratīkas* of vss. 3 and 4  
+stand in RV. order at ii. 8. 8¹¹; but the vss. are given in full at ii.  
+4. 6⁹.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Nicht schwinden sie und nicht verletzt ein Räuber sie, an ihre Gänge waget sich kein Feind heran; Mit welchen man den Göttern Gab' und Opfer bringt, die bleiben lange im Besitz des Rinderherrn.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Они не исчезнут. Вор не нападет (на них) врасплох.  
+Недруг не решится завести (их).  
+(Кто) жертвует их богам и дарит (жрецам),  
+(Тот) долго еще будет владеть ими как повелитель коров.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- गावः
+- भरद्वाजो बार्हस्पत्यः
+- जगती
+- निषादः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अब कौन उत्तम दान है, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! (याभिः) जिन विद्याओं से यजमान (देवान्) विद्वानों को (यजते) मिलता और (ददाति) देता (च) भी है तथा (ज्योक्) निरन्तर (इत्) ही (ताभिः) उन विद्याओं के (सह) साथ (गोपतिः) गौओं का स्वामी (सचते) मिलता है (न) न (आसाम्) इनका (आमित्रः) शत्रु और (व्यथिः) पीड़ा (च) भी (आ, दधर्षति) तिरस्कार करती है (ताः) वे विद्याएँ (न) नहीं (नशन्ति) नष्ट होती हैं तथा (तस्करः) चोर उनका (न) नहीं (दभाति) नाश करता है, उन विद्याओं को आप लोग ब्रह्मचर्यादि से ग्रहण करिये ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्यो ! सब के लिये अधिक सुख करने, नहीं नष्ट होने और निरन्तर बढ़नेवाले और चोर आदिकों से हरने के अयोग्य विद्यादान ही है, यह जानो ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्या ! याभिर्यजमानो देवान् यजते ददाति च ज्योगित्ताभिस्सह गोपतिः सचते नासामामित्रो व्यथिश्चाऽऽदधर्षति ता न नशन्ति तस्करो ता न दभाति ता यूयं ब्रह्मचर्यादिना गृह्णीत ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+अथ किमुत्तमं दानमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (न) निषेधे (ताः) विद्याः (नशन्ति) (न) (दभाति) हिनस्ति (तस्करः) चोरः (न) (आसाम्) विद्यानाम् (आमित्रः) शत्रुः (व्यथिः) व्यथा (आ) (दधर्षति) तिरस्करोति (देवान्) विदुषः (च) (याभिः) विद्याभिः (यजते) (ददाति) (च) (ज्योक्) निरन्तरम् (इत्) एव (ताभिः) विद्याभिः (सचते) समवैति (गोपतिः) गवां स्वामी (सह) ॥३॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्याः सर्वेभ्योऽधिकसुखकरमविनाशि सततं वर्धमानं चोरादिभिर्हर्तुमनर्हं विद्यादानमेवास्तीति विजानीत ॥३॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे माणसांनो ! विद्या सर्वांना सुखी करते. अविनाशी असते, सतत वाढते. चोर तिची चोरी करू शकत नाही, विद्याच श्रेष्ठ आहे हे जाणावे. ॥ ३ ॥
+</details>
+</details>
+</div>
+
+## ०४ न ता
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/04_na_tA.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+**न᳓** ता᳓ +++(गाः)+++ अ᳓र्वा+++(=अश्वः)+++ रेणु᳓-ककाटो+++(=उत्थापकः)+++ **अश्नुते** +++(स्वाभाविक-वेगात्)+++  
+**न᳓** संस्कृत-त्र᳓म् +++(यष्टि-मन्तम्)+++ **उ᳓प यन्ति** ता᳓ अभि᳓ ।  
+उरुगाय᳓म् अ᳓भयं +++(स्थानं)+++ त᳓स्य ता᳓ अ᳓नु  
+गा᳓वो म᳓र्तस्य **वि᳓ चरन्ति** य᳓ज्वनः ॥
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/04_na_tA.md">
+<details open><summary><h3>०४ न ता ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - गावः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - जगती
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+न᳓ ता᳓ अ᳓र्वा रेणु᳓ककाटो अश्नुते  
+न᳓ संस्कृतत्र᳓म् उ᳓प यन्ति ता᳓ अभि᳓  
+उरुगाय᳓म् अ᳓भयं त᳓स्य ता᳓ अ᳓नु  
+गा᳓वो म᳓र्तस्य वि᳓ चरन्ति य᳓ज्वनः
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+árvā ← árvan- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+aśnute ← √naś- 1 (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:MED}
+
+ná ← ná (invariable)  
+{}
+
+reṇúkakāṭaḥ ← reṇúkakāṭa- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+tā́ḥ ← sá- ~ tá- (pronoun)  
+{case:ACC, gender:F, number:PL}
+
+abhí ← abhí (invariable)  
+{}
+
+ná ← ná (invariable)  
+{}
+
+saṁskr̥tatrám ← saṁskr̥tatrá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+tā́ḥ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+úpa ← úpa (invariable)  
+{}
+
+yanti ← √i- 1 (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+ábhayam ← ábhaya- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+ánu ← ánu (invariable)  
+{}
+
+tā́ḥ ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+tásya ← sá- ~ tá- (pronoun)  
+{case:GEN, gender:M, number:SG}
+
+urugāyám ← urugāyá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+caranti ← √carⁱ- (root)  
+{number:PL, person:3, mood:IND, tense:PRS, voice:ACT}
+
+gā́vaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+mártasya ← márta- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+ví ← ví (invariable)  
+{}
+
+yájvanaḥ ← yájvan- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+न ता अर्वा॑ रे॒णुक॑काटो अश्नुते॒ न सं॑स्कृत॒त्रमुप॑ यन्ति॒ ता अ॒भि ।  
+उ॒रु॒गा॒यमभ॑यं॒ तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -307,12 +1477,185 @@ The charger with his dusty brow o'ertakes them not, and never to the shambles do
 उ॑रुगा॒यमभ॑यं॒ तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+न । ताः । अर्वा॑ । रे॒णुऽक॑काटः । अ॒श्नु॒ते॒ । न । सं॒स्कृ॒त॒ऽत्रम् । उप॑ । य॒न्ति॒ । ताः । अ॒भि ।  
+उ॒रु॒ऽगा॒यम् । अभ॑यम् । तस्य॑ । ताः । अनु॑ । गावः॑ । मर्त॑स्य । वि । च॒र॒न्ति॒ । यज्व॑नः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 न। ताः। अर्वा॑। रे॒णुक॑ऽकाटः। अ॒श्नु॒ते॒। न। सं॒स्कृ॒त॒त्रम्। उप॑। य॒न्ति॒। ताः। अ॒भि। उ॒रु॒ऽगा॒यम्। अभ॑यम्। तस्य॑। ताः। अनु॑। गावः॑। मर्त॑स्य। वि। च॒र॒न्ति॒। यज्व॑नः। २१.४।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *tā* ← *tāḥ* ← *tad*
+- \[noun\], accusative, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *arvā* ← *arvan*
+- \[noun\], nominative, singular, masculine
+- “horse; arvan \[word\]; racehorse.”
+
+_________
+
+- *reṇukakāṭo* ← *reṇu*
+- \[noun\], masculine
+- “dust; pollen; powder.”
+
+_________
+
+- *reṇukakāṭo* ← *kakāṭaḥ* ← *kakāṭa*
+- \[noun\], nominative, singular, masculine
+
+_________
+
+- *aśnute* ← *aś*
+- \[verb\], singular, Present indikative
+- “get; reach; enter (a state).”
+
+_________
+
+- *na*
+- \[adverb\]
+- “not; like; no; na \[word\].”
+
+_________
+
+- *saṃskṛtatram* ← *saṃskṛtatra*
+- \[noun\], accusative, singular, neuter
+- “abattoir.”
+
+_________
+
+- *upa*
+- \[adverb\]
+- “towards; on; next.”
+
+_________
+
+- *yanti* ← *i*
+- \[verb\], plural, Present indikative
+- “go; travel; enter (a state); return; walk; continue; reach; ask.”
+
+_________
+
+- *tā* ← *tāḥ* ← *tad*
+- \[noun\], nominative, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *abhi*
+- \[adverb\]
+- “towards; on.”
+
+_________
+
+- *urugāyam* ← *urugāya*
+- \[noun\], accusative, singular, neuter
+
+_________
+
+- *abhayaṃ* ← *abhayam* ← *abhaya*
+- \[noun\], accusative, singular, neuter
+- “safe.”
+
+_________
+
+- *tasya* ← *tad*
+- \[noun\], genitive, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *tā* ← *tāḥ* ← *tad*
+- \[noun\], nominative, plural, feminine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *anu*
+- \[adverb\]
+- “subsequently; behind; along; towards; because.”
+
+_________
+
+- *gāvo* ← *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, feminine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *martasya* ← *marta*
+- \[noun\], genitive, singular, masculine
+- “man.”
+
+_________
+
+- *vi*
+- \[adverb\]
+- “apart; away; away.”
+
+_________
+
+- *caranti* ← *car*
+- \[verb\], plural, Present indikative
+- “car; wander; perform; travel; bore; produce; make; dwell; dig; act;
+    observe; enter (a state); observe; cause; crop; behave; practice;
+    heed; process; administer.”
+
+_________
+
+- *yajvanaḥ* ← *yajvan*
+- \[noun\], genitive, singular, masculine
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+रेणुककाटः- रजस उद्भेदकः। अर्वा- तुरगः। प्राण इत्यध्यात्मिके। ताः- गाश्चिद्रश्मीन्। न।  अश्नुते- आक्रमते। ताः। संस्कृतत्रम्- विशसनम्। न। अभि यन्ति- अभिगच्छन्ति। तस्य।  यज्वनः- यजमानस्य। मर्तस्य- मनुष्यस्य सम्बन्धिनम्। अभयम्- भयरहितम्। उरुगायम्- बहुधा  सामभिर्गीतं स्थानं विष्णुं वा। ता गावः। अनु- उद्दिश्य। वि चरन्ति॥४॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**रेणुककाटः** रेणुकस्य रेणोः पार्थिवस्य रजस उद्भेदकः। कटिर्भेदनकर्मा । अर्वा युद्धार्थमागतोऽश्वः **ताः** गाः **न** **अश्नुते** न प्राप्नुयात् । तथा **ताः** गावः **संस्कृतत्रं** विशसनादिसंस्कारं **न** **अभि** **उप** **यन्ति** नाभिगच्छन्तु । अपि च **ताः** **गावः** **यज्वनः** यागशीलस्य **तस्य** **मर्तस्य** मनुष्यस्य **उरुगायं** विस्तीर्णगमनम् **अभयं** भयवर्जितं प्रदेशम् **अनु** उद्दिश्य **वि** **चरन्ति** विशेषेण गच्छन्तु ॥
+___________________
+**रेणुककाटः** रेणोर्भूधूलेः **ककाट** उत्थापकः तीव्रगतियुक्त इत्यर्थः । **अर्वा** तादृशोऽश्वः **ताः** गा **नाश्नुते** न व्याप्नोति, अश्वादपि शीघ्रगतथ इत्यर्थः ।  
+अत एव **ता** अभि एतादृशीर्गा अभिलक्ष्य  
+**संस्कृतत्रं** संस्कारेण युक्तं रक्षार्थं दण्डं **नोपयन्ति**  
+गोपाला हस्ते दण्डं न स्वीकुर्वन्ति ।  
+शक्त्य्-आधिक्येनाश्वाद् अपि शीघ्रं गच्छन्तीनां गवां  
+ताडनार्थो दण्डो नापेक्षितः ।  
+**यज्वनो** यागाशीलस्य तस्य **मर्त्यस्य** मनुष्यस्य  
+**ता गाव उरुगायं** विस्तीर्णगतियोग्यं भयरहितं स्थानं प्राप्य **विचरन्ति** विस्रम्भेण चरन्ति ।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[198_5]** D मर्त्यस्य
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - गोसमूहः
 - ब्रह्मा
@@ -339,6 +1682,140 @@ The charger with his dusty brow o'ertakes them not, and never to the shambles do
 
 टिप्पणी:   ४−(न) निषेधे (ताः) गाः। वाचः। विद्याः (अर्वा) अवद्यावमाधमार्वरेफाः कुत्सिते। उ० ५।५४। इति ऋ गतौ हिंसायां च-वन्। अर्वा, अश्वनाम-निघ० १।१४। अर्वेरणवान्-निरु० १०।३१। निकृष्टप्रतिकृष्टार्वरेफ०। इत्यमरः−२१।५४। ऋच्छति मार्गम्, ऋणोत्यन्यान्। अश्व इव विषयासक्तो हिंसको वा कुत्सितः पुरुषः (रेणुककाटः) रेणु+क+काटः। अजिवृरीभ्यो निच्च। उ० ३।३८। इति री गतिरेषणयोः-नु। इति रेणुः। कटे वर्षावरणयोः-घञ्। कस्य जलस्य काटो वर्षणं सेचनं यस्मात् स ककाटः कूपः। धूलिकूप इव पतनस्वभावः (अश्नुते) प्राप्नोति (संस्कृतत्रम्) संस्कृत+त्रैङ् रक्षणे-क। संस्कृतानां देववाणीनां शोभनविद्यानां रक्षकम् (उपयन्ति) आगच्छन्ति प्राप्नुवन्ति (अभि) आभिमुख्येन (उरुगावम्) अ० २।१२।१। बहुप्रशंसनीयम् (अभयम्) निर्भयं राज्यम् (तस्य) विद्यारक्षकस्य (ताः) (अनु) अनुकूलतया (गावः) विद्याः (मर्तस्य) हसिमृग्रिण्०। उ० ३।८६। इति मृङ् प्राणत्यागे-तन्। मारयति दोषान् स मर्तः। मनुष्यस्य (विचरन्ति) विविधं गच्छन्ति (यज्वनः) म० २। याजकस्य। देवपूजकस्य ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Let not the dust-spurning (war) horse reach them nor let them fall in the way of sacrificial consecration let the cattle of the man who offers sacrifice wander about at large and without fear.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Not let them fall: na saṃskṛtatram abhyupayanti = viśasanādisaṃskādisaṃskāram nābhyupagacchantu, let them not go right to the consecration of immolation; as metonymy, perhaps the cows means their produce, milk and butter, which are constantly offered
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+No dusty-necked steed gets to them (in a cattle raid), nor do they go to  the place for dressing [=slaughterhouse].  
+The cows of the mortal who sacrifices wander far across wide-ranging  (space) free of fear.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+On reṇú-kakāṭa- see EWA s.v. kakā́ṭikā-, kṛ́kāṭa-. Some part of the back of the head/neck is meant. What exact threat the dusty-necked steed poses to the cows isn’t exactly clear. Sāyaṇa. explains árvā as yuddhārtham āgato ‘śvaḥ. I would limit the “intent to fight” more narrowly to a cattle raid, but there is no further evidence to bring to bear. See immed. below.
+
+saṃskṛtatrám is also somewhat problematic. It is generally referred to the root √kṛt ‘cut’ (see AiG II.2.170 and, most recently, EWA p. 316 s.v. KART1 ), but this affiliation is disputed by Whitney (Roots, p. 23) and, most vigorously, by Oldenberg, who assigns it to √kṛ for both formal and semantic reasons. The standard rendering is ‘Schlachtbank’ (slaughter or, Whitney [AV, despite Rts], slaughterhouse). Against this interpr., Oldenberg makes the reasonable point that in this pre-ahiṃsā era there’s no reason why a cow-owner wouldn’t have his cows slaughtered when he wanted to.
+
+But Oldenberg’s own solution is excessively convoluted and requires that the final -trabelong to √trā ‘protect’, which seems dubious. (On gotrá- and other possible forms of the thematized root noun -trā́- in compounds, see Scarlatta [194-95].) To meet Oldenberg’s objections, we can interpr. the clause in the context of the preceding clause and of the whole vs. The 2nd half of the vs. expresses a wish for the safety of cows that roam widely, presumably not always under the control and in the sight of a herdsman.
+
+The first hemistich mentions several misadventures that could befall these roving cattle. Pāda a refers, if I’m right, to a cattle raid conducted by horsemen -- what in the Oldenberg West (or at least the Oldenberg West of the imagination) would be called rustlers. It may be that the “dusty neck” of the horse in question indirectly indicates that the horse is not a well-cared-for beast of the Ārya elite, or else that the raid requires hard riding in rough country. The second pāda may indicate that the cattle rustled were taken for meat or, under a different scenario, that the cows wandered into territory controled by tribals, non-Ārya, or even non-elite Ārya (all without access to horses) who would ambush, kill, and eat them. Both pādas would imply that the cattle are far from the safety of their home and enclosure.
+
+My “place for dressing” reflects the possibility (see above) that saṃskṛtabelongs to √kṛ not √kṛt, and is a euphemistic expression for slaughter. However, if it does belong to √kṛt “… for slaughter” would be just fine.
+
+The word order in pāda b is somewhat aberrant. The fem. pl. subj. tā́(ḥ) occurs right after the verb, followed by the preverb abhí, which ends the pāda: x x x x x, úpa yanti tā́abhí. We would ordinarily expect the pronoun tā́(ḥ) to occur early in the clause (cf. pāda a #ná tā́(ḥ) [=3a]) and the preverb to precede the rest of the verbal complex. The word order disturbance may have been caused by the need to fit the bulky 4-syllable sáṃskṛtatram into the pāda, since it won’t fit the Jagatī cadence.
+</details>
+
+<details><summary>Griffith</summary>
+
+The charger with his dusty brow o'ertakes them not, and never to the shambles do they take their way.  
+     These Cows, the cattle of the pious worshipper, roam over widespread pasture where no danger is.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The horse throwing up dust in the nape of the neck does not overtake them, nor do they go to the slaughter-bench;  
+following the far-striding, fearless [path] of that mortal who sacrifices, the cows wander.
+</details>
+
+<details><summary>Geldner</summary>
+
+Nicht holt sie das Streitroß mit staubbedecktem Nacken ein, nicht kommen sie zur Schlachtbank. Die Kühe des opfernden Sterblichen weiden auf gefahrloser weiter Trift.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+4. No dust-raising horseman (? *árvan*) reaches them; not unto the  
+slaughter-house (?) do they go; those kine of that sacrificing mortal  
+roam over wide-going fearlessness.
+
+##### Notes
+RV. differs only by retaining the *a* of *aśnute* in **a**, as do one or  
+two of our mss. (O.K.) and half of SPP's; and its *pada*-text divides  
+*saṁskṛta॰tra* in **b**, while the AV. *pada*-mss. (except our Op.)  
+leave the word undivided (by an oversight, the AV. *Index Verborum*  
+gives the RV. form). The comm. explains *arvā* by *hiṅsako vyāghrādiḥ*,  
+and *-kakāṭa* by *udbhedaka;* also *saṁskṛtatra* by *māṅsapācaka*  
+(because *viśasitaṁ trāyate pālayati*), quoting from an unknown source  
+the line *saṁskṛtaḥ syād viśasitaḥ saṁskṛtatraś ca pācakaḥ*. The comment  
+to Prāt. ⌊iv. 58⌋ makes the word come from the root *kṛ*. TB. ⌊also  
+retains the *a* of *aśnute* and it⌋ has in **d** *mártyasya*. In our  
+printed text, the upper accent-mark in *reṇúkakāṭo* is over the wrong  
+*k*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Nicht holt ein Kriegsross mit bestäubtem Kopf sie ein, noch werden je sie zu der Schlachtbank hingeführt, Auf unbeengten, sichern Wegen wandern hin die Kühe dieses Sterblichen, der Opfer bringt.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Их не настигнет скакун с пыльной холкой.  
+Они не пойдут на бойню.  
+По просторному безопасному (пастбищу)  
+Разбредутся они – коровы этого смертного жертвователя.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- गावः
+- भरद्वाजो बार्हस्पत्यः
+- जगती
+- निषादः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+वह विद्या किस को प्राप्त होती और किस को नहीं प्राप्त होती है, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! (ताः) उन विद्याओं को (रेणुककाटः) रेणुकाओं के कूप के समान अन्धकार हृदयवाला (अर्वा) घोड़े के समान बुद्धिहीन विषयासक्त जन (न) नहीं (अश्नुते) प्राप्त होता है और मूढ़जन (संस्कृत्रम्) संस्कारयुक्त की रक्षा करनेवाले को प्राप्त होकर (ताः) उनके (न) नहीं (अभि) सन्मुख (उप, यन्ति) समीप प्राप्त होते हैं, किन्तु वे (उरुगायम्) बहुतों से प्रशंसनीय (अभयम्) निर्भय जन के सम्मुख समीप प्राप्त होती हैं और (ताः) वे विद्यायें (गावः) किरणों के समान (तस्य) उस (यज्वनः) विद्वानों के सेवक और प्राप्त होते हुए (मर्त्तस्य) विचारशील मनुष्य के (अनु, वि, चरन्ति) पश्चात् चलती हैं तथा विशेष करके प्राप्त होती हैं ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्यो ! जो अशुद्ध व्यवहार और विहार करनेवाले, लम्पट, चुगुल और कुसङ्गी हैं, उनको विद्या कभी नहीं प्राप्त होती है और जो पवित्र आहार और विहार करनेवाले, जितेन्द्रिय, यथार्थवक्ता, सत्सङ्गी, पुरुषार्थी हैं, उनको विद्या प्राप्त होती है, ऐसा जानिये ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे मनुष्यास्ता रेणुककाटोऽर्वा नाश्नुते मूढाः संस्कृतत्रं प्राप्य ता नाऽभ्युप यन्ति किन्तु ता उरुगायमभयं जनमभ्युपयन्ति ता गाव इव तस्य यज्वनो मर्त्तस्यानु वि चरन्ति विशेषेण प्राप्नुवन्ति ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+सा विद्या कं प्राप्नोति कं न प्राप्नोतीत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (न) निषेधे (ताः) (अर्वा) अश्व इव बुद्धिहीनो विषयासक्तः (रेणुककाटः) रेणुकाकूप इवान्धकारहृदयः (अश्नुते) प्राप्नोति (न) (संकृतत्रम्) यः संस्कृतं त्रायते रक्षति तम् (उप) (यन्ति) प्राप्नुवन्ति (ताः) (अभि) आभिमुख्ये (उरुगायम्) बहुभिः प्रशंसनीयम् (अभयम्) अविद्यमानं भयं यस्य यस्माद्वा (तस्य) (ताः) (अनु) (गावः) किरणा इव (मर्त्तस्य) मननशीलस्य नरस्य (वि) (चरन्ति) (यज्वनः) विदुषां सेवकस्य सङ्गच्छमानस्य ॥४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्या ! येऽशुद्धाहाराविहारा लम्पटाः पिशुनाः कुसङ्गिनः सन्ति तान् विद्या कदाचिदपि नाप्नोति ये च पवित्राहारविहारा जितेन्द्रिया यथार्थवक्तारः सत्सङ्गिनः पुरुषार्थिनः सन्ति तान् विद्याऽभिगच्छतीति विजानीत ॥४॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे माणसांनो ! जे अयोग्य आहार-विहार करणारे, लंपट, निंदक, कुसंग करणारे असतात त्यांना कधी विद्या प्राप्त होत नाही व जे योग्य आहार-विहार करणारे, जितेंद्रिय, विद्वान, सत्संग करणारे असतात त्यांना विद्या प्राप्त होते हे जाणा. ॥ ४ ॥
+</details>
 </details>
 </div>
 
@@ -350,27 +1827,122 @@ The charger with his dusty brow o'ertakes them not, and never to the shambles do
 इमा᳓ या᳓ गा᳓वः स᳓ जनास इ᳓न्द्र इच्छा᳓मि हृदा᳓ म᳓नसा चिदि᳓न्द्रम् ॥
 </details>
 </div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/021_gAvaH/05_gAvo_bhago.md">
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/05_gAvo_bhago.md">
 <details open><summary><h3>०५ गावो भगो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
 
-##### Translation
-5. The kine \[are\] Bhaga; Indra has seemed to me the kine; the kine  
-\[are\] the draught of first soma; these kine—that, O people, \[is\]  
-Indra; with whatever heart \[and\] mind I seek Indra.
-
-##### Notes
-The translation implies in **a** the RV. reading *achān*, of which our  
-*ichāt* seems merely an unintelligent and unintelligible corruption; TB.  
-has instead *acchāt*, and our O.K. give the same. Both the other texts  
-add *íd* after *ichā́mi* in **d**. The comm. translates in **a** "may  
-Indra desire that there be kine for me." ⌊The latter part of **c** is of  
-course the well-known refrain of RV. ii. 12.⌋
+- देवता - गावः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
 </details>
 
-<details><summary>Griffith</summary>
+<details><summary>Thomson & Solcum</summary>
 
-To me the Cows seem Bhaga, they seem Indra, they seem a portion of the first poured Soma. These present Cows, they, O ye men, are Indra. I long for Indra with my heart and spirit.
+गा᳓वो भ᳓गो गा᳓व इ᳓न्द्रो मे अछान्  
+गा᳓वः सो᳓मस्य प्रथम᳓स्य भक्षः᳓  
+इमा᳓ या᳓ गा᳓वः स᳓ जनास इ᳓न्द्र  
+इछा᳓मी᳓द् धृदा᳓ म᳓नसा चिद् इ᳓न्द्रम्
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+achān ← √chand- (root)  
+{number:SG, person:3, mood:IND, tense:AOR, voice:ACT}
+
+bhágaḥ ← bhága- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+gā́vaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+gā́vaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+me ← ahám (pronoun)  
+{case:DAT, number:SG}
+
+bhakṣáḥ ← bhakṣá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+gā́vaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+prathamásya ← prathamá- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+sómasya ← sóma- (nominal stem)  
+{case:GEN, gender:M, number:SG}
+
+gā́vaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+imā́ḥ ← ayám (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+índraḥ ← índra- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+janāsaḥ ← jána- (nominal stem)  
+{case:VOC, gender:M, number:PL}
+
+sá ← sá- ~ tá- (pronoun)  
+{case:NOM, gender:M, number:SG}
+
+yā́ḥ ← yá- (pronoun)  
+{case:NOM, gender:F, number:PL}
+
+cit ← cit (invariable)  
+{}
+
+hr̥dā́ ← hā́rdi ~ hr̥d- (nominal stem)  
+{case:INS, gender:N, number:SG}
+
+ichā́mi ← √iṣ- 2 (root)  
+{number:SG, person:1, mood:IND, tense:PRS, voice:ACT}
+
+índram ← índra- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+ít ← ít (invariable)  
+{}
+
+mánasā ← mánas- (nominal stem)  
+{case:INS, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+गावो॒ भगो॒ गाव॒ इन्द्रो॑ मे अच्छा॒न्गावः॒ सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः ।  
+इ॒मा या गावः॒ स ज॑नास॒ इन्द्र॑ इ॒च्छामीद्धृ॒दा मन॑सा चि॒दिन्द्र॑म् ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+गावो॒ भगो॒ गाव॒ इन्द्रो॑ मे अच्छात् ।   
+गाव॒स्सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः ।   
+इ॒मा या गाव॒स्सज॑नास॒ इन्द्रः॑ ।   
+इ॒च्छामीद्धृ॒दा मन॑सा चि॒दिन्द्र॑म् ।
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+गा᳓वो भ᳓गो गा᳓व इ᳓न्द्रो मे अच्छान्गा᳓वस्सो᳓मस्य प्रथम᳓स्य भक्षः᳓।  
+इमा᳓ या गा᳓वस्स᳓ जनास इ᳓न्द्र इच्छा᳓मी᳓द्धृदा᳓ म᳓नसा चिदि᳓न्द्रम्
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -379,12 +1951,195 @@ To me the Cows seem Bhaga, they seem Indra, they seem a portion of the first pou
 इ॒मा या गावः॒ स ज॑नास॒ इन्द्र॑ इ॒च्छामि॑ हृ॒दा मन॑सा चि॒दिन्द्र॑म् ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+गावः॑ । भगः॑ । गावः॑ । इन्द्रः॑ । मे॒ । अ॒च्छा॒न् । गावः॑ । सोम॑स्य । प्र॒थ॒मस्य॑ । भ॒क्षः ।  
+इ॒माः । याः । गावः॑ । सः । ज॒ना॒सः॒ । इन्द्रः॑ । इ॒च्छामि॑ । इत् । हृ॒दा । मन॑सा । चि॒त् । इन्द्र॑म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 गावः॑। भगः॑। गावः॑। ‍ इन्द्रः॑। मे॒। इ॒च्छा॒त्। गावः॑। सोम॑स्य। प्र॒थ॒मस्य॑। भ॒क्षः। इ॒माः। याः। गावः॑। सः। ज॒ना॒सः॒। इन्द्रः॑। इ॒च्छामि॑। हृ॒दा। मन॑सा। चि॒त्। इन्द्र॑म्। २१.५।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *gāvo* ← *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *bhago* ← *bhagaḥ* ← *bhaga*
+- \[noun\], nominative, singular, masculine
+- “Bhaga; vulva; good fortune; vagina; bhaga \[word\]; sun;
+    well-being; happiness; overlord.”
+
+_________
+
+- *gāva* ← *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *indro* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *me* ← *mad*
+- \[noun\], dative, singular
+- “I; mine.”
+
+_________
+
+- *acchān* ← *chand*
+- \[verb\], singular, Athematic s aor. (Ind.)
+
+_________
+
+- *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *somasya* ← *soma*
+- \[noun\], genitive, singular, masculine
+- “Soma; moon; soma \[word\]; Candra.”
+
+_________
+
+- *prathamasya* ← *prathama*
+- \[noun\], genitive, singular, masculine
+- “first; prathama \[word\]; third; young; chief(a); best;
+    antecedent.”
+
+_________
+
+- *bhakṣaḥ* ← *bhakṣa*
+- \[noun\], nominative, singular, masculine
+- “food; eating; drink; beverage.”
+
+_________
+
+- *imā* ← *imāḥ* ← *idam*
+- \[noun\], nominative, plural, feminine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *yā* ← *yāḥ* ← *yad*
+- \[noun\], nominative, plural, feminine
+- “who; which; yat \[pronoun\].”
+
+_________
+
+- *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, feminine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *sa* ← *tad*
+- \[noun\], nominative, singular, masculine
+- “this; he,she,it (pers. pron.); respective(a); that; nominative;
+    then; particular(a); genitive; instrumental; accusative; there; tad
+    \[word\]; dative; once; same.”
+
+_________
+
+- *janāsa* ← *janāsaḥ* ← *jana*
+- \[noun\], vocative, plural, masculine
+- “people; national; man; relative; jan; Janaloka; person; jana
+    \[word\]; man; attendant; Jana; foreigner; inhabitant; group.”
+
+_________
+
+- *indra* ← *indraḥ* ← *indra*
+- \[noun\], nominative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+
+- *icchāmīddhṛdā* ← *icchāmi* ← *iṣ*
+- \[verb\], singular, Present indikative
+- “desire; recommend; approve; seek; call; search; try; prefer; love;
+    commend; assent; permit; choose.”
+
+_________
+
+- *icchāmīddhṛdā* ← *id*
+- \[adverb\]
+- “indeed; assuredly; entirely.”
+
+_________
+
+- *icchāmīddhṛdā* ← *hṛdā* ← *hṛd*
+- \[noun\], instrumental, singular, neuter
+- “heart; heart; mind; breast; hṛd \[word\].”
+
+_________
+
+- *manasā* ← *manas*
+- \[noun\], instrumental, singular, neuter
+- “mind; Manas; purpose; idea; attention; heart; decision; manas
+    \[word\]; manas \[indecl.\]; spirit; temper; intelligence.”
+
+_________
+
+- *cid* ← *cit*
+- \[adverb\]
+- “even; indeed.”
+
+_________
+
+- *indram* ← *indra*
+- \[noun\], accusative, singular, masculine
+- “Indra; leader; best; king; first; head; self; indra \[word\];
+    Indra; sapphire; fourteen; guru.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+भगः- सौभाग्याधिदेवता। इन्द्रः- परमैश्वर्यदेवता च। मे- मह्यम्। गावः- गाश्चिद्रश्मीन्। अच्छान्-  यच्छतम्। गावः- धेनवश्चिद्रश्मयो वा। प्रथमस्य सोमस्य भक्षः- मुख्यरसानुभूतयः। जनासः- हे  जनाः। याः। गावः। इमाः- एताः। सः। इन्द्रः- परमेश्वरः। परमेश्वरदृष्ट्या गाः पश्यतेति भावः।  हृदा- हृदयेन। मनसा- चित्तेन। इन्द्रम्। चित्- एव। इच्छामि- कामये॥५॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+**गावः** एव मह्यं **भगः** धनं भवन्तु । **इन्द्रः** च **मे** मह्यं **गावः** गाः **अच्छान्** यच्छतु । **गावः** **प्रथमस्य** हविषां श्रेष्ठस्य **सोमस्य** **भक्षः** भक्षणं भवन्तु । अभिषुतस्य हि सोमस्य गब्येनाज्यादिना संस्क्रियमाणत्वात् । हे **जनासः** जनाः **इमाः** एवंभूताः **या** **गावः** सन्ति **सः** । ता इत्यर्थः । ता एव गावः **इन्द्रः** भवन्ति । दधिघृतादिरूपेण इन्द्रस्याप्यायनत्वात् । एवंभूतम् **इन्द्रं** **हृदा** श्रद्धायुक्तेन **मनसा** **चित्** । चिदित्यप्यर्थे । **इच्छामीत्** कामय एव । साधनभूताभिर्गोभिः एवंभूतमिन्द्रं यष्टुमिच्छामीत्यर्थः ॥।
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+या **गावस्** ता **भगः** सौभाग्यम् ।  
+सतीषु हि गोषु क्षीरादि-संपत्ति-लक्षण-सौभाग्यं भवति ।  
+**अच्छात्** अच्छा निर्मला गाव एव **मे** मम **इन्द्रः** स्वामी, यथा स्वामी पालयति तथा निर्मला गावो मां पालयन्तीत्यर्थः । तथा गाव एव प्रथमस्य मुख्यस्य सोमस्याभिषुतस्य भक्षो भजनीयः । सोमो हि दव्यादिश्रपणार्थं गोभजनं करोति । या इमा गावः सन्ति, हे जनास मनुष्याः ता गाव एव स इन्द्रः । इन्द्रो हि गाः पालयति । तस्मादभेदोपचारः । हृदा हृत्कमलनिष्ठेन मनसा चिन्मनसैव गोरक्षार्थमिन्द्रमिच्छामि ॥
+</details>
+
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+हे गावः यूयं कृशं चित् कृशमपि पुरुषं वत्सं वा **मेदयथा** मेदस्विनं पुष्टं कुरुत । अश्लीलं चित् अश्लीलं कुरूपमपि पुरुषं **सुप्रतीकं कृणुथ** घृतादिना पोषयित्वा शोभनावयवं कुरुत । **भद्रवाचः** कल्याणवाचो गावो गृहं भद्रं कुणुथ हम्भारवयुक्ताभिर्गोभिर्वत्सैश्च संपूर्णं गृहं रमणीयं भासते । हे गावः **वः** युष्मदीयं **वयः** अन्नं क्षीरघृतादिकं सभासु यज्ञशालासु बृहदुच्यते महत्त्वेन प्रस्तूयते ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[198_3]** Ch भागो
+
+- **[198_4]** Brl und T1 म (Brl and T1 म)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - गोसमूहः
 - ब्रह्मा
@@ -411,36 +2166,229 @@ To me the Cows seem Bhaga, they seem Indra, they seem a portion of the first pou
 
 टिप्पणी:   ५−(गावः) वाचः। विद्याः (भगः) भजनीयं धनम्-निघ० २।१०। (इन्द्रः) परमैश्वर्यं सन्ति (मे) मम (इच्छात्) इषु इच्छायां लेटि आडागमः। इच्छा भवेत्-इति (सोमस्य) ऐश्वर्यवतो अमृतस्य मोक्षस्य (प्रथमस्य) अतिश्रेष्ठस्य (भक्षः) वृतॄवदिवचि०। उ० ३।६२। इति भज सेवने-स। सेवनम्। भोगः (इमाः) (याः) (वाचः) (सः) स एव (इन्द्रः) ऐश्वर्यम् (जनासः) हे जनाः। विद्वांसः (इच्छामि) अहं कामये (हृदा) हृदयेन। आत्मना (मनसा) विज्ञानेन (चित्) अपि। एव (इन्द्रम्) विद्यारूपम् ऐश्वर्यम् ॥
 </details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“May the cows be (for our) affluence; may **Indra** grant me cattle; may the cows yield the food of the first libation; these cows, oḥ men, are the Indra, the Indra whom I desire with heart and mins.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+These cows are the Indra: a remarkable person nation; the cows may be considered as Indra, as they nourish him by their milk and butter presented in sacrifices; **gāva** **bhayaḥ** = mahyam dhanam bhavantu, may they be to me affluence; the cows are perhaps **bhaga**, the deity of good fortune and riches
 </details>
-</div>
 
-## ०६ यूयं गावो
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/021_gAvaH/06_yUyaM_gAvo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details><summary>Jamison Brereton</summary>
 
-यूयं᳓ गावो मेदयथा कृशं᳓ चिदश्रीरं᳓ चित्कृणुथा सुप्र᳓तीकम्।  
-भद्रं᳓ गृहं᳓ कृणुथ भद्रवाचो बृह᳓द्वो व᳓य उच्यते सभा᳓सु ॥
+Fortune has appeared to me as cows; Indra as cows. The draught of the  first soma is cows.  
+These cows here—they, o peoples, are Indra. I am just searching, with  my heart and mind, for Indra.
 </details>
-</div>
-<div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/021_gAvaH/06_yUyaM_gAvo.md">
-<details open><summary><h3>०६ यूयं गावो ...{Loading}...</h3></summary>
-<details><summary>Whitney</summary>
 
-##### Translation
-6. Ye, O kine, fatten whoever is lean; the unlovely (*aśrīrá*) one ye  
-make of good aspect; ye make the house excellent, O ye of excellent  
-voice; great is your vigor (*váyas*) called in the assemblies (*sabhā́*).
+<details><summary>Jamison Brereton Notes</summary>
 
-##### Notes
-The RV. version agrees at all points with ours; TB. accents *kṛ́śam* in  
-**a** and has *aślīlā́m* in **b** (its *kṛṇuthāt* is a misprint, as its  
-commentary shows). The comm. reads *kṛṇuta* in **c**; *sabhāsu* in **d**  
-he paraphrases with *janasamūheṣu*.
+The published translation follows the usual configuration of equational nominal sentences, with the subject in 2nd position, the predicate nominal 1st . This interpr. is supported by the fact that the verb achān is singular, agreeing with bhágaḥ and índraḥ, not with pl. gā́vaḥ ‘cows’. However, the standard tr. (Geldner, Wh) follow the opposite order, e.g., Geldner “Diese Kühe sind mir wie Bhaga …” In which case, we would have to assume that achān simply agrees with the nearer referent, even though it is the predicate.
+
+In c the phrase sá janāsa índraḥ must be a deliberate echo of the famous refrain of II.12. It also demonstrates the standard Vedic prose syntactic rule that in an expression of the type “what is X, that is Y,” the demonstrative in the 2nd cl. will agree with Y, not X, in number and gender, even though its real referent is X, or in this case cows. For further disc. see Brereton’s “Tat tvam asi in Context.”
 </details>
 
 <details><summary>Griffith</summary>
 
-O Cows, ye fatten e'en the worn and wasted, and make the unlovely beautiful to look on. Prosper my home, ye with auspicious voices! Your power is magnified in our assemblies.
+To me the Cows seem Bhaga, they seem Indra, they seem a portion of the first-poured Soma.  
+     These present Cows, they, O ye Indra. I long for Indra with my heart and spirit.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Cows are Bhaga, cows are Indra to me; cows are the first draught of Soma.  
+These cows are Indra, O people! With heart, with mind indeed, do I desire Indra.
+</details>
+
+<details><summary>Geldner</summary>
+
+Diese Kühe sind mir wie Bhaga, die Kühe wie Indra erschienen, die Kühe wie ein Trunk frischen Soma´s. Diese Kühe, die sind Indra, ihr Leute. Mit Herzen und Gedanken habe ich nach Indra Verlangen.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+5. The kine \[are\] Bhaga; Indra has seemed to me the kine; the kine  
+\[are\] the draught of first soma; these kine—that, O people, \[is\]  
+Indra; with whatever heart \[and\] mind I seek Indra.
+
+##### Notes
+The translation implies in **a** the RV. reading *achān*, of which our  
+*ichāt* seems merely an unintelligent and unintelligible corruption; TB.  
+has instead *acchāt*, and our O.K. give the same. Both the other texts  
+add *íd* after *ichā́mi* in **d**. The comm. translates in **a** "may  
+Indra desire that there be kine for me." ⌊The latter part of **c** is of  
+course the well-known refrain of RV. ii. 12.⌋
+</details>
+
+<details><summary>Grassmann</summary>
+
+Die Kühe dünken Bhaga mir und Indra, die Kühe sind des besten Soma Antheil; Was Kühe sind, das ist, o Menschen, Indra, und diesen Indra wünsch' ich mir von Herzen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Коровы – Бхага, коровами мне показался Индра,  
+Коровы – глоток первого сомы.  
+Эти самые коровы, они, о люди, Индра.  
+Сердцем и мыслью стремлюсь я к Индре.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- गावः
+- भरद्वाजो बार्हस्पत्यः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+मनुष्यों को चाहिये कि अवश्य विद्या की इच्छा करें, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (जनासः) विद्वान् मनुष्यो ! जैसे (प्रथमस्य) पहिले (सोमस्य) ऐश्वर्य की सेवनेवाली (गावः) गौएँ बछड़ों को दूध देती हैं, वैसे (गावः) किरणों के समान जन और (भगः) ऐश्वर्य की इच्छा करनेवाला (गावः) उत्तम प्रकार शिक्षित वाणियों को और (इन्द्रः) विद्या और ऐश्वर्य से युक्त (भक्षः) सेवा करने योग्य जन (मे) मेरे लिये (अच्छान्) देवें और (याः) जो (इमाः) ये (गावः) वाणियाँ जिसकी हैं (सः) वह (इन्द्रः) विद्या और ऐश्वर्य से युक्त मुझ को शिक्षा देवे और मैं (हृदा) आत्मा तथा (मनसा) विज्ञान से (चित्) भी (इन्द्रम्) ऐश्वर्ययुक्त जन की (इत्) ही (इच्छामि) इच्छा करता हूँ ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  इस मन्त्र में वाचकलुप्तोपमालङ्कार है। जो मनुष्य आत्मा और अन्तःकरण से विद्या की प्राप्ति की इच्छा करते हैं, वे सब सुख का भोग करते हैं ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे जनासो विद्वांसो ! यथा प्रथमस्य सोमस्य सेवमाना गावो वत्सान् दुग्धं प्रयच्छन्ति तथा गावो जना भगो गाव इन्द्रो भक्षश्च मेऽच्छान् या इमा गावो यस्य सन्ति स इन्द्रो मां शिक्षतु। अहं हृदा मनसा चिदिन्द्रमिदिच्छामि ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+मनुष्यैरवश्यं विद्याप्राप्तीच्छा कार्य्येत्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (गावः) किरणा इव (भगः) ऐश्वर्यमिच्छुः (गावः) सुशिक्षिता वाचः (इन्द्रः) विद्यैश्वर्ययुक्तः (मे) मम (अच्छान्) यच्छन्तु प्रददतु। अत्र छान्दसो वर्णलोपो वेति यलोपः। (गावः) धेनवः (सोमस्य) ऐश्वर्यस्य (प्रथमस्य) आदिमस्य (भक्षः) सेवनीयः (इमाः) (याः) (गावः) वाचः (सः) (जनासः) विद्वांसः (इन्द्रः) (इच्छामि) (इत्) एव (हृदा) आत्मना (मनसा) विज्ञानेन (चित्) अपि (इन्द्रम्)  ॥५॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  अत्र वाचकलुप्तोपमालङ्कारः । ये मनुष्या आत्मनाऽन्तःकरणेन च विद्यां प्राप्तुमिच्छन्ति ते सर्वं सुखमश्नुवते ॥५॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  या मंत्रात वाचकलुप्तोपमालंकार आहे. जी माणसे आत्मा व अंतःकरणपूर्वक विद्याप्राप्तीची इच्छा करतात ती सर्व सुखे भोगतात. ॥ ५ ॥
+</details>
+</details>
+</div>
+
+## ०६ यूयं गावो
+<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/028/06_yUyaM_gAvo.md">
+<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+
+यूयं᳓ गावो! **मेदयथा** कृशं᳓ चिद् +++(स्वामिनम्)+++,  
+अ-श्रीरं᳓+++(=श्लीलं)+++ चित् **कृणुथा** सु-प्र᳓तीकम् +++(अङ्ग-पुष्ट्या)+++।  
+भद्रं᳓ गृहं᳓ **कृणुथ** भद्र-वाचो  
+बृह᳓द् वो व᳓य+++(=अन्नं)+++ **उच्यते** सभा᳓सु ॥
+</details>
+</div>
+<div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/028/06_yUyaM_gAvo.md">
+<details open><summary><h3>०६ यूयं गावो ...{Loading}...</h3></summary>
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - गावः
+- ऋषिः - भरद्वाजो बार्हस्पत्यः
+- छन्दः - त्रिष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+यूयं᳓ गावो मेदयथा कृशं᳓ चिद्  
+अश्रीरं᳓ चित् कृणुथा सुप्र᳓तीकम्  
+भद्रं᳓ गृहं᳓ कृणुथ भद्रवाचो  
+बृह᳓द् वो व᳓य उच्यते सभा᳓सु
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular  
+popular  
+popular  
+popular
+_________
+**Morph**  
+cit ← cit (invariable)  
+{}
+
+gāvaḥ ← gáv- ~ gó- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+kr̥śám ← kr̥śá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+medayatha ← √med- (root)  
+{number:PL, person:2, mood:IND, tense:PRS, voice:ACT}
+
+yūyám ← tvám (pronoun)  
+{case:NOM, number:PL}
+
+aśrīrám ← aśrīrá- (nominal stem)  
+{case:NOM, gender:M, number:SG}
+
+cit ← cit (invariable)  
+{}
+
+kr̥ṇutha ← √kr̥- (root)  
+{number:PL, person:2, mood:IND, tense:PRS, voice:ACT}
+
+suprátīkam ← suprátīka- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+bhadrám ← bhadrá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+bhadravācaḥ ← bhadravāc- (nominal stem)  
+{case:VOC, gender:F, number:PL}
+
+gr̥hám ← gr̥há- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+kr̥ṇutha ← √kr̥- (root)  
+{number:PL, person:2, mood:IND, tense:PRS, voice:ACT}
+
+br̥hát ← br̥hánt- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+sabhā́su ← sabhā́- (nominal stem)  
+{case:LOC, gender:F, number:PL}
+
+ucyate ← √vac- (root)  
+{number:SG, person:3, mood:IND, tense:PRS, voice:PASS}
+
+vaḥ ← tvám (pronoun)  
+{case:ACC, number:PL}
+
+váyaḥ ← váyas- 2 (nominal stem)  
+{case:NOM, gender:N, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+यू॒यं गा॑वो मेदयथा कृ॒शं चि॑दश्री॒रं चि॑त्कृणुथा सु॒प्रती॑कम् ।  
+भ॒द्रं गृ॒हं कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -449,12 +2397,168 @@ O Cows, ye fatten e'en the worn and wasted, and make the unlovely beautiful to l
 भ॒द्रं गृ॒हं कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥
 </details>
 
-<details><summary>पदपाठः</summary>
+<details><summary>पद-पाठः</summary>
+
+यू॒यम् । गा॒वः॒ । मे॒द॒य॒थ॒ । कृ॒शम् । चि॒त् । अ॒श्री॒रम् । चि॒त् । कृ॒णु॒थ॒ । सु॒ऽप्रती॑कम् ।  
+भ॒द्रम् । गृ॒हम् । कृ॒णु॒थ॒ । भ॒द्र॒ऽवा॒चः॒ । बृ॒हत् । वः॒ । वयः॑ । उ॒च्य॒ते॒ । स॒भासु॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
 
 यू॒यम्। गा॒वः। मे॒द॒य॒थ॒। कृ॒शन्। चि॒त्। अ॒श्री॒रम्। चि॒त्। कृ॒णु॒थ॒। सु॒ऽप्रती॑कम्। भ॒द्रम्। गृ॒हम्। कृ॒णु॒थ॒। भ॒द्र॒ऽवा॒चः॒। बृ॒हत्। वः॒। वयः॑। उ॒च्य॒ते॒। स॒भासु॑। २१.६।
 </details>
 
-<details><summary>अधिमन्त्रम् (VC)</summary>
+<details><summary>Hellwig Grammar</summary>
+
+-   *yūyaṃ* ← *yūyam* ← *tvad*
+- \[noun\], nominative, plural
+- “you.”
+
+_________
+
+- *gāvo* ← *gāvaḥ* ← *go*
+- \[noun\], nominative, plural, masculine
+- “cow; cattle; go \[word\]; Earth; bull; floor; milk; beam; sunbeam;
+    leather; hide; horn; language; bowstring; earth; ox; Svarga.”
+
+_________
+
+- *medayathā* ← *medayatha* ← *meday* ← *√med*
+- \[verb\], plural, Present indikative
+
+_________
+
+- *kṛśaṃ* ← *kṛśam* ← *kṛśa*
+- \[noun\], accusative, singular, masculine
+- “thin; low; bony; kṛśa \[word\]; insignificant; forceless.”
+
+_________
+
+- *cid* ← *cit*
+- \[adverb\]
+- “even; indeed.”
+
+_________
+
+- *aśrīraṃ* ← *aśrīram* ← *aśrīra*
+- \[noun\], accusative, singular, masculine
+- “ugly; unpleasant.”
+
+_________
+
+- *cit*
+- \[adverb\]
+- “even; indeed.”
+
+_________
+
+- *kṛṇuthā* ← *kṛṇutha* ← *kṛ*
+- \[verb\], plural, Present indikative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *supratīkam* ← *supratīka*
+- \[noun\], accusative, singular, masculine
+- “fine-looking.”
+
+_________
+
+- *bhadraṃ* ← *bhadram* ← *bhadra*
+- \[noun\], accusative, singular, neuter
+- “auspicious; lovely; good; happy; bhadra \[word\]; lucky;
+    fine-looking; beautiful.”
+
+_________
+
+- *gṛhaṃ* ← *gṛham* ← *gṛha*
+- \[noun\], accusative, singular, neuter
+- “house; palace; temple; home; place; family; family; stable.”
+
+_________
+
+- *kṛṇutha* ← *kṛ*
+- \[verb\], plural, Present indikative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+
+- *bhadravāco* ← *bhadra*
+- \[noun\]
+- “auspicious; lovely; good; happy; bhadra \[word\]; lucky;
+    fine-looking; beautiful.”
+
+_________
+
+- *bhadravāco* ← *vācaḥ* ← *vāc*
+- \[noun\], vocative, plural, feminine
+- “speech; statement; voice; voice; speech; language; vāc \[word\];
+    word; literary composition; conversation; sound; Sarasvati; cry;
+    assurance; spell.”
+
+_________
+
+- *bṛhad* ← *bṛhat*
+- \[noun\], nominative, singular, neuter
+- “large; great; loud; high; much(a); exalted; abundant; intensive;
+    strong; huge.”
+
+_________
+
+- *vo* ← *vaḥ* ← *tvad*
+- \[noun\], genitive, plural
+- “you.”
+
+_________
+
+- *vaya* ← *vayaḥ* ← *vayas*
+- \[noun\], nominative, singular, neuter
+- “age; vigor; old age; strength; vayas \[word\]; aging; power; youth;
+    food.”
+
+_________
+
+- *ucyate* ← *vac*
+- \[verb\], singular, Indikativ Pr￤s. Passiv
+- “say; describe; name; tell; address; enumerate; call; state; teach;
+    explain; say; declare; speak; define; declare; order; address;
+    recommend; answer; deem; recite; approve; proclaim; indicate;
+    determine; mention; designate.”
+
+_________
+
+- *sabhāsu* ← *sabhā*
+- \[noun\], locative, plural, feminine
+- “assembly hall; sabhā \[word\]; assembly; audience.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+गावः- हे धेनवश्चिद्रश्मयः। यूयम्। मेदयथ- स्नेहयथ। कृशम्। अश्रीरम्- अश्लीलम्। चित्- अपि।  सुप्रतीकम्- शोभनाङ्गम्। कृणुथ- कुरुथ। भद्रवाचः- हे मङ्गळवाक्सम्पन्नाः। गृहम्-  अस्मत्सदनम्। भद्रम्- मङ्गळमयम्। कृणुथ- कुरुथ। वः- युष्माकम्। सभासु। बृहत्- महत्।  वयः- अन्नम्। उच्यते॥६॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **गावः** **यूयं** **मेदयथ** स्नेहयथ । आप्यायनं कुरुथेत्यर्थः । तथा **कृशं** **चित्** क्षीणमपि **अश्रीरं** **चित** अश्लीलमपि **सुप्रतीकं** शोभनाङ्गं **कृणुथ** कुरुथ । हे **भद्रवाचः** कल्याणध्वन्युपेता गावः अस्मदीयं **गृहं** **भद्रं** कल्याणं **कृणुथ** । गोभिरुपेतं कुरुथ । **सभासु** यागपरिषत्सु हे गावः युष्माकं **बृहत्** महत् **वयः** अन्नम् **उच्यते** । सर्वैर्दीयत इत्यर्थः ॥
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
 
 - गोसमूहः
 - ब्रह्मा
@@ -480,6 +2584,119 @@ O Cows, ye fatten e'en the worn and wasted, and make the unlovely beautiful to l
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
 
 टिप्पणी:   ६−(यूयम्) (गावः) हे विद्याः (मेदयथ) ञिमिदा स्नेहने-णिच्। स्नेहयथ। आप्याययथ (कृशम्) अनुपसर्गात् फुल्लक्षीबकृशोल्लाघाः। पा० ८।२।५५। इति कृश तनूकरणे-क्तप्रत्ययान्तो निपात्यते। क्षीणं निर्बलम् (चित्) अपि (अश्रीरम्) रो मत्वर्थीयः। अश्रीयुक्तम्। निर्धनम्। अमङ्गलम् (कृणुथ) कुरुथ (सुप्रतीकम्) अलीकादयश्च। उ० ४।२५। इति सु+प्र+इण् गतौ-कीकन्, धातोस्तुट्च। शोभनप्रतीतिवन्तम्। शोभनावयवम्। सुरूपम् (भद्रम्) कल्याणकरम् (गृहम्) गेहम् (भद्रवाचः) हे शोभना वाचो विद्याः (बृहत्) महत् (वः) युष्माकम् (वयः) अ० २।१०।३। यौवनम्। बलम् (उच्यते) प्रशस्यते। (सभासु) सह+भा दीप्तौ-अङ्, टाप्, सहस्य सः। विद्वद्भिः प्रकाशमानासु परिषत्सु ॥
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Do you, cows, give us nourisment; render the emaciated, the unlovely body the reverse; do you, whose lowing is auspicious, make my dwelling prosperous; great is the abundance that is attributed to you in religious assemblies.”
+
+_________
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**  
+
+Bṛhad vo **vaya** ucyate sabhāsu, great of you the food is said in assemblies; or, great is the food given to you in assemblies, it is given by all, sarvair dīyate ityarthaḥ
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+You fatten even the thin man, o cows. You make even one without beauty  to have a lovely face.  
+You make the house blessed, o you of blessed speech. Your vigor is  
+declared loftily in the assemblies.
+</details>
+
+<details><summary>Jamison Brereton Notes</summary>
+
+This vs., like 5c, has an echo from the 2nd Maṇḍala: the final pāda bṛhád vo váya ucyate sabhā́su “Your vigor is declared loftily in the assemblies” strikingly resembles the Gṛtsamāda Triṣṭubh refrain br̥hád vadema vidáthe suvī́rāḥ “May we speak loftily at the ritual distribution, in possession of good heroes.” Both begin with adverbial bṛhát and contain a verb of speaking -- a passive in our case -- and a loc. of the place where the speech is spoken: vidáthe ‘at the ceremony of distribution’, sabhā́su ‘in assemblies’, with sabhā́- probably inhabiting a lower register, as might be appropriate for cows.
+
+Kulikov (-ya-pres., 214) denies a passive value for ucyate here and tr. “Your energy sounds loudly in the assemblies” for reasons that don’t seem sufficient to me.
+</details>
+
+<details><summary>Griffith</summary>
+
+O Cows, ye fatten e'en the worn and wasted, and make the unlovely beautiful tolook on.  
+     Prosper my house, ye with auspicious voices. Your power is glorified in our assemblies.
+</details>
+
+<details><summary>Geldner</summary>
+
+Ihr Kühe machet selbst den Mageren fett, selbst den Unschönen machet ihr schön von Aussehen. Ihr machet das gesegnet, ihr mit gesegneter Stimme. Eure hohe Lebensstärkung wird in den Versammlungen verkündet.
+</details>
+
+<details><summary>Whitney</summary>
+
+##### Translation
+6. Ye, O kine, fatten whoever is lean; the unlovely (*aśrīrá*) one ye  
+make of good aspect; ye make the house excellent, O ye of excellent  
+voice; great is your vigor (*váyas*) called in the assemblies (*sabhā́*).
+
+##### Notes
+The RV. version agrees at all points with ours; TB. accents *kṛ́śam* in  
+**a** and has *aślīlā́m* in **b** (its *kṛṇuthāt* is a misprint, as its  
+commentary shows). The comm. reads *kṛṇuta* in **c**; *sabhāsu* in **d**  
+he paraphrases with *janasamūheṣu*.
+</details>
+
+<details><summary>Grassmann</summary>
+
+Ihr Kühe machet fett sogar den magern, den hässlichen auch macht ihr schön von Antlitz, Ihr macht beglückt das Haus, zum Glück ertönend, hoch wird gerühmt eur Trunk bei den Gelagen.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Вы, коровы, даже худого делаете толстым,  
+Даже некрасивого вы делаете прекрасно выглядящим.  
+Вы делаете дом благословенным, о вы с благословенным голосом!  
+О великой ваше подкрепляющей силе говорят в собраниях.
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- गावः
+- भरद्वाजो बार्हस्पत्यः
+- त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+फिर मनुष्यों का क्या अवश्य कर्त्तव्य है, इस विषय को अगले मन्त्र में कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे विद्वानो ! (यूयम्) आप लोग जो (गावः) वाणियाँ हैं उनको (मेदयथा) मधुर करिये (चित्) और (अश्रीरम्) अमङ्गलस्वरूप और अधर्माचरण करनेवाले को (कृशम्) क्षीण (कृणुथा) करिये और (चित्) भी (सुप्रतीकम्) उत्तम प्रतीति करानेवाले द्वार आदि जिसमें उस (भद्रम्) कल्याण करने शुद्ध वायु जल और वृक्षवाले (गृहम्) गृह को (कृणुथ) करिये और (सभासु) आप्त विद्वानों से प्रकाशमान सभाओं में (भद्रवाचः) जो कल्याण करनेवाली सत्यभाषण से युक्त वाणियाँ उनको स्वीकार करिये और जो (वः) आप लोगों का (बृहत्) बड़ा (वयः) जीवन (उच्यते) कहा जाता है, उसको करिये ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य कोमल, सत्य, धर्मयुक्त वाणी तथा सर्व ऋतुओं में सुख करनेवाले घर को, सभा को और अधिक अवस्था को करते हैं, वे संसार में कल्याण करनेवाले होते हैं ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - अन्वयः</summary>
+
+अन्वय:  हे विद्वांसो ! यूयं या गावस्ता मेदयथा चिदश्रीरं कृशं कृणुथा चिदपि सुप्रतीकं भद्रं गृहं कृणुथ सभासु भद्रवाचो वरथ यद्वो बृहद्वय उच्यते तत्कृणुथ ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+पुनर्मनुष्यैः किमवश्यं कर्त्तव्यमित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यूयम्) (गावः) वाचः (मेदयथा) स्नेहयथ स्निग्धा मधुराः कुरुत। अत्र संहितायामिति दीर्घः। (कृशम्) क्षीणम् (चित्) (अश्रीरम्) अश्लीलममङ्गलमधर्माचरणम् (चित्) अपि (कृणुथा) कुरुथ। अत्रापि संहितायामिति दीर्घः। (सुप्रतीकम्) शोभनानि प्रतीकानि प्रतीतिकराणि द्वारादीनि यस्मिंस्तम् (भद्रम्) भन्दनीयं कल्याणकरं शुद्धवायूदकवृक्षम् (गृहम्) (कृणुथ) (भद्रवाचः) या भद्राः कल्याणकर्यः सत्यभाषणान्विता वाचश्च ताः (बृहत्) महत् (वः) युष्माकम् (वयः) जीवनम् (उच्यते) (सभासु) आप्तैर्विद्वद्भिः प्रकाशमानासु ॥६॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  हे मनुष्याः कोमलां सत्यां धर्म्यां वाचं सर्वर्त्तुसुखकरं गृहं सभां दीर्घमायुश्च कुर्वन्ति ते जगति कल्याणकरा भवन्ति ॥६॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्द-सरस्वती (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे कोमल स्वभावाची, सत्यवादी, धार्मिक वाणी असलेली, सर्व ऋतूंमध्ये सुखकारक घरे व सभा निर्माण करून दीर्घायु होतात ती जगाचे कल्याण करणारी असतात. ॥ ६ ॥
 </details>
 </details>
 </div>
