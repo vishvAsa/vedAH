@@ -46,7 +46,7 @@ Together in this world, in God-ward pathway, together be ye in the realms of Yam
 (Non-differing pada-s from the almost identical AV-12.3.3)
 
 - स᳓म्
-- अस्मि᳓न् (तोरलि पा॰ ८.४.६०, फिषोऽन्त उदात्तः फि॰ १.१, *MS*-11)
+- अस्मिन्
 - लोके᳓
 - स᳓म्
 - उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)

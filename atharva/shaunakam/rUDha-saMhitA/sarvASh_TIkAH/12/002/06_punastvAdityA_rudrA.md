@@ -49,9 +49,9 @@ Again have the Adityas, Rudras, Vasus, the Brahman, bringer of good things, O Ag
 (Non-differing pada-s from the almost identical AV-12.2.6)
 
 - पु᳓नः
-- तु᳓ (*TS*-31, *RV*-57, *TB*-17, *TK*-1, *AV*-15, *SB-M*-257, *SB-K*-236, *VS-M*-6, *VS-K*-2, *KS*-5, *MS*-62)
-- आदित्या᳓ (*TS*-2/195, *RV*-3/91, *TB*-3/126, *TK*-2/21, *AV*-26/71, *SB-M*-10/445, *SB-K*-4/438, *VS-M*-15/44, *VS-K*-2/58, *KS*-4/47, *MS*-26/224)
-- रुद्रा᳓ (*TS*-2/163, *RV*-2/101, *TB*-1/77, *TK*-0/1, *AV*-11/44, *SB-M*-4/115, *SB-K*-2/122, *VS-M*-1/54, *VS-K*-1/60, *KS*-2/49, *MS*-6/172)
+- त्वा
+- आदित्याः᳓
+- रुद्राः᳓
 - व᳓सवः
 - पु᳓नः
 - ब्रह्मा᳓
@@ -59,7 +59,8 @@ Again have the Adityas, Rudras, Vasus, the Brahman, bringer of good things, O Ag
 - अ᳓ग्रे (*TS*-48/78, *RV*-42/68, *TB*-30/43, *TK*-2, *AV*-46/64, *SB-M*-282/346, *SB-K*-259/329, *VS-M*-19/27, *VS-K*-17/24, *KS*-4, *MS*-73/121)
 - पु᳓नः
 - त्वा
-- ब्र᳓ह्मणस्-प᳓तिः (*TS*-1, *TB*-1, *SB-M*-2, *SB-K*-4, *VS-K*-1, *MS*-10/11)
+- ब्र᳓ह्मणः
+- प᳓तिः
 - आ᳓
 - अधात्
 - दीर्घायु-त्वा᳓य

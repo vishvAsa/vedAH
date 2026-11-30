@@ -46,8 +46,7 @@ That tool of hatred, understood, made ready, stealthy and buried deep, have we d
 (Non-differing pada-s from the almost identical AV-10.1.19)
 
 - उप-आ᳓-हृतम्
-- अ᳓नु (*TS*-471, *RV*-475, *TB*-190, *TK*-67, *AV*-299, *SB-M*-768, *SB-K*-720, *VS-M*-115, *VS-K*-116, *KS*-46, *MS*-330)
-- बुद्ध᳓म् (*Lanman*)
+- अ᳓नु-बुद्धम्
 - नि᳓-खातम्
 - वै᳓रम्
 - त्सारि᳓

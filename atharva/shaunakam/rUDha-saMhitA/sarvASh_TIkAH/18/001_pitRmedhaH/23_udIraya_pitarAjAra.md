@@ -68,8 +68,7 @@ Urge thou thy Parents, as a lover, to delight: the lovely One desires and craves
 - हर्यतः᳓
 - हृत्तः᳓
 - इष्यति
-- वि᳓ (*TS*-379, *RV*-952, *TB*-164, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-639, *VS-M*-142, *VS-K*-127, *KS*-61, *MS*-503)
-- वक्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वि᳓वक्ति
 - व᳓ह्निः
 - सु-अपस्य᳓ते
 - मखः᳓

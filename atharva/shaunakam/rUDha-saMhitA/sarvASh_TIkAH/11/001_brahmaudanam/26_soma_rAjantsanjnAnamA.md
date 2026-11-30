@@ -57,8 +57,7 @@ Give understanding unto these, King Soma! all the good Brah mans who attend and 
 - सु᳓-ब्राह्मणाः
 - यतमे᳓
 - त्वा
-- उ᳓प (*TS*-723, *RV*-487, *TB*-203, *TK*-39, *AV*-247, *SB-M*-1431, *SB-K*-1362, *VS-M*-68, *VS-K*-60, *KS*-92, *MS*-478)
-- सी᳓दान् (*RV*-0/1, *TB*-0/1)
+- उप-सी᳓दान्
 - ऋ᳓षीन्
 - आर्षेया᳓न्
 - त᳓पसः

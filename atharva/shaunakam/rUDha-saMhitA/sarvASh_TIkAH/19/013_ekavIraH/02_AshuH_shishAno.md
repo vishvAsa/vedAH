@@ -71,7 +71,7 @@ Swift, rapidly striking, like a bull who sharpens his horns, terrific, stirring 
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-17.33)
+(Non-differing pada-s from the almost identical AV-19.13.2)
 
 - आशुः᳓
 - शि᳓शानः
@@ -82,8 +82,8 @@ Swift, rapidly striking, like a bull who sharpens his horns, terrific, stirring 
 - क्षो᳓भणः
 - चर्षणीना᳓म्
 - सम्-क्र᳓न्दनः
-- अनि-मिषः᳓ (*TS*-1/2, *RV*-1/4, *AV*-1/2, *VS-M*-0/1, *VS-K*-1/2, *MS*-1/2)
-- एक-वीरः᳓ (*TS*-1, *RV*-1, *AV*-2, *VS-M*-1, *VS-K*-2, *MS*-1)
+- अनि-मिषः᳓
+- एक-वीरः᳓
 - शत᳓म्
 - से᳓ना (*Whitney*, *TS*-1/12, *RV*-2/13, *TB*-2/5, *AV*-4/41, *SB-M*-2/5, *SB-K*-2/5, *VS-M*-1/6, *VS-K*-3/9, *KS*-1/2, *MS*-3/13)
 - जयतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-5, *RV*-1, *AV*-1, *SB-M*-9, *SB-K*-9, *VS-M*-5, *VS-K*-6, *KS*-2, *MS*-2)

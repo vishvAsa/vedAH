@@ -64,7 +64,7 @@ Those who have gone to spirit-life, not harmers, knowing the cosmic order—may 
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-19.49)
+(Non-differing pada-s from the almost identical AV-18.1.44)
 
 - उ᳓त्
 - ईरताम्
@@ -80,7 +80,7 @@ Those who have gone to spirit-life, not harmers, knowing the cosmic order—may 
 - यः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-3, *TB*-11, *TK*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1, *KS*-7)
 - ईयुः᳓
 - अवृकाः᳓
-- ऋत-ज्ञाः᳓ (*TS*-1, *RV*-8/9, *AV*-4, *VS-M*-1, *VS-K*-0/1)
+- ऋत-ज्ञाः᳓
 - ते᳓
 - नः
 - अवन्तु

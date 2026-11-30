@@ -68,22 +68,22 @@ furthering our thoughts with prayers and [furthering] the sacrifice, place our r
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-29.26)
+(Non-differing pada-s from the almost identical AV-5.12.2)
 
 - त᳓नू-नपात्
 - पथः᳓
 - ऋत᳓स्य
 - या᳓नान्
 - म᳓ध्वा
-- सम्-अञ्ज᳓न् (*MS*-5, *TS*-1, *RV*-4, *TB*-5, *AV*-2, *SB-M*-1, *SB-K*-1, *VS-M*-8, *VS-K*-10)
+- सम्-अञ्ज᳓न्
 - स्वदया (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, द्व्यचोऽतस्तिङः पा॰ ६.३.१३५, *MS*-1, *TB*-1)
-- सु-जिह्व (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-1, *RV*-3, *TB*-1, *AV*-1, *VS-M*-1, *VS-K*-2)
+- सु-जिह्व
 - म᳓न्मानि
 - धीभिः᳓
 - उत᳓
 - यज्ञ᳓म्
 - ऋन्ध᳓न्
-- देवत्रा᳓ (*MS*-14, *TS*-15, *RV*-23, *TB*-9, *TK*-5, *AV*-6, *SB-M*-54/55, *SB-K*-57, *VS-M*-10, *VS-K*-9)
+- देवत्रा᳓
 - च
 - कृणुहि
 - अध्वर᳓म्

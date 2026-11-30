@@ -77,8 +77,7 @@ the ape chews the reed, like a cow its own placenta.
 
 (Non-differing pada-s from the almost identical AV-6.49.1)
 
-- न᳓ (*TS*-758, *RV*-2095, *TB*-368, *TK*-49, *AV*-649, *SB-M*-2493, *SB-K*-2366, *VS-M*-183, *VS-K*-160, *KS*-91, *MS*-772)
-- हि᳓ (*TS*-456, *RV*-662, *TB*-201, *TK*-7, *AV*-155, *SB-M*-2665, *SB-K*-2823, *VS-M*-48, *VS-K*-43, *KS*-58, *MS*-707)
+- नहि᳓
 - ते
 - अग्ने
 - तन्वः᳙

@@ -58,7 +58,7 @@ highest, for our aid.
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS-3.4.11)
+(Non-differing pada-s from the almost identical AV-20.70.17)
 
 - ए᳓न्द्र (*MS*-1, *TS*-1, *TB*-1)
 - सानसि᳓म्

@@ -46,7 +46,8 @@ Go forward, feet, press quickly on, bring to the house of him who pays. Unconque
 
 (Non-differing pada-s from the almost identical AV-1.27.4)
 
-- प्र᳓-इतम् (*AV*-1, *SB-M*-4/11, *SB-K*-4/12)
+- प्र᳓
+- इतम्
 - पादौ
 - प्र᳓
 - स्फुरतम्

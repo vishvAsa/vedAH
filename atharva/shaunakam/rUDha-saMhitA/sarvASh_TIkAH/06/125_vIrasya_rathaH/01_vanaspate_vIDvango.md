@@ -105,20 +105,20 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-29.52)
+(Non-differing pada-s from the almost identical AV-6.125.1)
 
 - व᳓नस्पते
 - वीड्व᳙ङ्गः (*MS*-1, *TS*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1)
 - हि᳓
 - भूयाः᳓
-- अस्म᳓त्-सखा (*MS*-2, *TS*-2, *RV*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-2)
+- अस्म᳓त्-सखा
 - प्र-त᳓रणः
 - सु-वी᳓रः
 - गो᳓भिः
 - स᳓म्-नद्धः
 - असि
 - वीड᳓यस्व
-- आ-स्थाता᳓ (*TS*-1, *RV*-1, *AV*-1, *VS-M*-1, *VS-K*-2, *MS*-1)
+- आ-स्थाता᳓
 - ते
 - जयतु
 - जे᳓त्वानि
@@ -126,20 +126,20 @@ You are bound with leather-thongs; make yourself firm! May he who mounts you con
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-29.52)
+(Non-differing pada-s from the almost identical AV-6.125.1)
 
 - व᳓नस्पते
 - वीड्व᳙ङ्गः (*TS*-1, *SB-M*-2, *SB-K*-2, *VS-K*-1, *MS*-1)
 - हि᳓
 - भूयाः᳓
-- अस्म᳓त्-सखा (*TS*-2, *RV*-1, *AV*-1, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-2, *MS*-1)
+- अस्म᳓त्-सखा
 - प्र-त᳓रणः
 - सु-वी᳓रः
 - गो᳓भिः
 - स᳓म्-नद्धः
 - र᳓थ (*Whitney*, *TS*-1/2, *RV*-267, *TB*-23, *TK*-2, *AV*-31, *SB-M*-1/5, *SB-K*-1, *VS-M*-10, *VS-K*-7, *KS*-3, *MS*-42)
 - वीड᳓यस्व
-- आ-स्थाता᳓ (*TS*-1, *RV*-1, *AV*-1, *VS-M*-1, *VS-K*-2)
+- आ-स्थाता᳓
 - ते
 - जयतु
 - जे᳓त्वानि
