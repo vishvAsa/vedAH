@@ -2062,8 +2062,7 @@ Thy scent which entered and possessed the lotus, the scent which they prepared a
 - आ (तिङि चोदात्तवति पा॰ ८.१.७१, *TS*-6, *TB*-201, *TK*-32, *AV*-2, *SB-M*-601, *SB-K*-553, *VS-M*-6, *VS-K*-10, *KS*-99, *MS*-433)
 - विवे᳓श (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, *Whitney*, *Lanman*, *MW*, *TB*-2, *SB-M*-1, *SB-K*-1, *KS*-6, *MS*-1)
 - य᳓म्
-- स᳓म् (*MW*, *TS*-547, *RV*-608, *TB*-324, *TK*-14, *AV*-562, *SB-M*-1539, *SB-K*-1539, *VS-M*-187, *VS-K*-144, *KS*-121, *MS*-627)
-- जभ्रुः᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
+- सम्-जभ्रुः᳓
 - सूर्या᳓याः
 - वि-वाहे᳓
 - अ᳓मर्त्याः
@@ -2952,8 +2951,7 @@ When, as I lie, O Earth, I turn upon my right side and my left, When stretched a
 (Non-differing pada-s from the almost identical AV-12.1.34)
 
 - य᳓त्
-- शया᳓ (*Whitney*, *RV*-0/1)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-140, *TK*-10, *AV*-1014, *SB-M*-518, *SB-K*-545, *VS-M*-441, *VS-K*-377, *KS*-115, *MS*-537)
+- श᳓यानः
 - परि (गतिर्गतौ पा॰ ८.१.७०, *TB*-23, *SB-M*-113, *SB-K*-97, *VS-K*-1, *KS*-10, *MS*-63)
 - आ᳓ (*TS*-1105, *RV*-2810, *TB*-564, *TK*-33, *AV*-1040, *SB-M*-2160, *SB-K*-2144, *VS-M*-464, *VS-K*-414, *KS*-194, *MS*-1207)
 - वर्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *VS-M*-2)

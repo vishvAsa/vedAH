@@ -985,8 +985,7 @@ From mention of thy name, from sin against the Fathers or the Gods, These herbs 
 - देवैनसा᳓त् (*MW*)
 - पि᳓त्र्यात् (*RV*-1/8, *AV*-2/3, *SB-M*-0/9, *SB-K*-0/9)
 - नाम-ग्राहा᳓त्
-- स᳓म् (*MW*, *TS*-547, *RV*-608, *TB*-324, *TK*-14, *AV*-562, *SB-M*-1539, *SB-K*-1539, *VS-M*-187, *VS-K*-144, *KS*-121, *MS*-627)
-- देश्या᳙त् (समानान्तर-पाठः (AV))
+- सम्-देश्या᳙त्
 - अभि-नि᳓ष्कृतात्
 - मुञ्च᳓न्तु
 - त्वा
@@ -1574,8 +1573,7 @@ That tool of hatred, understood, made ready, stealthy and buried deep, have we d
 (Non-differing pada-s from the almost identical AV-10.1.19)
 
 - उप-आ᳓-हृतम्
-- अ᳓नु (*TS*-471, *RV*-475, *TB*-190, *TK*-67, *AV*-299, *SB-M*-768, *SB-K*-720, *VS-M*-115, *VS-K*-116, *KS*-46, *MS*-330)
-- बुद्ध᳓म् (*Lanman*)
+- अ᳓नु-बुद्धम्
 - नि᳓-खातम्
 - वै᳓रम्
 - त्सारि᳓
@@ -1965,26 +1963,6 @@ If thou hast come two-footed or four-footed, made by the sorcerer, wrought in pe
 <details><summary>पदपाठः</summary>
 
 यदि॑। आ॒ऽइ॒यथ॑। द्वि॒ऽपदी॑। चतुः॑ऽपदी। कृ॒त्या॒ऽकृता॑। सम्ऽभृ॑ता। वि॒श्वऽरू॑पा। सा। इ॒तः। अ॒ष्टाऽप॑दी। भू॒त्वा। पुनः॑। परा॑। इ॒हि॒। दु॒च्छु॒ने॒। १.२४।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
-
-(Non-differing pada-s from the almost identical AV-10.1.24)
-
-- य᳓दि
-- एय᳓थ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
-- द्वि-प᳓दी
-- च᳓तुः-पदी
-- कृत्या-कृ᳓ता
-- स᳓म्-भृता
-- विश्व᳓-रूपा
-- से᳓तो (*MW*, *Macdonell*)
-- अष्टा᳓-पदी
-- भूत्वा᳓
-- पु᳓नः
-- प᳓रा
-- इहि
-- दुच्छुने
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -1745,8 +1745,7 @@ We give the essence of that stream of nectar of this man to drink: So I prepare 
 - भेषज᳓म्
 - य᳓था
 - अ᳓सत्
-- शत-हा᳓य (फिषोऽन्त उदात्तः फि॰ १.१)
-- नः (अनुदात्तम्, पा॰ ८.१.१८, *TS*-587, *RV*-2404, *TB*-140, *TK*-10, *AV*-1014, *SB-M*-518, *SB-K*-545, *VS-M*-441, *VS-K*-377, *KS*-115, *MS*-537)
+- शत-हा᳓यनः (*AV*-1)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -297,8 +297,7 @@ Quantum estonagri membrum masculinum, elephanti, asinique, quantum est fortis eq
 
 (Non-differing pada-s from the almost identical AV-6.72.3)
 
-- या᳓वत् (*TS*-20/35, *RV*-10/11, *TB*-19/21, *TK*-9, *AV*-21/23, *SB-M*-101/108, *SB-K*-96/104, *VS-M*-1, *VS-K*-1, *KS*-10, *MS*-39/41)
-- अङ्गी᳓नम् (फिषोऽन्त उदात्तः फि॰ १.१)
+- यावत्-अङ्गी᳓नम्
 - पा᳓रस्वतम्
 - हा᳓स्तिनम्
 - गा᳓र्दभम्

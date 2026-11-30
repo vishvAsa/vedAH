@@ -107,8 +107,7 @@ Let Varuna come hither, Soma, Agni, Brihaspati come hither with the Vasus! Unani
 - स᳓र्वे
 - उग्र᳓स्य
 - चेत्तुः᳓
-- स᳓म् (*MW*, *TS*-547, *RV*-608, *TB*-324, *TK*-14, *AV*-562, *SB-M*-1539, *SB-K*-1539, *VS-M*-187, *VS-K*-144, *KS*-121, *MS*-627)
-- म᳓नसः (*TS*-8/141, *RV*-21/238, *TB*-3/54, *TK*-1/17, *AV*-15/161, *SB-M*-30/343, *SB-K*-26/312, *VS-M*-9/86, *VS-K*-7/78, *KS*-0/28, *MS*-3/134)
+- स᳓म्-मनसः
 - सजाताः
 </details>
 

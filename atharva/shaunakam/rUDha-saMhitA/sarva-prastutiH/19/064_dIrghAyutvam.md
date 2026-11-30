@@ -277,15 +277,15 @@ may all that be clarified butter for you; relish that, O youngest one!
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-11.73)
+(Non-differing pada-s from the almost identical AV-19.64.3)
 
 - य᳓त्
 - अग्ने
-- या᳓नि (*TS*-28/3383, *RV*-26/4011, *TB*-17/1735, *TK*-1/227, *AV*-29/3120, *SB-M*-133/8327, *SB-K*-129/8438, *VS-M*-2/639, *VS-K*-2/581, *KS*-14/818)
+- या᳓नि
 - का᳓नि
 - चा᳓ (*TS*-1, *TB*-1, *SB-M*-3, *SB-K*-2, *VS-K*-1, *KS*-2)
 - ते
-- दा᳓रूणि (*TS*-1, *RV*-1, *AV*-1, *SB-M*-5, *SB-K*-2, *VS-K*-1)
+- दा᳓रूणि
 - दध्म᳓सि
 - स᳓र्वम्
 - त᳓त्

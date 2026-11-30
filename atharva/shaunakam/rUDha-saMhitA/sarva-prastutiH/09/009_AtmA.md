@@ -1264,30 +1264,6 @@ Of the co-born they call the seventh single-born: the six twin, pairs are called
 - रूप-शः᳓
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
-
-(Non-differing pada-s from the almost identical AV-9.9.16)
-
-- साकंजा᳓नाम् (*MW* ŚBr., *SB-M*-0/1)
-- सप्त᳓थम्
-- आहुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-108, *RV*-44, *TB*-71, *TK*-7, *AV*-39, *SB-M*-404, *SB-K*-426, *VS-M*-5, *VS-K*-4, *KS*-5, *MS*-116)
-- एक-ज᳓म्
-- ष᳓ट्
-- इ᳓त्
-- यमाः᳓
-- ऋ᳓षयः
-- देव-जाः᳓
-- इ᳓ति (*Whitney*, *TS*-1796, *RV*-83, *TB*-1136, *TK*-117, *AV*-1303, *SB-M*-9233, *SB-K*-9502, *VS-M*-2, *VS-K*-1, *KS*-158, *MS*-1778)
-- ते᳓षाम्
-- इष्टा᳓नि
-- वि᳓-हितानि
-- धाम-शः᳓
-- स्थात्रे᳓
-- रेजन्ते
-- वि᳓-कृतानि
-- रूप-शः᳓
-</details>
-
 <details><summary>अधिमन्त्रम् (VC)</summary>
 
 - वामः, आदित्यः, अध्यात्मम्

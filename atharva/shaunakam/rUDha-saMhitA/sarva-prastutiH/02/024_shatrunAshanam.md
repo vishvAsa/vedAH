@@ -109,8 +109,7 @@ O Serabhaka, Serabha, back fall your arts of witchery! Back, Kimidins! let your 
 - अत्त
 - यः᳓
 - वः
-- प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
-- अ᳓हैत् (*Whitney*)
+- प्र-अहै᳓त् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, तिङि चोदात्तवति पा॰ ८.१.७१)
 - त᳓म्
 - अत्त
 - स्वा᳓
@@ -207,8 +206,7 @@ Srvridhaka, O Sevridha, back fall your arts of witchery! Back, Kimidins! let you
 - अत्त
 - यः᳓
 - वः
-- प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
-- अ᳓हैत् (*Whitney*)
+- प्र-अहै᳓त् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, तिङि चोदात्तवति पा॰ ८.१.७१)
 - त᳓म्
 - अत्त
 - स्वा᳓
@@ -403,8 +401,7 @@ O Sarpa, Anusarpa, back return your arts of witchery! Back, 'i Kimidins! let you
 - अत्त
 - यः᳓
 - वः
-- प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
-- अ᳓हैत् (*Whitney*)
+- प्र-अहै᳓त् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६, तिङि चोदात्तवति पा॰ ८.१.७१)
 - त᳓म्
 - अत्त
 - स्वा᳓

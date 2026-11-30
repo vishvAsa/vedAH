@@ -280,8 +280,7 @@ Soma, whoever troubleth us, be he a stranger or akin, Deprive him of the strengt
 - महि᳓ (समानान्तर-पाठः (AV), *TS*-0/16, *RV*-0/100, *TB*-0/4, *AV*-0/38, *SB-M*-0/13, *SB-K*-0/11, *VS-M*-0/15, *VS-K*-0/14, *MS*-1/17)
 - इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-81, *TK*-3, *AV*-2, *SB-M*-812, *SB-K*-747, *VS-M*-2, *VS-K*-2, *KS*-48, *MS*-222)
 - द्यौः᳓
-- वध᳓ (*Whitney*, *TS*-1, *RV*-32, *AV*-29, *SB-M*-2, *SB-K*-6, *VS-M*-2, *VS-K*-2, *KS*-1, *MS*-2)
-- त्म᳓ना (*TS*-9, *RV*-63/72, *TB*-1/2, *AV*-4, *SB-M*-3/4, *SB-K*-5/6, *VS-M*-7, *VS-K*-10, *KS*-1, *MS*-6)
+- वधत्म᳓ना
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

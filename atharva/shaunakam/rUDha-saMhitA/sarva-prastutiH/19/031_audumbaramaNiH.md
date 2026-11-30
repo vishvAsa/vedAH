@@ -977,8 +977,8 @@ The Lord of amulets art thou, most mighty: in thee wealth's ruler hath engendere
 - सः᳓
 - त्व᳓म्
 - अस्म᳓त्
-- सह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *AV*-2, *SB-M*-1, *SB-K*-4, *VS-M*-1, *VS-K*-1, *KS*-2, *MS*-1)
-- स्वारा᳓त् (*TS*-1/2, *RV*-0/1, *SB-M*-2/4, *SB-K*-2/4, *VS-M*-1/2, *VS-K*-1/3, *KS*-1/2, *MS*-1/2)
+- सहस्व
+- आरा᳓त्
 - अ᳓रातिम्
 - अ᳓मतिम्
 - क्षु᳓धम्

@@ -90,8 +90,7 @@ Taurum age, palpita, incresce et teipsum extende: per totum membrum increscat pe
 - व᳓र्धस्व
 - प्रथ᳓यस्व
 - च
-- य᳓था (*MW* ŚBr., *TS*-123, *RV*-238, *TB*-53, *TK*-5, *AV*-254, *SB-M*-646, *SB-K*-693, *VS-M*-27, *VS-K*-24, *KS*-26, *MS*-113)
-- अङ्ग᳓म् (*SB-M*-2/5, *SB-K*-1/2, *VS-K*-0/2, *MS*-0/1)
+- यथा-अङ्ग᳓म्
 - वर्धताम्
 - ते (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280, *TB*-168, *TK*-35, *AV*-1022, *SB-M*-652, *SB-K*-727, *VS-M*-391, *VS-K*-307, *KS*-166, *MS*-624)
 - शे᳓पः

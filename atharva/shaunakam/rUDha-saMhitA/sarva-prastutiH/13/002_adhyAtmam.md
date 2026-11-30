@@ -1863,7 +1863,7 @@ Pure Varuna, with that same eye wherewith thou lookest upon one Actively stirrin
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-33.32)
+(Non-differing pada-s from the almost identical AV-13.2.21)
 
 - ये᳓ना (*TS*-2/38, *RV*-0/119, *TB*-0/17, *TK*-0/5, *AV*-0/103, *SB-M*-0/101, *SB-K*-0/96, *VS-M*-0/23, *VS-K*-1/23, *KS*-0/8, *MS*-1/32)
 - पावक

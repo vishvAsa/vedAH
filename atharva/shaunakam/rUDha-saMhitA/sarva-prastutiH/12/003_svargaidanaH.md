@@ -265,7 +265,7 @@ Together in this world, in God-ward pathway, together be ye in the realms of Yam
 (Non-differing pada-s from the almost identical AV-12.3.3)
 
 - स᳓म्
-- अस्मि᳓न् (तोरलि पा॰ ८.४.६०, फिषोऽन्त उदात्तः फि॰ १.१, *MS*-11)
+- अस्मिन्
 - लोके᳓
 - स᳓म्
 - उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
@@ -4104,7 +4104,8 @@ This meath do I announce, mingled with butter, to the Angi- rases and the Aditya
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४, *TS*-568, *RV*-76, *TB*-336, *TK*-26, *AV*-250, *SB-M*-1703, *SB-K*-1821, *VS-M*-27, *VS-K*-20, *KS*-89, *MS*-609)
 - स्वर्ग᳓म् (*RV*-0/1, *TK*-52/81, *AV*-20/49, *SB-M*-129/236, *SB-K*-127/250, *VS-M*-0/10, *VS-K*-0/11, *KS*-6/8, *MS*-68/137)
 - सु-कृतौ᳓
-- अ᳓पि-इतम् (*SB-M*-1, *SB-K*-2)
+- अ᳓पि
+- इतम्
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

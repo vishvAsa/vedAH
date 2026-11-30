@@ -381,20 +381,20 @@ So may felicity be ours at present, and when the Sun advances, and at noontide; 
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-34.37)
+(Non-differing pada-s from the almost identical AV-3.16.4)
 
 - उत᳓
 - इदा᳓नीम्
 - भ᳓गवन्तः
 - स्याम
 - उत᳓
-- प्र-पित्वे᳓ (*RV*-8/11, *AV*-1, *VS-M*-1)
+- प्र-पित्वे᳓
 - उत᳓
 - म᳓ध्ये
 - अ᳓ह्नाम्
 - उत᳓
 - उ᳓त्-इते (*TS*-0/2, *RV*-10/22, *TB*-6, *AV*-1/3, *SB-M*-1, *SB-K*-9, *VS-M*-1/4, *VS-K*-1/3)
-- मघ-वन् (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- मघ-वन्
 - सू᳓र्ये (*TS*-7/109, *RV*-22/337, *TB*-6/55, *TK*-0/8, *AV*-7/173, *SB-M*-8/152, *SB-K*-6/151, *VS-M*-5/38, *VS-K*-3/47, *KS*-2/28, *MS*-4/122)
 - वय᳓म्
 - देवा᳓नाम्

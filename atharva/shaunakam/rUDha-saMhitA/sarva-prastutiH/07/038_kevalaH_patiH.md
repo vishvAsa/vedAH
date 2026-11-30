@@ -448,8 +448,7 @@ If thou art far away beyond the rivers, far away from men, This Herb shall seem 
 - य᳓दि
 - वा
 - अ᳓सि
-- तिरः᳓ (*Whitney*, *TS*-4, *RV*-60, *TK*-4, *AV*-13, *SB-M*-60, *SB-K*-65, *VS-M*-1, *MS*-6)
-- ज᳓नम् (*TS*-6/35, *RV*-34/298, *TB*-1/13, *AV*-9/92, *SB-M*-6/26, *SB-K*-6/26, *VS-M*-0/27, *VS-K*-0/27, *KS*-0/1, *MS*-14/53)
+- तिरः-जन᳓म्
 - य᳓दि
 - वा
 - नद्यः᳙

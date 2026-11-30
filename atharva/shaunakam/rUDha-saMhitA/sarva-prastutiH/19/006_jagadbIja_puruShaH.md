@@ -267,8 +267,8 @@ So mighty is his grandeur, yea, greater than this is Purusha. All creatures are 
 - वि᳓श्वा
 - भूता᳓नि
 - त्रि-पा᳓त्
-- अस्या᳓म् (*TS*-34/965, *RV*-4/1247, *TB*-25/513, *TK*-3/56, *AV*-110/1259, *SB-M*-147/5242, *SB-K*-144/5669, *VS-M*-2/319, *VS-K*-2/301, *KS*-9/218, *MS*-59/1325)
-- ऋत᳓म् (*MW*, *TS*-21/77, *RV*-78/341, *TB*-15/46, *TK*-1/2, *AV*-48/100, *SB-M*-16/48, *SB-K*-16/49, *VS-M*-10/37, *VS-K*-12/42, *KS*-1/6, *MS*-20/78)
+- अस्य
+- अमृ᳓तम्
 - दिवि᳓
 </details>
 
@@ -827,7 +827,7 @@ Forth from his navel come mid-air; the sky was fashioned from his head. Earth fr
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M-31.13)
+(Non-differing pada-s from the almost identical AV-19.6.8)
 
 - न᳓ (*TS*-758, *RV*-2095, *TB*-368, *TK*-49, *AV*-649, *SB-M*-2493, *SB-K*-2366, *VS-M*-183, *VS-K*-160, *KS*-91, *MS*-772)
 - आभ्यः (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-2, *RV*-2, *TB*-2, *AV*-4, *SB-M*-3, *SB-K*-4, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-8)
