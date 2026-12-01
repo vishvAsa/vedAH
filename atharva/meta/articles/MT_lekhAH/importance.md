@@ -93,7 +93,7 @@ saMhitavidhi
 
 At least some of these may have evolved into the other schools mentioned in the list of the charaNavyUhas. saMhitavidhi, shAntikalpa and nakshatrakalpa are the 5 kalpa texts adduced to the shaunakiya tradition and not separate schools of their own.
 
-<div class="js_include" url="../paramparA/"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" url="../paramparA/" newLevelForH1="2" includeTitle="false"> </div>  
 
 
 
