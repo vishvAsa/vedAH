@@ -34,6 +34,7 @@ Feeble, O Arrow, is thy shaft, thy poison, too, hath lost its strength. Made of 
 
 - अरसः᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- इषो
 - शल्यः᳓
 - अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)

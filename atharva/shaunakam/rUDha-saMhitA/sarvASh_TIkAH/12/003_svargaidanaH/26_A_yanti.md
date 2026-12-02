@@ -55,7 +55,7 @@ From heaven they come, they visit earth, and rising from earth unite themselves 
 - शुध्दाः᳓
 - सतीः᳓
 - ताः᳓
-- ऊं᳓
+- ऊं
 - शु᳓म्भन्ते
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - ताः᳓

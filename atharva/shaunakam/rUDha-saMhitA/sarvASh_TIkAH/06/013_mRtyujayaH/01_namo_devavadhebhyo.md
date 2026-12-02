@@ -41,6 +41,7 @@ Worship to weapons of the Gods! worship to weapons of the Kings! Then worship to
 - वि᳓श्यानाम्
 - वधाः᳓ (उञ्छादीनां च पा॰ ६.१.१६०)
 - ते᳓भ्यः
+- मृत्यो
 - न᳓मः
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)

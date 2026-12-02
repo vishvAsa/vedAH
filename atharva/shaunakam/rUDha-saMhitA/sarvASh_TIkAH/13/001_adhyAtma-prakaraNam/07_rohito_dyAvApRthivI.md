@@ -44,7 +44,7 @@ Rohita firmly stablished Earth and Heaven: by him was ether fixt by him the welk
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - रो᳓हितः
-- द्या᳓वापृथिवी᳓ इ᳓ति
+- द्या᳓वापृथिवी᳓
 - अदृंहत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते᳓न
 - स्वः᳙ (न्यङ्स्वरौ स्वरितौ फि॰ ४.६)

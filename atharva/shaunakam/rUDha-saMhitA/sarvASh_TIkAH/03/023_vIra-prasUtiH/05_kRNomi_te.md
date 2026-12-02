@@ -64,7 +64,7 @@ I give thee power to bear a child: within, thee pass the germ of life! Obtain a 
 - श᳓म्
 - अ᳓सत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - त᳓स्मै
 - त्व᳓म्
 - भ᳓व

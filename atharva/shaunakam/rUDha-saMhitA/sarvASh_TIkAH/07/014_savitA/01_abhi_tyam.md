@@ -79,6 +79,7 @@ I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - ओ᳓ण्योः
+- रत्नधा᳓म्
 - कवि᳓म्
 </details>
 
@@ -90,6 +91,7 @@ I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ओ᳓ण्योः
+- रत्नधा᳓म्
 - कवि᳓म्
 </details>
 

@@ -44,7 +44,7 @@ Guard against ill of varied kind is Varana this heavenly Plant. The Gods have st
 - अस्मि᳓न्
 - आ᳓-विष्टः (गतिरनन्तरः पा॰ ६.२.४९)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अवीवरन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

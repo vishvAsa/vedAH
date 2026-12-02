@@ -55,7 +55,7 @@ For us, surround him, cover him with splendour, give him long life, and death wh
 - सो᳓माय (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - रा᳓ज्ञे (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - प᳓रि-धातवै᳓ (अन्तश्च तवै युगपत् पा॰ ६.१.२००)
-- ऊं᳓
+- ऊं
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

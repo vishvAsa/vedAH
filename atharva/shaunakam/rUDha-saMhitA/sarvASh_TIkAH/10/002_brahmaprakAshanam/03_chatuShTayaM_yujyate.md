@@ -52,7 +52,7 @@ A fourfold frame is fixt with ends connected, and up above the knees a yielding 
 - य᳓त्
 - ऊरू᳓
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - जजान (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - या᳓भ्याम्

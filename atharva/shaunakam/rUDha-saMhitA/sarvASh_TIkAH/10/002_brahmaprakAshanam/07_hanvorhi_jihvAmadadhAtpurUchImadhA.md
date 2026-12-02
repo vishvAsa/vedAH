@@ -53,7 +53,7 @@ He set within the jaws the tongue that reaches far, and thereon placed Speech th
 - अपः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - व᳓सानः
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - चिकेत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

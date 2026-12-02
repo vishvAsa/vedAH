@@ -49,7 +49,7 @@ Strong is my cry like thunder with the rainy cloud: with power- ful incantation 
 - व᳓चसा
 - बाधे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - आ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - अह᳓म्
 - त᳓म्

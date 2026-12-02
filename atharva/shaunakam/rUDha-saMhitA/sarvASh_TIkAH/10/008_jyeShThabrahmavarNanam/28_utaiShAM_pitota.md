@@ -57,7 +57,7 @@ Either the sire or son of these, the eldest or the youngest child. As sole God d
 - प्रथमः᳓
 - जातः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - सः᳓
-- ऊं᳓
+- ऊं
 - ग᳓र्भे
 - अन्तः᳓
 </details>

@@ -97,7 +97,9 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 - या᳓
 - अ᳓प्रति-इता
 - स᳓ह-भिः
+- वि᳓ष्णू
 - व᳓रुणा
+- पूर्व᳓-हूतौ
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -134,7 +136,9 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 - या᳓
 - अ᳓प्रति-इता
 - स᳓ह-भिः
+- वि᳓ष्णू
 - व᳓रुणा
+- पूर्व᳓-हूतौ
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

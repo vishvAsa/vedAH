@@ -112,6 +112,7 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 - ज᳓निमा
 - नीचा᳓
 - उच्चा᳓
+- स्व-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>

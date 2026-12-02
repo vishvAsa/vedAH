@@ -50,7 +50,7 @@ What princely warrior, seeking higher fortune, will free us from this shameful f
 - कः᳓
 - यज्ञ᳓-कामः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - कः᳓
-- ऊं᳓
+- ऊं
 - पू᳓र्ति-कामः
 - कः᳓
 - देवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)

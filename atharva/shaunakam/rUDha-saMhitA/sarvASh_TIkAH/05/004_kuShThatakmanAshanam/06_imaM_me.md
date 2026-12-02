@@ -50,7 +50,7 @@ O Kushtha, bring thou hitherward this man of mine, restore his health, Yes, free
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - कुरु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - अगद᳓म्
 - कृधि

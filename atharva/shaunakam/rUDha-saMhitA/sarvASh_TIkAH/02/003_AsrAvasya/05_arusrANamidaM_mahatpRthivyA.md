@@ -50,7 +50,7 @@ Mighty is this wound-healing balm: from out the earth was it produced. This is t
 - आ-स्राव᳓स्य (समासस्य पा॰ ६.१.२२३)
 - भेषज᳓म्
 - त᳓त्
-- ऊं᳓
+- ऊं
 - रो᳓गम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अनीनशत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

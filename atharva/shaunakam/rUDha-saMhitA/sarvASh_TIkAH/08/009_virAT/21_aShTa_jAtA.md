@@ -53,7 +53,7 @@ Eight Elements sprang up, first born of Order: the Priests divine are eight in n
 - रा᳓त्रिम्
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - हव्य᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

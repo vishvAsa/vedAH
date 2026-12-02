@@ -87,6 +87,7 @@ May he set right whatever is amiss in our bodies.
 
 - व᳓रिवः
 - तनु᳓वः (स्वादिभ्यः श्नुः पा॰ ३.१.७३, पा॰ ३.१.३)
+- वि᳓-लिष्टम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

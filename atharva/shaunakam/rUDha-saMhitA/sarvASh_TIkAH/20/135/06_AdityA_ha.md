@@ -29,7 +29,7 @@ O singer, the Adityas brought rich guerdon to the Angirases. Singer, they went n
 - प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - आ᳓यन् (पा॰ ६.४.७१)
 - ता᳓म्
-- ऊं᳓
+- ऊं
 - ह᳓
 - प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - आ᳓यन् (पा॰ ६.४.७१)

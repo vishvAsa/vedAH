@@ -150,6 +150,7 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- अ᳓प्र-यावम्
 - अ᳓श्वाय (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - इव (अनुदात्तम्, पा॰ ८.१.१८)
 - अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)

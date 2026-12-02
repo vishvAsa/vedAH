@@ -49,6 +49,7 @@ As Indra's gift, by Varuna instructed the fierce one came to us sent by the Maru
 - अगन्
 - एषः᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
+- द्यावापृथिवी
 - उप᳓-स्थे
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - क्षुधत्

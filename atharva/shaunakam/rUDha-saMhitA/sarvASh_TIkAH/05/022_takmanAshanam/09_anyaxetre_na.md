@@ -44,7 +44,7 @@ In a strange land thou joyest not; subdued, thou wilt be kind to us. Fever is ea
 - मृडयसि
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अ᳓भूत् (पा॰ ६.४.७१)
-- ऊं᳓
+- ऊं
 - प्र-अ᳓र्थः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - तक्मा᳓
 - सः᳓

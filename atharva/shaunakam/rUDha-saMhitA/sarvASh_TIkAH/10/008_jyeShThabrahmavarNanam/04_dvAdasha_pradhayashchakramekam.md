@@ -45,7 +45,7 @@ One is the wheel, the tires are twelve in number, the naves are three What man h
 - त्री᳓णि
 - न᳓भ्यानि
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - चिकेत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)

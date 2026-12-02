@@ -53,7 +53,7 @@ By the direction of that God we journey, he will seek means to save and he will 
 - यः᳓
 - सम्-नना᳓ह (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 - यः᳓
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - युयो᳓ज
 - य᳓स्य
@@ -64,7 +64,7 @@ By the direction of that God we journey, he will seek means to save and he will 
 - पार᳓म्
 - इच्छात्
 - सः᳓
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मुञ्चात्

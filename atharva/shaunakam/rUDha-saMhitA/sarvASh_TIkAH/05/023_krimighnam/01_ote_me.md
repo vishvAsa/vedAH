@@ -47,6 +47,7 @@ I have called Heaven and Earth to aid, have called divine Sarasvati, Indra and A
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आ᳓-उते (गतिरनन्तरः पा॰ ६.२.४९)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - द्या᳓वापृथिवी᳓
 - आ᳓-उता (गतिरनन्तरः पा॰ ६.२.४९)

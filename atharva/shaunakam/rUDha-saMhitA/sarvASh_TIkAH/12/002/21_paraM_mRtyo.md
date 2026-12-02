@@ -47,6 +47,7 @@ Go onward, Death, pursue thy special pathway apart from that which Gods are wont
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - प᳓रम् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- मृत्यो
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प᳓रा (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

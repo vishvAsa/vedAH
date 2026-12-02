@@ -134,6 +134,7 @@ may your domain be easy to manage, O Agni; may your worshiper grow unvanquished.
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- पूर्व-चि᳓तः
 - क्षत्र᳓म्
 - वर्द्धताम्
 - अ᳓निष्टृतः
@@ -160,6 +161,7 @@ may your domain be easy to manage, O Agni; may your worshiper grow unvanquished.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पूर्व-चि᳓तः
 - क्षत्र᳓म्
 - अ᳓स्तु (पा॰ ६.१.१८६)
 - अ᳓निष्टृतः

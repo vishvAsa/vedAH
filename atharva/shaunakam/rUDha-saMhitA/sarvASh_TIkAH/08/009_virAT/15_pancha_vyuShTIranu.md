@@ -110,6 +110,7 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - कॢप्ताः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- समान᳓-मूर्ध्नीः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>

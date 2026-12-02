@@ -43,6 +43,7 @@ Comfort him, Death, and pity him: let him arise and pass away, Unharmed, with al
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अस्मै᳓
+- मृत्यो
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ब्रूहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इम᳓म्

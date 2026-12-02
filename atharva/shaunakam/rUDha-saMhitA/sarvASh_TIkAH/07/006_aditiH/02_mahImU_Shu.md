@@ -98,7 +98,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - मही᳓म्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मात᳓रम्
 - सु-व्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
@@ -121,7 +121,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- ऊँ-इ᳓त्यूँ
+- ऊँ
 - सुव्रता᳓नाम्
 - हुवेम
 - उरूची᳓म्
@@ -138,6 +138,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 - इ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - सु-त्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - उरूची᳓म्
+- सु-श᳓र्मणम्
 - क्षुम्
 </details>
 
@@ -151,6 +152,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
 - हुवेम
 - उरूची᳓म्
+- सु-प्र᳓णीतिम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -80,6 +80,7 @@ From this side and from that let both assist me. As, speeding, ye have come like
 - अमु᳓तः
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - अवताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- यमे᳓-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - य᳓तमाने (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - य᳓त्
 - ऐत᳓म्
@@ -91,7 +92,7 @@ From this side and from that let both assist me. As, speeding, ye have come like
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सीदताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - स्व᳓म्
-- ऊं᳓
+- ऊं
 - लोक᳓म्
 - वि᳓दाने
 </details>

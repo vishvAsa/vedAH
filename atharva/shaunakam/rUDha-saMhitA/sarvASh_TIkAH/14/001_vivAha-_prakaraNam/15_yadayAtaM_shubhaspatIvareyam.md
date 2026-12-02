@@ -50,6 +50,7 @@ Twin Lords of Lustre, at the time when ye to Surya's wooing came, Then all the G
 - य᳓त्
 - अ᳓यातम्
 - शुभः
+- पती
 - वरे-य᳓म् (समासस्य पा॰ ६.१.२२३)
 - सूर्या᳓म्
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)

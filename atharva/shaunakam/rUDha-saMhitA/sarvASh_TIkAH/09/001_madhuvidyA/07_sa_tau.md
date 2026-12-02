@@ -45,7 +45,7 @@ He understandeth them, he hath perceived them, her breasts that pour a thousand 
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वेद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सः᳓
-- ऊं᳓
+- ऊं
 - तौ᳓
 - चिकेत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - यौ᳓
@@ -54,6 +54,7 @@ He understandeth them, he hath perceived them, her breasts that pour a thousand 
 - सह᳓स्र-धारौ (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - अ᳓क्षितौ
 - ऊ᳓र्जम्
+- दुहाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓नप-स्फुरन्तौ (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 

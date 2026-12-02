@@ -45,7 +45,7 @@ With spell that Tvashtar sent to us I have dispelled thy jealousy. We mitigate a
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - पते
 - त᳓म्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - शमयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

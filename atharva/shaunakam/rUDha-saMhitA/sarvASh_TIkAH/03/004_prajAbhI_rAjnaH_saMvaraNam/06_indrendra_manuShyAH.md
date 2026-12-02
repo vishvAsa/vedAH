@@ -80,7 +80,7 @@ Pass to the tribes of men. O Indra, Indra. Thou the Varunas hast been found acco
 - देवा᳓न् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - यक्षत्
 - सः᳓
-- ऊं᳓
+- ऊं
 - कल्पयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वि᳓शः
 </details>

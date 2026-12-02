@@ -64,7 +64,7 @@ Ye, Asvins, lead together, ye unite and bring the loving pair. Now have the fort
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - चित्ता᳓नि (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - व्रता᳓
 </details>
 

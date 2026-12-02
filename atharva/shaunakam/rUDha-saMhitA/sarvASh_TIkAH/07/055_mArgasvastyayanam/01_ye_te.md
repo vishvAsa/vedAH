@@ -52,6 +52,7 @@ Thy downward paths from heaven, whereby thou hast raised all the world to life, 
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धेहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
+- वसो
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -66,7 +66,7 @@ This is the ancient, this the recent pathway, by which thy sires of olden time d
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - वहन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सु-कृ᳓ताम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
-- ऊं᳓
+- ऊं
 - लोक᳓म्
 </details>
 

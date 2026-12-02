@@ -61,6 +61,7 @@ He with three quarters rose to heaven here reappeared a fourth of him. Thence he
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अक्रामत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वि᳓ष्वङ्
+- अशन-अनशने᳓ (समासस्य पा॰ ६.१.२२३)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 </details>
 

@@ -22,6 +22,7 @@ Magnopere delectata est arnica: ut equns solutus adveniens vocem edidit: Vaginam
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - महान्
+- अग्नी᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - अ᳓तृप्नत्
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मो᳓क्रदत्

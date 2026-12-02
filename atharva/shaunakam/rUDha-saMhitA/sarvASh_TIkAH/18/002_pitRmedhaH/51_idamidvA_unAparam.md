@@ -49,7 +49,7 @@ This once,,and at no other time hereafter in a lengthened life: Cover him, as a 
 - इद᳓म्
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अ᳓परम्
 - जर᳓सि

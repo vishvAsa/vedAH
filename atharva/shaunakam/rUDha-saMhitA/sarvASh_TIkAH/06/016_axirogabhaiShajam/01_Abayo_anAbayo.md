@@ -42,6 +42,7 @@ O Abayu, non-Abayu, dire is thy juice, O Abayu; we eat the gruel made of thee.
 - र᳓सः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - उग्रः᳓
+- आबयो
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - करम्भ᳓म्

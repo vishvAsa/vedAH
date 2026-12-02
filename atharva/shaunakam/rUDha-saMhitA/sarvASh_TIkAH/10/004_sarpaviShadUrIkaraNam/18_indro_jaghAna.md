@@ -46,7 +46,7 @@ O Serpent, Indra hath destroyed the sire who first engendered thee: And when the
 - अहे
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - ते᳓षाम्
-- ऊं᳓
+- ऊं
 - तृह्य᳓माणानाम् (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
 - कः᳓
 - स्वित् (अनुदात्तम्, पा॰ ८.१.१८)

@@ -64,6 +64,7 @@ Milk, molten butter offered when the mornings break,--this is your portion, Asvi
 - मा᳓ध्वी
 - धर्तारा
 - विदथस्य
+- सत्-पती
 - तप्त᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - घर्म᳓म्
 - पिबतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

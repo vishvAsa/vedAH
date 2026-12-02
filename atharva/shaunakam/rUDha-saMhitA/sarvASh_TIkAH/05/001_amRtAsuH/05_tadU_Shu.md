@@ -40,7 +40,7 @@ By holy wisdom I a sage, Far-Strider! offer to thee this lofty adoration. This w
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓त्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - मह᳓त्

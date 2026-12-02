@@ -45,7 +45,7 @@ This is a medicine indeed, Rudra's own medicine is this, Wherewith he warns the 
 - इद᳓म्
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - भेषज᳓म्
 - इद᳓म्
 - रुद्र᳓स्य

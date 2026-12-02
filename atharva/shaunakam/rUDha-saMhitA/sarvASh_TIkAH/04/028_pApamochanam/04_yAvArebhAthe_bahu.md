@@ -37,7 +37,7 @@ Ye who of old wrought many a deed in concert, and showed among mankind unhappy o
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - यौ᳓
-- आरेभा᳓थे
+- आ-रेभा᳓थे (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 - बहु
 - साक᳓म्
 - अ᳓ग्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)

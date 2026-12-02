@@ -54,7 +54,7 @@ Of all the three terrestrial realms the ground is verily the best. I from the sk
 - अह᳓म्
 - भेषज᳓म्
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - जग्रभम्
 </details>
 

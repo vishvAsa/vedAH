@@ -41,7 +41,7 @@ Now the sweetest portion, the produce of the cow, milk, or flesh, that verily he
 
 - एत᳓त्
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - स्वा᳓दीयः (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - य᳓त्
 - अधि-गव᳓म् (समासस्य पा॰ ६.१.२२३)

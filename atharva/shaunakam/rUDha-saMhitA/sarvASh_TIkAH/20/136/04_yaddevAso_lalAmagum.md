@@ -49,6 +49,7 @@ Si Dii mentulae intumescenti faverunt, cum femoribus suis se: ostentat femina ta
 
 - देवा᳓सः
 - सक्थ्ना᳓
+- अक्षि-भु᳓वः
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -60,7 +61,7 @@ Si Dii mentulae intumescenti faverunt, cum femoribus suis se: ostentat femina ta
 
 - देवा᳓सः
 - सक्थ्ना᳓
-- अक्षिभु᳓व
+- अक्षि-भु᳓वः
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

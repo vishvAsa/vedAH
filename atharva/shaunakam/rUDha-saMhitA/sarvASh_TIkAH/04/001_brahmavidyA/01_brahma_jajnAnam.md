@@ -140,7 +140,6 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- आवरि᳓त्यावः
 - विष्ठाः᳓
 </details>
 
@@ -152,12 +151,9 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- आवरि᳓त्यावः
-- आवरि᳓त्यावः
 - बु᳓ध्न्यः
-- उपमा᳓
+- उपमाः᳓
 - विष्ठाः᳓
-- वि-स्था᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>

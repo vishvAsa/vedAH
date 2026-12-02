@@ -62,7 +62,7 @@ All the non-fluid portion of thy venom, I receive in these. I take thy middlemos
 - भिय᳓सा
 - नेशत्
 - आ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 </details>
 

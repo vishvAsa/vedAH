@@ -57,6 +57,7 @@ Thou, Dame, rejoicing, take with kindly spirit wealth worthy to be famed, with a
 - तीर्थ᳓म्
 - सु-प्रपान᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - शुभः
+- पती
 - स्थाणु᳓म्
 - प᳓थि-स्थाम्
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)

@@ -37,7 +37,7 @@ Make the old firm, make new hair spring, lengthen what has already grown.
 - जन᳓य
 - अ᳓जातान्
 - जाता᳓न् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
-- ऊं᳓
+- ऊं
 - व᳓र्षीयसः (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - कृधि
 </details>

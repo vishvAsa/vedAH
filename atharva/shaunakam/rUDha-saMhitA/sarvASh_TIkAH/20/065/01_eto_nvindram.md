@@ -21,6 +21,7 @@ Come, sing we praise to Indra, friends! the Hero who deserves the laud, Him who 
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- ए᳓तो
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - इ᳓न्द्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - स्त᳓वाम (पा॰ ६.१.१८६)

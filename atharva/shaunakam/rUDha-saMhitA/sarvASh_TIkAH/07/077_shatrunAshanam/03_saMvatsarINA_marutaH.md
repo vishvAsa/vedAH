@@ -104,6 +104,7 @@ Those that burn, delighting, granting delight,
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- उरु-क्ष᳓याः
 - मा᳓नुषेषु
 - अँ᳓हसः
 - मदिराः᳓

@@ -54,7 +54,7 @@ Yama robs not of generative vigour the men who dress oblation called Vishtari. B
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - दि᳓वः
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

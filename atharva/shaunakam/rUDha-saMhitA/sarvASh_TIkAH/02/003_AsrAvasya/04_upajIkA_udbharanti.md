@@ -52,7 +52,7 @@ The emmets from the water-flood produce this healing medicine: This is the cure 
 - आ-स्राव᳓स्य (समासस्य पा॰ ६.१.२२३)
 - भेषज᳓म्
 - त᳓त्
-- ऊं᳓
+- ऊं
 - रो᳓गम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अशीशमत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

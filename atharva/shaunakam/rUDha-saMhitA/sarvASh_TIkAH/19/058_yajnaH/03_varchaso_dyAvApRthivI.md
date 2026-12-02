@@ -65,7 +65,7 @@ The earth and heaven have come to be two gatherers up of vigo- rous might. So le
 
 - व᳓र्चसः
 - द्या᳓वापृथिवी᳓
-- संग्र᳓हणी
+- सम्-ग्र᳓हणी (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - बभूव᳓थुः
 - व᳓र्चः
 - गृहीत्वा᳓ (क्त्वा पा॰ ३.१.३)

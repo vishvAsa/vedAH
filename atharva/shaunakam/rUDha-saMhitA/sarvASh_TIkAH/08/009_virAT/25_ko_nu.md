@@ -50,7 +50,7 @@ Who is the Cow? Who is the Single Rishi? What is the law, what are the benedicti
 - कः᳓
 - एक-ऋषिः᳓ (समासस्य पा॰ ६.१.२२३)
 - कि᳓म्
-- ऊं᳓
+- ऊं
 - धा᳓म (ग्रामादीनां च फि॰ २.१५)
 - काः᳓
 - आ-शि᳓षः

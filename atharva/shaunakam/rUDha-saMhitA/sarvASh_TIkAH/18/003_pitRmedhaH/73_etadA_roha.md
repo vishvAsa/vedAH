@@ -55,7 +55,7 @@ Mount to this life, removing all defilement: here thine own kindred shine with l
 - स्वाः᳓
 - इह᳓
 - बृह᳓त्
-- ऊं᳓
+- ऊं
 - दीदयन्ते
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)

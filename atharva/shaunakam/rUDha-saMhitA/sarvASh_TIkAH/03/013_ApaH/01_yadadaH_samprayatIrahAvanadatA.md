@@ -93,6 +93,11 @@ therefore you are indeed named "rivers" (nadyàḥ); those are your names, O str
 यत् । अ॒दः । स॒म्प्र॒य॒तीरिति॑ सम्-प्र॒य॒तीः । अहौ॑ । अन॑दत । ह॒ते ॥ तस्मा॑त् । एति॑ । न॒द्यः॑ । नाम॑ । स्थ॒ । ता । वः॒ । नामा॑नि । सि॒न्ध॒वः॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- सम्-प्रयतीः᳓ (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 (Non-differing pada-s from the almost identical AV-3.13.1)

@@ -96,6 +96,7 @@ Knowing Eternity, may the Gandharva declare that station, parted, kept in secret
 
 - अमृ᳓तम्
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- वि᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - स᳓त्
 </details>
 
@@ -108,6 +109,7 @@ Knowing Eternity, may the Gandharva declare that station, parted, kept in secret
 
 - अमृ᳓तम्
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- वि᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - स᳓त्
 </details>
 

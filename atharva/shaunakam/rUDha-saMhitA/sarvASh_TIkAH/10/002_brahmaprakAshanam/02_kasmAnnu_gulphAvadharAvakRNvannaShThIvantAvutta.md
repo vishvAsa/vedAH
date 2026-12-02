@@ -57,7 +57,7 @@ Whence did they make the ankles that are under, and the knee- bones of Purusha a
 - जा᳓नुनोः
 - सम्-धी᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - चिकेत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

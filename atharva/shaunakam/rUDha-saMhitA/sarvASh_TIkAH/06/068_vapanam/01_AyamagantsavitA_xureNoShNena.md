@@ -54,6 +54,7 @@ Savitar hath come hither with the razor: come thou, O Vayu, with the heated wate
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - क्षुरे᳓ण
 - उष्णे᳓न
+- वायो
 - उदके᳓न
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

@@ -42,7 +42,7 @@ I will not fold mine arms about thy body: they call it sin when one comes near a
 
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - तनू᳓म्
 - तन्वा᳙

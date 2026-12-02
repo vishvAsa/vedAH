@@ -50,6 +50,7 @@ I blow upon thee with the breath of bipeds and quadrupeds, as on a fire new-kind
 - धमामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - न᳓मः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- मृत्यो
 - च᳓क्षुषे
 - न᳓मः
 - प्राणा᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)

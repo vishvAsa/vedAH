@@ -42,7 +42,7 @@ Yea, praise him whose home is in the river, Son of Truth, the youthful, gracious
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓म्
-- ऊं᳓
+- ऊं
 - स्तुहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - यः᳓
 - अन्तः᳓

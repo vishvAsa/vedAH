@@ -50,7 +50,7 @@ Among mankind the Gods' despiser moveth: he hath drunk poison, naught but bone i
 - सः᳓
 - पितृ-या᳓नम्
 - अ᳓पि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - लोक᳓म्
 </details>
 

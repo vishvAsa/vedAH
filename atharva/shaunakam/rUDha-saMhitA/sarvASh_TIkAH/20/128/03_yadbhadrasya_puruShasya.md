@@ -29,7 +29,7 @@ Whenever any good man's son becometh bold and spirited, Then hath the wise Gandh
 - त᳓त्
 - विप्रः᳓
 - अ᳓ब्रवीत् (पा॰ ६.४.७१)
-- ऊं᳓
+- ऊं
 - त᳓त्
 - का᳓म्यम् (यत् यतोऽनावः पा॰ ६.१.२१३)
 - व᳓चः

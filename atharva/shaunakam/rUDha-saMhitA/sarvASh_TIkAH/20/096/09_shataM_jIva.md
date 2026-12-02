@@ -28,7 +28,7 @@ Live waxing in thy strength a hundred autumns, live through a hundred springs, a
 - शत᳓म्
 - हेमन्ता᳓न्
 - शत᳓म्
-- ऊं᳓
+- ऊं
 - वसन्ता᳓न्
 - शत᳓म्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)

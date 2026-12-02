@@ -40,6 +40,7 @@ O spray of Soma, Lord of Wars! all-perfect verily art thou. Make me all-perfect,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सो᳓मस्य (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अंशो
 - युधाम्
 - पते
 - अ᳓नूनः

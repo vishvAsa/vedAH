@@ -35,6 +35,7 @@ Here may we dwell, O Heaven and Earth, in safety. May Savitar and Soma send us s
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓भयम्
+- द्यावापृथिवी
 - इह᳓
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)

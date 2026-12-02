@@ -43,7 +43,7 @@ With marrow be the marrow joined, thy limb united with the limb. Let what hath f
 - मज्ज्ञा᳓
 - भवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - प᳓रुषा
 - प᳓रुः

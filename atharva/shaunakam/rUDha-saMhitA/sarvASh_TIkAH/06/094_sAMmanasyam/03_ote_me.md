@@ -33,6 +33,7 @@ I have invoked both Heaven and Earth, invoked divine Sarasvati, Indra and Agni h
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आ᳓-उते (गतिरनन्तरः पा॰ ६.२.४९)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - द्या᳓वापृथिवी᳓
 - आ᳓-उता (गतिरनन्तरः पा॰ ६.२.४९)

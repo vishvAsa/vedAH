@@ -38,6 +38,7 @@ Stronger art thou than aught that stands or twinkles, stronger art thou than oce
 - समुद्रा᳓त्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - काम
+- मन्यो
 - त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
 - त्व᳓म्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

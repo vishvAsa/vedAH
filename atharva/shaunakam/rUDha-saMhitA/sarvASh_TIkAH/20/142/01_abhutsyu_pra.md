@@ -22,7 +22,7 @@ Together with the Goddess, with the Asvins' Speech have I awoke. Thou, Goddess, 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓भुत्सि (पादादावनिघातः पा॰ ८.१.२८; पा॰ ६.४.७१)
-- ऊं᳓
+- ऊं
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - देव्या᳓
 - साक᳓म्

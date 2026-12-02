@@ -41,7 +41,7 @@ Whoso, for other's harm hath dealt-woman or man-in magic arts, To him we lead th
 - चका᳓र
 - पाप्म᳓ने
 - ता᳓म्
-- ऊं᳓
+- ऊं
 - त᳓स्मै
 - नयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓श्वम्-इव (इव अनुदात्तम् पा॰ ८.१.१८)

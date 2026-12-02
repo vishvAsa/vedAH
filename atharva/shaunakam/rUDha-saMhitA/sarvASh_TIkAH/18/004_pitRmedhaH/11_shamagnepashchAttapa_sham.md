@@ -63,7 +63,7 @@ Happily from the rear burn this man, Agni, happily from before, above, and under
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - धेहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सु-कृ᳓ताम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
-- ऊं᳓
+- ऊं
 - लोके᳓
 </details>
 

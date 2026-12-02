@@ -48,7 +48,7 @@ Speed forward, conquering all foes, to win the spoil, Thou comest on thy haters 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धन्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

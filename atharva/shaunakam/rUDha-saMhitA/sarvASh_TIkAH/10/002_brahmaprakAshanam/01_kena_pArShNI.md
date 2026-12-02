@@ -47,6 +47,7 @@ Who framed the heels of Purusha? Who fashioned the flesh of him? Who formed and 
 
 - के᳓न
 - पा᳓र्ष्णी
+- आ᳓-भृते (गतिरनन्तरः पा॰ ६.२.४९)
 - पु᳓रुषस्य
 - के᳓न
 - मांस᳓म्

@@ -59,6 +59,7 @@ Stern viewers of their sins who rule the people, forgive us what hash happened a
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उ᳓ग्रम्-पश्ये
 - रा᳓ष्ट्र-भृत्
 - कि᳓ल्बिषाणि
 - य᳓त्

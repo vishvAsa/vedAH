@@ -77,6 +77,7 @@ This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with g
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - सह᳓सूक्त-वाकः
+- सु-वी᳓रः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/7 व्यत्यस्त-स्वराः)</summary>

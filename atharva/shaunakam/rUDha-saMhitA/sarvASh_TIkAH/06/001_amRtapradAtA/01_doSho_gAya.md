@@ -51,6 +51,7 @@ Sing, Atharvana, at eve, sing loudly, bring a splendid present: hymn God Savitar
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दोषो᳓
 - गाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - बृह᳓त्
 - गाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

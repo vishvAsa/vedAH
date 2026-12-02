@@ -30,7 +30,7 @@ Now this Earth is Brihaspati, and Heaven is Indra.
 
 - इय᳓म्
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - पृथिवी᳓
 - बृ᳓हस्प᳓ति
 - द्यौः᳓

@@ -39,7 +39,7 @@ He hath returned to consciousness, rejoined the living's firm abodes, For hundre
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- इः᳓
+- अ᳓धि-इतीः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अगात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अय᳓म्

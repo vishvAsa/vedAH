@@ -53,7 +53,7 @@ May the far-seeing Sun rise up to bless us: be the four quarters- of the heaven 
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - सि᳓न्धवः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>

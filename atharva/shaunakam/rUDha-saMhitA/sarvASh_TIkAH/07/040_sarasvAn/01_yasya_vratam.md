@@ -89,6 +89,7 @@ in whose vow the lord of nourishment is established—that Sarasvant we would in
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पुष्टि-प᳓तिः
 - हुवेम
 </details>
 

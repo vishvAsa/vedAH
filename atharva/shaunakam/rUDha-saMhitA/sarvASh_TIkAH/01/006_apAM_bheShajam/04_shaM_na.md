@@ -44,7 +44,7 @@ The Waters bless us, all that rise in desert lands or marshy pools! Bless us the
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - धन्वन्याः᳓
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अनूप्याः᳓
 - श᳓म्
@@ -52,7 +52,7 @@ The Waters bless us, all that rise in desert lands or marshy pools! Bless us the
 - खनित्रि᳓माः
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - आ᳓-भृताः (गतिरनन्तरः पा॰ ६.२.४९)
 - शिवाः᳓

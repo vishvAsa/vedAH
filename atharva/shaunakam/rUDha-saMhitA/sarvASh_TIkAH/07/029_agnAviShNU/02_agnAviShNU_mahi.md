@@ -100,8 +100,9 @@ Growing strong in house after house with good praise, toward you the tongue of g
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
 - जुषाणा᳓
+- सु-स्तुतीः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - वावृधाना᳓
 - चरण्येत्
 </details>

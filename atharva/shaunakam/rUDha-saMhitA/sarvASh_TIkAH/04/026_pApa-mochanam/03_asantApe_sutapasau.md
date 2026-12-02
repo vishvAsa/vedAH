@@ -41,6 +41,7 @@ I call on you who warm and cause no sorrow, deep, spacious, meet to be adored by
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- असम्-तापे᳓ (समासस्य पा॰ ६.१.२२३)
 - सु-त᳓पसौ (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
 - हुवे
 - अह᳓म्

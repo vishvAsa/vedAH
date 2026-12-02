@@ -104,6 +104,7 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 - बोधय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - रिषत्
+- उप-सत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -116,6 +117,7 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 - बोधय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - रिषत्
+- उप-सत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -158,6 +160,7 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 - बोधय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - रिषत्
+- उप-सत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

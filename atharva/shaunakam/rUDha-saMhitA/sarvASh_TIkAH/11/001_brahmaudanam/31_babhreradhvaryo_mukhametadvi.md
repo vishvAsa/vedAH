@@ -50,6 +50,7 @@ Adhvaryu, cleanse that face of the Supporter. Make room, well knowing, for the m
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - बभ्रेः᳓
+- अध्वर्यो
 - मु᳓खम्
 - एत᳓त्
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)

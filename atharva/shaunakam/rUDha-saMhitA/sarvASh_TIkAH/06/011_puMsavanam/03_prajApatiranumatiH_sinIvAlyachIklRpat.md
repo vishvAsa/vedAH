@@ -51,7 +51,7 @@ Prajapati, Anumati, Sinivali have ordered it. Elsewhere may he effect the birth 
 - अन्य᳓त्र (त्रल् लिति पा॰ ६.१.१९३)
 - द᳓धत्
 - पु᳓मांसम्
-- ऊं᳓
+- ऊं
 - दधत्
 - इह᳓
 </details>

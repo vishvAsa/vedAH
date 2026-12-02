@@ -33,6 +33,7 @@ Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding 
 - प᳓त्यमाने
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सुस्व᳓यन्ती
+- यजते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उपा᳓के
 - उष᳓सान᳓क्ता
 - इम᳓म्

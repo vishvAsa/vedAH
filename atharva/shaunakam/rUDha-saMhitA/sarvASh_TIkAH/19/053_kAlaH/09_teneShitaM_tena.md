@@ -37,7 +37,7 @@ He made, he stirred this universe to motion, and on him it rests. He, Kala, havi
 - ते᳓न
 - जात᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - त᳓स्मिन्
 - प्र᳓ति-स्थितम् (गतिरनन्तरः पा॰ ६.२.४९)
 - कालः᳓

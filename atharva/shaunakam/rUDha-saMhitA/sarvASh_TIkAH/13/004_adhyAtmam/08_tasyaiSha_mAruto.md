@@ -36,7 +36,7 @@ His are these banded Maruts: they move gathered close like porters' thongs.
 - मा᳓रुतः
 - गणः᳓
 - सः᳓
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - शिक्या᳓-कृतः
 </details>
 

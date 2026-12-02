@@ -38,6 +38,7 @@ Worship to thy physicians, to thy sorcerers be worship paid! Death! let this rev
 - भेषजे᳓भ्यः
 - न᳓मः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- मृत्यो
 - मू᳓लेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - ब्राह्मणे᳓भ्यः
 - इद᳓म्

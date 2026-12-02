@@ -89,6 +89,7 @@ distressed, I praise Indra, I call upon him repeatedly: may he release us from d
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सम्-ग्राम᳓म् (समासस्य पा॰ ६.१.२२३)
 - त्रया᳓णि (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अँ᳓हसः
 </details>

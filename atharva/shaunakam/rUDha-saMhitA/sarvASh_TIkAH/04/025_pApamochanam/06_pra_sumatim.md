@@ -50,6 +50,7 @@ Ye, Savitar and Vayu, to assist us, enjoy the hymn and the delightful cheerer. C
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सु-मति᳓म् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - सवितः
+- वायो
 - ऊत᳓ये
 - म᳓हस्वन्तम्
 - मत्सर᳓म्

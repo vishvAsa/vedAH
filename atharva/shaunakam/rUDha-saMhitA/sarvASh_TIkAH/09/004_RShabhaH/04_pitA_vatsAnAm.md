@@ -58,7 +58,7 @@ The husband of the cows, the young calves' father, father is he of mighty water-
 - आमि᳓क्षा
 - घृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - रे᳓तः
 </details>

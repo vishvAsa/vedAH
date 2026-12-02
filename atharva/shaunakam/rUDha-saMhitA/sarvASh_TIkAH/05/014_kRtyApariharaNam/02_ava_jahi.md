@@ -42,7 +42,7 @@ Beat thou the Yatudhanas back, drive thou away the sorcerer; And chase afar, O P
 - अस्मा᳓न्
 - दि᳓प्सति
 - त᳓म्
-- ऊं᳓
+- ऊं
 - त्व᳓म्
 - जहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ओषधे

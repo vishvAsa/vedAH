@@ -71,6 +71,7 @@ Foremost of those who seek the Gods come forward, thou who art eye of Gods and m
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- देव-यता᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - म᳓र्त्यानाम्
 </details>
 
@@ -81,6 +82,7 @@ Foremost of those who seek the Gods come forward, thou who art eye of Gods and m
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- देव-यता᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - म᳓र्त्यानाम्
 - य᳓जमानाः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - स्वस्ति᳓ (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)

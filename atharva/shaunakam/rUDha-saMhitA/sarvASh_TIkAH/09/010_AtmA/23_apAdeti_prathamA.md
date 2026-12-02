@@ -46,7 +46,7 @@ The footless Maid precedeth footed creatures. Who marketh, Mitra Varuna! this yo
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अपा᳓त्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - प्रथमा᳓
 - पत्-व᳓तीनाम् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - कः᳓

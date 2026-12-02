@@ -52,6 +52,7 @@ I have departed still without a portion, wise God! according to thy will, the mi
 - प्र-चेतः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त᳓म्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- मन्यो
 - अक्रतुः᳓
 - जिहीड
 - अह᳓म्

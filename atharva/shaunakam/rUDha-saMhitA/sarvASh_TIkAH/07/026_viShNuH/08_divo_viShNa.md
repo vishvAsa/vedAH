@@ -79,10 +79,12 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
+- विष्णो
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
 - पृथिव्याः᳓
 - महः᳓
+- विष्णो
 - उरोः᳓
 - अन्त᳓रिक्षात्
 - ह᳓स्तौ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -104,8 +106,6 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- विष्णो
-- विष्णो
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

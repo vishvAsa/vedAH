@@ -56,7 +56,7 @@ Gracious be meteor-stricken constellation, gracious to us be magic spells and wi
 - श᳓म्
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - श᳓म्
-- ऊँ᳓
+- ऊँ
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - कृत्याः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
 - श᳓म्
@@ -67,7 +67,7 @@ Gracious be meteor-stricken constellation, gracious to us be magic spells and wi
 - उल्काः᳓
 - देशोप-सर्गाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - श᳓म्
-- ऊँ᳓
+- ऊँ
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - भवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

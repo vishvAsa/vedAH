@@ -49,7 +49,7 @@ This Charm, foe-slayer, served by many heroes, strong, power- ful, victorious, a
 - उग्रः᳓
 - प्रत्य᳓क्
 - कृत्याः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - वीरः᳓
 </details>
 

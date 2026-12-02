@@ -59,7 +59,7 @@ O Prithivi, thy centre and thy navel, all forces that have issued from thy body 
 - पर्ज᳓न्यः
 - पिता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - सः᳓
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - पिपर्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

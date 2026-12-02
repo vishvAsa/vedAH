@@ -49,7 +49,7 @@ Seize hold O Jatavedas; let thy flame be full of fervent heat. Consume his body:
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - धेहि᳓ (पा॰ ३.१.३)
 - सु-कृ᳓ताम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
-- ऊं᳓
+- ऊं
 - लोके᳓
 </details>
 

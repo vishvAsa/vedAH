@@ -31,7 +31,7 @@ What hath he done to injure thee, this tawny beast Vrishakapi, With whom thou ar
 - य᳓स्मै
 - इरस्य᳓सि
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अर्यः᳓
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
