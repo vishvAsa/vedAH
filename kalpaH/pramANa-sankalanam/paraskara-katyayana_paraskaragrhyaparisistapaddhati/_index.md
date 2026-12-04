@@ -1,4 +1,0 @@
-+++
-title = "+पारस्करगृह्यपरिशिष्टपद्धति"
-unicode_script = "devanagari"
-+++

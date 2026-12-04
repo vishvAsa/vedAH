@@ -1,4 +1,0 @@
-+++
-title = "+उदकशान्ति"
-unicode_script = "devanagari"
-+++
