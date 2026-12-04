@@ -1,0 +1,108 @@
++++
+title = "०३ अक्ष्यौ च"
+
++++
+
+<details><summary>Whitney</summary>
+
+### Translation
+3. Both thy (two) eyes and thy mouth, O tiger, we grind up; then all thy  
+twenty claws (*nakhá*).
+
+### Notes
+The majority of mss. (including our Bp.I.O.Op.K.D.) read at the  
+beginning *akṣāù*, as do also Ppp. and the comm., but only (as the  
+accent alone suffices to show) by the ordinary omission of *y* after *ś*  
+or *ṣ* both editions give *akṣyāù*. All the mss. leave *vyāghra*  
+unaccented at the beginning of **b**, and SPP. retains this inadmissible  
+reading; our text emends to *vyā́ghra*, but should have given instead  
+*vyā̀ghra* (that is, *ví-āghra:* see Whitney's *Skt. Gr.* §314 b). Ppp.  
+reads *hanū* instead of *mukham* in **a**. ⌊Anukr., London ms., has  
+*akṣyāu*.⌋
+</details>
+
+<details><summary>Griffith</summary>
+
+We crush and rend to pieces both thine eyes, O Tiger, and thy
+jaws and all the twenty claws we break.
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+अ॒क्ष्यौ॑ च ते॒ मुखं॑ च ते॒ व्याघ्र॑ जम्भयामसि।  
+आत्सर्वा॑न्विंश॒तिं न॒खान् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+अक्ष्यौ च ते हनू च ते  
+व्याघ्र जम्भयामसि ।  
+आत् सर्वान् विंशतिं नखान् ॥
+</details>
+
+<details><summary>पदपाठः</summary>
+
+अ॒क्ष्यौ᳡। च॒। ते॒। मुख॑म्। च॒। ते॒। व्याघ्र॑। ज॒म्भ॒या॒म॒सि॒। आत्। सर्वा॑न्। विं॒श॒तिम्। न॒खान्। ३.३।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अक्ष्यौ᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- मु᳓खम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- ते (अनुदात्तम्, पा॰ ८.१.२२)
+- व्या᳓घ्र
+- जम्भयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- आ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- स᳓र्वान् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- विंशति᳓म्
+- नखा᳓न्
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-4.3.3)
+
+- अक्ष्यौ᳙
+- च
+- ते
+- ह᳓नू (*TS*-4/7, *RV*-4/6, *AV*-4/7, *SB-M*-7/10, *SB-K*-8/11, *VS-M*-0/3, *VS-K*-0/3, *MS*-6/8)
+- च
+- ते
+- व्या᳓घ्र
+- जम्भयामसि
+- आ᳓त्
+- स᳓र्वान्
+- विंशति᳓म्
+- नखा᳓न्
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- रुद्रः, व्याघ्रः
+- अथर्वा
+- गायत्री
+- शत्रुनाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+वैरी के नाश का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (व्याघ्र) हे बाघ ! (ते) तेरी (अक्ष्यौ) दोनों [हृदय और मस्तक की] आँखों को (च) और (च) भी (ते मुखम्) तेरे मुख को, (आत्) और भी (सर्वान्) सब (विंशतिम्) बीसों (नखान्) नखों को (जम्भयामसि=०-मः) हम नष्ट करते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे हिंसक जन्तुओं को अङ्ग भङ्ग करके नष्ट कर देते हैं, इसी प्रकार मनुष्य अपने-अपने शत्रुओं को सेनादि और शरीर के अङ्गों से नष्ट करके प्रजा में शान्ति रक्खें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(अक्ष्यौ) अ० १।२७।२। अक्षिणी। उभे मानसिकमस्तकनेत्रे। (मुखम्) अ० २।३५।५। आस्यम् (ते) तव (व्याघ्र) म० १। हे व्याघ्रेव हिंसक पुरुष (जम्भयामसि) म० ३। नाशयामः (आत्) अनन्तरम् (सर्वान्) सकलान् (विंशतिम्) पङ्क्तिविंशति०। पा० ५।१।५९। इति विन् शब्दात् शतिच् प्रत्ययान्तो निपातः। द्वे दशती। पादचतुष्टये पञ्चशोऽवस्थितान् (नखान्) अ० २।३३।६। नखरान् ॥
+</details>

@@ -1,0 +1,143 @@
++++
+title = "०२ बन्धस्त्वाग्रे विश्वचया"
+
++++
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. The all-vigorous bond saw thee in the beginning, in the one day  
+before the birth of night; from thence, O sleep, didst thou come  
+(*ā-bhū*) hither, hiding thy form from the physicians.
+
+### Notes
+In this verse also, for the reason given above, the translation follows  
+the mss. more closely than does our text. Nearly all authorities have at  
+the beginning *bandhás;* a couple ⌊the reciters, K. and V.⌋, with the  
+comm., *bandhús* (wrong accent ⌊as in vs. 5⌋); Ppp. reads *baṁbhas*. All  
+have *viśvácayās* (p. *viśvá॰cayāḥ*), though in some of them the *c*  
+could be read as *v;* the comm. is able to make a sense for it:  
+*sarvasya cetā, saṁceta, sraṣṭā;* the translation implies *viśvāvayās*,  
+as the smallest possible intelligible change; Ppp. presents  
+*viśvavathāv* ⌊and *apaśyan*⌋. The *pada*-mss. divide in **b** *rā́tryā:  
+jánitaḥ: réke;* the comm. understands, with us, *rā́tryāḥ: jánitoḥ: éke;*  
+and SPP. substitutes this in his *pada*-text. *Eke ahni* ⌊which Ppp.  
+combines to *eke ‘hni*⌋ might, of course, also be understood as locative  
+absolute. Our *tátas* at beginning of **c** was an emendation for *táva*  
+of the mss.; the comm. has it (also Ppp.), and SPP. accordingly also  
+adopts it in his text. The whole pāda reads in Ppp.: *tatas svapnena  
+madhyā ca bhāyatha*. In **d** all the mss. have *bhiṣágbhya r-*, and the  
+*pada*-mss. *bhiṣágbhya॰rūpam* (!); only one or two give an accent to  
+*rūpám;* the comm. understands *bhiṣágbhyo rūpám*, and SPP. reads this;  
+the translation follows it. There is much discordance as to the accent  
+of *apagūhamānas*. Ppp. reads *bhiṣajña rūpam apigūh-*. The comm. is a  
+grammarian of such sort that he does not accept *éke* as used here for  
+the more regular *ékasmin;* but he does accept *ahni* as used, by the  
+ordinary license to put one case in place of another, for *ahnas*,  
+coördinate in construction with *rātryās;* and *eke* means  
+*mānasaprajāpatyādayas*, and is subject of *apaśyan* understood! The  
+evil-dreaming hid itself away from the medicine-men, says the comm.,  
+lest they should meet it with an efficacious remedy; and something like  
+that is possibly the real meaning.
+</details>
+
+<details><summary>Griffith</summary>
+
+At first the all-containing, depth beheld thee, ere Night was born, when only Day existed. Thence hast thou come, thence, Sleep, hast thou come hither, concealing, deep within, all form and figure.
+</details>
+
+<details><summary>मूलम् - शौनकम्</summary>
+
+ब॒न्धस्त्वाग्रे॑ वि॒श्वच॑या अपश्यत्पु॒रा रात्र्या॒ जनि॑तो॒रेके॒ अह्नि॑।  
+ततः॑ स्वप्ने॒दमध्या ब॑भूविथ भि॒षग्भ्यो॑ रू॒पम॑प॒गूह॑मानः ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+बम्बस् त्वाग्रे विश्ववयापश्यत्  
+पुरा रात्र्या जनितोर् एके अह्नि ।  
+ततः स्वप्नेदम् अध्य् आ बभूविथ  
+विष्वङ्वरूपम् अपगूहमानः ॥
+</details>
+
+<details><summary>पदपाठः</summary>
+
+ब॒न्धः। त्वा॒। अग्रे॑। वि॒श्वऽच॑याः। अ॒प॒श्य॒त्। पु॒रा। रात्र्याः॑। जनि॑तोः। एके॑। अह्नि॑। ततः॑। स्व॒प्न॒। इ॒दम्। अधि॑। आ। ब॒भू॒वि॒थ॒। भि॒षक्ऽभ्यः॑। रू॒पम्। अ॒प॒ऽगूह॑मानः। ५६.२।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- बन्धः᳓
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- अ᳓ग्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- विश्व᳓-चयाः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
+- अपश्यत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- पुरा᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
+- रा᳓त्र्याः (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- ज᳓नितोः
+- ए᳓के (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- अ᳓ह्नि
+- त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- स्वप्न
+- इद᳓म्
+- अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- बभूविथ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- भिष᳓क्-भ्यः
+- रूप᳓म्
+- अप-गू᳓हमानः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४))
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-19.56.2)
+
+- बम्बः᳓ (फिषोऽन्त उदात्तः फि॰ १.१)
+- त्वा
+- अ᳓ग्रे
+- विश्व-वयाः᳓ (समासस्य पा॰ ६.१.२२३)
+- अपश्यत्
+- पुरा᳓
+- रा᳓त्र्या (*TS*-0/70, *RV*-3/11, *TB*-0/28, *TK*-2/11, *AV*-2/54, *SB-M*-8/152, *SB-K*-13/160, *VS-M*-2/14, *VS-K*-1/21, *KS*-0/10, *MS*-2/59)
+- ज᳓नितोः
+- ए᳓के
+- अ᳓ह्नि
+- त᳓तः
+- स्वप्न
+- इद᳓म्
+- अधि (गतिर्गतौ पा॰ ८.१.७०, *TB*-14, *AV*-1, *SB-M*-67, *SB-K*-64, *VS-M*-2, *VS-K*-1, *KS*-3, *MS*-16)
+- आ᳓
+- बभूविथ
+- वि᳓ष्वङ् (*TS*-2, *RV*-1, *AV*-3, *SB-M*-6, *SB-K*-6, *VS-M*-1, *VS-K*-1, *MS*-1)
+- उ (अनुदात्तम्, पा॰ ८.१.१८, *TS*-96, *RV*-510, *TB*-105, *TK*-49, *AV*-215, *SB-M*-1842, *SB-K*-2041, *VS-K*-6, *KS*-43, *MS*-180)
+- अ᳓रूपम् (*TS*-0/1, *TB*-0/1)
+- अप-गू᳓हमानः
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- दुःष्वप्ननाशनम्
+- यमः
+- त्रिष्टुप्
+- दुःस्वप्नानाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+निद्रा त्याग का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे स्वप्न !] (विश्वचयाः) संसार के संचय करनेवाले (बन्धः) प्रबन्धकर्ता [परमेश्वर] ने (त्वा) तुझे (अग्रे) पहिले ही [पूर्व जन्म में] (रात्र्याः) रात्रि [प्रलय] के (जनितोः) जन्म से (पुरा) पहिले (एके अह्नि) एक दिन [एक समय] में (अपश्यत्) देखा है। (ततः) इसी से (स्वप्न) हे स्वप्न ! (भिषग्भ्यः) वैद्यों से (रूपम्) [अपना] रूप (अपगूहमानः) छिपाता हुआ तू (इदम्) इस [जगत्] में (अधि) अधिकारपूर्वक (आ बभूविथ) व्यापा है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यह स्वप्न वा आलस्य आदि दोष पहिले जन्म के कर्मफलों के संस्कार से हैं और ईश्वरनियम से आत्मा में ऐसा गुप्त है कि विद्वान् लोग उसकी ठीक-ठीक व्यवस्था नहीं जानते। मनुष्य ऐसा विचार कर उत्तम कामों को सदा शीघ्र करें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(बन्धः) प्रबन्धकः परमेश्वरः (त्वा) (अग्ने) पूर्वकाले (विश्वचयाः) चिञ् चयने-असुन्। संसारस्य चेता। स्रष्टा (अपश्यत्) दृष्टवान् (पुरा) पूर्वम् (रात्र्याः) प्रलयरूपरात्रिकालस्य (जनितोः) जनी प्रादुर्भावे-तोसुन्। जन्मतः सकाशात् (एके) एकस्मिन् (अह्नि) दिने। समये (ततः) तस्मात् कारणात् (स्वप्न) (इदम्) दृश्यमानं जगत् (अधि) अधिकृत्य (आ बभूविथ) भू प्राप्तौ-लिट्। व्याप्तवानसि (भिषग्भ्यः) चिकित्सकेभ्यः सकाशात् (रूपम्) स्वभावम् (अपगूहमानः) आच्छादयन् ॥
+</details>
