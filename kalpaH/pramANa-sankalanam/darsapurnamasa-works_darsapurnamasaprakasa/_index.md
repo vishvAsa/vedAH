@@ -1,4 +1,0 @@
-+++
-title = "+दर्शपूर्णमासप्रकाश"
-unicode_script = "devanagari"
-+++
