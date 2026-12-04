@@ -2,18 +2,428 @@
 title = "Vedopasana"
 +++
 
+[[P1]] कू:  
+वेतोपासऩा  
+(नाऩ्कु वेतङ््कळ्)  
+पॊरुळटक्कम्  
+वरिचै  
+पॊरुळ्  
+पक्क ऎण्  
+ऎण्  
 
-*By Srikainkarya Swami (`sadagopan.org`, SH017, English).*
+I.
 
-[[P1]] ॥ श्रीः॥  
+Vedopasana - English
+
+Introduction  
+
+1 Selected Mantrams 3 Vedam 5 Upanishad 19 II.Vedangal - Tamil About the Author 37 1.
+
+वेतम् - अनातियाऩतु  
+
+41 2.
+
+क्रुष्ण त्वैपायनर् - अच्वत्तामा  
+
+42 3.
+
+एऴु अट्टवणैकळ्  
+
+43 4.
+
+पारायण मुऱै विवरम्  
+
+43 5.
+
+अट्टवणै I - वेतङ््कळ्  
+
+45 6.
+
+अट्टवणै  II - वेतत्तिऩ् पिरिवजकळ्  
+
+46 7.
+
+अट्टवणै  III - वेतत्तिऩ् चाकैकळ्  
+
+48 [[P2]] 8.
+
+अट्टवणै  IV - वेतत्तिल् उळ्ळ  
+
+48
+
+मन्त्र/ प्राह्मण पाकम्  
+
+9.
+
+अट्टवणै - V - वेतत्तिऩ् अङ््कङ््कळ्  
+
+49
+
+10.  अट्टवणै - VI - वेतत्ङ्तिऩ् उपअङ््कङ््कळ्..  
+
+50
+
+11.  अट्टवणै - VII - वेतम् पिरतिचाक्कियम्  
+
+51
+
+12.  रुक्वेतम् (अट्टवणै - I)  
+
+52
+
+13.  यचू@र् वेतम् - क्रुष्ण यचू@र्वतम्  
+
+53
+
+14.  यचू@र् वेतम् - चुक्ल यचू@र् वेतम्  
+
+55
+
+15.  साम वेतम् (अट्टवणै - I)  
+
+57
+
+16.  अतर्वण वेतम् (अट्टवणै - I)  
+
+60
+
+17.  मन्त्रम् (सम्हितै) (अट्टवणै-II)  
+
+66
+
+18.  मन्त्रम् (प्राह्मणम्)  
+
+66
+
+19.  आरण्यकम् (अट्टवणै - II)  
+
+67
+
+20.  उपनिषत्  
+
+67
+
+21.  चाकै (रुक् वेतम्) (अट्टवणै - III)  
+
+68
+
+22.  चाकै(क्रुष्ण यचू@र्)(अट्टवणै- III)  
+
+68
+
+23.  चाकै (चुक्ल यचू@र्) (अट्टवणै - III)  
+
+69
+
+24.  चाकै (चाम वेतम्) (अट्टवणै - III)  
+
+69
+
+25.  चाकै (अतर्वण वेतम् ) (अट्टवणै - III)  
+
+69
+
+26.  वेतम् - मन्त्र पाकम्  
+
+69
+
+[[P3]] 27.  वेतम् - प्राह्मण पाकम्  
+
+69
+
+28.  स्म्रुतिकळ् (अट्टवणै - V)  
+
+72
+
+29.  इतिहासङ््कळ् (अट्टवणै - V)  
+
+72
+
+30.  पजराणङ््कळ् (अट्टवणै - V)  
+
+73
+
+31.  चिटैी (वेताङ््कङ््कळ्) (अट्टवणै-V)  
+
+74
+
+32.  व्याकरणम् (वेताङ््कङ््कळ्)(अट्टवणै-V)  
+
+74
+
+33.  चन्तस् (वेताङ््कङ््कळ्)(अट्टवणै-V)  
+
+74
+
+34.  निरुक्तम् (वेताङ््कङ््कळ्)(अट्टवणै-V)  
+
+74
+
+35.  चॗयोतिषम् (वेताङ््कङ््कळ्)(अट्टवणै-V)  
+
+75
+
+36.  कल्पम् (वेताङ््कङ््कळ्)(अट्टवणै-V)  
+
+75
+
+37.  चाङ््कियम् (वेत-उपाङ््कङ््कळ्)(अट्टवणै-VI)  
+
+75
+
+38.  योकम् (वेत-उपाङ््कङ््कळ्)(अट्टवणै-VI)  
+
+75
+
+39.  मीमाम्सम् (वेत-उपाङ््कङ््कळ्)(अट्टवणै-VI)  
+
+75
+
+40.  न्यायम् (वेत-उपाङ््कङ््कळ्)(अट्टवणै-VI)  
+
+76
+
+41.  वैचेषिकम् (वेत-उपाङ््कङ््कळ्) (अट्टवणै-VI)  
+
+76
+
+42.  वेतम्-पिरति चाक्कियङ््कळ् (अट्टवणै-VII)  
+
+77
+
+उपनिषत्तुक्कळ्  
+43.  1) ईचावास्य उपनिषत्  
+
+80
+
+44.  2) केनोपनिषत्  
+
+81
+
+45.  3) कटोपनिषत्  
+
+84
+
+[[P4]] 46.  4) प्रच्ऩोपनिषत्  
+
+87
+
+47.  5) मुण्टकोपनिषत्  
+
+91
+
+48.  6) माण्टूक्योपनिषत्  
+
+94
+
+49.  7) तैत्तिरीयोपनिषत्/ तैत्तिरीय नारायणोपनिषत्  97  
+50.  8) ऐतरेयोपनिषत्  
+
+104
+
+51.  9) चान्तोक्योनिषत्  
+
+108
+
+52.  1) मतु वित्यै  
+
+111
+
+53.  2) कायत्रीप्रह्म वित्यै  
+
+111
+
+54.  3) कौटीय चॗयोतिर् वित्यै  
+
+112
+
+55.  4) चाण्ऴल्य वित्यै  
+
+112
+
+56.  5) कोसविचॗ"ाऩम् (वित्यै)  
+
+112
+
+57.  6) पजरुष वित्यै  
+
+112
+
+58.  7) रैक्व वित्यै  
+
+113
+
+59.  8) सम्वर्क वित्यै  
+
+114
+
+60.  9) षोटचकलप्रह्म वित्यै  
+
+114
+
+चान्तोक्य उपनिषत्  
+61.  10) इतु उपकोसलवित्यै  
+
+116
+
+62.  11) नटुविल् उपतेचित्ततु (अक्ऩि वित्यै)  
+
+116
+
+63.  12) प्राणवित्यै  
+
+116
+
+64.  13) प"्चाक्ऩि वित्यै  
+
+117
+
+65.  14) वैच्वानर वित्यै  
+
+120
+
+[[P5]] 66.  15) सत्वित्यै  
+
+121
+
+67.  16) पुम वित्यै  
+
+125
+
+68.  17) तहर वित्यै  
+
+126
+
+69.  18) प्रचूापति वित्यै  
+
+127
+
+70.  19) पजरुषात्म वित्यै  
+
+129
+
+71.  20) पालाकि वित्यै  
+
+131
+
+72.  21) मैत्रेयि वित्यै  
+
+132
+
+73.  22) पर्यङ््क वित्यै (कौषीतकि उपनिषत्)  
+
+133
+
+74.  23) प्रतर्तऩ वित्यै  
+
+135
+
+75.  24) चाण्ऴल्य वित्यै(अक्ऩि रहस्यप्पऴ)  
+
+136
+
+76.  25) पजरुष वित्यै  
+
+136
+
+77.  26) न्यास वित्यै  
+
+136
+
+78.  32 वित्यैकळ्  
+
+138
+
+79.  मोटीम् अटैय इरण्टु वHिकळ्  
+
+139
+
+80.  10) प्रुहतारण्यक उपनिषत्  
+
+141
+
+81.  10(1) मतु प्राम्मणम्  
+
+141
+
+82.  अच्वलर् मऱ्ऱ रिषिकळ्-याचॗ"वल्क्यर् सम्वातम्  143  
+83.  10(2) चूनकर् - याचॗ"वल्क्यर्-सम्वातम्  
+
+147
+
+84.  10(3) विHिप्पज/ स्वप्ऩम्/ उऱक्कम्/ इऱप्पज  
+
+149
+
+85.  10(4) प्रचैूकळ्-ूऩ्ऱु वकै  
+
+150
+
+86.  10(5) कायत्री उपासऩम्  
+
+151
+
+[[P6]] 87.  10(6) मन्त्म कर्मा  
+
+152
+
+88.  11 - च्वेताच्वतरोपनिषत्  
+
+154
+
+89.  12 - अतर्वचिर उपनिषत्  
+
+156
+
+90.  13 - अतर्वचिकोपनिषत्  
+
+157
+
+91.  14 - कौषीतकि उपनिषत्  
+
+159
+
+92.  15 - मन्त्रिकोपनिषत्  
+
+159
+
+93.  16 - स@पालोपनिषत्  
+
+160
+
+94.  17- अक्ऩि रहस्यम्  
+
+163
+
+95.  18- महोपनिषत्  
+
+164
+
+96.  वेतोपसऩा - एऩ्?  
+
+166
+
+97.  उतविय मुक्य क्रन्तङ््कळ्  
+
+167
+
+98.  कू नारायणउपनिषत् - मन्त्रम्  
+
+168
+
+99.  विचॗ"ापनम्  
+
+200
+
+॥ श्रीः॥  
 
 VedOpAsanA: Vedams and Upanishads
 
-## INTRODUCTION
+**INTRODUCTION**
 
 by Oppiliappan Koil Sri V. Sadagopan Sriman Urupattur Soundararajan Swamy is well known for his many Kaimkaryams due to the VisEshAnugraham of his upAsanA Moorthi, Lord HayagrIvan. His recent release of a brilliant and comprehensive monograph on the Vaibhavam of Lord HayagrIvan under the name of Kadambam was released at the time of completion of the building of a new mantapam for the serthi sevai of Lord HayagrIvan and Swamy Desikan during the JanmOtsavam of trayyanta Desikan at Thiruvaheendrapuram.
 
-Urupattur Swamy reminds us all frequently about the importance of eulogizing Lord HayagrIvan, the Sarva VidhyA Adharan along the way shown by Swamy Desikan:
+Urupattur Swamy reminds us all frequently about the importance of eulogizing Lord HayagrIvan, the Sarva VidhyA Adharan along the way shown  by Swamy Desikan:
 
 अनन्तैस्त्रय्यन्तैरनुविहित हेषाहलहलं  
 हताशेषावद्यं हयवदनमीडीमहि महः॥  
@@ -24,7 +434,7 @@ hata asEsha avadyam hayavadanam eeDeemahi maha: ॥
 
 ---Swami Desikan’s HayagrIva Stotram.
 
-Here Swamy Desikan visualizes the Lord with the face of a divine horse as an embodiment of tEjas and generating the hala-hala dhvani echoed in limitless [[P2]] veda bhAgams, which destroys all the inauspiciousness of every one. This halahala dhvani is equated by Swamy Desikan with the integrated essence of the three vedams.
+Here Swamy Desikan visualizes the Lord with the face of a divine horse as an embodiment of tEjas and generating the hala-hala dhvani echoed in limitless veda bhAgams, which destroys all the inauspiciousness of every one. This halahala dhvani is equated by Swamy Desikan with the integrated essence of the three vedams.
 
 Lord HayagrIvan incarnates as the self-manifested (svata: siddha) Murthi and His Vaibhavam can not be adequately described by the multiple branches of Veda-VedAntams, which are anAdhi apaurushEyam. Lord HayagrIvan is the root of all Vedams as PraNava Roopi. These Vedams are eternal and are protected by Lord HayagrIvan alone in different kalpams and He is saluted as the safe Jewel box for the vedams (tvayA eva kalpAntara pAlitAnAm vEda girAm manjUshikA). He is "sabdamaya dhAmnA sphuran mUrti" (One who shines with His mantra maya body).
 
@@ -32,9 +442,9 @@ Those mantrams are the eternally existing Veda Mantrams of the Lord of Vaak, whi
 
 Let us study 20 illustrative examples of the Mantrams from the four vedAs to comprehend their messages that are not limited by place, time or any other factors. They serve all of as SanAtana dharmam and the protective shield against all amangaLams. These Veda Mantrams shine as a beacon of light on top of the hill to illumine our way towards Him to perform SaraNAgati at His sacred feet.
 
-[[P4]] "The sustainer, aspirer and inspirer of the cosmos"
+"The sustainer, aspirer and inspirer of the cosmos"
 
-Thanks: Sou. R.Chitralekha [[P5]] Veda Mantrams 1. Our Lord's SarvAdharatvam and Sarva Rakshakatvam:
+Thanks: Sou. R.Chitralekha Veda Mantrams 1. Our Lord's SarvAdharatvam and Sarva Rakshakatvam:
 
 सं बाहुभ्यां धमति सं पतत्रैर्द्यावाभूमी जनयन् देव एकः  
 
@@ -55,7 +465,7 @@ Meaning:
 "In His Supremacy over the Universe, He is the One and One alone". 3. There is no one to match Him or surpass Him
 
 न द्वितीयो न तृतीयश्चतुर्थो नाप्युच्यते।  
-[[P6]] न पञ्चमो नषष्ठः सप्तमो नाप्युच्यते।  
+न पञ्चमो नषष्ठः सप्तमो नाप्युच्यते।  
 नाष्ठमो न नवमो दशमो नाप्युच्यते।  
 य एतं देवमेकवृतं वेद॥  
 na dvitIyO na trtIyaSchaturthO nApyuchyatE ।  
@@ -73,7 +483,7 @@ He is the divine support of the created universe and its beings and balances the
 
 उच्छिष्ठे नामरूपं चोच्छिष्ठे लोक आहित  
 
-ucchishThE nAmarUpam chOcchishThE lOka Aahita: --atharvam: XI.7.1
+ucchishThE nAmarUpam chOcchishThE lOka Aahita:          --atharvam: XI.7.1
 
 Meaning:  
 
@@ -98,14 +508,14 @@ sa paryAgAcchukramakAyamavraNamsnAvira suddhamapApaviddham ।
 
 kavirmanIshI paribhU: svayambhU: yAthAtathyatOrthAn vyavadAcchASvatIbhya: samAbhya: ---Yajur Veda Mantram : XL.8 (Last Chapter)
 
-Extended Meaning: Ours is a darsanam of Tattva trayam, the family of three eternal beings: The infinite Supreme Self (sa: svayambhU), the eternal primal matter (Moola Prakruti) and the infinite, infinitesimal cEtanams (souls). "He, the Lord, effulgent, without a body, free from wounds and sinews, ever pure and very much above the sins, has been circumscribing us from all the sides. He is the one with penetrating wisdom (a superb poet), intelligence personified, extending in all parameters, self-existing, and judiciously just as much and as it ought to be. He creates commodities (of knowledge and wealth) for His everlasting people (Jeevans)".
+Extended Meaning: Ours is a darsanam of Tattva trayam, the family of three eternal beings: The infinite Supreme Self (sa: svayambhU), the eternal primal matter (Moola Prakruti) and the infinite, infinitesimal cEtanams (souls). "He, the Lord, effulgent, without a body, free from wounds and sinews, ever pure and very much above the sins, has been circumscribing us from all the sides. He is the one with penetrating wisdom (a superb poet), intelligence personified, extending in all parameters, self-existing, and judiciously just as much and as it ought to be. He creates commodities (of knowledge and wealth) for His everlasting people (Jeevans)".
 
 6. Eternal, asancala devotion to the Lord
 
 उप त्वाग्ने दिवेदिवे दोषावस्तर्धिया वयम्  
 नमो भरन्त एमसि  
 
-[[P9]] upa tvAgnE divE-divE dOshAvastardhiyA vayam namO bharanta emasi --- Saama Vedam 14 (PoorvArchika)
+[[P9]] upa tvAgnE divE-divE dOshAvastardhiyA vayam namO bharanta emasi                  --- Saama Vedam 14 (PoorvArchika)
 
 Meaning:  
 
@@ -140,7 +550,7 @@ Meaning:
 कदु प्रचेतसे महे वचो देवाय शस्यते  
 तदिध्यस्य वर्धनम्  
 
-kadu pracEtasE mahE vachO dEvAya SasyatE tadidhyasya vardhanam ---Saama Rk : 224
+kadu pracEtasE mahE vachO dEvAya SasyatE tadidhyasya vardhanam                           ---Saama Rk : 224
 
 Meaning:  
 
@@ -160,7 +570,7 @@ maa cid anyad vi Sagumsata sakhAyO maa rishaNyata indramit stOtA vrshNagum sachA
 गायन्ति त्वा गायत्रिणोऽर्चन्त्यक›मर्किणः  
 [[P12]] ब्रह्माणास्त्वा शतक्रत उद्व‡शमिव येमिरे  
 
-gAyanti tvA gAyatriNOrcantyarkamarkiNa: brAhmaNAstvA Satakrata udvagumSamiva yemirE - Saaman 1344 and Rk I.10.1
+gAyanti tvA gAyatriNOrcantyarkamarkiNa: brAhmaNAstvA Satakrata udvagumSamiva yemirE   - Saaman 1344 and Rk I.10.1
 
 Meaning:  
 
@@ -202,10 +612,10 @@ Meaning:
 
 15. Prayer not to be left out of Lord's grace
 
-अथा ते अन्तमानां विद्याम सुमथीनाम्  
+अथा  ते अन्तमानां विद्याम सुमथीनाम्  
 मा नो अति ख्य आ गहि  
 
-athA tE antamAnAm vidyAma sumatheenAm mA nO ati khya Aa gahi ---uttarArchika Saman 1089; Rg Rk: I.4.3; atharvam: XX.57.3; 68.3
+athA  tE antamAnAm vidyAma sumatheenAm mA nO ati khya Aa gahi ---uttarArchika Saman 1089; Rg Rk: I.4.3; atharvam: XX.57.3; 68.3
 
 Meaning:  
 
@@ -264,11 +674,11 @@ Meaning:
 
 "Oh Learned People! May we wish our ears listen to what is beneficial/ auspicious and good. Oh Persons, worthy of sacred deeds, may we see with our eyes all that is good and beneficial. May we be engaged in Your praises, enjoy with firm limbs and sound bodies, a full term of life dedicated to BhagavAn (and society)".
 
-There are so many more mantrams in Upanishads (Veda Siras) that are ideal for a Saadhakan to relate to and benefit from. The 82nd e-book of Sundarasimham series (http://www.sundarasimham.org) covers some more of them. ƒbƒ [[P18]] "SarvabhUtAntrAtmA !"- Pomona SrI ranganAthar - Thanks: SrI AMR Kannan 18 [[P19]] Upanishad Mantrams Our VedAnta darSanam emphasizes the study of PrasthAna trayam: The Upanishads, the Brahma sUtra and the Bhagavad Gita. Both Brahma sUtra and Gita are tightly linked to Upanishadic wisdom.
+There are so many more mantrams in Upanishads (Veda Siras) that are ideal for a Saadhakan to relate to and benefit from. The 82nd e-book of Sundarasimham series (http://www.sundarasimham.org) covers some more of them. ƒbƒ [[P18]] "SarvabhUtAntrAtmA !"-  Pomona SrI ranganAthar - Thanks: SrI AMR Kannan 18 [[P19]] Upanishad Mantrams Our VedAnta darSanam emphasizes the study of PrasthAna trayam: The Upanishads, the Brahma sUtra and the Bhagavad Gita. Both Brahma sUtra and Gita are tightly linked to Upanishadic wisdom.
 
-The metaphors and the similes and the parables abound in the Upanishads for opening our eyes to Para Brahman and instruct us on unfailing sAdhanAs to reach Him and enjoy ParipUrNa BrahmAnandam at His Supreme Abode. As Swamy Desikan points out in His SrI sUkti of sAra sAram, Upanishads instruct us with the meaning of their Mantrams in three ways: SOdhaka vAkyArtham: Statements of "a determinative nature". KaaraNa VaakyArtham: Statements revealing the Cause.
+The metaphors and the similes and the parables abound in the Upanishads for opening our eyes to Para Brahman and instruct us on unfailing sAdhanAs to reach Him and enjoy ParipUrNa BrahmAnandam at His Supreme Abode. As Swamy Desikan points out in His SrI sUkti of sAra sAram, Upanishads instruct us with the meaning of their Mantrams in three ways:  SOdhaka vAkyArtham: Statements of "a determinative nature".  KaaraNa VaakyArtham: Statements revealing the Cause.
 
-UpAsana VaakyArtham: Statements indicating the means to attain the Supreme Goal.
+ UpAsana VaakyArtham: Statements indicating the means to attain the Supreme Goal.
 
 Let us start with IsAvAsyOpanishad for which Swamy Desikan has blessed us with a commentary. It has 18 mantrams and this Upanishad forms the 40th chapter of Sukla Yajur Vedam. The first mantram is unique and has SOdhaka, KaaraNa and UpAsana VakyArthams rolled into it. Let us start with that powerful mantram.
 
@@ -483,13 +893,13 @@ namO SrI veda purushAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan [[P3
 
 [[P37]] ABOUT THE AUTHOR  
 
-UrupaTTUr U.Ve SrI SoundararAjan Desikan swami is a retired Tamilnadu State Government Civil Service Officer. He has served in various capacities such as: 1. Managing Director, Co-op Spinning Mills, Dharapuram (mill earned a profit of Rs. one crore) for 3 years, 2. Dist. Revenue Officer & Addl. Dist Magistrate, Ramanathapuram (acted as Collector of the district for several long periods)
+ƒ UrupaTTUr U.Ve SrI SoundararAjan Desikan swami is a retired Tamilnadu State Government Civil Service Officer. He has served in various capacities such as: 1. Managing Director, Co-op Spinning Mills, Dharapuram (mill earned a profit of Rs. one crore) for 3 years, 2. Dist. Revenue Officer & Addl. Dist Magistrate, Ramanathapuram (acted as Collector of the district for several long periods)
 
 3. Dy. Commissioner of Civil Supplies & Consumer protection, Chennai, 4. Joint Director of Stationary & Printing Chennai, 5. Tribunal for State Govt Officers, Chennai.
 
-Belonging to an illustrious and devout family of vedadyAyins of Thiruvaheendrapuram and SrIrangam, SrI Soundararajan Desikan Swamy was blessed with SamaasrayaNam by the 43rd PaTTam HH SrImad Azhagiya Singar (Devanarvilagam Azhagiasingar). He received the gift of BaranyAsam from Prakrutam (45th PaTTam) HH SrImad Azhagiya Singar.
+Belonging to an illustrious and devout family of vedadyAyins of Thiruvaheendrapuram and SrIrangam, SrI Soundararajan Desikan Swamy was blessed with SamaasrayaNam by the 43rd PaTTam HH SrImad Azhagiya Singar (Devanarvilagam Azhagiasingar).  He received the gift of BaranyAsam from Prakrutam (45th PaTTam) HH SrImad Azhagiya Singar.
 
-He had the baghyam of conversing, discussing and receiving anugraham from the following Maha Purushas: 1. Karunilam Sri U.Ve Narasimhachariar Swamy 2. Thooppul Sri U.Ve. Lakshminarasimhan 3. Mukkur Sri U.Ve. Lakshminarasimhachariar Swamy 4. Thirupputkuzhi Sri U.Ve. Narasimha Thathachariar Swamy [[P38]] 5. Sri U.Ve. Seva Srinivasa Raghavachariar Swamy 6. Prakrutham Srimath Paravakkottai Andavan showers His vathsalyam on him He has written various books in Tamil, as follows;-- 1. Sri Vaishnava Sampradayam—Sila Mukya Vizhayangal 2. Yen—Yenna—Yetharkku (108 questions & answers), dharma sasthram etc 3. Chinna, Chinna Vizhayangal Parts 1 to 3(like how to dry cloths etc) 4. Hey,Manase (Easy meaning to Amritharanjini-Sillarai Rahasyam of Swami Desikan)
+He had the baghyam of conversing, discussing and receiving anugraham from the following Maha Purushas: 1. Karunilam  Sri U.Ve Narasimhachariar Swamy 2. Thooppul Sri U.Ve. Lakshminarasimhan 3. Mukkur Sri U.Ve. Lakshminarasimhachariar Swamy 4. Thirupputkuzhi Sri U.Ve. Narasimha Thathachariar Swamy [[P38]] 5. Sri U.Ve. Seva Srinivasa Raghavachariar Swamy 6. Prakrutham Srimath Paravakkottai Andavan showers His vathsalyam on him He has written various books in Tamil, as follows;-- 1. Sri Vaishnava Sampradayam—Sila Mukya Vizhayangal 2. Yen—Yenna—Yetharkku (108 questions & answers), dharma sasthram etc 3. Chinna, Chinna Vizhayangal Parts 1 to 3(like how to dry cloths etc) 4. Hey,Manase (Easy meaning to Amritharanjini-Sillarai Rahasyam of Swami Desikan)
 
 5. Sri Vathsa Gothram (history of 5 rishis)
 
@@ -507,73 +917,193 @@ The above kainkaryams are few among other kainkaryams, done through "Sri Kainkar
 
 He has now taken up the repair work at Sri Hayagreevan Sannidhi (within the temple of Sri Ranganathar)
 
-[[P40]] SrI Devantha Perumal and ThAyAr - Thiruvahindrapuram 40 [[P41]] $: Xk; $ ntjg[U\ha ek: ntnjhgh!dh ntj';fs; ntjk; - mehjpahdJ mjhtJ Muk;gKk; ,y;iy/ Kot[k; ,y;iy. ,ij xUtUk; ,aw;wtpy;iy.
+**************  
 
-kAhp\pfshy; j;ahdj;jpy; fhzg;gl;lit ntjk;. ,e;j kfhp\pfs; "ke;j;uj;u\;lh"
+[[P40]] SrI Devantha Perumal and ThAyAr - Thiruvahindrapuram 40
 
-vdg;gl;ldh;. ntjk; "mbgsUn\ak;" vdg;gLk;. mjhtJ xUtuhYk; ,aw;wg;glhjJ. cyfpy; ntW ve;j E]nyhL Tlt[k; xg;gpl ,ayhjJ. Vbddpy; ntjk; Muk;gKk;/ Kot[k; ,y;yhjJ. ,J vg;nghJ njhd;wpaJ vd;gij tiuaWj;J brhy;yt[k; ,ayhJ. gfthdpd; _r;Rf;fhw;W vd;W brhy;yg;gLtjhy;/ gfthidg; nghynt ntjKk; xUtuhYk; njhw;Wtpf;fg;glhjJ. ntjk; kpf ftdkhf gy yl;rf;fzf;fhd Mz;Lfshf Kd;ndhu;fshy; vGj;Jg; gprfhky;/ !;tuk; gprfhky; kddk; gz;zp/ tHptHpahf/ ,g;nghJs;s jiyKiw tiu bfhz;L te;jpUg;gJ ntW v';Fk; fhzhj/ nfl;fg;glhj tpe;ij. cyfj;jpy; kpfkpfg; gHikahdit "ntj';fs;".
+[[P41]] कू:  
+ओम् कू वेतपजरुषाय नम:  
+वेतोपासऩा  
+वेतङ््कळ्  
+वेतम् - अनातियाऩतु  
+अतावतु आरम्पमुम् इल्लै/ मुऴवजम् इल्लै.  इतै  
+ऒरुवरुम्  
+इयऱ्ऱविल्लै.  
+महरिषिकळाल्  
+त्याऩत्तिल्  
+काणप्पट्टवै वेतम्.  इन्त मकरिषिकळ् "मन्त्रत्रष्टा"  
+ऎऩप्पट्टऩर्. वेतम् "अपौरुषेयम्" ऎऩप्पटुम्. अतावतु  
+ऒरुवरालुम् इयऱ्ऱप्पटाततु.  उलकिल् वेऱु ऎन्त नुसलोटु  
+वुटवजम् ऒप्पिट इयलाततु.  एऩॆऩिल् वेतम् आरम्पमुम्/  
+मुऴवजम् इल्लाततु.  इतु ऎप्पोतु तोऩ्ऱियतु ऎऩ्पतै  
+वरैयऱुत्तु चॊल्लवजम् इयलातु.  पकवाऩिऩ् ूच्चुक्काऱ्ऱु  
+ऎऩ्ऱु चॊल्लप्पटुवताल्/ पकवाऩैप् पोलवे वेतमुम्  
+ऒरुवरालुम् तोऱ्ऱुविक्कप्पटाततु.  वेतम् मिक कवऩमाक पल  
+लट्चक्कणक्काऩ  आण्टुकळाक मुऩ्ऩोर्कळाल् ऎऴुत्तुप्  
+पिचकामल्/ स्वरम् पिचकामल् मऩऩम् पण्णि/ वHिवHियाक/  
+इप्पोतुळ्ळ तलैमुऱै वरै कॊण्टु वन्तिरुप्पतु वेऱु  
+ऎङ््कुम् काणात/ केट्कप्पटात विन्तै. उलकत्तिल् मिकमिकप्  
+पHमैयाऩवै "वेतङ््कळ्".  
+वेतत्तिल् तर्मत्तैच् चॊल्लुम् पाकम् "सम्हितै".  
+तत्वत्तैच् चॊल्लुम् पाकम् "उपनिषत्" अल्लतु "वेतान्तम्".  
+वेतत्तै "स्रुति" ऎऩ्ऱुम् चॊल्वर्.  
+आचार्यऩ् उपतेचिक्क चिष्यऩ् केट्क/ पिऱकु/ अन्त  
+चिष्यऩ् तऩ् चिष्यऩुक्कु अल्लतु चिष्यर्कळुक्कुच् चॊल्ल  
+इप्पऴ वेतम्/ वHि वHियाकच् चॊल्लप्पट्टतु.  तमिHिल् इतै  
+"ऎऴुताक् किळवि" ऎऩ्ऱु चॊल्वर्.  
 
-ntjj;jpy; jh;kj;ijr; brhy;Yk; ghfk; "!k;Apij".
+41
 
-jj;tj;ijr; brhy;Yk; ghfk; "cgep\j;" my;yJ "ntjhe;jk;".
+[[P42]] "ऎऴुताक् किळवि"  
+क्रुष्ण त्वैपायनर् - अच्वत्तामा  
+ऒव्वॊरु त्वापरयजकत्तिलुम् विष्ञविऩ् अम्चमाक ऒरु  
+रिषि  
+"व्यासर्"  
+ऎऩ्किऱ  
+पॆयरुटऩ्  
+तोऩ्ऱि  
+वेतत्तै  
+ऒऴुङ््कुपटुत्तुकिऱार्.  इतु 28वतु चतुर्यजकम्.  इन्त यजकत्तिल्.  
+"क्रुष्ण त्वैपायऩर्" ऎऩ्किऱ रिषि व्यासराक अवतरित्तु  
+वेतङ््कळै ऒऴुङ््कुपटुत्तिऩार्.  
+अटुत्तु  
+वरुम्  
+त्वापरयजकत्तिल्  
+त्रोणरिऩ्  
+पजत्रर्  
+"अच्वत्तामा" (इवर् चिर"्चीविकळिल् ऒरुवर्) व्यासराकत्  
+तोऩ्ऱि/  
+वेतङ््कळै  
+ऒऴुङ््कुपटुत्तुवार्  
+ऎऩ्ऱु  
+चास्त्रक्"र्कळ् वुऱियजळ्ळऩर्.  वेतम् ऎऩ्पतु स्वर्क्कम्/ पचु/  
+पजत्रऩ् मुतलिय इष्टत्तै अटैवतऱ्कुम्/ नरकम् मुतलिय  
+अनिष्टत्तै अटैयामल् इरुप्पतऱ्कुम् उपायत्तै/ लोक  
+रीतियिल् इल्लातताऩ ऒरु विषयत्तैच्       चॊल्किऱतॖ.  
+याकम्/ होमम्/ ताऩम्/ त्याऩम् - इवै तर्मङ््कळ्.  
+इवैकळुक्कु  
+प्रमाणमाक  
+इरुप्पतु---ूलमाक  
+इरुप्पतु  
+"वेतम्".  इतै "वेतोमी किल तर्म ूलम्"  ऎऩ्ऱु चॊल्वर्.  
+इप्पऴ वेतत्तिऩ् अरुमै/ पॆरुमैकळैच् चॊल्लिक्  
+कॊण्टे पोकलाम्.  इतु पारत नाट्ऴऩ् पॊक्किषम्/  
 
-ntjj;ij "!;Ujp" vd;Wk; brhy;th;.
+42
 
-Mrhh;ad; cgnjrpf;f rp\;ad; nfl;f/ gpwF/ me;j rp\;ad; jd; rp\;aDf;F my;yJ rp\;ah;fSf;Fr; brhy;y ,g;go ntjk;/ tHp tHpahfr; brhy;yg;gl;lJ. jkpHpy; ,ij "vGjhf; fpstp" vd;W brhy;th;.
+[[P43]] कलियजकत्तिल्/ मऩितर्कळ् मन्त पजत्ति उटैयवर्कळाक इरुप्पर्  
+ऎऩ्ऱु व्यासर् (क्रुष्णत्वैपायऩर्) वेतत्तै नाऩ्काक  
+पिरित्तार्  
+ऎऩ्ऱु  
+पॆरियोर्कळ्  
+चॊल्वार्कळ्.  
+इप्पऴ  
+पिरिक्कप्पट्ट  
+नाऩ्कु  
+वेतङ््कळिऩ्  
+विवरम्  
+पऱ्पल  
+अट्टवणैकळाकवजम्/  
+अट्टवणैकळिल्  
+उळ्ळवऱ्ऱिऱ्कु  
+विषयङ््कळ् चुरुक्कमाकवजम् कॊटुक्कप्पट्ऴरुक्किऩ्ऱऩ.  
+एऴु अट्टवणैकळ्  
+अट्टवणै - I .  
+4 वेतङ््कळ् (मन्त्रङ््कळिऩ् ऎण्णिक्कै  
+अवै चॊल्लुम् पॊतु विषयङ््कळ्)  
+अट्टवणै - II  
+वेतत्तिऩ् पिरिवजकळ् (अवै चॊल्वतु  
+ऎवै)  
+अट्टवणै - III  
+वेतङ््कळिऩ् चाकै विवरम्  
+अट्टवणै - IV  
+वेतत्तिल् उळ्ळ मन्त्रपाकम्/  
+प्राह्मणपाकम्  
+अट्टवणै - V  
+वेतत्तिऩ् अङ््कङ््कळिऩ् विवरम् (स्म्रुति/  
+इतिहासम्/ पजराणम् मुतलियऩ)  
+अट्टवणै - VI  
+वेतत्तिऩ् उप अङ््कङ््कळ् (चाङ््क्यम्  
+योकम् मुतलियऩ)  
+अट्टवणै - VII  
+वेतम् - पिरतिचाक्कियम्  
+वेतङ््कळै अत्ययऩम् चॆय्य "स्वरम्" मुक्कियम्.  इतै  
+ऐन्तु वितमाक अत्ययऩम्/पारायणम् चॆय्वार्कळ्.  
+पारायण मुऱै विवरम्  
 
-www.srihayagrivan.org 41 [[P42]] "vGjhf; fpstp"
+(1)
 
-f;U\;z j;itghaeh; - mr;tj;jhkh xt;bthU j;thgua[fj;jpYk; tp\;Qtpd; mk;rkhf xU hp\p "t;ah!h;"
-
-vd;fpw bgaUld; njhd;wp ntjj;ij xG';FgLj;Jfpwhh;. ,J 28tJ rJh;a[fk;. ,e;j a[fj;jpy;.
-
-"f;U\;z j;itghadh;" vd;fpw hp\p t;ah!uhf mtjhpj;J ntj';fis xG';FgLj;jpdhh;.
-
-mLj;J tUk; j;thgua[fj;jpy; j;nuhzhpd; g[j;uh; "mr;tj;jhkh" (,th; rpu";rPtpfspy; xUth;) t;ah!uhfj; njhd;wp/ ntj';fis xG';FgLj;Jthh; vd;W rh!;j;uf;"h;fs; Twpa[s;sdh;. ntjk; vd;gJ !;th;f;fk;/ gR/ g[j;ud; Kjypa ,\;lj;ij miltjw;Fk;/ eufk; Kjypa mep\;lj;ij milahky; ,Ug;gjw;Fk; cghaj;ij/ nyhf hPjpapy; ,y;yhjjhd xU tp\aj;ijr; brhy;fpwJ;.
-
-ahfk;/ nAhkk;/ jhdk;/ j;ahdk; - ,it jh;k';fs;.
-
-,itfSf;F g;ukhzkhf ,Ug;gJ---_ykhf ,Ug;gJ "ntjk;". ,ij "ntnjhkP fpy jh;k _yk;" vd;W brhy;th;.
-
-,g;go ntjj;jpd; mUik/ bgUikfisr; brhy;ypf; bfhz;nl nghfyhk;. ,J ghuj ehl;od; bghf;fp\k;/ www.srihayagrivan.org 42 [[P43]] fypa[fj;jpy;/ kdpjh;fs; ke;j g[j;jp cilath;fshf ,Ug;gh; vd;W t;ah!h; (f;U\;zj;itghadh;) ntjj;ij ehd;fhf gphpj;jhh; vd;W bghpnahh;fs; brhy;thh;fs;.
-
-,g;go gphpf;fg;gl;l ehd;F ntj';fspd; tptuk; gw;gy ml;ltizfshft[k;/ ml;ltizfspy; cs;stw;wpw;F tp\a';fs; RUf;fkhft[k; bfhLf;fg;gl;oUf;fpd;wd.
-
-VG ml;ltizfs; ml;ltiz - I .
-
-4 ntj';fs; (ke;j;u';fspd; vz;zpf;if mit brhy;Yk; bghJ tp\a';fs;)
-
-ml;ltiz - II ntjj;jpd; gphpt[fs; (mit brhy;tJ vit)
-
-ml;ltiz - III ntj';fspd; rhif tptuk; ml;ltiz - IV ntjj;jpy; cs;s ke;j;ughfk;/ g;uhA;kzghfk; ml;ltiz - V ntjj;jpd; m';f';fspd; tptuk; (!;k;Ujp/ ,jpAh!k;/ g[uhzk; Kjypad)
-
-ml;ltiz - VI ntjj;jpd; cg m';f';fs; (rh';f;ak; nahfk; Kjypad)
-
-ml;ltiz - VII ntjk; - gpujprhf;fpak; ntj';fis mj;aadk; bra;a "!;tuk;" Kf;fpak;. ,ij Ie;J tpjkhf mj;aadk;/ghuhazk; bra;thh;fs;.
-
-ghuhaz Kiw tptuk; (1)
-
-ntj ke;j;u';fis re;jp nrh;j;J ghuhazk; bra;jy; - ,J "_y!k;Apij" vdg;gLk;.
+वेत मन्त्रङ््कळै चन्ति चेर्त्तु पारायणम् चॆय्तल्  
+- इतु "ूलसम्हितै" ऎऩप्पटुम्.  
 
 (2)
 
-ntj ke;j;u';fisg; gjk; gjkhf gphpj;J mj;aadk; bra;jy; - ,J "gj!k;Apij" vdg;gLk; (3)
+वेत मन्त्रङ््कळैप् पतम् पतमाक पिरित्तु अत्ययऩम्  
+चॆय्तल् - इतु "पतसम्हितै" ऎऩप्पटुम्  
 
-xU gjj;ij Kd;Dk;/ gpd;Dk; brhy;Yjy; (c.k;: mf;dpk; <ns/ <ns g;nuhApjk;/ g;nuhApjk; www.srihayagrivan.org 43 [[P44]] a#;"!;a/ a#;"!;a njtk;/ njtk; hpj;tp#k; --- ,g;go ) ,J "f;uk!k;Apij" vdg;gLk;.
+(3)
+
+ऒरु पतत्तै मुऩ्ऩुम्/ पिऩ्ऩुम् चॊल्लुतल् (उ.म्:  
+अक्ऩिम्  
+ईळे/  
+ईळे  
+प्रोहितम्/  
+प्रोहितम्  
+
+43
+
+[[P44]] यचॗ"स्य/ यचॗ"स्य तेवम्/ तेवम् रित्विचूम् ---  
+इप्पऴ ) इतु "क्रमसम्हितै" ऎऩप्पटुम्.  
 
 (4)
 
-gj';fisr; nrh;j;J nrh;j;J kWgoa[k; gphpj;Jr; brhy;Yjy; (c.k;: .mf;dpk; <ns/ <ns mf;dpk;/ mf;dpk; <ns/ <ns g;nuhApjk;/ g;nuhApjk; <ns/ <ns g;nuhApjk;/ g;nuhApjk; a";"a!;a/ a";"a!;a g;nuhApjk; ,g;go)
+पतङ््कळैच् चेर्त्तु चेर्त्तु मऱुपऴयजम् पिरित्तुच्  
+चॊल्लुतल् (उ.म्: .अक्ऩिम् ईळे/ ईळे अक्ऩिम्/  
+अक्ऩिम् ईळे/ ईळे प्रोहितम्/ प्रोहितम् ईळे/  
+ईळे  
+प्रोहितम्/  
+प्रोहितम्  
+य"्"यस्य/  
+य"्"यस्य  
+प्रोहितम्  
+इप्पऴ)  
 
-,J  
+-
 
-"#l!k;Apij" vdg;gLk;.
+इतु  
+"चूटसम्हितै" ऎऩप्पटुम्.  
 
 (5)
 
-fodkhf mj;aadk; bra;jy; (c.k;: mf;dpk; <ns/ <ns mf;dpk;/ mf;dpk; <ns g;nuhApjk;/ g;nuhApjk; mf;dpk; <ns/ mf;dpk; <ns g;nuhApjk;/ <ns g;nuhApjk;/ <ns/ <ns g;nuhApjk;/ a";"!;a g;nuhApjk; -,g;go) ,J "fdk;" vdg;gLk; Fwpg;g[ - kAj;Jf;F fhuzkhd g;uf;Ujpapy; mt;af;jk;/ mBuk;/ jk!; vd;W _d;W gphpt[fs; cs;sd. ,Ugj;J ehd;F jj;Jt';fs; vd;W brhy;yg;gl;lhYk;.
+कऴऩमाक अत्ययऩम् चॆय्तल् (उ.म्: अक्ऩिम् ईळे/  
+ईळे अक्ऩिम्/ अक्ऩिम् ईळे प्रोहितम्/ प्रोहितम्  
+अक्ऩिम् ईळे/ अक्ऩिम् ईळे प्रोहितम्/ ईळे  
+प्रोहितम्/ ईळे/ ईळे प्रोहितम्/ य"्"स्य  
+प्रोहितम् -इप्पऴ) इतु "कऩम्" ऎऩप्पटुम्  
+कुऱिप्पज - महत्तुक्कु कारणमाऩ प्रक्रुतियिल् अव्यक्तम्/ अटीरम्/ तमस्  
+ऎऩ्ऱु ूऩ्ऱु पिरिवजकळ् उळ्ळऩ.  इरुपत्तु नाऩ्कु तत्तुवङ््कळ् ऎऩ्ऱु  
+चॊल्लप्पट्टालुम्.  
+सत्वित्यैयिल्  
+कण्णाल्  
+काणक्वुऴय  
+पुतङ््कळैच् चॊल्लुम् प्रकारत्ताल् तेचूस्सिल् तॊटङ््कप्पट्टतु.  
+तैत्तिरीयत्तिल्  
+पा"्चपौतीक  
+तेहत्तैच्चॊल्लुम्  
+प्रकारत्ताल्  
+आकाचत्तिले तॊटङ््कप्पट्टतु.  मिकवजम् विरिवाक स@पालोपनिषत्तिल्  
+चॊल्लप्पट्टुळ्ळतु.  मीति उपनिषत्तुक्कळ् चुरुक्कमाकच् चॊल्किऩ्ऱऩ.  
 
-!j;tpj;iaapy; fz;zhy; fhzf;Toa g{j';fisr; brhy;Yk; g;ufhuj;jhy; nj#!;!py; bjhl';fg;gl;lJ. ijj;jphPaj;jpy; gh";rbgsjPf njAj;ijr;brhy;Yk; g;ufhuj;jhy; Mfhrj;jpny bjhl';fg;gl;lJ. kpft[k; tphpthf !@ghnyhgep\j;jpy; brhy;yg;gl;Ls;sJ. kPjp cgep\j;Jf;fs; RUf;fkhfr; brhy;fpd;wd. www.srihayagrivan.org 44 [[P45]] ml;ltiz - I ntj';fs; hpf; a#@h; !hkk; mjh;tzk; (1)
+44
+
+[[P45]] अट्टवणै - I  
+वेतङ््कळ्  
+रिक्  
+यचू@र्  
+सामम्  
+अतर्वणम्  
+
+(1)
 
 (2)
 
@@ -585,19 +1115,32 @@ fodkhf mj;aadk; bra;jy; (c.k;: mf;dpk; <ns/ <ns mf;dpk;/ mf;dpk; <ns g;nuhApjk;/
 
 2(b)
 
-f;U\;z a#@h; Rf;y a#@h; (ijj;jphPak;)
+क्रुष्ण यचू@र्  
+चुक्ल यचू@र्  
+(तैत्तिरीयम्)  
+(वाचूसनेयम्)  
+"वित्" ऎऩ्ऱाल् अऱितल्/तॆरिन्तु कॊळ्ळुतल्.  क्"ाऩत्तै  
+अऱितल् ऎऩ्ऱुम् पॊरुळ्.  वेतत्तिऱ्कु "स्रुति" ऎऩ्ऱुम् पॆयर्  
+उण्टु.  
+1. इवै चॆय्यजळ् नटैयिल् पॆरुम्पालुम् उळ्ळऩ. चिल  
+उरैनटैयिलुम् उळ्ळऩ  
+2. उच्चस्तायि/ कीH्स्तायि ऎऩ्ऱ स्वर वित्यासङ््कळ् उण्टु.  
+इवऱ्ऱै  
+आचार्यऩ्  
+ूलमाक  
+अत्ययऩम्  
+चॆय्य  
+वेण्टुम्.  (चॊल्लिक् कॊळ्ळ वेण्टुम्).  
+3. चिल चमयङ््कळिल् वेत पारायणम् चॆय्तल् वुटातु  
+ऎऩ्ऱुम् चास्त्रम् वितिक्किऱतु (अनत्ययऩ  कालम्).  
 
-(th#!neak;)
+45
 
-"tpj;" vd;why; mwpjy;/bjhpe;J bfhs;Sjy;. f;"hdj;ij mwpjy; vd;Wk; bghUs;. ntjj;jpw;F "!;Ujp" vd;Wk; bgah; cz;L.
-
-1. ,it bra;a[s; eilapy; bgUk;ghYk; cs;sd. rpy ciueilapYk; cs;sd 2. cr;r!;jhap/ fPH;!;jhap vd;w !;tu tpj;ah!';fs; cz;L.
-
-,tw;iw Mrhh;ad; _ykhf mj;aadk; bra;a ntz;Lk;. (brhy;ypf; bfhs;s ntz;Lk;).
-
-3. rpy rka';fspy; ntj ghuhazk; bra;jy; TlhJ vd;Wk; rh!;j;uk; tpjpf;fpwJ (mej;aad fhyk;).
-
-www.srihayagrivan.org 45 [[P46]] ml;ltiz - II xt;bthU ntjj;jpYk; gphpt[fs; - 4 ke;j;uk; g;uhA;kzk; Muz;afk; cgep\j; (!k;Apij)
+[[P46]] अट्टवणै - II  
+ऒव्वॊरु वेतत्तिलुम् पिरिवजकळ् - 4  
+मन्त्रम्    प्राह्मणम् आरण्यकम्  
+उपनिषत्  
+(सम्हितै)  
 
 (2)
 
@@ -607,43 +1150,138 @@ www.srihayagrivan.org 45 [[P46]] ml;ltiz - II xt;bthU ntjj;jpYk; gphpt[fs; - 4 k
 
 (1)
 
-fh;kfhz;lk; vd;Wk; ,J #;"hd brhy;th; fhz;lk; vdg;gLk; cgep\j; bkhj;jk; 108 vd;gh;. fpilg;gJ 12. Kf;fpakhdJ 10 Ijnuak; 1. <r 1.rhe;njhf;a 1.Kz;lf bfs\Pjfp(2) 2. g;UA- 2. nfe 2.g;ur;nehg (hpf;ntjk;)
+कर्मकाण्टम् ऎऩ्ऱुम्  
+इतु चॗ"ाऩ  
+चॊल्वर्  
+काण्टम्  
+ऎऩप्पटुम्  
+उपनिषत्  
+मॊत्तम् 108 ऎऩ्पर्.  किटैप्पतु 12.  मुक्कियमाऩतु 10  
+ऐतरेयम्  
+1. ईच  
+1.चान्तोक्य  
+1.मुण्टक  
+कौषीतकि(2)     2. प्रुह-  
+2. केन  
+2.प्रच्नोप  
+(रिक्वेतम्)  
+तारण्यक  
+(साम वेतम्) 3.माण्टूक्य  
+3.तैत्तिरीय  
+(अतर्वण  
+4.कटो  
+वेतम्)  
+5. च्वेताच्वतर  
+(यचू@र्  वेतम्)  
 
-jhuz;af (!hk ntjk;) 3.khz;^f;a 3.ijj;jphPa (mjh;tz 4.fnlh ntjk;)
+46
 
-5. r;ntjhr;tju (a#@h; ntjk;)
+[[P47]] इवऱ्ऱिल् मुक्कियमाऩवै  
+1. ईचोपनिषत्  
+6. माण्टूक्य उपनिषत्  
+(ईचावस्य उपनिषत्)  
+2. केनोपनिषत  
+7. तैत्तिरीय उपनिषत्  
+3. कटोपनिषत  
+8. ऐतरेय उपनिषत्  
+4. प्रच्ऩोपनिषत्  
+9. चान्तोक्य उपनिषत्  
+5. मुण्टक उपनिषत्  
+10. प्रुहतारण्यक उपनिषत् ्  
+इवऱ्ऱिऩ् चुरुक्कम् "प्रुह्म स@त्रम् " . व्यासर् इयऱ्ऱियतु.  
+545 स@त्रङ््कळ्  
+कुऱिप्पज-1: "चान्तोक्य उपनिषत्" ऎऩ्किऱ तलैप्पिल् इन्त उपनिषत्तैप्  
+पऱ्ऱिच् चॊल्लिविट्टु/ अतऩ् पिऱकु 32 (26) वित्यैकळुम् चुरुक्कमाकच्  
+चॊल्लप्पट्टुळ्ळऩ.  
+कुऱिप्पज-2:  
+मेऱ्चॊऩ्ऩ/  
+पत्तु  
+उपनिषत्तुक्कळुटऩ्वुट/  
 
-www.srihayagrivan.org 46 [[P47]] ,tw;wpy; Kf;fpakhdit 1. <nrhgep\j; 6. khz;^f;a cgep\j; (<rht!;a cgep\j;)
+(11)
 
-2. nfnehgep\j 7. ijj;jphPa cgep\j; 3. fnlhgep\j 8. Ijnua cgep\j; 4. g;ur;ndhgep\j; 9. rhe;njhf;a cgep\j; 5. Kz;lf cgep\j; 10. g;UAjhuz;af cgep\j; ; ,tw;wpd; RUf;fk; "g;UA;k !@j;uk; " . t;ah!h; ,aw;wpaJ.
+च्वेताच्वतर उपनिषत् (12) अतर्वचिर उपनिषत् (13) अतर्वचिको उपनिषत्  
+(14) कौषीतकि उपनिषत् (15) मन्त्रिकोपनिषत् (16) स@पालोपनिषत् (17)  
+अक्नि रहस्यम् (18) महोपनिषत् - इवैकळुम्/ चुरुक्कमाकच्  
+चॊल्लप्पट्टुळ्ळऩ.  
+कुऱिप्पज- उपासन कालत्तिल् उपासिक्क वेण्ऴय कुणङ््कळ्:  
+पार्क्क: 6 - माण्टूक्योपनिषत्तु - आऱु कण्टङ््कळ्.  
+चाण्ऴल्य  
+वित्यैयिल्  
+मनोमयत्वातिकळ्  
+तहर  
+वित्यैयिल्  
+अपहतपाप्मत्वातिकळ्.  
+सत्वित्यैयिल्  
+स@टी्मत्वातिकळ्.  
+परवास@तेव %पत्तै उपासिक्कुम् वेऱु आऱु कुणङ््कळैयजम्  
+उपासिक्कवेण्टुम्  
+(ूऩ्ऱु  
+व्युहङ््कळुक्कुम्  
+इरण्ऴरण्टु  
+कुणङ््कळाक  
+उपासिक्कवेण्टुम्).  
+परवास@तेवऩुटैय  
+कार्यम्  
+मुमुटी@क्कळुक्कु मोटीमळिप्पतु.  
 
-545 !@j;u';fs; Fwpg;g[-1: "rhe;njhf;a cgep\j;" vd;fpw jiyg;gpy; ,e;j cgep\j;ijg; gw;wpr; brhy;yptpl;L/ mjd; gpwF 32 (26) tpj;iafSk; RUf;fkhfr; brhy;yg;gl;Ls;sd.
+47
 
-Fwpg;g[-2: nkw;brhd;d/ gj;J cgep\j;Jf;fSld;Tl/ (11)
+[[P48]] अट्टवणै - III  
+वेतम्  
+चाकैकळ्  
+(वेतत्तिऱ्कु उळ्ळ किळैकळ्)  
+रुक्वेत   क्रुष्ण चुक्ल  
+सामवेत  
+अतर्वण  
+चाकै   यचू@र्  
+यचू@र्  
+चाकै  
+वेत  
+वेत  
+वेत  
+चाकै  
+चाकै  
+चाकै  
+अट्टवणै - IV  
+वेतम्  
+मन्त्र पाकम्  
+प्राम्मण पाकम्  
+(मऩप्पाटम् चॆय्य  
+(मन्त्रङ््कळिऩ विवरम्  
+वेण्ऴय पाकम्)  
+याकङ््कळिऩ् पॆरुमै)  
+रुक्  
+यचू@र्  
+साम  
+अतर्वण  
+वेतम्  
+वेतम्  
+वेतम्  
+वेतम्  
+1. रुक्  
+वेतत्तिल्  
+ऐतरेय  
+प्राम्मणम्/  
+कौषीतक  
+प्राम्मणम् इरण्टु उळ्ळऩ.  
 
-r;ntjhr;tju cgep\j; (12) mjh;trpu cgep\j; (13) mjh;trpnfh cgep\j; (14) bfs\Pjfp cgep\j; (15) ke;j;hpnfhgep\j; (16) !@ghnyhgep\j; (17) mf;ep uA!;ak; (18) knAhgep\j; - ,itfSk;/ RUf;fkhfr; brhy;yg;gl;Ls;sd.
+48
 
-Fwpg;g[- cgh!e fhyj;jpy; cgh!pf;f ntz;oa Fz';fs;: ghh;f;f: 6 - khz;^f;nahgep\j;J - MW fz;l';fs;.
+[[P49]] 2. यचू&र् वेतत्तिल्  इरण्टु पिरिवज: क्रुष्ण यचू&र् वेतत्तिल्  
+ऒरु प्राम्मणम्/ ऒरु आरण्यकम्/ ऒरु उपनिषत् उळ्ळतु.  
+चुक्ल यचू&र्वेतत्तिल्  ऒरु  प्राम्मणम् उळ्ळतु. साम  
+वेतत्तिल् एऴु प्राम्मणम् उळ्ळतु  
+4. अतर्वण वेतत्तिल् ऒरु प्राम्मणम् उळ्ळतु  
+अट्टवणै - V  
+(a) वेताङ््कङ््कळ्  
+(1) स्म्रुतिकळ्  
+(2) इतिहासङ््कळ्  
+3)पजराणङ््कळ्  
+(b)  वेताङ््कङ््कळ् - आऱु ऎऩ्ऱुम् चॊल्वर्  
+चिटैी   वियाकरणम्   चन्तस् निरुक्तम्   चॗयोतिषम् कल्पम्  
 
-rhz;oy;a tpj;iaapy; knehkaj;thjpfs; jAu tpj;iaapy; mgAjghg;kj;thjpfs;.
-
-!j;tpj;iaapy; !@B;kj;thjpfs;.
-
-guth!@njt %gj;ij cgh!pf;Fk; ntW MW Fz';fisa[k; cgh!pf;fntz;Lk; (_d;W t;a{A';fSf;Fk; ,uz;ouz;L Fz';fshf cgh!pf;fntz;Lk;).
-
-guth!@njtDila fhh;ak; KKB@f;fSf;F nkhBkspg;gJ.
-
-www.srihayagrivan.org 47 [[P48]] ml;ltiz - III ntjk; rhiffs; (ntjj;jpw;F cs;s fpisfs;)
-
-Uf;ntj f;U\;z Rf;y !hkntj mjh;tz rhif a#@h; a#@h; rhif ntj ntj ntj rhif rhif rhif ml;ltiz - IV ntjk; ke;j;u ghfk; g;uhk;kz ghfk; (kdg;ghlk; bra;a (ke;j;u';fspd tptuk; ntz;oa ghfk;)
-
-ahf';fspd; bgUik)
-
-Uf; a#@h; !hk mjh;tz ntjk; ntjk; ntjk; ntjk; 1. Uf; ntjj;jpy; Ijnua g;uhk;kzk;/ bfs\Pjf g;uhk;kzk; ,uz;L cs;sd.
-
-www.srihayagrivan.org 48 [[P49]] 2. a#&u; ntjj;jpy; ,uz;L gpupt[: f;U\;z a#&u; ntjj;jpy; xU g;uhk;kzk;/ xU Muz;afk;/ xU cgep\j; cs;sJ.
-
-Rf;y a#&u;ntjj;jpy; xU g;uhk;kzk; cs;sJ. !hk ntjj;jpy; VG g;uhk;kzk; cs;sJ 4. mju;tz ntjj;jpy; xU g;uhk;kzk; cs;sJ ml;ltiz - V (a) ntjh';f';fs; (1) !;k;Ujpfs; (2) ,jpAh!';fs; 3)g[uhz';fs; (b) ntjh';f';fs; - MW vd;Wk; brhy;th; rpiB tpahfuzk; re;j!; epUf;jk; #;nahjp\k; fy;gk; (1)
+(1)
 
 (2)
 
@@ -655,9 +1293,16 @@ Rf;y a#&u;ntjj;jpy; xU g;uhk;kzk; cs;sJ. !hk ntjj;jpy; VG g;uhk;kzk; cs;sJ 4. mj
 
 (6)
 
-www.srihayagrivan.org 49 [[P50]] ml;ltiz - VI ntjk; cg m';f';fs; (cgh';f';fs;)
+49
 
-(ntjj;jpw;F cg m';fkhf MW hp\pfs; mUspa E]y;fs; rh';fpak; nahfk; kPkhk;!k; e;ahak; itnr\pfk; (1)
+[[P50]] अट्टवणै - VI  
+वेतम्  
+उप अङ््कङ््कळ् (उपाङ््कङ््कळ्)  
+(वेतत्तिऱ्कु उप अङ््कमाक आऱु रिषिकळ् अरुळिय नुसल्कळ्  
+चाङ््कियम्     योकम्      मीमाम्सम्    न्यायम्  
+वैचेषिकम्  
+
+(1)
 
 (2)
 
@@ -665,2343 +1310,5990 @@ www.srihayagrivan.org 49 [[P50]] ml;ltiz - VI ntjk; cg m';f';fs; (cgh';f';fs;)
 
 (6)
 
-g{h;t cj;ju kPkhk;!k; kPkhk;!k; (3) (4)
-
-Fwpg;g[ - gu%gj;jpy; <Lgl;lit cgep\j;Jf;fs;. tpgtj;jpy; <Lgl;lit g[uhz';fs;. t;a{Aj;jpYk;/ mh;r;irapYk; - gh";ruhj;u Mfk';fs; mh;r;rhtjhuj;jpy; <Lgl;lit. jpt;a g;uge;j';fs; me;jh;ahkpapy; <Lgl;lit - tpj;iafs;.
-
-www.srihayagrivan.org 50 [[P51]] ml;ltiz - VII ntjk; ,ij ed;F mwpa ntjt;ahfuzk; gapyy; ,jw;F "gpujprhf;fpak;" vd;Wk; bgah; ,yf;fzk; ,Ug;gjhy; t;ahfuzk; gpujp rhf;fpa';fs; Uf;ntj Rf;y a#@h; !hk ntjj;jpw;F mjh;tz rhf;ak; ntjj;jpw;F g[\;gR{j;uk; ntjj;jpw;F ghh;\j g;ujprhf;ak; g;ujprhf;ak; Rtoahfnt R{j;uk; cs;sJ ,Ug;gjhf vdg;gLk; brhy;yg; gLfpwJ www.srihayagrivan.org 51 [[P52]] ml;ltiz- 1y; brhy;yg;gl;l Uf;ntjk; Uf; vd;why;/ vjdhy; njth;fs; Jjpf;fg;gLfpwhh;fnsh my;yJ bjspthf mwpag;gLfpwhh;fnsh mjw;F "Uf;" ; vd;W bgah;. "Uf;" ve;j ,lj;jpy; gjkhf gphpj;J t;at!;ij bra;ag;gl;Ls;snjh me;j ke;j;u';fs; "Uf;". ,g;go 10647 Uf;Ffs; (10552 vd;Wk; brhy;fpwhh;fs;).. ,jw;F 2024 th;f;f';fs;/ th;f;f';fSf;F 1017 !@f;j';fs; (xt;bthU !@f;jj;jpw;F xt;bthU hp\p)/ !@f;j';fSf;F 85 mDthf';fs.; mDthf';fSf;F 64 mj;aha';fs;.
-
-mj;aha';fSf;F 10 kz;ly';fs;.
-
-kz;ly';fSf;F 8 m\;lf';fs; cs;sd. Uf;ntjk;/ mf;dpiaa[k;/ ,e;jpuida[k; mjpfkhfg; ngRfpwJ. bkhj;jk; 3 mf;dpfs;.
-
-1. g[tp mf;dp - ehk; _l;LtJ ( cly; - Rlh;)
-
-2. gu mf;dp - capiu ,Hg;gJ (#hluhf;dp vd;Wk;/ itr;theud; vd;Wk; brhy;yyhk; --- cly; - f;uz';fs;).
-
-3. eL mf;dp - kiHia miltpg;gJ (#hj ntj!d; !@h;ad; - cly; kpd;dy;)
-
-4. g;ug";rk;/vy;yhcyf';fs;/Nu;ad;/re;j;ud;/eBj;u';fs;/ mf;dp tha[ ,tw;wpd; tu;zidfs;/ rfy njtijfSf;Fk; cs;s g;uhu;j;jidfs; ,jpy; cs;sd.
-
-Uf; ntjj;jpy; rpy ,l';fspy; tpkhdk;/ fg;gy;/ 3 rf;fu thfdk;/ vjphpfis; mHpf;Fk; rhjdk; nghd;witfs; ,Ue;jjhfr; brhy;yg;gLfpwJ. mr;tpdp njth;fs; thdj;jpy; 800 to 1500 mile ntfj;jpy; bry;yf;Toath;fs; (,wf;if cs;s Fjpiufs;) vd;Wk; brhy;yg;gLfpwJ.
-
-gilg;gpy; Kjypy; njhd;wpaJ "#yk;". 30 hpf;Ffs; ,ijg; gw;wp brhy;fpwJ.
-
-www.srihayagrivan.org 52 [[P53]] ml;ltiz-1y; brhy;yg;gl;l a#@h; ntjk; ,jpy; 2086 ke;j;u';fs; ,Ug;gjhfr; brhy;tu;. ahf';fs;/ ,tw;iwr;bra;a[k; Kiw Kjypait cs;sd. ,it ,uz;L gpupthf cs;sd.
-
-f;U\;za#@h; ntjk; (2a)
-
-101rhiffs; (fpisfs;)
-
-,Ue;jjhfr; brhy;th;.
-
-,g;nghJ 56 rhiffns cs;sd. mitahtd.
-
-cgep\j;fs; - 32 mitahtd 1. mf;epntrk; 1. flk; 2. Mj;nuak; 2. ijj;jphPak; 3. Mg!;jk;gp 3. gpukk; 4. Mh;r;rhapdk; 4. ifty;ak; 5. MUzp 5. RntjRtjhuk; 6. Myk;gpdk; 6. fUg;gk; 7. MAtufk; 8. ehuhazk; 8. cygk; 9. mk;Ujehjk; 9. Xsnfak; 10. fhyhf;dp Uj;uk; 10. Infak; 11. B@upfk; 11. xsgkd;dpatk; 12. !h;trhuk; 12. flk; 13. Rfufrpak; 13. fgp\;lyflk; 14. njn#hgpe;J 14. fhz;ofPak; 15. jpahdgpe;J 15. fhkyhapdk; 16. gpuktpj;ij 16. fhyhgk; 17. nahfjj;tk; 17. fhnyij 18. j\pzh_h;j;jp 18. rufk; 19. !;fe;jk; www.srihayagrivan.org 53 [[P54]] f;U\;za#@h; ntjk; (2a)
-
-101rhiffs; (fpisfs;)
-
-,Ue;jjhfr; brhy;th;.
-
-,g;nghJ 56 rhiffns cs;sd. mitahtd.
-
-cgep\j;fs; - 32 mitahtd 19. rhfnyak; 20. rhhPupfk; 20. rhuhzPak; 21. nahfrpiB 21. jhz;odk; 22. VfhBuk; 22. Je;Jgk; 23. mf;\p 23. Jk;g[U 24. mtJ]jk; 24. ijj;jPhpak; 25. flUj;uk; 25. ghjz;lePak; 26. Uj;u,jak; 26. ghuj;th#p 27. nahfFz;lypdp 27. ghy!;fpdk; 28. g";rgpukk; 28. gpuhr;aflk; 29. gpuhzmf;dpnAhj;uk; 29. khdtk; 30. ftprk;juzk; 30. ikj;jpuazPak; 31. tuhfk; 31. thJ]yk; 32. !u!;tjp ufrpak; 32. th;je;jtPak; (7 vd;gJ ,y;iy)
-
-33. thuhazPak; 34. thuhAk; 35. itfherk; 36. rhl;ahaeP 37. rpahkhadk; 38. RntjhRtjhuk; 39. Ahhpj;jputpak; 40. AhhPujk; 41. Auz;anfrp www.srihayagrivan.org 54 [[P55]] kPjp rhiffs; tptuk; bjhpatpy;iy.
-
-2(b) Rf;y a#@h; ntjk; (,th;fs; tlf;nf mjpfk;)
-
-15 rhiffSk;/ 17 cgep\j;Jf;fSk; cs;sjhfr; brhy;th;.
-
-mitahtd.
-
-15 rhiffs; cgep\j;Jfs; - 17 1. th#rndak; 1. #hghyk; 2. fhz;tk; 2. Ak;!k; 3. #hghyk; 3. gukAk;!k; 4. bgsnjak; 4. !@ghyk; 5. khj;jpahd;jpdk; 5. khe;j;hPfk; 6. fhnghyk; 6. epuhyk;gk;
-
-7. itdnjak;**  
-
-7. jpup;rpfpg;ukhzk;
-
-8. itdnjak;**  
-
-8. kz;lyg;ukhzk; 9. ghuhruk; 9. mj;itja jhufk; 10. gukhtofk; 10. ig!;fdk; 11. Mgofk; 11. gpB@ 12. bgsz;outj;!k; 12. JhpahjPjk; 13. ig#thgk; 13. mj;ahj;kk; 14. bfse;njak; 14. ah#;" ty;f;ak; 15. itnjak; 15. rhl;ahadp 16. jhu!huk; 17. Kf;jpfk; ** 7;/ 8 btt;ntW www.srihayagrivan.org 55 [[P56]] a#@h; ntjk; bjhlh;ghd kw;w E]y;fs; 1. ijj;jphPa g;uhk;kzk; - ijj;jphpa ke;jpu';fspd; ahf tpsf;fk; 2. rjgj g;uhk;kzk; - ,J !@f;y a#@h; ntj gh\;ak; 3. ijj;jphPa Muz;afk; ntj ke;jpu';fspypUe;J bjhFf;fg;gl;lJ 4. g;uAjhuz;afk; !@f;y a#@h; ntjj;jpypUe;J bjhFf;fg;gl;lJ.
-
-!k;Apij vd;why; ke;jpu';fspd; Tl;lk; vd;W brhy;th;.
-
-jpj;jphp kfhp\p guk;giuahy; f;U\;z a#@h; ntj ke;jpu';fSf;F ijj;jphPa !k;Apij vdg; bgah; te;jJ.
-
-a#@h; ntjk; - 7 fhz;lk; - ,e;j VG fhz;lKk;/ fhz;lk;/ g;ughlfk;/ g;ur;dk; vd;W gphpf;fg;gl;Ls;sJ.
-
-2(b) !@f;y a#@h; ntjk; - ,J th#!nda !k;Apij vd;Wk; brhy;y;g;gLk;. ,J tl ehl;oy;gpugyk;. ah#;"
-
-ty;f;ah; mUspaJ. ,th; itrk;ghaduplkpUe;J gphpe;jth;.
-
-,jpy; 40 mj;ahak; cs;sJ. 40tJ mj;ahak; <nrhgdp\j; a#@h; ntjj;jpy; cs;sJ. g;uAjhuz;af cgep\j;. ,J a#@h; ntj rhuk;.
-
-m!njh kh !j;fka/ jk n!hkh #;nahjph; fka/ k;Uj;nahkh mkph;jk fka/ ,jd; mh;j;jk;: (m!j;jpypUe;J vd;id !j;jpw;F miHj;Jr; bry;. ,Uspy; ,Ue;J vd;id xspf;F miHj;Jr; bry;. kuzj;jpypUe;J vd;id rhfhikf;F miHj;Jr; bry;).
-
-www.srihayagrivan.org 56 [[P57]] ,e;j cgep\j;jpy; ah#;" ty;f;ah; - ikj;nuap ,ilna ele;j !k;thjk; cs;sJ.
-
-<rhth!;a cgep\j; (Rf;y a#@h; ntjk;)
-
-mf;nd ea !@gjhuhna ............................gpnjk ,e;j ke;j;uj;jpd; bghUs;: (mf;dp njtnd/ xspg; bghUns v';fspd; vy;yhr; bray;fisa[k; eP mwpgtd;. eh';fs; bra;j tpidg; gaid mDgtpf;f v';fis mDgtg; ghijapy; ,l;Lr; bry;. jtW bra;ahikia v';fSf;F czh;j;J........)
-
-ml;ltiz 1y; brhy;yg;gl;l !hk ntjk;...(3)
-
-!hk ntjk; vd;gJ gw;gy hp\pfs; gw;gy bja;t';fisg; gw;wpr; brhd;d g;uhh;j;jdh fPjk; MFk;. hp\pfs;/ ,itfis mrhPhp nghy; nfl;L ekf;F mspj;jhh;fs;. ,it ,uz;L gphpt[fshf cs;sd. ,jpy; 1875 ke;j;u';fs; ,Ug;gjhfr; brhy;tu; khWgl;l !;tu';fisf;bfhz;lJ 1. g{h;thh;rpjk; - MW gphpt[fs; 2. cj;juhh;rpjk; - xd;gJ gphpt[fs; bkhj;jk; 30 mj;jpahak;.
-
-446 jrjpfs; (jrjp vd;why; 10 vd;W bghUs;)
-
-1000 gphpt[fs; (!hiffs); ,Ue;jjha[k; 17 rhiffs; jhd; kp";rpaJ vd;Wk; brhy;thh; cz;L kw;Wk; rpy bghpnahh;fs; jw;nghJ _d;W jhd; cs;sJ vd;Wk; brhy;th;. hpf;/ gj!;/ gj!;njhkk; ,g;gog;gl;l f;ukj;ij cilaJ !hkk;. !hkk; 5 tpjkhft[k;/ 7 tpjkhft[k; gphpf;fg;gl;Ls;sJ. ,jw;F "g';f;jp" vd;W bgah;. mjhtJ gphpt[. xt;bthU g';f;jpf;Fk; xU mjp\;lhd njtij.
-
-www.srihayagrivan.org 57 [[P58]] Ie;J g';f;jp vd;why;: 1 g;u!;jhtk;/ 2 cj;fPjk;/ 3 g;ujpAhuk;/ 4 cgj;utk;/ 5 epjdk; VG g';f;jp vd;why; 6 g;uztk; 7 A@';fhuk; vd;gij nrh;j;Jf; bfhs;s ntz;Lk;.
-
-,jpy; rhe;njhf;a cgep\j;/ nfnehgep\j; - ,uz;L cgep\j;Jf;fs; cs;sd. Inuhg;gpa r';fPjf; FwpfSk;/ xypa[k;/ !;tuKk; rhkfhdj;Jld; xj;Js;sJ. ,ijg; gw;wp lr;Rf;fhuh;fs; epiwa E]y;fis btspapl;Ls;shh;fs;.
-
-b#h;khdpaUk; ,g;gona Muha;r;rp bra;J epiwa E]y;fs; btspapl;oUf;fpwhh;fs;.
-
-17 gpupt[fspy;/ uhzhadPak;/bfsjkk;/ vd;w ,uz;Lk; mjpfkhff; fhdk; bra;ag;gLfpwJ.
-
-rhe;njhf;a cgep\j; - ,J rhe;njhf;a g;uhk;kzj;ijr; nrh;e;jJ.
-
-1. cj;jhyf MUzp -- ,th; !j;tpj;iaia !;ntj nfJt[f;F cgnjrpj;jhh;.
-
-2. kApjh! Ijnuah; -- ,th; g[U\ tpj;iaia !;ntj nfJt[f;F cgnjrpj;jhh;.
-
-3. !j;a fhk #hghyh; -- ,th; !k;th;f;f tpj;iaia !;ntj nfJt[f;F cgnjrpj;jhh;.
-
-4. rhz;oy;ah; -- ,th; rhz;oy;a tpj;iaia !;ntj nfJt[f;F cgnjrpj;jhh;.
-
-5. g;uthAz i#typ -- ,th; g";rhf;dp tpj;iaia !;ntj nfJt[f;F cgnjrpj;jhh;.
-
-www.srihayagrivan.org 58 [[P59]] ,itfs; vtw;iwf; Fwpg;gJ vd;why; fLf;fhapd; Fz';fis mwpe;j itj;ad;/ mst[k;/ Kiwa[k; bjhpe;J mij nehahspf;F bfhLf;f nehahsp itj;ah; brhy;ypago mijr; rhg;gpl;L gyd; bgWfpwhd;. ,tw;wpd; mst[k;/ Kiwa[k; mwpahJ nehahsp jd; ,\;lj;Jf;Fr; rhg;gpl;lhy; KGg; gaid mila khl;lhd;. bfLjiya[k; milthd;.
-
-,J  
-
-fLf;fhapd; Fw;wky;y.
-
-ke;j;uKk; fLf;fhiag; nghd;wnj. ,ij brhy;tjw;F cj;jhyf MUzp nghd;w hp\pfs; njit.
-
-,jpy; (!hkntjj;jpy;)
-
-jh;kj;jpd; gphpt[fs; brhy;yg; gLfpd;wd.
-
-1) af;"k; 2) mj;aadk; 3) jhdk; - ,J Kjy; gphpt[ jtk; - ,J ,uz;lhtJ gphpt[ (thdg;u!;jk;)
-
-g;uA;kr;rhhp jh;kk; - ,J _d;whtJ gphpt[ thf;fpw;F ehd;F gFjp ,Ug;gjhf brhy;yg;gLfpwJ: 1) guh 2) gr;ae;jp 3) kj;akh 4) itfhP ,jpy; itfhP kl;Lk; eilKiwapy; tps';FfpwJ. kw;w _d;Wk; cs;ns kiwe;Js;sJ.
-
-nfnehgep\j;: ahuhy;? vd;gJ nfs;tp. cyf';fspd; ,af;fk; - ahuhy;? g[tp <h;g;g[ tpjp - ,J fz;Lgpof;fg; gLtjw;F Kd;ghfnt ,Ue;J bfhz;L,Uf;fpwJ. R{h;aidr; Rw;wp cs;s tl;lg; ghijapy; gy fpuf';fs; ,a';Ffpd;wd. vg;nghJ ,a';f Muk;gpj;jJ vd;gd nghd;w nfs;tpfs;/ gjp;y;fs; ,jpy; cs;sd. ,e;j cgep\j;jpy; 35 ke;j;u';fs;/ 4 gFjpfs; cs;sd. ,jw;F Mjpr';fuh;/ $kj;th; ,UtUk; "gh\;ak;" vGjpapUf;fpwhh;fs; (cgep\j; thpirapy; 2tJ cgep\j;jpy; tptu';fs; bfhLf;fg;gl;Ls;sd).
-
-www.srihayagrivan.org 59 [[P60]] rhe;njhf;a cgep\j; (!hk ntjk;)
-
-!hk fhdk; bra;gtd; vd;W bghUs;. gj;J mj;aha';fs; .
-
-,jw;F ijj;jphPa cgep\j;ijg; nghy rpwg;g[ cz;L. mBu tpj;ia/ Mfhr tpj;ia/ kJ tpj;ia/ rhz;oy;a tpj;ia / g;uhz tpj;ia/ g";rhf;dp tpj;ia/ g{kh tpj;ia/ jAu tpj;ia vd;W gy gphpt[fs; cs;sd.
-
-(cgep\j; thpirapy; 9tJ cgep\j;jhf tptu';fs; bfhLf;fg;gl;Ls;sd)
-
-!hk ntjj;jpy; bfsjkk;/ uhizajPak;/ i#kpdPak; vd;W _d;W gphpt[ cz;L.
-
-bfsjk- jhz;l;a g;uhA;kzk;/ !k;tpjhd g;uhA;kzk;/ njtjhj;aha g;uhA;kzk;/ !k;Apnjhgep\j; g;uhA;kzk;/ \l;tpk;! g;uhA;kzk;/ Mh;n\a g;uhA;kzk;/ !he;njhf;a g;uhA;kzk;/ tk;! g;uhA;kzk; vd;W vl;L g;uhA;kz';fs;.
-
-Muz;afk; - rhe;njhf;a Muz;afk; cgep\j; - rhe;njhf;a cgep\j; uhzajPa !k;Apij - ,jw;F jdpahf g;uhA;kzk;/ Muz;afk;/ cgep\j; ,it ,y;iy.
-
-i#kdPa !k;Apij - ,jpy; i#kdPa g;uhA;kzk;/ i#kdPa g;uhA;kz Muz;afk;/ nfnehgep\j;J cs;sd.
-
-ml;ltiz- 1y; brhy;yg;gl;l mjh;tz ntjk; (4)
-
-mwpahik vd;fpw ,Uis "mjh;" vd;Dk; mdy; vhpg;gjhy; ,jw;F mjh;t ntjk; vd;W bgah;. 5987 ke;j;u';fs; ,Ug;gjhfr;brhy;tu;.
-
-ke;j;u';fspd; nrh;f;if !k;Apij. mjh;t ntjj;jpw;F/ cg ntj';fshf rh;g;g ntjk;/ gprhr ntjk;/ mRu ntjk;/ ,jpAhr ntjk;/ g[uhz ntjk;/ Ma[h; ntjk;/ ae;j;u je;j;u ntj';fs; vd;W gythwhf ,Ug;gjhfr; brhy;th;.
-
-www.srihayagrivan.org 60 [[P61]] bghJ - b!sdf !k;Apij/ gpg;gyhj !k;Apij vd;W ,uz;L !k;Apijfs;. nfhgj g;uhAk;zk;/ g;ur;ndhgep\j;/ khz;^f;a cgep\j;/ e;U!pk;A jhgePa cgep\j; ,itfs; ,ijr; nrh;e;jJ.
-
-,jw;Fs;s rhiffs; (fpisfs;) gpg;gyhj rhif/ !;bjsj rhif/ bksj rhif/ brsdfPa rhif/ #h#y rhif/ #yj rhif/ g;uk;k ntj rhif/ ntj rhf rhif/ rhuz itj;a rhif/ vd;W gy rhiffs; cs;sd.
-
-,jw;F 31 cgep\j;Jfs; ,Ug;gjhfr; brhy;th;. mitahtd: 1. g;ur;dk; 17. R{h;ad; 2. Kz;lfk; 18. Mj;kh 3. khz;Lf;ak; 19. ghRgjk; 4. mjh;t rpuk; 20. gug;uk;kk; 5. mjh;t rpfk; 21. j;upg[ujhgdp 6. g;uAj;rhghyk; 22. njtp 7. e;U!pk;A Aj;jhgzp 23. ghtdk; 8. ehuj ghpt;uh#k; 24. g!;krhghyk; 9. rPjh/ 25. fzgjp 10. rukk; 26. kAhthf;ak; 11. kAhehuhazk; 27. nfhghyjhgzp 12. uhkuA!;ak; 28. f;U\;zk; 13. uhkjhgdP 29. Aaf;hPtk; 14. rhz;oy;ak; 30. jj;jhj;nuak; 15. g;uk;k Ak;! ghpt;uh#fk; 31. fh%lk; 16. md;dg{h;zk; mjh;tz _y!k;Apij/ 20 fhz;l';fshf gphpj;J gpwF g;ughlf';fs; / mDthf';fs;/ !@j;u';fs;/ ke;j;u';fs; vd;W bjhFf;fg;gl;Ls;sd. bkhj;jk; 5847 ke;j;u';fs;. mjh;tzk; www.srihayagrivan.org 61 [[P62]] bjhpe;jth;fs; fh\;kPhpy; rpyh;/ fhrpapy; rpyh; ,g;nghJk; ,Uf;fpwhh;fs;.
-
-Rkhh; 1575Mk; Mz;oy; "gAhtd;" vd;fpw g;uhkzd; K!;ypkhf kjk; khwp mjh;tz ntjj;ij ghurPf bkhHpapy; vGjpdhd;. ,!;yhkpah;fSf;F ,J tug;urhjkhf mike;J tpl;lJ.
-
-neha;fSf;F ntz;oa rpfpr;irfs; ,e;j ntjj;jpy; cs;sJ.
-
-thdpay; ufrpa';fs; ,e;j ntjj;jpy; cs;sd. #yk;/ epyk;/ fhw;W/ fdy; (beUg;g)[/ Mfhak; ,tw;why; neha;fis vg;go Fzg;gLj;jyhk; vd;gJk; ,jpy; cs;sJ. "Apg;dhork;"
-
-,jpy; brhy;yg;gl;Ls;sJ. bry;tj;ij mila[k; tHp _ypiffspd; tptuk; ,jpy; cs;sJ.
-
-mjh;t ntjj;jpypUe;J b#h;kd; tp";"hdpfs; Mspy;yhj (igyl;oy;yhj) (V-I, V-II, V-III)nghh; tpkhd';fis cUthf;fp ,';fpyhe;ijj; jhf;fpdhh;fs;. g;uhz tha[/ fhpakpy tha[ tp\ak; ,e;j ntjj;jpy; cs;sJ. uz rpfpr;ir/ mjw;fhd fUtpfs; bra;a[k; Kiwia tpsf;Fk; tptu';fs; ,e;j ntjj;jpy; cs;s "ruf!k;Apij" apy; fhzg;gLfpwJ.
-
-(j";rht{h; ru!;tjp kAhypy; ,e;j E]y; cs;sJ).
-
-fz;fSf;Fj; bjhpahj fpUkpfs; clypy; tiy nghy; cs;sd vd;W ,e;j ntjj;jpy; brhy;yg;gl;Ls;sJ. Uj;u ;tuk; (itu!; #;tuk;) gw;wpa[k; Fwpg;g[fs; cs;sd. Kfk; tHpahfr; bry;Yk; fpUkpfs;/ clypy; g[Fk; fpUkpfs;/ _f;F tHpahfr; bry;git/ njhy; tHpahfr; bry;git nghd;w fpUkpfs;. ,f;fpUkpfshy; Vw;gLk; neha;fisg; gw;wpa tptu';fs; cs;sd.
-
-,aw;if kUj;Jtk; ,jpy; brhy;yg;gLfpwJ. _ypiffspd; bgah;/ mtw;wpd; gyd; ,jpy; cs;sJ. kzp/ ke;j;u/ xs\j rpfpr;irfs;/ mjh;tzP #gk;/ ahfk;/ jhdk;/ !;t!;jpthrdk;/ mtnr!dk;/ mtkhh;#dk;/ !;ehdk; 2 M!;fpu!p/ (khdrPf rf;jp)/ 3 ijtP (tha[/ #yk;/ epyk;/ R{h;a rf;jp)/ 4 khD\p (kUj;Jth;fs;) ,it nghd;w rpfpr;ir Kiwfs; brhy;yg;gl;Ls;sd.
-
-www.srihayagrivan.org 62 [[P63]] rhe;jp fh;khf;fs; mjhtJ neha;f;F jf;fthW rhe;jp bra;J bfhs;tJ/ rpj;jg; g;uikf;F Tl/ ,jpy; tptu';fs; cs;sd.
-
-g;uk;k xsjdk;- mhprpa[ld; ey;y #yk;/ ePh; fyf;fhj ghy;/ n!hkk; nghd;w X\jpfs; fye;j md;dk; ,itfis rhg;gpl;lhy; Vw;gLk; f;"hdk;/ ePz;l Ma[s;/ cly; tY/ ey;y ,y;ywk; nghd;w gyd;fSf;fhd tptuk; cs;sJ.
-
-tpnuhjpfis mHpg;gjw;fhd ke;jpuk; cs;sJ. jpUkzk;/ tPL vg;go ,Uf;f ntz;Lk;/ fhyigutd;/ ehp/ <f;fs;/ fhf';fs;/ Ma[j';fs;/ tpy; mk;g[/ kpd;dy;/ ,o/ bts;sk;/ beUg;g[/ ;tuk;/ Bak;/ ,tw;why; Vw;gLk; kuzk;/ md;dj;jpd; bgUik/ g;uhz tpj;ia/ md;dka/ g;uhzka/ kndhka/ tpf;"hd ka/ Mde;j ka nfhr';fs; gw;wpa tptu';fs; cs;sd. Vfhjr Uj;uh;fs; gw;wpa tptu';fs; cs;sJ.
-
-mRuh;fs;: 1. vy;yh fhyj;jpYk;/ vy;yh ,lj;jpYk; flt[is Vw;fhjtd; 2. fh;tKs;s eh!;jpfd; 3. jd;idg; gw;wp bghpjhf epidg;gtd; 4. Raeyf;fhud; 5. J\;ld; 6. fhkhe;jfd; 7. Kd;nfhgp 8. mf;fpukf;fhud; 9. bfh^ud; ,th;fbsy;yhk; mRuh;fs; vd;W ntjk; brhy;fpwJ.
-
-g;uk;kr;rhpa !@f;jk; ,jpy; cs;sJ.
-
-kdpjh;fspd; ght';fisg; nghf;fp mth;fis ghtkw;wth;fshfr; bra;a[k; njtijfs; ,jpy; brhy;yg;gl;Ls;sd.
-
-www.srihayagrivan.org 63 [[P64]] g{kpapy; trpf;Fk; njtijfs; brhy;yg;gl;Ls;sd - tptuk; tUkhW: 1. mf;dp 26. nAhj;uh: 2. td!;gjp (jhtu cUtpy; cs;s njtij)
-
-27. tPUjhk; g";ruh#;ahdp 3. X\jpfs; 28. n!hkd; 4. tPUj: 29. jh;g;g: 5. mnAhuhj;u 30. at: 6. rga;a 31. g';fs; 7. c\h:
-
-32. !A:  
-
-8. ghh;j;jpth:grt: 33. muhj 9. Muz;ah:k;Ufh: 34. uBhk;!p 10. g{kp 35. rh;g;gk; 11. aBh;fs; 36. g[z;a #d';fs; (g[dpjkhd ahf';fs; )
-
-12. gh;tj';fs; 37. kuzk; (11 tpjkhd kuz';fs;)
-
-13. fly;fs; 38. UJf;fs; 14. ejpfs; 39. UJgjp 15. ntrd;jh: 40. Mh;j;jtk; 16. g{kpapy; epiyahf ,Uf;Fk; rf;u';fs; 41. Ahad 17. t!t: 42. !kh: 18. mjh;thz: 43. !k;t!;ru: 19. m';fpu!h: 44. kh!h: 20. ahf njtijfs; 45. tp!;n;tnjth: njt g!;a: 21. v#khdd; 47. g{jk; 22. Urd; 48. g{jhdhk;/ g{jgjp 23. rhkhsp 49.ng\#d; 24. ng\#hdp 25. a#@ www.srihayagrivan.org 64 [[P65]] me;jupB njtijfs; tptuk; tUkhW: 1. fe;jh;th;fs; 11. rFe;jgdp 2. mg;!uh: 12. gt 3. re;j;ukh: 13. !h;t: 4. tha[ 14. Uj;u: 5. gh;#d;ad;(kiH njtij) 15. gRgjp: 6. me;jhp;Bd; 16. ,\@ 7. jpf;Ffs; 17. akd; 8. !h;thMrh: 18. gpju: 9. n!hk: 19. me;jhpf;\rj: njth: 10. gBpfs; 20. Uj;uh: thdpy; trpf;Fk; njtijfs; - 1) ,e;jpud; 13) j;t\;lh
-
-2) g;UA!;gjp **  
-
-14) m!;tpbjs 3)R{h;ad;
-
-15) g;UA!;gjp **  
-
-4) uh#htUz: 16) mjh;kh 5) kpj;ud; 17) tp!;nt Mjpj;a: 6) tp\;Q 18) bja;tPf gBpfs; 7) gfd; 19) j;bas 8) mk;rd; 20) eBj;jpu';fs; 9) tpt!;thd; 21) rg;j hp\a: 10) rtpjhnjtd; 22) njtp : Mg: 11) jhjh 23)g;u#hgjp 12) g{\h 24) jptp\jh:njth: ** 2. njt FU; 15. mRuFU www.srihayagrivan.org 65 [[P66]] g{kpapy; 48/ me;jhp;Bj;jpy; 20/ FU!;jhdj;jpy; 23/ Mf 91.
-
-nkYk; ,e;j ntjj;jpy; a[j;jk;/ gilfs;/ jsgjp/ btof;Fk; Fz;L/ fz;zp bto/ ifbawp Fz;L/ thdpy; brd;W jhf;Fk; ae;j;uk;/ mk;gpd; Edpapy; itj;J va;tJ/ ejpfs;/ Fs';fspd; Xu';fspy; kiwj;J itf;fg;gLk; Fz;Lfs;/ kiyapd; kiwt[g;gFjpf;Fk;/ flYf;Fs;Sk; brd;W jhf;FtJ --- ,it gw;wpa tptu';fs; cs;sd. J]h;th!;j;uk; (fz;zp g[iff; Fz;L)
-
-jk!h!;j;uk; (fz;fs; k';fp jLkhWjy;)/ rk;nkh;fheh!;j;uk; (kaf;f kUe;ijg; nghy)
-
-,g;go gyg;gy m!;j;u';fspd; tptu';fs; cs;sd.
-
-ml;ltiz-II y;brhy;yg;gl;l ke;j;uk;( !k;Apij) (1)
-
-itjPf fu;khf;fspy; brhy;yg;gLk; ke;j;u';fs; ,jpy; cs;sd. g;uhh;j;jdh ke;j;u';fs;/ MrPh;thj ke;j;u';fs; - ,ita[k; ,jpy; mlf;fk;. jh;k R{B;k';fisa[k; ,jpy; bjhpe;J bfhs;syhk;.
-
-hpf; ntjj;jpy; ,uz;L gphpt[ (1) rhfyg; gphpt[ (2)gh!;fyg; gphpt[.
-
-rhfy gphptpy;/ Uf; ntjj;jpw;F rhfy !k;Apij. ,jw;F g;uhA;kzk;/ Ijnua g;uhA;kzk;. ,jw;F Muz;afk;/ Ijnua Muz;afk;. ,jw;F cgep\j;/ Ijnua cgep\j;.
-
-gh!;fyg; gphpt[ - ,jw;F gh!;fy !k;Apij/ bfs\PjpfP g;uhA;kzk;/ !h';f;ahad Muz;afk;/ bfs\pjPfP cgep\j; - ,it cs;sd.
-
-ml;ltiz-IIy; brhy;yg;gl;l g;uhA;kzk; (2)
-
-ke;j;u';fSf;Fk;/ f;hpiafSf;Fk; cs;s rk;ge;jk;/ ahf tpjpfs;/ ahf';fisr; bra;a[k; Kiwfs;/ ntjhe;jf; bfhs;iffs;/ cjhuzf; fijfs;/ El;gkhd cgnjr';fs;/ g;uha!;rpj;jk;/ !;njhj;u';fs;/ guk;giu gw;wpa fijfs; ,jpy; www.srihayagrivan.org 66 [[P67]] cs;sd. ahfj;ij elj;j/ ahfj;ij elj;Jk; a#khddhy; thpf;fg;gLk; "hpj;tpf;Ffs;" gw;wpa tptuk; cs;sJ. mth;fs; 4 fz';fs;. mitahtd: 1. nAhj;U fzk; Uf;ntj mjpfhupfs; (Uf;ntj ghuhazk; bra;gth;)
-
-2. mj;th;a[ fzk; - a#@h; ntjpfs; (a#@h; ntj ghuhazk; bra;gth;)
-
-3. cj;fhj;U fzk; - !hk ntjpfs; (!hk ntj ghuhazk; bra;gth;)
-
-4. g;uA;k fzk; (a#@h; ntjpfs;)
-
-ml;ltiz-IIy; brhy;yg;gl;l Muz;afk; (3)
-
-thdg;gpu!;jh;fs;/ rd;ah!pfs; fhl;oy; gof;f ntz;oait ,jpy; cs;sd. vd;bdd;d ahfk; vg;go vg;go bra;jhy; vd;d gyd; vd;gd nghd;w tptu';fSk; cs;sd.
-
-ml;ltiz-IIy; brhy;yg;gl;l cgep\j; (4)
-
-gfthidg; gw;wpa jj;t';fisa[k;/ gftj; Fz j;ahdj;ija[k; tpthpf;fpwJ (!j;tpj;ia/ jAu tpj;ia/ g{k tpj;ia Kjypad). gfthDld; beU';fp ,Ug;gjhy;/ mjhtJ gfthdpd; !;t%g/ %g/ Fzk;:- ,tw;iwj; bjhptpg;gjhy;.
-
-"cgep\j;"
-
-vd;Wk; brhy;yg;gLfpwJ.
-
-cgep\j;Jfs; 108 vd;W brhy;yg;gl;oUe;jhYk;/ gj;J cgep\j;Jfs; Kf;fpakhf brhy;yg;gLfpd;wd.
-
-,J  
-
-""hdfhz;lk;"
-
-vd;Wk; brhy;yg;gLfpwJ.
-
-gj;J cgep\j;Jf;fspd; tptuj;ij "cgep\j;Jf;fs;"
-
-vd;fpw jdpahd jiyg;gpd; fPH; bfhLf;fg;gl;Ls;sJ.
-
-bghJ - a#@h; ntjk; - f;U\;z a#@h; Rf;y a#@h; vd;W ,uz;L gphpt[. f;U\;z a#@h; ntjk; ,uz;L fpisfs;.
-
-www.srihayagrivan.org 67 [[P68]] xU fpis: ijj;jphPa !k;Apij/ g;uhA;kzk;/ Muz;afk;/ cgep\j;.
-
-,d;bdhU fpis:-fl !k;Apij fnlhgep\j;/ fgp!;jy fl !k;Apij vd;Wk; xU gphpt[. ikj;uhapzP !k;Apij/ ikj;uhapzP cgep\j;/ r;ntjhr;tjnuhgep\j;J/ vd;W gphpt[fs;.
-
-Rf;y a#@h; - khj;ae;jpd ghlk;/ fhz;t ghlk; vd;W ,uz;L gphpt[fs;. ghlj;jpd; bgahpnyna !k;Apijfs;.
-
-cjhuzk; - khj;ae;jpd !k;Apij/ fhz;t !k;Apij.
-
-<rhth!;a cgep\j;J.
-
-,uz;L ghl';fspYk; rjgj g;uhA;kzk; cz;L. g;UAjhuz;af cgep\j; ,jpy; cs;sJ.
-
-ml;ltiz-IIIy; brhy;yg;gl;l ntj';fspd; rhiffs; (1) Uf;ntj rhif 21 rhiffs; ,Ue;jjhft[k;/ jw;nghJ 6 rhiffs; kl;oy; ,Ug;gjhft[k; brhy;yg;gLfpwJ. mitahtd: 1. rhfyk; 2. g[\;fyk; 3. Mr;tyhadk; 4. rh';fhadk; 5. Ijnuak; 6. khz;^fhadk; ml;ltiz-IIIy; cs;s f;U\;z a#@h;ntj rhif 101 rhiffs; ,Ue;jbjd;Wk;/ 86 kl;Lk; ,Ue;jbjd;Wk;/ jw;nghJ 5 rhiffns cs;sbjd;Wk; brhy;yg;gLfpwJ.
-
-mit: 1. rufrhif 2. fhlf !k;cwpij 3. fgp\;ly rhif 4. ikj;uhazp rhif vd;w fyhg rhif 5. ijj;jphpa rhif www.srihayagrivan.org 68 [[P69]] ml;ltiz-IIIy; brhy;yg;gl;l Rf;y a#@h; ntj rhif ,jpy; 17 rhiffs; ,Ue;jjhfr; brhy;yg;gLfpwJ. ,g;nghJ ,Ug;gJ 2 rhiffs;. mit- (1)
-
-th#rnda !k;Apij rjgj g;uhA;kzk; g;uAjhuz;a cgep\j; fhj;ahad r;busj !@j;uk; gh!;fu f;UA;a !@j;uk; ; (2)
-
-fhz;t rhif ml;ltiz-IIIy; cs;s !hk ntj rhif _d;W rhiffs; cs;sd (1)
-
-bfsjk rhif (2)
-
-uhzhadPa rhif (3)
-
-i#kdPa rhif ml;ltiz-IIIy; cs;s mjh;tz ntj rhif ,uz;L rhiffs; cs;sd (1)
-
-gpg;gyhj rhif (2)
-
-brsdf rhif ml;ltiz-IVy; cs;s ke;j;ughfk; xt;bthU ntjj;jpYk;/ Mrhh;ad; brhy;y/ rp\;ad; jpUk;gr; brhy;Yk; ghfk;. kddk; bra;a[k; ke;j;u';fs; Uf;/ a#@h; !hk/ mjh;tz vd;fpw ,e;j ehd;F ntj';fspYk; cs;sd.
-
-ml;ltiz-IVy; brhy;yg;gl;l g;uhA;kzghfk; g;uhA;kz ghfj;jpy;/ xt;bthU ntjj;jpYk; cs;s ke;j;u';fspd; tptuk; ngrg;gLfpwJ. ahf';fs; vjw;fhfr; www.srihayagrivan.org 69 [[P70]] bra;ag;gLfpd;wd/ mitfspd; bgUik vit vd;gJk; brhy;yg;gLfpwJ.
-
-ml;ltiz-IVy; g;uhk;kzghfj;jpy; Uf; ntjj;jpy; cs;s (1)
-
-Ijnua g;uhA;kzk; ,jpy; 40 mj;aha';fs; cs;sd. ,jpy; ntj fhyg;gHf;f tHf;f';fs;/ ntj fhy bewpKiwfs; brhy;yg;gl;Ls;sd.
-
-Rer;nrgd; fij ,jpy; cs;sJ. Mr;tyhad fy;g !@j;uk; ,jpy; cs;sJ. 12 mj;aha';fs; cs;s "r;busjk;"/ 4 mj;aha';fs; cs;s "f;UA;a !@j;uk; " ,jpy; cs;sJ.
-
-ml;ltiz-IVy; g;uhk;kz ghfj;jpy; Uf;ntjj;jpy; (2)bfs\Pjfg;uhk;kzk; Atph; af;"k; - MW mj;aha';fs; (1 Kjy; 6 )/ ahfj;Jf;fhd (af;"k;) !hjd';fs; - _d;W mj;aha';fs; (7 Kjy; 10)
-
-ahfj;Jf;fhd (af;"';fs;)ke;j;u';fs; 20 mj;aha';fs; (11 Kjy; 30) (bfs\Pjf Muz;afk; jdpahf cs;sJ. ,J/ m#hjrj;U vd;gth; ghyfP vd;gtUf;Fr; brhd;dit.)
-
-ml;ltiz-IVy; g;uhk;kz ghfj;jpy; (3)f;U\;z a#@h; ntjk; ,jpy; 1) ijj;jphPa g;uhk;kzk; ijj;jphPa Muz;afk; ijj;jphPa cgep\j; cs;sJ.
-
-ijj;jphPa g;uhk;kzk;/ gfthdpd;/ vy;yhg; gilg;g[fisa[k; tpthpf;fpwJ.
-
-ml;ltiz-IVy; g;uhk;kz ghfj;jpy; (4) Rf;y a#@h; ntjk; ,jpy; "rjgjg;uhk;kzk;"
-
-cs;sJ.
-
-,J  
-
-,uz;L ghf';fshf ,Uf;fpwJ. ahf';fisg; gw;wpa vy;yh tptuKk; ,jpy; brhy;yg;gLfpwJ.
-
-www.srihayagrivan.org 70 [[P71]] ml;ltiz-IVy; g;uhk;kz ghfj;jpy; (5)!hkntjj;jpy; cs;sit ,jpy; 7 g;uhk;kz';fs; ,Uf;fpd;wd. mitahtd: (1)
-
-g";rtpk;r g;uhk;kzk; (n!hk ahfk; bra;ag;gLk; tpjj;ij tpthpf;fpwJ.
+पुर्व  
+उत्तर  
+मीमाम्सम्       मीमाम्सम्  
+
+(3)                 (4)
+
+कुऱिप्पज - पर%पत्तिल् ईटुपट्टवै उपनिषत्तुक्कळ्.  विपवत्तिल्  
+ईटुपट्टवै पजराणङ््कळ्.  व्युहत्तिलुम्/ अर्च्चैयिलुम् - पा"्चरात्र  
+आकमङ््कळ् अर्च्चावतारत्तिल्  ईटुपट्टवै.  तिव्य प्रपन्तङ््कळ्  
+अन्तर्यामियिल् ईटुपट्टवै - वित्यैकळ्.  
+
+50
+
+[[P51]] अट्टवणै - VII  
+वेतम्  
+इतै नऩ्कु अऱिय वेतव्याकरणम् पयिलल्  
+इतऱ्कु "पिरतिचाक्कियम्" ऎऩ्ऱुम् पॆयर्  
+इलक्कणम् इरुप्पताल् व्याकरणम्  
+पिरति चाक्कियङ््कळ्  
+रुक्वेत  
+चुक्ल यचू@र्   साम वेतत्तिऱ्कु अतर्वण  
+चाक्यम्  
+वेतत्तिऱ्कु    पजष्पचुुत्रम्  
+वेतत्तिऱ्कु  
+पार्षत       प्रतिचाक्यम्   प्रतिचाक्यम्  
+चुवऴयाकवे  
+चुुत्रम्  
+उळ्ळतु  
+इरुप्पताक  
+ऎऩप्पटुम्  
+चॊल्लप्  
+पटुकिऱतु  
+
+51
+
+[[P52]] अट्टवणै- 1ल् चॊल्लप्पट्ट रुक्वेतम्  
+रुक् ऎऩ्ऱाल्/ ऎतऩाल् तेवर्कळ् तुतिक्कप्पटुकिऱार्कळो  
+अल्लतु तॆळिवाक अऱियप्पटुकिऱार्कळो अतऱ्कु "रुक्" ् ऎऩ्ऱु  
+पॆयर्.  "रुक्" ऎन्त इटत्तिल् पतमाक पिरित्तु व्यवस्तै  
+चॆय्यप्पट्टुळ्ळतो अन्त मन्त्रङ््कळ् "रुक्". इप्पऴ 10647  
+रुक्कुकळ् (10552 ऎऩ्ऱुम् चॊल्किऱार्कळ्)..  इतऱ्कु 2024  
+वर्क्कङ््कळ्/ वर्क्कङ््कळुक्कु 1017 स@क्तङ््कळ्   (ऒव्वॊरु  
+स@क्तत्तिऱ्कु  
+ऒव्वॊरु  
+रिषि)/  
+स@क्तङ््कळुक्कु  
+
+85
+
+अऩुवाकङ््कळ.्  
+अऩुवाकङ््कळुक्कु  
+
+64
+
+अत्यायङ््कळ्.  
+अत्यायङ््कळुक्कु  
+
+10
+
+मण्टलङ््कळ्.  
+मण्टलङ््कळुक्कु  
+
+8
+
+अष्टकङ््कळ् उळ्ळऩ. रुक्वेतम्/ अक्ऩियैयजम्/ इन्तिरऩैयजम्  
+अतिकमाकप् पेचुकिऱतु.  मॊत्तम् 3 अक्ऩिकळ्.  
+1. पजवि अक्ऩि - नाम् ूट्टुवतु ( उटल् - चुटर्)  
+2. पर अक्ऩि - उयिरै इHप्पतु (चूाटराक्ऩि ऎऩ्ऱुम्/  
+वैच्वानरऩ् ऎऩ्ऱुम् चॊल्ललाम् --- उटल् - क्रणङ््कळ्).  
+3. नटु अक्ऩि - मैHयै अटैविप्पतु (चूात वेतसऩ्  
+स@र्यऩ् - उटल् मिऩ्ऩल्)  
+4. प्रप"्चम्/ऎल्लाउलकङ््कळ्/रे्यऩ्/चन्त्रऩ्/नटीत्रङ््कळ्/  
+अक्ऩि  
+वायज  
+इवऱ्ऱिऩ्  
+वर्णऩैकळ्/  
+चकल  
+तेवतैकळुक्कुम्  उळ्ळ प्रार्त्तऩैकळ् इतिल् उळ्ळऩ.  
+रुक् वेतत्तिल् चिल इटङ््कळिल् विमाऩम्/ कप्पल्/ 3 चक्कर  
+वाकऩम्/  
+ऎतिरिकळै्  
+अHिक्कुम्  
+चातऩम्  
+पोऩ्ऱवैकळ्  
+इरुन्तताकच् चॊल्लप्पटुकिऱतु.  अच्विऩि तेवर्कळ् वाऩत्तिल्  
+800 to 1500 mile  वेकत्तिल् चॆल्लक्वुऴयवर्कळ् (इऱक्कै  
+उळ्ळ कुतिरैकळ्) ऎऩ्ऱुम् चॊल्लप्पटुकिऱतु.  
+पटैप्पिल् मुतलिल् तोऩ्ऱियतु "चूलम्". 30 रिक्कुकळ्  
+इतैप् पऱ्ऱि चॊल्किऱतु.  
+
+52
+
+[[P53]] अट्टवणै-1ल् चॊल्लप्पट्ट यचू@र्   वेतम्  
+इतिल् 2086 मन्त्रङ््कळ् इरुप्पताकच् चॊल्वर्. याकङ््कळ्/  
+इवऱ्ऱैच्चॆय्यजम् मुऱै मुतलियवै उळ्ळऩ. इवै  इरण्टु  
+पिरिवाक उळ्ळऩ.  
+क्रुष्णयचू@र् वेतम्  
+
+(2a)
+
+101चाकैकळ् (किळैकळ्)  
+इरुन्तताकच् चॊल्वर्.  
+इप्पोतु 56 चाकैकळे  
+उळ्ळऩ. अवैयावऩ.  
+उपनिषत्कळ् - 32  
+अवैयावऩ  
+1. अक्निवेचम्  
+1.  कटम्  
+2. आत्रेयम्  
+2.  तैत्तिरीयम्  
+3. आपस्तम्पि  
+3.  पिरमम्  
+4. आर्च्चायिऩम्  
+4.  कैवल्यम्  
+5. आरुणि  
+5.  चुवेतचुवतारम्  
+6. आलम्पिऩम्  
+6.  करुप्पम्  
+7. आहवरकम्  
+8.  नारायणम्  
+8. उलपम्  
+9. अम्रुतनातम्  
+9. ओळकेयम्  
+10.  कालाक्ऩि रुत्रम्  
+10.  ऐकेयम्  
+11. टी@रिकम्  
+11. औपमऩ्ऩियवम्  
+12.  सर्वचारम्  
+12. कटम्  
+13.  चुकरकचियम्  
+13. कपिष्टलकटम्  
+14.  तेचेूापिन्तु  
+14. काण्ऴकीयम्  
+15. तियाऩपिन्तु  
+15. कामलायिऩम्  
+16.  पिरमवित्तै  
+16. कालापम्  
+17. योकतत्वम्  
+17. कालेतै  
+18. तषिणाूर्त्ति  
+18. चरकम्  
+19. स्कन्तम्  
+
+53
+
+[[P54]] क्रुष्णयचू@र् वेतम्  
+
+(2a)
+
+101चाकैकळ् (किळैकळ्)  
+इरुन्तताकच् चॊल्वर्.  
+इप्पोतु 56 चाकैकळे  
+उळ्ळऩ. अवैयावऩ.  
+उपनिषत्कळ् - 32  
+अवैयावऩ  
+19. चाकलेयम्  
+20. चारीरिकम्  
+20. चाराणीयम्  
+21. योकचिटैी  
+21. ताण्ऴऩम्  
+22. एकाटीरम्  
+22. तुन्तुपम्  
+23. अक्षि  
+23. तुम्पजरु  
+24. अवतुसतम्  
+24. तैत्तीरियम्  
+25. कटरुत्रम्  
+25. पातण्टनीयम्  
+26. रुत्रइतयम्  
+26. पारत्वाचूि  
+27. योककुण्टलिऩि  
+27. पालस्किऩम्  
+28. प"्चपिरमम्  
+28. पिराच्यकटम्  
+29.  पिराणअक्ऩिहोत्रम्  
+29. माऩवम्  
+30.  कविचम्तरणम्  
+30. मैत्तिरयणीयम्  
+31.  वराकम्  
+31. वातुसलम्  
+32.  सरस्वति रकचियम्  
+32. वर्तन्तवीयम्  
+(7 ऎऩ्पतु इल्लै)  
+33. वारायणीयम्  
+34. वाराहम्  
+35. वैकानचम्  
+36. चाट्यायनी  
+37. चियामायऩम्  
+38. चुवेताचुवतारम्  
+39. हारित्तिरवियम्  
+40. हारीरतम्  
+41. हरण्यकेचि  
+
+54
+
+[[P55]] मीति चाकैकळ् विवरम् तॆरियविल्लै.  
+2(b) चुक्ल यचू@र्   वेतम् (इवर्कळ् वटक्के अतिकम्)  
+15 चाकैकळुम्/ 17 उपनिषत्तुक्कळुम् उळ्ळताकच् चॊल्वर्.  
+अवैयावऩ.  
+15 चाकैकळ्  
+उपनिषत्तुकळ् - 17  
+1.   वाचूचऩेयम्  
+1.  चूापालम्  
+2.   काण्वम्  
+2.  हम्सम्  
+3.   चूापालम्  
+3.  परमहम्सम्  
+4.   पौतेयम्  
+4.  स@पालम्  
+5.  मात्तियाऩ्तिऩम्  
+5.  मान्त्रीकम्  
+6.  कापोलम्  
+6.  निरालम्पम्  
+7.  वैऩतेयम्**  
+7.  तिरि्चिकिप्रमाणम्  
+8.  वैऩतेयम्**  
+8.  मण्टलप्रमाणम्  
+9.  पाराचरम्  
+9. अत्वैतय तारकम्  
+10.   परमावऴकम्  
+10. पैस्कऩम्  
+11.   आपऴकम्  
+11. पिटी@  
+12.  पौण्ऴरवत्सम्  
+12. तुरियातीतम्  
+13.  पैचूवापम्  
+13. अत्यात्मम्  
+14.  कौन्तेयम्  
+14. याचॗ" वल्क्यम्  
+15.   वैतेयम्  
+15. चाट्यायऩि  
+16. तारसारम्  
+17. मुक्तिकम्  
+**   7्/ 8  वॆव्वेऱु  
+
+55
+
+[[P56]] यचू@र्   वेतम् तॊटर्पाऩ मऱ्ऱ नुसल्कळ्  
+1. तैत्तिरीय प्राम्मणम् - तैत्तिरिय मन्तिरङ््कळिऩ् याक  
+विळक्कम्  
+2. चतपत प्राम्मणम् - इतु स@क्ल यचू@र्    वेत पाष्यम्  
+3. तैत्तिरीय  
+आरण्यकम्  
+
+-
+
+वेत  
+मन्तिरङ््कळिलिरुन्तु  
+तॊकुक्कप्पट्टतु  
+4. प्रहतारण्यकम्  
+
+-
+
+स@क्ल  
+यचू@र्  
+वेतत्तिलिरुन्तु  
+तॊकुक्कप्पट्टतु.  
+सम्हितै ऎऩ्ऱाल्  मन्तिरङ््कळिऩ् वुट्टम् ऎऩ्ऱु चॊल्वर्.  
+तित्तिरि  
+मकरिषि  
+परम्परैयाल्  
+क्रुष्ण  
+यचू@र्  
+वेत  
+मन्तिरङ््कळुक्कु तैत्तिरीय सम्हितै ऎऩप् पॆयर् वन्ततु.  
+यचू@र्   वेतम् - 7 काण्टम् - इन्त एऴु काण्टमुम्/ काण्टम्/  
+प्रपाटकम्/ प्रच्ऩम् ऎऩ्ऱु पिरिक्कप्पट्टुळ्ळतु.  
+2(b)  स@क्ल यचू@र्  वेतम् - इतु वाचूसऩेय सम्हितै  
+ऎऩ्ऱुम् चॊल्ल्प्पटुम्.  इतु वट नाट्ऴल्पिरपलम्. याचॗ"  
+वल्क्यर् अरुळियतु.  इवर् वैचम्पायऩरिटमिरुन्तु पिरिन्तवर्.  
+इतिल् 40 अत्यायम् उळ्ळतु.  40वतु अत्यायम् ईचोपऩिषत्  
+यचू@र्  वेतत्तिल् उळ्ळतु. प्रहतारण्यक उपनिषत्. इतु  
+यचू@र्  वेत चारम्.  
+असतो  मा सत्कमय/  
+तम सोमा  चॗयोतिर् कमय/  
+म्रुत्योमा अमिर्तम कमय/  
+इतऩ् अर्त्तम्:  
+(असत्तिलिरुन्तु ऎऩ्ऩै सत्तिऱ्कु अैHत्तुच् चॆल्.  इरुळिल्  
+इरुन्तु ऎऩ्ऩै औिक्कु अैHत्तुच् चॆल्.  मरणत्तिलिरुन्तु  
+ऎऩ्ऩै चाकामैक्कु अैHत्तुच् चॆल्).  
+
+56
+
+[[P57]] इन्त उपनिषत्तिल् याचॗ" वल्क्यर् - मैत्रेयि इटैये नटन्त  
+सम्वातम् उळ्ळतु.  
+ईचावास्य उपनिषत् (चुक्ल यचू@र् वेतम्)  
+अक्ऩे नय स@पताराये ............................पितेम  
+इन्त मन्त्रत्तिऩ् पॊरुळ्:  
+(अक्ऩि  
+तेवऩे/  
+औिप्  
+पॊरुळे  
+ऎङ््कळिऩ्  
+ऎल्लाच्  
+चॆयल्कळैयजम् नी अऱिपवऩ्.  नाङ््कळ् चॆय्त विऩैप् पयऩै  
+अऩुपविक्क ऎङ््कळै अऩुपवप् पातैयिल् इट्टुच् चॆल्.  तवऱु  
+चॆय्यामैयै ऎङ््कळुक्कु  उणर्त्तु........)  
+अट्टवणै 1ल् चॊल्लप्पट्ट साम वेतम्...(3)  
+साम वेतम् ऎऩ्पतु पऱ्पल रिषिकळ् पऱ्पल तॆय्वङ््कळैप्  
+पऱ्ऱिच् चॊऩ्ऩ प्रार्त्तऩा कीतम् आकुम्. रिषिकळ्/  इवैकळै  
+अचरीरि पोल् केट्टु नमक्कु अळित्तार्कळ्.  इवै इरण्टु  
+पिरिवजकळाक उळ्ळऩ. इतिल् 1875 मन्त्रङ््कळ् इरुप्पताकच्  
+चॊल्वर् माऱुपट्ट स्वरङ््कळैक्कॊण्टतु  
+1. पुर्वार्चितम् - आऱु पिरिवजकळ्  
+2. उत्तरार्चितम् - ऒऩ्पतु पिरिवजकळ्  
+मॊत्तम् 30 अत्तियायम्.  
+446 तचतिकळ् (तचति ऎऩ्ऱाल् 10 ऎऩ्ऱु पॊरुळ्)  
+1000 पिरिवजकळ् (साकैकळ)् इरुन्ततायजम् 17 चाकैकळ् ताऩ्  
+मि"्चियतु ऎऩ्ऱुम् चॊल्वार् उण्टु  मऱ्ऱुम् चिल पॆरियोर्कळ्  
+तऱ्पोतु ूऩ्ऱु ताऩ् उळ्ळतु ऎऩ्ऱुम् चॊल्वर्.  रिक्/ पतस्/  
+पतस्तोमम् इप्पऴप्पट्ट क्रमत्तै उटैयतु सामम्.  सामम्  
+5 वितमाकवजम्/ 7 वितमाकवजम् पिरिक्कप्पट्टुळ्ळतु.  इतऱ्कु  
+"पङ््क्ति" ऎऩ्ऱु पॆयर्.  अतावतु पिरिवज.  ऒव्वॊरु पङ््क्तिक्कुम्  
+ऒरु अतिष्टाऩ तेवतै.  
+
+57
+
+[[P58]] ऐन्तु पङ््क्ति ऎऩ्ऱाल्:  
+1  प्रस्तावम्/   2 उत्कीतम्/ 3 प्रतिहारम्/ 4 उपत्रवम्/ 5  नितऩम्  
+
+.
+
+एऴु पङ््क्ति ऎऩ्ऱाल्  6 प्रणवम् 7 ह@ङ््कारम्  ऎऩ्पतै  
+चेर्त्तुक् कॊळ्ळ वेण्टुम्.  
+इतिल्  चान्तोक्य उपनिषत्/ केनोपनिषत् - इरण्टु  
+उपनिषत्तुक्कळ् उळ्ळऩ.  ऐरोप्पिय चङ््कीतक् कुऱिकळुम्/  
+ऒलियजम्/ स्वरमुम् चामकाऩत्तुटऩ् ऒत्तुळ्ळतु.  इतैप् पऱ्ऱि  
+टच्चुक्कारर्कळ्  
+निऱैय  
+नुसल्कळै  
+वॆळियिट्टुळ्ळार्कळ्.  
+चॆूर्माऩियरुम् इप्पऴये  आराय्च्चि चॆय्तु निऱैय नुसल्कळ्  
+वॆळियिट्ऴरुक्किऱार्कळ्.  
+17 पिरिवजकळिल्/ राणायऩीयम्/कौतमम्/ ऎऩ्ऱ इरण्टुम्  
+अतिकमाकक् काऩम् चॆय्यप्पटुकिऱतु.  
+चान्तोक्य उपनिषत् - इतु चान्तोक्य प्राम्मणत्तैच्  
+चेर्न्ततु.  
+1. उत्तालक आरुणि -- इवर् सत्वित्यैयै स्वेत  
+केतुवजक्कु उपतेचित्तार्.  
+2. महितास ऐतरेयर् -- इवर् पजरुष वित्यैयै स्वेत  
+केतुवजक्कु उपतेचित्तार्.  
+3. सत्य काम चूापालर् -- इवर् सम्वर्क्क वित्यैयै  
+स्वेत केतुवजक्कु उपतेचित्तार्.  
+4. चाण्ऴल्यर् -- इवर् चाण्ऴल्य वित्यैयै स्वेत  
+केतुवजक्कु उपतेचित्तार्.  
+5. प्रवाहण चैूवलि -- इवर् प"्चाक्ऩि वित्यैयै  
+स्वेत केतुवजक्कु उपतेचित्तार्.  
+
+58
+
+[[P59]] इवैकळ्  
+ऎवऱ्ऱैक्  
+कुऱिप्पतु  
+ऎऩ्ऱाल्  
+कटुक्कायिऩ्  
+कुणङ््कळै अऱिन्त वैत्यऩ्/  अळवजम्/ मुऱैयजम् तॆरिन्तु  
+अतै नोयाळिक्कु कॊटुक्क नोयाळि वैत्यर् चॊल्लियपऴ  
+अतैच् चाप्पिट्टु पलऩ् पॆऱुकिऱाऩ्. इवऱ्ऱिऩ् अळवजम्/  
+मुऱैयजम् अऱियातु नोयाळि तऩ् इष्टत्तुक्कुच्   चाप्पिट्टाल्  
+मुऴुप् पयऩै अटैय माट्टाऩ्.  कॆटुतलैयजम् अटैवाऩ्.  
+इतु  
+कटुक्कायिऩ्  
+कुऱ्ऱमल्ल.  
+मन्त्रमुम्  
+कटुक्कायैप्  
+पोऩ्ऱते. इतै चॊल्वतऱ्कु उत्तालक आरुणि पोऩ्ऱ  
+रिषिकळ् तेवै.  
+इतिल्  
+(सामवेतत्तिल्)  
+तर्मत्तिऩ्  
+पिरिवजकळ्  
+चॊल्लप्  
+पटुकिऩ्ऱऩ.  
+1)  यक्"म् 2)  अत्ययऩम् 3) ताऩम्  - इतु मुतल् पिरिवज  
+तवम् - इतु इरण्टावतु पिरिवज (वाऩप्रस्तम्)  
+प्रह्मच्चारि तर्मम् - इतु ूऩ्ऱावतु पिरिवज  
+वाक्किऱ्कु नाऩ्कु पकुति इरुप्पताक चॊल्लप्पटुकिऱतु:  
+1)  परा 2) पच्यन्ति 3) मत्यमा 4) वैकरी  
+इतिल् वैकरी मट्टुम्  नटैमुऱैयिल् विळङ््कुकिऱतु.  मऱ्ऱ  
+ूऩ्ऱुम् उळ्ळे मऱैन्तुळ्ळतु.  
+केनोपनिषत्:  
+याराल्? ऎऩ्पतु केळ्वि. उलकङ््कळिऩ् इयक्कम् - याराल्? पजवि  
+ईर्प्पज विति - इतु कण्टुपिऴक्कप् पटुवतऱ्कु मुऩ्पाकवे इरुन्तु  
+कॊण्टुइरुक्किऱतु. चुुर्यऩैच् चुऱ्ऱि उळ्ळ वट्टप् पातैयिल्  
+पल किरकङ््कळ् इयङ््कुकिऩ्ऱऩ.  ऎप्पोतु इयङ््क आरम्पित्ततु  
+ऎऩ्पऩ पोऩ्ऱ केळ्विकळ्/ पति्ल्कळ् इतिल् उळ्ळऩ.  इन्त  
+उपनिषत्तिल् 35 मन्त्रङ््कळ्/ 4 पकुतिकळ् उळ्ळऩ.  इतऱ्कु  
+आतिचङ््करर्/ कूमत्वर् इरुवरुम् "पाष्यम्" ऎऴुतियिरुक्किऱार्कळ्  
+(उपनिषत्  
+वरिचैयिल्  
+2वतु  
+उपनिषत्तिल्  
+विवरङ््कळ्  
+कॊटुक्कप्पट्टुळ्ळऩ).  
+
+59
+
+[[P60]] चान्तोक्य उपनिषत् (साम वेतम्)  
+साम काऩम् चॆय्पवऩ् ऎऩ्ऱु पॊरुळ्.  पत्तु अत्यायङ््कळ् .  
+इतऱ्कु तैत्तिरीय उपनिषत्तैप् पोल चिऱप्पज उण्टु.  अटीर  
+वित्यै/ आकाच  वित्यै/ मतु वित्यै/ चाण्ऴल्य वित्यै /  
+प्राण वित्यै/ प"्चाक्ऩि वित्यै/ पुमा वित्यै/ तहर वित्यै  
+ऎऩ्ऱु पल पिरिवजकळ् उळ्ळऩ.  
+(उपनिषत्  
+वरिचैयिल्  
+9वतु  
+उपनिषत्ताक  
+विवरङ््कळ्  
+कॊटुक्कप्पट्टुळ्ळऩ)  
+साम वेतत्तिल् कौतमम्/ राणैयतीयम्/ चैूमिऩीयम्  
+ऎऩ्ऱु  ूऩ्ऱु पिरिवज उण्टु.  
+कौतम- ताण्ट्य प्राह्मणम्/ सम्विताऩ प्राह्मणम्/  
+तेवतात्याय प्राह्मणम्/ सम्हितोपनिषत् प्राह्मणम्/  
+षट्विम्स प्राह्मणम्/ आर्षेय प्राह्मणम्/  सान्तोक्य  
+प्राह्मणम्/ वम्स प्राह्मणम् ऎऩ्ऱु ऎट्टु प्राह्मणङ््कळ्.  
+आरण्यकम् -  चान्तोक्य आरण्यकम्  
+उपनिषत् - चान्तोक्य उपनिषत्  
+राणयतीय सम्हितै - इतऱ्कु तऩियाक प्राह्मणम्/  
+आरण्यकम्/  उपनिषत् इवै इल्लै.  
+चैूमऩीय सम्हितै - इतिल् चैूमऩीय प्राह्मणम्/ चैूमऩीय  
+प्राह्मण आरण्यकम्/ केनोपनिषत्तु उळ्ळऩ.  
+अट्टवणै- 1ल् चॊल्लप्पट्ट अतर्वण वेतम् (4)  
+अऱियामै ऎऩ्किऱ इरुळै "अतर्" ऎऩ्ऩुम् अऩल् ऎरिप्पताल्  
+इतऱ्कु अतर्व वेतम् ऎऩ्ऱु पॆयर्. 5987 मन्त्रङ््कळ्  
+इरुप्पताकच्चॊल्वर्.  
+मन्त्रङ््कळिऩ् चेर्क्कै सम्हितै.  अतर्व वेतत्तिऱ्कु/ उप  
+वेतङ््कळाक चर्प्प वेतम्/ पिचाच वेतम्/ अचुर वेतम्/ इतिहाच  
+वेतम्/ पजराण वेतम्/ आयजर् वेतम्/ यन्त्र तन्त्र वेतङ््कळ्  
+ऎऩ्ऱु पलवाऱाक इरुप्पताकच् चॊल्वर्.  
+
+60
+
+[[P61]] पॊतु - सौऩक सम्हितै/ पिप्पलात सम्हितै ऎऩ्ऱु  
+इरण्टु सम्हितैकळ्.   कोपत प्राहम्णम्/ प्रच्ऩोपनिषत्/  
+माण्टूक्य उपनिषत्/ न्रुसिम्ह तापनीय उपनिषत् इवैकळ्  
+इतैच् चेर्न्ततु.  
+इतऱ्कुळ्ळ चाकैकळ् (किळैकळ्) पिप्पलात चाकै/ स्तौत  
+चाकै/ मौत चाकै/ चौऩकीय चाकै/ चूाचूल चाकै/ चूलत  
+चाकै/ प्रम्म वेत चाकै/ वेत चाक चाकै/ चारण वैत्य  
+चाकै/ ऎऩ्ऱु पल चाकैकळ् उळ्ळऩ.  
+इतऱ्कु 31 उपनिषत्तुकळ् इरुप्पताकच् चॊल्वर्.  अवैयावऩ:  
+1. प्रच्ऩम्  
+17. चुुर्यऩ्  
+2. मुण्टकम्  
+18. आत्मा  
+3. माण्टुक्यम्  
+19. पाचुपतम्  
+4. अतर्व चिरम्  
+20. परप्रम्मम्  
+5. अतर्व चिकम्  
+21. त्रिपजरतापऩि  
+6. प्रहत्चापालम्  
+22. तेवि  
+7. न्रुसिम्ह हत्तापणि  
+23. पावऩम्  
+8. नारत परिव्राचूम्  
+24. पस्मचापालम्  
+9. चीता/  
+25. कणपति  
+10. चरमम्  
+26. महावाक्यम्  
+11. महानारायणम्  
+27. कोपालतापणि  
+12. रामरहस्यम्  
+28. क्रुष्णम्  
+13. रामतापऩी  
+29. हयक्रीवम्  
+14. चाण्ऴल्यम्  
+30. तत्तात्रेयम्  
+15. प्रम्म हम्स परिव्राचूकम् 31. का%टम्  
+16. अऩ्ऩपुर्णम्  
+अतर्वण ूलसम्हितै/ 20 काण्टङ््कळाक पिरित्तु पिऱकु  
+प्रपाटकङ््कळ् / अऩुवाकङ््कळ्/ स@त्रङ््कळ्/  मन्त्रङ््कळ् ऎऩ्ऱु  
+तॊकुक्कप्पट्टुळ्ळऩ.  मॊत्तम् 5847 मन्त्रङ््कळ्.  अतर्वणम्  
+
+61
+
+[[P62]] तॆरिन्तवर्कळ्  काष्मीरिल् चिलर्/ काचियिल् चिलर् इप्पोतुम्  
+इरुक्किऱार्कळ्.  
+चुमार्   1575आम् आण्ऴल् "पहावऩ्" ऎऩ्किऱ प्रामणऩ्  
+मुस्लिमाक मतम् माऱि अतर्वण वेतत्तै पारचीक मॊHियिल्  
+ऎऴुतिऩाऩ्.  इस्लामियर्कळुक्कु इतु वरप्रचातमाक अमैन्तु  
+विट्टतु.  
+नोय्कळुक्कु वेण्ऴय चिकिच्चैकळ् इन्त वेतत्तिल् उळ्ळतु.  
+वाऩियल् रकचियङ््कळ् इन्त वेतत्तिल् उळ्ळऩ.  चूलम्/ निलम्/  
+काऱ्ऱु/ कऩल् (नॆरुप्प)ज/ आकायम् इवऱ्ऱाल्  नोय्कळै ऎप्पऴ  
+कुणप्पटुत्तलाम् ऎऩ्पतुम् इतिल् उळ्ळतु.  "हिप्ऩाऴचम्"  
+इतिल् चॊल्लप्पट्टुळ्ळतु.  चॆल्वत्तै अटैयजम् वHि  
+ूलिकैकळिऩ् विवरम् इतिल् उळ्ळतु.  
+अतर्व वेतत्तिलिरुन्तु चॆूर्मऩ् वि"्"ाऩिकळ् आळिल्लात  
+(पैलट्ऴल्लात) (V-I, V-II, V-III)पोर्  विमाऩङ््कळै  
+उरुवाक्कि इङ््किलान्तैत् ताक्किऩार्कळ्.  प्राण वायज/  
+करियमिल वायज विषयम् इन्त वेतत्तिल् उळ्ळतु. रण चिकिच्चै/  
+अतऱ्काऩ करुविकळ् चॆय्यजम् मुऱैयै विळक्कुम् विवरङ््कळ्  
+इन्त वेतत्तिल् उळ्ळ "चरकसम्हितै" यिल् काणप्पटुकिऱतु.  
+(त"्चावुर्  
+चरस्वति  
+महालिल्  
+इन्त  
+नुसल्  
+उळ्ळतु).  
+कण्कळुक्कुत् तॆरियात किरुमिकळ् उटलिल् वलै पोल्  
+उळ्ळऩ ऎऩ्ऱु  इन्त वेतत्तिल् चॊल्लप्पट्टुळ्ळतु. रुत्र  
+चॗवरम्  (वैरस् चॗवरम्) पऱ्ऱियजम् कुऱिप्पजकळ् उळ्ळऩ.  मुकम्  
+वHियाकच् चॆल्लुम् किरुमिकळ्/ उटलिल् पजकुम् किरुमिकळ्/ ूक्कु  
+वHियाकच् चॆल्पवै/ तोल् वHियाकच् चॆल्पवै पोऩ्ऱ  
+किरुमिकळ्.  इक्किरुमिकळाल् एऱ्पटुम् नोय्कळैप् पऱ्ऱिय  
+विवरङ््कळ्  
+उळ्ळऩ.  
+इयऱ्कै  
+मरुत्तुवम्  
+इतिल्  
+चॊल्लप्पटुकिऱतु. ूलिकैकळिऩ् पॆयर्/ अवऱ्ऱिऩ् पलऩ् इतिल्  
+उळ्ळतु.  मणि/ मन्त्र/ औषत चिकिच्चैकळ्/ अतर्वणी चूपम्/  
+याकम्/ ताऩम्/ स्वस्तिवाचऩम्/ अवचेसऩम्/ अवमार्चूऩम्/  
+स्नाऩम् 2 आस्किरसि/ (माऩचीक चक्ति)/ 3 तैवी  (वायज/ चूलम्/  
+निलम्/ चुुर्य चक्ति)/ 4 माऩुषि (मरुत्तुवर्कळ्) इवै पोऩ्ऱ  
+चिकिच्चै मुऱैकळ् चॊल्लप्पट्टुळ्ळऩ.  
+
+62
+
+[[P63]] चान्ति कर्माक्कळ् अतावतु नोय्क्कु तक्कवाऱु चान्ति चॆय्तु  
+कॊळ्वतु/ चित्तप् प्रमैक्कु वुट/ इतिल् विवरङ््कळ् उळ्ळऩ.  
+प्रम्म औतऩम्- अरिचियजटऩ् नल्ल चूलम्/ नीर् कलक्कात पाल्/  
+सोमम्  पोऩ्ऱ  ओषतिकळ् कलन्त अऩ्ऩम् इवैकळै  
+चाप्पिट्टाल् एऱ्पटुम् क्"ाऩम्/ नीण्ट आयजळ्/ उटल् वलु/  
+नल्ल इल्लऱम् पोऩ्ऱ पलऩ्कळुक्काऩ विवरम् उळ्ळतु.  
+विरोतिकळै अHिप्पतऱ्काऩ मन्तिरम् उळ्ळतु.  तिरुमणम्/ वीटु  
+ऎप्पऴ इरुक्क वेण्टुम्/ कालपैरवऩ्/ नरि/ ईक्कळ्/ काकङ््कळ्/  
+आयजतङ््कळ्/ विल् अम्पज/ मिऩ्ऩल्/ इऴ/ वॆळ्ळम्/ नॆरुप्पज/  
+चॗवरम्/ टीयम्/ इवऱ्ऱाल् एऱ्पटुम् मरणम्/ अऩ्ऩत्तिऩ्  
+पॆरुमै/ प्राण वित्यै/ अऩ्ऩमय/ प्राणमय/ मऩोमय/  
+विक्"ाऩ मय/ आऩन्त मय कोचङ््कळ् पऱ्ऱिय विवरङ््कळ्  
+उळ्ळऩ.   एकातच रुत्रर्कळ् पऱ्ऱिय विवरङ््कळ् उळ्ळतु.  
+अचुरर्कळ्:  
+1. ऎल्ला  
+कालत्तिलुम्/  
+ऎल्ला  
+इटत्तिलुम्  
+कटवजळै  
+एऱ्कातवऩ्  
+2. कर्वमुळ्ळ नास्तिकऩ्  
+3. तऩ्ऩैप् पऱ्ऱि पॆरिताक निऩैप्पवऩ्  
+4. चुयनलक्कारऩ्  
+5. तुष्टऩ्  
+6. कामान्तकऩ्  
+7. मुऩ्कोपि  
+8. अक्किरमक्कारऩ्  
+9. कॊटूरऩ्  
+इवर्कळॆल्लाम् अचुरर्कळ् ऎऩ्ऱु वेतम् चॊल्किऱतु.  
+प्रम्मच्चरिय  
+स@क्तम्  
+इतिल्  
+उळ्ळतु.  
+मऩितर्कळिऩ्  
+पावङ््कळैप् पोक्कि अवर्कळै पावमऱ्ऱवर्कळाकच् चॆय्यजम्  
+तेवतैकळ् इतिल् चॊल्लप्पट्टुळ्ळऩ.  
+
+63
+
+[[P64]] पुमियिल् वचिक्कुम् तेवतैकळ् चॊल्लप्पट्टुळ्ळऩ - विवरम्  
+वरुमाऱु:  
+1. अक्ऩि  
+26. होत्रा:  
+2. वऩस्पति (तावर उरुविल्  
+उळ्ळ तेवतै)  
+27. वीरुताम् प"्चराचॗयाऩि  
+3. ओषतिकळ्  
+28. सोमऩ्  
+4. वीरुत:  
+29. तर्प्प:  
+5. अहोरात्र  
+30. यव:  
+6.  चपय्य  
+31. पङ््कळ्  
+7. उषा:  
+32. सह:  
+8. पार्त्तिवा:पचव:  
+33. अरात  
+9. आरण्या:म्रुका:  
+34. रटीाम्सि  
+10. पुमि  
+35. चर्प्पम्  
+11. यटीर्कळ्  
+36. पजण्य चूऩङ््कळ् (पजऩितमाऩ  
+याकङ््कळ् )  
+12. पर्वतङ््कळ्  
+37. मरणम् (11 वितमाऩ मरणङ््कळ्)  
+13. कटल्कळ्  
+38. रुतुक्कळ्  
+14. नतिकळ्  
+39. रुतुपति  
+15. वेचऩ्ता:  
+40. आर्त्तवम्  
+16. पुमियिल् निलैयाक  
+इरुक्कुम् चक्रङ््कळ्  
+41. हायऩ  
+17. वसव:  
+42. समा:  
+18. अतर्वाण:  
+43. सम्वस्चर:  
+19. अङ््किरसा:  
+44. मासा:  
+20. याक तेवतैकळ्  
+45. विस्े्वतेवा: तेव पस्य:  
+21. ऎचूमाऩऩ्  
+47. पुतम्  
+22. रुचऩ्  
+48. पुताऩाम्/ पुतपति  
+23. चामाळि  
+49.पेषचूऩ्  
+24. पेषचूाऩि  
+25. यचू@  
+
+64
+
+[[P65]] अन्तरिटी तेवतैकळ् विवरम् वरुमाऱु:  
+1. कन्तर्वर्कळ्  
+11. चकुन्तपऩि  
+2. अप्सरा:  
+12. पव  
+3. चन्त्रमा:  
+13. सर्व:  
+4. वायज  
+14. रुत्र:  
+5. पर्चूऩ्यऩ्(मैH तेवतै)  15. पचुपति:  
+6. अन्तरि्टीऩ्  
+16.  इष@  
+7. तिक्कुकळ्  
+17. यमऩ्  
+8. सर्वाआचा:  
+18. पितर:  
+9. सोम:  
+19. अन्तरिक्षचत: तेवा:  
+10. पटीिकळ्  
+20. रुत्रा:  
+वाऩिल् वचिक्कुम् तेवतैकळ् -  
+1) इन्तिरऩ्  
+13) त्वष्टा  
+2) प्रुहस्पति **  
+14) अस्वितौ  
+3)चुुर्यऩ्  
+15) प्रुहस्पति **  
+4) राचूावरुण:  
+16) अतर्मा  
+5) मित्रऩ्  
+17) विस्वे आतित्य:  
+6) विष्ञ  
+18) तॆय्वीक पटीिकळ्  
+7) पकऩ्  
+19) त्यौ  
+8) अम्चऩ्  
+20) नटीत्तिरङ््कळ्  
+9) विवस्वाऩ्  
+21) चप्त रिषय:  
+10) चवितातेवऩ्  
+22) तेवि : आप:  
+11) ताता  
+23)प्रचूापति  
+12) पुषा  
+24) तिविषता:तेवा:  
+** 2. तेव कुरु; 15. अचुरकुरु  
+
+65
+
+[[P66]] पुमियिल् 48/ अन्तरि्टीत्तिल् 20/ कुरुस्ताऩत्तिल् 23/ आक 91.  
+मेलुम् इन्त वेतत्तिल् यजत्तम्/ पटैकळ्/ तळपति/ वॆऴक्कुम्  
+कुण्टु/ कण्णि वॆऴ/ कैयॆऱि कुण्टु/ वाऩिल् चॆऩ्ऱु  
+ताक्कुम् यन्त्रम्/ अम्पिऩ् नुऩियिल् वैत्तु ऎय्वतु/  नतिकळ्/  
+कुळङ््कळिऩ् ओरङ््कळिल् मऱैत्तु वैक्कप्पटुम्  कुण्टुकळ्/  
+मलैयिऩ्  
+मऱैवजप्पकुतिक्कुम्/  
+कटलुक्कुळ्ळुम्  
+चॆऩ्ऱु  
+ताक्कुवतु --- इवै पऱ्ऱिय विवरङ््कळ् उळ्ळऩ.  तुसर्वास्त्रम्  
+(कण्णि  
+पजकैक्  
+कुण्टु)  
+तमसास्त्रम्  
+(कण्कळ्  
+मङ््कि  
+तटुमाऱुतल्)/ चम्मेर्कानास्त्रम् (मयक्क मरुन्तैप् पोल)  
+इप्पऴ पलप्पल अस्त्रङ््कळिऩ् विवरङ््कळ् उळ्ळऩ.  
+अट्टवणै-II ल्चॊल्लप्पट्ट मन्त्रम्( सम्हितै) (1)  
+वैतीक कर्माक्कळिल् चॊल्लप्पटुम् मन्त्रङ््कळ् इतिल्  
+उळ्ळऩ.  प्रार्त्तऩा मन्त्रङ््कळ्/ आचीर्वात मन्त्रङ््कळ् -  
+इवैयजम् इतिल् अटक्कम्.  तर्म चुुटी्मङ््कळैयजम् इतिल्  
+तॆरिन्तु कॊळ्ळलाम्.  
+रिक् वेतत्तिल् इरण्टु पिरिवज  (1) चाकलप् पिरिवज (2)पास्कलप्  
+पिरिवज.  
+चाकल पिरिविल्/ रुक् वेतत्तिऱ्कु चाकल सम्हितै. इतऱ्कु  
+प्राह्मणम्/ ऐतरेय प्राह्मणम्.  इतऱ्कु आरण्यकम्/  
+ऐतरेय आरण्यकम्.  इतऱ्कु उपनिषत्/ ऐतरेय उपनिषत्.  
+पास्कलप् पिरिवज - इतऱ्कु पास्कल सम्हितै/ कौषीतिकी  
+प्राह्मणम्/ साङ््क्यायऩ आरण्यकम्/ कौषितीकी उपनिषत् -  
+इवै  उळ्ळऩ.  
+अट्टवणै-IIल्  चॊल्लप्पट्ट प्राह्मणम् (2)  
+मन्त्रङ््कळुक्कुम्/ क्रियैकळुक्कुम् उळ्ळ चम्पन्तम्/ याक  
+वितिकळ्/  
+याकङ््कळैच्  
+चॆय्यजम्  
+मुऱैकळ्/  
+वेतान्तक्  
+कॊळ्कैकळ्/ उतारणक् कतैकळ्/ नुट्पमाऩ उपतेचङ््कळ्/  
+प्रायस्चित्तम्/ स्तोत्रङ््कळ्/ परम्परै पऱ्ऱिय कतैकळ् इतिल्  
+
+66
+
+[[P67]] उळ्ळऩ.  याकत्तै नटत्त/ याकत्तै नटत्तुम् यचूमाऩऩाल्  
+वरिक्कप्पटुम् "रित्विक्कुकळ्"  पऱ्ऱिय विवरम् उळ्ळतु.  अवर्कळ् 4  
+कणङ््कळ्.  अवैयावऩ:  
+1. होत्रु  
+कणम्  
+
+-
+
+रुक्वेत  
+अतिकारिकळ्  
+(रुक्वेत  
+पारायणम् चॆय्पवर्)  
+2. अत्वर्यज कणम् - यचू@र्  वेतिकळ् (यचू@र्  वेत  
+पारायणम् चॆय्पवर्)  
+3. उत्कात्रु कणम् - साम वेतिकळ् (साम वेत पारायणम्  
+चॆय्पवर्)  
+4. प्रह्म कणम् (यचू@र्  वेतिकळ्)  
+अट्टवणै-IIल् चॊल्लप्पट्ट आरण्यकम् (3)  
+वाऩप्पिरस्तर्कळ्/  
+चऩ्यासिकळ्  
+
+-
+
+काट्ऴल्  
+पऴक्क  
+वेण्ऴयवै इतिल् उळ्ळऩ. ऎऩ्ऩॆऩ्ऩ याकम् ऎप्पऴ ऎप्पऴ  
+चॆय्ताल् ऎऩ्ऩ पलऩ् ऎऩ्पऩ पोऩ्ऱ विवरङ््कळुम् उळ्ळऩ.  
+अट्टवणै-IIल् चॊल्लप्पट्ट उपनिषत् (4)  
+पकवाऩैप्  
+पऱ्ऱिय  
+तत्वङ््कळैयजम्/  
+पकवत्  
+कुण  
+त्याऩत्तैयजम् विवरिक्किऱतु (सत्वित्यै/ तहर वित्यै/ पुम  
+वित्यै मुतलियऩ).  पकवाऩुटऩ् नॆरुङ््कि इरुप्पताल्/  
+अतावतु पकवाऩिऩ् स्व%प/ %प/ कुणम्:- इवऱ्ऱैत्  
+तॆरिविप्पताल्.  
+"उपनिषत्"  
+ऎऩ्ऱुम्  
+चॊल्लप्पटुकिऱतु.  
+उपनिषत्तुकळ् 108 ऎऩ्ऱु चॊल्लप्पट्ऴरुन्तालुम्/ पत्तु  
+उपनिषत्तुकळ्  
+मुक्कियमाक  
+चॊल्लप्पटुकिऩ्ऱऩ.  
+इतु  
+""ाऩकाण्टम्"  
+ऎऩ्ऱुम्  
+चॊल्लप्पटुकिऱतु.  
+पत्तु  
+उपनिषत्तुक्कळिऩ्  
+विवरत्तै  
+"उपनिषत्तुक्कळ्"  
+ऎऩ्किऱ  
+तऩियाऩ तलैप्पिऩ् कीH् कॊटुक्कप्पट्टुळ्ळतु.  
+पॊतु - यचू@र्  वेतम् - क्रुष्ण यचू@र्  चुक्ल यचू@र्  
+ऎऩ्ऱु इरण्टु पिरिवज.  क्रुष्ण यचू@र् वेतम्  इरण्टु  
+किळैकळ्.  
+
+67
+
+[[P68]] ऒरु किळै: तैत्तिरीय सम्हितै/ प्राह्मणम्/ आरण्यकम्/  
+उपनिषत्.  
+इऩ्ऩॊरु किळै:-कट सम्हितै कटोपनिषत्/ कपिस्तल कट  
+सम्हितै ऎऩ्ऱुम् ऒरु पिरिवज.  मैत्रायिणी सम्हितै/  
+मैत्रायिणी  
+उपनिषत्/  
+च्वेताच्वतरोपनिषत्तु/  
+ऎऩ्ऱु  
+पिरिवजकळ्.  
+चुक्ल यचू@र्  - मात्यन्तिऩ पाटम्/ काण्व पाटम् ऎऩ्ऱु  
+इरण्टु पिरिवजकळ्.  पाटत्तिऩ् पॆयरिलेये सम्हितैकळ्.  
+उतारणम् - मात्यन्तिऩ सम्हितै/ काण्व सम्हितै.  
+ईचावास्य  
+उपनिषत्तु.  
+इरण्टु  
+पाटङ््कळिलुम्  
+चतपत  
+प्राह्मणम् उण्टु.  प्रुहतारण्यक उपनिषत् इतिल् उळ्ळतु.  
+अट्टवणै-IIIल् चॊल्लप्पट्ट वेतङ््कळिऩ् चाकैकळ्  
+(1) रुक्वेत चाकै  
+21 चाकैकळ् इरुन्तताकवजम्/ तऱ्पोतु 6 चाकैकळ् मट्ऴल्  
+इरुप्पताकवजम् चॊल्लप्पटुकिऱतु. अवैयावऩ:  
+1.  चाकलम्  
+2.  पजष्कलम्  
+3. आच्वलायऩम्  
+4.  चाङ््कायऩम्  
+5. ऐतरेयम्  
+6. माण्टूकायऩम्  
+अट्टवणै-IIIल् उळ्ळ क्रुष्ण यचू@र्वेत चाकै  
+101 चाकैकळ् इरुन्ततॆऩ्ऱुम्/ 86 मट्टुम् इरुन्ततॆऩ्ऱुम्/  
+तऱ्पोतु 5 चाकैकळे उळ्ळतॆऩ्ऱुम् चॊल्लप्पटुकिऱतु.  
+अवै:  
+1. चरकचाकै  
+2. काटक सम्उऱितै  
+3. कपिष्टल चाकै  
+4. मैत्रायणि चाकै ऎऩ्ऱ कलाप चाकै  
+5. तैत्तिरिय चाकै  
+
+68
+
+[[P69]] अट्टवणै-IIIल् चॊल्लप्पट्ट चुक्ल यचू@र्  वेत चाकै  
+इतिल् 17 चाकैकळ् इरुन्तताकच् चॊल्लप्पटुकिऱतु.  इप्पोतु  
+इरुप्पतु 2 चाकैकळ्.  अवै-  
+
+(1)
+
+वाचूचऩेय सम्हितै  
+चतपत प्राह्मणम्  
+प्रहतारण्य उपनिषत्  
+कात्यायऩ च्रौत स@त्रम्  
+पास्कर क्रुह्य स@त्रम् ्  
 
 (2)
 
-rjtpk;rg;uhk;kzk; (f;uA';fspd; mikg;g[/ mtw;wpd; tptu';fs;/ eBj;u';fs;/ mitfspd; tpsf;f';fs;/ Kf;fpakhf thd rh!;j;uk;/ g{fk;gk; gw;wpa tptuk; ,jpy; cs;sd).
+काण्व चाकै  
+अट्टवणै-IIIल् उळ्ळ साम वेत चाकै  
+ूऩ्ऱु चाकैकळ् उळ्ळऩ  
+
+(1)
+
+कौतम चाकै  
+
+(2)
+
+राणायऩीय चाकै  
 
 (3)
 
-rhktpjhd g;uhk;kzk; (Mfk';fis tpthpf;fpwJ.
+चैूमऩीय चाकै  
+अट्टवणै-IIIल् उळ्ळ अतर्वण वेत चाकै  
+इरण्टु चाकैकळ् उळ्ळऩ  
 
-,e;j Mfk';fs; etuj;dk;/ g";ruj;dk;/ uj;dj;uak; vd;W tH';fg;gLfpwJ).
+(1)
 
-etuj;dk;: 1) ghj;kk; 2)tp\;Q je;j;uk; 3)fhgp";ryk; 4)
+पिप्पलात चाकै  
 
-g;uk;A!k;Apij 5)khh;f;fz;nla !k;Apij 6)guk !k;Apij 7)ghuj;th#k; 8) ehuhaz je;j;uk; 9) ghunk!;tuk; g";ruj;dk;: 1) ghj;kk; 2) !ej;Fkhuk; 3)guk!k;Apij 4)gj;nkhj;gtk; 5)khnAe;j;uk; (ghj;kj;jpy; - rh;ahghjj;jpy; ,g;go cs;sd).
+(2)
 
-uj;dj;uak;: 1) !hj;tjk; 2) bgs\;fuk; 3)#ahf;ak; (gfthdhy; nehpilahf brhy;yg;gl;ljhf Mrhh;ah;fs; Kot[)
+चौऩक चाकै  
+अट्टवणै-IVल् उळ्ळ मन्त्रपाकम्  
+ऒव्वॊरु वेतत्तिलुम्/ आचार्यऩ् चॊल्ल/ चिष्यऩ्  
+तिरुम्पच् चॊल्लुम् पाकम्.  मऩऩम् चॆय्यजम् मन्त्रङ््कळ् रुक्/  
+यचू@र् साम/ अतर्वण ऎऩ्किऱ इन्त नाऩ्कु वेतङ््कळिलुम्  
+उळ्ळऩ.  
+अट्टवणै-IVल् चॊल्लप्पट्ट प्राह्मणपाकम्  
+प्राह्मण पाकत्तिल्/ ऒव्वॊरु वेतत्तिलुम् उळ्ळ  
+मन्त्रङ््कळिऩ् विवरम् पेचप्पटुकिऱतु.  याकङ््कळ् ऎतऱ्काकच्  
+
+69
+
+[[P70]] चॆय्यप्पटुकिऩ्ऱऩ/ अवैकळिऩ् पॆरुमै ऎवै ऎऩ्पतुम्  
+चॊल्लप्पटुकिऱतु.  
+अट्टवणै-IVल् प्राम्मणपाकत्तिल् रुक् वेतत्तिल् उळ्ळ (1)  
+ऐतरेय प्राह्मणम्  
+इतिल् 40 अत्यायङ््कळ् उळ्ळऩ.  इतिल् वेत कालप्पHक्क  
+वHक्कङ््कळ्/ वेत काल नॆऱिमुऱैकळ् चॊल्लप्पट्टुळ्ळऩ.  
+चुनच्चेपऩ् कतै इतिल् उळ्ळतु.  आच्वलायऩ कल्प स@त्रम्  
+इतिल् उळ्ळतु.  12 अत्यायङ््कळ् उळ्ळ "च्रौतम्"/ 4  
+अत्यायङ््कळ् उळ्ळ "क्रुह्य स@त्रम् " इतिल् उळ्ळतु.  
+अट्टवणै-IVल्  
+प्राम्मण  
+पाकत्तिल्  
+रुक्वेतत्तिल्  
+(2)कौषीतकप्राम्मणम्  
+हविर् यक्"म् - आऱु अत्यायङ््कळ् (1 मुतल् 6 )/  
+याकत्तुक्काऩ (यक्"म्) सातऩङ््कळ् - ूऩ्ऱु अत्यायङ््कळ् (7  
+मुतल्  
+
+10)
+
+याकत्तुक्काऩ  
+(यक्"ङ््कळ्)मन्त्रङ््कळ्  
+
+20
+
+अत्यायङ््कळ् (11 मुतल् 30) (कौषीतक आरण्यकम् तऩियाक  
+उळ्ळतु.  इतु/ अचूातचत्रु ऎऩ्पवर् पालकी ऎऩ्पवरुक्कुच्  
+चॊऩ्ऩवै.)  
+अट्टवणै-IVल् प्राम्मण पाकत्तिल् (3)क्रुष्ण यचू@र्  
+वेतम्  
+इतिल् 1) तैत्तिरीय प्राम्मणम् तैत्तिरीय आरण्यकम्  
+तैत्तिरीय  
+उपनिषत्  
+उळ्ळतु.  
+तैत्तिरीय  
+प्राम्मणम्/  
+पकवाऩिऩ्/ ऎल्लाप् पटैप्पजकळैयजम् विवरिक्किऱतु.  
+अट्टवणै-IVल् प्राम्मण पाकत्तिल् (4) चुक्ल यचू@र् वेतम्  
+इतिल्  
+"चतपतप्राम्मणम्"  
+उळ्ळतु.  
+इतु  
+इरण्टु  
+पाकङ््कळाक इरुक्किऱतु.  याकङ््कळैप् पऱ्ऱिय ऎल्ला विवरमुम्  
+इतिल् चॊल्लप्पटुकिऱतु.  
+
+70
+
+[[P71]] अट्टवणै-IVल्  
+प्राम्मण  
+पाकत्तिल्  
+(5)सामवेतत्तिल्  
+उळ्ळवै  
+इतिल् 7 प्राम्मणङ््कळ् इरुक्किऩ्ऱऩ.  अवैयावऩ:  
+
+(1)
+
+प"्चविम्च प्राम्मणम् (सोम याकम् चॆय्यप्पटुम्  
+वितत्तै विवरिक्किऱतु.  
+
+(2)
+
+चतविम्चप्राम्मणम् (क्रहङ््कळिऩ् अमैप्पज/ अवऱ्ऱिऩ्  
+विवरङ््कळ्/ नटीत्रङ््कळ्/ अवैकळिऩ् विळक्कङ््कळ्/  
+मुक्कियमाक वाऩ चास्त्रम्/ पुकम्पम् पऱ्ऱिय विवरम्  
+इतिल् उळ्ळऩ).  
+
+(3)
+
+चामविताऩ प्राम्मणम् (आकमङ््कळै विवरिक्किऱतु.  
+इन्त आकमङ््कळ् नवरत्ऩम्/ प"्चरत्ऩम्/ रत्ऩत्रयम्  
+ऎऩ्ऱु वHङ््कप्पटुकिऱतु).  
+नवरत्ऩम्: 1) पात्मम् 2)विष्ञ तन्त्रम् 3)कापि"्चलम् 4)  
+प्रम्हसम्हितै 5)मार्क्कण्टेय सम्हितै 6)परम सम्हितै  
+7)पारत्वाचूम् 8) नारायण तन्त्रम् 9) पारमेस्वरम्  
+प"्चरत्ऩम्: 1) पात्मम् 2) सनत्कुमारम् 3)परमसम्हितै  
+4)पत्मोत्पवम् 5)माहेन्त्रम्  (पात्मत्तिल् - चर्यापातत्तिल्  
+इप्पऴ उळ्ळऩ).  
+रत्ऩत्रयम्: 1) सात्वतम् 2) पौष्करम् 3)चूयाक्यम् (पकवाऩाल्  
+नेरिटैयाक चॊल्लप्पट्टताक आचार्यर्कळ् मुऴवज)  
 
 (4)
 
-Mh;n\ag;uhk;kzk; - !hkntj mj;ahapfSf;F Kf;fpakhdJ.
+आर्षेयप्राम्मणम् - सामवेत अत्यायिकळुक्कु  
+मुक्कियमाऩतु.  
+अतावतु  
+सामवेतम्  
+चॊल्लिक्कॊळ्ळुम्  
+चिष्यर्कळुक्कु  
+इतु  
+मिक  
+मुक्कियमाऩतु  
 
-mjhtJ !hkntjk; brhy;ypf;bfhs;Sk; rp\;ah;fSf;F
+(5)
 
-,J  
+वम्चप्राम्मणम् - साम वेत आचार्यर्कळैप् पऱ्ऱि  
+इतु विवरिक्किऱतु.  
 
-kpf Kf;fpakhdJ (5)
+71 [[P72]] (6)
 
-tk;rg;uhk;kzk; - !hk ntj Mrhh;ah;fisg; gw;wp ,J tpthpf;fpwJ.
-
-www.srihayagrivan.org 71 [[P72]] (6)
-
-njtjhj;a g;uhk;kzk; - !hkntjj;jpnyna ,J Kf;a g;uhk;kzk;. !hkntj fhdk; gw;wpa vy;yh tptuKk; ,jpy; cs;sJ.
+तेवतात्य प्राम्मणम् - सामवेतत्तिलेये इतु  
+मुक्य प्राम्मणम्.  सामवेत काऩम् पऱ्ऱिय ऎल्ला  
+विवरमुम् इतिल् उळ्ळतु.  
 
 (7)
 
-jy;tfhug;uhk;kzk; - ,J rhe;njhf;a cgep\j; vd;Wk; brhy;th;. rhe;njhf;a cgep\j;ijg; gw;wp - cgep\j; vd;fpw jiyg;gpy; brhy;yg;gl;Ls;sJ.
-
-ml;ltiz-IV-y; g;uhk;kz ghfj;jpy; (6)
-
-mjh;tz ntjj;jpy; nfhgj g;uhk;kzk; - kpf Kf;akhd gFjp. vy;yhg; gilg;g[ uf!;a';fSk; ,jpy; cs;sd.
-
-ml;ltiz-v-y; ntjj;jpy; cs;s (a) ntjh';f';fs; vd;fpw jiyg;gpy; (1) !;k;Ujpfs; - ,J kdjhy; epidj;jy; vd;Wk; brhy;yg;gLk;. cgg;Uk;Az';fs; vd;Wk; brhy;th;. ,jpy; kD!;k;Ujp/ guhru !;k;Ujp/ ah#;"ty;f;a !;k;Ujp vd;W ,g;go gy !;k;Ujpfs; cs;sd. ,itaht[k; xGf;f Kiwfisa[k; ePjpfisa[k; tpthpf;fpd;wd. !;k;Ujpfs; 18.
-
-ntj mh;j;j';fis kdjhy; !;khpg;gJ.
-
-!;k;Ujpfs; bra;jth;fs; g;UA;kh/ tp\;Q/ kD/ akd;/ m';fpu!;/ trp\;lh;/ jBh;/ !k;th;j;jh;/ guhruh;/ Mg!;jk;gh;/ fhj;ahadh;/ bfsjkh;/ r';fh;/ tp#pjh;/ mj;hp/ Ahhpjh;/ g;UA!;gjp/ Rf;ud;/ t;ah!h;/ ah#;"ty;f;ah;/ nghjhadh;.
-
-ml;ltiz-V ntjh';f';fs; (a)y; cs;s (2),jpAh!';fs; ",jpAh!k;" vd;why; ele;jij ele;jgona brhy;tJ.
-
-(1)
-
-$kj;uhkhazk; ($thy;kPfp kAhp\pahy; mUsg;gl;lJ.
-
-VG  
-
-fhz;l';fs; 24000 r;nyhf';fs;. gfthd; $kd; ehuhazd;/ uhkd; vd;fpw jpUg;bgahpy; kD\;a mtjhuk; bra;J kD\;ad; vg;go ,Uf;f ntz;Lk; vd;gij thH;e;J fhl;oaJ.
-
-("ruzhfj rh!;j;uk;"
-
-$kj;uhkhazk; vd;Wk;brhy;th;)
-
-www.srihayagrivan.org 72 [[P73]] (2)
-
-$kAhghujk; ($t;ah! kfhp\p mUspaJ) - 18 gh;t';fs; xUyBk; r;nyhf';fs;.
-
-ghz;lt/ Jh;nahjdhjpah;fs;-$fpU\;zd; mtjhuk;/ jh;kj;Jf;Fk;/ mjh;kj;Jf;Fk; ele;j nghh;/ $kj;gftj;fPij mtjhpj;jJ.
-
-$tp\;Q !A!;uehkk; mtjhpj;jJ - ,ita[k; kw;w gpwt[k; cs;sd.
-
-ml;ltiz –V ntjh';f';fs; (a)y;(3) cs;s g[uhz';fs; g[uhz';fs; bkhj;jk; 18. Kk;_h;j;jpfisg; gw;wpr; brhy;fpwJ vd;W brhy;th;. !hj;tPf/ uh#!/ jhk! g[uhz';fs; vd;Wk; ,tw;iwg; gphpj;J brhy;thh;fs;.
-
-1.
-
-tp\;Q g[uhzk; 2.
-
-ehujPa g[uhzk; 3.
-
-ghftj g[uhzk; 4.
-
-fUl g[uhzk; 5.
-
-gj;k g[uhzk; 6.
-
-tuhA g[uhzk; $kAhtp\;Qitg; gw;wpr;brhy;Yk; g[uhz';fs; ,it vd;Wk;/ ,it !hj;tPf g[uhz';fs; vd;Wk; brhy;th;.
-
-1.
-
-g;uA;khz;l g[uhzk; 2.
-
-g;uA;kitth;j;j g[uhzk; 3.
-
-khh;f;fz;nla g[uhzk; 4.
-
-gtp\;a g[uhzk; 5.
-
-thkd g[uhzk; 6.
-
-g;uA;k g[uhzk; g;uA;khitg; gw;wpr; brhy;Yk; g[uhz';fs; ,it vd;Wk;/ ,it uh#! g[uhz';fs; vd;Wk; brhy;th;.
-
-1.
-
-kj;!;a g[uhzk; 2.
-
-Th;k g[uhzk; 3.
-
-yp';f g[uhzk; 4.
-
-rpt g[uhzk; www.srihayagrivan.org 73 [[P74]] 5.
-
-!;fe;j g[uhzk; 6.
-
-mf;dp g[uhzk; gunk!;tuidg; (rptd;) gw;wpr; brhy;Yk; g[uhz';fs; vd;Wk; ,it jhk! g[uhz';fs; vd;Wk; brhy;th;.
-
-ml;ltiz - V(b) ntjh';f';fs; - MW ntjj;jpw;F - rp;Bh vd;gJ _f;F vd;Wk;/ t;ahfuzk; vd;gJ tha; vd;Wk;/ epUf;jk; vd;gJ fhJ vd;Wk;/ ;nahjp\k; vd;gJ fz; vd;Wk;/ fy;gk; vd;gJ iffs; vd;Wk; brhy;th;.
-
-MW  
-
-m';f';fSld; Toa ehd;F ntj';fSf;F mDTykhd jh;f;fk; ntjj;jpd; bghUis Muha kPkhk;!k;/ ,jpAh!k; / g[uhzk; vd;W 14 Jiwfs;.
-
-14 tpj;ah!;jhd';fs; vd;Wk; brhy;th;. (Ma[h;ntjk;/ mh;j;j rh!;j;uk;/ jDh; ntjk;/ fhe;jh;t ntjk; vd;W nrh;j;J 18 tpj;ah!;jhd';fs; vd;Wk; brhy;th;).
-
-1) rpiB ghzpdp/ ehujh; Kjypath;fshy; bra;ag;gl;lJ vd;W brhy;th;.
-
-32 rpiBfs; fpilj;Js;sjhft[k;/ ,jpy; rg;j';fspd; mBu';fs;/ _d;W !;tu';fs;/ ,tw;iwr; rhpahf cr;rhpf;Fk; tpjk; brhy;yg;gl;Ls;sJ vd;Wk; brhy;th;.
-
-2) t;ahfuzk;
-
-,J  
-
-,yf;fzk;.
-
-ADkhid et t;ahfuz gz;ojd; vd;W g[fH;thh;fs;. t;ahfuzk;.
-
-!k!;f;Uj bkhHpf;Fk;/ ntjj;Jf;Fk; Kf;akhdJ 3) re;j!; - ntj ke;jpu';fspd; khj;jpiu. ; cr;rhpg;g[/ cr;rhpf;Fk;nghJ cs;s Vw;w/ ,wf;fk; re;j!; vdg;gLfpwJ.
-
-4) epUf;jk; - ntjr;brhw;fisg; gphpf;Fk; tpjk; ,jpy; brhy;yg;gLfpwJ.
-
-mhpa gj';fspd; mh;j;j';fSk; epfz;Lt[k; ,jpy; cs;sd.
-
-gh!;fu Kdptuhy; bra;ag;gl;lJ jw;nghJ tHf;fj;jpy; cs;sJ.
-
-www.srihayagrivan.org 74 [[P75]] 5) #;nahjp\k; ,jw;F tpsf;fk; njitapy;iy.
-
-thd,ay; vd fUjg;gLfpwJ. thdrh!;j;uKk; ,jpy; brhy;yg;gLfpwJ.
-
-;nahjp\j;Jf;F rk;ge;jg;gl;lJ thdtpay;. ,jpy; itjPA fh;khf;fis bra;a ntz;oa fhyk;/ gyd; tprhhpf;fg;gLfpwJ.
-
-R{h;ad;/ kw;Wk; f;uA';fisg; gw;wpa fzpj rh!;j;uk; cs;sJ.
-
-6) fy;gk; - ntj';fspy; brhy;Yk; fh;khf;fis "fy;gk;"
-
-brhy;fpwJ. fhj;ahadh;/ Mr;tyhadh;/ nghjhadh; - ,th;fs; mUspa fy;g!@j;u';fs; g[fH; bgw;wit ml;ltiz-VI – ntjj;jpw;F cgm';fkhf MW hp\pfs; mUspa E]y;fs; tptuk; ,jpy; bfhLf;fg;gLfpwJ.
-
-1. rh';fpak; - $fgpy Kdpth; mUspaJ. 25 jj;t';fs; ,jpy; brhy;yg;gLfpd;wd. g";r m';f nahfj;jhy;/ "hdj;ij milayhk; vd;Wk; brhy;yg;gLfpwJ.
-
-2. nahfk; - $gj";ryp Kdpth; ,aw;wpaJ.,tu; ,Ugj;J _d;W E]w;whz;LfSf;F Kd;g[ thH;e;jjhfr;brhy;tu; nahf!&j;uk; vd;fpw Ehiy ,aw;wpapUf;fpwhu; !k;!;f;Ujj;jpw;F kAhgh\;ak; vd;fpw ,yf;fzKk; ,aw;wpapUf;fpwhu; nahfj;jpy;194 !@j;u';fs; cs;sd.
-
-kd!;/ cly;/ Mj;kh ,itfis nahfk; bra;J bewpg;gLj;jp gfthDf;F mh;g;gzpg;gijg; gw;wpr; brhy;fpwJ.
-
-,J  
-
-"nahf!pj;jp"
-
-vdg;gLfpwJ.
-
-nahf!&j;uj;jpy; 185 gHbkhHpfs; thf;a';fshf cs;sd.
-
-,jpy; ehd;F gpupt[fs; cs;sd mit rkhjp/ !hjdh/ tpg@jp/ ifty;ak; (nkhBk;) vdg;gLk; 3. kPkhk;!k; (g{h;t kPkhk;!k;) - i#kpdp Kdpth; mUspaJ.
-
-12 fhz;l';fs; 60 mj;aha';fs; ntjj;jpy; cs;s jj;t tprhuizfs; ,jpy; cs;sd.
-
-4. kPkhk;!k; (cj;ju kPkhk;!k;) - ,J ntjhe;jk; vdg;gLk;.
-
-$tpah! Kdpth; mUspaJ. ,J ntj';fspd; !huk;.
-
-www.srihayagrivan.org 75 [[P76]] ,J "g;UA;k !@j;uk; " vd;Wk; brhy;yg;gLk;. 4 mj;aha';fs; cs;sd. xt;bthU mj;ahaj;Jf;Fk; 4 ghj';fs;. 5/58/191 !@j;u';fs;. $Mjpr';fu gftj;ghjhs; ,jw;F gh\;ak; (ciu) vGjpa[s;shh;. ,J "rhhPuf kPkhk;i!" vdg;gLfpwJ. gftj;$uhkD#hpd; ciu "$gh\;ak;" vdg;gLfpwJ. $kj;thr;rhhpahUk; ciu vGjpapUf;fpwhh;.
-
-5. e;ahak; - ntjj;jpy; brhy;yg;gl;litfisf; file;J mjpypUe;J vLf;fg;gl;lit "e;ahak;" / 537 !@j;u';fs; cs;sd. "e;ahaj;ij" mwpa 16 tHpfisr; brhy;fpwJ (1) g;ukhzk; (2) g;unkak; (3) !k;rak; (4) g;unah#dk; (5) cjhuzk; (6) rpj;jhe;jk; (7) mtatk; (8) jh;f;fk; (9) eph;zak; (10) thjk; (11) #y;gk; (12) tpjz;lhthjk; (13) nAj;tgh!k; (14) je;j;uk; (15) n#hjp 16) epf;uA!;jhdk; 6. itnr\pfk; - $fzhj Kdpth; mUspaJ. cyfpy; cs;s vy;yhg; bghUs;fspd; Fz Muha;r;rp !k;ge;jkhdJ. ,it MW 1) j;utpak; - ,J 9 gphpt[ - mitahtd - kz;/ #yk;/ nj#!;/ tha[/ Mfhak;/ fhyk;/ jpir/ Mj;kh/ kdk; 2) Fzk; - ,J j;utpaj;Jld; nrh;e;jJ. 24 gphpt[fs; cs;sd. mit %gk; / u!k;/ fe;jk;/ ghprk;/ r';f;ia/ ghpkhzk;/ gphpjy;/ rk;nahfk;/ tpnahfk;/ Kd;dpiy/ gpd;dpiy/ g[j;jp/!@fk;/ Jf;fk;/ j;nt\k;/ Kaw;rp FUj;tk;/ !;neAk;/ rg;jk;/ ntfk;/ jputj;tk;/ tpUg;g[/ btWg;g[/ mlf;fk; - Mf 24. 3) fh;kk; (tpid) 4)
-
-rhkhd;ak; (j;ut;ak;/ Fzk; fh;kj;jpny nrUk;. ,J cah;t[/ jhH;t[ vd;W ,uz;L tif) 5) tpnr\k; (filrpahf kPjkhFk; ,uz;L mQf;fspd; epiy) 6) !kthak; (fh;j;jh/ bray;/ mQ/ mz;lk; - ,tw;wpd; Muha;r;rp) - "Uf;" ntjj;jpypUe;J Ma[h;ntjKk; a#@h; ntjj;jpypUe;J jDh;ntjKk; "!hk" ntjj;jpypUe;J fhd ntjKk; www.srihayagrivan.org 76 [[P77]] "mjh;tz"
-
-ntjj;jpypUe;J mh;j;j ntjKk; (mh;j;jrh!;j;uk; - Ml;rpf;fiy) njhd;wpaJ vd;W brhy;th;.
-
-ml;ltiz-VII ntjk; - g;ujprhf;fpak; ,tw;wpy; bghJthf ntj cr;rhpg;g[/ re;jp gphpj;jy;/ nrh;j;jy;/ gjk; gphpg;gJ/ nrh;g;gJ/ cjhj;jk;/ mDjhj;jk; - ,tw;wpd; vz;zpf;if/ !;tu !k;ge;jkhd uA!;a';fs;/ !k;Apijghlk;/ gj !k;Apij/ epakk;/ mjh;t gpujprhifapy; f;ukj;jpd; uf!;ak; !hk ntjgpujprhifapy; g;ur;ny\k;/ tpr;ny\k; t;Uj;jk;/ mt;Uj;jk;/ fjk;/ mfjk;/ cr;rk;/ ePrk;/ f;U\;lk;/ mf;U\;lk;/ !k;f;U\;lk; nghd;w cr;rhuz';fspy; ngj';fs; tpthpf;fg;gLfpd;wd.
-
-ml;ltiz-IIy; brhy;yg;gl;l cgep\j;Jf;fs; nkhB cghaj;ij brhy;tJ cgep\j;Jf;fs;.
-
-fuz fnsgu';fs; vd;W brhy;yg;gLk; ,e;j;hpa';fs; rhPuk; ,it ,y;yhjnghJ #Ptd; ,t;t[gha';fis mD\;of;f ,ayhJ.
-
-fuz fnsgu';fisf; bfhLj;J nghf;a nghnfhguz';fisa[k; (mDgtpf;Fk; t!;Jf;fs); Vw;gLj;jp gu!;guk; nrh;f;ifia Vw;gLj;jp mitfSf;F mw;g gyd;fisf; bfhLj;J mitaht[k; mHpgit/ mepj;ak; vd;gij czh;j;jp mtw;wpy; btWg;ig Vw;gLj;jp gukg[U\hh;j;jkhd gfthdpd; jpUtofis mila tHpfis brhy;Yfpwhd; gfthd;.
-
-,e;j tHpfisr; brhy;tJjhd; cgep\j;Jf;fs;. ntj';fspy; xU gFjp g;ukhz';fSld; nrh;j;J vGjg;gl;lJ (ehuhazz cgep\j; - ijj;jphPa cgep\j;jpd; 4tJ ty;yp. ,J f;U\;z a#@h; ntjj;jpy; - ijj;jphPa Muz;afj;jpy; filrp ghfj;jpy; cs;sJ)
-
-mDthfk; - gj;Jk; mjw;Ff; Fiwthd g";rhjpfisf; bfhz;lJ.
-
-www.srihayagrivan.org 77 [[P78]] mDthf';fs; nrh;e;jJ g;ur;dk; (mj;ahak; vd;Wk; brhy;th;)
-
-gy g;ur;d';fs; nrh;e;jJ fhz;lk;. (ehuhaz cgep\j;jpy; - Jhh;th !@f;jk; (fhj;ahadp)/ k;Uj;jpfh !@f;jk;/ rj;U#a ke;j;uk;/ mfkh;\z !@f;jk;/ Jh;fh !@f;jk;/ t;ahA;Ujp nAhk ke;j;uk; (Xk;g{:/ Xk;g[t:/ Xk;!@t:) jAu tpj;ia/ ehuhaz !@f;jk;/ gug;uk;k cgh!dk; (R{h;a kz;lyj;jpy;)
-
-rpnthgh!d ke;j;uh:/ g{njtp ke;j;uk;/ !e;j;ahte;jd ke;j;u';fs;/ fhaj;hP MthAd ke;j;uk;/ cg!;jhd ke;j;uk;/ nkjh!@f;jk;/ fhnkhfhh;\pj; ke;j;uk;/ itr;t njt ke;j;uk;/ g;uhzhA@jp ke;j;u';fs;/ gujj;t ep%gzk;/ "hda#;"k; kw;Wk; gy cs;sd.
-
-Mfhrhj; tha[: thnahuf;dp ,jd; bghUs;:kf;fSf;F md;dk; g;ujhdk;. ,J xU kUe;J. grpf;F kUe;J. md;dj;ij/ kUe;ijr; rhg;gpLtJ nghy; msnthL rhg;gpl ntz;Lk;. cztpdhy; Md g[w clk;igg;nghy g;uhz rf;jpahy; Md clk;g[ cs;ns cs;sJ. "g;uhzd; " - mjd; jiy: "t;ahdd;" - tyJ gf;fk;/ "mghdd;" - ,lJ gf;fk;: "g[yd;fs;." g;uhzidj; bjhlh;fpd;wd. ,it jtpu kdj;jpdhy; Md clk;g[k; cs;ns ,Uf;fpwJ. "a#@h; ntjk;" ,jd; jiy. "Uf; ntjk;" tyJ gf;fk;. "!hk ntjk;"
-
-,lJ gf;fk;. "mjh;tz ntjk;" fPH;g;gFjpahf Mjhukhf cs;sJ. ,it jtpu g[j;jpahy; Md clk;g[ cs;sJ.
-
-"r;uj;ij" ,jd; jiy/ "hpjk;" tyJ gf;fk;/ "rj;ak;" ,lJ gf;fk;/ "kAj;" vd;fpw rf;jp fPH;g;gFjpapy; Mjhukhf cs;sJ.
-
-,it jtpu g[j;jp /
-
-,J  
-
-m';Fkp';Fk; Xof;bfhz;oUf;Fk;. "g[j;jp" - njnuhl;o. "kdk;"-Fjpiufs;.
-
-g[j;jpapd; Mjhuk; "kAj;".
-
-,J  
-
-Ie;J clk;iga[k; g;ug";rj;Jld; ,izg;gJ. kdj;ij tpl g[j;jp bghpaJ.
-
-Mj;kht[f;F moikahf Ie;J tpjkhd Mj;khf;fs; clk;gpy; ,Uf;fpwJ. mit: www.srihayagrivan.org 78 [[P79]] (1) md;dka Mj;kh (2) g;uhzka Mj;kh (3) kndhka Mj;kh (4) tpf;"hdka Mj;kh (5) Mde;jka Mj;kh.
-
-,itfl;F Mjhuk; g;uk;kk;. fe;jh;th;fs; El;gkhd rhPuk;/ mUikahd ,e;j;hPa rf;jp gilj;J Mly;/ ghly;fspy; ty;yth;fs;.
-
-Kf;a njth;fs; - m\;l tRf;fs;/ Vfhjr Uj;uh;fs;/ j;thjr Mjpj;ah;/ ,e;j;ud;/ g;u#hgjp/ ,e;j;ud; (njtuh#d;) g;UA!;gjp (njtFU) g;u#hgjp (tpuhl; g[U\d;)/ g;uA;kh (Apuz;a fh;g;gd;) gilf;Fk; flt[s;.
-
-,g;go kpf Kf;fpakhdjhf cs;s cgep\j;Jf;fis/ $kj; gftj; fPij/ $g;uA;k !@j;uk; ,itfSld; nrh;j;J "g;u!;jhd j;uak;" vd;W brhy;th;.
-
-,dp xt;bthU cgep\j;jhf kpfr; RUf;fkhfg; ghh;g;nghk; www.srihayagrivan.org 79 [[P80]] 1 - <rhth!;a cgep\j; ,J FU/ rp\;aDf;F cgnjrk; bra;tijg; nghy mike;Js;sJ.
-
-18 ke;j;u';fs; ,e;j cgep\j;jpy; ,Uf;fpd;wd. ,jd; RUf;fk; - FU/ rp\;aDf;F cgnjrk; gfthd; v';Fk; ePf;fkw epiwe;jpUf;fpwhd;. btspg;g[wf; fhl;rpfisf; fz;L ka';fhky;/ cs;ns ,Uf;Fk; gfthid j;ahdk; bra;tjpy; ituhf;ak; ,Uf;f ntz;Lk;. mnj rkak;/ fh;khf;fisa[k; bra;jy; ntz;Lk;.
-
-vy;yhtw;wpYk; t;ahgpj;J/ vy;yhtw;iwa[k; epakpj;J/ vy;yhtw;wpw;Fk; Mj;khthf gfthd; ,Uf;fpwhd;.
-
-Mjyhy; vy;yhnk gfthDf;Fr; rhPuk;.
-
-vy;yhf; fy;ahz Fz';fSk; epiwe;jtd; gfthd;. gfthid mila jdpahd fh;knkh/ jdpahd "hdnkh nghjhJ.
-
-!j;fu;khf;fisr; bra;J bfhz;nl ,Ue;J/ tpidfisg; nghf;fpf; bfhz;L/ ey;y "hdk; tug;bgw;W nkhBk; mila ntz;Lk;. ,jw;F gf;jp my;yJ g;ugj;jp tHp. ,jpy; 18 ke;j;u';fs; cs;sd. ,e;j 18 ke;j;u';fspd; tpnr\j;ij tpthpg;gJjhd; $kj; gftj; fPijapd; 18 mj;aha';fs;.
-
-<rd; th!k; gz;Qfpw tp\aj;ijr; brhy;tjhy; "<rhth!;ak;" vdg;gl;lJ.
-
-www.srihayagrivan.org 80 [[P81]] 2 - nfnehgep\j;J ,J rp\;ad; nfs;tp nfl;Fk; %gkha; mike;Js;sJ.
-
-rp\;ad; - kdJ jd; ,\;lg;go r";rhpf;fpwJ. ,g;gona fz;/ fhJ/ thf;F jk;jk; fhh;a';fisr; bra;fpwJ. ,J ahUila fl;lisahy;?
-
-Mrhh;ad; g;uhzDf;Fk; g;uhzdha;/ eP brhd;d vy;yhtw;wpw;Fk; rf;jpia mspj;J/ gfthd; ,af;Ffpwhd;.
-
-mtd; mDf;uAj;jhny xt;bthU mtatKk;/ ntiy bra;fpwJ. vt;tst[ bjspthf gfthdpd; braiy eP mwpa Kad;whYk;/ xU "jptiy" mst[jhd; bjhpe;J bfhz;ltd; Mtha;.
-
-gfthid ehd; ed;F mwpnad; vd;W tzf;fj;Jld; brhy;gtnd/ gfthid mwpe;jtd; Mthd;.
-
-njtu;fnsTl gfthid KGikahf mwpe;jtupy;iy.
-
-,jw;F xU cghf;ahdk; (fij) cs;sJ.
-
-gfthd; jd;Dila gf;jh;fshd njth;fs; kPJs;s md;gpdhy; m!&uhjpfis b#apf;fpwhd;. Mdhy; njth;fs;/ jh';fns m!&uhjpfis b#apg;gjhf fh;tk; bfhz;ldh;.
-
-,e;jf; fh;tj;ij mHpf;f/ gfthd; jpUt[s;sk; bfhz;lhd;.
-
-clnd gug;uk;kk; (gfthd;) aB %gbkLj;J mth;fs; vjphpy; epd;wJ.
-
-mth;fSf;F
-
-,J  
-
-ahbud;W bjhpatpy;iy.
-
-njth;fs;/ mf;dp njtidg; ghh;j;J ,e;j "aBd;" ahbud;W bjhpe;J bfhz;L th vd;whh;fs;/ mf;dp njtd; aBdplk; te;jhd;. aBd; ePh; ahbud;W nfl;f mf;dpnjtd; jd; bgUik vy;yhtw;iwa[k; brhd;dhd;. cd;Dila tPh;ak; vg;gog;gl;lJ vd;W aBd; nfl;f vy;yhtw;iwa[k; xU behoapy; vhpj;J tpLntd; vd;W mf;dp njtd; brhd;dhd;.
-
-gug;uk;kk; xU g[y;iy vLj;J vjphpy; itj;J mf;dpiag; ghh;j;J ,ij vhpj;J tpL vd;wJ. mf;dp/ btF Jhpjkhft[k;/
-
-KG  
-
-Mw;wnyhLk; Kad;Wk; me;jg; g[y;iy vhpf;f Koatpy;iy.
-
-,td; ahbud;W bjhpatpy;iy vd;W mf;dpnjtd; jpUk;gp tpl;lhd;. njth;fs; tha[ njtid aBdplk; mDg;gpdhh;fs;. aBd;/ cd; gyk; vg;gog;gl;lJ www.srihayagrivan.org 81 [[P82]] vd;W nfl;f/ tha[njtd;/ ehd; vy;yhtw;iwa[k; vd; Mw;wyhy; J]f;fp vwpe;J tpLntd; vd;whd;. gug;uk;kk; ,e;jg; g[y;iy vLj;Jr; bry; vd;wJ. tha[njtd; jd;Dila rf;jpia vy;yhk; g;unahfpj;Jk; g[y;iy mirf;f Koatpy;iy. tha[njtDk; jpUk;gp tpl;lhd;. ,th;fs; ,UtUk; g{kp/ me;jhpBk;/ !;th;f;fk; vd;w _d;W cyf';fSf;Fk; g;ujhd njtijfs; ,th;fshy; Koatpy;iy. _d;whtJ g;ujhd njtijahd ,e;j;uid njth;fs; mDg;gpdhh;fs;. ,g;nghJ gug;uk;kk; kiwe;J tpl;lJ. ,e;jpud; jpifj;J epd;whd;. mr;rkak; Mfhaj;jpy; !h;thguz g{\pijaha; xU !;j;hP njhd;wpdhs;. mts; ghh;tjp njtp. ,e;j;ud; mtsplk; / "ahh; me;j aBd;?" vd;W nfl;lhd;.
-
-",e;jpund!
-
-mJ aBdy;y!
-
-gug;uk;kk;.
-
-gug;uk;kj;jpd; mDf;uAk; ,y;yhtpoy; c';fshy; xU mQitf; Tl mfw;w KoahJ. c';fs; fh;tj;ij tpl;L gug;uk;kj;jpd; bgUikia czU';fs;!
-
-vd;W ghh;tjp brhd;dhs;.
-
-,e;jpud;/ ,e;j cz;ikia vy;yhj; njth;fSf;Fk; vLj;Jr;brhy;yp fh;tj;ij xHpj;jhd;.
-
-gug;uk;kk; mde;j fy;ahz Fz';fis cilaJ. ntj/ ntjh';f';fis mj;aadk; bra;J/ !j;a!e;jh;fshf ,Ug;gth;fSf;F g;uA;k#;"hdk; To tUk;. ey;y xGf;fk;/ ,e;j;hpaepf;uAk;/ jg!; cs;sth;fSf;F/ g;uk;ktpj;ia epiyahf ep;w;Fk;. ,e;j tpj;iaiag; bgw;wth;fs;/ gfthd; tPw;wpUf;Fk; cyfpw;Fr;brd;W cah;e;j g[U\hh;j;jj;ij milth; vd;W brhd;dhh;. ,jpy; ehd;F fhz;lk;. "nfe"
-
-vd;fpw brhy;iyf;bfhz;L bjhl';Ftjhy;
-
-,J  
-
-"nfnehgep\j;J" vdg;gl;lJ.
-
-www.srihayagrivan.org 82 [[P83]] gug;uk;kk; (NamperumAL - SrIrangam)
-
-Thanks: SrI Murali BhaTTar www.srihayagrivan.org 83 [[P84]] 3 - fnlhgep\j;J
-
-,J  
-
-f;U\;z a#@h; ntjj;jpy; cs;sJ.
-
-"flrhif"iar; nrh;e;j cgep\j;. "flh"; vd;gtiur; rhh;e;j rhif flrhif. ,jpy; erpnfj!; cghf;ahdk; cs;sJ. ,J ijj;jphPa g;uhk;kzj;jpYk; (3-11-8) cs;sJ. kAhghujj;jpy; cs;sJ rpwpJ ntWgLk;. ,e;j cgep\j;jpy; "ty;yp" vd;fpw gphpt[fs; MW cs;sd. Kk;_d;whf ,uz;Lmj;aha';fs; cs;sd.
-
-th#r;ut!h; (bfsjkh; vd;Wk; brhy;th;)
-
-vd;fpw kAhp\p jd; brhj;Jf;fis vy;yhk; jBpizahf bfhLj;J xU ahfk; bra;jhh;. kpft[k; taJ Kjph;e;j gRf;fisj; jhdk; bra;a Kw;gl;lnghJ ,th; Fkhuuhd erp nfj!;/ je;ij ,g;goj; jhdk; bra;tjhy; (xd;Wk; cgnahfg;glhj gRf;fis) ,Us; R{H;e;j cyfpy; my;ynth trpf;f nehpLk; vd;fpw jh;k rh!;j;uj;ij czh;e;J mjw;fhf tUe;jp je;ijaplk; jd;idna jhdk; bra;a[k;go xU juj;Jf;F _d;W juk; ntz;odhd;. je;ijf;Ff; nfhgk; te;J "cd;id akDf;Fj; jhdk; gz;Qfpnwd;" vd;W brhd;dhu;. erpnfj!; je;ijapd; thf;ifr; rj;akhf;f aknyhfk; bry;yg; g[wg;gl;lhd;.
-
-th#r;ut!h; tUj;jk; nkypl;L/ akd; jd;Dila f;UAj;jpy; ,y;yhj rkakhf ghh;j;J erpnfj!; vd;fpw Fkhuid aknyhfj;Jf;Fr; bry;y mDkjpj;jhh;.
-
-mg;gona akDila cyfj;jpy; mtDila f;UAj;Jf;Fr; brd;w erpnfj!;/ akd; f;UAj;jpy; ,y;yhjjhy;/ mtd; tPl;ow;F jpUk;g[k; tiu tPl;L thrypnyna fhj;jpUe;jhd;.
-
-_d;W ehl;fs; md;d/ Mfhukpd;wp gl;odpa[ld; fhj;jpUe;jhd; akd; te;jJk; mjpjpahd g;uhk;kzr; rpWtd; gl;odpa[ld; ,Ug;gij mwpe;J mjw;F gpuhar;rpj;jkhf _d;W tu';fis bfhLg;gjhft[k;/ tu';fis nfl;f ntz;Lk; vd;Wk;/ erpnfji!f; nfl;Lf; bfhz;lhd;.
-
-erp nfj!; nfl;l Kjy; tuk; - jd;Dila je;ij Jauk; eP';fp jd;id mDf;uApf;f ntz;Lk; vd;Wk;/ 2tJ tukhf tnahjpfk;/ kuzk; ,it ,y;yhj !;th;f;fkhd nkhBj;ij www.srihayagrivan.org 84 [[P85]] mila/ mf;dp tp\akhf nAhkj;ijr; bra;a[k; tpjj;ijr; brhy;y ntz;Lk; vd;W nfl;lhd;.
-
-,e;j ,uz;L tu';fSk; akdhy; mUsg;gl;ld.
-
-_d;whtJ tukhf ,we;jtDila cz;ik epiyia/ Mj;k jj;Jtj;ijr; brhy;YkhW nfl;lhd;. akd; ,e;j tptuj;ij clnd brhy;yhky; gytpj';fspy; erpnfj!;i!/ ghPiB bra;Jtpl;L gpwF brhd;dhd;.
-
-"#Pthj;kh" gpwg;g[/ ,wg;g[ mw;wtd;. cly; mHpa[nk jtpu Pthj;kh mHpahJ.
-
-Pthj;kh/ gukhj;kh ,UtUk; A;Ujaj;jpy; ,Uf;fpd;wdh;. #Pthj;kht[f;F clk;g[-xU ujk;.
-
-g[j;jp - !hujp. kdJ - fothsk;. g[yd;fs; - Fjpiufs;.
-
-tp\a';fs; - mtw;wpd; g[y';fs;. ,tw;iwf; bfhz;L #Ptd;/ RfJf;f';fis mDgtpf;fpwhd;. mwpt[s;std; ,tw;iw jf;fthW gad;gLj;jp gfthid milfpwhd;. gukhj;khit miltnj "r;nua!;".
-
-"A;Ujaj;jpy; gfthid cgh!pf;f ntz;Lk;"
-
-(Malayappa Swamy - Thanks: SrI Ramakrishna Deekshitulu archakam) www.srihayagrivan.org 85 [[P86]] A;Ujaj;jpy; gfthid cgh!pf;f ntz;Lk;. nth; nkyhft[k;/ fpisfs; fPHhft[k;/ cs;s ,e;j !k;!huk; vd;fpw kuj;jpy;/ vy;yhk; gfthdpd; ,\;lg;go elf;fpwJ.
-
-fz;zhy; fhzKoahj gfthid kdj;jpdhy; fhz/ nahfj;jpy; epiy bgw ntz;Lk;.
-
-gytif ehofSk; jiyapy; cs;s "!&\&k;eh" eho tHpahfr;bry;y mg;nghJ PtDk; brd;W gfthdpd; ,Ug;gplk; brd;W tps';Fthd;.
-
-gfthid cgh!pj;J mtDf;F moikahf gukgjj;jpy; !@fhDgtk; bgw;W thH;thd; vd;W akd; brhy;yp Koj;jhd;.
-
-fnlhgep\j;jpy; kpf tptukhf
-
-,J  
-
-brhy;yg;gLfpwJ.
-
-www.srihayagrivan.org 86 [[P87]] 4 - gpur;ndhgep\j;J ,jpy; 6 g;ur;d';fs;.
-
-"g;ur;dk;"
-
-vd;why; nfs;tp.
-
-xt;bthU g;ur;dKk; xU kAhp\papd; nfs;tpahf mike;J mjw;fhd gjpiy tpsf;FfpwJ.
-
-!@nfrh;/ irg;ah;/ b!sh;ahazp/ bfs!y;ah;/ ghh;f;fth;/ fge;jp vd;W MW hp\pfSk;/ gpg;gyhj kAhp\pia mQfp/ xU tUl fhyk; jg!;/ g;uk;kr;rh;ak;/ r;uj;ij ,itfSld; ,Ue;J kAhp\paplk; nfs;tpfs; nfl;Lj; bjspt[ bgWfpd;wdh;.
-
-xt;bthU hp\papd; nfs;tpa[k;/ kAhp\papd; gjpYk; RUf;fkhfj; jug;gLfpwJ.
-
-Kjypy; fge;jp - g;ui#fs; v';fpUe;J gpwf;fpd;wd?
-
-gpg;gyhjh; - g;u#hgjpahdth;/ g;ui#fis r;U\;of;f vz;zp/ "uap"/ "g;uhzd;" vd;w ,uz;ila[k; r;U\;oj;jhh;. "g;uhzd;"
-
-vd;gJ #Pt!k\;o. "uap" vd;gJ mjw;F clyhf ,Uf;fpd;w g;uf;Ujp. !;U\;of;Fk; gfthnd/ !k;tj;!uk;/ kh!k;/ ehs; vd;W fhy%gkhf ,Uf;fpwhd;. jBpzhadj;jpd; thapyhf rpy g;ui#fs; re;jpunyhfk; (!;th;f;fk;) brd;W gyid mDgtpj;J jpUk;g[fpd;wdh; (kWgoa[k; gpwtp) ,th;fs; fh;khD\;lhdj;jpnyna nehf;fk; cs;sth;fs;. tpj;iaia mD\;oj;J Mj;khit mwpe;jth; cj;juhazk; thapyhf R{h;a kz;lyk; brd;W kWgoa[k; jpUk;gkhl;lhh;fs;.
-
-j;hpfuz Rj;jpa[k;/ jg!;!@k;/ g;uA;krh;aKk; cs;sth;fSf;F g;uf;Ujp kz;lyj;Jf;F nknya[s;sJ g;uA;knyhfk;.
-
-2 - ghh;f;fth; nfl;gJ - g;ui#fspd; clk;igj; jh';Fgth; vth;? g;ufhrg;gLj;Jfpwth; vth;? ,th;fspy; ahh; rpwe;jth;?
-
-gpg;gyhjh; gjpy; - g";rg{j';fSk;/ ,e;jphpa';fSk; clk;igj; jh';Ffpd;wd. ,jpy; g;uhztha[ rpwe;jJ. ,ij ep%gpj;Jk; g;uhz tha[ kw;w ,e;j;hpa';fSf;F czh;j;jpaJ. thf;F/ fz;/ kdR/ fhJ nghd;wit. g;uhzidg; gythW g[fH;e;jd.
-
-(,e;j !;njhj;uk;
-
-,';F  
-
-tptukhfr; www.srihayagrivan.org 87 [[P88]] brhy;yg;gl;Ls;sJ. jtput[k; 12 g;uhz tpj;ia vd;fpw jiyg;gpy; cs;stw;iwa[k; ghh;f;f).
-
-3 - bfsry;ahpd; nfs;tp - ,e;j g;uhztha[ v';fpUe;J gpwf;fpwJ? vg;go clypy; te;J nrUfpwJ? vt;thW jd;idg; gphpj;Jf; bfhs;fpwJ? ve;j tHpahf btspna fpsk;g[fpwJ? clYf;F cs;nsa[k;/ btspnaa[k; vg;go ,Ue;J tUfpwJ?
-
-gpg;gyhjh; gjpy; - gukhj;khtplkpUe;J (gfthd;) g;uhz tha[ gpwf;fpwJ. xt;bthUth; cUtj;jpw;Fk; epHy; ,Ug;gijg; nghy/ #Ptdpd; clypy; nrh;e;J( g;untrpj;J) kdRk; kw;w ,e;j;hpa';fSk; gpupahjgo ,Uf;fpwJ.
-
-Kfghtj;jpy; ,Uf;fpwJ. A;Ujaj;jpy; ,Ug;gjhft[k; brhy;yg;gLfpwJ.
-
-fPH; ,e;j;hpa !;jhdj;jpy; "mghdd;" vd;fpw bgahpYk;/ A;Uja ehoj;Jog;gpy; "t;ahdd;" vd;fpw bgahpYk;/ ghg g[z;a gyd; bgWk; ehoapy; - "cjhdd;" vd;fpw bgahpYk;/ tapw;wpy; mf;dpahf "!khdd;" vd;fpw bgahpYk;/ g;uhz tha[ trpf;fpwJ.
-
-fPH;,e;jPhpa !;jhdk; - mghdd; - R{h;ad; tapw;wpy; - !khdd; - g{kp A;Ujaj;jpy; t;ahdd; - Mfhak; g[z;a/ ghg ehoj;Jog;gpy; - cjhdd; - tha[ Kf;a g;uhzd; - nj#!; ,g;go g";rg{j';fSf;F rk;ge;jg;gLj;Jth;.
-
-(mjdhy;jhd; Mfhuk; cl;bfhs;Sk; Kd;ghf g;uhzhA@jp vd;W g;uhzha!;thAh/ mgheha!;thAh/ t;aheha!;thAh/ cjhdha!;thAh/ !kheha!;thAh/ g;uk;A;knz!;thAh... vd;W Jsp rhjk; vLj;Jf; bfhz;L www.srihayagrivan.org 88 [[P89]] gy;ypy; glhky; xt;bthU ke;j;uj;ija[k; brhy;yp rhg;gpLfpnwhk;).
-
-4. b!sh;ahazp Kdpth; - J]';Fk;nghJ clypy; vit ntiy bra;fpd;wd? vit ntiy bra;ahky; cs;sd?
-
-!;tg;dk; fhz;gJ vg;go? vjw;F Rfk; cz;lhfpwJ?
-
-vy;yhk; v';nf j';fp epw;fpd;wd?
-
-gpg;gyhjh; - cw';Fk;nghJ vy;yh ,e;j;hpa';fSk; kdj;jpy; yapf;fpd;wd. mg;nghJ g;uhz/ mghd/ tha[f;fs; ntiy bra;fpd;wd. mg;nghJ g;uhzd; (#Ptd; vd;W bghUs; bfhs;f)/ kdir clypnyna gug;uk;kk; cs;s ,lj;jpw;F bfhz;L bry;fpwJ. mg;nghJ tHpapy; fz;lJ/ nfl;lJ/ vg;nghnjh mDgtpj;jJ/ mDgtpf;fhjJ/ ,Ug;gJ/ ,y;yhjJ vy;yhk; !;tg;dj;jpy; - !;tg;d mDgtj;jpy; tUfpwJ. nj#!; (guhkhj;kh)!pdhy; jhf;fk; Vw;gl;L !;tg;dKk; ngha; Rfj;ij #Ptd; mDgtpf;fpwJ. vy;yhk; ,g;go jd;dplj;jpy; yapj;J ,Uf;Fk;nghJ Ptd;/ gukhj;khtplk; j';fp epw;fpwhd;.
-
-,g;go cghrpg;gtd; vy;yhtw;iwa[k ;mwpe;jtd; Mthd;.
-
-5 - irg;ahpd; nfs;tp - g;uztj;ij rhFk;tiu cgh!pg;gtd; bgWk; cyfk; vJ?
-
-gpg;gyhjh; gjpy; - xw;iw khj;iu cs;s g;uztj;ij cgh!pg;gtd; jg!;/ g;uA;kr;rhpak;/ M!;jpf;ak;/ vd;w bry;t';fSld; cah;e;jij mDgtpg;ghd;. ,uz;L khj;jpiu cs;s g;uztj;ij cgh!pg;gtd; !;th;f;f nyhfk; tiu (re;jpu nyhfk;) brd;W ey;y mDgt';fis mDgtpj;J jpUk;g[thd;. _d;W khj;iu bfhz;l g;uztj;jpdhny/ gukhd g;uA;kj;ij cghrpg;gtd;/ vy;yh ghgKk; ngha; gaj;ija[k; nghf;Ffpd;w gukg[U\id fz;zhny fhz;ghd;.
-
-6 - !@nfrh; nfs;tp - n\hlrfy g[U\d; ahh;? v';F cs;shd;?
-
-www.srihayagrivan.org 89 [[P90]] gpg;gyhjh; gjpy; - gjpdhW fiyfSf;F g[U\d; ,e;j clypnyna ,Uf;fpwhd;. rpe;jid bra;J g;uhzd;/ r;uj;ij/ 5 g{j';fs;/ ,e;j;hpak;/ kiH/ md;dk;/ tPh;ak;/ jg!;/ ke;j;uk;/ fh;kk;/ gyd;/ ngh; vd;fpw gjpdhiwa[k; mikj;Jf; bfhz;lhy; ,e;j #PtDf;Fk; nkyhdtd; g;uk;kk; - gukhj;kh vd;W mwpthd;. 16 fiyfSk; #Ptdplk; ml';fpa[s;sd.
-
-,g;go mwpe;jtDf;F k;Uj;a[ gak; ,y;iy. bghJthf g;uhz tha[ Kf!;jhdk; vd;Wk;/ ,Jnt fPH; ,e;jphPa !;jhdj;jpy; mghd tha[ (mghdd;)/ tapw;wpy; mf;dp ,Uf;Fkplj;jpy; !khdd;/ Mj;khtpd; ,Ug;gplkhd A;Ujaj;jpy; Mapuf;fzf;fhd ehofspy; t;ahdd;/ g[z;aj;jpdhy; bgwg;gLk; g[z;a nyhfk;/ ghtj;jpd; gydhf bgwg;gLk; ghg nyhfk;/ ,U tpidfspd; gadhf kdpj cyfj;ija[k; bgw tHpahf cs;s ehofspy; cjhdd; vd;Wk; g;uhz tha[ jd;id gphpj;Jf; bfhz;L ,a';Ftjhf brhy;yg;gLfpwJ.
-
-www.srihayagrivan.org 90 [[P91]] 5 - Kz; lnfhgep\j;J g;uA;kh/ vy;yh tpj;iafSf;Fk; Mjhukhd "g;uA;k tpj;ia"ia/ jd; _j;j Fkhuuhd mjh;th; vd;gtUf;F cgnjrpj;jhh;. ,e;j tpj;ia m';fPh;/ ghuj;th#h;/ !j;athAh; tHpahf "m';fpu!@f;F" te;jJ. brsefh; vd;fpw hp\p m';fpui!
-
-mQfp "vij mwpe;jhy; vy;yhtw;iwa[k; mwpe;jjhFk;?" vd nfl;lhh;. mjw;Fhpa tpsf;fk; jhd; Kz;lnfhgep\j;J.
-
-giu/ mgiu vd;fpw ,uz;L tpj;iafis mwpa ntz;Lk;. mgiu vd;gJ ntj';fSk; mtw;wpd; m';f';fs; cgh';f';fs;. ,tw;iw mh;j;jj;Jld; mj;aadk; bra;J milag;gLk; bjspthd g;uA;k "hdnk mgu tpj;ia (cyf thH;f;iff;F gad;gLk; gytifahd fy;tpfisr; brhy;tJ vd;Wk; brhy;yg;gLfpwJ).
-
-"giu" - vd;gJ mHpnt ,y;yhj gug;uA;kj;ijg; bgw tHpahf cs;s !hBhj;fhuk;. ,J #;"hdpfSf;F chpaJ.
-
-g;uA;kj;jpw;F cjhuzkhfr; brhy;y ntz;Lk; vd;why;/ jd; j;nufj;jpypUe;J E]y; cz;lhf;fp mjdhy; TL xd;W bra;J mjpy; ,Uf;Fk; "Cf;zehgp" vd;fpw rpye;jpg; g{r;rpna. epj;a fh;khf;fis tplhky; bra;jhy; g;uA;k nyhfk; tiuapYs;s gyd;fs; vy;yhk; fh;kk; bra;tjhnyna te;J nrUk;.
-
-gukg[U\d; - gfthd; vd;W mwpe;J mD\;lhdguh;fshf ,Ug;gth;fs; !@h;a kz;lyk; tHpahf gfthdpd; cyfj;ij milth;. fhk;a';fis tpl;L/ epj;a fh;khf;fis tplhky; bra;J ntj ntjhe;j "hdKs;s FUit mile;J mth; _yk; g;uA;kj;ij mwpa ntz;Lk;.
-
-g;uztk; vd;fpw tpy;ypy; #Pthj;kh vd;fpw mk;ig cgh!idahy; Th;ikahf;fp tpy;ypy; bjhLj;J/ g;uA;kk; vd;w ,yf;fpy; va;a ntz;Lk;. ,Jjhd; nkhBj;jpw;F cghak;. ,g;gog;gl;l nkhB uh#;aj;jpw;F cupatdhd gfthd; A;Ujaj;jpYk; ,Uf;fpwhd;. ,ij mwpe;jtd; j;nt\k;/ tpidfs; vJt[k; ,y;yhjtdhf Mfpwhd;.
-
-www.srihayagrivan.org 91 [[P92]] cly; xU t;UBk;. ,jpy; ,uz;L gBpfs; cs;sd.
-
-xd;W t;UBj;jpy; cs;s gH';fis rhg;gpLfpwJ. ,d;bdhU gBp vJt[k; rhg;gplhky; xspa[ld; cs;sJ.
-
-fh;khD\;lhdd; g;uA;k tpj;ij bra;aj; jFe;jtd;. g;uA;k tpj;ijia mDrhpg;gtid Muhjpg;gtDf;F !h;t nyhfKk; gad;.
-
-$gh\;aj;jpy; brhy;yg;gl;l tpntfk;/ tpnkhfk;/ mg;ah!k;/ f;hpia/ fy;ahzk;/ mdt!hjk;/ mDj;jh;\k; Mfpa VGk; ntz;Lk;.
-
-1) tpntfk; - rh!;j;u rk;ge;jkhd Rj;jkhd MAhuj;ij vLj;Jf; bfhz;L thH;jy;.
-
-2) tpnkhfk; - gw;ww;W ,Ug;gJ.
-
-3) mg;ah!k; -gf;jpf;F ,yf;fhd gfthidna rpe;jid bra;tJ.
-
-4) f;hpia - itjPf fh;khD\;lhdk;.
-
-5) fy;ahzk;- rj;ak;/ Kf;fuz';fSld; (kndh/ thf;F/ fhak;) xj;jpUg;gJ. jia - ed;bfhil/ mApk;ir - gpwUf;F Jd;gk; epidf;fhik vd;gd.
-
-6) mdt!hjk; - nrhh;tpy;yhky; ,Ug;gJ.
-
-7) mDj;jh;\k; - mjpf kfpH;r;rpf;F Mshfhky; ,Uj;jy;.
-
-gf;jp nahfk; bra;a ,it vy;yhKk; ntz;Lk;. ,jdhy; gfthid milayhk;.
-
-,e;j cgep\j; _d;W gphpthf cs;sJ. xt;bthU gphptpYk; ,uz;L fz;l';fs;.
-
-bghJ - ntjKk; cgep\j;Jk; f';if. gh";ruhj;u E]y; - aKid. MH;thh; mUspr; bray;fs; - ru!;tjp ejpiag; www.srihayagrivan.org 92 [[P93]] nghy.
-
-Mf tprp\;lhj;itjk; j;hpntzp it\;ztk; vdg;gLfpwJ.
-
-www.srihayagrivan.org 93 [[P94]] 6 - khz;^f;nahgep\j;J
-
-MW  
-
-fz;l';fs;.
-
-,J  
-
-g;uztj;jpy; cs;s mBu';fisg; gphpj;Jr; bra;ag;gLk; cgh!ej;ijg gw;wpr; brhy;fpwJ. ,e;j mBu';fis itr;theud;/ ij#!d;/ g;uh#;"d; - vd;wpg;go cgh!pf;f ntz;Lk;. #PtDf;F tpHpg;g[/ !;tg;ek;/ cwf;fk;/ nkhBk; vd;W ehd;F epiyfs; cs;sd.
-
-xt;bthU epiyf;Fk; xU _h;j;jp. ,k;_h;j;jp !;U\;o/ !;jpjp/ t;ahghu';fSf;Ff; fhuzd;. rhe;jkhf ,Ug;gJ ehd;fhtJ _h;j;jp. mJnt Mj;kh. itr;theud; - mepUj;jida[k;/ ij#!d; - g;uj;a[k;eida[k;/ g;uh#;"d; - !';fh;\zida[k;/ JhPad; - th!@njtida[k; Fwpf;Fk;. (cgep\j; gh\;afhuh;/ g;uA;k!@j;uj;jpy; cgayp';f mjpfuzj;jpy; tptuk; cs;sJ).
-
-Ptdpd; _h;j;jp t;a{Ak; Fz';fs; epiy tpHpg;g[ itr;theud; mepUj;jd; rf;jp/nj#!; - (#hf;ue; _h;j;jp)
-
-uBzk; - mwpt[ !;tg;dk; ij#!d; g;Uj;a[k;dd; Ir;th;ak;/ (!;tg;d_h;j;jp)
-
-tPh;ak;/ !;U\;o/ jh;kk; cwf;fk; g;uh#;"d; !';fh;\zd; f;"hdk;/ gyk; (!&\&g;j !k;Ahuk; _h;j;jp)
-
-rh!;j;ug;urhuk; nkhBk; thRnjtd; th!@njtd; (_h;r;rh_h;j;jp)
-
-****Kjy; t;a{Ak; - th!@njtd; vd;Wk;/ bkhj;jk; ehd;F t;a{A';fs; vd;Wk; brhy;th;.
-
-_yth!@njtid guth!@njtd; vd;Wk;/ ,e;j Kjy; t;a{A th!@njtid t;a{A th!@njtd; vd;Wk; brhy;th;. t;a{A th!@njtd; vy;yhtw;wpw;Fk; bghJ.
-
-www.srihayagrivan.org 94 [[P95]] tpHpj;jpUg;gtd; - vy;yhtw;iwa[k; bra;fpwhd;. !;tg;dj;jpy; clypd; bray; ,y;iy. #Ptd; bra;a[k; j;ahdj;jpYk; ehd;F epiy: 1) btsptp\a';fspny <Lgl;Lf; bfhz;nl gfthid rpe;jpj;jy; - #hf;uj; j;ahdk; 2) btsp tp\a';fs; ,y;yhky;/ kd!; kl;Lk; btsptp\a';fspy; gw;iwtplhky;------gftj;rpe;jid -----!;tg;e j;ahdk; 3) btspth!idnahLkl;Lk; fyg;g[z;l rpe;jid------ !&\&g;jp j;ahdk; 4) vy;yhKk; tpyf gftj; j;ahdk; kl;Lnk ,Ug;gJ---- _u;r;rh j;ahdk; gfthdpd; yPyh tpg{jpapy; (cyf';fisbay;yhk;/ Ptd;fis vy;yhk; gilj;Jf; fhj;J mHpf;Fk; tpisahl;oy;) !;U\;o/ !;jpjp !k;Ahu';fspy; th!@njt _h;j;jpaplkpUe;J !';fh;\d _h;j;jp/ mjdpd;W g;uj;a[k;d _h;j;jp/ mjdpd;W mepUj;j _h;j;jp njhd;WfpwJ.
-
-!';fh;\zd; - #Ptjj;Jtj;jpw;F mgpkhdp. g;uj;a[k;dd; - kd!;!@f;F mgpkhdp.
-
-mepUj;jd; mA';fhuj;jpw;F mgpkhdp. nkhB Mira[s;sth;fs; Kjypy; mepUj;jd;/ gpwF g;uj;a[k;dd;/ gpwF !';fh;\zd; mjd; gpwF th!@njt cgh!dk; bra;a ntz;Lk;.
-
-g;uztj;jpw;F t;a{A _h;j;jp tp\akhf tpthpj;Jr; brhy;yg;gLfpwJ. mjh;t ntjj;ijr; nrh;e;j gpg;gyhj rhifapy; cs;s g;ur;ndhgep\j;J/ Kz;lf rhifapy; cs;s Kz;lnfhgep\j;J/ kz;^f rhifapy; cs;s khz;^f;a cgep\j;J ,it gpu!pj;jp bgw;wit.
-
-bghJ: Mj;khtpd; gj';fs; ehd;F. itr;theud;/ ij#!d;/ g;uh#;"d;/ JhPad;. #PtDila ehd;F mt!;ijfs; tpHpg;g[/ !;tg;dk;/ !@\@g;jp nkhBk;. ,e;j ehd;F mt!;ijfis www.srihayagrivan.org 95 [[P96]] (epiyfis) eph;tApg;gJ ehd;F _h;j;jpfs; vd;W brhy;yg;gLfpwJ.
-
-www.srihayagrivan.org 96 [[P97]] 7. ijj;jphPnahgep\j;J fpU\;z a#@h;ntjk; ijj;jphPa rhif Muz;afj;jpy; Ie;jhtJ/ MwhtJ g;ur;dk; vd;gjhf ijj;jphPnahgep\j;J cs;sJ.
-
-Ie;jhtJ (Kjy; g;ur;dk;) - rPBhty;yp/ Mde;j ty;yp vd;fpw g;uA;k ty;yp/ g;UF ty;yp vd;W _d;W gphpt[fs;.
-
-Ie;jhtJ/ MwhtJ g;ur;d';fs;/ !hk;APjp cgep\j;/ thUzP cgep\j; / ah#;"pfP cgep\j; vd;Wk; _d;whf gphpg;gh;.
-
-rPBhty;ypf;F !hk;ApjP cgep\j; vd;Wk;/ Mde;j ty;ypa[k;/ g;UFty;ypa[k; Mde;jkakhd g;uA;k tpj;ijiar; brhy;tjhy; i!\h/ ghh;ftP/ thUzP tpj;ah vd;W brhy;yg;gl;ljw;F ,z';f thUzP cgep\j; vd;Wk; ehuhaz cgep\j; ah#;"fP cgep\j; vd;Wk; brhy;yg;gLfpwJ .
-
-ntjh';f';fspy; Twg;gLk; rpiBiar; brhy;tjhy;/ rPBhty;yp vd;Wk;/ Mee;jka tpj;iaiar; brhy;tjhy; Mde;j ty;yp vd;Wk;/ "g;uA;ktpj; Mg;nehjpguk;....." vd;w g;uA;krg;jj; bjhlf;fj;jhny "g;uA;kty;yp"
-
-vd;Wk; brhy;th;. ,J thUzP cgep\j;jpd; Kd; gFjp. gpd; gFjpahdJ g;UFt[f;F mth; gpjhthd tUzd; cgnjrpj;jJ g;UFty;yp.
-
-af;"d; vd;fpw ehuhazd; vd;fpw kAhp\pahy; !hBhj;fupf;fg;gl;oUg;gjhy;/ "ah#;"fP" vd;Wk;/ ehuhaz cgep\j; vd;Wk; brhy;th;. ehuhazhEthfk; eLehafkhf ,jpy; cs;sJ.
-
-gfthd; ehuhazida[k;/ mtid Muhjpf;Fk; Kiwiaa[k; brhy;fpwJ. ,J Kf;akhdJ.
-
-rPBhty;yp ntjj;jpw;F m';fkhdit MW. mtw;wpy; xd;W rpiB.
-
-,jpy; th;zk;/ !;tuk;/ A;u!;tjPh;f;fhjp khj;iu. cr;rhpg;g[f;F www.srihayagrivan.org 97 [[P98]] ntz;oa g;uaj;d gyk; (typik) !hk!k;Apij vdg;gLk; !e;jhdk; - ,itfs; ,jpy; cs;sd. !k;Apij vd;gJ ,izg;g[/ ,izg;gjw;F ,uz;L ntz;Lk;. g{h;t %gk;/ cj;ju %gk;/ !e;jp/ !e;jhdk; vd;w ehd;F t!;Jf;fspy; nyhfk;/ n#hjp/ tpj;ah/ g;ui#/ rhhPuk; ,it !k;ge;jkhfr; brhy;yp ,tw;iwr; brhy;gtUf;F kf;fs;/ gRf;fs;/ ntjhh;j;j#;"hdk;/ md;dk;/ !;th;f;fk; nghd;w gyd;fs; brhy;yg;gl;lJ. g;uztj;ijr; brhy;yp/ mjdhy; mwpt[/ Mnuhf;ak;/ ngRk; Mw;wy;/ fhJf;F td;ik ntz;lg;gl;lJ. g{:/ g[t:/ !@t: vd;w _d;W t;ahA;Ujpfs;.
-
-mj;Jld; "kA"
-
-nrh;j;J ehd;F cgh!d';fs; brhy;yg;gl;lJ. cgh!d gydhf/ gfthidj; jpahdpj;J A;Uja eho _yk; rpurpy; fghyj;ij gpse;J mf;dpnyhfk;/ tha[nyhfk;/ Nh;a nyhfk; ,tw;wpy; j';fp g;uA;kj;jplk; nrh;e;J nguhde;jj;ij mDgtpg;gJ brhy;yg;gl;lJ. gpwF g';f;jp/ Ie;J Ie;jhf brhy;yg;gl;lJ. Jh;f;Fz';fis xHpj;J !j;t Fzj;ij tsh;j;J jg!; bra;jy; - "e;ah!k;"
-
-vd;fpw jg!; brhy;yg;gl;lJ. Kf;akhf ntjuA!;ak; brhy;yg;gl;lJ.
-
-Mee;jty;yp gfthdplkpUe;J g";rg{j';fSk; X\jpfSk;/ md;dKk;/ md;dj;jpd; _yk; clYk; gpwf;fpd;wd.
-
-vy;yhUk; md;dj;jhy; ngh\pf;fg;gLfpwhh;fs;. md;dk; cah;e;jJ. md;dka clypy;/ g;uhzka Mj;kh. ,jw;F g;uhzd; jiy; t;ahdd; tyg;gf;fk; mghdd; ,lg;gf;fk; tha[ eLt[ly; g{kp Mjhuk; g;uhznd g;uA;kk;.
-
-,jw;F nky; kndhkak;. a#@h;ntj rpe;jdk; jiy; Uf;ntj rpe;jdk; tyg;gf;fk; !hkntj rpe;jdk; ,lg;gf;fk; Mrhh;ah;fspd; Mf;i" eLt[ly; mjh;t ntj rpe;jdk; Mjhuk;. ,g;go cgh!pg;gjhy; kdjpw;F vl;lhj nguhde;jk; fpilf;Fk;. ,jw;F nky; tp";"hdkak;. #Ptd; ,jw;F (mwpt[fs; rf;jp - mtat';fs;. r;uj;ij. mepj;a t!;Jtpd; mEgtk;/ epj;a t!;Jtpd; mEgtk;. nahfk;/ rf;jp - www.srihayagrivan.org 98 [[P99]] mtat';fs;) ,g;go cgh!pj;jhy; clypypUe;J btspna tUk;nghJ vy;yh ghg';fisa[k; nghf;fp vy;yhtw;iwa[k; milayhk;.
-
-,jw;F nky; Mde;jkak;. g;hpak; - jiy; nkhjk; - tyg;gf;fk; g;unkhjk; - ,lg;gf;fk; ; Mde;jk; - eLt[ly; ; g;uA;kk; - Mjhuk;. rpwe;j !&fmDgtk;. ,ij ,g;go cgh!pg;gtd; bgWk; Mde;jk; mstpl ,ayhjJ .
-
-khD\ Mde;jk; - ey;y Mnuhf;aj;Jld;/ a[ththa; ,Uf;Fk;nghJ rp\;ah;fSf;F ed;F cgnjrpj;Jr; bry;tj;Jld; ,Uf;Fk;nghJ bgWk; Mde;jk;.
-
-,ijg; nghy; E]W kl';F - kD\;a fe;jh;th;fspd; Mde;jk;. njtfe;jh;th;fs;/ gpj;Uf;fs;/ njtnyhf thrpfs;/ ,e;j;ud;/ g;UA!;gjp/ g;uA;kh tiu Mde;jj;ij E]W E]whfg; bgUf;fp rJh;Kfhee;jk;
-
-E]W  
-
-bfhz;lJ/ gug;uA;kj;jpd; Mde;jk; vd;W brhy;fpwJ. ,t;tsthf nkhBk; mile;J/ gug;uA;kj;ij miltJ brhy;yg;gLfpwJ.
-
-g;UFty;yP tUzh; - jd; Fkhudhd g;UFt[f;F brhd;dJ.
-
-g;uA;kk; vd;gJ md;dk;/ g;uhzd;/ fz;/ _f;F/ kd!;/ thf;F/ gpwF !;U\;o/ !;jpjp/ yak; ,g;go cgh!pg;gJ - ,Jjhd; g;uA;kk; vd;whh;. filrpapy; gpjhtpd; cgnjrg;go jg!; bra;J Mde;jkank g;uA;kk; vd;W g;UF bjspe;jhd;.
-
-,jpy; "tprp\;lhj;itj";g;go nkhBk; tpsf;fg;gLfpwJ (,J ,';F tphpf;fpd; bgUFk;).
-
-www.srihayagrivan.org 99 [[P100]] ,uz;lhk; g;ur;dk; - ehuhanzhgep\j;J jpUg;ghw;flypYk;/ R{h;a kz;lyj;jpYk;/ gukgjj;jpYk; cs;std;. !h;te;jh;ahkp. vy;yhtw;iwa[k; gilj;J/ fhj;J/ mHpg;gtd;. vy;yhtw;wpYk; Muhjpf;fg;gLgtd; vd;W gythwhf Jjpf;fpwJ ehuhanzhgep\j;J.
-
-jpUg;ghw;flypYk;/ R{h;a kz;lyj;jpYk;/ gukgjj;jpYk; cs;s !h;te;jh;ahkp (Malayappa Swamy - Thanks: SrI Ramakrishna Deekshitulu archakam) ,jpy; mf;dp/ Uj;ud;/ tpehafh;/ fUld;/ Jh;f;if/ ehuhazd; ,th;fisg; gw;wpa ke;j;u';fs; cs;sd.
-
-mfkh;\d !@f;jk; - !;ehdk; bra;a[k; Kiw/ mgpfkd fhyk; tiu bra;git brhy;yg;gLfpd;wd. g;uk;nkhgh!dk; brhy;yg;gLfpwJ. kJ!@f;jk; f;Uj!@f;jk; cs;sJ.
-
-!hj;tpf j;ahfk; brhy;yg;gLfpwJ. jAu tpj;ia/ nkhB tpj;ia/ gu tpj;iafshny cghrpf;fg;gLgtd; vd;fpwJ.
-
-!@h;a kz;lyj;jpny gfthid cghrpf;Fk; tpjk; brhy;yg;gLfpwJ. cghjhd fhy tptuk;/ Muhjdk; ,itfs; nfho fhl;LfpwJ. Apuz;a fh;g;g !@f;jk;/ nkjh !@f;jk;/ www.srihayagrivan.org 100 [[P101]] j;hp!@gh;z g;uA;k !@f;jk; ,jpy; cs;sd. !d;ah!/ nAhk ke;j;u';fs; brhy;yg;gLfpd;wd. !j;ak;/ jg!;/ jkk;/ rkk;/ jhdk;/ jh;kk;/ gpu#edk;/ mf;dp/ mf;dpnAhj;uk;/ a#;"k;/ khe!k; ,itfisr; brhy;yp filrpahf "e;ah!j;ij"r; brhy;fpwJ. ,Jnt g;ugj;jp. g;ugj;jp bra;J bfhs;gtd; kPz;Lk; gpwg;gjpy;iy. g;uztj;ijf; bfhz;L Ptid gfthdplk; rkh;g;gpf;Fk; njt uA!;ak; vd;gJ brhy;yg;gLfpwJ.
-
-ijj;jphpnahgep\j;jpy; cs;s "kAh ehuhanzhgep\j;J" gu jj;Jtj;ijr; brhy;fpwJ.
-
-bghJ - ,jw;F ,uz;L g;ur;d';fs;. Kjy; g;ur;dj;jpy; rPBhty;yp/ g;UFty;yp/ Mde;jty;yp.
-
-,uz;lhtJ g;ur;dj;jpy; ah#;"pfp cgep\j;.
-
-ijj;jphpnahgep\j; ,J _d;whf cs;sJ.
-
-(1) !hk;Apjp cgep\j; (rPBhty;yp)/ (2) thUzp cgep\j; (g;UA;k ty;yp/ Mde;j ty;yp)
-
-(3) ah#;"pfp cgep\j; (g;UFty;yp)
-
-gutpj;ahtpd; m';fk; - g{h;/ g[t!;/ !@t: vd;fpw t;ahA;Ujp j;uak; (g{h;/ g[t:/ !@t: - _d;W) ehyhtJ t;ahA;Ujp - kA: ehyhtJ t;ahA;Ujp - Kjy; _d;W t;ahA;Ujpf;F rhPuk;. ,e;j rhPuj;jpw;F Mj;kh gug;UA;kk;.
-
-,jw;F "t;ahA;Uj; cghrid" vd;W bgah;. ,ijr; bra;gtDf;F "g;uA;k tpj;ia" !pj;jpf;fpwJ.
-
-cgh!dh g{ g[t: !@t: kA: 1. nyhnfhgh!dh cyfk; me;jhpBk; !;th;f;fk; Mjpj;ad; 2. njtnjhgh!dh mf;dp tha[ Mjpj;ad; re;j;ud; 3. ntnjhgh!dh Uf; !hkk; a#@h; g;uA;k (g;uztk;)
-
-4. g;uhnzhg!dh g;uhzd; mghdd; t;ahdd; md;dk; www.srihayagrivan.org 101 [[P102]] ,g;go g;uA;k tpj;ia !pj;jpf;Fk; cgh!fd; jdJ A;Ujahfhrj;jpy; cs;s mHfpa/ mHptw;w xU g[U\id cghrpj;J thapDs;/ mo ehf;fpd; nkny jhYif vdg;gLk;.
-
-eLtpy;/ gRtpd; fhk;g[ nghy; bjh';Fk; xUtif khkpr gpz;lj;jpd; cs; tHpahfr; brd;W/ jiyapd; nuhk nth;fis mile;J/ gpd; kz;ilnahl;il tpyf;fpf; bfhz;Lr; bry;Yk; !@\@k;dh vd;fpw ehoapd; tHpahf mf;dp/ tha[/ kw;Wk; Mjpj;a nyhf';fis mile;J/ g;uA;kj;ij mile;J/ fh;k ge;jAPdd; Mifahny mg;uhf;Uj rhPu ,e;j;hpa';fis jd; tpUg;gg;go bgw;W/ epj;a !@hpfs; mDgtpf;Fk; vy;iyapy;yh nguhde;jj;ij mDgtpf;fpwhd;.
-
-ijj;jphPa ehuhaz cgep\j; ,g;nghJ elg;gJ/ !;ntjtuhA fy;gk;.
-
-,J  
-
-Koe;jJk; iekpj;jpA g;usak;. mg;nghJ !@h;a kz;lyk; ehrk;. xU t!;Jit mwpa ntz;oa #;"hdk; - jh;k g{j ;"hdk; vdg;gLk;. epj;a Kf;jh;fSf;F ,J mstpy;yhjJ.
-
-ghgj;ij nghf;ff;Toa tUzDf;F "mfkh;\zd;" vd;W bgah;. mfkh;\z !@f;jk; vd;why; vy;yh ghg';fisa[k; nghf;Ftjw;fhf #gpf;fg;gLk; ke;j;uk; vd;W mh;j;jk;.
-
-gukhj;khtplkpUe;J cz;lhd t!;Jf;fs;.
-
-(1) VG  
-
-,e;j;hpa';fs; (kd!;/ g[j;jp/ Ie;J ;"hnde;j;hpa';fshd fz;/ fhJ/ _f;F/ njhy;/ ehf;F)
-
-(2) VG  
-
-mf;dpfs; MtAdPak;/ fhh;A gj;ak;/ jBpzhf;dp/ !g;a/ Mt!j;a/ g;uh#Apj/ mf;dph;j;uhAh:: (3) VG !kpj;Jf;fs; (ku';fs; - mr;tj;j/ cJk;gy/ gyhr/ !kP/ tpf';fj/ mrdP/ g[\;fugh;d)
-
-www.srihayagrivan.org 102 [[P103]] (4) mf;dpf;F VG ehf;Ffs; (fhaP/ fuhyP/ kndh#t/ RePRjh/ Rjhk;guth;zh/ !;g;hpyp';fpzP/ tp!;t%gp)
-
-(5) VG nyhf';fs; - g{nyhf/ g[th;/ !@th;/ kAh;/ #ndh/ jngh/ !j;a nyhfk; ehuhaz cgep\j;jpy; 64tJ ke;j;uk; - #;"hdj;ijg; bgw/ #gpf;fg;gl ntz;Lk;.
-
-65tJ ke;j;uk; bfl;l fdt[fs;/ gaj;ijg; nghf;f gpf;fg;glntz;Lk;.
-
-66tJ ke;j;uk; kJ!@f;jk; (mkhth!;ia/ r;uhj;j fhy';fspy; brhy;yg;gLfpwJ)
-
-www.srihayagrivan.org 103 [[P104]] 8. Ijnunahgep\j;J ,J "Uf;" ntjj;ijr; nrh;e;jJ. "Ijnuah;" vd;fpw kAhp\p jtk; g[hpe;J fz;l g;uhA;kzk;.
-
-Ijnua Muz;afKk; cs;sJ. (Ie;J Muz;af';fs; - ,uz;lhtJ kw;Wk; _d;whtJ Muz;afj;jpw;F Ijnunahgep\j;J vd;W bgah;).
-
-g;uhzd; rpwe;jJ. ,J cliy tpl;L fpsk;gpdhy; vy;yh mtat';fSk; bray;glhJ. !j;ak; - ,ij "!j;" / "jp"/ "ak;" vd;W _d;whfg; gphpj;jhy; "g;uhzd;"/ "md;dk;"/ "Mjpj;ad;" vd;W bghUs;gLk;. thf;F - ,jpy; ml';fpa re;j!@fSf;F/ g;UAjp re;j!; vd;gJ g;uhzd;.
-
-jz;zPuhy; g;uhzDf;F g[\;o Vw;gLfpwJ.
-
-tp!;thkpj;uh;/ ,e;jpudplk; nfl;Lf; bfhz;ljw;F ,z';f ,e;j;ud; brhd;djhtJ:- ehd; g;uhzd;/ vy;yh g{j';fSk; g;uhznd/ Mjpj;ad; g;uhznd. vdf;F md;dk; ,Jnt.
-
-,J itr;thkpj;uk; MFk;. (bfs\Pjfp cgep\j;jpy; g;ujh;je tpj;ia Kjypatw;wpy; cs;sJ). kuk;/ bro ,tw;wpy; Mj;kh rpwpJ tphpe;jpUf;Fk;. gpuhzpfsplj;jpy; bfh";rk; mjpfk;.
-
-kdpj clypy; ,e;j tphpt[ mjpfk;. (#Pthj;kh) kdpj clypy; tha[ Ie;J tpjkhf ,Uf;fpwJ. ,itfSf;F fl;Lg;gl;lJ fz;/ fhJ/ _f;F/kdk;/ brhy; (thf;F).
-
-thf;fpdhy; bra;ag;gLk; a#;"k; Ie;J tpjk; (n!hk ahfKk; nrh;j;J)
-
-cf;jp (my;yJ) cf;j;jk; kpf Kf;fpakhdJ. ep\;nfty;ak; vd;gJ cf;j;j rh!;j;uk;. ,J xU tpjkhd ke;j;u ghlk;. gy j;U\;o tpjpfs; ,jpy; brhy;yg;gLfpd;wd (j;U\;o vd;gJ/ xd;iw kw;bwhd;whfg; ghtpg;gJ) g;UAjPia (Mapukhf)
-
-ghtpj;J/ ,e;j;udhf ghtpj;J/ mjdhy; ,e;j;u nyhfj;ij milayhk;. kPz;Lk; gpwg;g[ cz;L. Mjpj;a/ mf;dpapd; (,uz;od;) mk;r';fs; Rf;y nrhzpj';fs;. ,it xd;W nrh;tjhy; Mj;kh ,t;t[yif milfpwJ. Mj;kht[f;F Mz;/ bgz; vd;fpw tpj;ah!k; ,y;iy. kD\;a Ma[s; E]W taJ.
-
-mjhtJ Kg;gjhapuk; ehl;fs;jhd;. (E]W vd;gij 365y; bgUf;fhjPh;fs;. bkhj;jj;jpy; E]W taJ; E]W tU\k; www.srihayagrivan.org 104 [[P105]] my;y) g;UAjpre;j!; Mapuk; vd;W brhd;dijg; nghy/ ,e;j vz;zpf;ifa[k; Kotila[k; nghJ/ njt ujj;jpy; (Ie;J cU) brd;W gukhj;khit milayhk;. Ie;J cU vd;gJ - 1) thf;F - ujj;jpd; Vh;f;fhy;/ 2) fhJfs; - rf;fu';fs;/ 3) fz;fs; - Fjpiufs;/ 4) kdk; - njh; ghfd; my;yJ fothsk;/ 5) g;uhzd; - Kjyhsp (Mj;kh)
-
-,jpy; (Ijnunahgep\j;jpy;) Mj;k \l;fk; cybfy;yhk; r;U\;og;gjw;F Kd;g[ Mj;kh xd;nw.
-
-(mjhtJ gukhj;kh; gukg[U\d;)
-
-,J  
-
-!';fy;gpj;Jf; bfhz;L r;U\;o bra;aj; bjhl';fpaJ. mk;g!; (!;th;f;fk;)/ khPrp (me;jhpB nyhfk;)/ kuk; (g{nyhfk;)/ mg;g[ (ghjhsk;).
-
-nyhf ghyh;fs; ,itfis Kjypy; r;U\;oj;jJ. gpwF yj;jpdpd;W xU g[U\ totj;ij cz;lhf;fpaJ. ,jw;F mz;lk; nghy; tha; ,Ue;jJ. thf;F/ _f;F/ fz;/ fhJ ,e;j;hpa';fisa[k; mitfSf;fhd njtijfisa[k; gpwF A;Ujak;/ g;uhzd;/ kd!;/ re;j;ud;/ ehgp/ mghdk;/ k;Uj;a[ njtij/ Mz; Fwp/ tPh;nae;j;hpak;/ ,g;go cz;lhf;fg;gl;lJ. ,itfSf;F grp/jhfj;ij gukhj;kh cz;lhf;fpaJ. mitfs; "eh';fs; trpg;gJ v';nf?" vd;W nfl;f/ gukhj;kh Kjypy; gRitf; bfhLj;jJ. gpwF Fjpiuiaf; bfhLj;jJ.
-
-kdpj cliy cz;lhf;fp bfhLj;jJ. grp/ jhfk; ,uz;Lk; v';fs; ,lk; vJ vd;W kWgoa[k; nfl;f "Atp!pd;" ghfk; vd;W gukhj;kh brhy;ypw;W.
-
-gpwF #yj;jpypUe;J md;dj;ij cz;lhf;fpaJ. tha;/ mghdk; vd;fpw tha[tpdhny md;dj;ij cz;z bjhpe;J bfhz;lJ. g;uhzd; vd;fpw #Pthj;kh !Pkh vd;fpw jiyapd; cr;rpiag; gpse;J bfhz;L cs;ns g[Fe;jJ. ,J "tpj;Ujp" vdg;gLk;. ,e;j #Pthj;kht[f;F tpHpg;g[ (#hf;uk;)
-
-brhg;gdk; (!;tg;dk;) !@\@g;jp (J]f;fk;) vd;fpw _d;W epiyfs; cz;L. ,it aht[k; mHpaf; ToaJ. v';Fk; g;uk;kk; (gukhj;kh) t;ahgpj;Js;sJ.
-
-www.srihayagrivan.org 105 [[P106]] Pthj;kh/ Kjypy; g[U\dplj;jpy; tPh;akhf ,Uf;fpwJ.
-
-g[U\d; tPh;aj;ij xd;W nrh;j;J !;jphPaplj;jpy; nrh;j;jt[ld;/ ,J #Pthj;khtpw;F Kjy; gpwg;g[. gpwF vg;nghJk; nghyg; gpwg;gJ ,uz;lhtJ gpwg;g[. Ma[s; Koe;J/ khpj;J/ kWgoa[k; gpwf;fpwhd;. ,J _d;whtJ gpwg;g[. ,g;go vz;z ,ayhj gpwg;g[fs;/ ,wg;g[fs;/ r';fpypj; bjhlh; nghy Pthj;kht[f;F eilbgw;Wf; bfhz;oUf;fpd;wd.
-
-thknjth; vd;fpw kAhp\p/ fh;g;gj;jpy; ,Uf;Fk;nghnj Kd;#d;k';fisbay;yhk; mwpe;J/ gpwe;jt[lndna fh;k ge;jj;jpypUe;J tpLgl;L gukgjk; nrh;e;jhh;/ vd;W brhy;th;.
-
-,J vy;nyhuhYk;/ hp\pfshy; Tl ,ayhj bray;.
-
-gukhj;kh rh;t nr\p. g;uA;kh/ ,e;j;ud;/ g;u#hgjp vy;yh njtijfs;/ g";r g{j';fs;/ nahep#';fs;/ mnahep#';fs;/ Kl;ilapy; gpwg;gd/ fh;g;gj;jpy; gpwg;gd/ g[Gf;fj;jpy; gpwg;gd/ g{kpia gpse;J gpwg;gd/ gwf;Fk; gpuhzpfs;/ ePh; thH;td vd;W ,g;go #Ptuhrpfs; vy;yhKk;/ gukhj;khtpd; Mf;i"f;F cl;gl;L/ mtDf;F nr\dhf ,Ug;git.
-
-kdpj clypy; vYk;g[fs; 360. mtw;wpy; bfhGg;g[ 360 Mf 720. xU tUlj;jpy; gfy; 360/ ,ut[ 360 Mf 720. cly; vd;fpw Foirap;y; vy;yh _';fpy;fSf;Fk; Mjhukhd eL _';fpy; nghy/ fz;/ fhJ/ _f;F ,tw;wpw;F Mjhukhd g;uhzid ehSf;F rkkhf ghtpj;J ghtid bra;jhy; Ma[s; Kjypa gyd; fpilf;fpwJ.
-
-mBu';fis 360/ 360 vd;W ,uz;L ghfkhf Mf;fp/ mtw;wpd; nrh;f;ifia 360Mf Mf;F';fs; (vg;go vd;W nahrpa[';fs;). gfy;/ ,ut[/ re;jp ,it Kiwna 360 / 360/ 360/ Mf bkhj;jk; 1080 MFk;. ,g;go g;UAjp 1080 Mfpwgo/ ,ij vYk;g[/ bfhGg;g[ 540/ 540 Mf gphpj;J kWgoa[k; Tl;o "1080" vd;W brhy;yp/ ghtid bra;a[k; tpjKk; mjd; gyDk; brhy;yg;gLfpwJ.
-
-rhPu g[U\Df;F/ u!k;/ g;u#;"hj;kh. !e;j!; g[U\Df;F/ u!k;/ mfhuk;. ntj';fs; _d;Wf;F/ u!k; gpukd;. kAh www.srihayagrivan.org 106 [[P107]] g[U\d; vd;gJ !k;tj;!uk;. ,jd; u!k; Mjpj;ad;. !hPu urkhd g;u#;"hj;khita[k; kAh g[U\dhd Mjpj;aida[k; xd;whf ghtid bra;tJ brhy;yg;gLfpwJ. gukhj;kh/ jd; Mj;khtpd; me;juhj;kh vd;W bjspa ntz;Lk; vd;W xU ke;j;uk; brhy;fpwJ. (mjhtJ #Pthj;kht[f;Fk; Mj;kh).
-
-ruPuj;ij tPizf;F xg;gpl;L ,ij ed;F bjspe;jtd;/ ghh; g[fGk; tz;zk; ,Ug;ghd; vd;gJ brhy;yg;gLfpwJ.
-
-!k;Apijapy; "z"fhuk; gyk;/ "\"fhuk; g;uhzd;.
-
-gukhj;khnt vy;yhKk; vd;W ,e;j cgep\j;J brhy;fpwJ.
-
-www.srihayagrivan.org 107 [[P108]] 9 - rhe;j;nahf;nahgep\j; ,J !hk ntjj;ijr; nrh;e;jJ. ,J "jhz;o"
-
-rhifapd; filrp ghfk;. ntjt;ah!h; g;uk;k!@j;uj;jpw;F vLj;Jf; bfhz;l cgep\j;Jf;fspy; ,Jnt mjpfkhf vLj;jhsg;gl;Ls;sJ.
-
-!hk ntjj;ijr; nrh;e;jjhifahy;/ cj;fPjj;ijg; gw;wp ,J (,e;j cgep\j;) brhy;fpwJ. g;uztj;ij Kjypy; brhy;yp/ gythW cgh!d';fisr; brhy;yp/ cj;fPj gjk;/ !hk gjk;/ !hk bghJ/ mjd; mk;r';fs;/ cl; gphpt[fs; ,itfspy; cgh!dk; bra;tijr; brhy;yp/ I\pfk;/ MK\;kpfk; vd;W gy gyd;fSf;fhd cgh!d';fisr;brhy;yp gpwF nkhBj;jpw;fhd gf;jpnahfk; ,tw;iwr; brhy;fpwJ.
-
-vl;L gpughlf';fshf cs;sJ. gpughlfk; vd;gJ mj;ahak;. mj;ahaj;jpy; mndf fhz;l';fs; (gphpt[fs;).
-
-!hkk; - ntj fhdk;. "Uf;"Ffspy; fhdk; gz;zg;gLk;.
-
-xt;bthU "hpf;"fpYk; fhdk; gz;Qk;nghJ me;j fhdj;ij Ie;J ghfkhf gphpg;ghh;fs;. mitahtd:- 1) Ap';fhuk;/ 2) g;u!;jhtk;/ 3) cj;fPjk;/ 4) g;ujpAhuk;/ 5) epjdk;. ,ij VHhft[k; gphpj;Jr; brhy;thh;fs;.
-
-1) Ap';fhuk;/ 2) g;u!;jhtk;/ 3) Mjp/ 4) cj;fPjk;/ 5)
-
-g;ujpAhuk;/ 6) cgj;utk;/ 7) epjdk;.
-
-g;ughlfk; -1 - g;uztj;ij cj;fPjkhf cghrpf;fr; brhy;fpwJ. cj;fPjk; cyfpy; !hukhdJ. g{kpapd; !huk; vJbtd;why; tpisa[k; gaph;fSf;F yk; _ykhf ,Ug;gjhy; #yk; - !huk;. mjpy; cz;lhd X\jpfs; !huk;.
-
-,tw;iwr; rhg;gpl;l kdpj cly; !huk;. ,e;j clypy; thf;F www.srihayagrivan.org 108 [[P109]] !huk;. thf;Ffspy; "Uf;" !huk;. ,jw;F nky; !hk fhdk;.
-
-,jpy; rpwe;jJ cj;fPjk;.
-
-cgh!dk; ,y;yhky; tpjpf;fg;gl;lijr; bra;jhYk; gyd; cz;L. cgh!dj;njhL bra;jhy;/ gyd; kpft[k; mjpfk;.
-
-,e;j cj;fPjj;ij g;uhztha[thf cgh!pg;nghUf;F tpnuhjpfs; mHpth;.
-
-fr;ag g;uh#gjpf;F jpjp/ mjpjp vd;W ,uz;L kidtpfs;.
-
-,thpd; g[jy;th;fs; njth;fSk;/ mRuh;fSk; Mth;.
-
-,th;fSf;Fs; rz;il Vw;gl;lJ. mRuh;fis b#apf;f njth;fs; KobtLj;J njth;fs; _f;fpy; cs;s ,e;j;hpakhf cj;fPjj;jpy; brhy;yg;gl;l "g;uztj;ij"
-
-cgh!pj;jdh;.
-
-mRuh;fs; mijf; bfLj;jdh;. ,g;go thf;F/ fz;/ fhJ/ kd!; vd;gijbay;yhk; cgh!pj;jdh;.
-
-mRuh;fs; vy;yhtw;iwa[k; bfLj;jdh;. filrpapy; Kfj;jpy; cs;s g;uhzdhd g;uhztha[it cj;fPjkhf njth;fs; cgh!pj;jJk; mRuh;fs; mjd; kPJ vwpe;j ght';fs; btspna rpjwp XoaJ.(g;uhzd; ghjpf;fg;gltpy;iy).
-
-,t;thwhf g;uhzdhf ghtpf;fg;gl;l cj;fPjj;jpd; bgUik brhy;yg;gl;lJ.
-
-cj;fPj g;uztj;ij mkph;jk; vdg;gLk; g;uk;kkhf cgh!pf;fr; brhy;fpwJ. njtijfs;/ k;Uj;a[t[f;F gag;gl;L ntj tpj;iaf;Fs; g[Fe;J ntj ke;j;u';fshy; j';fis kiwj;Jf; bfhz;ldh;. mg;nghJ k;Uj;a[/ jz;zPhpy; kPidf; fz;lhw; nghy; njtijiag; ghh;j;J tpl;lhd;. gpwF mth;fs; mkph;jkhd g;uztj;jpny kiwe;J bfhz;ldh;.
-
-,';'dk; j';fisf; fhj;Jf; bfhz;ldh;.
-
-,g;go cgh!pg;gtDf;F " k;Uj;a[ " ,y;iy/ gaKkpy;iy.
-
-fg;ah! g[z;lhPfhB j;U\;o vd;gJ brhy;yg;gLfpwJ.
-
-Mfhrkhf cj;fPjj;ijg; ghh;g;gtDf;F cah;e;j #Ptdk; / cah;e;j cyf';fs; fpilf;Fk;. (brsdfh; - rhz;oy;aUf;Fr; brhd;dJ).
-
-c\!;jp vd;fpw kAhp\p/ g";rk; Vw;gl;l rkaj;jpy; czt[ fpilf;fhky;/ xU fpuhkj;jpy;/ ahidf;Ff; www.srihayagrivan.org 109 [[P110]] bfhLf;fg;gLk; "Fy;kh\k;" vd;fpw czit/ caph; jhpf;f ntz;Lk; vd;w fhuzj;jhy;/ ahidg; ghfdplk; nfl;L/ xU ftsk; th';fpr; rhg;gpl;lhh;. Mdhy; bjhlh;e;J ahidg; ghfd; bfhLj;j jz;zPiu ",J vr;rpy; ntz;lhk;" vd;W brhy;yptpl;lhh;. caph; jhpf;f bfh";rk; czt[ rhg;gpl;lhy; nghJk; vd;fpw epajp ,e;jj; jj;tj;jpy; brhy;yg;gLfpwJ. xU murd; ahfk; bra;ag; nghFk; rkaj;jpy; "g;u!;jhgk;"/ "cj;fPjk;"/ "g;ujpAhuk;" vd;fpw !hk';fSf;F njtij ahh; ahh; vd;W hpf; tpj;Ffsplk; nfl;f (ahfj;ij elj;jp itg;gth;fs;)/ mth;fs; bjhpahJ vd;W brhy;y/ murd; ,tiuna (c\!;jp) (mr;rkah; c\!;jp me;j ,lj;Jf;F te;J nrh;e;jhh;) hpf;tpj;jhf epakpj;J mtiu nkw;fz;l !hk';fSf;F njtijfisg; gw;wpf; nfl;f c\!;jp.
-
-g;u!;jhgk; vd;fpw !hkfhdj;jpy; !h;t g{j';fSf;Fk; gpwtp/ mHpt[ ,itfSf;F fhuzkhf cs;s "g;uhz"
-
-njtijiaa[k; / cj;fPjj;jpny "Mjpj;ad;" njtijiaa[k;/ g;ujpAhuj;jpy; "md;dj;ija[k;"
-
-njtijahfg; ghtpf;f ntz;Lk; vd;W brhy;yp ahfj;ij elj;jp itj;jhh;.
-
-md;dj;ijg; bgwf; fhuzkhf cs;s "brsnthj;fPjk;"
-
-vd;fpw cj;fPjk; ,jpy; brhy;yg;gLfpwJ. !hkfhdj;jpy; ,irapd; bghUj;jj;jpw;fhf g[jpa mBu';fs; ,Uf;Fk;.
-
-mit !;njhghBu';fs; vdg;gLk;. "Ahc" , "Ah,"
-
-nghd;wit.
-
-1) !@h;nahjaj;jpw;F Kd;g[ ML/ khLfs; nka;r;rYf;F g[wg;gLk; fhyk; 2) kdpjh;fs; tpHpj;bjGk; cja fhyk; 3) gwitfs; gwf;Fk; !';ft fhyk; 4) njtijfspd; cr;rpf; fhyk; 5)mguhd;d fhyk; 6) m!;jkdj;jpw;F Kd;g[ fhy;eilfs; jpUk;g[k; fhyk; 7) gpj;Uf;fspd; m!;jkd fhyk;.
-
-,g;go VG gphpt[fshf !@h;aid ghtpj;J !hkj;ij cgh!pg;gJ brhy;yg; gLfpwJ.
-
-www.srihayagrivan.org 110 [[P111]] nkYk;/ mjpk;Uj;a{gh!dk; tpthpf;fg;gLfpwJ.
-
-khj';fs; 12/ UJf;fs; 5 (nAke;j UJ/ rprpu UJ xd;whf fzf;fplg;gLfpwJ) cyf';fs; 3 . R{h;ad; 1 Mf 21. !hk gf;jpfspy; vGj;Jf;fs; 22. ,g;go !@h;nahghrdk; bra;jhy; k;Uj;a[it apj;J nkhBj;jpw;F mUfijahtJ brhy;yg;gLfpwJ. n!hk ahfj;jpy; 3 atd';fSf;F mjpgjpahd t!@/ Uj;u/ Mjpj;ah;fisg; gw;wpa !hk';fisr; brhd;dhy; _t[yFk; fpilf;Fk; vd;W brhy;yg;gLfpwJ.
-
-1. kJtpj;ia njdhf R{h;aidia j;ahdk; bra;tJ.
-
-R{h;a kz;lyj;ij/ njtijfs; cl;bfhs;Sk; njdhft[k;/ nkYyfpy; me;jhpBk; vdg;gLk; njd; mil ,Ug;gjhft[k;/ tz;Lfs; kyh;fspypUe;J njid vLj;J nrh;f;Fkhg;nghny "ntj ke;j;u';fs;" vd;Wk;/ t!@ - Uj;u - Mjpj;a - kUj; !hj;a fz';fs; 4 jpf;FfspYk;/ nky;g[wj;jpYk; epw;gjhft[k; njdhf R{h;aidg;ghtpj;Jk; mtDf;F me;jh;ahkpahf gfthid cgh!dk; bra;jy;.
-
-2. fhaj;hP g;uA;k tpj;ia fhaj;hP re;j!;!@f;F _d;W ghj';fs;/ 24 mBu';fs;.
-
-g;uA;kj;jpw;F 4 ghj';fs; (g{jk;/ g;Uj;tp/ ruPuk;/ A;Ujak;) . (6) thf;fhdJ !h;t g{j';fisa[k; Fwpf;fpwJ. (2) fhf;fpwJ - ,U Fz';fs; . g;Uj;tpia ghjkhf cila ,jw;F !h;t g{j';fSk; Mjhuk; (3) mitfshy; kPs KoahJ. (4)
-
-ruPukha[k; (5) A;Ujakhft[k; ,g;go g;UA;kj;jpw;F Mjhukhf ,Uf;fpwJ. ,g;go cgh!pf;fr; brhy;fpwJ. ,jw;F m';fkhf A;Ujaj;jpy; ehd;F gf;f';fspYk; / nkYkhf Ie;J FHpfs; ,Ug;gjhft[k;/ m';F g;uhzd;fs; r";rhpg;gjhft[k;/ Ie;J FHpfspYk; Ie;J Jthughyfh;fs; kw;Wk; Mjpj;ad;/ re;j;ud;/ mf;dp/ gh;#d;ad;/ Mfhrk; ,itfspd; njtijfs; ,Ug;gjhft[k; cgh!dk; bra;a[khW brhy;fpwJ. ,J "fhaj;hP g;UA;k tpj;ia" vdg;gLk;.
-
-www.srihayagrivan.org 111 [[P112]] 3. bfsBa #;nahjph; tpj;ia g;uk;knk itr;theud;. ,td; mf;dpf;F me;jh;ahkp.
-
-,';'dk; cghrpf;Fk; Kiwjhd; ,e;j tpj;ia. fhJfis iffshy; _oa nghJ fhJf;Fs; xU rg;jk; nfl;fpwjy;yth? mJ/ ,e;j g;uA;kj;ijf; fhl;LfpwJ.
-
-4. rhz;oy;a tpj;ia g;Uk;knk vy;yhtw;wpw;Fk; fhuzk; vd;W mwpe;J fhk f;nuhj';fs; ,d;wp rhe;jj;Jld; g;Uk;kj;ij cgh!pg;gJ.
-
-5. nfh! tp#;"hdk; (tpj;ia)
-
-jd; g[j;ud; jPh;f;f Ma[nshL ,Uf;f bra;ag;gLk; cgh!dk;. tha[it jpf;Ffspd; Fkhudhf epidj;J ke;j;u';fisr; brhy;yp cgh!pf;f ntz;Lk;.
-
-6. g[U\ tpj;ia jd;id xU af;"khf fUjp jd; Ma[l; fhyj;ij (116 tU\k;) _d;whf gphpj;J t!@/ Uj;u/ Mjpj;ah;fshf epidj;J/ grp/ jhf';fis jPiBahft[k;/ cl;bfhs;tij cg!j;jhft[k; rphpg;g[ ,itfis !;njhj;u';fshft[k;/ rh!;ju rk;ge;jkhf bra;ag;gLtij !k;ghtidahft[k;/ kuzj;ij mtg;Ujkhft[k; ghtpj;J/ rh!;jpu tpjpg;go cgh!pj;jhy;/ nehia tpyf;fp ePoj;J thH;thd; vd;fpwJ. "Ijnua kApjh!h;" vd;gth; ,g;go thH;e;jjhfr; brhy;yg;gLfpwJ.
-
-,th;/ ,e;j tpj;iaia/ !;ntj nfJt[f;F cghrpj;jjhft[k; brhy;th;. me;jpk fhyj;jpy; #gpf;f ntz;oa ke;j;u';fis gpj;jhy;/ nkhBk; milthd; vd;Wk; TWfpwJ. (ijj;jphPa Kotpy; brhy;yg;gLk; g[U\ tpj;ia ,Jty;y).
-
-www.srihayagrivan.org 112 [[P113]] 7 - iuf;t tpj;ia
-
-,J  
-
-!k;th;f;f tpj;ia vd;Wk;brhy;yg;gLk;.
-
-"#her;Ujp" vd;gth; kpft[k; jh;kp\;lh;. tPLfs;/ rj;jpu';fs; fl;o vy;yh ,l';fspYk; md;djhdk; Kjypa vy;yh jhd';fisa[k; r;uj;ijnahL bra;gth;. xU ehs; ,utpy; mth; jd;Dila khspifapd; nky; khoapy; gLj;jpUf;Fk;nghJ/ mtUf;F nkny Mfhaj;jpy; md;d';fs; gwe;jd. mjpy; Kd;nd nghFk; md;dj;ij/ gpd;nd bry;Yk; md;dk;/ "cdf;F fz;zpy;iyah ?
-
-jh;kp\;ldhd "#her;Ujp" gLj;jpUf;f mtd; nkyhf gwe;J nghfpwhna?" vd;W nfl;lJ. Kd;nd bry;Yk; md;dk;/ "tz;oa[ld; vg;nghJk; trp;f;Fk; iuf;utuh ,th;?" vd;W nfl;lJ.
-
-"mJ ahh;? tz;onahL ,Uf;Fk; iuf;th;" vd;W/ gpd;dhy; bry;Yk; md;dk; nfl;lJ.
-
-"Njhl;l';fspy; "f;Ujk;" vd;fpw Ml;lk; bjhpe;jth; vy;yh Ml;l';fSk; bjhpe;jjw;Fr; rkk;. "iuf;th;" vy;yhk; mwpe;jth;. me;j bgUik ,e;j #her;Ujpf;F VJ?" vd;W Kd;nd bry;Yk; md;dk; brhy;ypw;W.
-
-,ijf; nfl;Lf; bfhz;oUe;j #her;Ujp / fhiyapy; vGe;J "iuf;th; v';fpUf;fpwhh;?" vd;W mwpa vy;yh gf;f';fspYk; Vtyh;fis mDg;gpdhh;.
-
-gy ngh; fhztpy;iy vd;W jpUk;gp tu/ xUtd; kl;Lk; "Xhplj;jpy; tz;oapd; moapy; rpu';Ffisr; brhwpe;J bfhz;L mkh;e;jpUf;fpwhh;" vd;W brhd;dhh;.
-
-her;Ujp gRf;fs;/ Fjpiufs; ,tw;iw Vuhskhff; bfhz;Lngha; iuf;thplk; bfhLj;J mogzpe;J njtjhf;"hdk; cgnjrpf;f g;uhh;j;jpj;jhh;. iuf;th; kWj;jhh;. kWgoa[k; Vuhskhd bry;t';fisa[k; kw;Wk; jd; g[j;hpiaa[k; bfhLj;J cgnjrpf;FkhW g;uhh;j;jpj;jhh;.
-
-www.srihayagrivan.org 113 [[P114]] ,g;nghJ kdk; fdpe;J/ iuf;th; cgnjrpj;jJjhd; iuf;ttpj;ia.
-
-8 - !k;th;f tpj;ia (!j;a fhk #hghyh; vd;fpw kAhp\p !;ntjnfJt[f;F cgnjrpj;jJ)
-
-fhngad;/ mgpg;ujhhp/ vd;fpw ,Uth; rhg;gpl cl;fhh;e;j rkaj;jpy; xU g;uA;kr;rhhp gpiB nfl;lhh;. ,UtUk; gpiB nghltpy;iy. g;uA;kr;rhhp/ "cyfj;ij jh';Fgtd; ehd;F ehd;F kAhj;khf;fis tpG';fpa[s;shd;. gw;gy cUthf trpg;gtd; mtd;. ,tid kdpjh;fs; bjhpe;J bfhs;tjpy;iy.
-
-,e;j md;dk; ahUf;F cs;snjh mtDf;F mspf;fg;gltpy;iy" vd;whd;.
-
-fhngad;/ "g;uA;kr;rhhpna!
-
-vy;yhtw;iwa[k; r;U\;og;gtd; !h;tf;"d;.
-
-,td; xUtuhYk; rhg;gplg;glhjijr; rhg;gpLfpwhd;.
-
-,g;go eh';fs; cgh!pf;fpnwhk;" vd;W brhy;yp/ gpiB mspj;jhd;.
-
-mf;dp/ !@h;ad;/ re;j;ud; ,tw;wpw;F ya!;jhdk; tha[.
-
-clk;gpy; fz;/ fhJ/ thf;F/ kd!; ,itfSf;F ya!;jhdk; g;uhzd;. ,tw;iwj; bjhpe;J cgh!pg;gtd; / g;uA;kj;ij mDgtpg;ghd;. (,J gyd;) vd;W ,jpy; brhy;yg;gLfpwJ.
-
-9 - n\hlrfy g;uA;ktpj;ia !j;a fhkd; vd;fpw kAhp\papd; tuyhW brhy;yg;gLfpwJ.
-
-!j;a fhkd; Mrhh;aiu thpf;fg; nghtjw;F Kd;g[ jd; jhahhplk; nfhj;uj;jpd; bgaiuf; nfl;lhd;. "nfhj;uk; vJbtd;W bjhpahJ" vd;W brhd;d jhahh;/ Mrhh;adplj;jpy; "vd; jhahh; #hghiy. ehd; !j;a fhkd; vd;W brhy;!" vd;whs;.
-
-www.srihayagrivan.org 114 [[P115]] !j;a fhkd; bfsjk-Ahhpj;Ughjh; vd;fpw hp\paplk; brd;W ,ijr; brhy;y/ FUt[k; ,tid m';fPfhpj;J ,isj;j 400 gRf;fis tsh;j;Jtur; brhd;dhh;. mtw;iw btF rpukg;gl;L gy tU\';fs; tsh;j;J Mapuk; gRf;fshf;fpdhd;. mtw;wpy; xU fhis !j;a fhkDf;F "g;ufhrth" vd;fpw ghjj;ij cgnjrpj;J/ mjw;F ehd;F mtat';fs; vd;W Twp/ "mf;dp cdf;F ,d;bdhU ghjj;ijr; brhy;Yk;" vd;W brhy;ypw;W.
-
-kWehs; "!kpjhjhdk;" bra;a[k; rkaj;jpy;/ mf;dp "mde;jthd;"
-
-vd;fpw ghjj;ija[k;/ mjd; ehd;F ghf';fisa[k; cgnjrpj;jJ. "Ak;!k; cdf;F _d;whtJ ghjj;ijr; brhy;Yk;" vd;wJ. kWehs; khiy md;dj;jplk; ;nahjp\;khd; vd;fpw ghjj;ija[k;/ mjd; ehd;F ghf';fisa[k; mwpe;jhd;. md;dk;/ "kw;bwhU ghjj;ij ePh;g;gwit brhy;Yk;" vd;wJ. mjw;fLj;j kWehs; khiy ePh;g;gwitaplk; "Majdthd;" vd;fpw ghjj;ija[k;/ mjd; ghf';fisa[k; mwpe;jhd;. ,g;goahff; fw;W ed;F mwpe;j Mrhh;aidg; nghd;w nj#!; Kfj;jpy; bjhpa Mapuk; khLfisa[k; Xl;of; bfhz;L Mrhh;ahplk; brd;whd;.
-
-Mrhh;ah; ,tidg; ghh;j;J "g;uA;kj;ij mwpe;jtdhf cd; Kfk; brhy;fpwJ. ahh; cdf;F brhd;dJ?" vd;W nfl;f/ !j;a fhkd; vy;yhtw;iwa[k; brhy;yp / ",Ue;jhYk; Mrhh;a Kfkhf cgnjrk; bra;antz;Lk;" vd;W g;uhh;j;jpf;f kdk; re;njh\k; mile;J Mrhh;aDk; cgnjrk; bra;jhh;. (,uz;L cgnjrKk;-mjhtJ vy;yhk; xd;whf ,Ue;jd).
-
-,e;j !j;a fhkdpd; rp\;ad; cgnfh!yd;. gd;dpuz;L tUlk; Mrhh;adpd; itjPf mf;dpiag; ghJfhj;J te;jhd;.
-
-Mrhh;ad; ,tDld; ,Ue;j kw;w rp\;ah;fSf;F cgnjrk; Kjypatw;iw Koj;jth; cgnfh!yDf;F xd;Wk; brhy;ytpy;iy.
-
-Mrhh;aUila kidtp g;uhh;j;jpj;Jk; vJt[k; brhy;yhky;/ Mrhh;ad; btspa{h; brd;W tpl;lhh;.
-
-www.srihayagrivan.org 115 [[P116]] gd;dpuz;L tU\ fhyk; ghJfhj;J te;j mf;dp ,tdplk; fUiz bfhz;L "fk vd;gJ ekJ Rfk;/ tk; vd;gJ ,e;j;hpak; my;yJ thdk; nghd;wJ vd;Wk;/ g;uhzd; g;UA;kk;/ fk;-g;UA;kk; (tk;) vd;W cgnjrpj;jhd;.
-
-gpwF "mf;dp tpj;iaia" cgnjrpj;J ,jw;F nky; cdf;F Mrhh;ad; cgnjrpg;ghh; vd;W mf;dp brhd;dhd;.
-
-btspa{h; brd;wpUe;j Mrhh;ad; jpUk;gp te;jhh;.
-
-rp\;adpd; Kfj;ijg; ghh;j;jhh;.
-
-"g;uA;k nj#!; g;ufhrpf;fpwnj?
-
-ahh; cgnjrpj;jJ?"
-
-vd;W nfl;lhh;.
-
-cgnfh!yd; ele;j cz;ikiar; brhd;dhd;. Mrhh;ad; re;njh\kile;J nkw;bfhz;L cgnjrk; bra;jhh;. mjhtJ Mj;khthdJ j;nufj;jpy; ,Ug;gJ. Mj;khtpw;F mHpt[ fpilahJ. ,ij ed;F bjhpe;J bfhz;lhy; ghgk; Mj;khtpy; xl;lhJ vd;W Muk;gpj;J gytw;iwa[k; cgnjrpj;jhh;. ,t;thW cgh!dk; bra;jtd; KKB@thf ,Ug;gjhy; ,td; kuzkile;j gpwF ,tDf;F bra;antz;oa rl';Ffs; bra;ahtpl;lhYk; ,td; Mj;kh mh;r;rpuhjp khh;f;fk; vd;fpw njtahd khh;f;fj;jhny g;uA;kj;jplk; nrh;f;fg;gLthd;. ,jd; gpwF Jf;fk; vd;gnj fpilahJ vd;W cgnjrpj;jhh;.
-
-10 - nkny brhy;yg;gl;lJ cgnfh!y tpj;ia.
-
-11 - eLtpy; mf;dp cgnjrpj;jJ ,ijr; rhh;e;j mf;dptpj;ia (Mf/ nBhlr fiy g;uA;ktpj;ia/ cgnfh!y tpj;ia/ mf;dp tpj;ia _d;Wk; brhy;yg;gl;lJ)
-
-12 - g;uhz tpj;ia g;uhzd; _j;jJ. mjhtJ fh;g;g th!j;jpy; g;uhzd; Vw;gl;l gpwFjhd; kPjp ,e;j;hpa';fs; cz;lhfpd;wd.
-
-Mjyhy; g;uhzd; "#;na\;ld;".
-
-g;uhzDf;Fk; kPjp ,e;j;hpa';fSf;Fk; xU fyfk; Vw;gl;lJ. "ahh; cah;e;jth;?" vd;gnj mJ. !;U\;o bra;j www.srihayagrivan.org 116 [[P117]] g;u#hgjpaplk; brd;W/ ,e;j t;atAhuj;ij jPh;f;FkhW nfl;Lf; bfhz;ld. mth; c';fSf;Fs; ahh; rhPuj;jpypUe;J btspg;gl;lhy; rhPuk; Fiye;J nghFnkh mtnu r;nu\;lh;/ cah;e;jth; vd;whh;.
-
-thf;F xU tU\ fhyk; rhPuj;ij tpl;L btspg;gl;L ,Ue;jJ. Cik nghy rhPuk; thH;e;jJ. ,ijg;nghynt fz;fs;/ fhJfs; kw;w ,e;j;hpa';fSk; btspg;gl;L rhPuj;ij nrhjpj;jJ. rhPuj;jpy; me;je;j m';fj;jpw;F Fiwt[ Vw;gl;lnj jtpu/ rhPuk; #Ptpj;jpUe;jJ.
-
-g;uhzd;/ rhPuj;ij tpl;L btspna fpsk;gpd jUzj;jpy; vy;yh mtat';fSk; braypHf;fj; bjhl';fpd. mit g;uhzid btspna nghf ntz;lhk; vd;W ntz;o/ g;uhznd r;nu\;ld; mjhtJ cah;e;jtd; vd;wd. g;uhzd; jdf;F md;dk;/ Mil vy;yhk; mspf;f ntz;Lk; vd;W nfl;lJ. md;dk; g;uhzDf;F vd;Wk;/ Kd;Dk; gpd;Dk; mUe;Jk; Mrkd jPh;j;jk; g;uhzDf;F cil vd;Wk; brhy;yp mitaht[k; g;uhzid cghrpj;jd.
-
-13. g";rhf;dp tpj;ia mUz kAhp\papd; Fkhuh; MUzP.
-
-mthpd; Fkhuh; r;ntjnfJ. mth; xU rkak; gh";rhy njrj;jpy; ele;j !j!;!@f;F (tpthj';fs; elf;Fk; rig)
-
-brd;whh;.
-
-g;uthAzd; vd;w gh";rhy njrj;J murd; elj;jpa rigf;F mth; brd;whh;. me;j murd; r;ntjnfJit rpy nfs;tpfs; nfl;lhh;.
-
-murd;: hp\pg[j;unu!
-
-ckf;F jfg;gdhh; cgnjr';fisr; bra;jpUf;fpwhuh?
-
-r;ntjnfJ: Mk; www.srihayagrivan.org 117 [[P118]] murd;: g;ui#fs; kuzk; mile;j gpwF nghFk; ,lk; vJ?
-
-(mjhtJ ahf jhd g{h;j;jhjp g[z;a fh;khf;fisr; bra;jth;fs; ve;j nyhfj;jpw;F nghfpwhh;fs;)?
-
-r;ntjnfJ: bjhpahJ murd;: jpUk;gp tUk; tHp vJ? (ahfhjpfis mD\;oj;jth; jpUk;gp tUk; tH p vJ?)
-
-r;ntjnfJ: bjhpahJ murd;: njtahd khh;f;fk;/ gpj;Uahz khh;f;fk; ,tw;wpd; ntWghL bjhpa[kh?
-
-(ntj;jgnjh njtahd!;a gpj;Uahd!;ar t;ahth;j;jdh?)
-
-r;ntjnfJ: bjhpahJ murd;: nkYyfk; brd;wth;fs; ahh; bjhpa[kh? (,e;j nyhfj;jpypUe;J bry;gth;fspy; !;th;f;f nyhfj;ij milahjth;fs; ahh;?)
-
-r;ntjnfJ: bjhpahJ murd;: Ie;jhtJ MA@jpapy; kdpjd; gpwf;fpwhd; vd;gJ bjhpa[kh? (ntj;j ajh g";k;ahkhA@ jhthg g[U\trn!h gte;jPjp?)
-
-r;ntjnfJ: xd;Wk; bjhpahJ ,';'dk; nfs;tpfs; nfl;l gh";rhy njrj;J murd; "hp\pg[j;unu/ ,it xd;iwa[k; mwpahJ/ ePh; bgw;Wf; bfhz;l cgnjrk; jhd; vd;d?
-
-vg;go cgnjrk; bgw;wjhff; TwKoa[k;?" vd;W nfl;f/ r;ntjnfJ khdg';fg;gl;L jfg;gdhhplk; Xo te;J (MUzp) tp\aj;ijr; brhy;y/ mth; jdf;F ,ijg; gw;wp xd;Wk; bjhpahJ vd;W tUj;jg;gl;L/ murdplnk nfl;fyhk; vd;W g[wg;gl;lhh;. r;ntj nfJita[k; www.srihayagrivan.org 118 [[P119]] miHj;jhh;. gps;is tutpy;iy. jhd; kl;Lk;/ g;uthAzd; vd;fpw me;j gh";rhy njrj;J murdplk; brd;whh;.
-
-jd;Dila gps;isaplk; nfl;l nfs;tpfSf;F jdf;F gjpy; bjhpahJ vd;Wk; mij bjhpe;J bfhs;s te;jpUg;gjhft[k; brhd;dhh;.
-
-murd; MUzp vd;fpw cj;jhyfUf;F cgnjrpj;jnj "g";rhf;dp tpj;ia".
-
-r;uj;ijnahL g[z;a fh;khf;fisr; bra;jtd; kuzk; mile;jJk;/ clypy; ,Ue;J fpsk;gpa mtDk; (#Pthj;kh)/ g;uhnzae;j;hpa';fSk;/ g{j !@B;k !hPuk; vLj;J/ Kjy; mf;dpahd "!;th;f;fj;jpy;" nAhkk; bra;ag;gLfpwJ. btF nghf;akhd !hPuk; vLj;J (nghf !hPuk;) nghf';fis mDgtpj;j gpwF ,e;j g{j !@B;k !hPuk; "nkfk;" vd;fpw mf;dpapy; nrh;f;fg;gLfpwJ. gpwF kiH _ykhf/ g{kp vd;fpw epyj;jpy; tpGe;J/ jhd;a';fspy; g[Fe;J/ Mfhukhf g[U\dpd; (ehyhtJ mf;dp) clypy; nrh;e;J/ gpwF !;j;hP vdg;gLk; Ie;jhtJ mf;dpapy; nrh;e;J Vwf;Fiwa gj;J khj';fs; ,Ue;J cyfpy; gpwf;fpwJ. ,Jnt g";rhf;dp tpj;ia. Ma[s; gh;ae;jk; tiu ,Ue;J/ kWgoa[k; kuzk; mile;J/ Kd;g[ brhd;dijg; nghy Ie;J mf;dpfspy; ,Ue;J kWgoa[k; gpwe;J ,g;go vz;zw;w r';fpypj; bjhluhf/ #Ptd; gpwtpfs; vLf;fpwJ. ,g;go ,Ug;gij czh;e;J Mj;khit ntwhfg; ghtpj;J/ cgh!pg;gtUk; r;uj;ija[ld; g;uA;kj;ijna cgh!pg;gtUk;/ kuzk; mile;jJk; "njtahd khh;f;fk;" vd;W brhy;yg;gLk; mh;r;rpuhjp khh;f;fj;jhny g;uA;kj;ij milfpd;wdh;.
-
-(mh;r;rpuhjp khh;f;fk; - ,jpy; tphpthfnt brhy;yg;gLfpwJ)
-
-af;"k; bra;jth;fs;/ Fsk; Kjypad btl;oath;fs;/ Myak; fl;oath;fs;/ jhd jh;kk; bra;jth;fs;/ gpj;Uahd khh;f;fkhd g[if/ ,ut[/ f;U\;z gBk;/ jBpzhadk;/ gpj;U nyhfk;/ Mfhrk;/ re;j;u nyhfk; _ykhf !;th;f;fk; brd;W nghfj;ij mDgtpj;J gpwF Mfhrk;/ tha[/ g[if/ nkfk;/ kiH/ X\jpfs; vd;W jpUk;gp te;J g[U\dplk; ngha; nrh;tjpy; Kd; fh;k tpidfSf;F jf;fgo jhkjk; Kjypad www.srihayagrivan.org 119 [[P120]] Vw;gl;L fh;g;gk; _ykhf !;j;hPia mile;J - kWgoa[k; ddk;/ kWgoa[k; kuzk;. ,g;go gyg;gy #d;k';fs;.
-
-bfhR/ g[G/ g{r;rp nghd;w e;Jf;fs; gpwg;gJk;/ khpg;gJkha; ,Uf;Fk;. ,tw;wpw;F nkYyfk; vd;gJ ,y;iy.
-
-!;th;f;f nyhfk; jhd; mf;dp. !@h;ad;-!kpj;. !@h;a fpuz';fs;-g[if. mA!; - mh;r;rp!;. re;j;ud;-m';fhuk; mjhtJ jzy;. eBj;jpu';fs; - beUg;g[ bghwpfs;.
-
-14. itr;theu tpj;ia g;uhrPdrhyh; / rj;aa#;"h;/ ,e;j;uj;a[k;dh;/ #dh;/ g[oyh; - Mfpa Ie;J kAhp\pfSk; xd;W To "ek; Mj;kh ahJ?
-
-g;uA;kk; ahJ?" vd;W tprhuk; bra;J/ bjspt[ Vw;glhky;/ mUz kAhp\papd; g[jy;tuhd cj;jhyf kAhp\pia mQfpdh;. mtUk; ,ij ehd; mwpnad; my;nyd;! ,jid mwpe;jth; nffa njrj;J murd; mr;tgjp vd;gth;. mtiu mQFnthk; vd;W
-
-MW  
-
-kAhp\pfSk; mr;tgjpia mile;jdh;. mr;tgjp kd;dh; ,e;j kAhp\pfisf; bfhz;L Uj; tpf;Ffshf thpj;J ahfk; bra;J jBpizia bfhLf;fpnwd; vd;whh;. ,th;fs; itr;theu tpj;iaia jhdkhf (jBpiz) ntz;odh;.
-
-murd; ,th;fis xt;bthUtuhf miHj;J/ itr;theu cgh!dk; ,Jtiu vg;go bra;fpwhh;fs; vd;W nfl;lhd;.
-
-g;uhrPdrhyh; j;a[nyhfj;ija[k;/ rj;aa#;"h; Mjpj;aida[k;/ ,e;j;uj;a[k;dh; tha[ita[k; #dh; Mfhrj;ija[k;/ g[oyh; yj;ija[k;/ cj;jhyfh; g;Uj;tpiaa[k; cghrpg;gjhfr; brhd;dhh;fs;.
-
-murd;/ ,it aht[k; itr;theu Mj;khtpd; mtat';fs;. ,it ,k;ik gyid kl;Lnk mspf;Fk;.
-
-Mdhy; ,tw;iwbay;yhk; nrh;j;J "tpr;t%g itr;theu"
-
-cgh!dk; bra;a ntz;Lk; vd;W cgnjrpj;jhd;. ,jd; gyd; "gug;uk;k cgh!id" vd;Wk; brhd;dhd;.
-
-www.srihayagrivan.org 120 [[P121]] ,tw;iw jd; clypy; m';f';fshf itj;J g;uhzhf;dpia itr;theu mf;dpahf ghtpj;J/ md;dj;ij Ie;J g;uhzhA@jpfshf Kiwg;go bra;tJ g";r g;uhz';fs; ,g;go cgh!pj;jhy;/ mtw;wpd; tHpna ,e;j;hpa';fs;/ mtw;iw epakpf;Fk; njth;fs;/ mth;fs; rhh;e;j cyf';fs;/ aht[k; jpUg;jp mila[k;. ,g;go cgh!pg;gtdpd; ghgk; jPapy; ,l;l g";R nghy vhpe;J nghFk; vd;W brhd;dhd;.
-
-15. !j;tpj;ia mUz kAhp\papd; ngud; r;ntjnfJ. cj;jhyfhpd; Fkhud;. gd;dpbuz;L tajhd r;ntjnfJ jfg;gdhhpd; fl;lisg;go FUFy th!k; bra;J ntjj;ij vy;yhk; mj;aadk; bra;J 24 tajpy; jpUk;gp te;jhd;.
-
-cj;jhyfh; gps;isiaf; nfl;lhh;.
-
-r;ntjnfJ vy;yhtw;iwa[k; FUFyth!j;jpy; mwpe;J bfhz;lhah?
-
-vijf; nfl;L/ rpe;jid bra;J/ j;ahdpj;jhy;/ cyfj;jpy; vy;yhtw;iwa[k; nfl;L rpe;jpj;J j;ahdpf;fg; bgw;wjhf MFnkh mg;go !h;tj;ija[k; epakpf;Fk;goahdij Mrhh;ad; cgnjrpj;jhuh? eP nfl;L bjhpe;J bfhz;lhah?
-
-r;ntjnfJt[f;F gjpy; brhy;y bjhpatpy;iy. Mrhh;ad; ,ijr; brhy;ytpy;iyna/ je;ijaplnk g;uhh;j;jpg;nghk; vd;W je;ijaplk; ,jw;F mtiuna cgnjrkhf brhy;YkhW nfl;Lf; bfhz;lhd;.
-
-cj;jhyfh; brhd;dhh;.
-
-!j; vd;fpw t!;J/ jhd; gythwhf Mff;flntd; vd;W !';fy;gk; bra;J bfhz;L "nj#!;"i!
-
-r;U\;oj;jJ. "nj#!;"!hf ,Ue;J !';fy;gk; bra;J bfhz;L #yj;ij r;U\;oj;jJ. #ykhf ,Ue;J ,t;thW g;Uj;tpia r;U\;oj;jJ. ,itfs; g{kpapy; gpuhzpfs; vd;w g{j';fshapd. me;j gpuhzpfs; mz;l#k;/ #Pt#k;/ cj;gp#;"k; www.srihayagrivan.org 121 [[P122]] vd;W _d;W tif.
-
-mz;l#k; Kl;ilapypUe;J cz;lhtJ.
-
-Pt#k; gpuhzpfsplkpUe;J gpwg;gJ (kdpjh;fisa[k; nrh;j;J) cj;gp#;"k; - g{kpia gpse;J tsh;tJ (kuk;/ bro/bfhofs;).
-
-(cj;gp#;"j;jpy; tpah;itapypUe;J cz;lhtJk; nrUk;).
-
-!j; vd;gJ #Pthj;khnthL g;untrpj;J/ gytif ehk %g';fis cz;lhf;f r';fy;gpj;Jf; bfhz;L/ mjw;fhf nj#!;/ #yk;/ g;Uj;tp vd;fpw _d;W kfh g{j';fisa[k; j;Utpj;f;fuzk; bra;jJ. mjhtJ #yj;jpy; kw;w ,uz;Lk; (nj#!;/ g;Uj;tp) fye;jpUf;Fk;. nj#!;!py; #yk;/ g;Uj;tp fye;jpUf;Fk;. g;Uj;tpapy; nj#!;/ #yk; fye;jpUf;Fk; (,tw;iw g";r g{j';fs; vd;W brhy;Yk;nghJ g";rPfuzk; vd;W bgah;).
-
-,g;go fye;jpUg;gjpypUe;J cliy r;U\;oj;J/ Pthj;kht[ld; jhDk; mjd; cs;ns g[Fe;J/ xt;bthU t!;Jthft[k;/ "rj;"
-
-vd;fpw gug;uk;kk; ,Uf;fpwJ xt;bthd;wpYk; mnrjdk;/ nrjdd;/ <r;tud; nrh;e;J ,Uf;fpwJ vd;gij mwpthahf.
-
-nj#!;!@f;F epwk; rptg;g[. #yj;jpw;F epwk; btz;ik.
-
-g;Uj;tpf;F epwk; fUg;g[. beUg;g[ vhpa[k;nghJ ,e;j _d;W epw';fisa[k; fhzyhk;.
-
-,g;go _d;W kAh g{j';fspypUe;J cz;lhd md;dk;/ cliy tsh;j;J/ _d;W ghpzhk';fisg; bgWfpd;wJ. m!hughfk; - kykhf MfpwJ. !hughfk; - clypy; khk;!k;. kpft[k; !hukhdJ kdi! ngh\pf;fpwJ.
-
-mUe;Jk; #yKk;/ ePh;/ ,uj;jk;/ kdi! ngh\pf;Fk; ghfk; vd;W _d;whf khWfpwJ. njn#hkakhd MfhuKk;/ vYk;g[/ mjw;F ntz;oa !;ndAk; (gir)/ thf;if tsh;f;Fk; ghfk; vd _d;whf khWfpwJ. Mf kd!;md;dkak;/ g;uhzd;- #ykak;/ thf;F - njn#hkak;.
-
-www.srihayagrivan.org 122 [[P123]] "15 ehl;fs; Mfhuk; ,y;yhky; btWk; #yj;ij ghdk; gz;zp te;jhy;Tl/ g;uhzd; mHpahJ. mg;go ,Ue;J kWgoa[k; vd;dplk; th" vd;whh; jfg;gdhh;.
-
-r;ntjnfJ/ mg;gona 15 ehl;fs; gl;odp fple;J mg;nghJ jPh;j;jj;ij khj;jpuk; mUe;jp jfg;gdhhplk; te;jhd;. jfg;gdhh; ntj';fisr; brhy;yr;brhd;dhh;. r;ntjnfJthy; vJt[k; brhy;yKoatpy;iy. mg;nghJ "eP rhg;gplhj nghJ 16 mk;r';fspy; 15 mk;r';fs; ngha; tpl;ld. ,g;nghJ rhg;gpl;L tpl;L th" vd;whh;. r;ntjnfJ rhg;gpl;l gpwF brhy;tjw;F gyk; te;jJ. md;dj;jhy; g[\;o Vw;gLfpwJ vd;W tpsf;fpdhh;.
-
-,ijg;nghy vy;yh cyFf;Fk; fhuzkhd t!;J vy;yhtw;wpYk; cl;g[Fe;J epakpf;Fk; rf;jpnahL ,Uf;fpwJ vd;W brhd;dhh;.
-
-gytif g[\;g';fspypUe;J njdPf;fs; njidr; nrfhpf;fpd;wd. me;j njd; Jspfs;/ "ehd; ,e;j g[\;gj;ijr; nrh;e;jtd;" vd;W jdpahf gphpj;Jr; brhy;y Koa[kh?
-
-mg;gona "!j;"
-
-vdg;gLk; guhkhj;khtplk; xd;wpd Pthj;khf;fs;/ j';fisj; jh';fns bjhpe;J bfhs;s ,ayhJ.
-
-gy ejpfspypUe;J jz;zPh; !Kj;jpuj;jpy; nrh;e;j gpwF mit ,d;dpd;d ejpapd; #yk; vd;W gphpj;J brhy;y Koa[kh? KoahJ.
-
-xUtd; kuzk; mila[k; jUthapy; mtidr; nrh;e;jth;fs; mUfpy; mkh;e;J rpy nfs;tpfs; nfl;Fk;nghJ mtw;iw mtd; czh;tjpy;iy. Vbddpy; mtdJ thf;F kd!;!pYk;/ kd!; g;uhzdpYk;/ g;uhzd; nj#!; vdg;gLk; g{j !@B;k ruPuj;jpYk; mjd; fhuz t!;Jthd gukhj;khtplKk; yapj;J tpLtjhy;/ czh;tjpy;iy.
-
-cybf';Fk; gukhj;kh ,Uf;fpwhd; vd;Wk;/ mtd; mHptw;wtd;/ njh\kw;wtd;/ vy;yh caph;fSf;Fk; mtd; Mj;kh/ cdf;Fs;Sk; mtd; ,Uf;fpwhd; vd;W www.srihayagrivan.org 123 [[P124]] r;ntjnfJt[f;F cj;jhyfh; cgnjrpj;jhh;.
-
-,e;j !j;tpj;iaapy; 16 fz;l';fs; ,tw;wpy; brhy;yg;gl;lit.
-
-(1) "!j;" vd;gJ vy;yh cyfj;Jf;Fk; fhuzk;.
-
-(2) "!j;" Kjypy; "!k\;o r;U\;o" bra;fpwJ.
-
-(3) g{j';fis xd;nwhblhd;W nrh;j;J "tpa\;o" r;U\;o bra;fpwJ.
-
-(4)
-
-j;Utpj;fuzk; vd;fpw g{j';fspd; nrh;f;if bra;ag;gLfpwJ.
-
-(5) nj#!;/ #yk;/ g;Uj;tp ,tw;why; cly; tsh;f;fg;gLfpwJ.
-
-(6) md;dj;jpd; Ez;zpa ghfk; thf;/ g;uhzd;/ kd!;i!
-
-tsh;f;fpwJ.
-
-(7) ,J ,y;iynay; kd!; BPzkhfp tpLfpwJ.
-
-(8)"!j;" - nrjd';fspy; ya!;jhdk;.
-
-(9) ,g;go yapf;Fk; #Ptd;fs; fzf;fpy;yhjit (10) flypy; ,Ue;J #yk; Mtpahfp/ kiHahfp/ ejpahtJ nghy nrjdh;fs; (#Ptd;fs;) !j;jpypUe;J g[wg;gLth;.
-
-(11) ,e;j nrjdh;fSf;F mHptpy;iy.
-
-(12) "!j;" vd;gJ kpf kpf !@B;kkhdJ (13) "!j;" - v';Fk; fue;J gue;J cs;sJ.
-
-(14) Mrhh;ad; _ykhf ,ij mwpa ntz;Lk; (15) ,e;j tpj;iiaia cgh!pg;gtDf;F vy;yh mep\;lKk; nghFk; www.srihayagrivan.org 124 [[P125]] (16) mjdhy; kPz;Lk; !k;!hu ge;jk; ,y;iy.
-
-cj;jhyfhpd; cgnjrk; cyfpy; cs;nshh; kd';fspy; ed;F gjpa[k;go ,Ug;gjhfr; brhy;th;.
-
-16. g{k tpj;ia ehujh;/ !dj;Fkhuiu mQfp cgnjrk; bra;a[k;go g;uhh;j;jpj;jhh;. mtuJ kdk; fy';fpapUe;jJ. ehuj kAhp\p aht[k; mwpe;jth;. mtUf;nf fyf;fk; vd;why;? !dj;Fkhuh; ehujiug; ghh;j;J ckf;F bjhpe;jijbay;yhk; Kjypy; brhy;Y';fs; vd;whh;. ehujh; ehd; vy;yh !g;j';fisa[k; mwpe;jpUf;fpnwd; vd;whh;. ,ij cgh!pj;J (g;uk;kkhf)
-
-!g;j';fs; nfl;Fkpl';fspbyy;yhk; !";rhpj;J Mde;jk; milayhk; vd;W !dj;Fkhuh; brhy;y/ ehujh; ,jw;F nkYk; cz;lh vd;W nfl;lhh;. !k;gh\iz bjhlh;e;jJ.
-
-!g;jk;/ thf;F/ kd!;/ !';fy;gk;/ rpj;jk;/ j;ahdk;/ tp#;"hdk;/ gyk;/ md;dk;/ jz;zPh;/ nj#!;/ Mfhak;/ epidt[/ Mir vd;W gjpdhd;ifa[k; g;uk;kkhf cgh!pf;fyhk; vd;W !k;gh\id bjhlh;e;jJ. ,jw;Fk; nkyhdJ vJ vd;fpw nfs;tp te;jnghJ/ "g;uhzid"
-
-nkyhdjhf cgh!pf;fyhk; vd;Wk;/ g;uhzd; vd;gJ Pthj;kh vd;Wk; ,e;j g;uhzid cah;e;j g[U\hh;j;jkhf cgh!pf;fyhk; vd;Wk; brhd;dhh;. !dj;Fkhuh; nkYk; brhd;dhh;. ,ij tpl "g;uk;kj;ij" cgh!id bra;tJ nkyhdjhFk;. mjw;F cgh!dk;/ kddk;/ ,jpy; r;uj;ij/ ,jpy; mirf;f Koahj gw;Wjy;/ mjw;F jFe;j bra;iffspy; Cf;fk;/ ,g;go ,Ue;J me;j g;uk;kj;ij cgh!pg;gJ "g{kh" vdg;gLk;. ,jw;F nkk;gl;lJ ,y;iy.
-
-,J vy;yhtw;wpw;Fk; Mj;kh-gukhj;kh. ,g;go cgh!dk; bra;gtd;/ fh;k';fspypUe;J tpLgLfpwhd;. ,jw;F kd!; Rj;jk; ntz;Lk;. kd!; Rj;jkhtjw;F Rj;jkhd Mfhuj;ij rhg;gpl ntz;Lk;. ,g;go !dj; Fkhuh; gjpy; brhd;dhh;.
-
-,tiu "!;fe;jh;" vd;Wk; brhy;tJz;L.
-
-www.srihayagrivan.org 125 [[P126]] 17. jAu tpj;ia ,e;j !uPuj;jpw;F g;uk;kg[uk; vd;W bgah;. ,jd; cs;ns ,Uf;fpw g[z;lhPfk; (jhkiug;g{) nghd;w rpwpa A;Ujaj;jpny Mfhrk; ,Uf;fpwJ.
-
-btspapy; cs;s Mfhrj;ijg; nghyntjhd;/ ,Jt[k;. cly; mHpa[k;nghJ/ g[z;lhPfk; mHpa[k; nghJ ,t;thfhrk; mHptjpy;iy.
-
-,g;go cs;s Mfhrj;jpd; cs;ns fy;ahz Fz';fshd vl;L - ,ij cgh!pf;f ntz;Lk;. ,jdhy; cgh!pg;gtd; - 1) mgAjghg;kh (tpid ,y;yhjtd;)
-
-2) tp#u: (_g;gpy;yhjtd;)
-
-3) tpk;Uj;a[ (kuzj;jpw;F ,lkhfhjtd;)
-
-4) tpnrhf: (Jf;fkw;wtd;)
-
-5) tp#pfj;!: (grpaw;wtd;)
-
-6) mgpgh!: (jhfkw;wtd;)
-
-7) !j;afhk: (epiyahd nghf;a';fis cilatd;)
-
-8) !j;a!';fy;g: (jilapy;yhj !';fy;g rf;jpa[s;std;)
-
---- Mf vl;L Fz';fis milfpwhd;.
-
-ntjj;jpy; brhy;yg;gl;l rpy fh;khf;fisr; bra;J g[z;zpa gyd;fisg; bgw;whYk;/ mij mDgtpj;jJk; aht[k; mHpe;J tpLk;. Mdhy; Mj;khita[k; mjd; Fz';fisa[k; cgh!pg;gtDf;F vy;yh gyd;fSk; cz;L.
-
-,e;j gukhj;khtpd; fy;ahz Fz';fis ehk; mwpahky; ,Ug;gJ ekJ ghgj;jhny. g{kpf;Fs;ns g[ijay; ,Ue;Jk;/ g{kpapd; nkny elg;gtDf;F mJ bjhptjpy;iy.
-
-mijg; nghy gukhj;khit mwpahky; ,Uf;fpnwhk;. ,td; A;Ujaj;jpny ,Uf;fpwhd;.
-
-cgh!fdhfpa Pthj;kh clypypUe;J gphpe;j gpwF gu#;n"hjpia milfpwhd; vd;gJ ,e;j gukhj;khjhd;.
-
-,td; nrjdk;/ mnrjdk; vy;yhtw;iwa[k; Ms;fpwtd;. vy;yh cyf';fisa[k; vy;yh g{j';fisa[k;/ vy;yh t!;Jf;fisa[k; xd;nwhblhd;W www.srihayagrivan.org 126 [[P127]] fye;J mHpahjgo M';fh';F epWj;jp mjd; mjd; jd;iknahL fhf;fpd;whd;. ,tdplj;jpy; ve;j njh\Kk; ,y;iy. ,tidmiltjhy; "jhgj;uak;" eP';Fk;.
-
-,tidg; bgw/ g;uk;kr;rhpak; ntz;Lk;.
-
-g;uk;kr;rhpaj;jhny g;uk;k nyhfj;jpy; "muk;"vd;Wk; "g[z;ak;" vd;Wk; brhy;yg;gLk; ,uz;L !Kj;jpu';fisa[k; "Iuk;kjPak;" vd;fpw jlhfj;ija[k;/ "n!hk!tdk;" vd;Dk; mur kuj;ija[k; jhz;o "mguh#pij" vd;fpw g;uk;kj;jpd; (gukhj;kh) uh#jhdpf;Fr; brd;W/ gukhj;kh vGe;jUspa[s;s mHfpa !;jhdj;ij mile;J g;Uk;khDgtk; bgWfpwhd;.
-
-(gukgjk; milfpwhd;).
-
-A;Ujaj;jpy; cs;s vy;yh ehofSf;Fk; !@h;a f;uz';fSf;Fk; rk;ge;jk; cz;L. A;Ujaj;jpy; cs;s 101 ehofspy; xU eho jiyg; gf;fk; cs;s ehoapd; tHpna !@;h;a kz;lyk; ngha; kndhntfkha; gukgjk; (itFz;lk;) nrh;e;jhy; nkny brhd;d gyd;fs; cz;L.
-
-,Jnt "jAu tpj;ia" vdg;gLfpwJ.
-
-18. g;u#hgjp tpj;ia nkny brhd;d "gu" tpj;iaf;F ,e;j g;u#hgjp tpj;ia m';fk; (Kz;lnfhgep\j;ijg; ghh;f;f).
-
-g;u#hgjp jd; gps;isfshd njth;fSk;/ mRuh;fSk; nBkkhf ,Ug;gjw;fhf Mj;khit vl;L Fz';fnshL mwpe;jtDf;F !h;t nyhfKk;/ !h;t RfKk; cz;L vd;gjhf brhd;dnj ,e;j tpj;ia.
-
-njth;fspy; g;ujhdd; ,e;jpuDk;/ mRuh;fspy; g;ujhdd; tpnuhrdDk;/ 32 tU\ fhyk; g;uk;kr;rh;ak; mD\;oj;J g;u#hgjpia mQf mth;/ "Mj;kh fz;zpy; bjhpfpwjh?"
-
-vd;W nfl;lhh;. fz;zpy; ,Uf;Fk; epHiy-mjd; gpujpgpk;gk; jhd; Mj;kh vd;W epidj;jdh;. tpnuhrdd; ,jidna mRuh;fSf;F cgnjrpj;jhd;.
-
-mjdhy; mth;fs; njAhj;kthjpfs; Mdhh;fs;. ,e;j;uDf;F jpUg;jp ,y;iy.
-
-www.srihayagrivan.org 127 [[P128]] mtd; g;u#hgjpia kWgoa[k; nfl;f/ mth; gog;goahf !;tg;d mt!;ijapy; cs;s Mj;k !;t%gk;/ cwf;fj;jpy; cs;s Mj;k!;t%gk;/ ,tw;iwr; brhy;y ,g;bghGJk; ,e;j;ud; jpUg;jp milatpy;iy. 101 tU\';fs; g;uk;kr;rhpak; ,Ue;J "jAu tpj;iaapy;"
-
-gfthDf;F cs;s vl;L Fz';fSk; ,tDf;Fk; cz;L. ,td; clypy; ,Ue;J g[wg;gl;L gukhj;khit mile;J Rfg;gLfpwhd; vd;W cgnjrpj;jhh;. ,e;j;uDk; jpUg;jp mile;J njth;fSf;F ,ij cgnj!pj;jhd;. Mj;k!;t%gj;ij ,e;j tpj;iaapdhny ;"hd nahf gyj;jhny mile;J gf;jpnahfj;jpy; ,Hpe;J nkhBk; miltnj gyd;.
-
-gfthid fhpa jpUnkdp cilatdhft[k;/ nrjd mnrjd';fSf;F me;jh;ahkpahft[k; ,Utiffshf cgh!pf;fpnwd;. Fjpiu kapiu rpyph;j;J cjWtJ nghny ghg';fis cjwpj;js;sp uhFtpdpd;W tpLgl;l re;j;ud;nghny ruPuj;jpypUe;J tpLgl;L gukgjk; nrUfpnwd;.
-
-!j;t Fzj;ij mHpj;J Rf;yjhJit cl;bfhs;Sk; #d;kk; ,y;iy.
-
-,e;j !he;njhf;a cgep\j;jpy; brhd;d tpj;ia aht[k; g;uA;kh g;u#hgjpf;Fk;/ g;u#hgjp kDt[f;Fk;/ kD g;ui#fSf;Fk; cgnjrpj;jJ. Mrhh;aid mQfp cgnjrk; bgw;W ,e;j;hpa';fis Mj;khtplk; brYj;jp (,e;j;hpa';fis mlf;fp) itjPf fh;khf;fisr; bra;J/ #PtApk;ir bra;ahky; nkw;brhd;d tpj;iafspy; xd;iw cgh!pg;gth; Ma[l;fhyk; Koe;jJk; g;uA;kj;ij (gukhj;kh) milfpwhd;.
-
-g;uk;kj;ij mwptJ cgep\j;Jf;fisf; bfhz;L. me;j g;uk;kj;ij ehd; cgh!pg;ngd;. g;uk;kk; vd;id Mjhpf;fl;Lk;.
-
-Mj;k tp\a';fspy; <Lgl;l vdf;F cgep\j;Jf;fspy; brhy;yg;gl;l jh;k';fs; vy;yhk; !pj;jpf;f ntz;Lk;. mit vd;id uBpf;f ntz;Lk;.
-
-www.srihayagrivan.org 128 [[P129]] 19. g[U\hj;ktpj;ia
-
-(,J  
-
-g;UAjhuz;af cgep\j;jpy; tUfpwJ.
-
-,Ue;jhYk;/ tpj;iafis thpirahf brhy;ypf; bfhz;L ,Ug;gjhy;/ ,';F nrh;f;fg;gl;L tpthpf;fg;gLfpwJ).
-
-Kjd; Kjypy; Mj;kh xnu g[U\ %gkhf ,Ue;jJ.
-
-,jw;F (gukhj;kh) g[U\d; vd;nw bgah;. jdpikapy; Rfk; bgwhky;/ ,uz;lhtjhf xd;iw tpUk;gp !;j;hPa[k;/ g[U\Dk; nrh;e;jnjhh; cUtkhfp/ gpwF !;j;hP ntW/ g[U\d; ntW vd;W gphpj;Jf; bfhz;lJ. ,UtUk; g[zUk; nghJ jhd; gpwg;gpj;j !;j;hPnahL jhnd g[zh;tJ rhpay;y vd;W fUjp/ !;j;hPahdts; gRthf khwpdhs;. ,';'dk;/ xt;bthd;wpYk;/ !;j;hP g[U\ ngjk;/ vy;yh #Pt uhrpfspYk; r;U\;o bra;J/ jd; cs;s';ifapypUe;J gukhj;kh mf;dpiag; gilj;jJ.
-
-njth;fs; r;U\;o/ !df/ !de;jhjp Kjypth;fspd; r;U\;o bra;ag;gl;lJ. mit xt;bthd;wpYk; gukhj;kh cl;g[Fe;jJ.
-
-me;j Mj;khit cgh!pf;f ntz;Lk;.milag;gl ntz;oaJ mJnt. ,jw;F "Mj;nkhgh!dk;" vd;W bgah;.
-
-,tDf;F njth;fSk; ,il";ry; bra;a khl;lhh;fs;.
-
-Mdhy;/ njth;fisnah kw;w njtijfisnah cgh!pg;gtd;/ mth;fSf;F jh!dha;/ khL nghy; ciHf;f ntz;oatdhfpwhd;.
-
-kdpjh;fSf;F Mj;k#;"hdk; Vw;gLtij njth;fSk;/ ,ju njtijfSk; tpUk;g[tjpy;iy.
-
-jdf;F ciHf;Fk; khL jd;id tpl;L ngha; tpLfpwJ my;yth?
-
-xUtd; g{h;zdhtjw;F/ kidtp/ g[jy;td;/ gzk;/ ey;y bra;if vd;fpw ehd;Fk; bghUe;jpapUf;f ntz;Lk;.
-
-thf;F-kidtp/ g;uhzd; - g[jy;td;/ fz;Qk;/ fhJk;-gzk;.
-
-clny -ey;y bray;fisr; bra;a cjt[fpwJ. ,t;tsthf Ptd; g{uzzhf ,Ue;J gukhj;khit cgh!pf;f ntz;Lk; midtUf;Fk; je;ijahd gukhj;kh VG md;d';fis cz;lhf;fpdhd;. mtw;wpy; xd;iw vy;yhUf;Fk; bghJthf Mf;fpdhd;. (,J ehk; jpde;njhWk; cz;gJ. njth;fs;/ www.srihayagrivan.org 129 [[P130]] tpUe;jpdh; ,th;fSf;F mspj;j gpwnf ehk; cz;z ntz;Lk;.
-
-Vbddpy; ,J ahtUf;Fk; bghJ my;yth?) njth;fSf;F ,uz;il mspj;jhd; (ntj';fspYk;/ !;k;UjpfspYk; mth;fSf;fhf tpjpf;fg;gl;l jh;!g{h;z kh!';fs; vd;fpw fh;khf;fs;) xd;iw gRt[f;F mspj;jhd;. (,J ghiyf; bfhLf;fpwJ). _d;iw jdf;fhf itj;Jf; bfhz;lhd; (kdk;/ thf;F/ g;uhzd;)
-
-vy;yh ,e;j;hpa';fSf;Fk; kdn! Kf;fpak;. kd!; ntW Vjhtjpy; yapj;jpUe;jhy; fz;zpy; gl;lJ fhzg;glhJ.
-
-fhjpy; nfl;lJ nfl;fg;glhJ. tpUg;gk;/ !';fy;gk;/ Iak;/ ek;g[jy;/ mtek;gpf;if/ ijhpak;/ mijhpak;/ btl;fk;/ mwpt[/ gak; -- ,it vy;yhtw;Wf;Fk; fhuzk; kdn!. ,g;gona thf;F vd;fpw ,e;j;hpaKk; Kf;fpakhdJ.
-
-_d;whtJ g;uhzd;. ,J g;uhz-mghd- t;ahd-cjhd-!khd';fshf ,Uf;fpd;wd. _d;W md;d';fshny Mj;kh jd;Dila epiyiag; bgWfpwJ.
-
-,tw;wpy; g;uhzDf;F njtij re;j;ud;. mtDf;F 16 fiyfs;. xt;bthU ehSk; xt;bthU fiyahf 15 fiyfs; mHpa[k;.
-
-mitna kWgoa[k; tsUk;.
-
-16tJ fiy mHptw;wJ. mkhth!;ia md;W re;j;ud; ,e;j fiy (16tJ fiy) _yk; vy;yh gpuhzpfSf;Fs;Sk; g[Fe;jpUg;ghd;.
-
-re;j;uidg; nghynt g[U\Df;Fk; 16 fiyfs;. jhnd xU fiy. mJ mHptw;wJ. mHpa[k; fiyfs; 15. ,J mtUila brhj;J. brhj;Jfs; mHptJk;/ tsh;tJk; ehk; ghh;f;fpnwhk;.
-
-,g;gog;gl;l g[U\d;/ g[j;jpuidg; bgw;W kD\;a nyhfj;ija[k;/ fhk;a fh;k';fisr; bra;J gpj;U nyhfj;ija[k;/ gf;jpnahfk; bra;J njt nyhfj;ija[k; (gukgjk; vd;W ,';F bghUs; bfhs;f) bgw ntz;Lk;.
-
-tha[ njtij vg;nghJk; tPrpf; bfhz;nl ,Uf;fpwJ.
-
-mf;dp vhpj;Jf; bfhz;nl ,Uf;fpwJ. btapy; fha;e;J bfhz;nl ,Uf;fpwJ.
-
-epyt[k; mg;gona.
-
-,itfSf;bfy;yhk; m!;jkdk; vd;gJ cz;L. !@h;a re;j;uh;fs; thdj;jpy; r";rhpg;gjw;F tha[tpd; rfhak; www.srihayagrivan.org 130 [[P131]] ntz;Lk;. tha[nt cah;e;jJ. g;uhzDk; xU tha[nt.
-
-,e;j;hpa';fspy; g;uhzd; cah;e;jJ. g;uhzDf;F nkw;gl;l Pthj;kht[k;/ gukhj;kht[k; Tl g;uhzd; vd;nw miHf;fg;gLtJ cz;L.
-
-g;uhzd; mk;Ujk; Mj;kh mk;Ujk;. ,g;go #fj;fhuzdhd gukhj;khit cgh!pf;f ntz;Lk;.
-
-20 - ghyhfp tpj;ia (,Jt[k; g;UAjhuz;af cgep\j;jpy; cs;snj).
-
-m#hjrj;U vd;fpw murdplk;/ ghyhfp vd;gtd; jd;Dila g;uk;k#;"hd mwpit btspg;gLj;j Mty; bfhz;L murdplk; brd;W jd;Dila mwpthw;wiy btspg;gLj;jpdhd;. !@h;a kz;lyk;/ re;j;u kz;lyk;/ kpd;dy;/ Mfhak; ,g;go xt;bthd;whf brhy;yp m';nfa[s;s Mj;khit (#Pthj;kh) g;uk;kkhfr; brhd;dhd;.
-
-m#hjrj;U ,ij xg;g[f; bfhs;shky;/ ,tw;iw kWj;J/ thjpl;lhd;. ghyhfp m#hjrj;Uitg; gzpe;J/ g;uk;kj;ijg; gw;wp brhy;YkhW nfl;lhd;.
-
-m#hjrj;U ghyhfpia miHj;Jf; bfhz;L/ J]';Fgtd; mUfpy; brd;W/ mtid vGg;gpdhd;. mtd; vGe;jpUf;fhky; ,Uf;fnt/ ifahy; mirj;J vGg;gpdhd;.
-
-mtd; vGe;jt[ld;/ murd; ghyhfpiag; ghh;j;J ",g;nghJ tpHpj;jtd;/ cw';Fk;nghJ v';F ,Ue;jhd; vd;gJ cdf;F bjhpa[kh? v';nfapUe;J te;jhd; vd;gJ bjhpa[kh?" vd;W nfl;lhd;. ghyhfpf;F gjpy; brhy;y bjhpatpy;iy.
-
-murd;/ ,g;nghJ/ mtDf;F cgnjrpj;jhd;.
-
-J]';f Muk;gpf;Fk;nghJ/ ,e;j;hpa';fs; ntiy bra;tjpypUe;J Xa;t[ bgw Muk;gpf;fpd;wd. #Ptd; !;tg;dk; fhz ,Uf;Fk; ehofspy; brd;W !;tg;d';fisf; fz;L/ gpwF A;Ujaj;jpw;Fr; brd;W/ m';fpUe;J Mfhrk; brd;W gukhj;khtplk; cw';FfpwJ.
-
-,g;go J]';fp vGe;jpUf;Fk;nghJ gukhj;khtplkpUe;J btspg;gLk;nghJ www.srihayagrivan.org 131 [[P132]] ,e;j;hpa';fSld; nrh;e;J vy;yh czh;r;rpfisa[k; jpUk;gg; bgWfpwJ.
-
-(bfs\Pjfp cgep\j;jpy;
-
-,J  
-
-tptukhf brhy;yg;gl;Ls;sJ).
-
-Pthj;kh mjhtJ g;uhzd; - gR';fd;W. ,jw;F fh;g;g!;jhdk; A;Ujak;. ,J btspg;gl;L tps';Fk; !;jhdk; cly;. md;dk; vd;fpw fapw;why; fl;lg;gl;Ls;sJ. ,g;go czh;e;jtUf;F VG rj;Uf;fshy; mHptpy;iy. (,uz;L fz;/ ,uz;L fhJ/ ,uz;L ehrpj;thuk;/ tha; Mf VG).
-
-jiyapy; epiyj;Js;sJ g;uhzd;.
-
-g;uk;kj;jpw;F ,uz;L %g';fs;. kz;/ ePh;/ beUg;g[ ,jpy; j';fpapUg;gJ xU %gk;. ,J _h;j;j %gk;. tha[t[k;/ MfhaKk; kw;bwhU %gk; - ,J m_h;j;j %gk;. ,J rj;aj;jpw;bfy;yhk; rj;ak;.
-
-(rj;ak;-#Pthj;kh.
-
-mtw;Wf;bfy;yhk; rj;ak; -g;uk;kk;-gukhj;kh).
-
-21. ikj;nuap tpj;ia (,Jt[k; g;UAjhuz;af cgep\j;jpy; cs;snj)
-
-ah#;" ty;f;ah; kAhp\p. mtUf;F ,uz;L kidtpfs;.
-
-_j;j kidtp ikj;nuap. ,isa kidtp fhj;ahadp. ,J ah#;" ty;f;aUf;Fk; mtuJ kidtp ikj;nuapf;Fk; ele;j !k;thjk;.
-
-ikj;nuap - g{kp mst[ gzk; fpilj;jhYk;/ mjdhy; nkhBk; bgw Koa[kh?
-
-ah#;"ty;f;ah; - KoahJ. brhj;J ,Ue;jhy; ,e;j cyf thH;f;iff;F cgnahfg;gLk;. nkhBk; bgw ,ayhJ.
-
-ikj;nuap - brhj;ij gphpj;Jf; bfhLg;gjhfr; brhd;dPh;fs;.
-
-nkhBj;jpw;F cgnahfg;glhjJ vdf;F vjw;F? nkhB cghaj;ij cgnjrpa[';fs;.
-
-www.srihayagrivan.org 132 [[P133]] ah#;"ty;f;ah; - kpf;f re;njh\k;. ehd; brhy;tij ftdkhff; nfs;.
-
-xUtUf;bfhUth; gphpakhtJ vd;gJ ehk; epidg;gjhy; my;y. gukhj;kh mg;go epidj;jhy;jhd; mJ elf;Fk;. vg;nghJk; g;hpakhf ,Uf;Fk; gukhj;khit cgnjrk; _ykhf nfl;L mwpe;J j;ahdpj;J mDgtpf;f ntz;Lk;.
-
-,ij mila ,e;j;hpa';fis mlf;f ntz;Lk;. ,e;j gukhj;kh/ tp#;"hdhj;k (#Pthj;k)
-
-!;t%gdha; g";r g{j';fnshL fye;J tUfpwJ.
-
-ikj;nuap - ,ij tpsf;f ntQk; ah#;"ty;f;ah; - vy;yhk; Mj;khnt vd;W mwpahjtd;mwpfpwtd;/ mwpa[k; fUtp/ mwpag;gLgtJ ,tw;iw btt;ntwhf ghh;g;ghd;. v';Fk; t;ahgpj;Js;s Mj;khthfnt vy;yhtw;iwa[k; fhz;gtDf;F ,g;go ntWghL njhd;whJ.
-
-vijf; fz;lhYk; Mj;khitf; fhz;gjhfnt njhd;Wk;.
-
-22 - gh;a';f tpj;ia (,J bfs\Pjfp cgep\j;jpy; cs;sJ)
-
-rpj;ud; vd;fpw murd;/ mUzhpd; g[jy;tiu ahfk; bra;tpf;f ntz;odhd;. mth; jd; g[j;udhd r;ntjnfJit mDg;gpdhh;. murd;/ r;ntjnfJitg; ghh;j;J/ "vd;idnah kw;wtiunah (kw;w murh;fisnah) ahfk; bra;tpj;J mjdhy; milag;gLk; nyhfj;ijg; gw;wpa uf!;ak; cs;sjh? mJ c';fSf;F bjhpa[kh? mjd; khh;f;fk; vd;d?"
-
-vd;W nfl;lhh;.
-
-r;ntj nfJt[f;F gjpy; brhy;y bjhpatpy;iy.
-
-jfg;gdhhplk; jpUk;gp tpl;lhd;. jfg;gdhhplk; ele;jijr; brhd;dhd;. jfg;gdhUf;Fk; bjhpatpy;iy. mth; murdplk; brd;W ,ij bjhptpf;f ntz;odhh;.
-
-murd; brhd;djhtJ - ,t;t[yfpy; kuzk; milgth; re;j;u nyhfk; bry;fpd;wdh;. re;j;ud; nkYyfj;jpw;F thry; nghd;wtd;.
-
-re;j;ud; nfl;Fk; nfs;tpfSf;F gjpy; brhy;gtiu nkny bry;YkhW mDkjpf;fpwhd;.
-
-gjpy; www.srihayagrivan.org 133 [[P134]] bjhpahjtid kiH _ykhfj; jpUg;gp/ cyfj;jpw;nf mDg;g[fpwhd;. mg;go jpUk;gpatd; ,t;t[yfpy; kW gpwtp vLf;fpwhd;.
-
-re;j;ud; "eP ahh;?" vd;W nfl;f/ g";rhf;dp tpj;iaapy; brhy;ypago Ie;J epiyfisg; bgw;W/ gpwtpia mile;jtd;.
-
-,dp vd;id mt;thW gpwf;FkhW tplntz;lhk;/ gfthd; rj;ak; vd;W jtj;jhny czh;e;njd; vd;W gjpy; brhy;gtid re;j;ud; tpl;L tpLfpwhd;. mg;gor; brhy;gtid nkny (mh;r;rpuhjp khh;f;fj;jpy;)
-
-nghf mDkjpf;fpwhd;. mg;go mDkjpf;fg;gl;ltd; mf;dp nyhfk;/ tha[ nyhfk;/ tUz nyhfk;/ Mjpj;a nyhfk;/ ,e;j;u nyhfk;/ g;uk;k nyhfk; vd;W ,g;go mh;r;rpuhjp khh;f;fj;jpy; bry;fpwhd;.
-
-g;uk;k nyhfj;jpy; muk; vd;fpw kL cs;sJ.
-
-KA@h;j;jh;fs; vd;W brhy;yg;gLfpwth;fs;/ mayhiu joahy; moj;J tpul;Lthh;fs;. ,jw;F nkny "tpui#"
-
-vd;fpw MW. jpt;ak; vd;fpw t;UBk;. "!hy#ak;" vd;W brhy;yg;gLk; "mguh#pjk;" vd;fpw uh#jhdp. ,jw;F ,e;j;ud;/ g;u#hgjp vd;W ,uz;L j;thughyfh;fs;.
-
-"g;ug[tpkpjk;"/ "tp\g;ukpjk;" vd;W brhy;yg;gLk; tprhykhd kz;lgk;.
-
-"tprBiz" vd;fpw gPlk;. mkpbjs#!; vdg;gLk; mstw;w g;ufhrk; cila fl;oy;.
-
-vy;yhtw;iwa[k; bfhs;is bfhs;Sk; njtpah;fs;. vz;zw;w !;j;hP uj;d';fs;. ,j;jifa g;uk;k nyhfj;jpw;F ,td; tUfpwhd;. gfthd; "tpui#"
-
-Mw;wpd; mUnf te;J fl;lisapl;lJk;/ ifapy; khiya[ld; 100 jpt;a mg;!u!;fs;/ ikia itj;Jf; bfhz;L 100 jpt;a mg;!u!;fs;/ fe;jg; bgho/ gl;L t!;j;uk;/ Mguz';fs; ,itfis Ve;jpf; bfhz;L E]W/ E]W mg;!u!;fs;-Mf 500 mg;!u!;fs; ,tDf;F my';fhuk; bra;fpd;wdh;.
-
-mh;r;rpuhjp khh;f;fj;jpy; te;j #Ptd; (Kf;jd;) "muk;"
-
-vd;fpw kLit epidj;j khj;jpuj;jpy; jhz;o/ www.srihayagrivan.org 134 [[P135]] KA@h;j;jh;fs; tpyfp tHptpl "tpui#" Mw;iwa[k; epidj;j khj;jpuj;jpy; fle;J/ "jpt;ak;" vd;fpw kuj;ij mQfp/ g;uk;kj;jpd; eWkzk; ,tDila ruPuj;jpw;F Vw;gl "!hy#;ak;" vd;fpw ,lj;jpw;F te;J "mguh#pjk;" vd;fpw muz;kidapy; g[Fe;J "g;uk;k nj#!;" b#hypf;f/ ,e;j;ud;/ g;u#hgjp vd;fpw ,U j;thughyfh;fs; tHptpl/ "tp\g;ukpjk;"
-
-vd;fpw kz;lgj;ij mile;J/ "g;uk;kar!;" te;J nru/ tprBiz vd;fpw gPlj;ij beU';fp/ "mkpbjs#!;" vd;fpw fl;oiy mila/ gfthd; ,tid "eP ahh;?" vd;W nfl;f/ Kf;jd; "!;th;f;fj;jpypUe;J Mfhrk;/ tha[/ nkfk; Kjypa tHpfspy; fPnH ,w';fp vz;zw;w gpwg;g[fs; vLj;j #Pthj;kh.
-
-ePh; vy;yh #Pthj;khf;fSf;Fk; Mj;kh mjhtJ gukhj;kh.
-
-monaDf;Fk; Mj;kh. ehd; kd!;/ thf;F/ cly; kw;Wk; ,e;j;hpa';fspd; cjtpa[ld; Mz;/ bgz;/ myp vd;W gw;gy b#d;kk;/cUt';fs; vLj;njd;. cly;/ ,e;j;hpak;/ kd!;/ g;uhzd;/ mwpt[ ,tw;iwbay;yhk; tpl ehd; nkyhdtd; vd;W bjhpe;J bfhz;nld;.
-
-njthPiu Mj;khthf cilatd;. njthPUf;nf nr\g{jd;"vd;W gjpy; brhy;fpwhd;.
-
-gh;a';f tpj;iaahd ,jpy; brhy;yg;gl;lgo gfthid cgh!pg;gth; gfthdpd; jpUtofis milth;.
-
-23. g;ujh;je tpj;ia (,Jt[k; bfs\Pjfp cgep\j;jpy; cs;sJ).
-
-jpnthjh!d; vd;gthpd; Fkhud; g;ujh;jdd;. kpft[k; guhf;ukrhyp. rz;ilfspy; ,e;j;uDf;F cjtp bra;jtd;. xU rkak; ,e;j;ud; ,lkhd !;th;f;f nyhfk; brd;whd;. ,e;j;ud; ,tdplk; "tud; mspf;fpnwd; nfs;", vd;whd;. g;ujh;jdd; "kdp[jDf;F vJ Apjnkh/ mijna tukhf vdf;F mspg;ghahf" vd;whd;.
-
-www.srihayagrivan.org 135 [[P136]] ,e;j;ud; brhd;djhtJ: vd;id cgh!id bra;.
-
-vd;id cgh!pj;jhy; khj;UAj;jp/ gpj;UAj;jp/ fst[/ fh;g;gAj;jp nghd;wtw;why; tUk; ghgk; fpilahJ. ghgk; bra;jjw;fhf Kfk; fUf;fhJ.
-
-ehd; g;uhzd;. vd;id Ma[s; vd;Wk;/ mk;Ujk; vd;Wk; cgh!dk; bra;. ,jdhy; KG Ma[isg; bgw;W !;th;f;f nyhfj;jpYk; mHpahky; ,Ug;gha;.
-
-g;uhz tha[ vy;yh ,e;j;hpa';fspYk; t;ahgpj;J ,e;j;hpa';fis ntiy bra;ar; bra;fpwJ. g;uhznd g;u#;i". g;u#;i"na g;uhzd;. ,uz;Lk; nrh;e;nj ,Uf;Fk;.
-
-nrh;e;nj clypypUe;J g[wg;gl;L tpLk;. g;u#;i" vd;gJ Ptd;. ,tw;Wf;F Mj;kh gfthd;. Mde;j !;t%gd; gpwg;g[ ,wg;g[ mw;wtd; ey;tpid/ jPtpidfSf;F mg;ghw;gl;ltd; ; cyf';fisf; fhg;gtd; ; epakpf;fpwtd; ; ,g;gog;gl;ltid vdf;Fk; Mj;khthf cgh!id bra;.
-
-,Jnt "g;ujh;jd tpj;ia" MFk;.
-
-24. rhz;oy;a tpj;ia (mf;dp uA!;aj;jpy; ,Uf;fpwJ)
-
-!j;aj;ij g;uk;kkhf cgh!pg;ghahf. !j;ak; vd;fpw g;uk;kk; vy;yhtw;Wf;Fk; Mj;kh.
-
-v';Fk; gue;jtd;.
-
-mQt[f;Fk; mQthdtd;. vy;yhtw;wpYk; bghpatd;.
-
-vdf;Fk; Mj;kh vd;W cgh!id bra;a ntz;Lk; vd;W r;ntjnfJt[f;F rhz;oy;ah; Twpdhh;.
-
-25. g[U\ tpj;ia kw;Wk; 26. e;ah! tpj;ia g;uA;knzj;th kA! Xk; ,jp Mj;khek; a[#;#Pj.....
-
-vd;W Muk;gpg;gJ "e;ah! tpj;ia". j!;ia - tk; tpJ\.....
-
-vd;W Muk;gpj;Jr;brhy;yg;gLtJ "g[U\ tpj;ia" (g[U\ tpj;ia---ijj;jphPa ehuhaz cgep\j; )
-
-www.srihayagrivan.org 136 [[P137]] Mj;khthfpw Atp!;i!
-
-gukhj;khtplk; nrh;g;gpj;jyhfpw ahfk; vd;W brhy;yyhk; (a#;" %gkhfr; bra;ag;gLfpw e;ah! tpj;ia) ,jw;F Mj;kh - a#khdd;.
-
-!;uj;jh - M!;jpf g[j;jp. gj;dP - jh;kgj;dP. !hPuk; - !kpj;J. khh;ghdJ ahfk; gz;Qkplk;/ mjhtJ mf;dpFz;lk;.
-
-clk;gpy; cs;s nuhk';fs; - ghp!;juzk;. jiykaph; - jh;g;gf;fl;L. A;Ujak; - a{g!;jk;gk;. MirahdJ bea; .
-
-nfhgkhdJ - bts;shL. Mnyhrpf;fpw mwpt[ - beUg;g[.
-
-vy;yh t!;Jf;fSf;Fk; mETykhf ,Uf;fpw mwpt[ - jBpiz. thf;F - nAhjh. g;uhzd; - !hkfhdk; gz;Qfpw Uj;tpf;. fz; - mj;th;a[ vd;fpw Uj;tpf;. kdk; - g;uA;k vd;fpw Uj;tpf;. fhJ -mf;ePj;ud; vd;fpw Uj;tpf;. vt;tst[ fhyk; capUld; ,Uf;fpnwhkh mJ ahf jPiB. vijr; rhg;gpLfpwhndh/ Fof;fpwhndh mJ n!hkghdk;.
-
-tpisahLfpwhd; vd;W brhy;yg;gLtJ "cg!j;" vd;fpw ahfk;. elg;gJ/ vGe;jpUg;gJ/ cl;fhUtJ - mJ "g;uth;f;ak;" vd;fpw ahfk;. Kfk; - MAtePak; vd;fpw mf;dp.
-
-,tuJ mwpt[ - nAhkg; bghUs;. fhiyapYk;/ khiyapYk; rhg;gpLtJ - mJ !kpj;. khiy/ fhiy/ kjpak; vd;git _d;W !td';fs; (jhep/ !tehep nghd;wit) gfy; ,ut[fs; - jh;r g{h;zkh! ,\;ofs;. gB';fs;/ khj';fs; - rhJh;kh!;a ahfk;. UJf;fs; -gR ge;jk;. tU\';fs;/ mtw;wpd; cl;gphpt[fs; - mAh;fzk;.
-
-,e;j ahfkhdJ vy;yhr; brhj;ija[k; jBpizahf bfhz;lJ. kuzk; - mtg;Uj !;ehdk; (rhe;njhf;aj;jpy; 3 - 16-1 brhy;yg;gl;l g[U\ tpj;ia ntW) rhe;njhf;aj;jpy; brhy;yg;gl;lJ/ Ma[g;uhg;jpia gykhf cila !;tje;j;u tpj;ia vd;W !;thkp njrpfd; mjpfuz !huhtspapy; mUspa[s;shh;.
-
-mh;r;rpuhjp khh;f;fk; --- ,e;j khh;f;fk;/ cgnfhry tpj;ia/ g";rhf;dp tpj;ia/ gh;a';f tpj;iafspy; tptukhfr; brhy;yg;gl;oUf;fpwJ.
-
-g;uA;k cgh!fh;fs; vy;nyhUk; mh;r;rpuhjp fjpiar; rpe;jid bra;a ntz;Lk; vd;fpw vz;zj;jpy; brhy;yg;gl;oUf;fpwJ.
-
-www.srihayagrivan.org 137 [[P138]] cgep\j;jpy; tpthpf;fg;gl;Ls;s (gf;jp nahfj;jpy; brhy;yg;gLk;) kpff; fodkhd g;uA;k tpj;iafs; - 32. ,it cgh!dh khh;f;f';fs;. mitaht: 1.
-
-mf;dptpj;ia 2.
-
-mBu tpj;ia 3.
-
-Mde;j tpj;ia 4.
-
-mjpk;Uj;a[gh!d tpj;ia 5.
-
-ghyhfp tpj;ia 6.
-
-g{k tpj;ia 7.
-
-g;uA;k tpj;ia 8.
-
-rhz;oy;a tpj;ia 9.
-
-jAu tpj;ia 10.
-
-;nahjph; tpj;ia 11.
-
-nfhr tp#;"hd tpj;ia 12.
-
-kJ tpj;ia 13.
-
-ikj;nuap tpj;ia 14.
-
-bfsuB #;nahjph; tpj;ia 15.
-
-e;ah! tpj;ia 16.
-
-g";rhf;dp tpj;ia 17.
-
-gu tpj;ia 18.
-
-gu;a';f tpj;ia 19.
-
-g;u#hgjp tpj;ia 20.
-
-g;uhz tpj;ia 21.
-
-g;ujh;d tpj;ia 22.
-
-g[U\ tpj;ia 23.
-
-g[U\hj;k tpj;ia 24.
-
-iuf;t tpj;ia 25.
-
-g[Un\hj;jk tpj;ia 26.
-
-!j; tpj;ia 27.
-
-!h;t gu tpj;ia 28.
-
-n\hl! fy g;uA;k tpj;ia 29.
-
-cj;fPj tpj;ia 30.
-
-cgnfh!y tpj;ia 31.
-
-it\;zt tpj;ia 32.
-
-itr;theu tpj;ia www.srihayagrivan.org 138 [[P139]] nkhBk; mila ,uz;L tHpfs;: Kjy; tHp : 1) gf;jp nahfk; _ykhf (2) g;ugj;jp _ykhf gukgjj;ij milayhk; vd;W brhy;yg;gLfpwJ. Kjy; tHpapy; gfthd; $fpU\;zd; $kj; gftj;fPijapy; mUspa "fh;k nahfk;" / ""hd nahfk;", ,uz;ila[k; ed;F g[hpe;J bfhz;L (frlwf; fw;W) gpwF "gf;jp nahfj;jpy;" ,Hpe;J 32 cgh!dh khh;f;f';fspy; VjhtJ xd;wpy; “ijyjhiu”
-
-nghd;W g[j;jpiar;brYj;jp gfthid miljy;. ,g;gor; bra;J bfhz;nl te;jhy;/ gyg;gy #d;k';fs; vLj;J/ me;je;j #d;k thridahny ,e;j g[j;jp bjhlh;e;J ,Ue;J/ VjhtJ xU #d;kj;jpy; gfthdpd; jpUtoia milayhk;.
-
-bghpa "hdpfSf;Fk;/ kAhd;fSf;Fk;/ kAhp\pfSf;Fk; ,J Koa[nkh/ vd;dnth?
-
-ek;ikg;nghd;w guk bysfPfj;jpy; cHYk; rk;rhhpfSf;F Vw;wJ ,uz;lhtJ tHpahd g;ugj;jpjhd;.
-
-,uhkhazk; KGtJk; g;ugj;jp jh;kj;ijr; brhy;fpwJ.
-
-g;uA;k tpj;iafs; vy;yhk; gfthid miltjw;fhd rhjd tpj;iafs;. rj; tpj;ah/ g{k tpj;ah/ jAu tpj;ah/ cgnfhry tpj;ah/ rhz;oy;a tpj;ah/ itr;th eu tpj;ah/ Mde;j ka tpj;ah/ mBu tpj;ah Kjypa tpj;iafs; xnu rhifapy; ,Ug;gitfs; kw;Wk; mndf rhiffspy; ,Ug;gitfSf;fhd cjhuz';fs;. ,g;gog;gl;l g;uA;k tpj;iaahdJ kuz fhy gh;ae;jk; ,iltplhky; jpde;njhWk; mE\;of;fg;gl ntz;o ,Uf;fpwJ. ,';F 32 g;uA;k tpj;iafspd; bgah;fSk; rpy tpj;iafspd; tptuKk; RUf;fkhff; bfhLf;fg;gl;L ,Uf;fpd;wd.
-
-tptuk; bfhLf;fg;glhj tpj;iafs; cgep\j;J %gkhfnt ,Uf;fyhk;.
-
-gukgjth!p $ c.nt.
-
-Kf;Th; yB;kP e;U!pk;Ahr;rhhpahh; !;thkp ,e;j 32 g;uA;k tpj;iafis mof;for; brhy;thh;. mnefh; mtUila cge;ah!j;jpy; nfl;oUf;fyhk;.
-
-,e;j 32 tpj;iafSf;Fk; Mjhuk; $Aaf;hPtd;.
-
-vy;yh tpj;iafSf;Fnk Mjhuk; $Aaf;hPtd;.
-
-gfthd;/ $Aaf;hPt mtjhuk; vLj;J ntj';fis/ kJ/ iflgh;fsplkpUe;J kPl;Lj; jpUk;gt[k; www.srihayagrivan.org 139 [[P140]] g;UA;kht[f;F cgnjrpj;jjhy;jhd;/ ntjk; vy;yh cyf';fspYk; gutp ,Uf;fpwJ. eP';fs;/ c';fs; ,uz;L fhJfisa[k; ,uz;L iffshy; ,nyrhf _of; bfhz;lt[ld;/ nfl;Fk; rg;jk; ntjk; rk;ge;jg;gl;lJ.
-
-$e;U!pk;A jhgePa cgep\j;jpy; $e;U!pk;A mE\;Lg; ke;j;uk; 32 mBu';fshf cs;sJ.
-
-$Aaf;hPtidg; gw;wpa Kf;a ke;j;uk; 32 mBu';fspYs;s mE\;Lg; r;nyhfk;.
-
-,it/ 32 g;uA;k tpj;iafisf; Fwpg;gjhfg; bghpnahh; brhy;th;.
-
-Mf 32 g;uA;k tpj;iafspd; bgUikiaa[k;/ mUikiaa[k; brhy;ypy; tpthpf;f ,ayhJ.
-
-www.srihayagrivan.org 140 [[P141]] 10 g;UAjhuz;af cgep\j;J ,J cUtpy;bghpaJ. Rf;y a#@h; ntjj;ijr; nrh;e;j rjgj g;uhk;kzj;jpd; filrpg; gFjp.
-
-,J  
-
-fhz;tk;/ khj;ae;jpdk; vd;W ,uz;L gphpt[fs;. (fpisfs;). g;uhA;kzk; - fhz;t rhifapYk; khj;ae;jpd rhifapYk; cs;sJ.
-
-vl;L mj;aha';fs; ,jpy; cs;sd. Kjy; ,uz;L mj;aha';fs; #;"hdj;ijg; gw;wpr; brhy;fpwJ. “g;uth;f;ak;”
-
-vd;fpw n!hk ahfj;ijr; nrh;e;j xU m';fj;ijr; brhy;tjhft[k;brhy;th;.
-
-kPjp
-
-MW  
-
-mj;aha';fSf;Fk; gh\;ak; (tphpt[iu) cz;L .
-
-xd;iw kw;bwhd;whfg; ghtpg;gJ “j;U\;o tpjp”
-
-vdg;gLk;. mr;tnkj ahfk; bjhl';fp/ xU tU\ fhyk; fHpj;J ,ijr; bra;a ntz;Lk; vd;W brhy;yg;gLfpwJ (xd;iw kw;bwhd;whfg; ghtpg;gJ). Fjpiuapd; jiy/ fz;/ g;uhzd; Kjypa m';f';fis tpoaw;fhiy ntis (c\j; fhyk;) R{h;ad;/ tha[ ,itfisg; nghy ghtpf;f ntz;Lk;.
-
-ahfk; bra;gtd; ,J nghd;w ghtidfisj; bjspe;J bra;a ntz;Lk;. tpiutpy; gyd; bgwyhk;.
-
-gukhj;kh cUtj;ij vLf;f tpUg;gk; bfhz;L #yj;ij cw;gj;jp bra;jJ. #yj;jpd; rhukhf/ g{kp cz;lhapw;W.
-
-mjpypUe;J/ mf;dp cz;lhapw;W. mf;dpna/ Mfhaj;jpy; tha[thft[k;/ nkYyfpy; Mjpj;adhft[k; cs;sJ. mf;dp vd;fpw cUtj;ij vLj;j gukhj;kh/ !k;tj;!uj;ij cz;lhf;fpaJ.
-
-MjhtJ gy !k;tj;!u fhyk; (gy tU\';fs;)
-
-g;uhzpfis gilf;Fk; g;uA;kh vd;W bfhs;syhk;.
-
-g;uA;k"hdk; cz;lhfj; jilahf ,Uf;Fk; ghg';fisg; nghf;f g;uhzid cgh!pf;fr; brhy;fpwJ.
-
-"kJg;uhk;kzk;"
-
-vd;gJ ,jpy; brhy;yg;gLfpwJ.
-
-Xt;bthU ,e;j;hpaj;jpw;Fk; xU mjp\;lhd njtij cz;L.
-
-www.srihayagrivan.org 141 [[P142]] njtijfs; ,\;lg;go ,it ,Uf;fpd;wd. Mjyhy; kJ vd;W bgah;. ,e;j njtijfs;/ "kw;w vy;yhUf;Fk;/ mHpnt ,y;yhky; xUtd; me;jh;ahkpahf ,Uf;fpwhd;. mtnd Mj;kh; mtnd kJ" vd;W cghrpj;jd (gukhj;khit). ,e;j kJ uA!;aj;ij "jj;jpa';"
-
-vd;fpw kAhp\paplj;jpy; "mr;tpdp njth;fs;" te;J/ ,e;j tpj;iaia cgnjrpf;FkhW nfl;lhh;fs;. ,e;j uA!;aj;ij btspapl;lhy; jiyia btl;o tpLtjhf ,e;j;ud; brhy;ypapUg;gjhy;m";Rfpnwd; vd;whh; Kdpth;. c';fSila jiyia btl;o/ jdpahfg; ghJfhj;J Fjpiuapd; jiyiag; bghUj;Jfpnwhk;. eP';fs; cgnjrpa[';fs;. ,e;j;ud; btl;LtjhapUe;jhy;/ ,e;j Fjpiuj; jiyiaj; jhd; btl;l ntz;Lk;. btl;oat[ld; c';fs; jiyiag; bghUj;jp tpLfpnwhk; vd;wdh; mr;tpdp njth;fs; - itj;ah;fs; my;yth? kAhp\p xg;g[f; bfhz;L uA!;aj;ij njth;fSf;F Fjpiu Kfkhf cgnjrpj;jhh;.
-
-(Aaf;hPt !;t%gk;)
-
-"gukhj;kh vy;yh caph;fspYk; ,Uf;fpwhd;. cs;ns/ btspna v';Fk; ,Uf;fpwhd;. mtd; ,y;yhj ,lnk ,y;iy.
-
-cyf t;atAhu';fis elj;j gw;gy cUt';fis vLj;Jf; bfhs;fpwhd;. Ahpahdtd; mtd; gy Mapuf;fzf;fhd Ahpahf Mfpwhd;. ,e;jg; gukhj;kh/ vy;yhf; fhy';fspYk; vy;yh ,l';fspYk; ,Ue;J !h;ntr;tud; vd;W ep%gpj;Jf; bfhz;oUf;fpwhd;".
-
-,Jjhd;/ cgnjrj;jpd; RUf;fk;.
-
-,e;j;ud; nfhgj;Jld; te;J/ Kdpthpd; jiyia (Fjpiuj;jiy) btl;l/ mr;tpdP njth;fs;/ Kdpthpd; Rakhd jiyiag;bghUj;j/ "jj;jpa';" vd;fpw me;j Kdpth; bra;j ngUgfhuk; ,itbay;yhk; ..... jdpf;fij.
-
-tpj;iaia cgnjrpf;Fk; Mrhh;ad; Kjy; gfthd; tiuapYs;s tk;r g;uhk;kzk; Kf;ak;. (tk;r tpj;ia) ,ij xt;bthUtUk; mE!e;jpf;f ntz;Lk;.
-
-www.srihayagrivan.org 142 [[P143]] mr;tyh; -ah#;"ty;f;ah; - !k;thjk; tpnjA njr uh#hthd #dfh;/ tpnr\khf xU ahfk; elj;jpdhh;. mjw;F/ Vuhskhd ntj tpj;Jf;fs; te;jdh;.
-
-,th;fspy;/ ntj';fis ntjh';f';fis mj;aadk; bra;J/ g;uk;k tpj;ia tiuapy; vy;yh tpj;iafspYk; rpwe;J tps';Fgth; ahh; vd;W mwpa tpUg;gk; bfhz;lhh;. rpwe;j ;"hdpahf ,Ug;gth;/ bghd; Fg;gpfshy; my';fhpf;fg;gl;l ,e;j Mapuk; gRf;fis !;tPfhpf;f ntz;Lk; vd;W g;uhh;j;jpj;jhh;. xUtUk; Kd;tutpy;iy. mr;rkaj;jpy; ah#;"
-
-ty;f;ah; (,th; R{h;aidj; j;ahdk; gz;zp R{h;ad; Fjpiu %gkhfg; g;u!d;dkhfp cgnjrpf;f mthplk; cgnjrk; bgw;whh;. ,jw;F me;jh;ahkp g;uhk;kzk; vd;W bgah;). jd; rp\;aid miHj;J/ "gRf;fis ek; f;UAj;jpw;F Xl;of; bfhz;L ngh" vd;whh;. kw;w g;uhk;kzh;fs; MnBgpj;jdh;.
-
-df uh#dpd; ahfj;ij elj;jp itf;Fk; Uj;tpf; mr;tyh;/ ePh;jhd; rpwe;j g;uk;k tpj; vd;W c';fisf; fUJfpwPuh? vd;W nfl;lhh;. ah#;" ty;f;ah; "mj;jifa g;uA;k tpj;iaf;F vdJ ek!;fhuk;/vdf;F gRf;fs; jhd; njit" vd;whh;.
-
-mr;tyh;/ ah#;" ty;faiu nfs;tp nfl;fyhdhh;.
-
-mr;tyh; ahfj;ij elj;Jk; v#khdh; nkhBk; bgw nAhjh/ mj;th;a[/ cj;fhjh/ g;uk;kh/ vd;fpw Uj;tpf;Ffs; gw;wpa[k;/ nAhjh brhy;Yk; Uj;tpf;Ffs;/ cj;fhjh bra;a[k; rhkfhd Uf;Ffs;/ g;uA;kh ahfj;ijf; fhg;gJ/ gpw njtijfs; gw;wpa[k; mt;tg;nghJ bgWk; gyd;fisg; gw;wpa[k;/ ah#;"
-
-ty;f;aiuf; nfl;L/ jpUg;jp mile;jhh;.
-
-Mh;j;jghfh; vd;fpw hp\p nfs;tp nfl;f ah#;" ty;f;ah;/ mtUf;F f;uA';fs; vl;L mit _f;F/ thf;F/ ehf;F/ fz;/ fhJ/ kd!;/ if/ j;tf; vd;git vd;Wk;/ mtw;wpd; tp\a';fs; mjpf;uA';fs; vd;Wk;/ mf;dp k;Uj;a[ vd;Wk;/ yk; mij md;dkhf cilaJ vd;Wk;/ #Ptd; kuzk; mila[k;nghJ/ g;uhzd;fs; mtw;iw tpLtjpy;iy vd;Wk; brhd;dhh;. "#Ptd; yakilag; nghFkplk; v';nf?" vd;W Mh;j;jghAh; nfl;f/ mtiuj; jdpna miHj;Jg;ngha; www.srihayagrivan.org 143 [[P144]] g[z;ak;/ ghgk; vd;fpw fh;khf;fSf;F Vw;gr; bry;fpwhd; vd;W gjpy; brhd;dhh;. (!j!;!py; brhy;yhky;/ jdpikapy; xUtUf;F kl;oy; - nfs;tp nfl;ltUf;F kl;oy; brhd;dhh; vd;gJ Fwpg;gplj;jf;fJ)
-
-g[#;a[ vd;gth;/ kj;u njrj;jpy; mj;aadk; bra;J bfhz;oUe;jnghJ/ "gj";ryh; vd;gth; tPl;ow;Fr; brd;nwhk;.
-
-mtUila bgz;iz/ xU fe;jh;td; gpoj;jpUe;jhd; (xUtifg; gprhrk;) mij eP ahh; vd;W nfl;nlhk;. ehd; !@jd;th--"M';fPu! nfhj;uk;" vd;W gjpy; brhy;ypw;W. gpwF nyhf';fs; tp\akhfr; rpy nfs;tpfs; nfl;L “ghhpBpjh;fs;” v';nf nghapUe;jd vd;W me;jf; fe;jh;tidf; nfl;nlhk;. ,jw;F ePh; gjpy; brhy;Yk;" vd;W ah#;" ty;f;aiuf; nfl;lhh.
-
-"ghhpBpjh;fs;/ mr;tnkjahfk; bra;a[k; ,lj;jpw;Fg; nghdhh;fs;" vd;W gjpy; brhd;dhh;. g[#;a[ / "mr;tnkj ahfk; bra;gth; v';nf nghfpwhh;?" vd;W nfl;lhh;.
-
-R{h;aid/ g{kp Rw;wpf; bfhz;oUf;fpwJ. ,jpy; bgUk; gFjp !Kj;uk;.
-
-,e;j mz;lflhAj;jpy; ,jpy; fj;jp Kidast[ bfhRtpd; ,wfst[ fdKs;s re;jpy; ghhpBpjh;fs; brd;wdh;. ,e;j;ud; mth;fisf; fUldhf ,Ue;J Rke;J brd;W tha[tplk; nrh;j;jhd;. tha[ mth;fis mr;tnkjahfk; bra;gth; ,lj;jpy; nrh;j;jJ. ,g;go me;jf; fe;jh;td; ckf;Fr;brhy;yp tha[nt t;a\;o/ rk\;o vy;yhk; v';Fk; r";rhpg;gtd; vd;W brhy;ypapUg;ghd; vd;whh;.
-
-gpwF c\!;jh; / fnAsh;-,Uthpd; nfs;tpfs;.
-
-c\!;jh; - vy;yhtw;Wf;Fs;Sk;/ cs;ns ,Uf;Fk; Mj;kh g;uj;aBkhf ,Uf;fpw g;uk;kk; vd;fpd;wdh;. ,J vd;d?
-
-ah#;" ty;f;ah; - ckf;Fk; Mj;khthf ,Ug;gJ mJ.
-
-c\!;jh; - ,J khL/ ,J Fjpiu vd;W brhy;tijg; nghy ,Uf;fpwnj?
-
-www.srihayagrivan.org 144 [[P145]] ah#;" ty;f;ah; - r;utzk;/ kddk;/ j;ahdk;/ jh;rdk; vd;gtw;iwr; bra;a[k; Mj;khit ehd; brhy;ytpy;iy. ehd; brhd;d Mj;kh ,y;yhky;/ kw;wit ntW Mj;khf;fs;.
-
-fnAhsh; - mJ ve;j Mj;kh?
-
-ah#;"ty;f;ah; - grp/ jhfk;/ nrhfk;/ _g;g[/ kuzk; ,it vJt[nk ,y;yhj Mj;kh.
-
-,jid czh;e;jth;fs; (g;uhA;kzh;fs;) g[j;ud;/ gzk;/ cyfk; vd;fpw _d;wpYk; gw;W ,y;yhky;/ gpiB vLj;J thH;fpd;wdh;. g;uhA;kzd;/ cgnjrk; _yk; ghz;oj;ak; bgw;W/ mA';fhuk; mw;W ,Uf;f ntz;Lk;. vg;nghJk; me;j Mj;khitna rpe;jpf;f ntz;Lk;.
-
-fhh;fp vd;fpw !;j;hP nfs;tp nfl;lhs; ",e;j g{kpf;bfy;yhk; MjhukhdJ #yk;. mjw;F vJ Mjhuk;" vd;W nfl;L nkd;nkYk; nfs;tpfis nfl;Lf; bfhz;nl te;jhs;. ah#;aty;f;ah; nkd;nkYk; gjpy;fisr; brhy;yp nyhf';fisg; gw;wpa[k; brhy;ypf; bfhz;nl te;jhh;.
-
-filrpahf "g;uk;k nyhf';fSf;F vJ Mjhuk;?" vd nfl;lhs;. nfl;fj; jfhjij/ cs;sgo czuhky; nfl;lhy; jiy tpz;L tpGe;J tpLk; vd;W ah#;" ty;f;ah; brhy;y/ fhh;fp mj;Jld; nfs;tp nfl;gij epWj;jpf; bfhz;lhs;.
-
-cj;jhyfh; brhd;djhtJ: kj;u njrj;jpy; gj";ryhpd; tPl;oy; mj;aadk; bra;J bfhz;oUe;j nghJ mtUila kidtpia xU fe;jh;td; gpoj;jhd;. mtid ahh; vd;W nfl;nlhk;. ehd; Mjh;tzd;/ fge;jd; vd;whd;. me;j fe;jh;td; vd;fpw gprhrk; v';fisf; nfl;lhd;.
-
-"vy;yh cyf';fisa[k; vy;yh e;Jf;fisa[k; jhpj;jpUf;Fk; !@j;uk;/ mtw;wpd; cs;ns ,Ue;J epakpf;Fk; me;jh;ahkpia mwptPh;fsh? ,ij mwpe;jtd;jhd; nyhfk;/ www.srihayagrivan.org 145 [[P146]] ntjk;/ g;uk;kk; ,tw;iw mwpe;jtdhthd; vd;W brhd;dhd;.
-
-mJ vd;d?"
-
-ah#;"ty;f;ah; - ehd; mwpntd;. me;j !@j;ukhdJ g;uhzd;. vy;yh cyf';fisa[k; #e;Jf;fisa[k; cs;ns ,Ue;J epakpf;Fk; me;jh;ahkpjhd; g;uk;kk;. rhjhuzkhf cj;jhyfh; nfs;tpfSf;Fj; j;Ug;jpahd gjpy; te;jhy;/ !j!;!py; nfs;tp nfl;gij mj;Jld; epWj;jpf; bfhs;thh;fs;. (,tiu bty;y ahUkpy;iy vd;W bghUs;)
-
-Mdhy;/ fhh;fp kWgoa[k; nfs;tp nfl;lhs;.
-
-fhh;fp - thDyFf;F fPGk;/ nkYk; (vy;yh ,l';fspYk;)
-
-vy;yh fhy';fspYk; vy;yh t!;Jf;fSk; vij Mjhukhf cilanjh/ vJ fhuznkh/ mJ vd;d?
-
-ah#;"ty;f;ah; - Mfhrk; (_yg;uf;Ujp)
-
-fhh;fp - ,jw;Fk; (Mfhrj;jpw;Fk;) Mjhuk; vJ?
-
-ah#;"ty;f;ah; mBuk;.
-
-rpwpJky;y/ bghpJky;y/ ePz;lJky;y/ FWfpaJky;y ve;j epwKky;y.
-
-vy;yh ,lj;jpYkpUg;gJ. ,jd; !';fy;gj;jpdhny R{h;ad;/ re;j;ud;/ !;th;f;fk;/ eBj;u';fs;/ g{kp aht[k; jhpf;fg;gl;L ,Uf;fpd;wd. ,jw;F nkk;gl;l vJt[kpy;iy vd;W gythwhf vLj;Jiuj;jhh;.
-
-fhh;fp vd;gts; ",tiu b#apf;f ,ayhJ vy;nyhUk; ,tUf;F ek!;fhuk; bra;a[';fs;" vd;whh;. gpwFk; tpjf;jh; vd;gth; nfs;tpfs; nfl;lhh;.
-
-ah#;" ty;f;ah; ",t;tst[ kAhp\pfs; ,e;j !j!;!py; nfs;tpfs; nfl;L vd;Dila gjpy;fshy; jpUg;jp mile;jhh;fs;.
-
-ePh; tPz; Mlk;guj;jpw;fhf nfs;tpfs; nfl;fpwPh;. ehd; nfl;Fk; nfs;tpfSf;F Kjypy; gjpy; brhy;Yk;"
-
-vd;W gythwhff; nfl;f/ vy;yhtw;wpw;Fk; tpjf;jh; gjpy; brhy;ypf;bfhz;nl te;jhh;. ,e;jr; rkaj;jpy;/ www.srihayagrivan.org 146 [[P147]] ah#;"ty;f;ah; Kd;g[ vl;L g[U\h;fisg; gw;wpr; brhd;ndd; mth;fSf;Fk; mth;fspd; Mjhuk; Kjypatw;wpw;Fk; nkw;gl;L mtw;iwbay;yhk; epakpj;J mlf;Fk; Xsgep\j g[U\d;--cgep\j;Jf;fspny brhy;yg;gLk; g[U\d; ahh;? ePh; mJ ahh; vd;W brhy;ytpy;iybadpy;/ ckJ jiy Jz;lhfpf; fPnH tpGk;" vd;whh;. tpjf;jh; gjpy; brhy;yj; bjhpahky; tpHpj;jt[ld; jiy Jz;lhfpf; fPnH tpGe;jJ.
-
-mtUila rp\;ah;fs;/ mtUila m!;jpfis _l;ilahff; fl;o/ mth; tPl;oy; nrh;f;f/ vLj;Jr; bry;Yk; nghJ/ tHpapy;/ jpUlh;fs;/ ,e;j _l;ilapy; gzk; ,Uf;fpwJ vd;W vz;zp mijg; gpL';fpf; bfhz;L Xodh; (g;uk;k tpj;jplk; mgrhug;gl;ljhy; ,g;goneh;e;jJ vd;gij czu ntz;Lk;).
-
-ah#;"ty;f;ah;/ !j!;!py; cs;sth;fisg; ghh;j;J/ ,d;Dk; ahuhtJ nfs;tpfs; nfl;fyhk; vd;whh;. eLeL';fpa mth;fs; xd;Wk; ngrtpy;iy. !j!; fiye;jJ.
-
-10(2) #efh; - ah#;"ty;f;ah; - !k;thjk; gpwpbjhU rkak; ah#;"ty;f;ah; #df uh#d; rigf;F kWgoa[k; brd;whh;. murd; tz';fp/ tuntw;W/ gRf;fs; ntz;Lkh my;yJ ntj mh;j;j';fSf;fh vd;whh;.
-
-ah#;"ty;f;ah; ,g;nghJ murDf;F cgnjrpj;jhh;.
-
-tyJ fz;zpny ",e;j;jd;" vd;fpw g[U\d; ,Uf;fpwhd; (,e;jpud; vd;fpwij kiwKfkhf ,g;gor;brhy;Yk; gHf;fk; cz;L) ,lJ fz;zpy; mtDila gj;dp ,Uf;fpwhs;.
-
-,t;tpUtUf;Fk; A;Ujank thr!;jyk;. m';Fs;s khk;!nk md;dk;. A;Ujaj;jpy; gpd;diyg; nghy cs;s ehofs; t!;j;uk;. A;Ujaj;jpDs; gy Mapukhfg; gphpe;J/ nfrj;ij tpl bky;ypa ehofs; cs;sd. mtw;wpw;F "Apij" vd;W bgah;. mtw;wpd; tHpahf/ #Ptd; btspna fpsk;g[fpwhd;.
-
-A;Ujaj;jpypUe;J cr;re;jiy cs;stiu cs;s khh;f;fkhdJ (!@\@k;eh eho) g;uhz/ ,e;j;hpa';fsp;y; rpf;Fz;l Pthj;khitf; fhl;oYk;/ gw;ww;wtdhf mHptw;wtdhf A;Ujaj;jpYs;s gukhj;kh ntWgl;ltd;.
-
-www.srihayagrivan.org 147 [[P148]] ,d;bdhU rkak;/ ,nj nghd;w xU !k;thjk; ele;jJ.
-
-murd; nfl;f ah#;" ty;f;ah; gjpy; brhy;y kpf cd;djkhd fUj;Jf;fs; fpilj;jd.
-
-murd; - g[U\Df;F vJ #;nahjp!;?
-
-ah#;"ty;f;ah;- !@h;ad;jhd; #;nahjp!; murd; - !@h;ad; m!;jkpj;jhy;?
-
-ah#;"ty;f;ah; - mg;nghJ re;j;ud; murd; - ,UtUk; ,y;yhjnghJ?
-
-ah#;"ty;f;ah; - mg;nghJ mf;dp (tpsf;F nghd;wit)
-
-murd; - mJt[kpy;yhjnghJ?
-
-ah#;"ty;f;ah; - thf;F/ ikapUl;oYk; ngrpdhy; ngr;irf; bfhz;L mtid mwpayhk;/ mQfyhk; murd; - thf;Fk; ,y;yhj nghJ?
-
-ah#;"ty;f;ah; - Mj;khnt #;nahjp!; murd; - Mj;khthtJ vJ?
-
-ah#;"ty;f;ah; - A;Ujaj;jpny g;uhz tha[ Kjypad ,Uf;f mwpt[f;F Mjhukhf ,Ug;gJ Mj;kh. !;tg;d nyhfj;ij Mj;kh nrUk;nghJ/ Jf;f %gkhd ,t;t[yiff; flf;fpwJ.
-
-clnyhL nrh;e;jpUf;Fk;tiu ghgk; bra;fpwJ. clypypUe;J tpLgl;L tpl;lhy; ghgk; ,y;iy.
-
-!;tg;d fhyj;jpy;/ mtw;wpy; Vw;gl;lijf; bfhz;L jhnd mtw;iw mwpfpwhd;.
-
-jpUk;gt[k; ,t;t[yfj;jpw;F tUfpwhd;. !;tg;dj;jpy; Jf;fk;/ kfpH;r;rp/ nrhfk;/ ,d;gk; ,g;go mDgtpf;fpwhd;. vy;yhk; !;tg;dk; vd;W gpw;ghLjhd; bjhpfpwJ. !;tg;d fhyj;jpny Ptd; jdf;Fj; jhnd #;nahjp!;!hf Mfpwhd;. cwf;fj;jpy; www.srihayagrivan.org 148 [[P149]] (!@\@g;jp)
-
-gukhj;kht[ld; If;fpakhfpwhd;.
-
-mg;nghJ cw;whh;/ cwtpdh;/ g[z;ak;/ ghgk; / Jf;fk; vd;W vjndhLk; ,izg;g[ ,Ug;gjpy;iy. ijj;hpnahgep\j;jpy; brhy;ypago/ kD\;a Mee;jk;/ gpj;Uf;fspd; Mee;jk;/ njth;fspd; Mee;jk;/ rJh;Kf (g;uk;kh) Mee;jk; vd;W nkd;nkYk; cs;s Mee;jj;ij milfpwhd;. ,g;nghJ ve;j ,e;j;hpaKk; ntiy bra;tjpy;iy. kd!; Xa;tpy; ,Uf;fpwJ.
-
-10(3) - tpHpg;g[/ !;tg;dk;/ cwf;fk;/ ,wg;g[ tpHpg;g[/ !;tg;dk;/ cwf;fk; vd;w epiyfSf;F nkw;gl;l epiy ,wg;g[.
-
-mg;nghJ gukhj;khtpdhy; ntW ,lk; bfhz;L nghfg;gLfpwhd;. g[z;a/ ghg';fSf;F Vw;wthW ntW rhPuk; vLj;J mDgtpf;fpwhd;. #;"hdk;/ fu;khf;fs;/ g{h;t th!id/ ,e;j _d;Wk; ,e;j #Ptidj; bjhlh;fpd;wd.
-
-;"hdKk;/ fUk';fSk; PtDf;F mLj;j gpwtpapy; mEgtpf;f ntz;oa tp\a';fisr; nrh;j;J itf;fpd;wd.
-
-,e;j tp\a';fisf; ifahs g{h;t thrid cjt[fpwJ.
-
-g;uA;k"hdk; cs;std;/ g;uk;khEgtk; bgWfpwhd;.
-
-g[dh; #d;kk; ,d;wp/ njtahdk; tHpahf R{h;a kz;lyk; g[Fe;J nkhBk; bgWfpwhd;.
-
-gukhj;khnt/ g;uhnze;j;hpa';fSf;Fr; rf;jp mspg;gtd;.
-
-mtd; v';FkpUg;gtd;. kd!;!hy; jhd; mtidg; ghh;f;f ,aYk;.
-
-me;jh;ahkpaha; A;Ujaj;jpy; ,Uf;fpwhd;. ,tid mwpa/ ntj mj;aadk;/ a#;"k;/ jhdk;/ jg!; Kjypad bra;fpd;wdh;. nahfep\;ilapy; ,Hpe;J/ ,tidf; fhz Kaw;rpf;fpd;wdh;.
-
-,tid mila !d;ah!k; nkw;bfhs;fpd;wdh;.
-
-,e;j;hpa';fis mlf;fp/ jPaijr; bra;ahky;/ fhk;a fh;k';fisr; bra;ahky;/ rPnjh\;z Rf Jf;f';fisg; bghWj;Jf;bfhz;L/ kd!;i!
-
-ed;F epiyepWj;jp jdf;Fs;ns ,Uf;Fk; ,e;jg; gukhj;khitg; ghh;f;fntz;Lk;. ,Jnt "gug;uk;kk;". ,e;j gug;uk;kk; / ,A gu Rf';fisa[k; vy;yhtw;iwa[k; mspf;Fk;.
-
-www.srihayagrivan.org 149 [[P150]] g{h;zj;jpy; ,Ue;J g{h;zk; cah;e;jJ. g{h;zj;ijr; rhh;e;j g{h;zj;ij mHp;j;J / g{h;zk; jhd; Kotpy; ,Uf;fpwJ.
-
-ntjj;jpy; brhy;ypago/ vy;yh cyfKk; caph;fSk; g;uA;khthy; rpU\;of;fg; gLfpd;wd. Mjyhy;/ ntjk; v';Fk; epiwe;jpUf;fpwJ.
-
-,jw;Ff; fhuzkhd ntjk;/ fhh;akhd g;ug";rj;ijf; fhl;oYk; cah;e;jJ. fhh;akha; fhuzk; epiwe;J cs;sjw;Fk;/ nkyhd t;ahA;Ujp ( g{:/ g[t:/ !@t:)f;F/ ya!;jhdkha; vy;yhtw;wpw;Fnk fhuzkhf ,Ug;gJ g;uztk;. ,e;j g;uztj;ij g;uk;kkhf cgh!pf;f ntz;Lk; (g{h;zk; vd;fpw ke;jpuj;jpw;Fg; g;uk;kk; vd;Wk; bghUs; cz;L).
-
-10(4) g;ui#fs; _d;W tif njth;fs; (njtijfs;)/ kdpjh;fs;/ mRuh;fs;. ,th;fs; j';fSila jfg;gdhiu mz;o/ cgnjrpf;FkhW ntz;odh;. njth;fs; ntz;oa nghJ “j” vd;W cgnjrpj;J bjhpe;J bfhz;Oh;fsh vd;W jfg;gdhh; nfl;lhh;. "jkk;"
-
-mjhtJ ",e;j;hpa epf;uAk;" ntz;Lk; vd;W g[hpe;J bfhz;nlhk; vd;wdh;.
-
-kdpjh;fsplk; "j" vd;gijr; brhd;dnghJ "jhdk;"
-
-bra;a[';fs; vd;gij czh;e;jjhf/ mth;fs; brhd;dhh;fs;.
-
-mRuh;fsplk;/ me;j vGj;ijr; brhd;d nghJ/ jia g[hpa[';fs; vd;W czh;e;jjhfr; brhd;dhh;fs;.
-
-g;uk;kj;jpypUe;J gpwe;j "g;u#hgjpapd;" g[jy;th;fshd njth;fs; !j;aj;ij cgh!pf;fpd;wdh;. gug;uk;knk !j;ak;.
-
-,J  
-
-(gug;uk;kk;)
-
-Mjpj;a kz;lyj;jpYk; cs;sJ.
-
-fz;zpYk; cs;sJ. ,jw;F g{h / g[t:/ !@t: vd;fpw t;ahA;Ujpfs;.
-
-www.srihayagrivan.org 150 [[P151]] rhe;njhf;a cgep\j;jpy; brhy;yg;gl;l rhz;oy;a tpj;ia/ kpd;diy g;uk;kkhf cgh!pg;gJ brhy;yg; gLfpwJ.
-
-thf;if/ "gR"thf cgh!pg;gJ/ nkhBk; bry;gtd; njtahd khh;f;fj;jpy;/ Mj;ahj;kpf/ Mjpbgsjpf/ Mjpijtpf jhg';fSf;F ,lkpy;yhj g;uk;k nyhfk; brd;W re;njh\pg;gJ brhy;yg;gLfpwJ .
-
-md;dj;ij "tp" vd;Wk;/ g;uhzid "uk;" vd;Wk; nrh;j;J g;uk;kkhf cgh!pf;f ntz;Lk; vd;W brhy;yg;gLfpwJ.
-
-g;uhzid/ Uf;fhft[k;/ a#@!;!hft[k;/ !hkkhft[k; cgh!pg;gJ brhy;yg;gLfpwJ. thf; vdg;gLk; ntjj;ij gRthf cgh!pf;f ntz;Lk;. gRt[f;F ehd;F kofs;.
-
-!;thAh/ t\l;/ Ae;j/ !;tjh.
-
-njth;fSf;Ff; bfhLf;fg;gLk; Atph; ghf';fs; !;thAh my;yJ t\l;.
-
-kD\;a a#;"j;jpy;/ Ae;j vd;W brhy;yp Atp!;!@k;/ gpj;Uf;fis cj;njrpj;Jr; bra;a[k;nghJ !;tjh vd;Wk; brhy;yg;gLfpwJ.
-
-gR - thf;F. fhis - g;uhzd;. fd;W - kd!;. ghy;gfthid Jjpf;Fk; !;njhj;u';fs;.
-
-10(5) - fhajphP cgh!dk; fhaj;hPapd; Kjy; ghjj;ij _d;W cyf';fshf cgh!pg;gtd; _d;W cyf';fspy; vija[k; milthd;.
-
-,uz;lhk; ghjj;ij _d;W ntj';fshf cgh!pg;gtd;/ ntjj;jpy; brhy;yg;gl;l gyd;fis milthd;. _d;whk; ghjj;ij/ g;uhz mghd/ t;ahd';fshf cgh!pj;jhy;/ vy;yhg; g;uhzpfisa[k; trkhf;fpf; bfhs;syhk;. ehd;fhk; ghjj;jpw;F “jh;rgjk;” vd;W bgah;. ,ijg; g;uk;kkhf cgh!pj;jhy;/ g[fH;/ bghUs; fpilf;Fk;. g;uhzd;fSf;F “fak;” vd;W bgah;. fa';fisf; fhg;gjhny fhaj;hP. fhaj;hP cgh!dk; bra;gtd; ,\;lg;gl;l gyid milthd;.
-
-www.srihayagrivan.org 151 [[P152]] g;uk;k cgh!dk; bra;gtDf;F ehd;F ke;j;u';fs; - g;uhh;j;jid bra;tjw;fhf ,';F brhy;yg;gLfpwJ. (,J <rhth!;a cgep\j;jpYk; cs;sJ).
-
-10(6) ke;j;j fh;kh g;uhz tpj;ia/ g";rhf;dp tpj;ia/ ke;j;j fh;k - _d;Wk; brhy;yg;gLfpd;wd (rhe;njhf;a cgep\j;ijg; ghh;f;f) . ke;j;j fh;khtpy; bea;apdhy; nAhk';fisr; bra;j gpwF/ "ke;j;j"
-
-vd;fpw t!;Jit/ g;uhzidg; g[fGk; ke;j;uj;ijr; brhy;ypf; bfhz;nl ifapy; itj;Jf; bfhz;L/ fhaj;hPapdhYk;/ ,d;Dk; rpy ke;j;u';fshYk;/ tpjpg;go Mrkdk; bra;J/ mf;dpf;F nkw;nf fpHf;fpy; jiy itj;J ,utpy; gLj;jpUe;J/ cjaj;jpy; !@h;aDf;F cg!;jhd ke;j;u';fisr; brhy;y ntz;Lk;.
-
-,g;goahd ke;j;j j;ut;aj;jhny cyh;e;j fl;ilia eidj;jhy; mJ Jsph; tpl;L/ fg;g[k; fisa[khf tsUk;. "ke;j;j j;ut;ak;" vd;gJ/ bey;/ atk;/ vs;/ cSe;J/ nfhJik/ g;ua';F/ k!@uk; fy;tk;/ fyFyk; (gj;J jhdpa';fs;) ,tw;iw vy;yhk; miuj;J japh;/ njd;/ bea; ,tw;wpy; Cw itf;f ntz;Lk;. nAhk';fs; bea;apdhny bra;ag;gl ntz;Lk;. gps;is bgWfpwtd;/ ,e;j gps;is jdf;Fr; rpwe;j gyd;fis nkYyfpy; mila[khW bra;a/ ,td; vg;go ele;J bfhs;sntz;Lk;/ vd;d fhh;a';fisr; bra;antz;Lk; vd;W gy tp\a';fs; brhy;yg;gLfpd;wd.
-
-jPh;f;fkhd Ma[isg; gps;is bgWk;goahft[k;/ goj;Jk; gpu!pj;jpahf ntz;Lbkd;whYk; bra;a ntz;oa Kiwfs; brhy;yg;gLfpd;wd.
-
-"tk;! g;uhk;kzk;" vd;fpw guk;giu brhy;yg;gLfpwJ.
-
-gug;uk;kk;/ g;u#hgjp vd;fpw guk;giu xd;W.
-
-Mjpj;adplkpUe;J tUk; guk;giu kw;bwhd;W. ,uz;Lk; xd;W nrh;e;jJk; brhy;yg;gLfpwJ.
-
-ah#;";aty;f;ah;/ !@h;adplk; !@f;y a#@!; ntjj;ijg; bgw;wJ brhy;yg;gLfpwJ .
-
-www.srihayagrivan.org 152 [[P153]] ,Jnt g;UAjhuz;af cgep\j;jpd; rhuk;. (,j;Jld; gj;J cgep\j;Jf;fspd; rhuk; brhy;yg;gl;lJ).
-
-,';F ,d;Dk; rpy Kf;a cgep\j;Jf;fspd; rhuj;ija[k; brhy;fpnwhk;.
-
-www.srihayagrivan.org 153 [[P154]] 11 - r;ntjhr;tjnuhgep\j; 108 cgep\j;Jf;fspy; 11tJ cgep\j;J.
-
-MW  
-
-mj;aha';fs;. rpj;/ mrpj;/ <r;tud; vd;W jj;Jt';fis _d;whf tFj;jjw;F ,J Mjhuk;. gukhj;khtpd; !;t%gk;/ rf;u %gkhfr; brhy;yg;gLfpwJ.
-
-gpwg;gJ/ thH;tJ/ ,wg;gJ Kjypa vy;yhtw;wpw;Fk; fhuzkhdJ vJ? fhykh? ,aw;ifah? Kd;tpidah?
-
-g";rg{j';fsh? _yg;uf;Ujpah? #Ptdh?---,y;iy/ ,it vy;yhk; nrh;e;jjh? nrh;e;jjhf ,Ue;jhy;/ nrh;j;jJ ahh;?
-
-vd;W tpthjpj;J “gukhj;kh” vd;fpw Kot[f;F te;jJ.
-
-!k;!huj;jpny cHy;fpd;w Pth;.
-
-vy;yhk; mwpe;j <r;tud;. nghfj;ij mspf;Fk; mrpj; (mnrjek;).
-
-<r;tud;/ Fz';fs; epiwe;j Fiwapy;yhj n#hjp. ,td; nrjdd;/ mnrjd';fSf;F me;jh;ahkpahf ,Uf;fpwhd;.
-
-,Jjhd; g;uk;kk;. ,jw;F nky; xd;Wkpy;iy. ,J muzpf; fl;ilapy; cs;s mf;dpiag; nghd;wJ. vspjpy; mwpa ,ayhJ. #Pthj;kh fPH; muzpf; fl;il. g;uztk; nky; muzp.
-
-filjy; vd;gJ j;ahdk; bra;jy;.
-
-,g;go Pthj;kht[f;Fs; gukhj;kh kiwe;jpUg;gij j;ahdk; bra;J mwpe;J cgh!pf;f ntz;Lk;.
-
-j;ahdk; bra;gtUf;F fh;khD\;lhdk; Kf;fpak;.
-
-tp\;tf;n!dh;/ Mrhh;ad; ,th;fspd; mEf;uAj;ijg; bgw ntz;Lk;.
-
-gfthid !;njhj;jhpj;J/ mtd; mUshny/ mtdplk; kdijg; gjpa itf;fntz;Lk;.
-
-jiy/ fGj;J/ khh;g[ ,tw;iw ed;F epkph;j;jp/ Rj;jkhd ,lj;jpy; jFe;j M!dj;jpy; mkh;e;J g[yd;fis mlf;fp / g;uhzhahk';fisr; bra;J/ kd!;i! gug;uk;kj;jplk; epWj;j ntz;Lk;.
-
-mBu';fs; aht[k; mfuj;jpypUe;J cz;lhfpd;wd.
-
-mfuj;jpd; bghUshd gukhj;khtplkpUe;J vy;yh www.srihayagrivan.org 154 [[P155]] cyf';fSk; cz;lhfpd;wd.
-
-mtd; midj;Jf;Fk; me;juhj;kh.
-
-mtd; khad;.
-
-khia "_yg;uf;Ujp".
-
-mtDila mk;r';fns #Pthj;khf;fs;. ,tidr; ruzk; mila ntz;Lk;. #;"hdk;/ fh;kk; ,uz;lhYk; mtid Muhjpf;f ntz;Lk;. ,e;j #Pthj;kh Mzy;y/ bgz;zy;y/ mypa[ky;y. ve;j cliy/ fh;k tpidahy; bgWfpwnjh/ mjd; mog;gilapy; b#d;khf;fspy; ,e;j Ptd; miHf;fg;gLk;. ,tw;iwbay;yhk; bjspe;J/ gukhj;khit Muhjpg;gth; mtd; jpUtoia milth;.
-
-gukhj;kh fj;fhuzd;.
-
-ge;j ghr';fsplkpUe;J tpLgl;L/ mtidna fjp vd;W epidg;gtUf;F nkhBk; cz;L. gukhj;kh - MW tpjkhd - vl;Lfis cilatd;.
-
-(1)
-
-m\;lkhrpj;jp (2)
-
-vl;L jpf;Ffs; (3)
-
-vl;L jpf;ghyfh;fs; (4)
-
-vl;L g;uf;Ujpfs; (g{kp/ #yk;/ Mfhrk;/ beUg;g[/ tha[/ kd!;/ g[j;jp/ mA';fhuk;)
-
-(5)
-
-vl;L njtijfs; (g;uA;kh/ g;u#hgjp nghd;wth;fs;)
+तल्वकारप्राम्मणम् - इतु चान्तोक्य उपनिषत्  
+ऎऩ्ऱुम् चॊल्वर्.  चान्तोक्य उपनिषत्तैप् पऱ्ऱि -  
+उपनिषत् ऎऩ्किऱ तलैप्पिल् चॊल्लप्पट्टुळ्ळतु.  
+अट्टवणै-IV-ल्  
+प्राम्मण  
+पाकत्तिल्  
 
 (6)
 
-vl;L t!@f;fs; (7)
-
-vl;L jpUf;fy;ahz Fz';fs; (,e;j VHpy; VnjDk;
-
-MW)  
-
-_d;W khh;f;f';fis cilatd;.
+अतर्वण  
+वेतत्तिल् कोपत प्राम्मणम् - मिक मुक्यमाऩ पकुति.  ऎल्लाप्  
+पटैप्पज रकस्यङ््कळुम् इतिल् उळ्ळऩ.  
+अट्टवणै-v-ल् वेतत्तिल् उळ्ळ (a) वेताङ््कङ््कळ्  ऎऩ्किऱ  
+तलैप्पिल् (1) स्म्रुतिकळ् - इतु मऩताल् निऩैत्तल् ऎऩ्ऱुम्  
+चॊल्लप्पटुम्.  उपप्रुम्हणङ््कळ् ऎऩ्ऱुम् चॊल्वर्.  इतिल्  
+मऩुस्म्रुति/ पराचर स्म्रुति/ याचॗ"वल्क्य स्म्रुति ऎऩ्ऱु  
+इप्पऴ पल स्म्रुतिकळ् उळ्ळऩ.  इवैयावजम् ऒऴुक्क  
+मुऱैकळैयजम् नीतिकळैयजम् विवरिक्किऩ्ऱऩ.  स्म्रुतिकळ् 18.  
+वेत  
+अर्त्तङ््कळै  
+मऩताल्  
+स्मरिप्पतु.  
+स्म्रुतिकळ्  
+चॆय्तवर्कळ् प्रुह्मा/ विष्ञ/ मऩु/ यमऩ्/ अङ््किरस्/  
+वचिष्टर्/  
+तटीर्/  
+सम्वर्त्तर्/  
+पराचरर्/  
+आपस्तम्पर्/  
+कात्यायऩर्/ कौतमर्/ चङ््कर्/ विचूितर्/ अत्रि/   हारितर्/  
+प्रुहस्पति/ चुक्रऩ्/ व्यासर्/ याचॗ"वल्क्यर्/ पोतायऩर्.  
+अट्टवणै-V वेताङ््कङ््कळ् (a)ल् उळ्ळ (2)इतिहासङ््कळ्  
+"इतिहासम्" ऎऩ्ऱाल् नटन्ततै नटन्तपऴये चॊल्वतु.  
 
 (1)
 
-nkhBj;jpw;Fr; bry;Yk; njtahek; (2)
+कूमत्रामायणम्  
+(कूवाल्मीकि  
+महरिषियाल्  
+अरुळप्पट्टतु.  
+एऴु  
+काण्टङ््कळ्  
 
-fh;knyhfj;jpw;Fr; bry;Yk; gpj;Uahek; (3)
+24000
 
-B@j;u #e;Jf;fSf;fhd khh;f;fk; r;ntjhr;tjuh;/ jd; jnghgyj;jhYk;/ bja;t mEf;uAj;jhYk;/ g;uk;kj;ij mwpe;J gyUf;F ,g;go cgnjrpj;jhh;.
+च्लोकङ््कळ्. पकवाऩ् कूमऩ् नारायणऩ्/ रामऩ्  
+ऎऩ्किऱ तिरुप्पॆयरिल् मऩुष्य अवतारम् चॆय्तु  
+मऩुष्यऩ् ऎप्पऴ इरुक्क वेण्टुम् ऎऩ्पतै  
+वाH्न्तु  
+काट्ऴयतु.  
+("चरणाकत  
+चास्त्रम्"  
+कूमत्रामायणम् ऎऩ्ऱुम्चॊल्वर्)  
 
-www.srihayagrivan.org 155 [[P156]] 12 -mjh;trpu cgep\j;J njtijfs;/ !;th;f;fj;jpw;Fr; brd;W/ Uj;uidg; ghh;j;J/ "ePh; ahh;?" vd;W nfl;f/ mth;/ "ehd; xUtnd Kjypy; ,Ue;njd;: ,g;nghJk; ,Uf;fpnwd;. ,dpnkYk; ,Uf;fg; nghfpnwd; vd;idj; jtpu ntbwhd;Wk; ,y;iy"
+72 [[P73]] (2)
 
-vd;whh;.
+कूमहापारतम् (कूव्यास मकरिषि अरुळियतु) - 18  
+पर्वङ््कळ्  
+ऒरुलटीम्  
+च्लोकङ््कळ्.  
+पाण्टव/  
+तुर्योतऩातियर्कळ्-कूकिरुष्णऩ्  
+अवतारम्/  
+तर्मत्तुक्कुम्/  
+अतर्मत्तुक्कुम्  
+नटन्त  
+पोर्/  
+कूमत्पकवत्कीतै  
+अवतरित्ततु.  
+कूविष्ञ  
+सहस्रनामम् अवतरित्ततु - इवैयजम् मऱ्ऱ पिऱवजम्  
+उळ्ळऩ.  
+अट्टवणै –V वेताङ््कङ््कळ् (a)ल्(3) उळ्ळ पजराणङ््कळ्  
+पजराणङ््कळ् मॊत्तम् 18.  मुम्ूर्त्तिकळैप् पऱ्ऱिच् चॊल्किऱतु  
+ऎऩ्ऱु चॊल्वर्.  सात्वीक/ राचूस/ तामस पजराणङ््कळ् ऎऩ्ऱुम्  
+इवऱ्ऱैप् पिरित्तु चॊल्वार्कळ्.  
 
-njtijfs;/ gfthd; brhy;y ntz;oaij ,th; brhy;fpwhnu vd;W epidj;jdh;.
+1.
 
-Uj;ud;/ "njtijfns! eP';fs; epidj;j me;j gfthd; !@B;kj;jpw;Fk; !@B;kkhdtd;. v';Fk; gue;J cs; g[Fe;J ,Ug;gtd;.
+विष्ञ पजराणम्  
 
-vdf;Fk; me;jh;ahkp.
+2.
 
-,t;thnw vdf;Fs; g[Fe;jpUg;gjhy;/ ehd; vd;nwd;" vd;W brhd;dhh;.
+नारतीय पजराणम्  
 
-Uj;ud;/ gfthdpd; gf;jd;.
+3.
 
-njtijfs; ,t;thW Uj;uidj; Jjpj;jdh;. g;uztk;/ mjw;F tpsf;fk;-,J xU cgh!dh khh;f;fk; vd;W brhy;yg;gl;lJ.
+पाकवत पजराणम्  
 
-,e;j;ud;/ ehd;Kfd;/ Mjpj;ad;/ gRgjp/ ahtUf;Fk; gfthd; me;jh;ahkp . ,J xUtif cgh!dk;.
+4.
 
-www.srihayagrivan.org 156 [[P157]] 13 - mjh;t rpnfhgep\j;J igg;gyhjh; kw;Wk; gy kAhp\pfs;/ "mjh;th"
+करुट पजराणम्  
 
-vd;gthplk; brd;W "j;ahdj;jpw;F ke;j;uk; vJ?
+5.
 
-j;ahdkhdJ vJ? j;ahdk; bra;gtd; ahh;? j;ahdk; bra;ag;gLk; jj;Jtk; vd;d?" vd;W nfl;ldh;.
+पत्म पजराणम्  
 
-mjh;th gjpy; brhd;dhh;. "j;ahdj;jpw;F ke;j;uk; g;uztk;. mJ ehd;F ghjk; cs;sjha; g;uk;kkhFk;. mfhu/ cfhu/ kfhu';fs; mtw;wpd; nky; miu khj;jpiu - ,Jnt ntj';fs;. ,Jnt n;yhf';fs; kw;Wk; gytpjkhf ,J g[fHg;gLfpwJ . ,e;jg; g;uztk; A;u!;tk;/ jPh;f;fk;/ g;Yjk;/ vdt[k; gphpf;fg;gLk;. ,e;j ehd;F khj;jpiufis kdpjDf;F cs;s tpHpg;g[/ !;tg;dk;/ cwf;fk;/ nkhBk; vd;fpw ehd;F jirfshfr; brhy;th;. ,e;jg; g;uztnk j;ahdj;jpw;Fr; rhjdk;.
+6.
 
-j;ahdj;ij tp\;Qthfg; ghtpf;f ntz;Lk;.
+वराह पजराणम्  
+कूमहाविष्ञवैप्  
+पऱ्ऱिच्चॊल्लुम्  
+पजराणङ््कळ्  
+इवै  
+ऎऩ्ऱुम्/ इवै सात्वीक पजराणङ््कळ् ऎऩ्ऱुम् चॊल्वर्.  
 
-j;ahdj;jpw;F mjp\;lhd njtij tp\;Q.
+1.
 
-j;ahdk; bra;gtid Uj;udhfg; ghtpf;f ntz;Lk;. !h;t Ir;th;ak; cs;s vy;yhtw;wpw;Fk; fhuzdhd Kd;g[ miu khj;jpiuapy; njtijahfr; brhy;yg;gl;l guk g[U\nd vy;nyhUf;Fk; Rfk; mspg;gtd;. mtnd cgh!pf;fg;glntz;oatd;.
+प्रह्माण्ट पजराणम्  
 
-Xk;-cgh!dh ke;j;uk;. ,jpy; gukhj;kh vd;fpw vz;zk; ntz;Lk;.
+2.
 
-Xk; - ,jw;F ehd;F ghj';fs;- mfhuk;/ cfhuk;/ kfhuk;/ ehjk;. mfhuk; - gh!;tjP vd;Wk; bgah;. g;Uj;tp nyhfk; rptg;g[/ k";rs; epwk; Uf; ntjk; g;uA;kh njtij; m\;l t!@f;fs; fhaj;hP re;j!; fhh;Agj; mf;dp; vd;W j;ahdpj;jy;.
+प्रह्मवैवर्त्त पजराणम्  
 
-cfhuk; - tpj;a[kjP vd;Wk; bgah;. me;jhpB nyhfk; a#@h;ntjk; fUg;g[ epwk; tp\;Q njtij; Vfhjr www.srihayagrivan.org 157 [[P158]] Uj;uh;fs; j;U\;Lg;re;j!; jBpzhf;dP; vd;W j;ahdpf;f ntz;Lk;.
+3.
 
-kfhuk; - "RghRgh" vd;Wk; bgah;. !hk ntjk; btSg;g[ epwk; Uj;ud; njtij; gd;dpuz;L Mjpj;ah;fs; fjPre;j!; MAtePahf;dp; vd;W j;ahdpf;f ntz;Lk;.
+मार्क्कण्टेय पजराणम्  
 
-ehjk; - "tpj;a[kjp" vd;Wk; bgah;. mjh;t ntjk;. mh;j;j khj;jpiu; n!hk nyhfk; vy;yh epw';fSk; kUj; njtijfs; tpuhl; re;j!; Vfh;\p vd;fpw mf;dp; vd;W j;ahdpf;f ntz;Lk;.
+4.
 
-www.srihayagrivan.org 158 [[P159]] 14 - bfs\Pjfp cgep\j;J ,jpy; gh;a';f tpj;ia/ g;ujh;je tpj;ia/ ghyfp tpj;ia brhy;yg;gLfpwJ.
+पविष्य पजराणम्  
 
-,it aht[k; tpj;iafspy; brhy;yg;gl;Ls;sJ.
+5.
 
-15 - ke;j;hpnfhgep\j;J !j;t/ u#!;/ jnkh Fz';fshy; _y g;uf;UjpahdJ/ gug;uk;k !;t%gj;ij kiwf;fpwJ. u#!;/ jnkh/ Fzk; xHpe;J !j;t Fzk; nknyh';fpath;fs; A;Ujaj;jpny me;jh;ahkpahf g;uk;kj;ij jhprpg;ghh;fs;.
+वामऩ पजराणम्  
 
-cyfpy; g;uk;kj;ijr; rpyh; 26tJ jj;Jtkha[k;/ 27tjhft[k;/ 24-Mft[k;/ ,d;Dk; vt;btt;thnwh ghh;f;fpwhh;fs;. vy;yhk; mtdplkpUe;J gpwe;J mtdplnk kiwfpd;wd. ,e;j g;uk;kj;ij mwpe;J cgh!pg;gth; mtdplk; nrh;e;J tps';Fth;.
+6.
 
-www.srihayagrivan.org 159 [[P160]] 16 - !@ghnyhgep\j;J 16 mj;aha';fs; cilaJ. ehuhaznd gujj;Jtk; vd;gijr; brhy;fpwJ. "nfhuh';fh;" vd;gth; iuf;tUf;Fr; brhd;dJ ,J.
+प्रह्म पजराणम्  
+प्रह्मावैप् पऱ्ऱिच् चॊल्लुम् पजराणङ््कळ् इवै ऎऩ्ऱुम्/  
+इवै राचूस पजराणङ््कळ् ऎऩ्ऱुम् चॊल्वर्.  
 
-nrjd';fs;/ mnrjd';fs;/ nrjdh nrjd';fs; ,itfSf;F fhh;akhf ,y;yhj xd;wpypUe;J "jk!;"
+1.
 
-njhd;wpaJ. jk!;!pypUe;J g";r g{j';fSf;Ff; fhuzkhd jhk! mA';fhuk;/ ,jpypUe;J Mfhrk;/ ,jpypUe;J tha[/ tha[tpypUe;J mf;dp/ ,jpypUe;J #yk;/ #yj;jpypUe;J kz; ,g;goahfj; njhd;wp ,bjy;yhk; g;uk;khz;lkhf Mapw;W.
+मत्स्य पजराणम्  
 
-bfh";rfhyj;jpw;Fg; gpwF/ ,e;j g;uk;khz;lk; gpsf;fg;gl;L/ nky; ghfk; - !;th;f;fk;/ fPH; ghfk; g{kpahft[k; Mapw;W. eLtpy; g;uk;kht[f;F me;jh;ahkpahd kAh g[U\d;.
-
-mtd; g;uhzpfSf;F k;Uj;a[itg; gilj;jhd;. mtd;jhd; Uj;ud;.
-
-(fz;l guR vd;Wk;bgah;).
-
-me;j k;Uj;a[ g;uk;khtplj;jpy; g[Fe;J kiwe;jhd;.
-
-g;uA;kh/ khd!
-
-g[j;uh;fshf VG ngiug; gilj;jhd;. mth;fs; g[j;uh;fisg; gilj;jdh; (g;u#hgjp vdg;gLgth;fs;).
-
-Kfj;jpypUe;J g;uhk;kzDk;/ iffspypUe;J Bj;jphpah;fSk;/ bjhilapypUe;J itr;ah;fSk;/ fhy;fspypUe;J R{j;uh;fSk; cz;lhdhh;fs;. kd!;!pypUe;J re;j;uDk;/ fz;zpypUe;J !@h;aDk; fhjpypUe;J fhw;Wk;/ g;uhz tha[t[k;/ A;Ujaj;jpypUe;J kw;w vy;yhKk; cz;lhapw;W.
-
-bew;wpapypUe;J nfhgj;jpdhy; Uj;ud; cz;lhdhh;.
-
-vy;yh cyf';fisa[k; jdjhf;fpf; bfhz;l Apuz;afh;g;gd;/ !;j;hP/ g[U\d; ,U cUtkhfg;gphpe;J/ njt - hp\p - aB - uhB! - fe;jh;t #hjpfisa[k;/ kpUf';fisa[k; kw;wg; gpuhzpfisa[k; r;U\;oj;jhd;.
-
-g;usa fhyj;jpy; mtnd mf;dpahfp vy;yhtw;iwa[k; vhpf;fpwhd;. mg;nghJ g{kp/ #yj;jpYk;/ #yk;/ beUg;gpYk;/ beUg;g[/ fhw;wpYk;/ fhw;W/ Mfhrj;jpYk; yapf;fpd;wd.
-
-www.srihayagrivan.org 160 [[P161]] Mfhrk;/ ,e;j;hpa';fnshLk;/ ,e;j;hpa';fs;/ jd;khj;iufnshLk;/ jd;khj;iufs;/ mA';fhuj;jpYk;/ mA';fhuk;/ kAj;jpYk;/ kAj;/ mt;af;jj;jpYk;/ mt;af;jk;/ mBuj;jpYk;/ mBuk;/ jk!;!pYk; yapf;fpd;wd. jk!; gfthDld; xd;wp kiwfpwJ.
-
-,g;gog;gl;l gfthid mila gydpy; gw;wpy;yhky;/ !j;ak;/ bfhil/ jtk;/ g;uk;kr;rh;ak;/ ituhf;ak;/ a#;"k;/ vd;fpw MW m';f';fisf; bfhz;L cgh!pf;f ntz;Lk;.
-
-A;Ujaj;jpd; eLnt/ khk;! gpz;lk; xd;W cs;sJ.
-
-(g[hpjj;J) . mjpy; jhkiug; g{ nghy Xh; mtatk; cs;sJ.
-
-m';nf ehofspd; thahf gj;J j;thu';fs; cs;sd.
-
-mtw;wpy; g;uhz/ mghd Kjypa tha[f;fs; cyt[fpd;wd.
-
-nahfp/ me;je;j tha[tpd; !fhaj;jhy; vy;yh nyhf';fisa[k; aB/ uhB!/ fe;jh;th;fisa[k; kw;w vy;yhtw;iwa[k; ghh;f;fpwhd;.
-
-Kf;akhd ,e;j gj;J ehofs; xt;bthd;Wf;Fk; 72/000 rpwpa euk;g[fs; cs;sd. #Pthj;kh ,e;j ehofspy; ,Uf;fpwhd; (tpHpj;jpUf;Fk;nghJ). !;tg;d jirapy;/ !;tg;dk; fhz;gJ/ cwf;fj;jpy; cliyf; fhg;gJ/ uj;jj;ij vy;yh ehofspYk; gug;g[tJ/ Apij vdg;gLk; ehofnshL nrh;e;j "g[hpjj;J"
-
-vd;fpw A;Ujahfhrj;jpy; ngha; cw';FtJ vy;yhnk ,jd; bray;. fz;/ fhJ/ _f;F/ ehf;F/ j;tf; (njhypy; v';Fk; cs;sJ) kd!;/ g[j;jp/ mA';fhuk;/ rpj;jk;/ thf;F/ if/ fhy;/ knyae;jphpak;/ _j;jpnue;jphpak;-Mf 14 ,e;j;hpa';fs;.
-
-,itfSf;Fj; jdpj;jdpahf cs;s tp\ak; - ,tw;Wf;fhd njtij-,g;go 14 cgh!idfs;. eho/ g;uhzd;/ mjdhy; cz;lhFk; mwpt[ mg;nghJ Vw;gLk; Mee;jk;/ A;Ujahfhrk; Mfpa 8 ,l';fspy; gue;J cs;stdhf-gfthid cgh!pf;f ntz;Lk;.
-
-vy;yhtw;iwa[k; eph;tApg;gtd;. fl;lisapLfpwtd;.
-
-vy;yh #Pthj;khf;fSf;Fk; Mj;kh. g;uhzDf;Fk; Mj;kh.
-
-mwpt[f;F vl;lhjtd;. gygoahf tUzpf;fg;gLk; gukhj;khwww.srihayagrivan.org 161 [[P162]] $kd;ehuhazd;.
-
-Mjpj;ah;fs;/ Uj;uh;fs; mtnd.
-
-fhuzKk; mtnd. mtDf;F vy;yhg; g{kpfSk; cly;.
-
-gukgjj;jpy; vGe;jUspapUg;gtd;. vy;yhk; clyha;/ gfthd; vy;yhtw;wpw;Fk; me;jh;ahkpaha; -Mj;khtha; ,Uf;Fk; ,e;j tpj;iaia cgnjrkhfg; bgw;whh;. ,J ntj uA!;ak;.
-
-clk;gpy; cs;s ehofspy; ehd;F ehofs; Kf;fpakhdit. uik/ muik/ ,r;ir/ mg[eh;git - g[z;a nyhfk;/ ghg nyhfk;/ epidj;j ,lk;/ nkhB !;jhdk;/ vd;fpw ,l';fSf;F ,it Kiwna thapy;fs;. ehd;fhk; eho tHpahfg; g[wg;gl;L/ A;Ujanfhrk;/ jiyf;fghyk; ,tw;iwg; gpse;J bfhz;L/ g;Uj;tp Kjy; vy;yh jj;Jt';fisa[k; fle;J Ptd; nkny bry;fpwhd;.
-
-,g;gog;gl;l tpj;iaia g[j;ud;/ rp\;ad; jtpu ntW ahUf;Fk; cgnjrpf;fyhfhJ.
-
-www.srihayagrivan.org 162 [[P163]] 17 - mf;dp uA!;ak; Rf;y a#@h; ntjj;jpy;/ rjgj g;uhk;kzj;jpy; ,J xU ghfk;. ,J cgep\j;J my;y.
-
-ahf';fs;/ nAhk';fs; bra;gth; itjPfkhd mf;dpia Mjhdk; vd;gij mD\;oj;J !k;ghjpf;fpwhd;. ,td; "Mapjhf;dp" vdg;gLfpwhd;. n!hk ahfk; bra;a[k;nghJ fUld; Kjyhd cUtpy; ,lk;/ eph;khzpf;fg;gl;L/ MAtepahf;dp itf;fg;gLfpwJ. g[U\Dila Ma[l;fhyk; 36/000 ehl;fs;. xt;bthU ehspYk; bra;a[k; flikfis/ ahfj;Jf;F ntz;oa m';f';fshf ghtpj;J f;uJ (ahfk;)
-
-bra;a ntz;Lk;.
-
-(!;njhj;u';fs;/ g{i# cl;gl xt;bthUtUk; bra;a[k; flikfs;). ,J tpj;ahkaf;uJ vdg;gLk;. (itr;theu tpj;ia - rhz;oy;a tpj;ia jdpna brhy;yg;gl;Ls;sJ)
-
-www.srihayagrivan.org 163 [[P164]] 18- knAhgep\j; ehuhazd; xUtd;jhd; r;U\;of;F Kd;g[ ,Ue;jhd;.
-
-g;uk;kd;/ Uj;ud;/ yk;/ mf;dp/ n!hkd;/ !;th;f;fk;/ g{kp/eBj;uk;/ !@h;ad;/ re;j;ud; Kjypa vJt[k; ,y;iy/ jdpahf ,Ug;gjpy; j;Ug;jp ,y;yhj ehuhazd; j;ahdk; bra;a 14 gps;isfs;. (10 ,e;j;hpa';fs;/ kd!;/ mA';fhuk;/ g;uhzd;/ Mj;kh (cly;). g[j;jp 15tJ ,g;goahf gpwe;jd.
-
-gpwF 5 g{j';fs; 5 jd;khj;iufs;/ 25tJ jj;Jtkhf #Ptd; gpwe;jd. gukhj;kh vy;yhtw;iwa[k; xd;whf;fp #Ptid mjpy; g[Fj;jp !;U\;o bra;jhd;. ,g;go vy;yh #Pt !;U\;of;Fk; fhuzk; ehuhazd;. bew;wpapypUe;J Uj;ud;/ ,tdplk; rj;ak;/ g;uk;kr;rh;ak;/ ntjk; kw;Wk; gy bry;t';fs; nrh;e;jd. Mfnt mtd; <rhdd;/ kAhnjtd; vdg;gl;lhd;. mtd; ehuhazid jpahdk; bra;a bew;wpapy;tpah;it cz;lhapw;W. mJ v';Fk; gutp ePuhf Mapw;W. mjpy; g;uk;khz;lk; cz;lhapw;W. g;uk;kd; m';F njhd;wpdhd;.
-
-gpwF me;je;j nyhf';fs;/ njtijfs; gpwe;jd.
-
-,jw;bfy;yhk; fhuzk; ehuhazd;. mtid Mr;uapj;nj vy;yh cyfKk; caph;fSk; cs;sd. jhkiu bkhl;Lnghd;w A;Ujaj;jpy; mf;dp ;thiy cs;sJ.
-
-mjdpilapy; gukhj;kh ,Uf;fpwhd;.
-
-g;uk;kd;/ rptd;/ ,e;j;ud; vy;nyhUila A;Ujaj;jpYk; ,Uf;fpwhd;. ,jw;F nky; r;nyhf%gkhf ,e;j cgep\j; cs;sJ.
-
-cgep\j;Jf;fspy; 32 g;UA;k tpj;iafs; tpsf;fg; gLfpd;wd. g;UA;k !@j;uk; ,ijr; brhy;fpwJ. ,g;go/ ,Jtiu ntj';fs;/ rhiffs;/ ntjj;jpw;fhd m';f';fs;/ !;k;Ujp/ g[uhzk;/ ,jpAh!k;/ ke;j;ughfk;/ g;uhk;kz ghfk;/ Kf;a cgep\j;Jf;fs;nghd;w vy;yh tp\a';fisa[k; RUf;fkhfj; bjhptpf;fg;gl;lJ.
-
-ntjk;- bghpa gh;tjk;. ntjhe;jk; vd;fpw cgep\j; - kiyf;Fs; ,Uf;Fk; Fif.
-
-,e;j Fiff;Fs; ek;ik miHj;Jg; ngha; ekf;F tHpfhl;Lgth;fs; Mrhh;ah;fs;.
-
-ntjj;ij mj;aadk; bra;jhy; kl;Lk; nghjhJ.
-
-www.srihayagrivan.org 164 [[P165]] ntjh';f';fisa[k; fw;f ntz;Lk; (t;ahfuzk;/ re;j!;/ epUf;jk;/ fy;gk;/ rpBh / n#hjplk;).
-
-kAhp\pfs;/ Uf; ntjj;ij g[j;jpahfpw kj;jpdhy; file;jhh;fs;. vl;L mBuk; fpilj;jJ. ,g;gona a#@h; ntjk; filag;gl;lJ. ,jpypUe;J vl;L mBuk; fpilj;jJ.
-
-,g;gona !hkntjk; filag;gl;lJ. ,jpypUe;J vl;L mBuk; fpilj;jJ. ,e;j 24 mBu';fs; jhd; fhaj;hP ke;j;uk;.
-
-,ija[k; RUf;fpdhh;fs;. Uf; ntj 8 mBu';fspypUe;J g{[:/ a#@h; ntj 8 mBu';fspypUe;J g[t:/ !hkntj 8 mBu';fspypUe;J !@t: g{[:/ g[t:/ !@t: - t;ahA;Ujp ke;j;uk; vd;W bgah;. ,ij nkYk; RUf;fpdhh;fs;.
-
-Uf; .. g{:. ... vd;gjpypUe;J mfhuk; a#@h; .. g[t : ... vd;gjpypUe;J cfhuk; !hk .. !@t: ... vd;gjpypUe;J kfhuk; _d;iwa[k; nrh;j;jhh;fs;. "Xk;fhuk;" gpwe;jJ. ntjj;jpw;F ,Jnt rpu!;.
-
-a#;"
-
-g;ufuzj;jpy; cj;fPjj;jhny (!hk ntjk;)
-
-njtijfisa[k;/ gfthida[k; miHf;f ntz;Lk;. Uf; ntjj;jhny mg;go te;jth;fis !;njhj;uk; gz;z ntz;Lk;.
-
-a#@h; ntj ke;j;u';fshy; ,g;go ,g;go miHf;fg;gl;L te;Js;s njtijfSf;Fk; gfthDf;Fk; nAhkk; gz;z ntz;Lk;. mjh;t ntjkhdJ g;uA;khthf ,Ue;J ,e;j a#;"j;ij elj;jp itf;fpwJ.
-
-ntjKk;/ !;k;UjpfSk; vd; fl;lisfs;. mtw;iw kPwp elg;gtd; vd; fl;lisia kPwpatdhthd;. mtd; vd;dplk; gf;jp bfhz;lhYk; Vw;fg;glhJ vd;W $tp\;Q jh;kj;jpy; gfthnd mUspapUf;fpwhh;.
-
-www.srihayagrivan.org 165 [[P166]] ntjhgh!dh - Vd;?
-
-“ntnjhg!dh”
-
-vd;fpw jiyg;gpy; brhy;yg;gl;l tp\a';fs;-vy;nyhUk; g[hpe;J bfhs;s ntz;Lk; vd;gjw;fhft[k;/ ekJ fyhr;rhuj;jpd; mhpa bghf;fp\k; gz;oj eilg;ghi\fshy; g[hpe;J bfhs;s Koahky; xJf;fp tplf; TlhJ vd;gjw;fhft[k;/ tUk; jiyKiwfs; (Vd; ,g;nghija jiyKiwa[k; nrh;j;J)
-
-ntj';fis mg;a!pf;f ntz;Lk; mjpy; <LghL bfhs;s ntz;Lk; ve;j Jiwapy; gzpahw;wpdhYk; ntj mj;ahapahft[k; jpfH ntz;Lk; vd;gjw;fhft[k;/ kpft[k; RUf;fkhfj; jug;gl;Ls;sd.
-
-,e;j ntnjhgh!dhit cgh!dk; bra;a[k; M!;jpfh;fs; Kjypy; jd; ntjj;jpd; !;trhif/ g";r!@f;j';fs;/ ijj;jphPak;/ ,tw;iw mj;aadk; bra;jy; ey;yJ. ,tw;iw mj;aadk; bra;J tpl;Oh;fshdhy;/ ntj g[U\dpd; MrPh;thjk; epr;rak; fp;ilf;Fk;. gpwF f;unkz ntj mj;aadk; bra;a c';fSf;nf Mh;tk; te;J tpLk;. ntjj;ij cgh!pg;gJ/ gfthid cgh!pg;gjw;Fr; rkk;.
-
-www.srihayagrivan.org 166 [[P167]] cjtpa Kf;a f;ue;j';fs; ntnjhgh!dhtpw;F cjtpa E]y;fs; Vuhsk;.
-
-Kf;akhd E]y;fspd; tptuk; : (1)
-
-$rhhPuf kPkhk;!h gh\;ak; (itFz;l th!p/ g[hpir elhJhu; $gh\;a !pk;Ah!dk; $ c.nt.f;U\;zkhr;rhh;ah; !;thkp mUspaJ)
-
-(2)
-
-$kj; uA!;a j;ua !huk; (!hu tp!;juk;) itFz;l th!p cj;j_h; mgpet njrpf $ c.nt.tPuuhfthr;rhh;ah; mUspaJ)
-
-(3)
-
-cgep\j; !huk; (,nj !;thkp mUspaJ)
+2.
+
+वुर्म पजराणम्  
+
+3.
+
+लिङ््क पजराणम्  
+
+4.
+
+चिव पजराणम्  
+
+73 [[P74]] 5.
+
+स्कन्त पजराणम्  
+
+6.
+
+अक्ऩि पजराणम्  
+परमेस्वरऩैप् (चिवऩ्) पऱ्ऱिच् चॊल्लुम् पजराणङ््कळ् ऎऩ्ऱुम्  
+इवै तामस पजराणङ््कळ् ऎऩ्ऱुम् चॊल्वर्.  
+अट्टवणै - V(b) वेताङ््कङ््कळ् - आऱु  
+वेतत्तिऱ्कु - चि्टीा ऎऩ्पतु ूक्कु ऎऩ्ऱुम्/ व्याकरणम्  
+ऎऩ्पतु वाय् ऎऩ्ऱुम्/ निरुक्तम् ऎऩ्पतु कातु ऎऩ्ऱुम्/  
+चॗयोतिषम् ऎऩ्पतु कण् ऎऩ्ऱुम्/ कल्पम् ऎऩ्पतु कैकळ्  
+ऎऩ्ऱुम्  
+चॊल्वर्.  
+आऱु  
+अङ््कङ््कळुटऩ्  
+वुऴय  
+नाऩ्कु  
+वेतङ््कळुक्कु अऩुवुलमाऩ तर्क्कम् वेतत्तिऩ् पॊरुळै  
+आराय  मीमाम्सम्/ इतिहासम् / पजराणम् ऎऩ्ऱु 14 तुऱैकळ्.  
+14 वित्यास्ताऩङ््कळ् ऎऩ्ऱुम् चॊल्वर्. (आयजर्वेतम्/ अर्त्त  
+चास्त्रम्/ तऩुर् वेतम्/ कान्तर्व वेतम् ऎऩ्ऱु चेर्त्तु 18  
+वित्यास्ताऩङ््कळ् ऎऩ्ऱुम् चॊल्वर्).  
+1) चिटैी  
+
+-
+
+पाणिऩि/  
+नारतर्  
+मुतलियवर्कळाल्  
+चॆय्यप्पट्टतु  
+ऎऩ्ऱु  
+चॊल्वर्.  
+
+32
+
+चिटैीकळ्  
+किटैत्तुळ्ळताकवजम्/ इतिल् चप्तङ््कळिऩ् अटीरङ््कळ्/  
+ूऩ्ऱु स्वरङ््कळ्/ इवऱ्ऱैच् चरियाक उच्चरिक्कुम् वितम्  
+चॊल्लप्पट्टुळ्ळतु ऎऩ्ऱुम् चॊल्वर्.  
+2) व्याकरणम्  
+
+-
+
+इतु  
+इलक्कणम्.  
+हऩुमाऩै  
+नव  
+व्याकरण पण्ऴतऩ् ऎऩ्ऱु पजकH्वार्कळ्.  व्याकरणम्.  
+समस्क्रुत मॊHिक्कुम्/ वेतत्तुक्कुम् मुक्यमाऩतु  
+3) चन्तस् - वेत मन्तिरङ््कळिऩ् मात्तिरै. ् उच्चरिप्पज/  
+उच्चरिक्कुम्पोतु  
+उळ्ळ  
+एऱ्ऱ/  
+इऱक्कम्  
+चन्तस्  
+ऎऩप्पटुकिऱतु.  
+4) निरुक्तम् - वेतच्चॊऱ्कळैप् पिरिक्कुम् वितम् इतिल्  
+चॊल्लप्पटुकिऱतु.  
+अरिय  
+पतङ््कळिऩ्  
+अर्त्तङ््कळुम्  
+निकण्टुवजम्  
+इतिल्  
+उळ्ळऩ.  
+पास्कर  
+मुऩिवराल्  
+चॆय्यप्पट्टतु तऱ्पोतु वHक्कत्तिल् उळ्ळतु.  
+
+74
+
+[[P75]] 5) चॗयोतिषम्  
+
+-
+
+इतऱ्कु  
+विळक्कम्  
+तेवैयिल्लै.  
+वाऩइयल् ऎऩ करुतप्पटुकिऱतु.  वाऩचास्त्रमुम् इतिल्  
+चॊल्लप्पटुकिऱतु.  
+चॗयोतिषत्तुक्कु  
+चम्पन्तप्पट्टतु  
+वाऩवियल्. इतिल् वैतीह कर्माक्कळै चॆय्य वेण्ऴय  
+कालम्/  
+पलऩ्  
+विचारिक्कप्पटुकिऱतु.  
+चुुर्यऩ्/  
+मऱ्ऱुम्  
+क्रहङ््कळैप् पऱ्ऱिय कणित चास्त्रम् उळ्ळतु.  
+6) कल्पम् - वेतङ््कळिल् चॊल्लुम् कर्माक्कळै "कल्पम्"  
+चॊल्किऱतु.  कात्यायऩर्/ आच्वलायऩर्/ पोतायऩर् -  
+इवर्कळ् अरुळिय कल्पस@त्रङ््कळ् पजकH् पॆऱ्ऱवै  
+अट्टवणै-VI – वेतत्तिऱ्कु उपअङ््कमाक आऱु रिषिकळ्  
+अरुळिय नुसल्कळ् विवरम् इतिल् कॊटुक्कप्पटुकिऱतु.  
+1. चाङ््कियम् - कूकपिल मुऩिवर् अरुळियतु.  25 तत्वङ््कळ्  
+इतिल्  चॊल्लप्पटुकिऩ्ऱऩ.  प"्च अङ््क योकत्ताल्/  
+"ाऩत्तै अटैयलाम् ऎऩ्ऱुम् चॊल्लप्पटुकिऱतु.  
+2. योकम् - कूपत"्चलि मुऩिवर् इयऱ्ऱियतु.इवर् इरुपत्तु  
+ूऩ्ऱु नुसऱ्ऱाण्टुकळुक्कु मुऩ्पज वाH्न्तताकच्चॊल्वर्  
+योकस&त्रम्  
+ऎऩ्किऱ  
+नुालै  
+इयऱ्ऱियिरुक्किऱार्  
+सम्स्क्रुतत्तिऱ्कु महापाष्यम् ऎऩ्किऱ इलक्कणमुम्  
+इयऱ्ऱियिरुक्किऱार्  योकत्तिल्194 स@त्रङ््कळ्   उळ्ळऩ.  
+मऩस्/ उटल्/  आत्मा इवैकळै योकम् चॆय्तु  
+नॆऱिप्पटुत्ति  
+पकवाऩुक्कु  
+अर्प्पणिप्पतैप्  
+पऱ्ऱिच्  
+चॊल्किऱतु.  
+इतु  
+"योकसित्ति"  
+ऎऩप्पटुकिऱतु.  
+योकस&त्रत्तिल् 185 पHमॊHिकळ् वाक्यङ््कळाक उळ्ळऩ.  
+इतिल् नाऩ्कु पिरिवजकळ् उळ्ळऩ अवै चमाति/ सातऩा/  
+विप@ति/ कैवल्यम् (मोटीम्)  ऎऩप्पटुम्  
+3. मीमाम्सम् (पुर्व मीमाम्सम्) - चैूमिऩि मुऩिवर् अरुळियतु.  
+12 काण्टङ््कळ् 60 अत्यायङ््कळ् वेतत्तिल् उळ्ळ तत्व  
+विचारणैकळ् इतिल् उळ्ळऩ.  
+4. मीमाम्सम् (उत्तर मीमाम्सम्) - इतु वेतान्तम् ऎऩप्पटुम्.  
+कूवियास मुऩिवर् अरुळियतु.  इतु वेतङ््कळिऩ् सारम्.  
+
+75
+
+[[P76]] इतु "प्रुह्म स@त्रम् " ऎऩ्ऱुम् चॊल्लप्पटुम्.  4  
+अत्यायङ््कळ् उळ्ळऩ.  ऒव्वॊरु अत्यायत्तुक्कुम् 4  
+पातङ््कळ्. 5/58/191 स@त्रङ््कळ्. कूआतिचङ््कर पकवत्पाताळ्  
+इतऱ्कु पाष्यम् (उरै) ऎऴुतियजळ्ळार्.  इतु "चारीरक  
+मीमाम्सै" ऎऩप्पटुकिऱतु.  पकवत्कूरामऩुचूरिऩ् उरै  
+"कूपाष्यम्" ऎऩप्पटुकिऱतु. कूमत्वाच्चारियारुम् उरै  
+ऎऴुतियिरुक्किऱार्.  
+5. न्यायम् - वेतत्तिल् चॊल्लप्पट्टवैकळैक् कटैन्तु  
+अतिलिरुन्तु ऎटुक्कप्पट्टवै "न्यायम्" / 537 स@त्रङ््कळ्  
+उळ्ळऩ.  "न्यायत्तै" अऱिय 16 वHिकळैच् चॊल्किऱतु  
+(1) प्रमाणम् (2) प्रमेयम् (3) सम्चयम् (4) प्रयोचूऩम्  
+(5) उतारणम् (6) चित्तान्तम् (7) अवयवम् (8) तर्क्कम्  
+(9) निर्णयम् (10) वातम् (11) चूल्पम् (12) वितण्टावातम्  
+(13) हेत्वपासम् (14) तन्त्रम् (15) चेूाति  
+16) निक्रहस्ताऩम्  
+6. वैचेषिकम् - कूकणात मुऩिवर् अरुळियतु. उलकिल्  
+उळ्ळ  
+ऎल्लाप्  
+पॊरुळ्कळिऩ्  
+कुण  
+आराय्च्चि  
+सम्पन्तमाऩतु.  इवै आऱु 1) त्रवियम् - इतु 9 पिरिवज -  
+अवैयावऩ - मण्/ चूलम्/ तेचूस्/ वायज/ आकायम्/ कालम्/  
+तिचै/ आत्मा/ मऩम् 2) कुणम् - इतु त्रवियत्तुटऩ्  
+चेर्न्ततु.  24 पिरिवजकळ् उळ्ळऩ.  अवै %पम् / रसम्/ कन्तम्/  
+परिचम्/ चङ््क्यै/ परिमाणम्/ पिरितल्/ चम्योकम्/ वियोकम्/  
+मुऩ्ऩिलै/ पिऩ्ऩिलै/ पजत्ति/स@कम्/ तुक्कम्/ त्वेषम्/  
+मुयऱ्चि कुरुत्वम्/ स्नेहम्/ चप्तम्/ वेकम्/ तिरवत्वम्/  
+विरुप्पज/ वॆऱुप्पज/ अटक्कम् - आक 24. 3) कर्मम् (विऩै) 4)  
+चामाऩ्यम् (त्रव्यम्/ कुणम् कर्मत्तिले चेरुम्.  इतु उयर्वज/  
+ताH्वज ऎऩ्ऱु इरण्टु वकै) 5) विचेषम् (कटैचियाक  
+मीतमाकुम् इरण्टु अञक्कळिऩ् निलै) 6) समवायम्  
+(कर्त्ता/ चॆयल्/ अञ/ अण्टम् - इवऱ्ऱिऩ् आराय्च्चि) -  
+"रुक्" वेतत्तिलिरुन्तु आयजर्वेतमुम्  
+यचू@र्  वेतत्तिलिरुन्तु तऩुर्वेतमुम्  
+"साम" वेतत्तिलिरुन्तु काऩ वेतमुम्  
+
+76
+
+[[P77]] "अतर्वण"  
+वेतत्तिलिरुन्तु  
+अर्त्त  
+वेतमुम्  
+(अर्त्तचास्त्रम् - आट्चिक्कलै) तोऩ्ऱियतु ऎऩ्ऱु  
+चॊल्वर्.  
+अट्टवणै-VII वेतम् - प्रतिचाक्कियम्  
+इवऱ्ऱिल् पॊतुवाक वेत उच्चरिप्पज/ चन्ति पिरित्तल्/  
+चेर्त्तल्/ पतम् पिरिप्पतु/ चेर्प्पतु/  उतात्तम्/ अऩुतात्तम् -  
+इवऱ्ऱिऩ् ऎण्णिक्कै/ स्वर सम्पन्तमाऩ रहस्यङ््कळ्/  
+सम्हितैपाटम्/ पत सम्हितै/ नियमम्/ अतर्व पिरतिचाकैयिल्  
+क्रमत्तिऩ् रकस्यम् साम वेतपिरतिचाकैयिल् प्रच्लेषम्/  
+विच्लेषम् व्रुत्तम्/ अव्रुत्तम्/ कतम्/ अकतम्/ उच्चम्/ नीचम्/  
+क्रुष्टम्/ अक्रुष्टम्/ सम्क्रुष्टम् पोऩ्ऱ उच्चारणङ््कळिल्  
+पेतङ््कळ् विवरिक्कप्पटुकिऩ्ऱऩ.  
+अट्टवणै-IIल् चॊल्लप्पट्ट उपनिषत्तुक्कळ्  
+मोटी उपायत्तै चॊल्वतु उपनिषत्तुक्कळ्.  
+करण कळेपरङ््कळ् ऎऩ्ऱु चॊल्लप्पटुम्  इन्त्रियङ््कळ् चरीरम्  
+इवै इल्लातपोतु  चूीवऩ् इव्वजपायङ््कळै अऩुष्ऴक्क  
+इयलातु.  
+करण  
+कळेपरङ््कळैक्  
+कॊटुत्तु  
+पोक्य  
+पोकोपरणङ््कळैयजम् (अऩुपविक्कुम् वस्तुक्कळ)् एऱ्पटुत्ति  
+परस्परम्  
+चेर्क्कैयै  
+एऱ्पटुत्ति  
+अवैकळुक्कु  
+अऱ्प  
+पलऩ्कळैक् कॊटुत्तु अवैयावजम् अHिपवै/ अनित्यम्  
+ऎऩ्पतै  
+उणर्त्ति  
+अवऱ्ऱिल्  
+वॆऱुप्पै  
+एऱ्पटुत्ति  
+परमपजरुषार्त्तमाऩ  
+पकवाऩिऩ्  
+तिरुवऴकळै  
+अटैय  
+वHिकळै  
+चॊल्लुकिऱाऩ्  
+पकवाऩ्.  
+इन्त  
+वHिकळैच्  
+चॊल्वतुताऩ् उपनिषत्तुक्कळ्.  वेतङ््कळिल्  ऒरु पकुति  
+प्रमाणङ््कळुटऩ्  
+चेर्त्तु  
+ऎऴुतप्पट्टतु  
+(नारायणण  
+उपनिषत् - तैत्तिरीय उपनिषत्तिऩ् 4वतु  वल्लि.  इतु क्रुष्ण  
+यचू@र्  वेतत्तिल् - तैत्तिरीय आरण्यकत्तिल् कटैचि पाकत्तिल्  
+उळ्ळतु)  
+अऩुवाकम् - पत्तुम् अतऱ्कुक् कुऱैवाऩ प"्चातिकळैक्  
+कॊण्टतु.  
+
+77
+
+[[P78]] अऩुवाकङ््कळ् चेर्न्ततु प्रच्ऩम् (अत्यायम् ऎऩ्ऱुम् चॊल्वर्)  
+पल प्रच्ऩङ््कळ् चेर्न्ततु काण्टम्.  (नारायण उपनिषत्तिल् -  
+तुार्वा स@क्तम् (कात्यायऩि)/ म्रुत्तिका स@क्तम्/ चत्रुचूय  
+मन्त्रम्/ अकमर्षण स@क्तम्/ तुर्का स@क्तम्/ व्याह्रुति  
+होम मन्त्रम् (ओम्पु:/ ओम्पजव:/ ओम्स@व:) तहर वित्यै/  
+नारायण स@क्तम्/ परप्रम्म उपासऩम् (चुुर्य मण्टलत्तिल्)  
+चिवोपासऩ मन्त्रा:/  पुतेवि मन्त्रम्/ सन्त्यावन्तऩ  
+मन्त्रङ््कळ्/ कायत्री आवाहऩ मन्त्रम्/ उपस्ताऩ मन्त्रम्/  
+मेतास@क्तम्/  कामोकार्षित् मन्त्रम्/ वैच्व तेव मन्त्रम्/  
+प्राणाह@ति मन्त्रङ््कळ्/ परतत्व नि%पणम्/ "ाऩयचॗ"म्  
+मऱ्ऱुम् पल उळ्ळऩ.  
+आकाचात् वायज: वायोरक्ऩि  
+इतऩ् पॊरुळ्:-  
+मक्कळुक्कु अऩ्ऩम् प्रताऩम्.  इतु ऒरु मरुन्तु. पचिक्कु  
+मरुन्तु.  अऩ्ऩत्तै/ मरुन्तैच् चाप्पिटुवतु पोल् अळवोटु  
+चाप्पिट वेण्टुम्.  उणविऩाल् आऩ पजऱ उटम्पैप्पोल  
+प्राण चक्तियाल् आऩ उटम्पज उळ्ळे उळ्ळतु.  "प्राणऩ् " -  
+अतऩ् तलै: "व्याऩऩ्" - वलतु पक्कम्/ "अपाऩऩ्" - इटतु  
+पक्कम्: "पजलऩ्कळ्." प्राणऩैत् तॊटर्किऩ्ऱऩ.  इवै तविर  
+मऩत्तिऩाल् आऩ उटम्पजम् उळ्ळे इरुक्किऱतु.  "यचू@र्  
+वेतम्"  इतऩ् तलै. "रुक् वेतम्" वलतु पक्कम्. "साम वेतम्"  
+इटतु पक्कम्. "अतर्वण वेतम्" कीH्प्पकुतियाक आतारमाक  
+उळ्ळतु.  इवै तविर पजत्तियाल् आऩ उटम्पज उळ्ळतु.  
+"च्रत्तै" इतऩ् तलै/  "रितम्" वलतु पक्कम्/  "चत्यम्" इटतु  
+पक्कम्/  "महत्" ऎऩ्किऱ चक्ति कीH्प्पकुतियिल् आतारमाक  
+उळ्ळतु.  
+इवै  
+तविर  
+पजत्ति  
+
+/
+
+इतु  
+अङ््कुमिङ््कुम्  
+ओऴक्कॊण्ऴरुक्कुम्. "पजत्ति" - तेरोट्ऴ. "मऩम्"-कुतिरैकळ्.  
+पजत्तियिऩ्  
+आतारम्  
+"महत्".  
+इतु  
+ऐन्तु  
+उटम्पैयजम्  
+प्रप"्चत्तुटऩ् इणैप्पतु.  मऩत्तै विट पजत्ति पॆरियतु.  
+आत्मावजक्कु अऴमैयाक ऐन्तु वितमाऩ आत्माक्कळ् उटम्पिल्  
+इरुक्किऱतु. अवै:  
+
+78
+
+[[P79]] (1) अऩ्ऩमय आत्मा (2) प्राणमय आत्मा (3) मऩोमय आत्मा  
+(4) विक्"ाऩमय आत्मा (5) आऩन्तमय आत्मा.  
+इवैकट्कु आतारम् प्रम्मम्.  कन्तर्वर्कळ् नुट्पमाऩ चरीरम्/  
+अरुमैयाऩ इन्त्रीय चक्ति पटैत्तु आटल्/ पाटल्कळिल्  
+वल्लवर्कळ्.  
+मुक्य तेवर्कळ् - अष्ट वचुक्कळ्/ एकातच रुत्रर्कळ्/ त्वातच  
+आतित्यर्/ इन्त्रऩ्/ प्रचूापति/ इन्त्रऩ् (तेवराचूऩ्) प्रुहस्पति  
+(तेवकुरु) प्रचूापति (विराट् पजरुषऩ्)/ प्रह्मा (हिरण्य  
+कर्प्पऩ्) पटैक्कुम् कटवजळ्.  
+इप्पऴ मिक मुक्कियमाऩताक  उळ्ळ उपनिषत्तुक्कळै/ कूमत्  
+पकवत् कीतै/ कूप्रह्म स@त्रम्  इवैकळुटऩ् चेर्त्तु  
+"प्रस्ताऩ त्रयम्" ऎऩ्ऱु चॊल्वर्.  
+इऩि ऒव्वॊरु उपनिषत्ताक मिकच् चुरुक्कमाकप् पार्प्पोम्  
+
+79
+
+[[P80]] 1 - ईचावास्य उपनिषत्  
+इतु कुरु/ चिष्यऩुक्कु उपतेचम् चॆय्वतैप् पोल  
+अमैन्तुळ्ळतु.  
+
+18
+
+मन्त्रङ््कळ्  
+इन्त  
+उपनिषत्तिल्  
+इरुक्किऩ्ऱऩ.  इतऩ् चुरुक्कम् -  
+कुरु/ चिष्यऩुक्कु उपतेचम्  
+पकवाऩ् ऎङ््कुम् नीक्कमऱ निऱैन्तिरुक्किऱाऩ्. वॆळिप्पजऱक्  
+काट्चिकळैक् कण्टु मयङ््कामल्/ उळ्ळे इरुक्कुम् पकवाऩै  
+त्याऩम् चॆय्वतिल् वैराक्यम् इरुक्क वेण्टुम्.  अते चमयम्/  
+कर्माक्कळैयजम्  
+चॆय्तल्  
+वेण्टुम्.  
+ऎल्लावऱ्ऱिलुम्  
+व्यापित्तु/  
+ऎल्लावऱ्ऱैयजम्  
+नियमित्तु/  
+ऎल्लावऱ्ऱिऱ्कुम्  
+आत्मावाक  
+पकवाऩ्  
+इरुक्किऱाऩ्.  
+आतलाल्  
+ऎल्लामे  
+पकवाऩुक्कुच्  
+चरीरम्.  
+ऎल्लाक्  
+कल्याण  
+कुणङ््कळुम्  
+निऱैन्तवऩ् पकवाऩ्.  पकवाऩै अटैय तऩियाऩ कर्ममो/  
+तऩियाऩ  
+"ाऩमो  
+पोतातु.  
+सत्कर्माक्कळैच्  
+चॆय्तु  
+कॊण्टे इरुन्तु/ विऩैकळैप् पोक्किक् कॊण्टु/ नल्ल  
+"ाऩम् वरप्पॆऱ्ऱु मोटीम् अटैय वेण्टुम्.  इतऱ्कु पक्ति  
+अल्लतु प्रपत्ति वHि.   इतिल् 18 मन्त्रङ््कळ् उळ्ळऩ.  इन्त 18  
+मन्त्रङ््कळिऩ् विचेषत्तै विवरिप्पतुताऩ् कूमत् पकवत्  
+कीतैयिऩ्  
+
+18
+
+अत्यायङ््कळ्.  
+ईचऩ्  
+वासम्  
+पण्ञकिऱ  
+विषयत्तैच् चॊल्वताल् "ईचावास्यम्" ऎऩप्पट्टतु.  
+
+80
+
+[[P81]] 2 - केनोपनिषत्तु  
+इतु चिष्यऩ् केळ्वि केट्कुम् %पमाय् अमैन्तुळ्ळतु.  
+चिष्यऩ् - मऩतु तऩ् इष्टप्पऴ च"्चरिक्किऱतु.  इप्पऴये कण्/  
+कातु/ वाक्कु तम्तम् कार्यङ््कळैच् चॆय्किऱतु.  इतु यारुटैय  
+कट्टळैयाल्?  
+आचार्यऩ्  
+
+-
+
+प्राणऩुक्कुम्  
+प्राणऩाय्/  
+नी  
+चॊऩ्ऩ  
+ऎल्लावऱ्ऱिऱ्कुम् चक्तियै अळित्तु/ पकवाऩ् इयक्कुकिऱाऩ्.  
+अवऩ् अऩुक्रहत्ताले ऒव्वॊरु अवयवमुम्/ वेलै  
+चॆय्किऱतु.  ऎव्वळवज तॆळिवाक पकवाऩिऩ् चॆयलै नी अऱिय  
+मुयऩ्ऱालुम्/ ऒरु "तिवलै" अळवजताऩ् तॆरिन्तु कॊण्टवऩ्  
+आवाय्.  
+पकवाऩै  
+नाऩ्  
+नऩ्कु  
+अऱियेऩ्  
+ऎऩ्ऱु  
+वणक्कत्तुटऩ् चॊल्पवऩे/ पकवाऩै अऱिन्तवऩ् आवाऩ्.  
+तेवर्कळेवुट  
+पकवाऩै  
+मुऴुमैयाक  
+अऱिन्तवरिल्लै.  
+इतऱ्कु ऒरु उपाक्याऩम् (कतै) उळ्ळतु.  
+पकवाऩ् तऩ्ऩुटैय पक्तर्कळाऩ तेवर्कळ् मीतुळ्ळ  
+अऩ्पिऩाल् अस&रातिकळै चॆूयिक्किऱाऩ्.  आऩाल् तेवर्कळ्/  
+ताङ््कळे अस&रातिकळै चॆूयिप्पताक कर्वम् कॊण्टऩर्.  
+इन्तक् कर्वत्तै अHिक्क/ पकवाऩ् तिरुवजळ्ळम् कॊण्टाऩ्.  
+उटऩे परप्रम्मम् (पकवाऩ्) यटी %पमॆटुत्तु अवर्कळ् ऎतिरिल्  
+निऩ्ऱतु.  
+अवर्कळुक्कु  
+इतु  
+यारॆऩ्ऱु  
+तॆरियविल्लै.  
+तेवर्कळ्/ अक्ऩि तेवऩैप् पार्त्तु इन्त "यटीऩ्" यारॆऩ्ऱु  
+तॆरिन्तु कॊण्टु वा ऎऩ्ऱार्कळ्/ अक्ऩि तेवऩ् यटीऩिटम्  
+वन्ताऩ्. यटीऩ् नीर् यारॆऩ्ऱु केट्क अक्ऩितेवऩ् तऩ्  
+पॆरुमै ऎल्लावऱ्ऱैयजम् चॊऩ्ऩाऩ्. उऩ्ऩुटैय वीर्यम्  
+ऎप्पऴप्पट्टतु ऎऩ्ऱु यटीऩ् केट्क ऎल्लावऱ्ऱैयजम् ऒरु  
+नॊऴयिल् ऎरित्तु विटुवेऩ् ऎऩ्ऱु अक्ऩि तेवऩ् चॊऩ्ऩाऩ्.  
+परप्रम्मम् ऒरु पजल्लै ऎटुत्तु ऎतिरिल् वैत्तु अक्ऩियैप्  
+पार्त्तु इतै ऎरित्तु विटु ऎऩ्ऱतु. अक्ऩि/ वॆकु तुरितमाकवजम्/  
+मुऴु  
+आऱ्ऱलोटुम्  
+मुयऩ्ऱुम्  
+अन्तप्  
+पजल्लै  
+ऎरिक्क  
+मुऴयविल्लै.  
+इवऩ्  
+यारॆऩ्ऱु  
+तॆरियविल्लै  
+ऎऩ्ऱु  
+अक्ऩितेवऩ् तिरुम्पि विट्टाऩ्.  तेवर्कळ् वायज तेवऩै  
+यटीऩिटम् अऩुप्पिऩार्कळ्.  यटीऩ्/ उऩ् पलम् ऎप्पऴप्पट्टतु  
+
+81
+
+[[P82]] ऎऩ्ऱु केट्क/ वायजतेवऩ्/ नाऩ् ऎल्लावऱ्ऱैयजम् ऎऩ्  
+आऱ्ऱलाल् तुसक्कि ऎऱिन्तु विटुवेऩ् ऎऩ्ऱाऩ्. परप्रम्मम्  
+इन्तप् पजल्लै ऎटुत्तुच् चॆल् ऎऩ्ऱतु. वायजतेवऩ् तऩ्ऩुटैय  
+चक्तियै  
+ऎल्लाम्  
+प्रयोकित्तुम्  
+पजल्लै  
+अचैक्क  
+मुऴयविल्लै. वायजतेवऩुम् तिरुम्पि विट्टाऩ्. इवर्कळ्  
+इरुवरुम्  
+पुमि/  
+अन्तरिटीम्/  
+स्वर्क्कम्  
+ऎऩ्ऱ  
+ूऩ्ऱु  
+उलकङ््कळुक्कुम्  
+प्रताऩ  
+तेवतैकळ्  
+इवर्कळाल्  
+मुऴयविल्लै.  ूऩ्ऱावतु प्रताऩ तेवतैयाऩ इन्त्रऩै  
+तेवर्कळ् अऩुप्पिऩार्कळ्. इप्पोतु परप्रम्मम् मऱैन्तु  
+विट्टतु.  इन्तिरऩ् तिकैत्तु निऩ्ऱाऩ्.  अच्चमयम् आकायत्तिल्  
+सर्वापरण पुषितैयाय् ऒरु स्त्री तोऩ्ऱिऩाळ्. अवळ्  
+पार्वति तेवि.  इन्त्रऩ् अवळिटम् / "यार् अन्त यटीऩ्?"  ऎऩ्ऱु  
+केट्टाऩ्.  
+"इन्तिरऩे!  
+अतु  
+यटीऩल्ल!  
+परप्रम्मम्.  
+परप्रम्मत्तिऩ्  
+अऩुक्रहम्  
+इल्लाविऴल्  
+उङ््कळाल्  
+ऒरु  
+अञवैक् वुट अकऱ्ऱ मुऴयातु. उङ््कळ् कर्वत्तै विट्टु  
+परप्रम्मत्तिऩ्  
+पॆरुमैयै  
+उणरुङ््कळ्!  
+ऎऩ्ऱु  
+पार्वति  
+चॊऩ्ऩाळ्.  
+इन्तिरऩ्/  
+इन्त  
+उण्मैयै  
+ऎल्लात्  
+तेवर्कळुक्कुम्  
+ऎटुत्तुच्चॊल्लि  
+कर्वत्तै  
+ऒHित्ताऩ्.  
+परप्रम्मम् अऩन्त कल्याण कुणङ््कळै उटैयतु.  वेत/  
+वेताङ््कङ््कळै  
+अत्ययऩम्  
+चॆय्तु/  
+सत्यसन्तर्कळाक  
+इरुप्पवर्कळुक्कु प्रह्मचॗ"ाऩम् वुऴ वरुम्.  नल्ल ऒऴुक्कम्/  
+इन्त्रियनिक्रहम्/  
+तपस्  
+उळ्ळवर्कळुक्कु/  
+प्रम्मवित्यै  
+निलैयाक नि्ऱ्कुम्.  इन्त वित्यैयैप् पॆऱ्ऱवर्कळ्/ पकवाऩ्  
+वीऱ्ऱिरुक्कुम्  
+उलकिऱ्कुच्चॆऩ्ऱु  
+उयर्न्त  
+पजरुषार्त्तत्तै  
+अटैवर् ऎऩ्ऱु चॊऩ्ऩार्.  इतिल् नाऩ्कु काण्टम्. "केन"  
+ऎऩ्किऱ  
+चॊल्लैक्कॊण्टु  
+तॊटङ््कुवताल्  
+इतु  
+"केनोपनिषत्तु" ऎऩप्पट्टतु.  
+
+82
+
+[[P83]] परप्रम्मम्   (NamperumAL - SrIrangam)  
+
+Thanks: SrI Murali BhaTTar 83
+
+[[P84]] 3 - कटोपनिषत्तु  
+इतु  
+क्रुष्ण  
+यचू@र्  
+वेतत्तिल्  
+उळ्ळतु.  
+"कटचाकै"यैच् चेर्न्त उपनिषत्.  "कटा"् ऎऩ्पवरैच् चार्न्त  
+चाकै कटचाकै.  इतिल् नचिकेतस् उपाक्याऩम् उळ्ळतु.  इतु  
+तैत्तिरीय प्राम्मणत्तिलुम् (3-11-8) उळ्ळतु.  महापारतत्तिल्  
+उळ्ळतु चिऱितु वेऱुपटुम्.  इन्त उपनिषत्तिल् "वल्लि" ऎऩ्किऱ  
+पिरिवजकळ् आऱु उळ्ळऩ.  मुम्ूऩ्ऱाक इरण्टुअत्यायङ््कळ्  
+उळ्ळऩ.  
+वाचूच्रवसर्  
+(कौतमर्  
+ऎऩ्ऱुम्  
+चॊल्वर्)  
+ऎऩ्किऱ  
+महरिषि तऩ् चॊत्तुक्कळै ऎल्लाम् तटीिणैयाक कॊटुत्तु  
+ऒरु याकम् चॆय्तार्.  मिकवजम् वयतु मुतिर्न्त पचुक्कळैत् ताऩम्  
+चॆय्य मुऱ्पट्टपोतु इवर् कुमारराऩ नचि केतस्/ तन्तै  
+इप्पऴत्  
+ताऩम्  
+चॆय्वताल्  
+(ऒऩ्ऱुम्  
+उपयोकप्पटात  
+पचुक्कळै) इरुळ् चुुH्न्त उलकिल् अल्लवो वचिक्क नेरिटुम्  
+ऎऩ्किऱ  
+तर्म  
+चास्त्रत्तै  
+उणर्न्तु  
+अतऱ्काक  
+वरुन्ति  
+तन्तैयिटम् तऩ्ऩैये ताऩम् चॆय्यजम्पऴ ऒरु तरत्तुक्कु  
+ूऩ्ऱु तरम् वेण्ऴऩाऩ्.  तन्तैक्कुक् कोपम् वन्तु "उऩ्ऩै  
+यमऩुक्कुत् ताऩम् पण्ञकिऱेऩ्" ऎऩ्ऱु चॊऩ्ऩार्.  नचिकेतस्  
+तन्तैयिऩ्  
+वाक्कैच्  
+चत्यमाक्क  
+यमलोकम्  
+चॆल्लप्  
+पजऱप्पट्टाऩ्.  
+वाचूच्रवसर्  
+वरुत्तम्  
+मेलिट्टु/  
+यमऩ्  
+तऩ्ऩुटैय क्रुहत्तिल् इल्लात चमयमाक पार्त्तु नचिकेतस्  
+ऎऩ्किऱ कुमारऩै यमलोकत्तुक्कुच् चॆल्ल अऩुमतित्तार्.  
+अप्पऴये यमऩुटैय उलकत्तिल् अवऩुटैय क्रुहत्तुक्कुच्  
+चॆऩ्ऱ नचिकेतस्/ यमऩ् क्रुहत्तिल् इल्लातताल्/ अवऩ्  
+वीट्ऴऱ्कु तिरुम्पजम् वरै वीट्टु वाचलिलेये  कात्तिरुन्ताऩ्.  
+ूऩ्ऱु  
+नाट्कळ्  
+अऩ्ऩ/  
+आकारमिऩ्ऱि  
+पट्ऴऩियजटऩ्  
+कात्तिरुन्ताऩ् यमऩ् वन्ततुम् अतितियाऩ प्राम्मणच् चिऱुवऩ्  
+पट्ऴऩियजटऩ् इरुप्पतै अऱिन्तु अतऱ्कु पिरायच्चित्तमाक  
+ूऩ्ऱु  
+वरङ््कळै  
+कॊटुप्पताकवजम्/  
+वरङ््कळै  
+केट्क  
+वेण्टुम् ऎऩ्ऱुम्/ नचिकेतसैक् केट्टुक् कॊण्टाऩ्.  
+नचि केतस् केट्ट मुतल् वरम् - तऩ्ऩुटैय तन्तै तुयरम्  
+नीङ््कि तऩ्ऩै अऩुक्रहिक्क वेण्टुम् ऎऩ्ऱुम्/ 2वतु वरमाक  
+वयोतिकम्/ मरणम् इवै इल्लात स्वर्क्कमाऩ मोटीत्तै  
+
+84
+
+[[P85]] अटैय/ अक्ऩि विषयमाक होमत्तैच् चॆय्यजम् वितत्तैच्  
+चॊल्ल वेण्टुम् ऎऩ्ऱु केट्टाऩ्.  
+इन्त इरण्टु वरङ््कळुम् यमऩाल् अरुळप्पट्टऩ.  
+ूऩ्ऱावतु वरमाक  इऱन्तवऩुटैय उण्मै निलैयै/  
+आत्म तत्तुवत्तैच् चॊल्लुमाऱु केट्टाऩ्. यमऩ् इन्त  
+विवरत्तै उटऩे चॊल्लामल् पलवितङ््कळिल् नचिकेतस्सै/  
+परीटैी चॆय्तुविट्टु पिऱकु चॊऩ्ऩाऩ्.  
+"चूीवात्मा" पिऱप्पज/ इऱप्पज अऱ्ऱवऩ्.  उटल् अHियजमे तविर  
+चूीवात्मा  
+अHियातु.  
+चूीवात्मा/  
+परमात्मा  
+इरुवरुम्  
+ह्रुतयत्तिल् इरुक्किऩ्ऱऩर्.  चूीवात्मावजक्कु उटम्पज-ऒरु रतम्.  
+पजत्ति - सारति.  मऩतु - कऴवाळम्.  पजलऩ्कळ् - कुतिरैकळ्.  
+विषयङ््कळ् - अवऱ्ऱिऩ् पजलङ््कळ्.  इवऱ्ऱैक् कॊण्टु चूीवऩ्/  
+चुकतुक्कङ््कळै अऩुपविक्किऱाऩ्.  अऱिवजळ्ळवऩ् इवऱ्ऱै  
+तक्कवाऱु पयऩ्पटुत्ति पकवाऩै अटैकिऱाऩ्.  परमात्मावै  
+अटैवते "च्रेयस्".  
+"ह्रुतयत्तिल् पकवाऩै उपासिक्क वेण्टुम्"  
+
+(Malayappa Swamy - Thanks: SrI Ramakrishna Deekshitulu archakam) 85
+
+[[P86]] ह्रुतयत्तिल् पकवाऩै उपासिक्क वेण्टुम्. वेर्  
+मेलाकवजम्/ किळैकळ् कीHाकवजम्/ उळ्ळ इन्त सम्सारम्  
+ऎऩ्किऱ मरत्तिल्/ ऎल्लाम् पकवाऩिऩ् इष्टप्पऴ नटक्किऱतु.  
+कण्णाल् काणमुऴयात पकवाऩै मऩत्तिऩाल् काण/  
+योकत्तिल्  
+निलै  
+पॆऱ  
+वेण्टुम्.  
+पलवकै  
+नाऴकळुम्  
+तलैयिल् उळ्ळ "स&ष&म्ना" नाऴ वHियाकच्चॆल्ल अप्पोतु  
+चूीवऩुम् चॆऩ्ऱु पकवाऩिऩ् इरुप्पिटम् चॆऩ्ऱु विळङ््कुवाऩ्.  
+पकवाऩै उपासित्तु अवऩुक्कु अऴमैयाक परमपतत्तिल्  
+स@काऩुपवम्  
+पॆऱ्ऱु  
+वाH्वाऩ्  
+ऎऩ्ऱु  
+यमऩ्  
+चॊल्लि  
+मुऴत्ताऩ्.  
+कटोपनिषत्तिल्  
+मिक  
+विवरमाक  
+इतु  
+चॊल्लप्पटुकिऱतु.  
+
+86
+
+[[P87]] 4 - पिरच्ऩोपनिषत्तु  
+इतिल्  
+
+6
+
+प्रच्ऩङ््कळ्.  
+"प्रच्ऩम्"  
+ऎऩ्ऱाल्  
+केळ्वि.  
+ऒव्वॊरु प्रच्ऩमुम् ऒरु महरिषियिऩ् केळ्वियाक अमैन्तु  
+अतऱ्काऩ  
+पतिलै  
+विळक्कुकिऱतु.  
+स@केचर्/  
+चैप्यर्/  
+सौर्यायणि/ कौसल्यर्/ पार्क्कवर्/ कपन्ति ऎऩ्ऱु आऱु  
+रिषिकळुम्/ पिप्पलात महरिषियै अञकि/ ऒरु वरुट कालम्  
+तपस्/  
+प्रम्मच्चर्यम्/  
+च्रत्तै  
+इवैकळुटऩ्  
+इरुन्तु  
+महरिषियिटम् केळ्विकळ् केट्टुत् तॆळिवज पॆऱुकिऩ्ऱऩर्.  
+ऒव्वॊरु  
+रिषियिऩ्  
+केळ्वियजम्/  
+महरिषियिऩ्  
+पतिलुम्  
+चुरुक्कमाकत् तरप्पटुकिऱतु.  
+मुतलिल् कपन्ति - प्रचैूकळ् ऎङ््किरुन्तु पिऱक्किऩ्ऱऩ?  
+पिप्पलातर् - प्रचूापतियाऩवर्/ प्रचैूकळै च्रुष्ऴक्क ऎण्णि/  
+"रयि"/ "प्राणऩ्" ऎऩ्ऱ इरण्टैयजम् च्रुष्ऴत्तार्.  "प्राणऩ्"  
+ऎऩ्पतु चूीवसमष्ऴ. "रयि" ऎऩ्पतु अतऱ्कु उटलाक इरुक्किऩ्ऱ  
+प्रक्रुति.  स्रुष्ऴक्कुम् पकवाऩे/ सम्वत्सरम्/ मासम्/ नाळ्  
+ऎऩ्ऱु काल%पमाक इरुक्किऱाऩ्.  तटीिणायऩत्तिऩ् वायिलाक  
+चिल प्रचैूकळ्  चन्तिरलोकम् (स्वर्क्कम्) चॆऩ्ऱु पलऩै  
+अऩुपवित्तु तिरुम्पजकिऩ्ऱऩर् (मऱुपऴयजम् पिऱवि) इवर्कळ्  
+कर्माऩुष्टाऩत्तिलेये नोक्कम् उळ्ळवर्कळ्.  वित्यैयै  
+अऩुष्ऴत्तु  आत्मावै अऱिन्तवर् उत्तरायणम् वायिलाक  
+चुुर्य  
+मण्टलम्  
+चॆऩ्ऱु  
+मऱुपऴयजम्  
+तिरुम्पमाट्टार्कळ्.  
+त्रिकरण चुत्तियजम्/ तपस्स@म्/ प्रह्मचर्यमुम् उळ्ळवर्कळुक्कु  
+प्रक्रुति मण्टलत्तुक्कु मेलेयजळ्ळतु प्रह्मलोकम्.  
+2 - पार्क्कवर् केट्पतु - प्रचैूकळिऩ् उटम्पैत् ताङ््कुपवर्  
+ऎवर्?  प्रकाचप्पटुत्तुकिऱवर् ऎवर्?  इवर्कळिल्  यार् चिऱन्तवर्?  
+पिप्पलातर् पतिल् -  प"्चपुतङ््कळुम्/ इन्तिरियङ््कळुम् उटम्पैत्  
+ताङ््कुकिऩ्ऱऩ.  इतिल् प्राणवायज चिऱन्ततु.  इतै नि%पित्तुम्  
+प्राण वायज मऱ्ऱ इन्त्रियङ््कळुक्कु उणर्त्तियतु.  वाक्कु/  
+कण्/ मऩचु/ कातु पोऩ्ऱवै.  प्राणऩैप् पलवाऱु  
+पजकH्न्तऩ.  
+(इन्त  
+स्तोत्रम्  
+इङ््कु  
+विवरमाकच्  
+
+87
+
+[[P88]] चॊल्लप्पट्टुळ्ळतु.  तविरवजम् 12 प्राण वित्यै ऎऩ्किऱ  
+तलैप्पिल् उळ्ळवऱ्ऱैयजम् पार्क्क).  
+3 - कौचल्यरिऩ् केळ्वि -  इन्त प्राणवायज ऎङ््किरुन्तु  
+पिऱक्किऱतु?  ऎप्पऴ उटलिल् वन्तु चेरुकिऱतु?  ऎव्वाऱु  
+तऩ्ऩैप् पिरित्तुक् कॊळ्किऱतु?  ऎन्त वHियाक वॆळिये  
+किळम्पजकिऱतु?  उटलुक्कु उळ्ळेयजम्/ वॆळियेयजम् ऎप्पऴ  
+इरुन्तु वरुकिऱतु?  
+पिप्पलातर् पतिल् - परमात्माविटमिरुन्तु (पकवाऩ्) प्राण वायज  
+पिऱक्किऱतु.  ऒव्वॊरुवर्  उरुवत्तिऱ्कुम् निHल् इरुप्पतैप्  
+पोल/ चूीवऩिऩ् उटलिल् चेर्न्तु( प्रवेचित्तु) मऩचुम् मऱ्ऱ  
+इन्त्रियङ््कळुम्  
+पिरियातपऴ  
+इरुक्किऱतु.  
+मुकपावत्तिल्  
+इरुक्किऱतु.  ह्रुतयत्तिल् इरुप्पताकवजम् चॊल्लप्पटुकिऱतु.  
+कीH् इन्त्रिय  स्ताऩत्तिल् "अपाऩऩ्" ऎऩ्किऱ पॆयरिलुम्/  
+ह्रुतय नाऴत्तुऴप्पिल् "व्याऩऩ्" ऎऩ्किऱ पॆयरिलुम्/ पाप  
+पजण्य पलऩ् पॆऱुम् नाऴयिल्  - "उताऩऩ्" ऎऩ्किऱ पॆयरिलुम्/  
+वयिऱ्ऱिल् अक्ऩियाक "समाऩऩ्" ऎऩ्किऱ पॆयरिलुम्/ प्राण  
+वायज वचिक्किऱतु.  
+कीH्इन्तीरिय स्ताऩम् - अपाऩऩ् - चुुर्यऩ्  
+वयिऱ्ऱिल्  - समाऩऩ् - पुमि  
+ह्रुतयत्तिल् व्याऩऩ् - आकायम्  
+पजण्य/ पाप नाऴत्तुऴप्पिल् - उताऩऩ् - वायज  
+मुक्य प्राणऩ् - तेचूस्  
+इप्पऴ प"्चपुतङ््कळुक्कु चम्पन्तप्पटुत्तुवर्.  
+(अतऩाल्ताऩ् आकारम् उट्कॊळ्ळुम् मुऩ्पाक प्राणाह@ति  
+ऎऩ्ऱु  
+प्राणायस्वाहा/  
+अपानायस्वाहा/  
+व्यानायस्वाहा/  
+उताऩायस्वाहा/  
+समानायस्वाहा/  
+प्रम्ह्मणेस्वाहा... ऎऩ्ऱु तुळि चातम् ऎटुत्तुक् कॊण्टु  
+
+88
+
+[[P89]] पल्लिल्  
+पटामल्  
+ऒव्वॊरु  
+मन्त्रत्तैयजम्  
+चॊल्लि  
+चाप्पिटुकिऱोम्).  
+4. सौर्यायणि मुऩिवर् - तुसङ््कुम्पोतु उटलिल् ऎवै  
+वेलै चॆय्किऩ्ऱऩ? ऎवै वेलै चॆय्यामल् उळ्ळऩ?  
+स्वप्ऩम् काण्पतु ऎप्पऴ?  ऎतऱ्कु चुकम् उण्टाकिऱतु?  
+ऎल्लाम् ऎङ््के तङ््कि निऱ्किऩ्ऱऩ?  
+पिप्पलातर् - उऱङ््कुम्पोतु ऎल्ला इन्त्रियङ््कळुम् मऩत्तिल्  
+लयिक्किऩ्ऱऩ.  अप्पोतु प्राण/ अपाऩ/ वायजक्कळ् वेलै  
+चॆय्किऩ्ऱऩ. अप्पोतु प्राणऩ् (चूीवऩ् ऎऩ्ऱु पॊरुळ्  
+कॊळ्क)/ मऩचै उटलिलेये परप्रम्मम् उळ्ळ इटत्तिऱ्कु  
+कॊण्टु चॆल्किऱतु.  अप्पोतु वHियिल् कण्टतु/ केट्टतु/  
+ऎप्पोतो  
+अऩुपवित्ततु/  
+अऩुपविक्काततु/  
+इरुप्पतु/  
+इल्लाततु ऎल्लाम् स्वप्ऩत्तिल् - स्वप्ऩ अऩुपवत्तिल्  
+वरुकिऱतु.  तेचूस् (परामात्मा)सिऩाल् ताक्कम् एऱ्पट्टु  
+स्वप्ऩमुम् पोय् चुकत्तै चूीवऩ् अऩुपविक्किऱतु.  ऎल्लाम्  
+इप्पऴ  
+तऩ्ऩिटत्तिल्  
+लयित्तु  
+इरुक्कुम्पोतु  
+चूीवऩ्/  
+परमात्माविटम्  
+तङ््कि  
+निऱ्किऱाऩ्.  
+इप्पऴ  
+उपाचिप्पवऩ्  
+ऎल्लावऱ्ऱैयजम ्अऱिन्तवऩ् आवाऩ्.  
+5 -  चैप्यरिऩ् केळ्वि - प्रणवत्तै चाकुम्वरै उपासिप्पवऩ्  
+पॆऱुम् उलकम् ऎतु?  
+पिप्पलातर् पतिल् - ऒऱ्ऱै मात्रै उळ्ळ प्रणवत्तै  
+उपासिप्पवऩ्  
+तपस्/  
+प्रह्मच्चरियम्/  
+आस्तिक्यम्/  
+ऎऩ्ऱ  
+चॆल्वङ््कळुटऩ् उयर्न्ततै अऩुपविप्पाऩ्.  इरण्टु मात्तिरै  
+उळ्ळ प्रणवत्तै उपासिप्पवऩ् स्वर्क्क लोकम् वरै  
+(चन्तिर लोकम्) चॆऩ्ऱु नल्ल अऩुपवङ््कळै अऩुपवित्तु  
+तिरुम्पजवाऩ्. ूऩ्ऱु मात्रै कॊण्ट प्रणवत्तिऩाले/  
+परमाऩ प्रह्मत्तै उपाचिप्पवऩ्/  ऎल्ला पापमुम् पोय्  
+पयत्तैयजम्  
+पोक्कुकिऩ्ऱ  
+परमपजरुषऩै  
+कण्णाले  
+काण्पाऩ्.  
+6 - स@केचर् केळ्वि - षोटचकल पजरुषऩ् यार्? ऎङ््कु  
+उळ्ळाऩ्?  
+
+89
+
+[[P90]] पिप्पलातर् पतिल् - पतिऩाऱु कलैकळुक्कु पजरुषऩ् इन्त  
+उटलिलेये इरुक्किऱाऩ्.  चिन्तऩै चॆय्तु प्राणऩ्/ च्रत्तै/  
+5 पुतङ््कळ्/ इन्त्रियम्/ मैH/ अऩ्ऩम्/ वीर्यम्/ तपस्/ मन्त्रम्/  
+कर्मम्/  
+पलऩ्/  
+पेर्  
+ऎऩ्किऱ  
+पतिऩाऱैयजम्  
+अमैत्तुक्  
+कॊण्टाल् इन्त चूीवऩुक्कुम् मेलाऩवऩ् प्रम्मम् - परमात्मा  
+ऎऩ्ऱु अऱिवाऩ्.  16 कलैकळुम् चूीवऩिटम् अटङ््कियजळ्ळऩ.  
+इप्पऴ अऱिन्तवऩुक्कु म्रुत्यज पयम् इल्लै.  पॊतुवाक  
+प्राण वायज मुकस्ताऩम् ऎऩ्ऱुम्/ इतुवे कीH् इन्तिरीय  
+स्ताऩत्तिल् अपाऩ वायज (अपाऩऩ्)/ वयिऱ्ऱिल् अक्ऩि  
+इरुक्कुमिटत्तिल्  
+समाऩऩ्/  
+आत्माविऩ्  
+इरुप्पिटमाऩ  
+ह्रुतयत्तिल्  
+आयिरक्कणक्काऩ  
+नाऴकळिल्  
+व्याऩऩ्/  
+पजण्यत्तिऩाल् पॆऱप्पटुम् पजण्य लोकम्/ पावत्तिऩ् पलऩाक  
+पॆऱप्पटुम् पाप लोकम्/ इरु विऩैकळिऩ् पयऩाक मऩित  
+उलकत्तैयजम् पॆऱ वHियाक उळ्ळ नाऴकळिल् उताऩऩ् ऎऩ्ऱुम्  
+प्राण वायज तऩ्ऩै पिरित्तुक्  
+कॊण्टु  
+इयङ््कुवताक  
+चॊल्लप्पटुकिऱतु.  
+
+90
+
+[[P91]] 5 - मुण् टकोपनिषत्तु  
+प्रह्मा/ ऎल्ला वित्यैकळुक्कुम् आतारमाऩ "प्रह्म  
+वित्यै"यै/ तऩ् ूत्त कुमारराऩ अतर्वर् ऎऩ्पवरुक्कु  
+उपतेचित्तार्. इन्त वित्यै अङ््कीर्/ पारत्वाचूर्/ सत्यवाहर्  
+वHियाक "अङ््किरस@क्कु" वन्ततु.  चौनकर् ऎऩ्किऱ रिषि  
+अङ््किरसै  
+अञकि  
+"ऎतै  
+अऱिन्ताल्  
+ऎल्लावऱ्ऱैयजम्  
+अऱिन्तताकुम्?"  ऎऩ केट्टार्.  अतऱ्कुरिय विळक्कम् ताऩ्  
+मुण्टकोपनिषत्तु.  
+परै/ अपरै ऎऩ्किऱ इरण्टु वित्यैकळै अऱिय  
+वेण्टुम्.  अपरै ऎऩ्पतु वेतङ््कळुम् अवऱ्ऱिऩ् अङ््कङ््कळ्  
+उपाङ््कङ््कळ्.  इवऱ्ऱै अर्त्तत्तुटऩ् अत्ययऩम् चॆय्तु  
+अटैयप्पटुम् तॆळिवाऩ प्रह्म "ाऩमे अपर वित्यै (उलक  
+वाH्क्कैक्कु पयऩ्पटुम् पलवकैयाऩ कल्विकळैच् चॊल्वतु  
+ऎऩ्ऱुम् चॊल्लप्पटुकिऱतु).  
+"परै" - ऎऩ्पतु  अHिवे इल्लात परप्रह्मत्तैप् पॆऱ  
+वHियाक उळ्ळ साटीात्कारम्. इतु चॗ"ाऩिकळुक्कु उरियतु.  
+प्रह्मत्तिऱ्कु उतारणमाकच् चॊल्ल वेण्टुम् ऎऩ्ऱाल्/ तऩ्  
+त्रेकत्तिलिरुन्तु नुसल् उण्टाक्कि अतऩाल् वुटु ऒऩ्ऱु चॆय्तु  
+अतिल् इरुक्कुम् "ऊक्णनापि" ऎऩ्किऱ चिलन्तिप् पुच्चिये.  नित्य  
+कर्माक्कळै विटामल् चॆय्ताल् प्रह्म लोकम् वरैयिलुळ्ळ  
+पलऩ्कळ् ऎल्लाम् कर्मम् चॆय्वतालेये वन्तु चेरुम्.  
+परमपजरुषऩ् - पकवाऩ् ऎऩ्ऱु अऱिन्तु अऩुष्टाऩपरर्कळाक  
+इरुप्पवर्कळ् स@र्य  मण्टलम् वHियाक पकवाऩिऩ् उलकत्तै  
+अटैवर्.  काम्यङ््कळै विट्टु/ नित्य कर्माक्कळै विटामल्  
+चॆय्तु वेत वेतान्त "ाऩमुळ्ळ कुरुवै अटैन्तु अवर्  
+ूलम् प्रह्मत्तै अऱिय वेण्टुम्.  
+प्रणवम् ऎऩ्किऱ विल्लिल् चूीवात्मा ऎऩ्किऱ अम्पै  
+उपासऩैयाल् वुर्मैयाक्कि विल्लिल् तॊटुत्तु/ प्रह्मम्  
+ऎऩ्ऱ इलक्किल् ऎय्य वेण्टुम्.  इतुताऩ् मोटीत्तिऱ्कु  
+उपायम्.  इप्पऴप्पट्ट मोटी राचॗयत्तिऱ्कु उरियवऩाऩ  
+पकवाऩ् ह्रुतयत्तिलुम् इरुक्किऱाऩ्.  इतै अऱिन्तवऩ्  
+त्वेषम्/ विऩैकळ् ऎतुवजम् इल्लातवऩाक आकिऱाऩ्.  
+
+91
+
+[[P92]] उटल् ऒरु व्रुटीम्.  इतिल् इरण्टु पटीिकळ् उळ्ळऩ.  
+ऒऩ्ऱु व्रुटीत्तिल् उळ्ळ पHङ््कळै चाप्पिटुकिऱतु.  इऩ्ऩॊरु  
+पटीि  
+ऎतुवजम्  
+चाप्पिटामल्  
+औियजटऩ्  
+उळ्ळतु.  
+कर्माऩुष्टाऩऩ् प्रह्म वित्तै चॆय्यत् तकुन्तवऩ्.  प्रह्म  
+वित्तैयै अऩुचरिप्पवऩै आरातिप्पवऩुक्कु सर्व लोकमुम्  
+पयऩ्.  
+कूपाष्यत्तिल्  
+चॊल्लप्पट्ट  
+विवेकम्/  
+विमोकम्/  
+अप्यासम्/ क्रियै/ कल्याणम्/ अऩवसातम्/ अऩुत्तर्षम्  
+आकिय एऴुम् वेण्टुम्.  
+1) विवेकम् - चास्त्र चम्पन्तमाऩ चुत्तमाऩ आहारत्तै  
+ऎटुत्तुक् कॊण्टु वाH्तल्.  
+2) विमोकम् - पऱ्ऱऱ्ऱु इरुप्पतु.  
+3) अप्यासम् -पक्तिक्कु इलक्काऩ पकवाऩैये चिन्तऩै  
+चॆय्वतु.  
+4) क्रियै - वैतीक कर्माऩुष्टाऩम्.  
+5) कल्याणम्- चत्यम्/ मुक्करणङ््कळुटऩ् (मऩो/ वाक्कु/  
+कायम्)  ऒत्तिरुप्पतु.  तयै - नऩ्कॊटै/ अहिम्चै - पिऱरुक्कु  
+तुऩ्पम् निऩैक्कामै ऎऩ्पऩ.  
+6) अऩवसातम् - चोर्विल्लामल् इरुप्पतु.  
+7) अऩुत्तर्षम् - अतिक मकिH्च्चिक्कु आळाकामल् इरुत्तल्.  
+पक्ति योकम् चॆय्य इवै ऎल्लामुम् वेण्टुम्.  इतऩाल्  
+पकवाऩै अटैयलाम्.  
+इन्त उपनिषत् ूऩ्ऱु  पिरिवाक उळ्ळतु.  ऒव्वॊरु  
+पिरिविलुम् इरण्टु कण्टङ््कळ्.  
+पॊतु - वेतमुम् उपनिषत्तुम् कङ््कै.  पा"्चरात्र नुसल् -  
+यमुऩै.  आH्वार् अरुळिच् चॆयल्कळ् - चरस्वति नतियैप्  
+
+92
+
+[[P93]] पोल.  
+आक  
+विचिष्टात्वैतम्  
+त्रिवेणि  
+वैष्णवम्  
+ऎऩप्पटुकिऱतु.  
+
+93
+
+[[P94]] 6 - माण्टूक्योपनिषत्तु  
+आऱु  
+कण्टङ््कळ्.  
+इतु  
+प्रणवत्तिल्  
+उळ्ळ  
+अटीरङ््कळैप् पिरित्तुच् चॆय्यप्पटुम् उपासनत्तैप पऱ्ऱिच्  
+चॊल्किऱतु.  इन्त अटीरङ््कळै वैच्वानरऩ्/ तैचूसऩ्/  
+प्राचॗ"ऩ् - ऎऩ्ऱिप्पऴ उपासिक्क वेण्टुम्.  चूीवऩुक्कु विHिप्पज/  
+स्वप्नम्/ उऱक्कम्/ मोटीम् ऎऩ्ऱु नाऩ्कु निलैकळ् उळ्ळऩ.  
+ऒव्वॊरु निलैक्कुम् ऒरु ूर्त्ति.  इम्ूर्त्ति स्रुष्ऴ/ स्तिति/  
+व्यापारङ््कळुक्कुक् कारणऩ्.  चान्तमाक इरुप्पतु नाऩ्कावतु  
+ूर्त्ति.  अतुवे आत्मा.  वैच्वानरऩ् - अनिरुत्तऩैयजम्/  
+तैचूसऩ् - प्रत्यजम्नऩैयजम्/ प्राचॗ"ऩ् - सङ््कर्षणऩैयजम्/  
+तुरीयऩ् - वास@तेवऩैयजम् कुऱिक्कुम्.  (उपनिषत् पाष्यकारर्/  
+प्रह्मस@त्रत्तिल् उपयलिङ््क अतिकरणत्तिल् विवरम् उळ्ळतु).  
+चूीवऩिऩ्  
+ूर्त्ति  
+व्युहम्  
+कुणङ््कळ्  
+निलै  
+विHिप्पज  
+वैच्वानरऩ्  
+अनिरुत्तऩ्  
+चक्ति/तेचूस् -  
+(चूाक्रन् ूर्त्ति)  
+रटीणम् - अऱिवज  
+स्वप्ऩम्  
+तैचूसऩ्  
+प्रुत्यजम्ऩऩ्  
+ऐच्वर्यम्/  
+(स्वप्ऩूर्त्ति)  
+वीर्यम्/  
+स्रुष्ऴ/ तर्मम्  
+उऱक्कम्  
+प्राचॗ"ऩ्  
+सङ््कर्षणऩ्  
+क्"ाऩम्/ पलम्  
+(स&ष&प्त  
+सम्हारम्  
+ूर्त्ति)  
+चास्त्रप्रचारम्  
+मोटीम्  
+वाचुतेवऩ्  
+वास@तेवऩ्  
+(ूर्च्चाूर्त्ति)  
+****  
+****मुतल् व्युहम् - वास@तेवऩ्  ऎऩ्ऱुम्/ मॊत्तम् नाऩ्कु  
+व्युहङ््कळ्  
+ऎऩ्ऱुम्  
+चॊल्वर्.  
+ूलवास@तेवऩै  
+
+-
+
+परवास@तेवऩ् ऎऩ्ऱुम्/ इन्त मुतल् व्युह वास@तेवऩै  
+व्युह वास@तेवऩ् ऎऩ्ऱुम् चॊल्वर्.  व्युह वास@तेवऩ्  
+ऎल्लावऱ्ऱिऱ्कुम् पॊतु.  
+
+94
+
+[[P95]] विHित्तिरुप्पवऩ् - ऎल्लावऱ्ऱैयजम् चॆय्किऱाऩ्.  स्वप्ऩत्तिल्  
+उटलिऩ् चॆयल् इल्लै.  चूीवऩ् चॆय्यजम् त्याऩत्तिलुम् नाऩ्कु  
+निलै:  
+1) वॆळिविषयङ््कळिले ईटुपट्टुक् कॊण्टे पकवाऩै  
+चिन्तित्तल् - चूाक्रत् त्याऩम्  
+2) वॆळि  
+विषयङ््कळ्  
+इल्लामल्/  
+मऩस्  
+मट्टुम्  
+वॆळिविषयङ््कळिल्  
+पऱ्ऱैविटामल्------पकवत्चिन्तऩै  
+-----स्वप्न त्याऩम्  
+3) वॆळिवासऩैयोटुमट्टुम् कलप्पजण्ट चिन्तऩै------  
+स&ष&प्ति  त्याऩम्  
+4) ऎल्लामुम् विलक पकवत् त्याऩम् मट्टुमे इरुप्पतु----  
+ूर्च्चा त्याऩम्  
+पकवाऩिऩ्  
+लीला  
+विपुतियिल्  
+(उलकङ््कळैयॆल्लाम्/  
+चूीवऩ्कळै  
+ऎल्लाम्  
+पटैत्तुक्  
+कात्तु  
+अHिक्कुम्  
+विळैयाट्ऴल्) स्रुष्ऴ/ स्तिति सम्हारङ््कळिल् वास@तेव  
+ूर्त्तियिटमिरुन्तु सङ््कर्षऩ ूर्त्ति/ अतऩिऩ्ऱु प्रत्यजम्ऩ  
+ूर्त्ति/  
+अतऩिऩ्ऱु  
+अनिरुत्त  
+ूर्त्ति  
+तोऩ्ऱुकिऱतु.  
+सङ््कर्षणऩ् - चूीवतत्तुवत्तिऱ्कु अपिमाऩि.  प्रत्यजम्ऩऩ् -  
+मऩस्स@क्कु  
+अपिमाऩि.  
+अनिरुत्तऩ्  
+अहङ््कारत्तिऱ्कु  
+अपिमाऩि. मोटी आचैयजळ्ळवर्कळ् मुतलिल् अनिरुत्तऩ्/ पिऱकु  
+प्रत्यजम्ऩऩ्/ पिऱकु सङ््कर्षणऩ् अतऩ् पिऱकु वास@तेव  
+उपासऩम् चॆय्य वेण्टुम्.  
+प्रणवत्तिऱ्कु व्युह ूर्त्ति विषयमाक विवरित्तुच्  
+चॊल्लप्पटुकिऱतु.  अतर्व वेतत्तैच् चेर्न्त पिप्पलात  
+चाकैयिल् उळ्ळ प्रच्ऩोपनिषत्तु/ मुण्टक चाकैयिल् उळ्ळ  
+मुण्टकोपनिषत्तु/ मण्टूक चाकैयिल्  उळ्ळ माण्टूक्य  
+उपनिषत्तु इवै पिरसित्ति पॆऱ्ऱवै.  
+पॊतु: आत्माविऩ् पतङ््कळ् नाऩ्कु.  वैच्वानरऩ्/ तैचूसऩ्/  
+प्राचॗ"ऩ्/ तुरीयऩ्.  चूीवऩुटैय नाऩ्कु अवस्तैकळ् विHिप्पज/  
+स्वप्ऩम्/ स@ष@प्ति  मोटीम्.  इन्त नाऩ्कु अवस्तैकळै  
+
+95
+
+[[P96]] (निलैकळै)   निर्वहिप्पतु  नाऩ्कु ूर्त्तिकळ् ऎऩ्ऱु  
+चॊल्लप्पटुकिऱतु.  
+
+96
+
+[[P97]] 7. तैत्तिरीयोपनिषत्तु  
+किरुष्ण  
+यचू@र्वेतम्  
+
+-
+
+तैत्तिरीय  
+चाकै  
+
+-
+
+आरण्यकत्तिल्  
+ऐन्तावतु/  
+आऱावतु  
+प्रच्ऩम्  
+ऎऩ्पताक  
+तैत्तिरीयोपनिषत्तु  उळ्ळतु.  
+ऐन्तावतु (मुतल् प्रच्ऩम्) -  चीटीावल्लि/ आऩन्त वल्लि  
+ऎऩ्किऱ प्रह्म वल्लि/ प्रुकु वल्लि ऎऩ्ऱु ूऩ्ऱु पिरिवजकळ्.  
+ऐन्तावतु/ आऱावतु प्रच्ऩङ््कळ्/ साम्हीति उपनिषत्/  
+वारुणी उपनिषत् / याचॗ"िकी उपनिषत् ऎऩ्ऱुम् ूऩ्ऱाक पिरिप्पर्.  
+चीटीावल्लिक्कु साम्हिती उपनिषत् ऎऩ्ऱुम्/ आऩन्त वल्लियजम्/  
+प्रुकुवल्लियजम्  
+
+-
+
+आऩन्तमयमाऩ  
+प्रह्म  
+वित्तैयैच्  
+चॊल्वताल्  
+सैषा/  
+पार्कवी/  
+वारुणी  
+वित्या  
+ऎऩ्ऱु  
+चॊल्लप्पट्टतऱ्कु  
+इणङ््क  
+वारुणी  
+उपनिषत्  
+ऎऩ्ऱुम्  
+नारायण  
+उपनिषत्  
+
+-
+
+याचॗ"की  
+उपनिषत्  
+ऎऩ्ऱुम्  
+चॊल्लप्पटुकिऱतु .  
+वेताङ््कङ््कळिल् वुऱप्पटुम् चिटैीयैच् चॊल्वताल्/  
+चीटीावल्लि ऎऩ्ऱुम्/  आनन्तमय वित्यैयैच् चॊल्वताल्  
+आऩन्त वल्लि ऎऩ्ऱुम्/ "प्रह्मवित् आप्नोतिपरम्....." ऎऩ्ऱ  
+प्रह्मचप्तत्  
+तॊटक्कत्ताले  
+"प्रह्मवल्लि"  
+ऎऩ्ऱुम्  
+चॊल्वर्.  इतु वारुणी उपनिषत्तिऩ् मुऩ् पकुति.  पिऩ्  
+पकुतियाऩतु  
+प्रुकुवजक्कु  
+अवर्  
+पितावाऩ  
+वरुणऩ्  
+उपतेचित्ततु प्रुकुवल्लि.  
+यक्"ऩ्  
+ऎऩ्किऱ  
+नारायणऩ्  
+ऎऩ्किऱ  
+महरिषियाल्  
+साटीात्करिक्कप्पट्ऴरुप्पताल्/ "याचॗ"की" ऎऩ्ऱुम्/ नारायण  
+उपनिषत् ऎऩ्ऱुम् चॊल्वर्.  नारायणानुवाकम् नटुनायकमाक  
+इतिल्  
+उळ्ळतु.  
+पकवाऩ्  
+नारायणऩैयजम्/  
+अवऩै  
+आरातिक्कुम् मुऱैयैयजम् चॊल्किऱतु.  इतु मुक्यमाऩतु.  
+चीटीावल्लि  
+वेतत्तिऱ्कु अङ््कमाऩवै आऱु.  अवऱ्ऱिल् ऒऩ्ऱु चिटैी.  
+इतिल् वर्णम्/ स्वरम्/ ह्रस्वतीर्क्काति मात्रै. उच्चरिप्पजक्कु  
+
+97
+
+[[P98]] वेण्ऴय प्रयत्ऩ पलम् (वलिमै) सामसम्हितै ऎऩप्पटुम्  
+सन्ताऩम् - इवैकळ् इतिल् उळ्ळऩ.  सम्हितै ऎऩ्पतु  
+इणैप्पज/  इणैप्पतऱ्कु इरण्टु वेण्टुम्.  पुर्व %पम्/  
+उत्तर %पम्/ सन्ति/ सन्ताऩम् ऎऩ्ऱ नाऩ्कु वस्तुक्कळिल्  
+लोकम्/ चेूाति/ वित्या/ प्रचैू/ चारीरम् इवै सम्पन्तमाकच्  
+चॊल्लि  
+इवऱ्ऱैच्  
+चॊल्पवरुक्कु  
+मक्कळ्/  
+पचुक्कळ्/  
+वेतार्त्तचॗ"ाऩम्/ अऩ्ऩम्/ स्वर्क्कम् पोऩ्ऱ पलऩ्कळ्  
+चॊल्लप्पट्टतु.  प्रणवत्तैच् चॊल्लि/ अतऩाल् अऱिवज/  
+आरोक्यम्/  
+पेचुम्  
+आऱ्ऱल्/  
+कातुक्कु  
+वऩ्मै  
+वेण्टप्पट्टतु.  पु:/ पजव:/ स@व: ऎऩ्ऱ ूऩ्ऱु व्याह्रुतिकळ्.  
+अत्तुटऩ्  
+"मह"  
+चेर्त्तु  
+नाऩ्कु  
+उपासऩङ््कळ्  
+चॊल्लप्पट्टतु.  उपासऩ पलऩाक/ पकवाऩैत् तियाऩित्तु  
+ह्रुतय नाऴ ूलम् चिरचिल् कपालत्तै पिळन्तु अक्ऩिलोकम्/  
+वायजलोकम्/ रे्य लोकम् इवऱ्ऱिल् तङ््कि प्रह्मत्तिटम्  
+चेर्न्तु पेराऩन्तत्तै अऩुपविप्पतु चॊल्लप्पट्टतु.  पिऱकु  
+पङ््क्ति/ ऐन्तु ऐन्ताक चॊल्लप्पट्टतु.  तुर्क्कुणङ््कळै  
+ऒHित्तु सत्व कुणत्तै वळर्त्तु तपस् चॆय्तल् - "न्यासम्"  
+ऎऩ्किऱ तपस् चॊल्लप्पट्टतु. मुक्यमाक वेतरहस्यम्  
+चॊल्लप्पट्टतु.  
+आनन्तवल्लि  
+पकवाऩिटमिरुन्तु  
+प"्चपुतङ््कळुम्  
+ओषतिकळुम्/  
+अऩ्ऩमुम्/  
+अऩ्ऩत्तिऩ्  
+ूलम्  
+उटलुम्  
+पिऱक्किऩ्ऱऩ.  
+ऎल्लारुम् अऩ्ऩत्ताल् पोषिक्कप्पटुकिऱार्कळ्.  अऩ्ऩम्  
+उयर्न्ततु.  अऩ्ऩमय उटलिल्/ प्राणमय आत्मा. इतऱ्कु  
+प्राणऩ् तलै; व्याऩऩ् वलप्पक्कम् अपाऩऩ् इटप्पक्कम्  
+वायज नटुवजटल्  पुमि आतारम् प्राणऩे प्रह्मम्.  
+इतऱ्कु मेल् मऩोमयम्.  यचू@र्वेत चिन्तऩम् तलै;  
+रुक्वेत चिन्तऩम् वलप्पक्कम् सामवेत चिन्तऩम् इटप्पक्कम्  
+आचार्यर्कळिऩ् आक्ै" नटुवजटल् अतर्व वेत चिन्तऩम्  
+आतारम्.  इप्पऴ उपासिप्पताल् मऩतिऱ्कु ऎट्टात पेराऩन्तम्  
+किटैक्कुम्.  इतऱ्कु मेल् वि"्"ाऩमयम्.  चूीवऩ् इतऱ्कु  
+(अऱिवजकळ् चक्ति - अवयवङ््कळ्. च्रत्तै. अनित्य वस्तुविऩ्  
+अनुपवम्/ नित्य वस्तुविऩ् अनुपवम्. योकम्/ चक्ति -  
+
+98
+
+[[P99]] अवयवङ््कळ्)  इप्पऴ उपासित्ताल् उटलिलिरुन्तु वॆळिये  
+वरुम्पोतु ऎल्ला पापङ््कळैयजम् पोक्कि ऎल्लावऱ्ऱैयजम्  
+अटैयलाम्.  
+इतऱ्कु मेल् आऩन्तमयम्. प्रियम् - तलै; मोतम् -  
+वलप्पक्कम्  प्रमोतम् - इटप्पक्कम् ; आऩन्तम् - नटुवजटल् ;  
+प्रह्मम् - आतारम्. चिऱन्त स&कअऩुपवम्. इतै इप्पऴ  
+उपासिप्पवऩ् पॆऱुम् आऩन्तम् अळविट इयलाततु .  
+माऩुष आऩन्तम् - नल्ल आरोक्यत्तुटऩ्/ यजवावाय्  
+इरुक्कुम्पोतु  
+चिष्यर्कळुक्कु  
+नऩ्कु  
+उपतेचित्तुच्  
+चॆल्वत्तुटऩ् इरुक्कुम्पोतु पॆऱुम् आऩन्तम्.  
+इतैप् पोल् नुसऱु मटङ््कु - मऩुष्य कन्तर्वर्कळिऩ्  
+आऩन्तम्.  तेवकन्तर्वर्कळ्/ पित्रुक्कळ्/ तेवलोक वाचिकळ्/  
+इन्त्रऩ्/ प्रुहस्पति/ प्रह्मा वरै आऩन्तत्तै नुसऱु  
+नुसऱाकप्  
+पॆरुक्कि  
+चतुर्मुकानन्तम्  
+नुसऱु  
+कॊण्टतु/  
+परप्रह्मत्तिऩ् आऩन्तम् ऎऩ्ऱु चॊल्किऱतु.  इव्वळवाक  
+मोटीम्  
+अटैन्तु/  
+परप्रह्मत्तै  
+अटैवतु  
+चॊल्लप्पटुकिऱतु.  
+प्रुकुवल्ली  
+वरुणर् - तऩ् कुमारऩाऩ प्रुकुवजक्कु चॊऩ्ऩतु.  
+प्रह्मम् ऎऩ्पतु अऩ्ऩम्/ प्राणऩ्/ कण्/ ूक्कु/ मऩस्/  
+वाक्कु/ पिऱकु स्रुष्ऴ/ स्तिति/ लयम् इप्पऴ उपासिप्पतु -  
+इतुताऩ् प्रह्मम् ऎऩ्ऱार्.  कटैचियिल् पिताविऩ् उपतेचप्पऴ  
+तपस् चॆय्तु आऩन्तमयमे प्रह्मम् ऎऩ्ऱु प्रुकु तॆळिन्ताऩ्.  
+इतिल् "विचिष्टात्वैत"्प्पऴ मोटीम् विळक्कप्पटुकिऱतु  (इतु  
+इङ््कु विरिक्किऩ् पॆरुकुम्).  
+
+99
+
+[[P100]] इरण्टाम् प्रच्ऩम् - नारायणोपनिषत्तु  
+तिरुप्पाऱ्कटलिलुम्/ चुुर्य मण्टलत्तिलुम्/ परमपतत्तिलुम्  
+उळ्ळवऩ्.  सर्वन्तर्यामि.  ऎल्लावऱ्ऱैयजम् पटैत्तु/ कात्तु/  
+अHिप्पवऩ्.  ऎल्लावऱ्ऱिलुम् आरातिक्कप्पटुपवऩ् ऎऩ्ऱु  
+पलवाऱाक तुतिक्किऱतु नारायणोपनिषत्तु.  
+तिरुप्पाऱ्कटलिलुम्/ चुुर्य मण्टलत्तिलुम्/ परमपतत्तिलुम् उळ्ळ सर्वन्तर्यामि  
+
+(Malayappa Swamy - Thanks: SrI Ramakrishna Deekshitulu archakam)
+
+इतिल् अक्ऩि/ रुत्रऩ्/ विनायकर्/ करुटऩ्/ तुर्क्कै/  
+नारायणऩ्  
+इवर्कळैप्  
+पऱ्ऱिय  
+मन्त्रङ््कळ्  
+उळ्ळऩ.  
+अकमर्षऩ स@क्तम् - स्नाऩम् चॆय्यजम् मुऱै/ अपिकमऩ  
+कालम् वरै चॆय्पवै चॊल्लप्पटुकिऩ्ऱऩ.  प्रम्मोपासऩम्  
+चॊल्लप्पटुकिऱतु. मतुस@क्तम्  क्रुतस@क्तम् उळ्ळतु.  
+सात्विक त्याकम् चॊल्लप्पटुकिऱतु.  तहर वित्यै/ मोटी  
+वित्यै/ पर वित्यैकळाले उपाचिक्कप्पटुपवऩ् ऎऩ्किऱतु.  
+स@र्य  
+मण्टलत्तिले  
+पकवाऩै  
+उपाचिक्कुम्  
+वितम्  
+चॊल्लप्पटुकिऱतु. उपाताऩ काल विवरम्/ आरातऩम् इवैकळ्  
+कोऴ काट्टुकिऱतु.  हिरण्य कर्प्प स@क्तम्/ मेता स@क्तम्/  
+
+100
+
+[[P101]] त्रिस@पर्ण प्रह्म स@क्तम् इतिल् उळ्ळऩ. सऩ्यास/  
+होम मन्त्रङ््कळ् चॊल्लप्पटुकिऩ्ऱऩ.  सत्यम्/ तपस्/ तमम्/  
+चमम्/ ताऩम्/ तर्मम्/ पिरचूनऩम्/ अक्ऩि/ अक्ऩिहोत्रम्/  
+यचॗ"म्/  
+मानसम्  
+इवैकळैच्  
+चॊल्लि  
+कटैचियाक  
+"न्यासत्तै"च् चॊल्किऱतु.  इतुवे प्रपत्ति.  प्रपत्ति चॆय्तु  
+कॊळ्पवऩ् मीण्टुम् पिऱप्पतिल्लै.  प्रणवत्तैक् कॊण्टु  
+चूीवऩै पकवाऩिटम् चमर्प्पिक्कुम् तेव रहस्यम् ऎऩ्पतु  
+चॊल्लप्पटुकिऱतु.  
+तैत्तिरियोपनिषत्तिल्  
+उळ्ळ  
+"महा  
+नारायणोपनिषत्तु"  पर तत्तुवत्तैच् चॊल्किऱतु.  
+पॊतु - इतऱ्कु इरण्टु प्रच्ऩङ््कळ्. मुतल् प्रच्ऩत्तिल्  
+चीटीावल्लि/  
+प्रुकुवल्लि/  
+आऩन्तवल्लि.  
+इरण्टावतु  
+प्रच्ऩत्तिल् याचॗ"िकि उपनिषत्.  
+तैत्तिरियोपनिषत्  
+इतु ूऩ्ऱाक उळ्ळतु.  
+(1) साम्हिति उपनिषत् (चीटीावल्लि)/  
+(2) वारुणि उपनिषत् (प्रुह्म वल्लि/ आऩन्त वल्लि)  
+(3) याचॗ"िकि उपनिषत् (प्रुकुवल्लि)  
+परवित्याविऩ् अङ््कम् - पुर्/ पजवस्/ स@व: ऎऩ्किऱ  
+व्याह्रुति त्रयम् (पुर्/ पजव:/ स@व: - ूऩ्ऱु) नालावतु  
+व्याह्रुति - मह:   नालावतु व्याह्रुति - मुतल् ूऩ्ऱु  
+व्याह्रुतिक्कु चरीरम्. इन्त चरीरत्तिऱ्कु आत्मा परप्रुह्मम्.  
+इतऱ्कु "व्याह्रुत् उपाचऩै" ऎऩ्ऱु पॆयर्.  इतैच्  
+चॆय्पवऩुक्कु "प्रह्म वित्यै" सित्तिक्किऱतु.  
+उपासऩा  
+पु  
+पजव:  
+स@व:  
+मह:  
+1. लोकोपासऩा  
+उलकम्  
+अन्तरिटीम्  
+स्वर्क्कम्  
+आतित्यऩ्  
+2. तेवतोपासऩा  
+अक्ऩि  
+वायज  
+आतित्यऩ्  
+चन्त्रऩ्  
+3. वेतोपासऩा  
+रुक्  
+सामम्  
+यचू@र्  
+प्रह्म  
+(प्रणवम्)  
+4. प्राणोपसऩा  
+प्राणऩ्  
+अपाऩऩ्  
+व्याऩऩ्  
+अऩ्ऩम्  
+
+101
+
+[[P102]] इप्पऴ प्रह्म वित्यै सित्तिक्कुम् उपासकऩ् तऩतु  
+ह्रुतयाकाचत्तिल् उळ्ळ अHकिय/ अHिवऱ्ऱ ऒरु पजरुषऩै  
+उपाचित्तु वायिऩुळ्/ अऴ नाक्किऩ् मेले तालुकै ऎऩप्पटुम्.  
+नटुविल्/ पचुविऩ् काम्पज पोल् तॊङ््कुम् ऒरुवकै मामिच  
+पिण्टत्तिऩ् उळ् वHियाकच् चॆऩ्ऱु/ तलैयिऩ् रोम वेर्कळै  
+अटैन्तु/  
+पिऩ्  
+मण्टैयोट्टै  
+विलक्किक्  
+कॊण्टुच्  
+चॆल्लुम् स@ष@म्ऩा ऎऩ्किऱ नाऴयिऩ् वHियाक अक्ऩि/ वायज/  
+मऱ्ऱुम्  
+आतित्य  
+लोकङ््कळै  
+अटैन्तु/  
+प्रह्मत्तै  
+अटैन्तु/ कर्म पन्तहीऩऩ् आकैयाले अप्राक्रुत चरीर  
+इन्त्रियङ््कळै तऩ् विरुप्पप्पऴ पॆऱ्ऱु/ नित्य स@रिकळ्  
+अऩुपविक्कुम् ऎल्लैयिल्ला पेराऩन्तत्तै अऩुपविक्किऱाऩ्.  
+तैत्तिरीय नारायण उपनिषत्  
+इप्पोतु  
+नटप्पतु/  
+स्वेतवराह  
+कल्पम्.  
+इतु  
+मुऴन्ततुम् नैमित्तिह प्रळयम्.  अप्पोतु स@र्य मण्टलम्  
+नाचम्.  ऒरु वस्तुवै अऱिय वेण्ऴय चॗ"ाऩम् -   तर्म पुत  
+चॗ"ाऩम् ऎऩप्पटुम्.  नित्य मुक्तर्कळुक्कु इतु अळविल्लाततु.  
+पापत्तै पोक्कक्वुऴय वरुणऩुक्कु "अकमर्षणऩ्" ऎऩ्ऱु  
+पॆयर्.  अकमर्षण स@क्तम्  ऎऩ्ऱाल् ऎल्ला पापङ््कळैयजम्  
+पोक्कुवतऱ्काक चूपिक्कप्पटुम् मन्त्रम् ऎऩ्ऱु अर्त्तम्.  
+परमात्माविटमिरुन्तु उण्टाऩ वस्तुक्कळ्.  
+(1) एऴु  
+इन्त्रियङ््कळ्  
+(मऩस्/  
+पजत्ति/  
+ऐन्तु  
+चॗ"ाऩेन्त्रियङ््कळाऩ  कण्/ कातु/ ूक्कु/ तोल्/  
+नाक्कु)  
+(2) एऴु  
+अक्ऩिकळ्  
+
+-
+
+आवहऩीयम्/  
+कार्ह  
+पत्यम्/  
+तटीिणाक्ऩि/  
+सप्य/  
+आवसत्य/  
+प्राचूहित/  
+अक्ऩिर्त्राहा::  
+(3) एऴु समित्तुक्कळ् (मरङ््कळ् - अच्वत्त/ उतुम्पल/ पलाच/  
+समी/ विकङ््कत/ अचऩी/ पजष्करपर्ऩ)  
+
+102
+
+[[P103]] (4) अक्ऩिक्कु एऴु नाक्कुकळ् (कायी/ कराली/ मऩोचूव/  
+चुनीचुता/ चुताम्परवर्णा/ स्प्रिलिङ््किणी/ विस्व%पि)  
+(5) एऴु लोकङ््कळ् - पुलोक/ पजवर्/ स@वर्/ महर्/ चूऩो/  
+तपो/ सत्य लोकम्  
+नारायण उपनिषत्तिल्  
+64वतु मन्त्रम् - चॗ"ाऩत्तैप् पॆऱ/ चूपिक्कप्पट वेण्टुम्.  
+65वतु  
+मन्त्रम्  
+
+-
+
+कॆट्ट  
+कऩवजकळ्/  
+पयत्तैप्  
+पोक्क  
+चूपिक्कप्पटवेण्टुम्.  
+66वतु  
+मन्त्रम्  
+
+-
+
+मतुस@क्तम्  
+(अमावास्यै/  
+च्रात्त  
+कालङ््कळिल् चॊल्लप्पटुकिऱतु)  
+
+103
+
+[[P104]] 8.  ऐतरेयोपनिषत्तु  
+इतु "रुक्" वेतत्तैच् चेर्न्ततु.  "ऐतरेयर्" ऎऩ्किऱ  
+महरिषि  
+तवम्  
+पजरिन्तु  
+कण्ट  
+प्राह्मणम्.  
+ऐतरेय  
+आरण्यकमुम् उळ्ळतु.  (ऐन्तु आरण्यकङ््कळ् - इरण्टावतु  
+मऱ्ऱुम् ूऩ्ऱावतु आरण्यकत्तिऱ्कु ऐतरेयोपनिषत्तु ऎऩ्ऱु  
+पॆयर्).  
+प्राणऩ् चिऱन्ततु.  इतु उटलै विट्टु किळम्पिऩाल्  
+ऎल्ला अवयवङ््कळुम् चॆयल्पटातु.  सत्यम् - इतै "सत्"  /  
+"ति"/ "यम्" ऎऩ्ऱु ूऩ्ऱाकप् पिरित्ताल् "प्राणऩ्"/ "अऩ्ऩम्"/  
+"आतित्यऩ्" ऎऩ्ऱु पॊरुळ्पटुम्.  वाक्कु - इतिल् अटङ््किय  
+चन्तस@कळुक्कु/ प्रुहति चन्तस् ऎऩ्पतु प्राणऩ्.  
+तण्णीराल्  
+प्राणऩुक्कु  
+पजष्ऴ  
+एऱ्पटुकिऱतु.  
+विस्वामित्रर्/ इन्तिरऩिटम् केट्टुक् कॊण्टतऱ्कु इणङ््क  
+इन्त्रऩ् चॊऩ्ऩतावतु:- नाऩ् प्राणऩ्/ ऎल्ला पुतङ््कळुम्  
+प्राणऩे/  आतित्यऩ् प्राणऩे.  ऎऩक्कु अऩ्ऩम्  इतुवे.  
+इतु वैच्वामित्रम् आकुम्.  (कौषीतकि उपनिषत्तिल् प्रतर्तन  
+वित्यै मुतलियवऱ्ऱिल् उळ्ळतु). मरम्/ चॆऴ इवऱ्ऱिल् आत्मा  
+चिऱितु विरिन्तिरुक्कुम्. पिराणिकळिटत्तिल् कॊ"्चम् अतिकम्.  
+मऩित उटलिल् इन्त विरिवज अतिकम्.  (चूीवात्मा) मऩित उटलिल्  
+वायज ऐन्तु वितमाक इरुक्किऱतु.  इवैकळुक्कु कट्टुप्पट्टतु  
+कण्/  
+कातु/  
+ूक्कु/मऩम्/  
+चॊल्  
+(वाक्कु).  
+वाक्किऩाल्  
+चॆय्यप्पटुम्   यचॗ"म् ऐन्तु वितम् (सोम याकमुम् चेर्त्तु)  
+उक्ति (अल्लतु) उक्त्तम् मिक मुक्कियमाऩतु. निष्केवल्यम्  
+ऎऩ्पतु उक्त्त चास्त्रम्.  इतु ऒरु वितमाऩ मन्त्र पाटम्.  पल  
+त्रुष्ऴ वितिकळ् इतिल् चॊल्लप्पटुकिऩ्ऱऩ (त्रुष्ऴ ऎऩ्पतु/  
+ऒऩ्ऱै मऱ्ऱॊऩ्ऱाकप् पाविप्पतु) प्रुहतीयै (आयिरमाक)  
+पावित्तु/ इन्त्रऩाक पावित्तु/ अतऩाल्  इन्त्र लोकत्तै  
+अटैयलाम्. मीण्टुम् पिऱप्पज उण्टु. आतित्य/ अक्ऩियिऩ्  
+(इरण्ऴऩ्) अम्चङ््कळ् चुक्ल चोणितङ््कळ्. इवै ऒऩ्ऱु  
+चेर्वताल् आत्मा इव्वजलकै अटैकिऱतु. आत्मावजक्कु आण्/  
+पॆण् ऎऩ्किऱ वित्यासम् इल्लै.  मऩुष्य आयजळ् नुसऱु वयतु.  
+अतावतु मुप्पतायिरम् नाट्कळ्ताऩ्. (नुसऱु ऎऩ्पतै 365ल्  
+पॆरुक्कातीर्कळ्. मॊत्तत्तिल् नुसऱु वयतु; नुसऱु वरुषम्  
+
+104
+
+[[P105]] अल्ल) प्रुहतिचन्तस् आयिरम् ऎऩ्ऱु चॊऩ्ऩतैप् पोल/  
+इन्त ऎण्णिक्कैयजम् मुऴवटैयजम् पोतु/ तेव रतत्तिल्  
+(ऐन्तु उरु) चॆऩ्ऱु परमात्मावै अटैयलाम्.  ऐन्तु उरु  
+ऎऩ्पतु - 1) वाक्कु - रतत्तिऩ् एर्क्काल्/ 2) कातुकळ्  -  
+चक्करङ््कळ्/ 3) कण्कळ् - कुतिरैकळ्/ 4) मऩम् - तेर् पाकऩ्  
+अल्लतु कऴवाळम्/ 5) प्राणऩ् - मुतलाळि (आत्मा)  
+इतिल् (ऐतरेयोपनिषत्तिल्) आत्म षट्कम्  
+उलकॆल्लाम् च्रुष्ऴप्पतऱ्कु मुऩ्पज आत्मा ऒऩ्ऱे.  
+(अतावतु  
+परमात्मा;  
+परमपजरुषऩ्)  
+इतु  
+सङ््कल्पित्तुक्  
+कॊण्टु च्रुष्ऴ चॆय्यत् तॊटङ््कियतु.  अम्पस् (स्वर्क्कम्)/  
+मरीचि (अन्तरिटी लोकम्)/ मरम् (पुलोकम्)/ अप्पज (पाताळम्).  
+लोक पालर्कळ् इवैकळै मुतलिल् च्रुष्ऴत्ततु. पिऱकु  
+चूलत्तिऩिऩ्ऱु ऒरु पजरुष वऴवत्तै उण्टाक्कियतु.  इतऱ्कु  
+अण्टम् पोल् वाय् इरुन्ततु.  वाक्कु/ ूक्कु/ कण्/ कातु  
+इन्त्रियङ््कळैयजम् अवैकळुक्काऩ तेवतैकळैयजम् पिऱकु  
+ह्रुतयम्/ प्राणऩ्/ मऩस्/ चन्त्रऩ्/ नापि/ अपाऩम्/ म्रुत्यज  
+तेवतै/  
+आण्  
+कुऱि/  
+वीर्येन्त्रियम्/  
+इप्पऴ  
+उण्टाक्कप्पट्टतु.  इवैकळुक्कु पचि/ताकत्तै परमात्मा  
+उण्टाक्कियतु.  अवैकळ् "नाङ््कळ् वचिप्पतु ऎङ््के?" ऎऩ्ऱु  
+केट्क/ परमात्मा मुतलिल् पचुवैक् कॊटुत्ततु.  पिऱकु  
+कुतिरैयैक्  
+कॊटुत्ततु.  
+मऩित  
+उटलै  
+उण्टाक्कि  
+कॊटुत्ततु.  पचि/ ताकम् इरण्टुम् ऎङ््कळ् इटम् ऎतु ऎऩ्ऱु  
+मऱुपऴयजम् केट्क "हविसिऩ्" पाकम् ऎऩ्ऱु  परमात्मा  
+चॊल्लिऱ्ऱु.  
+पिऱकु चूलत्तिलिरुन्तु अऩ्ऩत्तै उण्टाक्कियतु.  वाय्/  
+अपाऩम् ऎऩ्किऱ वायजविऩाले अऩ्ऩत्तै उण्ण तॆरिन्तु  
+कॊण्टतु.  प्राणऩ् ऎऩ्किऱ चूीवात्मा सीमा ऎऩ्किऱ  
+तलैयिऩ् उच्चियैप् पिळन्तु कॊण्टु उळ्ळे पजकुन्ततु.  इतु  
+"वित्रुति" ऎऩप्पटुम्.  इन्त चूीवात्मावजक्कु विHिप्पज (चूाक्रम्)  
+चॊप्पऩम् (स्वप्ऩम्) स@ष@प्ति (तुसक्कम्) ऎऩ्किऱ ूऩ्ऱु  
+निलैकळ् उण्टु. इवै यावजम् अHियक् वुऴयतु.  ऎङ््कुम्  
+प्रम्मम् (परमात्मा) व्यापित्तुळ्ळतु.  
+
+105
+
+[[P106]] चूीवात्मा/ मुतलिल् पजरुषऩिटत्तिल् वीर्यमाक इरुक्किऱतु.  
+पजरुषऩ् वीर्यत्तै ऒऩ्ऱु चेर्त्तु स्तिरीयिटत्तिल् चेर्त्तवजटऩ्/  
+इतु चूीवात्माविऱ्कु मुतल् पिऱप्पज.  पिऱकु ऎप्पोतुम् पोलप्  
+पिऱप्पतु इरण्टावतु पिऱप्पज. आयजळ् मुऴन्तु/  मरित्तु/  
+मऱुपऴयजम् पिऱक्किऱाऩ्. इतु ूऩ्ऱावतु पिऱप्पज.  इप्पऴ ऎण्ण  
+इयलात पिऱप्पजकळ्/ इऱप्पजकळ्/ चङ््किलित् तॊटर् पोल  
+चूीवात्मावजक्कु नटैपॆऱ्ऱुक् कॊण्ऴरुक्किऩ्ऱऩ.  
+वामतेवर् ऎऩ्किऱ महरिषि/ कर्प्पत्तिल् इरुक्कुम्पोते  
+मुऩ्चूऩ्मङ््कळैयॆल्लाम् अऱिन्तु/ पिऱन्तवजटऩेये कर्म  
+पन्तत्तिलिरुन्तु विटुपट्टु परमपतम् चेर्न्तार्/ ऎऩ्ऱु चॊल्वर्.  
+इतु ऎल्लोरालुम्/ रिषिकळाल् वुट इयलात चॆयल्.  
+परमात्मा चर्व चेषि.  प्रह्मा/ इन्त्रऩ्/ प्रचूापति ऎल्ला  
+तेवतैकळ्/ प"्च पुतङ््कळ्/ योनिचूङ््कळ्/ अयोनिचूङ््कळ्/  
+मुट्टैयिल्  
+पिऱप्पऩ/  
+कर्प्पत्तिल्  
+पिऱप्पऩ/  
+पजऴुक्कत्तिल्  
+पिऱप्पऩ/ पुमियै पिळन्तु पिऱप्पऩ/ पऱक्कुम् पिराणिकळ्/ नीर्  
+वाH्वऩ ऎऩ्ऱु इप्पऴ चूीवराचिकळ्  ऎल्लामुम्/ परमात्माविऩ्  
+आक्ै"क्कु उट्पट्टु/ अवऩुक्कु चेषऩाक इरुप्पवै.  
+मऩित उटलिल् ऎलुम्पजकळ् 360. अवऱ्ऱिल्  कॊऴुप्पज 360  
+आक 720.  ऒरु वरुटत्तिल् पकल् 360/ इरवज 360 आक 720.  उटल्  
+ऎऩ्किऱ कुऴचैयि्ल् ऎल्ला ूङ््किल्कळुक्कुम् आतारमाऩ नटु  
+ूङ््किल् पोल/ कण्/ कातु/ ूक्कु इवऱ्ऱिऱ्कु आतारमाऩ  
+प्राणऩै नाळुक्कु चममाक पावित्तु पावऩै चॆय्ताल्  
+आयजळ् मुतलिय पलऩ् किटैक्किऱतु.  
+अटीरङ््कळै 360/ 360 ऎऩ्ऱु इरण्टु पाकमाक आक्कि/  
+अवऱ्ऱिऩ् चेर्क्कैयै 360आक आक्कुङ््कळ् (ऎप्पऴ ऎऩ्ऱु  
+योचियजङ््कळ्).  पकल्/ इरवज/ चन्ति इवै मुऱैये 360 / 360/  360/  
+आक मॊत्तम् 1080 आकुम्. इप्पऴ प्रुहति 1080 आकिऱपऴ/  
+इतै ऎलुम्पज/ कॊऴुप्पज 540/ 540 आक पिरित्तु मऱुपऴयजम् वुट्ऴ  
+"1080" ऎऩ्ऱु चॊल्लि/ पावऩै चॆय्यजम् वितमुम् अतऩ् पलऩुम्  
+चॊल्लप्पटुकिऱतु.  
+चरीर पजरुषऩुक्कु/ रसम्/ प्रचॗ"ात्मा. सन्तस् पजरुषऩुक्कु/  
+रसम्/ अकारम्. वेतङ््कळ् ूऩ्ऱुक्कु/ रसम् पिरमऩ्. महा  
+
+106
+
+[[P107]] पजरुषऩ् ऎऩ्पतु सम्वत्सरम्.  इतऩ् रसम् आतित्यऩ्. सरीर  
+रचमाऩ प्रचॗ"ात्मावैयजम् महा पजरुषऩाऩ आतित्यऩैयजम्  
+ऒऩ्ऱाक पावऩै चॆय्वतु चॊल्लप्पटुकिऱतु.  परमात्मा/ तऩ्  
+आत्माविऩ् अन्तरात्मा ऎऩ्ऱु तॆळिय वेण्टुम् ऎऩ्ऱु ऒरु  
+मन्त्रम् चॊल्किऱतु. (अतावतु चूीवात्मावजक्कुम् आत्मा).  
+चरीरत्तै वीणैक्कु ऒप्पिट्टु इतै नऩ्कु तॆळिन्तवऩ्/ पार्  
+पजकऴुम्  
+वण्णम्  
+इरुप्पाऩ्  
+ऎऩ्पतु  
+चॊल्लप्पटुकिऱतु.  
+सम्हितैयिल्  
+"ण"कारम्  
+पलम्/  
+"ष"कारम्  
+प्राणऩ्.  
+परमात्मावे ऎल्लामुम् ऎऩ्ऱु इन्त उपनिषत्तु चॊल्किऱतु.  
+
+107
+
+[[P108]] 9 - चान्त्योक्योपनिषत्  
+इतु साम वेतत्तैच् चेर्न्ततु.  इतु "ताण्ऴ"  
+चाकैयिऩ् कटैचि पाकम्.  वेतव्यासर् प्रम्मस@त्रत्तिऱ्कु  
+ऎटुत्तुक् कॊण्ट उपनिषत्तुक्कळिल् इतुवे अतिकमाक  
+ऎटुत्ताळप्पट्टुळ्ळतु.  
+साम वेतत्तैच् चेर्न्तताकैयाल्/ उत्कीतत्तैप् पऱ्ऱि  
+इतु (इन्त उपनिषत्) चॊल्किऱतु.  प्रणवत्तै मुतलिल्  
+चॊल्लि/ पलवाऱु उपासऩङ््कळैच् चॊल्लि/ उत्कीत पतम्/  
+साम पतम्/ साम पॊतु/ अतऩ् अम्चङ््कळ्/ उट् पिरिवजकळ्  
+इवैकळिल्  
+उपासऩम्  
+चॆय्वतैच्  
+चॊल्लि/  
+ऐषिकम्/  
+आमुष्मिकम्  
+ऎऩ्ऱु  
+पल  
+पलऩ्कळुक्काऩ  
+उपासऩङ््कळैच्चॊल्लि पिऱकु मोटीत्तिऱ्काऩ पक्तियोकम्  
+इवऱ्ऱैच् चॊल्किऱतु.  
+ऎट्टु पिरपाटकङ््कळाक उळ्ळतु. पिरपाटकम् ऎऩ्पतु  
+अत्यायम्.  अत्यायत्तिल् अऩेक काण्टङ््कळ् (पिरिवजकळ्).  
+सामम् - वेत काऩम्.  "रुक्"कुकळिल् काऩम् पण्णप्पटुम्.  
+ऒव्वॊरु "रिक्"किलुम् काऩम् पण्ञम्पोतु अन्त काऩत्तै  
+ऐन्तु पाकमाक पिरिप्पार्कळ्. अवैयावऩ:-  
+1) हिङ््कारम्/  
+2) प्रस्तावम्/  
+3) उत्कीतम्/  
+4) प्रतिहारम्/  
+5) नितऩम्. इतै एHाकवजम् पिरित्तुच् चॊल्वार्कळ्.  
+1) हिङ््कारम्/ 2)  प्रस्तावम्/ 3) आति/ 4) उत्कीतम्/ 5)  
+प्रतिहारम्/ 6) उपत्रवम्/ 7) नितऩम्.  
+प्रपाटकम् -1 - प्रणवत्तै उत्कीतमाक उपाचिक्कच्  
+चॊल्किऱतु.  उत्कीतम् उलकिल् सारमाऩतु.  पुमियिऩ् सारम्  
+ऎतुवॆऩ्ऱाल्  
+विळैयजम्  
+पयिर्कळुक्कु  
+चूलम्  
+ूलमाक  
+इरुप्पताल् चूलम् - सारम्.  अतिल् उण्टाऩ ओषतिकळ्    सारम्.  
+इवऱ्ऱैच् चाप्पिट्ट मऩित उटल् सारम्. इन्त उटलिल् वाक्कु  
+
+108
+
+[[P109]] सारम्.  वाक्कुकळिल् "रुक्" सारम्.  इतऱ्कु मेल् साम काऩम्.  
+इतिल्  
+चिऱन्ततु  
+उत्कीतम्.  
+उपासऩम्  
+इल्लामल्  
+वितिक्कप्पट्टतैच् चॆय्तालुम् पलऩ् उण्टु.  उपासऩत्तोटु  
+चॆय्ताल्/  
+पलऩ्  
+मिकवजम्  
+अतिकम्.  
+इन्त  
+उत्कीतत्तै  
+
+-
+
+प्राणवायजवाक उपासिप्पोरुक्कु विरोतिकळ् अHिवर्.  
+कच्यप प्राचूपतिक्कु तिति/ अतिति ऎऩ्ऱु इरण्टु मऩैविकळ्.  
+इवरिऩ्  
+पजतल्वर्कळ्  
+तेवर्कळुम्/  
+अचुरर्कळुम्  
+आवर्.  
+इवर्कळुक्कुळ् चण्टै एऱ्पट्टतु.  अचुरर्कळै चॆूयिक्क  
+तेवर्कळ् मुऴवॆटुत्तु तेवर्कळ् ूक्किल् उळ्ळ इन्त्रियमाक  
+उत्कीतत्तिल्  
+चॊल्लप्पट्ट  
+"प्रणवत्तै"  
+उपासित्तऩर्.  
+अचुरर्कळ् अतैक् कॆटुत्तऩर्.  इप्पऴ वाक्कु/ कण्/ कातु/  
+मऩस्  
+ऎऩ्पतैयॆल्लाम्  
+उपासित्तऩर्.  
+अचुरर्कळ्  
+ऎल्लावऱ्ऱैयजम् कॆटुत्तऩर्. कटैचियिल् मुकत्तिल् उळ्ळ  
+प्राणऩाऩ  
+प्राणवायजवै  
+उत्कीतमाक  
+तेवर्कळ्  
+उपासित्ततुम् अचुरर्कळ् अतऩ् मीतु ऎऱिन्त पावङ््कळ् वॆळिये  
+चितऱि  
+ओऴयतु.(प्राणऩ्  
+पातिक्कप्पटविल्लै).  
+इव्वाऱाक  
+प्राणऩाक  
+पाविक्कप्पट्ट  
+उत्कीतत्तिऩ्  
+पॆरुमै  
+चॊल्लप्पट्टतु.  
+उत्कीत प्रणवत्तै अमिर्तम् ऎऩप्पटुम् प्रम्ममाक  
+उपासिक्कच् चॊल्किऱतु.  तेवतैकळ्/ म्रुत्यजवजक्कु पयप्पट्टु  
+वेत  वित्यैक्कुळ् पजकुन्तु वेत मन्त्रङ््कळाल् तङ््कळै  
+मऱैत्तुक् कॊण्टऩर्. अप्पोतु म्रुत्यज/ तण्णीरिल् मीऩैक्  
+कण्टाऱ् पोल् तेवतैयैप् पार्त्तु विट्टाऩ्. पिऱकु  
+अवर्कळ् अमिर्तमाऩ प्रणवत्तिले मऱैन्तु कॊण्टऩर्.  
+इङ््ङ्ऩम्  
+तङ््कळैक्  
+कात्तुक्  
+कॊण्टऩर्.  
+इप्पऴ  
+उपासिप्पवऩुक्कु " म्रुत्यज "  इल्लै/ पयमुमिल्लै.  
+कप्यास पजण्टरीकाटी त्रुष्ऴ ऎऩ्पतु चॊल्लप्पटुकिऱतु.  
+आकाचमाक उत्कीतत्तैप् पार्प्पवऩुक्कु उयर्न्त चूीवऩम् /  
+उयर्न्त उलकङ््कळ् किटैक्कुम्. (चौऩकर् -   चाण्ऴल्यरुक्कुच्  
+चॊऩ्ऩतु).  
+उषस्ति ऎऩ्किऱ महरिषि/ प"्चम् एऱ्पट्ट चमयत्तिल्  
+उणवज  
+किटैक्कामल्/  
+ऒरु  
+किरामत्तिल्/  
+याऩैक्कुक्  
+
+109
+
+[[P110]] कॊटुक्कप्पटुम् "कुल्माषम्" ऎऩ्किऱ उणवै/ उयिर् तरिक्क  
+वेण्टुम् ऎऩ्ऱ कारणत्ताल्/ याऩैप् पाकऩिटम् केट्टु/ ऒरु  
+कवळम् वाङ््किच् चाप्पिट्टार्.  आऩाल् तॊटर्न्तु    याऩैप्  
+पाकऩ् कॊटुत्त तण्णीरै "इतु ऎच्चिल् वेण्टाम्" ऎऩ्ऱु  
+चॊल्लिविट्टार्.  उयिर् तरिक्क कॊ"्चम् उणवज चाप्पिट्टाल्  
+पोतुम् ऎऩ्किऱ नियति इन्तत् तत्वत्तिल् चॊल्लप्पटुकिऱतु.  ऒरु  
+अरचऩ् याकम् चॆय्यप् पोकुम् चमयत्तिल् "प्रस्तापम्"/  
+"उत्कीतम्"/ "प्रतिहारम्" ऎऩ्किऱ   सामङ््कळुक्कु तेवतै यार्  
+यार् ऎऩ्ऱु रिक् वित्कुकळिटम् केट्क (याकत्तै नटत्ति  
+वैप्पवर्कळ्)/ अवर्कळ् तॆरियातु ऎऩ्ऱु चॊल्ल/ अरचऩ्  
+इवरैये (उषस्ति) (अच्चमयर् उषस्ति अन्त इटत्तुक्कु  
+वन्तु चेर्न्तार्) रिक्वित्ताक नियमित्तु अवरै मेऱ्कण्ट  
+सामङ््कळुक्कु  
+तेवतैकळैप्  
+पऱ्ऱिक्  
+केट्क  
+उषस्ति.  
+प्रस्तापम् ऎऩ्किऱ सामकाऩत्तिल् सर्व पुतङ््कळुक्कुम् पिऱवि/  
+अHिवज  
+इवैकळुक्कु  
+कारणमाक  
+उळ्ळ  
+"प्राण"  
+तेवतैयैयजम् / उत्कीतत्तिले "आतित्यऩ्" तेवतैयैयजम्/  
+प्रतिहारत्तिल्  
+"अऩ्ऩत्तैयजम्"  
+तेवतैयाकप्  
+पाविक्क  
+वेण्टुम्  
+ऎऩ्ऱु  
+चॊल्लि  
+याकत्तै  
+नटत्ति  
+वैत्तार्.  
+अऩ्ऩत्तैप् पॆऱक् कारणमाक उळ्ळ "चौवोत्कीतम्"  
+ऎऩ्किऱ उत्कीतम् इतिल् चॊल्लप्पटुकिऱतु. सामकाऩत्तिल्  
+इचैयिऩ् पॊरुत्तत्तिऱ्काक पजतिय अटीरङ््कळ् इरुक्कुम्.  
+अवै स्तोपाटीरङ््कळ् ऎऩप्पटुम्.  "हाउ" , "हाइ"  
+पोऩ्ऱवै.  
+1) स@र्योतयत्तिऱ्कु मुऩ्पज आटु/ माटुकळ् मेय्च्चलुक्कु  
+पजऱप्पटुम् कालम्  
+2) मऩितर्कळ् विHित्तॆऴुम् उतय कालम्  
+3) पऱवैकळ् पऱक्कुम् सङ््कव कालम्  
+4) तेवतैकळिऩ् उच्चिक् कालम्  
+5)अपराऩ्ऩ कालम्  
+6) अस्तमऩत्तिऱ्कु मुऩ्पज काल्नटैकळ् तिरुम्पजम् कालम्  
+7) पित्रुक्कळिऩ् अस्तमऩ कालम्.  
+इप्पऴ एऴु पिरिवजकळाक स@र्यऩै पावित्तु सामत्तै  
+उपासिप्पतु चॊल्लप् पटुकिऱतु.  
+
+110
+
+[[P111]] मेलुम्/  
+अतिम्रुत्युपासऩम्  
+विवरिक्कप्पटुकिऱतु.  
+मातङ््कळ् 12/ रुतुक्कळ्  5 (हेमन्त रुतु/ चिचिर रुतु ऒऩ्ऱाक  
+कणक्किटप्पटुकिऱतु) उलकङ््कळ् 3 .  चुुर्यऩ् 1 आक 21.  साम  
+पक्तिकळिल् ऎऴुत्तुक्कळ् 22.  इप्पऴ स@र्योपाचऩम्  चॆय्ताल्  
+म्रुत्यजवै  
+चूयित्तु  
+मोटीत्तिऱ्कु  
+अरुकतैयावतु  
+चॊल्लप्पटुकिऱतु.  सोम याकत्तिल् 3 यवऩङ््कळुक्कु  
+अतिपतियाऩ  
+वस@/  
+रुत्र/  
+आतित्यर्कळैप्  
+पऱ्ऱिय  
+सामङ््कळैच्  
+चॊऩ्ऩाल्  
+ूवजलकुम्  
+किटैक्कुम्  
+ऎऩ्ऱु  
+चॊल्लप्पटुकिऱतु.  
+1. मतुवित्यै  
+तेऩाक  
+चुुर्यऩैयै  
+त्याऩम्  
+चॆय्वतु.  
+चुुर्य  
+मण्टलत्तै/  
+तेवतैकळ्  
+उट्कॊळ्ळुम्  
+तेऩाकवजम्/  
+मेलुलकिल् अन्तरिटीम् ऎऩप्पटुम् तेऩ् अटै इरुप्पताकवजम्/  
+वण्टुकळ् मलर्कळिलिरुन्तु तेऩै ऎटुत्तु चेर्क्कुमाप्पोले  
+"वेत मन्त्रङ््कळ्" ऎऩ्ऱुम्/ वस@ - रुत्र - आतित्य - मरुत्  
+सात्य कणङ््कळ् 4 तिक्कुकळिलुम्/ मेल्पजऱत्तिलुम् निऱ्पताकवजम्  
+तेऩाक  
+चुुर्यऩैप्पावित्तुम्  
+अवऩुक्कु  
+अन्तर्यामियाक  
+पकवाऩै उपासऩम् चॆय्तल्.  
+2. कायत्री प्रह्म वित्यै  
+कायत्री चन्तस्स@क्कु ूऩ्ऱु पातङ््कळ्/ 24 अटीरङ््कळ्.  
+प्रह्मत्तिऱ्कु 4 पातङ््कळ् (पुतम्/ प्रुत्वि/ चरीरम्/ ह्रुतयम्) .  
+(6) वाक्काऩतु सर्व पुतङ््कळैयजम् कुऱिक्किऱतु.  (2) काक्किऱतु -  
+इरु कुणङ््कळ् .  प्रुत्वियै पातमाक उटैय इतऱ्कु सर्व  
+पुतङ््कळुम् आतारम् (3) अवैकळाल् मीळ मुऴयातु.  (4)  
+चरीरमायजम् (5) ह्रुतयमाकवजम् इप्पऴ प्रुह्मत्तिऱ्कु आतारमाक  
+इरुक्किऱतु.  इप्पऴ उपासिक्कच् चॊल्किऱतु.  इतऱ्कु अङ््कमाक  
+ह्रुतयत्तिल् नाऩ्कु पक्कङ््कळिलुम् / मेलुमाक ऐन्तु कुHिकळ्  
+इरुप्पताकवजम्/ अङ््कु प्राणऩ्कळ् च"्चरिप्पताकवजम्/ ऐन्तु  
+कुHिकळिलुम् ऐन्तु तुवारपालकर्कळ् मऱ्ऱुम् आतित्यऩ्/ चन्त्रऩ्/  
+अक्ऩि/  
+पर्चूऩ्यऩ्/  
+आकाचम्  
+इवैकळिऩ्  
+तेवतैकळ्  
+इरुप्पताकवजम् उपासऩम् चॆय्यजमाऱु चॊल्किऱतु.  इतु  
+"कायत्री प्रुह्म वित्यै"  ऎऩप्पटुम्.  
+
+111
+
+[[P112]] 3. कौटीय चॗयोतिर् वित्यै  
+प्रम्ममे वैच्वानरऩ्. इवऩ् अक्ऩिक्कु अन्तर्यामि.  
+इङ््ङ्ऩम् उपाचिक्कुम् मुऱैताऩ् इन्त वित्यै.  कातुकळै  
+कैकळाल्  
+ूऴय  
+पोतु  
+कातुक्कुळ्  
+ऒरु  
+चप्तम्  
+केट्किऱतल्लवा?  अतु/ इन्त प्रह्मत्तैक्  काट्टुकिऱतु.  
+4. चाण्ऴल्य वित्यै  
+प्रुम्ममे ऎल्लावऱ्ऱिऱ्कुम् कारणम् ऎऩ्ऱु अऱिन्तु काम  
+क्रोतङ््कळ् इऩ्ऱि चान्तत्तुटऩ् प्रुम्मत्तै उपासिप्पतु.  
+5. कोस विचॗ"ाऩम् (वित्यै)  
+तऩ् पजत्रऩ् तीर्क्क आयजळोटु इरुक्क चॆय्यप्पटुम्  
+उपासऩम्.  वायजवै तिक्कुकळिऩ् कुमारऩाक निऩैत्तु  
+मन्त्रङ््कळैच् चॊल्लि उपासिक्क वेण्टुम्.  
+6. पजरुष वित्यै  
+तऩ्ऩै ऒरु यक्"माक करुति तऩ् आयजट् कालत्तै (116  
+वरुषम्) ूऩ्ऱाक पिरित्तु वस@/ रुत्र/ आतित्यर्कळाक  
+निऩैत्तु/ पचि/ ताकङ््कळै तीटैीयाकवजम्/ उट्कॊळ्वतै  
+उपसत्ताकवजम् चिरिप्पज इवैकळै स्तोत्रङ््कळाकवजम्/ चास्तर  
+चम्पन्तमाक चॆय्यप्पटुवतै सम्पावऩैयाकवजम्/ मरणत्तै  
+अवप्रुतमाकवजम् पावित्तु/ चास्तिर वितिप्पऴ उपासित्ताल्/  
+नोयै विलक्कि नीऴत्तु वाH्वाऩ् ऎऩ्किऱतु. "ऐतरेय  
+महितासर्"  ऎऩ्पवर् इप्पऴ वाH्न्तताकच् चॊल्लप्पटुकिऱतु.  
+इवर्/ इन्त वित्यैयै/ स्वेत केतुवजक्कु  
+उपाचित्तताकवजम् चॊल्वर्.  अन्तिम कालत्तिल् चूपिक्क वेण्ऴय  
+मन्त्रङ््कळै  
+चूपित्ताल्/  
+मोटीम्  
+अटैवाऩ्  
+ऎऩ्ऱुम्  
+वुऱुकिऱतु. (तैत्तिरीय मुऴविल् चॊल्लप्पटुम् पजरुष वित्यै  
+इतुवल्ल).  
+
+112
+
+[[P113]] 7 - रैक्व वित्यै  
+इतु  
+सम्वर्क्क  
+वित्यै  
+ऎऩ्ऱुम्चॊल्लप्पटुम्.  
+"चूानच्रुति" ऎऩ्पवर् मिकवजम् तर्मिष्टर्.  वीटुकळ्/ चत्तिरङ््कळ्  
+कट्ऴ ऎल्ला इटङ््कळिलुम् अऩ्ऩताऩम् मुतलिय ऎल्ला  
+ताऩङ््कळैयजम् च्रत्तैयोटु चॆय्पवर्.  ऒरु नाळ् इरविल्  
+अवर्  
+तऩ्ऩुटैय  
+माळिकैयिऩ्  
+मेल्  
+माऴयिल्  
+पटुत्तिरुक्कुम्पोतु/  
+अवरुक्कु  
+मेले  
+आकायत्तिल्  
+अऩ्ऩङ््कळ् पऱन्तऩ.  अतिल् मुऩ्ऩे पोकुम् अऩ्ऩत्तै/  
+पिऩ्ऩे चॆल्लुम् अऩ्ऩम्/ "उऩक्कु कण्णिल्लैया ?  
+तर्मिष्टऩाऩ "चूानच्रुति"  पटुत्तिरुक्क अवऩ् मेलाक पऱन्तु  
+पोकिऱाये?" ऎऩ्ऱु केट्टतु.  मुऩ्ऩे चॆल्लुम् अऩ्ऩम्/  
+"वण्ऴयजटऩ् ऎप्पोतुम् वचि्क्कुम् रैक्रवरा इवर्?"  ऎऩ्ऱु  
+केट्टतु.  
+"अतु यार्? वण्ऴयोटु इरुक्कुम् रैक्वर्" ऎऩ्ऱु/  
+पिऩ्ऩाल् चॆल्लुम् अऩ्ऩम् केट्टतु.  
+"तोट्टङ््कळिल्  "क्रुतम्"  ऎऩ्किऱ आट्टम् तॆरिन्तवर्  
+ऎल्ला आट्टङ््कळुम् तॆरिन्ततऱ्कुच् चमम्.  "रैक्वर्" ऎल्लाम्  
+अऱिन्तवर्.  अन्त पॆरुमै इन्त चूानच्रुतिक्कु एतु?" ऎऩ्ऱु  
+मुऩ्ऩे चॆल्लुम् अऩ्ऩम् चॊल्लिऱ्ऱु.  
+इतैक् केट्टुक् कॊण्ऴरुन्त चूानच्रुति / कालैयिल्  
+ऎऴुन्तु "रैक्वर् ऎङ््किरुक्किऱार्?" ऎऩ्ऱु अऱिय ऎल्ला  
+पक्कङ््कळिलुम्  
+एवलर्कळै  
+अऩुप्पिऩार्.  
+पल  
+पेर्  
+काणविल्लै ऎऩ्ऱु तिरुम्पि वर/ ऒरुवऩ् मट्टुम् "ओरिटत्तिल्  
+वण्ऴयिऩ्  
+अऴयिल्  
+चिरङ््कुकळैच्  
+चॊऱिन्तु  
+कॊण्टु  
+अमर्न्तिरुक्किऱार्" ऎऩ्ऱु चॊऩ्ऩार्.  
+चूानच्रुति पचुक्कळ्/ कुतिरैकळ् इवऱ्ऱै एराळमाकक्  
+कॊण्टुपोय्  
+रैक्वरिटम्  
+कॊटुत्तु  
+अऴपणिन्तु  
+तेवताक्"ाऩम् उपतेचिक्क प्रार्त्तित्तार्.  रैक्वर् मऱुत्तार्.  
+मऱुपऴयजम्  
+एराळमाऩ  
+चॆल्वङ््कळैयजम्  
+मऱ्ऱुम्  
+तऩ्  
+पजत्रियैयजम्  
+कॊटुत्तु  
+उपतेचिक्कुमाऱु  
+प्रार्त्तित्तार्.  
+
+113
+
+[[P114]] इप्पोतु  
+मऩम्  
+कऩिन्तु/  
+रैक्वर्  
+उपतेचित्ततुताऩ्  
+रैक्ववित्यै.  
+8 - सम्वर्क वित्यै  
+(सत्य काम चूापालर् ऎऩ्किऱ महरिषि स्वेतकेतुवजक्कु  
+उपतेचित्ततु)  
+कापेयऩ्/ अपिप्रतारि/ ऎऩ्किऱ इरुवर् चाप्पिट उट्कार्न्त  
+चमयत्तिल् ऒरु प्रह्मच्चारि पिटैी केट्टार्.  इरुवरुम् पिटैी  
+पोटविल्लै.  प्रह्मच्चारि/ "उलकत्तै ताङ््कुपवऩ् नाऩ्कु  
+नाऩ्कु महात्माक्कळै विऴुङ््कियजळ्ळाऩ्.  पऱ्पल उरुवाक  
+वचिप्पवऩ् अवऩ्. इवऩै मऩितर्कळ् तॆरिन्तु कॊळ्वतिल्लै.  
+इन्त  
+अऩ्ऩम्  
+यारुक्कु  
+उळ्ळतो  
+अवऩुक्कु  
+अळिक्कप्पटविल्लै"  ऎऩ्ऱाऩ्.  
+कापेयऩ्/  
+"प्रह्मच्चारिये!  
+ऎल्लावऱ्ऱैयजम्  
+च्रुष्ऴप्पवऩ्  
+सर्वक्"ऩ्.  
+इवऩ्  
+ऒरुवरालुम्  
+चाप्पिटप्पटाततैच्  
+चाप्पिटुकिऱाऩ्.  
+इप्पऴ  
+नाङ््कळ्  
+उपासिक्किऱोम्" ऎऩ्ऱु चॊल्लि/ पिटैी अळित्ताऩ्.  
+अक्ऩि/ स@र्यऩ्/ चन्त्रऩ् इवऱ्ऱिऱ्कु लयस्ताऩम् वायज.  
+उटम्पिल् कण्/ कातु/ वाक्कु/ मऩस् इवैकळुक्कु लयस्ताऩम्  
+प्राणऩ्.  इवऱ्ऱैत् तॆरिन्तु उपासिप्पवऩ् / प्रह्मत्तै  
+अऩुपविप्पाऩ्.  (इतु पलऩ्) ऎऩ्ऱु  इतिल् चॊल्लप्पटुकिऱतु.  
+9 - षोटचकल प्रह्मवित्यै  
+सत्य  
+कामऩ्  
+ऎऩ्किऱ  
+महरिषियिऩ्  
+वरलाऱु  
+चॊल्लप्पटुकिऱतु.  
+सत्य  
+कामऩ्  
+आचार्यरै  
+वरिक्कप्  
+पोवतऱ्कु मुऩ्पज तऩ् तायारिटम्  कोत्रत्तिऩ् पॆयरैक्  
+केट्टाऩ्.  "कोत्रम् ऎतुवॆऩ्ऱु तॆरियातु" ऎऩ्ऱु चॊऩ्ऩ  
+तायार्/ आचार्यऩिटत्तिल् "ऎऩ् तायार् चूापालै.  नाऩ् सत्य  
+कामऩ् ऎऩ्ऱु चॊल्!"  ऎऩ्ऱाळ्.  
+
+114
+
+[[P115]] सत्य कामऩ् कौतम-हारित्रुपातर् ऎऩ्किऱ रिषियिटम्  
+चॆऩ्ऱु इतैच् चॊल्ल/ कुरुवजम् इवऩै अङ््कीकरित्तु  
+इळैत्त 400 पचुक्कळै वळर्त्तुवरच् चॊऩ्ऩार्.  अवऱ्ऱै  
+वॆकु  
+चिरमप्पट्टु  
+पल  
+वरुषङ््कळ्  
+वळर्त्तु  
+आयिरम्  
+पचुक्कळाक्किऩाऩ्. अवऱ्ऱिल् ऒरु काळै सत्य कामऩुक्कु  
+"प्रकाचवा" ऎऩ्किऱ पातत्तै उपतेचित्तु/ अतऱ्कु नाऩ्कु  
+अवयवङ््कळ्  
+ऎऩ्ऱु  
+वुऱि/  
+"अक्ऩि  
+उऩक्कु  
+इऩ्ऩॊरु  
+पातत्तैच् चॊल्लुम्" ऎऩ्ऱु चॊल्लिऱ्ऱु.  
+मऱुनाळ् "समिताताऩम्" चॆय्यजम् चमयत्तिल्/ अक्ऩि  
+"अऩन्तवाऩ्"  
+ऎऩ्किऱ  
+पातत्तैयजम्/  
+अतऩ्  
+नाऩ्कु  
+पाकङ््कळैयजम् उपतेचित्ततु.  "हम्सम् उऩक्कु ूऩ्ऱावतु  
+पातत्तैच् चॊल्लुम्" ऎऩ्ऱतु. मऱुनाळ् मालै  अऩ्ऩत्तिटम्  
+चॗयोतिष्माऩ्  
+ऎऩ्किऱ  
+पातत्तैयजम्/  
+अतऩ्  
+नाऩ्कु  
+पाकङ््कळैयजम् अऱिन्ताऩ्.  अऩ्ऩम्/ "मऱ्ऱॊरु पातत्तै  
+नीर्प्पऱवै चॊल्लुम्" ऎऩ्ऱतु.  अतऱ्कटुत्त मऱुनाळ् मालै  
+नीर्प्पऱवैयिटम् "आयतऩवाऩ्" ऎऩ्किऱ पातत्तैयजम्/ अतऩ्  
+पाकङ््कळैयजम् अऱिन्ताऩ्.  इप्पऴयाकक्  कऱ्ऱु  नऩ्कु अऱिन्त  
+आचार्यऩैप् पोऩ्ऱ तेचूस् मुकत्तिल् तॆरिय आयिरम्  
+माटुकळैयजम् ओट्ऴक् कॊण्टु आचार्यरिटम् चॆऩ्ऱाऩ्.  
+आचार्यर् इवऩैप् पार्त्तु "प्रह्मत्तै अऱिन्तवऩाक  
+उऩ् मुकम् चॊल्किऱतु. यार् उऩक्कु चॊऩ्ऩतु?" ऎऩ्ऱु केट्क/  
+सत्य कामऩ् ऎल्लावऱ्ऱैयजम् चॊल्लि / "इरुन्तालुम् आचार्य  
+मुकमाक उपतेचम् चॆय्यवेण्टुम्" ऎऩ्ऱु प्रार्त्तिक्क मऩम्  
+चन्तोषम् अटैन्तु आचार्यऩुम् उपतेचम् चॆय्तार्.  (इरण्टु  
+उपतेचमुम्-अतावतु ऎल्लाम् ऒऩ्ऱाक इरुन्तऩ).  
+इन्त सत्य कामऩिऩ् चिष्यऩ् उपकोसलऩ्.  पऩ्ऩिरण्टु  
+वरुटम् आचार्यऩिऩ् वैतीक अक्ऩियैप् पातुकात्तु वन्ताऩ्.  
+आचार्यऩ् इवऩुटऩ् इरुन्त मऱ्ऱ चिष्यर्कळुक्कु उपतेचम्  
+मुतलियवऱ्ऱै  
+मुऴत्तवर्  
+उपकोसलऩुक्कु  
+ऒऩ्ऱुम्  
+चॊल्लविल्लै.  
+आचार्यरुटैय  
+मऩैवि  
+प्रार्त्तित्तुम्  
+ऎतुवजम् चॊल्लामल्/ आचार्यऩ् वॆळियुर् चॆऩ्ऱु विट्टार्.  
+
+115
+
+[[P116]] पऩ्ऩिरण्टु वरुष कालम् पातुकात्तु वन्त अक्ऩि  
+इवऩिटम् करुणै कॊण्टु "कम ऎऩ्पतु नमतु चुकम्/ वम्  
+ऎऩ्पतु इन्त्रियम् अल्लतु वाऩम् पोऩ्ऱतु ऎऩ्ऱुम्/  
+प्राणऩ्  प्रुह्मम्/ कम्-प्रुह्मम् (वम्) ऎऩ्ऱु उपतेचित्ताऩ्.  
+पिऱकु "अक्ऩि वित्यैयै" उपतेचित्तु इतऱ्कु मेल् उऩक्कु  
+आचार्यऩ् उपतेचिप्पार् ऎऩ्ऱु अक्ऩि चॊऩ्ऩाऩ्.  
+वॆळियुर्  
+चॆऩ्ऱिरुन्त  
+आचार्यऩ्  
+तिरुम्पि  
+वन्तार्.  
+चिष्यऩिऩ्  
+मुकत्तैप्  
+पार्त्तार्.  
+"प्रह्म  
+तेचूस्  
+प्रकाचिक्किऱते?  
+यार्  
+उपतेचित्ततु?"  
+ऎऩ्ऱु  
+केट्टार्.  
+उपकोसलऩ् नटन्त उण्मैयैच् चॊऩ्ऩाऩ्.  आचार्यऩ्  
+चन्तोषमटैन्तु मेऱ्कॊण्टु उपतेचम् चॆय्तार्.  अतावतु  
+आत्मावाऩतु त्रेकत्तिल् इरुप्पतु.  आत्माविऱ्कु अHिवज  
+किटैयातु.  इतै नऩ्कु तॆरिन्तु कॊण्टाल् पापम्  
+आत्माविल्  
+ऒट्टातु  
+ऎऩ्ऱु  
+आरम्पित्तु  
+पलवऱ्ऱैयजम्  
+उपतेचित्तार्.  इव्वाऱु उपासऩम् चॆय्तवऩ् मुमुटी@वाक  
+इरुप्पताल्  
+इवऩ्  
+मरणमटैन्त  
+पिऱकु  
+इवऩुक्कु  
+चॆय्यवेण्ऴय चटङ््कुकळ् चॆय्याविट्टालुम् इवऩ् आत्मा  
+अर्च्चिराति  
+मार्क्कम्  
+ऎऩ्किऱ  
+तेवयाऩ  
+मार्क्कत्ताले  
+प्रह्मत्तिटम् चेर्क्कप्पटुवाऩ्.  इतऩ् पिऱकु तुक्कम् ऎऩ्पते  
+किटैयातु ऎऩ्ऱु उपतेचित्तार्.  
+10 - मेले चॊल्लप्पट्टतु  उपकोसल वित्यै.  
+11 - नटुविल् अक्ऩि उपतेचित्ततु इतैच् चार्न्त अक्ऩिवित्यै  
+(आक/ टेीाटच कलै प्रह्मवित्यै/ उपकोसल वित्यै/  
+अक्ऩि वित्यै ूऩ्ऱुम् चॊल्लप्पट्टतु)  
+12 - प्राण वित्यै  
+प्राणऩ् ूत्ततु.  अतावतु कर्प्प वासत्तिल् प्राणऩ्  
+एऱ्पट्ट  
+पिऱकुताऩ्  
+मीति  
+इन्त्रियङ््कळ्  
+उण्टाकिऩ्ऱऩ.  
+आतलाल् प्राणऩ् "चॗयेष्टऩ्".  
+प्राणऩुक्कुम्  
+मीति  
+इन्त्रियङ््कळुक्कुम्  
+ऒरु  
+कलकम्  
+एऱ्पट्टतु. "यार् उयर्न्तवर्?"  ऎऩ्पते अतु.  स्रुष्ऴ चॆय्त  
+
+116
+
+[[P117]] प्रचूापतियिटम् चॆऩ्ऱु/ इन्त व्यवहारत्तै तीर्क्कुमाऱु  
+केट्टुक् कॊण्टऩ.  अवर् उङ््कळुक्कुळ् यार् चरीरत्तिलिरुन्तु  
+वॆळिप्पट्टाल् चरीरम् कुलैन्तु पोकुमो अवरे च्रेष्टर्/  
+उयर्न्तवर् ऎऩ्ऱार्.  
+वाक्कु ऒरु वरुष कालम् चरीरत्तै विट्टु वॆळिप्पट्टु  
+इरुन्ततु.  ऊमै पोल चरीरम् वाH्न्ततु.  इतैप्पोलवे  
+कण्कळ्/ कातुकळ्  मऱ्ऱ इन्त्रियङ््कळुम् वॆळिप्पट्टु चरीरत्तै  
+चोतित्ततु. चरीरत्तिल् अन्तन्त अङ््कत्तिऱ्कु कुऱैवज एऱ्पट्टते  
+तविर/ चरीरम् चूीवित्तिरुन्ततु.  
+प्राणऩ्/ चरीरत्तै विट्टु वॆळिये किळम्पिऩ तरुणत्तिल्  
+ऎल्ला अवयवङ््कळुम् चॆयलिHक्कत् तॊटङ््किऩ. अवै  
+प्राणऩै वॆळिये पोक वेण्टाम् ऎऩ्ऱु वेण्ऴ/  
+प्राणऩे च्रेष्टऩ् अतावतु उयर्न्तवऩ् ऎऩ्ऱऩ.  प्राणऩ्  
+तऩक्कु अऩ्ऩम्/ आटै ऎल्लाम् अळिक्क वेण्टुम् ऎऩ्ऱु  
+केट्टतु.  अऩ्ऩम् प्राणऩुक्कु ऎऩ्ऱुम्/ मुऩ्ऩुम् पिऩ्ऩुम्  
+अरुन्तुम् आचमऩ तीर्त्तम् प्राणऩुक्कु उटै ऎऩ्ऱुम् चॊल्लि  
+अवैयावजम्  प्राणऩै उपाचित्तऩ.  
+13. प"्चाक्ऩि वित्यै  
+अरुण  
+महरिषियिऩ्  
+कुमारर्  
+आरुणी.  
+अवरिऩ्  
+कुमारर्  
+च्वेतकेतु. अवर् ऒरु चमयम् पा"्चाल तेचत्तिल् नटन्त  
+सतस्स@क्कु  
+(विवातङ््कळ्  
+नटक्कुम्  
+चपै)  
+चॆऩ्ऱार्.  
+प्रवाहणऩ् ऎऩ्ऱ पा"्चाल तेचत्तु अरचऩ् नटत्तिय चपैक्कु  
+अवर् चॆऩ्ऱार्.  अन्त अरचऩ् च्वेतकेतुवै चिल केळ्विकळ्  
+केट्टार्.  
+अरचऩ्:  
+रिषिपजत्ररे!  
+उमक्कु  
+तकप्पऩार्  
+उपतेचङ््कळैच्  
+चॆय्तिरुक्किऱारा?  
+च्वेतकेतु:  आम्  
+
+117
+
+[[P118]] अरचऩ्: प्रचैूकळ् मरणम् अटैन्त पिऱकु पोकुम् इटम् ऎतु?  
+(अतावतु  
+याक  
+ताऩ  
+पुर्त्ताति  
+पजण्य  
+कर्माक्कळैच्  
+चॆय्तवर्कळ् ऎन्त लोकत्तिऱ्कु पोकिऱार्कळ्)?  
+च्वेतकेतु: तॆरियातु  
+अरचऩ्: तिरुम्पि वरुम् वHि ऎतु? (याकातिकळै अऩुष्ऴत्तवर्  
+तिरुम्पि वरुम् वH ि ऎतु?)  
+च्वेतकेतु:  तॆरियातु  
+अरचऩ्: तेवयाऩ मार्क्कम्/ पित्रुयाण मार्क्कम् इवऱ्ऱिऩ्  
+वेऱुपाटु  
+तॆरियजमा?  
+(वेत्तपतो  
+तेवयाऩस्य  
+पित्रुयाऩस्यच व्यावर्त्तऩा?)  
+च्वेतकेतु: तॆरियातु  
+अरचऩ्: मेलुलकम् चॆऩ्ऱवर्कळ् यार् तॆरियजमा? (इन्त  
+लोकत्तिलिरुन्तु  
+चॆल्पवर्कळिल्  
+स्वर्क्क  
+लोकत्तै  
+अटैयातवर्कळ् यार्?)  
+च्वेतकेतु: तॆरियातु  
+अरचऩ्: ऐन्तावतु आह@तियिल् मऩितऩ् पिऱक्किऱाऩ् ऎऩ्पतु  
+तॆरियजमा? (वेत्त यता प"्म्यामाह@ तावाप पजरुषवचसो  
+पवन्तीति?)  
+च्वेतकेतु: ऒऩ्ऱुम् तॆरियातु  
+इङ््ङ्ऩम् केळ्विकळ् केट्ट पा"्चाल तेचत्तु अरचऩ्  
+"रिषिपजत्ररे/ इवै ऒऩ्ऱैयजम् अऱियातु/ नीर् पॆऱ्ऱुक् कॊण्ट  
+उपतेचम्  
+ताऩ्  
+ऎऩ्ऩ?  
+ऎप्पऴ  
+उपतेचम्  
+पॆऱ्ऱताकक्  
+वुऱमुऴयजम्?" ऎऩ्ऱु केट्क/ च्वेतकेतु माऩपङ््कप्पट्टु  
+तकप्पऩारिटम् ओऴ वन्तु (आरुणि) विषयत्तैच् चॊल्ल/ अवर्  
+तऩक्कु इतैप् पऱ्ऱि ऒऩ्ऱुम् तॆरियातु ऎऩ्ऱु वरुत्तप्पट्टु/  
+अरचऩिटमे केट्कलाम् ऎऩ्ऱु पजऱप्पट्टार्. च्वेत केतुवैयजम्  
+
+118
+
+[[P119]] अैHत्तार्.  पिळ्ळै वरविल्लै.  ताऩ् मट्टुम्/ प्रवाहणऩ्  
+ऎऩ्किऱ  
+अन्त  
+पा"्चाल  
+तेचत्तु  
+अरचऩिटम्  
+चॆऩ्ऱार्.  
+तऩ्ऩुटैय पिळ्ळैयिटम् केट्ट केळ्विकळुक्कु तऩक्कु पतिल्  
+तॆरियातु ऎऩ्ऱुम् अतै तॆरिन्तु कॊळ्ळ वन्तिरुप्पताकवजम्  
+चॊऩ्ऩार्.  
+अरचऩ्  
+आरुणि  
+ऎऩ्किऱ  
+उत्तालकरुक्कु  
+उपतेचित्तते "प"्चाक्ऩि वित्यै".  
+च्रत्तैयोटु पजण्य कर्माक्कळैच् चॆय्तवऩ् मरणम्  
+अटैन्ततुम्/ उटलिल् इरुन्तु किळम्पिय  अवऩुम् (चूीवात्मा)/  
+प्राणेयन्त्रियङ््कळुम्/ पुत स@टी्म सरीरम् ऎटुत्तु/ मुतल्  
+अक्ऩियाऩ "स्वर्क्कत्तिल्" होमम् चॆय्यप्पटुकिऱतु.  वॆकु  
+पोक्यमाऩ सरीरम् ऎटुत्तु (पोक सरीरम्) पोकङ््कळै  
+अऩुपवित्त पिऱकु इन्त पुत स@टी्म सरीरम् "मेकम्" ऎऩ्किऱ  
+अक्ऩियिल् चेर्क्कप्पटुकिऱतु.  पिऱकु मैH ूलमाक/ पुमि ऎऩ्किऱ  
+निलत्तिल्  
+विऴुन्तु/  
+ताऩ्यङ््कळिल्  
+पजकुन्तु/  
+आकारमाक  
+पजरुषऩिऩ् (नालावतु अक्ऩि) उटलिल् चेर्न्तु/ पिऱकु स्त्री  
+ऎऩप्पटुम् ऐन्तावतु अक्ऩियिल् चेर्न्तु एऱक्कुऱैय पत्तु  
+मातङ््कळ् इरुन्तु उलकिल् पिऱक्किऱतु.  इतुवे प"्चाक्ऩि  
+वित्यै.  आयजळ् पर्यन्तम् वरै इरुन्तु/ मऱुपऴयजम् मरणम्  
+अटैन्तु/ मुऩ्पज चॊऩ्ऩतैप् पोल ऐन्तु अक्ऩिकळिल्  
+इरुन्तु मऱुपऴयजम् पिऱन्तु इप्पऴ ऎण्णऱ्ऱ चङ््किलित्  
+तॊटराक/ चूीवऩ् पिऱविकळ् ऎटुक्किऱतु. इप्पऴ इरुप्पतै  
+उणर्न्तु आत्मावै वेऱाकप् पावित्तु/ उपासिप्पवरुम्  
+च्रत्तैयजटऩ्  
+प्रह्मत्तैये  
+उपासिप्पवरुम्/  
+मरणम्  
+अटैन्ततुम् "तेवयाऩ मार्क्कम्" ऎऩ्ऱु चॊल्लप्पटुम्  
+अर्च्चिराति  
+मार्क्कत्ताले  
+प्रह्मत्तै  
+अटैकिऩ्ऱऩर्.  
+(अर्च्चिराति मार्क्कम् - इतिल् विरिवाकवे चॊल्लप्पटुकिऱतु)  
+यक्"म् चॆय्तवर्कळ्/ कुळम् मुतलियऩ वॆट्ऴयवर्कळ्/  
+आलयम् कट्ऴयवर्कळ्/ ताऩ तर्मम् चॆय्तवर्कळ्/ पित्रुयाऩ  
+मार्क्कमाऩ पजकै/ इरवज/ क्रुष्ण पटीम्/ तटीिणायऩम्/ पित्रु  
+लोकम्/ आकाचम्/ चन्त्र लोकम् ूलमाक स्वर्क्कम् चॆऩ्ऱु  
+पोकत्तै अऩुपवित्तु पिऱकु आकाचम्/ वायज/ पजकै/ मेकम्/  
+मैH/ ओषतिकळ् ऎऩ्ऱु तिरुम्पि वन्तु पजरुषऩिटम् पोय्  
+चेर्वतिल् मुऩ् कर्म विऩैकळुक्कु तक्कपऴ तामतम् मुतलियऩ  
+
+119
+
+[[P120]] एऱ्पट्टु कर्प्पम् ूलमाक स्त्रीयै अटैन्तु - मऱुपऴयजम्  
+चूऩऩम्/  मऱुपऴयजम् मरणम्.  इप्पऴ पलप्पल चूऩ्मङ््कळ्.  
+कॊचु/  
+पजऴु/  
+पुच्चि  
+पोऩ्ऱ  
+चून्तुक्कळ्  
+पिऱप्पतुम्/  
+मरिप्पतुमाय् इरुक्कुम्.  इवऱ्ऱिऱ्कु मेलुलकम् ऎऩ्पतु इल्लै.  
+स्वर्क्क लोकम् ताऩ् अक्ऩि.  स@र्यऩ्-समित्. स@र्य  
+किरणङ््कळ्-पजकै. अहस् - अर्च्चिस्.  चन्त्रऩ्-अङ््कारम्  
+अतावतु  तणल्. नटीत्तिरङ््कळ् - नॆरुप्पज पॊऱिकळ्.  
+14. वैच्वानर वित्यै  
+प्राचीऩचालर् / चत्ययचॗ"र्/ इन्त्रत्यजम्ऩर्/ चूऩर्/ पजऴलर् -  
+आकिय ऐन्तु महरिषिकळुम् ऒऩ्ऱु वुऴ "नम् आत्मा यातु?  
+प्रह्मम् यातु?" ऎऩ्ऱु विचारम् चॆय्तु/ तॆळिवज एऱ्पटामल्/  
+अरुण  
+महरिषियिऩ्  
+पजतल्वराऩ  
+उत्तालक  
+महरिषियै  
+अञकिऩर्.  अवरुम् इतै नाऩ् अऱियेऩ् अल्लेऩ्!  इतऩै  
+अऱिन्तवर् केकय तेचत्तु अरचऩ् अच्वपति ऎऩ्पवर्.  अवरै  
+अञकुवोम्  
+ऎऩ्ऱु  
+आऱु  
+महरिषिकळुम्  
+अच्वपतियै  
+अटैन्तऩर्.  अच्वपति मऩ्ऩर् इन्त महरिषिकळैक् कॊण्टु  
+रुत्  
+विक्कुकळाक  
+वरित्तु  
+याकम्  
+चॆय्तु  
+तटीिणैयै  
+कॊटुक्किऱेऩ् ऎऩ्ऱार्.  इवर्कळ् वैच्वानर वित्यैयै  
+ताऩमाक (तटीिणै) वेण्ऴऩर्.  
+अरचऩ् इवर्कळै ऒव्वॊरुवराक अैHत्तु/ वैच्वानर  
+उपासऩम् इतुवरै ऎप्पऴ चॆय्किऱार्कळ् ऎऩ्ऱु केट्टाऩ्.  
+प्राचीऩचालर् त्यजलोकत्तैयजम्/ चत्ययचॗ"र् आतित्यऩैयजम्/  
+इन्त्रत्यजम्ऩर् वायजवैयजम् चूऩर् आकाचत्तैयजम्/ पजऴलर्  
+चूलत्तैयजम्/  
+उत्तालकर्  
+प्रुत्वियैयजम्  
+उपाचिप्पताकच्  
+चॊऩ्ऩार्कळ्.  
+अरचऩ्/  
+इवै  
+यावजम्  
+वैच्वानर  
+आत्माविऩ्  
+अवयवङ््कळ्.  इवै इम्मै पलऩै मट्टुमे अळिक्कुम्.  
+आऩाल् इवऱ्ऱैयॆल्लाम् चेर्त्तु "विच्व%प वैच्वानर"  
+उपासऩम् चॆय्य वेण्टुम् ऎऩ्ऱु उपतेचित्ताऩ्.  इतऩ् पलऩ्  
+"परप्रम्म उपासऩै"  ऎऩ्ऱुम् चॊऩ्ऩाऩ्.  
+
+120
+
+[[P121]] इवऱ्ऱै  
+तऩ्  
+उटलिल्  
+अङ््कङ््कळाक  
+वैत्तु  
+प्राणाक्ऩियै वैच्वानर अक्ऩियाक पावित्तु/ अऩ्ऩत्तै  
+ऐन्तु  
+प्राणाह@तिकळाक  
+मुऱैप्पऴ  
+चॆय्वतु  
+प"्च  
+प्राणङ््कळ्  
+इप्पऴ  
+उपासित्ताल्/  
+अवऱ्ऱिऩ्  
+वHिये  
+इन्त्रियङ््कळ्/ अवऱ्ऱै नियमिक्कुम् तेवर्कळ्/ अवर्कळ् चार्न्त  
+उलकङ््कळ्/ यावजम् तिरुप्ति अटैयजम्.  इप्पऴ उपासिप्पवऩिऩ्  
+पापम्  तीयिल् इट्ट प"्चु पोल ऎरिन्तु पोकुम् ऎऩ्ऱु  
+चॊऩ्ऩाऩ्.  
+15. सत्वित्यै  
+अरुण महरिषियिऩ् पेरऩ् च्वेतकेतु.  उत्तालकरिऩ्  
+कुमारऩ्.  पऩ्ऩिरॆण्टु वयताऩ च्वेतकेतु तकप्पऩारिऩ्  
+कट्टळैप्पऴ कुरुकुल वासम् चॆय्तु  वेतत्तै ऎल्लाम्  
+अत्ययऩम् चॆय्तु 24 वयतिल् तिरुम्पि वन्ताऩ्.  
+उत्तालकर्  
+पिळ्ळैयैक्  
+केट्टार्.  
+च्वेतकेतु  
+ऎल्लावऱ्ऱैयजम् कुरुकुलवासत्तिल् अऱिन्तु कॊण्टाया?  
+ऎतैक् केट्टु/ चिन्तऩै चॆय्तु/ त्याऩित्ताल्/ उलकत्तिल्  
+ऎल्लावऱ्ऱैयजम् केट्टु चिन्तित्तु त्याऩिक्कप् पॆऱ्ऱताक  
+आकुमो  
+अप्पऴ  
+सर्वत्तैयजम्  
+नियमिक्कुम्पऴयाऩतै  
+आचार्यऩ् उपतेचित्तारा?  नी केट्टु तॆरिन्तु कॊण्टाया?  
+च्वेतकेतुवजक्कु पतिल् चॊल्ल तॆरियविल्लै.  आचार्यऩ्  
+इतैच्  
+चॊल्लविल्लैये/  
+तन्तैयिटमे  
+प्रार्त्तिप्पोम्  
+ऎऩ्ऱु  
+तन्तैयिटम्  
+इतऱ्कु  
+अवरैये  
+उपतेचमाक  
+चॊल्लुमाऱु केट्टुक् कॊण्टाऩ्.  
+उत्तालकर् चॊऩ्ऩार्.  
+सत् ऎऩ्किऱ वस्तु/ ताऩ् पलवाऱाक आकक्कटवेऩ्  
+ऎऩ्ऱु     सङ््कल्पम् चॆय्तु कॊण्टु "तेचूस्"सै  
+च्रुष्ऴत्ततु.  "तेचूस्"साक इरुन्तु सङ््कल्पम् चॆय्तु  
+कॊण्टु चूलत्तै च्रुष्ऴत्ततु.  चूलमाक इरुन्तु इव्वाऱु  
+प्रुत्वियै च्रुष्ऴत्ततु.  इवैकळ् पुमियिल् पिराणिकळ् ऎऩ्ऱ  
+पुतङ््कळायिऩ. अन्त पिराणिकळ् अण्टचूम्/ चूीवचूम्/ उत्पिचॗ"म्  
+
+121
+
+[[P122]] ऎऩ्ऱु  
+ूऩ्ऱु  
+वकै.  
+अण्टचूम्  
+
+-
+
+मुट्टैयिलिरुन्तु  
+उण्टावतु.  
+चूीवचूम्  
+
+-
+
+पिराणिकळिटमिरुन्तु  
+पिऱप्पतु  
+(मऩितर्कळैयजम् चेर्त्तु) उत्पिचॗ"म् - पुमियै पिळन्तु  
+वळर्वतु  
+(मरम्/  
+चॆऴ/कॊऴकळ्).  
+(उत्पिचॗ"त्तिल्  
+वियर्वैयिलिरुन्तु उण्टावतुम् चेरुम्).  
+सत् ऎऩ्पतु चूीवात्मावोटु प्रवेचित्तु/ पलवकै नाम  
+%पङ््कळै उण्टाक्क चङ््कल्पित्तुक् कॊण्टु/ अतऱ्काक  
+तेचूस्/ चूलम्/ प्रुत्वि ऎऩ्किऱ ूऩ्ऱु मका पुतङ््कळैयजम्  
+त्रुवित्क्करणम् चॆय्ततु.  अतावतु चूलत्तिल् मऱ्ऱ इरण्टुम्  
+(तेचूस्/ प्रुत्वि) कलन्तिरुक्कुम्.  तेचूस्सिल् चूलम्/ प्रुत्वि  
+कलन्तिरुक्कुम्.  प्रुत्वियिल् तेचूस्/ चूलम् कलन्तिरुक्कुम्  
+(इवऱ्ऱै प"्च पुतङ््कळ् ऎऩ्ऱु चॊल्लुम्पोतु प"्चीकरणम्  
+ऎऩ्ऱु पॆयर्).  
+इप्पऴ  
+कलन्तिरुप्पतिलिरुन्तु  
+उटलै  
+च्रुष्ऴत्तु/  
+चूीवात्मावजटऩ् ताऩुम् अतऩ् उळ्ळे पजकुन्तु/ ऒव्वॊरु  
+वस्तुवाकवजम्/  
+"चत्"  
+ऎऩ्किऱ  
+परप्रम्मम्  
+इरुक्किऱतु  
+
+.
+
+ऒव्वॊऩ्ऱिलुम् अचेतऩम्/ चेतऩऩ्/ ईच्वरऩ्   चेर्न्तु  
+इरुक्किऱतु ऎऩ्पतै अऱिवायाक.  
+तेचूस्स@क्कु निऱम् चिवप्पज. चूलत्तिऱ्कु निऱम् वॆण्मै.  
+प्रुत्विक्कु निऱम् करुप्पज.  नॆरुप्पज ऎरियजम्पोतु इन्त ूऩ्ऱु  
+निऱङ््कळैयजम् काणलाम्.  
+इप्पऴ  
+ूऩ्ऱु  
+महा  
+पुतङ््कळिलिरुन्तु  
+उण्टाऩ  
+अऩ्ऩम्/  
+उटलै  
+वळर्त्तु/  
+ूऩ्ऱु  
+परिणामङ््कळैप्  
+पॆऱुकिऩ्ऱतु.  असारपाकम् - मलमाक आकिऱतु.  सारपाकम् -  
+उटलिल् माम्सम्.  मिकवजम् सारमाऩतु मऩसै पोषिक्किऱतु.  
+अरुन्तुम् चूलमुम्/ नीर्/ इरत्तम्/ मऩसै पोषिक्कुम् पाकम्  
+ऎऩ्ऱु ूऩ्ऱाक माऱुकिऱतु.  तेचेूामयमाऩ आकारमुम्/  
+ऎलुम्पज/ अतऱ्कु वेण्ऴय स्ऩेहम् (पचै)/ वाक्कै  
+वळर्क्कुम् पाकम् ऎऩ ूऩ्ऱाक माऱुकिऱतु.  आक मऩस्-  
+अऩ्ऩमयम्/ प्राणऩ्- चूलमयम्/ वाक्कु - तेचेूामयम्.  
+
+122
+
+[[P123]] "15 नाट्कळ् आकारम् इल्लामल् वॆऱुम् चूलत्तै पाऩम्  
+पण्णि वन्ताल्वुट/ प्राणऩ् अHियातु.  अप्पऴ इरुन्तु  
+मऱुपऴयजम् ऎऩ्ऩिटम् वा" ऎऩ्ऱार् तकप्पऩार्.  
+च्वेतकेतु/ अप्पऴये 15 नाट्कळ् पट्ऴऩि किटन्तु  
+अप्पोतु तीर्त्तत्तै मात्तिरम् अरुन्ति तकप्पऩारिटम् वन्ताऩ्.  
+तकप्पऩार् वेतङ््कळैच् चॊल्लच्चॊऩ्ऩार्.  च्वेतकेतुवाल्  
+ऎतुवजम् चॊल्लमुऴयविल्लै.  अप्पोतु "नी चाप्पिटात पोतु  
+16 अम्चङ््कळिल् 15 अम्चङ््कळ् पोय् विट्टऩ. इप्पोतु  
+चाप्पिट्टु विट्टु वा"  ऎऩ्ऱार्. च्वेतकेतु चाप्पिट्ट पिऱकु  
+चॊल्वतऱ्कु पलम् वन्ततु. अऩ्ऩत्ताल् पजष्ऴ एऱ्पटुकिऱतु  
+ऎऩ्ऱु  
+विळक्किऩार्.  
+इतैप्पोल  
+ऎल्ला  
+उलकुक्कुम्  
+कारणमाऩ वस्तु ऎल्लावऱ्ऱिलुम् उट्पजकुन्तु नियमिक्कुम्  
+चक्तियोटु इरुक्किऱतु ऎऩ्ऱु चॊऩ्ऩार्.  
+पलवकै  
+पजष्पङ््कळिलिरुन्तु  
+तेऩीक्कळ्  
+तेऩैच्  
+चेकरिक्किऩ्ऱऩ.  अन्त तेऩ् तुळिकळ्/ "नाऩ् इन्त पजष्पत्तैच्  
+चेर्न्तवऩ्" ऎऩ्ऱु तऩियाक पिरित्तुच् चॊल्ल मुऴयजमा?  
+अप्पऴये  
+"सत्"  
+ऎऩप्पटुम्  
+परामात्माविटम्  
+ऒऩ्ऱिऩ  
+चूीवात्माक्कळ्/  
+तङ््कळैत्  
+ताङ््कळे  
+तॆरिन्तु  
+कॊळ्ळ  
+इयलातु.  
+पल नतिकळिलिरुन्तु तण्णीर् समुत्तिरत्तिल् चेर्न्त पिऱकु  
+अवै इऩ्ऩिऩ्ऩ नतियिऩ् चूलम् ऎऩ्ऱु पिरित्तु चॊल्ल  
+मुऴयजमा?  मुऴयातु.  
+ऒरुवऩ् मरणम् अटैयजम् तरुवायिल्  अवऩैच्  
+चेर्न्तवर्कळ् अरुकिल् अमर्न्तु चिल केळ्विकळ्  केट्कुम्पोतु  
+अवऱ्ऱै अवऩ् उणर्वतिल्लै.  एऩॆऩिल् अवऩतु वाक्कु  
+मऩस्सिलुम्/ मऩस् प्राणऩिलुम्/ प्राणऩ् तेचूस् ऎऩप्पटुम्  
+पुत  
+स@टी्म  
+चरीरत्तिलुम्  
+अतऩ्  
+कारण  
+वस्तुवाऩ  
+परमात्माविटमुम्  लयित्तु विटुवताल्/  उणर्वतिल्लै.  
+उलकॆङ््कुम् परमात्मा इरुक्किऱाऩ् ऎऩ्ऱुम्/ अवऩ्  
+अHिवऱ्ऱवऩ्/ तोषमऱ्ऱवऩ्/ ऎल्ला उयिर्कळुक्कुम् अवऩ्  
+आत्मा/  
+उऩक्कुळ्ळुम्  
+अवऩ्  
+इरुक्किऱाऩ्  
+ऎऩ्ऱु  
+
+123
+
+[[P124]] च्वेतकेतुवजक्कु  
+उत्तालकर्  
+उपतेचित्तार्.  
+इन्त  
+सत्वित्यैयिल् 16 कण्टङ््कळ् इवऱ्ऱिल् चॊल्लप्पट्टवै.  
+(1) "सत्" ऎऩ्पतु ऎल्ला उलकत्तुक्कुम् कारणम्.  
+(2) "सत्" मुतलिल् "समष्ऴ  च्रुष्ऴ" चॆय्किऱतु.  
+(3) पुतङ््कळै ऒऩ्ऱोटॊऩ्ऱु चेर्त्तु "वियष्ऴ" च्रुष्ऴ  
+चॆय्किऱतु.  
 
 (4)
 
-tLt{h; $ c.nt.ehuhazd; ,aw;wpg; gjpg;gpj;j Uf;/ a#@h;/ !hk/ mjh;tz ntj';fSk; 10 cgep\j';fSk; ,ijg; nghd;W ,d;Dk; mnef f;ue;j';fs; cjtpapUf;fpd;wd.
+त्रुवित्करणम्  
+ऎऩ्किऱ  
+पुतङ््कळिऩ्  
+चेर्क्कै  
+चॆय्यप्पटुकिऱतु.  
+(5) तेचूस्/ चूलम्/ प्रुत्वि इवऱ्ऱाल् उटल् वळर्क्कप्पटुकिऱतु.  
+(6)  अऩ्ऩत्तिऩ्  नुण्णिय पाकम् वाक्/ प्राणऩ्/ मऩस्सै  
+वळर्क्किऱतु.  
+(7) इतु इल्लैयेल् मऩस् टीीणमाकि विटुकिऱतु.  
+(8)"सत्" - चेतऩङ््कळिल् लयस्ताऩम्.  
+(9) इप्पऴ लयिक्कुम् चूीवऩ्कळ् कणक्किल्लातवै  
+(10) कटलिल् इरुन्तु चूलम् आवियाकि/ मैHयाकि/ नतियावतु  
+पोल चेतऩर्कळ् (चूीवऩ्कळ्) सत्तिलिरुन्तु पजऱप्पटुवर्.  
+(11) इन्त चेतऩर्कळुक्कु अHिविल्लै.  
+(12) "सत्" ऎऩ्पतु मिक मिक स@टी्ममाऩतु  
+(13) "सत्" - ऎङ््कुम् करन्तु परन्तु उळ्ळतु.  
+(14) आचार्यऩ् ूलमाक इतै अऱिय वेण्टुम्  
+(15) इन्त वित्ैयैयै उपासिप्पवऩुक्कु ऎल्ला अनिष्टमुम्  
+पोकुम्  
 
-www.srihayagrivan.org 167 [[P168]] $ehuhaz cgep\j; ke;j;uj;ijr; brhy;yp ntnjhgh!dj;ij epiwt[ bra;fpnwhk;.
+124
 
-Xk; mj g[Un\h Ait ehuhanzh fhkaj g;u#h!;
+[[P125]] (16) अतऩाल् मीण्टुम् सम्सार पन्तम् इल्लै.  
+उत्तालकरिऩ् उपतेचम् उलकिल् उळ्ळोर् मऩङ््कळिल् नऩ्कु  
+पतियजम्पऴ इरुप्पताकच् चॊल्वर्.  
+16. पुम वित्यै  
+नारतर्/ सऩत्कुमाररै अञकि उपतेचम् चॆय्यजम्पऴ  
+प्रार्त्तित्तार्.  अवरतु मऩम् कलङ््कियिरुन्ततु.  नारत महरिषि  
+यावजम् अऱिन्तवर्. अवरुक्के कलक्कम् ऎऩ्ऱाल्? सऩत्कुमारर्  
+नारतरैप् पार्त्तु उमक्कु तॆरिन्ततैयॆल्लाम् मुतलिल्  
+चॊल्लुङ््कळ् ऎऩ्ऱार्. नारतर् नाऩ् ऎल्ला सप्तङ््कळैयजम्  
+अऱिन्तिरुक्किऱेऩ् ऎऩ्ऱार्. इतै उपासित्तु (प्रम्ममाक)  
+सप्तङ््कळ् केट्कुमिटङ््कळिलॆल्लाम् स"्चरित्तु आऩन्तम्  
+अटैयलाम् ऎऩ्ऱु सऩत्कुमारर् चॊल्ल/ नारतर् इतऱ्कु  
+मेलुम् उण्टा ऎऩ्ऱु केट्टार्.  सम्पाषणै तॊटर्न्ततु.  
+सप्तम्/  
+वाक्कु/  
+मऩस्/  
+सङ््कल्पम्/  
+चित्तम्/  
+त्याऩम्/  
+विचॗ"ाऩम्/ पलम्/ अऩ्ऩम्/ तण्णीर्/ तेचूस्/ आकायम्/  
+निऩैवज/  
+आचै  
+ऎऩ्ऱु  
+पतिऩाऩ्कैयजम्  
+प्रम्ममाक  
+उपासिक्कलाम् ऎऩ्ऱु सम्पाषऩै तॊटर्न्ततु.  इतऱ्कुम्  
+मेलाऩतु ऎतु ऎऩ्किऱ केळ्वि वन्तपोतु/ "प्राणऩै"  
+मेलाऩताक  
+उपासिक्कलाम्  
+ऎऩ्ऱुम्/  
+प्राणऩ्  
+ऎऩ्पतु  
+चूीवात्मा ऎऩ्ऱुम् इन्त प्राणऩै उयर्न्त पजरुषार्त्तमाक  
+उपासिक्कलाम् ऎऩ्ऱुम् चॊऩ्ऩार्.  सऩत्कुमारर् मेलुम्  
+चॊऩ्ऩार्.  इतै विट "प्रम्मत्तै" उपासऩै चॆय्वतु  
+मेलाऩताकुम्.  अतऱ्कु उपासऩम्/ मऩऩम्/ इतिल् च्रत्तै/  
+इतिल्  
+अचैक्क  
+मुऴयात  
+पऱ्ऱुतल्/  
+अतऱ्कु  
+तकुन्त  
+चॆय्कैकळिल् ऊक्कम्/ इप्पऴ इरुन्तु अन्त प्रम्मत्तै  
+उपासिप्पतु "पुमा" ऎऩप्पटुम्.  इतऱ्कु मेम्पट्टतु इल्लै.  
+इतु ऎल्लावऱ्ऱिऱ्कुम् आत्मा-परमात्मा.  इप्पऴ उपासऩम्  
+चॆय्पवऩ्/ कर्मङ््कळिलिरुन्तु विटुपटुकिऱाऩ्. इतऱ्कु मऩस्  
+चुत्तम् वेण्टुम्.  मऩस् चुत्तमावतऱ्कु चुत्तमाऩ आकारत्तै  
+चाप्पिट वेण्टुम्.  इप्पऴ सऩत् कुमारर् पतिल् चॊऩ्ऩार्.  
+इवरै "स्कन्तर्" ऎऩ्ऱुम् चॊल्वतुण्टु.  
 
-!;Un#ajp।  
+125
 
-ehuhazhj; g;uhnzh
+[[P126]] 17. तहर वित्यै  
+इन्त सरीरत्तिऱ्कु प्रम्मपजरम् ऎऩ्ऱु पॆयर्.  इतऩ् उळ्ळे  
+इरुक्किऱ पजण्टरीकम् (तामरैप्पु) पोऩ्ऱ चिऱिय ह्रुतयत्तिले  
+आकाचम्  
+इरुक्किऱतु.  
+वॆळियिल्  
+उळ्ळ  
+आकाचत्तैप्  
+पोलवेताऩ्/ इतुवजम्.  उटल् अHियजम्पोतु/ पजण्टरीकम्  
+अHियजम् पोतु इव्वाकाचम् अHिवतिल्लै.  
+इप्पऴ  
+उळ्ळ  
+आकाचत्तिऩ्  
+उळ्ळे  
+कल्याण  
+कुणङ््कळाऩ ऎट्टु - इतै उपासिक्क वेण्टुम्. इतऩाल्  
+उपासिप्पवऩ् -  
+1) अपहतपाप्मा (विऩै इल्लातवऩ्)  
+2) विचूर: (ूप्पिल्लातवऩ्)  
+3) विम्रुत्यज (मरणत्तिऱ्कु इटमाकातवऩ्)  
+4) विचोक: (तुक्कमऱ्ऱवऩ्)  
+5) विचूिकत्स: (पचियऱ्ऱवऩ्)  
+6) अपिपास: (ताकमऱ्ऱवऩ्)  
+7) सत्यकाम: (निलैयाऩ पोक्यङ््कळै उटैयवऩ्)  
+8) सत्यसङ््कल्प: (तटैयिल्लात सङ््कल्प चक्तियजळ्ळवऩ्)  
+--- आक ऎट्टु कुणङ््कळै अटैकिऱाऩ्.  
+वेतत्तिल् चॊल्लप्पट्ट चिल कर्माक्कळैच् चॆय्तु  
+पजण्णिय पलऩ्कळैप् पॆऱ्ऱालुम्/ अतै अऩुपवित्ततुम्  
+यावजम् अHिन्तु विटुम्.  आऩाल् आत्मावैयजम् अतऩ्  
+कुणङ््कळैयजम् उपासिप्पवऩुक्कु ऎल्ला पलऩ्कळुम् उण्टु.  
+इन्त  
+परमात्माविऩ्  
+कल्याण  
+कुणङ््कळै  
+नाम्  
+अऱियामल् इरुप्पतु नमतु पापत्ताले.  पुमिक्कुळ्ळे पजतैयल्  
+इरुन्तुम्/ पुमियिऩ् मेले नटप्पवऩुक्कु अतु तॆरिवतिल्लै.  
+अतैप् पोल परमात्मावै अऱियामल् इरुक्किऱोम्.  इवऩ्  
+ह्रुतयत्तिले  
+इरुक्किऱाऩ्.  
+उपासकऩाकिय  
+चूीवात्मा  
+उटलिलिरुन्तु पिरिन्त पिऱकु परचॗे"ातियै अटैकिऱाऩ् ऎऩ्पतु  
+इन्त  
+परमात्माताऩ्.  
+इवऩ्  
+चेतऩम्/  
+अचेतऩम्  
+ऎल्लावऱ्ऱैयजम् आळ्किऱवऩ्.  ऎल्ला उलकङ््कळैयजम् ऎल्ला  
+पुतङ््कळैयजम्/ ऎल्ला वस्तुक्कळैयजम् ऒऩ्ऱोटॊऩ्ऱु  
 
-hanj।  
-kd!}!h;nte;j;hpahzpr।  
+126
 
-fk;tha[h; ;nahjpuhg: g;UjptP
+[[P127]] कलन्तु  
+अHियातपऴ  
+आङ््काङ््कु  
+निऱुत्ति  
+अतऩ्  
+अतऩ्  
+तऩ्मैयोटु काक्किऩ्ऱाऩ्.  इवऩिटत्तिल् ऎन्त तोषमुम्  
+इल्लै.  इवऩैअटैवताल् "तापत्रयम्"  नीङ््कुम्.  
+इवऩैप्  
+पॆऱ/  
+प्रम्मच्चरियम्  
+वेण्टुम्.  
+प्रम्मच्चरियत्ताले प्रम्म लोकत्तिल् "अरम्"ऎऩ्ऱुम् "पजण्यम्"  
+ऎऩ्ऱुम्  
+चॊल्लप्पटुम्  
+इरण्टु  
+समुत्तिरङ््कळैयजम्  
+"ऐरम्मतीयम्" ऎऩ्किऱ तटाकत्तैयजम्/ "सोमसवऩम्" ऎऩ्ऩुम्  
+अरच मरत्तैयजम् ताण्ऴ "अपराचूितै" ऎऩ्किऱ प्रम्मत्तिऩ्  
+(परमात्मा) राचूताऩिक्कुच् चॆऩ्ऱु/ परमात्मा ऎऴुन्तरुळियजळ्ळ  
+अHकिय स्ताऩत्तै अटैन्तु प्रुम्माऩुपवम् पॆऱुकिऱाऩ्.  
+(परमपतम् अटैकिऱाऩ्).  
+ह्रुतयत्तिल्  
+उळ्ळ  
+ऎल्ला  
+नाऴकळुक्कुम्  
+स@र्य  
+क्रणङ््कळुक्कुम् चम्पन्तम् उण्टु.  ह्रुतयत्तिल् उळ्ळ 101  
+नाऴकळिल् ऒरु नाऴ तलैप् पक्कम् उळ्ळ नाऴयिऩ् वHिये  
+स@्र्य  
+मण्टलम्  
+पोय्  
+मऩोवेकमाय्  
+परमपतम्  
+(वैकुण्टम्) चेर्न्ताल् मेले चॊऩ्ऩ पलऩ्कळ् उण्टु.  
+इतुवे "तहर वित्यै"  ऎऩप्पटुकिऱतु.  
+18. प्रचूापति वित्यै  
+मेले चॊऩ्ऩ "पर" वित्यैक्कु इन्त प्रचूापति वित्यै  
+अङ््कम्  
+(मुण्टकोपनिषत्तैप्  
+पार्क्क).  
+प्रचूापति  
+तऩ्  
+पिळ्ळैकळाऩ  
+तेवर्कळुम्/  
+अचुरर्कळुम्  
+टेीममाक  
+इरुप्पतऱ्काक आत्मावै ऎट्टु कुणङ््कळोटु अऱिन्तवऩुक्कु  
+सर्व लोकमुम्/ सर्व चुकमुम् उण्टु ऎऩ्पताक चॊऩ्ऩते  
+इन्त वित्यै.  
+तेवर्कळिल् प्रताऩऩ् इन्तिरऩुम्/ अचुरर्कळिल् प्रताऩऩ्  
+विरोचऩऩुम्/ 32 वरुष कालम्  प्रम्मच्चर्यम् अऩुष्ऴत्तु  
+प्रचूापतियै अञक अवर्/ "आत्मा कण्णिल् तॆरिकिऱता?"  
+ऎऩ्ऱु केट्टार्.  कण्णिल् इरुक्कुम् निHलै-अतऩ् पिरतिपिम्पम्  
+ताऩ् आत्मा ऎऩ्ऱु निऩैत्तऩर्. विरोचऩऩ् इतऩैये  
+अचुरर्कळुक्कु  
+उपतेचित्ताऩ्.  
+अतऩाल्  
+अवर्कळ्  
+तेहात्मवातिकळ् आऩार्कळ्.  इन्त्रऩुक्कु तिरुप्ति इल्लै.  
 
-tpr;t!;a jhhpzP। ehuhazhj; g;uA;kh#hanj। ehuhazhj;  
-Uj;nuh #hanj। ehuhazhjpe;j;nuh #hanj। ehuhazhj;  
-j;thjhrh jpj;ah Uj;uh t!t: !h;thzpr re;jhFk;!p।  
-ehuhazhnjt !Kj;gj;ae;nj। ehuhazhj; g;uth;j;je;nj।  
-ehuhanz g;uyPae;nj। mj epj;nah ehuhaz:। g;uA;khr  
-ehuhaz:। rpt!;r ehuhaz:। re;u!;r;r ehuhaz:। fhy!;r;r  
-ehuhaz:। Ch;j;tk;r ehuhaz:। mj!;r;r ehuhaz:। me;jh;  
-gAp!;r ehuhaz:। ehuhaz VntjFk; !h;tk;। aj;g{jk;  
-ar;rgt;ak;। ep\;fs';nfh ep;h;tpfynghepuh";#neh epuhf;ahj:  
-!@j;njhnjt Vnfh ehuhaz:। ej;tpjpnah!;jp f!;rpj;। a  
-Vtk; ntj। !tp\;Qnutgtjp !tp\;Qnut gtjp।  
+127
 
-Xkpj;af;nu
+[[P128]] अवऩ् प्रचूापतियै मऱुपऴयजम् केट्क/ अवर् पऴप्पऴयाक  
+स्वप्ऩ अवस्तैयिल् उळ्ळ आत्म स्व%पम्/ उऱक्कत्तिल्  
+उळ्ळ आत्मस्व%पम्/ इवऱ्ऱैच् चॊल्ल इप्पॊऴुतुम्  
+इन्त्रऩ् तिरुप्ति अटैयविल्लै. 101 वरुषङ््कळ् प्रम्मच्चरियम्  
+इरुन्तु  
+"तहर  
+वित्यैयिल्"  
+पकवाऩुक्कु  
+उळ्ळ  
+ऎट्टु  
+कुणङ््कळुम् इवऩुक्कुम् उण्टु.  इवऩ् उटलिल् इरुन्तु  
+पजऱप्पट्टु परमात्मावै अटैन्तु चुकप्पटुकिऱाऩ् ऎऩ्ऱु  
+उपतेचित्तार्. इन्त्रऩुम् तिरुप्ति अटैन्तु तेवर्कळुक्कु इतै  
+उपतेसित्ताऩ्. आत्मस्व%पत्तै इन्त वित्यैयिऩाले  
+चॗ"ाऩ योक पलत्ताले अटैन्तु पक्तियोकत्तिल् इHिन्तु  
+मोटीम् अटैवते पलऩ्.  
+पकवाऩै करिय तिरुमेऩि उटैयवऩाकवजम्/ चेतऩ  
+अचेतऩङ््कळुक्कु  
+अन्तर्यामियाकवजम्  
+इरुवकैकळाक  
+उपासिक्किऱेऩ्. कुतिरै मयिरै चिलिर्त्तु उतऱुवतु पोले  
+पापङ््कळै  
+उतऱित्तळ्ळि  
+राकुविऩिऩ्ऱु  
+विटुपट्ट  
+चन्त्रऩ्पोले चरीरत्तिलिरुन्तु विटुपट्टु परमपतम् चेरुकिऱेऩ्.  
+सत्व कुणत्तै अHित्तु चुक्लतातुवै उट्कॊळ्ळुम् चूऩ्मम्  
+इल्लै.  
+इन्त सान्तोक्य उपनिषत्तिल् चॊऩ्ऩ वित्यै यावजम्  
+प्रह्मा  
+प्रचूापतिक्कुम्/  
+प्रचूापति  
+मऩुवजक्कुम्/  
+मऩु  
+प्रचैूकळुक्कुम् उपतेचित्ततु.  आचार्यऩै अञकि उपतेचम्  
+पॆऱ्ऱु  इन्त्रियङ््कळै आत्माविटम् चॆलुत्ति (इन्त्रियङ््कळै  
+अटक्कि) वैतीक कर्माक्कळैच् चॆय्तु/ चूीवहिम्चै चॆय्यामल्  
+मेऱ्चॊऩ्ऩ वित्यैकळिल् ऒऩ्ऱै उपासिप्पवर् आयजट्कालम्  
+मुऴन्ततुम् प्रह्मत्तै (परमात्मा) अटैकिऱाऩ्.  
+प्रम्मत्तै अऱिवतु उपनिषत्तुक्कळैक् कॊण्टु.  अन्त  
+प्रम्मत्तै नाऩ् उपासिप्पेऩ्. प्रम्मम् ऎऩ्ऩै आतरिक्कट्टुम्.  
+आत्म विषयङ््कळिल् ईटुपट्ट ऎऩक्कु उपनिषत्तुक्कळिल्  
+चॊल्लप्पट्ट तर्मङ््कळ् ऎल्लाम् सित्तिक्क वेण्टुम्.  अवै  
+ऎऩ्ऩै रटीिक्क वेण्टुम्.  
 
-t;ahAnuj;।  
+128
 
-ek ,jp
+[[P129]] 19. पजरुषात्मवित्यै  
+(इतु  
+प्रुहतारण्यक  
+उपनिषत्तिल्  
+वरुकिऱतु.  
+इरुन्तालुम्/ वित्यैकळै वरिचैयाक चॊल्लिक् कॊण्टु  
+इरुप्पताल्/ इङ््कु चेर्क्कप्पट्टु विवरिक्कप्पटुकिऱतु).  
+मुतऩ् मुतलिल् आत्मा ऒरे पजरुष %पमाक इरुन्ततु.  
+इतऱ्कु (परमात्मा) पजरुषऩ् ऎऩ्ऱे पॆयर्.  तऩिमैयिल् चुकम्  
+पॆऱामल्/ इरण्टावताक ऒऩ्ऱै विरुम्पि स्त्रीयजम्/ पजरुषऩुम्  
+चेर्न्ततोर् उरुवमाकि/ पिऱकु स्त्री वेऱु/ पजरुषऩ् वेऱु ऎऩ्ऱु  
+पिरित्तुक् कॊण्टतु.  इरुवरुम् पजणरुम् पोतु ताऩ् पिऱप्पित्त  
+स्त्रीयोटु  
+ताऩे  
+पजणर्वतु  
+चरियल्ल  
+ऎऩ्ऱु  
+करुति/  
+स्त्रीयाऩवळ् पचुवाक माऱिऩाळ्.  इङ््ङ्ऩम्/ ऒव्वॊऩ्ऱिलुम्/  
+स्त्री पजरुष पेतम्/ ऎल्ला चूीव राचिकळिलुम् च्रुष्ऴ चॆय्तु/  
+तऩ् उळ्ळङ््कैयिलिरुन्तु परमात्मा अक्ऩियैप् पटैत्ततु.  
+तेवर्कळ् च्रुष्ऴ/ सऩक/ सऩन्ताति मुतलिवर्कळिऩ् च्रुष्ऴ  
+चॆय्यप्पट्टतु. अवै ऒव्वॊऩ्ऱिलुम् परमात्मा उट्पजकुन्ततु.  
+अन्त  
+आत्मावै  
+उपासिक्क  
+वेण्टुम्.अटैयप्पट  
+वेण्ऴयतु अतुवे.  इतऱ्कु "आत्मोपासऩम्" ऎऩ्ऱु पॆयर्.  
+इवऩुक्कु  
+तेवर्कळुम्  
+इटै"्चल्  
+चॆय्य  
+माट्टार्कळ्.  
+आऩाल्/  
+तेवर्कळैयो  
+मऱ्ऱ  
+तेवतैकळैयो  
+उपासिप्पवऩ्/ अवर्कळुक्कु तासऩाय्/ माटु पोल् उैHक्क  
+वेण्ऴयवऩाकिऱाऩ्.  
+मऩितर्कळुक्कु  
+आत्मचॗ"ाऩम्  
+एऱ्पटुवतै तेवर्कळुम्/ इतर तेवतैकळुम् विरुम्पजवतिल्लै.  
+तऩक्कु उैHक्कुम् माटु तऩ्ऩै विट्टु पोय् विटुकिऱतु  
+अल्लवा?  
+ऒरुवऩ् पुर्णऩावतऱ्कु/ मऩैवि/ पजतल्वऩ्/ पणम्/  
+नल्ल चॆय्कै ऎऩ्किऱ नाऩ्कुम् पॊरुन्तियिरुक्क वेण्टुम्.  
+वाक्कु-मऩैवि/ प्राणऩ् - पजतल्वऩ्/ कण्ञम्/ कातुम्-पणम्.  
+उटले -नल्ल चॆयल्कळैच् चॆय्य उतवजकिऱतु.  इव्वळवाक  
+चूीवऩ् पुरणणाक इरुन्तु परमात्मावै उपासिक्क वेण्टुम्  
+अऩैवरुक्कुम् तन्तैयाऩ परमात्मा एऴु अऩ्ऩङ््कळै  
+उण्टाक्किऩाऩ्.  अवऱ्ऱिल् ऒऩ्ऱै ऎल्लारुक्कुम् पॊतुवाक  
+आक्किऩाऩ्.  (इतु नाम् तिऩन्तोऱुम् उण्पतु.  तेवर्कळ्/  
 
-g!;rhj;।  
-ehuhazhnaj;a[ghp\;lhj;। Xkpj;nahfhBuk; । ek ,jp j;nt  
-mBnu । ehuhazhnajp g";rhBuhzp । Vjj;it ehuhaz-  
-!;ah\;lhBuk; gjk; । nahAit ehuhaz!;ah\;lhBuk;  
-gjkj;najp । mdgg;Ut: !h;tkha[nujp । tpe;jnj g;uh#hgj;ak;  
-uha!;ngh\k; bfsgj;ak; । jnjhk;Ujj;tkr;Enj jnjh-  
-k;Ujj;t kr;Dj ,jp । a Vtk; ntj । ,j;a[gep\j;।  
+129
 
-g;uj;afhde;jk; g;uk;Ag[U\k; g;uzt!;t%gk; mfhu
+[[P130]] विरुन्तिऩर् इवर्कळुक्कु अळित्त पिऱके नाम् उण्ण वेण्टुम्.  
+एऩॆऩिल् इतु यावरुक्कुम् पॊतु अल्लवा?)  तेवर्कळुक्कु  
+इरण्टै  
+अळित्ताऩ्  
+(वेतङ््कळिलुम्/  
+स्म्रुतिकळिलुम्  
+अवर्कळुक्काक वितिक्कप्पट्ट तर्सपुर्ण मासङ््कळ् ऎऩ्किऱ  
+कर्माक्कळ्) ऒऩ्ऱै पचुवजक्कु अळित्ताऩ्.  (इतु पालैक्  
+कॊटुक्किऱतु). ूऩ्ऱै तऩक्काक वैत्तुक् कॊण्टाऩ्  
+(मऩम्/ वाक्कु/ प्राणऩ्)  
+ऎल्ला इन्त्रियङ््कळुक्कुम् मऩसे मुक्कियम्. मऩस् वेऱु  
+एतावतिल् लयित्तिरुन्ताल् कण्णिल् पट्टतु काणप्पटातु.  
+कातिल् केट्टतु केट्कप्पटातु.  विरुप्पम्/ सङ््कल्पम्/  ऐयम्/  
+नम्पजतल्/ अवनम्पिक्कै/ तैरियम्/ अतैरियम्/ वॆट्कम्/ अऱिवज/  
+पयम् -- इवै ऎल्लावऱ्ऱुक्कुम् कारणम् मऩसे.  इप्पऴये  
+वाक्कु  
+ऎऩ्किऱ  
+इन्त्रियमुम्  
+मुक्कियमाऩतु.  
+ूऩ्ऱावतु  
+प्राणऩ्. इतु प्राण-अपाऩ- व्याऩ-उताऩ-समाऩङ््कळाक  
+इरुक्किऩ्ऱऩ. ूऩ्ऱु अऩ्ऩङ््कळाले आत्मा तऩ्ऩुटैय  
+निलैयैप् पॆऱुकिऱतु.  
+इवऱ्ऱिल् प्राणऩुक्कु तेवतै चन्त्रऩ्. अवऩुक्कु 16  
+कलैकळ्.  ऒव्वॊरु नाळुम् ऒव्वॊरु कलैयाक 15 कलैकळ्  
+अHियजम्.  
+अवैये  
+मऱुपऴयजम्  
+वळरुम्.  
+16वतु  
+कलै  
+अHिवऱ्ऱतु.  अमावास्यै अऩ्ऱु चन्त्रऩ् इन्त कलै (16वतु  
+कलै) ूलम् ऎल्ला पिराणिकळुक्कुळ्ळुम् पजकुन्तिरुप्पाऩ्.  
+चन्त्रऩैप् पोलवे पजरुषऩुक्कुम् 16 कलैकळ्. ताऩे ऒरु  
+कलै. अतु अHिवऱ्ऱतु. अHियजम् कलैकळ् 15.  इतु अवरुटैय  
+चॊत्तु.  चॊत्तुकळ् अHिवतुम्/ वळर्वतुम् नाम् पार्क्किऱोम्.  
+इप्पऴप्पट्ट  
+पजरुषऩ्/  
+पजत्तिरऩैप्  
+पॆऱ्ऱु  
+मऩुष्य  
+लोकत्तैयजम्/  
+काम्य  
+कर्मङ््कळैच्  
+चॆय्तु  
+पित्रु  
+लोकत्तैयजम्/ पक्तियोकम् चॆय्तु तेव लोकत्तैयजम्  
+(परमपतम् ऎऩ्ऱु इङ््कु पॊरुळ् कॊळ्क) पॆऱ वेण्टुम्.  
+वायज तेवतै ऎप्पोतुम् वीचिक् कॊण्टे इरुक्किऱतु.  
+अक्ऩि ऎरित्तुक् कॊण्टे इरुक्किऱतु. वॆयिल् काय्न्तु  
+कॊण्टे  
+इरुक्किऱतु.  
+निलवजम्  
+अप्पऴये.  
+इवैकळुक्कॆल्लाम् अस्तमऩम् ऎऩ्पतु उण्टु. स@र्य  
+चन्त्रर्कळ्  
+वाऩत्तिल्  
+च"्चरिप्पतऱ्कु  
+वायजविऩ्  
+चकायम्  
 
-cfhu kfhu ,jp । jhndfjh !jgtj;jnjhkpjp । aKf;j;th  
-Kr;anjh nahfP #d;k !k;!hu ge;jdhj; । Xk; enkh  
-ehuhazhnajp ke;j;nuhgh!f:। itFz;lnyhf g[tdk;  
-fkp\;ajp। jjpjk; guk; g[z;lhPfk; tpf;"hefdk; । j!;khj;  
-jjpjhg khj;uk;। g;uk;Az;nah njtfP g[j;nuhk; g;uk;Az}nah  
-kJ !@jndhk; । !h;tg{j!; jnkfk; ehuhazk; । fhuz %g  
-kfhuk; guk;g;uA;nkhk; । Vjj jh;tjpnuhnah jPanj ।  
-g;uhjujPahndh uhj;hpf;Ujk; ghgk; ehrajp । !hakjPahndh  
+130
 
-www.srihayagrivan.org 168 [[P169]] rpt!;f;Ujk;
+[[P131]] वेण्टुम्. वायजवे उयर्न्ततु.  प्राणऩुम् ऒरु वायजवे.  
+इन्त्रियङ््कळिल् प्राणऩ् उयर्न्ततु.  प्राणऩुक्कु मेऱ्पट्ट  
+चूीवात्मावजम्/  
+परमात्मावजम्  
+वुट  
+प्राणऩ्  
+ऎऩ्ऱे  
+अैHक्कप्पटुवतु  
+उण्टु.  
+प्राणऩ्  
+अम्रुतम्  
+आत्मा  
+अम्रुतम्.  इप्पऴ चूकत्कारणऩाऩ परमात्मावै उपासिक्क  
+वेण्टुम्.  
+20 - पालाकि वित्यै  
+(इतुवजम् प्रुहतारण्यक उपनिषत्तिल् उळ्ळते).  
+अचूातचत्रु  
+ऎऩ्किऱ  
+अरचऩिटम्/  
+पालाकि  
+ऎऩ्पवऩ्  
+तऩ्ऩुटैय प्रम्मचॗ"ाऩ अऱिवै वॆळिप्पटुत्त आवल्  
+कॊण्टु  
+अरचऩिटम्  
+चॆऩ्ऱु  
+तऩ्ऩुटैय  
+अऱिवाऱ्ऱलै  
+वॆळिप्पटुत्तिऩाऩ्. स@र्य मण्टलम्/ चन्त्र मण्टलम्/  
+मिऩ्ऩल्/  
+आकायम्  
+इप्पऴ  
+ऒव्वॊऩ्ऱाक  
+चॊल्लि  
+अङ््केयजळ्ळ आत्मावै (चूीवात्मा) प्रम्ममाकच् चॊऩ्ऩाऩ्.  
+अचूातचत्रु इतै ऒप्पजक् कॊळ्ळामल्/ इवऱ्ऱै मऱुत्तु/  
+वातिट्टाऩ्.  पालाकि अचूातचत्रुवैप् पणिन्तु/ प्रम्मत्तैप्  
+पऱ्ऱि  
+चॊल्लुमाऱु  
+केट्टाऩ्.  
+अचूातचत्रु  
+पालाकियै  
+अैHत्तुक् कॊण्टु/ तुसङ््कुपवऩ् अरुकिल् चॆऩ्ऱु/ अवऩै  
+ऎऴुप्पिऩाऩ्. अवऩ् ऎऴुन्तिरुक्कामल् इरुक्कवे/ कैयाल्  
+अचैत्तु  
+ऎऴुप्पिऩाऩ्.  
+अवऩ्  
+ऎऴुन्तवजटऩ्/  
+अरचऩ्  
+पालाकियैप् पार्त्तु "इप्पोतु विHित्तवऩ्/ उऱङ््कुम्पोतु  
+ऎङ््कु इरुन्ताऩ् ऎऩ्पतु उऩक्कु तॆरियजमा? ऎङ््केयिरुन्तु  
+वन्ताऩ् ऎऩ्पतु तॆरियजमा?" ऎऩ्ऱु केट्टाऩ्. पालाकिक्कु पतिल्  
+चॊल्ल तॆरियविल्लै.  
+अरचऩ्/ इप्पोतु/ अवऩुक्कु उपतेचित्ताऩ्.  
+तुसङ््क  
+आरम्पिक्कुम्पोतु/  
+इन्त्रियङ््कळ्  
+वेलै  
+चॆय्वतिलिरुन्तु ओय्वज पॆऱ आरम्पिक्किऩ्ऱऩ.  चूीवऩ् स्वप्ऩम्  
+काण इरुक्कुम् नाऴकळिल् चॆऩ्ऱु स्वप्ऩङ््कळैक् कण्टु/  
+पिऱकु ह्रुतयत्तिऱ्कुच् चॆऩ्ऱु/ अङ््किरुन्तु आकाचम् चॆऩ्ऱु  
+परमात्माविटम्  
+उऱङ््कुकिऱतु.  
+इप्पऴ  
+तुसङ््कि  
+ऎऴुन्तिरुक्कुम्पोतु परमात्माविटमिरुन्तु वॆळिप्पटुम्पोतु  
 
-ghgk;ehrajp।  
+131
 
-khj;ae;jpd khjpj;ahgp KnfhjPahd:
+[[P132]] इन्त्रियङ््कळुटऩ् चेर्न्तु ऎल्ला उणर्च्चिकळैयजम् तिरुम्पप्  
+पॆऱुकिऱतु.  
+(कौषीतकि  
+उपनिषत्तिल्  
+इतु  
+विवरमाक  
+चॊल्लप्पट्टुळ्ळतु).  
+चूीवात्मा अतावतु प्राणऩ् - पचुङ््कऩ्ऱु. इतऱ्कु  
+कर्प्पस्ताऩम् ह्रुतयम्.  इतु वॆळिप्पट्टु विळङ््कुम् स्ताऩम्  
+उटल्. अऩ्ऩम् ऎऩ्किऱ कयिऱ्ऱाल् कट्टप्पट्टुळ्ळतु. इप्पऴ  
+उणर्न्तवरुक्कु  एऴु चत्रुक्कळाल् अHिविल्लै. (इरण्टु  
+कण्/ इरण्टु कातु/ इरण्टु नाचित्वारम्/ वाय् आक एऴु).  
+तलैयिल् निलैत्तुळ्ळतु प्राणऩ्.  
+प्रम्मत्तिऱ्कु इरण्टु %पङ््कळ्. मण्/ नीर्/ नॆरुप्पज इतिल्  
+तङ््कियिरुप्पतु ऒरु %पम्. इतु ूर्त्त %पम्. वायजवजम्/  
+आकायमुम् मऱ्ऱॊरु %पम् - इतु अूर्त्त %पम्. इतु  
+चत्यत्तिऱ्कॆल्लाम्  
+चत्यम्.  
+(चत्यम्-चूीवात्मा.  
+अवऱ्ऱुक्कॆल्लाम् चत्यम् -प्रम्मम्-परमात्मा).  
+21. मैत्रेयि वित्यै  
+(इतुवजम् प्रुहतारण्यक उपनिषत्तिल् उळ्ळते)  
+याचॗ" वल्क्यर् महरिषि.  अवरुक्कु इरण्टु मऩैविकळ्.  
+ूत्त मऩैवि मैत्रेयि.  इळैय मऩैवि कात्यायऩि.  इतु  
+याचॗ" वल्क्यरुक्कुम् अवरतु मऩैवि मैत्रेयिक्कुम् नटन्त  
+सम्वातम्.  
+मैत्रेयि - पुमि अळवज पणम् किटैत्तालुम्/ अतऩाल् मोटीम्  
+पॆऱ मुऴयजमा?  
+याचॗ"वल्क्यर् - मुऴयातु.  चॊत्तु इरुन्ताल् इन्त उलक  
+वाH्क्कैक्कु  उपयोकप्पटुम्.  मोटीम् पॆऱ इयलातु.  
+मैत्रेयि - चॊत्तै पिरित्तुक् कॊटुप्पताकच् चॊऩ्ऩीर्कळ्.  
+मोटीत्तिऱ्कु उपयोकप्पटाततु ऎऩक्कु ऎतऱ्कु? मोटी  
+उपायत्तै उपतेचियजङ््कळ्.  
 
+132
+
+[[P133]] याचॗ"वल्क्यर् - मिक्क चन्तोषम्. नाऩ् चॊल्वतै कवऩमाकक्  
+केळ्.  
+ऒरुवरुक्कॊरुवर्  
+पिरियमावतु  
+ऎऩ्पतु  
+नाम्  
+निऩैप्पताल् अल्ल.  परमात्मा अप्पऴ निऩैत्ताल्ताऩ् अतु  
+नटक्कुम्. ऎप्पोतुम् प्रियमाक इरुक्कुम् परमात्मावै उपतेचम्  
+ूलमाक केट्टु अऱिन्तु त्याऩित्तु अऩुपविक्क वेण्टुम्.  
+इतै अटैय इन्त्रियङ््कळै अटक्क वेण्टुम्.  इन्त  
+परमात्मा/  
+विचॗ"ाऩात्म  
+(चूीवात्म)  
+स्व%पऩाय्  
+प"्च  
+पुतङ््कळोटु कलन्तु वरुकिऱतु.  
+मैत्रेयि - इतै विळक्क  वेञम्  
+याचॗ"वल्क्यर् - ऎल्लाम् आत्मावे ऎऩ्ऱु अऱियातवऩ्-  
+अऱिकिऱवऩ्/  
+अऱियजम्  
+करुवि/  
+अऱियप्पटुपवतु  
+इवऱ्ऱै  
+वॆव्वेऱाक पार्प्पाऩ्. ऎङ््कुम् व्यापित्तुळ्ळ आत्मावाकवे  
+ऎल्लावऱ्ऱैयजम् काण्पवऩुक्कु इप्पऴ वेऱुपाटु तोऩ्ऱातु.  
+ऎतैक् कण्टालुम् आत्मावैक् काण्पताकवे तोऩ्ऱुम्.  
+22 - पर्यङ््क वित्यै (इतु कौषीतकि उपनिषत्तिल् उळ्ळतु)  
+चित्रऩ् ऎऩ्किऱ अरचऩ्/ अरुणरिऩ् पजतल्वरै याकम्  
+चॆय्विक्क वेण्ऴऩाऩ्.  अवर् तऩ् पजत्रऩाऩ च्वेतकेतुवै  
+अऩुप्पिऩार्. अरचऩ्/ च्वेतकेतुवैप् पार्त्तु/ "ऎऩ्ऩैयो  
+मऱ्ऱवरैयो (मऱ्ऱ अरचर्कळैयो) याकम्  चॆय्वित्तु  
+अतऩाल्  
+अटैयप्पटुम्  
+लोकत्तैप्  
+पऱ्ऱिय  
+रकस्यम्  
+उळ्ळता? अतु उङ््कळुक्कु तॆरियजमा?  अतऩ् मार्क्कम् ऎऩ्ऩ?"  
+ऎऩ्ऱु केट्टार्.  
+च्वेत  
+केतुवजक्कु  
+पतिल्  
+चॊल्ल  
+तॆरियविल्लै.  
+तकप्पऩारिटम् तिरुम्पि विट्टाऩ्.  तकप्पऩारिटम् नटन्ततैच्  
+चॊऩ्ऩाऩ्.  तकप्पऩारुक्कुम् तॆरियविल्लै.  अवर् अरचऩिटम्  
+चॆऩ्ऱु इतै तॆरिविक्क वेण्ऴऩार्.  
+अरचऩ् चॊऩ्ऩतावतु - इव्वजलकिल् मरणम् अटैपवर्  
+चन्त्र लोकम् चॆल्किऩ्ऱऩर्.  चन्त्रऩ् मेलुलकत्तिऱ्कु वाचल्  
+पोऩ्ऱवऩ्.  
+चन्त्रऩ्  
+केट्कुम्  
+केळ्विकळुक्कु  
+पतिल्  
+चॊल्पवरै  
+मेले  
+चॆल्लुमाऱु  
+अऩुमतिक्किऱाऩ्.  
+पतिल्  
+
+133
+
+[[P134]] तॆरियातवऩै  
+मैH  
+ूलमाकत्  
+तिरुप्पि/  
+उलकत्तिऱ्के  
+अऩुप्पजकिऱाऩ्. अप्पऴ तिरुम्पियवऩ् इव्वजलकिल् मऱु पिऱवि  
+ऎटुक्किऱाऩ्.  
+चन्त्रऩ् "नी यार्?" ऎऩ्ऱु केट्क/ प"्चाक्ऩि वित्यैयिल्  
+चॊल्लियपऴ  
+ऐन्तु  
+निलैकळैप्  
+पॆऱ्ऱु/  
+पिऱवियै  
+अटैन्तवऩ्.  
+इऩि  
+ऎऩ्ऩै  
+अव्वाऱु  
+पिऱक्कुमाऱु  
+विटवेण्टाम्/ पकवाऩ् चत्यम् ऎऩ्ऱु तवत्ताले उणर्न्तेऩ्  
+ऎऩ्ऱु पतिल् चॊल्पवऩै चन्त्रऩ् विट्टु विटुकिऱाऩ्.  अप्पऴच्  
+चॊल्पवऩै  
+मेले  
+(अर्च्चिराति  
+मार्क्कत्तिल्)  
+पोक  
+अऩुमतिक्किऱाऩ्.  अप्पऴ अऩुमतिक्कप्पट्टवऩ् अक्ऩि लोकम्/  
+वायज लोकम्/ वरुण लोकम्/ आतित्य लोकम्/ इन्त्र लोकम्/  
+प्रम्म  
+लोकम्  
+ऎऩ्ऱु  
+इप्पऴ  
+अर्च्चिराति  
+मार्क्कत्तिल्  
+चॆल्किऱाऩ्.  
+प्रम्म  
+लोकत्तिल्  
+अरम्  
+ऎऩ्किऱ  
+मटु  
+उळ्ळतु.  
+मुह@र्त्तर्कळ्  
+ऎऩ्ऱु  
+चॊल्लप्पटुकिऱवर्कळ्/  
+अयलारै  
+तऴयाल् अऴत्तु विरट्टुवार्कळ्.  इतऱ्कु मेले "विरचैू"  
+ऎऩ्किऱ आऱु.  तिव्यम् ऎऩ्किऱ व्रुटीम्.  "सालचूयम्" ऎऩ्ऱु  
+चॊल्लप्पटुम् "अपराचूितम्" ऎऩ्किऱ राचूताऩि.  इतऱ्कु इन्त्रऩ्/  
+प्रचूापति  
+ऎऩ्ऱु  
+इरण्टु  
+त्वारपालकर्कळ्.  
+"प्रपजविमितम्"/  
+"विषप्रमितम्" ऎऩ्ऱु चॊल्लप्पटुम् विचालमाऩ मण्टपम्.  
+"विचटीणै" ऎऩ्किऱ  पीटम्.  अमितौचूस् ऎऩप्पटुम् अळवऱ्ऱ  
+प्रकाचम्  
+उटैय  
+कट्ऴल्.  
+ऎल्लावऱ्ऱैयजम्  
+कॊळ्ळै  
+कॊळ्ळुम् तेवियर्कळ्. ऎण्णऱ्ऱ स्त्री रत्ऩङ््कळ्.  इत्तकैय  
+प्रम्म लोकत्तिऱ्कु इवऩ् वरुकिऱाऩ्. पकवाऩ् "विरचैू"  
+आऱ्ऱिऩ्  
+अरुके  
+वन्तु  
+कट्टळैयिट्टतुम्/  
+कैयिल्  
+मालैयजटऩ् 100 तिव्य अप्सरस्कळ्/ मैयै वैत्तुक्  
+कॊण्टु 100 तिव्य अप्सरस्कळ्/ कन्तप् पॊऴ/ पट्टु वस्त्रम्/  
+आपरणङ््कळ् इवैकळै एन्तिक् कॊण्टु नुसऱु/ नुसऱु  
+अप्सरस्कळ्-आक 500 अप्सरस्कळ् इवऩुक्कु अलङ््कारम्  
+चॆय्किऩ्ऱऩर्.  
+अर्च्चिराति मार्क्कत्तिल् वन्त चूीवऩ् (मुक्तऩ्) "अरम्"  
+ऎऩ्किऱ  
+मटुवै  
+निऩैत्त  
+मात्तिरत्तिल्  
+ताण्ऴ/  
+
+134
+
+[[P135]] मुह@र्त्तर्कळ्  विलकि वHिविट "विरचैू" आऱ्ऱैयजम् निऩैत्त  
+मात्तिरत्तिल् कटन्तु/ "तिव्यम्" ऎऩ्किऱ मरत्तै अञकि/  
+प्रम्मत्तिऩ्  
+नऱुमणम्  
+इवऩुटैय  
+चरीरत्तिऱ्कु  
+एऱ्पट  
+"सालचॗयम्" ऎऩ्किऱ इटत्तिऱ्कु वन्तु "अपराचूितम्" ऎऩ्किऱ  
+अरण्मऩैयिल् पजकुन्तु "प्रम्म तेचूस्" चॆूालिक्क/ इन्त्रऩ्/  
+प्रचूापति ऎऩ्किऱ इरु  त्वारपालकर्कळ् वHिविट/ "विषप्रमितम्"  
+ऎऩ्किऱ मण्टपत्तै अटैन्तु/ "प्रम्मयचस्" वन्तु चेर/  
+विचटीणै ऎऩ्किऱ पीटत्तै नॆरुङ््कि/ "अमितौचूस्" ऎऩ्किऱ  
+कट्ऴलै अटैय/ पकवाऩ् इवऩै "नी यार्?" ऎऩ्ऱु केट्क/  
+मुक्तऩ् "स्वर्क्कत्तिलिरुन्तु आकाचम्/ वायज/ मेकम् मुतलिय  
+वHिकळिल् कीेH इऱङ््कि ऎण्णऱ्ऱ पिऱप्पजकळ् ऎटुत्त चूीवात्मा.  
+नीर् ऎल्ला चूीवात्माक्कळुक्कुम् आत्मा अतावतु परमात्मा.  
+अऴयेऩुक्कुम् आत्मा.  नाऩ् मऩस्/ वाक्कु/ उटल् मऱ्ऱुम्  
+इन्त्रियङ््कळिऩ् उतवियजटऩ् आण्/ पॆण्/ अलि ऎऩ्ऱु पऱ्पल  
+चॆूऩ्मम्/उरुवङ््कळ् ऎटुत्तेऩ्. उटल्/ इन्त्रियम्/ मऩस्/  
+प्राणऩ्/ अऱिवज इवऱ्ऱैयॆल्लाम् विट नाऩ् मेलाऩवऩ्  
+ऎऩ्ऱु  
+तॆरिन्तु  
+कॊण्टेऩ्.  
+तेवरीरै  
+आत्मावाक  
+उटैयवऩ्. तेवरीरुक्के चेषपुतऩ्"ऎऩ्ऱु पतिल् चॊल्किऱाऩ्.  
+पर्यङ््क वित्यैयाऩ इतिल् चॊल्लप्पट्टपऴ पकवाऩै  
+उपासिप्पवर् पकवाऩिऩ् तिरुवऴकळै अटैवर्.  
+23.  प्रतर्तन वित्यै  
+(इतुवजम् कौषीतकि उपनिषत्तिल् उळ्ळतु).  
+तिवोतासऩ् ऎऩ्पवरिऩ् कुमारऩ् प्रतर्तऩऩ्. मिकवजम्  
+पराक्रमचालि.  चण्टैकळिल् इन्त्रऩुक्कु उतवि चॆय्तवऩ्.  ऒरु  
+चमयम् इन्त्रऩ् इटमाऩ स्वर्क्क लोकम् चॆऩ्ऱाऩ्.  इन्त्रऩ्  
+इवऩिटम् "वरऩ् अळिक्किऱेऩ् केळ्", ऎऩ्ऱाऩ्. प्रतर्तऩऩ्  
+"मऩिजतऩुक्कु  
+ऎतु  
+हितमो/  
+अतैये  
+वरमाक  
+ऎऩक्कु  
+अळिप्पायाक"  ऎऩ्ऱाऩ्.  
+
+135
+
+[[P136]] इन्त्रऩ् चॊऩ्ऩतावतु:  
+ऎऩ्ऩै  
+उपासऩै  
+चॆय्.  
+ऎऩ्ऩै  
+उपासित्ताल्  
+मात्रुहत्ति/ पित्रुहत्ति/ कळवज/ कर्प्पहत्ति पोऩ्ऱवऱ्ऱाल्  
+वरुम् पापम् किटैयातु.  पापम् चॆय्ततऱ्काक मुकम् करुक्कातु.  
+नाऩ् प्राणऩ्. ऎऩ्ऩै आयजळ् ऎऩ्ऱुम्/ अम्रुतम् ऎऩ्ऱुम्  
+उपासऩम् चॆय्.  इतऩाल् मुऴु आयजळैप् पॆऱ्ऱु स्वर्क्क  
+लोकत्तिलुम् अHियामल् इरुप्पाय्.  
+प्राण  
+वायज  
+ऎल्ला  
+इन्त्रियङ््कळिलुम्  
+व्यापित्तु  
+इन्त्रियङ््कळै वेलै चॆय्यच् चॆय्किऱतु.  प्राणऩे  
+प्रचॗै".  प्रचॗै"ये प्राणऩ्.  इरण्टुम् चेर्न्ते इरुक्कुम्.  
+चेर्न्ते उटलिलिरुन्तु पजऱप्पट्टु विटुम्. प्रचॗै" ऎऩ्पतु  
+चूीवऩ्.  इवऱ्ऱुक्कु आत्मा पकवाऩ्.  आऩन्त स्व%पऩ्  
+पिऱप्पज  
+इऱप्पज  
+अऱ्ऱवऩ्  
+नल्विऩै/  
+तीविऩैकळुक्कु  
+अप्पाऱ्पट्टवऩ् ;  उलकङ््कळैक् काप्पवऩ् ;  नियमिक्किऱवऩ् ;  
+इप्पऴप्पट्टवऩै ऎऩक्कुम् आत्मावाक उपासऩै चॆय्.  
+इतुवे "प्रतर्तऩ वित्यै" आकुम्.  
+24. चाण्ऴल्य वित्यै  
+(अक्ऩि रहस्यत्तिल् इरुक्किऱतु)  
+सत्यत्तै प्रम्ममाक उपासिप्पायाक.  सत्यम् ऎऩ्किऱ  
+प्रम्मम्  
+ऎल्लावऱ्ऱुक्कुम्  
+आत्मा.  
+ऎङ््कुम्  
+परन्तवऩ्.  
+अञवजक्कुम् अञवाऩवऩ्.  ऎल्लावऱ्ऱिलुम् पॆरियवऩ्.  
+ऎऩक्कुम् आत्मा ऎऩ्ऱु उपासऩै चॆय्य वेण्टुम् ऎऩ्ऱु  
+च्वेतकेतुवजक्कु चाण्ऴल्यर् वुऱिऩार्.  
+25.  पजरुष वित्यै मऱ्ऱुम् 26. न्यास वित्यै  
+प्रह्मणेत्वा महस ओम् इति आत्मानम् यजचॗचूीत.....  
+ऎऩ्ऱु आरम्पिप्पतु "न्यास वित्यै".  तस्यै - वम् वितुष.....  
+ऎऩ्ऱु आरम्पित्तुच्चॊल्लप्पटुवतु "पजरुष वित्यै" (पजरुष  
+वित्यै---तैत्तिरीय नारायण उपनिषत् )  
+
+136
+
+[[P137]] आत्मावाकिऱ  
+हविस्सै  
+परमात्माविटम्  
+चेर्प्पित्तलाकिऱ याकम् ऎऩ्ऱु चॊल्ललाम् (यचॗ"  %पमाकच्  
+चॆय्यप्पटुकिऱ न्यास वित्यै) इतऱ्कु आत्मा - यचूमाऩऩ्.  
+स्रत्ता - आस्तिक पजत्ति.  पत्ऩी - तर्मपत्ऩी. सरीरम् - समित्तु.  
+मार्पाऩतु याकम् पण्ञमिटम्/ अतावतु अक्ऩिकुण्टम्.  
+उटम्पिल् उळ्ळ रोमङ््कळ् - परिस्तरणम्. तलैमयिर् -  
+तर्प्पक्कट्टु.  ह्रुतयम् - युपस्तम्पम्. आचैयाऩतु नॆय् .  
+कोपमाऩतु - वॆळ्ळाटु.  आलोचिक्किऱ अऱिवज - नॆरुप्पज.  
+ऎल्ला वस्तुक्कळुक्कुम् अनुवुलमाक इरुक्किऱ अऱिवज -  
+तटीिणै. वाक्कु - होता.  प्राणऩ् - सामकाऩम् पण्ञकिऱ  
+रुत्विक्.  कण् - अत्वर्यज ऎऩ्किऱ रुत्विक्.  मऩम् - प्रह्म  
+ऎऩ्किऱ रुत्विक्.  कातु -अक्नीत्रऩ् ऎऩ्किऱ रुत्विक्.  ऎव्वळवज  
+कालम् उयिरुटऩ् इरुक्किऱोमा अतु  याक तीटैी.  ऎतैच्  
+चाप्पिटुकिऱाऩो/  
+कुऴक्किऱाऩो  
+
+-
+
+अतु  
+सोमपाऩम्.  
+विळैयाटुकिऱाऩ् ऎऩ्ऱु चॊल्लप्पटुवतु "उपसत्" ऎऩ्किऱ  
+याकम्.  नटप्पतु/ ऎऴुन्तिरुप्पतु/ उट्कारुवतु - अतु  
+"प्रवर्क्यम्" ऎऩ्किऱ याकम्.  मुकम् - आहवनीयम् ऎऩ्किऱ अक्ऩि.  
+इवरतु अऱिवज - होमप् पॊरुळ्.  कालैयिलुम्/ मालैयिलुम्  
+चाप्पिटुवतु - अतु समित्.  मालै/ कालै/ मतियम् ऎऩ्पवै  
+ूऩ्ऱु सवऩङ््कळ् (तानि/ सवनानि पोऩ्ऱवै) पकल् इरवजकळ् -  
+तर्च पुर्णमास इष्ऴकळ्.  पटीङ््कळ्/ मातङ््कळ् - चातुर्मास्य  
+याकम्.  रुतुक्कळ् -पचु पन्तम्.  वरुषङ््कळ्/ अवऱ्ऱिऩ्  
+उट्पिरिवजकळ् - अहर्कणम्.  
+इन्त याकमाऩतु ऎल्लाच् चॊत्तैयजम् तटीिणैयाक  
+कॊण्टतु.  मरणम् - अवप्रुत स्नाऩम् (चान्तोक्यत्तिल् 3 -  
+16-1 चॊल्लप्पट्ट पजरुष वित्यै वेऱु) चान्तोक्यत्तिल्  
+चॊल्लप्पट्टतु/ आयजप्राप्तियै पलमाक उटैय स्वतन्त्र  
+वित्यै ऎऩ्ऱु स्वामि तेचिकऩ् अतिकरण सारावळियिल्  
+अरुळियजळ्ळार्.  
+अर्च्चिराति मार्क्कम् --- इन्त मार्क्कम्/ उपकोचल वित्यै/  
+प"्चाक्ऩि  
+वित्यै/  
+पर्यङ््क  
+वित्यैकळिल्  
+विवरमाकच्  
+चॊल्लप्पट्ऴरुक्किऱतु.  
+प्रह्म  
+उपासकर्कळ्  
+ऎल्लोरुम्  
+अर्च्चिराति  
+कतियैच्  
+चिन्तऩै  
+चॆय्य  
+वेण्टुम्  
+ऎऩ्किऱ  
+ऎण्णत्तिल् चॊल्लप्पट्ऴरुक्किऱतु.  
+
+137
+
+[[P138]] उपनिषत्तिल्  
+विवरिक्कप्पट्टुळ्ळ  
+(पक्ति  
+योकत्तिल्  
+चॊल्लप्पटुम्) मिकक् कऴऩमाऩ प्रह्म वित्यैकळ् - 32.  इवै  
+उपासऩा मार्क्कङ््कळ्. अवैयाव:  
+
+1.
+
+अक्ऩिवित्यै  
+
+2.
+
+अटीर वित्यै  
+
+3.
+
+आऩन्त वित्यै  
+
+4.
+
+अतिम्रुत्यजपासऩ वित्यै  
+
+5.
+
+पालाकि वित्यै  
+
+6.
+
+पुम वित्यै  
+
+7.
+
+प्रह्म वित्यै  
+
+8.
+
+चाण्ऴल्य वित्यै  
+
+9.
+
+तहर वित्यै  
+
+10.
+
+चॗयोतिर् वित्यै  
+
+11.
+
+कोच विचॗ"ाऩ वित्यै  
+
+12.
+
+मतु वित्यै  
+
+13.
+
+मैत्रेयि वित्यै  
+
+14.
+
+कौरटी चॗयोतिर् वित्यै  
+
+15.
+
+न्यास वित्यै  
+
+16.
+
+प"्चाक्ऩि वित्यै  
+
+17.
+
+पर वित्यै  
+
+18.
+
+पर्यङ््क वित्यै  
+
+19.
+
+प्रचूापति वित्यै  
+
+20.
+
+प्राण वित्यै  
+
+21.
+
+प्रतर्ऩ वित्यै  
+
+22.
+
+पजरुष वित्यै  
+
+23.
+
+पजरुषात्म वित्यै  
+
+24.
+
+रैक्व वित्यै  
+
+25.
+
+पजरुषोत्तम वित्यै  
+
+26.
+
+सत् वित्यै  
+
+27.
+
+सर्व पर वित्यै  
+
+28.
+
+षोटस कल प्रह्म वित्यै  
+
+29.
+
+उत्कीत वित्यै  
+
+30.
+
+उपकोसल वित्यै  
+
+31.
+
+वैष्णव वित्यै  
+
+32.
+
+वैच्वानर वित्यै  
+
+138
+
+[[P139]] मोटीम् अटैय इरण्टु वHिकळ्:  
+मुतल् वHि :  1)  पक्ति योकम् ूलमाक (2) प्रपत्ति ूलमाक  
+परमपतत्तै अटैयलाम् ऎऩ्ऱु चॊल्लप्पटुकिऱतु. मुतल्  
+वHियिल् पकवाऩ् कूकिरुष्णऩ् कूमत् पकवत्कीतैयिल् अरुळिय  
+"कर्म योकम्" / ""ाऩ योकम्",  इरण्टैयजम् नऩ्कु पजरिन्तु  
+कॊण्टु (कचटऱक् कऱ्ऱु) पिऱकु "पक्ति योकत्तिल्" इHिन्तु 32  
+उपासऩा मार्क्कङ््कळिल् एतावतु ऒऩ्ऱिल् “तैलतारै”  
+पोऩ्ऱु पजत्तियैच्चॆलुत्ति पकवाऩै अटैतल्.  इप्पऴच्  
+चॆय्तु कॊण्टे वन्ताल्/ पलप्पल चूऩ्मङ््कळ् ऎटुत्तु/  
+अन्तन्त चूऩ्म वाचऩैयाले इन्त पजत्ति तॊटर्न्तु इरुन्तु/  
+एतावतु ऒरु चूऩ्मत्तिल् पकवाऩिऩ् तिरुवऴयै अटैयलाम्.  
+पॆरिय "ाऩिकळुक्कुम्/ महाऩ्कळुक्कुम्/ महरिषिकळुक्कुम्  
+इतु मुऴयजमो/  ऎऩ्ऩवो?  
+नम्मैप्पोऩ्ऱ  
+परम  
+लौकीकत्तिल्  
+उHलुम्  
+चम्चारिकळुक्कु एऱ्ऱतु इरण्टावतु वHियाऩ प्रपत्तिताऩ्.  
+इरामायणम् मुऴुवतुम् प्रपत्ति तर्मत्तैच् चॊल्किऱतु.  
+प्रह्म वित्यैकळ् ऎल्लाम् पकवाऩै अटैवतऱ्काऩ चातऩ  
+वित्यैकळ्.  चत् वित्या/ पुम वित्या/ तहर वित्या/ उपकोचल  
+वित्या/ चाण्ऴल्य वित्या/ वैच्वा नर वित्या/ आऩन्त मय  
+वित्या/ अटीर वित्या मुतलिय वित्यैकळ् ऒरे चाकैयिल्  
+इरुप्पवैकळ्  
+मऱ्ऱुम्  
+अऩेक  
+चाकैकळिल्  
+इरुप्पवैकळुक्काऩ उतारणङ््कळ्.  इप्पऴप्पट्ट प्रह्म  
+वित्यैयाऩतु  
+मरण  
+काल  
+पर्यन्तम्  
+इटैविटामल्  
+तिऩन्तोऱुम् अनुष्ऴक्कप्पट वेण्ऴ इरुक्किऱतु.  इङ््कु 32  
+प्रह्म वित्यैकळिऩ् पॆयर्कळुम् चिल वित्यैकळिऩ् विवरमुम्  
+चुरुक्कमाकक्  
+कॊटुक्कप्पट्टु  
+इरुक्किऩ्ऱऩ.  
+विवरम्  
+कॊटुक्कप्पटात  
+वित्यैकळ्  
+उपनिषत्तु  
+%पमाकवे  
+इरुक्कलाम्.  
+परमपतवासि  
+कू  
+उ.वे.  
+मुक्वुर्  
+लटी्मी  
+न्रुसिम्हाच्चारियार् स्वामि इन्त 32 प्रह्म वित्यैकळै  
+अऴक्कऴच् चॊल्वार्. अनेकर्  अवरुटैय उपन्यासत्तिल्  
+केट्ऴरुक्कलाम्.  
+इन्त  
+
+32
+
+वित्यैकळुक्कुम्  
+आतारम्  
+कूहयक्रीवऩ्.  
+ऎल्ला  
+वित्यैकळुक्कुमे  
+आतारम्  
+कूहयक्रीवऩ्.  
+पकवाऩ्/  
+कूहयक्रीव  
+अवतारम्  
+ऎटुत्तु  
+वेतङ््कळै/ मतु/ कैटपर्कळिटमिरुन्तु मीट्टुत् तिरुम्पवजम्  
+
+139
+
+[[P140]] प्रुह्मावजक्कु  
+उपतेचित्तताल्ताऩ्/  
+वेतम्  
+ऎल्ला  
+उलकङ््कळिलुम् परवि इरुक्किऱतु.  नीङ््कळ्/ उङ््कळ् इरण्टु  
+कातुकळैयजम्  
+इरण्टु  
+कैकळाल्  
+इलेचाक  
+ूऴक्  
+कॊण्टवजटऩ्/ केट्कुम् चप्तम् वेतम् चम्पन्तप्पट्टतु.  
+कून्रुसिम्ह   तापनीय   उपनिषत्तिल् कून्रुसिम्ह  
+अनुष्टुप् मन्त्रम् 32 अटीरङ््कळाक उळ्ळतु.  
+कूहयक्रीवऩैप्  
+पऱ्ऱिय  
+मुक्य  
+मन्त्रम्  
+
+32
+
+अटीरङ््कळिलुळ्ळ अनुष्टुप् च्लोकम्.  
+इवै/ 32 प्रह्म वित्यैकळैक् कुऱिप्पताकप् पॆरियोर्  
+चॊल्वर्.  
+आक  
+
+32
+
+प्रह्म  
+वित्यैकळिऩ्  
+पॆरुमैयैयजम्/  
+अरुमैयैयजम् चॊल्लिल् विवरिक्क इयलातु.  
+
+140
+
+[[P141]] 10 प्रुहतारण्यक उपनिषत्तु  
+इतु उरुविल्पॆरियतु.  चुक्ल यचू@र् वेतत्तैच्  चेर्न्त  
+चतपत  
+प्राम्मणत्तिऩ्  
+कटैचिप्  
+पकुति.  
+इतु  
+काण्वम्/  
+मात्यन्तिऩम् ऎऩ्ऱु इरण्टु पिरिवजकळ्. (किळैकळ्).  प्राह्मणम्  
+- काण्व चाकैयिलुम् मात्यन्तिऩ चाकैयिलुम् उळ्ळतु.  
+ऎट्टु अत्यायङ््कळ् इतिल् उळ्ळऩ. मुतल् इरण्टु  
+अत्यायङ््कळ् चॗ"ाऩत्तैप् पऱ्ऱिच् चॊल्किऱतु.  “प्रवर्क्यम्”  
+ऎऩ्किऱ  
+सोम  
+याकत्तैच्  
+चेर्न्त  
+ऒरु  
+अङ््कत्तैच्  
+चॊल्वताकवजम्चॊल्वर्.  
+मीति  
+आऱु  
+अत्यायङ््कळुक्कुम्  
+पाष्यम् (विरिवजरै) उण्टु .  
+ऒऩ्ऱै  
+मऱ्ऱॊऩ्ऱाकप्  
+पाविप्पतु  
+“त्रुष्ऴ  
+विति”  
+ऎऩप्पटुम्. अच्वमेत याकम् तॊटङ््कि/ ऒरु वरुष कालम्  
+कHित्तु इतैच्  चॆय्य वेण्टुम् ऎऩ्ऱु चॊल्लप्पटुकिऱतु  
+(ऒऩ्ऱै मऱ्ऱॊऩ्ऱाकप् पाविप्पतु).  कुतिरैयिऩ् तलै/ कण्/  
+प्राणऩ् मुतलिय अङ््कङ््कळै विऴयऱ्कालै वेळै (उषत्  
+कालम्) चुुर्यऩ्/ वायज इवैकळैप् पोल पाविक्क वेण्टुम्.  
+याकम् चॆय्पवऩ् इतु पोऩ्ऱ पावऩैकळैत् तॆळिन्तु चॆय्य  
+वेण्टुम्.  विरैविल् पलऩ् पॆऱलाम्.  
+परमात्मा उरुवत्तै ऎटुक्क विरुप्पम् कॊण्टु चूलत्तै  
+उऱ्पत्ति चॆय्ततु. चूलत्तिऩ् चारमाक/ पुमि उण्टायिऱ्ऱु.  
+अतिलिरुन्तु/ अक्ऩि उण्टायिऱ्ऱु. अक्ऩिये/ आकायत्तिल्  
+वायजवाकवजम्/ मेलुलकिल् आतित्यऩाकवजम् उळ्ळतु. अक्ऩि  
+ऎऩ्किऱ  
+उरुवत्तै  
+ऎटुत्त  
+परमात्मा/  
+सम्वत्सरत्तै  
+उण्टाक्कियतु.  
+आतावतु  
+पल  
+सम्वत्सर  
+कालम्  
+(पल  
+वरुषङ््कळ्)  
+प्राणिकळै  
+पटैक्कुम्  
+प्रह्मा  
+ऎऩ्ऱु  
+कॊळ्ळलाम्.  
+प्रह्म"ाऩम्  
+उण्टाकत्  
+तटैयाक  
+इरुक्कुम्  
+पापङ््कळैप् पोक्क प्राणऩै उपासिक्कच् चॊल्किऱतु.  
+"मतुप्राम्मणम्"  
+ऎऩ्पतु  
+इतिल्  
+चॊल्लप्पटुकिऱतु.  
+ओव्वॊरु इन्त्रियत्तिऱ्कुम् ऒरु अतिष्टाऩ तेवतै उण्टु.  
+
+141
+
+[[P142]] तेवतैकळ् इष्टप्पऴ इवै इरुक्किऩ्ऱऩ.  आतलाल् मतु  
+ऎऩ्ऱु पॆयर्.  इन्त तेवतैकळ्/ "मऱ्ऱ ऎल्लारुक्कुम्/ अHिवे  
+इल्लामल् ऒरुवऩ् अन्तर्यामियाक इरुक्किऱाऩ्. अवऩे  
+आत्मा; अवऩे मतु" ऎऩ्ऱु उपाचित्तऩ (परमात्मावै).  इन्त  
+मतु  
+रहस्यत्तै  
+"तत्तियङ््"  
+ऎऩ्किऱ  
+महरिषियिटत्तिल्  
+"अच्विऩि तेवर्कळ्" वन्तु/ इन्त वित्यैयै उपतेचिक्कुमाऱु  
+केट्टार्कळ्. इन्त रहस्यत्तै वॆळियिट्टाल् तलैयै  
+वॆट्ऴ विटुवताक इन्त्रऩ् चॊल्लियिरुप्पताल्अ"्चुकिऱेऩ्  
+ऎऩ्ऱार् मुऩिवर्.  उङ््कळुटैय तलैयै वॆट्ऴ/ तऩियाकप्  
+पातुकात्तु कुतिरैयिऩ् तलैयैप् पॊरुत्तुकिऱोम्. नीङ््कळ्  
+उपतेचियजङ््कळ्.  इन्त्रऩ् वॆट्टुवतायिरुन्ताल्/ इन्त कुतिरैत्  
+तलैयैत् ताऩ् वॆट्ट वेण्टुम्. वॆट्ऴयवजटऩ् उङ््कळ्  
+तलैयैप् पॊरुत्ति विटुकिऱोम् ऎऩ्ऱऩर् अच्विऩि तेवर्कळ् -  
+वैत्यर्कळ् अल्लवा?  महरिषि ऒप्पजक् कॊण्टु रहस्यत्तै  
+तेवर्कळुक्कु  
+कुतिरै  
+मुकमाक  
+उपतेचित्तार्.  
+(हयक्रीव  
+स्व%पम्)  
+"परमात्मा ऎल्ला उयिर्कळिलुम् इरुक्किऱाऩ्. उळ्ळे/  
+वॆळिये ऎङ््कुम् इरुक्किऱाऩ्.  अवऩ् इल्लात इटमे इल्लै.  
+उलक व्यवहारङ््कळै नटत्त पऱ्पल उरुवङ््कळै ऎटुत्तुक्  
+कॊळ्किऱाऩ्. हरियाऩवऩ् अवऩ् पल आयिरक्कणक्काऩ  
+हरियाक आकिऱाऩ्. इन्तप् परमात्मा/ ऎल्लाक् कालङ््कळिलुम्  
+ऎल्ला इटङ््कळिलुम् इरुन्तु सर्वेच्वरऩ् ऎऩ्ऱु नि%पित्तुक्  
+कॊण्ऴरुक्किऱाऩ्".  
+इतुताऩ्/  
+उपतेचत्तिऩ्  
+चुरुक्कम्.  
+इन्त्रऩ्  
+कोपत्तुटऩ्  
+वन्तु/  
+मुऩिवरिऩ्  
+तलैयै  
+(कुतिरैत्तलै) वॆट्ट/ अच्विऩी तेवर्कळ्/  मुऩिवरिऩ्  
+चुयमाऩ तलैयैप्पॊरुत्त/ "तत्तियङ््" ऎऩ्किऱ अन्त मुऩिवर्  
+चॆय्त पेरुपकारम् इवैयॆल्लाम् ..... तऩिक्कतै.  
+वित्यैयै उपतेचिक्कुम् आचार्यऩ् मुतल् पकवाऩ्  
+वरैयिलुळ्ळ वम्च प्राम्मणम् मुक्यम्.  (वम्च वित्यै) इतै  
+ऒव्वॊरुवरुम् अनुसन्तिक्क वेण्टुम्.  
+
+142
+
+[[P143]] अच्वलर् -याचॗ"वल्क्यर् - सम्वातम्  
+वितेह तेच राचूावाऩ चूऩकर्/ विचेषमाक ऒरु याकम्  
+नटत्तिऩार्. अतऱ्कु/ एराळमाऩ वेत वित्तुक्कळ् वन्तऩर्.  
+इवर्कळिल्/ वेतङ््कळै वेताङ््कङ््कळै अत्ययऩम् चॆय्तु/  
+प्रम्म वित्यै वरैयिल् ऎल्ला वित्यैकळिलुम् चिऱन्तु  
+विळङ््कुपवर् यार् ऎऩ्ऱु अऱिय विरुप्पम् कॊण्टार्.  चिऱन्त  
+चॗ"ाऩियाक इरुप्पवर्/ पॊऩ् कुप्पिकळाल् अलङ््करिक्कप्पट्ट  
+इन्त  
+आयिरम्  
+पचुक्कळै  
+स्वीकरिक्क  
+वेण्टुम्  
+ऎऩ्ऱु  
+प्रार्त्तित्तार्.  ऒरुवरुम् मुऩ्वरविल्लै.  अच्चमयत्तिल् याचॗ"  
+वल्क्यर् (इवर् चुुर्यऩैत् त्याऩम् पण्णि चुुर्यऩ् कुतिरै  
+%पमाकप्  
+प्रसऩ्ऩमाकि  
+उपतेचिक्क  
+अवरिटम्  
+उपतेचम्  
+पॆऱ्ऱार्.  इतऱ्कु अन्तर्यामि प्राम्मणम् ऎऩ्ऱु पॆयर्).  तऩ्  
+चिष्यऩै अैHत्तु/ "पचुक्कळै नम् क्रुहत्तिऱ्कु ओट्ऴक्  
+कॊण्टु पो" ऎऩ्ऱार्.  मऱ्ऱ प्राम्मणर्कळ् आटेीपित्तऩर्.  
+चूऩक राचूऩिऩ् याकत्तै नटत्ति वैक्कुम् रुत्विक् अच्वलर्/  
+नीर्ताऩ् चिऱन्त प्रम्म वित् ऎऩ्ऱु उङ््कळैक् करुतुकिऱीरा? ऎऩ्ऱु  
+केट्टार्.  याचॗ" वल्क्यर् "अत्तकैय प्रह्म वित्यैक्कु  
+ऎऩतु नमस्कारम्/ऎऩक्कु पचुक्कळ् ताऩ् तेवै"  ऎऩ्ऱार्.  
+अच्वलर्/ याचॗ" वल्कयरै केळ्वि केट्कलाऩार्.  
+अच्वलर् याकत्तै नटत्तुम् ऎचूमाऩर् मोटीम् पॆऱ होता/  
+अत्वर्यज/ उत्काता/ प्रम्मा/ ऎऩ्किऱ रुत्विक्कुकळ् पऱ्ऱियजम्/  
+होता चॊल्लुम् रुत्विक्कुकळ्/ उत्काता चॆय्यजम् चामकाऩ  
+रुक्कुकळ्/ प्रह्मा याकत्तैक् काप्पतु/ पिऱ तेवतैकळ्  
+पऱ्ऱियजम् अव्वप्पोतु पॆऱुम् पलऩ्कळैप् पऱ्ऱियजम्/ याचॗ"  
+वल्क्यरैक् केट्टु/ तिरुप्ति अटैन्तार्.  
+आर्त्तपाकर् ऎऩ्किऱ रिषि केळ्वि केट्क याचॗ" वल्क्यर्/  
+अवरुक्कु क्रहङ््कळ् ऎट्टु अवै ूक्कु/ वाक्कु/ नाक्कु/ कण्/  
+कातु/ मऩस्/ कै/ त्वक् ऎऩ्पवै ऎऩ्ऱुम्/ अवऱ्ऱिऩ्  
+विषयङ््कळ् अतिक्रहङ््कळ् ऎऩ्ऱुम्/ अक्ऩि म्रुत्यज ऎऩ्ऱुम्/  
+चूलम् अतै अऩ्ऩमाक उटैयतु ऎऩ्ऱुम्/ चूीवऩ् मरणम्  
+अटैयजम्पोतु/ प्राणऩ्कळ् अवऱ्ऱै विटुवतिल्लै ऎऩ्ऱुम्  
+चॊऩ्ऩार्. "चूीवऩ् लयमटैयप् पोकुमिटम् ऎङ््के?" ऎऩ्ऱु  
+आर्त्तपाहर् केट्क/ अवरैत् तऩिये अैHत्तुप्पोय्  
+
+143
+
+[[P144]] पजण्यम्/ पापम् ऎऩ्किऱ कर्माक्कळुक्कु एऱ्पच् चॆल्किऱाऩ् ऎऩ्ऱु  
+पतिल् चॊऩ्ऩार्.  (सतस्सिल् चॊल्लामल्/ तऩिमैयिल्  
+ऒरुवरुक्कु मट्ऴल् - केळ्वि केट्टवरुक्कु मट्ऴल् चॊऩ्ऩार्  
+ऎऩ्पतु कुऱिप्पिटत्तक्कतु)  
+पजचॗयज ऎऩ्पवर्/ मत्र तेचत्तिल् अत्ययऩम् चॆय्तु  
+कॊण्ऴरुन्तपोतु/  
+"पत"्चलर्  
+ऎऩ्पवर्  
+वीट्ऴऱ्कुच्  
+चॆऩ्ऱोम्.  
+अवरुटैय  
+पॆण्णै/  
+ऒरु  
+कन्तर्वऩ्  
+पिऴत्तिरुन्ताऩ् (ऒरुवकैप् पिचाचम्) अतै नी यार् ऎऩ्ऱु  
+केट्टोम्.  नाऩ् स@तऩ्वा--"आङ््कीरस कोत्रम्" ऎऩ्ऱु पतिल्  
+चॊल्लिऱ्ऱु. पिऱकु लोकङ््कळ् विषयमाकच् चिल केळ्विकळ्  
+केट्टु “पारिटीितर्कळ्” ऎङ््के पोयिरुन्तऩ ऎऩ्ऱु अन्तक्  
+कन्तर्वऩैक्  केट्टोम्.  इतऱ्कु नीर् पतिल् चॊल्लुम्"  ऎऩ्ऱु  
+याचॗ" वल्क्यरैक् केट्टाा.  
+"पारिटीितर्कळ्/ अच्वमेतयाकम् चॆय्यजम् इटत्तिऱ्कुप्  
+पोऩार्कळ्" ऎऩ्ऱु पतिल् चॊऩ्ऩार्.  पजचॗयज / "अच्वमेत याकम्  
+चॆय्पवर् ऎङ््के पोकिऱार्?"  ऎऩ्ऱु केट्टार्.  
+चुुर्यऩै/  पुमि चुऱ्ऱिक् कॊण्ऴरुक्किऱतु.  इतिल् पॆरुम्  
+पकुति  
+समुत्रम्.  
+इन्त  
+अण्टकटाहत्तिल्  
+इतिल्  
+कत्ति  
+मुऩैयळवज  
+कॊचुविऩ्  
+इऱकळवज  
+कऩमुळ्ळ  
+चन्तिल्  
+पारिटीितर्कळ् चॆऩ्ऱऩर्. इन्त्रऩ् अवर्कळैक् करुटऩाक  
+इरुन्तु चुमन्तु चॆऩ्ऱु वायजविटम् चेर्त्ताऩ्.  वायज अवर्कळै  
+अच्वमेतयाकम् चॆय्पवर् इटत्तिल् चेर्त्ततु.  इप्पऴ अन्तक्  
+कन्तर्वऩ् उमक्कुच्चॊल्लि वायजवे व्यष्ऴ/ चमष्ऴ ऎल्लाम्  
+ऎङ््कुम् च"्चरिप्पवऩ् ऎऩ्ऱु चॊल्लियिरुप्पाऩ् ऎऩ्ऱार्.  
+पिऱकु उषस्तर् / कहेळर्-इरुवरिऩ् केळ्विकळ्.  
+उषस्तर् - ऎल्लावऱ्ऱुक्कुळ्ळुम्/ उळ्ळे इरुक्कुम् आत्मा  
+प्रत्यटीमाक इरुक्किऱ प्रम्मम् ऎऩ्किऩ्ऱऩर्.  इतु ऎऩ्ऩ?  
+याचॗ" वल्क्यर् - उमक्कुम् आत्मावाक इरुप्पतु अतु.  
+उषस्तर्  - इतु माटु/ इतु कुतिरै ऎऩ्ऱु चॊल्वतैप् पोल  
+इरुक्किऱते?  
+
+144
+
+[[P145]] याचॗ" वल्क्यर् - च्रवणम्/ मऩऩम्/ त्याऩम्/ तर्चऩम्  
+ऎऩ्पवऱ्ऱैच् चॆय्यजम् आत्मावै नाऩ् चॊल्लविल्लै.  नाऩ्  
+चॊऩ्ऩ आत्मा इल्लामल्/ मऱ्ऱवै वेऱु आत्माक्कळ्.  
+कहोळर् -  अतु ऎन्त आत्मा?  
+याचॗ"वल्क्यर् - पचि/ ताकम्/ चोकम्/ ूप्पज/ मरणम् इवै  
+ऎतुवजमे  
+इल्लात  
+आत्मा.  
+इतऩै  
+उणर्न्तवर्कळ्  
+(प्राह्मणर्कळ्) पजत्रऩ्/ पणम्/ उलकम् ऎऩ्किऱ ूऩ्ऱिलुम्  
+पऱ्ऱु इल्लामल्/  पिटैी ऎटुत्तु वाH्किऩ्ऱऩर्.  प्राह्मणऩ्/  
+उपतेचम् ूलम् पाण्ऴत्यम् पॆऱ्ऱु/ अहङ््कारम् अऱ्ऱु इरुक्क  
+वेण्टुम्.  ऎप्पोतुम् अन्त आत्मावैये चिन्तिक्क वेण्टुम्.  
+कार्कि ऎऩ्किऱ स्त्री केळ्वि केट्टाळ्  
+"इन्त पुमिक्कॆल्लाम् आतारमाऩतु चूलम्. अतऱ्कु ऎतु  
+आतारम्" ऎऩ्ऱु केट्टु मेऩ्मेलुम् केळ्विकळै केट्टुक्  
+कॊण्टे वन्ताळ्.  याचॗयवल्क्यर् मेऩ्मेलुम् पतिल्कळैच्  
+चॊल्लि लोकङ््कळैप् पऱ्ऱियजम् चॊल्लिक् कॊण्टे वन्तार्.  
+कटैचियाक "प्रम्म लोकङ््कळुक्कु ऎतु आतारम्?" ऎऩ  
+केट्टाळ्.  केट्कत् तकाततै/ उळ्ळपऴ उणरामल् केट्टाल्  
+तलै विण्टु विऴुन्तु विटुम् ऎऩ्ऱु याचॗ" वल्क्यर् चॊल्ल/  
+कार्कि अत्तुटऩ् केळ्वि केट्पतै निऱुत्तिक् कॊण्टाळ्.  
+उत्तालकर् चॊऩ्ऩतावतु:  
+मत्र तेचत्तिल् पत"्चलरिऩ् वीट्ऴल् अत्ययऩम् चॆय्तु  
+कॊण्ऴरुन्त पोतु अवरुटैय मऩैवियै ऒरु कन्तर्वऩ्  
+पिऴत्ताऩ्.  अवऩै यार् ऎऩ्ऱु केट्टोम्.  नाऩ् आतर्वणऩ्/  
+कपन्तऩ् ऎऩ्ऱाऩ्.  अन्त कन्तर्वऩ् ऎऩ्किऱ पिचाचम् ऎङ््कळैक्  
+केट्टाऩ्.  
+"ऎल्ला  
+उलकङ््कळैयजम्  
+ऎल्ला  
+चून्तुक्कळैयजम्  
+तरित्तिरुक्कुम् स@त्रम्/ अवऱ्ऱिऩ् उळ्ळे इरुन्तु नियमिक्कुम्  
+अन्तर्यामियै अऱिवीर्कळा? इतै अऱिन्तवऩ्ताऩ् लोकम्/  
+
+145
+
+[[P146]] वेतम्/ प्रम्मम् इवऱ्ऱै अऱिन्तवऩावाऩ् ऎऩ्ऱु चॊऩ्ऩाऩ्.  
+अतु ऎऩ्ऩ?"  
+याचॗ"वल्क्यर् - नाऩ् अऱिवेऩ्.  अन्त स@त्रमाऩतु  
+प्राणऩ्.  ऎल्ला उलकङ््कळैयजम् चून्तुक्कळैयजम् उळ्ळे  
+इरुन्तु नियमिक्कुम् अन्तर्यामिताऩ् प्रम्मम्. चातारणमाक  
+उत्तालकर्  
+केळ्विकळुक्कुत्  
+त्रुप्तियाऩ  
+पतिल्  
+वन्ताल्/  
+सतस्सिल्  
+केळ्वि  
+केट्पतै  
+अत्तुटऩ्  
+निऱुत्तिक्  
+कॊळ्वार्कळ्.  (इवरै वॆल्ल यारुमिल्लै ऎऩ्ऱु पॊरुळ्)  
+आऩाल्/ कार्कि मऱुपऴयजम् केळ्वि केट्टाळ्.  
+कार्कि - वाऩुलकुक्कु कीऴुम्/ मेलुम् (ऎल्ला इटङ््कळिलुम्)  
+ऎल्ला कालङ््कळिलुम् ऎल्ला वस्तुक्कळुम् ऎतै आतारमाक  
+उटैयतो/ ऎतु कारणमो/ अतु ऎऩ्ऩ?  
+याचॗ"वल्क्यर्  - आकाचम् (ूलप्रक्रुति)  
+कार्कि - इतऱ्कुम् (आकाचत्तिऱ्कुम्) आतारम् ऎतु?  
+याचॗ"वल्क्यर्  
+
+-
+
+अटीरम्.  
+चिऱितुमल्ल/  
+पॆरितुमल्ल/  
+नीण्टतुमल्ल/  
+कुऱुकियतुमल्ल  
+ऎन्त  
+निऱमुमल्ल.  
+ऎल्ला  
+इटत्तिलुमिरुप्पतु. इतऩ् सङ््कल्पत्तिऩाले चुुर्यऩ्/ चन्त्रऩ्/  
+स्वर्क्कम्/ नटीत्रङ््कळ्/ पुमि यावजम् तरिक्कप्पट्टु इरुक्किऩ्ऱऩ.  
+इतऱ्कु  
+मेम्पट्ट  
+ऎतुवजमिल्लै  
+ऎऩ्ऱु  
+पलवाऱाक  
+ऎटुत्तुरैत्तार्.  
+कार्कि ऎऩ्पवळ् "इवरै चॆूयिक्क इयलातु ऎल्लोरुम्  
+इवरुक्कु नमस्कारम् चॆय्यजङ््कळ्" ऎऩ्ऱार्.  पिऱकुम् वितक्तर्  
+ऎऩ्पवर् केळ्विकळ् केट्टार्.  
+याचॗ" वल्क्यर् "इव्वळवज महरिषिकळ् इन्त  सतस्सिल्  
+केळ्विकळ्  
+केट्टु  
+ऎऩ्ऩुटैय  
+पतिल्कळाल्  
+तिरुप्ति  
+अटैन्तार्कळ्.  
+नीर्  
+वीण्  
+आटम्परत्तिऱ्काक  
+केळ्विकळ्  
+केट्किऱीर्. नाऩ् केट्कुम् केळ्विकळुक्कु मुतलिल् पतिल्  
+चॊल्लुम्"  
+ऎऩ्ऱु  
+पलवाऱाकक्  
+केट्क/  
+ऎल्लावऱ्ऱिऱ्कुम्  
+वितक्तर् पतिल् चॊल्लिक्कॊण्टे वन्तार्. इन्तच् चमयत्तिल्/  
+
+146
+
+[[P147]] याचॗ"वल्क्यर् मुऩ्पज ऎट्टु पजरुषर्कळैप् पऱ्ऱिच् चॊऩ्ऩेऩ्  
+अवर्कळुक्कुम्  
+अवर्कळिऩ्  
+आतारम्  
+मुतलियवऱ्ऱिऱ्कुम्  
+मेऱ्पट्टु अवऱ्ऱैयॆल्लाम् नियमित्तु अटक्कुम् ओळपनिषत  
+पजरुषऩ्--उपनिषत्तुक्कळिले चॊल्लप्पटुम् पजरुषऩ् यार्?  नीर्  
+अतु  
+यार्  
+ऎऩ्ऱु  
+चॊल्लविल्लैयॆऩिल्/  
+उमतु  
+तलै  
+तुण्टाकिक् कीेH विऴुम्" ऎऩ्ऱार्. वितक्तर् पतिल् चॊल्लत्  
+तॆरियामल् विHित्तवजटऩ् तलै तुण्टाकिक् कीेH विऴुन्ततु.  
+अवरुटैय  
+चिष्यर्कळ्/  
+अवरुटैय  
+अस्तिकळै  
+ूट्टैयाकक् कट्ऴ/ अवर् वीट्ऴल् चेर्क्क/ ऎटुत्तुच् चॆल्लुम्  
+पोतु/  
+वHियिल्/  
+तिरुटर्कळ्/  
+इन्त  
+ूट्टैयिल्  
+पणम्  
+इरुक्किऱतु ऎऩ्ऱु ऎण्णि अतैप् पिटुङ््किक् कॊण्टु ओऴऩर्  
+(प्रम्म वित्तिटम् अपचारप्पट्टताल् इप्पऴनेर्न्ततु ऎऩ्पतै  
+उणर वेण्टुम्).  
+याचॗ"वल्क्यर्/ सतस्सिल् उळ्ळवर्कळैप् पार्त्तु/  
+इऩ्ऩुम् यारावतु केळ्विकळ् केट्कलाम् ऎऩ्ऱार्.  नटुनटुङ््किय  
+अवर्कळ् ऒऩ्ऱुम् पेचविल्लै.  सतस् कलैन्ततु.  
+10(2) चूनकर् - याचॗ"वल्क्यर् - सम्वातम्  
+पिऱितॊरु चमयम् याचॗ"वल्क्यर् चूऩक राचूऩ् चपैक्कु  
+मऱुपऴयजम् चॆऩ्ऱार्.  अरचऩ् वणङ््कि/ वरवेऱ्ऱु/ पचुक्कळ्  
+वेण्टुमा अल्लतु वेत अर्त्तङ््कळुक्का ऎऩ्ऱार्.  
+याचॗ"वल्क्यर्  
+इप्पोतु  
+अरचऩुक्कु  
+उपतेचित्तार्.  
+वलतु कण्णिले "इन्त्तऩ्" ऎऩ्किऱ पजरुषऩ् इरुक्किऱाऩ्  
+(इन्तिरऩ् ऎऩ्किऱतै मऱैमुकमाक इप्पऴच्चॊल्लुम् पHक्कम्  
+उण्टु) इटतु कण्णिल् अवऩुटैय पत्ऩि इरुक्किऱाळ्.  
+इव्विरुवरुक्कुम् ह्रुतयमे वाचस्तलम्.  अङ््कुळ्ळ माम्समे  
+अऩ्ऩम्. ह्रुतयत्तिल् पिऩ्ऩलैप् पोल उळ्ळ नाऴकळ्  
+वस्त्रम्. ह्रुतयत्तिऩुळ् पल आयिरमाकप् पिरिन्तु/ केचत्तै  
+विट मॆल्लिय नाऴकळ् उळ्ळऩ. अवऱ्ऱिऱ्कु "हितै" ऎऩ्ऱु  
+पॆयर्. अवऱ्ऱिऩ् वHियाक/ चूीवऩ् वॆळिये किळम्पजकिऱाऩ्.  
+ह्रुतयत्तिलिरुन्तु  
+उच्चन्तलै  
+उळ्ळवरै  
+उळ्ळ  
+मार्क्कमाऩतु (स@ष@म्ना नाऴ) प्राण/ इन्त्रियङ््कळि्ल्  
+चिक्कुण्ट  
+चूीवात्मावैक्  
+काट्ऴलुम्/  
+पऱ्ऱऱ्ऱवऩाक  
+अHिवऱ्ऱवऩाक ह्रुतयत्तिलुळ्ळ परमात्मा वेऱुपट्टवऩ्.  
+
+147
+
+[[P148]] इऩ्ऩॊरु चमयम्/ इते पोऩ्ऱ ऒरु सम्वातम् नटन्ततु.  
+अरचऩ् केट्क याचॗ" वल्क्यर् पतिल् चॊल्ल मिक उऩ्ऩतमाऩ  
+करुत्तुक्कळ् किटैत्तऩ.  
+अरचऩ् -  पजरुषऩुक्कु ऎतु चॗयोतिस्?  
+याचॗ"वल्क्यर्- स@र्यऩ्ताऩ्  चॗयोतिस्  
+अरचऩ् - स@र्यऩ्  अस्तमित्ताल्?  
+याचॗ"वल्क्यर् - अप्पोतु चन्त्रऩ्  
+अरचऩ् - इरुवरुम् इल्लातपोतु?  
+याचॗ"वल्क्यर् - अप्पोतु अक्ऩि (विळक्कु पोऩ्ऱवै)  
+अरचऩ् - अतुवजमिल्लातपोतु?  
+याचॗ"वल्क्यर् - वाक्कु/ मैयिरुट्ऴलुम् पेचिऩाल् पेच्चैक्  
+कॊण्टु अवऩै अऱियलाम्/ अञकलाम्  
+अरचऩ् - वाक्कुम् इल्लात पोतु?  
+याचॗ"वल्क्यर् - आत्मावे चॗयोतिस्  
+अरचऩ् - आत्मावावतु ऎतु?  
+याचॗ"वल्क्यर् - ह्रुतयत्तिले प्राण वायज मुतलियऩ इरुक्क  
+अऱिवजक्कु आतारमाक इरुप्पतु आत्मा.  स्वप्ऩ लोकत्तै  
+आत्मा चेरुम्पोतु/ तुक्क %पमाऩ इव्वजलकैक् कटक्किऱतु.  
+उटलोटु चेर्न्तिरुक्कुम्वरै पापम् चॆय्किऱतु.  उटलिलिरुन्तु  
+विटुपट्टु  
+विट्टाल्  
+पापम्  
+इल्लै.  
+स्वप्ऩ  
+कालत्तिल्/  
+अवऱ्ऱिल् एऱ्पट्टतैक् कॊण्टु ताऩे अवऱ्ऱै अऱिकिऱाऩ्.  
+तिरुम्पवजम् इव्वजलकत्तिऱ्कु वरुकिऱाऩ्. स्वप्ऩत्तिल् तुक्कम्/  
+मकिH्च्चि/ चोकम्/ इऩ्पम् इप्पऴ अऩुपविक्किऱाऩ्. ऎल्लाम्  
+स्वप्ऩम् ऎऩ्ऱु पिऱ्पाटुताऩ् तॆरिकिऱतु.  स्वप्ऩ कालत्तिले  
+चूीवऩ् तऩक्कुत् ताऩे चॗयोतिस्साक आकिऱाऩ्. उऱक्कत्तिल्  
+
+148
+
+[[P149]] (स@ष@प्ति)  
+परमात्मावजटऩ्  
+ऐक्कियमाकिऱाऩ्.  
+अप्पोतु  
+उऱ्ऱार्/ उऱविऩर्/ पजण्यम्/ पापम् / तुक्कम् ऎऩ्ऱु ऎतऩोटुम्  
+इणैप्पज इरुप्पतिल्लै.  तैत्रियोपनिषत्तिल् चॊल्लियपऴ/  
+मऩुष्य  
+आनन्तम्/  
+पित्रुक्कळिऩ्  
+आनन्तम्/  
+तेवर्कळिऩ्  
+आनन्तम्/ चतुर्मुक (प्रम्मा) आनन्तम् ऎऩ्ऱु मेऩ्मेलुम् उळ्ळ  
+आनन्तत्तै अटैकिऱाऩ्.  इप्पोतु ऎन्त इन्त्रियमुम् वेलै  
+चॆय्वतिल्लै.  मऩस् ओय्विल् इरुक्किऱतु.  
+10(3) - विHिप्पज/ स्वप्ऩम्/ उऱक्कम्/ इऱप्पज  
+विHिप्पज/ स्वप्ऩम्/ उऱक्कम् ऎऩ्ऱ निलैकळुक्कु मेऱ्पट्ट  
+निलै  
+इऱप्पज.  
+अप्पोतु  
+परमात्माविऩाल्  
+वेऱु  
+इटम्  
+कॊण्टु पोकप्पटुकिऱाऩ्.  पजण्य/ पापङ््कळुक्कु एऱ्ऱवाऱु  
+वेऱु चरीरम् ऎटुत्तु अऩुपविक्किऱाऩ्.  चॗ"ाऩम्/ कर्माक्कळ्/  
+पुर्व वासऩै/ इन्त ूऩ्ऱुम् इन्त चूीवऩैत् तॊटर्किऩ्ऱऩ.  
+चॗ"ाऩमुम्/  
+करुमङ््कळुम्  
+चूीवऩुक्कु  
+अटुत्त  
+पिऱवियिल्  
+अनुपविक्क वेण्ऴय विषयङ््कळैच् चेर्त्तु वैक्किऩ्ऱऩ.  
+इन्त विषयङ््कळैक् कैयाळ पुर्व वाचऩै उतवजकिऱतु.  
+प्रह्म"ाऩम् उळ्ळवऩ्/ प्रम्मानुपवम् पॆऱुकिऱाऩ्.  
+पजऩर् चूऩ्मम् इऩ्ऱि/ तेवयाऩम् वHियाक चुुर्य मण्टलम्  
+पजकुन्तु  
+मोटीम्  
+पॆऱुकिऱाऩ्.  
+परमात्मावे/  
+प्राणेन्त्रियङ््कळुक्कुच्  
+चक्ति  
+अळिप्पवऩ्.  
+अवऩ्  
+ऎङ््कुमिरुप्पवऩ्.  मऩस्साल् ताऩ् अवऩैप् पार्क्क इयलुम्.  
+अन्तर्यामियाय् ह्रुतयत्तिल् इरुक्किऱाऩ्. इवऩै अऱिय/  
+वेत  
+अत्ययऩम्/  
+यचॗ"म्/  
+ताऩम्/  
+तपस्  
+मुतलियऩ  
+चॆय्किऩ्ऱऩर्. योकनिष्टैयिल् इHिन्तु/ इवऩैक् काण  
+मुयऱ्चिक्किऩ्ऱऩर्.  
+इवऩै  
+अटैय  
+सऩ्यासम्  
+मेऱ्कॊळ्किऩ्ऱऩर्.  
+इन्त्रियङ््कळै  
+अटक्कि/  
+तीयतैच्  
+चॆय्यामल्/ काम्य कर्मङ््कळैच् चॆय्यामल्/ चीतोष्ण चुक  
+तुक्कङ््कळैप्  
+पॊऱुत्तुक्कॊण्टु/  
+मऩस्सै  
+नऩ्कु  
+निलैनिऱुत्ति तऩक्कुळ्ळे इरुक्कुम् इन्तप् परमात्मावैप्  
+पार्क्कवेण्टुम्.  इतुवे "परप्रम्मम्".  इन्त परप्रम्मम् / इह  
+पर चुकङ््कळैयजम् ऎल्लावऱ्ऱैयजम् अळिक्कुम्.  
+
+149
+
+[[P150]] पुर्णत्तिल् इरुन्तु पुर्णम् उयर्न्ततु.  पुर्णत्तैच्  
+चार्न्त पुर्णत्तै अHि्त्तु / पुर्णम् ताऩ् मुऴविल् इरुक्किऱतु.  
+वेतत्तिल् चॊल्लियपऴ/ ऎल्ला उलकमुम् उयिर्कळुम्  
+प्रह्मावाल् चिरुष्ऴक्कप् पटुकिऩ्ऱऩ.  आतलाल्/ वेतम्  
+ऎङ््कुम्  
+निऱैन्तिरुक्किऱतु.  
+इतऱ्कुक्  
+कारणमाऩ  
+वेतम्/  
+कार्यमाऩ प्रप"्चत्तैक् काट्ऴलुम् उयर्न्ततु.  कार्यमाय्  
+कारणम् निऱैन्तु उळ्ळतऱ्कुम्/ मेलाऩ व्याह्रुति ( पु:/ पजव:/  
+स@व:)क्कु/ लयस्ताऩमाय् ऎल्लावऱ्ऱिऱ्कुमे कारणमाक  
+इरुप्पतु प्रणवम्. इन्त प्रणवत्तै प्रम्ममाक उपासिक्क  
+वेण्टुम् (पुर्णम् ऎऩ्किऱ मन्तिरत्तिऱ्कुप् प्रम्मम् ऎऩ्ऱुम्  
+पॊरुळ् उण्टु).  
+10(4) प्रचैूकळ् ूऩ्ऱु वकै  
+तेवर्कळ् (तेवतैकळ्)/ मऩितर्कळ्/ अचुरर्कळ्.  इवर्कळ्  
+तङ््कळुटैय  
+तकप्पऩारै  
+अण्ऴ/  
+उपतेचिक्कुमाऱु  
+वेण्ऴऩर्.  तेवर्कळ् वेण्ऴय पोतु “त” ऎऩ्ऱु उपतेचित्तु  
+तॆरिन्तु कॊण्ऴुर्कळा ऎऩ्ऱु तकप्पऩार् केट्टार्.  "तमम्"  
+अतावतु "इन्त्रिय  निक्रहम्" वेण्टुम् ऎऩ्ऱु पजरिन्तु  
+कॊण्टोम् ऎऩ्ऱऩर्.  
+मऩितर्कळिटम् "त" ऎऩ्पतैच् चॊऩ्ऩपोतु "ताऩम्"  
+चॆय्यजङ््कळ् ऎऩ्पतै उणर्न्तताक/ अवर्कळ् चॊऩ्ऩार्कळ्.  
+अचुरर्कळिटम्/ अन्त ऎऴुत्तैच् चॊऩ्ऩ पोतु/ तयै  
+पजरियजङ््कळ् ऎऩ्ऱु उणर्न्तताकच् चॊऩ्ऩार्कळ्.  
+प्रम्मत्तिलिरुन्तु पिऱन्त "प्रचूापतियिऩ्" पजतल्वर्कळाऩ  
+तेवर्कळ् सत्यत्तै उपासिक्किऩ्ऱऩर्.  परप्रम्ममे सत्यम्.  
+इतु  
+(परप्रम्मम्)  
+आतित्य  
+मण्टलत्तिलुम्  
+उळ्ळतु.  
+कण्णिलुम् उळ्ळतु.  इतऱ्कु पुा / पजव:/ स@व: ऎऩ्किऱ  
+व्याह्रुतिकळ्.  
+
+150
+
+[[P151]] चान्तोक्य  
+उपनिषत्तिल्  
+चॊल्लप्पट्ट  
+चाण्ऴल्य  
+वित्यै/ मिऩ्ऩलै प्रम्ममाक उपासिप्पतु चॊल्लप् पटुकिऱतु.  
+वाक्कै/ "पचु"वाक उपासिप्पतु/ मोटीम् चॆल्पवऩ् तेवयाऩ  
+मार्क्कत्तिल्/  
+आत्यात्मिक/  
+आतिपौतिक/  
+आतितैविक  
+तापङ््कळुक्कु  
+इटमिल्लात  
+प्रम्म  
+लोकम्  
+चॆऩ्ऱु  
+चन्तोषिप्पतु चॊल्लप्पटुकिऱतु .  
+अऩ्ऩत्तै "वि" ऎऩ्ऱुम्/ प्राणऩै "रम्" ऎऩ्ऱुम्  
+चेर्त्तु  
+प्रम्ममाक  
+उपासिक्क  
+वेण्टुम्  
+ऎऩ्ऱु  
+चॊल्लप्पटुकिऱतु.  
+प्राणऩै/ रुक्काकवजम्/ यचू@स्साकवजम्/ साममाकवजम्  
+उपासिप्पतु चॊल्लप्पटुकिऱतु. वाक् ऎऩप्पटुम् वेतत्तै  
+पचुवाक उपासिक्क वेण्टुम्. पचुवजक्कु नाऩ्कु मऴकळ्.  
+स्वाहा/  
+वषट्/  
+हन्त/  
+स्वता.  
+तेवर्कळुक्कुक्  
+कॊटुक्कप्पटुम् हविर् पाकङ््कळ् स्वाहा अल्लतु वषट्.  
+मऩुष्य यचॗ"त्तिल्/ हन्त ऎऩ्ऱु चॊल्लि हविस्स@म्/  
+पित्रुक्कळै उत्तेचित्तुच् चॆय्यजम्पोतु स्वता ऎऩ्ऱुम्  
+चॊल्लप्पटुकिऱतु.  
+पचु - वाक्कु.  काळै - प्राणऩ्. कऩ्ऱु - मऩस्.  पाल्-  
+पकवाऩै तुतिक्कुम् स्तोत्रङ््कळ्.  
+10(5) - कायतिरी उपासऩम्  
+कायत्रीयिऩ्  
+मुतल्  
+पातत्तै  
+ूऩ्ऱु  
+उलकङ््कळाक  
+उपासिप्पवऩ् ूऩ्ऱु उलकङ््कळिल् ऎतैयजम् अटैवाऩ्.  
+इरण्टाम् पातत्तै ूऩ्ऱु वेतङ््कळाक उपासिप्पवऩ्/  
+वेतत्तिल् चॊल्लप्पट्ट पलऩ्कळै अटैवाऩ्.  ूऩ्ऱाम्  
+पातत्तै/ प्राण अपाऩ/ व्याऩङ््कळाक उपासित्ताल्/  
+ऎल्लाप् प्राणिकळैयजम् वचमाक्किक् कॊळ्ळलाम्. नाऩ्काम्  
+पातत्तिऱ्कु “तर्चपतम्” ऎऩ्ऱु पॆयर्.  इतैप् प्रम्ममाक  
+उपासित्ताल्/ पजकH्/ पॊरुळ् किटैक्कुम्. प्राणऩ्कळुक्कु  
+“कयम्” ऎऩ्ऱु पॆयर्.  कयङ््कळैक् काप्पताले कायत्री.  कायत्री  
+उपासऩम् चॆय्पवऩ् इष्टप्पट्ट पलऩै अटैवाऩ्.  
+
+151
+
+[[P152]] प्रम्म उपासऩम् चॆय्पवऩुक्कु नाऩ्कु मन्त्रङ््कळ् -  
+प्रार्त्तऩै चॆय्वतऱ्काक इङ््कु चॊल्लप्पटुकिऱतु. (इतु  
+ईचावास्य उपनिषत्तिलुम् उळ्ळतु).  
+10(6)  मन्त्त कर्मा  
+प्राण वित्यै/ प"्चाक्ऩि वित्यै/ मन्त्त कर्म - ूऩ्ऱुम्  
+चॊल्लप्पटुकिऩ्ऱऩ (चान्तोक्य उपनिषत्तैप् पार्क्क) .  मन्त्त  
+कर्माविल् नॆय्यिऩाल् होमङ््कळैच् चॆय्त पिऱकु/ "मन्त्त"  
+ऎऩ्किऱ वस्तुवै/ प्राणऩैप् पजकऴुम् मन्त्रत्तैच् चॊल्लिक्  
+कॊण्टे कैयिल् वैत्तुक् कॊण्टु/ कायत्रीयिऩालुम्/  
+इऩ्ऩुम् चिल मन्त्रङ््कळालुम्/ वितिप्पऴ आचमऩम् चॆय्तु/  
+अक्ऩिक्कु मेऱ्के किHक्किल् तलै वैत्तु इरविल् पटुत्तिरुन्तु/  
+उतयत्तिल् स@र्यऩुक्कु  उपस्ताऩ मन्त्रङ््कळैच् चॊल्ल  
+वेण्टुम्.  
+इप्पऴयाऩ  
+मन्त्त  
+त्रव्यत्ताले  
+उलर्न्त  
+कट्टैयै नऩैत्ताल् अतु तुळिर् विट्टु/ कप्पजम् कळैयजमाक  
+वळरुम्.  "मन्त्त त्रव्यम्" ऎऩ्पतु/ नॆल्/ यवम्/ ऎळ्/ उळुन्तु/  
+कोतुमै/  
+प्रयङ््कु/  
+मस@रम्  
+कल्वम्/  
+कलकुलम्  
+(पत्तु  
+ताऩियङ््कळ्) इवऱ्ऱै ऎल्लाम् अरैत्तु तयिर्/ तेऩ्/ नॆय्  
+इवऱ्ऱिल् ऊऱ वैक्क वेण्टुम्.  होमङ््कळ् नॆय्यिऩाले  
+चॆय्यप्पट वेण्टुम्. पिळ्ळै पॆऱुकिऱवऩ्/ इन्त पिळ्ळै  
+तऩक्कुच् चिऱन्त पलऩ्कळै मेलुलकिल् अटैयजमाऱु चॆय्य/  
+इवऩ् ऎप्पऴ नटन्तु कॊळ्ळवेण्टुम्/ ऎऩ्ऩ कार्यङ््कळैच्  
+चॆय्यवेण्टुम् ऎऩ्ऱु पल विषयङ््कळ् चॊल्लप्पटुकिऩ्ऱऩ.  
+तीर्क्कमाऩ आयजळैप् पिळ्ळै पॆऱुम्पऴयाकवजम्/ पऴत्तुम्  
+पिरसित्तियाक वेण्टुमॆऩ्ऱालुम् चॆय्य वेण्ऴय मुऱैकळ्  
+चॊल्लप्पटुकिऩ्ऱऩ.  
+"वम्स प्राम्मणम्" ऎऩ्किऱ परम्परै चॊल्लप्पटुकिऱतु.  
+परप्रम्मम्/  
+प्रचूापति  
+ऎऩ्किऱ  
+परम्परै  
+ऒऩ्ऱु.  
+आतित्यऩिटमिरुन्तु वरुम् परम्परै मऱ्ऱॊऩ्ऱु.  इरण्टुम्  
+ऒऩ्ऱु चेर्न्ततुम् चॊल्लप्पटुकिऱतु.  
+याचॗ"्यवल्क्यर्/  
+स@र्यऩिटम्  
+स@क्ल  
+यचू@स्  
+वेतत्तैप् पॆऱ्ऱतु चॊल्लप्पटुकिऱतु .  
+
+152
+
+[[P153]] इतुवे प्रुहतारण्यक उपनिषत्तिऩ् चारम्.  (इत्तुटऩ्  
+पत्तु उपनिषत्तुक्कळिऩ् चारम् चॊल्लप्पट्टतु).  
+इङ््कु इऩ्ऩुम् चिल मुक्य उपनिषत्तुक्कळिऩ् चारत्तैयजम्  
+चॊल्किऱोम्.  
+
+153
+
+[[P154]] 11 - च्वेताच्वतरोपनिषत्  
+
+108
+
+उपनिषत्तुक्कळिल्  
+11वतु  
+उपनिषत्तु.  
+आऱु  
+अत्यायङ््कळ्. चित्/ अचित्/ ईच्वरऩ् ऎऩ्ऱु तत्तुवङ््कळै  
+ूऩ्ऱाक वकुत्ततऱ्कु इतु आतारम्. परमात्माविऩ् स्व%पम्/  
+चक्र %पमाकच् चॊल्लप्पटुकिऱतु.  
+पिऱप्पतु/ वाH्वतु/ इऱप्पतु मुतलिय ऎल्लावऱ्ऱिऱ्कुम्  
+कारणमाऩतु ऎतु?  कालमा? इयऱ्कैया? मुऩ्विऩैया?  
+प"्चपुतङ््कळा?  ूलप्रक्रुतिया? चूीवऩा?---इल्लै/ इवै  
+ऎल्लाम् चेर्न्तता? चेर्न्तताक इरुन्ताल्/ चेर्त्ततु यार्?  
+ऎऩ्ऱु विवातित्तु “परमात्मा” ऎऩ्किऱ मुऴवजक्कु वन्ततु.  
+सम्सारत्तिले  
+उHल्किऩ्ऱ  
+चूीवर्.  
+ऎल्लाम्  
+अऱिन्त  
+ईच्वरऩ्.  पोकत्तै अळिक्कुम् अचित् (अचेतनम्).  
+ईच्वरऩ्/ कुणङ््कळ् निऱैन्त कुऱैयिल्लात चेूाति.  इवऩ्  
+चेतऩऩ्/ अचेतऩङ््कळुक्कु अन्तर्यामियाक इरुक्किऱाऩ्.  
+इतुताऩ् प्रम्मम्.  इतऱ्कु मेल् ऒऩ्ऱुमिल्लै. इतु अरणिक्  
+कट्टैयिल् उळ्ळ अक्ऩियैप् पोऩ्ऱतु. ऎळितिल् अऱिय  
+इयलातु. चूीवात्मा  कीH् अरणिक् कट्टै. प्रणवम् मेल्  
+अरणि.  
+कटैतल्  
+ऎऩ्पतु  
+त्याऩम्  
+चॆय्तल्.  
+इप्पऴ  
+चूीवात्मावजक्कुळ् परमात्मा मऱैन्तिरुप्पतै त्याऩम् चॆय्तु  
+अऱिन्तु  
+उपासिक्क  
+वेण्टुम्.  
+त्याऩम्  
+चॆय्पवरुक्कु  
+कर्माऩुष्टाऩम्  
+मुक्कियम्.  
+विष्वक्सेऩर्/  
+आचार्यऩ्  
+इवर्कळिऩ्  
+अनुक्रहत्तैप्  
+पॆऱ  
+वेण्टुम्.  
+पकवाऩै  
+स्तोत्तरित्तु/ अवऩ् अरुळाले/ अवऩिटम् मऩतैप् पतिय  
+वैक्कवेण्टुम्.  
+तलै/ कऴुत्तु/ मार्पज इवऱ्ऱै नऩ्कु निमिर्त्ति/ चुत्तमाऩ  
+इटत्तिल्  तकुन्त आसऩत्तिल् अमर्न्तु पजलऩ्कळै अटक्कि /  
+प्राणायामङ््कळैच् चॆय्तु/ मऩस्सै परप्रम्मत्तिटम् निऱुत्त  
+वेण्टुम्.  
+अटीरङ््कळ्  
+यावजम्  
+अकरत्तिलिरुन्तु  
+उण्टाकिऩ्ऱऩ.  
+अकरत्तिऩ्  
+पॊरुळाऩ  
+परमात्माविटमिरुन्तु  
+ऎल्ला  
+
+154
+
+[[P155]] उलकङ््कळुम्  
+उण्टाकिऩ्ऱऩ.  
+अवऩ्  
+अऩैत्तुक्कुम्  
+अन्तरात्मा.  
+अवऩ्  
+मायऩ्.  
+मायै  
+"ूलप्रक्रुति".  
+अवऩुटैय अम्चङ््कळे चूीवात्माक्कळ्. इवऩैच् चरणम्  
+अटैय वेण्टुम्.  चॗ"ाऩम्/  कर्मम् इरण्टालुम् अवऩै  
+आरातिक्क वेण्टुम्.  इन्त चूीवात्मा आणल्ल/ पॆण्णल्ल/  
+अलियजमल्ल. ऎन्त उटलै/ कर्म विऩैयाल् पॆऱुकिऱतो/  
+अतऩ्  
+अऴप्पटैयिल्  
+चॆूऩ्माक्कळिल्  
+इन्त  
+चूीवऩ्  
+अैHक्कप्पटुम्.  इवऱ्ऱैयॆल्लाम् तॆळिन्तु/ परमात्मावै  
+आरातिप्पवर् अवऩ् तिरुवऴयै अटैवर्.  
+परमात्मा  
+चूकत्कारणऩ्.  
+पन्त  
+पाचङ््कळिटमिरुन्तु  
+विटुपट्टु/ अवऩैये कति ऎऩ्ऱु निऩैप्पवरुक्कु मोटीम्  
+उण्टु.  परमात्मा - आऱु वितमाऩ - ऎट्टुकळै उटैयवऩ्.  
+
+(1)
+
+अष्टमाचित्ति  
+
+(2)
+
+ऎट्टु तिक्कुकळ्  
+
+(3)
+
+ऎट्टु तिक्पालकर्कळ्  
+
+(4)
+
+ऎट्टु प्रक्रुतिकळ् (पुमि/ चूलम्/ आकाचम्/ नॆरुप्पज/ वायज/  
+मऩस्/ पजत्ति/ अहङ््कारम्)  
+
+(5)
+
+ऎट्टु तेवतैकळ् (प्रह्मा/ प्रचूापति पोऩ्ऱवर्कळ्)  
+
+(6)
+
+ऎट्टु वस@क्कळ्  
+
+(7)
+
+ऎट्टु तिरुक्कल्याण कुणङ््कळ् (इन्त एHिल्  एतेऩुम्  
+आऱु)  
+ूऩ्ऱु मार्क्कङ््कळै उटैयवऩ्.  
+
+(1)
+
+मोटीत्तिऱ्कुच् चॆल्लुम् तेवयानम्  
+
+(2)
+
+कर्मलोकत्तिऱ्कुच् चॆल्लुम् पित्रुयानम्  
+
+(3)
+
+टी@त्र चून्तुक्कळुक्काऩ मार्क्कम्  
+च्वेताच्वतरर्/  
+तऩ्  
+तपोपलत्तालुम्/  
+तॆय्व  
+अनुक्रहत्तालुम्/  
+प्रम्मत्तै  
+अऱिन्तु  
+पलरुक्कु  
+इप्पऴ  
+उपतेचित्तार्.  
+
+155
+
+[[P156]] 12 -अतर्वचिर उपनिषत्तु  
+तेवतैकळ्/  
+स्वर्क्कत्तिऱ्कुच्  
+चॆऩ्ऱु/  
+रुत्रऩैप्  
+पार्त्तु/ "नीर् यार्?" ऎऩ्ऱु केट्क/  अवर्/   "नाऩ् ऒरुवऩे  
+मुतलिल् इरुन्तेऩ्: इप्पोतुम् इरुक्किऱेऩ्. इऩिमेलुम्  
+इरुक्कप् पोकिऱेऩ् ऎऩ्ऩैत् तविर वेऱॊऩ्ऱुम् इल्लै"  
+ऎऩ्ऱार्.  
+तेवतैकळ्/  
+पकवाऩ्  
+चॊल्ल  
+वेण्ऴयतै  
+इवर्  
+चॊल्किऱारे ऎऩ्ऱु निऩैत्तऩर्.  
+रुत्रऩ्/ "तेवतैकळे! नीङ््कळ् निऩैत्त अन्त पकवाऩ्  
+स@टी्मत्तिऱ्कुम् स@टी्ममाऩवऩ्. ऎङ््कुम् परन्तु उळ् पजकुन्तु  
+इरुप्पवऩ्.  
+ऎऩक्कुम्  
+अन्तर्यामि.  
+इव्वाऱे  
+ऎऩक्कुळ्  
+पजकुन्तिरुप्पताल्/ नाऩ् ऎऩ्ऱेऩ्" ऎऩ्ऱु चॊऩ्ऩार्.  
+रुत्रऩ्/  
+पकवाऩिऩ्  
+पक्तऩ्.  
+तेवतैकळ्  
+इव्वाऱु  
+रुत्रऩैत् तुतित्तऩर्.  प्रणवम्/ अतऱ्कु विळक्कम्-इतु ऒरु  
+उपासऩा मार्क्कम् ऎऩ्ऱु चॊल्लप्पट्टतु.  
+इन्त्रऩ्/ नाऩ्मुकऩ्/ आतित्यऩ्/ पचुपति/ यावरुक्कुम्  
+पकवाऩ् अन्तर्यामि .  इतु ऒरुवकै उपासऩम्.  
+
+156
+
+[[P157]] 13 - अतर्व चिकोपनिषत्तु  
+पैप्पलातर्  
+मऱ्ऱुम्  
+पल  
+महरिषिकळ्/  
+"अतर्वा"  
+ऎऩ्पवरिटम्  
+चॆऩ्ऱु  
+"त्याऩत्तिऱ्कु  
+मन्त्रम्  
+ऎतु?  
+त्याऩमाऩतु ऎतु?  त्याऩम् चॆय्पवऩ् यार्? त्याऩम्  
+चॆय्यप्पटुम् तत्तुवम् ऎऩ्ऩ?"  ऎऩ्ऱु केट्टऩर्.  
+अतर्वा पतिल् चॊऩ्ऩार्.  "त्याऩत्तिऱ्कु मन्त्रम्  
+प्रणवम्.  अतु नाऩ्कु पातम् उळ्ळताय् प्रम्ममाकुम्. अकार/  
+उकार/ मकारङ््कळ् अवऱ्ऱिऩ् मेल् अरै मात्तिरै - इतुवे  
+वेतङ््कळ्. इतुवे े्लाकङ््कळ् मऱ्ऱुम् पलवितमाक इतु  
+पजकHप्पटुकिऱतु . इन्तप् प्रणवम् ह्रस्वम्/ तीर्क्कम्/ प्लुतम्/  
+ऎऩवजम् पिरिक्कप्पटुम्.  इन्त नाऩ्कु मात्तिरैकळै मऩितऩुक्कु  
+उळ्ळ विHिप्पज/ स्वप्ऩम्/ उऱक्कम्/ मोटीम् ऎऩ्किऱ नाऩ्कु  
+तचैकळाकच् चॊल्वर्. इन्तप् प्रणवमे त्याऩत्तिऱ्कुच्  
+चातऩम्.  
+त्याऩत्तै  
+विष्ञवाकप्  
+पाविक्क  
+वेण्टुम्.  
+त्याऩत्तिऱ्कु  
+अतिष्टाऩ  
+तेवतै  
+विष्ञ.  
+त्याऩम्  
+चॆय्पवऩै रुत्रऩाकप् पाविक्क वेण्टुम्. सर्व ऐच्वर्यम्  
+उळ्ळ ऎल्लावऱ्ऱिऱ्कुम् कारणऩाऩ मुऩ्पज अरै मात्तिरैयिल्  
+तेवतैयाकच् चॊल्लप्पट्ट परम पजरुषऩे ऎल्लोरुक्कुम्  
+चुकम् अळिप्पवऩ्.  अवऩे उपासिक्कप्पटवेण्ऴयवऩ्.  
+ओम्-उपासऩा मन्त्रम्.  इतिल् परमात्मा ऎऩ्किऱ ऎण्णम्  
+वेण्टुम्.  
+ओम् - इतऱ्कु नाऩ्कु पातङ््कळ्- अकारम्/ उकारम्/ मकारम्/ नातम्.  
+अकारम् - पास्वती ऎऩ्ऱुम् पॆयर्.  प्रुत्वि लोकम्  
+चिवप्पज/ म"्चळ् निऱम् रुक् वेतम् प्रह्मा तेवतै;  अष्ट  
+वस@क्कळ्  
+कायत्री  
+चन्तस्  
+कार्हपत्  
+अक्ऩि;  
+ऎऩ्ऱु  
+त्याऩित्तल्.  
+उकारम् - वित्यजमती ऎऩ्ऱुम् पॆयर्. अन्तरिटी लोकम्  
+यचू@र्वेतम्  करुप्पज निऱम् विष्ञ तेवतै; एकातच  
+
+157
+
+[[P158]] रुत्रर्कळ् त्रुष्टुप्चन्तस्  तटीिणाक्ऩी; ऎऩ्ऱु त्याऩिक्क  
+वेण्टुम्.  
+मकारम् - "चुपाचुपा" ऎऩ्ऱुम् पॆयर्.  साम वेतम्  वॆळुप्पज  
+निऱम्  
+रुत्रऩ्  
+तेवतै;  
+पऩ्ऩिरण्टु  
+आतित्यर्कळ्  
+चूकतीचन्तस्  आहवनीयाक्ऩि;  ऎऩ्ऱु त्याऩिक्क वेण्टुम्.  
+नातम् - "वित्यजमति" ऎऩ्ऱुम् पॆयर्. अतर्व वेतम्.  अर्त्त  
+मात्तिरै;  
+सोम  
+लोकम्  
+ऎल्ला  
+निऱङ््कळुम्  
+मरुत्  
+तेवतैकळ् विराट् चन्तस्  एकर्षि ऎऩ्किऱ अक्ऩि; ऎऩ्ऱु  
+त्याऩिक्क वेण्टुम्.  
+
+158
+
+[[P159]] 14 - कौषीतकि    उपनिषत्तु  
+इतिल् पर्यङ््क वित्यै/ प्रतर्तन वित्यै/ पालकि वित्यै  
+चॊल्लप्पटुकिऱतु.  
+इवै  
+यावजम्  
+वित्यैकळिल्  
+चॊल्लप्पट्टुळ्ळतु.  
+15 - मन्त्रिकोपनिषत्तु  
+सत्व/ रचूस्/ तमो कुणङ््कळाल् ूल प्रक्रुतियाऩतु/  
+परप्रम्म स्व%पत्तै मऱैक्किऱतु. रचूस्/ तमो/ कुणम्  
+ऒHिन्तु सत्व कुणम् मेलोङ््कियवर्कळ् ह्रुतयत्तिले  
+अन्तर्यामियाक प्रम्मत्तै तरिचिप्पार्कळ्.  
+उलकिल्  
+प्रम्मत्तैच्  
+चिलर्  
+26वतु  
+तत्तुवमायजम्/  
+27वताकवजम्/  
+24-आकवजम्/  
+इऩ्ऩुम्  
+ऎव्वॆव्वाऱो  
+पार्क्किऱार्कळ्.  ऎल्लाम् अवऩिटमिरुन्तु पिऱन्तु अवऩिटमे  
+मऱैकिऩ्ऱऩ. इन्त प्रम्मत्तै अऱिन्तु उपासिप्पवर् अवऩिटम्  
+चेर्न्तु विळङ््कुवर्.  
+
+159
+
+[[P160]] 16 - स@पालोपनिषत्तु  
+16 अत्यायङ््कळ् उटैयतु.  नारायणऩे परतत्तुवम्  
+ऎऩ्पतैच् चॊल्किऱतु.  "कोराङ््कर्"  ऎऩ्पवर् रैक्वरुक्कुच्  
+चॊऩ्ऩतु इतु.  
+चेतऩङ््कळ्/  
+अचेतऩङ््कळ्/  
+चेतऩा  
+चेतऩङ््कळ्  
+इवैकळुक्कु  
+कार्यमाक  
+इल्लात  
+ऒऩ्ऱिलिरुन्तु  
+"तमस्"  
+तोऩ्ऱियतु.  तमस्सिलिरुन्तु प"्च पुतङ््कळुक्कुक् कारणमाऩ  
+तामस अहङ््कारम्/ इतिलिरुन्तु आकाचम्/ इतिलिरुन्तु वायज/  
+वायजविलिरुन्तु अक्ऩि/ इतिलिरुन्तु चूलम्/ चूलत्तिलिरुन्तु मण्  
+इप्पऴयाकत् तोऩ्ऱि इतॆल्लाम् प्रम्माण्टमाक आयिऱ्ऱु.  
+कॊ"्चकालत्तिऱ्कुप्  
+पिऱकु/  
+इन्त  
+प्रम्माण्टम्  
+पिळक्कप्पट्टु/ मेल् पाकम् - स्वर्क्कम्/ कीH् पाकम् पुमियाकवजम्  
+आयिऱ्ऱु.  नटुविल् प्रम्मावजक्कु अन्तर्यामियाऩ महा पजरुषऩ्.  
+अवऩ् प्राणिकळुक्कु म्रुत्यजवैप् पटैत्ताऩ्. अवऩ्ताऩ्  
+रुत्रऩ्.  
+(कण्ट  
+परचु  
+ऎऩ्ऱुम्पॆयर्).  
+अन्त  
+म्रुत्यज  
+प्रम्माविटत्तिल्  
+पजकुन्तु  
+मऱैन्ताऩ्.  
+प्रह्मा/  
+माऩस  
+पजत्रर्कळाक एऴु पेरैप् पटैत्ताऩ्. अवर्कळ् पजत्रर्कळैप्  
+पटैत्तऩर्  
+(प्रचूापति  
+ऎऩप्पटुपवर्कळ्).  
+मुकत्तिलिरुन्तु  
+प्राम्मणऩुम्/  
+कैकळिलिरुन्तु  
+टीत्तिरियर्कळुम्/  
+तॊटैयिलिरुन्तु वैच्यर्कळुम्/ काल्कळिलिरुन्तु चुुत्रर्कळुम्  
+उण्टाऩार्कळ्.  मऩस्सिलिरुन्तु चन्त्रऩुम्/ कण्णिलिरुन्तु  
+स@र्यऩुम्  
+कातिलिरुन्तु  
+काऱ्ऱुम्/  
+प्राण  
+वायजवजम्/  
+ह्रुतयत्तिलिरुन्तु मऱ्ऱ ऎल्लामुम् उण्टायिऱ्ऱु.  
+नॆऱ्ऱियिलिरुन्तु  
+कोपत्तिऩाल्  
+रुत्रऩ्  
+उण्टाऩार्.  
+ऎल्ला उलकङ््कळैयजम् तऩताक्किक् कॊण्ट हिरण्यकर्प्पऩ्/  
+स्त्री/ पजरुषऩ् इरु उरुवमाकप्पिरिन्तु/ तेव - रिषि - यटी -  
+राटीस - कन्तर्व चूातिकळैयजम्/ मिरुकङ््कळैयजम् मऱ्ऱप्  
+पिराणिकळैयजम् च्रुष्ऴत्ताऩ्.  
+प्रळय कालत्तिल् अवऩे अक्ऩियाकि ऎल्लावऱ्ऱैयजम्  
+ऎरिक्किऱाऩ्. अप्पोतु पुमि/ चूलत्तिलुम्/ चूलम्/ नॆरुप्पिलुम्/  
+नॆरुप्पज/ काऱ्ऱिलुम्/ काऱ्ऱु/ आकाचत्तिलुम् लयिक्किऩ्ऱऩ.  
+
+160
+
+[[P161]] आकाचम्/  
+इन्त्रियङ््कळोटुम्/  
+इन्त्रियङ््कळ्/  
+तऩ्-  
+मात्रैकळोटुम्/  
+तऩ्मात्रैकळ्/  
+अहङ््कारत्तिलुम्/  
+अहङ््कारम्/ महत्तिलुम्/ महत्/ अव्यक्तत्तिलुम्/ अव्यक्तम्/  
+अटीरत्तिलुम्/ अटीरम्/ तमस्सिलुम् लयिक्किऩ्ऱऩ. तमस्  
+पकवाऩुटऩ् ऒऩ्ऱि मऱैकिऱतु.  
+इप्पऴप्पट्ट पकवाऩै अटैय पलऩिल् पऱ्ऱिल्लामल्/  
+सत्यम्/ कॊटै/ तवम्/ प्रम्मच्चर्यम्/ वैराक्यम्/ यचॗ"म्/  
+ऎऩ्किऱ आऱु अङ््कङ््कळैक् कॊण्टु उपासिक्क वेण्टुम्.  
+ह्रुतयत्तिऩ् नटुवे/ माम्स पिण्टम् ऒऩ्ऱु उळ्ळतु.  
+(पजरितत्तु) .  अतिल् तामरैप् पु पोल ओर् अवयवम् उळ्ळतु.  
+अङ््के  
+नाऴकळिऩ्  
+वायाक  
+पत्तु  
+त्वारङ््कळ्  
+उळ्ळऩ.  
+अवऱ्ऱिल् प्राण/ अपाऩ मुतलिय वायजक्कळ् उलवजकिऩ्ऱऩ.  
+योकि/  
+अन्तन्त  
+वायजविऩ्  
+सकायत्ताल्  
+ऎल्ला  
+लोकङ््कळैयजम्  
+यटी/  
+राटीस/  
+कन्तर्वर्कळैयजम्  
+मऱ्ऱ  
+ऎल्लावऱ्ऱैयजम् पार्क्किऱाऩ्.  
+मुक्यमाऩ इन्त पत्तु नाऴकळ् ऒव्वॊऩ्ऱुक्कुम् 72/000  
+चिऱिय नरम्पजकळ् उळ्ळऩ. चूीवात्मा इन्त नाऴकळिल् इरुक्किऱाऩ्  
+(विHित्तिरुक्कुम्पोतु).  स्वप्ऩ तचैयिल्/ स्वप्ऩम् काण्पतु/  
+उऱक्कत्तिल् उटलैक् काप्पतु/ रत्तत्तै ऎल्ला नाऴकळिलुम्  
+परप्पजवतु/ हितै ऎऩप्पटुम् नाऴकळोटु चेर्न्त "पजरितत्तु"  
+ऎऩ्किऱ ह्रुतयाकाचत्तिल् पोय् उऱङ््कुवतु ऎल्लामे इतऩ्  
+चॆयल्. कण्/ कातु/ ूक्कु/ नाक्कु/ त्वक् (तोलिल् ऎङ््कुम्  
+उळ्ळतु) मऩस्/ पजत्ति/ अहङ््कारम्/ चित्तम्/ वाक्कु/ कै/ काल्/  
+मलेयन्तिरियम्/  
+ूत्तिरेन्तिरियम्-आक  
+
+14
+
+इन्त्रियङ््कळ्.  
+इवैकळुक्कुत् तऩित्तऩियाक उळ्ळ विषयम् - इवऱ्ऱुक्काऩ  
+तेवतै-इप्पऴ 14 उपासऩैकळ्.   नाऴ/ प्राणऩ्/ अतऩाल्  
+उण्टाकुम् अऱिवज अप्पोतु एऱ्पटुम् आनन्तम्/ ह्रुतयाकाचम्  
+आकिय 8 इटङ््कळिल् परन्तु उळ्ळवऩाक-पकवाऩै उपासिक्क  
+वेण्टुम्.  
+ऎल्लावऱ्ऱैयजम् निर्वहिप्पवऩ्. कट्टळैयिटुकिऱवऩ्.  
+ऎल्ला चूीवात्माक्कळुक्कुम् आत्मा. प्राणऩुक्कुम् आत्मा.  
+अऱिवजक्कु ऎट्टातवऩ्.  पलपऴयाक वरुणिक्कप्पटुम् परमात्मा-  
+
+161
+
+[[P162]] कूमऩ्नारायणऩ्.  
+आतित्यर्कळ्/  
+रुत्रर्कळ्  
+अवऩे.  
+कारणमुम् अवऩे. अवऩुक्कु ऎल्लाप् पुमिकळुम् उटल्.  
+परमपतत्तिल् ऎऴुन्तरुळियिरुप्पवऩ्. ऎल्लाम् उटलाय्/ पकवाऩ्  
+ऎल्लावऱ्ऱिऱ्कुम् अन्तर्यामियाय् -आत्मावाय् इरुक्कुम् इन्त  
+वित्यैयै उपतेचमाकप् पॆऱ्ऱार्.  इतु वेत रहस्यम्.  
+उटम्पिल्  
+उळ्ळ  
+नाऴकळिल्  
+नाऩ्कु  
+नाऴकळ्  
+मुक्कियमाऩवै.  रमै/ अरमै/ इच्चै/ अपजनर्पवै - पजण्य  
+लोकम्/ पाप लोकम्/ निऩैत्त इटम्/ मोटी स्ताऩम्/  
+ऎऩ्किऱ इटङ््कळुक्कु इवै मुऱैये वायिल्कळ्.  नाऩ्काम्  
+नाऴ वHियाकप् पजऱप्पट्टु/ ह्रुतयकोचम्/ तलैक्कपालम्  
+इवऱ्ऱैप्  
+पिळन्तु  
+कॊण्टु/  
+प्रुत्वि  
+मुतल्  
+ऎल्ला  
+तत्तुवङ््कळैयजम्  
+कटन्तु  
+चूीवऩ्  
+मेले  
+चॆल्किऱाऩ्.  
+इप्पऴप्पट्ट वित्यैयै पजत्रऩ्/ चिष्यऩ् तविर वेऱु यारुक्कुम्  
+उपतेचिक्कलाकातु.  
+
+162
+
+[[P163]] 17 - अक्ऩि रहस्यम्  
+चुक्ल यचू@र् वेतत्तिल्/ चतपत प्राम्मणत्तिल् इतु ऒरु  
+पाकम्.  इतु उपनिषत्तु अल्ल.  
+याकङ््कळ्/ होमङ््कळ् चॆय्पवर् वैतीकमाऩ अक्ऩियै  
+आताऩम् ऎऩ्पतै अऩुष्ऴत्तु सम्पातिक्किऱाऩ्.  इवऩ्  
+"आयिताक्ऩि" ऎऩप्पटुकिऱाऩ्.  सोम याकम् चॆय्यजम्पोतु  
+करुटऩ्  
+मुतलाऩ  
+उरुविल्  
+इटम्/  
+निर्माणिक्कप्पट्टु/  
+आहवनियाक्ऩि वैक्कप्पटुकिऱतु.  पजरुषऩुटैय आयजट्कालम्  
+36/000 नाट्कळ्.  ऒव्वॊरु नाळिलुम् चॆय्यजम् कटमैकळै/  
+याकत्तुक्कु वेण्ऴय अङ््कङ््कळाक पावित्तु क्रतु (याकम्)  
+चॆय्य  
+वेण्टुम्.  
+(स्तोत्रङ््कळ्/  
+पुचैू  
+उट्पट  
+ऒव्वॊरुवरुम् चॆय्यजम् कटमैकळ्).  इतु वित्यामयक्रतु  
+ऎऩप्पटुम्.  (वैच्वानर वित्यै - चाण्ऴल्य वित्यै तऩिये  
+चॊल्लप्पट्टुळ्ळतु)  
+
+163
+
+[[P164]] 18- महोपनिषत्  
+नारायणऩ् ऒरुवऩ्ताऩ् च्रुष्ऴक्कु मुऩ्पज इरुन्ताऩ्.  
+प्रम्मऩ्/  
+रुत्रऩ्/  
+चूलम्/  
+अक्ऩि/  
+सोमऩ्/  
+स्वर्क्कम्/  
+पुमि/नटीत्रम्/ स@र्यऩ्/ चन्त्रऩ् मुतलिय ऎतुवजम् इल्लै/  
+तऩियाक इरुप्पतिल् त्रुप्ति इल्लात नारायणऩ् त्याऩम्  
+चॆय्य 14 पिळ्ळैकळ्. (10 इन्त्रियङ््कळ्/ मऩस्/ अहङ््कारम्/  
+प्राणऩ्/ आत्मा (उटल्).  पजत्ति  15वतु इप्पऴयाक पिऱन्तऩ.  
+पिऱकु  5 पुतङ््कळ् 5 तऩ्मात्रैकळ्/ 25वतु तत्तुवमाक चूीवऩ्  
+पिऱन्तऩ.  परमात्मा ऎल्लावऱ्ऱैयजम् ऒऩ्ऱाक्कि चूीवऩै अतिल्  
+पजकुत्ति स्रुष्ऴ चॆय्ताऩ्. इप्पऴ ऎल्ला चूीव स्रुष्ऴक्कुम्  
+कारणम् नारायणऩ्. नॆऱ्ऱियिलिरुन्तु रुत्रऩ्/ इवऩिटम्  
+चत्यम्/ प्रम्मच्चर्यम्/ वेतम् मऱ्ऱुम् पल चॆल्वङ््कळ् चेर्न्तऩ.  
+आकवे अवऩ् ईचाऩऩ्/ महातेवऩ् ऎऩप्पट्टाऩ्. अवऩ्  
+नारायणऩै  
+तियाऩम्  
+चॆय्य  
+नॆऱ्ऱियिल्वियर्वै  
+उण्टायिऱ्ऱु.  अतु ऎङ््कुम् परवि नीराक आयिऱ्ऱु. अतिल्  
+प्रम्माण्टम् उण्टायिऱ्ऱु.  प्रम्मऩ् अङ््कु तोऩ्ऱिऩाऩ्.  
+पिऱकु  
+अन्तन्त  
+लोकङ््कळ्/  
+तेवतैकळ्  
+पिऱन्तऩ.  
+इतऱ्कॆल्लाम् कारणम् नारायणऩ्. अवऩै आच्रयित्ते  
+ऎल्ला उलकमुम् उयिर्कळुम् उळ्ळऩ. तामरै मॊट्टुपोऩ्ऱ  
+ह्रुतयत्तिल्  
+अक्ऩि  
+चॗवालै  
+उळ्ळतु.  
+अतऩिटैयिल्  
+परमात्मा  
+इरुक्किऱाऩ्.  
+प्रम्मऩ्/  
+चिवऩ्/  
+इन्त्रऩ्  
+ऎल्लोरुटैय ह्रुतयत्तिलुम् इरुक्किऱाऩ्.  इतऱ्कु मेल्  
+च्लोक%पमाक इन्त उपनिषत् उळ्ळतु.  
+उपनिषत्तुक्कळिल् 32 प्रुह्म वित्यैकळ् विळक्कप्  
+पटुकिऩ्ऱऩ. प्रुह्म स@त्रम् इतैच् चॊल्किऱतु. इप्पऴ/  
+इतुवरै वेतङ््कळ्/ चाकैकळ्/ वेतत्तिऱ्काऩ अङ््कङ््कळ्/  
+स्म्रुति/ पजराणम्/ इतिहासम्/ मन्त्रपाकम्/ प्राम्मण पाकम्/  
+मुक्य  
+उपनिषत्तुक्कळ्पोऩ्ऱ  
+ऎल्ला  
+विषयङ््कळैयजम्  
+चुरुक्कमाकत् तॆरिविक्कप्पट्टतु.  
+वेतम्- पॆरिय पर्वतम्. वेतान्तम् ऎऩ्किऱ उपनिषत् -  
+मलैक्कुळ्  
+इरुक्कुम्  
+कुकै.  
+इन्त  
+कुकैक्कुळ्  
+नम्मै  
+अैHत्तुप् पोय् नमक्कु वHिकाट्टुपवर्कळ् आचार्यर्कळ्.  
+वेतत्तै  
+अत्ययऩम्  
+चॆय्ताल्  
+मट्टुम्  
+पोतातु.  
+
+164
+
+[[P165]] वेताङ््कङ््कळैयजम् कऱ्क वेण्टुम् (व्याकरणम्/ चन्तस्/  
+निरुक्तम्/ कल्पम्/ चिटीा / चेूातिटम्).  
+महरिषिकळ्/  
+रुक्  
+वेतत्तै  
+पजत्तियाकिऱ  
+मत्तिऩाल्  
+कटैन्तार्कळ्.  ऎट्टु अटीरम् किटैत्ततु.  इप्पऴये यचू@र्  
+वेतम् कटैयप्पट्टतु.  इतिलिरुन्तु ऎट्टु अटीरम् किटैत्ततु.  
+इप्पऴये सामवेतम् कटैयप्पट्टतु. इतिलिरुन्तु ऎट्टु  
+अटीरम् किटैत्ततु.  इन्त 24 अटीरङ््कळ् ताऩ् कायत्री मन्त्रम्.  
+इतैयजम् चुरुक्किऩार्कळ्.  रुक् वेत 8 अटीरङ््कळिलिरुन्तु पुज:/  
+यचू@र्  
+वेत  
+
+8
+
+अटीरङ््कळिलिरुन्तु  
+पजव:/  
+सामवेत  
+
+8
+
+अटीरङ््कळिलिरुन्तु स@व:  
+पुज:/ पजव:/ स@व:  - व्याह्रुति मन्त्रम् ऎऩ्ऱु पॆयर्.  इतै  
+मेलुम् चुरुक्किऩार्कळ्.  
+रुक्  .. पु:. ...  ऎऩ्पतिलिरुन्तु अकारम्  
+यचू@र् .. पजव : ...  ऎऩ्पतिलिरुन्तु  उकारम्  
+साम .. स@व: ... ऎऩ्पतिलिरुन्तु मकारम्  
+ूऩ्ऱैयजम् चेर्त्तार्कळ्.  "ओम्कारम्" पिऱन्ततु.  वेतत्तिऱ्कु  
+इतुवे चिरस्.  
+यचॗ"  
+प्रकरणत्तिल्  
+उत्कीतत्ताले  
+(साम  
+वेतम्)  
+तेवतैकळैयजम्/ पकवाऩैयजम् अैHक्क वेण्टुम्. रुक्  
+वेतत्ताले  
+अप्पऴ  
+वन्तवर्कळै  
+स्तोत्रम्  
+पण्ण  
+वेण्टुम्.  
+यचू@र्  
+वेत  
+मन्त्रङ््कळाल्  
+इप्पऴ  
+इप्पऴ  
+अैHक्कप्पट्टु वन्तुळ्ळ तेवतैकळुक्कुम् पकवाऩुक्कुम्  
+होमम् पण्ण वेण्टुम्.  अतर्व वेतमाऩतु प्रह्मावाक  
+इरुन्तु इन्त यचॗ"त्तै नटत्ति वैक्किऱतु.  
+वेतमुम्/ स्म्रुतिकळुम् ऎऩ् कट्टळैकळ्.  अवऱ्ऱै  मीऱि  
+नटप्पवऩ् ऎऩ् कट्टळैयै मीऱियवऩावाऩ्. अवऩ् ऎऩ्ऩिटम्  
+पक्ति कॊण्टालुम् एऱ्कप्पटातु ऎऩ्ऱु कूविष्ञ तर्मत्तिल्  
+पकवाऩे अरुळियिरुक्किऱार्.  
+
+165
+
+[[P166]] वेतापासऩा - एऩ्?  
+“वेतोपसऩा”  
+ऎऩ्किऱ  
+तलैप्पिल्  
+चॊल्लप्पट्ट  
+विषयङ््कळ्-ऎल्लोरुम्  
+पजरिन्तु  
+कॊळ्ळ  
+वेण्टुम्  
+ऎऩ्पतऱ्काकवजम्/ नमतु कलाच्चारत्तिऩ् अरिय पॊक्किषम्  
+पण्ऴत नटैप्पाषैकळाल् पजरिन्तु कॊळ्ळ मुऴयामल्  
+ऒतुक्कि विटक् वुटातु ऎऩ्पतऱ्काकवजम्/ वरुम् तलैमुऱैकळ्  
+(एऩ्  
+इप्पोतैय  
+तलैमुऱैयजम्  
+चेर्त्तु)  
+वेतङ््कळै  
+अप्यसिक्क वेण्टुम् अतिल् ईटुपाटु कॊळ्ळ वेण्टुम् ऎन्त  
+तुऱैयिल् पणियाऱ्ऱिऩालुम् वेत अत्यायियाकवजम् तिकH  
+वेण्टुम्  
+ऎऩ्पतऱ्काकवजम्/  
+मिकवजम्  
+चुरुक्कमाकत्  
+तरप्पट्टुळ्ळऩ.  
+इन्त  
+वेतोपासऩावै  
+उपासऩम्  
+चॆय्यजम्  
+आस्तिकर्कळ्  
+मुतलिल्  
+तऩ्  
+वेतत्तिऩ्  
+स्वचाकै/  
+प"्चस@क्तङ््कळ्/ तैत्तिरीयम्/ इवऱ्ऱै अत्ययऩम् चॆय्तल्  
+नल्लतु.  इवऱ्ऱै अत्ययऩम् चॆय्तु विट्ऴुर्कळाऩाल्/ वेत  
+पजरुषऩिऩ् आचीर्वातम् निच्चयम् कि्टैक्कुम्. पिऱकु क्रमेण वेत  
+अत्ययऩम् चॆय्य उङ््कळुक्के आर्वम् वन्तु विटुम्.  वेतत्तै  
+उपासिप्पतु/ पकवाऩै उपासिप्पतऱ्कुच् चमम्.  
+
+166
+
+[[P167]] उतविय मुक्य क्रन्तङ््कळ्  
+वेतोपासऩाविऱ्कु  
+उतविय  
+नुसल्कळ्  
+एराळम्.  
+मुक्यमाऩ नुसल्कळिऩ् विवरम् :  
+
+(1)
+
+कूचारीरक मीमाम्सा पाष्यम् (वैकुण्ट वासि/ पजरिचै  
+नटातुार्  
+कूपाष्य  
+सिम्हासऩम्  
+कू  
+उ.वे.क्रुष्णमाच्चार्यर् स्वामि अरुळियतु)  
+
+(2)
+
+कूमत् रहस्य त्रय सारम् (सार विस्तरम्) वैकुण्ट  
+वासि  
+उत्तूर्  
+अपिनव  
+तेचिक  
+कू  
+उ.वे.वीरराकवाच्चार्यर् अरुळियतु)  
+
+(3)
+
+उपनिषत् सारम् (इते स्वामि अरुळियतु)  
+
+(4)
+
+वटुवुर् कू उ.वे.नारायणऩ् इयऱ्ऱिप् पतिप्पित्त रुक्/  
+यचू@र्/  
+साम/  
+अतर्वण  
+वेतङ््कळुम्  
+
+10
+
+उपनिषतङ््कळुम्  
+इतैप्  
+पोऩ्ऱु  
+इऩ्ऩुम्  
+अनेक  
+क्रन्तङ््कळ्  
+उतवियिरुक्किऩ्ऱऩ.  
+
+167
+
+[[P168]] कूनारायण उपनिषत् मन्त्रत्तैच् चॊल्लि  
+वेतोपासऩत्तै निऱैवज चॆय्किऱोम्.  
+ओम् अत पजरुषो हवै नारायणो कामयत प्रचूास्  
+स्रुचेूयति।  
+नारायणात्  
+प्राणो  
+चूायते।  
+मऩस्सर्वेन्त्रियाणिच।  
+कम्वायजर्  
+चॗयोतिराप:  
+प्रुतिवी  
+विच्वस्य तारिणी। नारायणात् प्रह्माचूायते। नारायणात्  
+रुत्रो चूायते। नारायणातिन्त्रो चूायते। नारायणात्  
+त्वाताचा तित्या रुत्रा वसव: सर्वाणिच चन्ताकुम्सि।  
+नारायणातेव समुत्पत्यन्ते। नारायणात् प्रवर्त्तन्ते।  
+नारायणे प्रलीयन्ते। अत नित्यो नारायण:। प्रह्माच  
+नारायण:। चिवस्च नारायण:। चन्रस्च्च नारायण:। कालस्च्च  
+नारायण:। ऊर्त्वम्च नारायण:। अतस्च्च नारायण:। अन्तर्  
+पहिस्च नारायण:। नारायण एवेतकुम् सर्वम्। यत्पुतम्  
+यच्चपव्यम्। निष्कळङ््को नि्र्विकलपोनिरा"्चूनो निराक्यात:  
+स@त्तोतेव एको नारायण:। नत्वितियोस्ति कस्चित्। य  
+एवम् वेत। सविष्ञरेवपवति सविष्ञरेव पवति।  
+ओमित्यक्रे  
+व्याहरेत्।  
+नम  
+इति  
+पस्चात्।  
+नारायणायेत्यजपरिष्टात्। ओमित्योकाटीरम् । नम इति त्वे  
+अटीरे । नारायणायेति प"्चाटीराणि । एतत्वै नारायण-  
+स्याष्टाटीरम् पतम् । योहवै नारायणस्याष्टाटीरम्  
+पतमत्येति । अऩपप्रुव: सर्वमायजरेति । विन्तते प्राचूापत्यम्  
+रायस्पोषम् कौपत्यम् । ततोम्रुतत्वमच्नुते ततो-  
+म्रुतत्व मच्ऩुत इति । य एवम् वेत । इत्यजपनिषत्।  
+प्रत्यकाऩन्तम् प्रम्हपजरुषम् प्रणवस्व%पम् अकार  
+उकार मकार इति । ताऩेकता सतपवत्ततोमिति । यमुक्त्वा  
+मुच्यतो योकी चूऩ्म सम्सार पन्तऩात् । ओम् नमो  
+नारायणायेति मन्त्रोपासक:।  वैकुण्टलोक पजवऩम्  
+कमिष्यति। ततितम् परम् पजण्टरीकम् विक्"ानकऩम् । तस्मात्  
+ततिताप मात्रम्। प्रम्हण्यो तेवकी पजत्रोम् प्रम्हण्यो  
+मतु स@तऩोम् । सर्वपुतस् तमेकम् नारायणम् । कारण %प  
+मकारम् परम्प्रह्मोम् । एतत तर्वतिरोयो तीयते ।  
+प्रातरतीयाऩो रात्रिक्रुतम् पापम् नाचयति । सायमतीयाऩो  
+
+168
+
+[[P169]] चिवस्क्रुतम्  
+पापम्नाचयति।  
+मात्यन्तिऩ  
+मातित्यापि  
+मुकोतीयाऩ:  
 ।  
-
-g";rghjf cgghjfhj;
-
-g;uKr;anj।  
-
-!h;tntjguhaz g[z;ak; ygnj
-
+प"्चपातक  
+उपपातकात्  
+प्रमुच्यते।  
+सर्ववेतपरायण  
+पजण्यम्  
+लपते  
 ।  
+नारायण  
+सायजचॗयमवाप्ऩोति ।  य एवम् वेत । इत्यजपनिषत् ।  
+॥ हरि: ओम् ॥  
+समस्तपरिवाराय कूमते नारायणाय नम:  
 
-ehuhaz
+169
 
-!ha[#;akthg;ndhjp । a Vtk; ntj । ,j;a[gep\j; ।  
-॥ Ahp: Xk; ॥  
+[[P170]] अनेक  विचॗ"ापनम्  
+अऴयेऩ्/ इळम्पिरायम्  मुतऱ्कॊण्टे वेतपारायणम्  
+नटक्कुम् इटत्तिल् अमर्न्तु  पारायणम्  मुऴयजम्वरै च्रवणम्  
+चॆय्तु वन्तताल्/ वेतकोषत्ताल् ईर्क्कप्पट्टेऩ्  
+आऩाल्  
+कालम्  
+चॆल्लच्चॆल्ल  
+वेतपारायणम्  
+अरुकिवरुकिऱतु.  
+वेतात्यायिकळ्  
+कुऱैन्तु  
+वरुकिऩ्ऱऩर्.  
+मुक्यमाक/  
+वैणवर्कळ्/  
+इतिल्  
+अतिकमाक  
+ईटुपाटु  
+कॊळ्वताकत्तॆरियविल्लै.  
+इवर्कळ् लौकिक वेलैकळिल् इरुन्तु ओय्वज पॆऱ्ऱ  
+पिऱकु/ मऩम् आऩ्मीकत्तिल्  तिरुम्पजम् पोतु/ इवर्कळुक्कु/  
+तिव्यप्रपन्तम्  
+चन्तै  
+चॊल्वतुम्/  
+पिऱकु  
+पारायणत्तिल्  
+अऩ्वयिप्पतुम् चुलपमाक इरुक्किऱतु. प"्च स@क्तङ््कळ्  
+वुटत्तॆरिवतिल्लै.  
+वेतम् तमिH्चॆय्त माऱऩ्  चटकोपऩ्  ऎऩ्ऱुम्/ वेतम्  
+अऩैत्तुक्कुम्  वित्ताकुम्  ऎऩ्ऱुम्/ तमिHिल् उळ्ळ तिव्य  
+प्रपन्तन्तङ््कळैक् कॊण्टाऴऩालुम्/ इवैकळुक्कु ऎल्लाम्  
+ूलमाऩ  
+वेतङ््कळैमऱप्पतो  
+ऒतुक्कुवतो  
+न्यायमा?  
+वेतङ््कळिऩ् अरुमैयजम्/ अवऱ्ऱिऩ् पॆरुमैयजम् उणर्न्ताल्/  
+ऎप्पाटुपट्टेऩुम् वेत अत्ययऩम्  चॆय्वतिल् ईटुपाटु वरुम्  
+ऎऩ्किऱ आवलाल्/  अऴयेऩ् इतिल् इHिन्तेऩ्. कू कोचङ््कळ्  
+पलवऱ्ऱैप्  
+पऴत्तेऩ्.  
+पल  
+वित्वाऩ्कळिटम्/  
+पल  
+विषयङ््कळैत्तॆरिन्तु कॊण्टेऩ्.  
+पऴत्त कू कोचङ््कळिल् मुक्यमाऩवै  
+1. कू चारीरक मीमाम्सा पाष्यम् (वैकुण्टवासि पजरिचै  
+नटातुसर्  
+कूपाष्यसिम्हाचऩम्  
+कू  
+उ.वे.  
+किरुष्णमाच्चार्यर्)  
+2. कूमत् रहस्यत्रय सारम्-सारविस्तरम् (वैकुण्टवासि  
+उत्तमुर् अपिनवतेचिक कू उ.वे. वीरराकवाच्चार्यर्)  
+3. उपनिषत् सारम् (इते स्वामि अरुळियतु)  
 
-!k!}jghpthuha $knj ehuhazha ek: www.srihayagrivan.org 169 [[P170]] mnef tp#;"hgek; monad;/ ,sk;gpuhak; Kjw;bfhz;nl ntjghuhazk; elf;Fk; ,lj;jpy; mku;e;J ghuhazk; Koa[k;tiu r;utzk; bra;J te;jjhy;/ ntjnfh\j;jhy; <u;f;fg;gl;nld; Mdhy; fhyk; bry;yr;bry;y ntjghuhazk; mUfptUfpwJ.
+170
 
-ntjhj;ahapfs; Fiwe;J tUfpd;wdu;.
+[[P171]] 4. कू विष्ञ पजराणम्  
+5. कू महापारतम्  
+6. कू अहोपिल मटम् 43म् पट्टम् कूमतHकियचिङ््कर् सप्तति  
+मलर्  
+7. कूरङ््कम् कूमत् आण्टवऩ् सतापिषेक मलर्-1987  
+8. कूरङ््कम् कूमत् आण्टवऩ् विचूय यात्रा मलर्-1996  
+9. उपऩ्यास  
+चक्रवर्त्ति  
+कू  
+उ.वे.मुक्वुर्  
+लटी्मिनरसिम्हाचार्यरिऩ्  
+“कुऱैयॊऩ्ऱुमिल्लै”  
+पजस्तकङ््कळ् मऱ्ऱुम् पल  
+10. महरिषिकळ्  
+चरितम्  
+(कू  
+उ.वे.  
+नावल्पाक्कम्  
+तेवनाताचार्यर् - वैकुण्टवासि  
+11. वेत विचॗ"ाऩम्  
+12. ति वेतान्त स@त्रास् (आङ््किलम्-1961)्  
+13. कू रामायण तत्वार्त्त तीपिकै  
+14. कू परवाक्कोट्टै आण्टवऩ् सतापिषेक मलर्  
+15. कू मतुरान्तकम् स्वामि नुसऱ्ऱाण्टु विHा मलर् - 2000  
+16. कू उत्तूर् स्वामि चतमाऩ महोत्सव मलर्  
+17. उपनिषत् सारम् - कूरामकिरुष्णा मिषऩ्  
+18. कू स&तर्सन चतकम् - कूवुर नारायण चूीयर्  
+19. कू पौण्टरीकपजर आस्रम वॆळियीटाऩ  
+1. चतापिषेक रत्ऩमाला  
+2. कू रहस्यत्रयसारम्  
+3. चिल्लऱै रहस्यङ््कळ्  
+4. इरामपिराहऩक् कऱ्पोम्  
+20. अहिर्पजत्न्य सम्हितै  
+21. वटुवजुर् कू उ.वे.नारायणऩ् इयऱ्ऱिप्पतिप्पित्त "रुक्,  
+यचू&र्, साम, अतर्वण वेतङ््कळुम् 10 उपनिषतङ््कळुम्"  
+मऱ्ऱुम् पल.  
+इवऱ्ऱैत् तविर  
+1. 45म् पट्टम् कूमतHकिय चिङ््कर् उपऩ्यासङ््कळ्  
 
-Kf;akhf/ itztu;fs;/ ,jpy; mjpfkhf <LghL bfhs;tjhfj;bjupatpy;iy.
+171
 
-,tu;fs; bysfpf ntiyfspy; ,Ue;J Xa;t[ bgw;w gpwF/ kdk; Md;kPfj;jpy; jpUk;g[k; nghJ/ ,tu;fSf;F/ jpt;ag;uge;jk; re;ij brhy;tJk;/ gpwF ghuhazj;jpy; md;tapg;gJk; Rygkhf ,Uf;fpwJ. g";r !@f;j';fs; Tlj;bjuptjpy;iy.
+[[P172]] 2. करुनिलम् कू उ.वे. नरसिम्हाचार्यर् उपऩ्यासङ््कळ्,  
+कालटेीपङ््कळ्  
+3. तिरुप्पजट्कुHि कू उ.वे. नरसिम्हताताचार्यर्  
+चम्पाषहणकळ्  
+4. मुक्वुर् कू उ.वे.लटी्मिनरसिम्हर्चार्यर् उपऩ्यासङ््कळ्  
+5. तुसप्पजल् कू उ.वे. लटी्मिनरसिम्हर्चार्यर्  
+उपऩ्यासङ््कळ् मऱ्ऱुम् पल महा वित्वाऩ्कळ्  
+अवऱ्ऱिऩ् तॊकुप्पे  इन्त  वेतोपासऩा.  
+समस्तपरिवाराय कूमते नारायणाय नम:  
+सर्वम् कूहयक्रीव प्रीयताम्  
+अऴयेऩ्/  
+उरुप्पट्टूर्  सौन्तरराचूऩ्  
 
-ntjk; jkpH;bra;j khwd; rlnfhgd; vd;Wk;/ ntjk; midj;Jf;Fk; tpj;jhFk; vd;Wk;/ jkpHpy; cs;s jpt;a g;uge;je;j';fisf; bfhz;lhodhYk;/ ,itfSf;F vy;yhk; _ykhd ntj';fiskwg;gnjh xJf;Ftnjh e;ahakh?
-
-ntj';fspd; mUika[k;/ mtw;wpd; bgUika[k; czu;e;jhy;/ vg;ghLgl;nlDk; ntj mj;aadk; bra;tjpy; <LghL tUk; vd;fpw Mtyhy;/ monad; ,jpy; ,Hpe;njd;. $ nfhr';fs; gytw;iwg; goj;njd;.
-
-gy tpj;thd;fsplk;/ gy tp\a';fisj;bjupe;J bfhz;nld;.
-
-goj;j $ nfhr';fspy; Kf;akhdit 1. $ rhhPuf kPkhk;!h gh\;ak; (itFz}lth!p g[hpir elhJ]h; $gh\;a!pk;Ahrdk; $ c.nt.
-
-fpU\;zkhr;rhh;ah;)
-
-2. $kj; uA!;aj;ua !huk;-!hutp!;juk; (itFz}lth!p cj;jKh; mgpetnjrpf $ c.nt. tPuuhfthr;rhh;ah;)
-
-3. cgep\j; !huk; (,nj !;thkp mUspaJ)
-
-www.srihayagrivan.org 170 [[P171]] 4. $ tp\;Q g[uhzk; 5. $ kAhghujk; 6. $ mnAhgpy klk; 43k; gl;lk; $kjHfparp';fh; !g;jjp kyh; 7. $u';fk; $kj; Mz}ltd} !jhgpn\f kyh;-1987 8. $u';fk; $kj; Mz}ltd} tp#a ahj;uh kyh;-1996 9. cgd}ah!
-
-rf;uth;j;jp $ c.nt.Kf;Th; yB;kpeu!pk;Ahrhh;ahpd} “Fiwbahd}Wkpy}iy”
-
-g[!}jf';fs} kw;Wk; gy 10. kAhp\pfs} rhpjk; ($ c.nt.
-
-ehty}ghf;fk; njtehjhrhh;ah; - itFz}lth!p 11. ntj tp#;"hdk; 12. jp ntjhe;j !@j;uh!; (M';fpyk;-1961); 13. $ uhkhaz jj;thh;j;j jPgpif 14. $ guthf;nfhl;il Mz;ltd; !jhgpn\f kyh; 15. $ kJuhe;jfk; !;thkp E]w;whz}L tpHh kyh; - 2000 16. $ cj;j_h; !;thkp rjkhd knAhj;!t kyh; 17. cgep\j; !huk; - $uhkfpU\;zh kp\d} 18. $ !&jh;!e rjfk; - $Tu ehuhaz #Pah; 19. $ bgsz;lhPfg[u M!;uk btspaPlhd 1. rjhgpn\f uj;dkhyh 2. $ uA!;aj;ua!huk; 3. rpy;yiw uA!}a';fs} 4. ,uhkgpuh`df; fw;nghk; 20. mAph;g[j;e;a !k;Apij 21. tLt[{h; $ c.nt.ehuhazd} ,aw;wpg;gjpg;gpj;j "Uf;, a#&h;, !hk, mjh;tz ntj';fSk; 10 cgep\j';fSk;"
-
-kw;Wk; gy.
-
-,tw;iwj; jtpu 1. 45k; gl;lk; $kjHfpa rp';fh; cgd}ah!';fs} www.srihayagrivan.org 171 [[P172]] 2. fUepyk; $ c.nt. eu!pk;Ahrhh;ah; cgd;ah!';fs}, fhynBg';fs} 3. jpUg;g[l;FHp $ c.nt. eu!pk;Ajhjhrhh;ah; rk;gh\`zfs} 4. Kf;Th; $ c.nt.yB;kpeu!pk;Ah;rhh;ah; cgd;ah!';fs} 5. J]g;g[y; $ c.nt. yB;kpeu!pk;Ah;rhh;ah; cgd}ah!';fs} kw;Wk; gy kAh tpj;thd}fs} mtw;wpd; bjhFg;ng ,e;j ntnjhgh!dh.
-
-!k!}jghpthuha $knj ehuhazha ek: !h;tk; $Aaf;hPt g;hPajhk; monad;/ cUg;gl;^u; b!se;juuh#d; www.srihayagrivan.org 172
+172
