@@ -12,7 +12,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मन्त्रेति ।</summary>
+<details><summary>आनन्दगिरिः - मन्त्रेति ।</summary>
 
 आथर्वणे ब्रह्मा देवानामित्यादिमन्त्रैरेवाऽऽत्मतत्त्वस्य निर्णीतत्वात्तत्रैव ब्राह्मणेन तदभिधानं पुनरुक्तमित्याशङ्क्य तस्यैवेह विस्तरेण प्राणोपासनादिसाधनसाहित्येनाभिधानान्न पौनरुक्त्यमिति वदन्ब्राह्मणमवतारयति –
 
@@ -20,13 +20,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विस्तरेति ।</summary>
+<details><summary>आनन्दगिरिः - विस्तरेति ।</summary>
 
 मन्त्रे हि द्वे विद्ये वेदितव्ये परा चैवापरा चेत्युक्त्वा तत्रापरर्ग्वेदाद्यभिधेयेत्युक्तम् । सा च विद्या कर्मरूपोपासनारूपा च । तत्र द्वितीया द्वितीयतृतीयप्रश्नाभ्यां विव्रीयते । आद्या कर्मकाण्डे विवृतेति नेह विव्रीयते । उभयोः फलं तु ततो वैराग्यार्थं प्रथमप्रश्ने स्पष्टीक्रियते । परविद्या चाथ परा यया तदक्षरमधिगम्यत इत्युपक्रम्य कृत्स्नेन मुण्डकेन प्रतिपादिता । तत्रापि यथा सुदीप्तादित्यादिमन्त्रद्वयोक्तार्थस्य विस्तरार्थं चतुर्थः प्रश्नः । प्रणवो धनुरित्यत्रोक्तप्रणवोपासनविवरणार्थं पञ्चमः प्रश्नः । एतस्माज्जायते प्राण इत्यादिना शेषेण मुण्डकेनोक्तस्यार्थस्य स्पष्टीकरणार्थः षष्ठः प्रश्न इतीदं ब्राह्मणं तद्विस्तरानुवादीत्यर्थः । अत एव विषयप्रयोजनादिकं तत्रैवोक्तमिति नेह पुनरुच्यत इति बोध्यम् ।
 
 </details>
 
-<details><summary>टीका - ब्रह्म­च­र्या­दि­सा­ध­नेति ।</summary>
+<details><summary>आनन्दगिरिः - ब्रह्म­च­र्या­दि­सा­ध­नेति ।</summary>
 
 आख्यायिकाया ब्रह्मचर्यतपआदिसाधनविधानं पुराकल्पस्वरूपेण प्रयोजनान्तरं चास्तीत्याह –
 
@@ -42,7 +42,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सौर्यायणीति</summary>
+<details><summary>आनन्दगिरिः - सौर्यायणीति</summary>
 
 ।
 
@@ -50,13 +50,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - युवप्रत्यय इति ।</summary>
+<details><summary>आनन्दगिरिः - युवप्रत्यय इति ।</summary>
 
 कत्य(त)स्य युवापत्ये विवक्षिते फक्प्रत्यये तस्याऽऽयन्नादेशे च कात्यायन इति सिध्यतीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अपरं ब्रह्मे</summary>
+<details><summary>आनन्दगिरिः - अपरं ब्रह्मे</summary>
 
 ब्रह्मपराणां पुनर्ब्रह्मान्वेषणमयुक्तमित्यत आह –
 
@@ -66,13 +66,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - किं तदिति ।</summary>
+<details><summary>आनन्दगिरिः - किं तदिति ।</summary>
 
 तस्य कोऽतिशय इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यदिति ।</summary>
+<details><summary>आनन्दगिरिः - यदिति ।</summary>
 
 तस्यानित्यत्वेन तत्प्राप्तेरप्यनित्यहेतुत्वेनापुरुषार्थत्वात्परस्यैव नित्यत्वात्तत्प्राप्तेस्तज्ज्ञानमात्रसाध्यत्वेनापि नित्यत्वाच्च तस्यैवान्वेषणीयत्वमिति परस्वरूपकथनेनाऽऽह –
 
@@ -80,7 +80,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्प्रा­प्त्यर्थं</summary>
+<details><summary>आनन्दगिरिः - तत्प्रा­प्त्यर्थं</summary>
 
 परब्रह्मान्वेषमाणानां कोऽतिशय इत्यत आह –
 
@@ -90,7 +90,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - समिदिति ।</summary>
+<details><summary>आनन्दगिरिः - समिदिति ।</summary>
 
 समिद्ग्रहणं यथायोग्यं दन्तकाष्ठाद्युपहारोपलक्षणार्थम् ॥ १ ॥
 
@@ -104,7 +104,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यद्विषय इति ।</summary>
+<details><summary>आनन्दगिरिः - यद्विषय इति ।</summary>
 
 तथाऽपीत्यस्य तपसेत्यतः पूर्वमन्वयः । विशेषत इत्यस्य पूर्वत्राप्यन्वयः । निष्कृष्टमर्थमाह –
 
@@ -112,7 +112,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रश्नेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रश्नेति ।</summary>
 
 अज्ञानाद्यर्थत्वाभावे हेतुमाह –
 
@@ -130,7 +130,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अपरविद्येति ।</summary>
+<details><summary>आनन्दगिरिः - अपरविद्येति ।</summary>
 
 परं ब्रह्मान्वेषमाणा इत्युपक्रान्तेऽस्मिन्ब्रह्मप्रकरणे प्रजापतिकर्तृकप्रजासृष्टिविषयप्रश्नप्रत्युक्त्योरसङ्गतिमाशङ्क्य प्रश्नप्रत्युक्तिरूपायाः श्रुतेस्तात्पर्यमाह –
 
@@ -148,7 +148,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदपाकरणायेति ।</summary>
+<details><summary>आनन्दगिरिः - तदपाकरणायेति ।</summary>
 
 तस्मै स होवाचेति प्रतिज्ञातं विशेषतो दर्शयति –
 
@@ -158,19 +158,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथोक्तकारीति ।</summary>
+<details><summary>आनन्दगिरिः - यथोक्तकारीति ।</summary>
 
 ज्ञानकर्मसमुच्चयकारीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तद्भावभावित इति ।</summary>
+<details><summary>आनन्दगिरिः - तद्भावभावित इति ।</summary>
 
 प्रजापतिरहं सर्वात्मेत्युपासनकालीनप्रजापतिभावनायुक्त इत्यर्थः । पूर्वकल्पीयतद्भावभावित एतत्कल्पादौ हिरण्यगर्भात्मना निर्वृतः प्रजापतिः सन्पश्चात्प्रजाकामः संस्तपो जन्मान्तरभावितं ज्ञानं श्रुतिप्रकाशितार्थविषयमतप्यतान्वालोचयच्चिन्तादिना तत्संस्कारमुद्बोध्य ज्ञानमुत्पादितवानित्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - स एवमिति ।</summary>
+<details><summary>आनन्दगिरिः - स एवमिति ।</summary>
 
 तत्र प्रथममादित्यचन्द्रोत्पादनेन तद्भावमापद्य पश्चाच्चन्द्रादित्यसाध्यसंवत्सरभावमापद्यैवमेव तदवयवायनद्वयमासपक्षाहोरात्रभावमापद्य ततस्तत्साध्यव्रीह्याद्यन्नभावं रेतोभावं चाऽऽपद्य तेन रेतसा प्रजाः सृजेयमित्येवं निश्चित्य प्रथमं रयिप्राणशब्दितचन्द्रसूर्यद्वन्द्वमुत्पादितवानित्याह –
 
@@ -178,7 +178,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - रयिं चेति ।</summary>
+<details><summary>आनन्दगिरिः - रयिं चेति ।</summary>
 
 रयिशब्देन धनवाचिना भोज्यजातं लक्षयित्वा भोज्यस्य सोमकिरणामृतयुक्तत्वात्तद्द्वारा सोमो लक्ष्यत इत्याह –
 
@@ -186,7 +186,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्राणं चेति ।</summary>
+<details><summary>आनन्दगिरिः - प्राणं चेति ।</summary>
 
 एवं प्राणशब्देनापि । “अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः । प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम्॥”(भ. गी. १५। १४) इति स्मृतेरग्नेः प्राणसम्बन्धादग्निर्भोक्ता लक्ष्यत इत्याह –
 
@@ -194,7 +194,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अण्डोत्पत्तीति ।</summary>
+<details><summary>आनन्दगिरिः - अण्डोत्पत्तीति ।</summary>
 
 अग्नीषोमयोरण्डान्तर्गतत्वेनाण्डोत्पत्त्यनन्तरमुत्पत्तिरित्याशयेनाऽऽह –
 
@@ -202,7 +202,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सूर्य­च­न्द्र­म­सा­विति॥ ४ ॥</summary>
+<details><summary>आनन्दगिरिः - सूर्य­च­न्द्र­म­सा­विति॥ ४ ॥</summary>
 
 उद्यन्तं वावाऽऽदित्यमग्निरनुसमारोहतीति श्रुतेः सूर्याग्न्योरेकत्वमभिप्रेत्याग्निं सूर्यपदेनाऽऽह –
 
@@ -218,7 +218,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्राऽऽदित्य इति ।</summary>
+<details><summary>आनन्दगिरिः - तत्राऽऽदित्य इति ।</summary>
 
 रयिप्राणौ श्रुतिः स्वयमेव व्याचष्ट इत्याह –
 
@@ -226,7 +226,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदेतदेकमिति ।</summary>
+<details><summary>आनन्दगिरिः - तदेतदेकमिति ।</summary>
 
 प्रजापतेरेव संवत्सरादिप्रजापर्यन्तस्रष्टृत्वं वक्तुं रयिप्राणयोः संवत्सरस्रष्ट्रोः प्रजापत्युपादानत्वात्प्रजापत्यात्मत्वमाह –
 
@@ -234,7 +234,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - गुणेति ।</summary>
+<details><summary>आनन्दगिरिः - गुणेति ।</summary>
 
 कथमेकस्यात्ताऽन्नं चेति भेद इत्याशङ्क्य तस्यैव गुणभावविवक्षयाऽऽन्नत्वं प्राधान्यविवक्षया चात्तृत्वमिति भेद इत्याह –
 
@@ -244,13 +244,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 
 
 </details>
 
-<details><summary>टीका - रयिरिति ।</summary>
+<details><summary>आनन्दगिरिः - रयिरिति ।</summary>
 
 तत्र रयेः सर्वात्मकत्वात्प्रजापतित्वमित्याह –
 
@@ -260,7 +260,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तस्मादिति ॥ ५ ॥</summary>
+<details><summary>आनन्दगिरिः - तस्मादिति ॥ ५ ॥</summary>
 
 यदोभे विभज्य गुणप्रधानभावेन विवक्ष्येते तदाऽमूर्तेन प्राणेन मूर्तस्याद्यमानत्वान्मूर्तस्यैव रयित्वमित्याह –
 
@@ -276,7 +276,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथेत्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - तथेत्यादिना ।</summary>
 
 रयिशब्दितस्यान्नस्य प्रजापतित्वार्थं सर्वात्मत्वमुक्त्वा प्राणस्यापि तदर्थमेव सर्वात्मत्वमुच्यतेऽथाऽऽदित्य इतिवाक्येनेत्याह –
 
@@ -286,7 +286,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वप्रकाशेने</summary>
+<details><summary>आनन्दगिरिः - स्वप्रकाशेने</summary>
 
 ति ।
 
@@ -294,19 +294,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अन्तर्भूतानिति ।</summary>
+<details><summary>आनन्दगिरिः - अन्तर्भूतानिति ।</summary>
 
 यद्यपि प्राणस्यात्तृत्वमुक्तं तथाऽपि रयिर्वा एतत्सर्वमित्यत्रामूर्तस्य प्राणस्यापि गुणभावविवक्षयाऽन्नत्वमुक्तमिति तथोक्तम् ।
 
 </details>
 
-<details><summary>टीका - स्वात्मा­व­भा­स­रू­पे­ष्विति ।</summary>
+<details><summary>आनन्दगिरिः - स्वात्मा­व­भा­स­रू­पे­ष्विति ।</summary>
 
 स्वात्मप्रभारूपेषु रश्मिष्वित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - व्याप्तत्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - व्याप्तत्वादिति ।</summary>
 
 सम्बद्धत्वादित्यर्थः ॥ ६ ॥
 
@@ -320,7 +320,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स एष इति ।</summary>
+<details><summary>आनन्दगिरिः - स एष इति ।</summary>
 
 तस्य प्रत्यक्षत्वमाह –
 
@@ -328,13 +328,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वैश्वानर इति ।</summary>
+<details><summary>आनन्दगिरिः - वैश्वानर इति ।</summary>
 
 नरा जीवा विश्वे च ते नराश्च विश्वानराः स एव वैश्वानरः सर्वजीवात्मक इत्यर्थः । विश्वरूपः सर्वप्रपञ्चात्मक इति भेदः ।
 
 </details>
 
-<details><summary>टीका - उक्तं वस्त्विति ।</summary>
+<details><summary>आनन्दगिरिः - उक्तं वस्त्विति ।</summary>
 
 आदित्यस्योक्तं माहात्म्यमित्यर्थः ॥ ७ ॥
 
@@ -349,7 +349,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वात्मा­न­मि­त्या­दिना ॥ ८ ॥</summary>
+<details><summary>आनन्दगिरिः - स्वात्मा­न­मि­त्या­दिना ॥ ८ ॥</summary>
 
 विश्वरूपमित्यादिद्वितीयान्तानां सहस्ररश्मिरित्यादिप्रथमान्तानां सामानाधिकरण्येनान्वयायोगादध्याहारं कृत्वा वाक्यभेदेन व्याचष्टे –
 
@@ -365,7 +365,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यश्चासौ</summary>
+<details><summary>आनन्दगिरिः - यश्चासौ</summary>
 
 स मिथुनमुत्पादयत इत्युपक्रान्तं मिथुनमुपसंहरति –
 
@@ -375,7 +375,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 एतौ मे बहुधा प्रजाः करिष्यत इत्युक्तं तत्केन प्रकारेणेति पृच्छति –
 
@@ -383,7 +383,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उच्यत इति ।</summary>
+<details><summary>आनन्दगिरिः - उच्यत इति ।</summary>
 
 रयिप्राणयोः संवत्सरादिद्वारा प्रजास्रष्टृत्वमित्याह –
 
@@ -393,7 +393,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तन्नि­र्व­र्त्य­त्वा­दिति ।</summary>
+<details><summary>आनन्दगिरिः - तन्नि­र्व­र्त्य­त्वा­दिति ।</summary>
 
 स च प्रजापतिः प्रजापत्यात्मकमिथुननिर्वर्त्यत्वादित्याह –
 
@@ -401,7 +401,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - चन्द्रेति ।</summary>
+<details><summary>आनन्दगिरिः - चन्द्रेति ।</summary>
 
 तदुपपादयति –
 
@@ -411,7 +411,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदनन्यत्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - तदनन्यत्वादिति ।</summary>
 
 तन्निर्वर्त्यत्वेऽपि कालस्य कथं तदात्मकतेत्याशङ्क्य कार्यकारणयोरभेदादित्याह –
 
@@ -419,7 +419,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - तत्कथमिति ।</summary>
 
 न केवलं तिथ्यादिद्वारा चन्द्रादिनिर्वर्त्यत्वं संवत्सरस्य किं त्वयनद्वयद्वाराऽपीति वक्तुं तस्यायने इत्यादिवाक्यं तत्प्रश्नपूर्वकं व्याचष्टे –
 
@@ -429,7 +429,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 चन्द्रादित्ययोः कथं लोकविधायकत्वमिति पृच्छति –
 
@@ -437,7 +437,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्तत्रेति ।</summary>
+<details><summary>आनन्दगिरिः - तत्तत्रेति ।</summary>
 
 चन्द्रादित्यनिर्वर्त्यदक्षिणोत्तरायणद्वारा लोकप्राप्तेः प्राप्यस्य लोकस्यापि चन्द्रादित्यात्मकत्वाच्च तयोस्तद्विधायकत्वमिति तद्ये ह वा इत्यादिवाक्येन परिहरति –
 
@@ -445,7 +445,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इष्टं चे</summary>
+<details><summary>आनन्दगिरिः - इष्टं चे</summary>
 
 ति ।
 
@@ -453,7 +453,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इत्यादीति ।</summary>
+<details><summary>आनन्दगिरिः - इत्यादीति ।</summary>
 
 कृतमित्युपासत इति कृतशब्दोपरितनमितिशब्दमिष्टापूर्ते इति पूर्तशब्दोपर्याकृष्याऽऽदिशब्दपर्यायतया व्याचष्टे –
 
@@ -463,7 +463,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कृतरूपत्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - कृतरूपत्वादिति ।</summary>
 
 कृतरूपेष्टादिजन्यत्वाच्चन्द्रस्यापि कृतत्वेनानित्यत्वात्पुनरावृत्तिरित्याह –
 
@@ -471,7 +471,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इमं लोकमिति ॥ ९ ॥</summary>
+<details><summary>आनन्दगिरिः - इमं लोकमिति ॥ ९ ॥</summary>
 
 पुनरावृत्तौ मन्त्रवाक्यं प्रमाणयति –
 
@@ -487,37 +487,37 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अथेति ।</summary>
+<details><summary>आनन्दगिरिः - अथेति ।</summary>
 
 मार्गान्तरारम्भार्थोऽथशब्दः ।
 
 </details>
 
-<details><summary>टीका - प्रजा­प­त्या­त्म­वि­ष­येति ।</summary>
+<details><summary>आनन्दगिरिः - प्रजा­प­त्या­त्म­वि­ष­येति ।</summary>
 
 तत्तादात्म्यविषययेत्यर्थः । आदित्यमभिजयन्त इति पूर्वमन्वयार्थमुक्तमिदानीं व्याख्यानार्थमिति द्रष्टव्यम् ।
 
 </details>
 
-<details><summary>टीका - सामान्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - सामान्यमिति ।</summary>
 
 समष्टिरूपमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - विद्यावतामिति ।</summary>
+<details><summary>आनन्दगिरिः - विद्यावतामिति ।</summary>
 
 कर्मानधिकारिणामत एव केवलोपासनवतामित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - कर्मिणां च ज्ञानवतामिति ।</summary>
+<details><summary>आनन्दगिरिः - कर्मिणां च ज्ञानवतामिति ।</summary>
 
 समुच्चयवतामित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - इति यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - इति यस्मादिति ।</summary>
 
 ननु केवलकर्मिणामप्यादित्यप्राप्तावपुनरावृत्तिर्भवष्यतीत्याशङ्क्य तेषामादित्यप्राप्तिरेव नास्तीति वक्तुमित्येष इति वाक्यं व्याचष्टे –
 
@@ -527,7 +527,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - तत्कथमिति ।</summary>
 
 यद्वा तस्यायने इत्यारभ्येत्येष निरोध इत्यन्तं श्रुतिवाक्यमयनयो रयिप्राणरुपत्वप्रतिपादनपरतया व्याख्येयम् । तथा हि । संवत्सरस्य रयिप्राणमिथुननिर्वर्त्यत्वे रयिप्राणरूपत्वं च वक्तव्यं तत्कथमिति पृच्छति –
 
@@ -535,7 +535,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तस्येति ।</summary>
+<details><summary>आनन्दगिरिः - तस्येति ।</summary>
 
 तदवयवयोरयनयोस्तद्रूपत्वं वक्तुं तयोः प्रथमं प्रसिध्दिमाह –
 
@@ -543,7 +543,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - याभ्यामिति ।</summary>
+<details><summary>आनन्दगिरिः - याभ्यामिति ।</summary>
 
 प्रसिद्धिमेवाऽऽह –
 
@@ -551,7 +551,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 एवमपि कथं तयोस्तदात्मकत्वमित्याह –
 
@@ -559,7 +559,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्तत्रेति ।</summary>
+<details><summary>आनन्दगिरिः - तत्तत्रेति ।</summary>
 
 दक्षिणायनस्य रयित्वं वक्तुं कर्मिणां रयिरूपचन्द्रनिर्वर्तकत्वमाह –
 
@@ -567,13 +567,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - लोकमिति ।</summary>
+<details><summary>आनन्दगिरिः - लोकमिति ।</summary>
 
 सोमरूपं शरीरमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - कृतरूपत्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - कृतरूपत्वादिति ।</summary>
 
 तस्य कर्मकृतत्वं पुनरावृत्त्या साधयति –
 
@@ -581,7 +581,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मादिति ।</summary>
 
 रयिरूपचन्द्रस्य दक्षिणायनद्वारा प्राप्यत्वात्तस्यायनस्य तदन्तर्भाव इति वक्तुं तस्य कर्मिभिः प्राप्यत्वमाह –
 
@@ -589,7 +589,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एष इति ।</summary>
+<details><summary>आनन्दगिरिः - एष इति ।</summary>
 
 एवं च तस्य रयित्वं सिद्धमित्याह –
 
@@ -597,13 +597,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पितृयाणोपलक्षित इति ।</summary>
+<details><summary>आनन्दगिरिः - पितृयाणोपलक्षित इति ।</summary>
 
 तत्प्राप्य इत्यर्थः । ततश्च तद्विशेषणस्यायनस्यापि रयित्वमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अथेति ।</summary>
+<details><summary>आनन्दगिरिः - अथेति ।</summary>
 
 इदानीमुत्तरायणस्य प्राणत्वमाह –
 
@@ -613,7 +613,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एतद्वा इति ।</summary>
+<details><summary>आनन्दगिरिः - एतद्वा इति ।</summary>
 
 अस्य कर्मसाध्यचन्द्रवैलक्षण्यमाह –
 
@@ -623,7 +623,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अस्मिन्नर्थ इति ।</summary>
+<details><summary>आनन्दगिरिः - अस्मिन्नर्थ इति ।</summary>
 
 संवत्सरस्वरूप इत्यर्थः ॥ १० ॥
 
@@ -638,19 +638,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इयं कल्पनेति ।</summary>
+<details><summary>आनन्दगिरिः - इयं कल्पनेति ।</summary>
 
 पञ्चधा कर्मसाध्यचन्द्रवैलक्षण्यकल्पनेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - जनयितृत्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - जनयितृत्वादिति ।</summary>
 
 संवत्सरात्मककालस्य सर्वजनकत्वादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - आकरणं वेति ।</summary>
+<details><summary>आनन्दगिरिः - आकरणं वेति ।</summary>
 
 समानाधिकरणबहुव्रीहितया व्याख्याय व्याधिकरणबहुव्रीहिर्वेत्याह –
 
@@ -658,25 +658,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अवयविकरणमिति ।</summary>
+<details><summary>आनन्दगिरिः - अवयविकरणमिति ।</summary>
 
 अवयवित्वेन करणमित्यर्थः । पक्षद्वयेऽप्येक एवार्थः ।
 
 </details>
 
-<details><summary>टीका - द्युलोकादिति ।</summary>
+<details><summary>आनन्दगिरिः - द्युलोकादिति ।</summary>
 
 आकाशरूपादन्तरिक्षलोकादित्यर्थः । अन्यथा स्वर्गलोकात्परस्य चतुर्थत्वेन तृतीयस्यामित्यनन्वयापत्तेः ।
 
 </details>
 
-<details><summary>टीका - उदकवन्तमिति ।</summary>
+<details><summary>आनन्दगिरिः - उदकवन्तमिति ।</summary>
 
 आदित्याज्जायते वृष्टिरिति स्मृतेरित्यर्थः । अन्य इत्यस्य पूर्वार्धगतेनाऽऽहुरित्यनेन संबन्धः । उ इति तुशब्दसमानार्थो निपातः । परे तु तमेव विचक्षणमाहुरित्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - सप्तचक्र इति ।</summary>
+<details><summary>आनन्दगिरिः - सप्तचक्र इति ।</summary>
 
 किमाहुरित्यत आह –
 
@@ -686,7 +686,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यदीति ।</summary>
+<details><summary>आनन्दगिरिः - यदीति ।</summary>
 
 मतद्वयेऽपि कीदृशोऽर्थभेद इत्यत आह –
 
@@ -704,7 +704,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मिन्निति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मिन्निति ।</summary>
 
 कारणत्वे श्लोकोक्तं जगदाश्रयत्वं हेतुमाह –
 
@@ -712,7 +712,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स एवे</summary>
+<details><summary>आनन्दगिरिः - स एवे</summary>
 
 संवत्सरस्यापि मासाहोरात्ररूपव्यतिरेकेणौषधव्यादिजनकत्वाभावात्तस्य मासाद्यात्मकत्वमाह –
 
@@ -720,13 +720,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथोक्तेति ।</summary>
+<details><summary>आनन्दगिरिः - यथोक्तेति ।</summary>
 
 संवत्सररूपो रयिप्राणमिथुनात्मक इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मादिति ।</summary>
 
 शुक्लकृष्णयोरुभयोरपि दर्शपूर्णमासादिकर्मानुष्ठानदर्शनात्तस्मादेत ऋषय इत्यादि वाक्यमनुपपन्नमित्याशङ्क्य शुक्लस्य प्राणात्मकत्वज्ञानस्तुतिपरतया व्याचष्टे –
 
@@ -736,7 +736,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इतरे त्विति ।</summary>
+<details><summary>आनन्दगिरिः - इतरे त्विति ।</summary>
 
 एतत्स्तुत्यर्थमेव ज्ञानरहितान्निन्दति –
 
@@ -746,7 +746,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इतर इति ॥ १२ ॥</summary>
+<details><summary>आनन्दगिरिः - इतर इति ॥ १२ ॥</summary>
 
 उक्तमर्थं श्रुत्यारूढं करोति –
 
@@ -762,13 +762,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - रयिः पूर्ववदिति ।</summary>
+<details><summary>आनन्दगिरिः - रयिः पूर्ववदिति ।</summary>
 
 रयिरन्नं चन्द्रमा इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - प्राणमिति ।</summary>
+<details><summary>आनन्दगिरिः - प्राणमिति ।</summary>
 
 अह्नः प्राणत्वोक्तिप्रसङ्गादह्नि मैथुनं निषेधति –
 
@@ -776,7 +776,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रकृतमिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रकृतमिति ।</summary>
 
 कुतो ह वा इमाः प्रजाः प्रजायन्त इति पृष्टमित्यर्थः । पूर्वोक्तं सर्वमेतदुपयोगितयोक्तं न तु साक्षात्प्रकृतमिति भावः ॥ १३ ॥
 
@@ -790,7 +790,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एवं क्रमेणे</summary>
+<details><summary>आनन्दगिरिः - एवं क्रमेणे</summary>
 
 ति ।
 
@@ -798,19 +798,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 अन्नरूपत्वेऽपि तस्य कथं प्रजाजनकत्वमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तत इति ।</summary>
+<details><summary>आनन्दगिरिः - तत इति ।</summary>
 
 भक्षितादन्नादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - रेत इति ।</summary>
+<details><summary>आनन्दगिरिः - रेत इति ।</summary>
 
 शोणितस्याप्युपलक्षणं तुल्यत्वादिति ॥ १४ ॥
 
@@ -825,7 +825,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इष्टापूर्तेति ।</summary>
+<details><summary>आनन्दगिरिः - इष्टापूर्तेति ।</summary>
 
 प्रजापतिव्रताचरणमात्रेण नादृष्टफलं चन्द्रलोकः प्राप्यते मूर्खाणामपि प्रसङ्गादत आह –
 
@@ -835,7 +835,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - येषां तप इति ॥ १५ ॥</summary>
+<details><summary>आनन्दगिरिः - येषां तप इति ॥ १५ ॥</summary>
 
 इष्टादिकारिणां तपआदिकमपि चन्द्रलोकप्राप्त्यर्थमपेक्षितमित्यत आह –
 
@@ -852,7 +852,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्त्विति ।</summary>
+<details><summary>आनन्दगिरिः - यस्त्विति ।</summary>
 
 तेषामसौ विरज इत्यादिवाक्यं व्याचष्टे –
 
@@ -860,19 +860,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उत्तरायण इति ।</summary>
+<details><summary>आनन्दगिरिः - उत्तरायण इति ।</summary>
 
 तेन प्राप्य इत्यर्थः । प्राणात्मभावोऽपरब्रह्मतयाऽवस्थानमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - असौ केषां तेषामिति ।</summary>
+<details><summary>आनन्दगिरिः - असौ केषां तेषामिति ।</summary>
 
 तेषामसौ विरज इत्यत्र तेषामित्यनेन केषां निर्देश इति प्रश्नार्थः ।
 
 </details>
 
-<details><summary>टीका - यथेत्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - यथेत्यादिना ।</summary>
 
 न येषु जिह्ममित्यत्र जिह्मादिशब्दं व्यतिरेकप्रदर्शनेन व्याचष्टे –
 
@@ -880,7 +880,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मायेत्येवमिति ।</summary>
+<details><summary>आनन्दगिरिः - मायेत्येवमिति ।</summary>
 
 मायाग्रहणं तादृशानां दोषाणामुपलक्षणमिति वदन्वाक्यार्थं सङ्गृह्य दर्शयति –
 
@@ -890,7 +890,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/1/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इत्येषेति ॥ १६ ॥</summary>
+<details><summary>आनन्दगिरिः - इत्येषेति ॥ १६ ॥</summary>
 
 इतिशब्दार्थमाह –
 
@@ -908,7 +908,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्राणोऽत्तेति ।</summary>
+<details><summary>आनन्दगिरिः - प्राणोऽत्तेति ।</summary>
 
 प्रश्नान्तरस्य प्रथमप्रश्नेन सङ्गतिमाह –
 
@@ -916,13 +916,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अवधारयितव्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - अवधारयितव्यमिति ।</summary>
 
 अत्ता विश्वस्य सत्पतिरित्यत्तृत्वस्यैषोऽग्निस्तपतीत्यारभ्यारा इव रथनाभौ प्राणे सर्वं प्रतिष्ठितम् । प्रजापतिश्चरसि गर्भे त्वमेव प्रतिजायस इत्यादिना च प्रजापतित्वस्योत्तरत्र वक्ष्यमाणत्वादित्यर्थः । इदमुपलक्षणं पूर्वं गतिश्रवणेन विरक्तस्यापि चित्तैकाग्र्यं विना वक्ष्यमाणात्मज्ञानासिद्धेस्तदर्थं मन्दानां फलविशेषार्थं च प्राणोपासनार्थं प्रश्नद्वयारम्भः । तत्रापि श्रेष्ठत्वात्तृत्वप्रजापतित्वादिगुणनिर्धारणार्थं द्वितीयः प्रश्नः । तदुत्पत्त्यादिनिर्धारणपूर्वकं तदुपासनविधानार्थं तृतीयः प्रश्नः इत्यपि द्रष्टव्यम् ।
 
 </details>
 
-<details><summary>टीका - शरीरेति ।</summary>
+<details><summary>आनन्दगिरिः - शरीरेति ।</summary>
 
 प्रजाशब्देन शरीरमेव गृह्यते न जीवस्तस्य प्राणधारकत्वेन तद्धार्यत्वाभावादित्याह –
 
@@ -932,7 +932,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वमा­हा­त्म्य­ख्या­प­न­मिति ।</summary>
+<details><summary>आनन्दगिरिः - स्वमा­हा­त्म्य­ख्या­प­न­मिति ।</summary>
 
 अवकाशदानादिकमाकाशादीनां माहात्म्यं तस्य ख्यापनं तस्य लोकान्प्रति प्रकटनं तत्प्रकाशयन्ते कुर्वन्तीत्यर्थः । पाकं पचतीतिवत् । अवकाशदानादिकं स्वस्वकार्यं सर्वलोकप्रकटनं यथा तथा कतरे कुर्वन्तीत्यर्थः ॥ १ ॥
 
@@ -946,13 +946,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एष देव इति ।</summary>
+<details><summary>आनन्दगिरिः - एष देव इति ।</summary>
 
 वक्ष्यमाणाभिवदनादिव्यवहारसिद्ध्यर्थं चेतनत्वं सम्भावयितुं देव इति विशेषणम् “अभिमानिव्यपदेशस्तु विशेषानुगतिभ्याम्”(ब्र.सू. २।१।५) इति न्यायेनाऽऽकाशाद्यभिमानिदेवताग्रहणार्थम् । तच्च विशेषणं वाय्वादिष्वपि सर्वत्र सम्बध्यते ।
 
 </details>
 
-<details><summary>टीका - कर्मेन्द्रियेति ।</summary>
+<details><summary>आनन्दगिरिः - कर्मेन्द्रियेति ।</summary>
 
 वाग्ग्रहणं कर्मेन्द्रियोपलक्षणार्थं चक्षुरादिग्रहणं ज्ञानेन्द्रियोपलक्षणार्थमिति मत्वाऽऽह –
 
@@ -962,13 +962,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - माहात्म्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - माहात्म्यमिति ।</summary>
 
 आकाशादीनामवकाशदानादिरूपं शरीरधारणैकदेशात्मकं प्रकाश्यं स्वकार्यं प्रकाश्य सर्वलोकप्रकटं यथा तथा कृत्वाऽभिवदन्ति, अभितः सर्वतः कृत्स्नं शरीरधारणं प्रत्येकं वयमेव कुर्म इति वदन्तीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - बाणं</summary>
+<details><summary>आनन्दगिरिः - बाणं</summary>
 
 बाणमिति ।
 
@@ -984,7 +984,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमेतदिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमेतदिति ।</summary>
 
 एतदहमेवैतदित्याद्युक्तम् । एवं यथाभूतं कथमित्यर्थः ॥ ३ ॥
 
@@ -998,7 +998,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उत्क्रा­न्त­वा­निवे</summary>
+<details><summary>आनन्दगिरिः - उत्क्रा­न्त­वा­निवे</summary>
 
 ति ।
 
@@ -1006,13 +1006,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - निरपेक्ष इति ।</summary>
+<details><summary>आनन्दगिरिः - निरपेक्ष इति ।</summary>
 
 स्वयमेवेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - दृष्टान्तेनेति ।</summary>
+<details><summary>आनन्दगिरिः - दृष्टान्तेनेति ।</summary>
 
 तद्यथेति वक्ष्यमाणेनेत्यर्थः ॥ ४ ॥
 
@@ -1027,7 +1027,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सूर्यः सन्</summary>
+<details><summary>आनन्दगिरिः - सूर्यः सन्</summary>
 
 निति ।
 
@@ -1035,7 +1035,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आवहप्रवहादीति ।</summary>
+<details><summary>आनन्दगिरिः - आवहप्रवहादीति ।</summary>
 
 आवहादयः सप्त वायुगुणास्तथाभूतः सन्मेघाञ्ज्योतिश्चक्रादींश्च वहतीति शेषः । एष देवः पृथिवी सन्सर्वस्य जगतो धारयिता रयिश्चन्द्रः सन्सर्वं पुष्णातीत्यर्थः ॥ ५ ॥
 
@@ -1050,19 +1050,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - श्रद्धादीति ।</summary>
+<details><summary>आनन्दगिरिः - श्रद्धादीति ।</summary>
 
 प्राणाच्छ्रद्धां खं वायुर्ज्योतिराप इत्यादिना वक्ष्यमाणषोडशकलात्मक इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - ब्रह्म चेति ।</summary>
+<details><summary>आनन्दगिरिः - ब्रह्म चेति ।</summary>
 
 ब्राह्मणजातिरित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यज्ञादीति ।</summary>
+<details><summary>आनन्दगिरिः - यज्ञादीति ।</summary>
 
 चब्दार्थमाह –
 
@@ -1081,7 +1081,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - किञ्चे</summary>
+<details><summary>आनन्दगिरिः - किञ्चे</summary>
 
 ति ।
 
@@ -1089,7 +1089,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रतिरूपः सन्</summary>
+<details><summary>आनन्दगिरिः - प्रतिरूपः सन्</summary>
 
 प्रतिशब्दार्थ उक्तः –
 
@@ -1097,7 +1097,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रजा­प­ति­त्वा­देवे</summary>
+<details><summary>आनन्दगिरिः - प्रजा­प­ति­त्वा­देवे</summary>
 
 ननु प्राणस्य पुत्ररूपत्वमेवोक्तं न तु पितृमातृरूपत्वं तत्कस्मादत आह –
 
@@ -1107,7 +1107,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सर्वदेहेति ।</summary>
+<details><summary>आनन्दगिरिः - सर्वदेहेति ।</summary>
 
 निष्कृष्टार्थमाह –
 
@@ -1115,7 +1115,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भोक्ता हीति ।</summary>
+<details><summary>आनन्दगिरिः - भोक्ता हीति ।</summary>
 
 अत्रापि निष्कृष्टार्थमाह –
 
@@ -1134,19 +1134,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - हविषां प्रापयितृतम इति ।</summary>
+<details><summary>आनन्दगिरिः - हविषां प्रापयितृतम इति ।</summary>
 
 वह्निशब्दो वहनाद्वह्निरिति यौगिक इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - प्रथमा भवतीति ।</summary>
+<details><summary>आनन्दगिरिः - प्रथमा भवतीति ।</summary>
 
 यज्ञादिदैवकर्मणि प्रथमं नान्दीमुखश्राद्धस्यावश्यकर्तव्यत्वात्सा प्रथमेत्यर्थः । ऋष गताविति धातोर्ज्ञानार्थत्वादृषिशब्दस्य ज्ञानजनकचक्षुराद्यर्थत्वमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अङ्गी­र­स­भू­ता­ना­मिति ।</summary>
+<details><summary>आनन्दगिरिः - अङ्गी­र­स­भू­ता­ना­मिति ।</summary>
 
 प्राणाभावेऽङ्गानां शोषदर्शनात्तेषामङ्गिरसत्वमित्यर्थः । मुख्यप्राणस्याथर्वत्त्वं श्रुत्याऽभिहितं यद्यपि तथाऽपि चक्षुरादीनामपि तदंशत्वादथर्वशब्दार्थत्वमिति भावः ॥ ८ ॥
 
@@ -1161,7 +1161,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इन्द्रः परमेश्वर इति ।</summary>
+<details><summary>आनन्दगिरिः - इन्द्रः परमेश्वर इति ।</summary>
 
 इहेन्द्रशब्देन परमेश्वरत्वमुच्यते मघवानित्यनेन त्विन्द्र उक्त इति भेदमाह –
 
@@ -1171,7 +1171,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सौम्येने</summary>
+<details><summary>आनन्दगिरिः - सौम्येने</summary>
 
 ति ।
 
@@ -1197,13 +1197,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - असंस्कृत इति ।</summary>
+<details><summary>आनन्दगिरिः - असंस्कृत इति ।</summary>
 
 संस्कारहीनो व्रात्य इति स्मृतेरित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - स्वभावत एवे</summary>
+<details><summary>आनन्दगिरिः - स्वभावत एवे</summary>
 
 अनेन स्वतःशुद्धत्वं विवक्षितमित्याह –
 
@@ -1211,19 +1211,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मातरिश्वेति ।</summary>
+<details><summary>आनन्दगिरिः - मातरिश्वेति ।</summary>
 
 मातरिश्व न इत्यत्र नलोपश्छान्दस इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - वायोस्त्वमिति ।</summary>
+<details><summary>आनन्दगिरिः - वायोस्त्वमिति ।</summary>
 
 पितेत्यनुषङ्गः ।
 
 </details>
 
-<details><summary>टीका - अतश्चे</summary>
+<details><summary>आनन्दगिरिः - अतश्चे</summary>
 
 अस्मिन्व्याख्याने वायुमात्रपितृत्वादस्मदादिसर्वपितृत्वमनुक्तं स्यादत आह –
 
@@ -1242,13 +1242,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वाचि प्रतिष्ठितेति ।</summary>
+<details><summary>आनन्दगिरिः - वाचि प्रतिष्ठितेति ।</summary>
 
 वाच्यमानरूपा तनूः प्रतिष्ठिता । श्रोत्रे व्यानरूपा । चक्षुषि प्राणरूपा । मनसि समानरूपा । स प्राणस्तच्चक्षुः स व्यानस्तच्छ्रोत्रं सोऽपानः सा वाक्स समानस्तन्मन इति श्रुतेरित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - उत्क्रमणेनेति ।</summary>
+<details><summary>आनन्दगिरिः - उत्क्रमणेनेति ।</summary>
 
 प्राणोत्क्रमणे सत्यपानाद्यात्मिका वागादिरूपा तनूरशिवा कार्यायोग्या स्यादित्यर्थः ॥ १२ ॥
 
@@ -1264,7 +1264,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ब्राह्म्यः</summary>
+<details><summary>आनन्दगिरिः - ब्राह्म्यः</summary>
 
 ब्राह्म्य इति ।
 
@@ -1272,7 +1272,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/2/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इत्येवमिति ।</summary>
+<details><summary>आनन्दगिरिः - इत्येवमिति ।</summary>
 
 अस्मिन्प्रश्ने निर्धारितं गुणं सङ्गृह्याऽऽह –
 
@@ -1292,7 +1292,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अथेति ।</summary>
+<details><summary>आनन्दगिरिः - अथेति ।</summary>
 
 एवं प्रजापतित्वात्तृत्वादिगुणजातं निर्धार्य प्राणस्योत्पत्त्यादि निर्धारयंस्तदुपासनां विधातुं प्रश्नान्तरमवतारयति –
 
@@ -1302,13 +1302,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्राणैरिति ।</summary>
+<details><summary>आनन्दगिरिः - प्राणैरिति ।</summary>
 
 यैर्वागादिप्राणैराकाशादिभिश्च प्राणस्य तत्त्वमुपलब्धं तैरित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अपि संहतत्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - अपि संहतत्वादिति ।</summary>
 
 प्राणस्य पूर्वोक्तमहिमत्वादेवोत्पत्तिशङ्काभावात्कुत इति प्रश्नानुपपत्तिमाशङ्क्याऽऽह –
 
@@ -1318,13 +1318,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - शरीरग्रहणमिति ।</summary>
+<details><summary>आनन्दगिरिः - शरीरग्रहणमिति ।</summary>
 
 शरीरप्रवेश इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - प्रातिष्ठत इति ।</summary>
+<details><summary>आनन्दगिरिः - प्रातिष्ठत इति ।</summary>
 
 आङ्प्रश्लेषाद्दीर्घत्वम् ॥ १ ॥
 
@@ -1338,19 +1338,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विषमेति ।</summary>
+<details><summary>आनन्दगिरिः - विषमेति ।</summary>
 
 विषमं दुर्घटं यथा तथा प्रश्नार्ह इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अतिप्रश्नानिति ।</summary>
+<details><summary>आनन्दगिरिः - अतिप्रश्नानिति ।</summary>
 
 त्वदन्येषां प्रश्नानतिक्रान्तानन्यदीयप्रश्नागोचरान्सूक्ष्मप्रश्नान्प्रष्टव्यार्थानित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अतिशयेने</summary>
+<details><summary>आनन्दगिरिः - अतिशयेने</summary>
 
 ति ।
 
@@ -1366,7 +1366,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - परस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - परस्मादिति ।</summary>
 
 “दिव्यो ह्यमूर्तः पुरुषः, अक्षरात्परतः परः”(मु. उ. २ । १ । २) “एतस्माज्जायते प्राणः”(मु. उ. २ । १ । ३) इति मन्त्रावत्र संवादयितुं तद्गतविशेषणान्याह –
 
@@ -1374,19 +1374,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत्र दृष्टान्त इति ।</summary>
+<details><summary>आनन्दगिरिः - अत्र दृष्टान्त इति ।</summary>
 
 तस्यानृतत्वार्थं दृष्टान्त उच्यत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - छायेति ।</summary>
+<details><summary>आनन्दगिरिः - छायेति ।</summary>
 
 प्रतिबिम्बादिरूपेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - एतस्मिन्</summary>
+<details><summary>आनन्दगिरिः - एतस्मिन्</summary>
 
 निति ।
 
@@ -1394,7 +1394,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मनोकृतेनेति ।</summary>
+<details><summary>आनन्दगिरिः - मनोकृतेनेति ।</summary>
 
 कथमायातीत्यस्योत्तरमाह –
 
@@ -1404,7 +1404,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदेव सक्त इति ।</summary>
+<details><summary>आनन्दगिरिः - तदेव सक्त इति ।</summary>
 
 अस्य कर्मिणो मनो यस्मिन्फले निषक्तं संसक्त आसक्तः संस्तदेव फलं कर्मणा सहैतीति श्रुतौ च शरीरग्रहणं कर्मसाध्यमुक्तमित्यर्थः ॥ ३ ॥
 
@@ -1418,7 +1418,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथेति ।</summary>
+<details><summary>आनन्दगिरिः - यथेति ।</summary>
 
 आत्मानां वा प्रविभज्येत्यस्योत्तरं दृष्टान्तेनाऽऽह –
 
@@ -1426,7 +1426,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इतरानिति ।</summary>
+<details><summary>आनन्दगिरिः - इतरानिति ।</summary>
 
 इतरांश्चक्षुरादीन्यथास्थानमक्ष्यादिगोलकस्थाने सन्निधत्ते सन्निधापयति । आत्मभेदान्मुख्यप्राणस्य वृत्तिभेदान्प्राणापानादीन्पाय्वादिषु नियुङ्क्त इति । अत्र श्रुत्या नेत्रादीनां चक्षुरादिस्थानानां स्पष्टत्वात्तानि नोक्तानीति द्रष्टव्यम् ॥ ४ ॥
 
@@ -1442,13 +1442,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मध्य इति ।</summary>
+<details><summary>आनन्दगिरिः - मध्य इति ।</summary>
 
 प्राणापानयोर्मध्ये या नाभिस्तस्यां समानः प्रतितिष्ठतीत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - एष हीति ।</summary>
+<details><summary>आनन्दगिरिः - एष हीति ।</summary>
 
 समानशब्दार्थमुक्तं श्रुत्यारूढं करोति –
 
@@ -1456,13 +1456,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आत्माग्नाविति ।</summary>
+<details><summary>आनन्दगिरिः - आत्माग्नाविति ।</summary>
 
 आत्मनि शरीरेऽग्निर्जाठराग्निस्तस्मिन्नित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मादिति ।</summary>
 
 एवं हुतपदबलादन्नस्य हविष्ट्वं जाठराग्नेराहवनीयत्वं प्रक्षेपस्य होमत्वं चोक्त्वा शीर्षण्यसप्तद्वारान्निर्गतानां ज्ञानानामर्चिष्ट्वं वक्तुं तस्मादेता इति वाक्यं व्याचष्टे –
 
@@ -1470,7 +1470,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्राप्तादिति ।</summary>
+<details><summary>आनन्दगिरिः - प्राप्तादिति ।</summary>
 
 अग्नेरौदर्याद्धेतोः प्राप्तपरिपाकादन्नरसादन्ननाडीद्वारा देहं प्राप्तं नाडीस्थानं हृदयं प्राप्तादन्नरसादिति शेषः । दर्शनद्वयं श्रवणद्वयं घ्राणद्वयं मुखं चैकं रसनमिति सप्तार्चिषः । जाठराग्निपाकजन्यान्नरसबलेन दर्शनादीनां प्रवृत्तेस्तेषु तदर्चिष्ट्वारोप इत्यर्थः ॥ ५ ॥
 
@@ -1484,7 +1484,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - हृदीत्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - हृदीत्यादिना ।</summary>
 
 व्यानस्य नाडीरूपं स्थानं दर्शयितुं नाडीनामुत्पत्तिस्थानं वक्तुमाह –
 
@@ -1494,7 +1494,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आत्मना संयुक्त इति ।</summary>
+<details><summary>आनन्दगिरिः - आत्मना संयुक्त इति ।</summary>
 
 लिङ्गशरीरस्याऽऽत्मत्वमात्मोपाधित्वेन तद्योगादित्याह –
 
@@ -1502,7 +1502,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत्रेति ।</summary>
+<details><summary>आनन्दगिरिः - अत्रेति ।</summary>
 
 यस्माल्लिङ्गात्मा हृदि वर्तते तत्सञ्चारमार्गभूतनाडीनामपि तदेव स्थानमित्याह –
 
@@ -1512,7 +1512,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तासामिति ।</summary>
+<details><summary>आनन्दगिरिः - तासामिति ।</summary>
 
 एकैकस्या नाड्याः शाखानाड्यः शतं शतं भवतीत्याह –
 
@@ -1522,7 +1522,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पुनरपीति ।</summary>
+<details><summary>आनन्दगिरिः - पुनरपीति ।</summary>
 
 शाखानाडीनां च प्रत्येकं द्व्यधिकसप्ततिसहस्राणि प्रतिशाखानाड्यः सन्तीत्याह –
 
@@ -1530,7 +1530,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सहस्राणामिति ।</summary>
+<details><summary>आनन्दगिरिः - सहस्राणामिति ।</summary>
 
 सप्ततिरितिपदस्य सङ्ख्याप्रधानत्वे सहस्राणीत्यस्य तेन सामानाधिकरण्यायोगात्षष्ठ्यन्ततया व्याचष्टे –
 
@@ -1538,13 +1538,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रतिशाखेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रतिशाखेति ।</summary>
 
 प्रतिशाखाभ्यो निर्गता अल्पशाखाः प्रतिशाखाः ।
 
 </details>
 
-<details><summary>टीका - प्रतिप्रतीति ।</summary>
+<details><summary>आनन्दगिरिः - प्रतिप्रतीति ।</summary>
 
 द्वासप्ततिरित्यत्र वीप्सार्थमाह –
 
@@ -1554,7 +1554,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आस्त्विति ।</summary>
+<details><summary>आनन्दगिरिः - आस्त्विति ।</summary>
 
 एवं नाडीरुक्त्वा व्यानस्य तत्स्थानत्वमाह –
 
@@ -1562,7 +1562,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आदित्यादिवे</summary>
+<details><summary>आनन्दगिरिः - आदित्यादिवे</summary>
 
 सूक्ष्मासु नाडीषु विद्यमानस्य व्यानस्य कथं व्यापकत्वमित्याशङ्क्य नाडीनां सर्वदेहव्याप्तेस्तत्स्थस्यापि व्यानस्य तद्वारा व्याप्तिरित्याह –
 
@@ -1572,7 +1572,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सन्धीति ।</summary>
+<details><summary>आनन्दगिरिः - सन्धीति ।</summary>
 
 सामान्येन सर्वशरीरव्याप्तावपि विशेषस्थानमाह –
 
@@ -1580,13 +1580,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्राणेति ।</summary>
+<details><summary>आनन्दगिरिः - प्राणेति ।</summary>
 
 उच्छ्वासनिश्वासयोः प्राणापानवृत्त्योरभावे व्यानवृत्तिरुद्भवतीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - वीर्यवदिति ।</summary>
+<details><summary>आनन्दगिरिः - वीर्यवदिति ।</summary>
 
 अथ यः प्राणापानयोः सन्धिः स व्यान इत्युक्त्वा यानि वीर्यवन्ति कर्मणि बलवता पुरुषेण साध्यानि धनुरायमनादीनि तान्यप्राणन्ननपानन्करोतीति श्रुत्यन्तरोक्तेरित्यर्थः ॥ ६ ॥
 
@@ -1601,7 +1601,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - या त्विति ।</summary>
+<details><summary>आनन्दगिरिः - या त्विति ।</summary>
 
 इदानीमुदानस्य स्थानं वदन्केनोत्क्रमत इत्यस्योत्तरमाह –
 
@@ -1609,7 +1609,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उभाभ्यां सम­प्र­धा­ना­भ्या­मिति ।</summary>
+<details><summary>आनन्दगिरिः - उभाभ्यां सम­प्र­धा­ना­भ्या­मिति ।</summary>
 
 अनेन पुण्याधिक्ये देवलोकं पापाधिक्ये नरकलोकं नयतीति पूर्वं व्याख्यातं भवति ॥ ७ ॥
 
@@ -1623,7 +1623,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आदित्य इति ।</summary>
+<details><summary>आनन्दगिरिः - आदित्य इति ।</summary>
 
 कथं बाह्यमभिधत्ते कथमध्यात्ममित्यस्योत्तरमाह –
 
@@ -1631,13 +1631,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - या देवता प्रसिद्धेति ।</summary>
+<details><summary>आनन्दगिरिः - या देवता प्रसिद्धेति ।</summary>
 
 अग्निदेवता पृथिव्येव यस्याऽऽयतनमग्निर्लोक इति श्रुतेरग्निसम्बद्धावगमादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अध एवापकर्षणेनेति ।</summary>
+<details><summary>आनन्दगिरिः - अध एवापकर्षणेनेति ।</summary>
 
 अवष्टभ्येत्यनन्तरमध्याहारेण वाक्यं पूरयति –
 
@@ -1647,19 +1647,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनुग्रहमिति ।</summary>
+<details><summary>आनन्दगिरिः - अनुग्रहमिति ।</summary>
 
 शरीरधारणलक्षणमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अन्यथेति ।</summary>
+<details><summary>आनन्दगिरिः - अन्यथेति ।</summary>
 
 पृथिवीदेवताया विधारणाकरणे गुरुत्वादपानेनाध आकर्षणाच्च सावकाशे भूम्यादिपतनप्रतिबन्धकाभावस्थले पतेदित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यदेतदिति ।</summary>
+<details><summary>आनन्दगिरिः - यदेतदिति ।</summary>
 
 अन्तरा यदाकाश इति वाक्यं व्याचष्टे –
 
@@ -1667,7 +1667,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - य आकाश इति ।</summary>
+<details><summary>आनन्दगिरिः - य आकाश इति ।</summary>
 
 यदिति क्लीबत्वं छान्दसमित्याह –
 
@@ -1675,19 +1675,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मञ्चस्थवदिति ।</summary>
+<details><summary>आनन्दगिरिः - मञ्चस्थवदिति ।</summary>
 
 मञ्चाः क्रोशन्तीत्यत्र मञ्चशब्देन मञ्चस्था यथा लक्ष्यन्ते तथाऽऽकाशशब्देन तत्स्थो वायुर्लक्ष्यत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - स समान इति ।</summary>
+<details><summary>आनन्दगिरिः - स समान इति ।</summary>
 
 
 
 </details>
 
-<details><summary>टीका - समानमनुगृह्णान इति ।</summary>
+<details><summary>आनन्दगिरिः - समानमनुगृह्णान इति ।</summary>
 
 सामानाधिकरण्यमनुग्राह्यानुग्राहकयोरभेदोपचारादित्याह –
 
@@ -1695,7 +1695,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - समानस्येति ।</summary>
+<details><summary>आनन्दगिरिः - समानस्येति ।</summary>
 
 एवमुत्तरत्राप्यनुग्रहे हेतुमाह –
 
@@ -1705,7 +1705,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सामान्येने</summary>
+<details><summary>आनन्दगिरिः - सामान्येने</summary>
 
 वायुर्व्यान इत्यत्र त्वन्तराकाशस्थत्वं विशेषरहितं वायुसामान्येन समुच्चीयत इति न पूर्वाभेद इत्याह –
 
@@ -1721,7 +1721,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यद्बाह्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - यद्बाह्यमिति ।</summary>
 
 तेजो ह वा इति वाक्यं व्याचष्टे –
 
@@ -1729,7 +1729,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सामान्यं तेज इति ।</summary>
+<details><summary>आनन्दगिरिः - सामान्यं तेज इति ।</summary>
 
 पूर्वमादित्यात्मकं विशेषतेज उक्तमत्र तेजःसामान्यमुच्यत इति न पौनरुक्त्यमित्याह –
 
@@ -1739,7 +1739,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मादिति ।</summary>
 
 तेजस उदानवाय्वनुग्राहकत्वं व्यतिरेकप्रदर्शनेन साधयति –
 
@@ -1749,13 +1749,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वाभाविकमिति ।</summary>
+<details><summary>आनन्दगिरिः - स्वाभाविकमिति ।</summary>
 
 जाठराग्निकृतं हस्तादिना स्वशरीरस्पर्शे सत्युष्णत्वेनोपलभ्यमानं तेज इत्यर्थः । भवत्युत्पद्यत इति भवः शरीरमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 शरीरान्तरप्रतिपत्तिरात्मनोऽक्रियस्य न भवतीति शङ्कते –
 
@@ -1763,7 +1763,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सह</summary>
+<details><summary>आनन्दगिरिः - सह</summary>
 
 इन्द्रियोपाधिवशादित्याह –
 
@@ -1781,7 +1781,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मरणेति ।</summary>
+<details><summary>आनन्दगिरिः - मरणेति ।</summary>
 
 उक्तशरीरान्तरप्राप्तिमेवोत्क्रान्तिक्रमप्रदर्शनेन स्पष्टीकर्तुं यच्चित्त इत्यादि वाक्यं तदपेक्षिताध्याहारं कुर्वन्व्याचष्टे –
 
@@ -1789,13 +1789,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यच्चित्त इति ।</summary>
+<details><summary>आनन्दगिरिः - यच्चित्त इति ।</summary>
 
 यदेव देवतिर्यगादिशरीरं सम्यगिति चित्ते यस्य स यच्चित्त इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तदेति ।</summary>
+<details><summary>आनन्दगिरिः - तदेति ।</summary>
 
 प्राणं प्रत्यागमनं लोकव्यवहारेण प्रथयति –
 
@@ -1805,7 +1805,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स एवमिति ।</summary>
+<details><summary>आनन्दगिरिः - स एवमिति ।</summary>
 
 एवम्भूतो भोक्त्रुदानसंयुक्तः प्राणः कं नयतीत्यपेक्षायां तमेव भोक्तारं नयतीति वदन्वाक्यार्थमाह –
 
@@ -1815,7 +1815,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथा­स­ङ्क­ल्पि­त­मिति ।</summary>
+<details><summary>आनन्दगिरिः - यथा­स­ङ्क­ल्पि­त­मिति ।</summary>
 
 कर्मज्ञानादिसाधनानुष्ठानदशायां सङ्कल्पितं मरणकाले वासनारूपेण पुनरभिव्यक्तं लोकं देवादिशरीरमित्यर्थः ॥ १० ॥
 
@@ -1829,7 +1829,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यः कश्चिदिति ।</summary>
+<details><summary>आनन्दगिरिः - यः कश्चिदिति ।</summary>
 
 एवं प्राणस्वरूपं निर्धार्य तदुपासनं विधत्ते –
 
@@ -1839,7 +1839,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पतित इति ।</summary>
+<details><summary>आनन्दगिरिः - पतित इति ।</summary>
 
 ऐहिकफलमुक्त्वाऽऽमुष्मिकफलमाह –
 
@@ -1847,7 +1847,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्राणेति ।</summary>
+<details><summary>आनन्दगिरिः - प्राणेति ।</summary>
 
 अमृतत्वं च नात्र मुख्यं किन्तु प्राणसायुज्यमेवेत्याह –
 
@@ -1867,7 +1867,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/3/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आयतिमिति ।</summary>
+<details><summary>आनन्दगिरिः - आयतिमिति ।</summary>
 
 आयातिमित्यर्थः । ह्रस्वत्वं छान्दसम् ॥ १२ ॥
 
@@ -1883,7 +1883,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अथ हैनमिति ।</summary>
+<details><summary>आनन्दगिरिः - अथ हैनमिति ।</summary>
 
 एवं कर्मविद्यागतिश्रवणेन विरक्तस्य प्राणविद्यया चित्तैकाग्र्यतच्छुद्धिमतोऽत एव साधनचतुष्टयवतो मुख्याधिकारिणः परविद्योक्त्यर्थं प्रश्नत्रयमारभते –
 
@@ -1891,7 +1891,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रश्नत्रयेणेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रश्नत्रयेणेति ।</summary>
 
 पूर्वविद्ययैवामृतत्वोक्तेरुत्तरप्रश्नारम्भो व्यर्थ इत्यत आह –
 
@@ -1899,13 +1899,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - संसारमिति ।</summary>
+<details><summary>आनन्दगिरिः - संसारमिति ।</summary>
 
 अतो न तन्मुख्यममृतत्वमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - व्याकृतविषयमिति ।</summary>
+<details><summary>आनन्दगिरिः - व्याकृतविषयमिति ।</summary>
 
 तस्य संसारत्वे व्याकृतत्वं हेतुमाह –
 
@@ -1915,13 +1915,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - साध्य­सा­ध­न­ल­क्ष­ण­मिति ।</summary>
+<details><summary>आनन्दगिरिः - साध्य­सा­ध­न­ल­क्ष­ण­मिति ।</summary>
 
 साध्यसाधनसम्बन्धेन लक्ष्यतेऽभिव्यजत उत्पद्यत इति तथा । यद्वाऽपरब्रह्मणः प्राणस्य साध्यसाधनोभयात्मकत्वाद्वा तथा । तस्मादनित्यमित्यतोऽपि संसारत्वमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - असाध्येत्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - असाध्येत्यादिना ।</summary>
 
 वक्ष्यमाण आत्मा तु न तथेत्याह –
 
@@ -1929,13 +1929,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अती­न्द्रि­य­वि­ष­य­मिति ।</summary>
+<details><summary>आनन्दगिरिः - अती­न्द्रि­य­वि­ष­य­मिति ।</summary>
 
 इन्द्रियविषयत्वमतिक्रान्तमित्यव्याकृतमकार्यमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अप्राणमिति ।</summary>
+<details><summary>आनन्दगिरिः - अप्राणमिति ।</summary>
 
 तत्र हेतुः –
 
@@ -1945,7 +1945,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - शिवमिति ।</summary>
+<details><summary>आनन्दगिरिः - शिवमिति ।</summary>
 
 सुखरूपतामाह –
 
@@ -1953,7 +1953,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - शान्तमिति ।</summary>
+<details><summary>आनन्दगिरिः - शान्तमिति ।</summary>
 
 निवृत्तानर्थत्वमाह –
 
@@ -1961,7 +1961,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अविकृतमिति ।</summary>
+<details><summary>आनन्दगिरिः - अविकृतमिति ।</summary>
 
 तत्र भावविकाररहितत्वं हेतुमाह –
 
@@ -1971,13 +1971,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सत्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - सत्यमिति ।</summary>
 
 कालत्रयेऽप्येकरूपमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - पर­वि­द्या­ग­म्य­मिति ।</summary>
+<details><summary>आनन्दगिरिः - पर­वि­द्या­ग­म्य­मिति ।</summary>
 
 तत्र “अथ परा यया तदक्षरमधिगम्यते”(मु. उ. १ । १ । ५) इत्यादि वाक्यं मानमाह –
 
@@ -1985,7 +1985,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पुरुषाख्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - पुरुषाख्यमिति ।</summary>
 
 दिव्यो ह्यमूर्तः पुरुष इति मन्त्रमप्याह –
 
@@ -1993,7 +1993,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सबाह्येति ।</summary>
+<details><summary>आनन्दगिरिः - सबाह्येति ।</summary>
 
 कथं पुरुषशब्दोदितं पूर्णत्वं बाह्याभ्यन्तरवस्तुभेदादत आह –
 
@@ -2003,13 +2003,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रश्नत्रयमिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रश्नत्रयमिति ।</summary>
 
 यद्यपि पञ्चमः प्रश्नोऽपरविद्याविषय एव प्रणवोपासनविषयत्वात्तथाऽपि तस्य क्रममुक्तिफलत्वेन निर्विशेषात्मन्येव सविशेषब्रह्मप्राप्तिद्वारा पर्यवसनात्सोऽपि परविषय एवेति भावः ।
 
 </details>
 
-<details><summary>टीका - तत्रे</summary>
+<details><summary>आनन्दगिरिः - तत्रे</summary>
 
 एवं सामान्येन प्रश्नत्रयस्यापि सम्बन्धमुक्त्वा चतुर्थप्रश्नस्य प्रातिस्विकसम्बन्धमाह –
 
@@ -2019,25 +2019,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उक्तमिति ।</summary>
+<details><summary>आनन्दगिरिः - उक्तमिति ।</summary>
 
 यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपास्तथाऽक्षराद्विविधाः सोम्य भावाः प्रजायन्ते तत्र चैवापियन्तीति मन्त्रेणेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - एतद्विवक्षयेति ।</summary>
+<details><summary>आनन्दगिरिः - एतद्विवक्षयेति ।</summary>
 
 मन्त्रोक्तार्थविस्तारानुवादित्वादस्य ब्राह्मणस्येति भावः । अत्राक्षरस्वरूपस्यैव विवक्षितत्वात्तन्निर्णयार्थं कानि स्वपन्तीत्यादिप्रश्नो जागरितादिनां धर्मिविशेषनिर्धारणार्थः, अन्यथा तेषामात्मधर्मत्वशङ्कायां तन्निर्विशेषत्वनिर्णयासिद्धेः । भावानां स्वरूपविभागादिविवक्षा तु ताः पुनः पुनरुदयतः प्रचरन्तीति दृष्टान्तबलाद्यत्रैकीभावस्ततो विभागेन निर्गमनमित्यक्षर एकीभूतानां पृथिव्यादिकार्यकरणानामक्षराद्विभागप्रतीतेस्तावन्मात्रेण भाष्य उक्तेति द्रष्टव्यम् । तत्राऽऽद्यप्रश्नेन जागरितस्य धर्मी पृष्टः । स्वप्ने यस्य व्यापारोपरमे जागरितं नास्ति स तस्य धर्म इति निश्चेतुं शक्यत्वात् । द्वितीयेनावस्थात्रयेऽपि शरीररक्षणं कस्य धर्म इति पृष्टम् । जाग्रतोऽनुपरतव्यापारस्य प्राणस्य देहरक्षकत्वोपपत्तेः । तृतीयेन स्वप्नस्य धर्मी पृष्टः । चतुर्थेन सुषुप्तिधर्मी, सुखमहमस्वाप्समिति सुप्तोत्थितस्य परामर्शे सुखस्य सुषुप्तिसम्बन्धावगमात् । पञ्चमप्रश्नेनावस्थात्रयविनिर्मुक्तमवस्थात्रयपर्यवसानभूमिरूपं तुरीयमक्षरं पृष्टमिति विवेकः ।
 
 </details>
 
-<details><summary>टीका - कार्येति ।</summary>
+<details><summary>आनन्दगिरिः - कार्येति ।</summary>
 
 कार्यं शरीरं प्राणो वा, करणानि मनआदीनि ।
 
 </details>
 
-<details><summary>टीका - तत्किमिति ।</summary>
+<details><summary>आनन्दगिरिः - तत्किमिति ।</summary>
 
 पदार्थानुक्त्वा वाक्यार्थं पिण्डीकृत्याऽऽह –
 
@@ -2047,25 +2047,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रसन्नमिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रसन्नमिति ।</summary>
 
 विषयसम्पर्ककालुष्यराहित्यम् ।
 
 </details>
 
-<details><summary>टीका - निरायासेति ।</summary>
+<details><summary>आनन्दगिरिः - निरायासेति ।</summary>
 
 निरायासेन विक्षेपाभावमात्रेण लक्ष्यतेऽभिव्यज्यते निर्वातस्थापितदीपालोकवदनाबाधं विनाशरहितं सत्यमात्मस्वरूपमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - एतदिति ।</summary>
+<details><summary>आनन्दगिरिः - एतदिति ।</summary>
 
 सुषुप्ते प्रकाशमानं सुखमहमस्वाप्समितिपरामर्शमूलभूतमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तस्मिन्काले</summary>
+<details><summary>आनन्दगिरिः - तस्मिन्काले</summary>
 
 तस्मिन्काल इति ।
 
@@ -2073,19 +2073,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सम्यगेकीभूता इति ।</summary>
+<details><summary>आनन्दगिरिः - सम्यगेकीभूता इति ।</summary>
 
 तदात्मभावप्राप्त्या विलयं गता इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - मधुनि रसवदिति ।</summary>
+<details><summary>आनन्दगिरिः - मधुनि रसवदिति ।</summary>
 
 यथा नानापुष्परसा मधुन्येकी भवन्ति तद्वदित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - विवेकानर्हाः</summary>
+<details><summary>आनन्दगिरिः - विवेकानर्हाः</summary>
 
 विवेकाभावमात्रेण दृष्टान्तावुक्तौ, तत्र सर्वात्मना लयाभावादित्याह –
 
@@ -2095,25 +2095,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नन्विति ।</summary>
+<details><summary>आनन्दगिरिः - नन्विति ।</summary>
 
 दात्रं नाम सस्यादिलवणार्थः शस्त्रविशेषः ।
 
 </details>
 
-<details><summary>टीका - स्वात्मनीति ।</summary>
+<details><summary>आनन्दगिरिः - स्वात्मनीति ।</summary>
 
 सोपादान इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - सुषु­प्त­पु­रु­षाणां करणानामिति ।</summary>
+<details><summary>आनन्दगिरिः - सुषु­प्त­पु­रु­षाणां करणानामिति ।</summary>
 
 सुषुप्तपुरुषाणां यानि करणानि तेषामित्यर्थः । एष हि द्रष्टेत्यादिना पुरुषाणामप्येकीभावस्य वक्ष्यमाणत्वाद्वा पुरुषाणामित्युक्तम् । अस्मिन्पक्षे करणानां चेति चकारो द्रष्टव्यः । प्रष्टुः शङ्कायाः कुतः प्राप्तिरित्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - युक्तैव त्विति ।</summary>
+<details><summary>आनन्दगिरिः - युक्तैव त्विति ।</summary>
 
 संहतानां परार्थत्वेन व्यापृतत्वात्संहतत्वेन हेतुना परस्मिंश्चेतने सामान्येनावगते प्रष्टुर्विशेषप्रश्नो युक्त इत्याह –
 
@@ -2123,13 +2123,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आशङ्कानुरूप इति ।</summary>
+<details><summary>आनन्दगिरिः - आशङ्कानुरूप इति ।</summary>
 
 मनसि विद्यमानाशङ्कानुरूपो वाचिकः प्रश्न इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अत्र त्विति ।</summary>
+<details><summary>आनन्दगिरिः - अत्र त्विति ।</summary>
 
 अत्र सम्प्रतिष्ठानविशिष्ट आत्मा न पृष्टः किन्तु तदुपलक्षितः केवल आत्मा पृष्ट इति व्याक्यतात्पर्यमाह –
 
@@ -2147,7 +2147,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विकीर्यन्त इति ।</summary>
+<details><summary>आनन्दगिरिः - विकीर्यन्त इति ।</summary>
 
 यत्त्वया पृष्टं तच्छृण्वित्यन्वयः । तस्यैवार्कस्य ता मरीचय इत्यन्वयः ।
 
@@ -2157,7 +2157,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मादिति ।</summary>
 
 स्वप्नेऽपि चक्षुरादिव्यापारोपलब्धेरेकीभावोऽसिद्ध इत्याशङ्क्य वासनामयेन्द्रियव्यापरोपलब्धावपि बाह्यशब्दादिश्रवणादिव्यापाराभावेन तं साधयितुं तेनेति वाक्यं व्याख्याति –
 
@@ -2167,7 +2167,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेयायत इति ।</summary>
+<details><summary>आनन्दगिरिः - नेयायत इति ।</summary>
 
 इणो गत्यर्थस्य यङन्तस्य रूपमेतन्न गच्छतीत्यर्थः ॥ २ ॥
 
@@ -2181,7 +2181,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सुप्तवत्स्विति ।</summary>
+<details><summary>आनन्दगिरिः - सुप्तवत्स्विति ।</summary>
 
 कानि स्वपन्तीत्यस्य सविषयाणि बाह्यकारणानि स्वपन्त्युपरमन्तेऽतस्तेषामेव जागरणं धर्म इत्युत्तरमुक्त्वा कानि जाग्रतीत्यस्योत्तरमाह –
 
@@ -2189,7 +2189,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अग्नय इवेति ।</summary>
+<details><summary>आनन्दगिरिः - अग्नय इवेति ।</summary>
 
 प्राणानामग्नित्वं गौणमित्याह –
 
@@ -2197,7 +2197,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मादिति ।</summary>
 
 अपानस्य गार्हपत्यत्वे यद्गार्हपत्यात्प्रणीयते प्रणयनादितीदं वाक्यं व्यवहितापि हेतुत्वेन योजयति –
 
@@ -2205,7 +2205,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रणयनो गार्हपत्य इति ।</summary>
+<details><summary>आनन्दगिरिः - प्रणयनो गार्हपत्य इति ।</summary>
 
 प्रणयनादिति पदं गार्हपत्यविशेषणमित्याह –
 
@@ -2213,7 +2213,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथेति ।</summary>
+<details><summary>आनन्दगिरिः - तथेति ।</summary>
 
 तत्सदृशमाहवनीयः प्राण इति वाक्यं सादृश्याभिध्यानपूर्वं व्याचष्टे –
 
@@ -2223,7 +2223,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - व्यानस्त्विति ।</summary>
+<details><summary>आनन्दगिरिः - व्यानस्त्विति ।</summary>
 
 परित्यक्तं व्यानोऽन्वाहार्यपचन इति वाक्यमिदानीं व्याचष्टे –
 
@@ -2241,7 +2241,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत्र चे</summary>
+<details><summary>आनन्दगिरिः - अत्र चे</summary>
 
 ति ।
 
@@ -2249,7 +2249,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यद्यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यद्यस्मादिति ।</summary>
 
 अत्रोच्छ्वासनिश्वासयोराहुतित्वस्य पूर्वमसिद्धत्वेन सिद्धवन्निर्देशायोगात्स समान इति तच्छब्दानन्वयाच्च वाक्यत्रयं कृत्वाऽन्वयत्रयेण योजयति –
 
@@ -2259,7 +2259,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अग्नि­स्था­नी­योऽ­पीति ।</summary>
+<details><summary>आनन्दगिरिः - अग्नि­स्था­नी­योऽ­पीति ।</summary>
 
 ननु प्राणाग्नय इत्यत्र सर्वेषां प्राणानामग्नित्वोक्तेः कथमिह समानस्य होतृत्वमुच्यत इत्याशङ्क्योक्तम् –
 
@@ -2269,13 +2269,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - होता चेति ।</summary>
+<details><summary>आनन्दगिरिः - होता चेति ।</summary>
 
 चकारोऽवधारणे, होतैवेत्यर्थः । आहुतिनेतृत्वाद्धोतृत्वे स्थितेऽग्नित्वोक्तिश्छत्रिन्यायेनाग्न्यनग्निसमुदाये लाक्षणिकीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अतश्चे</summary>
+<details><summary>आनन्दगिरिः - अतश्चे</summary>
 
 अवस्थात्रयवर्तिनामुच्छ्वासनिश्वासप्राणानां चाग्निहोत्रावयवत्वसम्पादानस्य नोपासनं प्रयोजनं निर्विशेषात्मप्रकरणत्वात्तद्विध्यदर्शनाच्च, किं त्विन्द्रियाण्युपरमन्ते प्राणा जाग्रतीत्येवं त्वम्पदार्थशोधनरूपस्य ज्ञानस्य स्तुतिरेवेत्याह –
 
@@ -2283,19 +2283,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सर्वदेति ।</summary>
+<details><summary>आनन्दगिरिः - सर्वदेति ।</summary>
 
 वाजसनेयके हि वाक्चितः प्राणश्चितश्चक्षुश्चित इत्यादिना सर्वप्राणव्यापारेषु प्रत्येकमग्निचितत्वदृष्टिं विधायैवन्दृष्टिमतः सर्वाणि भूतान्तस्य स्वापकालेऽपि चयनं कुर्वन्तीति सा दृष्टिः स्तुता तद्वदिहापीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अत्र हीति ।</summary>
+<details><summary>आनन्दगिरिः - अत्र हीति ।</summary>
 
 अत्र मनो यजमानः कल्प्यत इति व्यवहितान्वयः ।
 
 </details>
 
-<details><summary>टीका - यजमानवदिति ।</summary>
+<details><summary>आनन्दगिरिः - यजमानवदिति ।</summary>
 
 तत्कल्पनायां हेतुद्वयमाह –
 
@@ -2305,19 +2305,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - जाग्रत्स्विति ।</summary>
+<details><summary>आनन्दगिरिः - जाग्रत्स्विति ।</summary>
 
 अत्र स्वप्नकाले विषयान्करणानि चोपसंहृत्य मनो जागर्ति, प्राधान्येन स्वव्यापारं कुर्वद्वर्तते । अग्निहोत्रफलं स्वर्गं जिगमिषुर्यजमान इव सुषुप्तिकाले स्वर्गरूपब्रह्म जिगमिषु च मन इत्यन्वयः । भाष्ये यजमान इत्यनन्तरमिवशब्दो द्रष्टव्यः । हवावशब्देन तत्प्रसिद्धमित्युक्तम् ।
 
 </details>
 
-<details><summary>टीका - इष्टेति ।</summary>
+<details><summary>आनन्दगिरिः - इष्टेति ।</summary>
 
 उदाननिमित्तकमरणान्तरं यागादिफलप्राप्तेस्तस्य तन्निमित्तत्वात्कारणे कार्योपचारादुदान इष्टफलत्वेन कल्प्यत इत्यर्थः । न केवलं मरणद्वारा यागफलप्रापकत्वमुदानस्य किं त्वेतस्यैवाऽऽनन्दस्यान्यानि भूतानि मात्रामुपजीवन्तीति श्रुतेः सर्वयागफलानामपि ब्रह्मात्मकत्वात्तद्ब्रह्मप्रापकत्वादपि ।
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 अहरहरिष्टफलप्रापकत्वमुदानस्येति प्रश्नपूर्वकमाह –
 
@@ -2325,7 +2325,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वर्गमिवेति ।</summary>
+<details><summary>आनन्दगिरिः - स्वर्गमिवेति ।</summary>
 
 स्वर्गमेवेत्यर्थः । स्वर्गयागफलात्मकस्वरूपमेव ब्रह्माक्षरं गमयतीत्यर्थः । यद्यप्यहरहर्ब्रह्मप्राप्तिर्न यागसाध्या यागरहितानामपि तत्प्राप्तेस्तथाऽपि ब्रह्मण एव सर्वयागफलत्वेन तत्प्रापकस्योदानस्येष्टफलप्रापकत्वमस्तीति भावः । न चोदानस्य कथं तत्प्रापकत्वमिति शङ्क्यम् । तस्य सुषुम्नानाडीचारित्वेन स मनस्तन्नाडीं प्रवेशयंस्तद्गतं ब्रह्म प्रापयतीत्युपपत्तेः ॥ ४ ॥
 
@@ -2339,7 +2339,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एवं विदुष इति ।</summary>
+<details><summary>आनन्दगिरिः - एवं विदुष इति ।</summary>
 
 ननु गार्हपत्यो वा एषोऽपान इत्यारभ्य मनो ह वाव यजामान इत्यन्तेन ग्रन्थेन विद्वानकर्मी न भवतीति स्तूयत इत्युक्तमस्त्वेवं तत्राग्निहोत्रादिकर्मप्रतीतेरुदानस्य यागफलस्थानीयत्वोक्तेस्तु न तत्फलत्वं तत्र कर्माप्रतीतेरत आह –
 
@@ -2347,7 +2347,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विद्वत्ता</summary>
+<details><summary>आनन्दगिरिः - विद्वत्ता</summary>
 
 विद्वत्तेति ।
 
@@ -2355,7 +2355,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न हीति ।</summary>
+<details><summary>आनन्दगिरिः - न हीति ।</summary>
 
 ननु विद्याप्रकरणत्वादस्य विदुषः श्रोत्राद्युपरमादिकं सर्वं भवतीति विधीयतां किं स्तुत्येत्याशङ्क्य विद्वदविद्वत्साधारण्येन स्वयमेव भवतो न विधेयत्वमित्याह –
 
@@ -2363,13 +2363,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विद्व­त्ता­स्तु­ति­रे­वेति ।</summary>
+<details><summary>आनन्दगिरिः - विद्व­त्ता­स्तु­ति­रे­वेति ।</summary>
 
 श्रोत्रादिकं परे देवे मनस्येकी भवति प्राणाग्नयो जाग्रतीत्यत्र पदार्थविवेकरूपं ज्ञानं विवक्षितं तज्ज्ञानं गार्हपत्यो वा एषोऽपान इत्यादिना स्यूयत उक्तप्रकारेणेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - उप­र­ते­ष्वि­त्या­दि­नाऽ­न्त­राल इत्यन्तेन ।</summary>
+<details><summary>आनन्दगिरिः - उप­र­ते­ष्वि­त्या­दि­नाऽ­न्त­राल इत्यन्तेन ।</summary>
 
 तृतीयप्रश्नोत्तरत्वेन कतर एष इत्यादि सर्वः पश्यन्तीत्यन्तं व्याचष्टे यदिति। कतर इति। अत्रेति श्रौतं गृहीत्वा व्याचष्टे –
 
@@ -2377,13 +2377,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनेकेति ।</summary>
+<details><summary>आनन्दगिरिः - अनेकेति ।</summary>
 
 विषयविषयाद्यनेकभावगमनमित्यर्थः । इदं च महत्वव्याख्यानम् ।
 
 </details>
 
-<details><summary>टीका - नन्विति ।</summary>
+<details><summary>आनन्दगिरिः - नन्विति ।</summary>
 
 स्वप्नद्रष्टुर्जीवस्य स्वातन्त्र्ये वक्तव्ये देवशब्दितमनसस्तदुक्तिः स्वप्नो मनोधर्मो नाऽऽत्मधर्मम् आत्मनि तु तदारोपमात्रं लोकस्येति ख्यापनार्थेति शङ्कापरिहाराभ्यामाह –
 
@@ -2391,25 +2391,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मनउपाधिकृतमिति ।</summary>
+<details><summary>आनन्दगिरिः - मनउपाधिकृतमिति ।</summary>
 
 बाह्येन्द्रिययुक्तमनउपाधिकृतं जागरणं केवलमनउपाधिकृतः स्वप्न इत्यर्थः । स्वप्नस्य धीशब्दवाच्यमनःपरिणामत्वात् । स्वप्नो भूत्वेति श्रुतौ सामानाधिकरण्यनिर्देश इति द्रष्टव्यम् । नन्वियं श्रुतिर्विभूत्यनुभवेन मनःस्वातन्त्र्यं वक्तुं न शक्नोति श्रुत्यन्तरविरोधापत्तेः । अतोऽत्र देवशब्देन क्षेत्रज्ञ एवोच्यते । तस्यैव स्वतः स्वातन्त्र्यमिति शङ्कते ।
 
 </details>
 
-<details><summary>टीका - मन इति ।</summary>
+<details><summary>आनन्दगिरिः - मन इति ।</summary>
 
 
 
 </details>
 
-<details><summary>टीका - स्वय­ञ्ज्यो­ति­ष्ट्व­मिति ।</summary>
+<details><summary>आनन्दगिरिः - स्वय­ञ्ज्यो­ति­ष्ट्व­मिति ।</summary>
 
 स्वयञ्ज्योतिष्ट्वबोधकश्रुतिरित्यर्थः । अन्यथा द्वितीयसत्वेऽपि दीपादीनामिव वास्तवस्य तस्य बाधाभावादित्यत्र किं मनसः सत्त्वे ज्योतिरन्तरस्य मनसो विद्यमानत्वादात्मनः स्वयंज्योतिष्ट्वबोधनं न शक्यमिति श्रुतेः कार्यस्य बोधनस्य बाधोऽभिप्रेत उत तद्बोधनरूपकार्यसिध्यर्थं मनसोऽभावोऽपि विवक्षितः श्रुतौ । ततश्च तत्सत्त्वे श्रुत्यर्थबाध इति वा । नाऽऽद्यः ।
 
 </details>
 
-<details><summary>टीका - तन्नेति ।</summary>
+<details><summary>आनन्दगिरिः - तन्नेति ।</summary>
 
 मनसि सत्यप्येवं तर्हीति वक्ष्यमाणरीत्या मनसो दृश्यत्वेन ज्योतिष्ट्वायोगेनाऽऽत्मन एव स्वयंज्योतिष्ट्वस्य बोधयितुं शक्यत्वादित्याह –
 
@@ -2417,7 +2417,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - श्रुत्यर्थेति ।</summary>
+<details><summary>आनन्दगिरिः - श्रुत्यर्थेति ।</summary>
 
 न द्वितीयः, तदानीं मनसोऽभावस्तु श्रुत्यर्थम् एव न भवतीत्याह –
 
@@ -2425,7 +2425,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - यस्मादिति ।</summary>
 
 आत्मनि ज्योतिष्ट्वबोधनात्मकव्यवहारस्य प्राकाश्यादिसापेक्षत्वात्तस्मिन्सत्येव तद्बोधसाधने मनआदौ च सत्येव तद्बोधयितुं शक्यते नान्यथेति मनआद्यभावो न श्रुतौ विवक्षितः, तथा सति तद्बोधनाशक्तेरित्याह –
 
@@ -2433,7 +2433,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यत्र वेति ।</summary>
+<details><summary>आनन्दगिरिः - यत्र वेति ।</summary>
 
 तत्र मानमाह –
 
@@ -2441,7 +2441,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मात्रेति ।</summary>
+<details><summary>आनन्दगिरिः - मात्रेति ।</summary>
 
 द्वितीयाभावे व्यवहारो नास्तीत्यत्रापि मानमाह –
 
@@ -2451,7 +2451,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत इति ।</summary>
+<details><summary>आनन्दगिरिः - अत इति ।</summary>
 
 अतो न द्वितीयः कल्पः सम्भवतीत्याह –
 
@@ -2459,7 +2459,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नन्विति ।</summary>
+<details><summary>आनन्दगिरिः - नन्विति ।</summary>
 
 ननु यदि स्वयंज्योतिष्ट्वबोधनार्थं मनआद्यभावो नापेक्षितो जागरितेऽपि तर्हि तद्बोधनसम्भवादत्रेति स्वप्नवाचिविशेषणमनर्थकमिति शङ्कते –
 
@@ -2469,7 +2469,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत्रोच्यत इति ।</summary>
+<details><summary>आनन्दगिरिः - अत्रोच्यत इति ।</summary>
 
 मनसोऽभावाङ्गीकारेऽप्यन्तर्हृदयाकाशस्य तत्कृतपरिच्छेदस्य च श्रुतिसिद्धत्वेन त्वन्मतेऽपि तत्र स्वयंज्योतिष्ट्वबोधनासम्भवाद्विशेषणानर्थक्यं तुल्यमित्याह –
 
@@ -2479,13 +2479,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वयं­ज्यो­ति­ष्ट्व­मिति ।</summary>
+<details><summary>आनन्दगिरिः - स्वयं­ज्यो­ति­ष्ट्व­मिति ।</summary>
 
 तद्बोधनमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - सत्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - सत्यमिति ।</summary>
 
 यथाश्रुते वास्तवस्य तस्य बाधस्यानाशङ्क्यत्वादिति । यद्यपि स्वप्नेऽन्तर्हृदयाकाशसत्त्वात्सम्यक्स्वयंज्योतिष्ट्वं बोधयितुं न शक्यमिति दोषस्तुल्यस्तथाऽपि स्वप्ने मनसोऽभावेन तद्बोधनप्रतिबन्धकस्याभावाददूरविप्रकर्षेण स्वयंज्योतिष्ट्वं स्वप्ने बोधयितुं शक्यमिति तद्विशेषणमर्थवदिति शङ्कते –
 
@@ -2495,13 +2495,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - केवलतयेति ।</summary>
+<details><summary>आनन्दगिरिः - केवलतयेति ।</summary>
 
 मनसोऽभावेनेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - भारस्येति</summary>
+<details><summary>आनन्दगिरिः - भारस्येति</summary>
 
 ।
 
@@ -2509,7 +2509,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न तत्रापीति ।</summary>
+<details><summary>आनन्दगिरिः - न तत्रापीति ।</summary>
 
 तत्रापि बहुप्रतिबन्धकस्य विद्यमानत्वादित्याह –
 
@@ -2519,13 +2519,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्रापीति ।</summary>
+<details><summary>आनन्दगिरिः - तत्रापीति ।</summary>
 
 स्वप्नेऽपीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - कथं तर्हीति ।</summary>
+<details><summary>आनन्दगिरिः - कथं तर्हीति ।</summary>
 
 सुषुप्ते चेत्सर्वभारापनयः स्यात्तदा स्वप्नेऽर्धभारापनयाभिप्रायो वर्णयितुं शक्यते न च तदस्ति । अतोऽत्रेति विशेषणं तदाऽप्यनर्थकमित्यर्थः । तर्हि विशेषणस्य गतिर्वक्तव्येति द्वितीयं शङ्कते –
 
@@ -2533,7 +2533,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अन्येति ।</summary>
+<details><summary>आनन्दगिरिः - अन्येति ।</summary>
 
 अत्रैष देवः स्वप्ने महिमानमनुभवतीत्यथर्वशाखावाक्यार्थकथनावसरे काण्वश्रुतिगतविशेषणस्य गतिर्न वक्तव्या प्रकृतानुपयोगादिति सिद्धान्त्येकदेशी कश्चिन्मन्दः शङ्कते –
 
@@ -2541,7 +2541,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नार्थै­क­त्व­स्येति ।</summary>
+<details><summary>आनन्दगिरिः - नार्थै­क­त्व­स्येति ।</summary>
 
 सर्ववेदान्तप्रत्ययन्यायेनाथर्वश्रुत्यविरोधेनैकवाक्यतया श्रुत्यर्थस्य वर्णनीयत्वात्तदविरोधोऽपि वक्तव्य इति पूर्ववाद्याह –
 
@@ -2549,7 +2549,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - श्रुते­र्य­था­र्थेति ।</summary>
+<details><summary>आनन्दगिरिः - श्रुते­र्य­था­र्थेति ।</summary>
 
 तर्हि काण्वश्रुतिरर्थाभावात्त्यज्यतामत आह –
 
@@ -2559,7 +2559,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एवं तर्हीति ।</summary>
+<details><summary>आनन्दगिरिः - एवं तर्हीति ।</summary>
 
 एवमेकदेशिनि दूषिते सिद्धान्त्युत्तरमाह –
 
@@ -2567,7 +2567,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथेत्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - यथेत्यादिना ।</summary>
 
 तर्ह्यादावेव मुख्यश्रुत्यर्थ उच्यतां किं पूर्वोक्तरीत्या पक्षान्तराशङ्कातन्निराकरणाभ्यामित्याशङ्क्य पाण्डित्याभिमानवतो यथावदर्थबोधेऽनधिकारात्तस्य तदभिमानावतारचिकीर्षया तदीयनानापक्षा निराकृता इति वक्तुं सर्वमभिमानं निरस्येत्याद्युक्तम् । स्वयंज्योतिष्ट्वश्रुतेरनतिशङ्क्यत्वात्तद्बलात्स्वप्नादौ हृदयाकाशादिसत्वेऽपि तत्सम्बन्धप्रतीत्यभावाद्विद्यमानस्याप्यविद्यमानतुल्यत्वेनाऽऽत्मनः केवलत्वात्प्रकाशदर्शनाच्च स्वयञ्ज्योतिष्ट्वमिति बोधनीयं मनसोऽभाववादिनाऽप्येवं मनसि सत्यपि तस्य वासनामयगजतुरगादिविषयतया परिणामाद्दृश्यत्वाच्च द्रष्टुस्ततो भेदेन विवेकतः श्रुत्या स्वप्रकाशत्वं बोध्यत इत्याह –
 
@@ -2575,13 +2575,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मनसीति ।</summary>
+<details><summary>आनन्दगिरिः - मनसीति ।</summary>
 
 सत्यपीति शेषः ।
 
 </details>
 
-<details><summary>टीका - कर्मनिमित्तेति ।</summary>
+<details><summary>आनन्दगिरिः - कर्मनिमित्तेति ।</summary>
 
 ननु मनश्चेदविद्यादिनिमित्तवशाद्गजतुरगादिरूपेणाभिव्यक्तवासनावत्तर्हि जाग्रतीव तस्याहन्तयैव प्रतीतिः स्यान्नेदन्तयाऽत आह –
 
@@ -2591,13 +2591,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वयं­ज्यो­ति­ष्ट्व­मिति ।</summary>
+<details><summary>आनन्दगिरिः - स्वयं­ज्यो­ति­ष्ट्व­मिति ।</summary>
 
 सिद्धमिति शेषः । अतः काण्वश्रुतौ स्वप्ने मनसोऽभावविवक्षाकारणाभावेन तद्विरोधाभावादत्र देवशब्देन परे देवे मनस्येकीभवतीत्युक्तम् ।
 
 </details>
 
-<details><summary>टीका - तस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मादिति ।</summary>
 
 मन एवोच्यत इत्युक्तमुपसंहरति –
 
@@ -2605,7 +2605,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 नन्विन्द्रियाणामुपरतत्वाद्विषयसंबन्धाभावात्कथं मनसो महिमानुभव इति शङ्कते –
 
@@ -2613,7 +2613,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उच्यत इति ।</summary>
+<details><summary>आनन्दगिरिः - उच्यत इति ।</summary>
 
 पूर्वं ज्ञातस्यैव स्वप्ने ज्ञानात्तस्य वासनामात्रत्वमतो नेन्द्रियापेक्षेत्याह –
 
@@ -2621,7 +2621,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यन्मित्रं</summary>
+<details><summary>आनन्दगिरिः - यन्मित्रं</summary>
 
 यदिति ।
 
@@ -2629,13 +2629,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथेति ।</summary>
+<details><summary>आनन्दगिरिः - तथेति ।</summary>
 
 अत्रापि योऽर्थः श्रुतस्तमेव श्रुतमर्थमित्यध्याहारेणैव श्रुतिर्योज्या । देशो नदीतीरादिः । दिक्प्राच्यादिरिति भावः । प्रत्यनुभूतं प्रतिवारमनुभूतं पुनः पुनरनेकदिनेष्वनेकस्वप्नेष्वनुभवतीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अत्यन्तेति ।</summary>
+<details><summary>आनन्दगिरिः - अत्यन्तेति ।</summary>
 
 जन्मान्तरदृष्टमिति व्याख्याने हेतुमाह –
 
@@ -2643,7 +2643,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - केवलेने</summary>
+<details><summary>आनन्दगिरिः - केवलेने</summary>
 
 अनुभूतं चेत्यस्य प्रत्यनुभूतमित्यनेन पुनरुक्तिमाशङ्क्याऽऽह –
 
@@ -2653,7 +2653,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सर्व इति ॥ ५ ॥</summary>
+<details><summary>आनन्दगिरिः - सर्व इति ॥ ५ ॥</summary>
 
 सर्वदर्शने हेतुमाह –
 
@@ -2669,7 +2669,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स यदेति ।</summary>
+<details><summary>आनन्दगिरिः - स यदेति ।</summary>
 
 कस्यैतत्सुखं भवतीत्यस्योत्तरं तदपेक्षितं वदन्नाह –
 
@@ -2677,7 +2677,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पित्ताख्येने</summary>
+<details><summary>आनन्दगिरिः - पित्ताख्येने</summary>
 
 ति ।
 
@@ -2685,25 +2685,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तिरस्कृतेति ।</summary>
+<details><summary>आनन्दगिरिः - तिरस्कृतेति ।</summary>
 
 वासनाभिव्यक्तौ द्वारं स्वप्नभोगप्रदं कर्म यत्तत्तिरस्कृतं तत्रोपरतं भवति तेजःशब्दितब्रह्मचैतन्यसम्बन्धादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - रश्मय इति ।</summary>
+<details><summary>आनन्दगिरिः - रश्मय इति ।</summary>
 
 वासना इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अवि­शे­ष­वि­ज्ञा­नेति ।</summary>
+<details><summary>आनन्दगिरिः - अवि­शे­ष­वि­ज्ञा­नेति ।</summary>
 
 सामान्यचैतन्यरूपेणेत्यर्थः । चेतनाशब्दितसामान्यवृत्तिरूपेण वा ।
 
 </details>
 
-<details><summary>टीका - तदेति ।</summary>
+<details><summary>आनन्दगिरिः - तदेति ।</summary>
 
 अनेन सुषुप्तमुक्तमित्याह –
 
@@ -2711,7 +2711,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यद्विज्ञानमिति ।</summary>
+<details><summary>आनन्दगिरिः - यद्विज्ञानमिति ।</summary>
 
 नन्वथैतत्सुखं भवतीत्ययुक्तं जन्यसुखस्य तदानीमसम्भवात्स्वरूपसुखस्य पूर्वमपि समत्वेन तदा भवतीत्यनुपपत्तेरित्याशङ्क्य स्वरूपसुखमेव विशेषविज्ञानरूपविक्षेपाभावे निर्वातस्थदीपप्रभावत्सम्यक्प्रकाशते तदपेक्षमेतद्वचनमित्याह –
 
@@ -2729,7 +2729,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एतस्मिन्निति ।</summary>
+<details><summary>आनन्दगिरिः - एतस्मिन्निति ।</summary>
 
 अनेनाऽऽनन्दमयकोशशब्दितमनभिव्यक्तमनआदिवासनावदज्ञानं सुषुप्तधर्मीत्युक्तं पञ्चमप्रश्नस्योत्तरं तुरीयस्वरूपं विवेकसौकर्याद्विविच्यात्रैवोच्यत इत्याह –
 
@@ -2737,13 +2737,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अन्यथेति ।</summary>
+<details><summary>आनन्दगिरिः - अन्यथेति ।</summary>
 
 पूर्वमन्यथा विभाव्यमानमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - मात्रा­नु­प्र­वे­शे­नेति ।</summary>
+<details><summary>आनन्दगिरिः - मात्रा­नु­प्र­वे­शे­नेति ।</summary>
 
 मात्राणां विवेकतोऽक्षरेऽनुप्रवेशेनेत्यर्थः ॥ ७ ॥
 
@@ -2757,7 +2757,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्थूलानि चे</summary>
+<details><summary>आनन्दगिरिः - स्थूलानि चे</summary>
 
 आपोमात्रा इत्यत्र विभक्त्यलोपश्छान्दसः ।
 
@@ -2767,13 +2767,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रकाशविशिष्टा या त्वगिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रकाशविशिष्टा या त्वगिति ।</summary>
 
 त्वगाश्रयं चर्म तत्प्रकाशनिर्भास्यं च तदेवेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - सर्वं हीति ॥ ८ ॥</summary>
+<details><summary>आनन्दगिरिः - सर्वं हीति ॥ ८ ॥</summary>
 
 पृथिवी चेत्यादिना विधारयितव्यं चेत्यन्तेनाऽऽत्मव्यतिरिक्तं तदुपाधिभूतं सर्वं चोक्तमित्याह –
 
@@ -2789,7 +2789,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अतः परमिति ।</summary>
+<details><summary>आनन्दगिरिः - अतः परमिति ।</summary>
 
 एष हि द्रष्टेत्यादिनोपहितस्वरूपमुच्यत इत्याह –
 
@@ -2797,13 +2797,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - द्रष्टेति ।</summary>
+<details><summary>आनन्दगिरिः - द्रष्टेति ।</summary>
 
 उपाधिकृतमपि द्रष्टृत्वादिकमुपाधिव्यतिरिक्तेऽनुपहित आत्मन्यारोपितं स्फटिके लौहित्यवदस्तीत्युपाधिभिन्नोऽप्यात्मा द्रष्टेत्यादिनोक्तः ।
 
 </details>
 
-<details><summary>टीका - विज्ञानं</summary>
+<details><summary>आनन्दगिरिः - विज्ञानं</summary>
 
 विज्ञानात्मेत्यत्र द्रष्टेत्यादाविव कर्तृवाचकतृचोऽभावाद्विज्ञानं यज्ञं तनुत इत्यादाविव बुद्धेरभिधाने पौनरुक्त्यमाशङ्क्याऽऽह –
 
@@ -2811,13 +2811,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - करणभूतमिति ।</summary>
+<details><summary>आनन्दगिरिः - करणभूतमिति ।</summary>
 
 विज्ञानमय इत्यादावित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - स चे</summary>
+<details><summary>आनन्दगिरिः - स चे</summary>
 
 एष हीति हिशब्दश्चशब्दार्थकः स च सम्प्रतिष्ठित इति क्रियनुकर्षणार्थ इति वदन्द्रष्टुरात्मनः पृथिव्यादिवत्स्वरूपेणाक्षरे लयो न सम्भवतीत्याशङ्क्योपाधिलय उपहितरूपाभावमेवास्य लय इत्याह –
 
@@ -2833,7 +2833,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदेकत्वेति ।</summary>
+<details><summary>आनन्दगिरिः - तदेकत्वेति ।</summary>
 
 एवं जाग्रदादीनामन्यधर्मत्वोक्त्या शोधिततुर्यात्मानुवादेन तस्याक्षरैक्याभिधानपुरःसरं तज्ज्ञानस्य फलमुच्यत उत्तरवाक्येनेत्याह –
 
@@ -2843,7 +2843,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एतदुच्यत इति ।</summary>
+<details><summary>आनन्दगिरिः - एतदुच्यत इति ।</summary>
 
 उक्तमर्थः श्रुत्यक्षरारूढमाह –
 
@@ -2851,7 +2851,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सर्वेति ।</summary>
+<details><summary>आनन्दगिरिः - सर्वेति ।</summary>
 
 स इत्यस्यार्थमाह –
 
@@ -2861,7 +2861,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सत्यं</summary>
+<details><summary>आनन्दगिरिः - सत्यं</summary>
 
 अत्राक्षरमित्यनेनाक्षरं पुरुषं वेद सत्यं स बाह्याभ्यन्तरो ह्यजोऽप्राणो ह्यमनाः शुभ्र इति मन्त्रोक्तानि सर्वाणि विशेषणान्यात्मोपलक्षणान्यात्मोपलक्षणार्थं सङ्गृहीतानीत्याह –
 
@@ -2871,7 +2871,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पूर्वमिति ।</summary>
+<details><summary>आनन्दगिरिः - पूर्वमिति ।</summary>
 
 सर्वात्मत्वस्य ज्ञानजन्यत्वेऽनित्यत्वं स्यादत आह –
 
@@ -2879,7 +2879,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सर्वो भवतीति ॥ १० ॥</summary>
+<details><summary>आनन्दगिरिः - सर्वो भवतीति ॥ १० ॥</summary>
 
 एवं चाऽऽरोपनिवृत्तिद्वाराऽभूततद्भावो विवक्षित इत्याह –
 
@@ -2897,7 +2897,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/4/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अग्न्यादिभिरिति ।</summary>
+<details><summary>आनन्दगिरिः - अग्न्यादिभिरिति ।</summary>
 
 ततश्च चक्षुश्च द्रष्टव्यं चेत्यत्रापि चक्षुरादिभिर्देवा अप्युपलक्षिताः इति व्याख्यातम् ॥ ११ ॥
 
@@ -2915,7 +2915,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अथ हैनमिति ।</summary>
+<details><summary>आनन्दगिरिः - अथ हैनमिति ।</summary>
 
 एवं चतुर्थप्रश्नेनोत्तमाधिकारिणः पदार्थशोधनपूर्वकवाक्यार्थज्ञानेनाक्षरप्राप्तिमुक्त्वाऽत्रानधिकारिणो मन्दवैराग्यवत ओमित्येवं ध्यायत आत्मानं प्रणवो धनुरित्यादिमन्त्रसूचितं ब्रह्मलोकप्राप्तिद्वारा क्रमेणाक्षरप्राप्त्यर्थमोङ्कारोपासनं वक्तुं पञ्चमप्रश्नमवतारयति –
 
@@ -2923,25 +2923,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इदानीमिति ।</summary>
+<details><summary>आनन्दगिरिः - इदानीमिति ।</summary>
 
 गार्ग्यप्रश्ननिर्णयानन्तरमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - परेति ।</summary>
+<details><summary>आनन्दगिरिः - परेति ।</summary>
 
 अपरब्रह्मलोकप्राप्तिक्रमेण परब्रह्मलोकप्राप्तिसाधनत्वेनेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तदद्भुतमिवेति ।</summary>
+<details><summary>आनन्दगिरिः - तदद्भुतमिवेति ।</summary>
 
 तदिति क्रियाविशेषणं तादृशमभिध्यानमिति, तेन विशेषणेनाद्भुतत्वं दुष्करत्वं भातीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - बाह्येति ।</summary>
+<details><summary>आनन्दगिरिः - बाह्येति ।</summary>
 
 अभिध्यानेन तत्पूर्वकालीने प्रत्याहारधारणे सूचिते इत्याह –
 
@@ -2951,7 +2951,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आत्मेति ।</summary>
+<details><summary>आनन्दगिरिः - आत्मेति ।</summary>
 
 ध्यानशब्दार्थमाह –
 
@@ -2961,7 +2961,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - निर्वातेति ।</summary>
+<details><summary>आनन्दगिरिः - निर्वातेति ।</summary>
 
 चित्तस्याऽऽत्मविषयस्यैव सत एकदेशेन विक्षेपं वारयति –
 
@@ -2969,7 +2969,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सत्येति ।</summary>
+<details><summary>आनन्दगिरिः - सत्येति ।</summary>
 
 ध्यानेनैव यमादिसाधनजातमपि सूचितमित्याह –
 
@@ -2977,7 +2977,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनेके हीति ।</summary>
+<details><summary>आनन्दगिरिः - अनेके हीति ।</summary>
 
 कतममितिडतमचोऽर्थं बहुषु निर्धारणं दर्शयति –
 
@@ -2995,7 +2995,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एतद्वा इति ।</summary>
+<details><summary>आनन्दगिरिः - एतद्वा इति ।</summary>
 
 तदभिप्रायज्ञः पिप्पलादोऽपरालम्बनतया ध्यानं चेदपरप्राप्तिमात्रसाधनं परालम्बनत्वेन चेत्क्रमेण परप्राप्तिसाधनमित्युत्तरमाह –
 
@@ -3003,7 +3003,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एतद्ब्रह्मेति ।</summary>
+<details><summary>आनन्दगिरिः - एतद्ब्रह्मेति ।</summary>
 
 एतद्यच्छब्दयोर्नपुंसकयोरोङ्कारविशेषणत्वायोगाद्ब्रह्मविशेषणत्वमाह –
 
@@ -3011,7 +3011,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - परं चेति ।</summary>
+<details><summary>आनन्दगिरिः - परं चेति ।</summary>
 
 किं तद्ब्रह्मेत्यत आह –
 
@@ -3021,7 +3021,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ओङ्का­र­प्र­ती­क­त्वा­दिति ।</summary>
+<details><summary>आनन्दगिरिः - ओङ्का­र­प्र­ती­क­त्वा­दिति ।</summary>
 
 तयोर्भेदात्कथमैक्यमित्याशङ्क्योपचारादित्याह –
 
@@ -3031,7 +3031,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - परं हीति ।</summary>
+<details><summary>आनन्दगिरिः - परं हीति ।</summary>
 
 ननु किं प्रतीकोपदेशेन साक्षादेव ब्रह्माभिधीयतामत आह –
 
@@ -3039,13 +3039,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - शब्दादीति ।</summary>
+<details><summary>आनन्दगिरिः - शब्दादीति ।</summary>
 
 शब्दादिभिः साक्षाद्बोधनानर्हमित्यर्थः । आदिशब्देनानुमानादि गृह्यते ।
 
 </details>
 
-<details><summary>टीका - सर्वेति ।</summary>
+<details><summary>आनन्दगिरिः - सर्वेति ।</summary>
 
 प्रवृत्तिनिमित्तस्य धर्मस्य लिङ्गस्य चाभावादिति तत्र हेतुमाह –
 
@@ -3055,7 +3055,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अतीन्द्रियेति ।</summary>
+<details><summary>आनन्दगिरिः - अतीन्द्रियेति ।</summary>
 
 तर्हीन्द्रियैर्मनसा वा तद्ग्रहोऽस्त्वित्यत आह –
 
@@ -3065,7 +3065,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ओङ्कारे त्विति ।</summary>
+<details><summary>आनन्दगिरिः - ओङ्कारे त्विति ।</summary>
 
 तर्हि तथाविधस्योङ्कारेऽप्यावेशासम्भवात्किञ्चिद्विशेषमारोप्याऽऽवेशो वक्तव्यः । अत एव सूर्यान्तर्गतत्वं विशेषं वक्ष्यति ओङ्कारतादात्म्यं च तत्कथं निर्विशेषलाभोऽत आह –
 
@@ -3073,13 +3073,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रसीदतीति ।</summary>
+<details><summary>आनन्दगिरिः - प्रसीदतीति ।</summary>
 
 तदुपासनेन चित्तस्य नैर्मल्ये सति निर्विशेषं स्वयमेव प्रकाशत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - शास्त्रेति ।</summary>
+<details><summary>आनन्दगिरिः - शास्त्रेति ।</summary>
 
 तत्र मानमाह –
 
@@ -3089,25 +3089,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथाऽपरं चेति ।</summary>
+<details><summary>आनन्दगिरिः - तथाऽपरं चेति ।</summary>
 
 प्रसीदतीत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - तस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मादिति ।</summary>
 
 प्रतीकत्वादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तस्मादेवं विद्वानिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मादेवं विद्वानिति ।</summary>
 
 ब्रह्मत्वाद्ब्रह्मत्वार्हमिति विद्वानित्यर्थः । एतेनैवेत्यनन्तरमायतनेनाऽऽलम्बनेनेति पदद्वयं प्रमादतो गलितमिति द्रष्टव्यम् ।
 
 </details>
 
-<details><summary>टीका - ओङ्कारेति ।</summary>
+<details><summary>आनन्दगिरिः - ओङ्कारेति ।</summary>
 
 तस्य पदस्य पिण्डितार्थमाह –
 
@@ -3117,7 +3117,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेदिष्ठं</summary>
+<details><summary>आनन्दगिरिः - नेदिष्ठं</summary>
 
 अभिध्यानस्याऽऽयतनत्वाभावादितीतरोपासनावदस्याप्युपासनत्वात्परप्रापकत्वं न सम्भवतीत्यत आह –
 
@@ -3135,7 +3135,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स यदीति ।</summary>
+<details><summary>आनन्दगिरिः - स यदीति ।</summary>
 
 नेदिष्ठत्वमेव संस्तुवन्नुत्तरवाक्येण साधयति –
 
@@ -3145,13 +3145,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सकलेति ।</summary>
+<details><summary>आनन्दगिरिः - सकलेति ।</summary>
 
 अकारादिमात्रात्रयात्मक ओङ्कारः स चोपासितव्य इति न जानाति किं त्वकारमात्रमुपासितव्यं जानातीत्यर्थः । तथाऽप्येकदेशज्ञानवैगुण्यतया दुर्गतिं न गच्छति किं तर्ह्योङ्काराभिध्यानप्रभावात्तदेकदेशध्यानप्रभावाद्विशिष्टामेव गतिं गच्छतीत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - यद्यप्येवमिति ।</summary>
+<details><summary>आनन्दगिरिः - यद्यप्येवमिति ।</summary>
 
 तात्पर्यार्थमुक्त्वेदानीमक्षरार्थमाह –
 
@@ -3161,25 +3161,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एकमात्रमिति ।</summary>
+<details><summary>आनन्दगिरिः - एकमात्रमिति ।</summary>
 
 एकमात्रात्मकमोङ्कारमकारमित्यर्थः । एकमात्राविशिष्टेत्यत्राप्येकमात्रात्वविशिष्टेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - ओङ्कारेति ।</summary>
+<details><summary>आनन्दगिरिः - ओङ्कारेति ।</summary>
 
 तदवयवेत्यर्थः । एकमात्राप्रधानप्रधानीभूतमात्राद्वयं कृत्स्नमोङ्कारमिति केचिद्व्याचक्षते । दीपिकायां वाचस्पत्ये चाकारमात्रमित्येवं व्याख्यातम् ।
 
 </details>
 
-<details><summary>टीका - सम्भोधित इति ।</summary>
+<details><summary>आनन्दगिरिः - सम्भोधित इति ।</summary>
 
 तन्मात्राध्यानेन तन्मात्रासाक्षात्कारवानित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - किमिति ।</summary>
+<details><summary>आनन्दगिरिः - किमिति ।</summary>
 
 पृथिव्यां किमभिसम्पद्यत इति कर्माऽऽकाङ्क्षते ।
 
@@ -3187,7 +3187,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मनुष्यलोकमिति ।</summary>
+<details><summary>आनन्दगिरिः - मनुष्यलोकमिति ।</summary>
 
 मनुष्यलोकमितिपदमिहाकृष्यऽऽकाङ्क्षां पूरयति –
 
@@ -3197,7 +3197,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनेकानि हीति ।</summary>
+<details><summary>आनन्दगिरिः - अनेकानि हीति ।</summary>
 
 पृथिव्यां मनुष्यलोकस्यैव नियमात्तदुक्तिवैयर्थ्यमत आह –
 
@@ -3207,7 +3207,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्र तमिति ।</summary>
+<details><summary>आनन्दगिरिः - तत्र तमिति ।</summary>
 
 तर्हि तस्य नियमेन कथं मनुष्यत्वप्राप्तिरत आह –
 
@@ -3215,25 +3215,25 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ऋग्वेदरूपा हीति ।</summary>
+<details><summary>आनन्दगिरिः - ऋग्वेदरूपा हीति ।</summary>
 
 पृथिव्यकारः स ऋग्वेद इति श्रुतेरकारस्य तद्रूपत्वमित्यर्थः । अभिध्याताऽकाररूपा मात्रा ऋग्वेदरूपेत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - तेनेति ।</summary>
+<details><summary>आनन्दगिरिः - तेनेति ।</summary>
 
 येनर्ग्वेदरूपत्वं तस्य तेनर्चो मनुष्यलोकमुपनयन्त इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - वीतश्रद्ध इति ।</summary>
+<details><summary>आनन्दगिरिः - वीतश्रद्ध इति ।</summary>
 
 श्रद्धाविरहितः सन्नित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - योगभ्रष्ट इति ।</summary>
+<details><summary>आनन्दगिरिः - योगभ्रष्ट इति ।</summary>
 
 एकदेशज्ञानविकल इत्यर्थः । अनेन न हि कल्याणकृत्कश्चिदिति गीतावाक्यसंवादः सूचितः ॥ ३ ॥
 
@@ -3247,13 +3247,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - द्विमात्रेण विशिष्टमिति ।</summary>
+<details><summary>आनन्दगिरिः - द्विमात्रेण विशिष्टमिति ।</summary>
 
 द्वितीयमात्रत्वेन विशिष्टमोङ्कारं तद्गतमुकारमित्यर्थः । न तु मात्राद्वयमकारस्य पूर्वमेवोक्तत्वादत एव द्वितीयमात्रारूपमिति वक्ष्यति । श्रुतौ तृतीया द्वितीयार्थे, ओङ्कारमभिध्यायीतेत्युपक्रमादिति भावः । अत्राभिध्यानं तादात्म्याभिमानपर्यन्तमिति वक्तुं मनसि सम्पद्यत इति वाक्यं तत्र साक्षान्मनःसम्पत्तेः ।
 
 </details>
 
-<details><summary>टीका - स्वप्नात्मक इति ।</summary>
+<details><summary>आनन्दगिरिः - स्वप्नात्मक इति ।</summary>
 
 साधनत्वेन वा फलत्वेन वाऽनन्वयान्मनःशब्देन तत्परिणामस्वप्नादिलक्षणद्वारा स्वप्नयजुराद्यात्मत्वेन श्रुत्यन्तरे श्रुतोङ्कार एव लक्ष्यत इत्याह –
 
@@ -3271,7 +3271,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यः पुनरिति ।</summary>
+<details><summary>आनन्दगिरिः - यः पुनरिति ।</summary>
 
 एवमोङ्कारं स्तुत्वा तदुपासनं परब्रह्मविषयं विधत्ते –
 
@@ -3279,13 +3279,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विज्ञा­न­वि­शि­ष्टे­नेति ।</summary>
+<details><summary>आनन्दगिरिः - विज्ञा­न­वि­शि­ष्टे­नेति ।</summary>
 
 विज्ञानविषयीकृतेनेत्यर्थः । मात्रात्रयात्मकज्ञानेनेति यावत् । पूर्ववदत्रापि त्रिमात्रेणेत्यत्र तृतीया मात्रा मकार उच्यत इति भ्रमं वारयितुमोमित्येतेनैवाक्षरेणेत्युक्तम् ।
 
 </details>
 
-<details><summary>टीका - प्रतीकेनेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रतीकेनेति ।</summary>
 
 पूर्वत्र तत्तन्मात्राप्रधान ओङ्कार एवोच्यत इति मत इहैवेदं विशेषणमनुपपन्नं पूर्वत्राप्योङ्कारस्यैवोक्तत्वादिति तन्मतमनुपपन्नमिव भातीति त्रिमात्रेणेति तृतीयाश्रवणादोङ्कारो न प्रतीकं तथा सति विषयत्वेन कर्मतया द्वितीया स्यात्किं त्वभिध्यायकत्वेन करणत्वमेव तृतीयाबलादिति भ्रमं वारयति –
 
@@ -3295,7 +3295,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रतीकत्वेनेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रतीकत्वेनेति ।</summary>
 
 एवं व्याख्याने हेतुमाह –
 
@@ -3303,19 +3303,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अभेदेति ।</summary>
+<details><summary>आनन्दगिरिः - अभेदेति ।</summary>
 
 प्रतीकत्वे ह्यधिष्ठानाध्यस्यमानस्योस्तादात्म्यारोपादभेदश्रवणमुपपद्यते करणत्वे तु न तदुपपद्यत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अनेकश इति ।</summary>
+<details><summary>आनन्दगिरिः - अनेकश इति ।</summary>
 
 ओङ्कारमभिध्यायीत स यद्येकमात्रमभिध्यायीतेति द्विवारं श्रुतेत्यर्थः । अन्यथेत्यस्य बाध्येतेत्यनेनान्वयः ।
 
 </details>
 
-<details><summary>टीका - यद्यपीति ।</summary>
+<details><summary>आनन्दगिरिः - यद्यपीति ।</summary>
 
 अथ यदि द्विमात्रेण यः पुनरेतं त्रिमात्रेणेति च तृतीयाऽपि द्विवारं श्रुता हेतुत्वापेक्षया करणत्वेन स्वरसा च कारकविभक्तित्वात्ततस्तस्या अपि बाधो न युक्त इति शङ्कते –
 
@@ -3323,7 +3323,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथाऽपीति ।</summary>
+<details><summary>आनन्दगिरिः - तथाऽपीति ।</summary>
 
 द्वितीयाद्वयस्यापि कर्मत्वे स्वारस्यादुपक्रमस्थत्वाच्च तस्यैव प्राबल्यमित्याह –
 
@@ -3331,13 +3331,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रकृतेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रकृतेति ।</summary>
 
 प्रक्रमानुरोधादित्यर्थः । किञ्च द्वितीयाद्वयमुक्ताभेदश्रुतिः । एतेनैवाऽऽयतनेनैकतरमन्वेति ।
 
 </details>
 
-<details><summary>टीका - त्यजेदेकमिति ।</summary>
+<details><summary>आनन्दगिरिः - त्यजेदेकमिति ।</summary>
 
 आयतनेनैवान्वेतीत्यालम्बनवाच्यायतनश्रुतिद्वयं चेति बहुश्रुत्यनुरोधेन तृतीयाद्वयं त्याज्यमित्याह –
 
@@ -3345,13 +3345,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तृतीयमात्रारूप इति ।</summary>
+<details><summary>आनन्दगिरिः - तृतीयमात्रारूप इति ।</summary>
 
 यद्यपि मात्रात्रयध्यानान्मात्रात्रयरूपित्वमेव तस्य तथाऽपि तृतीयमात्राया एवेहासाधारण्यात्तत्प्राधान्येन निर्देश इति बोध्यम् । तृतीयमात्ररूप इति सप्तम्यन्तपाठे तत्सूर्यविशेषणं मकारस्याऽऽदित्यात्मकत्वादिति ।
 
 </details>
 
-<details><summary>टीका - स हिरण्यगर्भ इति ।</summary>
+<details><summary>आनन्दगिरिः - स हिरण्यगर्भ इति ।</summary>
 
 हिरण्यगर्भस्य जीवघनत्वमनागतावेक्षणन्यायेनोपपादयति –
 
@@ -3359,7 +3359,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - लिङ्गरूपेणे</summary>
+<details><summary>आनन्दगिरिः - लिङ्गरूपेणे</summary>
 
 लिङ्गरूपेणेति ।
 
@@ -3367,13 +3367,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तस्मिन्हीति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मिन्हीति ।</summary>
 
 समष्टिलिङ्गात्मनि हिरण्यगर्भे व्यष्टिलिङ्गाभिमानिनः सर्वे जीवा गोत्वसामान्ये खण्डमुण्डादय इव संहता इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - स विद्वानिति ।</summary>
+<details><summary>आनन्दगिरिः - स विद्वानिति ।</summary>
 
 इदानीं वाक्यं योजयति –
 
@@ -3392,7 +3392,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तिस्र इति ।</summary>
+<details><summary>आनन्दगिरिः - तिस्र इति ।</summary>
 
 तत्र यः पुनरेतमित्यादिनोक्तेऽर्थे आद्यं मन्त्रं योजयति –
 
@@ -3400,13 +3400,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - मृत्युगोचर इति ।</summary>
+<details><summary>आनन्दगिरिः - मृत्युगोचर इति ।</summary>
 
 प्रत्येकं ब्रह्मदृष्टिं च विना तदुपासकानां मृत्य्वनतिक्रमादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - किञ्चे</summary>
+<details><summary>आनन्दगिरिः - किञ्चे</summary>
 
 ब्रह्मदृष्ट्या संश्लिष्टत्वेन च सम्भूय च प्रयुक्ताश्चेन्नायं दोष इत्याह –
 
@@ -3414,19 +3414,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - जाग्रदिति ।</summary>
+<details><summary>आनन्दगिरिः - जाग्रदिति ।</summary>
 
 जाग्रत्पुरुषो वैश्वानराभिन्नो विश्वस्तस्थानं स्थूलशरीरं जागरितं च । स्वप्नपुरुषस्तु हिरण्यगर्भाभिन्नस्तैजसस्तत्स्थानं लिङ्गशरीरं स्वप्नश्च । सुषुप्तावीश्वरात्मा प्राज्ञस्तत्स्थानमव्याकृतं सुषुप्तिश्च । तेषामकारादितादात्म्येन यदभिध्यानं तल्लक्षणासु योगक्रियासु प्रयुक्तास्वन्योन्यसक्ता अनविप्रयुक्तास्तिस्रो मात्राः प्रयुक्ताश्चेन्न कम्पत इत्यन्वयः । अनेन सर्वात्मके परब्रह्मणीश्वर ओङ्काराभेदेन ध्यानमुक्तम् ।
 
 </details>
 
-<details><summary>टीका - यथोक्तेति ।</summary>
+<details><summary>आनन्दगिरिः - यथोक्तेति ।</summary>
 
 तिस्रो मात्रा इति श्लोकोक्तविभाग इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - कुतो वेति ।</summary>
+<details><summary>आनन्दगिरिः - कुतो वेति ।</summary>
 
 चलनं विक्षेपः स्वस्य सर्वात्मत्वेन स्वव्यतिरिक्ताभावाच्चलनं न सम्भवतीति कुतो हेतोः कस्मिन्वा विषये चलेदित्यर्थः ॥ ६ ॥
 
@@ -3442,7 +3442,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/5/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तेनैवेति ।</summary>
+<details><summary>आनन्दगिरिः - तेनैवेति ।</summary>
 
 अपरब्रह्मप्राप्त्यर्थं य ओङ्कारः प्रयुक्तस्तेनैव न पृथक्प्रयुक्तः परमपि प्राप्नोति ब्रह्मलोक उत्पन्ननिर्विशेषब्रह्मसाक्षात्कारेणोक्तस्योङ्कारस्य क्रममुक्तिफलत्वादित्याह –
 
@@ -3462,7 +3462,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अथ हैनमिति ।</summary>
+<details><summary>आनन्दगिरिः - अथ हैनमिति ।</summary>
 
 गताः कालाः पञ्चदश प्रतिष्ठाः कर्मणि विज्ञानमयश्चेति मन्त्रे कर्मभिः सह षोडशकलानां परस्मिंल्लयमुक्त्वा यथा नद्यः स्यन्दमाना इति मन्त्रेण दृष्टान्तोक्तिद्वारा परप्राप्तिरुक्ता तन्मन्त्रयोर्विस्तराभिधानार्थं षष्ठं प्रश्नमारभते –
 
@@ -3470,7 +3470,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - समस्तमित्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - समस्तमित्यादिना ।</summary>
 
 तस्य पूर्वेण सङ्गतिमुक्तार्थानुवादपूर्वकमाह –
 
@@ -3478,7 +3478,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सामर्थ्यादिति ।</summary>
+<details><summary>आनन्दगिरिः - सामर्थ्यादिति ।</summary>
 
 अक्षरस्य कारणत्वसिद्ध्यर्थं प्रलयेऽपि तस्मिन्नेव लयमाह –
 
@@ -3486,7 +3486,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत इति ।</summary>
+<details><summary>आनन्दगिरिः - तत इति ।</summary>
 
 लयाधारत्वेन कारणत्वमाह –
 
@@ -3494,7 +3494,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - जगत इति ।</summary>
+<details><summary>आनन्दगिरिः - जगत इति ।</summary>
 
 तदुक्तेः प्रयोजनमाह –
 
@@ -3504,7 +3504,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनन्तरमिति ।</summary>
+<details><summary>आनन्दगिरिः - अनन्तरमिति ।</summary>
 
 इहापि तादृगात्मज्ञानादेव सर्वात्मभावः श्रेय उक्त इत्याह –
 
@@ -3512,7 +3512,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वक्तव्यमिति ।</summary>
+<details><summary>आनन्दगिरिः - वक्तव्यमिति ।</summary>
 
 वृत्तमनूद्य वर्तिष्यमाणमाह –
 
@@ -3520,37 +3520,37 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदर्थोऽयमिति ।</summary>
+<details><summary>आनन्दगिरिः - तदर्थोऽयमिति ।</summary>
 
 तस्य शरीरान्तस्थत्वोक्तिद्वारा तस्य प्रत्यगात्मत्वज्ञानार्थमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - प्रश्नमिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रश्नमिति ।</summary>
 
 प्रष्टव्यमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अज्ञाने कारणमिति ।</summary>
+<details><summary>आनन्दगिरिः - अज्ञाने कारणमिति ।</summary>
 
 अज्ञानसम्भावनायां कारणमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अप्रत्ययमिति ।</summary>
+<details><summary>आनन्दगिरिः - अप्रत्ययमिति ।</summary>
 
 अविश्वासमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अन्यथा सन्तमिति ।</summary>
+<details><summary>आनन्दगिरिः - अन्यथा सन्तमिति ।</summary>
 
 ज्ञानिनं सन्तमन्यथा कुर्वन्नज्ञानिनं कुर्वन्नारोपयन्नित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अत इति ।</summary>
+<details><summary>आनन्दगिरिः - अत इति ।</summary>
 
 कथं ते नावक्ष्यमित्यनेन सूचितमर्थमाह –
 
@@ -3558,7 +3558,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनृतं चे</summary>
+<details><summary>आनन्दगिरिः - अनृतं चे</summary>
 
 समूलो वा इत्यनेन सूचितमाह –
 
@@ -3566,7 +3566,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विज्ञेयत्वेने</summary>
+<details><summary>आनन्दगिरिः - विज्ञेयत्वेने</summary>
 
 स्वरूपेण शल्यत्वाभावादाह –
 
@@ -3584,7 +3584,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - षोडशकलाभिरिति ।</summary>
+<details><summary>आनन्दगिरिः - षोडशकलाभिरिति ।</summary>
 
 पुरुषस्य षोडशकलत्वं न साक्षात्सावयवत्वेन किन्तु कलाजनकत्वेन तदुपाधिमत्त्वादिति वक्तुं यस्मिन्नेता इति वाक्यमिति तत्तात्पर्यमाह –
 
@@ -3592,7 +3592,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदुपाधीति ।</summary>
+<details><summary>आनन्दगिरिः - तदुपाधीति ।</summary>
 
 ननु केवल आत्मा प्रदर्श्यतां किं वक्ष्यमाणकलोक्त्येत्यत आह –
 
@@ -3600,7 +3600,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत्यन्तेति ।</summary>
+<details><summary>आनन्दगिरिः - अत्यन्तेति ।</summary>
 
 तथैव स प्रदर्शनीय इत्यत्र हेतुमाह –
 
@@ -3608,13 +3608,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अविद्याविषया इति ।</summary>
+<details><summary>आनन्दगिरिः - अविद्याविषया इति ।</summary>
 
 अविद्याधीना इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - चैतन्येति ।</summary>
+<details><summary>आनन्दगिरिः - चैतन्येति ।</summary>
 
 कालत्रयेऽपि तासां चैतन्यरूपाधिष्ठानाव्यतिरेकाद्रज्जुसर्पवन्मृषात्वमित्यविद्याविषयत्वं साधयति –
 
@@ -3622,7 +3622,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत एवे</summary>
+<details><summary>आनन्दगिरिः - अत एवे</summary>
 
 चैतन्याव्यतिरेकेण लक्ष्यमाणत्वं हेतुं विज्ञानवादिभ्रान्त्या दृढीकरोति –
 
@@ -3632,7 +3632,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तन्निरोध इति ।</summary>
+<details><summary>आनन्दगिरिः - तन्निरोध इति ।</summary>
 
 विषयाणां चैतन्याव्यतिरेकेण प्रतीतिनियमादेव विषयविज्ञानरूपेण चैतन्याभावे सुषुप्त्यादौ शून्यभ्रमो जातः केषाञ्चिदिति तदीयभ्रान्त्याऽपि चैतन्याव्यतिरिक्तप्रतीतिं दृढी करोति –
 
@@ -3640,7 +3640,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - घटादीति ।</summary>
+<details><summary>आनन्दगिरिः - घटादीति ।</summary>
 
 चैतन्यस्यानित्यस्य कलारोपाधिष्ठानत्वं न सम्भवति कलाकार्यत्वादिति नैयायिकपक्षोक्तिव्याजेन शङ्कते –
 
@@ -3648,7 +3648,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भूतधर्म</summary>
+<details><summary>आनन्दगिरिः - भूतधर्म</summary>
 
 भूतधर्म इति ।
 
@@ -3656,7 +3656,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनपायेति ।</summary>
+<details><summary>आनन्दगिरिः - अनपायेति ।</summary>
 
 चैतन्यस्याऽऽरोपाधिष्ठानत्वसिद्ध्यर्थं नित्यत्वमेकत्वं च वदंस्तान्निराकरोति –
 
@@ -3664,19 +3664,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रत्यवभासत इति ।</summary>
+<details><summary>आनन्दगिरिः - प्रत्यवभासत इति ।</summary>
 
 नानात्वेन कार्यत्वेन चेति शेषः ।
 
 </details>
 
-<details><summary>टीका - सत्यं ज्ञानमिति ।</summary>
+<details><summary>आनन्दगिरिः - सत्यं ज्ञानमिति ।</summary>
 
 तथा च श्रुतिविरोधात्ते पक्षा हेया इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - स्वरूपेति ।</summary>
+<details><summary>आनन्दगिरिः - स्वरूपेति ।</summary>
 
 किञ्च ज्ञानकाले विषयाणां सद्भावनियमाभावाद्विषयकाले च ज्ञानस्य सद्भावनियमात्तयोर्भेदं इति विज्ञानवादिपक्षं निराकुर्वन्नव्यभिचारादेव ज्ञानस्य नित्यत्वं साधयन्नैयायिकादिपक्षमपि निराकरोति –
 
@@ -3686,7 +3686,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथा यथेति ।</summary>
+<details><summary>आनन्दगिरिः - यथा यथेति ।</summary>
 
 ज्ञानस्याव्यभिचारित्वमुपपादयति –
 
@@ -3694,7 +3694,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वस्तुतत्त्वेति ।</summary>
+<details><summary>आनन्दगिरिः - वस्तुतत्त्वेति ।</summary>
 
 ननूत्पन्नविनष्टादेर्मेरुगुहान्तर्वर्तिनश्चाज्ञायमानत्वाज्ज्ञानस्यापि ज्ञेयाव्यभिचारोऽसिद्ध इत्याशङ्क्य तस्याज्ञाने तत्सद्भावासिद्धेस्तथाभूतपदार्थोऽसिद्ध इत्याह –
 
@@ -3702,7 +3702,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - रूपं चे</summary>
+<details><summary>आनन्दगिरिः - रूपं चे</summary>
 
 अनुपपत्तिमेव दृष्टान्तेति स्फुटीकरोति –
 
@@ -3710,7 +3710,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - व्यभिचरति त्विति ।</summary>
+<details><summary>आनन्दगिरिः - व्यभिचरति त्विति ।</summary>
 
 ज्ञेयस्य ज्ञानव्यभिचारित्वं ज्ञानकाले सत्त्वनियमाभावरूपं स्पष्टमित्याह –
 
@@ -3720,7 +3720,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न व्यभिचरतीति ।</summary>
+<details><summary>आनन्दगिरिः - न व्यभिचरतीति ।</summary>
 
 पटकाले घटज्ञानस्यापि व्यभिचारस्तुल्य इत्याशङ्क्य विशिष्टरूपेण व्यभिचारेऽपि स्वरूपेणाव्यभिचारं पूर्ववत्सूचितमाह –
 
@@ -3730,13 +3730,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भावादिति ।</summary>
+<details><summary>आनन्दगिरिः - भावादिति ।</summary>
 
 स्वरूपेणेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - न हीति ।</summary>
+<details><summary>आनन्दगिरिः - न हीति ।</summary>
 
 ज्ञानस्य स्वरूपेण सत्तामेव ज्ञेयान्तरस्य ज्ञेयत्वादेव साधयति –
 
@@ -3744,7 +3744,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सुषुप्त इति ।</summary>
+<details><summary>आनन्दगिरिः - सुषुप्त इति ।</summary>
 
 स्वरूपेणाप्यभावं शङ्कते –
 
@@ -3754,7 +3754,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न ज्ञेयेति ।</summary>
+<details><summary>आनन्दगिरिः - न ज्ञेयेति ।</summary>
 
 नाऽऽद्यो व्यभिचारादित्याह –
 
@@ -3762,7 +3762,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न हीति ।</summary>
+<details><summary>आनन्दगिरिः - न हीति ।</summary>
 
 व्यङ्ग्यज्ञानैककल्पस्य व्यङ्ग्याभावेऽभाव उच्यत आलोकस्य प्रत्यक्षसिद्धत्वान्नैवमिति ज्ञानानुमेयत्ववादिनं प्रति दृष्टान्तान्तरमाह –
 
@@ -3770,7 +3770,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वैनाशिक इति ।</summary>
+<details><summary>आनन्दगिरिः - वैनाशिक इति ।</summary>
 
 वैनाशिकमते विज्ञानव्यतिरिक्ताकालोकाद्यभावान्न तत्र व्यभिचार इति शङ्कते –
 
@@ -3778,7 +3778,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कल्पयत्येवेति</summary>
+<details><summary>आनन्दगिरिः - कल्पयत्येवेति</summary>
 
 ।
 
@@ -3786,7 +3786,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - येन</summary>
+<details><summary>आनन्दगिरिः - येन</summary>
 
 एवमपि ज्ञानाभावकल्पकस्य ज्ञेयाभावस्य ज्ञानमङ्गीक्रियते न वा । आद्ये न ज्ञानाभावसिद्धिस्तस्यैवाभावज्ञानस्य सत्त्वादित्याह –
 
@@ -3796,7 +3796,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तदभावस्यापीति ।</summary>
+<details><summary>आनन्दगिरिः - तदभावस्यापीति ।</summary>
 
 न द्वितीय इत्याह –
 
@@ -3806,7 +3806,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ज्ञेयेति ।</summary>
+<details><summary>आनन्दगिरिः - ज्ञेयेति ।</summary>
 
 आद्यकोटौ द्वितीयकल्पं शङ्कते –
 
@@ -3814,7 +3814,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नाभावस्येति।</summary>
+<details><summary>आनन्दगिरिः - नाभावस्येति।</summary>
 
 वैनाशिकमतेऽप्यभावस्य ज्ञेयत्वाभ्युपगमाद्बुद्धिबोध्यं त्रयादन्यत्संस्कृतं क्षणिकं च तदिति प्रतिसङ्ख्याऽप्रतिसङ्ख्या निरोधाकाशरूपत्रयव्यतिरिक्तस्यैव क्षणिकत्वेन निरोधशब्दितस्याभावस्य नित्यत्वाङ्गीकारेण तदविज्ञानसन्ततेर्नित्यत्वाङ्गीकारेण तदभिन्नस्य ज्ञानस्यापि सुषुप्ते सत्वं नित्यत्वं च प्राप्तमित्याह –
 
@@ -3858,7 +3858,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न ; सुषुप्ते</summary>
+<details><summary>आनन्दगिरिः - न ; सुषुप्ते</summary>
 
 आलयविज्ञानसन्ततेर्नित्यत्वाङ्गीकारेण त्वया तदाऽपि तदभावो वक्तुं न शक्यत इत्याह –
 
@@ -3866,13 +3866,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अस्तित्वमिति ।</summary>
+<details><summary>आनन्दगिरिः - अस्तित्वमिति ।</summary>
 
 तथा च ज्ञानस्यादर्शनमसिद्धं सुषुप्तेऽपि तदङ्गीकारादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तत्रापीति ।</summary>
+<details><summary>आनन्दगिरिः - तत्रापीति ।</summary>
 
 ननु ज्ञेयाभावेन तन्निरूप्यस्य ज्ञानस्यादर्शनमित्युच्यते मया सुषुप्ते च स्वस्यैव स्वज्ञेयत्वाज्ज्ञानदर्शनमुपपद्यतेऽस्मन्मते । त्वन्मते तु स्वज्ञेयत्वानङ्गीकारात्सुषुप्ते चान्यस्याभावान्निरूपकाभावान्न ज्ञानदर्शनास्तित्वमुपपद्यत इति शङ्कते –
 
@@ -3880,7 +3880,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न भेदस्येति ।</summary>
+<details><summary>आनन्दगिरिः - न भेदस्येति ।</summary>
 
 अभावस्थले ज्ञानज्ञेययोर्भेदस्य साधितत्वात्तद्दृष्टान्तेन सर्वत्र ज्ञानज्ञेययोर्भेदसाधनान्न स्वज्ञेयत्वं ज्ञानस्येत्याह –
 
@@ -3890,7 +3890,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न हीति ।</summary>
+<details><summary>आनन्दगिरिः - न हीति ।</summary>
 
 अभावस्थले भेदेऽपि न सर्वत्रेत्याशङ्क्य न्यायस्य तुल्यत्वान्न तदन्यथा कर्तुं शक्यमित्याह –
 
@@ -3898,7 +3898,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ज्ञानस्येति ।</summary>
+<details><summary>आनन्दगिरिः - ज्ञानस्येति ।</summary>
 
 ज्ञानस्य स्वव्यतिरिक्तज्ञेयत्वनियमपक्षेऽनवस्थां वैनाशिकः शङ्कते –
 
@@ -3906,7 +3906,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न तदिति ।</summary>
+<details><summary>आनन्दगिरिः - न तदिति ।</summary>
 
 ज्ञेयस्य स्वव्यतिरिक्तज्ञेयत्वनियमाङ्गीकारादस्मन्मते च ज्ञानस्य ज्ञेयत्वानङ्गीकारान्न दोष इत्याह –
 
@@ -3916,7 +3916,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यदा हीति ।</summary>
+<details><summary>आनन्दगिरिः - यदा हीति ।</summary>
 
 तामेवाऽऽह –
 
@@ -3926,13 +3926,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तद्विषय इति ।</summary>
+<details><summary>आनन्दगिरिः - तद्विषय इति ।</summary>
 
 ज्ञानविषयकज्ञानात्मक इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - ज्ञानस्येति ।</summary>
+<details><summary>आनन्दगिरिः - ज्ञानस्येति ।</summary>
 
 तर्हि त्वत्पक्षे ज्ञानात्मकस्य ब्रह्मणः सर्वज्ञत्वं न स्यात्स्वेन स्वस्याज्ञानादिति शङ्कते –
 
@@ -3940,7 +3940,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सोऽपीति ।</summary>
+<details><summary>आनन्दगिरिः - सोऽपीति ।</summary>
 
 ज्ञातुं योग्यस्य सर्वस्याज्ञाने हि सर्वज्ञत्वहानिः, अन्यथा शशविषाणादेरज्ञानात्सर्वज्ञत्वं कस्यापि मते न स्यादतो नास्मन्मते तस्य दोषस्य प्राप्तिः किन्तु वैनाशिकस्यैव, तेन ज्ञानस्यावश्यज्ञेयत्वाङ्गीकारात्स्वेन स्वस्य ज्ञेयत्वस्य सिद्धं हीति पूर्वग्रन्थे दूषितत्वादन्यज्ञेयत्वस्य चानङ्गीकारात्सर्वज्ञत्वायोगादित्याह –
 
@@ -3948,7 +3948,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - किं तदिति ।</summary>
+<details><summary>आनन्दगिरिः - किं तदिति ।</summary>
 
 तर्हि तव मते कथं सर्वज्ञत्वनिर्वाह इत्याशङ्क्यास्मन्मते तस्य मायिकत्वेन तदनिर्वाहेऽपि न दोष इत्याह –
 
@@ -3958,7 +3958,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनवस्थेति ।</summary>
+<details><summary>आनन्दगिरिः - अनवस्थेति ।</summary>
 
 पूर्वोक्तानवस्थादोषोऽपि तस्यैवेत्याह –
 
@@ -3966,7 +3966,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वात्मना चेति ।</summary>
+<details><summary>आनन्दगिरिः - स्वात्मना चेति ।</summary>
 
 ननु तेन स्वेनैव ज्ञेयत्वाङ्गीकारान्नानवस्थेत्यत आह –
 
@@ -3976,7 +3976,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - समान एवेति ।</summary>
+<details><summary>आनन्दगिरिः - समान एवेति ।</summary>
 
 ज्ञानस्याज्ञेयत्वे तद्व्यवहारासिद्धिर्ज्ञानान्तरज्ञेयत्वे चानवस्था तवापि स्यादिति शङ्कते –
 
@@ -3984,7 +3984,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न ज्ञानस्येति ।</summary>
+<details><summary>आनन्दगिरिः - न ज्ञानस्येति ।</summary>
 
 स्वप्रकाशत्वेन स्वव्यवहारसिद्धेर्ज्ञानभेदस्यैवास्माभिरनङ्गीकारादनवस्थायाः प्रसक्तिरेव नास्तीति परिहरति –
 
@@ -3992,7 +3992,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नामरूपेति ।</summary>
+<details><summary>आनन्दगिरिः - नामरूपेति ।</summary>
 
 एकत्वपक्षे भेदप्रतीतिमुपपादयति –
 
@@ -4000,7 +4000,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथा चेहेति ।</summary>
+<details><summary>आनन्दगिरिः - तथा चेहेति ।</summary>
 
 एवं च चैतन्यस्यैकत्वेन नित्यत्वाज्जगद्भिन्नत्वेन तस्य सत्यत्वाच्चाधिष्ठानत्वोपपत्तेस्तस्मिन्कलानामध्यारोप आत्मप्रतिपत्त्यर्थमिहोच्यत इत्याह –
 
@@ -4010,7 +4010,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नन्विति ।</summary>
+<details><summary>आनन्दगिरिः - नन्विति ।</summary>
 
 ननु चैतन्यस्य न नित्यत्वं परिच्छेदश्रुतेः परिच्छिन्नस्य च घटादिवदनित्यत्वादिति शङ्कते –
 
@@ -4018,7 +4018,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 शरीरान्तःस्थत्वं प्रत्यक्त्वविवक्षयोच्यते न परिच्छेदविवक्षया तथा सत्युत्तरवाक्यविरोधादित्याह –
 
@@ -4026,7 +4026,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कलेति ।</summary>
+<details><summary>आनन्दगिरिः - कलेति ।</summary>
 
 अयोग्यत्वादपि सोऽर्थो न विवक्षित इत्याह –
 
@@ -4036,7 +4036,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - बीज­वृ­क्षा­दि­व­दिति ।</summary>
+<details><summary>आनन्दगिरिः - बीज­वृ­क्षा­दि­व­दिति ।</summary>
 
 बीजकार्यस्य वृक्षस्य कार्यं फलं स्वकारणवृक्षकारणं बीजमभ्यन्तरीकरोतीति दृष्टमिति नायोग्यत्वमिति शङ्कते –
 
@@ -4044,7 +4044,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथेति ।</summary>
+<details><summary>आनन्दगिरिः - यथेति ।</summary>
 
 तद्विवृणोति –
 
@@ -4052,7 +4052,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 दृष्टान्ते बीजव्यक्तिभेदादविरोधेऽपीह पुरुषव्यक्त्यैक्यात्कारणत्वाभ्यन्तरीभावयोर्विरोध इत्याह –
 
@@ -4060,7 +4060,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सावयवत्वाच्चेति ।</summary>
+<details><summary>आनन्दगिरिः - सावयवत्वाच्चेति ।</summary>
 
 ननु कारणीभूतबीजस्यैव वृक्षफलतदन्तर्गतबीजरूपेण परिणामात्तयोः कारणकार्ययोर्बीजयोरैक्यमाशङ्क्यैवमपि तस्य सावयवत्वाद्वृक्षवत्फलाकारेण परिणतावयवेभ्यो भिन्नावयवानामेव तदन्तर्गतबीजरूपेण परिणामात्तयोर्भेदेनाऽऽधाराधेयभावः स्यादिह तु निरवयवत्वान्न तथात्वमित्याह –
 
@@ -4068,7 +4068,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - दृष्टान्त इति ।</summary>
+<details><summary>आनन्दगिरिः - दृष्टान्त इति ।</summary>
 
 आद्यं हेतुं विवृणोति –
 
@@ -4076,13 +4076,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - श्रूयत इति ।</summary>
+<details><summary>आनन्दगिरिः - श्रूयत इति ।</summary>
 
 यस्मिन्नेताः षोडश कला इति यच्छब्दोक्तस्यैव पुरुषस्यान्तःशरीरे सोम्य स पुरुष इति तच्छब्देनाभिधानादित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - बीजेति ।</summary>
+<details><summary>आनन्दगिरिः - बीजेति ।</summary>
 
 द्वितीयं हेतुं विवृणोति –
 
@@ -4090,7 +4090,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - निरवयवश्चे</summary>
+<details><summary>आनन्दगिरिः - निरवयवश्चे</summary>
 
 ति ।
 
@@ -4098,7 +4098,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सावयवाश्चेति ।</summary>
+<details><summary>आनन्दगिरिः - सावयवाश्चेति ।</summary>
 
 किञ्च कलानां सावयवत्वेन परिच्छेदात्पुरुषस्य तद्विपरीतत्वादपरिच्छिन्नस्य न परिच्छिन्नाधारकत्वं सम्भवतीत्याह –
 
@@ -4106,7 +4106,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सावयवाश्चेति ।</summary>
+<details><summary>आनन्दगिरिः - सावयवाश्चेति ।</summary>
 
 यद्वा सावयवत्वेन कार्यतया मृषात्वान्निरवयवतया परमार्थसत्यपुरुषाधारत्वं नोपपद्यत इत्याह –
 
@@ -4114,7 +4114,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एतेनेति ।</summary>
+<details><summary>आनन्दगिरिः - एतेनेति ।</summary>
 
 नन्वाकाशकार्यशरीर आकाशस्यापरिच्छिन्नस्याभ्यन्तरीभावो दृष्ट इत्याशङ्क्य तस्यापि शरीराकारेणावस्थानमेव च्छिद्रादिविशिष्टस्यैव शरीरत्वान्न तु तदन्तःस्थत्वमित्याह –
 
@@ -4122,7 +4122,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - किं दृष्टान्तेनेति ।</summary>
+<details><summary>आनन्दगिरिः - किं दृष्टान्तेनेति ।</summary>
 
 युक्त्यसहमपि वचनप्रामाण्यादङ्गीकार्यमिति शङ्कते –
 
@@ -4130,7 +4130,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वचनस्येति ।</summary>
+<details><summary>आनन्दगिरिः - वचनस्येति ।</summary>
 
 वचनस्यापि वस्तुनोऽन्यथाकरणे सामर्थ्याभावाद्वस्तुस्वरूपाविरोधेनैव बोधकत्वादन्यथा विचारवैयर्थ्याद्विरुद्धार्थो न बोधार्ह इत्याह –
 
@@ -4138,7 +4138,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मादिति ।</summary>
 
 तर्ह्यन्तःशरीर इति श्रुतेः कथमुपपत्तिरित्याशङ्क्य पुरुषस्य शरीरोपादानत्वेन तदनुस्यूतस्य तदन्तर्गतवत्प्रतीतेस्तदभिप्रायेयं श्रुतिरिति सदृष्टान्तमाह –
 
@@ -4146,13 +4146,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अण्डेति ।</summary>
+<details><summary>आनन्दगिरिः - अण्डेति ।</summary>
 
 अण्डकारणस्य व्योम्नो यथा तदनुस्यूतत्वेन तदन्तर्गतत्वप्रतीतिस्तद्वदित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - उपलब्धीति ।</summary>
+<details><summary>आनन्दगिरिः - उपलब्धीति ।</summary>
 
 यद्वा लोकभ्रमसिद्धं परिच्छिन्नत्वमनूद्यते श्रुत्येत्याह –
 
@@ -4160,7 +4160,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - उपलभ्यते चेति ॥ २ ॥</summary>
+<details><summary>आनन्दगिरिः - उपलभ्यते चेति ॥ २ ॥</summary>
 
 तत्राभिव्यक्तेर्वा तदन्तर्गतत्वव्यपदेश इत्याह –
 
@@ -4176,7 +4176,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यस्मिन्नेताः</summary>
+<details><summary>आनन्दगिरिः - यस्मिन्नेताः</summary>
 
 ननु यस्मिन्नेताः षोडश कलाः प्रभवन्तीत्यनेनाध्यारोपस्योक्तत्वात्स ईक्षामित्यादिना पुनः सृष्टिकथनमधिकमित्यत आह –
 
@@ -4184,13 +4184,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत इति ।</summary>
+<details><summary>आनन्दगिरिः - अत इति ।</summary>
 
 क्रमप्रतिपत्त्यर्थं स ईक्षामित्याद्युच्यत इत्यर्थः । तत्प्रतिपत्तिश्च कलोत्पत्तिप्रतिपत्तिसौकर्यार्थं विपर्ययेण तु क्रमोऽत उपपद्यते चेति न्यायेन कार्यस्य स्वस्वकारणक्रमेणापवादसौकर्यार्थं चेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - चेतनेति ।</summary>
+<details><summary>आनन्दगिरिः - चेतनेति ।</summary>
 
 ईक्षणोक्तेः प्रयोजनमाह –
 
@@ -4198,13 +4198,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सृष्टीति ।</summary>
+<details><summary>आनन्दगिरिः - सृष्टीति ।</summary>
 
 सृष्टिः प्राणादेः सृष्टिः, तस्या उत्क्रान्त्यादि फलं, क्रमः प्राणाच्छ्रद्धामित्याद्युक्तानन्तर्यम् । आदिशब्देन लोकेषु नाम चेत्याधाराधेयविशेषो गृह्यते ।
 
 </details>
 
-<details><summary>टीका - नन्वात्मेति ।</summary>
+<details><summary>आनन्दगिरिः - नन्वात्मेति ।</summary>
 
 नन्वीक्षणोक्त्या न चेतनपूर्वकत्वसिद्धिर्न्यायेन चेतनस्याकर्तृत्वेनाहेतुत्वेऽचेतनस्य प्रधानादेर्विक्रियावत्वेन हेतुत्वे च सतीक्षणस्यान्यथा नेयत्वादिति साङ्ख्याः शङ्कते –
 
@@ -4214,7 +4214,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आत्मनोऽपीति ।</summary>
+<details><summary>आनन्दगिरिः - आत्मनोऽपीति ।</summary>
 
 किञ्च तस्य कर्तृत्वाङ्गीकारेऽपि कर्तुः कुलालादेरिव सहकारिसाधनान्तराभावादात्मनो दुःखाद्यनर्थहेतुप्राणादिसंसारकर्तृत्वानुपपत्तेश्चानुपपन्नं स्रष्टृत्ववचनमित्याह –
 
@@ -4224,7 +4224,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रधानमिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रधानमिति ।</summary>
 
 तर्हि किं कर्त्रत आह –
 
@@ -4232,13 +4232,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कर्त्रिति ।</summary>
+<details><summary>आनन्दगिरिः - कर्त्रिति ।</summary>
 
 क्रियाशक्तिमदतः प्रवर्तत इत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - पुरुषार्थमिति ।</summary>
+<details><summary>आनन्दगिरिः - पुरुषार्थमिति ।</summary>
 
 ननु प्रधानस्याचेतनस्य प्रयोजनापेक्षाभावात्प्रवृत्त्यनुपपत्तिरित्यत आह –
 
@@ -4248,7 +4248,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सत्त्वादिति ।</summary>
+<details><summary>आनन्दगिरिः - सत्त्वादिति ।</summary>
 
 ननु प्रधानस्याप्येकत्वेन सहकार्यभावात्कारणत्वानुपपत्तावगत्या चेतनस्यैव कथञ्चित्कर्तृत्वं वाच्यमित्यत आह –
 
@@ -4258,7 +4258,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ईश्वरेच्छेति ।</summary>
+<details><summary>आनन्दगिरिः - ईश्वरेच्छेति ।</summary>
 
 यदि चेतनानधिष्ठितस्याचेतनस्य प्रवृत्तिर्न दृष्टेति मन्यसे तर्हि परमाणुकारणवादोऽस्तु तत्रेश्वरस्याधिष्ठातुः सत्त्वादित्याह –
 
@@ -4268,7 +4268,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्मादिति ।</summary>
 
 तर्हीक्षणश्रवणस्य का गतिरत आह –
 
@@ -4276,13 +4276,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पुरुषार्थेनेति ।</summary>
+<details><summary>आनन्दगिरिः - पुरुषार्थेनेति ।</summary>
 
 पुरुषस्य भोगापवर्गार्थेनेत्यर्थः । मुख्य ईक्षितरि विद्यमानेन नियतक्रमेण प्रवर्तमानत्वेन गुणेन योगादैक्षतेति गौणः प्रयोगो माणवके पैङ्गल्यगुणयोगेनाग्निशब्दप्रयोगवदित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यथा राज्ञ इति ।</summary>
+<details><summary>आनन्दगिरिः - यथा राज्ञ इति ।</summary>
 
 नन्वेवमपीक्षितरि प्रधाने पुरुषशब्दः कथमत आह –
 
@@ -4290,13 +4290,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तद्वदिति ।</summary>
+<details><summary>आनन्दगिरिः - तद्वदिति ।</summary>
 
 पुरुषस्य भोगापवर्गकारिणि प्रधाने पुरुषशब्द औपचारिक इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 स्वतोऽकर्तुरप्यात्मनो मायोपाधिककर्तृत्वं सम्भवतीति हृदि निधाय प्रथममापाततः प्रतिबन्द्या परिहरति –
 
@@ -4306,13 +4306,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - श्रुति­प्रा­मा­ण्या­दिति ।</summary>
+<details><summary>आनन्दगिरिः - श्रुति­प्रा­मा­ण्या­दिति ।</summary>
 
 श्रुत्युक्तजगत्कर्तृत्वमविकारिणोऽपि कथञ्चिन्निर्वाह्यमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तत्त्वान्तरेति ।</summary>
+<details><summary>आनन्दगिरिः - तत्त्वान्तरेति ।</summary>
 
 साङ्ख्यः प्रतिबन्दिपरिहारं शङ्कते ।
 
@@ -4322,7 +4322,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 तेन तदात्मककर्तृत्वेऽपि तुल्यमित्यभिप्रेत्य मुख्यपरिहारमाह –
 
@@ -4332,13 +4332,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नामरूपेति ।</summary>
+<details><summary>आनन्दगिरिः - नामरूपेति ।</summary>
 
 अनभिव्यक्तनामरूपेत्यर्थः । बन्धमोक्षादीत्यादिशब्देन तत्साधनमुच्यते । मोक्षस्यापि बन्धप्रतियोगित्वेन सोपाधिकत्वमुक्तम् ।
 
 </details>
 
-<details><summary>टीका - सर्वेति ।</summary>
+<details><summary>आनन्दगिरिः - सर्वेति ।</summary>
 
 परमार्थस्य श्रुत्येकगम्यत्वमाह –
 
@@ -4346,7 +4346,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न तत्रेति ।</summary>
+<details><summary>आनन्दगिरिः - न तत्रेति ।</summary>
 
 एवम्भूतस्याऽऽत्मनो न स्रष्ट्रुत्वमित्याह –
 
@@ -4354,13 +4354,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कल्पयित्वेति ।</summary>
+<details><summary>आनन्दगिरिः - कल्पयित्वेति ।</summary>
 
 कल्पयितुं प्रवृत्ता इत्यर्थः । पुरुषस्य निर्विशेषत्वेन तस्मिन्वस्तुतः कर्तृत्वाद्ययोगात्तदारोपितमेवेति कल्पयितुं प्रवृत्ता अपि सर्वविरोधनिरासकागमप्रमाणैकशरणत्वाभावात्प्रत्यक्षादिविरोधापत्त्याऽऽरोपितत्वाङ्गीकाराच्च त्रस्यन्तः सर्वे परमार्थत एवेच्छन्ति । तत्राप्यचेतनस्य भोक्तृत्वायोगात्तन्मात्रमात्मनोऽङ्गीकुर्वन्ति । कर्तृत्वादिकं तु प्रधानस्याङ्गीकुर्वन्तीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अन्येति ।</summary>
+<details><summary>आनन्दगिरिः - अन्येति ।</summary>
 
 (तर्हि तस्य को दोष इत्याशङ्क्य भोक्तृत्वाङ्गीकारे तथैव तस्यैव कर्तृत्वमपि स्यादित्यन्यैः शिक्षिताः सन्तः स्वमतात्प्रच्यवन्त इत्याह –
 
@@ -4370,7 +4370,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तथेति ।</summary>
+<details><summary>आनन्दगिरिः - तथेति ।</summary>
 
 तर्हि साङ्ख्यशिक्षकस्य तार्किकस्य मतं ग्राह्यमत आह –
 
@@ -4380,7 +4380,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इत्येवमिति ।</summary>
+<details><summary>आनन्दगिरिः - इत्येवमिति ।</summary>
 
 तर्हि कस्य तार्किकस्य मतं ग्राह्यमित्याशङ्क्य न कस्यापीत्याह –
 
@@ -4388,7 +4388,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत इति ।</summary>
+<details><summary>आनन्दगिरिः - अत इति ।</summary>
 
 परस्परमेव तैर्दूषितत्वात्तव तद्वदेव द्वेषादिमत्त्वप्रसङ्गाच्चेत्यत आह –
 
@@ -4396,19 +4396,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - विरो­धो­द्भ­व­का­र­ण­मिति ।</summary>
+<details><summary>आनन्दगिरिः - विरो­धो­द्भ­व­का­र­ण­मिति ।</summary>
 
 पारमार्थिकतया भेददर्शनमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - संरक्षितेति ।</summary>
+<details><summary>आनन्दगिरिः - संरक्षितेति ।</summary>
 
 भेददर्शनस्य परस्परोक्तदोषग्रस्तत्वादद्वैतमेव निर्दुष्टमिति निश्चितबुद्धिः सन्निर्वाति सर्वविकल्पेभ्यः उपशान्तो भवतीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - किञ्चेत्यादिना ।</summary>
+<details><summary>आनन्दगिरिः - किञ्चेत्यादिना ।</summary>
 
 दोषप्रदर्शनं किञ्चित्क्रियत इति यदुक्तं तदेव प्रपञ्चयन्कर्तृत्वादेरारोपितत्वमेव परेणापि वक्तव्यमित्याह –
 
@@ -4416,7 +4416,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भोक्तृत्वेति ।</summary>
+<details><summary>आनन्दगिरिः - भोक्तृत्वेति ।</summary>
 
 तत्राऽऽदौ भोक्तृत्वकर्तृत्वयोर्विशेषस्य वक्तुमशक्यत्वात्तयोराश्रयव्यवस्था न सम्भवतीत्याह –
 
@@ -4424,7 +4424,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नन्विति ।</summary>
+<details><summary>आनन्दगिरिः - नन्विति ।</summary>
 
 आशयमविद्वाञ्शङ्कावसरोक्तं विशेषं शङ्कते –
 
@@ -4432,19 +4432,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - स्वात्मस्थी विक्रियत इति ।</summary>
+<details><summary>आनन्दगिरिः - स्वात्मस्थी विक्रियत इति ।</summary>
 
 चिद्रूपेण विक्रियत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तत्त्वन्तरेति ।</summary>
+<details><summary>आनन्दगिरिः - तत्त्वन्तरेति ।</summary>
 
 अनेकत्वाशुद्ध्यादियुक्तस्वविलक्षणमहदादिरूपेणेत्यर्थः । पुरुषस्य चिद्रूपेणैव परिणामान्न रूपान्तरापत्तिरशुद्ध्यादिकं वा । प्रधानस्य त्वाकारान्तरेण परिणामात्पूर्वरूपत्यागादशुद्ध्यादिकं स्यादित्यर्थः । किञ्चिद्रूपेण परिणाम आगन्तुको वा न वा । आद्य आगन्तुकविशेषवत्त्वेनानित्यत्वाद्यापत्त्या प्रधानादविशेषः ।
 
 </details>
 
-<details><summary>टीका - नासाविति ।</summary>
+<details><summary>आनन्दगिरिः - नासाविति ।</summary>
 
 भोगानन्तरं पुनः स्वरूपावस्थानान्नानित्यत्वादिदोषश्चेत्प्रधानस्यापि प्रलये तथात्वाङ्गीकारान्न तयोर्विशेषः स्यादिति दूषयति –
 
@@ -4452,7 +4452,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रागिति ।</summary>
+<details><summary>आनन्दगिरिः - प्रागिति ।</summary>
 
 सङ्ग्रहवाक्यं विवृणोति –
 
@@ -4460,13 +4460,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अस्यां कल्पनायामिति ।</summary>
+<details><summary>आनन्दगिरिः - अस्यां कल्पनायामिति ।</summary>
 
 चिद्रूपेण तत्त्वान्तररूपेण विक्रियाकल्पनायामपि विचार्यमाणेऽर्थतो न कश्चिदपि विशेषो लभ्यत इति तयोर्विशिष्टविक्रियेति वाङ्मात्रेणैव कल्प्यत उच्यत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अथे</summary>
+<details><summary>आनन्दगिरिः - अथे</summary>
 
 द्वितीयं शङ्कते –
 
@@ -4474,13 +4474,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - चिन्मात्र एवेति ।</summary>
+<details><summary>आनन्दगिरिः - चिन्मात्र एवेति ।</summary>
 
 न त्वागन्तुकं रूपान्तरमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - न तर्हीति ।</summary>
+<details><summary>आनन्दगिरिः - न तर्हीति ।</summary>
 
 तर्हि कर्मजन्यः कादाचित्को भोगो न सिध्येदित्याह –
 
@@ -4488,7 +4488,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भोगकाल इति ।</summary>
+<details><summary>आनन्दगिरिः - भोगकाल इति ।</summary>
 
 एतद्दोषपरिहारायाऽऽगन्तुकं परिणाममङ्गीकृत्य भोगकालीनविक्रियामात्रं भोगः स च पुरुषस्यैव न प्रधानस्येति भोगसदसत्त्वविशेषमात्रेण शङ्कते –
 
@@ -4496,7 +4496,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 तत्रापि किं भोगकालीनविक्रियामात्रं भोग उत तत्कालीनचिन्मात्रगतविक्रिया भोग इति विकल्प्याऽऽद्ये भोगकाले प्रधानस्यापि सुखाद्याकारेण विक्रियावत्त्वाद्भोगः स्यादित्याह –
 
@@ -4504,7 +4504,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - चिन्मात्रस्यैव</summary>
+<details><summary>आनन्दगिरिः - चिन्मात्रस्यैव</summary>
 
 द्वितीयं शङ्कते –
 
@@ -4514,7 +4514,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - औष्ण्येति ।</summary>
+<details><summary>आनन्दगिरिः - औष्ण्येति ।</summary>
 
 तत्कालीनसुखादिविक्रियावत्त्वादिति दूषयति –
 
@@ -4522,7 +4522,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रधानेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रधानेति ।</summary>
 
 ननु भोगकालीन साधारणविक्रियैव भोगः । न चाग्न्यादेस्तत्काले नियमेन विक्रियाऽस्ति । न च प्रधानस्यापि प्रसङ्ग इष्टापत्तिरिति शङ्कते –
 
@@ -4530,7 +4530,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 भोक्ता हि शेषी, उभयोरपि भोक्तृत्वे शेषशेषिभावो न स्यादित्याह –
 
@@ -4538,7 +4538,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भोगधर्मवतीति ।</summary>
+<details><summary>आनन्दगिरिः - भोगधर्मवतीति ।</summary>
 
 ननु भोगः सत्त्वगुणप्रधानचेतोरूपेण परिणतप्रकृतेरेव धर्मस्तस्या विक्रियोपपत्तेर्न पुरुषस्य तस्याविक्रियत्वात् । न च तस्य भोगाभावप्रसङ्गस्तस्य तथाविधचित्तप्रतिबिम्बितत्वमात्रेण भोक्तृत्वव्यपदेश इति शङ्कते –
 
@@ -4546,13 +4546,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - सत्त्वाङ्गिनीति ।</summary>
+<details><summary>आनन्दगिरिः - सत्त्वाङ्गिनीति ।</summary>
 
 सत्वगुणोऽङ्गी प्रधानं यस्य तस्मिंश्चेतसीत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - नेति ।</summary>
+<details><summary>आनन्दगिरिः - नेति ।</summary>
 
 तर्हि चित्तगतभोगेन चैतन्ये विशेषो जायते वा न वेति विकल्प्य न द्वितीय इत्याह –
 
@@ -4560,7 +4560,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भोगरूपश्चेदिति ।</summary>
+<details><summary>आनन्दगिरिः - भोगरूपश्चेदिति ।</summary>
 
 किञ्चास्मिन्पक्षे स्वकीयशास्त्रप्रणयनं च व्यर्थं स्यादित्याह –
 
@@ -4568,7 +4568,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अविद्येति ।</summary>
+<details><summary>आनन्दगिरिः - अविद्येति ।</summary>
 
 आद्ये स विशेषः सत्यो वाऽसत्यो वेति विकल्प्य सत्यविशेषवत्त्वे पुरुषस्य विकारित्वं स्यादिति मनसि सन्निधायास्याऽऽरोपितविशेषवत्त्वमस्तीत्याद्यं शङ्कते –
 
@@ -4576,13 +4576,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अनर्थेति ।</summary>
+<details><summary>आनन्दगिरिः - अनर्थेति ।</summary>
 
 भोगरूपेत्यर्थः । तर्हि भोक्तृत्वविशेषवत्कर्तृत्वादिविशेषस्य प्रधानादेश्चाऽऽरोपत्वमेवाङ्गीकर्तुं युक्तं नार्धवैशसमस्मदुक्तरीत्या बन्धमोक्षव्यवहारसिध्युपपत्तेः ।
 
 </details>
 
-<details><summary>टीका - परमार्थत इति ।</summary>
+<details><summary>आनन्दगिरिः - परमार्थत इति ।</summary>
 
 तथा कल्पनायां प्रयोजनाभावात्प्रमाणाभावात्प्रत्युत सर्वश्रुतिविरोधापत्तेश्चेत्याह –
 
@@ -4592,7 +4592,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इति नाऽऽदर्तव्येति ।</summary>
+<details><summary>आनन्दगिरिः - इति नाऽऽदर्तव्येति ।</summary>
 
 उक्तदोषजातं साङ्ख्यस्य मतं मोक्षकामिणा नाऽऽदर्तव्यमिति ज्ञापनार्थमुक्तं न तु द्वेषपक्षपातादित्याशयेनाऽऽह –
 
@@ -4600,7 +4600,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - एकत्वेऽपीति ।</summary>
+<details><summary>आनन्दगिरिः - एकत्वेऽपीति ।</summary>
 
 आत्मैकत्वपक्षेऽपि निरसनीयबन्धाभावाच्छास्त्रप्रणयनानर्थक्यमिति शङ्कते –
 
@@ -4608,7 +4608,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नाभावादिति ।</summary>
+<details><summary>आनन्दगिरिः - नाभावादिति ।</summary>
 
 किमात्मैकत्वनिश्चयवन्तं प्रति तस्याऽऽनर्थक्यमुच्यते तद्विपरीतं प्रति वेति विकल्प्याऽऽद्यं प्रति प्रणयनाभावादानर्थक्यदोषाभावमाह –
 
@@ -4618,7 +4618,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - न ह्यात्मैकत्व इति ।</summary>
+<details><summary>आनन्दगिरिः - न ह्यात्मैकत्व इति ।</summary>
 
 सङ्ग्रहवाक्यं विवृणोति –
 
@@ -4628,7 +4628,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अभ्युपगत इति ।</summary>
+<details><summary>आनन्दगिरिः - अभ्युपगत इति ।</summary>
 
 तदानीं निरसनीयबन्धादिसत्वादियं कल्पना बन्धनिवृत्त्यर्थं शास्त्रप्रणयनकल्पना नानुपपन्नेति योज्यम् । किञ्च आत्मैकत्वनिश्चये जाते तन्निश्चयजनकत्वेन शास्त्रार्थवत्त्वस्य स्वानुभवसिद्धत्वात्तेनेयं शङ्का कर्तुमपि न शक्येत्याह –
 
@@ -4636,13 +4636,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रमाणार्थ इति ।</summary>
+<details><summary>आनन्दगिरिः - प्रमाणार्थ इति ।</summary>
 
 प्रमाणस्य शास्त्रस्यार्थः प्रयोजनमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - तदभ्युपगमे चे</summary>
+<details><summary>आनन्दगिरिः - तदभ्युपगमे चे</summary>
 
 एकत्वनिश्चयवन्तं प्रति शास्त्रानर्थक्यकल्पनाभावः श्रुत्याऽप्युक्त इत्याह –
 
@@ -4652,7 +4652,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - शास्त्र­प्र­ण­य­नेति ।</summary>
+<details><summary>आनन्दगिरिः - शास्त्र­प्र­ण­य­नेति ।</summary>
 
 एकत्वनिश्चयाभावदशायां तु निरसनीयारोपितबन्धसत्त्वान्नाऽऽनर्थक्यं तदपि श्रुत्योक्तमित्याह –
 
@@ -4662,7 +4662,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अन्यत्रे</summary>
+<details><summary>आनन्दगिरिः - अन्यत्रे</summary>
 
 श्रुतिगतं यत्रपदं व्याचष्टे –
 
@@ -4670,7 +4670,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत्र चे</summary>
+<details><summary>आनन्दगिरिः - अत्र चे</summary>
 
 अथर्वणीयमन्त्रोपनिषदि द्वे विद्ये वेदितव्ये इत्युपक्रम्यापरविद्या ऋग्वेदादिरूपा परा त्वदृश्यत्वादिगुणकप्रत्यस्तमितसर्वद्वैतवस्तुविषयेत्युक्त्या विद्याविद्ययोर्विषयभेदः शास्त्रस्याऽऽदावेव सूचित इत्याह –
 
@@ -4678,7 +4678,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अत इति ।</summary>
+<details><summary>आनन्दगिरिः - अत इति ।</summary>
 
 अद्वैतवादे सर्वशङ्कानां श्रुतिप्रामाण्येनैव निरासात्तार्किकोत्प्रेक्षितशङ्काशूकस्यापि नात्र प्रवेश इत्युपसंहरति –
 
@@ -4686,13 +4686,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - राजप्रमाणेति ।</summary>
+<details><summary>आनन्दगिरिः - राजप्रमाणेति ।</summary>
 
 प्रमाणराजेत्यर्थः । राजदन्तादित्वात्परनिपातः । वेदान्तप्रमाणमेव राजेव राजा तद्बाहवस्तदुक्तन्यायास्तैर्गुप्त आत्मैकत्वमेव विषय इव देश इव देशो रक्षणीयत्वात्स तार्किकचाटभटैर्योधैर्न प्रवेश्य इत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - एतेनेति ।</summary>
+<details><summary>आनन्दगिरिः - एतेनेति ।</summary>
 
 पूर्ववाद्युक्तं दोषं निराकरोति –
 
@@ -4702,13 +4702,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आत्मेति ।</summary>
+<details><summary>आनन्दगिरिः - आत्मेति ।</summary>
 
 आत्मनो योऽनर्थः संसारस्तत्कर्तृत्वमित्यर्थः । आदिशब्देनाऽऽप्तकामत्वेन प्रयोजनापेक्षानुपपत्तिः सङ्गृहीता । कल्पनया स्वव्यतिरिक्तस्य जीवस्य सत्त्वात्तस्य संसारो नाऽऽत्मनः । तदीयकर्मफलदानार्थं चाऽऽप्तकामस्यापि सृष्ट्यादिप्रवृत्तिः सम्भवति । सर्वव्यवहारस्यापि स्वप्नतुल्यत्वाद्वा स्वप्न इव सर्वमप्युपपद्यत इति सूत्रभाष्यादावेव परिहृत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यस्त्विति ।</summary>
+<details><summary>आनन्दगिरिः - यस्त्विति ।</summary>
 
 साङ्ख्येन स्वपक्षे पुरुषशब्दस्येक्षणस्य चोपपत्तिरुक्ता तामनूद्य निराकरोति –
 
@@ -4716,7 +4716,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तत्र हि गौणी</summary>
+<details><summary>आनन्दगिरिः - तत्र हि गौणी</summary>
 
 यजमानः प्रस्तर इत्यादावुपचारो दृष्ट इत्याशङ्क्याऽऽह –
 
@@ -4724,7 +4724,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - इह त्विति ।</summary>
+<details><summary>आनन्दगिरिः - इह त्विति ।</summary>
 
 प्रधानपक्षे न केवलमीक्षणश्रुत्यनुपपत्तिर्वस्तुतस्तस्य स्रष्टृत्वमपि न सम्भवतीत्याह –
 
@@ -4734,7 +4734,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथोक्तेति ॥ ३ ॥</summary>
+<details><summary>आनन्दगिरिः - यथोक्तेति ॥ ३ ॥</summary>
 
 ईश्वरकारणवादे तु न कोऽपि दोष इत्याह –
 
@@ -4750,7 +4750,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - ईश्वरेणेवेति ।</summary>
+<details><summary>आनन्दगिरिः - ईश्वरेणेवेति ।</summary>
 
 एवं परपक्षं निराकृत्य प्रकृतश्रुतिव्याख्यानं कुर्वन्स प्राणमसृजतेत्यस्य तात्पर्यार्थमाह –
 
@@ -4760,7 +4760,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - कथमिति ।</summary>
+<details><summary>आनन्दगिरिः - कथमिति ।</summary>
 
 अक्षरार्थं प्रश्नपूर्वकमाह –
 
@@ -4768,13 +4768,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - हिर­ण्य­ग­र्भा­ख्य­मिति ।</summary>
+<details><summary>आनन्दगिरिः - हिर­ण्य­ग­र्भा­ख्य­मिति ।</summary>
 
 हिरण्यगर्भ इत्याख्या येनोपाधिनाऽऽत्मनो भवति तं बुद्ध्यभिन्नं सर्वप्राणं समष्टिप्राणमित्यर्थः । यथाश्रुते कस्मिन्नहमुत्क्रान्त इत्यादिनाऽऽत्मन उत्क्रान्त्याद्युपाधिसृष्टेः प्रस्तुतत्वाद्धिरण्यगर्भस्य जीवस्यातथात्वादुपक्रमविरोधापत्तेः । हिरण्यगर्भाख्यमित्युक्तिस्त्वात्मनो हिरण्यगर्भादिसंसारिभावोऽप्येतदुपाधिक इति सूचयितुमिति बोध्यम् ।
 
 </details>
 
-<details><summary>टीका - सर्वेति ।</summary>
+<details><summary>आनन्दगिरिः - सर्वेति ।</summary>
 
 तस्य समष्टित्वमाह –
 
@@ -4782,13 +4782,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - अन्तरात्मानमिति ।</summary>
+<details><summary>आनन्दगिरिः - अन्तरात्मानमिति ।</summary>
 
 सर्वस्थूलशरीरान्तरत्वादात्मबुद्धिगोचरत्वाच्चान्तरात्मा स इत्यर्थः । तत इत्यानन्तर्यार्थेयं पञ्चमी । एवमुत्तरत्रापि । न च भूतकार्यत्वात्प्राणस्य कथं ततः पूर्वकालीनत्वमिति वाच्यम् । सत्यम् । सूक्ष्मभूतसृष्ट्यन्तरं प्राणमसृजतेति कल्पनीयत्वात् । न चैतदन्तरं भूतसृष्ट्युक्तिविरोधशङ्का । तस्याः पञ्चीकृतस्थूलभूतविषयत्वोपपत्तेः । अत एव भोगसाधनाधिष्ठानानीत्युक्तम् । सूक्ष्माणां तथात्वायोगात् । न चैवमपि स्थूलभूतसृष्ट्यनन्तरमिन्द्रियमनःसृष्ट्युक्तिविरोधः । भूतारब्धदेहाधिष्ठितानामेव तेषां कार्यक्षमत्वेन तेषां तदनन्तरत्वोक्तिरिति भावः ।
 
 </details>
 
-<details><summary>टीका - कारणभूतानीति ।</summary>
+<details><summary>आनन्दगिरिः - कारणभूतानीति ।</summary>
 
 भोगसाधनाधिष्ठानत्वं भूतानां तत्कारणत्वादित्याह –
 
@@ -4798,13 +4798,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - वायुमिति ।</summary>
+<details><summary>आनन्दगिरिः - वायुमिति ।</summary>
 
 श्रुतौ वायुरित्यादिप्रथमा द्वितीयार्थाः । प्राणमसृजतेति द्वितीययोपक्रमात् ।
 
 </details>
 
-<details><summary>टीका - तैरेवे</summary>
+<details><summary>आनन्दगिरिः - तैरेवे</summary>
 
 ति ।
 
@@ -4812,31 +4812,31 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तस्य चेश्वरमिति ।</summary>
+<details><summary>आनन्दगिरिः - तस्य चेश्वरमिति ।</summary>
 
 नियामकमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - सङ्की­र्य­मा­णा­ना­मिति ।</summary>
+<details><summary>आनन्दगिरिः - सङ्की­र्य­मा­णा­ना­मिति ।</summary>
 
 अविशुद्धसत्त्वतया पापाचरणेन तैः पापैः सङ्कीर्यमाणानां सङ्करपरिहाराय चित्तशुद्धिसाधनं तपोऽसृजतेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - फलमिति ।</summary>
+<details><summary>आनन्दगिरिः - फलमिति ।</summary>
 
 लोक्यते भुज्यत इति लोकः फलमित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - नाम चेति ।</summary>
+<details><summary>आनन्दगिरिः - नाम चेति ।</summary>
 
 ब्राह्मणादिनाम्नोक्तव्यवहारासङ्करार्थमित्यर्थः । नन्वीश्वरसृष्टत्वोक्त्या कलानां सत्यत्वमङ्गीकर्तव्यम् । आरोपे शुक्तिरजतादौ सृष्टत्वव्यवहारभावादित्याशङ्क्याङ्गुल्यवष्टम्भनेत्रमर्दनादिना प्रयत्नेन सृष्टस्य द्विचन्द्रमशकमक्षिकादेरारोपत्वदर्शनात् ।
 
 </details>
 
-<details><summary>टीका - एवमेता इति ।</summary>
+<details><summary>आनन्दगिरिः - एवमेता इति ।</summary>
 
 अथ रथान्रथयोगान्पथः सृजत इति सृष्टत्वेनोक्तस्वप्नपदार्थस्य च भ्रमत्वदर्शनान्मैवमित्याह –
 
@@ -4846,7 +4846,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - पुन­स्त­स्मि­न्नेवे</summary>
+<details><summary>आनन्दगिरिः - पुन­स्त­स्मि­न्नेवे</summary>
 
 एवमात्मप्रतिपत्त्यर्थमप्यारोपमुक्त्वा तदपवादमवतारयति –
 
@@ -4862,7 +4862,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - आत्मभाव इति ।</summary>
+<details><summary>आनन्दगिरिः - आत्मभाव इति ।</summary>
 
 ग्रामादिवद्भेदेन गन्तव्यत्वभ्रमं वारयति –
 
@@ -4870,7 +4870,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नाम­रू­प­ति­र­स्का­र­मिति ।</summary>
+<details><summary>आनन्दगिरिः - नाम­रू­प­ति­र­स्का­र­मिति ।</summary>
 
 अस्तशब्देन नाशो नाभिधीयते भेदकोपाधिनामरूपयोर्नाशेऽपि स्वरूपस्य समुद्रात्मना विद्यमानत्वादित्याह –
 
@@ -4880,13 +4880,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तद्वस्त्विति ।</summary>
+<details><summary>आनन्दगिरिः - तद्वस्त्विति ।</summary>
 
 नामरूपनाशानन्तरं परिशिष्टमुदकलक्षणं वस्तु समुद्र इत्येवोच्यत इत्यन्वयः । पुरुषस्येति कर्मणि षष्ठी । पुरुषं स्वात्मरूपम् । परितः सर्वं स्वरूपत्वेन पश्यत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - दर्शनस्य कर्तुः स्वरूपभूतस्येति ।</summary>
+<details><summary>आनन्दगिरिः - दर्शनस्य कर्तुः स्वरूपभूतस्येति ।</summary>
 
 द्रष्टुरित्युक्त आगन्तुकस्य दर्शनस्य कर्ता प्रतीयत इत्यत आह –
 
@@ -4894,7 +4894,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथाऽर्क इति ।</summary>
+<details><summary>आनन्दगिरिः - यथाऽर्क इति ।</summary>
 
 स्वरूपत्वे दर्शनस्य तत्र कर्तृत्वानुपपत्तेस्तदर्थकतृच्प्रत्ययविरोध इत्याशङ्क्यार्कः सर्वतः स्वप्रकाशक इत्यत्र यथा कर्त्रर्थकस्य प्रत्ययस्योपचरितत्वं तद्वदिहापीत्याह –
 
@@ -4902,7 +4902,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - नदीनामिवे</summary>
+<details><summary>आनन्दगिरिः - नदीनामिवे</summary>
 
 ति ।
 
@@ -4910,7 +4910,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - भिद्येते इति ।</summary>
+<details><summary>आनन्दगिरिः - भिद्येते इति ।</summary>
 
 अस्तगमनस्वरूपमाह –
 
@@ -4920,13 +4920,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यथास्वमिति ।</summary>
+<details><summary>आनन्दगिरिः - यथास्वमिति ।</summary>
 
 यस्य यत्स्वरूपं प्राणाद्यात्मकं तदपि भिद्यत इत्यन्वयः ।
 
 </details>
 
-<details><summary>टीका - भेदे चे</summary>
+<details><summary>आनन्दगिरिः - भेदे चे</summary>
 
 पुरुष इत्येवं प्रोच्यत इत्यस्यार्थमाह –
 
@@ -4934,13 +4934,13 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - यदनष्टमिति ।</summary>
+<details><summary>आनन्दगिरिः - यदनष्टमिति ।</summary>
 
 कलानां हि रूपमारोप्याधिष्ठानोभयात्मकं सत्यानृतमिथुनरूपं, तत्राऽऽरोप्यस्य नामरूपात्मकस्य भेदेऽधिष्ठानात्मकं रूपं पुरुषात्मनोच्यत इत्यर्थः । यथा समुद्रस्वरूपभूतं जलं मेघैराकृष्याभिवृष्टं गङ्गादिनामरूपोपाधिना समुद्राद्भिन्नमिव व्यवह्रियमाणं तदुपाधिविगमे समुद्रस्वरूपमेव प्रतिपद्यत एवमविद्याकृतनामरूपोपाधिवशादात्मनो भिन्नमिव स्थितं सर्वं जगद्विद्ययाऽविद्याकृतनामरूपविगमे ब्रह्ममात्रतयाऽवशिष्यत इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - य एवं विद्वा­नि­त्या­दिना ॥ ५ ॥</summary>
+<details><summary>आनन्दगिरिः - य एवं विद्वा­नि­त्या­दिना ॥ ५ ॥</summary>
 
 एवं प्राणादिकलोपाधिक आत्मन उत्क्रमणादिशब्दितमरणादिव्यवहार इत्युक्तेः प्रयोजनं प्राणादिनिवृत्तावुत्क्रमणादिसर्वसंसारधर्मरहितात्मस्वरूपावस्थानरूपं दर्शयितुं स एष इति वाक्यं व्याचष्टे –
 
@@ -4957,19 +4957,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - परिवारा इति ।</summary>
+<details><summary>आनन्दगिरिः - परिवारा इति ।</summary>
 
 नाभेः परितो नाभौ नेम्यां च प्रोतास्तिर्यक्काष्ठविशेषा इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - यथाप्रवेशिता: इति ।</summary>
+<details><summary>आनन्दगिरिः - यथाप्रवेशिता: इति ।</summary>
 
 यथावत्सम्यक्प्रवेशिता इत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - न चेदिति ॥ ६ ॥</summary>
+<details><summary>आनन्दगिरिः - न चेदिति ॥ ६ ॥</summary>
 
 माङोऽर्थं व्यतिरेकप्रदर्शनेन स्पष्टयति –
 
@@ -4985,7 +4985,7 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - तानेवमिति ॥ ७ ॥</summary>
+<details><summary>आनन्दगिरिः - तानेवमिति ॥ ७ ॥</summary>
 
 शिष्याणां कृतार्थताबुद्धिजननार्थं तानित्यदि वाक्यं व्याचष्टे –
 
@@ -5002,19 +5002,19 @@ Source: [TW](https://advaitasharada.sringeri.net/split/prashna-bhashya/6/AP/?u=P
 
 </details>
 
-<details><summary>टीका - प्रकिरणेनेति ।</summary>
+<details><summary>आनन्दगिरिः - प्रकिरणेनेति ।</summary>
 
 प्रक्षेपेणेत्यर्थः ।
 
 </details>
 
-<details><summary>टीका - अतः पितृत्वं तवेति ।</summary>
+<details><summary>आनन्दगिरिः - अतः पितृत्वं तवेति ।</summary>
 
 “जनकश्चोपनेता च यश्च विद्यां प्रयच्छति । अन्नदाता भयत्राता पञ्चैते पितरः स्मृताः” ॥ इति स्मृतेरित्यर्थः ।
 
 </details>
 
-<details><summary>टीका - इतरस्मादिति ।</summary>
+<details><summary>आनन्दगिरिः - इतरस्मादिति ।</summary>
 
 योऽस्माकमितिहेतूक्तेस्तात्पर्यं वदन्पितृत्वोक्तिमात्रेण विद्यानिष्क्रयार्थं किं दत्तमित्यपेक्षायां स्वशरीरमेव परिचारकतया दासभावेन गुरवे दत्तमित्याह –
 
