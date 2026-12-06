@@ -11,4 +11,6 @@ unicode_script = "devanagari"
 - [Swami Gambhirananda (tr.)](https://indike.org/pramana/in.veda.upanisad.mukhya.mandukya!sankara~en-gambhirananda)
 - [Swami Nikhilananda (tr.)](https://indike.org/pramana/in.veda.upanisad.mukhya.mandukya!sankara~en-nikhilananda)
 - [आनन्दगिरिः (superseded by Advaita Sharada)](https://indike.org/pramana/in.veda.upanisad.mukhya.mandukya!sankara!anandagiri)
+- [Swami Gambhirananda (Gauḍapāda Kārikā tr.)](https://indike.org/pramana/in.veda.upanisad.mukhya.mandukya!gaudapada~en-gambhirananda)
+- [Swami Nikhilananda (Gauḍapāda Kārikā tr.)](https://indike.org/pramana/in.veda.upanisad.mukhya.mandukya!gaudapada~en-nikhilananda)
 </details>

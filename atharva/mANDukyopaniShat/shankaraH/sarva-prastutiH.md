@@ -18,6 +18,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/1
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2_2:** The Vedic scholars acribe reality to the Vedas, while the sacrificersfootnote{Like Baudhāyana.} ascribe this to the sacrifices. Those acquainted with the enjoyer consider it to be the reality,footnote{The Sāṁkhya view is that the Self is an enjoyer but not an agent of work.} whereas those conversant with the enjoyable thingsfootnote{The cooks.} consider them to be so.
+
+**Kārikā 4.7:** The immortal cannot become mortal. Similarly, the mortal cannot become immortal. The mutation of one's nature will take place in no way whatsoever.
+
+**Kārikā 4.51:** When Consciousness is in vibration, the appearances do not come to It from anywhere else. Neither do they go anywhere else from Consciousness when It is at rest, nor do they (then) enter into It.
+
+**Kārikā 4.68:** As a creature seen in a dream undergoes birth and death, so also do all these creatures appear and disappear.
+
+**Kārikā 4.69:** As a creature conjured up by magic undergoes birth and death, so also do all these creatures appear and disappear.
+
 Eṣaḥ, this one (this Prājña), when in his natural state; is surely sarveśvaraḥ, the Lord of all, of all diversity inclusive of the heavenly world; and contrary to what others believe in, He (the Lord of all) is not something intrinsically different from this one (that is Prājña), as is borne out by the Vedic text, "O good-looking one, (the individual soul conditioned by) the mind is tethered to (that is to say, has for its goal) the Vital Force (which is Brahman)" (Ch. VI. viii. 2). This one, again, in his (state of) immanence in all diversity, is the knower of all; hence eṣaḥ sarvajñaḥ, this one is Omniscient. Eṣaḥ, this one, is; antaryāmī, the inner Controller; this one becomes the Director of all beings by entering inside (antar). For the same reasonfootnote{Since Prājña is Lord, Omniscient, and inner Director (in his identity with Brahman).} he gives birth to the universe together with its diversities, as described before; and hence eṣaḥ yoniḥ, this one is the Source; sarvasya, of all. And since this is so, therefore this very one, is hi, certainly; prabhava-apyayau, the place of origin and dissolution; bhūtānam, of all beings.
 
 अत्रैते श्लोका भवन्ति —
@@ -168,6 +178,16 @@ It has been established that the Reality, that is the Self, is one and unborn. N
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2_2:** Those knowing the Vedas call It the Vedas ; those acquainted with the sacrifices, call It the sacrifices (Yagna), those conversant with the enjoyer, designate It as the enjoyer and those with the object of enjoyment, call It such.
+
+**Kārikā 4.7:** The immortal cannot become mortal, nor can the mortal ever become immortal. For, it is never possible for a thing to change its nature.
+
+**Kārikā 4.51:** 51-52 When Consciousness is associated with the idea of activity (as in the dream and waking states), the appearances (that are seen in it) do not come from elsewhere When Consciousness is inactive (as in deep sleep) appearances do not go elsewhere from the inactive Consciousness. Further appearances do not enter into it. The appearances do not emerge from Consciousness because they are not of the nature of a substance. These are always beyond our comprehension on account of their not being subject to the relation of cause and effect.
+
+**Kārikā 4.68:** As the dream-Jīva comes into being and disappears so also all Jīvas (perceived in the waking condition) appear and disappear.
+
+**Kārikā 4.69:** As the magician's Jīva comes into being and passes away so also all Jīvas (perceived in the waking condition) appear and disappear.
 
 The other Vedāntic texts also establish the truth of non-duality but they incidentally discuss various other philosophical doctrines.
 
@@ -6125,6 +6145,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.1:** The wise declare the falsity of all objects in a dream because of the location of the objects inside (the body) and because of (their) contraction.
+
 In consonance with such Vedic texts as, “One indeed without a second” (Ch. VI. ii. 1), it has been said that duality ceases to exist after realisation (Kārikā, I. 18). That is, however, only a scriptural assertion. But this falsity can be confirmed even through reasoning. This is why the second chapter commences:
 
 The state of the vitatha, unreal, is vaitathyam, unreality, or falsity. Of what? Sarvabhāvānām, of all objects, both external and internal; that are perceived svapne, in dream. (This is what) manīṣiṇaḥ, the wise people, adept in the use of means of knowledge; āhuḥ, say. The ground of falsity is being stated: antaḥsthānāt, because of existence inside; because of those (bhāvāḥ, things) having their sthāna, place antaḥ, inside the body; for (bhāvāḥ), objects, such as elephants or mountains, are perceived there and not outside the body. Therefore they ought to be false.
@@ -6137,6 +6159,8 @@ Objection: It is not tenable that the things seen in a dream have a limited spac
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.1:** The wise declare the unreality of all the objects seen in the dream, they all being located within (the body) and on account of their being in a confined space.
 
 Amātrafootnote{Seat, etc —The knowledge of past and present consists of ideas in the mind of the perceiver. From the recollection of the past one forms the idea of the future} or soundless Aum signifies Turīya. Mātrā means "measure", that which has infinite measure or magnitude is called Anantamātrā That is to say, it is not possible to determine its extension or measure by pointing to this or that. It is ever-peaceful on account of its being the negation of all duality. He who knows Aum, as explained above, is the (real) sage because he has realised the nature of the Supreme Reality. Nofootnote{No, etc.—Book-learning without the direct realisation of Truth is of no value.} one else, though he may be an expert in the knowledge of the Scriptures, is a sage. footnote{Amātra—It is because there is no sound or part beyond the AUM, i e., the soundless and partless quarter (Amātra) is not indicated by any letter.}
 </details>
@@ -6265,12 +6289,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.2:** Besides, one does not see places by going there, for the time is not long enough. Moreover, every dreamer, when awakened, does not continue in that place (of dream).
+
 Apprehending such an objection the text answer:
 
 One does not dream by going anywhere outside the body; for as soon as one goes to sleep, one sees as though one is dreaming in a place eight hundred miles away from the body that can be reached in a month only. Not that there is sufficient time to reach there and come back. Hence adīrghatvāt ca kālasya, inasmuch as the time is not long, the dreamer does not go to a different place. Moreover, pratibuddhaḥ ca vai sarvaḥ, every dreamer, when awakened; na vidyate, does not stay, in the places dreamt of. Should one go to a different region in dream, one should wake up in the region of one's dream. But this is not a fact. A man sleeping at night, sees things as though in the day time. And when the dreamer comes into contact with many, he should be acknowledged as such by those whom he meets. But he is not apprehended thus; for if they really contacted him, they would say, "We noticed you there today." But this is not so. Therefore he does not go to a different place in dream.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.2:** On account of the shortness of time it is not possible for the dreamer to go out of the body and see (the dream objects). Nor does the dreamer, when he wakes up, find himself in the place (seen in his dream).
 
 Aum It has been already said, "Duality does not exist when (true) knowledge arises" and this is borne out by such Śruti passages as, "It (Ātman) is verily one and without a second", etc. This is all based merely on the authority of the Śruti. It is also equally possible to determine the unreality (illusoriness) of duality through pure reasoning and for this purpose is begun the second chapter which commences with the words, Vaitathyam (unreality) etc. The word, Vaitathyam signifies the fact of its being unreal or false. Of what is this (unreality) predicated? Of all objects, both internal and external, perceived in the dream. It is thus declared by the wise, i.e., those who are experts in the use of the means (pramāṇas) of arriving at true knowledge. The reason of this unreality is stated thus For, the objects perceived are found to be located within the body. All these entities such as a mountain, an elephant, etc, perceived in the dream are cognized there (i.e. within) and not outside the body. Therefore they must be regarded as unreal.
 
@@ -6415,12 +6443,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.3:** Besides, the absence of chariot etc. is heard of in the Upaniṣad from the standpoint of logic. They say that the falsity arrived at thus (by logic) is reiterated by the Upaniṣad in the context of dream.
+
 Things seen in a dream are unreal because of this further reason:
 
 Ca, besides; abhāvaḥ, non-existence; rathādīnām, of chariots etc.; śrūyate, is heard of in the Upaniṣad, in the text, "There are no chariots, nor animals to be yoked to them" (Bṛ. IV. iii. 10); nyāyapūrvakam, from the standpoint of logic. They, the knowers of Brahman, āhuḥ, say; that the vaitathyam, unreality; prāptam, arrived at; through such reasons as existence inside the body contraction etc.; is prakāśitam, revealed by the Upaniṣad, that reiterates that fact while engaged in establishing (the soul's) self-effulgence; svapne, in dream.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.3:** Following reason, (as indicated above) Śruti declares the non-existence of the chariots, etc. (perceived in dream) Therefore it is said (by the wise) that Śruti itself declares the illusoriness (of the dream-experiences) established (by reason).
 
 That all that is perceived to exist in dream is located in a limited space, is not a fact. For, a man sleeping in the east, often finds himself, as it were, experiencing dreams in the north Anticipating this objection (of the opponent) it is said.—The dreamer does not go to another region outside his body where he experiences dream. For, it is found that as soon as a man falls asleep he experiences dream objects, asfootnote it were, at a place which is hundreds of Yojanasfootnote away from his body and which can be reached only in the course of a month. The long period of time which is necessary to go to that region (where dream objects are perceived) and again to come back (to the place where the sleeper lies) is not found to be an actual fact. Hence on account of the shortness of time the experiencer of the dream does not go to another region. Moreover, the dreamer when he wakes up, does not find himself in the place where he experiences the dream. Had the man (really) gone to another place while dreaming and cognized (or perceived) the dream-objects there, then he would have certainly woke up there alone. But this does not happen Though a man goes to sleep at night, he feels as though he were seeing objects in the day-time and meeting many persons. (If that meeting were real) he ought to have been met by those persons (whom he himself met during the dream). But this does not happen, for if it did, they would have said, "We met you there to-day" But this does not happen Therefore one does not (really) go to another region in dream
 
@@ -6498,10 +6530,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.4:** As the dream objects are unreal in a dream, so also, because of that very reason, the objects in the waking state are unreal. But objects (in the dream state) differ because of existence inside (the body) and because of contraction (in the dream).
+
 The proposition (major premiss) to be established is the unreality of objects seen in the waking state. "Being perceived" is the ground of inference (middle term). And the illustration (in confirmation) is "like an object seen in a dream". And the assertion of the presence of the middle term in the minor term is made thus: Yathā tatra svapne, as (objects "perceived") there in a dream, are false; so also are they false jāgarite, in the waking state; the fact of "being perceived" being equally present. And the concluding reiteration is: Tasmāt jāgarite smṛtam, therefore falsity is admitted of objects in the waking state as well. The dream object bhidyate, differs, from the object of the waking state; antaḥsthānāt, because the former is confined within; and saṁvṛtatvena, because of being contracted. And the common features in both the states are the facts of being perceived and being false.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.4:** Different objects cognised in dream (are illusory) on account of their being perceived to exist. For the same reason, the objects seen in the waking state are illusory. The nature of objects is the same in the waking state and dream. The only difference is the limitation of space (associated with dream objects)
 
 For this reason also the objects perceived to exist in dream are illusory. For, the absence of the chariots, etc., (perceived in dream) is stated by Śruti, in such passages as "Therefootnote{There, etc.—Comp Brhd Up, 4.3.10.} exists neither chariot, etc.", its assertion being based on reason footnote{Reason—The reason, as adduced in the previous Kārikā, is the absence of the appropriate time and space for the real existence of such dream objects.} In the opinion of the wise, i.e., the knowers of Brahman, the illusoriness (of the dream objects) has been established on the ground of their being perceived within the contracted space in the body. The Śruti only reiterates it in order to establish the self-luminosityfootnote{Self-luminosity—Comp. Brhd Up., 4.3 14. Mere examination of the waking experiences cannot prove that Ātman is self-luminous. For, it may be contended that various activities, associated with the waking state, are due to the functioning of the sense-organs under the influence, as the Śruti says, of the various luminous deities as the sun, the fire, etc But in sleep various activities are experienced by the dreamer and these activities, in the absence of the functionings of the sense-organs, are due to the self-luminosity of Ātman} (of Ātman) in dream.
 </details>
@@ -6576,10 +6612,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.5:** Inasmuch as the diverse things are (found to be) similar on the strength of the familiar grounds of inference, the wise say that the dream and the waking states are one.
+
 Samatvena, inasmuch as there is similarity; bhedānām, of the diverse things; prasiddhena eva hetunā, on the strength of the familiar ground of inference, viz that things (in dream and waking states) are equally either the perceiver or the perceived;footnote{On the logical ground of "being perceived".} therefore the discriminating people speak of the sameness of the states of waking and dream. This is only a corollary of what was arrived at on earlier valid grounds.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.5:** The thoughtful persons speak of the sameness of the waking and dream states on account of similarity of objects (perceived in both the states) on grounds already described.
 
 The proposition to be established (Pratijñā) is the illusoriness of objects that are perceived in the waking state. "Being perceived" is the "ground" (hetu) for the inference They are like the objects that are perceived in dream, is the illustration (दृष्टान्तः) As the objects perceived to exist in dream are illusory so also are the objects perceived in the waking state. The common feature of "being perceived" is the relation (Upanaya) between the illustration given and the proposition taken for consideration. Therefore the illusoriness is admitted of objects that are perceived to exist in the waking state. This is what is known as the reiteration (Nigamanam) of the proposition or the conclusion The objects perceived to exist in the dream are differentfootnote{Different—This difference is noted only from the waking condition. No inappropriateness of space is noticed during the dream. Śaṅkara's commentary on the Kārikā is in the form of a syllogism.} from those perceived in the waking state in respect of their being perceived in a limited space within the body. The fact of being seen and the (consequent) illusoriness are common to both.
 </details>
@@ -6630,6 +6670,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.6:** That which does not exist in the beginning and the end is equally so in the present (i.e. in the middle). Though they are on the same footing with the unreal, yet they are seen as though real.
+
 The different things noticed in the waking state are unreal, for this additional reason that they do not exist in the beginning and at the end. A thing, for instance a mirage, yat, which; na asti, does not exist; ādau ante ca, in the beginning and at the end; tat, that; does not exist even in the middle. This is the ascertained truth in the world. So also these different things, seen in the waking state, are indeed unreal, they being vitathaiḥ sadṛśāḥ, similar to, (on the same footing with), unreal things, like the mirage etc., on account of their non-existence in the beginning and at the end. And yet avitathāḥ iva lakṣitāḥ, they are perceived as though real, by the ignorant who do not know the Self.
 
 Objection: The assertion that the things seen in the waking state are unreal like those seen in the dream is wrong, since objects of the waking state, for instance food, drink, vehicles, etc., are seen to fulfil some purpose by assuaging hunger and thirst and moving to and fro, whereas dream objects have no such utility. Therefore it is a mere figment of the brain to say that the objects of the waking state are illusory like those of dream.
@@ -6640,6 +6682,8 @@ Objection: Why?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.6:** That which is non-existent at the beginning and in the end, is necessarily so (non-existent) in the middle. The objects are like the illusions we see, still they are regarded as if real.
 
 The identityfootnote{Identity—Sometimes experience is said to be of three kinds: Pāramārthika, Prātibhāsika and Vyavahārika, making the last two different from each other. Gauḍapāda does not make any distinction between the dream (प्रातिभासिक) and waking (व्यावहारिक) experiences Comp Kārikā 14 (1st chapter).} (of the experiences) of the dream and waking states is declared by the wise on account of the reason, already stated, i e., the experience of objects (in both the states) is associated with subject-objectfootnote{Subject-object—The two factors, namely, the seer and the seen, are equally present in both the waking and the dream states.} relationship. This Kārikā enunciates the conclusion that has already been arrived at in the previous inference by the wise.
 
@@ -6718,6 +6762,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.7:** Their utility is contradicted in dream. Therefore from the fact of their having a beginning and an end they are rightly held to be unreal.
+
 Answer: Because:
 
 Saprayojanatā, the utility, that is noticed, (in the waking state), of food, drink, etc., vipratipadyate svapne, is contradicted in dream. For a man who has got his hunger appeased and thirst quenched by eating and drinking in the waking state, as soon as he goes to sleep, feels as though he is afflicted by hunger and thirst and is fasting for a whole day and night. This is similar to his case when, after getting full satisfaction in dream from eating and drinking, he wakes up to feel hunger and thirst. Therefore the objects of the waking state are seen to be contradicted in dream. Accordingly, we are of opinion that their unreality like that of dream objects is beyond doubt. Hence from the fact that they possess the common feature of having a beginning and an end, they are rightly held to be unreal.
@@ -6742,6 +6788,8 @@ Opponent: How is it then?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.7:** The serving a purpose (as means to an end), of them (the objects of waking experience) is contradicted (opposed) in dream Therefore they are undoubtedly admitted to be illusory on account of their (both waking and dream) being with a beginning and an end.
 
 The objects perceived to exist in the waking state are unreal for this reason also,footnote{Also—This is an additional reason for the illusoriness of the waking objects.} i.e., they do not exist either at the beginning or in the end. Such objects (of experience) as mirage, etc., do not exist either at the beginning or in the end. Therefore they do not (really) exist in the middle also. This is the decidedfootnote{Decided, etc.—The reason for the illusoriness of the objects perceived to be real is that such (illusory) existence is not perceived at the beginning or in the end. If it be contended that the perceived object exists at the beginning as the cause, it will be shown later on that this causal conception is itself illusory.} opinion of the world. The different objects perceived to exist in the waking state are also of the samefootnote{Same, etc.—i.e., illusory. According to Gauḍapāda, illusory objects are those which have no existence at the beginning and in the end. This is exactly the characteristic of objects perceived to exist outside of us. Changeability is the characteristic of all perceived objects. Change implies non-existence at the beginning and in the end. As all perceived objects are of this nature, therefore they are called illusory.} nature. Though they (the objects of experience) are of the same nature as the illusory objects, such as mirage, etc., on account of their non-existence at the beginning and in the end, still they are regarded as real by the ignorant, that is, the persons who do not know Ātman.
 
@@ -6874,10 +6922,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.8:** The unique attribute is a mere appearance of the experiencer in a particular state, as it is in the case of the dwellers in heaven. This he experiences by going there, just as one, well informed, does in this world.
+
 Apūrvam, the novel attribute; hi sthānidharmaḥ, is a mere quality (dharma) of (sthānī) the man in a certain state, viz the experiencer in the state of dream; yathā svarganivāsinām, as it is with the dwellers of heaven, Indra and others. As they have such attributes as the possession of a thousand eyes, and so on,footnote{Men, who become gods, get such experiences.} similarly is this a novel attribute of the dreamer; but it is not there by its own right like the real nature of the seer. Tān, these, the unique things of this kind that are creations of his mind; ayam, this one, the man in that state, the dreamer; prekṣate sees; gatvā, by going, to the dream state. As iha, in this world; suśikṣitaḥ, a man well informed about the way leading to another region, goes along that way to that other region and sees those objects, so is the case here. Hence just as the appearances of things in certain states, such as a snake on a rope or a mirage in a desert, are unreal, similarly the novelties experienced in a dream are merely appearances of the dreamer in that state; and therefore they are unreal. Accordingly, the analogy of the dream is not inapplicable.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.8:** The objects (perceived by the dreamer), not usually met with (in the waking state) undoubtedly, owe their existence to the (peculiar) condition in which the cognizer, that is, his mind, works for the time being, as in the case of those residing in heaven. The dreamer associating himself (with the dream conditions) experiences those (objects), even as the one, well-instructed here (goes from one place to another and sees objects belonging to those places).
 
 (Objection)—The assertion that the objects perceived to exist in the waking state are illusory like those of the dream state is illogical It is because the objects of the waking experience, such as food, drink or vehicles, etc., are seen to serve some purpose, that is, they appease hunger and thirst as well as do the work of carrying a man to and fro. But this is not the case with the objects perceived in dream. Therefore the conclusion that the objects perceived in the waking state are unreal like those seen in dream is mere fancy
 
@@ -7058,12 +7110,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.9:** Even in the dream state itself, anything imagined by the inner consciousness is unreal, while anything experienced by the outer consciousness is real. (But) both kinds of things are seen to be false.
+
 The assumption that in the illustration of dream we are in the presence of some unique entities has been demolished. Now the Kārikā again proceeds by way of dilating on the similarity of objects of the waking and dream states:
 
 Svapnavṛttau api, even in the dream state; anything experienced antaścetasā, by the internal consciousness, anything called up by our fancy; is asat, unreal; since it ceases to be perceived the moment after being imagined. In that very dream again, whatever, for instance a pot, is gṛhītam, perceived; bahiścetasā, by external consciousness, through the eye etc., is sat, real. Thus, though it is definitely known that dream experiences are false, still a division of true and false is seen there. Nevertheless, vaitathyaṁ dṛṣṭam, unreality is perceived, for both kinds of things, be they imagined by inner or outer consciousness.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.9:** In dream, also, what is imagined within by the mind is illusory and what is cognized outside (by the the mind) appears to be real. But (in truth) both these are known to be unreal Similarly, in the waking state, also, what is imagined within by the mind is illusory; and what is experienced outside (by the mind) appears to be real. But in fact, both should be rationally held to be unreal.
 
 (Objection)—The assertion about the illusoriness of objects perceived in the waking state on account of their similarity to those perceived in the dream state is not true.
 
@@ -7136,6 +7192,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.10:** Even in the waking state, whatever is imagined by the inner consciousness is false
+
 and whatever is perceived by the outer consciousness is true. It is reasonable that both these should be unreal.
 
 It is reasonable to say that both the (so-called) true and false are unreal, for they are equally imagined either by the internal or external consciousness. The remaining portion is as already explained.
@@ -7185,12 +7243,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.11:** If all objects in both the states be unreal, who apprehends these objects and who is indeed their creator?
+
 The opponent says:
 
 Yadi, if; there be vaitathyam, unreality; bhedānām, for the objects; sthānayoḥ, in the two—waking and dream--states; then kaḥ, who; is it that budhyate, cognises; etān, these, that are imagined inside and outside the mind; and kaḥ vai teṣāṁ vikalpakaḥ, who is indeed their imaginer, creator? The idea implied is this: If you do not want to adopt a theory of the non-existence of the Self, (and want to posit something behind phenomena), then who is the support of memory and knowledge?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.11:** If the objects cognized in both the conditions (of dream and of waking) be illusory, who cognizes all these (illusory objects) and who again imagines them?
 
 Having refuted the contention of the opponent that there exists no similarity between objects of the waking state and the abnormal (unusual) objects seen in dream, (the text proceeds to point out) the truth of the objects of waking state being (unreal) like those of dream In the dream state also those which are mere modifications of the mind, cognized within, are illusory. For such internal objects vanish the moment after they are cognized. In that very dream such objects as pot, etc , cognized by the mind and perceived by the sense-organs, eyes, etc., as existing outside, are held to be real Thus, though all the dream experiences are, without doubt, known to be unreal, yet they arrange themselves as real and unreal Both kinds of objects (in dream), imagined by the mind internally and externally, are found to be unreal. Similarly (in the waking experience) objects known as real and imaginary (mental) should be rationally held to be unreal. Objects, internal and external, are creations of the mind (whether they be in the dream or in the waking state). Other things have already been explained.footnote{Are held to be real—That is, by the subject in the dream.} footnote{Known, etc.—We know the illusoriness of the dream experiences from the waking state.} footnote{As, etc.—i.e., at the time of dreaming.}
 
@@ -7271,12 +7333,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.12:** The self-effulgent Self imagines Itself through Itself by the power of Its own Māyā. The Self Itself cognises the objects. Such is the definite conclusion of Vedānta.
+
 (The answer is):
 
 Svamāyayā, through Its own Māyā; devaḥ ātmā, the self-effulgent Self, Itself; kalpayati, imagines; Its own ātmānam, self; in the Self; as possessed of different forms to be spoken of later, just as snakes etc. are imagined on rope etc. And in the very same way It Itself budhyate, cognises; those bhedān, objects; iti, such; is vedāntaniścayaḥ, the definite conclusion of Vedānta. There is nothing else (but the Self) as the support of cognition and memory; nor are cognition and memory without support as is held by the Nihilists. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.12:** Ātman, the self-luminous, through the power of his own Māyā, imagines in himself by himself (all the objects that the subject experiences within or without). He alone is the cognizer of the objects (so created). This is the decision of the Vedānta.
 
 The opponent asks, "If the objects, cognized in the waking and dream states, be devoid of reality, whofootnote{Who, etc.—It is the subject (or the ego) who, remembering his past experiences, has similar experiences in the present We can infer a subject only from the facts of memory and experience. If experience and memory be unreal, the subject also would be unreal or non-existent} is the cognizer of these,—objects imagined by the mind, both inside (subjective) and outside (objective)? Who is, again their imaginer?footnote{If, etc.—If the Self (Ātman) and the objective would be unreal, then all categories of experience, viz, knower, known and knowledge become mere illusion That is the same as believing in absolute nihilism in which the existence of even Ātman or Self is denied But this contention is invalid One cannot deny the existence of Ātman For, one who refutes Ātman, takes the position of Ātman. Therefore the theory of the non-existence of Ātman cannot be admitted.}" In short, what is the support (sub-stratum) of memory and knowledge? Iffootnote{If, etc.—If the Self (Ātman) and the objective would be unreal, then all categories of experience, viz, knower, known and knowledge become mere illusion That is the same as believing in absolute nihilism in which the existence of even Ātman or Self is denied But this contention is invalid One cannot deny the existence of Ātman For, one who refutes Ātman, takes the position of Ātman. Therefore the theory of the non-existence of Ātman cannot be admitted.} you say none, then we shall be led to the conclusion that there is nothing like Ātman or Self.
 </details>
@@ -7441,6 +7507,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.13:** The Lord diversifies the mundane things existing in the mind. Turning the mind outward, He creates the well-defined things (as well as the un-defined things). Thus does the Lord imagine.
+
 While imagining, in what way does the Self do so? This is being answered:
 
 (Prabhuḥ, the Lord); vikaroti, diversifies; aparān, the non-transcendental, mundane; bhāvān, objects, such as sound and other unmanifested objects; vyavasthitān, existing, antaścitte, inside the mind, in the form of impressions and tendencies. And bahiścittaḥ (san), having the mind turned outward; (the Lord diversifies) niyatān, things well-defined, such as the earth etc., as also aniyatān, not well-defined, that exist so long as the imagination lasts; similarly (He diversifies) such things as mental desires by making His mind turn inward. Evam, in this way; prabhuḥ the Lord, God, that is to say, the Self; imagines.
@@ -7451,6 +7519,8 @@ That doubt is unreasonable, for—
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.13:** The Lord (Ātman), with his mind turned outward, variously imagines the diverse objects (such as sound, etc ), which are already in his mind (in the form of Vāsanās or Sankalpas or desires). The Ātman again (with his mind turned within), imagines in his mind various (objects of) ideas.
 
 The self-luminousfootnote{Who, etc.—It is the subject (or the ego) who, remembering his past experiences, has similar experiences in the present We can infer a subject only from the facts of memory and experience. If experience and memory be unreal, the subject also would be unreal or non-existent} Ātman himself,footnote{If, etc.—If the Self (Ātman) and the objective would be unreal, then all categories of experience, viz, knower, known and knowledge become mere illusion That is the same as believing in absolute nihilism in which the existence of even Ātman or Self is denied But this contention is invalid One cannot deny the existence of Ātman For, one who refutes Ātman, takes the position of Ātman. Therefore the theory of the non-existence of Ātman cannot be admitted.} by his own Māyā, imagines in himself the different objects, to be described hereafter. It is like the imagining of the snake, etc., in the rope, etc. Hefootnote{He himself—Ātman creates this world with his own Māyā and then he himself being reflected in Buddhi (mind), appears as Jīva who perceives the objects} himself cognizes them, asfootnote{As he, etc—Agency, etc., associated with Ātman, are not absolutely real. It is because the Ātman imagines himself, owing to Māyā, as an agent, that he is looked upon as the subject.} he has imagined them. Therefootnote{There is, etc.—Knowledge and memory, categories of relative perception, inhere in the Ātman (Self from the subjective standpoint) and in the creator (Brahman from the objective standpoint). Brahman and Ātman are identical} is no other substratum of knowledge and memory. The aim of Vedānta is to declare that knowledge and memory are not without support as the Buddhistic nihilists maintain. footnote{Self luminous—The self-luminosity of Ātman is predicated from the relative standpoint. Objects, otherwise insentient, appear sentient on account of the conscious Ātman pervading everywhere.} footnote{Himself—There is no extra-cosmic creator of the universe who, like the potter, is separate from his creation} footnote{By his own Māyā—When one looks upon the creation as a fact and seeks its cause, Māyā or ignorance is pointed out as such cause. The Māyā inheres in Brahman as viewed from the same causal standpoint It is like the ignorance which, inhering in the perceiver, makes him see his own mind appearing as various dream objects The causal ignorance which makes Ātman appear as the manifested manifold, is here called Māyā.} footnote{Imagines—There is no actual creation It is an imagination due to the ignorance of the perceiver} footnote{In himself—From the causal standpoint Ātman is both the material and the efficient cause of the universe. There is no inert matter or anything else, separate from Ātman, which he has fashioned into the universe} footnote{Different objects—All perceived objects consisting of the ego and the non-ego} This illusory Jīva, Iśwara and the world last as long as the ignorance (Māyā) lasts Solipsism cannot be laid against Vedānta. For, according to Vedānta, the ego is not the creator of the non-ego They come into existence together One cannot exist without the other From the relative standpoint both ego and non ego are the products of mentation of Iśwara or the cosmic mind.
 </details>
@@ -7515,10 +7585,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.14:** Things that exist internally as long as the thought lasts and things that are externally related to two points of time, are all imaginations. Their distinction is not caused by anything else.
+
 Cittakālāḥ hi ye antaḥ tu, things that exist internally as long as the thought lasts; those that are determined by their thought and those that have no time for determining them apart from the time for which their thought lasts are cittakālāḥ, existing as long as the thought lasts. The idea is that they are apprehended only during the time of their imagination. Dvayakālāḥ, those that are possessed of two times, i.e. related to different times, that are mutually determined. As for instance, “He stays during the milking”, which means that the cow is milked as long as he stays, and he stays as long as the cow is milked; "This one (present before us) lasts as long as that one (that is not present)." Thus external factors mutually determine each other. They are thus related to two points of time. But whether they be subjective, lasting for the time of the thought, or objective, related to two points of time, they are all but fancies. The fact that external objects have the distinction of being related to two points of time has no other reason but that of being imagined. Here, too, the illustration of dream fits in.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.14:** Those that are cognized within only as long as the thought of them lasts, as well as those that are perceived by the senses and that conform to two points of time, are all mere imagination There is no other ground for differentiating the one from the other.
 
 How does he imagine the ideas ? It is described thus.—The word "Vikaroti" means creates or imagines, i e., manifests in multiple forms. Lord, i.e., Ātman, with his mind turned outward, imagines in diverse forms various objects, perceived in the (outside) world, such as sound, etc., as well as other objects, and also various objects permanent (such as earth, etc ), and impermanent, i e , which exist only for the moment, i e , as long as that imagination lasts—all being of the nature of subtle ideas (Vāsanās) in his mind and not yet fully manifested Similarly, turning his mind within, the Lord imagines various ideas which are subjective. 'Prabhu" in the text means the Lord (Iśwara), i.e., the Ātman. footnote{A doubt is raised} With his, etc —The distinction of objects as internal and external is due to the association of the two organs of perception, namely, mind and sense-organs. When mind alone is concerned we cognize internal objects, when sense-organs are associated with mind we perceive external objects, or in other words, the Ātman with the association of sense-organs externalises the internal ideas, i.e., makes them appear as gross physical objects This division of externality and internality is not real
 
@@ -7677,10 +7751,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.15:** Those objects that appear as obscure inside the mind, and those that appear as vivid outside, are all merely created by imagination. Their distinction is to be traced to the difference in the organs of perception.
+
 The fact that things in the mind, called up by mere mental impressions, have an obscurity, while externally, as objects of the sense of sight etc., they have a vividness, (that fact) is not due to the existence of the objects themselves; for this distinction is noticed even in dream. To what is it due then? This is caused by the difference in the organs of perception. Hence it is proved that the things of the waking state are as much a creation of imagination as the dream objects.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.15:** Those that exist within the mind (as mere subjective imaginations) and are known as the unmanifested as well as those that exist without in a manifested form (as perceived objects),—all are mere imaginations, the difference lying only in the sense-organs (by means of which the latter are cognized).
 
 Afootnote{A doubt is raised} doubt is raised as to the statement that everything is mere imagination of mind like the dream. For, the imagination of mind, such as desire, etc., determined by mind, is different from objects perceived to exist outside, on account of the latter being determined by two points in time. This objection is not valid. "Objects perceived to exist within, only as long as the thought about them lasts," signify those (subjective) ideas which are only determined by mind, i.e., such objects have no other time to determine them except that wherein the idea in the mind exists (when imagining such ideas) The meaning is that such (subjective) ideas are experienced at the time when they are imagined. "Objects related to two points of time" signify those external objects which are cognizable by others at some other point of time and which cognize the latter in their turn Therefore such objects are said to be mutually limited by one another As for example, when it is said that he remains till the cow is milked, the statement means, "The cow is milked as long as he remains and he remains as long as the cow is milked " A similar instance is the following: 'It is like that, that is like this " In this way, the objects perceived to exist outside mutually determine one another. Therefore they are known as "Dvayukālāḥ," that is, related to two points in time.
 
@@ -7775,12 +7853,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.16:** First He imagines the individual (soul), and then He imagines the different objects, external and personal. The individual gets his memory in accordance with the kind of thought impressions he has.
+
 What is the root of imagining that the personal and external objects are mutually related by way of causation? The answer is:
 
 Like the fancying of a snake in a rope He pūrvam kalpayate, first imagines; on the pure Self that is devoid of such characteristics; jīvam, the individual, that is a bundle of causes and effects expressing themselves through such beliefs as "I act; and mine are the (resulting) sorrows and happiness". After that, for his sake, He (the Lord) imagines different objects, such as the vital force and so on; bāhyān ādhyātmikān ca eva, both external and personal; dividing them into action, instruments, and results. What is the reason for that imagination? That is being stated. The individual that is imagined by (the Lord) Himself and is himself capable of imagination, gets a memory, yathāvidyaḥ, in accordance with the kind of thought impressions that the individual is possessed of; that fact is alluded to by tathāsmṛtiḥ, he is possessed of that kind of memory. Hence from the apprehension of some fancy as the cause, there follows the apprehension of the result;footnote{If there is eating and drinking, there follows satisfaction;} from that (awareness of causal relation) follows the memory of the cause and the effect, and from that follows their apprehension, as well as the awareness of the action and accessories that this apprehension of causality leads to and the awareness of the different results following from those actions etc.footnote{From the above awareness follows memory on another occasion; from that arises the awareness of the need of action with regard to similar factors that are supposed to lead to satisfaction; from that follows cooking, getting of rice, and producing the result.} From their awareness arises their memory; and from that memory again arises their awareness. In this way He imagines diversely the things, both personal and external, that are mutually the causes and effects.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.16:** First of all, is imagined the Jīva (the embodied being) and then are imagined the various entities, objective and subjective, that are perceived. As is (one's) knowledge so is (one's) memory of it.
 
 Though the objects perceived within, as mere mental impressions, are unmanifested, and though the objects perceived outside through the sense-organs such as eyes, etc., are known as manifested (gross entities), yet the distinctionfootnote{The distinction, etc.—This distinction between the gross objects and the subtle ideas is not due to anything substantial or real in the very nature of the objects. They belong to one and the same class, i e, both these are mere forms of thought or the imagined ideas of the perceiver Though there is this distinction of manifestedness and unmanifestedness, yet one cannot be less illusory than the other. For, we see the same distinction in dream experiences as well, yet the whole of dream is illusory or imagination of the mind} is not due to anything substantial in the nature of the (two kinds of) objects. For, such distinction is seen in dreams as well. What is, then, the cause of this distinction? Itfootnote{It is, etc—This distinction is due to the following reason. Ideas are cognized within the mind External objects are perceived by sense-organs such as the eyes, etc. The distinction regarding the nature of perceived objects is due to the nature of the organs by means of which they are perceived In spite of this difference ideas and physical objects do not admit of any distinction as regards their real nature. In dreams also there are sense-organs of the dream. There is therefore no real difference.} is only due to the difference in the use of sense-organs (by means of which these objects are perceived). Hence, it is established that the objects perceived in the waking state are as much imagination of the mind as those seen in the dream. footnote{Though, etc.—Objects perceived within the mind are mere products of imagination. The characteristic of such objects is their unmanifestedness Therefore they are known as "ideas" in contradistinction to "gross" objects perceived outside} footnote{Though, etc.—Those perceived to exist outside and cognized by different sense-organs are known as gross manifested objects and as such they are distinguished from ideas in the mind.}
 </details>
@@ -7909,12 +7991,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.17:** As a rope whose nature has not been well ascertained is imagined in the dark to be various things like a snake, a line of water, etc., so also is Self imagined variously.
+
 In the previous verse it has been said that the imagining of individuality is the root of all other imaginations. Through an illustration is being shown what that imagining of an individual soul is due to:
 
 As it happens in common experience that a rajjuḥ, rope; that is aniścitā, not well ascertained, in its true reality as "This is so indeed"; is vikalpitā, imagined if eating and drinking are absent, satisfaction is wanting; from this the fancy follows that eating etc. are the causes of satisfaction. variously, in hazy darkness, as a snake, a line of water, or a stick, just because its real nature has not been determined; for if the rope had been ascertained earlier in its own essence, there would not have been such imaginations as of a snake etc., as for instance, there is no such imagination with regard to the fingers in one's own hands. This is the illustration. Similarly, the Self is imagined to be an individual creature or the vital force etc., just because It has not been ascertained in Its true nature as pure intelligence, existence, and non-duality, and as different from such evils as cause and effect that are the characteristics of the world. This is the conclusion of all the Upaniṣads.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.17:** As the rope, whose nature is not really known, is imagined in the dark to be a snake, a water-line, etc., so also is the Ātman imagined (in various ways).
 
 What is the source of the imagination of various objects, subjective and objective, that are perceived and appear to be related to one another as cause and effect? It is thus explained:—The Jīva is of the nature of cause and effect and is further characterised by such ideas as "I do this, I am happy and miserable." Such Jīva is, at first, imagined in the Ātman which is pure and devoid of any such characteristics, like the imagination of snake in the rope. Then for the knowledge of the Jīva are imagined various existent entities, both subjective and objective, such as Prāṇa, etc., constituting different ideas such as the agent, action and the result (of action). What is the cause of this imagination? It is thus explained: It, the Jīva, who is the product of imagination and competent to effect further imagination, has its memory determined by its own inherent knowledge. That is to say, its knowledge is always followed by a memory, similar to that knowledge. Hence, from the knowledge of the idea of cause results the knowledge of the idea of the effect. Then follows the memory of both cause and effect. This memory is followed by its knowledge which results in the various states of knowledge characterised by action, actor and the effect. These are followed by their memory, which, in its turn, is followed by the states of knowledge In this way are imagined various objects, subjective and objective, which are perceived and seen to be related to one another as cause and effect. footnote{Subjective—Such as, pain and pleasure, knowledge, attachment, etc.} footnote{Objective—Such as, various objects perceived outside of us. These objects appear to cause various subjective feelings in us, which, in their turn, seem to create external objects Therefore, subjective and objective entities appear to be mutually related as cause and effect} footnote{Imagined—The Ātman itself imagines the idea of a Jīva through the power of Māyā} footnote{Ātman—Ātman, pure and unrelated, appears as the substratum of all ideas} footnote{Like, etc.—No illusory superimposition is possible without a real substratum. This is the reply to the Buddhistic nihilism.} footnote{Imagined—That is to say, by the Jīva itself through the power of Māyā which is postulated from the causal standpoint.} footnote{Hence, etc.—It is seen from common experience that the idea of food and drink is followed by the idea of satisfaction One is not possible in the absence of the other Following this method of agreement and difference we imagine thus From the idea of knowledge of food etc., which is the cause, follows the idea of the knowledge of satisfaction which is the effect Next day, we get the memory of this cause and effect experienced on the previous day. Then we have the idea of a duty which may be described as a result of the previous experience. Accordingly we begin the act of cooking, etc, with the help of rice, fuel, etc. After eating the food thus prepared, we derive certain definite states of knowledge characterised by the idea of satisfaction, etc.} This satisfaction inheres in us as the memory which stimulates us, next day, to similar action We perform the action which is followed by an identical result Thus ideas succeed one another and appear to be related as cause and effect. That these ideas need not have any counterpart in the gross physical world of the waking state can be understood by the analysis of the dream experiences. As a matter of fact, it cannot be rationally proved that even, in the waking state, an idea can produce a corresponding effect in the world perceived to exist outside of us.
 </details>
@@ -8059,10 +8145,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.18:** As illusion (on the rope) ceases and the rope alone remains when the rope is ascertained to be nothing but the rope, so also is the ascertainment about the Self.
+
 As on the ascertainment that it is rajjuḥ eva, nothing but a rope, all the imaginations disappear and there remains the rope alone without anything else, so also from the scriptural text, "Not this, not this" (Bṛ. IV iv. 22), establishing the Self as devoid of all worldly attributes, there dawns the light of the sun of realisation which leads to this ātma-viniścayaḥ, firm conviction about the Self, viz "All this is but the Self" (Ch. VII. xxv. 2), (the Self is) "without anterior or posterior, without interior or exterior" (Bṛ. II. v. 19), "He exists internally and externally, and hence He is birthless” (Mu. II. i. 2), “Undecaying, immortal, undying, fearless” (Bṛ. IV. iv. 25), “One indeed without a second” (Ch. VI. ii. 1).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.18:** When the real nature of the rope is ascertained all illusions about it disappear and there arises the conviction that it is the one (unchanged) rope and nothing else; even so is the nature of the conviction regarding Ātman.
 
 It has been said that the imagination of Jīva (the Jīva-idea) is the source of all (other) imaginations (ideas). What is the cause of this Jīva-idea? It is thus explained by an illustration:—It is found in the common experience that a rope, not known as such, is imagined, in hazy darkness, as snake, water-line, stick or any one of the many similar things. All this is due to the previous absence of knowledge regarding the real nature of the rope. If previously the rope had been known in its real nature, then the imagination of snake, etc., would not have been possible, as in the case of one's own fingers
 
@@ -8165,12 +8255,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.19:** (This Self) is imagined to be the infinite objects like Prāṇa (the Vital Force) etc. This is the Māyā of that self-effulgent One by which He Himself is deluded.
+
 If it be a well ascertained truth that the Self is but one, why is It imagined as so many infinite things like the Vital Force etc. that constitute phenomenal existence? To this hear the answer:
 
 Eṣā māyā, this is the Māyā tasya devasya, of that self-effulgent Self. As the magical spell, created by the magician, makes the very clear sky appear as though filled with leafy trees in bloom, similar is this Māyā of the self-effulgent One, by which He Himself seems to have become influenced like a man under delusion. It has been said, “My Māyā is difficult to get over” (G. VII. 14).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.19:** The Ātman is imagined as Prāṇa and other endless objects This is due to Māyā (ignorance) of the luminous (Ātman itself) by which It is (as it were) deluded.
 
 When it is determined that it is nothing but the rope alone, then all illusions regarding the rope disappear and the (non-dual) knowledge that there exists nothing else but the rope, becomes firmly established. Similar is the knowledge,—like the light of the sun—produced by the negative scriptural statements which deny all phenomenal attributes (in Ātman),—statements like “Not this”, “Not this”, etc., leading to the knowledge of the real nature of Ātman, as “All this is verily Ātman”, “(It is) without cause and effect, without internality and externality”, “(It is) ever without and within and beginningless”, “(It is) without decay and death, immortal, fearless, one and without a second.”
 </details>
@@ -8252,10 +8346,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.20:** Those who know Prāṇafootnote{Hiraṇyagarbha or immanent God. This is the view of the worshippers of Hiraṇyagarbha and of the Vaiśeṣikas.} consider Prāṇa
+
 (to be the reality that is the cause of the world). The knowers of the elements consider the elements to be so,footnote{The Lokāyata materialists swear by the four elements-- earth, water, fire, and air.} the knowers of qualities (guṇas) cling to the qualities,footnote{The Sāṁkhyas hold to Sattva, Rajas, and Tamas, that are the constituents (guṇas, lit. qualities) of Prakṛti.} and the knowers of the categories swear by them.footnote{The Śaivas hold to the Self, ignorance, and Śiva as the sources of the world.}
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.20:** Thosefootnote{Makes, etc.—Even when, under the influence of the juggler's illusion, the sky appears to be filled with trees, etc., it does not, in reality, lose its natural clearness} that know only Prāṇa,footnote{So, etc.—Māyā as the explanation of the manifold is from the causal standpoint Even when Ātman appears to be transformed into the universe, it does not, in reality, lose its non-dual character.} call It (Ātman) Prāṇa, those that know Bhūtas call It Bhūtas, those knowing Guṇas call It Guṇas, those knowing Tattvas, call It Tattvas.
 
 It it be definitely ascertained that Ātman is verily one, how could it be imagined as the endless objects like Prāṇa, etc., having the characteristics of the phenomenal experience? It is thus explained:—This is due to the Māyā (ignorance) inhering in the luminous Ātman As the illusion conjured up by the juggler makesfootnote{Makes, etc.—Even when, under the influence of the juggler's illusion, the sky appears to be filled with trees, etc., it does not, in reality, lose its natural clearness} the very clear sky appear covered with trees blooming with flowers and leaves, sofootnote{So, etc.—Māyā as the explanation of the manifold is from the causal standpoint Even when Ātman appears to be transformed into the universe, it does not, in reality, lose its non-dual character.} does this luminous Ātman become deluded, as it were, by his own Māyā. "My Māyā cannot be easily got over" declares the Gītā.
 
@@ -8332,6 +8430,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.21:** Those acquainted with the quarters (Pādas) call It quarters, those with objects, the objects, those with Lokas, the Lokas; those with Devas, the Devas.
+
 These different conceptions of Ātman are nothing but imaginations of the mind.
 
 Quarters--e g , Viśwa, Taijasa and Prājna Ātman, being without parts and also unrelated, cannot be really divided into quarters or parts
@@ -8345,6 +8445,11 @@ Lokas—such as Bhuh, Bhuvah and Svah These being three in number are limited
 Those, etc—i e., the Karma Mīmāmsakas or the believers in the Karma portions of the Vedas.
 
 Devas—Such as Agni (Fire), Indra, etc According to this theory, Agni, Indra, etc., the various conscious deities, though not occupying the actual position of God (Iśvara), apportion the results of our various works. The conception of a separate God is not necessary They cannot be the Ultimate Reality.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.21:** The knowers of the quarters (viz Viśva, Taijasa, and Prājña) consider the quarters to be the cause. The knowers of sense-objectsfootnote{The followers of Vātsyāyana and others.} consider the sense-objects to be so. According to the knowers of the worlds, the worlds constitute reality.footnote{The Paurāṇikas understand the earth, the intermediate world and heaven to be realities.} And the worshippers of the gods stand by the gods.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8467,7 +8572,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.23:** The Knowers of the subtle designate It as the subtle, the Knowers of the gross call It the gross. Those that are familiar with a Personality (having form), call It a person, and those that do not believe in anything having a form call It a void.
+
 Knowers—i.e., those who believe (or take) the Ātman to be subtle like an atom. Subtle—This theory is irrational, for, we feel consciousness simultaneously all over the body. Knowers—A sect of materialists who believe the gross body to be real. Gross—The gross body cannot be the Ultimate Reality as a dead or sleeping man, in spite of the body being in existence, is unconscious. Any single limb of the body is insentient. Therefore even their aggregate cannot constitute the conscious Reality. Those, etc.—i.e., the Āgamikas who believe a person, e.g., Siva with a trident or Vishnu with a disc, to be the Ultimate Reality. These are also imaginary. Person—This is also an illusion. Those, etc.—i.e., the Buddhistic ritualists. Void—The idea that the Ultimate Reality is an absolute void is also an illusion, as a void cannot be the substratum of the positive fact of the empirical universe
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.23:** People conversant with the subtle consider reality also to be so, while others dealing with the gross consider it to be so. The worshippers of God with forms consider reality as possessed of forms,footnote{e.g. Śiva or Viṣṇu.} whereas those who swear by formlessnessfootnote{The Nihilists.} call it a void.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8532,7 +8644,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.24:** The Knowers of time call It time, the Knowers of space (ether) call It space (ether). Those versed in disputation call It the problem in dispute and the Knowers of the worlds call It the worlds
+
 Knowers, etc.—Such as the astrologers. Time—This theory is also fallacious as time is divided into various parts as moment, minute, hour, etc Time is also an object of the perceiving mind Worlds—This is also an illusory conception.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.24:** The calculators of time (the astrologers) call it time. The knowers of the directions consider them real. The dabblers in theoriesfootnote{That the metals, mantras, etc. hold in them the secret of immortality.} accept these to be so. And the knowers of the universe consider the (fourteen) worlds to be so.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8587,11 +8706,18 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.25:** The Cognizers of the mind call It the mind; of the Buddhi (intellect) the Buddhi; of the Chitta (mind-stuff), the Chitta, and the Knowers of Dharma (righteousness) and Adharma (unrighteousness) call It the one or the other.
+
 Cognizers, etc.—i e, a sect of the materialists. Mind—This theory is not also tenable as mind is also an object, an instrument of the perceiving ego. Of, etc.—They are a class of Buddhists Buddhi—This is also a wrong view of the Reality, as the functionings of Buddhi disappear at the time of deep sleep. Further Buddhi is also an object cognized by the perceiver. Chitta—Chitta is an aspect of mind which has no particular external form. It cannot be Ātman for the reasons given regarding mind.
 
 Knowers, etc —i e , the Mīmāmsakas
 
 The one, etc.—None of these can be the Ultimate Reality because they have no absolute standard. They vary with different conditions of time and country
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.25:** The knowers of the mindfootnote{A class of materialists.} call it the Self, whereas the knowers of intelligencefootnote{A class of Buddhists.} take it for the reality. The knowers of ideasfootnote{The Buddhists who swear by subjective ideas without corresponding external things.} consider them to be the reality. And the knowers of virtue and vicefootnote{The Mīmāṁsakas.} attribute reality to them.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8668,6 +8794,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.26:** Some say that the Reality consists of twenty-five categories, others twenty-six, while there are others who conceive It as consisting of thirty-one categories and lastly people are not wanting who think such categories to be infinite.
+
 Some—i.e., the Sāmkhyas according to whom the Reality consists of twenty-five categories, viz, Prakriti, Mahat, Ahamkāra, five Tanmātras (subtle elements), five organs of perception, five organs of action, five objects, mind and the Purusha
 
 Others—i.e., the followers of Patanjali who add Iśwara to the categories of the Sāmkhyas
@@ -8675,6 +8803,11 @@ Others—i.e., the followers of Patanjali who add Iśwara to the categories of t
 Others—i.e., the Pāsupatas who add to the categories of Sāmkhyas sıx more, vız, Rāga, Avidyā, Kāla, Kalā, Māyā and Niyati.
 
 The mutual contradictions among these different schools prove the fallacious character of their theories The difference of opinion is due to the ignorance of the nature of Reality.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.26:** Some say that reality is constituted by twenty-five principles,footnote{Puruṣa (the conscious individual soul), Pradhāna or Prakṛti (Nature), Mahat (intelligence), Ahaṁkāra (egoism), the five subtle elements, five senses of perception, five organs of action, five sense-objects, and mind. This is the Sāṁkhya view.} while others speak of twenty-six.footnote{The above 25 and God according to Patañjali.} Some say that it consists of thirty-one categories,footnote{The Pāśupatas add rāga (attachment), avidyā (ignorance), niyati (fate), kālakalā (divisions of time), and Māyā (cosmic illusion) to the above 26.} while according to others they are infinite.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8741,6 +8874,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.27:** Adepts in human dealings say that the people (that is to say, people's pleasures) are the real things. People conversant with the stages of life hold those to be the reality. The grammarians hold the view that words belonging to the masculine, feminine, and neuter genders are the reality; while others know reality to be constituted by the higher and lower (Brahmans).
+</details>
+
+<details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.27:** Those who know only to please others call It (Reality) such pleasure, those who are cognizant of the Āśramas call It the Āśramas, the grammarians call It the male, female or the neuter, and others know It as the Parafootnote{[^4] Para, etc.—i.e., the Brahman who is regarded as high and low. An entity, subject to division of any sort, can never be the Supreme Reality.} and Apara.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लोकांल्लोकविदः प्राहुराश्रमा इति तद्विदः ।
@@ -8806,7 +8949,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.28:** People conversant with creation call creation to be the reality. The knowers of dissolution call it dissolution. The knowers of subsistence call it subsistence. All these ideas are for ever imagined on the Self.
+
 (20-28). Prāṇa means Prājña, the Self in the state of latency. Everything else, ending with subsistence, is only His product. And similarly all other popular ideas, conceived by every being, like a snake etc. on a rope, are mere imaginations on the Self that is devoid of all of them; and these are caused by ignorance consisting in the non-determination of the nature of the Self. This is the purport (of these verses) as a whole. No attempt is made to explain each of the words in the verses starting with the word Prāṇa, since this is of little practical value and since the meanings of the terms are clear.
+</details>
+
+<details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.28:** The Knowersfootnote{[^1] Knowers, etc.—i.e., the Paurāṇikas (the believers in Mythology) who believe in the reality of creation, preservation and destruction.} of creation call It creation, the Knowers of dissolution describe It as dissolution and the believers in subsistence believe It to be subsistence. Really speaking, allfootnote{[^2] All these—i.e, those enumerated above and which may be enumerated by others in future} these ideas are always imaginedfootnote{[^3] Imagined—So long as men are given to imagining, they have recourse to all such imaginations regarding Ātman But Ātman, from its own standpoint, does not imagine anything. It is because all these ideas, described above, are mere imaginations, that they cannot be the underlying Reality.} in Ātman.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8907,10 +9057,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.29:** Anyone to whom a teacher may show a particular object (as the reality) sees that alone. And that thing, too, protects him by becoming identified with him. That absorption leads to his self-identity (with the object of attention).
+
 To be brief, yasya, anyone to whom; a teacher or any other trustworthy person; darśayet, may show; any bhāvam, positive object, enumerated or not, from among such things as Prāṇa and the rest, by saying "This is verily the reality"; saḥ, he (that instructed man); paśyati, sees; taṁ bhāvam, that object, by identifying it with himself either as "I am this" or "This is mine". Ca, and; saḥ, that, that object that was shown; avati, protects; tam, him, that seer; asau bhūtvā, by becoming one with him, with that aspirant; that is to say, that object occupies his attention to the exclusion of all others and keeps him confined within itself. Tadgrahaḥ, state of being taken up with that, absorption in it under the idea, "This is the reality". That absorption, samupaiti tam, approaches him, viz the acceptor (of the thing); that is to say, it culminates in identification with him.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.29:** He (the inquirer) cognizes only that idea that is presented to him (by the teacher). It (Ātman) assumes the form (of what is cognized) and thus protects (the inquirer) Possessed by that (idea) he realises it (as the sole essence).
 
 20-28 Prāṇa means Prājna (the Jiva associated with deep sleep) and Bījātmā (the causal self). All the entities from Prāṇa to the Sthiti (subsistence) are only various effects of Prāṇa. These and other popular ideas of their kind, imagined by all beings, are like the imaginations of the snake, etc., in the rope, etc. These are through ignorance (falsely) imagined in Ātman which is freefootnote{Free from, etc — Ātman is free from all these imaginations It is because of the ignorance of the real nature of the Ātman that it is thought to be the substratum of all imaginations No useful purpose can be served by the discussion of imaginations which are unreal and illusory.} from all these distinctions These fancies are due to the lack of determination of the real nature of the Self This is the purport of these ślokas. No attempt is made to explain the meaning of each word in the texts, beginning with Prāṇa, etc, on account of the futility of such effort and also on account of the clearness of the meaning of the terms.
 </details>
@@ -8987,12 +9141,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.30:** Through these things that are (really) non-different (from the Self), this One is presented as though really different. He who truly
+
 knows this grasps (the meaning of the Vedas) without any hesitation.
 
 Etaih, through these, viz Prāṇa, etc.; apṛthagbhāvaiḥ, through these things that are non-different, from the Self; eṣaḥ, this One, the Self; lakṣitaḥ, is pointed out, is believed in by the ignorant; pṛthak eva iti, as though really different, just as a rope is considered to be diverse imaginary things like snake etc. This is the meaning. The idea is this: Just as to the discriminating people, the snake etc. do not exist apart from the rope, so also Prāṇa etc. have no existence apart from the Self. And this is in accord with the Vedic text, "All these are (but) the Self" (Bṛ. II. iv. 6). Yaḥ Veda, he who knows; evam, thus: tattvena, truly;—knows from Vedic texts and from reasoning, that all things imagined on the Self are unreal apart from the Self, like the snake imagined in the rope, and knows that the Self is transcendental and untouched by illusion; saḥ, he; kalpayate, (is the same as kalpayati), grasps, the meanings of the Vedas in their respective contexts; aviśaṅkitaḥ, without any hesitation; he understands that a certain passage means this and a certain other means that. For a verse of Manu says, "None but a knower of the Self can understand truly the purport of the Vedas; none but a knower of the Self can derive any benefit from the valid means of knowledge"footnote{This is Ānanda Giri's interpretation of the word kriyāphala, where kriyā (action) stands for any valid means of knowledge; and its phala (result) is the knowledge of Reality; for even kriyā in the sense of Vedic rites etc. is meant to serve the purpose of illumination by purifying the aspirant's heart.} (Manu, VI. 82).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.30:** This Ātman, though non-separate from all these, appears as it were separate. One who knows this truly imagines (interprets) (the meaning of the Vedas) without hesitation. footnote{Prāṇa—All interpretations of Ātman must be included in the Prāṇa as Prāṇa or the causal Self, is the highest manifestation of Ātman in the relative plane.} footnote{Realises, etc.—It is because such inquirer, for want of proper discrimination, accepts the words of the teacher as the highest truth. The teacher also, realising the limited intellectual capacity of the student, teaches him, at first, only a partial view of truth.}
 
 What more is to be gained (by this kind of endless discussion) ? Whatever idea or interpretation of such things as Prāṇa,footnote{Free from, etc — Ātman is free from all these imaginations It is because of the ignorance of the real nature of the Ātman that it is thought to be the substratum of all imaginations No useful purpose can be served by the discussion of imaginations which are unreal and illusory.} etc., narrated above or omitted, is shown to the inquirer by the teacher or other trustworthy person, he realises that as the sole essence (Ātman), i.e., he understands that as "I am that or that is mine". Such conception about Ātman as is revealed to the inquirer, appears to him as the sole essence and protects him, i.e., keeps him away from all other ideas (because it appears to him as the highest ideal). Onfootnote{On account, etc.—Such student only gets a partial view of Reality though he takes it as the sole essence. He shuts his eyes to other views. On account of his single-minded devotion to that ideal he becomes intolerant of other view-points. But he who takes a particular fancy to be the Reality and condemns other fancies as untrue, has not realised the Highest Truth. For, to a knower of Reality, all imaginations are identical with Brahman and hence have the same value. This is the mistake generally committed by the mystics who, for want of the faculty of rational discrimination, do not see any truth in the views of others.} account of his devotion (attachment) to that ideal, he realises it as the sole essence, i.e., attains his identity with it.
 </details>
@@ -9105,12 +9263,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.31:** Just as dream and magic are seen to be unreal, or as is a city in the sky, so also is this whole universe known to be unreal from the Upaniṣads by the wise.
+
 It is being stated that the unreality of duality that is established logically is also derived from the valid evidence of Vedānta:
 
 Svapna-māye, dream and magic, though unreal, being constituted by unreal things, are considered by the non-discriminating people to be constituted by real things. Again, just as gandharvanagaram, an illusory city in the sky—appearing to be full of shops replete with vendable articles, houses, palaces, and villages bustling with men and women—is seen to vanish suddenly before one's very eyes; or just as the svapna-māye, dream and magic; dṛṣṭe, that are visible to the eye; are unreal; tathā, similarly; idam viśvam, this whole universe, this entire duality; dṛṣṭam, is viewed; as unreal. Where? That is being stated. Vedānteṣu, in the Upaniṣads, as for instance in, “There is no difference whatsoever in It” (Bṛ. IV. iv. 19; Ka. II. i. 2), “The Lord on account of Māyā is perceived as manifold” (Bṛ. II. v. 19), “This was but the Self in the beginning—the only entity” (Bṛ. II. iv. 17), “In the beginning this was indeed Brahman, one only” (Bṛ. I. iv. 11), “It is from a second entity that fear comes” (Bṛ. I. iv.2), “But there is not that second thing” (Bṛ. IV. iii. 23), “But when to the knower of Brahman everything has become the Self” (Bṛ. IV. v. 15), and so on. (This is known) vicakṣaṇaiḥ, by those who are better acquainted with things, by the enlightened. This view is supported by the following Smṛti text of Vyāsa: "(This universe) is viewed (by the wise) as (unreal) like a chink on the ground that a rope appears to be in darkness, or as always (unstable) like a bubble on rain water, devoid of bliss, and ceasing to exist after dissolution."
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.31:** As are dreams and illusion or a castle in the air seen in the sky, so is the universe viewed by the wise in the Vedānta.
 
 Though this Ātman is verily non-separatefootnote{Non-separate—It is because that which is superimposed cannot exist apart from the substratum. Therefore the Prāṇa, etc., which are superimposed upon Ātman, are non-separate from Ātman from the standpoint of Reality} from these, the Prāṇa, etc.,—like the rope from such imaginary ideas as the snake, etc.,—it appears as separate to the ignorant persons. But to the Knower (of truth), the Prāṇa, etc., do not exist apart from Ātman, just as the snake, etc., falsely imagined in the rope, do not exist apart from the rope. For, the Śruti also says, "All that exists is verily Ātman" One who thus knows truly, that is, from scriptures as well as by reasoningfootnote{Reasoning—That is, the reasoning described in the fourth text of this chapter That which is accepted on the authority of the Śruti can also be demonstrated by reasoning} that Prāṇa, etc., falsely imagined in Ātman, do not exist separately from Ātman (as in the illustration) of the (illusory) snake and the rope, and further knows that Ātman is ever purefootnote{Ever pure, etc —Even while Ātman is imagined by the ignorant as Prāṇa, etc., it is known to the Jñānī (Knower of Truth) as pure and simple and free from all imaginations. For, to the Jñānī such imaginations as Prāṇa, etc., are identical with Ātman.} and free from all imaginations,—construes, without hesitation, the text of the Vedas according to its division. That is to say, he knows that the meaning of this passage is this and of that passage is that. None but the Knower of Ātman is able to know truly the (meaning of the) Vedas. "None but the Knower of Ātman is able to derive any benefit from his actions," says Manu. For him, Ātman never undergoes any modifications. He knows "All that exists is verily Ātman"
 
@@ -9185,6 +9347,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.32:** There is no dissolution, no origination, none in bondage, none striving or aspiring for salvation, and none liberated. This is the highest truth.
+
 This verse is meant to sum up the purport of this chapter. If from the standpoint of the highest Reality, all duality is unreal, and the Self alone exists as the only Reality, then it amounts to this that all our dealings, conventional or scriptural, are comprised within the domain of ignorance, and then there is na nirodhaḥ, no dissolution, nirodha being the same as nirodhana, stoppage. Utpattiḥ, origination. Baddhaḥ, one under bondage, a transmigrating individual soul. Sādhaka, one who strives for liberation. Mumukṣuḥ, one who hankers after liberation. Muktaḥ, one who is free from bondage. In the absence of origination and dissolution, bondage etc. do not exist. Iti eṣā paramārthatā, this is the highest truth. How can there be absence of origination and dissolution? The answer is: Because of the absence of duality. The non-existence of duality is established by various Vedic texts such as, "Because when there is duality, as it were” (Bṛ. II. iv. 14), “(He goes from death to death) who sees difference as it were in It” (Bṛ. IV. iv. 19; Ka. II. i. 10). “All this is but the Self” (Ch. VII. xxv. 2), “All this is but Brahman” (Nṛ. U. 7), “One without a second” (Ch. VI. ii. 1), (“This Brahman, . . . ), and this all are the Self” (Bṛ. II. iv. 6, IV. v. 7). Origination or dissolution can belong only to a thing that has existence, and not to one that is non-existent like the horn of a hare. Nor can the non-dual have either birth or death. For it is a contradiction in terms to say that a thing is non-dual and yet has birth and death. And as for our empirical experience of Prāṇa etc., it has been already stated that it is all a superimposition on the Self like a snake on a rope. For such a mental illusionfootnote{A creation of the ignorance subsisting in the mind.} as the fancying of a rope for a snake does not either originate from or merge in the rope.footnote{For the birth or death of an illusion is equally illusory. If these be objectively real, the snake should be perceived by all who see the rope.} Nor does the rope-snake originate in the mind and merge there,footnote{For if birth and death are only subjective, the snake should not be perceived outside.} nor does it do so from both (the rope and the mind).footnote{For it is not experienced as such.} Similar is the case with duality which is equally a mental illusion, for duality is not perceived in a state of concentration or deep sleep. Therefore it is established that duality is a mere figment of the brain. And therefore it has been well said that since duality does not exist, the highest truth consists in the non-existence of dissolution and the rest.
 
 Objection: If such be the case, then the scriptures have for their objective only the proving of the non-existence of duality, not the proving of the existence of non-duality, the two objectives being contradictory. And as a result, one will be landed into Nihilism, inasmuch as non-duality has no evidence in its support and duality is non-existent.
@@ -9211,6 +9375,8 @@ illusion. Therefore there can be no question of Nihilism even on the supposition
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.32:** There is no dissolution no birth, none in bondage, none aspiring for wisdom, no seeker of liberation and none liberated. This is the absolute truth.
 
 The unreality of duality has been demonstrated by reason The same also can be deduced from the evidence of Vedānta scriptures Therefore it is stated:—Dream and illusion, though unreal in their true nature, are admitted in spite of their unreality as real by the ignorant As an imaginary city in the sky, filled with shops full of vendable articles, houses. palaces and villages frequented by men and women, though appearing real to us, is seen to vanish suddenly as dream and illusion, which are known to be unreal (though they appear to be real),—so also is perceived this entire duality of the universe to be unreal. Where is this taught? This is thus taught in the Vedānta scriptures. "There is no multiplicity here." "Indra (assumed diverse forms) through the powers of Māyā." "In the beginning all this existed as Brahman " "Fear rises verily from duality." "That duality does never exist " "When all this has become Ātman then who can see whom and by what?" In these and other passages, the wise men, i.e., those who see the real nature of things, declare (the unreal nature of the universe). The Smriti of Vyāsa also supports this view in these words -- "This duality of the universe, perceived by the wise like a hole seen in darkness in the ground, is unstable like the bubbles that appear in rain-water, always undergoing destruction, ever devoid of bliss and ceasing to exist, after dissolution."footnote{Reason--It has been demonstrated at the beginning of this chapter that the illusion of duality can be established by reason independent of Scriptures.} footnote{Evidence, etc --If a conclusion arrived at by reasoning and corroborated by actual experience is further supported by the words of the teacher and the Scriptures, then alone it can be accepted as true.}
 </details>
@@ -9585,12 +9751,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.33:** This Self is imagined to be the unreal things and also to be non-dual; and these perceived things are also imagined on the non-dual Self. Therefore non-duality is auspicious.
+
 The reason for the preceding verse is being adduced:
 
 In (such illusions as) "This is a snake", "This is a stick", "this is a streak of water", etc. the very thing called rope is imagined to be such unreal things as a snake, a streak of water, etc. and also as the one real thing—the rope; similarly, the Self is imagined to be such multifarious unreal things as Prāṇa etc. which do not exist. But this is not done from the standpoint of reality, for nothing can be perceived by anybody unless the mind is active, nor can the Self have any movement. And things, perceivable to the unsteady mind alone, cannot be imagined to subsist in reality.footnote{"Diversity perceived on the motionless Self cannot be fancied to have real existence" is the interpretation according to Ānanda Giri who takes "motionless" as the synonym of pracalita, that in which motion is absent.} Therefore though the Self is ever of the same nature, It alone is imagined to be such unreal things as Prāṇa etc., and again as existing in Its own nature of non-duality and absolute Reality. It is supposed to be the substratum of everything, just as a rope is of the snake etc. And those perceived entities, too, viz Prāṇa and the rest, are imagined on the Self alone that is non-dual and absolute Reality, for no illusion can be perceived that is without a substratum. Thus since non-duality is the substratum of all illusion, and since this non-duality is ever unchanging in its own nature, advayatā, non-duality; is śivā, auspicious, even in the state of illusion. But the illusions alone are evil, for they generate fear like that from the snake seen on a rope for instance. Non-duality is free from fear; hence that alone is auspicious.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.33:** This (the Ātman) is imagined both as unreal objects that are perceived and as the non-duality. The objects (Bhāvas) are imagined in the non-duality itself. Therefore, non-duality (alone) is the (highest) bliss.
 
 This verse sums up the meaning of the chapter. When duality is perceived to be illusory and Ātman alone is known as the sole Reality, then it is clearly established that all our experiences, ordinary or religious (Vedic), verily pertain to the domain of ignorance. Then one perceives that there is no dissolution, i.e., destruction (from the standpoint of Reality); no birth or creation, i.e., coming into existence; no one in bondage, i.e., no worldly being, no pupilage, i.e., no one adopting means for the attainment of liberation, no seeker after liberation, and no one free from bondage (as such bondage does not exist). The ultimate Truth is that the state of bondage, etc., cannot exist in the absence of creation and destruction. How can it be said that there is neither creation nor destruction? It is thus replied:—There is no duality (at any time). The absence of duality is indicated by such scriptural passages as, “When duality appears to exist....” “One who appears to see multiplicity ...” “All this is verily Ātman.” “Ātman is one and without a second.” “All that exists is verily the Ātman”, etc. Birthfootnote{Birth—etc.} or death can be predicated only of that which exists and never of what does not exist, such as the horns of a hare, etc. Thatfootnote{That—i.e., Ātman.} which is non-dual (Advaita) can never be said to be born or destroyed. That it should be non-dual and at the same time subject to birth and death, is a contradiction in terms. Itfootnote{It—Refer to Kārikā 33.} has already been said that our dual experience characterised by (the activities of) Prāṇa, etc., is a mere illusion having Ātman for its substratum, like the snake imagined in the rope which is its substratum. The imagination characterised by the appearance of the snake in the rope cannot be produced from nor dissolved in the rope (i.e., in any external object), nor is produced from the imaginary snake or dissolved in the mind, nor even in both (i.e., the rope and the mind). Thus duality being non-different from mental (subjective) imagination (cannot have a beginning or an end). For, duality is not perceived when one's mental activities are controlled or in deep sleep. Therefore it is established that duality is a mere illusion of the mind. Hence it is well said that the ultimate Reality is the absence of destruction, etc., on account of the non-existence of duality (which exists only in the imagination of the mind).
 
@@ -9815,10 +9985,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.34:** This world, when ascertained from the standpoint of the Self does not continue to be different. Nor does it exist in its own right. Nor do phenomenal things exist as different or non-different (from one another or from the Self). This is what the knowers of Truth understand.
+
 Why, again, is non-duality auspicious? Inauspiciousness is to be found where there is diversity or, in other words, where there is difference of one thing from another. For idam, this, the manifold phenomenal world, consisting of Prāṇa, etc.; when ascertained ātmabhāvena, from the standpoint of the supreme Self, the non-dual and absolute Reality; does not continue to be nānā, multiple or different in substance, just as an illusory snake has no separate existence when it is found out with the help of a light to be identical with the rope. Besides, this world never exists svena, in its own nature, in the form of Prāṇa etc., because of its having been imagined like a snake on a rope. Similarly, the objects, called Prāṇa etc., are not distinct from each other in the sense that a buffalo exists as something different from a horse. Accordingly, just because of the unreality (of duality) there is nothing that can exist as non-separate from one another or from the supreme Self. The Brāhmaṇas, the knowers of the Self; viduḥ, realised, the supreme Reality; iti, thus. Hence non-duality is auspicious, for it is free from the causes of evil. This is the purport.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.34:** This manifold does not exist as identical with Ātman nor does it ever stand independent by itself It is neither separate from Brahman nor is it non-separate. This is the statement of the wise.
 
 The reason for the interpretation of the previous verse is thus stated: Just as in a rope, an unreal snake, streak of water or the like are imagined, which are non-separate (non-dual) from the existing rope,—the same (rope) being spoken of as this snake, this streak of water, this stick or the like,—even so this Ātman is imagined to be the innumerable objects such as Prāṇa, etc, which are unreal and perceived only through ignorance, but not from the standpoint of the ultimate Reality. For, unless the mind is active nobody is ever able to perceive any object But no action is possible for Ātman. Therefore the objects that are perceived to exist by the active mind can never be imagined to have existence from the standpoint of ultimate Reality. It is therefore this (non-dual) Ātman that alone is imagined as such illusory objects as Prāṇa, etc., which are perceived, as well as the non-dual and ultimately real Ātman (which is the substratum of illusory ideas, such as Prāṇa, etc.) in the same manner as the rope is imagined as the substratum of the illusion of the snake. Though always one and unique (i e., of the nature of the Ātman), the Prāṇa, etc, the entities that are perceived, are imagined (from the standpoint of ignorance) as having the non-dual and ultimately real Ātman as their substratum. For, no illusion is ever perceived without a substratum. As "non-duality" is the substratum of all illusions (from the standpoint of ignorance) and also as it is, in its real nature, ever unchangeable, non-duality alone is (the highest) bliss even in the state of imagination, i.e., the empirical experiences. Imaginations alone (which make Prāṇa, etc, appear as separate from Ātman) are the cause of miseryfootnote{Misery, etc —Kalpanā or imagination that makes the Bhāvas, or the objects that are perceived, appear as separate from Brahman is the source of fear, as in that state of duality people} These imaginations cause fear, etc, like the imaginations of the snake, etc, in the rope. Non-duality is free from fear and therefore it is the (highest) bliss. footnote{Unreal—It is because the one characteristic of these perceived forms of objects is their changeability} footnote{For, etc —From the standpoint of Ultimate Reality, there is no kalpanā, or ideation which makes the Bhāvas or the perceived objects appear as separate from Brahman From that standpoint Brahman is always, everything and everywhere This ideation is due to ignorance—an explanation which is given from the empirical standpoint.} footnote{The non-dual, etc —This non-dual characteristic of the Ātman is a correlative of the duality Hence this conception of non-duality is not free from ignorance. In contrast to the changeable Bhāvas, the Ātman is imagined as the non-dual entity. Hence they stand and fall together Ātman is beyond all Kalpanā or mental activity Therefore Ātman, from the highest standpoint, cannot be called one, if the term is used as a contrast to the many or duality. Non-duality is a negation of all thought of duality.} footnote{Though, etc.—Such entities as Prāṇa, etc., which are perceived to exist, are from the highest standpoint identical with Ātman. They are like the dream objects which are found, on waking up, to be identical with the mind Only from the waking standpoint we know them as illusion, and seeking a cause for such illusion we point out Ātman as its substratum} footnote{Even, etc —Even when the mind moves in the empirical plane, it attains peace when it discovers the unity underlying the variety Non-duality alone dispels our doubt and makes us happy} are assailed with all kinds of fear arising from hatred, jealousy, animosity, etc. When the snake, imagined in the rope, is perceived to be other than the rope, it gives rise to all kinds of fear, etc.
 
@@ -9979,12 +10153,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.35:** This Self that is beyond all imagination, free from the diversity of this phenomenal world, and non-dual, is seen by the contemplative people, versed in the Vedas and unafflicted by desire, fear, and anger.
+
 The perfect realisation, as described above, is being extolled:
 
 Munibhiḥ, by the constantly contemplative people, by the discriminating ones; from whom have been removed for ever attachment, fear, envy, anger, and all other faults; vedapāragaiḥ, by those who have understood the secrets of the Vedas, by the enlightened souls; by those who are ever devoted to the purport of the Vedas; dṛṣṭaḥ, is realised; ayam, this Self; which is nirvikalpaḥ, devoid of all imaginations; and which is prapañcopaśamaḥ: prapañca is the vast expanse of the variegated phenomenal world, and the Self in which there is the upaśama, total negation, of this, is the prapañcopaśama. And therefore It is advayaḥ, without a second. The idea is that the supreme Self is realisable only by the men of renunciation who are free from blemishes, who are learned, and who are devoted to the secrets of the Upaniṣads, but not so by the logicians and others whose hearts are tainted by attachment etc. and whose philosophies are enamoured of their own outlooks.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.35:** By the wise, who are free from attachment, fear and anger and who are well versed in the meaning of the Vedas, this (Ātman) has been verily realised as totally devoid of all imaginations (such as those of Prāṇa, etc.), free from the illusion of the manifold, and non-dual.
 
 Why is non-duality called the highest bliss? One suffers from misery when one finds differences in the form of multiplicity, i.e., when one finds an object separate from another For,footnote{For, etc —Does this insentient manifold exist as one with Ātman? This position is untenable as the sentient Ātman and insentient universe can never be identical. For, if it be admitted that the manifold is identical with Ātman which is one and without a second, then multiplicity cannot exist} when this manifold of the universe with the entire relative phenomena consisting of Prāṇa, etc., imagined in the non-dual Ātman, the ultimate Reality, is realised to be identical with the Ātman, the Supreme Reality, then alone multiplicity ceases to exist, i.e., Prāṇa, etc., do not appear to be separate from Ātman. Itfootnote{It is, etc.—The snake which in the darkness appeared to be} is just like the snake that is imagined (to be separate from the rope) but that does no longer remain as such when its true nature is known with the help of a light to be nothing but the rope This manifold (Idam) does never really exist as it appears to be, that is to say, in the forms of Prāṇa, etc, because it is imaginary just like the snake seen in the place of the rope. Therefore different objects, such as Prāṇa, etc., do not exist as separate from one other as a buffalo appears to be separate from a horse The idea of separation being unreal, there is nothing which exists as separate from an object of the same nature or from other objects (of different nature). The Brāhmaṇas, i.e., the Knowers of Self, know this to be the essence of the ultimate Reality. Therefore the implication of the verse is that non-duality alone, on account of the absence of any cause that may bring about misery, is verily the (highest) bliss. separate from the rope is known, with the help of a light, to be the same as the rope. The light does not show that the rope is identical with the snake, as such identity is an impossibility, but it reveals that the only thing that exists is the rope and even that which appeared as the snake in the dark was nothing but the rope. Similarly, Ātman alone exists and the phenomenon, which appears through ignorance to be separate from Ātman, is also Ātman from the standpoint of truth.
 
@@ -10107,10 +10285,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.36:** Therefore, after knowing it thus, one should fix one's memory on (i.e. continuously think of) non-duality. Having attained the non-dual, one should behave in the world as though one were dull-witted.
+
 Since non-duality is auspicious and free from fear by virtue of its being by nature devoid of all evil, therefore viditvā enam, having known it, evam, thus; yojayet smṛtim, one should fix one's memory, advaite, on non-duality; one should resort to one's memory for the realisation of non-duality.footnote{Even after knowing the import of the Upaniṣad, there is need of continuously revolving in one's mind those ideas so that they may become firmly rooted.} And having comprehended that non-duality etc., having realised directly and immediately the Self that is beyond hunger etc., birthless, and above all conventional dealings, after attaining the consciousness, "I am the supreme Brahman," lokam ācaret, one should behave in the world; jaḍavat, like a dull-witted man, that is to say, without advertising oneself as "I am such and such".
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.36:** Therefore knowing the Ātman to be such, fix your attention on non-duality. Having realised non-duality behave in the world like an insensible object. footnote{Extolled—The purpose of this praise is to attract the attention of the pupils towards the realisation of Truth.} footnote{Always—The student fails to realise Truth if his mind is, at any moment, clouded by passion, etc It is therefore laid in the Vedānta that a student, before aspiring to realise Truth, must be well-established in the fourfold pre-requisites, such as, discrimination between the real and the unreal, renunciation of the unreal, total self-control and a strong hankering after realisation.} footnote{Do realise—This is to refer to the contention of the agnostics that Reality is ever unknown and unknowable. Reality can certainly be known and realised if the student has got the necessary equipments for such realisation}
 
 The perfect knowledge as described above, is thus extolled. The sages who are always free from all blemishes such as attachment, fear, spite, anger, etc., who are given to contemplation, who can discriminate between the real and the unreal and who can grasp the essence of the meaning of the Vedas, i.e., who are well versed in the Vedānta (i e, the Upanishads) do realise the real nature of this Ātman which is free from all imaginations and also free from the illusion of the manifold. This Ātman is the total negation of the phenomena of duality and therefore it is non-dual. The intention of the Śruti passage is this. The Supreme Self can be realised only by the Sannyāsins (men of renunciation) who are free from all blemishes and who are enlightened regarding the essence of the Upanishads and never by others, i e., those vain logicians whose mind is clouded by passion, etc., and who find truth onlyfootnote{Only, etc.—It is only the ignorant person who says that his vision of Reality is alone true. But to a wise man everything is Brahman To him anything that may be called non-Brahman is ever non-existent} in their own creeds and opinions.
 </details>
@@ -10195,12 +10377,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.37:** The mendicant should have no appreciation or greetings (for others), and he should be free from rituals. He should have the body and soul as his support, and he should be dependent on circumstances.
+
 It is being stated as to what should be the code of conduct according to which he should behave in the world:
 
 Giving up all such activities as appreciation or greeting; that is to say, having given up all desire for external objects and having embraced the highest kind of formal renunciation, in accordance with the Vedic text, "Knowing this very Self, the Brāhmaṇas renounce (... and lead a mendicant life)" (Bṛ. III. v. 1), and the Smṛti text, "With their consciousness in that (Brahman) their Self identified with That, ever intent on That, with That for their supreme goal" (G. V. 17). Cala, changing, is the body, since it gets transformed every moment; and acala, unchanging, is the reality of the Self. Whenever, perchance, impelled by the need of eating etc., one thinks of oneself as "I" by forgetting the reality of the Self that is one's niketa, support, one's place of abode, and that is by nature unchanging like the sky, then the cala, changing body, becomes his niketa, support. The man of illumination who thus has the changing and the unchanging as his support, but not the man who has external objects as his support, is the calācalaniketa. And he bhavet, should be; yādṛcchikaḥ, dependent on circumstances; that is to say, he should depend entirely on strips of cloth, coverings, and food that come to him by chance for the maintenance of the body.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.37:** The man of self-restraint should be above all praise, salutation and all rites prescribed by the Smṛiti in connection with the departed ancestors. He should have this body and the Ātman as his support and depend upon chances, i.e., he should be satisfied with those things for his physical wants, that chance brings to him.
 
 As non-duality, on account of its being the negation of all evils, is bliss and fearlessness, therefore knowing it to be such, direct your mind to the realisation of the non-dual Ātman In other words, concentrate your memory to the realisation of non-duality alone. Having known this non-dual Brahman which is free from hunger, etc., unborn and directly perceptible as the Self and which transcends all codesfootnote{Codes, etc —It is because the non-dual Brahman is beyond the duality of the manifested manifold} of human conduct, i.e., by attaining to the consciousness that ‘I am the Supreme Brahman,’ behave with others as one not knowing the truth, that is to say, letfootnote{Let not, etc.—A wise man does not broadcast his realisation before the world The sentence may mean that a wise man, on account of his being established in the non-dual Ātman, does not see others as separate from him; and therefore he does not assume consciously the rôle of a Knower (Jnāni).} not others know what you are and what you have become.
 </details>
@@ -10330,10 +10516,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/2
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 2.38:** Examining the Reality in the context of the individual and in the external world, one should become identified with Reality, should have his delight in Reality, and should not deviate from Reality.
+
 The external entities such as the earth, and the personal entities such as the body, are unreal like the snake imagined on a rope or like dream, magic, etc., in accordance with the Vedic text, "All modification exists only in name, having speech for its support" (Ch. VI. iv. 1), and the Self is that which exists within and without, that is birthless, without cause and effect, without any inside or outside, full, all-pervasive like space, subtle, motionless, attributeless, partless, and actionless, as is indicated in the Vedic Text, "That is truth, that is the Self, and That thou art" (Ch. VI. viii-xii)—dṛṣṭvā, having seen, the Reality in this way; tattvībhūtaḥ, (one should) become identified with Reality; tadārāmaḥ, (one should) have one's delight only in the Self, and not in anything external like one lacking in realisation, who accepts the mind as the Self, and thinks the Self to be changing in accordance with the changes of the mind, or at times accepts the body etc. to be the Self and thinks, "I am now alienated from Reality, that is the Self”; and when at times the mind becomes concentrated, who thinks himself to be united with Reality and in peace under the belief, “I am now identified with Reality”. The knower of the Self should not be like that, because the nature of the Self is ever the same, and because it is impossible for anything to change its nature; and one should be for ever apracyutaḥ, unwavering from Reality, under the conviction, “I am Brahman”, that is to say, he should ever have the consciousness of Reality that is the Self, in accordance with such Smṛti texts as “(The enlightened man) views equally a dog or an outcast” (G. V. 18), “(He sees who sees the supreme Lord) existing equally in all beings” (G. XIII. 27).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 2.38:** Having known the truth regarding what exists internally (i.e., within the body) as well as the truth regarding what exists externally (i.e., the earth, etc.) he becomes one with Reality, derives his pleasure from It and never deviates from the Real.
 
 What should be his code of conduct in the world? It is thus stated:—Hefootnote{He, etc.—No wise man recites any hymns to the deities or bows down before them, as he has no desires which can be fulfilled by their favour or grace. The word svadhā in the text refers to the ceremonies known as Śrāddha, a rite performed for the propitiation of the departed ancestors. Every offering in that ceremony is accompanied by the utterance of that word. The sense is that the wise man renounces even those actions connected with the dead which are obligatory for all people of the three higher castes,} should give up all such formalities as praise, salutation, etc., and be free from all desires for external objects. In other words, he should take up the life of a Paramahamsa Sannyāsin. The Śruti also supports this view in such passages as, "Knowing this Ātman. ", etc. This is further approved in such Smṛiti passages as. "With their consciousness in That (Brahman), their self being That, intent on That, with That for their Supreme Goal. . ." (Gītā), etc. The word "chalam" in the text signifying "changing" indicates the "body" because it changes every moment. The word "Achalam" signifying "unchanging" indicates the 'Knowledge of Self'. He has the (changing) body for his support when he, for the purpose of such activities as eating, etc., forgets the Knowledge of the Self, the (real) support of Ātman, unchanging like the Ākāsa (ether) and relates himself to egoism. Such a wise man never takes shelter under external objects. He entirely depends upon circumstances, that is to say, he maintains his body with food or strips of cloth, etc., as are brought to him by mere chance. This is because the man of Knowledge, on account of his realisation of the non-dual Ātman, does not find anything separate or different from his own self.
 
@@ -10485,12 +10675,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.1:** The aspirant, betaking himself to the devotional exercises, subsists in the conditioned Brahman. All this was but the birthless Brahman before creation. Hence such a man is considered pitiable (or narrow in his outlook).
+
 In the course of determining the nature of Om (in Chap. I) it was stated as a mere proposition that the Self is the negation of the phenomenal world, and is auspicious and non-dual. It was further said that "duality ceases to exist after realisation" (Kārikā, I. 18). As to that, the non-existence of duality was established by the chapter 'On Unreality' with the help of such analogies as dream, magic, and a city in space, and through logic on the grounds of "being perceived", "having a beginning and an end", and so on. Should non-duality be admitted only on the authority of scripture (and tradition), or should it be accepted on logical grounds too? In answer to this it is said that it can be known on logical grounds as well. The chapter 'On Non-duality' starts to show how this can be possible. It was concluded in the preceding chapter that all diversity, comprising the worshipped, worship, and so on, is unreal and the absolute, non-dual Self, is the highest Reality; for--
 
 Upāsanāśritaḥ, is a worshipper who resorts to upāsanā, devotional exercises (like worship and meditation), as the means of his liberation, under the belief, "I am a worshipper, and Brahman is to be adored by me. Though I now subsist jāte brahmaṇi, in the conditioned Brahman, I shall through my devotion to It, attain ajam brahma, the unconditioned Brahman, after the fall of my body. Prāk utpatteḥ ajam sarvam, before creation all this, including myself, was but the birthless Brahman. Through my devotional exercises I shall regain that which I essentially was prāk utpatteḥ, before my birth, though, after being born, I now subsist jāte brahmaṇi, in the conditioned Brahman." The dharmaḥ, aspirant; upāsanāśritaḥ, who betakes himself to such devotional exercises; since he is cognisant of such as partial Brahman, tena, for that very reason; asau, that man; smṛtaḥ, is considered; kṛpaṇaḥ, pitiable, limited (Bṛ. III. viii. 10), by those who have seen the eternal and birthless Brahman; this is the idea. And this is in accord with the following text of the Upaniṣad of the Talavakāra section. 'That which is not uttered by speech, that by which speech is revealed, know that alone to be Brahman, and not what people worship as an object" (Ke. I. 5).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.1:** The Jīva betaking itself to devotion (upāsanā) thinks itself to be related to the Brahman that is supposed to have manifested Himself. He is said to be of narrow intellect because he thinks that before creation all was of the nature of the unborn (Reality).
 
 The truthfootnote{[Note content continued or missing from this page]} regarding external objects such as the earth, etc., and the truth regarding internal objects, characterised by body, etc., is that these are as unreal as a snake seen in the rope, or objects seen in dream or magic. For, there are such Śruti passages as, "modification being only a name, arising from speech, etc." The Śruti further declares, "Ātman is both within and without, birthless, causeless, having no within or without, entire, all-pervading like the Ākāsa (ether), subtle, unchanging, without attributes and parts, and without action. That is True, That is Ātman and That thou art." Knowing it to be such from the point of view of Truth, he becomes one with Truth and derives his enjoyment from Truth and not from any external object. But a person, ignorant of Truth, takes the mind to be the Self and believes the Ātman to be active like the mind, and becomes active. He thus thinks his self to be identified with the body, etc., and deviated from Ātman saying, "Oh, I am now fallen from the Knowledge of Self." When his mind is concentrated he sometimes thinks that he is happy and one with the Self. He declares, "Oh, I am now one with the essence of Truth." But, the knower of Self never makes any such statement, as Ātman is ever one and changeless and it is impossible for Ātman to deviate from its own nature. The consciousness that "I am Brahman" never leaves him. In other words, he never loses the consciousness regarding the essence of the Self. The Śmriti supports this view in such passages as "The wise man views equally a dog or an outcaste". "He sees who sees the Supreme Lord remaining the same, in all beings." (Gītā.) Truth, etc.—Body, mind, etc., and the earth, the sun, etc., when looked upon as separate from the self, are as illusory as the snake seen in the rope, etc. But every unreal superimposition, from the standpoint of Truth, is identical with the substratum as dream objects are one with the mind and the snake is one with the rope.
 
@@ -10619,10 +10813,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.2:** Hence I shall speak of that (Brahman) which is free from limitation, has no birth, and is in a state of equipoise; and listen how nothing whatsoever is born in any way, though it seems to be born.
+
 Since on account of one's failure to attain the birthless Self, existing within and without, one becomes limited by thinking oneself through ignorance to be unworthy, and since on that account one comes to believe, "I am born, I subsist in the conditioned Brahman, and having recourse to Its worship I shall attain (the unconditioned) Brahman", ataḥ, therefore; vakṣyāmi, I shall relate; akārpaṇyam, freedom from misery, limitlessness, the birthless Brahman; for that indeed is a source of limitation, "where one sees another, hears another, knows another. That is limited, mortal, and unreal" (Ch. VII. xxiv. 1), as is asserted in such Vedic texts as "All modification exists in name only, having speech for its support" etc. (Ch. VI. iv. 1). Opposed to this is that which has no limitation, which is within and without and is the birthless Brahman, called the Infinite, on realising which there is cessation of all misery caused by ignorance. I shall speak of that freedom from limits. This is the purport. That thing is ajāti, birthless; samatāṁ gatam, established in a state of equipoise, poised. Why? Since It has no inequality of parts. Anything that is composite is said to evolve when its parts undergo loss of balance. But since this thing is partless, It is established in equilibrium, and hence It does not evolve through any change in any part. Therefore, It is birthless and free from misery. Hear yathā, how; samantataḥ, in all respects; kiñcit, anything, small though it be; na jāyate, is not born; though jāyamānam, it may (seem to) be born, like a snake from a rope, in consequence of perception under ignorance. Hear the secret how It is not born—how Brahman remains unborn in every way. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.2:** Therefore I shall now describe Brahman which is free from limitations, unborn and which is the same throughout; and from this, one understands that it is not (in reality) born though it appears to be manifested everywhere.
 
 While determining the meaning of Aum, it has been stated in the form of a proposition that "Ātman is the negation of phenomena, blissful and non-dual". It has been further stated that "Duality does not exist when the Reality is known". Further, in the chapter on illusion, the absence of duality has been established by the illustrations of dream, magic, castle-in-the-air, etc., and also by reasoning on the grounds of "the capability of being seen" and 'the being finite', etc. Now it is asked whether non-duality can be established only by scriptural evidence or whether it can be proved by reasoning as well. It is said in reply that it is possible to establish non-duality by reasoningfootnote{} as well. How is it possible? This is shown in this chapter on Advaita. It has been demonstrated in the last chapter that the entire realm of dualism including the object and the act of devotion is illusory, and the attributeless, non-dual Ātman alone is the Reality. The word "upāsanāśrita" in the text, meaning the one betaking himself to devotion, signifies him who has recourse to devotional exercises as means to the attainment of liberation and who further thinks that he is the devotee and Brahman is his object of worship. This Jīva or the embodied being further thinks that through devotional practices he, at present related to the evolved Brahman (Personal God), would attain to the ultimate Brahman after the dissolution of the body Prior to the manifestation, according to this Jīva, everything including itself, was unborn In other words he thinks, "I shall, through devotional practices, regain that which was my real nature before manifestation, though at present I subsist in the Brahman that appears in the form of the manifold." Such a Jīva, that is, the aspirant, betaking itself to devotion, inasmuch as it knows only a partial aspect of Brahman, is called of narrow or poor intellect by those who regard Brahman as eternal and unchanging. The Upanishad of the Talavakāra (Kena) supports this view in such statements as, "That which is not expressed by speech and by which speech is expressed, That alone know as Brahman and not that which people here adore", etc. footnote{Reasoning—The truth arrived at by reasoning may be corroborated by one's own experience and further supported by the Śruti.}
 
@@ -10773,12 +10971,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.3:** Since the Self is referred to as existing in the form of individual souls in the same way as space exists in the form of spaces confined within jars, and since the Self exists in the form of the composite things just as space exists as jars etc., therefore in the matter of birth this is the illustration.
+
 The promise was, "I shall speak of Brahman which has no birth and which is free from limitation." Now it is said, "I shall adduce the reason and the analogy for proving this":
 
 Hi, since; ātmā, the (supreme) Self; is subtle, partless, and all-pervasive ākāśavat, like space;—since that very supreme Self that is comparable to space, uditaḥ, is referred to; jīvaiḥ, as existing in the form of individual souls, the individual knowers of the bodies etc.; iva, in the same way; ākāśavat ghaṭākāśaiḥ, as space is referred to as existing in the form of spaces circumscribed by jars. Or the explanation is: As space is (uditaḥ) evolved in the form of spaces within the jars, so also has the supreme Self evolved as the individual souls. The idea implied is that the emergence of individual souls from the supreme Self that is heard of in the Upaniṣads is comparable to the emergence of the spaces in the jars from the supreme space; but this is not so in any real sense of the term. Just as from that space evolve composite things like jars etc., so also from the supreme Self, that is comparable to space, emerge the composite things like the earth etc., as well as the bodies and senses that constitute the individual, all of them taking birth through imagination like a snake on a rope. This fact is stated in ghaṭādivat ca, and like a jar etc.; It is evolved saṁghātaiḥ, in the form of composite things. When with a view to make the fact understood by people of poor intellect, the birth of creatures etc. from the Self is referred to by the Vedas, then jātau, with regard to birth, when that is taken for granted; etat nidarśanam, this is the illustration, as it has been cited in the analogy of space etc.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.3:** Ātman may be said to be similar to Ākāsa (ether) manifested in the forms of the Jīvas (embodied selves) which may be compared to the ether enclosed in pots. Again, as pots, etc., are said to be produced from the Ākāsa (ether), similarly (gross) bodies are said to be evolved from the Ātman. This is the illustration of the manifestation (from Brahman, if any)
 
 One unable to realise Ātman, which is both within and without and birthless, and therefore believing one-self to be helpless through Avidya, thinks, "I am born, I subsist in the Brahman with attributes (saguna) and through devotion to It I shall become Brahman", and thus becomes Kripana (narrow-minded) Therefore, I shall describe Brahman which has never been subject to any limitation and which is birthless (changeless). The narrowness of mind has been described in such Sruti passages as, "When one sees another, hears another, knows another, then there is limitedness (littleness), mortality and unreality." "Modification is only a name arising from speech, but the truth is that all is clay", etc. But contrary to it is the Brahman known as Bhumā (great) which is both within and with-out and which is free from all limitations I shall now describe that Brahman, free from all limitations, by realising which one gets rid of all narrowness super-imposed by ignorance. It (Brahman) is called Ajāti, birthless, inasmuch as none knows its birth or cause. It is the same always and everywhere How is it so? It is because there does not exist in it (Brahman) any inequality caused by the presence of parts or limbs. For, only that which is with parts may be said to be born (or to have taken new form) by a change of its parts. But as Ātman is without parts, it is always the same and even, that is to say, it does not manifest itself in any new form through a change of the parts. Therefore it is without birth and free from limitation. Now listen as to howfootnote{How, etc.—Brahman is always non-dual even during the perception of duality by the ignorant. Non-duality is the Reality and duality is illusion.} Brahman is not born, how it does not undergo change by so much as a jot, but ever remains unborn, though it appears, through ignorance, to be born and to give birth to others, like the ropefootnote{Rope—The truth is that the rope does not become or produce the snake. It is only through ignorance that one sees the snake in the rope. Similarly Brahman which is birthless, causeless, changeless and attributeless is imagined by the ignorant as producing or becoming the universe.} and the snake.
 </details>
@@ -10909,12 +11111,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.4:** Just as the space confined within the jars etc. merge completely on the disintegration of the jars etc., so do the individual souls merge here in this Self.
+
 Just as the spaces within a jar etc. emerge into being with the creation of the jar etc., or just as the spaces within the jar etc. disappear with the disintegration of the jar etc., similarly, the individual souls emerge into being along with the creation of the aggregates of bodies etc., and they merge here in the Self on the disintegration of those aggregates. But this is not so from their own standpoint.
 
 The next verse is by way of an answer to those dualists who argue, "If there be but one Self in all the bodies, then when one of the souls undergoes birth or death or enjoys happiness etc., all souls should share in these; besides there will be a confusion of the actions and their results."
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.4:** As on the destruction of the pot, etc., the ether enclosed in the pot, etc., merges in the Ākāsa (the great expanse of ether), similarly the Jīvas merge in the Ātman.
 
 It has been said in the previous text, "I shall now describe Brahman, birthless and free from all narrowness". Now I shall give an illustration and a reason to substantiate the proposition. As the Supreme Ātman is like the Ākāsa, subtle, without parts and all-pervasive, it is compared to the Ākāsa. The Supreme Self again, who is likened to the Ākāsa, is said to be manifested as the embodied beings (Jīvas) or Kshetrajnas (Knowers of bodies), and are likened to the Ghaṭākāsas or the Ākāsa enclosed in jars. This is the Supreme Self which is like the Ākāsa. Or the sentence may be explained thus: As the totality of the Ākāsa enclosed within the pots is said to constitute what is known as the Mahākāsa or the great expanse of ether, similarly the totality of the embodied beings (Jīvas) constitutes the Supreme Being. The creation or manifestation of the Jīvas (embodied beings) from the Supreme Self, as stated in the Vedānta, is like the creation or manifestation of the Ghaṭākāsa (i.e., the ether enclosed in a jar) from the Mahākāsa (or the great and undifferentiated ether). That is to say, creation or manifestation is not real. As from that Ākāsa are produced such physical objects as the pot, etc., similarly from the Supreme Self which is like the Ākāsa, are produced the entire aggregate of material entities, such as the earth, etc., as well as the individual bodies, all characterised by causality, the entire production being nothing but mere imagination like that of the snake in the rope. Therefore it is said: "The aggregates (of the gross bodies) are produced like the pot, etc." When the Śruti, with a view to the enlightenment of the ignorant, speaks of the creation or manifestation (of the Jīvas) from the Ātman, then such manifestation, being admitted as a fact, is explained with the help of the illustration of the creation of the pot, etc., from the Ākāsa. Not real—As the Ākāsa does not really create the Ākāsa enclosed within the pot, etc., but appears as enclosed on account of the association of the upādhis of the pot, etc., similarly the Supreme Self does not manifest or create any Jīva but appears as Jīvas on account of its association with the upādhis of ignorance (Avidyā). This is an explanation of creation from the empirical standpoint when such creation is admitted as a fact. But from the standpoint of Reality there is no creation.
 
@@ -10965,6 +11171,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.5:** Just as all the spaces confined within the various jars are not darkened when one of the spaces thus confined becomes contaminated by dust, smoke, etc., so also is the case with all the individuals in the matter of being affected by happiness etc.
+
 Yathā, just as; ekasmin ghaṭākāśe rajodhūmādibhiḥ yute, when one of the spaces confined in a jar is polluted by dust, smoke, etc.; na, not; sarve, all the spaces, confined within the jars etc., are defiled by that dust or smoke etc.; tadvat, just like that; jīvāḥ, creatures; are not affected by sukhādibhiḥ, by happiness etc.
 
 Objection: Is not the Self but one?
@@ -10991,6 +11199,8 @@ Answer: In that case, since entities that are connected through the relation of 
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.5:** As any portion of Ākāsa enclosed in a pot being soiled by dust, smoke, etc., all such other portions of Ākāsa enclosed in other pots are not soiled, so is the happiness, etc., of the Jivas, i.e. the happiness, misery, etc., of one Jīva do not affect other Jīvas.
 
 As the creation of ether enclosed within the pot, etc., follows the creation of the pot, etc., and as the merging of the same ether (in the Mahākāsa) is consequent on the destruction of the pot, etc., in the same manner the creation or manifestation of the Jīva follows that of the aggregate of the body, etc., and the merging of the Jīva in the Supreme Self follows in the wake of the destruction of the aggregate of the body, etc The meaning is that neither the creation nor destruction is in itself real (from the standpoint of the Absolute)
 
@@ -11391,6 +11601,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.6:** Though form, function and name are different here and there yet this does not imply any difference in the Ākāsa (which is one). The same is the conclusion (truth) with regard to the Jīvas.
+
 The dualists contend that if one Ātman exists in all bodies then the birth, death, happiness, etc., of one Ātman (as Jīva) must affect all and, further, there must follow a confusion regarding the results of the action (done by individuals). This contention is thus refuted. As the Ākāsa enclosed within one jar being soiled by dust, smoke, etc, does not make the Ākāsa enclosed. in other jars soiled with the dust and the smoke, so all created beings are not affected by the happiness, etc., (of one Jīva).
 
 (Objection)—Is it not your contention that there is only one Ātman?
@@ -11524,6 +11736,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.7:** As the space within a jar is neither a transformation nor a part of space (as such), so an individual being is never a transformation nor a part of the supreme Self.
+
 Objection: The experience of difference with regard to those spaces in the jars etc. follows a real pattern.
 
 Answer: This does not accord with fact, since ghaṭākāśaḥ, the space within a jar; na vikāraḥ, is not a transformation, of the real space, in the sense that a piece of gold ornament is of gold, or foam, bubbles, and ice are of water; nor is it avayavaḥ, a part, as for instance the branches etc. are of a tree. Yathā, as; the space in a jar is not a transformation of space in that sense; tathā, similarly, just as shown in the illustration; jīvaḥ, an individual being, that is comparable to the space within a jar; is na sadā, never; either a transformation or a part ātmanaḥ, of the supreme Self, that is the highest Reality and is comparable to the infinite space. Therefore the dealings, based on the multiplicity of the Self, must certainly be false.
@@ -11532,6 +11746,8 @@ Inasmuch as the experience of birth, death, etc. follows as a consequence of the
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.7:** As the Ghaṭākāsa (i.e., the ether portioned off by the pot) is neither the (evolved) effect nor part of the Ākāsa (ether), so is the Jīva (the embodied being) neither the effect nor part of the Ātman
 
 (Objection)—If Ātman be one then how is it possible to justify the variety of experiences pointing to the multiplicity of Ātman (which is explained as being) due to Avidyā (ignorance)?
 
@@ -11630,10 +11846,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.8:** Just as the sky becomes blackened by dust etc. in the eyes of the ignorant, so also the Self becomes tarnished by impurities in the eyes of the unwise.
+
 Yathā, as, in common experience; gaganam, the sky; bhavati, becomes; malinam, blackened, by cloud, dust, smoke, and such other impurities; bālānām, to the non-discriminating people; but to the truly discriminating people, the sky is not blackened; tathā, so also abuddhānām, to the unwise, to those only who cannot distinguish the indwelling Self, but not to those who can distinguish the Self; ātmā, the supreme Self, the knower and the innermost; bhavati, becomes; malinaḥ, tainted; malaiḥ, with impurities—the impurities of mental defects and results of action. For a desert does not become possessed of water, foam, wave, etc. just because a thirsty creature falsely attributes these to it. Similarly, the Self is not blemished by the impurities of suffering etc. attributed to It by the ignorant. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.8:** As the ether appears to the ignorant children to be soiled by dirt, similarly, the Ātman also is regarded by the ignorant as soiled.
 
 (Objection)—Our experience of the variety of forms, functions, etc., associated with the ether enclosed in the pot, etc., is true from the standpoint of the ultimate Reality (and not illusory, as you say)
 
@@ -11714,12 +11934,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.9:** The Self is not dissimilar to space in the matter of Its death and birth, as well as its going and coming, and existence in all the bodies.
+
 The same idea is being elaborated again:
 
 The idea implied is that one should realise that in the matter of birth, death, etc., the Self in all the bodies is quite on a par with space confined in a jar, so far as its origination, destruction, coming, going, and motionlessness are concerned.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.9:** Ātman, in regard to its birth, death, going and coming (i.e., transmigration) and its existing in different bodies, is not dissimilar to the Ākāśa (i.e., the Ghaṭākāsa or the ether portioned off by a jar).
 
 As the diversity of experiences such as forms, functions, etc., is caused by the admitted differences of the Ghaṭākāsa, etc., so also is the experience of birth, death, etc., consequent on the perception of the different Jīvas, due to the limitations caused by Avidyā (ignorance). Therefore the contamination of misery, action and result (of action) caused by Avidyā does not really inhere in the Ātman. In order to establish this meaning by an illustration, the text says:--As in our ordinary experience it is found that the indiscreet regard the Ākāsa (ether),--which, to those who know, the real nature of a thing by discrimination, is never soiled by any contamination--as soiled with cloud, dust and smoke, so also the Supreme Ātman, the Knower, the innermost Self directly perceived within, is regarded by those who do not know the real nature of the innermost Self as affected by the evils of misery, action and result. But this is not the case with those who can discriminate. As in the desert are never found foam, waves, etc., though thirsty creatures falsely attribute these things to it, similarly the Ātman also is never affected by the turpidity of misery, etc, falsely attributed to it by the ignorant.
 
@@ -11768,10 +11992,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.10:** The aggregates (of bodies and senses) are all created like dream by the Māyā of the Self. Be it a question of superiority or equality of all, there is no logical ground to prove their existence.
+
 Saṁghātāḥ, the aggregates, of bodies etc., that are analogous to the jars etc.; are like the bodies etc. seen in a dream and like those conjured up by a magician; and are ātma-māyā-visarjitāḥ, produced, conjured up, by the Māyā, ignorance, of the Self; the idea is that they do not exist in reality. Though there may be ādhikya, superiority, of the aggregates of the bodies and senses of the gods and others in comparison with those of the beasts and others, or there may be sāmya, equality of all; still hi, since; there exists na upapattiḥ, no valid ground, no possibility, for them—there is no reason establishing the existence of these things; therefore they are created by ignorance alone—they do not exist in reality. This is the meaning.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.10:** All aggregates (such as body, etc.) are produced by the illusion of the Ātman (i.e., the perceiver) as in a dream. No rational arguments can be adduced to establish their reality, whether they be equal or superior (to one another).
 
 The point which has been just stated is again thus developed:—Birth, death, etc., of the Ātman as seen in all bodies is like the creation, destruction, coming, going and existence of the Ghaṭākāśa (or ether enclosed within a jar.)
 
@@ -11840,6 +12068,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.11:** It has been amply elucidated (by us) on the analogy of space, that the individual living being that conforms to the soul of the sheaths, counting from that constituted by the essence of food, which have been fully dealt
+
 (Upaniṣadic) texts that go to establish the fact that the reality of the non-dual Self is proved on the evidence of the Vedas, are now being referred to:
 
 with in the Taittirīya Upaniṣads is none other than the supreme Self.
@@ -11848,6 +12078,8 @@ Rasādayaḥ, the essence of food etc., that is to say, the layers of covering c
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.11:** The Supreme Jīva (i.e., the non-dual Brahman) is the self of the (five) sheaths, such as the physical, etc., which have been explained in the Taittirīyaka Upanishad. That the Supreme Jīva is like the Ākāśa has already been described by us (in the third verse of this chapter). footnote{Illusion, etc —If one, subject to Avidyā, sees multiplicity, then this Avidyā is in the perceiver Avidyā is not objective, i e., it does not exist outside the perceiver.} footnote{That is, etc —As in the case of the dream objects, etc., which have no real existence} footnote{If, etc.—The opponents may argue that the bodies of gods, etc., on account of their superiority and adorability cannot be unreal This is an argument of the ignorant, as all bodies, whether belonging to gods or lower animals, are constituted of five elements. Hence there is no intrinsic difference between gods and other beings It is like the various objects seen in the dream, such as gods, birds, men, beasts, etc. They are made of the same thing, viz, the mind-stuff. Therefore, they are of the same nature and known to be unreal when the dream vanishes. Similarly a wise man knows all bodies from Brahmā to the blade of grass to be unreal}
 
 The aggregates of body, etc., answering to the pots, etc., in the illustration, are produced,—like the body, etc., seen in dream or conjured up by the magician—by the illusion of the Ātman, i.e., the Avidyā (ignorance) which is in the perceiver. That is to say, they do not exist from the standpoint of the ultimate Reality. If it be argued, in order to establish their reality, that there is a superiority (among the created beings),—as in the case of the aggregates of cause and effect constituting gods who are superior to lower beings, such as birds and beasts—or that there is an equality (of all created beings), yet no causefootnote{Cause—The idea of creation or coming into existence is due to Avidyā With the removal of Avidyā, the idea of creation also vanishes This topic will be discussed at full length later on} can be set forth regarding their creation or reality As there is no cause therefore all these are due to Avidyā or ignorance; they have no real existence.
 </details>
@@ -11948,10 +12180,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.12:** As it is demonstrated that space in the earth and the stomach is but the same, similarly in the Madhu-Brāhmaṇa the supreme Brahman is revealed as the same with reference to the different dual contexts.
+
 Moreover, prakāśitam, it has been revealed; dvayoḥ dvayoḥ, with reference to the different dual contexts—the superhuman and the corporeal—that the "shining, immortal being" dwelling inside the earth etc. as the knower, is but Brahman, the supreme Self, that is everything (Bṛ. II. v. 1-14). Where (has this been revealed)? That is being stated: The word madhujñāna is used in the sense of that from which is known madhu, nectar, the cause of immortality, called the knowledge of Brahman which leads to blissfulness; so it means the (chapter called) Madhu-Brāhmaṇa (of the Bṛhadāraṇyaka Upaniṣad); in that Madhu-Brāhmaṇa. Like what? Yathā, as, in the world; the same ākāśaḥ, space; is prakāśitaḥ, demonstrated to exist, through inference; pṛthivyām udare ca eva, in the earth and the stomach; similar is the case here. This is the purport.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.12:** The description by pairs, as that of the Ākāsa, which is in the earth as also in the stomach (though referred to separately), applies equally to the Supreme Brahman described in the Madhu Brāhmana (a chapter in the Brihadāranyaka Upanishad), as being both in the corporeal (Adhyātma) and in the celestial regions (Adhidaiva).
 
 Now statements are made in order to show that the existence of the essence of Ātman which is non-dual and without birth, etc., canfootnote{Can, etc.—That Jīva is identical with the non-dual Brahman} as well be proved on the evidence of the Śruti. Rasa, etc., are the five sheaths such as the physical sheath (Annarasamaya), the vital sheath (Prāṇamaya), etc. These are called "sheaths" (kośa) because they are like the sheath of the sword, the previous sheaths being outer than the following ones. These have been clearly explained in the Taittirīyaka, i.e., in a chapter of the Taittirīyaka-śākhā Upanishad. It is the Self (Ātman) of these sheaths. By It, the innermost Self, the five sheaths are regarded as alive. It is again called Jīva as it is the cause of the life of all. What is It? It is the Supreme Self which has been described before as "Brahman which is Existence, Knowledge and Infinity". It has been further stated that from this Ātman the aggregates of the body known as Rasa, etc., having the characteristics of the sheath, have been created by its (Ātman's) power called ignorance, this creation being like the illusory creation of objects seen in a dream or in a performance of jugglery. We have described this Ātman as the ether (Ākāśa) in the text, "The Ātman is verily like the Ākāśa" (Gaud. Kārikā, 3. 3). This Ātman cannot be established by the reasoning of a man who follows the logician's method of arguments as the Ātman referred to by us is different from the Ātman of the logicians. has already been established through reason. Now the same is again proved by the evidence of the Vedas.
 
@@ -12042,10 +12278,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.13:** The fact that the non-difference of the individual and the supreme Self is extolled by a statement of their identity, and the fact that diversity is condemned, become easy of comprehension from this point of view alone.
+
 The fact that ananyatvam jīvātmanaḥ, the non-difference of the individual soul and the supreme Self, ascertained through reasoning and the Vedas; is praśasyate, praised, by the scriptures and Vyāsa and others; abhedena, by a reference to (the result consisting in) the identity of the individual and the supreme Self;footnote{"He who knows the supreme Brahman becomes Brahman" (Mu. III. ii. 9).} and the fact that the perception of multiplicity, that is common and natural to all beings and is a view formulated by the sophists standing outside the pale of scriptural import, nindyate, is condemned, by the knowers of Brahman as well in such texts as, "But there is not that second" (Bṛ. IV. iii. 23), "It is from a second entity that fear comes" (Bṛ. I. iv. 2), "When he makes a very little difference, then he is subjected to fear" (Tai. II. vii. 1), " . . . and this all are the Self" (Bṛ. II. iv. 6, IV. v. 7), "He who perceives here multiplicity, as it were, goes from death to death" (Ka. II. i. 10), tat yat, all that, has been said (thus); evam hi samañjasam, becomes thus easy of comprehension; that is to say, becomes logical from this point of view alone; but the perverted views, cooked up by the logicians, are not easy of comprehension; that is to say, they do not tally with facts when probed into.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.13:** As the identity of Jīva and Ātman, through their non-dual character, is praised and multiplicity is condemned (in the scriptures), therefore, that (non-duality) alone is rational and correct.
 
 Moreover, in the words 'All this is the Supreme Ātman, the Brahman, the bright, the immortal Person who is both the celestial (superphysical—Adhidaiva) and the corporeal (Adhyātma), who is in this earth as well as the Knower incorporated in the body",footnote{Words, etc.—The text of the Brihadāraṇyaka Upanishad (2 5 1) referred to here begins thus "This earth is the honey (Madhu, the effect) of all beings and all beings are honey (Madhu, the effect) of this earth. Likewise this bright, immortal person in this earth, and that bright immortal person incorporated in the body (both are Madhu). He is indeed the same as that Self, that Immortal, that Brahman, that All" The purport of this Śruti passage is this: The Supreme Brahman alone, has been described as existing in all the pairs of the corporeal (Adhyātma) and the superphysical (Adhidaiva).} -Brahman alone is described in order to indicate the limit at which duality vanishes. Where does this occur? It is thus replied —It occurs in the Madhu Brāhmaṇa chapter which is known as the chapter dealing with the Knowledge of Brahman. It is because therein is described the nectar, (i e., immortality) which is known as Madhu, i e., honey, as it gives us the highest bliss. This Brahman is like the Ākāśa which is said to be the same or identical though separately indicated as existing in the earth and in the stomach.
 </details>
@@ -12174,6 +12414,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.14:** The separateness of the individual and the supreme Self that has been declared (in the Vedic texts) earlier than (the talk of)
+
 creation (in the Upaniṣads), is only in a secondary sense that keeps in view a future result (viz unity); for such separateness is out of place in its primary sense.
 
 Objection: Since prāk utpatteḥ, earlier even than the Upaniṣadic texts dealing with creation; pṛthaktvam jīvātmanoḥ, the separateness of the individual and the supreme Self; prakīrtitam, has been declared; by the Vedas, in the portion dealing with rites and rituals, in various ways in conformity with the variety of desires (of individuals), in such words as, "desirous of this", "desirous of that", and the supreme Self, too, has been declared in such mantra texts as, "He held the earth as well as this heaven" (Ṛ. X. cxxi. 1), therefore, in case of a contradiction between the sentences of the portions on knowledge (i.e. Upaniṣads) and rites (i.e. Saṃhitā and Brāhmaṇa), why should unity alone, standing out as the purport of the portion on knowledge, be upheld as the reasonable one?
@@ -12186,6 +12428,8 @@ Answer: This is not so, for the Vedic texts dealing with creation have a differe
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.14:** The separateness of Jīva and Ātman which has been declared in (the ritual portion of the) Upanishad, dealing with the origin (of the universe), is only figurative, because this portion (of the Vedas) describes only what is to be. This statement regarding separateness can never have any meaning as truth
 
 The Shāstrasfootnote{Shāstras—Comp. "One who knows Brahman verily becomes Brahman."} as well as the sages like Vyāsa, etc., extol the identity of Jīva and the Supreme Self through the negation of all differences—the conclusion arrived at by reasoning and supported by the scriptures. Further, the experiences of multiplicity which are natural (to the ignorant) and common to all beings—the view propounded by those who do not understand the real import of the Shāstras and who indulge in futile reasoning—have been condemnedfootnote{Condemned—That which is condemned cannot be Reality.} thus: "But there is certainly nothing corresponding to the dual existence," "Fear arises from the consciousness of duality," "If he sees the slightest difference (in Ātman) then he is overcome with fear," 'All this is verily Ātman,' "He goes from death to death who sees here (in this Ātman) multiplicity." Other Knowers of Brahman as well as the scriptures (quoted above) extol identity (of Jīva and Brahman) and condemn multiplicity. Thus alone this praise and condemnation can easily be comprehended; in other words, it accords with reason. But the false views (vainly) advanced by the logicians,footnote{Logician—This refers to the followers of the Vaiseshika and other systems of thought There is no scriptural quotation which praises duality and condemns non-duality (Advaita).} not easy of comprehension, cannot be accepted as facts
 </details>
@@ -12333,6 +12577,10 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.15:** The creation that has been multifariously set forth with the help of the examples of earth, gold, sparks, etc., is merely by way of generating the idea (of oneness); but there is no multiplicity in any way.
+
+The creation that has been multifariously set forth with the help of the examples of earth, gold, sparks, etc., is merely by way of generating the idea (of oneness); but there is no multiplicity in any way.
+
 Sṛṣṭiḥ, the creation; yā, which; coditā, has been expounded, revealed; anyathā, in different ways; mṛt-loha-visphuliṅga-ādyaiḥ, with the help of such illustrations as earth, gold, sparks, etc.;footnote{Ch. VI. i. 4-6; Mu. II. i. 1.} saḥ, that, all that future result, as in the sentence, "He cooks food."footnote{Where food stands for the ultimate form that the things being cooked will assume.} For the texts, speaking of difference, can never reasonably uphold it in any literal sense, inasmuch as the texts dealing with the multiplicity of the Self only reiterate the diverse experiences of beings still under natural ignorance. And here in the Upaniṣads, too, in the texts speaking of creation, dissolution, etc., the one thing sought to be established is the unity of the individual and the supreme Self, as is known from such texts as "That thou art" (Ch. VI. viii-xvi), "(While he who worships another god thinking), 'He is one, and I am another' does not know" (Bṛ. I. iv. 10), etc. Therefore the reiteration of the perception of multiplicity is made by the Vedas in this world in a secondary sense only, placing their reliance on the future demonstration of unity that is left over as a task to be accomplished in the Upaniṣads at a later stage. Or the explanation is this: The declaration of unity has been made in "One without a second" (Ch. VI. ii. 2) earlier than that of creation introduced in such texts as "It (the Self) deliberated", "It created fire" (Ch. VI. ii. 2-3). And that, again, will culminate in unity in the text, "That is truth, That is the Self, and That thou art" (Ch. VI. viii-xvi). Therefore the separateness of the individual and the supreme Self that is met with (in the Upaniṣads) anywhere in any sentence must be taken in a secondary sense, as in the sentence, "He cooks food", for the thing kept in view here is the unity that will be established in future.
 
 Objection: Even though everything be birthless and one without a second before creation, still after creation all these surely have got birth, and individuals, too, are different.
@@ -12357,6 +12605,8 @@ Objection: If in accordance with such Vedic texts as "One only without a second"
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.15:** (The scriptural statements regarding) creation as illustrated by examples of earth, iron, sparks, etc., or otherwise, (only) serve the purpose of (ultimately) explaining the unity (of Jīva and Brahman). (Really speaking) multiplicity does not exist in any manner.
 
 (Objection)—Even the Śruti has already declared the separateness of the Jīva and the Supreme Self in that part of the Upanishad which describes the creation (of the universe), i.e., in the ritual portion (Karmakāṇḍa) of the Vedas The texts of the Karma-kāṇḍa, referred to here, describe the Supreme Purusha who had multiple desire, in such words as, "desirous of this," "desirous of that," "He, the Highest, supported the heaven and the earth," etc. This being the case, how is it possible, when there is a conflict between the knowledge portion and the ritual portion of the Vedās, to conclude that the unity underlying the meaning of the knowledge portion (of the Vedas) is alone reasonable and accurate?
 
@@ -12589,6 +12839,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.16:** There are three stages of life—inferior, intermediate, and superior. This meditation is enjoined for them out of compassion.
+
 Answer: Hear the reason for this:
 
 The word āśramāḥ, meaning stages of life, indicates the people belonging to them—the people competent for scriptural duties, as well as the people of different castes following the righteous path—for the word is used in a suggestive sense. They are trividhāḥ: of three kinds. How? Hīna-madhyama-utkṛṣṭa-dṛṣṭayaḥ, people possessing inferior, medium, and superior power of vision; that is to say, they are endued with dull, medium, and fine mental calibre. Iyam upāsanā, this meditation, as well as rites; upadiṣṭā, has been instructed; tadartham, for them, for the sake of people of dull and medium intellect who are affiliated to the stages of life etc., and not for the people of superior intellect having the conviction that the Self is but one without a second. (This is done) by the kind Vedas, anukampayā, out of compassionate consideration, as to how people treading the path of righteousness may attain this superior vision of unity, as set forth in such Vedic texts as, “That which is not thought of by the mind, that by which, they say, the mind is thought of, know that to be Brahman, and not this that people worship as an object” (Ke. I. 6), “That thou art” (Ch. VI. vii-xvi), “The Self alone is all this” (Ch. VII. xxv. 2), etc.
@@ -12597,6 +12849,8 @@ The perfect knowledge consists in the realisation of the non-dual Self, since th
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.16:** There are three stages of life corresponding to three,—the lower, the middle and the high—powers of comprehension. The scripture, out of compassion, has taught this devotion (or discipline) for the benefit of those (who are not yet enlightened).
 
 (Objection)—Before creation all this might have been unborn, one and non-dual, but after creation, all this evolved world and the embodied beings (Jīvas) denote multiplicity.
 
@@ -12797,10 +13051,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.17:** The dualists, confirmed believers in the methodologies establishing their own conclusions, are at loggerheads with one another. But this (non-dual) view finds no conflict with them.
+
 Dvaitinaḥ, the dualists—who follow the views of Kapila, Kaṇāda, Buddha, Arhat,footnote{Viz the Sāṁkhyas, Nyāya-Vaiśeṣikas, Buddhists, and Jainas.} and others; niścitāḥ, are firmly rooted; svasiddhānta-vyavasthāsu, in the methodologies leading to their own conclusions. Thinking "The supreme Reality is this alone, and not any other", they remain affiliated to those points of view, and finding anyone opposed to them, they become hateful of him. Thus being swayed by likes and dislikes, consequent on the adherence to their own conclusions, parasparaṁ virudhyante, they stand arrayed against one another. As one is not at conflict with one's own hands and feet, so also, just because of non-difference from all, ayam, this, this Vedic view of ours consisting in seeing the same Self in everyone; na virudhyate, is not opposed; taiḥ, to them, who are mutually at conflict. Thus the idea sought to be conveyed is that the perfect view consists in realising the Self as one, for this is not subject to the drawbacks of love and hatred.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.17:** The dualists obstinately cling to the conclusions arrived at by their own enquiries (as being the truth). So they contradict one another; whereas the Advaitin finds no conflict with them.
 
 (Objection)—If according to such Śruti passages as "Ātman is one and without a second", etc., the Ātman alone, the one, the eternally pure, illumined and free, is the highest and the ultimate Reality and all else is unreal, what then is the purpose of the devotion and spiritual practices implied in such Śruti passages as "Oh dear, Ātman alone is to be seen", "The Ātman who is free from......", "He desired", "It should be worshipped as Ātman", etc.? Further, what is the utility of Karma (Vedic works) like Agnihotra, etc.?
 
@@ -12921,12 +13179,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.18:** Non-duality is the highest Reality, since duality is said to be a product of it. But for them there is duality either way. Therefore this view (of ours) does not clash (with theirs).
+
 It is being pointed out why this view does not conflict with theirs:
 
 Advaitam paramārthaḥ, non-duality is the highest Reality; hi, since; dvaitam, duality, heterogeneity; is tad-bhedaḥ, a differentiation, that is to say, a product, of that non-duality, in accordance with the Vedic texts, "(In the beginning there was Existence alone)—One without a second....It created fire" (Ch. VI. ii. 2-3), and in accordance with reason also; for duality ceases to exist in samādhi (God-absorption), unconsciousness, and deep sleep, when the mind ceases to act. Therefore duality is called a product of non-duality. But teṣām, for those dualists; there is nothing but dvaitam, duality; ubhayathā, from either point of view, from the standpoints of both Reality and unreality. Though those deluded persons have a dualist outlook and we the undeluded ones have a non-dualist outlook in conformity with the Vedic texts, "The Lord, on account of Māyā, is perceived as many" (Bṛ. II. v. 19), "But there is not that second thing (separate from It which It can see)" (Bṛ. IV. iii. 23); yet tena, because of this reason (because of the falsity of dualism); ayam, this, our point of view; na virudhyate, does not clash, with theirs. This point can be illustrated thus: A man sitting astride an elephant in rut does not goad his animal against a madman standing on the ground and challenging him by saying, "I am also seated on an elephant in opposition; drive your animal against me," just because he has no inimical feelings towards the latter. Thus, since in reality, the knower of Brahman is the very Self of the dualists, tena, hence, because of this reason; ayam, this, this outlook of ours; na virudhyate, does not clash; with theirs.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.18:** As non-duality is the ultimate Reality, therefore duality is said to be its effect (Kārya or Bheda). The dualists perceive duality either way (i e., both in the Absolute and in the phenomena). Therefore the non-dual position does not conflict with the dualist’s position.
 
 The knowledge of the non-dual Self is established by both scriptures and reasoning. Therefore, it is alone the perfect knowledge. Other views, on account of their being devoid of the bases of scriptures and reasoning, lead to false systems. The views of the dualists are false on account of this additional reason, that they are the fruitful sources of the vices of attachment and hatred, etc. How is this? The dualists following the views of Kapila, Kaṇāda, Buddha and Jina, etc., hold firmly to the conclusions as outlined and formulated by their respective schools. Theyfootnote think that the view they hold is alone the ultimate Reality, whereas other views are not so. Therefore they become attached to their own views and hate others whom they consider to be opposed to them. Thus being overcome with attachment and hatred, they contradict one another, the reason being the adherence to their own convictions as the only truth But our view, viz., the unity of Ātman, based upon the identity of all, supported by the Vedas, does not conflict with others who find contradictions among themselves,—asfootnote{[^2] As, etc —If in the course of physical movements, the hands or feet strike any part of the body, the body does not feel irritated as the body knows the limbs to be its own integral parts. Similarly the non-dualist, on account of his knowledge of identity with all created beings and thoughts, does not feel angered at the hostility of his opponents, as he knows his so called opponents to be his own self. The Knower of Brahman realises the entire world as the projection of his thought (Kalpanā) The thoughts are also identical with Brahman as the various dream-objects are identical with the mind. Therefore the theories of others are not in conflict with non-duality because they are also identical with Brahman. Comp. the scriptural passage "All this is verily Brahman".} one's limbs such as hands, feet, etc, do not conflict with one another. Hence, the purport of the Śruti is that the knowledge of the oneness of Ātman, as it is free from the blemish of attachment and aversion, is the true knowledge.
 
@@ -13055,12 +13317,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.19:** This birthless (Self) becomes differentiated through Māyā, and it does so in no other way than this. For should It become multiple in reality, the immortal will undergo mortality.
+
 When it is asserted that duality is derived from non-duality, someone may entertain the doubt that on that ground duality, too, is real in the highest sense. Therefore it is said:
 
 Hi, since; that which is the highest Reality; bhidyate, differentiates; māyayā, through Māyā; like the moon seen as many by a man with diseased eyes or like a rope appearing diversely as a snake, a line of water, etc., but not so in reality, for the Self has no parts. A composite thing can get transformed through a change in its components, as earth gets modified into jars etc. Therefore the idea conveyed is that the partless ajam, birthless (Self); differentiates, na kathañcana, in no way whatsoever; anyathā, other than this. Hi, for; tattvataḥ bhidyamāne, should (It) become multiformed in reality; that which is naturally amṛtam, immortal; ajam, birthless; and non-dual; vrajet martyatām, will undergo mortality, like fire becoming cold. And this reversal of one's own nature is repugnant, since it is opposed to all valid evidence. The birthless, undecaying Reality that is the Self, becomes multiple through Māyā alone and not in reality. Therefore duality is not the highest Truth.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.19:** This unborn (changeless, non-dual Brahman) appears to undergo modification only on account of Māyā (illusion) and not otherwise. For, if this modification were real, the Immortal (Brahman) would become mortal.
 
 How is it that the non-dualist does not conflict with the dualist? The reason is thus stated.—As non-duality is the ultimate Reality, therefore duality or multiplicity is only its effect The scriptural passages such as, “He is one and without a second”, “He created fire”, etc, support this view. It is further borne out by reason as duality is not perceived in the states of swoon, deep sleep or trance (samādhi), in the absence of the activity of the mind. Therefore duality is said to be the effect of non-duality But the dualists perceive duality alone either way, that is, both from the absolute and the relative standpoints. As duality is perceived only by the deluded and non-duality by us who are enlightened, therefore our view does not clash with their views. For, the scripture also says, “Indra (the Supreme Lord) created all these diverse forms through Māyā”, “There exists nothing like duality”. It is like the case of a man on a spirited elephant, who knows that none can oppose him, but who yet does not drive his beast upon a lunatic who though standing on the ground, shouts at the former, "I am also on an elephant, drive your beast on me". Therefore, from the standpoint of Reality, the Knower of Brahman is the very self of (even) the dualists. Hence, our, viz., the non-dualistic view does not clash with other views.
 
@@ -13179,10 +13445,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.20:** The talkers vouch indeed for the birth of that very unborn, positive entity. But how can a positive entity that is unborn and immortal undergo mortality.
+
 But as for those vādinaḥ, garrulous people, talking of Brahman; who, while interpreting the Upaniṣads, icchanti, vouch for; the jātim, birth, in a real sense; ajātasya eva, of the very birthless One, of the immortal Reality that is the Self. If the Self be born as they hold, It eṣyati martyatām, will undergo mortality, of a certainty. But that Self being by nature a bhāvaḥ, positive entity; that is ajātaḥ, unborn; amṛtaḥ, deathless; katham, how; can It undergo mortality? The idea is that It will in no way reverse Its nature to embrace mortality (that individuals are subject to).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.20:** The disputants (i.e., the dualists) contend that the ever-unborn (changeless) entity (Ātman) undergoes a change. How could an entity which is changeless and immortal partake of the nature of the mortal? footnote{Duality, etc.---For, the effect always partakes of the nature of the cause.} footnote{Māyā---Māyā explains the appearance of the manifold consistently, not the Pariṇāmavāda (or the theory of actual transformation) adumbrated by the Sāṁkhyas.}
 
 If duality were the effect of non-duality, then it could be contended that duality also, like the Advaita, is the Supreme Reality. In order to remove this doubt which may crop up in the mind of some, it is said that non-duality which is the Supreme Reality appears manifold through Māyā, like the one moon appearing as many to one with defective eye-sight and the rope appearing (to the deluded) as the snake, the water-line, etc. This manifold is not real, for Ātman is without any part. An object endowed with parts may be said to undergo modification by a change of its parts, as clay undergoes differentiation into pots, etc. Therefore the purport is that the changeless (unborn) Ātman which is without parts cannot, in any manner, admit of distinction excepting through Māyā or the illusion of the perceiver Iffootnote{If, etc.---For, by changing into the universe, the non-dual Ātman which is admitted to be immortal, would undergo destruction and become mortal A thing cannot retain its own nature while undergoing a change} the appearance of manifoldness were real, then the Ātman, the ever-unborn and non-dual, which is, by its very nature, immortal would become mortal as though fire would become cold (which is an absurdity). Thefootnote{The reversal, etc ---One of the tests of Reality is that it never admits of any change of its innate nature. The non-dual Ātman, being the Reality, can never really change into the dual universe. Therefore the act of creation or modification is an illusion Hegel's theory of logical necessity or Bradley's Absolute somehow becoming the phenomena cannot be borne out by reason.} reversal of one's own nature is not desired by any---as it is opposed to all means of proofs. Therefore the Reality---which is Ātman---changeless and unborn, appears to undergo a modification only through Māyā. Hence it follows that duality is not the ultimate Reality.
 </details>
@@ -13239,10 +13509,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.21:** The immortal cannot become mortal. Similarly the mortal cannot become immortal. The mutation of one's nature will take place in no way whatsoever.
+
 Because, in this world, the amṛtam, immortal; na bhavati, does not become; martyam, mortal; similarly, the mortal does not become immortal. Accordingly, anyathābhāvaḥ prakṛteḥ, the mutation of one's nature, to become anything other than what one is; na kathaṁ cit bhaviṣyati, will not take place in any way whatsoever, just as fire cannot change its heat.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.21:** The immortal cannot become mortal, nor can the mortal ever become immortal. For, it is never possible for a thing to change its nature.
 
 Some interpreters of the Upanishads, whofootnote{Who, etc.—i.e., who, in reality, do not know anything about Brahman.} are garrulous and who put on the airs of the Knowers of Brahman, admit that the Reality—the Ātman—which is by nature ever-unborn (changeless) and immortal, really passesfootnote{Passes, etc—That is, it creates itself into the manifold universe.} into birth (i e., becomes the universe). If,footnote{If, etc—For, destruction is the inevitable consequence of all objects that are born} according to them, the Ātman really passes into birth, it must undergo destruction. Butfootnote{But, etc.—Birth means change of nature. An entity cannot be changeless while giving birth to other objects. Hence the theory that Ātman somehow changes into the universe is fallacious}, how is it possible for the Ātman which is, by its very nature, ever-unborn (changeless) and immortal to become mortal, i.e , to be subject to destruction? It can never become mortal, which is contrary to its very nature.
 </details>
@@ -13293,12 +13567,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.22:** How can the immortal entity continue to be changeless from the standpoint of one according to whom a positive, immortal object can naturally pass into birth, it being a product (according to him)?
+
 As for the disputant, yasya, according to whom; svabhāvena, naturally; amṛtaḥ bhāvaḥ, an immortal positive object; gacchati martyatām, attains transmigratoriness, takes birth in reality; tasya, for him; it is a meaningless proposition to hold that entity to be naturally immortal before creation. Katham, how; can that entity; be amṛtaḥ, immortal; tasya, for him; kṛtakena, inasmuch as it is a product? Being an effect, how will that immortal sthāsyati, continue to be; niścalaḥ, unchanging, immortal by nature? It cannot remain so by any means. At no time can there exist anything called unborn for one who holds the view that the Self has birth; for him all this is mortal. Hence (from this standpoint) we are faced with the negation of freedom. This is the idea.
 
 Objection: For one who holds the view that the Self does not undergo birth, the Vedic passages speaking of creation can have no validity.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.22:** How can he, who believes that the naturally immortal entity becomes mortal, maintain that the Immortal, after passing through change, retains its changeless nature?
 
 As in common experience the immortal never becomes mortal, nor the mortal ever becomes immortal; therefore it is, in no way, possible for a thing to reverse its nature, i.e., to become otherwise than what it is. Fire can never change its character of being hot.
 </details>
@@ -13367,6 +13645,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.23:** Vedic texts are equally in evidence with regard to creation in reality and through Māyā. That which is ascertained (by the Vedas) and is supported by reasoning can be the meaning, and nothing else.
+
 Answer: It is true that there are Vedic texts supporting creation, but such passages have some other point in view; and we said that it "is only by way of generating the idea" of unity (Kārikā III. 15). Though the objection was disposed of, the contention and its refutation are adverted to here again merely with a view to allaying the doubts as to whether the passages dealing with creation are favourable or opposed to the subject-matter that is going to be dealt with:
 
 Samā śrutiḥ, (texts speaking of creation) are equally in evidence; sṛjyamāne, with regard to a thing being created; bhūtataḥ, in reality; vā, or; abhūtataḥ, through Māyā, as is done by a magician.
@@ -13377,6 +13657,8 @@ Answer: Not so, for we said earlier that creation in any other sense is not reco
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.23:** The passing into birth may be real or illusory. Both these views are equally mentioned in the Śruti. That which is supported by Śruti and corroborated by reason, is alone true and not the other.
 
 The disputant who maintains that the naturally immortal entity becomes mortal, i.e., really passes into birth, makesfootnote{Makes, etc —For, according to these disputants, the cause (i.e, Brahman), even before creation must contain within it the} the futile proposition that that entity before creation is by its very nature, immortal. How can he assert that the entity is of immortal nature if it be admitted that it passes into birth? That is to say, how can the immortal retain its immortal nature of changelessness if it should undergo a change? It cannot, by any means, be so. Those who hold that the Ātman passes into birth (i e., undergoes a change), cannot speak of the Ātman as ever birthless. Everything, according to them, must be mortal. Hence there cannot be a state called liberation.
 
@@ -13543,6 +13825,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.24:** Since it is stated (in the Vedas), "There is no diversity here," and "The Lord, on account of Māyā, (is perceived as manifold)", "(the Self) without being born (appears to be born in various ways)", it follows that He is born on account of Māyā alone.
+
 It is being shown as to what kind of Vedic categorical statements are met with:
 
 If creation had taken place in reality, the diverse things should have been real and there should not have been any text showing their unreality. But, as a matter of fact, there is the text, "There is no diversity here whatsoever" (Ka. II. i. 11), which purports to deny the existence of duality. Therefore creation, that has been imagined as a help to the comprehension of non-duality, is as unreal as the interlogue of Prāṇa (vide Kārikā, III. 15); for this creation is referred to by the word Māyā, indicative of unreal things, in the passage, "The Lord, on account of Māyā (is perceived as manifold)" (Bṛ. II. v. 19).
@@ -13551,6 +13835,8 @@ Objection: The word Māyā implies knowledge. Answer: True. But even so it is no
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.24:** From such scriptural passages as, “There is no multiplicity in Ātman,” “Indra through Māyā,” we know that the Ātman, though ever unborn, verily appears to have become many (only) through Māyā.
 
 (Objection)—Those who do not admit the change or the passing into birth of Brahman, cannot justify the scriptural passages which support creation.
 
@@ -13727,6 +14013,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.25:** From the refutation of (the worship of) Hiraṇyagarbha, it follows that creation is negated. By the text, "who should bring him forth?" is ruled out any cause.
+
 Sambhavaḥ pratiṣidhyate, creation (i.e. the created things), is negated; sambhūteḥ apavādāt, because of the denial of the worship of the Majestic Onefootnote{The Deity that is possessed of full majesty (sam-bhūti).} (Hiraṇyagarbha), in the text, "They enter into blinding darkness who worship Hiraṇyagarbha" (Īś. 12). For if Hiraṇyagarbha were absolutely real, there would not have been any denunciation of His (worship).
 
 Objection: The denunciation of (the worship of) Hiraṇyagarbha is meant for bringing about the combination of worship with rites (vināśa), as is known from the text, "They enter into blinding darkness who are engaged in (mere) rites" (Īś. 9).
@@ -13737,6 +14025,8 @@ Thus since it is the individual soul itself, created by ignorance and existing t
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.25:** Again, by the negation of creation (Sambhūti) the passing into birth is refuted. Causality (in respect of Ātman) is denied by such a statement as, “who can cause it to pass into birth?”
 
 It may be asked how the changelessness (Ajāti), of Ātman is the final conclusion of the Śruti In reply it is said that if creation were real, then the existence of the variety of objects would be absolutely real. Consequently there ought not to be scriptural texts implying their unreality. But there are such scriptural texts as, “In this (Ātman) there is no multiplicity,” etc., which negate the existence of duality Therefore creation (imaginary) has been imagined in order to help the understanding of the non-duality of Ātman It is like the story of Prāṇa And this is further borne out by the use of the word, “Māyā,” denoting unreality (in connection with creation) in such scriptural texts as “Indra through Māyā assumed diverse forms”.
 
@@ -13941,12 +14231,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.26:** Since by taking the help of incomprehensibility (of Brahman) as a reason, all that was explained earlier (as a means for the knowledge of Brahman) is negated by the text, "This Self is that which has been described as 'Not this, not this'", therefore the birthless Self becomes self-revealed.
+
 The Upaniṣad thinks that the Self, presented through a negation of all attributes in the text, "Now, therefore, the description (of Brahman): 'Not this, not this'" (Bṛ. II. iii. 6) is very difficult to understand; and from that point of view whatever was vyākhyātam, explained, as a means adopted again and for the sake of establishing that very Self—all that it again and again nihnute, negates.footnote{Vide Bṛ. II. iii. 6, III. ix. 26, IV. ii. 4, IV. iv. 22, and IV. v. 15. Bṛhadāraṇyaka, II. iii, starts with, "Brahman has but two forms—gross and subtle" etc. And at the end of the section it is stated, "Now, therefore, the description (of Brahman): 'Not this, Not this'". But though explained once, the Self is very difficult to comprehend. Hence the Upaniṣad adopts other helps to present the same entity and then negates them with "not this, not this", so} By showing in the text, "This Self is that which has been described as not this, not this" (Bṛ. III. ix. 26) that the Self is imperceptible, the Upaniṣad negates, by implication, all that is perceptible, has origination, and is comprehended by the intellect.footnote{The imperceptible Brahman cannot be the supreme Reality if perceptible things too are equally real. Therefore the truth of Brahman implies the unreality of duality.} Being afraid lest people, not cognisant of the fact that anything presented as a means for establishing something else has only that other thing as its goal, may jump to the conclusion that one must cling as firmly to the means as to the end itself, the Upaniṣad nihnute, refutes (the idea of the reality of the means); agrāhyabhāvena hetunā, by taking the help of the incomprehensibility (of the Self) as a reason. This is the purport. As a result of this, the reality of the Self that is co-extensive with all that is within and without and is ajam, birthless; prakāśate, gets revealed, by Itself, to one who knows that the means only serves the purpose of the end and that the end has ever the same changeless nature.footnote{A superimposed thing has no reality of its own just like a snake imagined on a rope. Similarly, all phenomenal things like specific attributes that are denied in Brahman, have no existence by the very fact of being negated. It is a mistake to think that the negated counterpart of this negation must also be true.}
 
 Thus the definite conclusion arrived at by hundreds of Vedic texts is that the reality of the Self that is co-extensive with all that exists within and without, and is birthless, is one without a second, and there is nothing
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.26:** As the Śruti passage, "It is not this, not this," on account of the incomprehensibility of Ātman, negates all (dualistic) ideas described (as the means for the attainment of Ātman), therefore the birthless (Ātman alone) exists (and not any duality).
 
 By the condemnation of Sambhūti (i.e., Hiraṇyagarbha) as something fit to be meditated upon, in such Śruti passage as, “They enter into blind darkness who worship Sambhūti,” the whole creation (evolution) is negatived. For, if Sambhūti were absolutely real, then its condemnation, in such manner, would not be reasonable.
 
@@ -14061,12 +14355,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.27:** Birth of a thing that (already) exists can reasonably be possible only through Māyā and not in reality. For one who holds that things take birth in a real sense, there can only be the birth of what is already born.
+
 that the absolute Brahman alone may be comprehended as the only Reality. besides. It is now said that this very fact is established by reason as well:
 
 With regard to the Reality that is the Self, the apprehension may arise that, if It be incomprehensible for ever, It may as well be non-existent. But that is not correct, for Its effect is perceptible. As the effect consisting in janma, birth (of things); māyayā, through magic; follows sataḥ, from (the magician) who exists; so the effect in the form of the birth of the world, that is comprehended, leads one to assume a Self existing in the highest sense, that like the magician is the basis for the Māyā consisting in the origination of the world; for it is but reasonable to think that like such effects as elephants etc., produced with the help of magic, the creation of the universe proceeds sataḥ, from some cause that has existence, and not from an unreal one. But it is not reasonable to say that from the birthless Self there can be any birth tattvataḥ, in reality. Or the meaning is this: As the janma, birth; as a snake etc.; sataḥ, of an existing thing, a rope for instance; yujyate, can reasonably be; māyayā, through Māyā, but not tattvataḥ, in reality; similarly, though the Self that exists is incomprehensible, It can reasonably have birth in the form of the universe through Māyā like the illusion of a snake on a rope; but the birthless Self cannot have any birth in the real sense. Yasya, as for the disputant, who holds that the unborn Self, the supreme Reality; jāyate, undergoes birth, as the universe, he cannot make such an absurd assertion that the birthless passes into birth since this involves a contradiction. Hence he has to admit perforce that jātam, what is already born; jāyate, takes birth, again; and from this predication of birth from what is born will follow an infinite regress. Therefore it is established that the Reality that is the Self. is birthless and one.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.27:** That which is ever-existent appears to pass into birth through illusion (Māyā) and not from the standpoint of Reality. He who thinks that this passing into birth is real asserts, as a matter of fact, that what is born is born again (and so on without end).
 
 The Śruti in such passage as, "This is the final instruction It is not this, not this," has determined the nature of Ātman by the refutation of all specific characteristics. But knowing this Ātman to be incomprehensible (to the ordinary mind), the Śruti has again sought to establish the very same Ātman through other means and finally refuted what have been described (as the means for the attainment of Ātman). That is to say, the Śruti, in such passage as, "It is not this, not this," demonstrates the incomprehensibility of Ātman or in other words, refutes the idea that Ātman can be realised or understood Those who do not understand that the means (suggested for the realisation of Ātman) have only one purpose, viz., the realisation of the end (i e , the non-dual Ātman), make a mistake by thinking that what are suggested as the means have the same reality as the end. In order to remove this error, the Śruti negates the reality of the means by pointing out the incomprehensibility of Ātman, as its reason. Subsequently, the student knows that the means serve their purpose by pointing only to the end and the end itself is always one and changeless. To such a student the knowledge of the unborn Self which is both within and without reveals itself footnote{The Śruti—The reference is to the Bṛihadāraṇyaka Upanishad (2. 3. 1) which begins with the statement , “There are two forms of Brahman, the material and the immaterial, the mortal and the immortal, the solid and the fluid . . ” The chapter ends thus : “Next follows the teaching (of Brahman) by ‘No, no’, for, there is nothing else higher than this (if one says) : ‘it is not so ’ .” Those who cannot meditate on Brahman, free from all attributes, are advised to concentrate on some characteristics (of Brahman) superimposed upon Brahman for the facility of meditation Then the students are asked to negate those attributes also, because thus alone can they realise the undifferentiated Brahman which alone is the Supreme Reality} footnote{Incomprehensible—It is because the knowledge of the Self is extremely subtle.} footnote{Ātman, etc.—That is to say, the Ātman is never the effect of any thought or words It is not an object of meditation or speech. For it is our very self. Thus the Śruti advises the students to dissociate from Ātman all words, or thoughts which were at first accepted as means for its realisation That which is thought by the mind is merely an idea. It is changeable and negatable. Hence it is not Reality Therefore any idea associated with Ātman is not the Ātman itself.} footnote{Those, etc --The unwary students, unable to understand the real significance of Vedānta, make the mistake of thinking that the} attributes which are superimposed upon Brahman are as real as Brahman itself That is to say, they think that these attributes have an independent existence
 
@@ -14201,10 +14499,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.28:** There can be no birth for a non-existent object either through Māyā or in reality, for the son of a barren woman is born neither through Māyā nor in reality.
+
 For those who think everything to be unreal, janma na yujyate, there can be no possibility of birth, in any way; asataḥ, of a non-existent object; māyayā tattvataḥ vā, either through Māyā or in reality, for such is never our experience. For bandhyāputraḥ, the son of a barren woman; na jāyate, never takes birth; either through Māyā or in reality. Hence the theory of nihilism is entirely out of place in the present context. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.28:** The unreal cannot be born either really or through Māyā. For the son of a barren woman is born neither in reality nor in illusion.
 
 Thus hundreds of scriptural passages conclude that the essence which is the non-dual and birthless Self, existing both within and without, is the only Reality, and that nothing else, besides the Self, exists. Now, in order to determine this very Reality through reason, again it is stated:—
 
@@ -14293,12 +14595,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.29:** As in dream the mind vibrates, as though having dual aspects, so in the waking state the mind vibrates as though with two facets.
+
 How, again, can there be birth for the existent through Māyā alone? That is being explained:
 
 As the snake imagined on a rope is true when seen as the rope, so manas, the mind, is true when seen as the Self, the supreme Consciousness. As like a snake appearing on a rope, the mind spandate, vibrates; svapne, in dream; māyayā, through Māyā; dvayābhāsam, as if possessed of two facets—the cogniser and the thing cognised; tathā, just like that; jāgrat, in the waking state; manas, the mind; spandate, vibrates, as though vibrates; māyayā, through Māyā.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.29:** As in dream the mind acts through Māyā presenting the appearance of duality, so also in the waking state the mind acts, through Māyā, presenting the appearance of duality.
 
 There are those who hold that all things are unreal, that the non-existent produces this world. But production, by the non-existent, of any thing either in reality or in illusion is not possible For we know nothing like it in our experience As the son of a barren woman is not seen to be born either really or through Māyā, the theory of the non-existence of things is in truthfootnote{In truth—In case the Ātman is a Reality, the passing into birth may be explained by Māyā; but in this case even that explanation cannot hold, for there is no evidence in our actual experience to justify the presumption that either something comes out of nothing or nothing comes out of something} untenable.
 
@@ -14369,12 +14675,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.30:** There is no doubt that in dream, the mind, though one, appears in dual aspects; so also in the waking state, the mind, though one, appears to have two aspects.
+
 Na saṁśayaḥ, there is no doubt; that just as the snake is true in its aspect of the rope, so the manas, mind; that is but advayam, non-dual in its aspect of the Self from the highest standpoint; dvayābhāsam, appears to have two aspects; svapne, in dream. For apart from Consciousness, there do not exist two things in dream-elephants and so on that are perceived and eyes and the rest that perceive them. The idea is that the case is similar in the waking state also; for in either state there exists only the supremely real Consciousness.footnote{The mind, fancied on Consciousness through ignorance, vibrates on the supremely real and constant Consciousness in either state.}
 
 It has been that it is the mind alone which, like a snake on a rope, appears as an illusion, in dual roles. What proof is there as to that? The text advances (inferential) proof on the basis of agreement and difference. How?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.30:** There is no doubt that the mind, which is, in fact, non-dual appears as dual in dream; in the like manner undoubtedly that which is non-dual, appears as dual in the waking state also. footnote{Real, etc.—The snake is unreal when we try to see it as separated from the rope But when the real nature of the rope is known then it is realised that the snake, which appeared, is really identical with the rope. The substratum (Adhishthāna) is the same as that which is superimposed (Āropita) upon it}
 
 How is it possible for the Reality to pass into birth through Māyā? It is thus replied:—As the snake imagined in the rope, is realfootnote{In truth—In case the Ātman is a Reality, the passing into birth may be explained by Māyā; but in this case even that explanation cannot hold, for there is no evidence in our actual experience to justify the presumption that either something comes out of nothing or nothing comes out of something} when seen as the rope, so also the mind,footnote{Mind—The mind as the substratum of the dream experiences, is identical with reality or Ātman} from the standpoint of the knowledge of the ultimate Reality, is seen to be identical with Ātman. This mind, in dream, appears to us as dual in the forms of the cogniser and the cognised throughfootnote{Through Māyā—In dream we have the experience of the separate existence of the perceiver, the object of perception and the act of perceiving But in the waking state we know these threefold experiences to be nothing but the mind so appearing The idea that the dream experiences are different from the mind is due to the ignorance which exists in the dream state The knower of the real nature of the rope finds it to be identical with the snake.} Māyā, as the snake appears to be separate from the rope through ignorance. Similarly, indeed the mind acts (in a dual form) in the waking state through Māyā. Thatfootnote{That, etc.—For, in reality Brahman does not act The action of the mind is due to Māyā The Śruti also says that mind in reality is Brahman} is to say the mind appears to act.
 </details>
@@ -14433,10 +14743,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.31:** All this that there is—together with all that moves or does not move—is perceived by the mind (and therefore all this is but the mind); for when the mind ceases to be the mind, duality is no longer perceived.
+
 "Idaṁ dvaitaṁ, this duality, as a whole; that is mano-dṛśyam, perceived by the mind; is nothing but the mind, which is itself imagined (on the Self)"—this is the proposition. For duality endures so long as the mind does, and duality disappears with the disappearance of the mind. Hi, for; manasaḥ amanībhāve, when the mind ceases to be the mind, when, like the illusory snake disappearing in the rope, the mind's activity stops through the practice of discriminating insight and renunciation, or when the mind gets absorbed in the state of sleep; dvaitam na upalabhyate, duality is not perceived. From this non-existence is proved the unreality of duality. This is the purport. How does the mind cease to be the mind? This is being answered:
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.31:** All these dual objects, comprising everything that is movable and immovable, perceived by the mind (are mind alone). For, duality is never experienced when the mind ceases to act
 
 Really speaking, the snake is identical with the rope. In the like manner, the mind which is non-dualfootnote{Non-dual, etc —This is known in Sushupti or deep-sleep when the mind remains as pure and non-dual} as Ātman appears undoubtedly in dual forms in dreams. Verily in dream, such objects of perception as elephants, etc., or their perceivers such as eyes, etc., havefootnote{Have, etc.—That the perceiver and the perceived in the dream state have no existence independent of the mind is known in the waking state.} no existence independently of consciousness (mind). Similarfootnote{Similar, etc.—In the waking state also what is perceived is only the act of the mind The same consciousness is common in both the states. The idea of a mind having the dual characteristics of determination and volition is superimposed upon the substratum, i.e., consciousness and as a result, the phenomenal world is perceived It should not be thought that there is any other cause for the appearance of duality excepting ignorance} is the case in the waking state as well For (consciousness) mind, which is the highest Reality, is common to both.
 
@@ -14515,10 +14829,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.32:** When, following the instruction of scriptures and the teacher, the mind ceases to think as a consequence of the realisation of the Truth that is the Self, then the mind attains the state of not being the mind; in the absence of things to be perceived, it becomes a non-perceiver.
+
 Ātmasatya, the Truth that is the Self, that is comparable to the reality of earth as stated in the Vedic text, "All modification (of earth) exists in name only, having speech for its support. Earth alone is true" (Ch. VI. i. 4). Ātmasatya-anubodha is the realisation of that Truth of the Self that follows from the instruction of scriptures and the teacher. Yadā, when; as a consequence of that, there remains nothing to be thought of, and the mind na saṁkalpayate, does not think, as fire does not burn in the absence of combustible things; tadā, then, at that time; yāti amanastām, it attains the state of ceasing to be the mind. Grāhyābhāve, in the absence of things to be perceived; tat, that mind; agraham, becomes free from all illusion of perceptions. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.32:** When the mind does not imagine on account of the knowledge of the Truth which is Ātman, then it ceases to be mind and becomes free from all idea of cognition, for want of objects to be cognised.
 
 It has been said that it is the mind alone which appears as dual (objects) like the appearance of the snake in the rope But what is its proof? Our answer is this: We make the statement on the strength of an inference following the method of agreement and difference The proposition is that all this duality perceived as such by the imagination of the mind is, in reality, nothing but the mind. The reason for such inference is that duality is perceived when the mind acts and it vanishes when the mind ceases to act; that is to say, when the (activity, i.e., the Vṛtti of the) mind is withdrawnfootnote{Withdrawn, etc — This may be called Samādhi But Vēdānta does not prescribe any mechanical method for the attainment of this state. The Vedāntic method for the control of the mind is the discrimination between the real and the unreal (repeated discrimination), all based upon reasoning} unto itself by the knowledge got through discrimination, repeated practice and renunciation, — like the disappearance of the snake in the rope—or during deep sleep.footnote{Deep sleep—Although there is a difference, Sushupti has often been pointed out by the Vedāntic seers as similar to the state of Nirvikalpa Samādhi. Sushupti is the state when the mind ceases to act. Consequently in it duality is not perceived.} Hence on account of the disappearance of duality it is established that duality is unreal or illusory. That the perception of duality is due to the action of the mind is further proved in this Kārikā.
 </details>
@@ -14613,6 +14931,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.33:** They say that the non-conceptual knowledge, that is birthless, is non-different from the knowable (Brahman). The knowledge that has Brahman for its content is birthless and everlasting. The birthless (Self) is known by the birthless (knowledge).
+
 If this duality be false, how is the truth of one's own Self realised? The answer is:
 
 The knowers of Brahman pracakṣate, say; that absolute jñānam, knowledge; that is akalpakam, devoid of all imagination (non-conceptual); and is therefore ajam, birthless; is jñeyābhinnam, non-different from the knowable, identified with Brahman, the absolute Reality. And this is supported by such Vedic texts as "For the knower's function of knowing can never be lost" (Bṛ. IV. iii. 30), like the heat of fire; "Knowledge, Bliss, Brahman" (Bṛ. III. ix. 28. 7); "Brahman is truth, knowledge, infinite" (Tai. II. i. 1). The phrase brahma-jñeyam is an attribute of that very knowledge and means, that very knowledge of which Brahman Itself is the content and which is non-different from Brahman, as heat is from fire. By that ajena, unborn, knowledge, which is the very nature of the Self; vibudhyate, is known—It knows by Itself; the ajam, birthless Reality, that is the Self. The idea conveyed is that the Self being ever a homogeneous mass of Consciousness, like the sun that is by nature a constant light, does not depend on any other knowledge (for its revelation).
@@ -14621,6 +14941,8 @@ It has been said that when the mind is divested of ideation by virtue of the rea
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.33:** The knowledge (Jñānam) which is unborn and free from all imaginations is ever inseparable from the knowable. The immutable and birthless Brahman is the sole object of knowledge The birthless is known by the birthless.
 
 How does the mind become naught? It is thus replied.—The Ātman alone is the Reality likefootnote{Like, etc —The only reality in the pots, jars, plates, etc., (made of clay) is the clay The names and forms, on account of their changeability and negatapility, are unreal Similarly the only reality in this universe is Ātman alone, all other objects which are mere acts of mind, being changeable and negatable, are unreal.} the clay; as in the Śruti passage, "All modifications are mere names arising from efforts of speech The clay alone is real." That knowledge of the reality of Ātman comes through the scripturefootnote{Scripture, etc —The scripture and the teacher only tell the student what is not Ātman They follow the negative method for pointing out the Reality, which is the rational method pursued in this philosophy.} and the teacher. The mind having attained to that knowledge does not imagine, asfootnote{As, etc.—The acts of mind which conjure up the world of duality belong to the empirical realm, i.e, to the realm wherein} there remains nothing to be imagined The mind then is like fire when there is no fuel to burn. When the mind thus does no longer imagine, it ceases to be mind, that is to say, the mind, for want of any object to be cognised, becomes free from all cognition. the duality of the subject and the object is recognised But such action becomes impossible in the absolute state where there is no consciousness of subject and object In that state Brahman alone is realised and hence the mind, consisting of determination and volition, ceases to exist. Then mind becomes identical with Brahman which is free from all duality of cognition.
 </details>
@@ -14704,6 +15026,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.34:** The behaviour that the mind has, when it is under control, free from all ideation, and full of discrimination, should be particularly noted. The behaviour of the mind in deep sleep is different and is not similar to that (of the controlled mind).
+
 Pracāraḥ, the behaviour; that there is; manasaḥ, of that mind, nigṛhītasya, of that which is (thus) under control; nirvikalpasya, of that which is free from ideation of all kinds; dhīmataḥ, of that which is full of discrimination—saḥ, that behaviour; vijñeyaḥ, is to be particularly noted; by the Yogis.
 
 Objection: In the absence of all kinds of awareness, the mind under control behaves in the same way as the mind in sleep. Hence the absence of awareness being the same, what is there to be particularly noted?
@@ -14712,6 +15036,8 @@ With regard to this the answer is: The objection in untenable, since the behavio
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.34:** The behaviour of the mind which is under control, i.e., which is free from all imaginations and which is endowed with discrimination, should be known. The condition of the mind in deep sleep is of another sort and not like that.
 
 If all this duality be illusory, how is the knowledge of the Self to be realised ? It is thus replied.—The Knowers of Brahman describe knowledge, i.e., the mere essence of thought, which is unborn and free from all imaginations as non-different from Brahman, the Ultimate Reality, which is also the object of knowledge. This is supported by such scriptural passages as, “Like heat from fire, knowledge (or Jñānam) is never absent from the knower (Ātman).” “Brahman is Knowledge and Bliss,” “Brahman is Reality, Knowledge and Infinity,” etc. The knowledge, of which Brahman is the object, is non-different from (the knowable) Brahman, as is the heat from the fire. The Essence of the Self, which is the object of knowledge, verily knows itself *by means of unborn knowledge which is of the very nature of Ātman. Brahman which is of the nature of one homogeneous mass of eternal consciousness, does not depend upon another instrument of knowledge (for its illumination), as is the case with the sun, which being of the nature of continuous light (does not require any instrument to illumine itself)
 
@@ -14830,12 +15156,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.35:** For that mind loses itself in sleep, but does not lose itself when under control. That very mind becomes the fearless Brahman, possessed of the light of Consciousness all around.
+
 The reason for the difference of behaviour is being stated:
 
 Hi, since; suṣupte,footnote{A different reading is suṣuptau.} in deep sleep; tat, that, the mind together with all its tendencies and impressions that are the seeds of all such mental modes as ignorance (egoism, attachment, etc.); līyate, loses itself, attains a seed state of potentiality that is a kind of darkness and non-differentiation; but when that mind is nigṛhītam, withdrawn, through knowledge arising from discrimination; na līyate, it does not lose itself, it does not attain the seed state of darkness; therefore it is reasonable that the behaviours of the sleeping and controlled minds should be different. Tat eva, that very mind; becomes the supreme non-dual brahma, Brahman Itself; when (in its absorption in Brahman) it is freed from the dual taint being the subject and the object that are the creations of ignorance. Since this is the case, therefore that very mind becomes nirbhayam, fearless; for then there is no perception of duality that causes fear (Bṛ. I. iv. 2). Brahman is that quiescent and fearless entity, by knowing which one has no fear from anywhere (Tai. II. ix). That Brahman is being further distinguished; Jñāna means Knowledge, Consciousness, that is the very nature of the Self; and Brahman that has that Knowledge as Its ālokaḥ, light (expression), is jñānālokam, possessed of the light of Knowledge. The meaning is that It is a homogeneous mass of Consciousness; samantataḥ, all around; the idea implied is that, like space, It is all-pervasive without a break.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.35:** As the mind is withdrawn at the time of deep sleep and not so in the case of the (Vedāntic) discipline, (therefore, there is a difference between the condition of the mind of a sleeper and of a Jñāni.) That (mind of a Jñāni) becomes identical with fearless Brahman whose all-round illumination is consciousness alone.
 
 It has been stated before that the mind, free from imagination on account of the knowledge of Truth, which is Ātman, becomes tranquil for want of external objects, like the fire not fed by fuel. Such mind may be said to be under control. It has been further stated that duality disappears when the mind thus ceases to act. The Yogis should particularly know the behaviour of the mind which is thus brought under discipline, which is free from all imaginations and which is possessed of discrimination
 
@@ -14982,10 +15312,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.36:** Brahman is birthless, sleepless, dreamless, nameless, formless, ever effulgent, everything, and a knower. (With regard to It) there is not the least possibility of ceremony.
+
 Having no cause of birth, Brahman coexists with all that is inside and outside; and It is ajam, unborn; for we said that birth is caused by ignorance as in the case of a snake on a rope; and that ignorance is stopped on the realisation of the truth of the Self according to instruction. As It is birthless, It is anidram, sleepless. Sleep is the beginningless Māyā characterised by ignorance. Since he (man) has awakened into his own real, non-dual nature that is the Self, therefore he is asvapnam, dreamless. And since his name and form are a creation of the state of non-waking, and they are destroyed on waking up like the illusion of a snake on a rope, therefore Brahman cannot be named by any word, nor can It be described as having any form in any way; thus It is also anāmakam arūpakam, without name and form, as is stated by the Vedic text, "From which speech turns back" (Tai. II. iv, II. ix). Moreover, It is sakṛt vibhātam, ever illumined, constant effulgence by nature, since It is devoid of non-manifestation, consequent on non-perception, and manifestation, contingent on wrong perception (as in the case of an individualfootnote{In an individual, Brahman is said to be hidden when It is not perceived as "I". And when a false perception arises in the form "I am an agent" etc., Brahman is said to be manifest. When these two ideas are absent, Brahman remains as the self-effulgent Reality.}). Realisation and non-realisation (of Brahman) are as day and night (of the sunfootnote{True it is that non-realisation precedes and realisation succeeds instruction. But they do not belong to Brahman. The sun is supposed to be subject to day and night, because people fancy the sun to rise and set. But in reality the sun has no night or day. Similarly, Brahman has no realisation or non-realisation.}), and the darkness of nescience is ever the cause of non-manifestation. Since this is absent from Brahman, and since Brahman is by nature the light that is eternal Consciousness, it is but reasonable that It should be constantly effulgent. Hence, too, It is sarvajñam: sarva, all, as well as, jña, a knower, by nature. With regard to this Brahman of such characteristics there can be na upacāraḥ, no ceremony (practice), as others have, e.g. concentration of mind etc. that are different from the nature of the Self. The idea is this: As Brahman is by nature eternally pure, intelligent, and free, there can be no possibility of anything to be done katham cana, in any way whatsoever, after the destruction of ignorance.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.36:** (This Brahman is) birthless, free from sleep and dream, without name and form, ever-effulgent and omniscient. Nothing has to be done in any way (with respect to Brahman).
 
 Now is stated the reason for the distinction between the behaviour (of the mind of a sleeper and of a Jnāni). The mind in deep sleep, with the desires which are the cause of all experiences during the state of ignorance, goes back to the seed-like condition of potentiality characterised by the undifferentiated feature of darkness; but the mind (of a Jnāni) which is disciplined by discrimination is not so withdrawn, that is to say, does not go back to the seed-like state of darkness. Therefore is made the distinction between the behaviour of the mind in deep sleep and that of a Jnāni whose mind is under control. When the mind becomes free from all ideas of the perceiver and the perceived—the dual evils caused by ignorance—it verily becomes one with the Supreme and the non-dual Brahman. Therefore the mind becomes free from all fear, for, in that state, the perception of duality, which is the cause of fear, is absent. Brahman is peace and fearlessness. Having realised Brahman, the Jnāni is not afraid of anything. This is thus further amplified: Jnānam means the essence of Knowledge, i.e., the consciousness which is the very nature of Ātman or the Self. Brahman is that whose expression is the Knowledge thus described. In other words, Brahman is the one mass of sentiency. The word, "all-round" in the text, implies that this knowledge of Brahman is without break and all-pervading like the ether.
 
@@ -15160,12 +15494,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.37:** The Self is free of all sense-organs, and is above all internal organs. It is supremely tranquil, eternal effulgence, divine absorption, immutable, and fearless.
+
 The reason is being adduced for establishing namelessness etc. mentioned above:
 
 The word abhilāpaḥ, derived in the sense of that by which utterance is made, means the organ of speech expressing all kinds of words. That which is vigataḥ, devoid of that, is sarvābhilāpavigataḥ, devoid of the organ of speech. Speech is here used suggestively. So the meaning implied is that It is free of all organs. Similarly, sarva-cintā-samutthitaḥ: The word cintā derived in the sense of that by which things are thought of, means the intellect; from that samutthitaḥ, risen above; that is to say, devoid of the internal organ; for the Vedic text declares, "Since It is without Prāṇa, without mind, pure, and superior to the high immutable" (Mu. II. i. 2). Being devoid of all objects, It is suprasāntaḥ, absolutely tranquil; sakṛjjyotiḥ, everlasting light, by virtue of being by nature the Consciousness that is the Self; samādhiḥ, divine absorption, being realisable through the insight arising out of the deepest Concentration (samādhi). Or It is called samādhi, because It is the object of concentration. Acalaḥ, immutable; and therefore abhayaḥ, fearless, since there is no mutation. Since Brahman Itself has been described as divine absorption, immutable, and fearless, therefore,
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.37:** (This Ātman is) beyond all expression by words, beyond all acts of mind; (It is) all peace, eternal effulgence, free from activity and fear and attainable by concentrated understanding (of the Jīva)
 
 Brahman is both within and without as well as unborn, as there is no cause for its passing into birth. For, we have already stated that (the phenomenon of) birth is seen on account of the ignorance (of the real nature of a thing), as is the case with the rope giving birth to the (illusion of the) snake. It is birthless because all ignorance is destroyed by the knowledge of Truth which is the Ātman. Hence it is free from sleep, for, Ātman, which is, by nature, non-dual, is always free from sleep the nature of which is that of beginningless delusion characterised by ignorance Therefore it is free from dream Names and forms that are ascribed to it are due to the ignorance of its real nature. These names and forms are destroyed by Knowledge. It is like the (destruction of the illusion of the) snake seen in the rope. Hence Brahman cannot be described by any name, nor can it be in any manner described by any form To support this, there are such Śruti passages as. "From which words come back", etc Moreover, it is ever-effulgent or it is of the very nature of effulgence. For, it is free from (the ideas of) manifestation and non-manifestation characterised by wrong apprehension and non-apprehension. Apprehension and non-apprehension are (as inseparable) as day and night. Darkness is the characteristic of ignorance. These are the causes of the non-manifestation (of the real nature of Ātman). These are absent in Ātman. Moreover, Ātman is always of the nature of consciousness and effulgence. Therefore it is reasonable to speak of Ātman as ever-effulgent. It is all-knowing, that is to say, Ātman is all that exists and Ātman is sentiency itself. As regards such Brahman (i.e., the knower of such Brahman) no action can be enjoined, as may be in the case of others, who (on account of their ignorance of the real nature of Brahman) are asked to practise concentration, etc., on the nature of Ātman. The purport is that besides the destruction of ignorance it is not possible to prescribe any duty (for the knowledge of Brahman), as Brahman is always of the nature of purity, knowledge and freedom.
 
@@ -15266,6 +15604,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.38:** There can be no acceptance or rejection where all mentation stops. Then knowledge becomes established in the Self, and is unborn and poised in equality.
+
 Tatra, there, in that Brahman; vidyate, there exists; na grahaḥ, no acceptance; na utsargaḥ, no rejection; for acceptance or rejection is possible where mutability or the possibility of it exists. These two are incompatible here with Brahman, for nothing else exists in It to cause a change, and Brahman Itself is without parts. Therefore there is no acceptance or rejection. This is the idea. Yatra, where; cintā, thought (mentation) na vidyate, does not exist. How can there be acceptance and rejection where no mentation is possible in the absence of the mind? This is the idea. As soon as there comes the realisation of the Truth that is the Self, tadā, then, in the absence of any object (to be known); jñānam, knowledge; becomes ātmasaṁstham, established in Self, like the heat of fire in fire. It is then ajāti, birthless; gataṁ samatām, poised in equality.
 
 The promise that was made earlier, "Hence I shall speak of Brahman which is free from limitation, is without birth, and is in a state of equipoise" (Kārikā, III. 2), and that has been fulfilled with the help of scripture and reasoning, is concluded here by saying, "unborn and poised in equality". Everything else, apart from this realisation of the Self, is within the sphere of misery, as is declared by the Vedic text, "O Gārgī, he, who departs from this world without knowing this Immutable, is miserable" (Bṛ. III. viii. 10). The meaning sought to be conveyed is that by knowing this, one becomes a Brahman (knower of Brahman) and has one's duties fulfilled.
@@ -15274,6 +15614,8 @@ Though the supreme Reality is such, yet
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.38:** In that Brahman which is free from all acts of mind there is neither any idea of acceptance nor any idea of giving up (of anything). Established in the Ātman (Self), Knowledge attains to the state of birthlessness and sameness, that is to say, changelessness
 
 Now is explained the reason for defining Brahman as without name, etc., as described above. The word Abhilāpa, meaning expression, denotes here the instrument of sound by which all sounds are expressed. Brahman is beyond speech. The instrument of sound is used in the sense of metonymy, i.e., it also implies other instruments of sense-knowledge. The purport is that the Ātman is beyond all external sense-organs. Similarly, it is beyond all activities of the mind. The word "Chintā" in the text stands for "mind" (or the internal organ of thought) For, the Śruti says, "It is verily without Prāṇa and without mind", "It is higher than the imperishable Supreme" It is all peace as it is free from all distinctions. The Ātman is ever-effulgent,—that is to say, being of the nature of self-consciousness which is its very essence, it is eternal light. The Ātman is denoted by the word Samādhifootnote{Samādhi—This state of complete identity with non-dual Brahman, arrived at as a result of discrimination and negation of phenomena, is the Vedāntic conception of Samādhi (which is quite different from any mystical or mechanical state described as Samādhi in the Yoga system).} as it can be realised only by the knowledge arising out of the deepest concentration (on its essence) or, the Ātman is denoted by Samādhi because the Jīva concentrates his mind on Ātman. It is immovable, i.e., beyond change. Hence, it is fearless as it is free from change.
 </details>
@@ -15426,12 +15768,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.39:** The Yoga that is familiarly referred to as without any touch with anything is difficult to be comprehended by anyone of the Yogis. For those Yogis, who apprehend fear where there is no fear, are afraid of it.
+
 Asparśa-yogaḥ nāma, this is familiar as the Yoga without any touch, since it has no relation, indicated by the word touch, with anything; vai, (this is how it is) referred to, well known in all the Upaniṣads. It is durdarśaḥ, hard to be seen; sarvayogibhiḥ, by all those Yogis, who are devoid of the knowledge imparted in the Upaniṣads. The idea is that it is attainable only through the effort involved in the realisation of the Self in accordance with instruction. Yoginaḥ, the Yogis; who are bhayadarśinaḥ abhaye, perceivers of fear in this fearless (Brahman), the non-discriminating ones who apprehend the destruction of their personality, which fact becomes the cause of their fear; (they) asmāt bibhyati, are afraid of it, thinking this Yoga to be the same as the disintegration of their own individuality, though in fact it is beyond all fear.
 
 But for those to whom the mind and the sense-organs etc., that are imagined like a snake on a rope, have no existence in reality when considered apart from their essence that is Brahman—for those who have become identified with Brahman—comes fearlessness; and for them naturally is accomplished the everlasting peace called emancipation that is not dependent on any other factor, as we declared earlier in "there is not the least possibility of ceremony" (Kārikā, III, 36). But for the other Yogis who are still treading the path, who are endued with inferior or medium outlook and think of the mind as something different from the Self, though associated with It—for those who are not possessed of the realisation of the Self that is the Truth—
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.39:** This Yoga, which is not in touch with anything, is hard to be attained by all Yogis (in general). The Yogis are afraid of it, for they see fear in it where there is really fearlessness.
 
 As Brahman alone has been described in the previous text as Samādhi (i e., the sole object of concentration) and as free from activity and fear, therefore in that Brahman there is nothing to accept nor is there anything to give up For, acceptance or abandonment is possible only where there is change or the possibility of change. But both these are inconsistent with this Brahman—as nothing else exists which can cause a change in Brahman, and further because Brahman is without parts. Therefore, the meaning is that in Brahman there is no possibility of either accepting or giving up anything The purport of the Kārikā is this · How can there be any acceptance or abandonment (in Brahman) where, in the absence of the mind, no mentation whatsoever is possible ? When the knowledge of Reality which is the Self, ensues, then Knowledge, for want of any object to rest upon, becomes established in Ātman, like the heat of fire (in the absence of fuel). Ajāti, i.e , free from birth. It attains to the state of supreme non-duality. Thus is concluded, by means of reasoning and scriptural authority what was stated before as a proposition in the following words . "Now I shall describe the non-dual Brahman which is free from limitation and birth and which is the same everywhere". Everything else, other than the knowledge of Reality which is the Self, birthless and homogeneous, implies limitation. The Śruti also says, "O Gārgī, he who departs from this world without knowing that Imperishable One, is, indeed, narrow-minded." The purport is that everyone, realising this knowledge, becomes established in Brahman and attains to the fulfilment of all desires.
 
@@ -15560,10 +15906,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.40:** For all these Yogis, fearlessness, the removal of misery, knowledge (of the Self), and everlasting peace are dependent on the control of the mind.
+
 Sarvayoginām, for all Yogis; abhayam, fearlessness; is manasaḥ nigrahāyattam, contingent on the control of the mind; and so also is duḥkhakṣayaḥ, the removal of misery. For there can be no extinction of sorrow for the non-discriminating people so long as the mind, brought into association with the Self, continues to be disturbed. Moreover, (for them) the knowledge of the Self, too, is contingent on the control of the mind. Similarly, akṣayā śāntiḥ, the everlasting peace, called liberation, is also certainly dependent on the control of the mind.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.40:** The Yogis (who do not follow the method of Jñāna-Yoga as described in the Kārikā) depend on the control of their mind for fearlessness, destruction of misery, the knowledge of self and eternal peace.
 
 Though such is the nature of the knowledge of the Supreme Reality, yet it is described in the Upanishads as the Yoga not in touch with anything; for, it is free from all touch implying relations (between objects). It is hard to be attained by the Yogisfootnote{Yogis—That is to say, those who are called Yogis according to Patañjali Their aim is to attain to the trance-condition by some mystical or mechanical means and thereby become oblivious of the miseries of the world. But Vedānta says that the world as it is, if seen in its true character, is Brahman} who are devoid of the knowledge prescribed in the Vedānta philosophy. In other words, this truth can be realised only by the efforts culminating in the knowledge of Ātman as the Sole Reality The Yogis shrink from it, which is free from all fear, forfootnote{For, etc.—The so-called Yogis are afraid of losing their individual consciousness which is the pivot of enjoyments in the relative world. But Vedānta says that the true nature of an individual is his identity with the non-dual Brahman The idea of individual existence is due to the ignorance of one's own nature.} they think that this Yoga brings about the annihilation of their self In other words, the Yogis who are devoid of discrimination and who, through fear, apprehend the destruction of their self, are afraid of it which is, in reality, fearlessness 5 footnote{Though etc.—The word "Yoga" signifying union, generally means contact between two But the Jñāna-Yoga (i.e., union through knowledge) is not in touch with any idea or object, as there is nothing else but the non-dual Brahman Therefore it is called the Asparśa-Yoga, i e., a spiritual discipline which does not admit of relation or touch with anything else.} footnote{Upanishads—The Upanishad says that the knowledge of Ātman is ever uncontaminated by any touch of work, sinful or virtuous} footnote{Fearlessness--Brahman is fearless because it is ever-free, ever-illumined and ever-pure There is nothing else of which it can be afraid. Fear comes from the sense of duality.}
 </details>
@@ -15692,10 +16042,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.41:** Just as an ocean can be emptied with the help of the tip of a blade of Kuśa grass that can hold just a drop, so also can the control of the mind be brought about by absence of depression.
+
 Even the control of the mind comes about aparikhedataḥ, from the want of depression; for those Yogis who unrelentingly and without depression persist with a diligence like that involved in trying to empty an ocean; kuśāgreṇa ekabindunā, with the help of the tip of a blade of Kuśa grass that can hold only a drop. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.41:** The mind can be brought under control only by an unrelenting effort like that which is required to empty an ocean, drop by drop, with the help of a (blade of) Kuśa-grass.
 
 Those who regard mind and the sense-organs, when seen apart from their identity with the very nature of Brahman, as mere imagination,—like that of the snake when seen apart from its identity with the rope—and who thus deny the sole reality of the mind and the sense-organs (independent of Brahman), i.e., those who look upon themselves as of the very nature of Brahman, spontaneously enjoy, as quite natural to them, fearlessness and eternal peace known as Freedom, for which they (the Jñānis) do not depend upon any extraneous thing (such as the control of the mind, etc.) We have already stated that no duty, whatsoever, exists for the Jñāni. But those other Yogis who are also traversing the path (leading to Truth), but who possess inferior or middling understanding and who look upon the mind as separate from but related to Ātman, and who are ignorant of the knowledge regarding the reality of Ātman—the Yogis belonging to this class can experience fearlessness as a result of the discipline of the mind. To them the destruction of misery is also dependent upon mental control. The ignorant can never experience the cessation of misery, if the mind, (considered) related to Ātman, becomes active. Besides, their knowledge of self is dependent on their control of the mind And similarly, eternal peace, known as Moksha (or liberation), in their case, depends upon the mental discipline
 
@@ -15758,12 +16112,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.42:** With the help of that proper process one should bring under discipline the mind that remains dispersed amidst objects of desire and enjoyment; and one should bring it under control even when it is in full peace in sleep, for sleep is as bad as desire.
+
 Is diligence alone, that knows no depression, the means for controlling the mind? The answer is being given negatively:
 
 Being armed with untiring effort, and taking for aid the means to be stated, nigṛhṇīyāt, one should bring under discipline, concentrate on the Self Itself; the mind that remains vikṣiptam, dispersed; amidst objects of desire and their enjoyment. This is the meaning. Moreover, laya means that in which anything gets merged, i.e. sleep. Though the mind be suprasannam, very peaceful, i.e. free from effort; laye, in that sleep; still "it should be brought under discipline"—this much has to be supplied. Should it be asked, "If it is fully at peace, why should it be disciplined?" the answer is: "Since layaḥ tathā, sleep is as much, a source of evil; yathā kāmaḥ, as desire is." So the idea implied is this: As the mind engaged in objects of desire is to be controlled, so also is the mind in sleep to be disciplined.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.42:** The mind distracted by desires and enjoyments as also the mind enjoying pleasure in oblivion (trance-like condition) should be brought under discipline by the pursuit of proper means. For, the state of oblivion is as harmful as desires.
 
 As one may try to empty the ocean, by draining off its water drop by drop, with the help of a (blade of) Kuśa-grass; even so may one control the mind by making the same effort with a heart which becomes neitherfootnote{Neither depressed, etc.—The Yogī at every step meets with defeat. While closing the eyes, he sees no object, with the eyes open, he perceives the phenomenal world. In either case, he does not realise Brahman. But these must not depress his heart.} depressed nor tired.
 
@@ -15832,12 +16190,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.43:** Constantly remembering that everything is full of misery, one should withdraw the mind from the enjoyment arising out of desire. Remembering ever the fact that the birthless Brahman is everything, one does not surely perceive the born (viz the host of duality).
+
 Which is that process? That is being stated:
 
 Anusmṛtya, remembering, the fact that; sarvam, everything, all duality that is created by ignorance; is duḥkham, full of sorrow; one nivartayet, should withdraw, the mind; kāmabhogāt, from enjoyment prompted by desire, from the objects of desire; one should withdraw with the help of ideas of renunciation—this is the meaning. Anusmṛtya, remembering the fact, from the instruction of scriptures and the teacher, that ajam, the birthless, Brahman; is sarvam, everything; na eva tu paśyati, one does not certainly perceive; the host of duality that is opposed to Brahman; for duality ceases then.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.43:** The mind should be turned back from the enjoyment of pleasures, remembering that all this is attended with misery. If it be remembered that everything is the unborn (Brahman), the born (duality) will not be seen.
 
 Is untiring effort the only way for bringing the mind under discipline? We say, in reply, no. One should, with untiring effort, follow the means, to be stated presently, in order to bring the mind under discipline, that is to say, bring it back to Ātman,footnote{Ātman—It is because the ultimate aim of all spiritual practices is the realisation of Ātman or the true nature of the Self.} when the mind is turned towards objects of desires and enjoyments. The word "Laya" in the text indicates Sushupti, i.e., deep sleep in which state one becomes oblivious of all things. The (injunction implied in the) words "should be brought under discipline", should also be applied in the case of the mind when it feels happy, that is to say, free from all worries in the state of Laya or oblivion. Why should it be further brought under discipline if it feels pleasure (in that state)? It is thus replied: Because the state of oblivion is as harmful as desire, the mind should be withdrawn from the state of oblivion as it should be withdrawn from objects of enjoyment.
 
@@ -15912,12 +16274,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.44:** One should wake up the mind merged in deep sleep; one should bring the dispersed mind into tranquillity again; one should know when the mind is tinged with desire (and is in
+
 a state of latency). One should not disturb the mind established in equipoise.
 
 Thus with the help of the dual process of renunciation and practice of knowledge, one sambodhayet, should wake up, the mind; merged laye, in deep sleep; one should engage it in the discriminating perception of the transcendence of the Self. The word citta has the same meaning as manas, mind. Śamayet punaḥ, one should again make tranquil, the mind; that is vikṣiptam, dispersed, amidst desire and enjoyment. When the mind of a man, who is practising again and again, is awakened from deep sleep and is withdrawn from objects, but is not established in equipoise and continues in an intermediate state, then vijānīyāt, one should know, that mind; to be sakaṣāyam, tinged with desire, in a state of latency. From that state, too, it should be diligently led to equipoise. But when the mind becomes samaprāptam, equipoised, that is to say, when it begins to move toward that goal; na vicālayet, one should not disturb it, from that course; or in other words, one should not turn it back toward objects.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.44:** If the mind becomes inactive in a state of oblivion awaken it again If it is distracted, bring it back to the state of tranquillity. (In the intermediary state) know the mind containing within it desires in potential form. If the mind has attained to the state of equilibrium, then do not disturb it again.
 
 What is the way of disciplining the mind? It is thus replied: Remember that all duality is caused by Avidyā or illusion and therefore afflicted with misery. Thereby dissuade the mind from seeking enjoyments produced by desires. In other words, withdraw the mind from all dual objects by impressing upon it the idea of complete non-attachment Realise from the teachings of the scriptures and the Āchāryās that all this is verily the changeless Brahman. Then you will not see anything to the contrary, viz, duality; for it does not exist.
 
@@ -16042,10 +16408,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.45:** One should not enjoy happiness in that state; but one should become unattached through the use of discrimination. When the mind, established in steadiness, wants to issue out, one should concentrate it with diligence.
+
 The sukham, happiness; that a Yogi gets while trying to concentrate his mind, na āsvādayet, he should not enjoy; that is to say, he should not get attached tatra, there, to that state. How should he behave there? He should become niḥsaṅgaḥ, unattached; prajñayā, through the discriminating idea. He should think, "Whatever happiness is perceived is a creation of ignorance, and it is false." He should also withdraw his mind from that kind of attraction for joy—this is the purport. When having been withdrawn from the attraction for happiness, and having attained the state of steadiness, the mind becomes niścarat, intent on going out; then withdrawing it from those objects with the help of the above-mentioned process, one ekīkuryāt, should concentrate it—in the Self Itself; prayatnataḥ, with diligence. The idea is that it should be made to attain its true nature of Consciousness alone.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.45:** (The mind) should not be allowed to enjoy the bliss that arises out of the condition of Samādhi. It should be freed from attachment to such happiness through the exercise of discrimination. If the mind, once attaining to the state of steadiness seek externality, then it should be unified with the Ātman, again, with efforts.
 
 Whenfootnote{All duality, etc —All dual objects, on account of their changeable and negatable nature, are attended with misery.} the mind is immersed in oblivion, i.e., in Sushupti, then rouse it up by means of knowledge and by detachment. That is to say, turn the mind to the exercise of discrimination which leads to the knowledge of the Self. The word "Chitta" in the text bears the same meaning as "Manas" or mind. footnote{Non-attachment—It implies the spirit of dispassion for all dual objects, because they are always associated with misery.} Bringfootnote{Bring, etc —The Yogic method may be followed with certain advantages by the student of mediocre intellect who wants to turn his turbulent mind from the pursuit of external objects. The Yogic method gives him control over his mind But even in such case, Yoga serves only a temporary or subordinate purpose.} the mind back to the state of tranquillity if it is distracted by the various objects of desires. When the mind is thus, by constant practice, awakened from the state of inactivity and also turned back from all objects, but not yet established in equilibrium,footnote{Equilibrium—That is to say, the non dual Brahman which is characterised by sameness throughout} that is to say, when the mind still dwells in an intermediary state,—then knowfootnote{Know, etc.—This is another state of the mind. In this state the mind is roused from the state of inactivity. It is also withdrawn from objects But it has not yet realised its identity with the} the mind to be possessed of attachment. That is to say, the mind contains within it the seeds of desires for enjoyment and inactivity From that state also, bring the mind, with care, to the realisation of equilibrium Once the mind has realised the state of equilibrium, that is to say, when it is on the way to realise that state, then do not disturb it again In other words, do not turn it to the external objects. footnote{When the, etc —This is the warning given against pursuing the Yogic Samādhi as the state of the highest spiritual realisation. The mind seeking after Truth and frightened at the immensity of efforts necessary for its realisation, often seeks relief in Samādhi. The commentator exhorts us to practise discrimination even when the mind passes into the passivity of Samādhi and to extricate it from that state by cultivating the spirit of non-attachment to any pleasure experienced in the state of Samādhi. The object of life is not to enjoy any bliss arising out of inactivity as one experiences in Samādhi or deep sleep, but to know the real nature of the Self.} non-dual Brahman. In this intermediary state, the mind contains, in potential form, the desires for the enjoyment of external objects or the bliss in a state of inactivity.
 
@@ -16152,10 +16522,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.46:** When the mind does not become lost nor is scattered, when it is motionless and does not appear in the form of objects, then it becomes Brahman.
+
 Yadā, when; the cittam, mind; brought under control through the aforesaid process; na līyate, does not become lost, in sleep; and also na ca punaḥ vikṣipyate, does not, again, become dispersed, amidst objects; and when the mind becomes aniṅganam, motionless, like a lamp in a windless place; anābhāsam, does not appear in the form of any object, imagined outside; when the mind assumes such characteristics, then it niṣpannaṃ brahma, becomes Brahman; or in other words, the mind then becomes identified with Brahman.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.46:** When the mind does not merge in the inactivity of oblivion, or become distracted by desires, that is to say, when the mind becomes quiescent and does not give rise to appearances, it verily becomes Brahman
 
 The seeker should not taste that happiness that is experienced by the Yogis seeking after Samādhi. In other words, he is not to be attached to that happiness What then should be done by the student? He should be unattached to such happiness, by gaining knowledge through discrimination, and think that whatever happiness is experienced is false and conjured up by ignorance. In other words, the mind should be turned back from such happiness. When, however, having been once withdrawn from happiness and fixed to the state of steadiness, the mind again manifests its outgoing propensities, then control it by adopting the above-mentioned means, and with great care, make it one with Ātman. In other words, make the mind attain to the condition of pure existence and thought. The purpose of this Kārikā is to dissuade the mind from enjoying the happiness that the Yogin experiences in the state of Samādhi. footnote{Seeking, etc.—That is to say, in the state of Samādhi, the Yogin fails to see that the non-dual Brahman alone exists He seeks Samādhi because he believes in the existence of the mind as separate from Ātman, and therefore tries to control it. By some mechanical means he brings the mind to a state of inactivity and thus makes himself free from all worries But this is not the Vedāntic goal of Truth.} footnote{False--All objects which are experienced by us are changeable and negatable Therefore they are unreal} footnote{Above-mentioned--i e, discrimination, etc.} footnote{One, etc —The real truth is that the mind is identical with Ātman Mind is Ātman It is only through ignorance that we separate the mind from Ātman.}
 </details>
@@ -16217,6 +16591,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 3.47:** That highest Bliss is located in one's own Self. It is quiescent, coexistent with liberation, beyond description, and birthless. And since It is identical with the unborn knowable (Brahman), they call It the Omniscient (Brahman).
 
 The above-mentioned Bliss, which is the highest Reality; and which consists in the realisation of the Truth that is the Self, is svastham, located in one's own Self; śāntam, quiescent, characterised by the absence of all evil, sanirvāṇam, coexistent with cessation, i.e. liberation; and it is akathyam, indescribable, as it relates to an absolutely unique entity; it is uttamam sukham, the highest happiness, it being unsurpassable and open to the vision of the Yogis alone. It is ajam, unborn, unlike objective happiness. And since this happiness, in its true nature of omniscience, is identical ajena, with the unborn; jñeyena, with the thing to be known; therefore the knowers of Brahman paricakṣate, call it; sarvajñam, the omniscient one, Brahman Itself.
 </details>
@@ -16340,6 +16716,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/3
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 3.48:** No individual being, whichsoever, takes birth. It has no source (of birth). This (Brahman) is that highest Truth where nothing whatsoever takes birth.
+
 All such ideas—e.g. the control of the mind and so on, creation resembling the evolution of forms from earth and gold, and meditation—have been spoken of as means leading to the realisation of the supreme Reality as It is in Itself; but these have not been spoken of as supremely true in themselves. The absolutely highest Truth, however, is:
 
 Na jīvaḥ kaḥ cit, no individual being whichsoever; that is a doer or an enjoyer; jāyate, is born; by any means whatsoever. Hence for the Self that is naturally unborn and non-dual, na vidyate, there does not exist; any sambhavaḥ, source, cause (for undergoing birth). Since there does not exist for It any cause, therefore no individual being, whichsoever, undergoes birth. This is the meaning. As compared with the truths mentioned earlier as the means, etat, this one; is uttamam satyam, the highest Truth; yatra, where, in which Brahman, that is Truth by nature; na kiñcit jāyate, nothing whatsoever, not even a jot or tittle, is born.
@@ -16454,6 +16832,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.1:** I bow down to the One who is the chief among all persons, who has known fully the souls resembling (infinite) sky, through his knowledge that is comparable to space and is non-different from the object of knowledge.
+
 Non-duality was advanced as a premiss in course of determining the meaning of Om; it was proved to be true on the basis of the fact that the differences found in things external are unreal; it was again directly determined with the help of scriptures and reason in the chapter on non-duailty; and that non-duality was summed up in the concluding remark, "This is that highest truth" (Kārikā, III. 48), The realists and the nihilists are opposed to that unitive outlook that is the import of the scriptures. And it has been hinted that their philosophy is false, since their outlook is affected by such vitiating factors as attachment and aversion arising from mutual opposition. And the philosophy of non-duality is extolled inasmuch as it is not subject to such mental perversion. Now begins the chapter on quenching the fire-brand, in order to show in detail how those are partial philosophies owing to their mutual recrimination, and then, after rejecting them, to sum up by proving the truth of the philosophy of non-duality with the help of the method of difference (consisting in their rejectionfootnote{Instances of the application of the methods of agreement and difference are: "Whatever is a product is impermanent", and "Whatever is not impermanent is not a product". When both the methods can be applied to a case, all doubts about the truth of}).
 
 Now while on this subject, this first verse is meant as a salutation to the promulgator of the school of non-duality by identifying him with non-duality itself. For it is desirable to worship one's teacher at the commencement of a scripture so that the result aimed at may be achieved.
@@ -16464,6 +16844,8 @@ the general proposition is set at rest. In the present case, non-duality, presen
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.1:** I bow to that best among men who by means of knowledge, which is like Ākāśa and non-different from the object of knowledge (i.e, the Dharma), realised the nature of the Dharmas (i.e, the Jīvas) which are, again, like the Ākāśa
 
 When the mind, brought under discipline by the above-mentionedfootnote{Seeking, etc.—That is to say, in the state of Samādhi, the Yogin fails to see that the non-dual Brahman alone exists He seeks Samādhi because he believes in the existence of the mind as separate from Ātman, and therefore tries to control it. By some mechanical means he brings the mind to a state of inactivity and thus makes himself free from all worries But this is not the Vedāntic goal of Truth.} methods, does not fall into the oblivion of deep sleep, nor is distracted by external objects, that is to say, when the mind becomes quiescentfootnote{False--All objects which are experienced by us are changeable and negatable Therefore they are unreal} like the flame of a light kept in a windless place; or whenfootnote{Above-mentioned--i e, discrimination, etc.} the mind does not appear in the form of an object,—when the mind is endowed with these characteristics, it verily becomes onefootnote{One, etc —The real truth is that the mind is identical with Ātman Mind is Ātman It is only through ignorance that we separate the mind from Ātman.} with Brahman. words, no Jīva can ever be born, as the cause which may produce it does not exist. Of all the (relative) truths described above as means (for the realisation of the Ultimate Reality), this alone is the Supreme Truth that nothing whatsoever is ever born in or of that Brahman which is of the nature of the Ultimate Reality.
 
@@ -16578,12 +16960,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.2:** I bow down to that Yoga that is well known as free from relationships, joyful to all beings, beneficial, free from dispute, non-contradictory, and set forth in the scriptures.
+
 Now for extolling the Yoga taught in the philosophy of non-dualism comes a salutation to it:
 
 Asparśa-yogaḥ is that Yoga, which has no sparśa, touch, relationship, with anything at any time; it is of the very nature of Brahman. To the knowers of Brahman it is vai nāma, indeed so named; that is to say, it is well known as the Yoga, free from all relationships. And it becomes sarva-sattva-sukhaḥ, a bliss to all beings. Some Yoga, as for instance austerity, may itself be sorrowful, though it is distinguished as a means leading to extreme happiness. But this one is not of that sort. What then? It is joyful to all beings. Similarly, in this world, a particular kind of enjoyment of objects may be joyful but not beneficial. But this one is joyful as well as hitaḥ beneficial, since its nature is ever unchanging. Moreover, it is avivādaḥ; that in which there is no dispute by embracing two sides, for and against, is avivādaḥ, free from dispute. Why? Because it is, in addition, aviruddhaḥ, non-contradictory. The Yoga of this kind that has been deśitaḥ, instructed, by the scriptures; tam, to that; aham namāmi, I make my salutation, I bow down.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.2:** I salute this Yoga known as the Asparśa (i.e., free from all touch which implies duality), taught through the scripture,—the Yoga which promotes the happiness of all beings and conduces to the well-being of all and which is free from strife and contradictions.
 
 The proposition regarding Advaita (as the Supreme Truth) has been based upon scriptural evidence, by determining the nature of Aum. That proposition has been established by proving the unreality of the distinction implied by the external objects (of experience). Again the third chapter dealing with Advaita has directly established the proposition on the authority of scripture and reason with the concluding statement that "This alone is the Ultimate Truth". At the end of the previous chapter it has been hinted that the opinions of the dualists and the nihilists, who are opposed to the philosophy of Advaita which gives the true import of the scriptures, bear the name of true philosophy. But that is not true because of their mutual contradictions and also because of their being vitiated by attachment to their own opinions and aversion to those of others. The philosophy of Advaita has been extolled as the right philosophy on account of its being free from any vitiation (referred to above regarding the theories of the dualists and nihilists). Now is undertaken the chapter styled Alātaśānti (i.e., on the quenching of the fire-brand) in order to conclude the final examination for the establishment of the philosophy of Advaita, by following the process known as the method of disagreement, which is done by showing here in detail that other systems cannot be said to be true philosophy For there are mutual contradictions implied in them.
 
@@ -16732,12 +17118,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.3:** For some disputants indeed postulate the birth of a (pre-) existing thing. Other wise ones, while disputing among themselves, postulate the birth of what does not pre-exist.
+
 How the dualists contradict each other is being stated:
 
 Kecit eva vādinaḥ, some disputants, viz the Sāṃkhyas; icchanti, postulate; jātim, the birth; bhūtasya, of an existing thing; but not so do all the dualists, for there are apare, others, viz the Vaiśeṣikas and the Naiyāyikas; who are dhīrāḥ, wise, that is to say, proud of their wisdom; and who while vivadantaḥ, talking contrariwise; postulate the birth abhūtasya, of a non-existing thing. The idea is that they want to conquer each other through disputation.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.3:** Quarrelling among themselves, some disputants postulate that an existing entity undergoes evolution, whereas other disputants, proud of their understanding, maintain that evolution proceeds from a non-existing entity.
 
 Now salutation is made to the Yoga taught by the Advaita Philosophy, in order to extol it over all the other systems. The word Asparśayogafootnote{Asparśayoga—As a matter of fact there is a contradiction involved in this word For, the word "Asparśa", meaning freedom from relation, indicates only non-duality which by its very} in the text means the Yoga which is always and in all respects free from sparśa or relationship with anything and which is of the same nature as Brahman This Yoga is well known as the Asparśayoga to all Knowers of Brahman. This Yoga is conducive to the happiness of all beings. There are certain forms of Yoga, such as Tapas or austerity, which, though conducive to the supreme happiness, are associated with misery. But this is not of that kind Then, what is its nature? It tends to the happiness of all beings It may however be contended that the enjoyment of certain desires gives pleasure but certainly does not tend to one's well-being. But this Asparśayoga conduces to both happiness and well-being. For, it never changes its nature. Moreover, this Yoga is free from strife, that is to say, it never indulges in any passage-at-words, which is inevitable in all disputes consisting of two opposite sides Why so? For, it is non-contradictory in nature. To this kind of Yoga, taught in the scripture, I bow. nature has no contact with any external thing, as such a thing is ever non-existent. The word Yoga, meaning contact implies more than one. Gauḍapāda names the path of knowledge as Asparśayoga, as the word Yoga was used at his time also to denote the method for realising the Ultimate Truth.
 
@@ -16818,12 +17208,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.4:** A thing that already exists does not pass into birth; and a thing that does not pre-exist cannot pass into birth. These people, while disputing thus, are really non-dualists, and they thus reveal the absence of birth.
+
 Now is being shown what is virtually asserted by them as they refute each other's point of view by talking contrariwise:
 
 "Kim cit, anything; that is bhūtam, pre-existing; na jāyate, does not pass into birth, just because it exists, as it is in the case of the Self"—while speaking thus, the holder of the view that the effect does not exist before its birth,footnote{The Naiyāyika who would virtually subscribe to the view that something comes out of nothing.} refutes the view of the Sāṁkhya who says that the effect, pre-existing in the cause,footnote{The effect remaining involved in the cause.} takes birth. Similarly, the Sāṁkhya, too, while speaking thus, "Abhūtam, the non-existing; na eva jāyate, can never, be born, because of the very fact that it does not exist"—refutes the birth of a non-existing thing as held by those who believe in the non-existence of the effect before production. While vivadantaḥ, talking contrariwise; these advayāḥ,footnote{Another reading is "dvayāḥ, dualists".} non-dualists—for these really walk into the camp of the non-dualists by refuting each other's view about the birth of the pre-existing or the non-pre-existing; khyāpayanti, reveal, by implication; the ajātim, absence of birth itself.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.4:** The existent cannot (again) pass into (birth) existence. Nor can the non-existent be born or come into being as existent. Thus disputing among themselves, they, as a matter of fact, tend to establish the Advaita view and support the Ajāti or the absolute non-evolution (of what exists).
 
 How do the dualists quarrel with one another? It is thus replied: Some disputants, such as the followers of the Sāṁkhya system, admit production as the effect of an entity that is already existent. But this is not the view of all the dualists. For, the intelligent followers of the Nyāya and the Vaiśeshika systems, that is to say, those who believe that they possess wisdom, maintain that evolution proceeds from a non-existing cause. The meaning is that these disputants, quarrelling among themselves, claim victory over their respective opponents.footnote{The disputation among the dualists is mentioned here in order to make clear the non-contradictory nature of the non-dualists. All the dualists believe in the act of creation or evolution.}
 </details>
@@ -16896,10 +17290,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.5:** We approve the birthlessness that is revealed by them; we do not quarrel with them. (O disciples), understand this (philosophy) that is free from dispute.
+
 By saying "Let this be so", we simply anumodāmahe, approve; the ajātim, birthlessness; taiḥ khyāpyamānām, revealed by them, thus; we na vivadāmaḥ, do not quarrel; taiḥ sārdham, with them; by taking any side for or against, as they do in regard to each other. This is the idea. Therefore, O disciples, nibodhata, understand; that philosophy of the highest Reality that is avivādam, beyond dispute, and is approved by us.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.5:** We approve the Ajāti or non-creation declared by them. We do not quarrel with them. Now, hear from us (the Ultimate Reality) which is free from all disputations.
 
 What do they, by refuting each other's conclusions and quarrelling among themselves, really establish? It is thus replied:---Nofootnote{The disputation among the dualists is mentioned here in order to make clear the non-contradictory nature of the non-dualists. All the dualists believe in the act of creation or evolution.} entity which is already in existence can again pass into birth. The reason is that as entity, it already exists. It is just like the Ātman, which already being in existence, cannot be born again as a new entity. Thus argues the supporter of evolution from non-ens (i.e., from a non-existing cause) and refutes the Sāṁkhya theory that an existing cause is born again as an effect. Similarly, the follower of the Sāṁkhya theory refutes the supporter of the non-ens view regarding creation by a non-existing cause. He declares that a non-existingfootnote{Non-existing, etc.—This is the view of the followers of the Sāṁkhya system According to them, the existing entity cannot undergo any annihilation; nor can the non-existing entity pass into existence. The existing entity is existent in times, past, present and future. A non-existing entity, such as the child of a barren woman, is always non-existent By "birth", the Sāṁkhyas mean manifestation and by "death', they understand the return of the effect into the cause The sesame seed produces oil. It means that oil, already existent in the seed, manifests itself in the form of the effect when the seed (the cause) is pressed. But one cannot get oil by pressing sand, as oil is never present in the sand. The clay which contains in potential form the pot, manifests the pot. Again the destruction of the pot means its going back to the original cause, viz., the clay. There is no absolute destruction of the pot.} cause, on account of its very non-existence, cannot, like the horns of a hare, produce an effect Thus quarrelling among themselves, by supporting "existent" and "non-existent" causes, they refute their respective opponent's views and declare, in effect, the truth that there is no creation at all. footnote{No, etc.—This is the view of the followers of the Naiyāyika and Vaiśeshika systems. According to them, an existing entity cannot be born as an effect If an entity already exists, it is not said to be produced again This view can be stated thus:—A cannot produce B, as A is always A and B is always B It may be contended that A + C may produce B Therefore C is something which does not exist in the cause A. Therefore the effect B does not come out of the cause A.} Thus, etc.—Both the theories are based upon causality. But by refuting each other, they, in fact, refute causality itself. For, if an existing thing is produced from an existing cause (as the Sāṅkhyas profess) then there cannot be, in truth, any causal relation. Similarly, it is absurd to say that a positive thing can be produced by a non-existing cause Thus the entire theory of causality is refuted. This only establishes the Advaita position of Ajāti which means that there is no act of creation or manifestation.
 </details>
@@ -16964,10 +17362,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.6:** The talkers verily vouch for the birth of an unborn positive entity. But how can a positive entity that is unborn and immortal undergo mortality?
+
 Vādinaḥ, the disputants—all of them, whether holding the view of the prior existence or non-existence of the effect. This verse was commented on earlier (Kārikā, III. 20).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.6:** The disputants (i.e., the dualists) contend that the ever-unborn (changeless) entity (Ātman) undergoes a change. How does an entity which is changeless and immortal partake of the nature of the mortal?
 
 We simply accept the view of the Ajāti or the absolute non-causation declared by themfootnote{Them—The followers of the Sāṁkhya as well as the Nyāya and the Vaiśeshika systems. Both schools by finding fault with each other's views regarding 'causal' relation, tend to establish the truth of Ajāti or the absolute non-manifestation of Jīvan. With regard to causality, we accept that theory that is not refuted by any party, but which must be admitted by all, viz., Ajāti.} and say, "Let it be so". We do not quarrel with them by taking either side in the disputation. In other words, like them, we do not quarrel with each other. Hence, Oh ye pupils, know from us the Ultimate Reality as taught by us, which is free from dispute.
 </details>
@@ -17024,7 +17426,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.8:** How can the immortal entity continue to be changeless from the standpoint of one, according to whom, a positive immortal entity can naturally pass into birth, it being a product (according to him)?
+
 The verses already explained earlier (Kārikā, III. 21-22) are quoted here in order to show the confirmation of birthlessness that is revealed through the mutual dispute of other schools of thought.
+</details>
+
+<details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.8:** How can he, who believes that the naturally immortal entity becomes mortal, maintain that the immortal, after passing through birth, retains its changeless nature?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -17083,12 +17492,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.9:** By the word nature is to be understood that which is permanently acquired, or is intrinsic, instinctive, non-produced, or unchanging in its character.
+
 Inasmuch as one's nature, even in the ordinary sense of the term, does not change, (far less can the supreme nature change itself). It is being shown what that nature is:
 
 Saṁsiddhiḥ means complete attainment, and anything resulting from that is sāṁsiddhikī, as is the nature of the successful Yogis who are endowed with such occult powers as becoming at will subtle like atom and so on. In the case of the Yogis, that nature does not change either in the past or the future; it remains as it is. So also svābhāvikī, intrinsic, that which follows from the very nature of things, as for instance, such characteristics as heat or light in the case of fire etc. That nature also does not change according to place or time. Similarly, sahajā, instinctive, born with oneself, as for instance, such activities as flying in the sky in the case of birds. Any other behaviour, too, is natural, yā akṛtā, that is not produced, by anything else, as for instance the tendency of water to flow down. And anything else, yā na jahāti svabhāvam, that does not change its character; sā, all that; vijñeyā, is to be known, in this world; as prakṛtiḥ, nature. The idea sought to be conveyed is this: when the nature of empirical things, that are falsely imagined, does not change itself, what need can there be to point out that the natural immortality of the intrinsically birthless ultimate realities, is not subject to mutation?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.9:** By Prakriti or the inherent nature of a thing is understood that which, when acquired, becomes completely part and parcel of the thing, that which is its very characteristic quality, that which is part of it from its very birth, that which does not depend upon anything extraneous for its origin and that which never ceases to be itself.
 
 These verses have already been explained. They are repeated here in order to justify our view that the disputants mentioned above only contradict each other.
 
@@ -17151,6 +17564,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.10:** All souls are intrinsically free from old age and death. But by imagining senility and
+
 What constitutes that nature, whose change is assumed by the disputants? And what is the defect in such an assumption? The answer is this:
 
 death, and being engrossed in that thought, they deviate from their nature.
@@ -17159,6 +17574,8 @@ Jarā-maraṇa-nirmuktāḥ, free from all physical changes, starting with jarā
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.10:** All the Jīvas are, by their very nature, free from senility and death They think, as it were, that they are subject to these and thus by this very thought they appear to deviate from their very nature. footnote{Even, etc —The purport is that if the unchangeability of the nature of a thing is noticed in ordinary experiences, then it applies with greater force to Brahman whose changeless and immortal nature can never undergo any transformation.} footnote{Aṇimā—There are eight superhuman powers which the Yogis can attain to as the result of their yogic perfection. The word ‘Aṇimā’ means the power of becoming as small as an atom.}
 
 Even the nature of a thing in ordinary experience does not undergo any reversal. What is meant by the nature of a thing? This is thus replied:—The word "saṁsiddhi" means "complete attainment". The nature of a thing is formed by such complete attainment as in the case of the perfected Yogis who attain to such superhuman powers as Aṇimā, etc. These powers thus acquired by the Yogis never undergo any transformation in past and future. Therefore these form the very nature of the Yogis. Similarly, the characteristic quality of a thing, such as heat or light of fire and the like, never undergoes any change either in time or space. So also the nature of a thing which is part of it from its very birth, as the flying power of the bird, etc, through the sky, is called Prakṛti. Anything else which is not produced by any other cause (except the thing itself), such as the running downwards of water is also called Prakṛti. And lastly, anything whichfootnote{Which, etc.—As the characteristics of a jar or the jarness of it which depends entirely upon the jar and not upon anything else} does not cease to be itself is known popularly to be its Prakṛti. The purport of the Kārikā is that if in the case of empirical entities, which are only imagined,footnote{Imagined—According to Advaita Vedānta the characteristics of entities of ordinary experience, which are thought of as unchanging by the dualists, are mere imagination} their nature or Prakṛti does not undergo any change, then how should it be otherwise in the case of the immortal or unchanging nature regarding the Ultimate Reality, whose very Prakṛti is Ajāti or absolute non-manifestation.
 </details>
@@ -17245,12 +17662,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.11:** The cause must undergo birth according to one who holds that the cause itself is the effect. How can a thing be birthless that takes birth, and how can it be eternal when it can be subject to (partial) disintegration?
+
 The Vaiśeṣika points out how the Sāṁkhyas, holding the view of the pre-existence of the effect in the cause, talk illogically:
 
 The disputant, yasya, according to whom; kāraṇam, the cause itself, (existing) in the form of materials like earth; is the kāryam, the effect, that is to say, evolves into the effect; tasya, from his point of view; kāraṇam, the cause, e.g. Pradhāna or (Primordial Nature), though itself unborn; jāyate, undergoes birth, as the effects like Mahat and the rest. This is the idea. If Pradhāna is jāyamānam, born, as Mahat and the rest; katham, how, is it said by them; to be ajam, birthless? For it is a contradiction in terms to say that a thing is unborn and yet has birth. Moreover, they say that Pradhāna is eternal, at the same time that it is bhinnam, split up (transformed), partially. For a composite thing, a jar for instance, that is subject to partial disintegration, is not seen to be eternal in this world. This is the idea. The meaning sought to be imparted is that it involves a contradiction on their part to say that a thing may be broken up partially and yet be birthless and eternal. For elucidating the same idea it is said:
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.11:** The disputant, according to whom the cause itself is the effect, maintains that the cause itself is born as the effect. How is it possible for the cause to be unborn if it be said to be born (as the effect)? How, again, is it said to be eternal if it be subject to modification (i.e., birth)?
 
 What is the basis of that Prakriti whose change is imagined by the disputants? What, again, is the defect in such imagination? This is thus replied:—The words "Free from senility and death," in the text signify freedom from all changesfootnote{Changes--There are six changes associated with objects in nature. They are birth, existence, growth, maturity, decay and death} characterised by senility, death, etc. Who are thus free (from all changes)? These are all the Jīvas, who are, by their very nature, free from all changes. Though the Jīvas are such by their very nature, yet they think, as it were, that they are subject to senility and death. By such imaginationfootnote{Imagination--That the Jīvas are subject to birth and death is a mere imagination. These states do not exist except in the thought of the thinker. Even when the Jīva thinks himself to be subject to birth and death, he is, in reality, free from these changes. Such imagination cannot affect his real nature as all the water of the mirage cannot soak a grain of sand in the desert. There is no change of Reality in Prakriti. If one sees any change it is due to his Kalpanā. The rope never becomes the snake.} about their selves, like the imagination of the snake in the rope, they (appear to) deviate from their nature. This happens on account of their identification, through thinking, with senility and death. That is to say, they (appear to) fall from their real nature by this defect in their thought
 </details>
@@ -17373,12 +17794,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.12:** If (according to you) the effect be non-different from the cause, then on that account the effect, too, is birthless. And if that be so, how can your cause be still eternal, it being non-different from its effect which is subject to birth?
+
 Yadi, if; it is your intention to hold that there is ananyatvam, non-difference, of the effect; kāraṇāt, from the cause, that is birthless; then from that a thing follows that kāryam ajam, the effect is birthless. This is a fresh contradiction in your view that a thing is a product and yet birthless. Besides, there is this additional contradiction. If the effect and the cause are non-different, katham, how; can te, your; kāraṇam, cause; that is non-different kāryāt jāyamānāt, from the effect that is subject to birth; by yet dhruvam, eternal? For one half of a hen cannot be cooked, while the other half is reserved for laying eggs.
 
 Moreover,
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.12:** If, as you say, the cause is non-different from the effect, then the effect also must be unborn. Further, how can the cause be permanent if it be non-different from the effect which is born?
 
 How is it that the Sāṅkhyas, who believe in the evolution of an existing cause, maintain a view which is irrational? It is thus replied by the followers of the Vaiśeshika system. Those who say that the cause, that is to say, such material cause as clay, is, in itself, the effect; or in other words those disputants who assert that the cause itself changes into the effect, maintain, as a matter of fact, that the ever-existent and unborn cause, namely the Pradhāna, etc., is born again as the effect, such as Mahat, etc. If Pradhāna be born in the form of Mahat, etc., then how can it be designated as birthless? To say that it is unborn, i.e., immutable and at the same time born, i.e., passing into change, involves a contradiction. Further, the Sāṁkhyas designate Pradhāna as eternal. How is it possible for Pradhāna to be eternalfootnote if even a part of it be affected by change? In other words, ordinary experience does not furnish us with the instance of a jar, composed of parts, which, if broken in any part, can still be called permanent or immutable. The purport is that a contradiction is obvious in the statement that it is affected partly by change and at the same time it is unborn and eternal. footnote{[Note 1 missing at bottom or continued from context]}Eternal—According to the Sāmkhya theory, the Pradhāna or Prakṛiti is composed of three parts, viz., Sattva, Rajas and Tamas. An entity composed of parts can never be termed eternal or permanent. That which is composed of parts, must, in course of time, undergo decomposition
 </details>
@@ -17497,10 +17922,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.13:** That disputant has certainly no supporting illustration who holds that the effect is produced out of an unborn cause. If the produced effect is held to be born out of another born thing, that, too, leads to no solution.
+
 That disputant, yasya, according to whom; the effect jāyate, is produced; ajāt, from an unborn thing; tasya, for him; na asti vai dṛṣṭāntaḥ, there is absolutely no illustration (in support). The idea is that, in the absence of any supporting illustration, it stands proved by implication that nothing is born of the unborn. On the other hand, if it is held jāyamānasya, with regard to the produced effect; that it comes jātāt, from a born thing; then since the latter must come out of another born thing and the last one, again, from another born thing, na vyavasthā prasajyate, there will be no solution at all; or in other words it will lead to an infinite regress.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.13:** There is no illustration to support the view of him who says that the effect is born from the unborn cause. Again, if it be said that the effect is produced from a cause which is itself born then it leads to a regressus ad infinitum.
 
 This verse is meant to make the meaning of the previous one clearer. If your object be to maintain that the unborn cause is identical with the effect, then it necessarily follows that the effect also becomes equally unborn. But thisfootnote{[Note 1 missing at bottom or continued from context]} is certainly a contradiction to say that a thing is an effect and at the same time unborn There is a further difficulty. In the case of identityfootnote{If the identity of cause and effect be maintained then it may be asked if the cause be identical with the effect or if the effect be identical with the cause. In the former case of identity, the effect becomes unborn and in the latter case the cause becomes something born and loses its immutable and permanent character.} of the cause and the effect, how can, according to you, the cause, which is non-different from the born effect, be permanent and immutable? It is not possible to imagine that a part of a hen is being cooked and that another part is laying eggs. footnote{Disputant—The follower of the Sāṁkhya system contends that such effects as Mahat, etc., are evolved from the unborn}This, etc.—For, an effect is that which is born out of a cause. Identity, etc.—If the cause and effect be identical, then how can one distinguish between the cause and the effect? Which is, etc.—If the cause is identical with the born effect then the cause cannot be called permanent and immutable, as birth means change
 
@@ -17577,12 +18006,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.14:** How can beginninglessness be declared for cause and effect by those (disputants) according to whom the effect is the origin of the cause and the cause is the origin of the effect?
+
 By the Vedic text, "But when to the knower of Brahman everything has become the Self (then what should one know and through what?)" (Bṛ. II. iv. 14), it has been said that from the highest standpoint there is no duality. Taking its stand on this, the (next) verse says:
 
 The disputants, yeṣām, according to whom; the phalam, effect, the aggregate of body and senses; is the ādiḥ, source; hetoḥ, of the cause, of merit etc.; and similarly, the hetuḥ, cause, merit etc.; is the ādiḥ, source; phalasya, of the effect, of the aggregate of body and senses;—thus while positing a beginning for the cause and the effect by the very assertion that these are mutually the sources and products of each other;footnote{Merit and demerit result from embodiment; and embodiment results from merit and demerit.}—katham taiḥ upavarṇyate, how can it be asserted by these very people; that the cause and effect are beginningless? In other words, this is self-contradictory, for the Self that is eternal and unchanging can neither become the cause nor the effect.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.14:** How can they, who assert that the effect is the cause of the cause and the cause is the cause of the effect, maintain the beginninglessness of both the cause and the effect?
 
 Moreover, the disputantfootnote{Disputant—The follower of the Sāṁkhya system contends that such effects as Mahat, etc., are evolved from the unborn} who says that the effect is produced from an unborn cause, cannot furnish an illustration to support his view. In other words, it is consequently established that nothing is born from an unborn cause as there is no illustration to support this view. If, on the other hand, it be contended that the effect is born from a born cause, then that cause must be born from some other born cause and so on, which position never enables us to reach a cause which is, in itself, unborn. In other words, we are faced with an infinite regress. Pradhāna, the cause being non-different from the effect. The Kārikā disproves this theory of the Sāṁkhyas as well as the creation theory of some Vedāntists. This theory is a matter of inference But there is no illustration to draw the inference
 
@@ -17637,6 +18070,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.15:** Just as a father may be born of a son, so also may birth be a possibility according to
+
 How do they make a contradictory assertion? That is being shown:
 
 those (disputants) who admit that the effect is the source of the cause and the cause is the source of the effect.
@@ -17647,6 +18082,8 @@ If it be contended that the contradiction, pointed out above, cannot be reasonab
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.15:** Those who maintain that the effect is the cause of the cause and the cause is the cause of the effect, describe, as a matter of fact, the evolution after the manner of the birth of the father from the son.
 
 The Śruti, in the passage, "When all this has, verily, become his Ātman," declares, from the standpoint of the Ultimate Reality, the absence of duality. From this standpoint of the scriptural text, it is said: The cause, i.e., the merit (Dharma) and the demerit (Adharma), etc, has, for its cause, the effect, viz., the aggregate of the body, etc. Similarly, the cause, viz., merit and demerit, etc., is the cause of the effect, viz., the aggregate of the body, etc. How can disputants who maintain this view, viz., that both the cause and the effect are with beginning on account of mutual interdependence of the cause and the effect, assert that both the cause and the effect are without beginning? In other words, this position implies an inherent contradiction. The Ātman, which is eternal and immutable, can never become either the cause or the effect
 
@@ -17707,10 +18144,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.16:** If there be a possibility of cause and effect, you should have to find out a sequence. For should they originate together, there can be no causal relation as between the two horns of a cow.
+
 Sambhave, if there be a possibility; hetu-phalayoḥ, of cause and effect; then tvayā, by you; eṣitavyaḥ, has to be found out; a kramaḥ, sequence, with regard to origination—viz that the cause precedes and the effect succeeds. This is necessary for this further reason: yasmāt, since; yugapat sambhave, should there be a simultaneous origin, of the cause and effect; there will be asambandhaḥ, want of relationship, through causality, as in the case of the two horns of a cow growing together on the right and the left.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.16:** In case causality be still maintained, the order in which cause and effect succeed each other must be stated. If it be said that they appear simultaneously, then they, being like the two horns of an animal, cannot be mutually related to each other.
 
 How does the contention of the opponent imply a contradiction? It is thus replied — The admission that the cause is produced from an effect, which is itself born of a cause, carries with it the contradiction which may be stated to be like the birth of the father from the son.
 </details>
@@ -17785,12 +18226,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.17:** If your cause has to come out of an effect, it can have no right to recognition. How will a cause, that is not established as such, produce a result?
+
 How are they unrelated? That is being stated:
 
 Utpādyamānaḥ san, if it has to originate; phalāt, from an effect, that is still to be born, that is itself yet without any existence;—having been born from an effect that is non-existent like the horn of a hare; hetuḥ, the cause; na prasidhyati, has no right to recognition; does not have any birth. Katham, how; your hetuḥ, cause; that is yet to be endued with substance, and aprasiddhaḥ, is not established as such, like the horn of a hare; utpādayiṣyati phalam, will produce a result? For it is not seen anywhere that two things that depend for existence on each other, and are analogous to the horns of a hare, are connected causally or in any other way. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.17:** Your cause cannot be established if it be produced from the effect. How can the cause, which is itself not established, give birth to the effect?
 
 If it be contended that the contradiction, pointed out above, cannot be valid, then the opponent should determine the order in which cause and effect succeed each other. The opponent has to show that the "cause" which is antecedent, produces the "effect" which is subsequent. For the following reason also, the order of "cause" and "effect" must be shown. For if cause and effect arise simultaneously, then they cannot be related as the cause and the effect, as it is impossible to establish the causal relation between the two horns of a cow produced simultaneously.
 
@@ -17847,10 +18292,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.18:** If the subsistence of the cause is dependent on the effect, and the subsistence of the effect is dependent on the cause, then which of the two
+
 which one among the cause and the effect pre-exists, depending on which the succeeding one may emerge into being. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.18:** If the cause is produced from the effect and if the effect is, again, produced from the cause, which of the two is born first upon which depends the birth of the other?
 
 How can there be no causal relation? It is thus replied.—The cause cannot have a definite existence if it is to be born of an effect which is, itself, yet unborn, and therefore which is non-existent like the horns of a hare. How can the cause contemplated by you, which is, itself, indefinite and which is non-existent like the horns of a hare, produce an effect? Two things which are mutually dependent upon each other for their production and which are like the horns of a hare, cannot be related as cause and effect or in any other way.
 
@@ -17899,12 +18348,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.19:** Your inability to answer this will amount to your ignorance, or there will be a falsification of the sequence (asserted by you). Thus indeed is highlighted in every way the absence of birth by the learned ones.
+
 If you think that you have no answer, then this aśaktiḥ, inability, of yours; will amount to the fallacy of aparijñānam, want of knowledge of reality, i.e. ignorance; atha vā, or there will be; kramakopaḥ—kopa, reversal, falsification, of the krama, sequence, spoken of by you, consisting in mutual succession in the sense that the effect derives its subsistence from the cause, and the cause derives its subsistence from the effect. This is the meaning. Evam, thus, from the fact that any causal relation between the cause and the effect cannot be substantiated; ajātiḥ, the absence of birth, the non-emergence of everything; paridīpitā, has been highlighted; buddhair, by the learned people, the disputants who speak of the defects of each other's point of view.
 
 Objection: We spoke of the causal relation existing between the cause and the effect, whereas you resorted to a mere quibble that it is like the birth of a son from a father; that there is no such connection between the two like the two horns of a cow, and so on. Not that we asserted the production of an effect from a cause that did not exist or the derivation of a cause from a non-existing effect. What did we say then? It was admitted by us that causality is the kind of relation existing between the seed and the sprout.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.19:** The inability (to reply), the ignorance (about the matter) and the impossibility of (establishing) the order of succession (of the cause and the effect) clearly lead the wise to stick to their theory of absolute non-evolution (Ajāti).
 
 Though any relation between cause and effect has been found to be an impossibility, yet it may be contended by the opponent that the cause and the effect, though not causally related, yet depend upon each other for their mutual existence. As a reply to this contention we ask: Which of the two, the cause and the effect, is antecedent to the other, upon the previous existence of which, the subsequent existence of the other is dependent?
 
@@ -17985,6 +18438,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.20:** What is known as the illustration of the seed and the sprout is ever on an equal footing with the (unproved) major term. For an illustration that is as unproved as the major term is not applied for establishing the relation of the major term with the minor term.
+
 With regard to this the answer is:
 
 (This is but begging the question, because the supporting) dṛṣṭāntaḥ, illustration; that is bījāṅkurākhyaḥ, known as that of the seed and the sprout; is sādhyasamaḥ, on an equal footing with my major term (that has still to be proved), This is the idea.
@@ -17995,6 +18450,8 @@ Answer: Not so, for it is admitted that the earlier ones have their beginning li
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.20:** The illustration of the seed and the sprout is itself a matter which is yet to be proved. The middle term (that is, the illustration) which is itself yet to be proved (to be true) cannot be used for establishing a proposition to be proved
 
 If you think that thisfootnote{This, etc.—That is to say, which one of the cause and the effect is antecedent and which is subsequent. It is because both are mutually dependent} cannot be explained then this inability shows your ignorance, that is to say, it demonstrates that you are deluded regarding the Knowledge of Reality Again, the order of succession, pointed out by you—that the effect comes from the cause and the cause comes from the effect—is also inconsistent.footnote{Inconsistent—See the previous Kārikā} Thus is shown the impropriety of the causal relation between the cause and the effect. Thisfootnote{This, etc.—The followers of the Sāṁkhya as well as of the Nyāya and Vaiśeshika systems, supporting respectively the evolution of things from an existing and non-existing cause, indicate the fallacy in each other's arguments It has also been demonstrated that there cannot be any order of succession of cause and} leads the wise among the disputants, by showing the fallacy in each other's arguments, to declare, in effect, the non-evolution of things (which is our opinion). effect in the evolution Thus the disputants ultimately support the view of Ajāti or non-evolution of things as stated by us.
 </details>
@@ -18169,6 +18626,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.21:** The ignorance of the precedence and succession is a pointer to beginninglessness it-
+
 It is being shown how birthlessness is highlighted by the wise:
 
 self. For if it be a fact that a thing takes birth, why is not its cause apprehended?
@@ -18177,6 +18636,8 @@ And the fact that there is pūrvāparāparijñānam, ignorance of the precedence
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.21:** The ignorance regarding the antecedence and the subsequence of the cause and the effect clearly proves the absence of evolution or creation. If the effect (Dharma, i.e, the Jīva) has really been produced from a cause, then why can you not point out the antecedent cause ?
 
 (Objection)—We have asserted the causal relation between the cause and the effect. But you have raised mere verbal difficulties to show the inconsistency in our statement and made a caricature of our standpoint by pointing out its absurdity like the birth of the father from the son or a causal relation between the two horns (of a bull), etc. We do not, for a moment, admit the production of an effect from a cause not already existent or of a cause from an effect not established.
 
@@ -18279,6 +18740,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.22:** A thing, whatsoever it may be, is born neither of itself, nor of something else, (nor of both together). Nothing whatsoever is born that (already) exists, does not exist, or both exists and does not exist.
+
 For this further reason nothing whatsoever takes birth, since a thing that (supposedly) undergoes birth, na jāyate, is not born; svataḥ, of itself; parataḥ, of another; vā, or, of both. Nothing takes birth that is sat, existing; asat, non-existing; or sat-asat, existing and non-existing. There is no possibility of birth for it in any way. To illustrate: As a jar does not come out of that very jar, so nothing, that has not itself come into existence, can be born svataḥ, out of its own form by itself. Nor does it take birth parataḥ, from another, as something different from that another, just as a cloth is not born of a pot or a cloth from another cloth. Similarly a thing is not born both out of itself and another, just as a jar or a cloth is not born out of a jar and a cloth, for this involves a contradiction.
 
 Objection: Is not a jar produced from earth and a son born of a father?
@@ -18287,6 +18750,8 @@ Answer: True, the ignorant have such notions and use such words as "It exists", 
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.22:** Nothing, whatsoever, is born either of itself or of another. Nothing is ever produced whether it be being or non-being or both being and non-being.
 
 How do the wise assert the view of Ajāti or absolute non-evolution ? It is thus replied :—Thefootnote{The very, etc.—The fact of birth can be said to be established if the order of the succession of cause and effect be established. In the absence of such order there cannot be any birth or evolution.} very fact that one does not know the antecedence and the subsequence of the cause and the effect is, in itself, the clearest indication of absolute non-evolution. Iffootnote{If, etc.—The idea of ‘cause’ cannot be thought of without the idea of ‘effect’ and vice versa Therefore we cannot say which one is antecedent. Hence the idea of evolution (Janma), i.e., an antecedent cause giving birth to a subsequent effect, is due to ignorance or Avidyā.} the effect (Dharma, i.e., the Jīva) be taken as produced (from a cause) then why cannot its antecedent cause be pointed out ? It goes without saying that one who accepts birth as a fact must also know its antecedent cause. For, the relationship of the cause and the effect is inseparable and therefore cannot be given up. Therefore the absence of knowledge (regarding the cause) clearly indicates the fact of absolute non-evolution.
 </details>
@@ -18465,12 +18930,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.23:** A cause is not born of a beginningless effect; nor does an effect naturally come out (of a beginningless cause). (Cause and effect are thus birthless); for a thing that has no cause, has certainly no birth.
+
 Besides, by asserting that the cause and the effect are without beginning, you admit perforce that the cause and effect are without birth. If you ask, "What do you mean?" the answer is:
 
 Anādeḥ, from the beginningless, effect; hetuḥ na jāyate, the cause is not born. For you do not certainly mean that from a beginningless effect, that is not born, the cause derives its birth. Nor do you mean that the phalam, effect; also gets its birth svabhāvataḥ, naturally, without any reason; anādeḥ, from an unborn cause that is beginningless. Accordingly, you virtually admit the birthlessness of cause and effect by asserting that they have no beginning. Hi, for; yasya, anything for which; ādiḥ, a cause; na vidyate, does not exist, in this world; tasya, for that thing; na vidyate, cannot exist; ādiḥ, the birth, mentioned earlier; for birth is admitted for a thing that has a cause and not for a causeless one.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.23:** The cause cannot be produced from an effect which is without beginning, nor is the effect born of its own nature (itself). That which is without beginning is necessarily free from birth.
 
 For this reason, also, nothing whatsoever is born. That which is (supposed to be) born cannot be born of itself, of another or of both. Nothing, whether it be existing, or non-existing, or both, is ever born. Of such an entity, birth is not possible in any manner whatsoever. Nothing is born out of itself, i.e., from its own form which in itself has not yet come into existence. A jar cannot be produced from the self-same jar A thing cannot be born from another thing, which is other than itself, as a jar cannot be produced from another jar, or a piece of cloth from another piece of cloth. Similarly, a thing cannot be born both out of itself and another, as that involves a contradiction. A jar or a piece of cloth cannot be produced by both a jar and a piece of cloth.
 
@@ -18621,12 +19090,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.24:** (We have to admit) that knowledge has its objects, since a contrary supposition leads to an annihilation of duality. And the existence of objects, as supported by the opposite systems of thought, is also admitted from the fact of the experience of pain.
+
 An objection is being raised again in order to emphasise what has already been said:
 
 Prajñapti means knowledge, perception of sound etc. That knowledge is possessed of a nimitta, cause, i.e. object. So sanimittatvam means the fact that it has an object—it has objective reference apart from its own subjective existence. This is what we admit. Perception of sound and the rest cannot be contentless, for it is related to objects. Anyathā, otherwise (in the absence of objects); there would result a void, dvayanāśataḥ, as a consequence of the annihilation of duality, consisting in a variety of experience of sound, touch, blueness, yellowness, redness, etc. This is the meaning. Nor can it be said that duality, consisting in a variety of experiences, does not exist, for this is a matter of direct perception. Accordingly, from the fact that duality is perceived, paratantrāstitā, existence as held by the scriptures of other schools, that is to say, existence of external objects, apart from their knowledge, as held by the books of opposite schools; matā, is admitted. For the nature of knowledge being essentially that of mere illumination, it cannot have any variety amounting to a mere natural diversification within itself unless there is that variety in the corresponding objects, e.g. blueness, yellowness, etc., just as a crystal can have no variety unless it comes into relation with such limiting adjuncts as blueness etc. This is the idea. The external objects, as held by the opposite systems, have existence because of the further reason of saṁkleśa, (lit. suffering, which is the same as saṁkleśana, causing of suffering; so it means) pain. Pain arising from a burn etc. is a matter of experience. If, apart from knowledge, there were nothing externally present to cause a burn for instance, pain would not have been experienced. But, as a matter of fact, it is experienced. Therefore, from this fact, it is admitted that there is an external object. For there can be no pain in knowledge as such, since this is not the case elsewhere.footnote{e.g. where the body is not in actual contact with fire.}
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.24:** Subjective knowledge must have an objective cause; otherwise both must be non-existent. For this reason as well as that of the experience of pain, the existence of external objects, accepted by other thinkers, should be admitted.
 
 In accepting the beginninglessness of the cause and the effect you are forced to admit the absence of birth, regarding them. How is it so? Thefootnote{The cause, etc.—The beginningless effect cannot produce a cause For, otherwise it cannot be itself an effect. An effect, signifying birth, must have a beginning Again, if the cause be produced from an effect, then the cause, itself, cannot be without beginning.} cause cannot be produced from an effect, which is without beginning. In other words, you do not certainly mean that the cause is produced from an effect which is, itself, without beginning and free from birth. Nor do youfootnote{You, etc.—It is because if the effect be produced from a cause, it cannot be beginningless.} admit that the effect, by following its own inherent nature, (i.e., without any extraneous cause) is produced from a cause which is unborn and without beginning. Thereforefootnote{Therefore, etc—If the cause and the effect, on account of their being never born, be ever free from birth, they cannot be cause and effect For, the words are always associated with birth. Hence the opponent by admitting the beginninglessness of cause and effect accepts, as a matter of fact, the theory of Ajāti or he stultifies himself} by admitting the beginninglessness of the cause and the effect, you, verily, accept the fact of their being never produced. It is because we know from common experience that what is without beginning is also free from birth which means a beginning. Beginning is admitted of a thing which has birth, and not of a thing which has none.
 </details>
@@ -18805,6 +19278,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.25:** In accord with the perception of its cause, knowledge is supposed to be based on external objects. But from the standpoint of reality, it is held that the external cause is no cause.
+
 As to this the reply (of the subjectivist) is:
 
 It is true that yuktidarśanāt, in compliance with the perception of its cause, as for instance, the experience of duality and pain; iṣyate, it is posited, by you; that sanimittatvaṃ prajñapteḥ, there is an external object for knowledge. Now hold fast to your position that external objects are the basis of experience, since it is seen to have a cause.
@@ -18821,6 +19296,8 @@ Or the phrase may be abhūtadarśanāt (and not bhūtadarśanāt) in which case 
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.25:** From the point of view of reason a cause for the subjective impression must be assigned But from the standpoint of the highest Reality or the true nature of things, we find that the (so-called) cause (of the subjective impression) is, after all, no cause.
 
 An objection is raised in order to strengthen the meaning already stated. The word Prajñapti in the text signifies "knowledge", i.e., the experience of such notions as that of sound, etc. This (subjective) knowledge has a cause, i.e., an (external) agent or object corresponding to it. In other words, we premise that knowledge is not merely subjective but has an object outside the perceiving subject. Cognition of sound, etc., is not possible without objects. For, such experience is always produced by a cause. Infootnote{In the absence...existed—Because there is no reason for variety in knowledge, in the absence of external objects. Knowledge in itself has no variety.} the absence of such (external) object, the variety and multiplicity of experiences such as sound, touch, colour, viz., blue, yellow, red, etc., would not have existed. But the varieties are not non-existent, for these are directly perceived by all. Hence, because the variety of manifold experiences exist, it is necessary to admit the existence—as supported by the system of the opposite school—of external objects which are outside the ideas of the perceiving subject. The subjective knowledge has one characteristic alone, i.e., it is of the very nature of illumination. It does not admit of any variety within itself. The variety of experiences of colour, such as blueness, yellowness, etc., cannot possibly be explained, by merely imagining a variety in the subjective knowledge, without admitting variety of external objects which are the substratum of these multiple colours In other words, no variety of colour is possible in a (white) crystal without its coming in contact with such adjuncts as the external objects which possess such colours as blueness, etc. For this additional reason also one is forced to admit the existence of external object,—supported by the scripture of the opposite school,—an object which is external to the knowledge (of the perceiving subject). Misery caused by burns, etc., is experienced by all. Such pain as is caused by burns, etc., would not have been felt in the absence of the fire, etc., which is the cause of the burns and which exists independent of the knowledge (of the perceiving subject). But such pain is experienced by all. Hence, we think that external objects do exist. It is not reasonable to conclude that such pain is caused by mere subjective knowledge. For, such misery is not found elsewhere.
 
@@ -19011,12 +19488,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.26:** Consciousness has no contact with objects; so also it has certainly no contact with appearances of objects. For according to the reasons adduced, an object has no existence, and an illusory object is not separate from the awareness.footnote{We are dealing here with the Buddhist view. A.G. explains citta as sphuraṇa, self-emanation, shining. The act of knowing implies an object to be known, but consciousness, thought of as shining like the sun, needs no object. Besides, the sun and its shining are the same, though in common parlance a distinction is made between them.}
+
 As there is no external object, therefore the cittam, consciousness; na spṛśati, does not come in contact with; artham, object, anything acting externally as a support; nor does it come in contact with arthābhāsam, any appearance of object, for it is as much a form of consciousness as a dream; hi, for; yataḥ, in accordance with the above reasoning, arthaḥ, an object; is abhūtaḥ, non-existent, even in the waking state, just as a dream object is. Na, nor is; arthābhāsaḥ, an illusory object; pṛthak, different, from the consciousness; it is consciousness alone that appears as objects like the jar etc. as it does in a dream.
 
 Objection: In that case, the appearance of consciousness, in the form of a jar for instance even when there is no jar etc., must be a false perception. And if this be the conclusion, you should point out the (corresponding) right knowledge somewhere (to make this error possible).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.26:** The mind is not related to the (external) objects. Nor are the ideas which appear as external objects, reflections upon the mind It is so because the objects are non-existent and the ideas (which appear as external objects) are not separate from the mind.
 
 To this objection, we reply as follows.—We admit that you posit a cause of the subjective experience on account of such arguments as the existence of the variety (in the objective world) and because of the experience of pain Stick for a while to your argument that reason demands that an external object should exist to produce a subjective impression
 
@@ -19139,12 +19620,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.27:** Consciousness does not ever come in contact with external objects in all the three states. There being no external objects how can there be any baseless false apprehension of it?
+
 With regard to this, the answer (of the subjectivist) is:
 
 Cittam, consciousness; na sadā saṁspṛśati, does not ever touch; any nimittam, cause, external object; triṣu adhvasu, in all the three states (of past, present, and future). Should it come in contact with any object at any time, that will be the non-erroneous absolute reality, and in relation to that true perception, the illusive perception of a jar, where there is no jar, will be a false perception. But there is no contact of consciousness with any object at any time. Therefore katham, how; bhaviṣyati, will there be; tasya, for that consciousness; viparyāsaḥ animittaḥ, any false apprehension that has no object to support it? The idea implied is that there is no such thing as false knowledge at all. Rather it is the nature of consciousness that even in the absence of jar etc. it appears like those things.footnote{Those who in a case of illusion, hold the theory of anyathā-khyāti, appearance of a real thing in a wrong way, believe that an illusion pre-supposes a true perception somewhere. But the subjectivists say that an error does not imply an earlier true knowledge, for an illusion and the objects in an illusion are all appearance of consciousness.}
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.27:** The mind does not enter into causal relation in any of the three periods of time How can the mind be ever subject to delusion, as there is no cause for any such delusion?
 
 Because there are no external objects as cause, the mind does not relate itself to external objects which are supposed to be the cause of the subjective impression. Nor is the mind related to the ideas which appear as external objects, as the mind, like the dream-mind, is identical with such ideas. It is because the external objects such as sound, etc., perceived in the waking state, are as unreal as dream-objects, for reasons stated already. Another reason is that the ideas appearing as external objects are not different from the mind Itfootnote{It is, etc —It is self alone which exists All that are perceived by the deluded as external objects are nothing but the Self There is only non-dual Ātman The duality is due to illusion} is the mind alone which, as in dream, appears as external objects such as the jar, etc.
 </details>
@@ -19223,12 +19708,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.28:** Hence consciousness has no birth, and things perceived by it do not pass into birth. Those who perceive the birth of that consciousness, may as well see footmarks in space itself.
+
 The text starting with, "In compliance with the perception of its cause, knowledge" (IV. 25) and ending with the previous verse, which represents the view of the subjective idealists among the Buddhists, is approved by the teacher (Gauḍapāda) in so far as it refutes the view of those who believe in external objects. Now he makes use of that very argument (of the idealists) as a ground of inference for demolishing their own points of view:
 
 Since from the standpoint of reality, we also approve the view of the subjective idealists that consciousness appears as a jar even though there is no such jar etc., therefore it also stands to reason that consciousness appears to be born even though there is no such thing as birth. And therefore the cittam, consciousness; na jāyate, does not pass into birth; just as much as citta-dṛśyaṃ na jāyate, the things perceived by consciousness have no birth. Therefore ye, those, the idealists, who; paśyanti, perceive; the jātim, birth; tasya, of that consciousness, along with its momentariness, sorrowfulness, voidness, non-selfhood, etc.—thereby presuming to perceive through that very consciousness the nature of consciousness that defies all perception—te, they, those idealists; paśyanti, see; padam, the footprint, of birds etc.; khe vai, in space itself. That is to say, they are bolder even than the other dualists. As for the nihilists, who, while perceiving the non-existence of everything, assert thereby the voidness of their own philosophy, they are even bolder than the idealist,footnote{It is through perception that the all-round voidness is proved. But how will perception itself be annulled? Not that perception can annihilate itself, for the simple reason that perception and its negation cannot coexist. Besides, if you talk of absolute nihilism, you affirm the non-existence of your own view as well.} inasmuch as they want to have the sky itself in their grasp.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.28:** Therefore neither the mind nor the objects perceived by the mind are ever born. Those who perceive such birth may as well discover the foot-prints (of the birds) in the sky.
 
 (Objection)—The mind appears as the jar, etc., though such objects are non-existent. Therefore therefootnote{Like, etc.—In dream one experiences various external objects. But it is found in the waking state that it is mind alone which appears as objects seen in dream The mind is identical with these ideas Therefore there cannot be any causal relation between the mind and the ideas} must exist false knowledge. Such being the case, there must be right knowledge somewhere (in relation to, or as distinguished from, which we point out false knowledge). footnote{It is, etc —Therefore there cannot be any causal relation between the mind and the non-existing external objects} footnote{For reasons, etc —This has been treated in the second chapter of the Kārikā and in other places of the Kārikā}
 
@@ -19373,6 +19862,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.29:** It is the birthless that (according to the disputants) takes birth. Since birthlessness is
+
 Through the above reasons it is established that Brahman is one and has no birth. Now the present verse is meant for summing up, in the form of a result (of the discussion), what was presented in the beginning as a proposition:
 
 its very nature, therefore the transmutation of (this) nature can take place in no way whatsoever.
@@ -19381,6 +19872,8 @@ It is imagined by the disputants that the unborn consciousness, which is nothing
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.29:** (In the opinion of the disputants) that which is unborn is said to be born. For, its very nature is to be ever unborn It is never possible for a thing to be other than what it is
 
 The verses of the Kārikā from 25 to 27 give the views of a class of Buddhistic thinkers, known as the Vijnānavādinsfootnote (the subjective idealists) who thus refute the views of those who maintain the reality of external objects. Thefootnote Advaitic teacher (Gauḍapāda) approves of these arguments. Now he makes use of these very arguments of the Vijnānavādins as the ground (middle term) for refuting the conclusions of the subjective idealists. This Kārikā has this end in view. The subjective idealist admits that the mind, even in the absence of the (external) jar, etc., takes the form of the jar, etc. We also agree with this conclusion because this is in conformity with the real nature of things. In the like manner, the mind, though never produced, appears to be produced and cognised as such Therefore the mind is never produced, as is the case with the object cognised by it. The Vijnānavādins who affirm the production of the mind and also assert that the mind is momentary, full of pain, non-self in nature, etc., forget that the realfootnote nature of the mind can never be understood by the mind (as described by them). Thus the Vijñānavādins who see the production of the mind resemble those who (profess to) see in the sky foot-prints left by birds, etc. In other words, the Vijñānavādins are more audacious than the others, viz., the dualists. And the Nihilists who, in spite of the perception of the visible world, assert the absolute non-existence of everything including their own experiences, are even more audacious than the Vijñānavādins. These Nihilists take the position of those who claim to compress the whole sky in the palms of their hands
 
@@ -19453,6 +19946,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.30:** Moreover, if the world be beginningless, its termination will not be achieved. And there will be no eternality for liberation that has a beginning.
+
 Here is another loophole discovered in the view of those who hold that the soul has the worldly state (i.e. bondage) and liberation in any real sense:
 
 Saṁsārasya anādeḥ, of the world (i.e. bondage) that has no beginning, no definite non-existence in the past; antavattvam, termination; na setsyati, will not be achieved, with the help of reasoning; for, in common experience, nothing is seen to have an end that has no beginning.
@@ -19469,6 +19964,8 @@ Answer: On that assumptionfootnote{If liberation is non-existent.} your proposit
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.30:** If the world be admitted to be beginningless (as some disputants assert), then it cannot be non-eternal. Moksha or liberation cannot have a beginning and be eternal.
 
 For reasons already stated it is established that Brahman is one and unborn This verse summarises the conclusion of what has already been stated in the form of proposition The unborn mind, whichfootnote{Which, etc —It has been already seen that the mind is never born. Therefore the mind is Brahman, non-dual and immutable. The disputants, on account of ignorance, see the modifications and change in the mind. The very nature of the mind is that it is one and without a second, and free from change or birth.} is verily Brahman, is imagined by the disputants to be born. Therefore (according to them) the ever-unborn is said to be born. For, it is unborn by its very nature. Itfootnote{It is, etc —The absolute mind does not in any way undergo any change. Even through delusion the mind cannot be said to pass into birth If it were so then it cannot be said to be unborn and unchanging in nature.} is simply impossible for a thing, which is ever-unborn by nature, to be anyhow born, that is to say, to be anyhow otherwise than what it is.
 </details>
@@ -19592,6 +20089,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.31:** That which is non-existent at the beginning and in the end, is necessarily so (non-existent) in the middle. The objects we see are illusions, still they are regarded as if real.
+
 Here is another defect in the arguments of those who maintain that the Ātman is, in reality, subject to both bondage and liberation. If the world (i.e., the state of bondage of the Ātman) be without beginning or a definite past, then its end cannot be established by any reason In ordinary experience, there is no instance of an object which has no beginning but has an end.
 
 (Objection)—We see a break in the beginningless continuity of the relation of the seed and the sprout.
@@ -19611,6 +20110,11 @@ We see, etc.—The opponent contends that the relation of a seed and a tree, tho
 For the seed, etc.—The seed and sprout do not constitute a single series. Every time a new seed and a new sprout are seen to be produced Therefore both the seed and the tree have definite beginning.
 
 There is, etc.—The opponent contends that a non-entity results from the breaking of a jar. This non-entity has a beginning (in the breaking of the jar) but it is eternal. Liberation (Moksha) in the form of the destruction of the bondage (bandha), not being any substance, can be eternal like the destruction of a jar which, though not a substance and though with beginning, is without end. This is the contention of the opponent.
+</details>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.31:** That which does not exist in the beginning and the end is equally so in the middle. Though they are similar to the unreal, yet they are seen as though real.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19652,7 +20156,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.32:** Their utility is contradicted in dream. Therefore from the fact of their having a beginning and an end, they are rightly held to be unreal.
+
 These two verses, that were explained in the chapter 'On Unreality' (Kārikā, II. 6-7), are quoted here in connection with the non-existence of bondage and liberation.
+</details>
+
+<details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.32:** The serving of some purpose by them (i e., the objects of waking experience) is contradicted in dream. Therefore they are doubtlessly recognised to be illusory (by the wise) on account of their having a beginning and an end.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -19693,10 +20204,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.33:** All entities are unreal in dream, since they are seen within the body. How can there be the vision of creatures within this narrow space here?footnote{In this way the verse indirectly aims at proving the falsity of all. If falsity in dream follows from the fact that things are seen inside the body, then all things even in the waking state must be false, since they are seen within the body of Virāṭ. And if falsity of dream objects follows from the fact of their being seen within a place that is not adequate for them, then things of the waking state must be false since they, though naturally associated with space and time, are still seen in Brahman that has no space and time.—A.G.}
+
 The topic raised in "But from the standpoint of reality it is held that the external cause is no cause" (Kārikā, IV. 25), is being elaborated by these verses.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.33:** All objects cognised in dream are unreal, because they are seen within the body. How is it possible for things, that are perceived to exist, to be really in Brahman which is indivisible and homogeneous?
 
 These two verses have been explained before in the chapter on Illusion (Chapter II. 6, 7). They are quoted here again in connection with the topics which are discussed in relation to the unreality of the universe and liberation.
 
@@ -19756,6 +20271,8 @@ The idea implied is that there is no going over to any other place in dream, for
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.34:** It is not possible for a dreamer to go out in order to experience the (dream) objects on account of the
+
 This and the following verses are meant to explain in detail one of the previous Kārikās which states that the (so-called) cause (of the opponent) is, really speaking, no cause at all (Ref Verse 25, Chapt. IV)
 
 The purpose of the Kārikā is to show that Brahman, birthless and non-dual, is alone existent, for, the waking experiences, on account of their having a beginning and an end, are unreal like the dream ones. Therefore, what is seen is Brahman alone The dream objects are seen within the body, hence they are unreal as things like a mountain, etc., cannot exist within the body. Similarly, all our waking experiences are supposed to be within the body (of the Virāt). Hence they are also illusory from the standpoint of Reality The Virāt itself is in the self (Ātman) which cannot, in reality, contain multiplicity Therefore waking experiences are illusory The dream experiences are considered illusory as time and space corresponding to such experiences do not conform to the time and space of the dreamer. In like manner waking experiences are also illusory as they, really speaking, cannot exist in the Self (Ātman) which is one, non-dual and homogeneous and which cannot contain any space for the existence of alien objects.
@@ -19809,10 +20326,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.35:** Having conferred with friends and others (in dream) one does not get confirmation when awake. And whatever one acquired in dream, one does not see it after waking up.
+
 Sammantrya, having deliberated; mitrādyaiḥ saha, with friends and others (in dream); one na prapadyate, does not get confirmation, of that very deliberation when pratibuddhaḥ, up from dream. And yat kim cit, whatever, gold etc., gṛhītam, was acquired; he does not get after waking.footnote{An alternative meaning is: To the man of illumination (pratibuddhaḥ) there is no consciousness of anything except Brahman. So what may appear to others as his eating, drinking, etc., does not appear to himself to be so, for he thinks, "I do not do anything" (G. V. 8).—A.G.} For this reason, too, one does not go to a different place in dream.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.35:** The dreamer on being awake, realises as illusory all the conversation he had had with friends, etc., during the dream state. Further, he does not possess, in the waking state, anything which he had acquired in dream.
 
 The time and space involved in undertaking a journey and in coming back, have a definite and fixed standard in the waking state. These are seen to be reversedfootnote{Reversed—In dream which may last for a few minutes, a man may have experience of events which may take years to happen. Therefore the idea of time and space experienced in dream is illusory.} in dream. On account of this inconsistency it can be positively said that the dreamer does not actually go out to another place during his dream experiences.
 </details>
@@ -19871,10 +20392,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.36:** Moreover, the body in a dream is unsubstantial, since another body is seen (to exist). As it is the case with the body, so is everything perceived through consciousness and is (therefore) unsubstantial.
+
 And the kāyaḥ, body; that is seen svapne, in dream; to be walking about; is avastukaḥ, unsubstantial; anyasya pṛthak darśanāt, since another (sleeping) body, as distinguished from the one in the state of dream, is seen separately. As the body seen in dream is unreal, so all things seen through the mind even in the waking state are unreal, for they are all equally perceived through consciousness. The significance of the topic under discussion is that the waking state also is unreal, since it is similar to the dream state.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.36:** The body active in dream is unreal as the other body, quite distinct from it, is perceived. Like the body, everything, cognised by the mind, is unreal.
 
 A man, in dream, holds conversation with his friends, etc. But, on being awake, he finds it all as unreal. Further, he possesses in dream, gold, etc., but, in the awakened state he realises all these possessions to be unreal. Though he goes to other countries in dream, he does not, in reality, make any such journey. The conversations, etc , held in dream, become unreal in the waking state Similarly, scriptural discussions, etc., with the sages, held in the waking state, are known to be illusory when one attains the ultimate Reality. For, all beings are ever free. There is no bondage or ignorance, really speaking, which requires to be removed by religious practices The wise man knows the study of the scriptures, etc, undertaken for the attainment of knowledge, as illusory as dream experiences, for, the Ātman is ever free, pure and illumined. Even the eating, drinking, etc , which a knower of Truth performs, are dissociated from all ideas of subject-object relationship Even while talking, doing, etc., he is conscious of the non-dual Brahman alone The aim of the scriptural study, religious practices, etc., is to dehypnotise us from the hypnotic idea that we are not Brahman
 </details>
@@ -19939,6 +20464,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.37:** Since a dream is experienced like the waking state, the former is held to be the result of the latter. In reality, however, the waking state is admitted to be true for that dreamer alone, it being the cause of his dream.
+
 Things are unreal because of this further reason:
 
 Grahaṇāt, since dream is experienced; jāgaritavat, like the waking state, as characterised by the subject-object relationship; therefore dream iṣyate, is held; taddhetuḥ, as having that waking state as its source; that is to say, dream is a product of the waking state. Taddhetutvāt, since dream has that waking state as its cause; that jāgaritam, waking state; is sat, true; tasya eva, for that dreamer alone; but not so for the others, just like the dream itself. This is the implication. As a dream is true to a dreamer alone, so far as it appears like objects of common experience having existence, similarly the waking things that appear like existing objects of common experience are true to the dreamer alone as conceived of by him to be the cause of his dream. In reality, however, just like dream objects, the things of the waking state, too, are not objects of common experience to all, nor have they existence. This is the purport.
@@ -19949,6 +20476,8 @@ Answer: This is truly so to the non-discriminating people, but to the men of dis
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.37:** As the experience (of objects) in dream is similar to the experience (of objects) in the waking state, therefore it is thought that the waking experiences are the cause of the dream-experiences. On account of this reason, the waking experiences (supposed to be the cause of the dream) appear as real to the dreamer alone (but not to others).
 
 The body, which appears to be wandering in the dream, is unreal, for, another body, quite different from it, is seen in the spot where the dreamer lies. As the body perceived in the dream is unreal, so also all that is cognised by the mind, even in the waking state, is unreal; for, all these perceived objects are mere different states of the mind. The significance of this chapter is that even the waking experiences, on account of their being similar to the dream experiences, are unreal.
 
@@ -20025,12 +20554,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.38:** Since origination is not a well-established fact, it is declared (by the Upaniṣads) that everything is birthless. Moreover, there is no origination, in any way whatsoever, of any non-existing thing from an existing one.
+
 Utpādasya aprasiddhatvāt, as origination is not a well-established fact; so in the text, "co-extensive with everything within and without and birthless" (Mu. II. i. 2), it has been udāhṛtam, declared, by the Upaniṣad in effect that; sarvam ajam, everything is birthless; or in other words, the (birthless) Self is everything. And your further conjecture that the unreal dream originates from the real waking state is also untenable. For in this world na asti sambhavaḥ abhūtasya, there is no origination of a nonentity; bhūtāt, from a real thing; for a nonentity, like the horn of a hare, is not seen to originate in any way whatsoever.
 
 Objection: Has it not been said by yourself that dream is a product of the waking state? So how is it said that origination is not a well-recognised fact?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.38:** All these are known as unborn, as creation or evolution cannot be established as a fact It is ever impossible for the unreal to be born of the real.
 
 For this reason also, the objects experienced in the waking state are unreal The dream experiences, like the waking ones, are characterised by the subject-object relationship. On account of this similarity of perception the waking state is said to be the cause of the dream state. In other words, it is contended that the dream state is the effect of the waking one which is the cause. It that be the case, i.e., if the dream be the effect of waking experiences, then the waking experiences are real to the perceiver of the dream alone (i.e, who takes the dream to be real) and to no one else. The purportfootnote{The purport, etc.—It may be contended that dream experience is private, its objects and actions being cognised by the dreamer and none else But the waking experience is not private. It is universal. But this is not a fact. The dream universe has not only its suns, moons and stars, but also its human denizens who perceive them as our fellow-beings of the waking universe do in the waking world. The distinction of private and public to mark the objects of one state from those of the other is futile The truth is that as in the dream, the action of the mind creates the idea of a universe with the sun, the moon, friends and foes, etc., similarly in the waking state also, the mind creates the idea of a universe with all its contents} of this Kārikā is that the dream appears to us real, that is to say, dream objects appear as objects of common experience and therefore real to the dreamer alone. So also the experiences of the waking state, being the cause of the dream, appear as if they were within the common experience of all and therefore real. But the objects perceived in the waking state are not common to all. Waking experiences are verily like the dream ones. footnote{On account, etc.—In the dream state, dream objects appear as real To the dreamer, the dream state is the waking state One knows the dream state to be unreal only from the waking state As a matter of fact, we are aware of a succession of waking states alone. When we know a previous waking state to be unreal, we call it dream state Without dream one could not know the waking state to be real. Similarly one could not know the waking state as real without the unreal dream state We speak of the waking state as the cause of the dream state on account of the cognition of the subject-object idea present in both the states. But, really speaking, there is no causal relation between the two states The waking state appears real only to him who looks upon dream also as real and who seeking a cause for the dream, takes the waking state as the cause of the dream}
 </details>
@@ -20113,6 +20646,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.39:** Having seen some unreal thing in the waking state and being emotionally affected, one sees it in dream also. And having even seen some unreal thing in dream, one does not see it in the waking state.
+
 Answer: As to that, listen to what we mean by the causal relation (between them):
 
 Dṛṣṭvā, having seen; jāgarite, in the waking state; asat, an unreal, illusory thing, like a snake imagined on a rope; and becoming tanmayaḥ, emotionally affected by its thoughts; one paśyati, sees; svapne, in dream, also; by imagining the duality of subject and object as in the waking state. Similarly, unless one resorts to imagination, one, dṛṣṭvā, after having seen; asat, an unreal thing; svapne api, even in dream; na paśyati, does not see (it); pratibuddhaḥ, when he is awake. From the use of the word "ca, and", it follows that, in a similar way, one does not sometimes see in dream something that one had seen in the waking state. In this sense the waking state is said to be the cause of dream, but thereby it is not implied that the former is real.
@@ -20121,6 +20656,8 @@ In reality, however it cannot be established that anything has any causal relati
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.39:** Being deeply impressed with the (reality of the) unreal objects which a man sees in the waking state, he sees those very things in dream as well. Moreover the unreal objects cognised in the dream are not seen again in the waking state.
 
 (Objection)—Though the waking experiences are the cause of the dream ones, still the former cannot be unreal like the latter The dream is extremely evanescent whereas the waking experiences are seen to be permanent.
 
@@ -20229,10 +20766,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.40:** There is no unreal thing that has an unreality as its cause, similarly there is no unreal thing that has a reality as its cause. Moreover, there is no existing thing that has another existing thing as its cause. How can there be an unreal thing that is produced out of something real?
+
 Na asti asat, there is no unreal thing; asaddhetukam; that has an unreal thing for its cause—e.g. an unreal thing like a castle in the air that has an unreal thing like a hare's horn as its cause. Similarly, na asti sat, there is no such existing entity; a jar for instance; that is asaddhetukam, the product of an unreality—a hare's horn for instance. Tathā, so also; na asti sat, there is no existing thing, a pot for instance, that is a product of another existing thing; a jar for instance. How can there be any possibility of an unreality being produced out of a reality? Besides, there is no other kind of causal relationship possible or imaginable. So the idea implied is that, to the discriminating people, causal relationship of anything whatsoever is really an un-established fact.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.40:** The unreal cannot have the unreal as its cause, nor can the real be produced from the unreal. The real cannot be the cause of the real. And it is much more impossible for the real to be the cause of the unreal.
 
 (Objection)—It is you who stated that the dream is the effect of the waking experience. That being the case, how do you refute causality?
 
@@ -20351,12 +20892,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.41:** As some one, owing to lack of discrimination, may, in the waking state, be in contact with unthinkable objects, fancying them to be real, so also in dream, one sees the objects in that dream alone, owing to want of discrimination.
+
 Again it is said by way of removing any surmise about the causal relationship between the unreal waking and dream states:
 
 Yathā, as; some one; viparyāsāt, owing to want of discrimination; may imagine jāgrat, in the waking state; as though one is in touch with acintyān, unthinkable, objects, like a snake etc. imagined on a rope etc.; bhūtavat, as if they were real; tathā, so also; svapne, in dream; viparyāsāt, owing to want of discrimination; he fancies as though visualising dharmān, objects, like elephants etc. that is to say, he sees them there in the dream alone, and not as the products of the waking state.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.41:** As one in the waking state, through false knowledge, handles, as real, objects whose nature cannot be described; similarly, in dream also, one perceives, through false knowledge, objects whose existence is possible in that condition alone. footnote{An unreal, etc. — This refutes the contention of the Buddhistic nihilists.}
 
 From the standpoint of the ultimate Reality, things can, in no way, enter into causal relation. How? An unreal cannot be the cause of another unreal. Anfootnote{Does not, etc —This shows that the causal law is not seen between the waking and the dream states} unreal entity such as the horns of a hare, which may be said to be the cause of another unreal entity such as a castle in the air, has no existence whatsoever. footnote{Similarly, etc.—This is another reason to show that the causal relation does not exist between the waking and the dream states.} Similarly,footnote{Similarly, etc. — This is the refutation of the Nyāya school.} an object like a jar, which is perceived and which is the effect of an unreal object like the horns of the hare, is never existent. Infootnote{In like, etc. — This refutes the Sāṁkhya school of causality.} like manner, a jar which is perceived and which is the effect of another jar that also is perceived to exist, is, in itself, non-existent. Andfootnote{And lastly, etc. — A class of Vedāntists hold that the ever-existent Brahman is the cause of these illusory phenomena This is the refutation of that school of thought.} lastly, how is existence possible of a real object which is the effect of an unreal one? No other causal relation is possible nor can be conceived of. Hence the men of knowledge find that the causal relation between any objects whatsoever is not capable of being proved
 
@@ -20419,12 +20964,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.42:** Instruction about creation has been imparted by the wise for the sake of those who, from the facts of experience and adequate behaviour,footnote{Proper response to human situations.} vouch for the existence of substantiality, and who are ever afraid of the birthless entity.
+
 For those who upalambhāt, because of perception; and samācārāt, adequate behaviour, e.g. proper observance of duties pertaining to castes and stages of life—for those who, because of these two reasons, astivastutvavādinām, resort to the declaration of existence of substantiality—for the sake of those who are earnest in their effort, who are faithful, but who are possessed of an inferior kind of discrimination; that jātiḥ, birth (creation); deśitā, has been inculcated; buddhāiḥ, by the wise, by the non-dualists. That creation has been preached as a means to an end (for generating firm discrimination) under the idea: "Let them accept it for the time being. But in the course of practising Vedānta, the discriminating knowledge about the birthless and non-dual Self will arise in them spontaneously." But they have not done so from the standpoint of ultimate truth. And this is so because those non-discriminating people (for whom such instruction is meant) are devoted to Vedic conduct, while, owing to their dull intellect, they are sadā, ever; afraid; ajāteḥ, of the birthless entity; apprehending that this will lead to their annihilation.
 
 This is the idea. It was said earlier, "that is merely by way of generating the idea (of oneness)" (Kārikā, III. 15).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.42:** Wise men support causality only for the sake of those who, being afraid of absolute non-manifestation (of things), stick to the (apparent) reality of (external) objects on account of their perception (of such objects) and their faith in religious observances.
 
 This verse intends to remove the slightest possibility of the causal relation between the waking and the dream states, though both are unreal. As in the waking state, one, through want of proper discrimination, imagines the snake seen in place of the rope as really true,—the nature of which, in fact, cannot be really determined,—so also in dream, one, through want of discrimination, imagines as if one really perceives such objects as elephant, etc These dream objects, such as elephant, etc., are peculiar to the dream condition alone, they are not the effect of the waking experiences
 
@@ -20497,12 +21046,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.43:** For those who, being afraid of the Unborn, deviate from the true path by relying on their experience of duality, the faults arising from acceptance of creation will not bear fruit; and the fault, too, will be insignificant.
+
 And ye, those, who thus; upalambhāt, relying on perception, as well as adequate behaviour; ajāteḥ trasatām, being afraid of the unborn entity (i.e. the Self); and declaring that duality exists, viyanti, deviate, from the non-dual Self, that is to say, they accept duality—in the case of those people who are afraid of the Unborn, but are faithful, and tread the righteous path, jātidoṣāḥ, the faults arising from the perception of origination; na setsyanti, will not attain fruition, for they are treading on the path of discrimination. Doṣaḥ api, should there be any doṣaḥ, defect that is calculated to debar their complete enlightenment; that api, even; alpaḥ bhaviṣyati, will be insignificant.
 
 Objection: As perception and adequate behaviour are vaild proofs, things comprised in duality do exist.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.43:** Those who, being afraid of the truth of absolute non-manifestation, and also on account of their perception (of phenomenal objects), do not admit Ajāti (absolute non-creation), are not much affected by the evil consequent on the belief in causality. The evil effect, if any, is rather insignificant.
 
 Wise men, i.e., the exponents of Advaita Philosophy, have, no doubt, supported causality. But they have done so only for those who have little discrimination but who are eager (to know the Truth) and who are endowed with faith. These people assert that external objects exist because they perceive them, and also because they cling to the observances of various duties associated with the different Varnāsfootnote{Varnās—That is, the four castes, viz., the Brahmin, the Kshatriya, the Vaisya and the Sūdra.} and Āśramas.footnote{Āśramas—The four stages of life, viz., Brahmacharya (student period), Gārhasthya (the householder's stage), Vānaprastha (the period of retirement from the active duties of life) and Sannyāsa (the monastic stage).} Instructions regarding causality are only meant for them asfootnote{As a means, etc.—The ordinary people on account of the perception of the apparent objects and also on account of their attachment to life, cannot understand the truth regarding the non-dual} a means to (some other) end. Let them hold on to the idea of causality But the students who practise disciplines in accordance with Vedānta Philosophy will, without such belief in causality, spontaneously get the knowledge of Self, unborn and non-dual. This causality is declared not from the stand-point of the ultimate Reality. These students, who believe in scriptures, and who are devoid of discrimination, fear the idea of absolute non-manifestation on account of their gross intellect, as they are afraid of the annihilation of their selves It has also been stated before that these scriptural statements (regarding creation) are meant as a help to our higher understanding of Reality (In reality, there is no multiplicity.)
 
@@ -20569,12 +21122,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.44:** As an elephant conjured up by magic is called an elephant by depending on perception and adequate behaviour, so from the facts of perception and adequate behaviour a thing is said to be existing.
+
 Answer: Not so, for perception and adequate behaviour are not universally true. How they are not so is being shown:
 
 As māyāhastī, an illusory elephant conjured up by magic; though non-existent in reality, is yet certainly perceived, just like a real elephant—people behave towards it in this world just as with a real elephant, and call it an elephant because of such attributes of an elephant as being capable of being bound, ridden upon, etc.—similarly upalambhāt samācārāt, because of perception and right conduct (with regard to them); ucyate vastu asti, it is said that duality, consisting of diversity, does exist. Therefore the purport is that the facts of being perceived and dealt with rightly cannot be the tests establishing the existence of a thing.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.44:** As an elephant conjured up by the magician, on account of its being perceived and also on account of its answering to the behaviours (of a real animal), is said to exist, so also are objects said to exist, on account of their being perceived and also on account of their answering to our dealings with them (In truth, the objects of sense perception are as unreal as the magician’s elephant.) footnote{Attachment, etc.—See the previous Kārikā.}
 
 Those who on account of their perception (of the phenomenal objects) and attachment to the various duties of caste and other stages of life, shrink from the non-dual and unborn Ātman, and believing in the existence of dual objects, go away from the self, that is to say, pin their faith in duality,—these people who are thus afraid of the truth of absolute non-manifestation, but who are endowed with faith and who stick to the pathfootnote{Path, etc.—That is to say, those who strictly observe the formal injunctions of religion These people also, at last, acquire the virtue of discrimination which alone enables one to realise Truth} of righteousness, are notfootnote{Not much, etc.—The Gītā also says that a sincere soul which is anxious to realise Truth, surmounts all difficulties. The adherents of religions, if they are sincere and earnest, ultimately acquire those virtues which enable them to realise Truth} much affected by the evil results consequent on such belief in causality. For, they also try to follow the path of discrimination. Even if a little blemish attaches to such persons, it is insignificant, being due to their not having realised the Supreme Truth
 
@@ -20633,12 +21190,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.45:** It is Consciousness—birthless, motionless and non-material, as well as tranquil and non-dual—that has the semblance of birth, appears to move, and simulates a substance (possessed of qualities).
+
 What again is the absolutely real thing that is the substratum of all unreal ideas of creation and the rest? The answer is:
 
 That which being birthless has the semblance of birth is jātyābhāsam, as for instance in the illustration, "Devadatta has birth". That which appears as though moving is calābhāsam, as in the case, "That very Devadatta goes". Vastu is a substance that can have attributes; that which simulates that is vastvābhāsam, as for instance in the illustration, "That very Devadatta is fair or tall". Devadatta appears as though taking birth, as though he moves, and as if he is fair or tall, though in reality he is birthless, changeless, and immaterial. What is it that answers to these characteristics? It is vijñānam, Consciousness. It is śāntam, quiescent, being devoid of birth etc. And therefore It is also advayam, without a second. This is the meaning.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.45:** Consciousness which appears to be born or to move or to take the form of matter, is really ever unborn, immovable and free from the character of materiality, it is all peace and non-dual.
 
 (Objection)—Objects answering to the fact of duality do exist, on account of such evidence as our (direct) perception of them and also on account of the possibility of our dealings with them.
 
@@ -20703,10 +21264,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.46:** Thus Consciousness has no birth, thus are the souls considered to be birthless. Those who know thus indeed do not fall into calamity.
+
 Evam, thus, in accordance with the reasons adduced; cittam na jāyate, Consciousnessfootnote{"Citta means Consciousness, i.e. Brahman."—A.G.} does not undergo birth; evam, thus; are dharmāḥ, the souls; smṛtāḥ, considered; ajāḥ, birthless; by the knowers of Brahman. The plural in dharmāḥ (souls) is used metaphorically, since the non-dual Self Itself appears to be different in accordance with the difference of bodies. Those who, after renouncing all cravings for external things, vijānantaḥ evam eva, know thus indeed; that the Consciousness, free from birth etc., is the non-dual reality that is the Self; na patanti, do not fall, again; viparyaye, into calamity, into the sea of the darkness of ignorance; as is confirmed by the text of the Vedic verse, "What delusion and what sorrow can there be to the one who realises unity?" (Īś 7).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.46:** Thus the mind is never subject to birth or change. All beings are, thus, free from birth Those who know the Truth are never subject to false knowledge.
 
 What is that entity—the ultimate Reality—which is the substratumfootnote{Substratum—From the standpoint of Reality, the Ātman is not even a substratum, for, nothing whatsoever exists, in relation to which the Self can be called the substratum. The epithet of “Substratum” is used in connection with Ātman only from the relative standpoint.} of all false cognitions as causality (creation), etc.? It is thus replied:—Though unborn it appears to be born. As for example, we say that Devadatta is born. Again it appears to move (though it is free from all motion); as we say, “That Devadatta is going”. Further, it appears as an object in which inhere certain qualities For instance, we say “That Devadatta is fair and tall” Though from the standpoint of the ultimate Reality, Consciousnessfootnote{Consciousness—That is, Ātman} is ever unborn, immovable, and not of the character of material objects, yet it appears as a Devadatta who is born, who moves and who is known to be fair and tall. What is that entity which answers to these descriptions? It is Consciousness which, being free from birth, change, etc., is all peace and therefore non-dual.
 </details>
@@ -20805,12 +21370,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.47:** As the movement of a fire-brand appears to be straight or crooked, so it is the vibration of Consciousness that appears to be the knower and the known.
+
 In order to dilate upon the above-mentioned realisation of the Self, the text goes on:
 
 Yathā, as; in common experience, it is seen that alātaspanditam, the movement of a fire-brand; ṛjuvakrādikābhāsam, appears to be straight, curved, and so on; tathā, similar, is grahaṇagrāhakābhāsam, the appearance as the perception and the perceiver, that is to say, as the object and the subject. What is it that appears? Vijñānaspanditam, the vibration of Consciousness, as it were, it being set in motion by ignorance, for the unmoving Consciousness can have no vibration, as it was said earlier, "birthless, motionless" (Kārikā, IV. 45).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.47:** As a fire-brand, when set in motion, appears as straight, crooked, etc., so also Consciousness, when set in motion, appears as the perceiver, the perceived, and the like.
 
 Thus, that is to say, for the reasons stated above, the mind is free from birth. Similarly the Dharmas, that is, the Jīvas, are also unborn. This is the statement of the Knowers of Brahman. Thefootnote{The word, etc.—The ultimate Reality cannot be said to be one or many. For, these predicates, being correlatives, apply to the relative world. The word “Dharmāḥ” has been used in the plural number to indicate that all that exists is Ātman. If one sees multiplicity, it is also the non-dual Ātman The reflections of the sun, caught in the millions of waves and bubbles, are nothing but the reflection of the self-same sun. Similarly the same Ātman alone is perceived whether as objects of our waking state, or the ideas of dream or the undifferentiated consciousness of dreamless sleep.} word “Dharmāḥ” (i e., “Selves”) is metaphorically used in the plural sense, in consequence of our perception of variety which is, in reality, the appearance of the non-dual Ātman as different corporeal beings. Those who know the consciousness,footnote{Consciousness—That is, Brahman or Ātman.} stated above, which is the essence of the Self, non-dual and free from birth, etc., and, accordingly, renounce the hankering after all external objects,—they do not fall any more into this ocean of the darkness of Avidyā The Śruti also says, “Where is grief or delusion for the one who realises non-duality?”
 </details>
@@ -20885,12 +21454,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.48:** As the fire-brand, when not in motion, becomes free from appearances and birth, so Consciousness, when not in vibration, will be free from appearances and birth.
+
 Yathā, as; that very alātam, fire-brand; aspandamānam, when not in motion, when it does not undergo birth to become straight etc. in shape, it remains anābhāsam ajam, free from appearances and birth; tathā, so; Consciousness, that vibrates through ignorance, will, on the cessation of ignorance, become aspandamānam, free from vibration, consisiting in birth etc.—will remain free from appearances, birth, and vibration. This is the meaning.
 
 Moreover,
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.48:** As the fire-brand, when not in motion, is free from all appearances and remains changeless, similarly, consciousness, when not in motion (imaginary action), is free from all appearances and remains changeless.
 
 In order to explain the truth regarding the ultimate Reality already stated, it is thus said.--As in common experience it is noticed that a fire-brandfootnote{Fire-brand, etc --If a fire-brand be moved swiftly it makes a circle, a straight line, or a crooked line according to the movement. When the fire-brand is moved, it does not really make any figure. In reality, there is only a point which appears as various figures} when moved, appears straight, crooked, etc., so does Consciousness appear as the perceiver, the perceived, and the like What is that which appears as the perceiver, the perceived, etc.? Itfootnote{It is, etc --Consciousness only exists. It is ever undifferentiated. Motion in Consciousness makes it appear as the perceiver, the perceived, etc. There is no motion, really speaking, in Consciousness The ignorant only imagine illusory subjects and objects which are the basis of our sense perception.} is Consciousness set in motion There is no motion in Consciousness It only appears to be moving This appearance is due to Avidyā or ignorance. No motion is possible in Consciousness which is ever immovable. It has already been stated that Consciousness is unborn and immovable.
 </details>
@@ -20933,12 +21506,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.49:** When the fire-brand is in motion, the appearances do not come to it from anywhere else. Neither do they go anywhere else from the fire-brand when it is at rest, nor do they (then) enter into it.
+
 Alāte spandamāne, when that very fire-brand is in motion; the appearances of straightness, crookedness, etc. do not come to be in it; anyataḥ, from anywhere, outside the fire-brand; this is what is meant by na anyatobhuvah, non-adventitious. Na, nor; do they go out anywhere else; tataḥ niṣpandāt, from that fire-brand when it is at rest. Na te alātam praviśanti, nor do they enter into the fire-brand, that is motionless.
 
 Furthermore,
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.49:** When the fire-brand is in motion, the appearances (that are seen in it) do not come from elsewhere. When the fire-brand is not moved, the appearances do not go elsewhere from the motionless fire-brand Further, the appearances, when the fire-brand is not moved, do not enter into the fire-brand itself.
 
 As that very fire-brand, when not in motion, does not take any form, straight or crooked, etc becomes free from all appearances and remains changeless, so also the consciousness, which appears as moving throughfootnote{Through, etc.--The appearance of forms in Consciousness is due to the projecting power (Vikṣhepa Śakti) of Avidyā} ignorance, when dissociated from the idea of motion on the disappearance of ignorance, becomesfootnote{Becomes, etc.--That is to say, the Consciousness (i e., Ātman) is seen as it really is. The fire-brand, when at rest, has no figure. as it is a point only Even when moved, the fire-brand is, really, nothing but a point. It only appears as a circle or straight line. Similarly, even during the state of ignorance, Consciousness always remains what it is, viz, changeless and motionless. It appears to be changing and possessing forms only on account of the ignorance of the perceiving mind.} free from all appearances, as those of birth, etc., and remains unborn and motionless.
 </details>
@@ -21007,10 +21584,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.50:** They did not issue out of the fire-brand by reason of their unsubstantiality. With regard to Consciousness also the appearances must be of a similar kind, for as appearance there is no distinction.
+
 Te, they, the appearances; na nirgatāḥ alātāt, do not issue out of the fire-brand, like something out of a house; dravyatva-abhāva-yogataḥ, because of their being devoid of substantiality, that is to say, because of unsubstantiality, the phrase being construed thus: The quality of a dravya, substance, is dravyatva; the absence of that is dravyatvābhāva; and yogataḥ means by reason of. Entry is possible for things and not for those that are not so. The appearances of birth etc. vijñāne api tathaiva syuḥ, in Consciousness also must be thus alone; ābhāsasya aviśeṣataḥ, for appearance is equally present.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.50:** The appearances do not emerge from the fire-brand because they are not of the nature of a substance. This also applies to Consciousness on account of the similarity of appearances (in both cases).
 
 Moreover, when that very fire-brand is in motion, the appearances, straight or crooked, etc., do not come to it from anywhere else outside the fire-brand. Nor do the appearances go elsewhere from the fire-brand when it is motionless. Nor, again, do the appearances enter into the fire-brand when it is motionless.
 
@@ -21091,6 +21672,11 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.52:** They did not issue out of Consciousness, by reason of their unsubstantiality; for they are ever beyond comprehension, being without any relation of cause and effect (with Consciousness).
+</details>
+
 <details><summary>मूलम्</summary>
 
 न निर्गतास्ते विज्ञानाद्द्रव्यत्वाभावयोगतः ।
@@ -21165,10 +21751,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.53:** A substance can be the cause of a substance, and one thing can be the cause of another different from itself. But the souls can be considered neither as substances nor as something different from other things.
+
 Dravyam, a substance, syāt hetuḥ, can be the cause; dravyasya, of a substance; anyat anyasya, one thing can be the cause of another; but that very thing cannot be its own cause. Nor is a non-substance seen in common experience to be independently a cause of anything.footnote{Quality, action, genus, etc. can be causes through the substances in which they inhere.} Na upapadyate, nor is it logical, in anyway whatsoever; that dharmāṇām dravyatvaṁ anyabhāvaḥ vā, the souls should be considered either as substances or as something different from other things, under which possibility alone could the Self become either a cause or an effect.footnote{For causality presupposes difference.} Thus since the Self is neither a substance nor different from anything,footnote{The Self being all-pervasive and homogeneous.} It is neither the cause nor the effect of anything. This is the meaning.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.53:** Substance may be the cause of another substance. That which is not substance may be the cause of another which is not substance. But the Jīvas (or beings) cannot be possibly anything like substance or other than substance.
 
 How are the two appearances similar? It is thus replied:—The fire-brand and the Consciousness are alike in all respects. The only special feature of Consciousness is that it always remains immutable What is the cause of such appearances as birth, etc, in Consciousness which is ever immutable? In the absence of causality, it is not reasonable to establish the relationship of the producer and the produced (between Consciousness and appearances). The appearances, being illusory, are ever unthinkable The purport of the whole thing is this:—As the fire-brand (which is merely a point) is associated with forms, straight, crooked, etc., though, in reality, such crooked or straight forms are ever non-existent, so also, pure Consciousness is associated with the ideas of birth, etc., though such ideas as birth, etc., are ever non-existent. Hence these ideas of birth, etc., associated with Consciousness are illusory.
 
@@ -21255,10 +21845,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.54:** In this way, the external entities are not the products of Consciousness; nor is Consciousness a product of external entities. Thus the wise confirm the birthlessness of cause and effect.
+
 Evam, thus, according to the reasons adduced; Consciousness is the very essence of the Self that is identical with Consciousness. Hence dharmāḥ, external entities; na cittajāḥ, are not the products of Consciousness;footnote{A.G. equates citta with the supreme Self.} na cittaṁ dharmajāt, nor is Consciousness a product of external entities. For all entities are the mere appearances of that which is essentially Consciousness. Consequently, an effect is not produced from a cause, nor is a cause from an effect. In this way the knowers of Brahman, praviśanti, enter into, affirm: hetuphalājātiṁ, the birthlessness of cause and effect. The idea is that they arrive at the non-existence of cause and effect.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.54:** Thus (external) appearances (objects) are not caused by the mind nor is the mind produced by them. Hence men of discrimination hold the principle of the absolute non-evolution or negation of causality.
 
 It has already been established that the essence of Self is onefootnote{One—That is to say, Ātman which is free from any attribute.} and unborn footnote{Unborn—That is to say, Ātman being without parts, is not a substance.} Those who imagine causal relation in Ātman must admit that substance may be the cause of another substance and thatfootnote{That which, etc —That is to say, an attribute such as colour or form.} which is other than substance may be the cause of something else which is also other than substance But a thing itself cannot be the cause of itself. Further, we do not find in common experience a non-substance which is independently the cause of something The selves (i.e., the Jīvas or beings) can be called neither substancefootnote{Substance.—It is because a substance has always parts} nor otherfootnote{Other than, etc.—It is because a non-substance (i.e, an attribute) cannot be conceived of independently of a substance.} than substance Hence the Jīvas or selves cannot be the cause or effect of anything Therefore Ātman, being neither substance nor other than substance, is neither the cause nor the effect of anything.
 </details>
@@ -21325,12 +21919,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.55:** Cause and effect spring into being so long as there is mental preoccupation with cause and effect. There is no origination of cause and effect when the engrossment with cause and effect becomes attenuated.
+
 It is being pointed out as to what will happen to those who cling to cause and effect:
 
 Yāvat, as long as; hetuphalāveśaḥ, attention is riveted on cause and effect, under the idea, "I am the producer of the causes called virtue and vice; merit and demerit belong to me; and I shall enjoy their fruit by being born sometime and somewhere among the host of creatures"—as long as causality is superimposed on the Self, as long as the mind is preoccupied with it; tāvat hetuphalodbhavaḥ, so long do cause and effect, merit and demerit and their effect, arise—are active without a break. This is the meaning. When the engrossment with cause and effect, that springs from ignorance, is removed through the realisation of non-duality as stated before, like the removal of the possession by an evil spirit through the power of incantation and medicines, then that engrossment kṣīṇe, being attenuated; na asti hetuphalodbhavaḥ, there is no origination of cause and effect.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.55:** As long as a man persists in the belief in causality he will find the working of cause and effect. But when attachment to causality vanishes, cause and effect become non-existent.
 
 Thus, forfootnote{For, etc.—The reason is that the real nature of Ātman is free from all modifications and not of the nature of an empirical substance} reasons already stated, the mind is verily of the nature of the essence of the Self. Externalfootnote{External, etc —The popular belief that the thought of the pot in the potter's mind is the cause of the pot and that the external pot gives rise to the idea of the pot in the mind is entirely erroneous. For, the idea of causality has been proved to be an illusion} objects are not caused by the mind nor is the mind the product of the external objects That is because all (external) entities are mere appearances in Consciousness. Thus neither the (so-called) effect comes from the (so-called) cause nor the cause from the effect. In this way is reiterated the absolute non-evolution of causality. In other words, the knowers of Brahman declare the absence of causality with regard to Ātman
 </details>
@@ -21371,6 +21969,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.56:** As long as there is mental preoccupation with causality, so long does the worldly state continue. When the engrossment with causality is exhausted, one does not attain the worldly state.
+
 What is the harm even if there is the origin of cause and effect? The answer is:
 
 Yāvat, as long as; the mental preoccupation with causality is not removed through perfect illumination; tāvat, so long; saṁsāraḥ, the worldly state; persisting unimpaired, remains āyataḥ, outstretched, that is to say, continues for long. But again hetuphalāveśe kṣīṇe, when the engrossment with causality is attenuated; na prapadyate saṁsāram, one does not attain the worldly state; for then there is no cause for it.
@@ -21379,6 +21979,8 @@ Objection: As there is nothing else apart from the unborn Self, how can it be sa
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.56:** As long as there is faith in causality, the (endless) chain of birth and death will be there. When that faith is destroyed (by knowledge) birth and death become non-existent
 
 What happens with regard to those who cling to the belief in cause and effect? In reply, it is said :—As long as there is faith in causality, as long as a man thinks, "I am the agent, these virtuous and vicious deeds belong to me. I shall enjoy the results of these actions, being born in course of time, as some being," in other words, as long as a man falsely attributes causality to Ātman and devotes his mind to it, cause and effect must operate for him; that is to say, the man must without intermission be subject to birth and death, which are the result of his attachment to the belief in causality. But when attachment to causality, due to ignorance, is destroyed by the knowledge of non-duality as described above,—like the destruction of the possession of a ghost through the power of incantation, medicinal herb, etc.,—then on account of the wearing away of the illusion of causality, do cause and effect cease to exist.
 
@@ -21437,12 +22039,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.57:** Everything seems to be born because of the empirical outlook; therefore there is nothing that is eternal. From the standpoint of Reality, everything is the birthless Self; therefore there is no such thing as annihilation.
+
 Answer: Listen:
 
 Sarvaṁ jāyate, everything is produced; saṁvṛtyā, by saṁvaraṇa, concealment, consisting in empirical outlook within the domain of ignorance. Tena, therefore; within the range of ignorance, na asti vai śāśvatam, there is surely nothing that is eternal. Hence it has been said that the world, characterised by origin and destruction, remains outstretched; hi, because; sadbhāvena, from the standpoint of the highest Reality; sarvam ajam, everything is the birthless Self. Since there is no creation, tena, therefore; na asti vai, there is surely no; ucchedaḥ, annihilation, of any cause, effect etc. This is the meaning.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.57:** All this is seen to be born on account of the illusion of experience (due to Avidyā); therefore nothing is permanent. All, again, as one with the Ultimate Reality is unborn. And therefore there is nothing like destruction
 
 What is the harm if the law of cause and effect continues to operate? In reply we say:—As long as faith in causality is not destroyed by right knowledge, our course (of birth and death) in this world will continue. But when that faith is destroyed (by right knowledge) the world also ceases to exist for want of any other cause for its existence.
 </details>
@@ -21543,6 +22149,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.58:** The entities that are born thus are not born in reality. Their birth is as that of a thing through Māyā (magic). And that Māyā again has no reality.
+
 Ye dharmāḥ, the entities, souls and other things, which; jāyante, are born, are imagined to be born; te, they; that are iti, of this kind;—the word “iti, of this kind" indicates the empirical outlook mentioned earlier (IV. 57); so the meaning is, "The entities, that are of this kind, are born thus owing to (concealment through) the empirical outlook;"—te, they; na jāyante, are not born; tattvataḥ, in reality. And as for the janma, creation, through the covering of the empirical outlook; teṣām, of those—of those entities, mentioned above; the birth is to be understood māyopamam, like that occurring through Māyā (magic). So it is to be understood as similar to magic.
 
 Objection: Then there is an entity called Māyā.
@@ -21551,6 +22159,8 @@ Answer: Not so Sā ca māyā na vidyate, and that Māyā does not exist; the ide
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.58:** Those Jīvas (entities) or beings are said to be born. But that birth is never possible from the standpoint of Reality. Their birth is like that of an illusory object. That illusion, again, is non-existent.
 
 (Objection)—Nothing else verily exists except the unborn Ātman. Then how can you speak of the origin and destruction of the cause and the effect as well as of (the chain of birth and death constituting) the world ?
 
@@ -21641,12 +22251,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.59:** As from a magical seed grows a sprout equally illusory—it being neither eternal nor destructible—just so is the logic (of birth or death) applicable in the case of objects.
+
 It is being shown how their birth can be compared to magical birth:
 
 Yathā, as; māyāmayāt bījāt, from a magical seed, of a mango for instance; jāyate, grows, aṅkuraḥ tanmayaḥ, a sprout (of equal substance), equally illusory, asau, that one, the sprout; being na nityaḥ, not eternal; na ca ucchedī, nor destructible—simply because it has no existence; tadvat, just so; is the yojanā, reasoning; about birth and death, dharmeṣu, in the case of the objects. The idea is that, from the standpoint of logic, there can be no real birth or death for the objects.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.59:** The illusory sprout comes forth from the illusory seed. This illusory sprout is neither permanent nor destructible The same applies to Jīvas.
 
 Those, again, who imagine the birth of the Jīvas and other entities, do so only through Saṃvṛiti or the power of ignorance as stated in the preceding Kārikā The Jīvas are seen to be born only through ignorance But from the standpoint of the Supreme Reality no such birth is possible. This (supposed) birth of the Jīvas through ignorance, described above, is like the birth of objects through illusion (Māyā).
 
@@ -21693,10 +22307,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.60:** With regard to all the birthless entities there can be no application of the words eternal and non-eternal. No categorical statement can be made with regard to an entity where words do not apply.
+
 But from the standpoint of absolute truth, śāśvatā-śāśvatābhidhā, the terms eternal or non-eternal; na ajeṣu dharmeṣu, do not apply to the birthless entities, the souls, whose essence consists in a mere eternal and homogeneous Consciousness. This is the meaning. The term varṇāḥ, derivatively means those by which things are described and it signifies words. Yatra, where with regard to which (souls), words do not apply, so far as their description or revelation is concerned; tatra, there; na ucyate, is not uttered; any vivekaḥ, categorical statement, that "This is so indeed", or in other words that "It is either eternal or non-eternal", as is declared in the Vedic text, "From where speech returns" (Tai. II. iv. 1).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.60:** The epithets of permanence or impermanence cannot be applied to unborn Jīvas. That which is indescribable by words cannot be discriminated (as real or unreal).
 
 Now is the birth of Jīvas, that are seen to exist, illusory? To this question, our reply is as follows.—From an illusory mango seed is born a mango sprout which is equally illusory This sproutfootnote{Which, etc.—That is to say, Māyā or illusion does not exist from the standpoint of Reality.} is neither permanent nor destructible, simply because it does not exist In the like manner, ideas of birth and death are applied to the Jīvas. The purport is that from the standpoint of the ultimate Reality, neither birth nor death is applicable to Jīvas.
 </details>
@@ -21762,10 +22380,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.61:** As in dream Consciousness (cittam) vibrates as though having dual functions, so in the waking state Consciousness vibrates as though with two facets.
+
 That the absolute Consciousness, that is really non-dual, becomes an object of speech, is due only to the activities of the mind, but not so in reality. The verses were explained earlierfootnote{The word manaḥ is substituted here by cittam (meaning Consciousness in the Vedāntic, and not Buddhist, sense). In verses 64-67, citta means empirical consciousness.} (Kārikā, III. 29-30).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.61:** 61-62 As in dream, the mind is seen to act through Māyā manifesting the appearance of duality, so also in the waking state the mind is seen to act, through Māyā, producing the appearance of duality. / There is no doubt that the mind which is, in fact, non-dual, appears as dual in dream; in the like manner, undoubtedly, the waking state, which is non-dual, appears as dual
 
 From the standpoint of the ultimate Reality, no epithet such as permanencefootnote{From, etc.—This is a familiar illustration often used by the Vedāntic writers In India, certain jugglers produce from illusory seeds illusory trees full of illusory fruits.} or impermanence, nor any sound corresponding to such names, can be applied to Jīvas (selves or beings) which are eternal, birthless, and which are always of the nature of a homogeneous consciousness. That by which an object is designated is known as “Varṇa” or name associated with a sound. The words fail to denote the nature of Ātman. It cannot be discriminated as this or that, permanent or footnote{This sprout, etc.—Birth and death can be predicated of objects that exist. But the mango tree produced by a juggler is non-existent Hence neither birth nor death is possible for such a mango tree.} footnote{In the, etc—The Jīvas, endowed with birth and death, are seen on account of our ignorance. From the standpoint of Truth, such Jīvas do not exist Hence birth and death are unreal from the standpoint of Truth. But birth and death are true, as in the case of the illusory mango tree, from the standpoint of ignorance.} imperanent. The Śruti also says, "Whence words fall back", etc.footnote{Permanence, etc.—Such epithets as permanence or impermanence which are correlatives, are applied to the objects of the relative world}
 </details>
@@ -21794,6 +22416,11 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.62:** There is no doubt that Consciousness, though one, appears in dream in dual aspects; so also in the waking state, Consciousness, though one, appears to have two aspects.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -21831,6 +22458,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.63:** The creatures—be they born from eggs or from moisture—that the experiencer of dream sees for ever as existing in all the ten directions, while he is roaming in the dreamland, are but objects of perception to the consciousness of the dreamer, and they do not exist apart from that consciousness. Similarly,
+
 For this further reason, duality, describable by words, does not exist:
 
 this consciousness of the dreamer, is admitted to be only an object of perception to that dreamer.
@@ -21843,6 +22472,8 @@ The answer is: Te, those creatures; are the svapnadṛk-cittadṛśyāḥ, objec
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.63:** The whole variety of Jīvas, born of eggs, moisture, etc., always seen by the dreamer when he goes about (in his dream) in all ten directions (have no existence apart from the mind of the dreamer)
 
 That pure consciousness which is non-dual (from the standpoint of the Supreme Reality) is sought to be described by words, is due to the active condition of the mind (which is due to Avidyā). This description (of the non-dual Ātman by words) has no meaning from the standpoint of the Ultimate Truth. Thesefootnote{Permanence, etc.—Such epithets as permanence or impermanence which are correlatives, are applied to the objects of the relative world} verses have already been explained.
 
@@ -21915,6 +22546,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.64:** These (beings) which are objects of the mind of the dreamer have no existence apart from his mind. Similarly, this mind of the dreamer is admitted to be the object of perception of the dreamer only. (Therefore the mind of the dreamer is not separate from the dreamer himself)
+
 Here is another reason which also shows us that duality describable by words, does not exist The beings or Jīvas, bornfootnote{Born of, etc.—The beings that are perceived to exist may be divided into four classes, e g., those that are born of the womb, the egg, the moisture and the soil.} of eggs or moisture, which a dreamer going about in all ten directions perceives in his dream condition as existing, (have, as a matter of fact, no existence apart from the mind of the dreamer).
 
 (Objection)—Suppose we admit this. But what are you driving at?
@@ -21981,12 +22614,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.65:** The creatures—be they born from eggs or from moisture—that the experiencer of the waking state sees for ever as existing in all the ten directions, while he is roaming in the
+
 places of the waking state, are but objects of perception to the consciousness of the man in the waking state, and they do not exist separately from that consciousness. Similarly, this consciousness of the waking man is admitted to be only an object of perception to the waking man.
 
 The creatures visible to a waking man are non-different from his consciousness, since they are perceived through consciousness, just like the creatures perceived by the consciousness of a dreamer. And that consciousness again, as engaged in the perception of creatures, is non-different from the experiencer, since it is perceived by the experiencer, like the consciousness in the dream state. The remaining portion has already been explained.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.65:** The whole variety of Jīvas, born of eggs, moisture, etc., always seen by the waking man when he goes about (in his waking condition) in all ten directions, is only the object of the mind of the waking man. These Jīvas are in no way apart from the waking mind. Similarly, the mind of the waking man is admitted to be the object of perception of the waking person only. (Therefore the mind is not separate from the perceiver.)
 
 Thosefootnote{Those, etc.—The truth about this statement is clearly understood in the waking state} beings perceived by the mind of the dreamer have no existence outside the mind of the person who dreams about them. Itfootnote{It is, etc.—In the dream, the mind alone objectifies itself into the perceiver and the perceived} is the mind alone which imagines itself to have assumed the forms of many diversified beings Similarly,footnote{Similarly, etc—The mind of a man is not perceived by any other being excepting himself The perceiving ego is also created by the mind The ego and the non-ego come into existence together Therefore, the charge of solipsism cannot be levelled against the Vedāntist.} that mind of the dreamer is, again, perceived by the dreamer alone. Therefore there is no separate thing called mind which is apart from the dreamer himself
 </details>
@@ -22054,10 +22691,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.67:** They are both perceptible to each other. (If the question arises), "Does it exist?" the answer given is "No". Both of them lack valid proof, and each is perceived merely because of a prepossession with the other.
+
 Te ubhe, both of them—consciousness and the creatures—knowledge and its modifications—these two; are anyonyadṛśye, objects of perception to each other. For the thing that is called knowledge is what it is in relation to its objects such as the creatures; and the objects of perception, such as the creatures, are so in relation to knowledge; consequently, their awareness is mutually determined. Hence it is also asserted that nothing whatsoever, be it knowledge or the things perceived through knowledge, exists. When it is asked, "Kim tat asti iti, does it exist?" ucyate, the answer made, by the discriminating man is, "na, no." For in dream neither an elephant nor a knowledge having elephant as its content exists. So also, in this waking state, these do not exist in the eyes of the discriminating people. This is the idea implied. How? Since ubhayam, both knowledge and the objects of knowledge; are lakṣaṇaśūnyam, devoid of lakṣaṇā, anything whereby they can be established, that is to say, they are without valid proof. Either is gṛhyate, perceived; tanmatena eva, merely because of a prepossession with the other. There can be no knowledge of the pot by setting aside the idea of the pot, nor can there be any comprehension of the idea of the pot by discarding the pot. The meaning implied is that in the case under discussion no distinction, of one being the knowledge and the other its object, can be made between the two.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.67:** Both (the mind and the Jīva) are objects of perception to each other. Which then can be said to exist independent of the other? (The reply of the wise is in the negative). Both are devoid of the marks by which they could be distinguished. For, either can be cognized only through the other
 
 The Jīvas, perceived in the waking state, do not exist anywhere except in the mind of the perceiver, for, they are not seen independent of the mind. These Jīvas are similar to the Jīvas, perceived in the dream, which are cognized by the mind of the dreaming person alone. That mind, again, having the characteristic of perception of Jīvas is non-different from the perceiver of the waking condition, becausefootnote{Because, etc.—Mind is identical with the Reality or Ātman. When the Reality is characterised by the perception of the subject-object idea (through ignorance), it is called the mind. And when it remains free from any such idea, it is called Ātman. From the standpoint of Reality, the perceiver, the object and the instrument of perception are one. The causal relation, like the external objects, is in the mind of the perceiver.} it is seen by the perceiver, asfootnote{As is the case, etc.—In dream, the dream-mind which sees objects (non-different from itself) is identical with the dreamer.} is the case with the mind which perceives the dream. The rest has already been interpreted (in the previous verses).
 </details>
@@ -22200,7 +22841,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.70:** As a creature produced through medicines and charms undergoes birth and death, so also do all these creatures appear and disappear.
+
 Māyāmayaḥ, means one that is created by a magician; and nirmitakaḥ, means created by medicines, charms etc. As egg-born creatures and others, created in dreams or by magic and incantation, take birth and die, so also do such creatures as human beings who are non-existent and are merely imagined on Consciousness. This is the idea.
+</details>
+
+<details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.70:** As the artificial Jīva (brought into existence by incantation, medicinal herb, etc ) comes into being and passes away so also all the Jīvas (perceived in the waking condition) appear and disappear.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -22249,10 +22897,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.71:** No creature whichsoever has birth, there is no source for it. This is that highest truth where nothing whatsoever is born.
+
 It has been said that the birth, death, etc. of creatures within the range of empirical existence are like those of the creatures in dream etc., and that the highest truth is that where no creature undergoes birth. The remaining portion was explained before (Kārikā, III. 48).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.71:** No kind of Jīva is ever born nor is there any cause for any such birth. The Ultimate Truth is that nothing whatsoever is born
 
 The "magician's Jīva" means that which is conjured up before our vision by the feat of a magician. The "artificial Jīva" is that which is brought into existence by means of incantation, medicinal herb, etc.
 
@@ -22307,6 +22959,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.72:** This duality, possessed of subject and object, is a mere vibration of Consciousness. And Consciousness is objectless; hence It is declared to be eternally without relations.
+
 All dvayam, duality; grāhya-grāhakavat, possessed of subject and object; is cittaspanditam eva, surely a vibration of Consciousness. But from the ultimate standpoint, cittam, Consciousness, that is nothing but the Self, and accordingly it is nirviṣayam, without objects. Tena, as a consequence of that, because of Its being without objects; It is kīrtitam, declared; to be nityam asaṅgam, ever without relations; as is known from the Vedic text, "For this infinite being is unattached" (Bṛ. IV. iii. 15-16). Anything that has its objects becomes connected with those objects. As Consciousness is objectless, It is unrelated. This is the purport.
 
 Objection: If the unrelatedness of Consciousness follows from the fact of Its being without objects, then there can be no freedom from relation, since there exist such objects as the teacher, the scripture, and the taught.
@@ -22317,6 +22971,8 @@ Objection: Why?
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.72:** This perceived world of duality, characterised by the subject-object relationship, is verily an act of the mind. The mind, again, (from the standpoint of Reality) is without touch with any object (as it is of the nature of Ātman). Hence it is declared to be eternal and unattached.
 
 It has already been stated that the appearances of birth, death, etc., of the Jīvas are possible only in the empirical plane, as is the case with the dream-beings. But the Ultimate Truth is that no Jīva is ever born. The rest has already been stated.
 
@@ -22375,6 +23031,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.73:** That which exists because of a fancied empirical outlook, does not do so from the standpoint of absolute Reality. Anything that may exist on the strength of the empirical
+
 The answer is:
 
 outlook, engendered by other systems of thought, does not really exist.
@@ -22387,6 +23045,8 @@ Answer: Truly so.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.73:** That which exists on the strength of the illusory experiences does not, really speaking, exist. That which, again, is said to exist on the strength of the views supported by the other schools of thought, does not, really speaking, exist.
 
 The whole world of duality consisting of the subject and the object is, verily, an act of the mind. But from the standpoint of the ultimate Reality, the mind, which is verily the Ātman, isfootnote{Is unrelated, etc.—The objects and their relation with the mind are perceived only in the state of ignorance. Even when the ignorant person perceives the mind to be associated with the subject-object relationship, the mind, truly speaking, is non-dual, unattached and absolute. The mind is, in reality, free from all ideas of the subject-object relationship. The idea of the object is superimposed upon the mind through ignorance. These objects have no existence apart from the mind. This has been already established by the dream-analogy. Therefore from the standpoint of the ultimate Reality,} unrelated to any object. On account of the absence of relation (with any object), the mind is declared as eternal and unattached The Śruti also says, "The Purusha is always free from relation." That which perceives objects outside of it, is related to such objects. But the mind, having no such external object, is free from all relations. the mind is ever unrelated to objects, as such objects do not exist Hence mind is Ātman or Reality.
 </details>
@@ -22489,12 +23149,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.74:** Since in accordance with the conclusion arrived at in the scriptures of the other schools, the soul undergoes birth from the empirical point of view, therefore in pursuance of that fancied empirical view (it is said by the non-
+
 dualists that) the soul is birthless; but from the standpoint of absolute Reality, it is not even birthless.
 
 Kalpitasamvṛtyā, in accordance with the empirical outlook, fostered with the help of scriptures etc., the Self is said to be ajaḥ, unborn. But paramārthena, from the standpoint of the highest Reality; na api ajaḥ, It is not even unborn. For what is birthless paratantrābhiniṣpattyā, from the standpoint of the conclusions arrived at by other schools of thought; (is said to be so because) saḥ, that thing; jāyate, undergoes birth; saṁvṛtyā, as a matter of empirical experience. Therefore the imagination that the Self is birthless does not pertain to the absolutely real Entity. This is the idea.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.74:** Ātman is called unborn (Aja) from the standpoint of the illusory empirical experiences It is, truly speaking, not even unborn. That unborn Ātman appears to be born from the standpoint of the belief of the other schools of thought.
 
 (Objection)—It has been said that the mind is free from the relation with any objects, as such objects do not exist. But this non-attachment regarding the mind cannot be maintained inasmuch as objects in the forms of the teacher, the scripture and the pupil exist.
 
@@ -22581,10 +23245,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.75:** There is in evidence a (mere) craving for false objects, (though) no duality is in existence there. Realising the non-existence of duality, one becomes free from craving for false things, and one does not undergo birth.
+
 Abhiniveśaḥ means persistent fondness. Since no object exists, therefore there is in evidence a mere persistent infatuation for duality that is non-existing. Dvayaṁ na vidyate tatra, duality does not exist there. Since a fondness for unreality is alone the cause of birth, therefore saḥ, he; na jāyate, does not undergo birth who buddhvā, having realised; dvayābhāvam, the non-existence of duality; has become nirnimittaḥ, free from cause, divested of the craving for the unreal duality.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.75:** Man has mere persistent belief in the reality of the unreal (which is duality). There is no duality (corresponding to such belief) One who has realised the absence of duality is never born again as there remains, no longer, any cause (for such birth). footnote{From, etc —The idea of birthlessness is the correlative of the idea of birth Hence both the ideas belong to the realm of ignorance. Ātman, as it really is, cannot be described either as born or unborn Nothing can be predicated of Ātman from the standpoint of the ultimate Reality.} footnote{The Ātman, etc —The Samkhya School of thought, believing in causality, asserts the birth of Ātman. As against this conclusion, it is maintained that Ātman is unborn (Aja). This assertion regarding the birthlessness of Ātman is also due to Avidyā inasmuch as it aims at the refutation of the opposite theory. This theory of the Ātman being ever unborn is based upon the illusory idea regarding its birth It may be contended that the birthlessness of Ātman is not an illusory idea but truth In reply it is said that the predicate of birthlessness cannot have any application with regard to the ultimate Reality Because Ātman is considered to be unborn only from the standpoint of an illusion that it is born Hence, being correlative of an illusion, the birthlessness of Ātman also becomes illusory The real nature of Ātman cannot be determined by any instrument of knowledge which has its applicability only in the relative plane.}
 
 (Objection)—If scriptural teaching, etc., were illusory, then the birthlessness of Ātman, as taught by scripture, is also due to illusory imagination.
 
@@ -22627,10 +23295,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.76:** When one does not perceive the superior, medium, and inferior causes, then Consciousness ceases to have births. For how can there be any result when there is no cause ?
+
 The highest causes are those duties which are enjoined in relation to castes and stages of life, which are performed by people free from hankering for results, which lead to the attainment of the states of gods and others, and which are purely virtuous. Those that are mixed with irreligious practices and lead to birth among men etc., are the middling ones. And the inferior causes are those particular tendencies that are known as irreligious and lead to birth among animals etc, Yadā, when, after the realisation of the reality of the Self, that is one without a second and free from all imagination; one na labhate, does not perceive; all those causes—superior, intermediate, or inferior—that are fancied through ignorance, just as the dirt seen in the sky by children is not perceived there by a discriminating man; tadā, then; cittam, Consciousness; na jāyate, is not created, in the shape of gods and others, that constitute the superior, medium, and inferior results. For when there is no cause, no effect can be produced just as no corn will grow unless there are seeds.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.76:** When the mind does not find any cause, superior, inferior or middling, it becomes free from birth. How can there be an effect without a cause?
 
 As objects are, really speaking, non-existent, therefore people who believe in their existence have, in fact, attachment for duality which is unreal It is a mere belief in the (existence of) objects which (really speaking) do not exist. There is no duality. The cause of birth is this attachment. Therefore one who has realised the unreality of duality is never born again as he is free from the cause (of birth), viz., attachment to the illusory duality.
 </details>
@@ -22697,12 +23369,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.77:** The birthlessness that Consciousness attains when freed from causes is constant and absolute; for all this (viz duality and birth) was perceptible to Consciousness that had been birthless and non-dual (even before).
+
 It has been said that Consciousness has no birth in the absence of causes. Now is being stated in what the birthlessness of Consciousness consists:
 
 Anutpattiḥ, the birthlessness, called liberation, that comes; cittasya animittasya, to Consciousness that is causeless, that has become free from all the causes of birth called virtue and vice, as a consequence of the realisation of the ultimate Truth;—the birthlessness that is of this kind is for ever and under all circumstances samā, constant, without any distinction; and advayā, absolute. And this state ajātasya, belongs to the birthless, to Consciousness that had been birthless even before; (it belongs) sarvasya, (to Consciousness) that had been all, that is to say, to the non-dual Consciousness. Since even before the rise of knowledge, tat, all that—viz duality and birth; was cittadṛśyam, an object of perception to Consciousness; therefore the causelessness of the unborn non-dual Consciousness is ever the same and absolute, not that sometimes it is subject to birth and sometimes not. It is ever of the same nature. This is the meaning.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.77:** *The non-evolution (i.e., the state of knowledge) of the mind, which is unborn and free from causal relation, is absolute and constant Everything else is also equally unborn. (So what is true of the mind is true of everything else as well.) For, all duality is merely an objectification of the mind.*
 
 The superior cause consists of those Dharmas (i.e., duties of life), wholly virtuous, which are prescribed according to different castes and stages of life, and which when performed without any attachment to the result, enable one to attain to the position of gods, etc. The middling cause consists of those duties, mixed with certain irreligious practices, the observance of which enables one to attain to the position of man, etc. The inferior cause consists of those particular tendencies, characterised by irreligious practices alone, which lead one to the position of lower creatures, such as beasts, birds, etc. When the mind, realising the essence of Self which is one and without a second and which is free from all (illusory) imaginations, does not find the existence of any of the causes, superior, inferior or middling, all imagined through ignorance,—like a man of discrimination not seeing any dirt which a child sees in the sky—then it does not undergo any birth, *i.e.*, it does not objectify itself as god, man or beast, which are the effects of their respective causes (enumerated above). No effect can be produced in the absence of a cause, as sprouts cannot come forth in the absence of the seed
 
@@ -22797,10 +23473,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.78:** After realising the causelessness that is the truth, and not accepting any cause separately, one attains the state of fearlessness that is free from sorrow and devoid of desire.
+
 Since duality does not exist in accordance with the reasons adduced, one aśnute, attains; the abhayam padam, state of fearlessness, that is free from desire, sorrow, etc. and is without ignorance etc.; that is to say, one is never reborn; buddhvā, after having realised; animittatāṁ satyām, causelessness as the truth, of the highest order; and anāpnuvan, (after) not getting, that is to say, not accepting; pṛthak, separately; any hetum, cause, that may lead to birth among the gods and others (that is to say), after having renounced the desire for all external things.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.78:** Having (thus) realised the absence of causality as the ultimate Truth, and also not finding any other cause (for birth), one attains to that (the state of liberation) which is free from grief, desire and fear
 
 It has already been stated that in the absence of a cause, the mind is not subject to birth. But what is the nature of that non-evolution of the mind? It is thus replied.—The causes of birth are meritorious actions and their opposite. The state of absolute non-manifestation of the mind,—known as liberation (knowledge) and free from causalityfootnote{Which, etc.—The causes of birth, in the form of meritorious and vicious deeds, are seen to exist only during the state of ignorance.} on account of the realisation of the Supreme—isfootnote{Is always, etc —All duality, due to the objectification of the mind, is unreal. There is no cause for the mind which is absolute, eternal, immutable and all-sufficient, to pass into birth. Therefore from the standpoint of Reality, the mind or Jīva is always liberated. He is ever free from bondage which is non-existent.} always constant under all conditions and absolute, that is, ever non-dual. Evenfootnote{Even before, etc.—It may be objected that liberation is possible only during the state of knowledge, while the Jīva is bound during the state of ignorance. In reply it is said that from the standpoint of Reality ignorance does not exist. Even when a man looks upon himself as subject to birth and death and living in the plane of ignorance, he is, really speaking, Ātman free and non-dual. Even when the rope is seen to be the snake by the ignorant mind, it is nothing but the rope. Similarly the Ātman never deviates from his real nature though he appears as Jīva during ignorance. The idea of birth, death, etc., is mere unreal imagination.} before the attainment of knowledge, the mind always remains non-manifest and non-dual. Even prior to the realisation of the highest knowledge, the idea of duality (i.e., the subject and the object) and the idea of birth are merely an objectification of the mind Hence the non-evolution of the mind which is always free from change or birth is constant and absolute. In other words, it cannot be said that this non-evolution or liberation sometimes exists and sometimes disappears. It is always the same and changeless.
 
@@ -22863,10 +23543,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.79:** Since owing to a belief in the existence of unrealities, Consciousness engages Itself in things that are equally so (i.e. unreal), therefore when one has realisation of the absence of objects, Consciousness becomes unattached and turns back.
+
 Abhūtābhiniveśaḥ consists in a conviction that duality does exist even though there is no such thing. Since from this infatuation, which is a kind of delusion created by ignorance, tat, that Consciousness, that imitates the unreal; pravartate, engages; sadṛśe, in a similar thing; therefore when saḥ, anyone; realises the non-existence of that object of duality, his Consciousness becomes niḥsaṅgam, unattached, to it; and It vinivartate, turns back, from the objects that are the contents of the belief in unrealities.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.79:** On account of attachment to the unreal objects, the mind runs after such objects. But it comes back (to its own pure state) when it becomes unattached (to objects) realising their unreality
 
 Throughfootnote{Through, etc.—All dual objects are illusory like dream objects on account of their being perceived. See Kārikā 4, Chapter II.} the reasoning indicated above, one knows the absence of duality, which is the cause of birth, and thus realises absolute non-causation as the ultimate Truth. Further, hefootnote{He, etc.—The meritorious or vicious deeds, as well as gods, men or birds and beasts which are the results of those actions, belong to the realm of ignorance.} does not see the reality of anything else as cause, such as religious merit, etc., which may enable one to attain to the position of gods, etc. Thus freeing himself from all desires, he attains to the highest state, i.e., liberation (knowledge) which is free from desire, grief, ignorance and fear. That is to say, he no longer becomes subject to birth and death.
 </details>
@@ -22927,10 +23611,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.80:** For then to the Consciousness, that has got detached and does not engage (in duality), there follows the state of inactivity. Since that is the object realised by the wise, therefore that is the real equipoise, and that is birthless and non-dual.
+
 Of the Consciousness nivṛttasya, that has desisted from objects of duality; and apravṛttasya, does not engage in any other object because of the realisation of the absence of any such thing; there follows niścalā sthitiḥ, a state of motionlessness, that is of the very nature of Brahman. Hi, since; saḥ viṣayaḥ, that is the object of vision--this state of continuance of knowledge as Brahman that is a non-dual mass of homogeneous Consciousness; buddhānām, to the wise, who realise the supreme Reality; therefore, tat, that state; is the highest sāmyam, equipoise, without any differentiation; and it is also ajam advayam, birthless and non-dual.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.80:** The mind, thus freed from attachment (to all external objects) and undistracted (by fresh objects) attains to its state of Immutability Being actually realised by the wise, it is undifferentiated, birthless and non-dual.
 
 Attachment to the unreal objects is due to the firm belief that duality exists, though in reality such duality is ever non-existent. Onfootnote{On account, etc.—It is desire, due to ignorance, that creates objects around us.} account of such attachment which is of the nature of delusion caused by ignorance, the mind runs after objects corresponding to those desires. But when a man knows the unrealityfootnote{Unreality, etc—The only way to become detached from the world is to know its unreal nature by following the Vedāntic method of reasoning. The Yogic method of mechanical concentration may make the mind oblivious of the world for the time being, but when that concentration is relaxed, the world with its objects again appears as before. Vedāntic Knowledge alone convinces one of the illusory nature of the world.} of all duality of objects,footnote{On account, etc.—It is desire, due to ignorance, that creates objects around us.} then he becomes indifferent to them and turns away his mind from the unreal (objects) to which he feels attached.
 </details>
@@ -22979,12 +23667,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.81:** This becomes birthless, sleepless, dreamless, and self-luminous. For this Entity is ever effulgent by Its very nature.
+
 That which is the object of vision to the wise is being shown again:
 
 That becomes prabhātam svayam, fully illuminated by Itself, and It does not depend on the sun etc.; in other words, It is by nature self-effulgent. Eṣaḥ, this; dharmaḥ, entity, called the Self, that is possessed of such characteristics; is sakṛt-vibhātaḥ, shining once for all, that is to say, ever effulgent; dhātusvabhāvataḥ, by the very nature of the thing (that is the Self).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.81:** (Reality which is) free from birth, and (which is) free from sleep and dream, reveals itself by itself. For, this Dharma (i.e., Ātman) is from its very nature ever-luminous
 
 When the mind is withdrawn from all duality of objects, and when it does not attach itself to any other objects,—as no such objects exist—then the mind attains to the state of immutability whichfootnote{Which is, etc—The mind free from relativity and objectification is the Brahman.} is of the same nature as Brahman Thisfootnote{This, etc.—The mind free from the subject-object relationship has the same characteristic as Brahman.} realisation of the mind as Brahman is characterised by the mass of unique non-dual consciousness As that condition of the mind isfootnote{Is known, etc —This state of the mind, which is the highest Reality, can be known with the help of reasoning Scripture, which also belongs to the realm of relativity, cannot describe Brahman or the Supreme Reality} known (only) by the wise who have known the ultimate Reality, therefore that state is supreme and undifferentiated, birthless and non-dual.
 </details>
@@ -23069,12 +23761,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.82:** Because of His passion for any object, whatever it be, that Lord becomes ever covered up easily, and He is at all times uncovered with difficulty.
+
 It is being shown why this supreme Reality, though spoken of thus, is not grasped by ordinary people:
 
 Since asau bhagavān, that Lord, the non-dual Self, that is to say, the Deity; sukham āvriyate, is easily covered; graheṇa yasya kasya ca dharmasya, by the eagerness to grasp, because of the false belief in the reality of an object, whatever it be, that lies within duality--for the covering follows from the perception of duality, and it does not require any additional effort,--and since It is vivriyate, uncovered, revealed; duḥkham, with difficulty, the knowledge of the supreme Reality being a rarity; therefore It is not easy to be understood, though spoken of by the Upaniṣads and the teachers in various ways, as is pointed out by the Vedic text, "The teacher is wonderful, and its receiver is wonderful" (Ka. I. ii. 7).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.82:** On account of the mind apprehending single objects, the Bliss (i.e., the real essence of the self) always remains concealed and misery comes to the surface. Therefore the ever-effulgent Lord (is not realised though taught again and again by scriptures and teachers).
 
 The nature of that which is realisable by the wise is again described :—It (Ātman) reveals itself by itself. It does not depend for its revelation upon any externalfootnote{Which is, etc—The mind free from relativity and objectification is the Brahman.} light, such as the sun, etc. Self-luminosityfootnote{This, etc.—The mind free from the subject-object relationship has the same characteristic as Brahman.} is its very nature. It is ever-luminous. This is the inherent characteristic of the Dharma, known as Ātman. Eternal, etc.—The Ātman itself is the substratum of everything. Therefore it cannot be dependent upon anything else.
 
@@ -23181,12 +23877,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.83:** By asserting that the Self “exists”, “does not exist”, “exists and does not exist”, or again “does not exist, does not exist”, the non-discriminating man does certainly cover It up through ideas of changeability, unchangeability, both changeability and unchangeability, and non-existence.
+
 When the passionate attachment of the learned to even such subtle ideas as the existence of the Self or Its non-existence becomes a covering of the Lord—the supreme Self, what wonder is there that the passion in the shape of the intellectual preoccupation of the dull should be much more so? The next verse goes on to show this:
 
 Some disputant accepts the idea that the Self asti, exists. Another, viz the believer in momentariness of things, avers na asti, It does not exist. Another half-believer in momentariness, the naked one (i.e. Jaina), who speaks of both existence and non-existence, asserts, asti na asti, It exists and does not exist. The absolute nihilist says, na asti, na asti, It does not exist, It does not exist. Of these states, that of existence is calaḥ, changeable, it being different from such impermanent things as a jar,footnote{An object of perception is inconstant; the perceiving soul is different from it and reacts to it diversely, being, according to Nyāya-Vaiśeṣika, sometimes happy and sometimes sorry with regard to the same object.} and the state of non-existence is sthiraḥ, changeless, is being ever constant.footnote{According to those who deny the existence of a perceiver apart from the intellect etc., the denial remains constant, for non-existence is changeless.} The state of both existence and non-existence, is ubhayam, of either kind, since it relates to both the changeable and the changeless.footnote{The view of the Jainas.} And abhāvaḥ, relates to an absolute non-existence.footnote{The view of the nihilistic Buddhists.} Bāliśaḥ, means a fool, a non-discriminating man. Each one of the fools, whether calling the Self existing or not; eva, surely; āvrṇoti, covers up, the Lord; calasthira-ubhaya-abhāvaiḥ, by ideas of changeability, unchangeability, both changeability and unchangeability, and non-existence—which all belong to the four alternatives. The idea implied is that when even a learned man who has not realised the supreme Truth is but a fool, nothing need be spoken of one who is naturally stupid.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.83:** Childish persons verily cover It (fail to know It) by predicating of It such attributes as existence, non-existence, existence and non-existence and absolute non-existence, derived respectively from their notion of change, immovability, combination of both and absolute negation.
 
 How is it that the people, at large, do not realise Ātman, which is the Supreme Reality, though It is again and again thus explained? To this the following reply is given:—On account of the mind apprehending through attachment, single objects of the world of duality, the blissful nature of Ātman is easily covered. The reason for this concealment is only the perception of duality. There is no other cause for it. Moreover, misery is brought to the surface. The knowledge of the Supreme Reality is extremely hard to attain. The Lord, the non-dual Ātman, the effulgent Being, though again and again taught by the Vedānta scriptures and the teachers, is not therefore comprehended The Śruti also says, "One who speaks of Ātman is looked upon with wonder and he who has obtained and who has realised it, is equally an object of wonder."footnote{On account of, etc —That is to say, people on account of their false prejudices associate Ātman with various illusory ideas. Ātman is free from all ideas (Kalpanā) See next Kārikā.} footnote{Misery—In reality there is no misery. Bliss alone, which is the characteristic of Ātman, exists But misery is experienced when the Blissful Ātman is not known}
 </details>
@@ -23257,12 +23957,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.84:** These are the four alternative theories, through a passion for which the Lord remains ever hidden. He who sees the Lord as untouched by these is omniscient.
+
 Of what nature, then, is the supreme Reality, by knowing which one gets rid of stupidity and becomes enlightened? The answer is:
 
 Etāḥ catasraḥ koṭyaḥ, these four alternative theories, viz "It exists", "It does not exist", and so on, that have been already mentioned and that are the conclusions arrived at by the scriptures of the dogmatic disputants; grahaiḥ yāsām, through the acceptance, through the conviction arising from the realisation, of which alternatives; bhagavān, the Lord; remains sadā āvṛtaḥ, ever covered; to those sophists alone. Saḥ, he, the reflective sage; yena, by whom; dṛṣṭaḥ, has been realised; that Lord who, though remaining covered to the sophists, is really aspṛṣṭaḥ ābhiḥ, untouched by these—these four alternative theories of existence, non-existence, etc.—he who has realised the all-pervasive Being found and presented in the Upaniṣads alone; saḥ, that sage; is sarvadṛk, omniscient; or to put it otherwise, he is the truly enlightened man.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.84:** These are the four alternative theories regarding (the nature of) Ātman, on account of attachment to which It always remains covered (from one's view). He who has known that Ātman is ever-untouched by any of these (predicates) indeed sees all.
 
 Attachment of the learned to such predicatesfootnote{On account of, etc —That is to say, people on account of their false prejudices associate Ātman with various illusory ideas. Ātman is free from all ideas (Kalpanā) See next Kārikā.} as existence, non-existence, etc., serves verily as a veil between them and the Supreme Reality What wonder is there that childish persons on account of their undeveloped intellect are unable to grasp Ātman! This Kārikā brings out the aforesaid idea. Somefootnote{Misery—In reality there is no misery. Bliss alone, which is the characteristic of Ātman, exists But misery is experienced when the Blissful Ātman is not known} disputant asserts that Ātman exists. Another disputant, viz, the Buddhist, says that it is non-existent. A third disputant, the Jaina, who is a pseudo-nihilist, believing in both the existence and non-existence of Self, proclaims that Ātman both exists and does not exist. The absolute nihilist says that nothing exists at all. He who predicates existence of Ātman associates it with changeability in order to make it distinct from such impermanent objects as a jar, etc. The theory that Ātman is non-existent, i.e , inactive, is held on account of its undifferentiated nature It is called both existent and non-existent on account of its being subject to both changeability and immutability Non-existence is predicated of Ātman on account of everything ending in absolute negation or void. All the four classes of disputants, mentioned above, asserting existence, non-existence, existence and non-existence, and total non-existence (about Ātman), derived respectively from their notion of changeability, immutability, combination of both and total negation, reduce themselves to the position of the childish, devoid of all discrimination; and by associating Ātman with all these illusory ideas (Kalpana) cover Its real nature. If these (so-called) learned men act as veritable children on account of their ignorance of ultimate Reality, what is to be said regarding those who are, by nature, unenlightened! footnote{Predicates, etc —These predicates of Ātman are due to the illusory ideas (Kalpana) regarding its real nature} footnote{Some disputant—This refers to the follower of the Vaiseshika theory He asserts there is an Ātman which is separate from the body, sense-organ, Prāna, etc. It is the knower and enjoyer of misery and happiness.}
 
@@ -23347,10 +24051,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.85:** Does one make any effort after having attained omniscience in its fullness and having reached the non-dual state of Brāhmaṇahood, that has no beginning, middle, and end?
+
 Prāpya, having attained; sarvajñatāṁ kṛtsnām, omniscience in its fullness; and having reached the advayam brāhmaṇyaṁ padam, non-dual state of Brāhmaṇahood, as indicated in the Vedic text, "He (who departs from this world after knowing this immutable Brahman) is a Brāhmaṇa (i.e. a knower of Brahman)" (Bṛ. III. viii. 10), "This is the eternal glory of a Brāhmaṇa (i.e. a knower of Brahman): (it neither increases nor decreases through work)" (Bṛ. IV. iv. 23); which (state) anāpannādimadhyāntam, has no beginning, middle, or end—that is to say, origin, continuance, and dissolution; kim īhate, does one make any effort; ataḥ param, after this, after this attainment of the Self? The idea is that any effort becomes useless in accordance with the Smṛti text, "He has no end to achieve here either through activity or through inactivity" (G. III. 18).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.85:** What else remains for him to be desired when he has attained to the state of the Brāhmaṇa—a state of complete omniscience, non-duality and a state which is without beginning, end or middle?
 
 What is the nature of the essence, i.e., the ultimate Reality, by knowing which people are purged of their stupidity and are really made to attain to wisdom? It is thus replied. There are four alternate theories regarding Ātman such as, It exists, It does not exist, etc., mentioned in the works of those who are fond of disputations The Ātman always remains covered and hidden from these vain talkers on account of their attachment to their theories The thoughtful person who has realised the Ātman, known only by the (correct understanding of) Upanishads, as ever-untouched by any of the four alternative predicates such as It exists, It does not exist, etc., is the seerfootnote{Seer of all—All that exists is Ātman Therefore one who knows Ātman knows all There remains nothing else for him to be known} of all, the omniscient and the real knower of the ultimate Reality.
 </details>
@@ -23427,12 +24135,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.86:** This is the modesty of the Brāhmaṇas, this is their tranquillity, and this is their natural self-restraint resulting from spontaneous poise. Having known thus, the illumined man gets established in tranquillity.
+
 This continuance in the state of identity with the Self is the natural vinayaḥ, modesty; viprāṇām, of the Brāhmaṇas. This is their humility, and this is also ucyate, called; their prākṛtaḥ śamaḥ, natural mental tranquillity. Damaḥ, self-restraint, too, is this only; prakṛtidāntatvāt, because of (their) spontaneous poise, Brahman being by nature quiescent. Evam vidvān, having known thus, known Brahman as naturally tranquil; the vidvān, enlightened man; vrajet, should attain, that is to say, remains established in; śamam, tranquillity, that is spontaneous and that is the very nature of Brahman.
 
 Thus since the philosophies of the sophists are at conflict with each other, they lead to the worldly state, and they are the hot-houses for such drawbacks as attraction and repulsion. Accordingly, they are false philosophies. After having proved this fact by their own logic, the conclusion arrived at was that, being free from all the four alternatives, the most perfect philosophy is the naturally tranquil philosophy of non-duality which does not engender such faults as attachment etc. Now the following text starts to show our own process of arriving at truth:
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.86:** This (i.e., the realisation of Brahman) is the humility natural to the Brāhmanas. Their tranquillity (of mind) is also declared to be spontaneous (by men of discrimination). They are said to have attained to the state of sense-control (not through any artificial method) as it comes quite natural to them He who thus realises Brahman which is all-peace, himself becomes peaceful and tranquil.
 
 Thefootnote{The state, etc.—He alone is the real Brāhmana who has directly realised himself as Brahman.} state of the Brāhmana signifies the state in which one is established in Brahman. The Śruti says, “This is the eternalfootnote{Eternal glory—That is to say, this state is free from all modifications and changes, such as birth, death, etc.} glory of the Brāhmana.” That state of Brāhmana is free from beginning, end or middle. That is to say, that state of non-duality is free from the (illusory ideas of) creation, preservation and destruction. Having obtained the wholefootnote{Whole, etc.—Having realised that state one becomes totally omniscient. There is nothing else for him to know. It is because that state is the very essence of knowledge itself.} of omniscience, describedfootnote{Described above—That is to say, the Brahman is free from the four alternative attributes or predicates referred to in Kārikā 83.} above, i.e., the state of Brāhmana, a non-dual state without beginning, end or middle, which is the same as the realisation of Self, the summum bonum of existence—what else remains for him to be desired? In other words, all other strivings become useless for him. It is thus said in Gītā, ‘He has nothing to gain by the activities (of the relative world).’
 
@@ -23487,10 +24199,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.87:** The ordinary (waking) state is admitted to be that duality, co-existing with things of empirical reality and fit to be experienced. The objectless ordinary (dream) state is admitted to be without any object and yet as though full of experience.
+
 Savastu, empirical existence, is that which coexists with a real (empirical) thing; similarly sopalambham, is that which coexists with experience. This is dvayam, duality, that is the source of all behaviour, scriptural and other, and that is characterised by the subject-object relationship. It is laukikam, the ordinary state, or in other words, the state of waking. The waking state is iṣyate, admitted, to be such in the Upaniṣads. That which is avastu, unsubstantial, there being an absence of empirical existence as well; which is sopalambham, associated with experience of things, as it were, though in fact there is no object; that is iṣyate, admitted in the dream state; to be śuddham, pure, objectless, subtler than the gross objects of the waking state; and it is laukikam, ordinary, being common to all beings.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.87:** (Vedānta) recognises the ordinary (empirical) state of waking in which duality, consisting of objects and ideas of coming in contact with them, is known. It further recognises another more subtle state (i e., the dream common to all) in which is experienced duality, consisting of the idea of coming in contact with the objects, though such objects do not exist
 
 The humility of the Brāhmaṇas which is due to their realisation of their identity with the Self, is quite natural This is (the real significance of) his humility. The tranquillity (of the mind which the Knowers of Brahman enjoy) is also natural and not induced by any artificial means Brahman is all-peace and tranquillity. Hence the Brāhmaṇas are said to have controlled their sense-organs (from pursuing the external objects). This is also the cause of the tranquillity of their nature. Having realised Brahman which is, by nature, all-peace the wise man attains to peace which is the characteristic of Brahman. That is to say, he becomes identical with Brahman
 
@@ -23605,10 +24321,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.88:** It is traditionally held that the extraordinary is without content and without experience. Knowledge, object, and the realisable thing are for ever declared by the wise.
+
 That which is avastu, unsubstantial; ca, and; anupalambham, without experience, or in other words, that which is devoid of the subject and the object; is smṛtam, traditionally held, to be; lokottaram, beyond the ordinary, and therefore super-normal; for while the ordinary consists of the subject and the objects, in it there is an absence of these. It is the seed of all activity, that is to say, it is the state of deep sleep. That (mental state) is called jñānam, knowledge, by which is known in succession the supreme Reality together with Its means (of realisation), the ordinary, the objectless ordinary, and the extraordinary. The jñeyam, object of knowledge; comprises all these three states, for logically there is no object (of knowledge) over and above these, the objects fancied by all the sophists being verily included in them. Vijñeyam, the object of realisation, is the supreme Reality that is called the Fourth, that is to say, the non-dual and birthless Reality that is the self. All this, ranging from the ordinary to the realisable thing, prakīrtitam, is declared, sarvadā, for ever; buddhaiḥ, by the wise, by the seers of the summum bonum, by the knowers of Brahman.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.88:** There is another state (admitted by the wise) which is free from contact with (external) objects and altogether free from the idea of coming in contact with objects. This state is beyond all empirical experiences. The wise always describe the three, viz, Knowledge Knowledge of objects and the Knowable as the Supreme Reality (which is ultimately knowable).
 
 We have, so far, come to the following conclusions. The theories of mere disputants contradicting one another, are the causes of our existence in the relative (Saṁsāric) world. Further these theories are characterised by partiality and aversion. Therefore these are merely false, as already shown by reasoning. On the other hand the philosophy of Advaita alone gives us true knowledge, as,—being free from the four alternative predicates referred to above,—it is untouched by partiality and aversion and is all-peace by its very nature
 
@@ -23747,10 +24467,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.89:** When, after the acquisition of the knowledge (of the threefold object) and the knowledge of the objects in succession, the supreme Reality becomes self-revealed, then there emerges here, for the man of supreme intellect, the state of all-pervasiveness and omniscience for ever.
+
 Jñāne (vidite), when (after) knowledge—knowledge of the ordinary etc.—is acquired; and jñeye trividhe krameṇa (vidite), when (after) the knowable things of three kinds are known in succession—viz first the gross ordinary, then when these are not present, the objectless ordinary, and in the absence of that again, the extraordinary; and then when the three states are eliminated and the supreme Reality, the Fourth, non-dual, birthless, fearless vidite, has become known; svayam, of Its own accord; then mahādhiyaḥ, for the man of great intellect; bhavati, there emerges; iha, here, in this world; sarvajñatā, the state of being all and the knower, sarvatra, for ever; since his realisation relates to what transcends all the universe; that is to say, if It is known once, It never leaves him. For unlike the knowledge of the sophists, there is no appearance or disappearance for the knowledge of the man who has realised the highest Truth.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.89:** Knowledge and the threefold knowable being known, one after another, the knower possessed of the highest intellect spontaneously attains to the state of knowledge everywhere and in all things in this very life.
 
 The state in which one perceives any object nor perceives the idea of coming in contact with such object—a state free from the relationship of subject and object—is called the highest state, which is beyond all empirical experiences. All empirical experiences consist of the subject-object relationship. This state is free from all such relation-ship and is the seed of future experiences. This is known as the state of deep sleep. That alone is called knowledge which is the realisation of essence, i.e., the Supreme Reality, as well as the means to do so, viz., the analysis of the states of gross experience, subtle experience and the condition beyond all experiences. Thefootnote{The three, etc.—All experiences are limited to the three states Therefore the Truth discovered by the study of the three states is the Supreme Reality.} three states, mentioned above, are the objects of knowledge; for, there cannot be anything knowable besides these three states. All entities falsely imagined by the different schools of the disputants are included in these three states That which is to be ultimately known is the truth regarding the Supreme Reality, known as Turiya, i e., the knowledge of Self, non-dual and unborn. The illumined ones, i e, those who have seen the Supreme Reality have described these features (topics) ranging from the objects of gross experience to the Supremely Knowable Self.
 
@@ -23867,12 +24591,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.90:** Things to be rejected, realised, accepted, and made ineffective are to be known at the very beginning. From among them, the three, excepting the realisable, are traditionally held to be only fancies resulting from ignorance.
+
 From the fact that the ordinary state etc. have been presented as objects to be known successively, some one may conclude that they have real existence. Hence it is said:
 
 The heya, rejectable, are the three states counting from the ordinary. That is to say, just like the denial of an illusory snake on the rope, waking, dream, and sound sleep are to be denied as having any existence in the Self. The jñeya, thing to be known (realised), in this context, is the supreme Reality, free from the four alternatives (Kārikā, IV. 83). The āpya, acceptable, are the disciplines, called scholarship, the strength arising from knowledge, and meditativeness,footnote{Br. III. v. 1: "Therefore the knower of Brahman, having known all about scholarship, should try to live upon the strength which comes of knowledge; having known all about this strength as well as scholarship, he becomes meditative."} that are to be accepted by the monk after discarding the three kinds of desire (for progeny, property, and worlds). Pākyāni, those that are fit to be rendered ineffective—the blemishes viz attraction, repulsion, delusion, etc., called passions (kaṣāyas). All these, viz those that are to be rejected, known, accepted, and rendered ineffective, are to be vijñeyāni, known well; by the monk; agrayāṇataḥ, in the beginning as (his) means. Teṣām, among those, among the things to be rejected etc; smṛtaḥ, it is held traditionally, by the knowers of Brahman; that vijñeyāt anyatra, apart from Brahman alone that is to be realised, that is the ultimate Reality; there is upalambhaḥ, a mere imagination of perception, owing to ignorance, with regard to all the three, that are rejectable, acceptable, and fit to be made ineffective. They are not, however, admitted to be true from the highest standpoint.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.90:** The four things to be known first are :—the things to be avoided, the objects to be realised, the things to be attained (by practice) and the thoughts to be rendered ineffective. Among these four, the three things, excepting what is to be realised, viz., the Supreme Reality, exist only as imaginations.
 
 The word Jñānam signifies knowledge by which one grasps the significance of the three states The word “Jñeya” or knowable, signifies the three states which should be known The first (knowable) consists of the gross state of empirical experience. Then comes the state of subtle experience in which the first state loses itself, i e., merges. And last comes deep sleep which is beyond all empirical experiences (gross or subtle) which results in the absence of the two previous states, i.e in which the two previous states merge. By the knowledge of these three, one after the other, and consequently, by the negation of the three states the Turiya, non-dual, birthless and fearless, which alone is the Supreme Reality, is realised. Thus the knower (possessed of the highest power of discrimination) attains in this very life the state of omniscience which is identical with the knowledge of Self He is called Mahādhīḥ or the man of the highest intellect as he has understood that which transcends all human experiences. His omniscience is constant and remains undiminished. For, the knowledge of Self once realised remains as such for ever. This is because the knowledge of the knower of the Supreme Reality does not appear and disappear like that of mere vain disputants.
 
@@ -23963,12 +24691,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.91:** All the souls should be known as naturally analogous to space and as eternal. There is no plurality among them anywhere, even by a jot or tittle.
+
 But from the ultimate standpoint:
 
 Sarve dharmāḥ, all the souls; jñeyāḥ, are to be known; by those who hanker after liberation; to be prakṛtyā, by nature, ākāśavat, analogous to space, in point of subtleness, freedom from taints, and all-pervasiveness; and (to be) anādayaḥ, eternal. Lest any misconception of diversity be created by the use of the plural number, the text says by way of removing it, nānātvam, plurality; na vidyate, does not exist; teṣām, among them; kvacana, anywhere; kim cana, even by a jot or tittle.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.91:** All Dharmās (entities) are, by their very nature, beginningless and unattached like the Ākāśa. There is not the slightest variety in them, in any way, at any time.
 
 There may arise a doubt that the three states of empirical experience may constitute the ultimate Reality on account of their being pointed out as things to be gradually known. In order to remove this doubt it is said, the "Heyas" or things to be avoided are the three states of empirical experience, viz., the waking, the dream and the deep sleep. These do not exist in Ātman just as the snake is not present in the rope. Therefore they should be avoided. The word Jneya, i.e., the thing to be known, in this text refers to the knowledge of the ultimate Reality, free from the fourfootnote{Four, etc.—Compare Kārikā 83 (Chapter 4).} alternative theories described before. The things to be acquired are the accessories of spiritual realisation, viz., wisdom,footnote{Wisdom—This wisdom consists of the intellectual capacity to know that the non-dual Brahman alone is the objective of the Vedānta scriptures.} childlike innocence and silence. These virtues are practised by the sages after they have renounced the threefold desires. The word "Pākyāni" in the text signifies the latent impressions which in due course attain maturity, viz., such blemishes as attachment, aversion, delusion, etc. These are known as Kashāya or the passions that hide the real nature of the soul. As a means to their realisation of the Supreme Reality, sages should first of all be acquainted with these four things, viz., the thing to be avoided, the thing to be realised, the thing to be acquired and the thing to be rendered ineffective. These, however, with the exception of the thing to be known—that is to say, with the exception of the non-dual Brahman alone, the essence of the ultimate Reality, that should be realised—are perceived on account of our imagination. This is the conclusion of the Knowers of Brahman with regard to the three things, viz., those to be avoided, acquired, and those that are (awaiting maturity and therefore) to be made ineffective. In other words, these three do not exist from the standpoint of the ultimate Reality. footnote{Pointed out, etc.—Compare Kārikās 88 and 89 (Chapter 4).} Childlike, etc.—That is to say, freedom from egoism, vanity, etc.
 
@@ -24021,12 +24753,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.92:** All the souls are, by their very nature, illumined from the very beginning, and their characteristics are well determined. He, to whom ensues in this way the freedom from the need of any further acquisition of knowledge, becomes fit for immortality.
+
 And as for the souls being objects of cognition, that, too, is merely in accord with empirical experience but not with Reality. This is being stated:
 
 Since just like the ever effulgent sun, sarve dharmāḥ, all the souls; are prakṛtyā eva, by their very nature; ādibuddhāḥ, illumined from the very beginning; that is to say, as the sun is ever shining, so are they ever of the nature of Consciousness, (therefore) there is no need for ascertaining their character; or in other words, their nature is ever well established, and it is not subject to such doubts as to "whether it is so or not so". As the sun is ever independent of any other light, for its own sake or for any other, so yasya, he, for whom, for which seeker after liberation, bhavati, there occurs, in his own soul kṣāntiḥ, a freedom from any need of further acquisition of knowledge—either for himself or for others; evam, thus, in the way described above; saḥ, that man; kalpate, becomes fit; amṛtatvāya, for immortality; that is to say, he becomes able to attain liberation.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.92:** All Jīvas are, by their very nature, illumined from the very beginning: and they are ever immutable in their nature. He who, having known this, rests without (sees the needlessness of) seeking further knowledge, is alone capable of realising the highest Truth.
 
 Those who seek liberation should regard, from the standpoint of the ultimate Reality, all Jīvas, as by their very nature without beginning, i.e., eternal, and, like Ākāśa, subtle, free from all blemish and all-pervading. The plural number used with regard to the 'Jīvas' may suggest multiplicity The second line of the Kārikā is meant to removefootnote{To remove, etc—The plural number is used in consideration of the multiplicity of Jīvas seen from the empirical standpoint. Even though an ignorant person sees multiplicity of embodied beings, yet, in reality, there exists nothing but the non-dual Ātman.} any such apprehension. There is no multiplicity in the Jīvas evenfootnote{Even, etc.—It is because the apparent multiplicity is due to the obsession of the imaginary time and space as well as causal relation. As Ātman is ever free from time, space, and causal relation, therefore no idea of multiplicity can ever be applied to Ātman.} in the slightest degree and under any condition.
 </details>
@@ -24121,12 +24857,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.93:** Since the souls are, from the very beginning tranquil, unborn, and by their very nature completely unattached, equal, and nondifferent, and since Reality is (thus) birthless, uniform, and holy, (therefore there is no need for any acquisition etc.).
+
 Similarly, there is no need for bringing about tranquillity in the Self. This is being pointed out:
 
 Since sarve dharmāḥ, all the souls; are ādiśāntāḥ, tranquil from the beginning, always peaceful; and anutpannāḥ, birthless; prakṛtyā eva sunirvṛtāḥ, completely detached by their very nature; sama-abhinnāḥ, equal and non-different; and since the reality of the Self is ajam, birthless, sāmyam, equipoised (uniform); viśāradam, holy; therefore there is no such thing as peace or liberation that has to be brought about. This is the idea. For anything done can have no meaning for one that is ever of the same nature.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.93:** All Dharmas or Jīvas are from the very beginning and by their very nature, all-peace, unborn and completely free. They are characterised by sameness and are non-separate from one another. Therefore the Jīvas are the Ātman unborn, always established in "sameness" and "purity" itself.
 
 Even the knowableness attributed to the Jīvas is also due to the illusion of empirical experiences. It cannot be applied from the standpoint of the supreme Reality. This idea is explained in this text. The Jīvas are illumined, by their very nature, from the very beginning That is to say, all the Jīvas, like the sun which is of the very nature of eternal light, are ever illumined. No effort need be made to define their nature, as the nature of the Jīva is, from the very beginning, well determined.footnote{Well determined—That is to say, all Jīvas are, by their very nature, ever free, pure and illumined} It cannot be subject to any such doubt as, "The Jīva may be like this or like that". The seeker of liberation who, in the manner above described, does not stand in need of anything else to make this knowledge certain to himself or others,—just as the sun, by nature ever illumined, is never in need of any light from itself or others—who thus always restsfootnote{Rests, etc—That is to say, no duty nor any moral imperative can be applied to the non-dual Ātman.} without forming ideas of duality regarding any further knowledge of his own self, becomes capable of realising the ultimate Reality.
 </details>
@@ -24193,6 +24933,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.94:** There can be no perfection for people who have proclivity for multiplicity, tread for ever the path of duality, and talk of plurality. Hence they are traditionally held to be pitiable.
+
 Those who have grasped the ultimate Truth, as described, are the only people in the world who are not pitiable; but the others are to be pitied. This is being stated:
 
 Since they are bhedanimnāḥ, they have a proclivity for duality, follow duality—that is to say, confine themselves to the world. Who are they? Pṛthagvādāḥ, those who talk of a multiplicity of things, or in other words, the dualists. Tasmāt, therefore, they are smṛtāḥ, traditionally held to be; kṛpaṇāḥ, pitiable; since na asti, there is no; vāiśāradyam, perfection; teṣāṁ sadā vicaratām bhede, for those who are ever roaming about in duality, that is to say, for those who ever persist in the path of duality conjured up by ignorance. Consequently, it is proper that they should be objects of pity.
@@ -24201,6 +24943,8 @@ The next verse says that the nature of the supreme Truth is beyond the ken of th
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.94:** Those who always rely on (attach themselves to) separateness can never realise the innate purity of the Self. Therefore those who are drowned in the idea of separation and who assert the separateness of the Jivas are called narrow-minded
 
 Similarly, there is no room for any effort to make the Ātman peaceful, for, all Jīvas are, by their very nature, eternally peaceful, unborn and of the nature of eternal freedom. All Jīvas are further, of the same nature and non-separate from one another. They being the Ātman in their very essence, ever pure, unborn and established in sameness, therefore the effort of attaining to liberation is meaningless For, if something is accomplished with regard to an entity which is always of the same nature, it does not make any change in the thing itself
 
@@ -24269,10 +25013,14 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.95:** They alone will be possessed of unsurpassable knowledge in this world, who will be firm in their conviction with regard to that which is birthless and uniform. But the ordinary man cannot grasp that (Reality).
+
 Ye kecit, those who, perchance; even though they be women; bhaviṣyanti, will become; suniścitāḥ, firm in conviction; with regard to the nature of the ultimate Reality, aje sāmye, that is birthless and uniform; te hi loke mahājñānāḥ, they alone are possessed of great wisdom, or in other words, endowed with unsurpassing knowledge about Reality, in this world. Ca na lokaḥ, and nobody, no other man of ordinary intellect; gāhate, can dip into, that is to say, grasp; tat, that thing, viz their path and their content of knowledge—the nature of the ultimate Reality. For it is stated in the Smṛti, "As it is not possible to sketch the flight of birds in the sky, so even the gods get puzzled in trying to trace the course of one who has become identified with the Self of all beings, who is a source of bliss to all, and who has no goal to reach" (Mbh. Śā. 239. 23-24).
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.95:** They alone are said to be of the highest wisdom (intellect) who are firm in their conviction of the Self, unborn and ever the same. This, ordinary men cannot understand.
 
 Those who have realised the truth regarding the ultimate Reality as described above, are alone free from narrowness. Others are verily narrow-minded. This is thus described in this verse. “Drowned in the idea of separation” means those who stick to the idea of separation, that is to say, those who confine themselves to the multiplicity of phenomenal experiences. Who are they? They are those who assert that the multiplicity of objects exists, i.e., the dualists They are called "narrow-minded" as they never realise the natural purity of Ātman on account of their ever dwelling in the thought of multiplicity, i.e., on account of their taking for real the duality of experiences imagined through ignorance. Therefore it has been truly said that these people are narrow-minded.
 
@@ -24381,12 +25129,16 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.96:** It is traditionally held that the knowledge inhering in the birthless souls is unborn and non-relational. Since the knowledge has no objective relation, it is said to be unattached.
+
 The next verse says in what their great knowledge consists:
 
 Since iṣyate, it is traditionally held; that the jñānam, knowledge; ajeṣu dharmeṣu, inhering in the birthless, steady, souls; is ajam, birthless, steady; like light and heat in the sun; therefore that knowledge which is asaṁkrāntam, unassociated with any other object; ajam iṣyate, is said to be unborn. Yataḥ, since, jñānam, the knowledge; na kramate, does not relate, to any other object; tena, because of that reason; it is kīrtitam asaṅgam, proclaimed to be non-relational, like space.
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.96:** Knowledge (consciousness), the essence of the Jīvas (who are unborn), is admitted to be itself unborn and unrelated (to any external object). This knowledge is proclaimed to be unconditioned as it is not related to any other object (which, really speaking does not-exist).
 
 That this knowledge of the Supreme Reality is incapable of being understood by the narrow-minded, by the unwise, i.e., by persons of small intellect who are outside the knowledge of Vedānta,—is thus explained in this verse. Those few, even though they may be women or others, who are firm in their conviction of the nature of the ultimate Reality, unborn and undivided, are alone possessors of the highest wisdom. They alone know the essence of Reality. Others, i.e., persons of ordinary intellect, cannot understand their ways, that is to say, the Supreme Reality realised by the wise. It is said in the Smṛiti:—"Even the godsfootnote{Gods—That is to say, the beings that are said to move in a higher plane of existence. They also stand stupefied before the Knowers of Brahman as the former have not yet transcended the realm of duality.} feel puzzled while trying to follow in the footsteps of those who leave no track behind, of those who realise themselves in all beings and who are always devoted to the welfare of all. They leavefootnote{They leave, etc.—The wise, on account of their realisation of the non-dual Ātman, never manifest by way of advertisement, any supernatural characteristics by which the ordinary men could mark their greatness. The life of the truly wise is perfectly natural though their angle of vision is totally different from that of the ordinary folk. Hence no one except those who have similar wisdom can understand the nature of the wise.} no track behind like the birds flying through the sky." footnote{The unwise—That is, men devoid of discrimination} footnote{Who are, etc.—The Vedānta scriptures alone can illumine us regarding the real nature of the Self. But the real meaning of the Vedānta can be understood only through reason.} footnote{Even though—The women and the Śudrās were interdicted from the study of the Upanishads though it was conceded that they could attain to the highest knowledge through Smṛiti. This was the tradition in India during post-Upanishadic age. But in the age of the Upanishads, women were certainly not precluded from seeking or attaining the highest knowledge. Many inspiring portions of the Vedās were composed by women.} footnote{Others, etc.—Ordinary people cannot appreciate the life and activities of the truly wise because the former do not understand the truth about, and believe in, the interdependence of Brahman and phenomenal world.}
 </details>
@@ -24453,6 +25205,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
+**Kārikā 4.97:** Should there be origination for anything, however slight it may be, there can never be any non-attachment for the non-discriminating man;footnote{For the slightest idea of origination carries with it the idea of the subject-object relation i.e. duality.} what need one speak of the destruction of covering for him?
+
 If, in accordance with the other schools of disputants, jāyamāne vaidharmye aṇumātre api, it be admitted that there is origination for any object, inside or outside, however insignificant that origination be; then na asti, there can be no; asaṅgatā, non-attachment; sadā, for ever; avipaścitaḥ, for that non-discriminating man. Kim uta, should one say that there is no; āvaraṇacyutiḥ, destruction of covering?
 
 Objection: By asserting that there is no removal of covering, you lay yourself open to the charge of accepting a covering for the souls as your own conclusion.
@@ -24461,6 +25215,8 @@ To this it is answered, "No."
 </details>
 
 <details><summary>Nikhilananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.97:** The slightest idea of variety (in the Ātman) entertained by the ignorant bars their approach to the unconditioned. The destruction of the veil (covering the real nature of Ātman) is out of the question.
 
 What constitutes the highest wisdom (i.e., the wisdom of the knower of the non-dual Ātman)? This is thus explained. Knowledge which constitutes the essence of the Dharmas (Jīvas), unborn, immutable and identical with Ātman, is also admitted to be unbornfootnote{Unborn, etc.—This refutes the theory of the Nyāya realists who say that knowledge is an attribute of Ātman and arises only by the contact of the mind with an external object. It has already been pointed out that the appearance of external objects is due to illusion. But consciousness does not cease to exist in the absence of objects as in Yoga Samādhi or deep sleep. Therefore the real nature of knowledge is that it is unborn and unattached. From the standpoint of Reality the Jīva is identical with consciousness like the identity of the sun with its heat and light.} and immutable. It is just like the light and the heat belonging to the sun. Knowledge, being ever unrelated to otherfootnote{Other objects.—It is because such objects do not, from the standpoint of Reality, exist.} objects, is said to be unborn. As knowledge is, thus, unrelated to other objects, it is like the Ākāśa, called unconditioned or absolute.
 
@@ -24516,6 +25272,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.98:** No soul ever came under any veil. They are by nature pure as well as illumined and free from the very beginning. Thus being endowed with the power (of knowledge), they are said to know.
 
 Sarve dharmāḥ, all the souls; alabdhāvaraṇāḥ, never had any veil, any bondage of ignorance etc., that is to say, they are free from bondage; and they are prakṛti-nirmalāḥ intrinsically pure; buddhāḥ tathā muktāḥ, illumined and also free; ādau, from the beginning; since they are by nature ever pure, illumined, and free. If they are so, why is it said that they budhyante, know? The answer is: They are nāyakāḥ, masters, have the power, of learning; that is to say, they are by nature endowed with the power of knowledge. This is just like saying, "The sun shines", though the very nature of the sun is constant effulgence; or like saying, "The hills stand", though it is the very nature of the hills to be perpetually motionless.
 </details>
@@ -24605,6 +25363,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.99:** The knowledge of the enlightened man, who is all-pervasive, does not extend to objects; and so the souls, too, do not reach out to objects; This view was not expressed by Buddha.
 
 Hi, since; jñānam, the knowledge; buddhasya, of the enlightened one, who has realised the ultimate Reality; tāyinaḥ, of the all-pervading one, of the one who has no interstices like space, or of the one who is either adorable or intelligent; na kramate, does not extend to other dharmeṣu, objects; that is to say, his knowledge is ever centred in (or identified with) the soul like light in the sun. Tathā, similarly, like knowledge itself; sarve dharmāḥ, all the souls; do not extend to other things whatsoever, the souls being analogous to (all-pervasive) space. This is the meaning. The knowledge that was introduced in "through his knowledge that is comparable to space" (Kārikā, IV. 1), is this knowledge that is analogous to space, that does not reach out to other things, and that belongs to the enlightened one who is all-pervasive by virtue of his identity with knowledge itself. Like the reality of the Self that is but Brahman, they are unchanging, immutable, partless, eternal, non-dual, unattached, invisible, unthinkable, beyond hunger etc., as is said in the Vedic text, "for the vision of the witness can never be lost" (Bṛ. IV. iii. 23). That the nature of the supreme Reality is free from the differences of the knowledge, the known, and the knower and is without a second, etat, this thing, na bhāṣitam, was not expressed, buddhena, by Buddha; though a near approach to non-dualism was implied in his negation of outer objects and his imagination of everything as mere consciousness. But this non-duality, the essence of the ultimate Reality, is to be known from the Upaniṣads only. This is the purport.
 </details>
@@ -24740,6 +25500,8 @@ Source: [TW](https://advaitasharada.sringeri.net/split/mandukya-karika-bhashya/4
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
+
+**Kārikā 4.100:** After realising that State (of Reality) that is inscrutable, profound, birthless, uniform, holy, and non-dual, we make our obeisance to It to the best of our ability.
 
 At the end of the treatise a salutation is uttered in praise of the knowledge of the supreme Reality:
 
