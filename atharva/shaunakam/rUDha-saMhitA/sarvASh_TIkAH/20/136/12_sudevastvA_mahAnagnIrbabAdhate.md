@@ -16,7 +16,7 @@ Fortunatus, Arnica, te opprimit. Bona est magni viri fututio, Macrum pinguis. fe
 
 <details><summary>पदपाठः</summary>
 
-सुदे॑वः। त्वा। म॒हान्। अ॑ग्नीः॒। बबाध॑ते॒। मह॒तः। सा॑धु। खो॒दन॑म्। कु॒सम्। पीव॒रः। नव॑त्। १३६.१२।
+सुदे॑वः। त्वा॒। म॒हान्। अ॑ग्नीः॒। बबा॑धते। म॒ह॒तः। सा॒धु॒। खो॒दन॑म्। कु॒सम्। पीव॒रः। नव॑त्। १३६.१२।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

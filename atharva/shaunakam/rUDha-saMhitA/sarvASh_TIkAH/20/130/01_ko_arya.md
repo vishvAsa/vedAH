@@ -15,7 +15,7 @@ Who carried off these stores of milk?
 
 <details><summary>पदपाठः</summary>
 
-कः। अ॒र्य॒। बहु॒लिमा॒। इषू॑निः। १३०.१।
+कः। अ॒र्य॒। ब॒हु॒लिमा॑। इषू॑निः। १३०.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

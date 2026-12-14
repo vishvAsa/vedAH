@@ -41,7 +41,7 @@ The Sage of Fathers, guardian of devotions who holds thee up with might in air's
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳓ दध्रे᳓ अन्त᳓रिक्षे न᳓ मह्ना पितॄणां᳓ कविः᳓ प्र᳓मतिर् मतीना᳓म् ।  
+यो᳓ दध्रे᳓ अन्त᳓रिक्षे न᳓ मह्ना᳓ पितॄणां᳓ कविः᳓ प्र᳓मतिर् मतीना᳓म् ।  
 त᳓म् अर्चत विश्व᳓मित्रा हवि᳓र्भिः स᳓ नो यमः᳓ प्रतरं᳓ जीव᳓से धात् ॥
 </details>
 

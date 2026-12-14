@@ -45,7 +45,7 @@ Let Jangida's protecting might encompass us on every side. Wherewith he quells V
 
 <details><summary>पदपाठः</summary>
 
-सः। ज॒ङ्गि॒डस्य॑। म॒हिमा॑। परि॑। नः॒। पा॒तु॒। वि॒श्वतः॑। विऽस्क॑न्धम्। येन॑। स॒सह॑। सम्ऽस्क॑न्धम्। ओजः॑। ओज॑सा। ३४.५।
+सः। ज॒ङ्गि॒डस्य॑। म॒हि॒मा। परि॑। नः॒। पा॒तु॒। वि॒श्वतः॑। विऽस्क॑न्धम्। येन॑। स॒सह॑। सम्ऽस्क॑न्धम्। ओजः॑। ओज॑सा। ३४.५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -21,7 +21,7 @@ Gandharvas and Apsarases; the Asvins, Brahmanaspati, Aryaman, God, by name we ca
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 गन्धर्वाप्सर᳓सो ब्रूमो अश्वि᳓ना ब्र᳓ह्मणस् प᳓तिम् ।  
-अर्यमा᳓ ना᳓म यो᳓ देव᳓स् ते नो मुञ्चन्त्व् अं᳓हसः ॥
+अर्यमा᳓ ना᳓म यो᳓ देव᳓स् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

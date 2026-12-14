@@ -33,7 +33,7 @@ Through all three skies the plant hath pierced, and the three regions of the ear
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिस्रो᳓ दिवो᳓ अ᳓त्य् अतृणत् तिस्र᳓ इमाः पृथिवी᳓र् उत᳓ ।  
+तिस्रो᳓ दिवो᳓ अ᳓त्य् अतृणत् तिस्र᳓ इमाः᳓ पृथिवी᳓र् उत᳓ ।  
 त्व᳓याहं᳓ दुर्हा᳓र्दो जिह्वां᳓ नि᳓ तृणद्मि व᳓चांसि ॥
 </details>
 

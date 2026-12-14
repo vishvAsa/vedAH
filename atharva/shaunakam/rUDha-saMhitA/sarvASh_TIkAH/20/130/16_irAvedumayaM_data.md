@@ -15,7 +15,7 @@ Libation hath rejoiced the God.
 
 <details><summary>पदपाठः</summary>
 
-इरा॑वेदुमयम्। द॒त। १३०.१६।
+इरा॑वेदुमयम्। द॒त॒। १३०.१६।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -15,7 +15,7 @@ Hither to the cow's son they come.
 
 <details><summary>पदपाठः</summary>
 
-वशायाः॑। पु॒त्रम्। आ। य॑न्ति। १३०.१५।
+व॒शायाः॑। पु॒त्रम्। आ। य॒न्ति॒। १३०.१५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

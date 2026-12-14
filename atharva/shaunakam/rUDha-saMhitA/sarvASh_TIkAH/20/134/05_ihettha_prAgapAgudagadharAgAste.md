@@ -15,7 +15,7 @@ Here east and west and north and south in iron mayst thou not be caught. The cup
 
 <details><summary>पदपाठः</summary>
 
-इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। आष्टे॑। लाहणि॒। लीशा॑थी। १३४.५।
+इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। आष्टे॑। ला॒ह॒णि॒। लीशा॑थी। १३४.५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

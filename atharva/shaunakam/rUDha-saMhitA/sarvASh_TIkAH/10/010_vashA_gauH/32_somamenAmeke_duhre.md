@@ -24,7 +24,7 @@ For Soma some have milked her: some worship the fatness she hath poured. They wh
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 सो᳓मम् एनाम् ए᳓के दुह्रे घृत᳓म् ए᳓क उ᳓पासते ।  
-य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स् ते गता᳓स् त्रिदिवं᳓ दिवः᳓ ॥
+य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स् ते᳓ गता᳓स् त्रिदिवं᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

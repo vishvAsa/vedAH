@@ -31,7 +31,7 @@ Here hast thou left thy heart; O man, as sisters leave their little pet. Do thou
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ᳓सौ हा᳓ इह᳓ ते म᳓नः क᳓कुत्सलम् इव जाम᳓यः ।  
+असौ᳓ हा᳓ इह᳓ ते म᳓नः क᳓कुत्सलम् इव जाम᳓यः ।  
 अभ्य् ए᳙नं भूम ऊर्णुहि ॥
 </details>
 

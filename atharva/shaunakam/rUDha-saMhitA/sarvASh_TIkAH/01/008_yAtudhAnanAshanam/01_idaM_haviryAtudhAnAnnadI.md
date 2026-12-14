@@ -36,7 +36,7 @@ This sacrifice shall bring the Yatudhanas as the flood brings foam: Here let the
 
 <details><summary>पदपाठः</summary>
 
-इ॒दम्। ह॒विः। या॒ऽतुधाना॑न्। न॒दी। फेन॑म्ऽइव। आ। व॒ह॒त्। यः। इ॒दम्। स्त्री। पुमा॑न्। अकः॑। इ॒ह। सः। स्तु॒व॒ता॒म्। जनः॑।
+इ॒दम्। ह॒विः। या॒ऽतु॒धाना॑न्। न॒दी। फेन॑म्ऽइव। आ। व॒ह॒त्। यः। इ॒दम्। स्त्री। पुमा॑न्। अकः॑। इ॒ह। सः। स्तु॒व॒ता॒म्। जनः॑।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

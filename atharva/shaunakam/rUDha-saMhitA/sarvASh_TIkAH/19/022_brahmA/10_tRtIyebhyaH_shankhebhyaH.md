@@ -29,7 +29,7 @@ To the third shells, Hail!
 
 <details><summary>पदपाठः</summary>
 
-तृ॒ती॒येभ्यः॑। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.१०।
+तृ॒तीये॑भ्यः। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.१०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

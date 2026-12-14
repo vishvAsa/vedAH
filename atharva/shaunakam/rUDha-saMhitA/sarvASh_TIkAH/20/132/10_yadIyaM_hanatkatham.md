@@ -15,7 +15,7 @@ How, if he beat it, will he beat?
 
 <details><summary>पदपाठः</summary>
 
-यदि॑। इ॒यम्। ह॑न॒त्। कथम्। हनत्। १३२.१०।
+यदि॑। इ॒यम्। ह॒न॒त्। कथ॑म्। हनत्। १३२.१०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

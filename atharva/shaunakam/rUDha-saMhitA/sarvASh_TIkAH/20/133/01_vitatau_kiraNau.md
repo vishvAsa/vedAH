@@ -16,7 +16,7 @@ Two rays of light are lengthened out, and the man gently touches them with the t
 
 <details><summary>पदपाठः</summary>
 
-वित॑तौ। किरणौ॒। द्वौ। तौ। आ॑। पिनष्टि॒। पूरु॑षः। न। वै। कु॒मारि॒। तत्। तथा॒। यथा॑। कुमारि॒। मन्य॑से। १३३.१।
+वित॑तौ। कि॒र॒णौ॒। द्वौ। तौ। आ॑। पि॒न॒ष्टि॒। पूरु॑षः। न। वै। कु॒मा॒रि॒। तत्। तथा॒। यथा॑। कु॒मा॒रि॒। मन्य॑से। १३३.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -30,7 +30,7 @@ Let not inward breath desert me; let not outward breath depart and leave me.
 
 <details><summary>पदपाठः</summary>
 
-मा। माम्। प्रा॒णः। हा॒सी॒त्। मो इति॑। अ॒पा॒नः। अ॒व॒ऽहाय॑। परा॑। गात्। ४.३।
+मा। माम्। प्रा॒णः। हा॒सी॒त्। मो इति॑। अ॒पा॒नः। अ॒व॒ऽहाय॑। परा॑। गा॒त्। ४.३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

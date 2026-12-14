@@ -26,7 +26,7 @@ The men who brayed it, smeared it on, they who discharged it, sent it forth, All
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓ अ᳓पीषन् ये᳓ अ᳓दिहन् य᳓ आ᳓स्यन् ये᳓ अवा᳓सृजन् ।  
-स᳓र्वे ते व᳓ध्रयः कृता᳓ व᳓ध्रिर् विषगिरिः᳓ कृतः᳓ ॥
+स᳓र्वे ते᳓ व᳓ध्रयः कृता᳓ व᳓ध्रिर् विषगिरिः᳓ कृतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

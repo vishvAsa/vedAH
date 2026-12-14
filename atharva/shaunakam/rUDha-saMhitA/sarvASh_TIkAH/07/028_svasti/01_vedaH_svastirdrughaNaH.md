@@ -43,7 +43,7 @@ Blest be the Broom, may the Mace bring a blessing, and may the Altar and the Hat
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 वेदः᳓ स्वस्ति᳓र् द्रुघणः᳓ स्वस्तिः᳓ परशु᳓र् वे᳓दिः परशु᳓र् नः स्वस्ति᳓ ।  
-हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास् ते देवा᳓सो यज्ञ᳓म् इमं᳓ जुषन्ताम् ॥
+हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास् ते᳓ देवा᳓सो यज्ञ᳓म् इमं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

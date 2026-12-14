@@ -15,7 +15,7 @@ Hither hath come a stallion: he is known by droppings on his way, (with next ver
 
 <details><summary>पदपाठः</summary>
 
-अ॒यत्। म॒हा। ते॒। अर्वा॒हः। १२९.११।
+अ॒यत्। म॒हा। ते॒। अ॒र्वा॒हः। १२९.११।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

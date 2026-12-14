@@ -25,7 +25,7 @@ O ye eleven Gods who are on earth, accept this sacrifice.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳓ देवा पृथिव्या᳓म् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
+ये᳓ देवा पृथिव्या᳓म् ए᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

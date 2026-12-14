@@ -16,7 +16,7 @@ The favourite wife neglected, and the man who safely shuns the fight, A sluggish
 
 <details><summary>पदपाठः</summary>
 
-परि॑वृ॒क्ता। च॒। महि॑षी। स्व॒स्त्या॑। च। यु॒धिंग॒मः। अना॑शु॒रः। च। आया॒मी। तो॒ता। कल्पे॑षु। सं॒मिता। १२८.१०।
+परि॑वृ॒क्ता। च॒। महि॑षी। स्व॒स्त्या॑। च॒। यु॒धिंग॒मः। अना॑शु॒रः। च॒। आया॒मी। तो॒ता। कल्पे॑षु। सं॒मिता॑। १२८.१०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

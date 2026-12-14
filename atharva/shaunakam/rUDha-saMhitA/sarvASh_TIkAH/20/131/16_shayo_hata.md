@@ -15,7 +15,7 @@ lies on the ground as he were slain.
 
 <details><summary>पदपाठः</summary>
 
-शयः॑। ह॒तः। इ॒व। १३१.१६।
+शयः॑। ह॒तः। इ॒व॒। १३१.१६।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

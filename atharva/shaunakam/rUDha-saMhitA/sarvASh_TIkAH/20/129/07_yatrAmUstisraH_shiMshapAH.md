@@ -15,7 +15,7 @@ There where around those distant trees, three Sisus that are standing there, (wi
 
 <details><summary>पदपाठः</summary>
 
-यत्र॑। अ॒मूः। तिस्रः॑। शिंश॒पाः। १२९.७।
+यत्र॑। अ॒मूः। तिस्रः॑। शिं॒श॒पाः। १२९.७।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

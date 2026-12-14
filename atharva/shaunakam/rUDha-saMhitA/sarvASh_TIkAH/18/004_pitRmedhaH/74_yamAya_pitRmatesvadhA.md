@@ -32,7 +32,7 @@ To Yama connected with the Fathers Hail! and homage!
 
 <details><summary>पदपाठः</summary>
 
-य॒माय॑। पि॒तृऽम॑ते। स्व॒धा। नमः॑। ४.७४।
+य॒माय॑। पि॒तृ॒ऽमते॑। स्व॒धा। नमः॑। ४.७४।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

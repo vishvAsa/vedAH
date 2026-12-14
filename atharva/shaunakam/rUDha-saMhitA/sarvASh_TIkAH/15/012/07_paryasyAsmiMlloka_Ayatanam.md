@@ -24,7 +24,7 @@ The abode of the man who sacrifices when permitted by the Vratya who possesses t
 
 <details><summary>पदपाठः</summary>
 
-परि॑। अ॒स्य॒। अ॒स्मिन्। लो॒के। आ॒ऽयत॑नम्। शि॒ष्य॒ते॒। यः। ए॒वम्। वि॒दुषा॑। व्रात्ये॑न। अति॑ऽसृष्टः। जु॒हो॒ति॒। १२.७।
+परि॑। अ॒स्य॒। अ॒स्मिन्। लो॒के। आ॒ऽयत॑नम्। शि॒ष्य॒ते॒। यः। ए॒वम्। वि॒दुषा॑। व्रात्ये॑न। अति॑ऽसृष्टः। जु॒होति॑। १२.७।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

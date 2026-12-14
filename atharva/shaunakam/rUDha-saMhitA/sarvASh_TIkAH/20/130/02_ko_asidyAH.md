@@ -15,7 +15,7 @@ Who took the dark cow's milk away?
 
 <details><summary>पदपाठः</summary>
 
-कः। असि॒द्याः। पयः॑। १३०.२।
+कः। अ॒सि॒द्याः। पयः॑। १३०.२।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

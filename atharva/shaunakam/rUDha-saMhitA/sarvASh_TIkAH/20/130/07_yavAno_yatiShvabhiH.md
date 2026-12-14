@@ -15,7 +15,7 @@ Not to the belly comes the grain.
 
 <details><summary>पदपाठः</summary>
 
-यवा॑नः। यति॒ष्वभिः॑। कुभिः। १३०.७।
+यवा॑नः। य॒ति॒ष्वभिः॑। कुभिः। १३०.७।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

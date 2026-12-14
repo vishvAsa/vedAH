@@ -30,7 +30,7 @@ The plants of earth are rich in milk, and rich in milk is this my word, So from 
 
 <details><summary>पदपाठः</summary>
 
-पय॑स्वतीः। ओष॑धयः। पय॑स्वत्। मा॒म॒कम्। वचः॑। अथो॒ इति॑। पय॑स्वतीनाम्। आ। भ॒रे॒। अ॒हम्। स॒हस्र॒ऽशः। २४.१।
+पय॑स्वतीः। ओष॑धयः। पय॑स्वत्। मा॒म॒कम्। वचः॑। अथो॒ इति॑। पय॑स्वतीनाम्। आ। भ॒रे॒। अ॒हम्। स॒ह॒स्र॒ऽशः। २४.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

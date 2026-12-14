@@ -16,7 +16,7 @@ I drive away the hostile God-despiser: far off be those who are mine adversaries
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ᳓व बाधे द्विष᳓न्तं देवपीयुं᳓ सप᳓त्ना ये᳓ मे᳓ ऽप ते भवन्तु ।  
+अ᳓व बाधे द्विष᳓न्तं देवपीयुं᳓ सप᳓त्ना ये᳓ मे᳓ ऽप ते᳓ भवन्तु ।  
 ब्रह्मौदनं᳓ विश्वजि᳓तं पचामि शृण्व᳓न्तु मे श्रद्द᳓धानस्य देवाः᳓ ॥
 </details>
 

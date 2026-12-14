@@ -19,7 +19,7 @@ The man who hath this knowledge may receive the Cow with. welcoming. So for the 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓ ए᳓वं विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ।  
+य᳓ एवं᳓ विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ।  
 त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद् दुहे᳓ दात्रे᳓ ऽनपस्फुरन् ॥
 </details>
 

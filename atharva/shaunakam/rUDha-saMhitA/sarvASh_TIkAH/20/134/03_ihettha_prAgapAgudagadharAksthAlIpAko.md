@@ -15,7 +15,7 @@ Here east and west and north and south the offering of rice clings on. The leaf 
 
 <details><summary>पदपाठः</summary>
 
-इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। स्थाली॑पा॒कः। वि। ली॑यते। १३४.३।
+इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। स्थाली॑पाकः। वि। ली॒य॒ते॒। १३४.३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

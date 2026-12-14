@@ -16,7 +16,7 @@ Vouchsafe us shelter, Indra, thou to be invoked from far away. Bring treasure hi
 
 <details><summary>पदपाठः</summary>
 
-त्वम्। इ॑न्द्र। श॒र्म। रि॑णाः। ह॒व्यम्। परा॑वतेभ्यः। विप्रा॑य। स्तुव॒ते। व॑सुव॑निम्। दुरश्रव॒से। व॑ह। १३५.११।
+त्वम्। इ॒न्द्र॒। श॒र्म। रि॑णाः। ह॒व्यम्। परा॑वतेभ्यः। विप्रा॑य। स्तु॒व॒ते। व॒सु॒वनि॑म्। दु॒र॒श्र॒व॒से। व॒ह॒। १३५.११।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -24,7 +24,7 @@ They who seduce the owner of the Cow and say, Bestow her not. Encounter through 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓ गो᳓पतिं पराणी᳓याथाहु᳓र् मा᳓ ददा इ᳓ति ।  
-रुद्र᳓स्यास्तां ते हेतीं᳓ प᳓रि यन्त्य् अ᳓चित्त्या ॥
+रुद्र᳓स्यास्तां ते᳓ हेतीं᳓ प᳓रि यन्त्य् अ᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

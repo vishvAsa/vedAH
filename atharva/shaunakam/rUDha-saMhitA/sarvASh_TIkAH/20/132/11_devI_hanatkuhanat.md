@@ -15,7 +15,7 @@ Where beating will the Goddess
 
 <details><summary>पदपाठः</summary>
 
-दे॒वी। ह॑न॒त्। कुह॑नत्। १३२.११।
+दे॒वी। ह॒न॒त्। कुह॑नत्। १३२.११।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

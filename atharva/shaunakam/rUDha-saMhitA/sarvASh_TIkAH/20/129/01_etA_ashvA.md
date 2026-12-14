@@ -15,7 +15,7 @@ These mares come springing forward to Pratipa Pratisutvana. (with next verse)
 
 <details><summary>पदपाठः</summary>
 
-ए॒ताः। अश्वाः॒। प्ल॑वन्ते। १२९.१।
+ए॒ताः। अश्वाः॒। प्ल॒व॒न्ते॒। १२९.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

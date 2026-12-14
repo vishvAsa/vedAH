@@ -15,7 +15,7 @@ Where, whom that knoweth do I ask?
 
 <details><summary>पदपाठः</summary>
 
-कुहा॑कम्। पक्व॒कम्। पृ॑च्छ। १३०.६।
+कुहा॑कम्। प॒क्व॒कम्। पृ॑च्छ। १३०.६।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

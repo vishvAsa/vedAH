@@ -23,7 +23,7 @@ When voices, fain to win mid-air, ascended to the Mighty One, The vigorous God w
 
 <details><summary>पदपाठः</summary>
 
-यत्। श॒क्राः। वाच॒म्। आरु॑हन्। अ॒न्तरि॑क्षम्। सिषासथः। सम्। दे॒वाः। अ॑म॒दन्। वृषा॑। ४९.१।
+यत्। श॒क्राः। वाच॒म्। आरु॑हन्। अ॒न्तरि॑क्षम्। सिषासथः। सम्। दे॒वाः। अ॒म॒द॒न्। वृषा॑। ४९.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -23,7 +23,7 @@ Hail to the seven-versed!
 
 <details><summary>पदपाठः</summary>
 
-सप्तऽऋचेभ्यः। स्वाहा। २३.४।
+सप्तऽऋचेभ्यः। स्वाहा॑। २३.४।
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

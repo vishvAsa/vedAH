@@ -15,7 +15,7 @@ Who among these will touch the lute?
 
 <details><summary>पदपाठः</summary>
 
-कः। ए॑षा॒म्। कर्क॑री। लिखत्। १३२.८।
+कः। ए॒षा॒म्। कर्क॑री। लिखत्। १३२.८।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

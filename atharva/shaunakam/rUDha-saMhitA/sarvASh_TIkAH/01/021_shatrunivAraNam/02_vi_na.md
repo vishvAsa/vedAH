@@ -37,7 +37,7 @@ Indra, subdue our enemies, lay low the men who fight with us: Down into nether d
 
 <details><summary>पदपाठः</summary>
 
-वि। नः॒। इ॒न्द्रः॒। मृधः॑। ज॒हि॒। नी॒चा। य॒च्छ॒। पृ॒त॒न्य॒तः। अ॒ध॒मम्। ग॒म॒य॒। तमः॑। यः। अ॒स्मान्। अ॒भि॒ऽदास॑ति।
+वि। नः॒। इन्द्रः॑। मृधः॑। ज॒हि॒। नी॒चा। य॒च्छ॒। पृ॒त॒न्य॒तः। अ॒ध॒मम्। ग॒म॒य॒। तमः॑। यः। अ॒स्मान्। अ॒भि॒ऽदास॑ति।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

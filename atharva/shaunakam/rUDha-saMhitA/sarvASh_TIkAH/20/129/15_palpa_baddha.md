@@ -15,7 +15,7 @@ Barley and ripened rice I seek. On rice and barley hast thou fed, (with next ver
 
 <details><summary>पदपाठः</summary>
 
-पल्प॑। बद्ध॒। वयः॒। इति॑। १२९.१५।
+पल्प॑। ब॒द्ध॒। वयः॒। इति॑। १२९.१५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

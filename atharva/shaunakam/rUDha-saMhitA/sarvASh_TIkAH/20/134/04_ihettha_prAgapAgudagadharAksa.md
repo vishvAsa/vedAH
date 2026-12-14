@@ -15,7 +15,7 @@ Here east and west and north and south adheres when touched. That water-drop.
 
 <details><summary>पदपाठः</summary>
 
-इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। सः। वै॑। पृ॒थु। ली॑यते। १३४.४।
+इ॒ह। इत्थ॑। प्राक्। अपा॒क्। उद॑क्। अ॒ध॒राक्। सः। वै॑। पृ॒थु। ली॒य॒ते॒। १३४.४।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

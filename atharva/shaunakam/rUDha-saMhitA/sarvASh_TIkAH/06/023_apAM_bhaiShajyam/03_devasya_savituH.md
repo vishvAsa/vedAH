@@ -35,7 +35,7 @@ Let all the people celebrate the rite of Savitar the God. Sweet unto us be Water
 
 <details><summary>पदपाठः</summary>
 
-दे॒वस्य॑। स॒वि॒तुः। स॒वे। कर्म॑। कृ॒ण्व॒न्तु॒। मानु॑षाः। शम्। नः। भ॒व॒न्तु॒। अपः। ओष॑धीः। शिवाः। २३.३।
+दे॒वस्य॑। स॒वि॒तुः। स॒वे। कर्म॑। कृ॒ण्व॒न्तु॒। मानु॑षाः। शम्। नः॒। भ॒व॒न्तु॒। अ॒पः। ओष॑धीः। शि॒वाः। २३.३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

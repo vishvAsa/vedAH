@@ -25,7 +25,7 @@ I trample on thine anger thus, I tread it down with heel and toe: So dost thou y
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अभि᳓ तिष्ठामि ते मन्युं᳓ पा᳓र्ष्ण्या प्र᳓पदेन च ।  
-य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्तम् उपा᳓यसि ॥
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

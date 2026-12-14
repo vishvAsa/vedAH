@@ -24,7 +24,7 @@ O Plant, thy root is in the sky, and thou art stationed on the earth: With thee 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवि᳓ ते तू᳓लम् ओषधे पृथिव्याम् असि नि᳓ष्ठितः ।  
+दिवि᳓ ते तू᳓लम् ओषधे पृथिव्या᳓म् असि नि᳓ष्ठितः ।  
 त्व᳓या सह᳓स्रकाण्डेना᳓युः प्र᳓ वर्धयामहे ॥
 </details>
 

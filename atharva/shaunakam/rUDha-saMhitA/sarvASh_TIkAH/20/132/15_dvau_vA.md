@@ -25,7 +25,7 @@ Thus, the two auspiciousness = bhava; might= sharva; of them the blue crested on
 
 <details><summary>पदपाठः</summary>
 
-द्वौ। वा॑। ये। शिशवः। १३२.१५।
+द्वौ। वा॒। ये। शिशवः। १३२.१५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

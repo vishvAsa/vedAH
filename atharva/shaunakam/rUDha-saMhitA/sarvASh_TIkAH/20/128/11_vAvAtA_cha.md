@@ -16,7 +16,7 @@ The favourite wife most dearly loved, the man who safely goes to war, The fleet 
 
 <details><summary>पदपाठः</summary>
 
-वा॒वा॒ता। च॒। महि॑षी। स्व॒स्त्या। च। युधिंगमः। श्वा॒शुरः॑। च। अया॒मी। तो॒ता। कल्पे॑षु। सं॒मिता। १२८.११।
+वा॒वा॒ता। च॒। महि॑षी। स्व॒स्त्या। च॒। युधिंगमः। श्वा॒शुरः॑। च॒। अया॒मी। तो॒ता। कल्पे॑षु। सं॒मिता॑। १२८.११।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -31,7 +31,7 @@ In immortality Vivasvan set us! Go from us Death, come to us life eternal! To go
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 विव᳓स्वान् नो अमृतत्वे᳓ दधातु प᳓रैतु मृत्यु᳓र् अमृ᳓तं न ऐ᳓तु ।  
-इमान् रक्षतु पु᳓रुषान् आ᳓ जरिम्णो᳓ मो᳓ स्व् ए᳙षाम् अ᳓सवो यमं᳓ गुः ॥
+इमा᳓न् रक्षतु पु᳓रुषान् आ᳓ जरिम्णो᳓ मो᳓ स्व् ए᳙षाम् अ᳓सवो यमं᳓ गुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

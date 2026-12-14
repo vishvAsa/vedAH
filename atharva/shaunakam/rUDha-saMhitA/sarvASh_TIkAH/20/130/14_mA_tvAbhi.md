@@ -15,7 +15,7 @@ let not our friend discover thee.
 
 <details><summary>पदपाठः</summary>
 
-मा। त्वा। अ॑भि॒। सखा॑। नः। विदन्। १३०.१४।
+मा। त्वा। अ॑भि॒। सखा॑। नः॒। विदन्। १३०.१४।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

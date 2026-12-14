@@ -16,7 +16,7 @@ Sine digito mulcta vacca vanankaram producit, Magna et bona est Aegle Marmelos. 
 
 <details><summary>पदपाठः</summary>
 
-वशा। द॒ग्धाम्ऽइ॒म। अङ्गुरिम्। प्रसृ॑जत। उ॒ग्रत॑म्। परे। म॒हान्। वै। भ॒द्रः। यभ॒। माम्। अ॑द्धि। औद॒नम्। १३६.१३।
+व॒शा। द॒ग्धाम्ऽइ॒म। अङ्गुरिम्। प्रसृ॑जत। उ॒ग्रत॑म्। परे। म॒हान्। वै। भ॒द्रः। यभ॒। माम्। अ॑द्धि। औद॒नम्। १३६.१३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

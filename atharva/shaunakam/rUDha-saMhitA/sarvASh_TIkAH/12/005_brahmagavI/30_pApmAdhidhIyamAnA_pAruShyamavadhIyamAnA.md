@@ -23,7 +23,7 @@ Misery while being additionally acquired, contumely and abuse while being put in
 
 <details><summary>पदपाठः</summary>
 
-पा॒प्मा। अ॒धि॒ऽधी॒यमा॑ना। पारु॑ष्यम्। अ॒व॒ऽधीयमा॑ना। ९.३।
+पा॒प्मा। अ॒धि॒ऽधी॒यमा॑ना। पारु॑ष्यम्। अ॒व॒ऽधी॒यमा॑ना। ९.३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

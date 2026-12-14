@@ -16,7 +16,7 @@ Quickly and willingly like kine forth come the singers and their hymns: Their li
 
 <details><summary>पदपाठः</summary>
 
-प्र। रे॒भासः॑। मनी॒षाः। वृषाः॒। गावः॑ऽइव। ईरते। अ॒मो॒त॒। पु॒त्र॑काः। ए॒षाम्। अ॒मोत॑। गाः॒ऽइव। आ॑सते। १२७.५।
+प्र। रे॒भासः॑। म॒नी॒षाः। वृषाः॒। गावः॑ऽइव। ईरते। अ॒मो॒त॒। पु॒त्र॑काः। ए॒षाम्। अ॒मोत॑। गाः॒ऽइव। आ॑सते। १२७.५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

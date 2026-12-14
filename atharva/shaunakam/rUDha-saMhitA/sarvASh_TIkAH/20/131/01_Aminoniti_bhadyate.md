@@ -15,7 +15,7 @@ He minishes, he splits in twain:
 
 <details><summary>पदपाठः</summary>
 
-आऽअमि॑नोन्। इ॒ति। भ॑द्यते। १३१.१।
+आऽअमि॑नोन्। इ॒ति। भ॒द्य॒ते॒। १३१.१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

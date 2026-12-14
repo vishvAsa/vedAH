@@ -27,7 +27,7 @@ He, when he went away to the Gods, went away having become Isana and having made
 
 <details><summary>पदपाठः</summary>
 
-सः। यत्। दे॒वान्। अनु॑। वि॒ऽअच॑लत्। ईशा॑नः। भू॒त्वा। अ॒नु॒ऽव्य᳡चलत्। म॒न्युम्। अ॒न्न॒ऽअ॒दम्। कृत्वा। १४.१९।
+सः। यत्। दे॒वान्। अनु॑। वि॒ऽअच॑लत्। ईशा॑नः। भू॒त्वा। अ॒नु॒ऽव्य᳡चलत्। म॒न्युम्। अ॒न्न॒ऽअ॒दम्। कृ॒त्वा। १४.१९।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

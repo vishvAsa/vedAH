@@ -23,7 +23,7 @@ To the second shells, Hail!
 
 <details><summary>पदपाठः</summary>
 
-द्वि॒ती॒येभ्यः॑। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.९।
+द्वि॒तीये॑भ्यः। श॒ङ्खेभ्यः॑। स्वाहा॑। २२.९।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -15,7 +15,7 @@ Fat is not reckoned in the hoof.
 
 <details><summary>पदपाठः</summary>
 
-श॒फेन॑। इ॒व। ओ॑हते। १३१.७।
+श॒फेन॑। इ॒व। ओ॒ह॒ते॒। १३१.७।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

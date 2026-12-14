@@ -23,7 +23,7 @@ Praise with the voice the Mighty: he rules in each realm. In transport he Hath s
 
 <details><summary>पदपाठः</summary>
 
-श॒क्रः। वाच॒म्। अधृ॑ष्णुहि। धाम॑। धर्म॑न्। वि। रा॑जति। विम॑दन्। ब॒र्हिः। आ॒सर॑न्। ४९.३।
+श॒क्रः। वाच॒म्। अधृ॑ष्णुहि। धाम॑। धर्म॑न्। वि। रा॒ज॒ति॒। विम॑दन्। ब॒र्हिः। आ॒सर॑न्। ४९.३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
