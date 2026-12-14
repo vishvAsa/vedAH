@@ -23,7 +23,7 @@ The thighs, the knee-bones, and the feet, the head, the face, Land both the hand
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ऊरू᳓ पा᳓दाव् अष्ठीव᳓न्तौ शि᳓रो ह᳓स्ताव् अ᳓थो मु᳓खम् ।  
-पृष्टी᳓र् बर्जह्ये पार्श्वे᳓ क᳓स् त᳓त् स᳓म् अदधाद् ऋ᳓षिः ॥
+पृष्टी᳓र् बर्जह्ये᳙ पार्श्वे᳓ क᳓स् त᳓त् स᳓म् अदधाद् ऋ᳓षिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -28,7 +28,7 @@ Well-skilled, against this man I hurl the Water's bolt with four spikes, to clea
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपा᳓म् अस्मै व᳓ज्रं प्र᳓ हरामि च᳓तुर्भृष्टिं शीर्षभिद्याय विद्वा᳓न् ।  
+अपा᳓म् अस्मै व᳓ज्रं प्र᳓ हरामि च᳓तुर्भृष्टिं शीर्षभि᳓द्याय विद्वा᳓न् ।  
 सो᳓ अस्या᳓ङ्गानि प्र᳓ शृणातु स᳓र्वा त᳓न् मे देवा᳓ अ᳓नु जानन्तु वि᳓श्वे ॥
 </details>
 

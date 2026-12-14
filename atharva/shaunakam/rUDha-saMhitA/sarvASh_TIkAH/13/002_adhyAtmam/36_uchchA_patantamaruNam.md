@@ -23,7 +23,7 @@ High in the midst of heaven may we behold thee whom men call Savitar, the bright
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 उच्चा᳓ प᳓तन्तम् अरुणं᳓ सुपर्णं᳓ म᳓ध्ये दिव᳓स् तर᳓णिं भ्रा᳓जमानम् ।  
-प᳓श्यम त्वा सविता᳓रं य᳓म् आहु᳓र् अ᳓जस्रं ज्यो᳓तिर् य᳓द् अविन्दद् अ᳓त्त्रिः ॥
+प᳓श्यम त्वा सविता᳓रं य᳓म् आहु᳓र् अ᳓जस्रं ज्यो᳓तिर् य᳓द् अ᳓विन्दद् अ᳓त्त्रिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

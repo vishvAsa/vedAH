@@ -56,7 +56,7 @@ Those oxen that are thine, O Night, with sharpened horns and rapid pace, With th
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳓ ते रात्र्य् अनड्वा᳓हस् तीक्ष्ण᳓शृङ्गाः स्वाश᳓वः ।  
+ये᳓ ते रात्र्य् अनड्वा᳓हस् ती᳓क्ष्णशृङ्गाः स्वाश᳓वः ।  
 ते᳓भिर् नो अद्य᳓ पारया᳓ति दुर्गा᳓णि विश्व᳓हा ॥
 </details>
 

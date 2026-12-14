@@ -11,7 +11,7 @@ Arnica eum alloquitur: Tum etiam tu defceisti. Ut silvae ignis. inflammatur, sic
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 महानग्न्यु᳓प ब्रूते भ्रष्टो᳓था᳓प्यभूभुवः ।  
-य᳓था वयो वि᳓दा᳓ह्य स्वर्गे᳓ नम᳓व᳓दह्यते ॥
+य᳓था व᳓यो वि᳓दा᳓ह्य स्वर्गे᳓ नम᳓व᳓दह्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

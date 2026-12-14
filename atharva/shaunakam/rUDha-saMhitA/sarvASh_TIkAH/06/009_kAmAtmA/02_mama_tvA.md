@@ -23,7 +23,7 @@ I make thee hang upon mine arm, I make thee lie upon my heart. Thou yieldest to 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म᳓म त्वा᳓ दोषणिश्रि᳓षं कृणो᳓मि हृदयश्रि᳓षम् ।  
+म᳓म त्वा दोषणिश्रि᳓षं कृणो᳓मि हृदयश्रि᳓षम् ।  
 य᳓था म᳓म क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 

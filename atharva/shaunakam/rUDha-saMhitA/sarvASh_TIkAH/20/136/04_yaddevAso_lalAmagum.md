@@ -10,7 +10,7 @@ Si Dii mentulae intumescenti faverunt, cum femoribus suis se: ostentat femina ta
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓द् देवा᳓सो ललामगुं प्र᳓विष्टीमि᳓नम् आविषुः ।  
+य᳓द् देवा᳓सो लला᳓मगुं प्र᳓विष्टीमि᳓नम् आ᳓विषुः ।  
 सकुला᳓ देदिश्यते ना᳓री सत्य᳓स्याक्षिभु᳓वो य᳓था ॥
 </details>
 

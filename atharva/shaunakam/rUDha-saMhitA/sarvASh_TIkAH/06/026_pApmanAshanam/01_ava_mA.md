@@ -25,7 +25,7 @@ Let me go free, O Misery: do thou, the mighty, pity us. Set me uninjured in the 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓व मा पाप्मन्त् सृज वशी᳓ स᳓न् मृदयासि नः ।  
-आ᳓ मा भद्र᳓स्य लोके᳓ पा᳓प्मन् धेह्य् अ᳓विह्रुतम् ॥
+आ᳓ मा भद्र᳓स्य लोके᳓ पाप्मन् धेह्य् अ᳓विह्रुतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

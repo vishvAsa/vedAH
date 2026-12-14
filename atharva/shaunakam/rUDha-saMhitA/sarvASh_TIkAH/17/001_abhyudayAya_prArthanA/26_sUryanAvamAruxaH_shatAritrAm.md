@@ -23,7 +23,7 @@ Thou for our weal, O Surya, hast mounted thy ship with hundred oars. Thou hast t
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य नावम् आरुक्षः शता᳓रित्रां स्वस्त᳓ये ।  
+सू᳓र्य ना᳓वम् आ᳓रुक्षः शता᳓रित्रां स्वस्त᳓ये ।  
 रा᳓त्रिं मा᳓त्य् अपीपरो᳓ ऽहः सत्रा᳓ति पारय ॥
 </details>
 

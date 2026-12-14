@@ -21,7 +21,7 @@ Let Morning with her light dispel that evil dream that frightened us.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उषो᳓ य᳓स्माद् दुष्व᳓प्न्याद् अ᳓भैष्मा᳓प त᳓द् उछतु ॥
+उ᳓षो य᳓स्माद् दुष्व᳓प्न्याद् अ᳓भैष्मा᳓प त᳓द् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

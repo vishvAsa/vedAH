@@ -20,7 +20,7 @@ The man who knows this truth of thee, O Prana, and what bears thee up To him wil
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓स् ते प्राणेदं᳓ वेद य᳓स्मिंश् चासि प्र᳓तिष्ठितः ।  
+य᳓स् ते प्राणेदं᳓ वे᳓द य᳓स्मिंश् चा᳓सि प्र᳓तिष्ठितः ।  
 स᳓र्वे त᳓स्मै बलिं᳓ हरान् अमु᳓ष्मिंल् लोक᳓ उत्तमे᳓ ॥
 </details>
 

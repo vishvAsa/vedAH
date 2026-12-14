@@ -10,7 +10,7 @@ What hath he done to injure thee, this tawny beast Vrishakapi, With whom thou ar
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कि᳓म् अयं᳓ त्वां वृषा᳓कपिश् चका᳓र ह᳓रितो मृगः᳓ ।  
+कि᳓म् अयं᳓ त्वां᳓ वृषा᳓कपिश् चका᳓र ह᳓रितो मृगः᳓ ।  
 य᳓स्मा इरस्य᳓सी᳓द् उ न्व् अ᳙१र्यो᳓ वा पुष्टिम᳓द् व᳓सु वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 

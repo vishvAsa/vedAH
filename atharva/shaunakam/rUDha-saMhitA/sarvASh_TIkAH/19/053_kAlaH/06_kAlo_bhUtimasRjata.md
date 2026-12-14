@@ -22,7 +22,7 @@ Kala created land; the Sun in Kala hath his light and heat. In Kala rest all thi
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कालो᳓ भूति᳓म् असृजत काले᳓ त᳓पति सू᳓र्यः ।  
+कालो᳓ भूति᳓म् असृजत काले᳓ तपति सू᳓र्यः ।  
 काले᳓ ह वि᳓श्वा भूता᳓नि काले᳓ च᳓क्षुर् वि᳓ पश्यति ॥
 </details>
 

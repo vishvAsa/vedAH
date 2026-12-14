@@ -27,7 +27,7 @@ As Agni in the olden time took the right hand of this our Earth. Even so I take 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳓नाग्नि᳓र् अस्या᳓ भू᳓म्या हस्तं जग्रा᳓ह द᳓क्षिणम् ।  
+ये᳓नाग्नि᳓र् अस्या᳓ भू᳓म्या ह᳓स्तं जग्रा᳓ह द᳓क्षिणम् ।  
 ते᳓न गृह्णामि ते ह᳓स्तं मा᳓ व्यथिष्ठा म᳓या सह᳓ प्रज᳓या च ध᳓नेन च ॥
 </details>
 

@@ -25,7 +25,7 @@ Hence come thou forth, vexed by no pain or torment. Mount to the third heaven fr
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ᳓त् कामा᳓तः प᳓रि चेद् अ᳓तप्तस् तप्ता᳓च् चरो᳓र् अ᳓धि ना᳓कं तृती᳓यम् ।  
+उ᳓त् कामा᳓तः प᳓रि चे᳓द् अ᳓तप्तस् तप्ता᳓च् चरो᳓र् अ᳓धि ना᳓कं तृती᳓यम् ।  
 अग्ने᳓र् अग्नि᳓र् अ᳓धि सं᳓ बभूविथ ज्यो᳓तिष्मन्तम् अभि᳓ लोकं᳓ जयैत᳓म् ॥
 </details>
 

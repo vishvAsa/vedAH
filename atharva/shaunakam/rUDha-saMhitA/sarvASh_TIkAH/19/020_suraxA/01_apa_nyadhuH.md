@@ -37,7 +37,7 @@ May Soma, Varuna the King, both Asvins, Yama and Pushan guard us well from Mrity
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓प न्य᳓धुः पौ᳓रुषेयं वधं᳓ य᳓म् इन्द्राग्नी᳓ धाता᳓ सविता᳓ बृ᳓हस्प᳓तिः ।  
-सो᳓मो राजा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न् प᳓रि पातु मृत्योः᳓ ॥
+सो᳓मो रा᳓जा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न् प᳓रि पातु मृत्योः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

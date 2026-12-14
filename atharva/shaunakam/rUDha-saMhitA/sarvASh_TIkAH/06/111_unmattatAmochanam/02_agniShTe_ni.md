@@ -22,7 +22,7 @@ Let Agni gently soothe thy mind when fierce excitement troubles it. Well-skilled
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अग्नि᳓ष् टे नि᳓ शमयतु य᳓दि ते म᳓न उ᳓द्यतम् ।  
-कृणोमि विद्वा᳓न् भेषजं᳓ य᳓था᳓नुन्मदितो᳓ ऽससि ॥
+कृणो᳓मि विद्वा᳓न् भेषजं᳓ य᳓था᳓नुन्मदितो᳓ ऽससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

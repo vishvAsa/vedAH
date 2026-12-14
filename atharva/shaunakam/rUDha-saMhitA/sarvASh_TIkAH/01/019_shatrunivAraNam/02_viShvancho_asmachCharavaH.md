@@ -24,7 +24,7 @@ Turned from us let the arrows fall, those shot and those that will be shot. Shaf
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 वि᳓ष्वञ्चो अस्म᳓च् छ᳓रवः पतन्तु ये᳓ अस्ता᳓ ये᳓ चास्याः᳙ ।  
-दैवीर् मनुष्येसवो म᳓मामित्रान् वि᳓ विध्यत ॥
+दै᳓वीर् मनुष्येसवो म᳓मामित्रान् वि᳓ विध्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

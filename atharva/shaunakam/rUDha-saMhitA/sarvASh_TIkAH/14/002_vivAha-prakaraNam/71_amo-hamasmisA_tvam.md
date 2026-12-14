@@ -40,7 +40,7 @@ I am this man, that dame art thou I am the psalm and thou the verse. I am the he
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ᳓मो ऽह᳓म् अस्मि सा᳓ त्वं सा᳓माह᳓म् अस्म्य् ऋ᳓क् त्वं᳓ द्यौ᳓र् अहं᳓ पृथिवी᳓ त्वम् ।  
+अ᳓मो ऽह᳓म् अस्मि सा᳓ त्वं᳓ सा᳓माह᳓म् अस्म्य् ऋ᳓क् त्वं᳓ द्यौ᳓र् अहं᳓ पृथिवी᳓ त्व᳓म् ।  
 ता᳓व् इह᳓ सं᳓ भवाव प्रजा᳓म् आ᳓ जनयावहै ॥
 </details>
 

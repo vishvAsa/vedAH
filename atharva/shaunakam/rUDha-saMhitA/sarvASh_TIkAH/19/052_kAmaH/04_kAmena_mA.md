@@ -26,7 +26,7 @@ O Kama, with whatever wish we make this offering to thee, May it be all fulfille
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 का᳓मेन मा का᳓म आ᳓गन् हृ᳓दयाद् धृ᳓दयं प᳓रि ।  
-य᳓द् अमी᳓षाम् अदो᳓ म᳓नस् त᳓द् ऐ᳓तू᳓प माम् इह᳓ ॥
+य᳓द् अमी᳓षाम् अदो᳓ म᳓नस् त᳓द् ऐ᳓तू᳓प मा᳓म् इह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

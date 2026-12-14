@@ -27,7 +27,7 @@ On thee doth Savitar the God bestow this vesture for thy wear. Clothe thee herei
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 एत᳓त् ते देवः᳓ सविता᳓ वा᳓सो ददाति भ᳓र्तवे ।  
-त᳓त् त्वं यम᳓स्य रा᳓ज्ये व᳓सानस् तार्प्यं᳙ चर ॥
+त᳓त् त्वं᳓ यम᳓स्य रा᳓ज्ये व᳓सानस् तार्प्यं᳙ चर ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

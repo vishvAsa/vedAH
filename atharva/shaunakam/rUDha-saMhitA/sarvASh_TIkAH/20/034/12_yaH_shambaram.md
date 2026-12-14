@@ -10,7 +10,7 @@ Who drank the juice poured at the seas of Order, subduing Sambara by superior pr
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः᳓ शम्भरं पर्य᳓तरत् क᳓सीभिर् यो᳓ ऽचारुकास्ना᳓पिबत् सुत᳓स्य ।  
+यः᳓ श᳓म्भरं पर्य᳓तरत् क᳓सीभिर् यो᳓ ऽचारुकास्ना᳓पिबत् सुत᳓स्य ।  
 अन्त᳓र् गिरौ᳓ य᳓जमानं बहुं᳓ ज᳓नं य᳓स्मिन्न् आ᳓मूर्छत् स᳓ जनास इ᳓न्द्रः ॥
 </details>
 

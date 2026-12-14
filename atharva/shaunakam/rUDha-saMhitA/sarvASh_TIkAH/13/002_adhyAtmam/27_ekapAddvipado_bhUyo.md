@@ -31,7 +31,7 @@ The single-footed hath outstepped the biped, the biped overtakes the triple-foot
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए᳓कपाद् द्वि᳓पदो भू᳓यो वि᳓ चक्रमे᳓ द्वि᳓पात् त्रि᳓पादम् अभ्य् ए᳙ति पश्चा᳓त् ।  
+ए᳓कपाद् द्वि᳓पदो भू᳓यो वि᳓ चक्रमे द्वि᳓पात् त्रि᳓पादम् अभ्य् ए᳙ति पश्चा᳓त् ।  
 द्वि᳓पाद् ध ष᳓ट्पदो भू᳓यो वि᳓ चक्रमे त᳓ ए᳓कपदस् तन्व᳙१ं स᳓म् आसते ॥
 </details>
 

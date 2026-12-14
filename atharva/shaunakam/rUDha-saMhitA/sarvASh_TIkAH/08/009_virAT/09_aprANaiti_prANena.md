@@ -28,7 +28,7 @@ Breathless, she moves by breath of living creatures, Svaraj pre- cedes, Viraj co
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अप्राणै᳓ति प्राणे᳓न प्राणती᳓नां विरा᳓ट् स्वरा᳓जम् अभ्य् ए᳙ति पश्चा᳓त् ।  
-वि᳓श्वं मृश᳓न्तीम् अभि᳓रूपां विरा᳓जं प᳓श्यन्ति त्वे᳓ न त्वे᳓ पश्यन्त्य् एनाम् ॥
+वि᳓श्वं मृश᳓न्तीम् अभि᳓रूपां विरा᳓जं प᳓श्यन्ति त्वे᳓ न᳓ त्वे᳓ पश्यन्त्य् एनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

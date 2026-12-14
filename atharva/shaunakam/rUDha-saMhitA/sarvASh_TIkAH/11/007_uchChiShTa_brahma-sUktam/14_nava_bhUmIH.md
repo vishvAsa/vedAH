@@ -24,7 +24,7 @@ Nine several oceans, earths, and skies are set within, the Residue, Bright shine
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 न᳓व भू᳓मीः समुद्रा᳓ उ᳓च्छिस्टे अ᳓धि श्रिता᳓ दि᳓वः ।  
-आ सू᳓र्यो भात्य् उ᳓च्छिष्टे ऽहोरात्रे᳓ अ᳓पि त᳓न् म᳓यि ॥
+आ᳓ सू᳓र्यो भात्य् उ᳓च्छिष्टे ऽहोरात्रे᳓ अ᳓पि त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

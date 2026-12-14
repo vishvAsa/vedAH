@@ -26,7 +26,7 @@ Sagacious builders of the car, cleaver and skilful artisans,-- Make all the men 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓ धी᳓वानो रथकाराः᳓ कर्मा᳓रा ये᳓ मनीषि᳓णः ।  
-उपस्ती᳓न् पर्ण म᳓ह्यं त्वं स᳓र्वान् कृण्व् अभि᳓तो ज᳓नान् ॥
+उपस्ती᳓न् पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान् कृण्व् अभि᳓तो ज᳓नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

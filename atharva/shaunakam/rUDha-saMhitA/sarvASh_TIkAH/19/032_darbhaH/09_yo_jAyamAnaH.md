@@ -37,7 +37,7 @@ He who first born fixed earth in her position, he who established heaven and air
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 यो᳓ जा᳓यमानः पृथिवी᳓म् अ᳓दृंहद् यो᳓ अ᳓स्तभ्नाद् अन्त᳓रिक्षं दि᳓वं च ।  
-यं᳓ बिभ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नो ऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
+यं᳓ बि᳓भ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नो ऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

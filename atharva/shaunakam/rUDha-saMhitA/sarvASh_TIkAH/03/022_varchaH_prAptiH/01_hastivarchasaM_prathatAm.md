@@ -36,7 +36,7 @@ Famed be the Elephant's strength, the lofty glory, which out of Aditi's body too
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 हस्तिवर्चसं᳓ प्रथतां बृह᳓द् य᳓शो अ᳓दित्या य᳓त् तन्वः᳙ संबभू᳓व ।  
-त᳓त् सर्वे स᳓म् अदुर् म᳓ह्यम् एत᳓द् वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
+त᳓त् स᳓र्वे स᳓म् अदुर् म᳓ह्यम् एत᳓द् वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

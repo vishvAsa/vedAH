@@ -46,7 +46,7 @@ Set on this grass thou hast become a victim. Fathers shall know thee yonder when
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ए᳓दं᳓ बर्हि᳓र् असदो मे᳓ध्यो ऽभूः प्र᳓ति त्वा जानन्तु पित᳓रः प᳓रेतम् ।  
-यथापरु᳓ तन्व᳙१ं सं᳓ भरस्व गात्राणि ते ब्र᳓ह्मणा कल्पयामि ॥
+यथापरु᳓ तन्व᳙१ं सं᳓ भरस्व गा᳓त्राणि ते ब्र᳓ह्मणा कल्पयामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -25,7 +25,7 @@ I free her: he who sees, within my bosom, my heart's nest knows how her fair for
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अहं᳓ वि᳓ ष्यामि म᳓यि रूप᳓म् अस्या वे᳓दद् इ᳓त् पश्यन् म᳓नसः कुला᳓यम् ।  
+अहं᳓ वि᳓ ष्यामि म᳓यि रूप᳓म् अस्या वे᳓दद् इ᳓त् प᳓श्यन् म᳓नसः कुला᳓यम् ।  
 न᳓ स्ते᳓यम् अद्मि म᳓नसो᳓द् अमुच्ये स्वयं᳓ श्रथ्नानो᳓ व᳓रुणस्य पा᳓शान् ॥
 </details>
 

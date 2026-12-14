@@ -27,7 +27,7 @@ Whose straight-reined car that keeps the track of goodness assails and ruins him
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓यो र᳓थः सत्य᳓वर्त्म र्जु᳓रश्मिर् मिथुया᳓ च᳓रन्तम् अभिया᳓ति दूष᳓यन् ।  
-स्तौ᳓मि मित्रा᳓व᳓रुणौ नाथितो᳓ जोहवीमि तौ नो मुञ्चतम् अं᳓हसः ॥
+स्तौ᳓मि मित्रा᳓व᳓रुणौ नाथितो᳓ जोहवीमि तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

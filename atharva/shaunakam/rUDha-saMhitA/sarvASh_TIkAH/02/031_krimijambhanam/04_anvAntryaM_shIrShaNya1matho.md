@@ -35,7 +35,7 @@ The worm that lives within the ribs, within the bowels, in the head. Avaskava an
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ᳓न्वान्त्र्यं शी᳓र्षण्य᳙१म् अ᳓थो पा᳓र्ष्टेयं क्रि᳓मीन् ।  
+अ᳓न्वान्त्र्यं शीर्षण्य᳙१म् अ᳓थो पा᳓र्ष्टेयं क्रि᳓मीन् ।  
 अवस्कवं᳓ व्यध्वरं᳓ क्रि᳓मीन् व᳓चसा जम्भयामसि ॥
 </details>
 

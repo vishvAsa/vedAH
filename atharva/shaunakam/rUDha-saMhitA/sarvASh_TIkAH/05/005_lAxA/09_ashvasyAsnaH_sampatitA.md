@@ -35,7 +35,7 @@ Issuing from the horse's blood away she glided to the trees. Become a winged wat
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓श्वस्यास्नः᳓ सं᳓पतिता सा᳓ वृक्षाँ᳓ अभि᳓ सिष्यदे ।  
-सरा᳓ पतत्रिणी भूत्वा᳓ सा᳓ न ए᳓ह्य् अरुन्धति ॥
+सरा᳓ पतत्रि᳓णी भूत्वा᳓ सा᳓ न ए᳓ह्य् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

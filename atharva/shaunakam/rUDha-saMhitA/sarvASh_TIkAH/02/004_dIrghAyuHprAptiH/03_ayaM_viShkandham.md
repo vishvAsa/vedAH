@@ -23,7 +23,7 @@ This overcomes Vishkandha, this chases the greedy fiends away: May this our pana
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयं᳓ वि᳓ष्कन्धं सहते ऽयं᳓ बाधते᳓ अत्त्रि᳓णः ।  
+अयं᳓ वि᳓ष्कन्धं सहते ऽयं᳓ बाधते अत्त्रि᳓णः ।  
 अयं᳓ नो विश्व᳓भेषजो जङ्गिडः᳓ पात्व् अं᳓हसः ॥
 </details>
 

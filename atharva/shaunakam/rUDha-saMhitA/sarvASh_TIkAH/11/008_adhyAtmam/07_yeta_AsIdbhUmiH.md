@@ -26,7 +26,7 @@ He may account himself well versed in ancient time who knows by name. The earth 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓त᳓ आ᳓सीद् भू᳓मिः पू᳓र्वा या᳓म् अद्धात᳓य इ᳓द् विदुः᳓ ।  
-यः᳓ वै᳓ तां विद्या᳓न् नाम᳓था स᳓ मन्येत पुराणवि᳓त् ॥
+यः᳓ वै᳓ तां᳓ विद्या᳓न् नाम᳓था स᳓ मन्येत पुराणवि᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

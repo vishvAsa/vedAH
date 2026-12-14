@@ -26,7 +26,7 @@ Indra the rescuer, Indra the helper, Indra the brave who hears each invocation, 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 त्राता᳓रम् इ᳓न्द्रम् अविता᳓रम् इ᳓न्द्रं ह᳓वेहवे सुह᳓वं शू᳓रम् इ᳓न्द्रम् ।  
-हुवे᳓ नु शक्रं᳓ पुरुहूत᳓म् इ᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान् कृणोतु ॥
+हुवे᳓ नु᳓ शक्रं᳓ पुरुहूत᳓म् इ᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान् कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -22,7 +22,7 @@ All Rivers who have Sindhu for your Lady, Sindhu for your Queen, Give us the bal
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिन्धुपत्नीः सि᳓न्धुराज्ञीः स᳓र्वा या᳓ नद्य᳙१ स्थ᳓न ।  
+सि᳓न्धुपत्नीः सि᳓न्धुराज्ञीः स᳓र्वा या᳓ नद्य᳙१ स्थ᳓न ।  
 दत्त᳓ नस् त᳓स्य भेषजं᳓ ते᳓ना वो भुनजामहै ॥
 </details>
 

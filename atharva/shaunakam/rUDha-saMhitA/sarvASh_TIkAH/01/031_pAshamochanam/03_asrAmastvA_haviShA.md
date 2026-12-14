@@ -30,7 +30,7 @@ I, free from stiffness, serve thee with oblation, not lame I sacri- fice with oi
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓स्रामस् त्वा हवि᳓षा यजाम्य् अ᳓श्लोणस् त्वा घृते᳓न जुहोमि ।  
-य᳓ आ᳓शानाम् आशापाल᳓स् तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓म् एह᳓ वक्षत् ॥
+य᳓ आ᳓शानाम् आशापाल᳓स् तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓म् ए᳓ह᳓ वक्षत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

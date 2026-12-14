@@ -29,7 +29,7 @@ May these preserve him for thee. Here I offer t o these the molten butter as obl
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता᳓स् ते रक्षन्तु त᳓व तु᳓भ्यम् एतं᳓ ताभ्य आ᳓ज्यं हवि᳓र् इदं᳓ जुहोमि ॥
+ता᳓स् ते रक्षन्तु त᳓व तु᳓भ्यम् एतं᳓ ता᳓भ्य आ᳓ज्यं हवि᳓र् इदं᳓ जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

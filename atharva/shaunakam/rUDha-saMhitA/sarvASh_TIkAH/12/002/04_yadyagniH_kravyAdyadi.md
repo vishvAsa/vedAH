@@ -29,7 +29,7 @@ If the corpse-eating Agni, or a tiger leaving his lair, hath entered this our ho
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓द्य् अग्निः᳓ क्रव्या᳓द् य᳓दि वा᳓ व्याघ्र᳓ इमं᳓ गोष्ठं᳓ प्रविवे᳓शा᳓न्योकाः ।  
+य᳓द्य् अग्निः᳓ क्रव्या᳓द् य᳓दि वा व्याघ्र᳓ इमं᳓ गोष्ठं᳓ प्रविवे᳓शा᳓न्योकाः ।  
 तं᳓ मा᳓षाज्यं कृत्वा᳓ प्र᳓ हिणोमि दूरं᳓ स᳓ गछत्व् अप्सुष᳓दो᳓ ऽप्य् अग्नी᳓न् ॥
 </details>
 

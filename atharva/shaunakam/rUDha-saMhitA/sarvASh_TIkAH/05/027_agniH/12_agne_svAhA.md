@@ -40,7 +40,7 @@ may all the gods enjoy this offering.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने स्वा᳓हा कृणुहि जातवेदः ।  
+अ᳓ग्ने स्वा᳓हा कृणुहि जातवेदः ।  
 इ᳓न्द्राय यज्ञं᳓ वि᳓श्वे देवा᳓ हवि᳓र् इदं᳓ जुषन्ताम् ॥
 </details>
 

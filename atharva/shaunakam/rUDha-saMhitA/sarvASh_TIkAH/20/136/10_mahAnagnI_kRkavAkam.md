@@ -11,7 +11,7 @@ Arnica cum fuste gallum circumcurrit. Nos nescimus quae bestia pudendum muliebre
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 महानग्नी᳓ कृकवाकं श᳓म्यया प᳓रि धावति ।  
-अयं᳓ न विद्म᳓ यो᳓ मृगः᳓ शीर्ष्णा᳓ हरति धा᳓णिकाम् ॥
+अयं᳓ न᳓ विद्म᳓ यो᳓ मृगः᳓ शीर्ष्णा᳓ हरति धा᳓णिकाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

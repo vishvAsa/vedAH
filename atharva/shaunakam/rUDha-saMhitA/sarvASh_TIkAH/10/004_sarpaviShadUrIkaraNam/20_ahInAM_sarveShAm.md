@@ -19,7 +19,7 @@ Let the floods hurry on and bear the poison of all snakes afar. Tiraschirajis ha
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ᳓हीनां स᳓र्वेषां विषं᳓ प᳓रा वहन्तु सिन्धवः ।  
+अ᳓हीनां स᳓र्वेषां विषं᳓ प᳓रा वहन्तु सि᳓न्धवः ।  
 हता᳓स् ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ॥
 </details>
 

@@ -24,7 +24,7 @@ Who pierced the seven openings in the head? Who made these ears, these nostrils,
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 कः᳓ सप्त᳓ खा᳓नि वि᳓ ततर्द शीर्ष᳓णि क᳓र्णाव् इमौ᳓ ना᳓सिके च᳓क्षणी मु᳓खम् ।  
-ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्न᳓नि च᳓तुष्पादो द्विप᳓दो यन्ति या᳓मम् ॥
+ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्न᳓नि च᳓तुष्पादो द्विप᳓दो य᳓न्ति या᳓मम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

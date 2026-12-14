@@ -25,7 +25,7 @@ Him who, unharmed, would injure us, and him who, harmed, would do us harm, I lay
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳓ नो दिप्सा᳓द् अ᳓दिप्सतो दि᳓प्सतो य᳓श् च दि᳓प्सति ।  
+यो᳓ नो दि᳓प्साद् अ᳓दिप्सतो दि᳓प्सतो य᳓श् च दि᳓प्सति ।  
 वैश्वानर᳓स्य दं᳓ष्ट्रयोर् अग्ने᳓र् अ᳓पि दधामि त᳓म् ॥
 </details>
 

@@ -44,7 +44,7 @@ From his dead hand I take the bow he carried, together with his. power and stren
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ध᳓नुर् ह᳓स्ताद् आद᳓दानो मृत᳓स्य सह᳓ क्षत्रे᳓ण व᳓र्चसा ब᳓लेन ।  
-समा᳓गृभाय व᳓सु भूरि पुष्ट᳓म् अर्वा᳓ङ् त्व᳓म् ए᳓ह्य् उ᳓प जीवलोक᳓म् ॥
+समा᳓गृभाय व᳓सु भू᳓रि पुष्ट᳓म् अर्वा᳓ङ् त्व᳓म् ए᳓ह्य् उ᳓प जीवलोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

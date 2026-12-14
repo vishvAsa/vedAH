@@ -12,7 +12,7 @@ as attendant from the intermediate direction of the fixed quarter; not
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रुद्र᳓ एनम् इष्वासो᳓ ध्रुवा᳓या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न भवो᳓ ने᳓शानो ॥
+रुद्र᳓ एनम् इष्वासो᳓ ध्रुवा᳓या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न᳓ भवो᳓ ने᳓शानो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

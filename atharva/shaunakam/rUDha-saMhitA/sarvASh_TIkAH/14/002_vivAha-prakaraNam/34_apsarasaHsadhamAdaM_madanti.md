@@ -26,7 +26,7 @@ Apsarases rejoice and feast together between the sun and place of sacrificing. T
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप्सर᳓सः सधमादं मदन्ति हविर्धा᳓नम् अन्तरा᳓ सू᳓र्यं च ।  
+अप्सर᳓सः सधमा᳓दं मदन्ति हविर्धा᳓नम् अन्तरा᳓ सू᳓र्यं च ।  
 ता᳓स् ते जनि᳓त्रम् अभि᳓ ताः᳓ प᳓रेहि न᳓मस् ते गन्धर्वर्तु᳓ना कृणोमि ॥
 </details>
 

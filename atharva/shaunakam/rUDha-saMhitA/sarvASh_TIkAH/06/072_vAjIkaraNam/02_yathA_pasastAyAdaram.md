@@ -25,7 +25,7 @@ Velut penis (tayadarus quem ventus permagnum fecit, quantus. est onagri penis, t
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓था प᳓सस् तायादरं᳓ वा᳓तेन स्थूलभं᳓ कृत᳓म् ।  
-या᳓वत् परस्व᳓तः प᳓सस् ता᳓वत् ते वर्धतां प᳓सः ॥
+या᳓वत् प᳓रस्वतः प᳓सस् ता᳓वत् ते वर्धतां प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

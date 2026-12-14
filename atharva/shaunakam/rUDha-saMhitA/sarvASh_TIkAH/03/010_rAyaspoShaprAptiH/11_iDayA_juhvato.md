@@ -28,7 +28,7 @@ With fatness and libation we sacrifice and adore the Gods. Wealthy in kine may w
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 इ᳓डया जु᳓ह्वतो वयं᳓ देवा᳓न् घृत᳓वता यजे ।  
-गृहा᳓न् अ᳓लुभ्यतो वयं᳓ सं विशेमो᳓प गो᳓मतः ॥
+गृहा᳓न् अ᳓लुभ्यतो वयं᳓ सं᳓ विशेमो᳓प गो᳓मतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

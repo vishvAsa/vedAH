@@ -31,7 +31,7 @@ Waters, send Agni forward to the Fathers: let them accept the sacrifice I offer.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ᳓पो अग्निं᳓ प्र᳓ हिणुत पितॄ᳓ँर् उ᳓पेमं᳓ यज्ञं᳓ पित᳓रो मे जुषन्ताम् ।  
+आ᳓पो अग्निं᳓ प्र᳓ हिणुत पितॄँ᳓र् उ᳓पेमं᳓ यज्ञं᳓ पित᳓रो मे जुषन्ताम् ।  
 आ᳓सीनाम् ऊ᳓र्जम् उ᳓प ये᳓ स᳓चन्ते ते᳓ नो रयिं᳓ स᳓र्ववीरं नि᳓ यछान् ॥
 </details>
 

@@ -25,7 +25,7 @@ Bestow thou life on him, O Jatavedas. Store him with future progeny, O Tvashtar.
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 आ᳓युर् अस्मै᳓ धेहि जातवेदः प्रजां᳓ त्वष्टर् अधिनि᳓धेहि अस्मै᳓ ।  
-राय᳓स् पो᳓षं सवितर् आ᳓ सुवास्मै᳓ शतं᳓ जीवा᳓ति शर᳓दस् त᳓वाय᳓म् ॥
+राय᳓स् पो᳓षं सवितर् आ᳓ सुवास्मै᳓ शतं᳓ जीवाति शर᳓दस् त᳓वाय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

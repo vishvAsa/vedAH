@@ -11,7 +11,7 @@ Maiden, it truly is not so as thou, O maiden, fanciest. Two are thy mother's ray
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 मातु᳓ष्टे᳓ किरणौ द्वौ᳓ नि᳓वृत्तः पु᳓रुषानृते ।  
-न᳓ वै कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
+न᳓ वै᳓ कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

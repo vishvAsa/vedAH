@@ -22,7 +22,7 @@ Even if ten former husbands--none a Brahman--had espoused a dame, And then a Bra
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 उत᳓ य᳓त् प᳓तयो द᳓श स्त्रियाः᳓ पू᳓र्वे अ᳓ब्राह्मणाः ।  
-ब्रह्मा᳓ चेद् ध᳓स्तम् अ᳓ग्रहीत् स᳓ एव᳓ प᳓तिर् एकधा᳓ ॥
+ब्रह्मा᳓ चे᳓द् ध᳓स्तम् अ᳓ग्रहीत् स᳓ एव᳓ प᳓तिर् एकधा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

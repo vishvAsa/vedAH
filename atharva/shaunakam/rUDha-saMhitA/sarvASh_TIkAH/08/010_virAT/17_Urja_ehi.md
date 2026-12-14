@@ -27,7 +27,7 @@ Waters from Vamdevya come, from Yajnayajniya sacrifice.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ᳓र्ज ए᳓हि स्व᳓ध एहि सू᳓नृत ए᳓ही᳓रावत्य् ए᳓ही᳓ति ॥
+ऊ᳓र्ज ए᳓हि स्व᳓ध ए᳓हि सू᳓नृत ए᳓ही᳓रावत्य् ए᳓ही᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

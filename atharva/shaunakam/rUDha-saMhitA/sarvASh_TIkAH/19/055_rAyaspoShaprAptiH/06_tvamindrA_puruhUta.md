@@ -43,7 +43,7 @@ Protect my company, protect its courteous members, courteous. God! Only through 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वाम् इन्द्रा पुरुहूत वि᳓श्वम् आ᳓युर् व्य् अ᳙श्नवन् ।  
+त्वा᳓म् इन्द्रा पुरुहूत वि᳓श्वम् आ᳓युर् व्य् अ᳙श्नवन् ।  
 अ᳓हरहर् बलि᳓म् इ᳓त् ते ह᳓रन्तो᳓ ऽश्वायेव ति᳓ष्ठते घास᳓म् अग्ने ॥
 </details>
 

@@ -23,7 +23,7 @@ Whate'er I eat I swallow up, even as the sea that swallows all. Swallowing that 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓द् गि᳓रामि सं᳓ गि᳓रामि समुद्र᳓ इव संगिरः᳓ ।  
+य᳓द् गि᳓रामि सं᳓ गिरामि समुद्र᳓ इव संगिरः᳓ ।  
 प्राणा᳓न् अमु᳓ष्य संगी᳓र्य सं᳓ गिरामो अमु᳓म् वय᳓म् ॥
 </details>
 

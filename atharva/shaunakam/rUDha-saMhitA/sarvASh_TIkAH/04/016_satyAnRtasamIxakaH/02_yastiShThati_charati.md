@@ -35,7 +35,7 @@ If a man stands or walks or moves in secret, goes to his lying- down or his upri
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓स् ति᳓ष्ठति च᳓रति य᳓श् च वञ्चति यो᳓ निला᳓यं च᳓रति यः᳓ प्रत᳓ङ्कम् ।  
+य᳓स् ति᳓ष्ठति च᳓रति य᳓श् च व᳓ञ्चति यो᳓ निला᳓यं च᳓रति यः᳓ प्रत᳓ङ्कम् ।  
 द्वौ᳓ संनिष᳓द्य य᳓न् मन्त्र᳓येते रा᳓जा त᳓द् वेद व᳓रुणस् तृती᳓यः ॥
 </details>
 

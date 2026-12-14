@@ -25,7 +25,7 @@ Let thy bright smoke envelop thee, spread forth, O Bright One, in the sky. For, 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 त्वेष᳓स् ते धूम᳓ ऊर्णोतु दिवि᳓ षं᳓ छुक्र᳓ आ᳓ततः ।  
-सू᳓रो न᳓ हि᳓ द्युता᳓ त्वं कृपा᳓ पावक रो᳓चसे ॥
+सू᳓रो न᳓ हि᳓ द्युता᳓ त्वं᳓ कृपा᳓ पावक रो᳓चसे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

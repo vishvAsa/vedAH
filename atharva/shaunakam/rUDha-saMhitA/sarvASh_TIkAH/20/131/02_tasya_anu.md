@@ -10,7 +10,7 @@ crush it and let it be destroyed.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त᳓स्य अनु नि᳓भञ्जनम् ॥
+त᳓स्य अ᳓नु नि᳓भञ्जनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

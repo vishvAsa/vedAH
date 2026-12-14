@@ -52,7 +52,7 @@ at the break of day, along with the lights.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिंश᳓द् धा᳓मा वि᳓ राजति वा᳓क् पतङ्गो᳓ अशिश्रि᳓यत् ।  
+त्रिंश᳓द् धा᳓मा वि᳓ राजति वा᳓क् पतङ्गो᳓ अशिश्रियत् ।  
 प्र᳓ति व᳓स्तोर् अ᳓हर् द्यु᳓भिः ॥
 </details>
 

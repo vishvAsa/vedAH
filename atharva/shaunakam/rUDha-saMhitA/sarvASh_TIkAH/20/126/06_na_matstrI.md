@@ -11,7 +11,7 @@ No dame hath ampler charms than I, or greater wealth of love's delights. None wi
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 न᳓ म᳓त् स्त्री᳓ सुभस᳓त्तरा न᳓ सुया᳓शुतरा भुवत् ।  
-न᳓ म᳓त् प्र᳓तिच्यवीयसी न᳓ स᳓क्थ्य् उ᳓द्यमीयसी वि᳓श्वस्माद् इन्द्र उ᳓त्तरः ॥
+न᳓ म᳓त् प्र᳓तिच्यवीयसी न᳓ स᳓क्थ्य् उ᳓द्यमीयसी वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

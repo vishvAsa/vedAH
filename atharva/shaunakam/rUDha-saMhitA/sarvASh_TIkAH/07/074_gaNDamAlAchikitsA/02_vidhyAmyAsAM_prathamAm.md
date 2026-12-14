@@ -24,7 +24,7 @@ I pierce the foremost one of these, I perforate the middlemost, And here I cut t
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि᳓ध्याम्य् आसां प्रथमां᳓ विध्यामि उत᳓ मध्यमा᳓म् ।  
+वि᳓ध्याम्य् आसां प्रथमां᳓ वि᳓ध्यामि उत᳓ मध्यमा᳓म् ।  
 इदं᳓ जघन्या᳙म् आसाम् आ᳓ छिनद्मि स्तु᳓काम् इव ॥
 </details>
 

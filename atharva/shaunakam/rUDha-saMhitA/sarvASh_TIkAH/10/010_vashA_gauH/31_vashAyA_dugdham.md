@@ -23,7 +23,7 @@ When these, Sadhyas and Vasus, have drunk the out-pourings of the Cow, They in t
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वशा᳓या दुग्धं᳓ पीत्वा᳓ साध्या᳓ व᳓सवश् च ये ।  
+वशा᳓या दुग्धं᳓ पीत्वा᳓ साध्या᳓ व᳓सवश् च ये᳓ ।  
 ते᳓ वै᳓ ब्रध्न᳓स्य विष्ट᳓पि प᳓यो अस्या उ᳓पासते ॥
 </details>
 

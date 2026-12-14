@@ -22,7 +22,7 @@ Indra and Pushan have gone forth along the ways on every side. To-day those host
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 प᳓रि व᳓र्त्मानि सर्व᳓त इ᳓न्द्रः पूषा᳓ च सस्रतुः ।  
-मु᳓ह्यन्त्व् अद्या᳓मूः᳓ से᳓ना अमित्राणां परस्तरा᳓म् ॥
+मु᳓ह्यन्त्व् अद्या᳓मूः᳓ से᳓ना अमि᳓त्राणां परस्तरा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

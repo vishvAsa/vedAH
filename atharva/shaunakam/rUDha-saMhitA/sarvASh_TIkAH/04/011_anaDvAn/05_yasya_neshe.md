@@ -28,7 +28,7 @@ That which not sacrifice nor sacrificer, not giver nor receiver rules and govern
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓स्य नेशे यज्ञ᳓पतिर् न᳓ यज्ञो᳓ ना᳓स्य दातेशे न᳓ प्रतिग्रहीता᳓ ।  
+य᳓स्य ने᳓शे यज्ञ᳓पतिर् न᳓ यज्ञो᳓ ना᳓स्य दातेशे न᳓ प्रतिग्रहीता᳓ ।  
 यो᳓ विश्वजि᳓द् विश्वभृ᳓द् विश्व᳓कर्मा घर्मं᳓ नो ब्रूत यतम᳓श् च᳓तुष्पात् ॥
 </details>
 

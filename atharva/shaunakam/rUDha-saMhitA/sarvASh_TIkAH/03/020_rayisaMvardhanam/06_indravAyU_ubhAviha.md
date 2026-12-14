@@ -30,7 +30,7 @@ Both Indra here and Vayu we invoke with an auspicious call, That in assembly all
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 इन्द्रवायू᳓ उभा᳓व् इह᳓ सुह᳓वेह᳓ हवामहे ।  
-य᳓था नः स᳓र्व इ᳓ज् ज᳓नः सं᳓गत्यां सुम᳓ना असद् दा᳓नकामश् च नो भु᳓वत् ॥
+य᳓था नः स᳓र्व इ᳓ज् ज᳓नः सं᳓गत्यां सुम᳓ना अ᳓सद् दा᳓नकामश् च नो भु᳓वत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

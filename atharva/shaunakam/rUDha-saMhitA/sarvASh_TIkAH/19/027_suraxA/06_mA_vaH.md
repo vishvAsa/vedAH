@@ -28,7 +28,7 @@ Let not magicians mar your heat, your vital or diffusive breath. Brilliant and a
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 मा᳓ वः प्राणं᳓ मा᳓ वो ऽपानं᳓ मा᳓ ह᳓रो मायि᳓नो दभन् ।  
-भ्राजन्तो विश्व᳓वेदसो देवा᳓ दै᳓व्येन धावत ॥
+भ्रा᳓जन्तो विश्व᳓वेदसो देवा᳓ दै᳓व्येन धावत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

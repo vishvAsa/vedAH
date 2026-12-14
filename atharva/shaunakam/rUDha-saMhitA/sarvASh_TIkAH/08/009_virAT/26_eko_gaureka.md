@@ -25,7 +25,7 @@ One is the Cow, one is the Single Spirit, one is the law, single are benediction
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एको᳓ गौ᳓र् ए᳓क एकऋषि᳓र् ए᳓कं धा᳓मैकधा᳓शि᳓षः ।  
+ए᳓को गौ᳓र् ए᳓क एकऋषि᳓र् ए᳓कं धा᳓मैकधा᳓शि᳓षः ।  
 यक्षं᳓ पृथिव्या᳓म् एकवृ᳓द् एकर्तु᳓र् ना᳓ति रिच्यते ॥
 </details>
 

@@ -39,7 +39,7 @@ distressed, I praise Indra, I call upon him repeatedly: may he release us from d
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः᳓ संग्रामा᳓न् नयति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि ।  
+यः᳓ संग्रामा᳓न् न᳓यति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि ।  
 स्तौ᳓मी᳓न्द्रं नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्व् अंहसः ॥
 </details>
 

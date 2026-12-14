@@ -21,7 +21,7 @@ How many cows, O Narada, knowest thou, born among man- kind I ask thee who dost 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क᳓ति नु᳓ वशा᳓ नारद या᳓स् त्वं᳓ वेत्थ मनुष्यजाः᳓ ।  
+क᳓ति नु᳓ वशा᳓ नारद या᳓स् त्वं᳓ वे᳓त्थ मनुष्यजाः᳓ ।  
 ता᳓स् त्वा पृछामि विद्वां᳓सं क᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणः ॥
 </details>
 

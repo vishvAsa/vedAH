@@ -23,7 +23,7 @@ Enjoyments, pleasures, and delights, gladness, and rapturous ecstasies. Laughter
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 आनन्दा᳓ मो᳓दाः प्रमु᳓दो ऽभिमोदमु᳓दश् च ये᳓ ।  
-हसो᳓ नरिष्टा नृत्ता᳓नि श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
+हसो᳓ नरि᳓ष्टा नृत्ता᳓नि श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

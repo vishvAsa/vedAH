@@ -32,7 +32,7 @@ Now from the bond of Varuna I loose thee, wherein the blessed Savitar hath bound
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 प्र᳓ त्वा मुञ्चामि व᳓रुणस्य पा᳓शाद् ये᳓न त्वा᳓बध्नात् सविता᳓ सुशे᳓वाः ।  
-उरुं᳓ लोकं᳓ सुग᳓म् अ᳓त्र प᳓न्थां कृणोमि तु᳓भ्यं सह᳓पत्न्यै वधु ॥
+उरुं᳓ लोकं᳓ सुग᳓म् अ᳓त्र प᳓न्थां कृणो᳓मि तु᳓भ्यं सह᳓पत्न्यै वधु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

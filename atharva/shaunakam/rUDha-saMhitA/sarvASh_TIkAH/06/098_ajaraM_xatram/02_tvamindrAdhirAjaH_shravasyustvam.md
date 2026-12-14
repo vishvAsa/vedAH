@@ -30,7 +30,7 @@ Thou fain for glory, an imperial ruler, hast won dominion over men, O Indra, Of 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 त्व᳓म् इन्द्राधिराजः᳓ श्रवस्यु᳓स् त्वं᳓ भूर् अभि᳓भूतिर् ज᳓नानाम् ।  
-त्वं᳓ दै᳓वीर् विश इमा᳓ वि᳓ राजा᳓युष्मत् क्षत्र᳓म् अज᳓रं ते अस्तु ॥
+त्वं᳓ दै᳓वीर् वि᳓श इमा᳓ वि᳓ राजा᳓युष्मत् क्षत्र᳓म् अज᳓रं ते अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

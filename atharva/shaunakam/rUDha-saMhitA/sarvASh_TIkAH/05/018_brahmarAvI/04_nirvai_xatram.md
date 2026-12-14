@@ -26,7 +26,7 @@ She takes away his strength, she mars his splendour, she ruins everything like f
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि᳓र् वै᳓ क्षत्रं᳓ न᳓यति हन्ति व᳓र्चो ऽग्नि᳓र् इवा᳓रब्धो वि᳓ दुनोति स᳓र्वम् ।  
+नि᳓र् वै᳓ क्षत्रं᳓ न᳓यति ह᳓न्ति व᳓र्चो ऽग्नि᳓र् इवा᳓रब्धो वि᳓ दुनोति स᳓र्वम् ।  
 यो᳓ ब्राह्मणं᳓ म᳓न्यते अ᳓न्नम् एव᳓ स᳓ विष᳓स्य पिबति तैमात᳓स्य ॥
 </details>
 

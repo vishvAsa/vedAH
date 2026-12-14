@@ -53,7 +53,7 @@ Thou like a well-wrought cup, O Night, art lovely: thou, a. young maid, art form
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 भद्रा᳓सि रात्रि चमसो᳓ न᳓ विष्टो᳓ वि᳓ष्वङ् गो᳓रूपं युवति᳓र् बिभर्षि ।  
-च᳓क्षुष्मती मे उशती᳓ व᳓पूम्षि प्र᳓ति त्वं᳓ दिव्या᳓ न᳓ क्षाम् अमुक्थाः ॥
+च᳓क्षुष्मती मे उशती᳓ व᳓पूम्षि प्र᳓ति त्वं᳓ दिव्या᳓ न᳓ क्षा᳓म् अमुक्थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -53,7 +53,7 @@ Offer to Yama, to the King, butter and milk in sacrifice. So may he grant that w
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमाय घृत᳓वत् प᳓यो रा᳓ज्ञे हवि᳓र् जुहोतन ।  
+यमा᳓य घृत᳓वत् प᳓यो रा᳓ज्ञे हवि᳓र् जुहोतन ।  
 स᳓ नो जीवे᳓ष्व् आ᳓ यमेद् दीर्घ᳓म् आ᳓युः प्र᳓ जीव᳓से ॥
 </details>
 

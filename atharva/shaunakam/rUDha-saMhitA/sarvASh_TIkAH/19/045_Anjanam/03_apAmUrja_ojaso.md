@@ -26,7 +26,7 @@ Increasing from the Waters' strength and vigour, sprung into life from Agni Jata
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अपा᳓म् ऊर्ज᳓ ओ᳓जसो वावृधान᳓म् अग्ने᳓र् जात᳓म् अ᳓धि जात᳓वेदसः ।  
-च᳓तुर्वीरं पर्वती᳓यं य᳓द् आ᳓ञ्जनं दि᳓शः प्रदिशः करद् इ᳓च् छिवा᳓स् ते ॥
+च᳓तुर्वीरं पर्वती᳓यं य᳓द् आ᳓ञ्जनं दि᳓शः प्रदि᳓शः करद् इ᳓च् छिवा᳓स् ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -23,7 +23,7 @@ Fain would I be the lord of herds of cattle: may he who rules o'er riches send m
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अहं᳓ पशूना᳓म् अधिपा᳓ अ᳓सानि म᳓यि पुष्टं᳓ पुष्टप᳓तिर् दधातु ।  
+अहं᳓ पशूना᳓म् अधिपा᳓ असानि म᳓यि पुष्टं᳓ पुष्टप᳓तिर् दधातु ।  
 म᳓ह्यम् औ᳓दुम्बरो मणि᳓र् द्र᳓विणानि नि᳓ यछतु ॥
 </details>
 

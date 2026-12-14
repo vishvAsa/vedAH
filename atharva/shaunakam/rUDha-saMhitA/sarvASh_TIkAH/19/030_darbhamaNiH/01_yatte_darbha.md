@@ -28,7 +28,7 @@ Darbha, with that good shield of thine, of hundred guards tilt death in eld, Arm
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓त् ते दर्भ जरा᳓मृत्यु शतं᳓ व᳓र्मसु व᳓र्म ते ।  
-ते᳓नेमं᳓ वर्मि᳓णं कृत्वा᳓ सप᳓त्नां जहि᳓ वीर्यैः᳙ ॥
+ते᳓नेमं᳓ वर्मि᳓णं कृत्वा᳓ सप᳓त्नां जहि वीर्यैः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

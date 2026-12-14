@@ -22,7 +22,7 @@ Stay still, thou upper vein, stay still, thou lower, stay, thou midmost one, The
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ति᳓ष्ठावरे ति᳓ष्ठ पर उत᳓ त्वं᳓ तिष्ठ मध्यमे ।  
-कनिष्ठिका᳓ च ति᳓ष्ठति तिष्ठाद् इ᳓द् धम᳓निर् मही᳓ ॥
+कनिष्ठिका᳓ च ति᳓ष्ठति ति᳓ष्ठाद् इ᳓द् धम᳓निर् मही᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

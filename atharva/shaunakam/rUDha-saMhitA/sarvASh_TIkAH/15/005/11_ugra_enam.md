@@ -12,7 +12,7 @@ intermediate direction of the northern quarter; not śarva etc. etc.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उग्र᳓ एनं देव᳓ इष्वास᳓ उ᳓दीच्या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न भवो᳓ ने᳓शानो ॥
+उग्र᳓ एनं देव᳓ इष्वास᳓ उ᳓दीच्या दिशो᳓ अन्तर्देशा᳓द् अनुष्ठाता᳓नु तिष्ठति नै᳓नं शर्वो᳓ न᳓ भवो᳓ ने᳓शानो ॥
 </details>
 
 <details><summary>पदपाठः</summary>

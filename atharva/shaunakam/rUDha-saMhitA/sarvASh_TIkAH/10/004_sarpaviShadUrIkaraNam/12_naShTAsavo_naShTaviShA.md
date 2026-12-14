@@ -19,7 +19,7 @@ Bereft of life and poison they lie slain by bolt-armed Indra's hand. Indra and w
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नष्टा᳓सवो नष्ट᳓विषा हता᳓ इन्द्रेण वज्रि᳓णा ।  
+नष्टा᳓सवो नष्ट᳓विषा हता᳓ इ᳓न्द्रेण वज्रि᳓णा ।  
 जघा᳓ने᳓न्द्रो जघ्निमा᳓ वय᳓म् ॥
 </details>
 

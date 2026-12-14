@@ -22,7 +22,7 @@ Through whom did he spread waters out, through whom did he make Day to shine? Th
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-के᳓ना᳓पो अ᳓न्व् अतनुत के᳓नाहर् अकरोद् रुचे᳓ ।  
+के᳓ना᳓पो अ᳓न्व् अतनुत के᳓ना᳓हर् अकरोद् रुचे᳓ ।  
 उष᳓सं के᳓ना᳓न्व् ऐन्द्ध के᳓न सायंभवं᳓ ददे ॥
 </details>
 

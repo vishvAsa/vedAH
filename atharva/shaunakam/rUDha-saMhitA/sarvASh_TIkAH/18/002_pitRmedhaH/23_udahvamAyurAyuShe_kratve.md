@@ -28,7 +28,7 @@ I have recalled thy life to life, to being, power, and energy. Let thy soul go u
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 उ᳓द् अह्वम् आ᳓युर् आ᳓युषे क्र᳓त्वे द᳓क्षाय जीव᳓से ।  
-स्वा᳓न् गछतु ते म᳓नो अ᳓धा पितॄ᳓ँर् उ᳓प द्रव ॥
+स्वा᳓न् गछतु ते म᳓नो अ᳓धा पितॄँ᳓र् उ᳓प द्रव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

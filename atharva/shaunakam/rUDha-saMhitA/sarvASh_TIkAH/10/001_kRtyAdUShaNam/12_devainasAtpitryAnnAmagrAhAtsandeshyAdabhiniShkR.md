@@ -29,7 +29,7 @@ From mention of thy name, from sin against the Fathers or the Gods, These herbs 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 देवैनसा᳓त् पि᳓त्र्यान् नामग्राहा᳓त् संदेश्या᳙द् अभिनि᳓ष्कृतात् ।  
-मुञ्च᳓न्तु त्वा वीरु᳓धो वीर्येण ब्र᳓ह्मणा ऋग्भिः᳓ प᳓यसा ऋ᳓षीणाम् ॥
+मुञ्च᳓न्तु त्वा वीरु᳓धो वीर्ये᳙ण ब्र᳓ह्मणा ऋग्भिः᳓ प᳓यसा ऋ᳓षीणाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

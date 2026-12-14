@@ -25,7 +25,7 @@ Let the priest joyfully extol the limbs and members of the Bull Who moved and ro
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓ इ᳓न्द्र इव देवे᳓षु गो᳓ष्व् एति विवा᳓वदत् ।  
+य᳓ इ᳓न्द्र इव देवे᳓षु गो᳓ष्व् ए᳓ति विवा᳓वदत् ।  
 त᳓स्य ऋषभ᳓स्या᳓ङ्गानि ब्रह्मा᳓ सं᳓ स्तौतु भद्र᳓या ॥
 </details>
 

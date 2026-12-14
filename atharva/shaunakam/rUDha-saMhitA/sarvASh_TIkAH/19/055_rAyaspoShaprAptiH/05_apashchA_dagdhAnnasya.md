@@ -52,7 +52,7 @@ Never may I come short of food to feed me. Glory to Agni, Rudra, the consumer an
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓पश्चा दग्धा᳓न्नस्य भूयासम् ।  
-अन्नादा᳓यान्नपतये रुद्रा᳓य न᳓मो अग्न᳓ये ।  
+अन्नादा᳓या᳓न्नपतये रुद्रा᳓य न᳓मो अग्न᳓ये ।  
 सभ्यः᳓ सभां᳓ मे पाहि ये᳓ च सभ्याः᳓ सभास᳓दः ॥
 </details>
 

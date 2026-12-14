@@ -30,7 +30,7 @@ Like a tree struck by lightning may the man be withered from the root. Who curse
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳓ नः शपाद् अ᳓शपतः श᳓पतो य᳓श् च नः श᳓पात् ।  
+यो᳓ नः श᳓पाद् अ᳓शपतः श᳓पतो य᳓श् च नः श᳓पात् ।  
 वृक्ष᳓ इव विद्यु᳓ता हत᳓ आ᳓ मू᳓लाद् अ᳓नु शुष्यतु ॥
 </details>
 

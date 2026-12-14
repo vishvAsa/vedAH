@@ -30,7 +30,7 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ᳓पो य᳓द् वस् त᳓पस् ते᳓न तं᳓ प्रति तपत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+आ᳓पो य᳓द् वस् त᳓पस् ते᳓न तं᳓ प्र᳓ति तपत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

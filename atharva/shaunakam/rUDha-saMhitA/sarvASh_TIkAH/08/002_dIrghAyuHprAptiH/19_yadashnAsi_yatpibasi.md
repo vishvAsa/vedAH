@@ -21,7 +21,7 @@ Thy food, thy drink, whate'er they be corn grown by cultivation, milk, Food eata
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓द् अश्ना᳓सि य᳓त् पिबसि धान्यं᳙ कृष्याः᳓ प᳓यः ।  
+य᳓द् अश्ना᳓सि य᳓त् पि᳓बसि धान्यं᳙ कृष्याः᳓ प᳓यः ।  
 य᳓द् आद्य᳙१ं य᳓द् अनाद्यं᳓ स᳓र्वं ते अ᳓न्नम् अविषं᳓ कृणोमि ॥
 </details>
 

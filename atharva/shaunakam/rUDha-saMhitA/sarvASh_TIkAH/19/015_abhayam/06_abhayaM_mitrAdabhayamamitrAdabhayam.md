@@ -36,7 +36,7 @@ Safety be ours from friend and from the unfriendly, safety from what we know and
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓भयं मित्रा᳓द् अ᳓भयम् अमि᳓त्राद् अ᳓भयं ज्ञाता᳓द् अ᳓भयं पुरो᳓ यः᳓ ।  
-अ᳓भयं न᳓क्तम् अ᳓भयं दिवा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
+अ᳓भयं न᳓क्तम् अ᳓भयं दि᳓वा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

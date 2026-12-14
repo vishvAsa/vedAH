@@ -11,7 +11,7 @@ Magnopere delectata est arnica: ut equns solutus adveniens vocem edidit: Vaginam
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 महानग्न्य᳙तृप्नद्वि मो᳓क्रदद᳓स्थानासरन् ।  
-श᳓क्तिकान᳓ना स्वचम᳓शकं सक्तु प᳓द्यम ॥
+श᳓क्तिकान᳓ना स्वचम᳓शकं स᳓क्तु प᳓द्यम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

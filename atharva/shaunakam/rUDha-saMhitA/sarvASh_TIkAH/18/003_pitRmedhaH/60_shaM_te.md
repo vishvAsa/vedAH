@@ -59,7 +59,7 @@ Let the hoar-frost be sweet to thee. sweetly on thee the rain descend! O full of
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं ते नीहारो᳓ भवतु शं᳓ ते प्रुष्वा᳓व शीयताम् ।  
+शं᳓ ते नीहारो᳓ भवतु शं᳓ ते प्रुष्वा᳓व शीयताम् ।  
 शी᳓तिके शी᳓तिकावति ह्ला᳓दिके ह्ला᳓दिकावति ।  
 मण्डूक्य् अ᳙१प्सु᳓ शं᳓ भुव इमं᳓ स्व् अ᳙ग्निं᳓ शमय ॥
 </details>

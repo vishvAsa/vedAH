@@ -15,7 +15,7 @@ title = "६५ न च"
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न᳓ च प्रत्याहन्या᳓न् म᳓नसा त्वा᳓ प्रत्या᳓हन्मी᳓ति प्रत्या᳓हन्यात् ॥
+न᳓ च प्रत्याहन्या᳓न् म᳓नसा त्वा प्रत्या᳓हन्मी᳓ति प्रत्या᳓हन्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

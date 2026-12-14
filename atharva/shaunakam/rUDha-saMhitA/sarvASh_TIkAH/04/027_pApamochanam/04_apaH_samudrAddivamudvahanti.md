@@ -24,7 +24,7 @@ They who raised water from the sea to heaven and send it from the sky to earth i
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अपः᳓ समुद्रा᳓द् दि᳓वम् उ᳓द् वहन्ति दिव᳓स् पृथिवी᳓म् अभि᳓ ये᳓ सृज᳓न्ति ।  
-ये᳓ अद्भि᳓र् ई᳓शाना मरु᳓तश् चरन्ति ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
+ये᳓ अद्भि᳓र् ई᳓शाना मरु᳓तश् च᳓रन्ति ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

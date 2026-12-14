@@ -25,7 +25,7 @@ latter he also emends to *áv-*.⌋
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓द् वा कृणो᳓ष्य् ओ᳓षधीर् य᳓द् वा वर्षसि भद्र᳓या य᳓द् वा जन्य᳓म् अ᳓वीवृधः ॥
+य᳓द् वा कृणो᳓ष्य् ओ᳓षधीर् य᳓द् वा व᳓र्षसि भद्र᳓या य᳓द् वा जन्य᳓म् अ᳓वीवृधः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -24,7 +24,7 @@ If verily in every war the sages joy and exult in thee who win- nest treasures, 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓दि चिन् नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति विप्राः ।  
+य᳓दि चिन् नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति वि᳓प्राः ।  
 ओ᳓जीयः शुष्मिन्त् स्थिर᳓म् आ᳓ तनुष्व मा᳓ त्वा दभन् दुरे᳓वासः कशो᳓काः ॥
 </details>
 

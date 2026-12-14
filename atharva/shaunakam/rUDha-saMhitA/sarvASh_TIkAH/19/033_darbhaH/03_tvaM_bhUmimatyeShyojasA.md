@@ -33,7 +33,7 @@ Thou movest o'er the earth with vigour: lovely in sacrifice thou sittest on the 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं᳓ भूमिम् अ᳓त्य् एष्य् ओ᳓जसा त्वं᳓ वे᳓द्यां सीदसि चा᳓रुर् अध्वरे᳓ ।  
+त्वं᳓ भू᳓मिम् अ᳓त्य् एष्य् ओ᳓जसा त्वं᳓ वे᳓द्यां सीदसि चा᳓रुर् अध्वरे᳓ ।  
 त्वां᳓ पवि᳓त्रम् ऋ᳓षयो ऽभरन्त त्वं᳓ पुनीहि दुरिता᳓न्य् अस्म᳓त् ॥
 </details>
 

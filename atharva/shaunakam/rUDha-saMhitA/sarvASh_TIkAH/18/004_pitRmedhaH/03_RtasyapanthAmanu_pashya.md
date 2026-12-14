@@ -28,7 +28,7 @@ Carefully look on Sacrifice's pathway whereon the Angirases, the righteous, trav
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ऋत᳓स्य प᳓न्थाम् अ᳓नु पश्य साध्व् अ᳓ङ्गिरसः सुकृ᳓तो ये᳓न य᳓न्ति ।  
-ते᳓भिर् या᳓हि पथि᳓भिः स्वर्गं᳓ य᳓त्रादित्या᳓ म᳓धु भक्ष᳓यन्ति तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयस्व ॥
+ते᳓भिर् याहि पथि᳓भिः स्वर्गं᳓ य᳓त्रादित्या᳓ म᳓धु भक्ष᳓यन्ति तृती᳓ये ना᳓के अ᳓धि वि᳓ श्रयस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

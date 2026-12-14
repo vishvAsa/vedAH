@@ -26,7 +26,7 @@ Hurl your bolt, strong Gods, at the Yatudhana, him who makes ready roots and dea
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः᳓ कृत्याकृ᳓न् मूलकृ᳓द् यातुधा᳓नो नि᳓ त᳓स्मिन् धत्तं व᳓ज्रम् उग्रौ᳓ ।  
+यः᳓ कृत्याकृ᳓न् मूलकृ᳓द् यातुधा᳓नो नि᳓ त᳓स्मिन् धत्तं व᳓ज्रम् उग्रौ ।  
 या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 

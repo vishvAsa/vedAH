@@ -30,7 +30,7 @@ Here set us free, O holy ones, Adityas, by the right of Law. When striving, brin
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ऋत᳓स्य ऋते᳓नादित्या य᳓जत्रा मुञ्च᳓तेह᳓ नः ।  
-यज्ञं᳓ य᳓द् यज्ञवाहसः शिक्षन्तो नो᳓पशेकिम᳓ ॥
+यज्ञं᳓ य᳓द् यज्ञवाहसः शि᳓क्षन्तो नो᳓पशेकिम᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

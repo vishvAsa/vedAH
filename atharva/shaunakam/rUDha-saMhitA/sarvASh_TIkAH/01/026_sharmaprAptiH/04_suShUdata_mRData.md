@@ -27,7 +27,7 @@ Further us rightly, favour ye our bodies with your gracious love. Give thou our 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 सुषूद᳓त मृड᳓त मृड᳓या नस् तनू᳓भ्यो ।  
-म᳓यस् तोके᳓भ्यस् कृधि᳓ ॥
+म᳓यस् तोके᳓भ्यस् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

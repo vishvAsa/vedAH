@@ -19,7 +19,7 @@ Whither, etc. Thither let Indra lead me, let Indra bestow upon me power. All hai
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓त्र ब्रह्मवि᳓दो यान्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
+य᳓त्र ब्रह्मवि᳓दो या᳓न्ति दीक्ष᳓या त᳓पसा सह᳓ ।  
 इ᳓न्द्रो मा त᳓त्र नयतु ब᳓लम् इ᳓न्द्रो दधातु मे ।  
 इ᳓न्द्राय स्वा᳓हा ॥
 </details>

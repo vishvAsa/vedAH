@@ -24,7 +24,7 @@ Indra here verily hath rejoiced: let him bestow conspicuous wealth. May he draw 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयं᳓ पिपान इ᳓न्द्र इ᳓द् रयिं᳓ दधातु चेतनी᳓म् ।  
+अयं᳓ पि᳓पान इ᳓न्द्र इ᳓द् रयिं᳓ दधातु चेतनी᳓म् ।  
 अयं᳓ धेनुं᳓ सुदु᳓घां नि᳓त्यवत्सां व᳓शं दुहां विपश्चि᳓तं परो᳓ दिवः᳓ ॥
 </details>
 

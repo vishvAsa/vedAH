@@ -24,7 +24,7 @@ Thy scent which entered and possessed the lotus, the scent which they prepared a
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓स् ते गन्धः᳓ पु᳓ष्करम् आविवे᳓श यं᳓ संजभ्रुः᳓ सूर्या᳓या विवाहे᳓ ।  
-अ᳓मर्त्याः पृथिवि गन्ध᳓म् अ᳓ग्रे ते᳓न मा᳓ सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
+अ᳓मर्त्याः पृथिवि गन्ध᳓म् अ᳓ग्रे ते᳓न मा सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

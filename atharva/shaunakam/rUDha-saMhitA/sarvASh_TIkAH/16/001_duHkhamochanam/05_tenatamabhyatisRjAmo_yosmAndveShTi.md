@@ -28,7 +28,7 @@ With this we let him loose who hates us and whom we hate.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते᳓न त᳓म् अभ्य᳓तिसृजामो यो᳙३ ऽस्मा᳓न् द्वेष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+ते᳓न त᳓म् अभ्य᳓तिसृजामो यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

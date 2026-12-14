@@ -39,7 +39,7 @@ From all those bonds, O Varuna, release us, wherewith a man is bound at length a
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 प्रा᳓स्म᳓त् पा᳓शान् वरुण मुञ्च स᳓र्वान् यैः᳓ समामे᳓ बध्य᳓ते यै᳓र् व्यामे᳓ ।  
-अ᳓धा जीवेम शर᳓दं शतानि त्व᳓या राजन् गुपिता᳓ र᳓क्षमाणाः ॥
+अ᳓धा जीवेम शर᳓दं शता᳓नि त्व᳓या राजन् गुपिता᳓ र᳓क्षमाणाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

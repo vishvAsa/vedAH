@@ -28,7 +28,7 @@ Ye people, hear and mark this well: he will pronounce a mighty prayer: That whic
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इदं᳓ जना᳓सो विद᳓थ मह᳓द् ब्र᳓ह्म वदिष्यति ।  
+इदं᳓ जनासो विद᳓थ मह᳓द् ब्र᳓ह्म वदिष्यति ।  
 न᳓ त᳓त् पृथिव्यां᳓ नो दिवि᳓ ये᳓न प्राण᳓न्ति वीरु᳓धः ॥
 </details>
 

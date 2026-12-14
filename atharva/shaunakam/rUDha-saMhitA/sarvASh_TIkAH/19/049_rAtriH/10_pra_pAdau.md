@@ -44,7 +44,7 @@ His feet that he may walk no more, his hands that he may do no harm. The robber 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र᳓ पादौ न᳓ य᳓था᳓यति प्र᳓ ह᳓स्तौ न᳓ य᳓था᳓शिषत् ।  
+प्र᳓ पा᳓दौ न᳓ य᳓था᳓यति प्र᳓ ह᳓स्तौ न᳓ य᳓था᳓शिषत् ।  
 यो᳓ मलिम्लु᳓र् उपा᳓यति स᳓ सं᳓पिष्टो अ᳓पायति ।  
 अ᳓पायति स्व᳓पायति शु᳓ष्के स्थाणा᳓व् अ᳓पायति ॥
 </details>

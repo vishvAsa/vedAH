@@ -66,7 +66,7 @@ Excitement and invoking cry, ill-omened sneezing and reproof, All sounds of empt
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अनुहवं᳓ परिहवं᳓ परिवादं᳓ परिक्षव᳓म् ।  
-स᳓र्वैर् मे रिक्तकुम्भा᳓न् प᳓रा ता᳓न्त् स᳓वितः सुव ॥
+स᳓र्वैर् मे रिक्तकुम्भा᳓न् प᳓रा ता᳓न्त् सवितः सुव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

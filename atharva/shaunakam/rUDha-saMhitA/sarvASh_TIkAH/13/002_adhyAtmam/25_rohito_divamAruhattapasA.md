@@ -25,7 +25,7 @@ Devout, aflame with fervent heat, Rohita hath gone up to heaven. He is re-born, 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रो᳓हितो दिवम् आ᳓रुहत् त᳓पसा तपस्वी᳓ ।  
+रो᳓हितो दि᳓वम् आ᳓रुहत् त᳓पसा तपस्वी᳓ ।  
 स᳓ यो᳓निम् ऐ᳓ति स᳓ उ जायते पु᳓नः स᳓ देवा᳓नाम् अ᳓धिपतिर् बभूव ॥
 </details>
 

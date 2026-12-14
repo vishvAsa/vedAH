@@ -24,7 +24,7 @@ On Indra Fervour rests, on him the worlds and Holy Law recline. Indra, I clearly
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 इ᳓न्द्रे लोका᳓ इ᳓न्द्रे त᳓प इ᳓न्द्रे ऽध्य् ऋत᳓म् आ᳓हितम् ।  
-इ᳓न्द्रं त्वा᳓ वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
+इ᳓न्द्रं त्वा वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

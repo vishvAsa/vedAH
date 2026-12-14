@@ -20,7 +20,7 @@ So guard thou us from west and east, protect us from the north and south. O sple
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 सा᳓ पश्चा᳓त् पाहि सा᳓ पुरः᳓ सो᳓त्तरा᳓द् अधरा᳓द् उत᳓ ।  
-गोपाय᳓ नो विभावरि स्तोता᳓रस् त इह᳓ स्मसि ॥
+गोपा᳓य नो विभावरि स्तोता᳓रस् त इह᳓ स्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

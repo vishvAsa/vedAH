@@ -19,7 +19,7 @@ As at the morning sacrifice the Asvins twain love Soma well, Even so may both th
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓था सो᳓मः प्रातःसवने᳓ अश्वि᳓नोर् भवति प्रियः᳓ ।  
+य᳓था सो᳓मः प्रातःसवने᳓ अश्वि᳓नोर् भ᳓वति प्रियः᳓ ।  
 एवा᳓ मे अश्विना व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 

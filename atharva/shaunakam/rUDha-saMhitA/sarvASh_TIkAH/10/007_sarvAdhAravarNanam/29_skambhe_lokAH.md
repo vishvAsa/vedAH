@@ -25,7 +25,7 @@ On Skambha Fervour rests, the worlds and Holy Law repose on him. Skambha, I clea
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 स्कम्भे᳓ लोकाः᳓ स्कम्भे᳓ त᳓पः स्कम्भे᳓ ऽध्य् ऋत᳓म् आ᳓हितम् ।  
-स्क᳓म्भ त्वा᳓ वेद प्रत्य᳓क्षम् इ᳓न्द्रे स᳓र्वं समा᳓हितम् ॥
+स्क᳓म्भ त्वा वेद प्रत्य᳓क्षम् इ᳓न्द्रे स᳓र्वं समा᳓हितम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

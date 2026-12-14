@@ -21,7 +21,7 @@ Hence Priesthood entered into Brihaspati and Royalty into Indra.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ᳓तो वै᳓ बृ᳓हस्प᳓तिम् एव᳓ ब्रह्म प्रा᳓विशद् इ᳓न्द्रं क्षत्रं᳓ ॥
+अ᳓तो वै᳓ बृ᳓हस्प᳓तिम् एव᳓ ब्र᳓ह्म प्रा᳓विशद् इ᳓न्द्रं क्षत्रं᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -30,7 +30,7 @@ Three Goddesses upon this grass, be seated, Ida, Sarasvati, Mahi, and Bharati ad
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 त᳓न् नस् तुरी᳓पम् अ᳓द्भुतं पुरुक्षु᳓ ।  
-दे᳓व त्वष्टा राय᳓स् पोषं वि᳓ ष्य ना᳓भिम् अस्य ॥
+दे᳓व त्वष्टा राय᳓स् पो᳓षं वि᳓ ष्य ना᳓भिम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

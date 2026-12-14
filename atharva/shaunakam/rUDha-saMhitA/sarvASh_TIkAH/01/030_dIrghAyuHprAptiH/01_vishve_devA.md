@@ -24,7 +24,7 @@ Guard and protect this man, all Gods and Vasus. Over him keep- ye watch and ward
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 वि᳓श्वे देवा व᳓सवो र᳓क्षतेम᳓म् उता᳓दित्या᳓ जागृत᳓ यूय᳓म् अस्मि᳓न् ।  
-मे᳓मं᳓ स᳓नाभिर् उत᳓ वा᳓न्य᳓नाभिर् मे᳓मं᳓ प्रा᳓पत् पौ᳓रुषेयो वधो᳓ यः᳓ ॥
+मे᳓मं᳓ स᳓नाभिर् उत᳓ वान्य᳓नाभिर् मे᳓मं᳓ प्रा᳓पत् पौ᳓रुषेयो वधो᳓ यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

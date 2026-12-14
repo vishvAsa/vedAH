@@ -23,7 +23,7 @@ The sacrifice is victor, Agni victor, victorious is Soma, Indra conquers: So wil
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अभिभू᳓र् यज्ञो᳓ अभिभू᳓र् अग्नि᳓र् अभिभूः᳓ सो᳓मो अभिभू᳓र् इ᳓न्द्रः ।  
-अभ्य् अ᳙हं᳓ विश्वाः पृ᳓तना य᳓था᳓सान्य् एवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
+अभ्य् अ᳙हं᳓ वि᳓श्वाः पृ᳓तना य᳓था᳓सान्य् एवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -11,7 +11,7 @@ We will, with Indra, and all Gods to aid us, bring these existing. worlds into s
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 इमा᳓ नु᳓ कं भु᳓वना सीषधामे᳓न्द्रश् च वि᳓श्वे च देवाः᳓ ।  
-यज्ञं᳓ च नस् तन्वं᳙ च प्रजां᳓ चादित्यै᳓र् इन्द्रः सह᳓ चीक्ळ्पाति ॥
+यज्ञं᳓ च नस् तन्वं᳙ च प्रजां᳓ चादित्यै᳓र् इ᳓न्द्रः सह᳓ चीक्ळ्पाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

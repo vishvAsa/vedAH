@@ -28,7 +28,7 @@ The Seasons, Deities, form and order Worship, butter, cake, ladles, sacrificial 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 देवा᳓ यज्ञ᳓म् ऋत᳓वः कल्पयन्ति हविः᳓ पुरोडा᳓शं स्रुचो᳓ यज्ञायुधा᳓नि ।  
-ते᳓भिर् या᳓हि पथि᳓भिर् देवया᳓नैर् यै᳓र् ईजानाः᳓ स्वर्गं᳓ यन्ति लोक᳓म् ॥
+ते᳓भिर् याहि पथि᳓भिर् देवया᳓नैर् यै᳓र् ईजानाः᳓ स्वर्गं᳓ य᳓न्ति लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

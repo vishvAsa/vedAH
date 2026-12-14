@@ -32,7 +32,7 @@ O thou who hast all-reaching might drive away Fever, drive it down, racking Feve
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शीर्षशोकं᳓ तृ᳓तीयकं सदंदि᳓र् य᳓श् च हायनः᳓ ।  
+शीर्षशोकं᳓ तृती᳓यकं सदंदि᳓र् य᳓श् च हायनः᳓ ।  
 तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुव ॥
 </details>
 

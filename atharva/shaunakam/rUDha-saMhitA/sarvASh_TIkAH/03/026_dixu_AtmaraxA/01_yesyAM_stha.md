@@ -32,7 +32,7 @@ Ye Gods who dwell within this eastward region, entitled Weapons, Agni forms your
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳙३ ऽस्यां᳓ स्थ᳓ प्रा᳓च्यां दिशि᳓ हेत᳓यो ना᳓म देवा᳓स् ते᳓षां वो अग्नि᳓र् इषवः ।  
+ये᳙३ ऽस्यां᳓ स्थ᳓ प्रा᳓च्यां दिशि᳓ हेत᳓यो ना᳓म देवा᳓स् ते᳓षां वो अग्नि᳓र् इ᳓षवः ।  
 ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 

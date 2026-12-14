@@ -29,7 +29,7 @@ Dark the descent; the strong-winged birds are golden: they fly aloft to heaven, 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 कृष्णं᳓ निया᳓नं ह᳓रयः सुपर्णा᳓ अपो᳓ व᳓साना दि᳓वम् उ᳓त् पतन्ति ।  
-त᳓ आ᳓ववृत्रन्त् स᳓दनाद् ऋत᳓स्या᳓द् इ᳓द् घृते᳓न पृथिवीं᳓ व्य् ऊदुः ॥
+त᳓ आ᳓ववृत्रन्त् स᳓दनाद् ऋत᳓स्या᳓द् इ᳓द् घृते᳓न पृथिवीं᳓ व्य् ऊ᳙दुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

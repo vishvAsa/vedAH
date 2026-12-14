@@ -24,8 +24,8 @@ Let them come home, the cattle that have wandered, whom Vayu hath delighted to a
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एह᳓ यन्तु पश᳓वो ये᳓ परेयु᳓र् वायु᳓र् ये᳓षां सहचारं᳓ जुजो᳓ष ।  
-त्व᳓ष्टा ये᳓षां रूपधेयानि वे᳓दास्मि᳓न् ता᳓न् गोष्ठे᳓ सविता᳓ नि᳓ यछतु ॥
+ए᳓ह᳓ यन्तु पश᳓वो ये᳓ परेयु᳓र् वायु᳓र् ये᳓षां सहचारं᳓ जुजो᳓ष ।  
+त्व᳓ष्टा ये᳓षां रूपधे᳓यानि वे᳓दास्मि᳓न् ता᳓न् गोष्ठे᳓ सविता᳓ नि᳓ यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

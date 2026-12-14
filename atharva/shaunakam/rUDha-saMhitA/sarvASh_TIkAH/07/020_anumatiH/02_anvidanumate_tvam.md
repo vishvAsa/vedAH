@@ -29,7 +29,7 @@ Do thou, Anumati! approve, and grant us health and happiness. Accept the offered
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अ᳓न्व् इ᳓द् अनुमते त्वं᳓ मं᳓ससे शं᳓ च नस् कृधि ।  
-जु᳓ष᳓स्व हव्य᳓म् आ᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
+जुष᳓स्व हव्य᳓म् आ᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

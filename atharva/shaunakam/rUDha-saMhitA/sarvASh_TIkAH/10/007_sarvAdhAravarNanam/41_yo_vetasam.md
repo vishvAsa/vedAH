@@ -32,7 +32,7 @@ He verily who knows the Reed of Gold that stands amid the flood, is the mysterio
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳓ वेतसं᳓ हिरण्य᳓यं तिष्ठन्तं सलिले᳓ वे᳓द ।  
+यो᳓ वेतसं᳓ हिरण्य᳓यं ति᳓ष्ठन्तं सलिले᳓ वे᳓द ।  
 स᳓ वै᳓ गु᳓ह्यः प्रजा᳓पतिः ॥
 </details>
 

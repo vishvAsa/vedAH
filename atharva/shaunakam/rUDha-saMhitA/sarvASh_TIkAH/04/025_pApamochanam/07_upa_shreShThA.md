@@ -27,7 +27,7 @@ Like noblest benisons they have stayed in the God loving man's abode. I glorify 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप᳓ श्रे᳓ष्ठा न आशि᳓षो देव᳓योर् धा᳓मन्न् अस्थिरन् ।  
+उ᳓प श्रे᳓ष्ठा न आशि᳓षो देव᳓योर् धा᳓मन्न् अस्थिरन् ।  
 स्तौ᳓मि देवं᳓ सविता᳓रं च वायुं᳓ तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 

@@ -33,7 +33,7 @@ That Agni, Fathers! who, himself immortal, hath entered and possessed our mortal
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 यो᳓ नो अग्निः᳓ पितरो हृत्स्व् अ᳙न्त᳓र् आविवे᳓शामृ᳓तो म᳓र्त्येषु ।  
-म᳓य्य् अहं᳓ तं प᳓रि गृह्णामि देवं᳓ मा᳓ सो᳓ अस्मा᳓न् द्विक्षत मा᳓ वयं᳓ त᳓म् ॥
+म᳓य्य् अहं᳓ तं᳓ प᳓रि गृह्णामि देवं᳓ मा᳓ सो᳓ अस्मा᳓न् द्विक्षत मा᳓ वयं᳓ त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

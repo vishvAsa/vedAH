@@ -6,7 +6,7 @@ title = "०४ उत्तानायै शयानायै"
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 उत्ताना᳓यै शयाना᳓यै ति᳓ष्ठन्ती वा᳓व गूहसि ।  
-न᳓ वै कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
+न᳓ वै᳓ कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

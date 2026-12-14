@@ -22,7 +22,7 @@ Charm, forwarder of sacrifice, who hast a hundred priestly fees. Speed to preemi
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓स्मै त्वा यज्ञवर्धन म᳓णे प्रत्य᳓मुचं शिव᳓म् ।  
-तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रैष्ठ्याय जिन्वतात् ॥
+तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रै᳓ष्ठ्याय जिन्वतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,7 +21,7 @@ The Cow is Heaven, the Cow is Earth, the Cow is Vishnu, Lord of Life. e The Sadh
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 वशा᳓ द्यौ᳓र् वशा᳓ पृथिवी᳓ वशा᳓ वि᳓ष्णुः प्रजा᳓पतिः ।  
-वशा᳓या दुग्ध᳓म् अपिबन्त् साध्या᳓ व᳓सवश् च ये ॥
+वशा᳓या दुग्ध᳓म् अपिबन्त् साध्या᳓ व᳓सवश् च ये᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

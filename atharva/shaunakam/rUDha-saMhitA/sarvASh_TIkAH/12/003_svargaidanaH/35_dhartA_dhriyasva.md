@@ -27,7 +27,7 @@ On the earth's breast stand firmly as supporter: may Deities stir thee who ne'er
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धर्ता᳓ ध्रियस्व धरु᳓णे पृथिव्या᳓ अ᳓च्युतं त्वा᳓ देव᳓ताश् च्यावयन्तु ।  
+धर्ता᳓ ध्रियस्व धरु᳓णे पृथिव्या᳓ अ᳓च्युतं त्वा देव᳓ताश् च्यावयन्तु ।  
 तं᳓ त्वा दं᳓पती जी᳓वन्तौ जीव᳓पुत्राव् उ᳓द् वासयातः प᳓र्य् अग्निधा᳓नात् ॥
 </details>
 

@@ -26,7 +26,7 @@ As vigorous Sindhu won himself imperial lordship of the streams, So be imperial 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓था सि᳓न्धुर् नदी᳓नां सा᳓म्राज्यं सुषुवे᳓ वृ᳓षा ।  
-एवा᳓ त्वं सम्रा᳓ज्ञ्य् एधि प᳓त्युर् अ᳓स्तं परे᳓त्य ॥
+एवा᳓ त्वं᳓ सम्रा᳓ज्ञ्य् एधि प᳓त्युर् अ᳓स्तं परे᳓त्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

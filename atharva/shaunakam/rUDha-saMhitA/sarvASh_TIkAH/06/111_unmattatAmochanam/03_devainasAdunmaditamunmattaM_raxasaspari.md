@@ -23,7 +23,7 @@ Insane through sin against the Gods, or maddened by a demon's power-- Well-skill
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 देवैनसा᳓द् उ᳓न्मदितम् उ᳓न्मत्तम् र᳓क्षसस् प᳓रि ।  
-कृणोमि विद्वा᳓न् भेषजं᳓ यदा᳓नुन्मदितो᳓ ऽसति ॥
+कृणो᳓मि विद्वा᳓न् भेषजं᳓ यदा᳓नुन्मदितो᳓ ऽसति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

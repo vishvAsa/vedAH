@@ -11,7 +11,7 @@ O Indra, this Vrishakapi hath found a slain wild animal, Dresser, and new-made p
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अय᳓म् इन्द्र वृषा᳓कपिः प᳓रस्वन्तं हतं᳓ विदत् ।  
-असिं᳓ सूनां᳓ न᳓वं चरु᳓म् आ᳓द् एधस्या᳓न आ᳓चितं वि᳓श्वस्माद् इन्द्र उ᳓त्तरः ॥
+असिं᳓ सूनां᳓ न᳓वं चरु᳓म् आ᳓द् एधस्या᳓न आ᳓चितं वि᳓श्वस्माद् इ᳓न्द्र उ᳓त्तरः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

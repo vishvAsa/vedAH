@@ -26,7 +26,7 @@ So when the Brahmans come unto the Cow they come unto their own. For this is her
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व᳓म् एत᳓द् अछायन्ति य᳓द् वशां᳓ ब्राह्मणा᳓ अभि᳓ ।  
+स्व᳓म् एत᳓द् अछा᳓यन्ति य᳓द् वशां᳓ ब्राह्मणा᳓ अभि᳓ ।  
 य᳓थैनान् अन्य᳓स्मिन् जिनीया᳓द् एवा᳓स्या निरो᳓धनम् ॥
 </details>
 

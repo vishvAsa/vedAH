@@ -27,7 +27,7 @@ The Parna-Charm hath come to me for great security from ill. That I may be exalt
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ᳓ मारुक्षत् पर्णमणि᳓र् मह्या᳓ अरिष्टता᳓तये ।  
+आ᳓ मारुक्षत् पर्णमणि᳓र् मह्या᳓ अरिष्ट᳓तातये ।  
 य᳓थाह᳓म् उत्तरो᳓ ऽसान्य् अर्यम्ण᳓ उत᳓ संवि᳓दः ॥
 </details>
 

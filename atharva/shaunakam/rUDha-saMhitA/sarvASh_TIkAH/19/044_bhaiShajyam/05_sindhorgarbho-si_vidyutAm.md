@@ -29,7 +29,7 @@ Thou art the babe of Sindhu, thou art lightnings' flower, wind, breath, and Sun:
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 सि᳓न्धोर् ग᳓र्भो ऽसि विद्यु᳓तं पु᳓ष्पम् ।  
-वातः प्राणः᳓ सू᳓र्यश् च᳓क्षुर् दिव᳓स् प᳓यः ॥
+वा᳓तः प्राणः᳓ सू᳓र्यश् च᳓क्षुर् दिव᳓स् प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

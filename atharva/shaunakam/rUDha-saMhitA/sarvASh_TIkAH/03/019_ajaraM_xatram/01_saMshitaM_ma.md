@@ -34,7 +34,7 @@ Quickened is this my priest rank, quickened is manly strength and force, Quicken
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 सं᳓शितं म इदं᳓ ब्र᳓ह्म सं᳓शितं वीर्य᳙१ं ब᳓लम् ।  
-सं᳓शितं क्षत्र᳓म् अज᳓रम् अस्तु जिष्णु᳓र् ये᳓षाम् अस्मि पुरो᳓हितः ॥
+सं᳓शितं क्षत्र᳓म् अज᳓रम् अस्तु जिष्णु᳓र् ये᳓षाम् अ᳓स्मि पुरो᳓हितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

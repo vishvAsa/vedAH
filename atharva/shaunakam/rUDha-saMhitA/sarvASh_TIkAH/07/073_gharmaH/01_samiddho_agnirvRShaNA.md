@@ -30,7 +30,7 @@ Inflamed is Agni, Heroes! charioteer of heaven. The caldron boils: the meath is 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 स᳓मिद्धो अग्नि᳓र् वृषणा रथी᳓ दिव᳓स् तप्तो᳓ घर्मो᳓ दुह्यते वाम् इषे᳓ म᳓धु ।  
-वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना हवामहे सधमा᳓देषु कार᳓वः ॥
+वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना ह᳓वामहे सधमा᳓देषु कार᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

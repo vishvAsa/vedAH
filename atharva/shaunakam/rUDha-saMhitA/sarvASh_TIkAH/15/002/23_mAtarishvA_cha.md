@@ -5,7 +5,7 @@ title = "२३ मातरिश्वा च"
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मातरि᳓श्वा च प᳓वमानश् च विपथवाहौ᳓ वातः᳓ सा᳓रथी रेष्मा᳓ प्रतोदः᳓ ।
+मातरि᳓श्वा च प᳓वमानश् च विपथवाहौ᳓ वा᳓तः सा᳓रथी रेष्मा᳓ प्रतोदः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>

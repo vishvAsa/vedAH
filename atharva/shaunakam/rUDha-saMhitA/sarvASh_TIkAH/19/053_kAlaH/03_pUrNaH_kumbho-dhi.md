@@ -31,7 +31,7 @@ On Time is laid an overflowing beaker: this we behold in many a place appearing.
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 पूर्णः᳓ कुम्भो᳓ ऽधि काल᳓ आ᳓हितस् तं᳓ वै᳓ प᳓श्यामो बहुधा᳓ नु᳓ स᳓न्तम् ।  
-स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ् कालं᳓ त᳓म् आहुः᳓ परमे᳓ व्यो᳙मन् ॥
+स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ् कालं᳓ त᳓म् आहुः परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

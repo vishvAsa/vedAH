@@ -26,7 +26,7 @@ First shall the Asvins, Varuna and Mitra, the Universal Gods, and Maruts call th
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वि᳓ना त्वा᳓ग्रे मित्रा᳓व᳓रुणोभा᳓ वि᳓श्वे᳓ देवा᳓ मरु᳓तस् त्वा᳓ ह्वयन्तु ।  
+अश्वि᳓ना त्वा᳓ग्रे मित्रा᳓व᳓रुणोभा᳓ वि᳓श्वे देवा᳓ मरु᳓तस् त्वा ह्वयन्तु ।  
 अ᳓धा म᳓नो वसुदे᳓याय कृणुष्व त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ॥
 </details>
 

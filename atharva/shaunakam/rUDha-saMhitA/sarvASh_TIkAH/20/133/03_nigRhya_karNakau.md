@@ -6,7 +6,7 @@ title = "०३ निगृह्य कर्णकौ"
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 नि᳓गृह्य क᳓र्णकौ द्वौ᳓ नि᳓रायछसि म᳓ध्यमे ।  
-न᳓ वै कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
+न᳓ वै᳓ कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

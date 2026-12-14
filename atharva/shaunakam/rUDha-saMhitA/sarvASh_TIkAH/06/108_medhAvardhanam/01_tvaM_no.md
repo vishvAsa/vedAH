@@ -24,7 +24,7 @@ Intelligence, come first to us with store of horses and of kine! Thou with the r
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 त्वं᳓ नो मेधे प्रथमा᳓ गो᳓भिर् अ᳓श्वेभिर् आ᳓ गहि ।  
-त्वं᳓ सू᳓र्यस्य रश्मि᳓भिस् त्व᳓म् नो असि यज्ञिया ॥
+त्वं᳓ सू᳓र्यस्य रश्मि᳓भिस् त्व᳓म् नो असि यज्ञि᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -26,7 +26,7 @@ As at third sacrifice Soma is the Ribhus' well-beloved one, Even so may they, th
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓था सो᳓मस् तृती᳓ये स᳓वन ऋभूणां᳓ भवति प्रियः᳓ ।  
+य᳓था सो᳓मस् तृती᳓ये स᳓वन ऋभूणां᳓ भ᳓वति प्रियः᳓ ।  
 एवा᳓ म ऋभवो व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 

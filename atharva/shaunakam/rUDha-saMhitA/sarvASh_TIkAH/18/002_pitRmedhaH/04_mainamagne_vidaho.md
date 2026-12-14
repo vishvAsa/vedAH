@@ -50,7 +50,7 @@ Burn him not up, nor quite consume him, Agni. Let not his body or his skin be sc
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 मै᳓नम् अग्ने वि᳓ दहो मा᳓भि शूशुचो मा᳓स्य त्व᳓चं चिक्षिपो मा᳓ श᳓रीरम् ।  
-शृतं᳓ यदा᳓ क᳓रसि जातवेदो᳓ ऽथेम् एनं प्र᳓ हिणुतात् पितॄ᳓ँर् उ᳓प ॥
+शृतं᳓ यदा᳓ क᳓रसि जातवेदो᳓ ऽथेम् एनं प्र᳓ हिणुतात् पितॄँ᳓र् उ᳓प ॥
 </details>
 
 <details><summary>पदपाठः</summary>

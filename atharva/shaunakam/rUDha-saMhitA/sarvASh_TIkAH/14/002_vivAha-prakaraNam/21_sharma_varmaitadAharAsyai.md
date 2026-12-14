@@ -31,7 +31,7 @@ Take thou this wrapper as a screen, to be a covering for the bride O Sinivali, l
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्म व᳓र्मैत᳓द् आ᳓ हरास्यै᳓ ना᳓र्या उपस्ति᳓रे ।  
+श᳓र्म व᳓र्मैत᳓द् आ᳓ हरास्यै᳓ ना᳓र्या उपस्ति᳓रे ।  
 सि᳓नीवालि प्र᳓ जायतां भ᳓गस्य सुमता᳓व् असत् ॥
 </details>
 

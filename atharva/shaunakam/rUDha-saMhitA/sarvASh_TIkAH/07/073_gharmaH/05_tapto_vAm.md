@@ -33,7 +33,7 @@ Let the warm drink approach you with its Hotar-priest: let the Adhvaryu come to 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 तप्तो᳓ वां घर्मो᳓ नक्षतु स्व᳓होता प्र᳓ वाम् अध्वर्यु᳓श् चरतु प᳓यस्वान् ।  
-म᳓धोर् दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रियायाः ॥
+म᳓धोर् दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रि᳓यायाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

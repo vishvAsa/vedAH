@@ -23,7 +23,7 @@ Those who eat flesh uncooked, and those who eat the bleeding flesh of men, Feede
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓ आमं᳓ मा᳓म्सम् अदन्ति पौ᳓रुषेयं च ये᳓ क्रविः᳓ ।  
+य᳓ आमं᳓ मा᳓म्सम् अद᳓न्ति पौ᳓रुषेयं च ये᳓ क्रविः᳓ ।  
 ग᳓र्भान् खा᳓दन्ति केशवा᳓स् ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 

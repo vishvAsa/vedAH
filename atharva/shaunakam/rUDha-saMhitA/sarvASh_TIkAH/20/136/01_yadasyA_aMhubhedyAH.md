@@ -11,7 +11,7 @@ Si quis in hujus tenui rima praeditae feminae augustias fascinum intromittit, va
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓द् अस्या अंहुभे᳓द्याः कृधु᳓ स्थूल᳓म् उपा᳓तसत् ।  
-मुष्का᳓वि᳓दस्या एजतो᳓ गोशफे᳓ शकुला᳓व् इव ॥
+मुष्का᳓वि᳓दस्या एजतो गोशफे᳓ शकुला᳓व् इव ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

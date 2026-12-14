@@ -29,7 +29,7 @@ They cut not off his hair, they strike blow upon the breast for' him. To whom on
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ना᳓स्य के᳓शान् प्र᳓ वपन्ति नो᳓रसि ताडम् आ᳓ घ्नते ।  
+ना᳓स्य के᳓शान् प्र᳓ वपन्ति नो᳓रसि ता᳓डम् आ᳓ घ्नते ।  
 य᳓स्मा अछिन्नपर्णे᳓न दर्भे᳓न श᳓र्म य᳓छति ॥
 </details>
 

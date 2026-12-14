@@ -23,7 +23,7 @@ Calves, joined, stand close beside him, ten in number, with one single head.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्य् ए᳓कशी᳓र्षाणो युता᳓ द᳓श ॥
+तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्य् ए᳓कशीर्षाणो युता᳓ द᳓श ॥
 </details>
 
 <details><summary>पदपाठः</summary>

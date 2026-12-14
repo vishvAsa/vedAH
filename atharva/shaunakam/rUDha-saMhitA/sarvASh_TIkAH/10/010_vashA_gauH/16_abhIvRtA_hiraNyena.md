@@ -20,7 +20,7 @@ When, covered round about with gold, thou stoodest there, O Holy One, The ocean 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभी᳓वृता हि᳓रण्येन य᳓द् अतिष्ठ ऋतावरि ।  
+अभी᳓वृता हि᳓रण्येन य᳓द् अ᳓तिष्ठ ऋतावरि ।  
 अ᳓श्वः समुद्रो᳓ भूत्वा᳓ध्य् अस्कन्दद् वशे त्वा ॥
 </details>
 

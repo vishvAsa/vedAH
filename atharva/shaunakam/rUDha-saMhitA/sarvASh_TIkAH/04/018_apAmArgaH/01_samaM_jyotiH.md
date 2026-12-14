@@ -33,7 +33,7 @@ The moonlight equalleth the sun, night is the rival of the day. I make effectual
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 समं᳓ ज्यो᳓तिः सू᳓र्येणा᳓ह्ना रा᳓त्री समा᳓वती ।  
-कृणोमि सत्य᳓म् ऊत᳓ये ऽरसाः᳓ सन्तु कृ᳓त्वरीः ॥
+कृणो᳓मि सत्य᳓म् ऊत᳓ये ऽरसाः᳓ सन्तु कृ᳓त्वरीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

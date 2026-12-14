@@ -18,7 +18,7 @@ He went away to the people.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स᳓ विशो᳓ ऽनु व्य् अ᳙चलत् ॥
+स᳓ वि᳓शो᳓ ऽनु व्य् अ᳙चलत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

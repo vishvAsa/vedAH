@@ -26,7 +26,7 @@ Through whom doth he abide with Gods? Through whom with the Celestial Tribes? Wh
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-के᳓न देवाँ᳓ अ᳓नु क्षियति के᳓न दै᳓वजनीर् विशः ।  
+के᳓न देवाँ᳓ अ᳓नु क्षियति के᳓न दै᳓वजनीर् वि᳓शः ।  
 के᳓नेद᳓म् अन्य᳓न् न᳓क्षत्रं के᳓न स᳓त् क्षत्र᳓म् उच्यते ॥
 </details>
 

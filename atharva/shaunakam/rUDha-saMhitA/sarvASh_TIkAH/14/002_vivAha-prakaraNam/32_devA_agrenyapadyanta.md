@@ -28,7 +28,7 @@ The Gods at first lay down beside their consorts; body with body met in close em
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवा᳓ अग्रे न्य् अ᳙पद्यन्त प᳓त्नीः स᳓म् अस्पृशन्त तन्व᳙स् तनू᳓भिः ।  
+देवा᳓ अ᳓ग्रे न्य् अ᳙पद्यन्त प᳓त्नीः स᳓म् अस्पृशन्त तन्व᳙स् तनू᳓भिः ।  
 सूर्ये᳓व नारि विश्व᳓रूपा महित्वा᳓ प्रजा᳓वती प᳓त्या सं᳓ भवेह᳓ ॥
 </details>
 

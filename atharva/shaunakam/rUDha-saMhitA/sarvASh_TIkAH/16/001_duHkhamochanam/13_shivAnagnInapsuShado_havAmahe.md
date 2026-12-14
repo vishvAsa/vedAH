@@ -19,7 +19,7 @@ We call the gracious Fires that dwell in waters. Goddesses, grant me princely po
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शिवा᳓न् अग्नी᳓न् अप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः᳓ ॥
+शिवा᳓न् अग्नी᳓न् अप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

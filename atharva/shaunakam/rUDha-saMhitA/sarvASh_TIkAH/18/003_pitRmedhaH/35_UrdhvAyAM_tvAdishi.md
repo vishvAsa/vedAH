@@ -22,7 +22,7 @@ Toward the upmost region I supply thee, before thou goest homeward, with oblatio
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ध्वायां त्वा दिशि᳓ पुरा᳓ सम्वृ᳓तः स्वधा᳓याम् आ᳓ दधामि बाहुच्यु᳓ता पृथिवी᳓ द्या᳓म् इवोप᳓रि ।  
+ऊर्ध्वा᳓यां त्वा दिशि᳓ पुरा᳓ सम्वृ᳓तः स्वधा᳓याम् आ᳓ दधामि बाहुच्यु᳓ता पृथिवी᳓ द्या᳓म् इवोप᳓रि ।  
 लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 

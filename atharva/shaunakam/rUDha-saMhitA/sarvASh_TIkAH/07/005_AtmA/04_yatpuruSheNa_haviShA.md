@@ -30,7 +30,7 @@ With their oblation, Purusha, the Gods performed a sacrifice. A sacrifice more p
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 य᳓त् पु᳓रुषेण हवि᳓षा यज्ञं᳓ देवा᳓ अ᳓तन्वत ।  
-अस्ति नु᳓ त᳓स्माद् ओ᳓जीयो य᳓द् विह᳓व्येनेजिरे᳓ ॥
+अ᳓स्ति नु᳓ त᳓स्माद् ओ᳓जीयो य᳓द् विह᳓व्येनेजिरे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

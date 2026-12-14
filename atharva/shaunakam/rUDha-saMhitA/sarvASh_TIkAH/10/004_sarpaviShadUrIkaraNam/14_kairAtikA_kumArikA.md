@@ -19,7 +19,7 @@ The young maid of Kirata race, a little damsel, digs the drug, Digs it with shov
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कैरातिका᳓ कुमारिका᳓ सका᳓ ख᳓नति भेषज᳓म् ।  
+कैरातिका᳓ कुमारिका᳓ सका᳓ खनति भेषज᳓म् ।  
 हिरण्य᳓यीभिर् अ᳓भ्रिभिर् गिरीना᳓म् उ᳓प सा᳓नुषु ॥
 </details>
 

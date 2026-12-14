@@ -15,7 +15,7 @@ He, having been invited in the worlds, regales, invited, in that which wears all
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ वि᳓श्व᳓रूपम् ॥
+स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

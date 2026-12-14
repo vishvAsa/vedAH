@@ -26,7 +26,7 @@ This is the God who dwells-within the waters, the thousand- rooted, many-powered
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अयं᳓ स᳓ देवो᳓ अप्स्व् अ᳙१न्तः᳓ सह᳓स्रमूलः परुशा᳓को अ᳓त्त्रिः ।  
-य᳓ इदं᳓ वि᳓श्वं भु᳓वनं ज᳓जान ।  
+य᳓ इदं᳓ वि᳓श्वं भु᳓वनं जजा᳓न ।  
 त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
 उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>

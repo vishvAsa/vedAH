@@ -10,7 +10,7 @@ Magna certe et bona est Aegle Marmelos. Bona est magna Ficus Glomerata. Magnus v
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-महा᳓न् वै भद्रो᳓ बिल्वो᳓ महा᳓न् भद्र उदुम्ब᳓रः ।  
+महा᳓न् वै᳓ भद्रो᳓ बिल्वो᳓ महा᳓न् भद्र उदुम्ब᳓रः ।  
 महाँ᳓ अभिक्त᳓ बाधते महतः᳓ साधु खोद᳓नम् ॥
 </details>
 

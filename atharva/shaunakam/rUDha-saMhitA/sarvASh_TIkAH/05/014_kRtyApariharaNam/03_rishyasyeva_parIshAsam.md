@@ -27,7 +27,7 @@ As 'twere a strip cut round from skin of a white-footed an- telope, Bind, like a
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रिश्यस्येव परीशासं᳓ परिकृ᳓त्य प᳓रि त्वचः᳓ ।  
+रि᳓श्यस्येव परीशासं᳓ परिकृ᳓त्य प᳓रि त्वचः᳓ ।  
 कृत्यां᳓ कृत्याकृ᳓ते देवा निष्क᳓म् इव प्र᳓ति मुञ्चत ॥
 </details>
 

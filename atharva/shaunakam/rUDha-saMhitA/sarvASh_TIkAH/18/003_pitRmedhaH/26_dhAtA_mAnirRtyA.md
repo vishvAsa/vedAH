@@ -19,7 +19,7 @@ Dhatar with Nirriti save me from southward, etc. (as in stanza 25).
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धाता᳓ मा नि᳓रृत्या द᳓क्षिणाया दिशः᳓ पातु बाहुच्यु᳓ता पृथिवी᳓ द्यां इवोप᳓रि ।  
+धाता᳓ मा नि᳓रृत्या द᳓क्षिणाया दिशः᳓ पातु बाहुच्यु᳓ता पृथिवी᳓ द्यां᳓ इवोप᳓रि ।  
 लोककृ᳓तः पथिकृ᳓तो यजामहे ये᳓ देवा᳓नां हुत᳓भागा इह᳓ स्थ᳓ ॥
 </details>
 

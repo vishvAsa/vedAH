@@ -43,7 +43,7 @@ To him who frees from woe mine hymn I offer, to the Good Guardian, as I seek his
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अंहोमु᳓चे प्र᳓ भरे मनीषा᳓म् आ᳓ सुत्रा᳓व्णे सुमति᳓म् आवृणानः᳓ ।  
-इम᳓म् इन्द्र प्र᳓ति हव्यं᳓ गृभा᳓य सत्याः᳓ सन्तु य᳓जमानस्य का᳓माः ॥
+इम᳓म् इन्द्र प्र᳓ति हव्यं᳓ गृभाय सत्याः᳓ सन्तु य᳓जमानस्य का᳓माः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

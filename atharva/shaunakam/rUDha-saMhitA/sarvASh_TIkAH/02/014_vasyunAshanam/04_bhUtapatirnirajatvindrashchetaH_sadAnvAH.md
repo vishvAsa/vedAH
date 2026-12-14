@@ -34,7 +34,7 @@ May Bhutapati drive away, and Indra, the Sadanvas hence. Let Indra with his bolt
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 भूतप᳓तिर् नि᳓र् अजत्व् इ᳓न्द्रश् चेतः᳓ सदा᳓न्वाः ।  
-गृह᳓स्य बुध्न᳓ आ᳓सीनास् ता इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
+गृह᳓स्य बुध्न᳓ आ᳓सीनास् ता᳓ इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

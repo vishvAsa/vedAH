@@ -39,7 +39,7 @@ Dhruva, ascend thou earth the all sustainer: go thou, O Upa- bhrit, to air's mid
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु᳓व आ᳓ रोह पृथिवीं᳓ विश्व᳓भोजसम् अन्त᳓रिक्षम् उपभृ᳓द् आ᳓ क्रमस्व ।  
+ध्रु᳓व आ᳓ रोह पृथिवीं᳓ विश्व᳓भोजसम् अन्त᳓रिक्षम् उपभृद् आ᳓ क्रमस्व ।  
 जु᳓हु द्यां᳓ गछ य᳓जमानेन साकं᳓ स्रुवे᳓ण वत्से᳓न दि᳓शः प्र᳓पीनाः स᳓र्वा धुक्ष्वा᳓हृण्यमानः ॥
 </details>
 

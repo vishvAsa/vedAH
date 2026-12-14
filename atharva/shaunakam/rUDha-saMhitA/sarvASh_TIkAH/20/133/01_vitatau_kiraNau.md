@@ -11,7 +11,7 @@ Two rays of light are lengthened out, and the man gently touches them with the t
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 वि᳓ततौ किरणौ द्वौ᳓ ता᳓वा पिनष्टि पू᳓रुषः ।  
-न᳓ वै कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
+न᳓ वै᳓ कुमारि त᳓त् त᳓था य᳓था कुमारि म᳓न्यसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -21,7 +21,7 @@ This is vs. 14 over again, with two more items prefixed.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र᳓ह्म च त᳓पश् च कीर्ति᳓श् च य᳓शश् चाम्भश् च न᳓भश् च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
+ब्र᳓ह्म च त᳓पश् च कीर्ति᳓श् च य᳓शश् चा᳓म्भश् च न᳓भश् च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

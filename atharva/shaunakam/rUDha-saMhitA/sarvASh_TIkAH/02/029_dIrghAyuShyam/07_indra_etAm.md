@@ -28,7 +28,7 @@ Erst Indra, wounded, made this strengthening portion, eternal food: thine is it,
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 इ᳓न्द्र एतां᳓ ससृजे विद्धो᳓ अ᳓ग्र ऊर्जां᳓ स्वधा᳓म् अज᳓रां सा᳓ त एषा᳓ ।  
-त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रो᳓द् भिष᳓जस् ते अक्रन् ॥
+त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रोद् भिष᳓जस् ते अक्रन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

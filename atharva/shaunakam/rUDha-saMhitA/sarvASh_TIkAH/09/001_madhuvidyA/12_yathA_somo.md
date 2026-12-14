@@ -19,7 +19,7 @@ As at the second sacrifice Indra and Agni love him well, Let the pair, Indra Agn
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓था सो᳓मो द्विती᳓ये स᳓वन इन्द्राग्न्यो᳓र् भवति प्रियः᳓ ।  
+य᳓था सो᳓मो द्विती᳓ये स᳓वन इन्द्राग्न्यो᳓र् भ᳓वति प्रियः᳓ ।  
 एवा᳓ म इन्द्राग्नी व᳓र्च आत्म᳓नि ध्रियताम् ॥
 </details>
 

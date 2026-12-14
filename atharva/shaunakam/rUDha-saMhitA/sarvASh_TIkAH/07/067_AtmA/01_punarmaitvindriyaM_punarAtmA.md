@@ -31,7 +31,7 @@ May sense return to me again, and spirit, return my Sacred Power and my possessi
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु᳓नर् मैत्व् इन्द्रियं᳓ पु᳓नर् आत्मा᳓ द्र᳓विणं ब्रा᳓ह्मणं च ।  
+पु᳓नर् मै᳓त्व् इन्द्रियं᳓ पु᳓नर् आत्मा᳓ द्र᳓विणं ब्रा᳓ह्मणं च ।  
 पु᳓नर् अग्न᳓यो धि᳓ष्ण्या यथास्थाम᳓ कल्पयन्ताम् इहै᳓व᳓ ॥
 </details>
 

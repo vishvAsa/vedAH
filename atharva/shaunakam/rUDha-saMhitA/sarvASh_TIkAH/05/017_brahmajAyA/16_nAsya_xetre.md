@@ -21,7 +21,7 @@ No lily grows with oval bulbs, no lotus-pool is in his field, In whose dominion 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ना᳓स्य क्षे᳓त्रे पुष्करि᳓णी नाण्डी᳓कं जायते बि᳓सम् ।  
+ना᳓स्य क्षे᳓त्रे पुष्करि᳓णी ना᳓ण्डी᳓कं जायते बि᳓सम् ।  
 य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
