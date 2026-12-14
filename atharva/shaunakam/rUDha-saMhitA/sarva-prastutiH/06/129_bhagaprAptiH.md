@@ -41,14 +41,14 @@ Translated: Griffith, i. 317.—The association of this hymn with 139 seems to i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/01_bhagena_mA.md">
-<details open><summary><h3>०१ भगेन मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भगेन मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Me with a portion (*bhága*) of *śiṅśápā*, together with Indra \[as\]  
 ally, I make myself portioned; let the niggards run away.
 
-##### Notes
+###### Notes
 The mss. blunder over the word *śāṅśapéna*. SPP. reports only  
 *śāṅśaphéna* as variant (read by two of his); ours have that, and also  
 *śāṅsayéna* and *sāṅśayéna;* our text reads wrongly ⌊*cāṅśayéna* correct  
@@ -65,10 +65,10 @@ syllable in **c**.
 With fortune of the Sisu tree--with Indra as my friend to aid I give myself a happy fate. Fly and begone, Malignities!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भगे॑न मा शांश॒पेन॑ सा॒कमिन्द्रे॑ण मे॒दिना॑।  
-कृ॒णोमि॑ भ॒गिनं॒ माप॑ द्रा॒न्त्वरा॑तयः ॥
+भ᳓गेन मा शांशपे᳓न साक᳓म् इ᳓न्द्रेण मेदि᳓ना ।  
+कृणो᳓मि भगि᳓नं मा᳓प द्रान्त्व् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,14 +131,14 @@ With fortune of the Sisu tree--with Indra as my friend to aid I give myself a ha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/02_yena_vRxA.N.md">
-<details open><summary><h3>०२ येन वृक्षाँ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येन वृक्षाँ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With what portion thou didst overcome the trees, together with  
 splendor, therewith make me portioned; let the niggards run away.
 
-##### Notes
+###### Notes
 Ppp. reads quite differently: *athā vṛkṣāṅ adyabhavat sākam indreṇa  
 medinā: evā mā* etc.
 </details>
@@ -148,10 +148,10 @@ medinā: evā mā* etc.
 That splendour and felicity wherewith thou hast excelled the trees Give me therewith a happy fate. Fly and begone, Malignities
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ वृ॒क्षाँ अ॒भ्यभ॑वो॒ भगे॑न॒ वर्च॑सा स॒ह।  
-तेन॑ मा भ॒गिनं॑ कृ॒ण्वप॑ द्रा॒न्त्वरा॑तयः ॥
+ये᳓न वृक्षाँ᳓ अभ्य᳓भवो भ᳓गेन व᳓र्चसा सह᳓ ।  
+ते᳓न मा भगि᳓नं कृण्व् अ᳓प द्रान्त्व् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -215,14 +215,14 @@ That splendour and felicity wherewith thou hast excelled the trees Give me there
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/129_bhagaprAptiH/03_yo_andho.md">
-<details open><summary><h3>०३ यो अन्धो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो अन्धो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The portion that is blind, that is reverted (*pinaḥsará*), set in the  
 trees—therewith make me portioned; let the niggards run away.
 
-##### Notes
+###### Notes
 Extremely obscure. There must be some special connection, unclear to us,  
 between *bhaga* and *śiṅśapā*. The comm. understands the god Bhaga, and  
 explains the epithet 'blind' in this verse by referring to Nirukta xii.  
@@ -239,10 +239,10 @@ rāme ‘stu śāṅśapo*.
 Blind fortune, with reverted leaves that is deposited in trees-- Give me therewith a happy fate. Fly and begone, Malignities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒न्धो यः पु॑नःस॒रो भगो॑ वृ॒क्षेष्वाहि॑तः।  
-तेन॑ मा भ॒गिनं॑ कृ॒ण्वप॑ द्रा॒न्त्वरा॑तयः ॥
+यो᳓ अन्धो᳓ यः᳓ पुनःसरो᳓ भ᳓गो वृक्षे᳓ष्व् आ᳓हितः ।  
+ते᳓न मा भगि᳓नं कृण्व् अ᳓प द्रान्त्व् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

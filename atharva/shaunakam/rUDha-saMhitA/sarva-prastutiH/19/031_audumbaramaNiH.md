@@ -46,14 +46,14 @@ A charm to ensure general prosperity, accompanying self-investiture with an amul
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/01_audumbareNa_maNinA.md">
-<details open><summary><h3>०१ औदुम्बरेण मणिना ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ औदुम्बरेण मणिना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. With an amulet of *udumbára*, for the pious one desiring prosperity:  
 may Savitar make in my cow-stall fatness (*sphātí*) of all cattle.
 
-##### Notes
+###### Notes
 The translation implies in **b** emendation to *vedháse*, which seems  
 hardly avoidable. The comm. gives two explanations of *vedhasā: vidhātrā  
 purā prayogaḥ. kṛtaḥ;* and *puṣṭyādividhātrā kartrā maṇinā*. Nearly all  
@@ -66,10 +66,10 @@ the anomaly without remark.
 Savitar make all cattle grow and prosper in my stable with. Amulet of Udumbara, helper of him who longs for wealth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-औदु॑म्बरेण म॒णिना॒ पुष्टि॑कामाय वे॒धसा॑।  
-प॑शू॒णां सर्वे॑षां स्फा॒तिं गो॒ष्ठे मे॑ सवि॒ता क॑रत् ॥
+औ᳓दुम्बरेण मणि᳓ना पु᳓ष्टिकामाय वेध᳓सा ।  
+पशूणां᳓ स᳓र्वेषां स्फातिं᳓ गोष्ठे᳓ मे सविता᳓ करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -139,14 +139,14 @@ Savitar make all cattle grow and prosper in my stable with. Amulet of Udumbara, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/02_yo_no.md">
-<details open><summary><h3>०२ यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whatever householder's fire of ours may be overlord of cattle: let  
 the virile (*vṛ́ṣan*) amulet of *udumbára* unite me with prosperity.
 
-##### Notes
+###### Notes
 The connection of the parts of the verse is obscure. The comm. makes  
 **b** apodosis to **a**, supplying *asti* in **a**, and taking *ásat*  
 optatively—which is extremely implausible. In **d** the mss. read *sá  
@@ -163,10 +163,10 @@ decided majority having the latter.
 May he who was our Household Fire, the ruler of our cattle, strong. Amulet of Udumbara endow us with prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ अ॒ग्निर्गार्ह॑पत्यः पशू॒नाम॑धि॒पा अस॑त्।  
-औदु॑म्बरो॒ वृषा॑ म॒णिः सं मा॑ सृजतु पु॒ष्ट्या ॥
+यो᳓ नो अग्नि᳓र् गा᳓र्हपत्यः पशूना᳓म् अधिपा᳓ अ᳓सत् ।  
+औ᳓दुम्बरो वृ᳓सो मणिः᳓ सं᳓ मा सृजतु पुष्ट्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -231,15 +231,15 @@ May he who was our Household Fire, the ruler of our cattle, strong. Amulet of Ud
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/03_karIShiNIM_phalavatIm.md">
-<details open><summary><h3>०३ करीषिणीं फलवतीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ करीषिणीं फलवतीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Rich in manure, rich in fruit, *svadhā́* and cheer (*írā*) in our  
 house—prosperity let Dhātar assign to me through the keenness (*téjas*)  
 of the \[amulet\] of *udumbára*.
 
-##### Notes
+###### Notes
 A few of the mss. again accent *púṣṭim*. Ppp. reads in **a** *karīṣiṇaṁ  
 phalāvatīṁ*. The comm. explains *irā* first as = *bhūmi*, and then as =  
 *ilā gāuḥ* = *gāvaḥ*.
@@ -250,10 +250,10 @@ phalāvatīṁ*. The comm. explains *irā* first as = *bhūmi*, and then as =
 By power of the Udumbara Charm may Dhatar give me plenty, rich. In the kine's droppings and in fruit, and, in our dwelling, food, and drink.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॑री॒षिणीं॒ फल॑वतीं स्व॒धामिरां॑ च नो गृ॒हे।  
-औदु॑म्बरस्य॒ तेज॑सा धा॒ता पु॒ष्टिं द॑धातु मे ॥
+करीषि᳓णीं फ᳓लवतीं स्वधा᳓म् इ᳓रां च नो गृहे᳓ ।  
+औ᳓दुम्बरस्य ते᳓जसा धाता᳓ पुष्टिं᳓ दधातु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -310,22 +310,22 @@ By power of the Udumbara Charm may Dhatar give me plenty, rich. In the kine's dr
 
 ## ०४ यद्द्विपाच्च चतुष्पाच्च
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/031_audumbaramaNiH/04_yaddvipAchcha_chatuShpAchcha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 य᳓द्द्विपा᳓च्च च᳓तुष्पाच्च या᳓न्य᳓न्नानि ये᳓ र᳓साः।  
-गृह्णे᳙हं᳓ त्वेषां भूमा᳓नं बि᳓भ्रदौ᳓दुम्बरं मणि᳓म् ॥
+गृह्णे᳙हं᳓ त्वे᳙षां भूमा᳓नं बि᳓भ्रदौ᳓दुम्बरं मणि᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/04_yaddvipAchcha_chatuShpAchcha.md">
-<details open><summary><h3>०४ यद्द्विपाच्च चतुष्पाच्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यद्द्विपाच्च चतुष्पाच्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Both what \[is\] two-footed and what four-footed, what foods \[there  
 are\], what savors (*rása*)—I seize (*grah*) the abundance of them,  
 wearing the amulet of *udumbára*.
 
-##### Notes
+###### Notes
 Some of the mss. read *rásā* at end of **b**. In **c**, our *téṣām* is  
 an obviously called-for emendation; most mss. read *tvéṣām* or *tveṣām*  
 (p. *tú: éṣām* or *tú: eṣām*); SPP. strangely gives *tvéṣām* in  
@@ -339,10 +339,10 @@ exposition. Ppp. gives *gṛhṇīyāṁ teṣāṁ bhāumānaṁ*.
 I win great plenty, while I wear the Amulet of Udumbara. Of quadrupeds and bipeds, of juices and food of every sort.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्द्वि॒पाच्च॒ चतु॑ष्पाच्च॒ यान्यन्ना॑नि॒ ये रसाः॑।  
-गृ॒ह्णे॒३॒॑हं त्वे॑षां भू॒मानं॒ बिभ्र॒दौदु॑म्बरं म॒णिम् ॥
+य᳓द् द्विपा᳓च् च च᳓तुष्पाच् च या᳓न्य् अ᳓न्नानि ये᳓ र᳓साः ।  
+गृह्णे᳙३ ऽहं᳓ त्व् ए᳙षां भूमा᳓नं बि᳓भ्रद् औ᳓दुम्बरं मणि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -440,15 +440,15 @@ I win great plenty, while I wear the Amulet of Udumbara. Of quadrupeds and biped
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/05_puShTiM_pashUnAm.md">
-<details open><summary><h3>०५ पुष्टिं पशूनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पुष्टिं पशूनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I have seized all (*pári-*) the prosperity of cattle, of quadrupeds,  
 of bipeds, and what grain \[there is\]; the milk of cattle, the sap  
 (*rása*) of herbs, may Bṛihaspati, may Savitar confirm to me.
 
-##### Notes
+###### Notes
 Nearly all the mss. accent this time *puṣṭím*.
 </details>
 
@@ -457,10 +457,10 @@ Nearly all the mss. accent this time *puṣṭím*.
 I have obtained abundant wealth of cattle, bipeds and quad- rupeds, and corn in plenty. Savitar and Brihaspati vouchsafe me the milk of kine and herbs' refreshing juices!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒ष्टिं प॑शू॒नां परि॑ जग्रभा॒हं चतु॑ष्पदां द्वि॒पदां॒ यच्च॑ धा॒न्य᳡म्।  
-पयः॑ पशू॒नां रस॒मोष॑धीनां॒ बृह॒स्पतिः॑ सवि॒ता मे॒ नि य॑च्छात् ॥
+पुष्टिं᳓ पशूना᳓म् प᳓रि जग्रभाहं᳓ च᳓तुष्पदां द्विप᳓दां य᳓च् च धान्य᳙म् ।  
+प᳓यः पशूनां᳓ र᳓सम् ओ᳓षधीनां बृ᳓हस्प᳓तिः सविता᳓ मे नि᳓ यछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -522,22 +522,22 @@ I have obtained abundant wealth of cattle, bipeds and quad- rupeds, and corn in 
 
 ## ०६ अहं पशूनामधिपा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/031_audumbaramaNiH/06_ahaM_pashUnAmadhipA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अहं᳓ पशूना᳓मधिपा᳓ अ᳓सानि म᳓यि पुष्टं᳓ पुष्टप᳓तिर्दधातु।  
+अहं᳓ पशूना᳓मधिपा᳓ असानि म᳓यि पुष्टं᳓ पुष्टप᳓तिर्दधातु।  
 म᳓ह्यमौ᳓दुम्बरो मणि᳓र्द्र᳓विणानि नि᳓ यच्छतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/06_ahaM_pashUnAmadhipA.md">
-<details open><summary><h3>०६ अहं पशूनामधिपा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अहं पशूनामधिपा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let me be the over-ruler of cattle; let the lord of prosperity  
 (*puṣṭá-*) assign to me prosperity; let the amulet of *udumbára* confirm  
 to me possessions (*dráviṇa*).
 
-##### Notes
+###### Notes
 SPP. leaves *asāni* in **a** unaccented, though every ms. but one  
 (doubtless an accidental exception) accents it, and defensibly, on the  
 ground of antithesis.
@@ -548,10 +548,10 @@ ground of antithesis.
 Fain would I be the lord of herds of cattle: may he who rules o'er riches send me riches! May the Udumbara Amulet vouchsafe possessions unto me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं प॑शू॒नाम॑धि॒पा असा॑नि॒ मयि॑ पु॒ष्टं पु॑ष्ट॒पति॑र्दधातु।  
-मह्य॒मौदु॑म्बरो म॒णिर्द्रवि॑णानि॒ नि य॑च्छतु ॥
+अहं᳓ पशूना᳓म् अधिपा᳓ असानि म᳓यि पुष्टं᳓ पुष्टप᳓तिर् दधातु ।  
+म᳓ह्यम् औ᳓दुम्बरो मणि᳓र् द्र᳓विणानि नि᳓ यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -616,14 +616,14 @@ Fain would I be the lord of herds of cattle: may he who rules o'er riches send m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/07_upa_maudumbaro.md">
-<details open><summary><h3>०७ उप मौदुम्बरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उप मौदुम्बरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Unto me the amulet of *udumbára*, with both progeny and riches: the  
 amulet quickened by Indra hath come to me together with splendor.
 
-##### Notes
+###### Notes
 Either Ppp. lacks 6 **d** and 7 **a-c**, or so much of its text is lost  
 in the manuscript. Owe *jinvitás* in **c** was an emendation, all the  
 mss. (SPP's as well as ours) giving *jinvátas*, and Ppp. likewise; but  
@@ -636,10 +636,10 @@ text. Some of the mss. leave *upa* at the beginning unaccented.
 To me with wealth and children come the Amulet of Udumbara. With splendour come the Amulet hastened by Indra on its way!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ मौदु॑म्बरो म॒णिः प्र॒जया॑ च॒ धने॑न च।  
-इन्द्रे॑ण जिन्वि॒तो म॒णिरा मा॑गन्त्स॒ह वर्च॑सा ॥
+उ᳓प मौ᳓दुम्बरो मणिः᳓ प्रज᳓या च ध᳓नेन च ।  
+इ᳓न्द्रेण जिन्वितो᳓ मणि᳓र् आ᳓ मागन्त् सह᳓ व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -736,15 +736,15 @@ To me with wealth and children come the Amulet of Udumbara. With splendour come 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/08_devo_maNiH.md">
-<details open><summary><h3>०८ देवो मणिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ देवो मणिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The heavenly amulet, rival-slaying, riches-winning, in order to the  
 winning of riches: let it confirm \[to me\] abundance of cattle, of  
 food, \[and\] fatness of kine.
 
-##### Notes
+###### Notes
 Nearly all the mss. read in **d** *sphā́tir ní;* ⌊disregarding the  
 accent, five of SPP's authorities show *sphātim*⌋; SPP's text agrees  
 with ours ⌊*sphātím*⌋, the comm. having the same. Ppp. again has  
@@ -756,10 +756,10 @@ with ours ⌊*sphātím*⌋, the comm. having the same. Ppp. again has
 Divine, foe-quelling Amulet, wealth-winner for the gain of wealth-- May it give store of beasts and food and cause our kine to multiply.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो म॒णिः स॑पत्न॒हा ध॑न॒सा धन॑सातये।  
-प॒शोरन्न॑स्य भू॒मानं॒ गवां॑ स्फा॒तिं नि य॑च्छतु ॥
+देवो᳓ मणिः᳓ सपत्नहा᳓ धनसा᳓ ध᳓नसातये ।  
+पशो᳓र् अ᳓न्नस्य भूमा᳓नं ग᳓वां स्फातिं᳓ नि᳓ यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -848,14 +848,14 @@ Divine, foe-quelling Amulet, wealth-winner for the gain of wealth-- May it give 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/09_yathAgre_tvam.md">
-<details open><summary><h3>०९ यथाग्रे त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यथाग्रे त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. As in the beginning thou, O forest tree, wast born together with  
 prosperity, so let Sarasvatī assign to me fatness of riches.
 
-##### Notes
+###### Notes
 Some of the mss. accent *púṣṭyā*, and all ⌊but four⌋ leave *jajñiṣe*  
 unaccented. The majority accent *sphā́tim* in **c**. Ppp. reads in **d**  
 *ā dadāti* ⌊*sarasvatīm* (or *-tī*?)⌋.
@@ -866,10 +866,10 @@ unaccented. The majority accent *sphā́tim* in **c**. Ppp. reads in **d**
 As thou, O Forest Tree, wast born with increase when thy life began, So let Sarasvati bestow abundant growth of wealth on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाग्रे॒ त्वं व॑नस्पते पु॒ष्ठ्या स॒ह ज॑ज्ञि॒षे।  
-ए॒वा धन॑स्य मे स्फा॒तिमा द॑धातु॒ सर॑स्वती ॥
+य᳓था᳓ग्रे त्वं᳓ वनस्पते पुष्ठ्या᳓ सह᳓ जज्ञिषे᳓ ।  
+एवा᳓ ध᳓नस्य मे स्फाति᳓म् आ᳓ दधातु स᳓रस्वती ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -962,14 +962,14 @@ As thou, O Forest Tree, wast born with increase when thy life began, So let Sara
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/10_A_me.md">
-<details open><summary><h3>१० आ मे ...{Loading}...</h3></summary>
+<details open><summary><h6>१० आ मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Riches, fatness of milk, and grain shall Sarasvatī, shall Sinīvālī,  
 and this amulet of *udumbára* bring to me.
 
-##### Notes
+###### Notes
   
   
   
@@ -992,10 +992,10 @@ the mss. in reading *payasph-*.
 Sarasvati vouchsafe me wealth, household prosperity, and corn! Let Sinivali bring them, and this Amulet of Udumbara.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मे॒ धनं॒ सर॑स्वती॒ पय॑स्फातिं च धा॒न्य॑म्।  
-सि॑नीवा॒ल्युपा व॑हाद॒यं चौदु॑म्बरो म॒णिः ॥
+आ᳓ मे ध᳓नं स᳓रस्वती प᳓यस्फातिं च धान्य᳙म् ।  
+सिनीवाल्य् उ᳓पा᳓ वहाद् अयं᳓ चौ᳓दुम्बरो मणिः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1090,17 +1090,17 @@ Sarasvati vouchsafe me wealth, household prosperity, and corn! Let Sinivali brin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/11_tvaM_maNInAmadhipA.md">
-<details open><summary><h3>११ त्वं मणीनामधिपा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ त्वं मणीनामधिपा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Thou art the virile (*vṛ́ṣan*) over-ruler of amulets; in thee the  
 lord of prosperity generated prosperity; in thee \[are\] these powers  
 (*vā́ja*), \[are\] all possessions; do thou here, O \[amulet\] of  
 *udumbára*, force (*sah*) far away from us the niggard, misery, and  
 hunger.
 
-##### Notes
+###### Notes
 In **a** the comm. reads *adhipas*. In **b** Ppp. gives *puṣṭipatis*. At  
 beginning of **c**, the comm. has *tvayā me*, which is not bad. In  
 **c**, the *pada*-mss. have *vājā*. At beginning of **d**, all the mss.  
@@ -1118,10 +1118,10 @@ up the full count of a *śakvarī*, 56, by resolution.
 The Lord of amulets art thou, most mighty: in thee wealth's ruler hath engendered riches, These gains are lodged in thee, and all great treasures. Amulet, conquer thou: far from us banish malignity and indigence, and hunger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं म॑णी॒नाम॑धि॒पा वृषा॑सि॒ त्वयि॑ पु॒ष्टं पु॑ष्ट॒पति॑र्जजान।  
-त्वयी॒मे वाजा॒ द्रवि॑णानि॒ सर्वौदु॑म्बरः॒ स त्वम॒स्मत्स॑हस्वा॒रादा॒रादरा॑ति॒मम॑तिं॒ क्षुधं॑ च ॥
+त्वं᳓ मणीणा᳓म् अधिपा᳓ वृ᳓षासि त्व᳓यि पुष्टं᳓ पुष्टप᳓तिर् जजान ।  
+त्व᳓यीमे᳓ वा᳓जा द्र᳓विणानि स᳓र्वौ᳓दुम्बरः स᳓ त्व᳓म् अस्म᳓त् सहस्वारा᳓द् आरा᳓द् अ᳓रातिम् अ᳓मतिं क्षु᳓धं च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1235,16 +1235,16 @@ The Lord of amulets art thou, most mighty: in thee wealth's ruler hath engendere
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/12_grAmaNIrasi_grAmaNIrutthAyAbhiShikto-bhi.md">
-<details open><summary><h3>१२ ग्रामणीरसि ग्रामणीरुत्थायाभिषिक्तोऽभि ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ ग्रामणीरसि ग्रामणीरुत्थायाभिषिक्तोऽभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Troop-leader art thou, arising a troop-leader; being anointed  
 (*abhisic*), do thou anoint me with splendor; brilliancy art thou,  
 brilliancy maintain thou upon me; wealth art thou, wealth assign thou to  
 me.
 
-##### Notes
+###### Notes
 The reading of **a** is probably corrupt; for *utthā́ya*, which both  
 editions give (with two or three mss.), the mss. in general have  
 *ukthyāya* or *utthyāya* or *ucchyāya*, with *ā̀* or *ā́*. According to  
@@ -1269,10 +1269,10 @@ and *ádhirayis* in **d** it might scan as 11 + 12: 11 + 11.⌋
 Vigour art thou, in me do thou plant vigour: riches art thou, so do thou grant me riches. Plenty art thou, so prosper me with plenty: House-holder, hear" a householder's petition.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्रा॑म॒णीर॑सि ग्राम॒णीरु॒त्थाया॒भिषि॑क्तो॒ऽभि मा॑ सिञ्च॒ वर्च॑सा।  
-तेजो॑ऽसि॒ तेजो॒ मयि॑ धार॒याधि॑ र॒यिर॑सि र॒यिं मे॑ धेहि ॥
+ग्रामणी᳓र् असि ग्रामणी᳓र् उत्था᳓य अभि᳓षिक्तो ऽभि᳓ मा सिञ्च व᳓र्चसा ।  
+ते᳓जो ऽसि ते᳓जो म᳓यि धारया᳓धि रयि᳓र् असि रयिं᳓ मे धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1376,17 +1376,17 @@ Vigour art thou, in me do thou plant vigour: riches art thou, so do thou grant m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/13_puShTirasi_puShTyA.md">
-<details open><summary><h3>१३ पुष्टिरसि पुष्ट्या ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ पुष्टिरसि पुष्ट्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Prosperity art thou, with prosperity anoint (*añj*) thou me  
 completely; being house-sacrificer, make thou me householder; O  
 \[amulet\] of *udumbára*, do thou here put in us and confirm to us  
 wealth having all heroes; I fasten thee on in order to abundance of  
 wealth.
 
-##### Notes
+###### Notes
 The comm., against the Anukr. and the natural division, adds **e** to  
 verse 14. Part of the mss. again accent *púṣṭi* in **a**. Some,  
 including all the *pada*-mss., have *indhi* for *an̄dhi;* Ppp. *agdhi*.  
@@ -1402,10 +1402,10 @@ we scan the vs. as 5 × 11.⌋
 Amulet of Udumbara, enrich us: vouchsafe us wealth with all good men about us. I bind thee on for increase of possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒ष्टिर॑सि पु॒ष्ट्या मा॒ सम॑ङ्ग्धि गृहमे॒धी गृ॒हप॑तिं मा कृणु।  
-औदु॑म्बरः॒ स त्वम॒स्मासु॑ धेहि र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑च्छ रा॒यस्पोषा॑य॒ प्रति॑ मुञ्चे अ॒हं त्वाम् ॥
+पुष्टि᳓र् असि पुष्ट्या᳓ मा स᳓म् अङ्ग्धि गृहमेधी᳓ गृह᳓पतिं मा कृणु ।  
+औ᳓दुम्बरः स᳓ त्व᳓म् अस्मा᳓सु धेहि रयिं᳓ च नः स᳓र्ववीरं नि᳓ यछ राय᳓स् पो᳓षाय प्र᳓ति मुञ्चे अहं᳓ त्वा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1521,15 +1521,15 @@ Amulet of Udumbara, enrich us: vouchsafe us wealth with all good men about us. I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/031_audumbaramaNiH/14_ayamaudumbaro_maNirvIro.md">
-<details open><summary><h3>१४ अयमौदुम्बरो मणिर्वीरो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ अयमौदुम्बरो मणिर्वीरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. This amulet of *udumbára* is bound, a hero, to a hero; let it make  
 for us a winning rich in honey, and may it confirm to us wealth having  
 all heroes.
 
-##### Notes
+###### Notes
 Some of the mss. accent *sánim* in **c**. Ppp. reads *ucyate* for  
 *badhyate* in **b**.
 </details>
@@ -1539,10 +1539,10 @@ Some of the mss. accent *sánim* in **c**. Ppp. reads *ucyate* for
 For hero is this hero bound, Amulet of Udumbara. So may he make our offering sweetly-savoured, and grant us wealth with all good men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमौदु॑म्बरो म॒णिर्वी॒रो वी॒राय॑ बध्यते।  
-स नः॑ स॒निं मधु॑मतीं कृणोतु र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑च्छात् ॥
+अय᳓म् औ᳓दुम्बरो मणि᳓र् वीरो᳓ वीरा᳓य बध्यते ।  
+स᳓ नः सनिं᳓ म᳓धुमतीं कृणोतु रयिं᳓ च नः स᳓र्ववीरम् नि᳓ यछात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

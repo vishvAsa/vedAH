@@ -42,15 +42,15 @@ A prayer to Agni for protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/01_samAstvAgna_Rtavo.md">
-<details open><summary><h3>०१ समास्त्वाग्न ऋतवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ समास्त्वाग्न ऋतवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the summers (*sámā*), O Agni, the seasons, increase thee, the  
 years, the seers, what things are true; shine thou with the heavenly  
 bright space (*rocaná*); illuminate (*ā-bhā*) all the four directions.
 
-##### Notes
+###### Notes
 TS. reads at the end *pṛthivyā́s* (for *cátasras*). Ppp. has for **b**  
 *saṁvatsara ṛṣayo yā nu sakhyā*, and in **c** gives *dyumnena* for  
 *divyéna.* The comm. glosses *samās* by *saṁvatsarās.* ⌊If the  
@@ -71,10 +71,10 @@ May the seasons, the years increase you, O Agni, the ṛṣis, whatever things a
 shine forth with divine radiance; illuminate all the four quarters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समा॑स्त्वाग्न ऋ॒तवो॑ वर्धयन्तु संवत्स॒रा ऋष॑यो॒ यानि॑ स॒त्या।  
-सं दि॒व्येन॑ दीदिहि रोच॒नेन॒ विश्वा॒ आ भा॑हि प्र॒दिश॒श्चत॑स्रः ॥
+स᳓मास् त्वाग्न ऋत᳓वो वर्धयन्तु संवत्सरा᳓ ऋ᳓षयो या᳓नि सत्या᳓ ।  
+सं᳓ दिव्ये᳓न दीदिहि रोचने᳓न वि᳓श्वा आ᳓ माहि प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -340,15 +340,15 @@ shine forth with divine radiance; illuminate all the four quarters.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/02_saM_chedhyasvAgne.md">
-<details open><summary><h3>०२ सं चेध्यस्वाग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं चेध्यस्वाग्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Both do thou become kindled, Agni, and do thou increase this man, and  
 arise unto great good fortune; let not thine attendants (*upasattár*) be  
 harmed, O Agni; be thy worshipers (*brahmán*) glorious, not others.
 
-##### Notes
+###### Notes
 The other texts are in accordance in reading *bodhaya* (for *vardhaya*)  
 in **a**, and Ppp. nearly agrees with them, having *prati bodhaye ’nam;*  
 for **c** the others give *mā́ ca riṣad upasattā́ te agne.*
@@ -373,10 +373,10 @@ Be kindled together, O Agni, and awake him; stand upright for great good fortune
 and may not your attendant come to harm, O Agni; may your priests be glorious, not others.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं चे॒ध्यस्वा॑ग्ने॒ प्र च॑ वर्धये॒ममुच्च॑ तिष्ठ मह॒ते सौभ॑गाय।  
-मा ते॑ रिषन्नुपस॒त्तारो॑ अग्ने ब्र॒ह्माण॑स्ते य॒शसः॑ सन्तु॒ मान्ये ॥
+सं᳓ चेध्य᳓स्वाग्ने प्र᳓ च वर्धयेम᳓म् उ᳓च् च तिष्ठ महते᳓ सौ᳓भगाय ।  
+मा᳓ ते रिषन्न् उपसत्ता᳓रो अग्ने ब्रह्मा᳓णस् ते यश᳓सः सन्तु मा᳓न्ये᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -442,6 +442,7 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 - बोधय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - रिषत्
+- उप-सत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -454,6 +455,7 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 - बोधय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - रिषत्
+- उप-सत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -496,6 +498,7 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 - बोधय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - रिषत्
+- उप-सत्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -661,16 +664,16 @@ and may not your attendant come to harm, O Agni; may your priests be glorious, n
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/03_tvAmagne_vRNate.md">
-<details open><summary><h3>०३ त्वामग्ने वृणते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्वामग्ने वृणते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thee, O Agni, do these Brahmans choose; be propitious to us, O Agni,  
 in the \[sacrificial\] enclosure (? *saṁváraṇa*); rival-slayer, Agni,  
 conqueror of hostile plotters, be thou; watch unremitting over thine own  
 household.
 
-##### Notes
+###### Notes
 MS. has the same text; the two others give a slightly different **c**:  
 *sapatnahā́ no abhimātijíc ca.* Ppp. has for **b** *śivo ‘gne prabhṛṇo  
 nedihi*, and for **d** *sve kṣa dīdihy aprayuchan;* it then inserts,  
@@ -707,10 +710,10 @@ These Brahmins choose you, O Agni; be kind to us in our dwelling, O Agni;
 slaying rivals, O Agni, conquering plotters, watch heedfully in your own home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वाम॑ग्ने वृणते ब्राह्म॒णा इ॒मे शि॒वो अ॑ग्ने सं॒वर॑णे भवा नः।  
-स॑पत्न॒हाग्ने॑ अभिमाति॒जिद्भ॑व॒ स्वे गये॑ जागृ॒ह्यप्र॑युछन् ॥
+त्वा᳓म् अग्ने वृणते ब्राह्मणा᳓ इमे᳓ शिवो᳓ अग्ने संव᳓रणे भवा नः ।  
+सपत्नहा᳓ग्ने अभिमातिजि᳓द् भव स्वे᳓ ग᳓ये जागृह्य् अ᳓प्रयुछन् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1007,16 +1010,16 @@ slaying rivals, O Agni, conquering plotters, watch heedfully in your own home.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/04_xatreNAgne_svena.md">
-<details open><summary><h3>०४ क्षत्रेणाग्ने स्वेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ क्षत्रेणाग्ने स्वेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Take hold of thine own dominion (*kṣatrá*), Agni; with \[thy\]  
 friend, Agni, strive (*yat*) in friendly wise; \[as one\] of midmost  
 station among \[his\] fellows (*sajātá*), \[as one\] to be severally  
 invoked of kings, Agni, shine thou here.
 
-##### Notes
+###### Notes
 VS. TS. read *svā́yus* for *svéna* in **a**, and all the three parallel  
 texts have *mitradhéye* (for *-dhā́*) in **b**, while Ppp. gives  
 *mitradheyam*, and the comm. *-dhās.* In **c**, VS. TS. fill out the  
@@ -1053,10 +1056,10 @@ Be thou the midmost of thine equals;
 O Agni, shine forth here to be invoked by kings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्ष॒त्रेणा॑ग्ने॒ स्वेन॒ सं र॑भस्व मि॒त्रेणा॑ग्ने मित्र॒धा य॑तस्व।  
-स॑जा॒तानां॑ मध्यमे॒ष्ठा राज्ञा॑मग्ने वि॒हव्यो॑ दीदिही॒ह ॥
+क्षत्रे᳓णाग्ने स्वे᳓न सं᳓ रभस्व मित्रे᳓णाग्ने मित्रधा᳓ यतस्व ।  
+सजाता᳓नां मध्यमेष्ठा᳓ रा᳓ज्ञाम् अग्ने विह᳓व्यो दीदिहीह᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1130,7 +1133,10 @@ O Agni, shine forth here to be invoked by kings.
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - सु-आ᳓युः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, पा॰ ६.४.७१)
+- मित्र-धे᳓ये (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् यतोऽनावः पा॰ ६.१.२१३))
+- मध्यम-स्थाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - एधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वि-हव्यः᳙ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् तित्स्वरितम् पा॰ ६.१.१८५))
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -1141,7 +1147,10 @@ O Agni, shine forth here to be invoked by kings.
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - सु-आ᳓युः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, पा॰ ६.४.७१)
+- मित्र-धे᳓ये (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् यतोऽनावः पा॰ ६.१.२१३))
+- मध्यम-स्थाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - एधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वि-हव्यः᳙ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् तित्स्वरितम् पा॰ ६.१.१८५))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -1218,7 +1227,11 @@ O Agni, shine forth here to be invoked by kings.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सु-आ᳓युः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, पा॰ ६.४.७१)
+- मित्र-धे᳓ये (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् यतोऽनावः पा॰ ६.१.२१३))
+- मध्यम-स्थाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - एधि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- वि-हव्यः᳙ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् तित्स्वरितम् पा॰ ६.१.१८५))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -1454,15 +1467,15 @@ O Agni, shine forth here to be invoked by kings.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/006_sapatnahA_agniH/05_ati_niho.md">
-<details open><summary><h3>०५ अति निहो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अति निहो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Over enviers, over delinquents, over the thoughtless, over  
 haters,—verily all difficult things, O Agni, do thou cross; then mayest  
 thou give us wealth accompanied with heroes.
 
-##### Notes
+###### Notes
 The translation implies emendation of the impossible *nihás* to *nidás;*  
 the comm. shows his usual perverse ingenuity by giving two different  
 etymologies of *nihas*, from *ni + han* and from *ni + hā;* neither of  
@@ -1487,10 +1500,10 @@ definition of the verse, *prastāra-* must be a bad reading for
 Past those who slay, past enemies, past thoughtless men, past those who hate, Yea, Agni, hear us safe past all distresses: give thou us opulence with men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॒ निहो॒ अति॒ सृधो ऽत्यचि॑त्ती॒रति॒ द्विषः॑।  
-विश्वा॒ ह्य॑ग्ने दुरि॒ता तर॒ त्वमथा॒स्मभ्यं॑ स॒हवी॑रं र॒यिं दाः॑ ॥
+अ᳓ति नि᳓हो अ᳓ति सृ᳓धो᳓ ऽत्य् अ᳓चित्तीर् अ᳓ति द्वि᳓षः ।  
+वि᳓श्वा ह्य् अ᳙ग्ने दुरिता᳓ त᳓र त्व᳓म् अ᳓थास्म᳓भ्यं सह᳓वीरं रयिं᳓ दाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

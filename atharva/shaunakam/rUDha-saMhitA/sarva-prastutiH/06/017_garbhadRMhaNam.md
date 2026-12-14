@@ -46,14 +46,14 @@ A charm to ensure conception
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/01_yatheyaM_pRthivI.md">
-<details open><summary><h3>०१ यथेयं पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथेयं पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As this great earth receives the embryo of existences, so let thine  
 embryo be maintained, in order to birth after pregnancy.
 
-##### Notes
+###### Notes
 The comm. reads *anusūtram* for *ánu sū́tum*. The first half-verse has  
 already occurred, as v. 25. 2 **a, b** ⌊where the note gives the  
 parallel passages⌋. The comment to Prāt. ii. 103 notes the  
@@ -66,10 +66,10 @@ superfluous unless it read *ánusūtum*.
 Even as this mighty Earth conceived the germ of all the things that be, So may the germ of life be laid in thee that thou mayst bear a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही भू॒तानां॒ गर्भ॑माद॒धे।  
-ए॒वा ते॑ ध्रियतां॒ गर्भो॒ अनु॒ सूतुं॒ सवि॑तवे ॥
+य᳓थेय᳓म् पृथिवी᳓ मही᳓ भूता᳓नां ग᳓र्भम् आदधे᳓ ।  
+एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,14 +134,14 @@ Even as this mighty Earth conceived the germ of all the things that be, So may t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/02_yatheyaM_pRthivI.md">
-<details open><summary><h3>०२ यथेयं पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथेयं पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As this great earth maintains these forest-trees, so let thine etc.  
 etc.
 
-##### Notes
+###### Notes
 Ppp. begins *yathe ’yam urvī pṛthivī*, and reads, in **c, d**, *garbha  
 anu* and *suvitave*.
 </details>
@@ -151,10 +151,10 @@ anu* and *suvitave*.
 Even as this mighty Earth hath borne and bears the stately forest trees, So may the germ of life be borne in thee that thou mayst bear a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही दा॒धारे॒मान्वन॒स्पती॑न्।  
-ए॒वा ते॑ ध्रियतां॒ गर्भो॒ अनु॒ सूतुं॒ सवि॑तवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ दाधा᳓रेमा᳓न् व᳓नस्प᳓तीन् ।  
+एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,14 +222,14 @@ Even as this mighty Earth hath borne and bears the stately forest trees, So may 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/03_yatheyaM_pRthivI.md">
-<details open><summary><h3>०३ यथेयं पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथेयं पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As this great earth maintains the rugged (*párvata*) mountains, so  
 let thine etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -237,10 +237,10 @@ let thine etc. etc.
 Even as this mighty Earth hath borne and bears the mountains and the hills, So may the germ of life be borne in thee that thou mayst bear a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही दा॒धार॒ पर्व॑तान्गि॒रीन्।  
-ए॒वा ते॑ ध्रियतां॒ गर्भो॒ अनु॒ सूतुं॒ सवि॑तवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ दाधा᳓र प᳓र्वतान् गिरी᳓न् ।  
+एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -308,14 +308,14 @@ Even as this mighty Earth hath borne and bears the mountains and the hills, So m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/017_garbhadRMhaNam/04_yatheyaM_pRthivI.md">
-<details open><summary><h3>०४ यथेयं पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यथेयं पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As this great earth maintains the various (*víṣṭhita*) living  
 beings, so let thine etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -323,10 +323,10 @@ beings, so let thine etc. etc.
 Even as this mighty Earth supports the moving world that dwells thereon, So may the germ of life be borne in thee that thou mayst bear a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही दा॒धार॒ विष्ठि॑तं॒ जग॑त्।  
-ए॒वा ते॑ ध्रियतां॒ गर्भो॒ अनु॒ सूतुं॒ सवि॑तवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ दाधा᳓र वि᳓ष्ठितं ज᳓गत् ।  
+एवा᳓ ते ध्रियतां ग᳓र्भो अ᳓नु सू᳓तुं स᳓वितवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

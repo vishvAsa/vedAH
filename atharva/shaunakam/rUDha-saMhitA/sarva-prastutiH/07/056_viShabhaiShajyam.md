@@ -46,15 +46,15 @@ A charm against poisonous bites and stings
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/01_tirashchirAjerasitAtpRdAkoH_pari.md">
-<details open><summary><h3>०१ तिरश्चिराजेरसितात्पृदाकोः परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तिरश्चिराजेरसितात्पृदाकोः परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. From the cross-lined \[snake\], from the black snake, from the adder  
 (*pṛ́dāku*) \[what is\] gathered—that poison of the heron-jointed (?) one  
 hath this plant made to disappear.
 
-##### Notes
+###### Notes
 Ppp. reads *an̄gaparvaṇas* in **c**; the comm. says simply *etannāmakād  
 daṅśakaviśeṣāt*. According to the comm., the plant intended is the  
 *madhuka* (or *-kā*), which is the name of various trees and herbs.
@@ -65,10 +65,10 @@ daṅśakaviśeṣāt*. According to the comm., the plant intended is the
 Whether it came from viper, from black snake or snake with transverse stripes, Or Kankaparvan's bite, this herb hath made the poison power- less.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिर॑श्चिराजेरसि॒तात्पृदा॑कोः॒ परि॒ संभृ॑तम्।  
-तत्क॒ङ्कप॑र्वणो वि॒षमि॒यं वी॒रुद॑नीनशत् ॥
+ति᳓रश्चिराजेर् असिता᳓त् पृ᳓दाकोः प᳓रि सं᳓भृतम् ।  
+त᳓त् कङ्क᳓पर्वणो विष᳓म् इयं᳓ वीरु᳓द् अनीनशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,15 +130,15 @@ Whether it came from viper, from black snake or snake with transverse stripes, O
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/02_iyaM_vIrunmadhujAtA.md">
-<details open><summary><h3>०२ इयं वीरुन्मधुजाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इयं वीरुन्मधुजाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This plant \[is\] sweet-(*mádhu-*)born, sweet-dripping, sweetish,  
 sweet; it is the remedy of what is dissevered (*vi-hru*), also  
 grinder-up of stinging insects.
 
-##### Notes
+###### Notes
 The comm. reads in **b** *madhuścyut*. ⌊Henry renders *víhruta* by 'la  
 morsure.'⌋
 </details>
@@ -148,10 +148,10 @@ morsure.'⌋
 Honey-born, honey-dropping, rich in honey, honeysweet, this herb, Is medicine that heals the wound and kills the gnat that bites and stings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं वी॒रुन्मधु॑जाता मधु॒श्चुन्म॑धु॒ला म॒धूः।  
-सा विह्रु॑तस्य भेष॒ज्यथो॑ मशक॒जम्भ॑नी ॥
+इयं᳓ वीरु᳓न् म᳓धुजाता मधुश्चु᳓न् मधुला᳓ मधूः᳓ ।  
+सा᳓ वि᳓ह्रुतस्य भेषज्य् अ᳓थो मशकज᳓म्भनी ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -238,15 +238,15 @@ Honey-born, honey-dropping, rich in honey, honeysweet, this herb, Is medicine th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/03_yato_daShTam.md">
-<details open><summary><h3>०३ यतो दष्टम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यतो दष्टम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whence bitten, whence sucked—thence do we call \[it\] out for thee;  
 of the petty, hastily-biting (?) stinging insect the poison \[is\]  
 sapless.
 
-##### Notes
+###### Notes
 The great majority of SPP's authorities, with some of ours (Bp.O.) read  
 in **c** *triprad-*, and so also the comm., who explains it as 'stinging  
 with three organs, namely, mouth, tail, and feet'; the *pada*-division  
@@ -263,10 +263,10 @@ thou art bitten' etc.; and *dhītám* by *pitaṁ sarpādinā*. Ppp. reads
 Whatever bit, or sucked thy blood, we summon thence away from thee The ineffectual poison of the little sharply-stinging gnat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यतो॑ द॒ष्टं यतो॑ धी॒तं तत॑स्ते॒ निर्ह्व॑यामसि।  
-अ॒र्भस्य॑ तृप्रदं॒शिनो॑ म॒शक॑स्यार॒सं वि॒षम् ॥
+य᳓तो दष्टं᳓ य᳓तो धीतं᳓ त᳓तस् ते नि᳓र् ह्वयामसि ।  
+अर्भ᳓स्य तृप्रदंशि᳓नो मश᳓कस्यारसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -357,15 +357,15 @@ Whatever bit, or sucked thy blood, we summon thence away from thee The ineffectu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/04_ayaM_yo.md">
-<details open><summary><h3>०४ अयं यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अयं यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou who here, crooked, jointless, limbless, makest crooked twisted  
 (*vṛjiná*) faces—those \[faces\] mayest thou, O Brahmaṇaspati, bend  
 together like a reed.
 
-##### Notes
+###### Notes
 *Sam-nam*, lit. 'bend together,' virtually 'straighten out': i.e.,  
 apparently, 'reduce the distortion' (*ṛjūkuru*, comm.). Half SPP's  
 authorities read *nama*. Ppp. has a different text in part: *ayaṁ yo  
@@ -378,10 +378,10 @@ savitar* (for *bramaṇaspate*).
 Thou here who crookest wicked jaws, thou tortuous, jointless, limbless thing, These jaws thou, Brahmanaspati! shalt bend together like a reed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं यो व॒क्रो विप॑रु॒र्व्य᳡ङ्गो॒ मुखा॑नि व॒क्रा वृ॑जि॒ना कृ॒णोषि॑।  
-तानि॒ त्वं ब्र॑ह्मणस्पत इ॒षीका॑मिव॒ सं न॑मः ॥
+अयं᳓ यो᳓ वक्रो᳓ वि᳓परुर् व्य᳙ङ्गो मु᳓खानि वक्रा᳓ वृजिना᳓ कृणो᳓षि ।  
+ता᳓नि त्वं᳓ ब्रह्मणस् पते इषी᳓काम् इव सं᳓ नमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -448,14 +448,14 @@ Thou here who crookest wicked jaws, thou tortuous, jointless, limbless thing, Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/05_arasasya_sharkoTasya.md">
-<details open><summary><h3>०५ अरसस्य शर्कोटस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अरसस्य शर्कोटस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of the sapless *śarkóṭa*, crawling on, on the ground (*nīcī́na*)—its  
 poison, verily, I have taken away, likewise I have ground it up.
 
-##### Notes
+###### Notes
 The comm. reads in **c** *adiṣi* (taking it from *dā* 'cut') instead of  
 *ādiṣi* (p. *asya:* *ā॰ádiṣi*). He understands the *śarkoṭa* to be a  
 kind of snake; Henry renders it "scorpion" ⌊after Grill⌋.
@@ -466,10 +466,10 @@ kind of snake; Henry renders it "scorpion" ⌊after Grill⌋.
 This scorpion here that creeps along, low on the ground and powerless-- I have removed his poison and then utterly demolished him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सस्य॑ श॒र्कोट॑स्य नी॒चीन॑स्योप॒सर्प॑तः।  
-वि॒षं ह्य१॒॑स्यादि॒ष्यथो॑ एनमजीजभम् ॥
+अरस᳓स्य शर्को᳓टस्य नीची᳓नस्योपस᳓र्पतः ।  
+विषं᳓ ह्य् अ᳙स्या᳓दिष्य् अ᳓थो एनम् अजीजभम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -556,14 +556,14 @@ This scorpion here that creeps along, low on the ground and powerless-- I have r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/06_na_te.md">
-<details open><summary><h3>०६ न ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ न ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Not in thy (two) arms is there strength, not in thy head, nor in thy  
 middle; then what petty thing bearest thou in that evil way in thy tail?
 
-##### Notes
+###### Notes
 Or *kim* may be 'why?' (so the comm.) instead of 'what?' In this verse  
 the comm. regards a ⌊*pucchena*⌋ *daṅśī vṛścikaḥ* as the thing  
 addressed. *Amuyā́* is an adverb of disgust or contempt; *pāpáyā* here  
@@ -575,10 +575,10 @@ apparently intensifies it.
 No strength in thy two arms hast thou, nor in thy head, nor in thy waist: Then what is that small thing thou so viciously bearest in thy tail?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ते॑ बा॒ह्वोर्बल॑मस्ति॒ न शी॒र्षे नोत म॑ध्य॒तः।  
-अथ॒ किं पा॒पया॑ऽमु॒या पुच्छे॑ बिभर्ष्यर्भ॒कम् ॥
+न᳓ ते बाह्वो᳓र् ब᳓लम् अस्ति न᳓ शीर्षे᳓ नो᳓त᳓ मध्यतः᳓ ।  
+अ᳓थ किं᳓ पाप᳓या ऽमुया᳓ पु᳓छे बिभर्ष्य् अर्भक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -677,14 +677,14 @@ No strength in thy two arms hast thou, nor in thy head, nor in thy waist: Then w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/07_adanti_tvA.md">
-<details open><summary><h3>०७ अदन्ति त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अदन्ति त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Ants eat thee; pea-hens pick thee to pieces; verily may ye all say  
 "the poison of the *śarkóṭa* is sapless."
 
-##### Notes
+###### Notes
 All SPP's *pada*-mss. read *pipī́likā* (not *-kāḥ*) in **a**. SPP.  
 understands (one does not see why) the comm. to take *bhalabravātha* as  
 one word; he (the comm.) glosses it with *sādhu brūta;* in **a, b** he  
@@ -697,10 +697,10 @@ makes the addressee a snake. ⌊Pischel, *Ved. Stud.* i. 62, discusses
 The emmets make a meal of thee and peahens tear and mangle thee: All ye are crying out, In sooth the scorpion's poison hath no strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दन्ति॑ त्वा पि॒पीलि॑का॒ वि वृ॑श्चन्ति मयू॒र्यः᳡।  
-सर्वे॑ भल ब्रवाथ॒ शार्को॑टमर॒सं वि॒षम् ॥
+अद᳓न्ति त्वा पिपी᳓लिका वि᳓ वृश्चन्ति मयूर्यः᳙ ।  
+स᳓र्वे भल ब्रवाथ शा᳓र्कोटम् अरसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -763,14 +763,14 @@ The emmets make a meal of thee and peahens tear and mangle thee: All ye are cryi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/056_viShabhaiShajyam/08_ya_ubhAbhyAm.md">
-<details open><summary><h3>०८ य उभाभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ य उभाभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Thou that strikest (*pra-hṛ*) with both, with both tail and mouth—in  
 thy mouth is no poison; how then may there be in thy tail-receptacle?
 
-##### Notes
+###### Notes
 Or, again, 'what may there' etc. The last two verses lack each a  
 syllable, unheeded by the Anukr. The comm. this time once more declares  
 a scorpion (*vṛścika*) intended; *pucchadhi*, according to him,  
@@ -783,10 +783,10 @@ viṣaṁ*.⌋
 Thou creature who inflictest wounds both with thy mouth and with thy tail, No poison in thy mouth hast thou: what at thy tail's root will there be?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒भाभ्यां॑ प्र॒हर॑सि॒ पुच्छे॑न चा॒स्ये᳡न च।  
-आ॒स्ये॒३॒॑ न ते॑ वि॒षं किमु॑ ते पुच्छ॒धाव॑सत् ॥
+य᳓ उभा᳓भ्यां प्रह᳓रसि पु᳓छेन चास्ये᳙न च ।  
+आस्ये᳙३ न᳓ ते विषं᳓ कि᳓म् उ ते पुछधा᳓व् असत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -808,7 +808,7 @@ Thou creature who inflictest wounds both with thy mouth and with thy tail, No po
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - विष᳓म्
 - कि᳓म्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - पुच्छ-धौ᳓ (समासस्य पा॰ ६.१.२२३)
 - असत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

@@ -46,15 +46,15 @@ An accompaniment to the offering of a Mixt Oblation
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/01_saMsaM_sravantu.md">
-<details open><summary><h3>०१ संसं स्रवन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ संसं स्रवन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Together, together let the rivers flow, together the winds, together  
 the birds; increase ye this sacrifice, O songs (*gír*); I make offering  
 with an oblation of confluence.
 
-##### Notes
+###### Notes
 The first half-verse is nearly identical with i. 15. 1 **a, b**; the  
 third pāda, nearly with i. 15. 2 **c**; the last pāda, with i. 15. 1  
 **d**; ii. 26. 3 **d**. The translation implies *giras*, voc., in this  
@@ -68,10 +68,10 @@ sindhavaḥ*.
 Let the streams flow together, let the winds and birds assembled come. Strengthen this sacrifice of mine, ye singers. I offer up a duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संसं॑ स्रवन्तु न॒द्यः१॒॑ सं वाताः॒ सं प॑त॒त्रिणः॑।  
-य॒ज्ञमि॒मं व॑र्धयता गिरः संस्रा॒व्ये᳡ण ह॒विषा॑ जुहोमि ॥
+सं᳓सं स्रवन्तु नद्य᳙१ः सं᳓ वा᳓ताः सं᳓ पतत्रि᳓णः ।  
+यज्ञ᳓म् इमं᳓ वर्धयता गिरः संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,15 +137,15 @@ Let the streams flow together, let the winds and birds assembled come. Strengthe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/02_imaM_homA.md">
-<details open><summary><h3>०२ इमं होमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इमं होमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This sacrifice do ye aid, O offerings (*hóma*); this one, ye also  
 that flow together: increase ye this sacrifice, O songs; I make offering  
 with an oblation of confluence.
 
-##### Notes
+###### Notes
 SPP. reads in **a** *hómās*, with all the mss., but our emendation to  
 *homās* is evidently demanded by the sense; the comm. also understands  
 the word as vocative. Ppp. reads *homā yajña pacate idaṁ*, and uses the  
@@ -157,10 +157,9 @@ last half of vs. 3 as refrain, instead of that of vs. 1.
 O Burnt Oblations, aid, and ye, Blent Offerings, this my sacrifice. Strengthen this sacrifice of mine, ye singers. I offer up a duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं हो॑मा य॒ज्ञम॑वते॒मं सं॑स्रावणा उ॒त।  
-य॒ज्ञमि॒मं व॑र्धयता गिरः संस्रा॒व्ये᳡ण ह॒विषा॑ जुहोमि ॥
+इमं᳓ होमा यज्ञ᳓म् अवतेमं᳓ संस्रावणा उत᳓ यज्ञ᳓म् इमं᳓ वर्धयता गिरः संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -225,15 +224,15 @@ O Burnt Oblations, aid, and ye, Blent Offerings, this my sacrifice. Strengthen t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/001_yashaH/03_rUpaMrUpaM_vayovayaH.md">
-<details open><summary><h3>०३ रूपंरूपं वयोवयः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ रूपंरूपं वयोवयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Form by form, vigor (*váyas*) by vigor—taking hold together I  
 embrace him: let the four quarters increase this sacrifice; I make  
 offering with an oblation of confluence.
 
-##### Notes
+###### Notes
 The comm. understands the sacrificer by *enam* in **b**. ⌊In **c**,  
 *cátasraḥ* is metrically and otherwise superfluous.⌋  
   
@@ -247,10 +246,10 @@ syllables.
 Each several form, each several force I seize, and compass round this man. May the Four Quarters strengthen this my sacrifice. I offer up a duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रू॒पंरू॑पं॒ वयो॑वयः सं॒रभ्यै॑नं॒ परि॑ ष्वजे।  
-य॒ज्ञमि॒मं चत॑स्रः प्र॒दिशो॑ वर्धयन्तु संस्रा॒व्ये᳡ण ह॒विषा॑ जुहोमि ॥
+रूपं᳓रूपं व᳓योवयः संर᳓भ्यैनं प᳓रि ष्वजे ।  
+यज्ञ᳓म् इमं᳓ च᳓तस्रः प्रदि᳓शो वर्धयन्तु संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

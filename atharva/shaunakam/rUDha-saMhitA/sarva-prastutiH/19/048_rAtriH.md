@@ -46,14 +46,14 @@ A hymn to Night for protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/01_atho_yAni.md">
-<details open><summary><h3>०१ अथो यानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अथो यानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Now then what things we note, or what things are within the box,  
 those things we commit to thee.
 
-##### Notes
+###### Notes
 The first pāda here differs widely from the traditional text, which  
 instead of *cáyāmahe* has *ca yásmā* (p. *yásmāi*) *āha*, or (a  
 minority) *yásmāha;* the comm's text (according to SPP.) gives *ca yasmā  
@@ -88,10 +88,10 @@ house or the like (*parito naddhe pariśrite gṛhādāu*).
 Then all that we accumulate, all that the treasure-chest contains,. All this do we entrust to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॒ यानि॑ च॒ यस्मा॑ ह॒ यानि॑ चा॒न्तः प॑री॒णहि॑।  
-तानि॑ ते॒ परि॑ दद्मसि ॥
+अ᳓थो या᳓नि च य᳓स्मा ह या᳓नि चान्तः᳓ परीण᳓हि ।  
+ता᳓नि ते प᳓रि दद्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -180,14 +180,14 @@ Then all that we accumulate, all that the treasure-chest contains,. All this do 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/02_rAtri_mAtaruShase.md">
-<details open><summary><h3>०२ रात्रि मातरुषसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ रात्रि मातरुषसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O night! mother! commit thou us to the dawn; let the dawn commit us  
 to the day, the day to thee, O shining one (*vibhādvarī*).
 
-##### Notes
+###### Notes
 Compare 50. 7, below\*; also MB. i. 5. 15, where more such commitments  
 are given. The comm. reckons the first division of the verse to vs. 1.  
 The metrical definition of the Anukr. is mere arithmetic (12 + 10 + 8 =  
@@ -200,10 +200,10 @@ The metrical definition of the Anukr. is mere arithmetic (12 + 10 + 8 =
 Entrust thou us to Dawn, O Mother Night. May Dawn entrust us to the Day, and Day to thee, O splendid. One.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रि॒ मात॑रु॒षसे॑ नः॒ परि॑ देहि।  
-उ॒षो नो॒ अह्ने॒ परि॑ ददा॒त्वह॒स्तुभ्यं॑ विभावरि ॥
+रा᳓त्रि मा᳓तर् उष᳓से नः प᳓रि देहि ।  
+उषो᳓ नो अ᳓ह्ने प᳓रि ददात्व् अ᳓हस् तु᳓भ्यं विभावरि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -296,15 +296,15 @@ Entrust thou us to Dawn, O Mother Night. May Dawn entrust us to the Day, and Day
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/03_yatkiM_chedam.md">
-<details open><summary><h3>०३ यत्किं चेदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्किं चेदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whatsoever flies here, whatsoever that is crawling (*sarīsṛpá*) is  
 here, whatsoever creature is on the mountain—from that do thou, O night,  
 protect us.
 
-##### Notes
+###### Notes
   
   
   
@@ -329,10 +329,10 @@ reads *yadi kim* three times.
 Whatever flying thing be here, whatever thing that creeps and. crawls. Whatever fastens on a joint, therefrom do thou protect us, Night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्किं चे॒दं प॒तय॑ति॒ यत्किं चे॒दं स॑रीसृ॒पम्।  
-यत्किं च॒ पर्व॑ताया॒सत्वं॒ तस्मा॒त्त्वं रा॑त्रि पाहि नः ॥
+य᳓त् किं᳓ चेदं᳓ पत᳓यति य᳓त् किं᳓ चेदं᳓ सरीसृप᳓म् ।  
+य᳓त् किं᳓ च प᳓र्वतायास᳓त्वं त᳓स्मात् त्वं᳓ रात्रि पाहि नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -430,21 +430,21 @@ Whatever flying thing be here, whatever thing that creeps and. crawls. Whatever 
 
 ## ०४ सा पश्चात्पाहि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/048_rAtriH/04_sA_pashchAtpAhi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 सा᳓ पश्चा᳓त्पाहि सा᳓ पुरः᳓ सो᳓त्तरा᳓दधरा᳓दुत᳓।  
-गोपाय᳓ नो विभावरि स्तोता᳓रस्त इह᳓ स्मसि ॥
+गोपा᳓य नो विभावरि स्तोता᳓रस्त इह᳓ स्मसि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/04_sA_pashchAtpAhi.md">
-<details open><summary><h3>०४ सा पश्चात्पाहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सा पश्चात्पाहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Do thou protect behind, thou in front, thou from above and from  
 below; do thou guard us, O shining one; here we are, thy praisers.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -452,10 +452,10 @@ below; do thou guard us, O shining one; here we are, thy praisers.
 So guard thou us from west and east, protect us from the north and south. O splendid One, preserve us: we, the singers of thy praise, are here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा प॒श्चात्पा॑हि॒ सा पु॒रः सोत्त॒राद॑ध॒रादु॒त।  
-गो॑पा॒य नो॑ विभावरि स्तो॒तार॑स्त इ॒ह स्म॑सि ॥
+सा᳓ पश्चा᳓त् पाहि सा᳓ पुरः᳓ सो᳓त्तरा᳓द् अधरा᳓द् उत᳓ ।  
+गोपा᳓य नो विभावरि स्तोता᳓रस् त इह᳓ स्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -522,15 +522,15 @@ So guard thou us from west and east, protect us from the north and south. O sple
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/05_ye_rAtrimanutiShThanti.md">
-<details open><summary><h3>०५ ये रात्रिमनुतिष्ठन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ये रात्रिमनुतिष्ठन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. They who follow (*anu-sthā*) the night, and who watch over beings,  
 who defend all cattle—they watch over our selves (*ātmán*), they watch  
 over our cattle.
 
-##### Notes
+###### Notes
 The mss. accent *jā́grati*\* in **d** and **e**, and in **d** the accent  
 might well enough be retained, on the principle of antithesis; SPP.  
 gives *jāgrati*, like us. Emendation to *jāgratu* would be decidedly  
@@ -551,10 +551,10 @@ but I am not at all sure.⌋
 They who are followers of Night, and they who watch o'er living things. They who protect all cattle, they keep watch and ward over our lives, over our herds keep watch and ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये रात्रि॑मनु॒तिष्ठ॑न्ति॒ ये च॑ भू॒तेषु॒ जाग्र॑ति।  
-प॒शून्ये सर्वा॒न्रक्ष॑न्ति॒ ते न॑ आ॒त्मसु॑ जाग्रति॒ ते नः॑ प॒शुषु॑ जाग्रति ॥
+ये᳓ रा᳓त्रिम् अनुति᳓ष्ठन्ति ये᳓ च भूते᳓षु जा᳓ग्रति ।  
+पशू᳓न् ये᳓ स᳓र्वान् र᳓क्षन्ति ते᳓ न आत्म᳓सु जाग्रति ते᳓ नः पशु᳓षु जाग्रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -659,14 +659,14 @@ They who are followers of Night, and they who watch o'er living things. They who
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/048_rAtriH/06_veda_vai.md">
-<details open><summary><h3>०६ वेद वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ वेद वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Verily I know thy name, O night; thou art "ghee-dripping" (*ghṛtā́cī*)  
 by name; as such Bharadvāja knows thee; do thou watch over our property.
 
-##### Notes
+###### Notes
 In **b**, Ppp. combines *vā ’si;* in **c** and **d** it reads, with our  
 edition, tvā and *jāgṛhi*, while SPP. gives *tvā́m* and *jāgrati*, the  
 latter for *jā́grati*, as all the mss. ⌊save one⌋ read; our emendation  
@@ -685,10 +685,10 @@ mss. accent *bharadvājás*. In our text, the accent-sign printed over
 Verily, Night, I know thy name, Dropper of Fatness art thou called. Thee Bharadvaja knew as such: as such be watchful o'er our wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेद॒ वै रा॑त्रि ते॒ नाम॑ घृ॒ताची॒ नाम॒ वा अ॑सि।  
-तां त्वां भ॒रद्वा॑जो वेद॒ सा नो॑ वि॒त्तेऽधि॑ जाग्रति ॥
+वे᳓द वै᳓ रात्रि ते ना᳓म घृता᳓ची ना᳓म वा᳓ असि ।  
+तां᳓ त्वां᳓ भर᳓द्वाजो वेद सा᳓ नो वित्ते᳓ ऽधि जाग्रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

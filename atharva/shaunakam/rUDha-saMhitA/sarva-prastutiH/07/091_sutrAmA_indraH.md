@@ -43,7 +43,7 @@ Translated: Henry, 37, 108; Griffith, i. 374.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/12_indraH_sutrAmA.md">
-<details open><summary><h3>०१ इन्द्रः सुत्रामा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रः सुत्रामा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -122,10 +122,10 @@ syāma ← √as- 1 (root)
 बाध॑तां॒ द्वेषो॒ अभ॑यं कृणोतु सु॒वीर्य॑स्य॒ पत॑यः स्याम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॑ सु॒त्रामा॒ स्ववाँ॒ अवो॑भिः सुमृडी॒को भ॑वतु वि॒श्ववे॑दाः।  
-बाध॑तां॒ द्वेषो॒ अभ॑यं नः कृणोतु सु॒वीर्य॑स्य॒ पत॑यः स्याम ॥
+इ᳓न्द्रः सुत्रा᳓मा स्व᳓वाँ अ᳓वोभिः सुमृडीको᳓ भवतु विश्व᳓वेदाः ।  
+बा᳓धतां द्वे᳓षो अ᳓भयं नः कृणोतु सुवी᳓र्यस्य प᳓तयः स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -503,8 +503,8 @@ Let Indra be of good protection, of good help with his help, very  gracious, aff
 Let him thrust away hatred; let him create fearlessness. Might we be  lords of good heroes in abundance.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/11-13.md">
-<details><summary><h2>11-13 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/11-13.md">
+<details><summary><h6>11-13 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 

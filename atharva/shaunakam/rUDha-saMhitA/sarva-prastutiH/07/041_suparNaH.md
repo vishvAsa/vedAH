@@ -46,15 +46,15 @@ A prayer for prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/01_ati_dhanvAnyatyapastatarda.md">
-<details open><summary><h3>०१ अति धन्वान्यत्यपस्ततर्द ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अति धन्वान्यत्यपस्ततर्द ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Across wastes, across waters penetrated the men-beholding falcon,  
 seeing a resting-place; passing all the lower spaces, may he come  
 hither, propitious, with Indra as companion.
 
-##### Notes
+###### Notes
 Ppp. combines (as often) *-kṣā ’vasāna-* in **b**, and *śivā ”jagāma* in  
 **d**. *Avasāna-*, either 'his goal' (so Henry) or 'the settlements of  
 men.' The meter is pure *triṣṭubh*.
@@ -65,10 +65,10 @@ men.' The meter is pure *triṣṭubh*.
 Observing men, and viewing home, the Falcon hath cleft his swift way over wastes and waters. May he, with Indra for a friend, auspicious, traversing all air's lower realms, come hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॒ धन्वा॒न्यत्य॒पस्त॑तर्द श्ये॒नो नृ॒चक्षा॑ अवसानद॒र्शः।  
-तर॒न्विश्वा॒न्यव॑रा॒ रजां॒सीन्द्रे॑ण॒ सख्या॑ शि॒व आ ज॑गम्यात् ॥
+अ᳓ति ध᳓न्वान्य् अ᳓त्य् अप᳓स् ततर्द श्येनो᳓ नृच᳓क्षा अवसानदर्शः᳓ ।  
+त᳓रन् वि᳓श्वान्य् अ᳓वरा र᳓जंसी᳓न्द्रेण स᳓ख्या शिव᳓ आ᳓ जगम्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,15 +136,15 @@ Observing men, and viewing home, the Falcon hath cleft his swift way over wastes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/041_suparNaH/02_shyeno_nRchaxA.md">
-<details open><summary><h3>०२ श्येनो नृचक्षा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ श्येनो नृचक्षा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The men-beholding falcon, heavenly eagle, thousand-footed,  
 hundred-wombed, vigor-giving—may he confirm to us the good that was  
 borne away; let ours be what is rich in *svadhā́* among the Fathers.
 
-##### Notes
+###### Notes
 That is, probably, 'a pleasant life.' Ppp. makes *nṛcakṣās* and  
 *suparṇas* exchange places in **a**, and reads *vayo dhāt* at end of  
 **b**. Pāda **c** is *jagatī*.
@@ -155,10 +155,10 @@ That is, probably, 'a pleasant life.' Ppp. makes *nṛcakṣās* and
 The heavenly Falcon, viewing men, well-pinioned, strength-giver, hundred-footed, hundred-nested, Shall give us treasure which was taken from us. May it be rich in food among our Fathers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नो नृ॒चक्षा॑ दि॒व्यः सु॑प॒र्णः स॒हस्र॑पाच्छ॒तयो॑निर्वयो॒धाः।  
-स नो॒ नि य॑च्छा॒द्वसु॒ यत्परा॑भृतम॒स्माक॑मस्तु पि॒तृषु॑ स्व॒धाव॑त् ॥
+श्येनो᳓ नृच᳓क्षा दिव्यः᳓ सुपर्णः᳓ सह᳓स्रपाच् छत᳓योनिर् वयोधाः᳓ ।  
+स᳓ नो नि᳓ यछाद् व᳓सु य᳓त् प᳓राभृतम् अस्मा᳓कम् अस्तु पितृ᳓षु स्वधा᳓वत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

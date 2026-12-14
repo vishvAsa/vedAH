@@ -46,14 +46,14 @@ A charm to effect the removal of an enemy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/075_sapatnaxayaNam/01_niramuM_nuda.md">
-<details open><summary><h3>०१ निरमुं नुद ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ निरमुं नुद ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I thrust yon man out of home, the rival who fights \[us\], with the  
 oblation of ejectment; Indra hath demolished him.
 
-##### Notes
+###### Notes
 One of our mss. (O.) reads at the end also here (cf. 66. 2, above ⌊and  
 note to 32. 2⌋) *-śarāit*. Ppp., also TB.Āp., have *nirb-* at the  
 beginning of **c**; and TB.Āp. have *eṇam* in **d** (the two agree in  
@@ -73,10 +73,10 @@ With the repelling oblation
 Indra shattered him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर॒मुं नु॑द॒ ओक॑सः स॒पत्नो॒ यः पृ॑त॒न्यति॑।  
-नै॑र्बा॒ध्ये᳡न ह॒विषेन्द्र॑ एनं॒ परा॑शरीत् ॥
+नि᳓र् अमुं᳓ नुद ओ᳓कसः सप᳓त्नो यः᳓ पृतन्य᳓ति ।  
+नैर्बाध्ये᳙न हवि᳓षे᳓न्द्र एनं प᳓राशरीत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -194,14 +194,14 @@ Indra shattered him.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/075_sapatnaxayaNam/02_paramAM_tam.md">
-<details open><summary><h3>०२ परमां तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परमां तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Indra, Vritra-slayer, thrust him to the most distant distance,  
 whence he shall not come back, through constant years (*sámā*).
 
-##### Notes
+###### Notes
 Ppp.TB.Āp. read *tvā* for *tám* in **a**, and TB.Āp. *nayatu* for  
 *nudatu* in **b**, while Ppp. has, for **b**, *indro devo acīkḷpat;* all  
 three have *-yasi* at end of **c**.
@@ -212,10 +212,10 @@ three have *-yasi* at end of **c**.
 Indra, Foe-Slayer, drive him forth into the distance most remote, Whence never more shall be return in all the years that are to come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑र॒मां तं प॑रा॒वत॒मिन्द्रो॑ नुदतु वृत्र॒हा।  
-यतो॒ न पुन॒राय॑ति शश्व॒तीभ्यः॒ समा॑भ्यः ॥
+परमां᳓ तं᳓ पराव᳓तम् इ᳓न्द्रो नुदतु वृत्रहा᳓ ।  
+य᳓तो न᳓ पु᳓नर् आ᳓यति शश्वती᳓भ्यः स᳓माभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -279,16 +279,16 @@ Indra, Foe-Slayer, drive him forth into the distance most remote, Whence never m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/075_sapatnaxayaNam/03_etu_tisraH.md">
-<details open><summary><h3>०३ एतु तिस्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ एतु तिस्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let him go \[beyond\] three distances; let him go beyond the five  
 peoples; let him go beyond the three shining spaces, whence he shall not  
 come back, through constant years, so long as the sun shall be in the  
 sky.
 
-##### Notes
+###### Notes
 Instead of *étu*, TB.Āp. have three times *ihí*, and they omit pādas  
 **d, e**; RV. (viii. 32. 22 **a, b**) agrees with them in pādas **a,  
 b**. Ppp. reads *anu* for *ati* at end of **b**, and has, for **c**, the  
@@ -306,11 +306,11 @@ heedlessly introduced in going through the press; and the accent of
 To the three distances, beyond mankind's Five Races, let him go, Beyond the three skies let him go, whence he shall never come- again In all the years that are to be, long as the Sun is in the heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एतु॑ ति॒स्रः प॑रा॒वत॒ एतु॒ पञ्च॒ जनाँ॒ अति॑।  
-एतु॑ ति॒स्रोऽति॑ रोच॒ना यतो॒ न पुन॒राय॑ति।  
-श॑श्व॒तीभ्यः॒ समा॑भ्यो॒ याव॒त्सूर्यो॒ अस॑द्दि॒वि ॥
+ए᳓तु तिस्रः᳓ पराव᳓त ए᳓तु प᳓ञ्च ज᳓नाँ अ᳓ति ।  
+ए᳓तु तिस्रो᳓ ऽति रोचना᳓ य᳓तो न᳓ पु᳓नर् आ᳓यति ।  
+शश्वती᳓भ्यः स᳓माभ्यो या᳓वत् सू᳓र्यो अ᳓सद् दिवि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

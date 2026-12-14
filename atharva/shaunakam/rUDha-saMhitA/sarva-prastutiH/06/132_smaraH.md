@@ -41,15 +41,15 @@ Translated: Weber, Ind. Stud. v. 245; Griffith, i. 319; Bloomfield, 104, 535.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/01_yaM_devAH.md">
-<details open><summary><h3>०१ यं देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यं देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The love that the gods poured within the waters, greatly burning,  
 together with longing—that I heat for thee by Varuṇa's ordinance  
 (*dhárman*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -57,10 +57,10 @@ together with longing—that I heat for thee by Varuṇa's ordinance
 The Philter, burning with the pangs of yearning love, which Gods have poured within the bosom of the floods, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं दे॒वाः स्म॒रमसि॑ञ्चन्न॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+यं᳓ देवाः᳓ स्मर᳓म् अ᳓सिञ्चन्न् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -125,13 +125,13 @@ The Philter, burning with the pangs of yearning love, which Gods have poured wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/02_yaM_vishve.md">
-<details open><summary><h3>०२ यं विश्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यं विश्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The love that all the gods poured etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -139,10 +139,10 @@ The Philter, burning with the pangs of yearning love, which Gods have poured wit
 The charm which, burning with the pangs of love, the General Gods have poured within the bosom of the floods, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं विश्वे॑ दे॒वाः स्म॒रमसि॑ञ्चन्न॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+यं᳓ वि᳓श्वे देवाः᳓ स्मर᳓म् अ᳓सिञ्चन्न् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -208,13 +208,13 @@ The charm which, burning with the pangs of love, the General Gods have poured wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/03_yamindrANI_smaramasinchadapsvantaH.md">
-<details open><summary><h3>०३ यमिन्द्राणी स्मरमसिञ्चदप्स्वन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यमिन्द्राणी स्मरमसिञ्चदप्स्वन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The love that Indrāṇī poured etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -222,10 +222,10 @@ The charm which, burning with the pangs of love, the General Gods have poured wi
 The Philter, burning with the pangs of longing, which Indrani hath effused within the waters' depth, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमि॑न्द्रा॒णी स्म॒रमसि॑ञ्चद॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+य᳓म् इन्द्राणी᳓ स्मर᳓म् अ᳓सिञ्चद् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -290,13 +290,13 @@ The Philter, burning with the pangs of longing, which Indrani hath effused withi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/04_yamindrAgnI_smaramasinchatAmapsvantaH.md">
-<details open><summary><h3>०४ यमिन्द्राग्नी स्मरमसिञ्चतामप्स्वन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यमिन्द्राग्नी स्मरमसिञ्चतामप्स्वन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The love that Indra-and-Agni poured etc. etc.,
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -304,10 +304,10 @@ The Philter, burning with the pangs of longing, which Indrani hath effused withi
 The charm, aglow with longing, which Indra and Agni have effused within the bosom of the floods, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमि॑न्द्रा॒ग्नी स्म॒रमसि॑ञ्चताम॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+य᳓म् इन्द्राग्नी᳓ स्मर᳓म् अ᳓सिञ्चताम् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -371,13 +371,13 @@ The charm, aglow with longing, which Indra and Agni have effused within the boso
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/132_smaraH/05_yaM_mitrAvaruNau.md">
-<details open><summary><h3>०५ यं मित्रावरुणौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यं मित्रावरुणौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The love that Mitra-and-Varuṇa poured etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -385,10 +385,10 @@ The charm, aglow with longing, which Indra and Agni have effused within the boso
 The charm aglow with longing which Mitra and Varuna have poured within the bosom of the floods, That spell for thee I heat by Varuna's decree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं मि॒त्रावरु॑णौ स्म॒रमसि॑ञ्चताम॒प्स्व१॒॑न्तः शोशु॑चानं स॒हाध्या।  
-तं ते॑ तपामि॒ वरु॑णस्य॒ धर्म॑णा ॥
+य᳓म् मित्रा᳓व᳓रुणौ स्मर᳓म् अ᳓सिञ्चताम् अप्स्व् अ᳙न्तः᳓ शो᳓शुचानं सहा᳓ध्या᳓ ।  
+तं᳓ ते तपामि व᳓रुणस्य ध᳓र्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

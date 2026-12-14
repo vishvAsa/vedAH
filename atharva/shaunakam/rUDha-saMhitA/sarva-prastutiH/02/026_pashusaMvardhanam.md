@@ -39,22 +39,22 @@ A benediction on homeward coming cattle
 
 ## ०१ एह यन्तु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/026_pashusaMvardhanam/01_eha_yantu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-एह᳓ यन्तु पश᳓वो ये᳓ परेयु᳓र्वायु᳓र्ये᳓षां सहचारं᳓ जुजो᳓ष।  
-त्व᳓ष्टा ये᳓षां रूपधेयानि वे᳓दास्मि᳓न्ता᳓न्गोष्ठे᳓ सविता᳓ नि᳓ यच्छतु ॥
+ए᳓ह᳓ यन्तु पश᳓वो ये᳓ परेयु᳓र्वायु᳓र्ये᳓षां सहचारं᳓ जुजो᳓ष।  
+त्व᳓ष्टा ये᳓षां रूपधे᳓यानि वे᳓दास्मि᳓न्ता᳓न्गोष्ठे᳓ सविता᳓ नि᳓ यच्छतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/01_eha_yantu.md">
-<details open><summary><h3>०१ एह यन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ एह यन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hither let the cattle come that went away, whose companionship  
 (*sahacārá*) Vāyu (the wind) enjoyed, whose form-givings Tvashṭar knows;  
 in this cow-stall let Savitar make them fast (*ni-yam*).
 
-##### Notes
+###### Notes
 Or, 'whose forms,' *rūpadheya* being virtually equivalent to simple  
 *rūpa.* Ppp. reads in **b** *sahatāram.* The "cow-stall" does not  
 probably imply anything more than an enclosure. The Anukr. passes  
@@ -66,10 +66,10 @@ without notice the *jagatī* pāda **d.**
 Let them come home, the cattle that have wandered, whom Vayu hath delighted to attend on, Whose forms and figures are well known to Tvashtar. These cows let Savitar drive within this stable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ह य॑न्तु प॒शवो॒ ये प॑रे॒युर्वा॒युर्येषां॑ सहचा॒रं जु॒जोष॑।  
-त्वष्टा॒ येषां॑ रूपधेयानि॒ वेदा॒स्मिन्तान्गो॒ष्ठे स॑वि॒ता नि य॑च्छतु ॥
+ए᳓ह᳓ यन्तु पश᳓वो ये᳓ परेयु᳓र् वायु᳓र् ये᳓षां सहचारं᳓ जुजो᳓ष ।  
+त्व᳓ष्टा ये᳓षां रूपधे᳓यानि वे᳓दास्मि᳓न् ता᳓न् गोष्ठे᳓ सविता᳓ नि᳓ यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -173,16 +173,16 @@ Let them come home, the cattle that have wandered, whom Vayu hath delighted to a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/02_imaM_goShTham.md">
-<details open><summary><h3>०२ इमं गोष्ठम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इमं गोष्ठम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To this cow-stall let cattle flow-together ⌊stream together⌋  
 (*sam-sru*); let Brihaspati, foreknowing, lead them hither; let Sinīvālī  
 lead hither the van (*ágra*) of them; make them fast when they have  
 come, O Anumati.
 
-##### Notes
+###### Notes
 ⌊In the prior draft of 3, Mr. Whitney has 'stream.'⌋ Ppp. has at the end  
 *yacchāt;* one of SPP's mss., *yacchat.* The comm. gives *anugate* (=  
 *he anugamanakāriṇi*) in **d**. The value of *pra* in the common epithet  
@@ -196,10 +196,10 @@ come, O Anumati.
 Let the beasts stream together to this cow-pen. Brihaspati who knoweth lead them hither! Let Sinivali guide the foremost homeward. When they have come, Anumati! enclose them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं गो॒ष्ठं प॒शवः॒ सं स्र॑वन्तु॒ बृह॒स्पति॒रा न॑यतु प्रजा॒नन्।  
-सि॑नीवा॒ली न॑य॒त्वाग्र॑मेषामाज॒ग्मुषो॑ अनुमते॒ नि य॑च्छ ॥
+इमं᳓ गोष्ठं᳓ पश᳓वः सं᳓ स्रवन्तु बृ᳓हस्प᳓तिर् आ᳓ नयतु प्रजान᳓न् ।  
+सिनीवाली᳓ नयत्व् आ᳓ग्रम् एषाम् आजग्मु᳓षो अनुमते नि᳓ यछ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -268,15 +268,15 @@ Let the beasts stream together to this cow-pen. Brihaspati who knoweth lead them
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/03_saM_sam.md">
-<details open><summary><h3>०३ सं सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सं सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Together, together let cattle flow ⌊stream⌋, together horses, and  
 together men, together the fatness that is of grain; I offer with an  
 oblation of confluence.
 
-##### Notes
+###### Notes
 For the oblation called 'of confluence,' to effect the streaming  
 together of good things, compare i. 15 and xix. 1. The change of meter  
 in .this hymn need not damage its unity, in view of its occurrence as  
@@ -290,10 +290,10 @@ seems to reject the obvious resolution *-vi-e-ṇa* in **d.**
 Together stream the cattle! stream together horses and the men! Hitherward press all growth of grain! I offer sacrifice with mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं सं स्र॑वन्तु प॒शवः॒ समश्वाः॒ समु॒ पूरु॑षाः।  
-सं धा॒न्य॑स्य॒ या स्फा॒तिः सं॑स्रा॒व्ये॑ण ह॒विषा॑ जुहोमि ॥
+सं᳓ सं᳓ स्रवन्तु पश᳓वः स᳓म् अ᳓श्वाः स᳓म् उ पू᳓रुषाः ।  
+सं᳓ धान्य᳙स्य या᳓ स्फातिः᳓ संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -318,7 +318,7 @@ Together stream the cattle! stream together horses and the men! Hitherward press
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अ᳓श्वाः (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - पु᳓रुषाः
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धान्य᳙स्य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
@@ -389,15 +389,15 @@ Together stream the cattle! stream together horses and the men! Hitherward press
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/04_saM_sinchAmi.md">
-<details open><summary><h3>०४ सं सिञ्चामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सं सिञ्चामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. I pour together the milk (*kṣīrá*) of kine, together strength, sap,  
 with sacrificial butter; poured together are our heroes; fixed are the  
 kine in me ⌊rather, with me⌋ \[as\] kine-lord.
 
-##### Notes
+###### Notes
 Ppp. reads *valam* in **b**, combines *-ktā ’smākam* in **c**, and has  
 for **d** *mayi gāvaś ca gopatāu.* The redundant syllable in **d**  
 (noticed by the Anukr.) would be got rid of by changing *máyi* to the  
@@ -413,10 +413,10 @@ calf).'
 I pour together milk of kine, with butter blending strength and juice. Well sprinkled be our men, as true to me as cows are to their herd!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं सि॑ञ्चामि॒ गवां॑ क्षी॒रं समाज्ये॑न॒ बलं॒ रस॑म्।  
-संसि॑क्ता अ॒स्माकं॑ वी॒रा ध्रु॒वा गावो॒ मयि॒ गोप॑तौ ॥
+सं᳓ सिञ्चामि ग᳓वां क्षीर᳓म् स᳓म् आ᳓ज्येन ब᳓लम् र᳓सम् ।  
+सं᳓सिक्ता अस्मा᳓कं वीरा᳓ ध्रुवा᳓ गा᳓वो म᳓यि गो᳓पतौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -482,14 +482,14 @@ I pour together milk of kine, with butter blending strength and juice. Well spri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/026_pashusaMvardhanam/05_A_harAmi.md">
-<details open><summary><h3>०५ आ हरामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आ हरामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I bring (*ā-hṛ*) the milk of kine; I have brought the sap of grain;  
 brought are our heroes, our wives, to this home (*ástaka*).
 
-##### Notes
+###### Notes
   
   
   
@@ -508,10 +508,10 @@ says *dvyūnaṁ* \[*śatārdhaṁ*\] *turīyah.*
 Hither I bring the milk of cows, hither have brought the juice of corn. Hitherward have our men been brought, hitherward to this house our wives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ह॑रामि॒ गवां॑ क्षी॒रमाहा॑र्षं धा॒न्यं१॒॑ रस॑म्।  
-आहृ॑ता अ॒स्माकं॑ वी॒रा आ पत्नी॑रि॒दमस्त॑कम् ॥
+आ᳓ हरामि ग᳓वां क्षीर᳓म् आ᳓हार्षं धान्य᳙१ं र᳓सम् ।  
+आ᳓हृता अस्मा᳓कं वीरा᳓ आ᳓ प᳓त्नीर् इद᳓म् अ᳓स्तकम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

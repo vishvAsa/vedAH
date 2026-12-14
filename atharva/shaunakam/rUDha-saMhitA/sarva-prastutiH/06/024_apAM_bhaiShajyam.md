@@ -46,15 +46,15 @@ To the Rivers
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/01_himavataH_pra.md">
-<details open><summary><h3>०१ हिमवतः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ हिमवतः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They flow forth from the snowy (mountain); in the Indus somewhere  
 \[is their\] gathering; may the heavenly waters give to me that remedy  
 for heart-burn.
 
-##### Notes
+###### Notes
 Ppp. reads, for **a, b**, *himavataḥ prasravatas tās sindhum  
 upagachataḥ*. In **d**, the true reading is of course *hṛddyo-*, and  
 SPP. so reads, though doubtless against his mss., as certainly against  
@@ -67,10 +67,10 @@ a case (and hence the *pada*-text blunder *hṛ-dyota* in i. 22. 1).
 Forth from the Hills of Snow they stream, and meet in Sindhu here or there. To me the sacred Waters gave the balm that heals the heart's disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॒मव॑तः॒ प्र स्र॑वन्ति॒ सिन्धौ॑ समह सङ्ग॒मः।  
-आपो॑ ह॒ मह्यं॒ तद्दे॒वीर्दद॑न्हृ॒द्द्योत॑भेष॒जम् ॥
+हिम᳓वतः प्र᳓ स्रवन्ति सि᳓न्धौ समह सङ्गमः᳓ ।  
+आ᳓पो ह म᳓ह्यं त᳓द् देवी᳓र् द᳓दन् हृद्द्यो᳓तभेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,15 +134,15 @@ Forth from the Hills of Snow they stream, and meet in Sindhu here or there. To m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/02_yanme_axyorAdidyota.md">
-<details open><summary><h3>०२ यन्मे अक्ष्योरादिद्योत ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यन्मे अक्ष्योरादिद्योत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whatever hath burnt (*ā-dyut*) in my eyes, and what in my heels, my  
 front feet; may the waters remove all that—they of physicians the most  
 excellent physicians.
 
-##### Notes
+###### Notes
 The collocation of suffering parts in *a, b* is very odd; Ppp. seems to  
 read for **a**, *yad akṣibhyām ād-*, and, for **b**, *pārṣṇibhyāṁ  
 hṛdayena ca;* for **d**, *tvaṣṭā riṣṭam ivā ’nasaḥ*. One or two of our  
@@ -156,10 +156,10 @@ is taught in Prāt. iv. 46.
 Whatever rupture I have had that injured eyes or heels or toes. All this the Waters, skilfullest physicians, shall make well again,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॑ अ॒क्ष्योरा॑दि॒द्योत॒ पार्ष्ण्योः॒ प्रप॑दोश्च॒ यत्।  
-आप॒स्तत्सर्वं॒ निष्क॑रन्भि॒षजां॒ सुभि॑षक्तमाः ॥
+य᳓न् मे अक्ष्यो᳓र् आदिद्यो᳓त पा᳓र्ष्ण्योः प्र᳓पदोश् च य᳓त् ।  
+आ᳓पस् त᳓त् स᳓र्वं नि᳓ष् करन् भिष᳓जां सु᳓भिषक्तमाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -225,14 +225,14 @@ Whatever rupture I have had that injured eyes or heels or toes. All this the Wat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/024_apAM_bhaiShajyam/03_sindhupatnIH_sindhurAjnIH.md">
-<details open><summary><h3>०३ सिन्धुपत्नीः सिन्धुराज्ञीः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सिन्धुपत्नीः सिन्धुराज्ञीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Ye whose spouse is the Indus, whose king is the Indus, all ye streams  
 that are—give us the remedy for this; for that would we enjoy you.
 
-##### Notes
+###### Notes
 Ppp. exchanges the place of the two epithets in **a**. The comm. reads  
 *stana* at end of **b**. Before *sthána* most of our mss. retain the  
 final *ḥ*, as usual; SPP. does not note anything as to his authorities.
@@ -243,10 +243,10 @@ final *ḥ*, as usual; SPP. does not note anything as to his authorities.
 All Rivers who have Sindhu for your Lady, Sindhu for your Queen, Give us the balm that heals this ill: this boon let us enjoy from you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सि॑न्धुपत्नीः॒ सिन्धु॑राज्ञीः॒ सर्वा॒ या न॒द्य१॒॑ स्थन॑।  
-द॒त्त न॒स्तस्य॑ भेष॒जं तेना॑ वो भुनजामहै ॥
+सि᳓न्धुपत्नीः सि᳓न्धुराज्ञीः स᳓र्वा या᳓ नद्य᳙१ स्थ᳓न ।  
+दत्त᳓ नस् त᳓स्य भेषजं᳓ ते᳓ना वो भुनजामहै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

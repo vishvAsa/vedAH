@@ -48,15 +48,15 @@ A hymn to Mitra-Varuna
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/01_manve_vAm.md">
-<details open><summary><h3>०१ मन्वे वाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मन्वे वाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I reverence you, O Mitra-and-Varuṇa, increasers of right; who,  
 accordant, thrust \[away\] the malicious (*drúhvan*); \[who\] favor the  
 truthful one in conflicts (*bhára*): do ye free us from distress.
 
-##### Notes
+###### Notes
   
   
   
@@ -81,10 +81,10 @@ In our edition, the *e* of *manvé* at the beginning is broken off.
 You twain, O Mitra, Varuna, I honour, Lawstrengtheners, wise, who drive away oppressors. Ye who protect the truthful in his battles, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒न्वे वां॑ मित्रावरुणावृतावृधौ॒ सचे॑तसौ॒ द्रुह्व॑णो॒ यौ नु॒देथे॑।  
-प्र स॒त्यावा॑न॒मव॑थो॒ भरे॑षु॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+मन्वे᳓ वां मित्रावरुणाव् ऋतावृधौ स᳓चेतसौ द्रु᳓ह्वणो यौ᳓ नुदे᳓थे ।  
+प्र᳓ सत्या᳓वानम् अ᳓वथो भ᳓रेषु तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -183,15 +183,15 @@ You twain, O Mitra, Varuna, I honour, Lawstrengtheners, wise, who drive away opp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/02_sachetasau_druhvaNo.md">
-<details open><summary><h3>०२ सचेतसौ द्रुह्वणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सचेतसौ द्रुह्वणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye who, accordant, thrust \[away\] the malicious; \[who\] favor the  
 truthful one in conflicts; who, men-watching, go unto the brown soma—do  
 ye free us from distress.
 
-##### Notes
+###### Notes
 The translation implies emendation in **c** of *babhrúṇā* (our P.M. have  
 *babhrū́ṇā*\*) to *babhrúm ā́;* the comm. understands "with your brown  
 chariot"; Ludwig takes the word as proper name: "pressed by Babhru."  
@@ -206,10 +206,10 @@ mss., including our Op.) reads *gacchatas* in **c**. \*⌊And W. has
 Ye the wise Gods who drive away oppressors, ye who protect the truthful in his battles, Who come, men's guards, to juice pressed forth by Babhru,. deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सचे॑तसौ॒ द्रुह्व॑णो॒ यौ नु॒देथे॒ प्र स॒त्यावा॑न॒मव॑थो॒ भरे॑षु।  
-यौ गच्छ॑थो नृ॒चक्ष॑सौ ब॒भ्रुणा॑ सु॒तं तौ नो॑ मुञ्चत॒मंह॑सः ॥
+स᳓चेतसौ द्रु᳓ह्वणो यौ᳓ नुदे᳓थे प्र᳓ सत्या᳓वानम् अ᳓वथो भ᳓रेषु ।  
+यौ᳓ ग᳓छथो नृच᳓क्षसौ बभ्रु᳓णा सुतं᳓ तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -310,15 +310,15 @@ Ye the wise Gods who drive away oppressors, ye who protect the truthful in his b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/03_yAvangirasamavatho_yAvagastim.md">
-<details open><summary><h3>०३ यावङ्गिरसमवथो यावगस्तिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यावङ्गिरसमवथो यावगस्तिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Ye who favor An̄giras, who Agasti, Jamadagni, Atri, O  
 Mitra-and-Varuṇa, who favor Kaśyapa, who Vasishṭha—do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 The comm. reads in **a** *agastyam*. He amuses himself with worthless  
 etymologies of the various names through the hymn.
 </details>
@@ -328,10 +328,10 @@ etymologies of the various names through the hymn.
 Mitra and Varuna who help Agasti, Atri, and Angiras, and Jamadagni, Ye who help Kasyapa, who help Vasishtha, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यावङ्गि॑रस॒मव॑थो॒ याव॒गस्तिं॒ मित्रा॑वरुणा ज॒मद॑ग्नि॒मत्त्रि॑म्।  
-यौ क॒श्यप॒मव॑थो॒ यौ वसि॑ष्ठं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+या᳓व् अ᳓ङ्गिरसम् अ᳓वथो या᳓व् अग᳓स्तिं मि᳓त्रावरुणा जम᳓दग्निम् अ᳓त्त्रिम् ।  
+यौ᳓ कश्य᳓पम् अ᳓वथो यौ᳓ व᳓सिष्ठं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -409,15 +409,15 @@ Mitra and Varuna who help Agasti, Atri, and Angiras, and Jamadagni, Ye who help 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/04_yau_shyAvAshvamavatho.md">
-<details open><summary><h3>०४ यौ श्यावाश्वमवथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यौ श्यावाश्वमवथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Ye who favor śyāvāśva, Vadhryaśva, Purumīḍha, Atri, O  
 Mitra-and-Varuṇa, who favor Vimada, Saptavadhri—do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. substitutes *gaviṣṭhiram* for *vadhryaśvam* in **a**.
 </details>
 
@@ -426,10 +426,10 @@ Ppp. substitutes *gaviṣṭhiram* for *vadhryaśvam* in **a**.
 Mitra and Varuna, who help Syavasva, Atri, and Purumilha, and Vadhryasva, Ye who help Vimada and Saptavadhri, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ श्या॒वाश्व॒मव॑थो वध्र्य॒श्वं मित्रा॑वरुणा पुरुमी॒ढमत्त्रि॑म्।  
-यौ वि॑म॒दमव॑थः स॒प्तव॑ध्रिं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यौ᳓ श्यावा᳓श्वम् अ᳓वथो वाध्र्यश्वं᳓ मि᳓त्रावरुणा पुरुमीढ᳓म् अ᳓त्त्रिम् ।  
+यौ᳓ विमद᳓म् अ᳓वथो सप्त᳓वध्रिं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -528,15 +528,15 @@ Mitra and Varuna, who help Syavasva, Atri, and Purumilha, and Vadhryasva, Ye who
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/05_yau_bharadvAjamavatho.md">
-<details open><summary><h3>०५ यौ भरद्वाजमवथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यौ भरद्वाजमवथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Ye who favor Bharadvāja, who Gavishṭhira, Viśvāmitra, Kutsa, O Varuṇa  
 \[and\] Mitra; who favor Kakshīvant, also Kaṇva—do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 This time, Ppp. puts *vadhryaśvam* in place of *gaviṣṭhiram* in **a**.
 </details>
 
@@ -545,10 +545,10 @@ This time, Ppp. puts *vadhryaśvam* in place of *gaviṣṭhiram* in **a**.
 Ye, Varuna, Mitra, who give aid to Kutsa, Gavishthira, Bharadvaja, Visvamitra, Who help Kakshivan and give aid to Kanva, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ भ॒रद्वा॑ज॒मव॑थो॒ यौ गवि॑ष्ठिरं वि॒श्वामि॑त्रं वरुण मित्र॒ कुत्स॑म्।  
-यौ क॒क्षीव॑न्त॒मव॑थः॒ प्रोत कण्वं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यौ᳓ भर᳓द्वाजम् अ᳓वथो यौ᳓ ग᳓विष्ठिरं विश्वा᳓मित्रं वरुण मित्र कु᳓त्सम् ।  
+यौ᳓ कक्षी᳓वन्तम् अ᳓वथो प्रो᳓त᳓ क᳓ण्वं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -652,15 +652,15 @@ Ye, Varuna, Mitra, who give aid to Kutsa, Gavishthira, Bharadvaja, Visvamitra, W
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/06_yau_medhAtithimavatho.md">
-<details open><summary><h3>०६ यौ मेधातिथिमवथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यौ मेधातिथिमवथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Ye who favor Medhātithi, who Triśoka, who Uśanas Kāvya, O  
 Mitra-and-Varuṇa; who favor Gotama, also Mudgala—do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. reads *uśanam* in **b**, and its **c** is *yāu mudgalam avatho  
 gāutamaṁ ca* (our O.Op. also have *gāútamam* ⌊comm. to Prāt. iv. 16  
 cites it as *gótama*⌋).
@@ -671,10 +671,10 @@ cites it as *gótama*⌋).
 Ye, Mitra, Varuna, who help Trisoka, Medhatithi, and Usana son of Kavi, Ye, Gotama's and Mudgala's protectors, deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ मेधा॑तिथि॒मव॑थो॒ यौ त्रि॒शोकं॒ मित्रा॑वरुणावु॒शनां॑ का॒व्यं यौ।  
-यौ गोत॑म॒मव॑थः॒ प्रोत मुद्ग॑लं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यौ᳓ मे᳓धातिथिम् अ᳓वथो यौ᳓ त्रिशो᳓कं मि᳓त्रावरुणाव् उश᳓नाम् काव्यं᳓ यौ᳓ ।  
+यौ᳓ गो᳓तमम् अ᳓वथो प्रो᳓त᳓ मु᳓ग्दलं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -736,25 +736,25 @@ Ye, Mitra, Varuna, who help Trisoka, Medhatithi, and Usana son of Kavi, Ye, Gota
 
 ## ०७ ययो रथः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/029_pApamochanam/07_yayo_rathaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 य᳓यो र᳓थः सत्य᳓वर्त्मर्जु᳓र् अश्मिर्  
 मिथुया᳓ च᳓रन्तम् अभिया᳓ति दूष᳓यन्।  
 स्तौ᳓मि मित्रा᳓व᳓रुणौ नाथितो᳓ जोहवीमि  
-तौ नो मुञ्चतम् अं᳓हसः ॥
+तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/029_pApamochanam/07_yayo_rathaH.md">
-<details open><summary><h3>०७ ययो रथः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ययो रथः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Whose chariot, of true track, of straight reins, goes spoiling  
 against him who behaves (*car*) falsely—I praise Mitra-and-Varuṇa;  
 \[as\] a suppliant I call loudly on \[them\]: do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 TS.MS. have *yó vāṁ rátha ṛjúraśmiḥ satyádharmā míthiś cárantam* (MS.  
 *mithucár-*) *upayā́ti dūṣáyan;* then TS. reads *-ruṇā* in **c**, and MS.  
 *tā́* at beginning of **d**; and both end (as in vs. 1) with *ā́gasas.*  
@@ -767,10 +767,10 @@ TS.MS. have *yó vāṁ rátha ṛjúraśmiḥ satyádharmā míthiś cárantam*
 Whose straight-reined car that keeps the track of goodness assails and ruins him who walks perversely I, suppliant, praise with constant invocation Mitra and Varuna. Save us from affliction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययो॒ रथः॑ स॒त्यव॑र्त्म॒र्जुर॑श्मिर्मिथु॒या चर॑न्तमभि॒याति॑ दू॒षय॑न्।  
-स्तौमि॑ मि॒त्रावरु॑णौ नाथि॒तो जो॑हवीमि तौ नो मुञ्चत॒मंह॑सः ॥
+य᳓यो र᳓थः सत्य᳓वर्त्म र्जु᳓रश्मिर् मिथुया᳓ च᳓रन्तम् अभिया᳓ति दूष᳓यन् ।  
+स्तौ᳓मि मित्रा᳓व᳓रुणौ नाथितो᳓ जोहवीमि तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

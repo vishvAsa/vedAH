@@ -46,7 +46,7 @@ To the waters, for the prosperity of cattle
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/16_ambayo_yantyadhvabhirjAmayo.md">
-<details open><summary><h3>०१ अम्बयो यन्त्यध्वभिर्जामयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अम्बयो यन्त्यध्वभिर्जामयो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -105,10 +105,10 @@ pr̥ñcatī́ḥ ← √pr̥c- (root)
 पृ॒ञ्च॒तीर्मधु॑ना॒ पयः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒म्बयो॑ य॒न्त्यध्व॑भिर्जा॒मयो॑ अध्वरीय॒ताम्।  
-पृ॑ञ्च॒तीर्मधु॑ना॒ पयः॑ ॥
+अम्ब᳓यो यन्त्य् अ᳓ध्वभिर् जाम᳓यो अध्वरीयता᳓म् ।  
+पृञ्चती᳓र् म᳓धुना प᳓यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -266,11 +266,11 @@ Die Mütter der diensttuenden Priester, die Schwestern ziehen ihre Wege, ihre Mi
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. The mothers go on their ways, sisters of them that make sacrifice,  
 mixing milk with honey.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -344,7 +344,7 @@ Die Mütter gehn auf ihrem Pfad, verschwistert sie den Opfernden, Mit Honig misc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/17_amUryA_upa.md">
-<details open><summary><h3>०२ अमूर्या उप ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अमूर्या उप ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -415,10 +415,10 @@ tā́ḥ ← sá- ~ tá- (pronoun)
 ता नो॑ हिन्वन्त्वध्व॒रम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मूर्या उप॒ सूर्ये॒ याभि॑र्वा॒ सूर्यः॑ स॒ह।  
-ता नो॑ हिन्वन्त्वध्व॒रम् ॥
+अमू᳓र् या᳓ उ᳓प सू᳓र्ये या᳓भिर् वा सू᳓र्यः सह᳓ ।  
+ता᳓ नो हिन्वन्त्व् अध्वर᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -596,11 +596,11 @@ Jene Gewässer, die bei der Sonne sind oder mit denen die Sonne ist, die sollen 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. They who are yonder at the sun, or together with whom is the sun—let  
 them further our sacrifice.
 
-##### Notes
+**Notes**
 The verse is found further, without variant, in VS. (vi. 24 e).
 </details>
 
@@ -675,7 +675,7 @@ Die Wasser bei der Sonne dort, bei denen auch die Sonne weilt, Sie seien unserm 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/18_apo_devIrupa.md">
-<details open><summary><h3>०३ अपो देवीरुप ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अपो देवीरुप ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -743,10 +743,10 @@ síndhubhyaḥ ← síndhu- (nominal stem)
 सिन्धु॑भ्यः॒ कर्त्वं॑ ह॒विः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो दे॒वीरुप॑ ह्वये॒ यत्र॒ गावः॒ पिब॑न्ति नः।  
-सिन्धु॑भ्यः॒ कर्त्वं॑ ह॒विः ॥
+अपो᳓ देवी᳓र् उ᳓प ह्वये य᳓त्र गा᳓वः पि᳓बन्ति नः ।  
+सि᳓न्धुभ्यः क᳓र्त्वं हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -946,11 +946,11 @@ Die göttlichen Gewässer rufe ich her, aus denen unsere Kühe trinken. Den Flü
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. The heavenly waters I call on, where our kine drink; to the rivers  
 (*síndhu*) is to be made oblation.
 
-##### Notes
+**Notes**
 ⌊Cf. note to x. 9. 27, below.⌋
 </details>
 
@@ -1030,15 +1030,15 @@ Die Wasser, unsrer Kühe Trunk, ruf' ich herbei, die Göttinnen, Den Strömen wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/004_apAM_bheShajam/04_apsva1ntaramRtamapsu_bheShajam.md">
-<details open><summary><h3>०४ अप्स्व१न्तरमृतमप्सु भेषजम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अप्स्व१न्तरमृतमप्सु भेषजम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Within the waters is ambrosia (*amṛ́ta*), in the waters is remedy; and  
 by the praises (*práśasti*) of the waters ye become vigorous (*vājín*)  
 horses, ye become vigorous kine.
 
-##### Notes
+###### Notes
 The second half-verse is here rendered strictly according to the accent,  
 which for­bids taking the nouns as vocatives; SPP. reads in **c**, with  
 all his mss. and the great majority of ours *bhávatha* (our two Bp. give  
@@ -1055,10 +1055,10 @@ of **b** *práśastiṣu;* for **c**, VS. has áśvā bhávata vājínaḥ*, TS.
 Amrit is in the Waters, in the Waters balm. Yea, through our praises of the Floods, O horses, be ye fleet and strong, and, O ye kine, be full of strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्स्व॑१न्तर॒मृत॑म॒प्सु भे॑ष॒जम्।  
-अ॒पामु॒त प्रश॑स्तिभि॒रश्वा॒ भव॑थ वा॒जिनो॒ गावो॑ भवथ वा॒जिनीः॑ ॥
+अप्स्व् अ᳙१न्त᳓र् अमृ᳓तम् अप्सु᳓ भेषज᳓म् ।  
+अपा᳓म् उत᳓ प्र᳓शस्तिभिर् अ᳓श्वा भ᳓वथ वाजि᳓नो गा᳓वो भवथ वाजि᳓नीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,14 +46,14 @@ A charm for the acquisition of superhuman powers of sight
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/01_A_pashyati.md">
-<details open><summary><h3>०१ आ पश्यति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ पश्यति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He (?) looks on, he looks toward, he looks away, he looks: the sky,  
 the atmosphere, then the earth—all that, O divine one (f.), he looks at.
 
-##### Notes
+###### Notes
 Ppp. has the 2d sing, *paśyasi* all the five times, and it is an easier  
 reading (adopted by Grill in his translation), especially in **d**,  
 unless we may emend *devi* to *devī́;* according to the comm., the  
@@ -69,10 +69,10 @@ having something about it that resembles or suggests eyes. Ppp. reads
 It sees in front, it sees behind, it sees afar away, it sees The sky, the firmament, and earth: all this, O Goddess, it beholds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प॑श्यति॒ प्रति॑ पश्यति॒ परा॑ पश्यति॒ पश्य॑ति।  
-दिव॑म॒न्तरि॑क्ष॒माद्भूमिं॒ सर्वं॒ तद्दे॑वि पश्यति ॥
+आ᳓ पश्यति प्र᳓ति पश्यति प᳓रा पश्यति प᳓श्यति ।  
+दि᳓वम् अन्त᳓रिक्षम् आ᳓द् भू᳓मिं स᳓र्वं त᳓द् देवि पश्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,14 +138,14 @@ It sees in front, it sees behind, it sees afar away, it sees The sky, the firmam
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/02_tisro_divastisraH.md">
-<details open><summary><h3>०२ तिस्रो दिवस्तिस्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तिस्रो दिवस्तिस्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Three skies, three earths, and these six directions severally—by  
 thee let me see all beings, O divine herb.
 
-##### Notes
+###### Notes
 Ppp. has *mahī* (for *-īḥ*) instead of *pṛthak* in **b**, and in the  
 second half-verse, *tathā ’ham sarvā yātṝṇa paśyāmi*. Some of our mss.  
 (P.M.) give *páṣyāṇi* in **d**. Pāda **a** is redundant by a syllable,  
@@ -158,10 +158,10 @@ unless we pronounce *pṛthvī́s*. ⌊For the triplicity, comm. cites RV. ii.
 Through thee, O godlike Plant, may I behold all creatures that exist, Three several heavens, three several earths, and these six regions one by one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो दिव॑स्ति॒स्रः पृ॑थि॒वीः षट्चे॒माः प्र॒दिशः॒ पृथ॑क्।  
-त्वया॒हं सर्वा॑ भू॒तानि॒ पश्या॑नि देव्योषधे ॥
+तिस्रो᳓ दि᳓वस् तिस्रः᳓ पृथिवीः᳓ ष᳓ट् चेमाः᳓ प्रदि᳓शाः पृ᳓थक् ।  
+त्व᳓याहं᳓ स᳓र्वा भूता᳓नि प᳓श्यानि देव्य् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -228,14 +228,14 @@ Through thee, O godlike Plant, may I behold all creatures that exist, Three seve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/03_divyasya_suparNasya.md">
-<details open><summary><h3>०३ दिव्यस्य सुपर्णस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दिव्यस्य सुपर्णस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Of that heavenly eagle art thou the eye-pupil; thou here hast  
 ascended the earth as a wearied bride (*vadhū́*) a litter.
 
-##### Notes
+###### Notes
 Ppp. puts *divyasya* after *suparṇasya*. The ground of the comparisons  
 made in the verse is altogether obscure, and the comm. casts no light  
 upon them. ⌊Bloomfield discusses this vs., AJP. xvii. 402.⌋
@@ -246,10 +246,10 @@ upon them. ⌊Bloomfield discusses this vs., AJP. xvii. 402.⌋
 The pupil, verily, art thou of that celestial Engle's eye. On earth hast thou alighted as a weary woman seeks her couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒व्यस्य॑ सुप॒र्णस्य॒ तस्य॑ हासि क॒नीनि॑का।  
-सा भूमि॒मा रु॑रोहिथ व॒ह्यं श्रा॒न्ता व॒धूरि॑व ॥
+दिव्य᳓स्य सुपर्ण᳓स्य त᳓स्य हासि कनी᳓निका ।  
+सा᳓ भू᳓मिम् आ᳓ रुरोहिथ वह्यं᳓ श्रान्ता᳓ वधू᳓र् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -313,14 +313,14 @@ The pupil, verily, art thou of that celestial Engle's eye. On earth hast thou al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/04_tAM_me.md">
-<details open><summary><h3>०४ तां मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ तां मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. May the thousand-eyed god set it in my right hand; with it do I see  
 every one, both who is śūdra and \[who\] Āryan.
 
-##### Notes
+###### Notes
 Ppp. has *hast’ ādadat* at end of **b**, and, for second half-verse,  
 *tato ‘haṁ sarvaṁ paśyāmi adbhūtaṁ* (sic) *yac ca bhavyam*. *Paśyāni*  
 would be an acceptable emendation in **c**. The comm. (with one of SPP's  
@@ -332,10 +332,10 @@ mss.) reads *tvayā* in **c**; he regards the "god" in **a** as Indra.
 The God who hath a thousand eyes give me this Plant in my right hand! I look on every one therewith, each Sudra and each Aryan man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां मे॑ सहस्रा॒क्षो दे॒वो दक्षि॑णे॒ हस्त॒ आ द॑धत्।  
-तया॒हं सर्वं॑ पश्यामि॒ यश्च॑ शू॒द्र उ॒तार्यः॑ ॥
+तां᳓ मे सहस्राक्षो᳓ देवो᳓ द᳓क्षिणे ह᳓स्त आ᳓ दधत् ।  
+त᳓याहं᳓ स᳓र्वं पश्यामि य᳓श् च शूद्र᳓ उता᳓र्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -403,14 +403,14 @@ The God who hath a thousand eyes give me this Plant in my right hand! I look on 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/05_AviShkRNuShva_rUpANi.md">
-<details open><summary><h3>०५ आविष्कृणुष्व रूपाणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आविष्कृणुष्व रूपाणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Make manifest \[thy\] forms; do not hide thyself away; then mayest  
 thou, O thousand-eyed one, look upon the *kimīdíns*.
 
-##### Notes
+###### Notes
 Literally (in **d**) 'meet with thy look.' Ppp. begins **c** with *evā*  
 instead of *atho*, and ends **d** with *paśyāmy āyata*. The abbreviation  
 in **c** of the stem *-cakṣus* to *-cakṣu* is one of those noted in the  
@@ -422,10 +422,10 @@ Prāt. rules ii. 59 and iv. 100.
 Make manifest the forms of things; hide not their essences from sight. And, thou who hast a thousand eyes, look the Kimidins in the face.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒विष्कृ॑णुष्व रू॒पाणि॒ मात्मान॒मप॑ गूहथाः।  
-अथो॑ सहस्रचक्षो॒ त्वं प्रति॑ पश्याः किमी॒दिनः॑ ॥
+आवि᳓ष् कृणुष्व रूपा᳓नि मा᳓त्मा᳓नम् अ᳓प गूहथाः ।  
+अ᳓थो सहस्रचक्षो त्वं᳓ प्र᳓ति पश्याः किमीदि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -443,6 +443,7 @@ Make manifest the forms of things; hide not their essences from sight. And, thou
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - गूहथाः
 - अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
+- सहस्र-चक्षो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त्व᳓म्
 - प्र᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - पश्याः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -488,14 +489,14 @@ Make manifest the forms of things; hide not their essences from sight. And, thou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/06_darshaya_mA.md">
-<details open><summary><h3>०६ दर्शय मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ दर्शय मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Show me the sorcerers; show the sorceresses; show all the *piśācás:*  
 with this intent I take hold of (*ā-rabh*) thee, O herb.
 
-##### Notes
+###### Notes
 For second half-verse, Ppp. has *āpaspṛg eva tiṣṭhantaṁ darśaya māṁ  
 kimīdinam*.
 </details>
@@ -505,10 +506,10 @@ kimīdinam*.
 Make me see Yatudhanas, make thou Yatudhanis visible. Make me see all Pisachas With this prayer, O Plant, I hold thee fast.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्शय॑ मा यातु॒धाना॑न्द॒र्शय॑ यातुधा॒न्यः॑।  
-पि॑शा॒चान्त्सर्वा॑न्दर्श॒येति॒ त्वा र॑भ ओषधे ॥
+दर्श᳓य मा यातुधा᳓नान् दर्श᳓य यातुधान्यः᳙ ।  
+पिशाचा᳓न्त् स᳓र्वान् दर्शये᳓ति त्वा᳓ रभ ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -572,15 +573,15 @@ Make me see Yatudhanas, make thou Yatudhanis visible. Make me see all Pisachas W
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/07_kashyapasya_chaxurasi.md">
-<details open><summary><h3>०७ कश्यपस्य चक्षुरसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ कश्यपस्य चक्षुरसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The eye of Kaśyapa art thou, and of the four-eyed bitch; conceal thou  
 not the *piśācá*, like the sun gliding (*sṛp*) in the clear sky  
 (*vīdhrá*).
 
-##### Notes
+###### Notes
 That is, allow him to be no more concealed than the sun etc. Both  
 editions read *-akṣyā́s* at end of **b**, but it is against the authority  
 of the mss., all of which (save two of SPP's which follow the comm. in  
@@ -603,10 +604,10 @@ that *kaśyapa* punningly suggests *paśyaka* 'seer,' and cites TA. i. 8.
 Thou art the sight of Kasyapa and of the hound who hath four eyes. Make the Pisacha manifest as Surya when he rides at noon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒श्यप॑स्य॒ चक्षु॑रसि शु॒न्याश्च॑ चतुर॒क्ष्याः।  
-वी॒ध्रे सूर्य॑मिव॒ सर्प॑न्तं॒ मा पि॑शा॒चं ति॒रस्क॑रः ॥
+कश्य᳓पस्य च᳓क्षुर् असि शुन्या᳓श् च चतुरक्ष्याः᳓ ।  
+वीध्रे᳓ सू᳓र्यम् इव स᳓र्पन्तं मा᳓ पिशाचं᳓ तिर᳓स् करः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -697,15 +698,15 @@ Thou art the sight of Kasyapa and of the hound who hath four eyes. Make the Pisa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/08_udagrabhaM_paripANAdyAtudhAnam.md">
-<details open><summary><h3>०८ उदग्रभं परिपाणाद्यातुधानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उदग्रभं परिपाणाद्यातुधानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. I have seized (*ud-grabh*) out of his shelter (*paripā́ṇa*) the  
 sorcerer, the *kimīdín;* with it do I see every one, both śūdra and  
 Āryan.
 
-##### Notes
+###### Notes
 Ppp. has in **a, b** *-pāṇaṁ yātudhānāt kimīdinaḥ*. The comm. makes  
 *tena* refer here to *yāludhānam*, and supplies *graham* to  
 *sarvam*—evidently without reason.
@@ -716,10 +717,10 @@ Ppp. has in **a, b** *-pāṇaṁ yātudhānāt kimīdinaḥ*. The comm. makes
 Kimidin, Yatudhana from their hiding-places have I dragged. I look on every one with this, Sudra and Aryan man alike.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑ग्रभं परि॒पाणा॑द्यातु॒धानं॑ किमी॒दिन॑म्।  
-तेना॒हं सर्वं॑ पश्याम्यु॒त शू॒द्रमु॒तार्य॑म् ॥
+उ᳓द् अग्रभं परिपा᳓णाद् यातुधा᳓नं किमीदि᳓नम् ।  
+ते᳓नाहं᳓ स᳓र्वं पश्याम्य् उत᳓ शूद्र᳓म् उता᳓र्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -810,15 +811,15 @@ Kimidin, Yatudhana from their hiding-places have I dragged. I look on every one 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/020_pishAchaxayaNam/09_yo_antarixeNa.md">
-<details open><summary><h3>०९ यो अन्तरिक्षेण ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यो अन्तरिक्षेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Whichever flies through the atmosphere, and whichever creeps across  
 the sky; whichever thinks the earth a refuge (*nāthá*)—that *piśācá* do  
 thou show forth.
 
-##### Notes
+###### Notes
 Ppp. has for **b** *bhomīś co ’pasarpati*, and in **c** *divam* for  
 *bhūmim;* and its **d** is *tvaṁ piśācaṁ dṛśe kuru*. The comm. (with a  
 couple of SPP's mss.) has *adhi-* instead of *ati-* in **b**; he glosses  
@@ -836,10 +837,10 @@ Here ends also the seventh *prapāṭhaka*.
 Make that Pisacha visible, the fiend who flies in middle air, The fiend who glides across the sky, and him who deems the earth his help.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒न्तरि॑क्षेण॒ पत॑ति॒ दिवं॒ यश्चा॑ति॒सर्प॑ति।  
-भूमिं॒ यो मन्य॑ते ना॒थं तं पि॑शा॒चं प्र द॑र्शय ॥
+यो᳓ अन्त᳓रिक्षेण प᳓तति दि᳓वम् य᳓श् च अतिस᳓र्पति ।  
+भू᳓मिं यो᳓ म᳓न्यते नाथं᳓ तं᳓ पिशाच᳓म् प्र᳓ दर्शय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

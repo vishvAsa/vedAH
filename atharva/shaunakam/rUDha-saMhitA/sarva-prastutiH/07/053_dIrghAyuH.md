@@ -46,15 +46,15 @@ A charm to recover a sick man at the point of death
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/01_amutrabhUyAdadhi_yadyamasya.md">
-<details open><summary><h3>०१ अमुत्रभूयादधि यद्यमस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अमुत्रभूयादधि यद्यमस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. When thou, O Brihaspati, didst release \[us\] from Yama's otherworld  
 existence, from malediction, the Aśvins bore back death from us, O Agni,  
 physicians of the gods, mightily.
 
-##### Notes
+###### Notes
 'Other-world existence,' lit. 'the being yonder.' The verse is VS.  
 xxvii. 9, and is found also in TS. iv. 1. 7⁴, TA. x. 48 (Appendix), and  
 MS. ii. 12. 5, the four texts nearly agreeing: they read *ádha* for  
@@ -95,10 +95,10 @@ When you freed him from the realm of the beyond, from Yama's curse, O Bṛhaspat
 may the two Aśvins, the physicians of the gods, push back death from him by their powers, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑मुत्र॒भूया॒दधि॒ यद्य॒मस्य॒ बृह॑स्पतेर॒भिश॑स्ते॒रमु॑ञ्चः।  
-प्रत्यौ॑हताम॒श्विना॑ मृ॒त्युम॒स्मद्दे॒वाना॑मग्ने भि॒षजा॒ शची॑भिः ॥
+अमुत्रभू᳓याद् अ᳓धि य᳓द् यम᳓स्य बृ᳓हस्पते अभि᳓शस्तेर् अ᳓मुञ्चः ।  
+प्र᳓त्य् औहताम् अश्वि᳓ना मृत्यु᳓म् अस्म᳓द् देवा᳓नाम् अग्ने भिष᳓जा श᳓चीभिः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -361,15 +361,15 @@ may the two Aśvins, the physicians of the gods, push back death from him by the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/02_saM_krAmatam.md">
-<details open><summary><h3>०२ सं क्रामतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं क्रामतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Walk (*kram*) ye (two) together; leave not the body; let thy breath  
 and expiration be here allies; live thou increasing a hundred autumns;  
 \[be\] Agni thy best over-ruling shepherd.
 
-##### Notes
+###### Notes
 Ppp. makes the second halves of this verse and of 4 exchange places, and  
 in place of **c, d** reads *saṁrabhya jīva śaradas suvarcā ’gniṣ* etc.  
 The change from 2d pers. in **a** to third in **b** is sudden beyond the  
@@ -382,10 +382,10 @@ under the *śa* of *śatám*.⌋
 Move both together; do not leave the body. Let both the breathings stay for thee united. Waxing in strength live thou a hundred autumns. Thy noblest guardian and thy lord is Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं क्रा॑मतं॒ मा ज॑हीतं॒ शरी॑रं प्राणापा॒नौ ते॑ स॒युजा॑वि॒ह स्ता॑म्।  
-श॒तं जी॑व श॒रदो॒ वर्ध॑मानो॒ऽग्निष्टे॑ गो॒पा अ॑धि॒पा वसि॑ष्ठः ॥
+सं᳓ क्रामतं मा᳓ जहीतं श᳓रीरं प्राणापानौ᳓ ते सयु᳓जाव् इह᳓ स्ताम् ।  
+शतं᳓ जीव शर᳓दो व᳓र्धमानो ऽग्नि᳓ष् टे गोपा᳓ अधिपा᳓ व᳓सिष्ठः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -455,15 +455,15 @@ Move both together; do not leave the body. Let both the breathings stay for thee
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/03_Ayuryatte_atihitam.md">
-<details open><summary><h3>०३ आयुर्यत्ते अतिहितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आयुर्यत्ते अतिहितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thy life-time that is set over at a distance—\[thy\] expiration,  
 breath, let them come again—Agni hath taken that from the lap of  
 perdition; that I cause to enter again in thy self.
 
-##### Notes
+###### Notes
 With **a, b** compare the similar half-verse xviii. 2. 26 **a, b**. The  
 comm. explains *átihitam* as from either of the roots *hi* or *dhā*.  
 Ppp. begins differently: *yat tā ”yur;* in **b** it reads *prāṇo yūva te  
@@ -476,10 +476,10 @@ in **c** ⌊render it rather 'brought hither or back'?⌋.
 Return, thy life now vanished into distance! Return, the breath thou drawest and exhalest! Agni hath snatched it from Destruction's bosom: into thyself again I introduce it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॒र्यत्ते॒ अति॑हितं परा॒चैर॑पा॒नः प्रा॒णः पुन॒रा तावि॑ताम्।  
-अ॒ग्निष्टदाहा॒र्निरृ॑तेरु॒पस्था॒त्तदा॒त्मनि॒ पुन॒रा वे॑शयामि ते ॥
+आ᳓युर् य᳓त् ते अ᳓तिहितं पराचै᳓र् अपानः᳓ प्राणः᳓ पु᳓नर् आ᳓ ता᳓व् इताम् ।  
+अग्नि᳓ष् ट᳓द् आ᳓हार् नि᳓रृतेर् उप᳓स्थात् त᳓द् आत्म᳓नि पु᳓नर् आ᳓ वेशयामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -553,15 +553,15 @@ Return, thy life now vanished into distance! Return, the breath thou drawest and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/04_memaM_prANo.md">
-<details open><summary><h3>०४ मेमं प्राणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ मेमं प्राणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let not breath leave this man; let not expiration, leaving him low,  
 go away; I commit him to the seven sages (*ṛ́ṣi*); let them carry him  
 happily (*svastí*) unto old age.
 
-##### Notes
+###### Notes
   
   
   
@@ -583,10 +583,10 @@ the meter conjecturally by adding *mó vyānó*.
 Let not the vital breath he draws forsake him, let not his expiration part and leave him. I give him over to the Seven Rishis: let them conduct him to old age in safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मेमं प्रा॒णो हा॑सी॒न्मो अ॑पा॒नो᳡व॒हाय॒ परा॑ गात्।  
-स॑प्त॒र्षिभ्य॑ एनं॒ परि॑ ददामि॒ ते ए॑नं स्व॒स्ति ज॒रसे॑ वहन्तु ॥
+मे᳓मं᳓ प्राणो᳓ हासीन् मो᳓ अपानो᳓ ऽवहा᳓य प᳓रा गात् ।  
+सप्तर्षि᳓भ्य एनं प᳓रि ददामि ते᳓ एनं स्वस्ति᳓ जर᳓से वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -655,14 +655,14 @@ Let not the vital breath he draws forsake him, let not his expiration part and l
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/05_pra_viShatam.md">
-<details open><summary><h3>०५ प्र विषतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ प्र विषतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Enter ye in, O breath and expiration, as (two) draft-oxen a stall;  
 let this treasure of old age increase here unharmed.
 
-##### Notes
+###### Notes
 The first half-verse is also iii. 11. 5 **a, b**. In **c**, perhaps  
 rather 'let this man, a treasury of old age' (so Henry).
 </details>
@@ -672,10 +672,10 @@ rather 'let this man, a treasury of old age' (so Henry).
 Enter him, both ye breaths, like two draught-oxen entering their stall. Let him, the treasure of old age, still wax in strength, uninjured,. here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र वि॑षतं प्राणापानावन॒ड्वाहा॑विव व्र॒जम्।  
-अ॒यं ज॑रि॒म्णः शे॑व॒धिररि॑ष्ट इ॒ह व॑र्धताम् ॥
+प्र᳓ विषतं प्राणापानाव् अनड्वा᳓हाव् इव व्रज᳓म् ।  
+अयं᳓ जरिम्नः᳓ शेवधि᳓र् अ᳓रिष्ट इह᳓ वर्धताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -736,14 +736,14 @@ Enter him, both ye breaths, like two draught-oxen entering their stall. Let him,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/06_A_te.md">
-<details open><summary><h3>०६ आ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ आ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. We impel hither thy breath; I impel away thy *yákṣma;* let Agni here,  
 desirable one, assign us life-time from all sides.
 
-##### Notes
+###### Notes
 A corresponding verse is found in TS. i. 3. 14⁴ and AśS. ii. 10. 4, but  
 with great difference of text: thus, ā́yuṣ ṭe viśváto dadhad ayám agnír  
 váreṇyaḥ: pünas te prāṇá ā́ ’yati *(AśS.* ā yātu*)* párā yākṣmaṁ suvāmi  
@@ -755,10 +755,10 @@ te*.*
 I send thee back thy vital breath; I drive Consumption far from thee, May Agni here, most excellent, sustain our life on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ प्रा॒णं सु॑वामसि॒ परा॒ यक्ष्मं॑ सुवामि ते।  
-आयु॑र्नो वि॒श्वतो॑ दधद॒यम॒ग्निर्वरे॑ण्यः ॥
+आ᳓ ते प्राणं᳓ सुवामसि प᳓रा य᳓क्ष्मं सुवामि ते ।  
+आ᳓युर् नो विश्व᳓तो दधद् अय᳓म् अग्नि᳓र् व᳓रेण्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -824,14 +824,14 @@ I send thee back thy vital breath; I drive Consumption far from thee, May Agni h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/053_dIrghAyuH/07_udvayaM_tamasaspari.md">
-<details open><summary><h3>०७ उद्वयं तमसस्परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उद्वयं तमसस्परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Up out of darkness have we, ascending the highest firmament, gone to  
 the sun, god among the gods, highest light.
 
-##### Notes
+###### Notes
 This verse (with a different second pāda, *jyótiṣ páśyanta üttaram*,  
 which Ppp. also gives) is RV. i. 50. 10, and found also in a whole  
 series of other texts: VS. xx. 21 et al. (with *svàḥ* for *jyótiṣ* in  
@@ -853,10 +853,10 @@ it accompanies the coming out of the bath in the *agniṣṭoma*. \*⌊And ii.
 From out the depth of darkness, we, ascending to the highest heaven, Have come to the sublimest light, to Surya, God among the. Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्व॒यं तम॑स॒स्परि॒ रोह॑न्तो॒ नाक॑मुत्त॒मम्।  
-दे॒वं दे॑व॒त्रा सूर्य॒मग॑न्म॒ ज्योति॑रुत्त॒मम् ॥
+उ᳓द् वयं᳓ त᳓मसस् प᳓रि रो᳓हन्तो ना᳓कम् उत्तम᳓म् ।  
+देवं᳓ देवत्रा᳓ सू᳓र्यम् अ᳓गन्म ज्यो᳓तिर् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

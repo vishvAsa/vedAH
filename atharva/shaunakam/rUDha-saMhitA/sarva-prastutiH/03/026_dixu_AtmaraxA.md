@@ -35,22 +35,22 @@ A charm to win the favour of all serpents
 
 ## ०१ येस्यां स्थ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/026_dixu_AtmaraxA/01_yesyAM_stha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येस्यां᳓ स्थ᳓ प्रा᳓च्यां दिशि᳓ हेत᳓यो ना᳓म देवा᳓स्ते᳓षां वो अग्नि᳓रिषवः।  
+ये᳓स्यां᳓ स्थ᳓ प्रा᳓च्यां दिशि᳓ हेत᳓यो ना᳓म देवा᳓स्ते᳓षां वो अग्नि᳓रि᳓षवः।  
 ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/01_yesyAM_stha.md">
-<details open><summary><h3>०१ येस्यां स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ येस्यां स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Ye gods that are in this eastern quarter, missiles by name—of you  
 there the arrows are fire: do ye be gracious to us, do ye bless  
 (*adhi-brū*) us; to you there be homage, to you there hail!
 
-##### Notes
+###### Notes
 The corresponding utterance in TS. reads: "missiles by name are ye; your  
 houses there are in front (in the east); fire is your arrows, ocean  
 (*salilá*)"—and similarly in what follows. Ppp. prefixes *rakṣa* (once  
@@ -70,10 +70,10 @@ serpents, cf. vi. 56. 1, where they are called "god-people."⌋
 Ye Gods who dwell within this eastward region, entitled Weapons, Agni forms your arrows. Be kind and gracious unto us and bless us. To you be reverence, to you be welcome!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ प्राच्यां॑ दि॒शि हे॒तयो॒ नाम॑ दे॒वास्तेषां॑ वो अ॒ग्निरि॑षवः।  
-ते नो॑ मृडत॒ ते नो ऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ प्रा᳓च्यां दिशि᳓ हेत᳓यो ना᳓म देवा᳓स् ते᳓षां वो अग्नि᳓र् इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -178,21 +178,21 @@ Ye Gods who dwell within this eastward region, entitled Weapons, Agni forms your
 
 ## ०२ येस्यां स्थ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/026_dixu_AtmaraxA/02_yesyAM_stha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येस्यां᳓ स्थ᳓ द᳓क्षिणायां दिश्य᳙विष्य᳓वो ना᳓म देवा᳓स्ते᳓षां वः का᳓म इ᳓षवः।  
+ये᳓स्यां᳓ स्थ᳓ द᳓क्षिणायां दिश्य᳙विष्य᳓वो ना᳓म देवा᳓स्ते᳓षां वः का᳓म इ᳓षवः।  
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/02_yesyAM_stha.md">
-<details open><summary><h3>०२ येस्यां स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येस्यां स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye gods that are in this southern quarter, impetuous (? *aviṣyú*) by  
 name—of you there the arrows are love (*kā́ma*): do ye be etc. etc.
 
-##### Notes
+###### Notes
 The comm. reads *avasyavas* instead of *aviṣyavas*. In TS., the name in  
 this quarter is "smearers" (*nilimpa*), and the arrows are "the Fathers,  
 sea (*ságara*)."
@@ -203,10 +203,10 @@ sea (*ságara*)."
 Ye Gods who dwell within this southward region, entitled Eager, Kama forms your arrows. Be kind, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ दक्षि॑णायां दि॒श्य॑वि॒ष्यवो॒ नाम॑ दे॒वास्तेषां॑ वः॒ काम॒ इष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ द᳓क्षिणायां दिश्य् अ᳙विष्य᳓वो ना᳓म देवा᳓स् ते᳓षां वः का᳓म इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -313,21 +313,21 @@ Ye Gods who dwell within this southward region, entitled Eager, Kama forms your 
 
 ## ०३ येस्यां स्थ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/026_dixu_AtmaraxA/03_yesyAM_stha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येस्यां᳓ स्थ᳓ प्रती᳓च्यां दिशि᳓ वैराजा᳓ ना᳓म देवा᳓स्ते᳓षां व आ᳓प इ᳓षवः।  
+ये᳓स्यां᳓ स्थ᳓ प्रती᳓च्यां दिशि᳓ वैराजा᳓ ना᳓म देवा᳓स्ते᳓षां व आ᳓प इ᳓षवः।  
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/03_yesyAM_stha.md">
-<details open><summary><h3>०३ येस्यां स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ येस्यां स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Ye gods that are in this western quarter, *vāirājás* by name—of you  
 there the arrows are the waters: do ye be etc. etc.
 
-##### Notes
+###### Notes
 The name in Ppp. is *virājas*. In TS., the name is  
 "thunderbolt-wielders" (*vajrín*), and the arrows are "sleep, thicket  
 (*gáhvara*)."
@@ -338,10 +338,10 @@ The name in Ppp. is *virājas*. In TS., the name is
 Ye Gods who dwell within this westward region, whose name is Radiant, Water forms your arrows. Be kind, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ प्र॒तीच्यां॑ दि॒शि वै॑रा॒जा नाम॑ दे॒वास्तेषां॑ व॒ आप॒ इष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ प्रती᳓च्यां दिशि᳓ वैराजा᳓ ना᳓म देवा᳓स् ते᳓षां व आ᳓प इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -448,21 +448,21 @@ Ye Gods who dwell within this westward region, whose name is Radiant, Water form
 
 ## ०४ येस्यां स्थोदीच्याम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/026_dixu_AtmaraxA/04_yesyAM_sthodIchyAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येस्यां᳓ स्थो᳓दीच्यां दिशि᳓ प्रवि᳓ध्यन्तो ना᳓म देवा᳓स्ते᳓षां वो वा᳓त इ᳓षवः।  
+ये᳓स्यां᳓ स्थो᳓दीच्यां दिशि᳓ प्रवि᳓ध्यन्तो ना᳓म देवा᳓स्ते᳓षां वो वा᳓त इ᳓षवः।  
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/04_yesyAM_sthodIchyAm.md">
-<details open><summary><h3>०४ येस्यां स्थोदीच्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ येस्यां स्थोदीच्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Ye gods that are in this northern quarter, piercing by name—of you  
 there the arrows are wind: do ye be etc. etc.
 
-##### Notes
+###### Notes
 In the north, according to TS., the name is "down-standers  
 (*avasthā́van*)" and the arrows "the waters, ocean (*samudrá*)."
 </details>
@@ -472,10 +472,10 @@ In the north, according to TS., the name is "down-standers
 Ye Gods who dwell within this northward region, whose name is Piercers, Vata forms your arrows. Be kind, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थोदी॑च्यां दि॒शि प्र॒विध्य॑न्तो॒ नाम॑ दे॒वास्तेषां॑ वो॒ वात॒ इष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थो᳓दीच्यां दिशि᳓ प्रवि᳓ध्यन्तो ना᳓म देवा᳓स् ते᳓षां वो वा᳓त इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -544,21 +544,21 @@ Ye Gods who dwell within this northward region, whose name is Piercers, Vata for
 
 ## ०५ येस्यां स्थ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/026_dixu_AtmaraxA/05_yesyAM_stha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येस्यां᳓ स्थ᳓ ध्रुवा᳓यां दिशि᳓ निलिम्पा᳓ ना᳓म देवा᳓स्ते᳓षां व ओ᳓षधीरि᳓षवः।  
+ये᳓स्यां᳓ स्थ᳓ ध्रुवा᳓यां दिशि᳓ निलिम्पा᳓ ना᳓म देवा᳓स्ते᳓षां व ओ᳓षधीरि᳓षवः।  
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/05_yesyAM_stha.md">
-<details open><summary><h3>०५ येस्यां स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ येस्यां स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Ye gods that are in this fixed quarter, smearers (*nilimpá*) by  
 name—of you there the arrows are the herbs: do ye be etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *vilimpās* for *nil-*, and makes the arrows to be food  
 (*anna*). TS. calls the quarter "here (*ihá*)" and puts it after the one  
 "above" (our vs. 6); the name is "fleshly, earthly," and the arrows (as  
@@ -570,10 +570,10 @@ in Ppp.) "food." The comm. explains *nilimpās* as *nitarāṁ liptāḥ*.
 Ye Gods whose home is in this firm-set region--Nilimpas is your name--Plants are your arrow. Be kind, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थ ध्रु॒वायां॑ दि॒शि नि॑लि॒म्पा नाम॑ दे॒वास्तेषां॑ व॒ ओष॑धी॒रिष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थ᳓ ध्रुवा᳓यां दिशि᳓ निलिम्पा᳓ ना᳓म देवा᳓स् ते᳓षां व ओ᳓षधीर् इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -642,21 +642,21 @@ Ye Gods whose home is in this firm-set region--Nilimpas is your name--Plants are
 
 ## ०६ येस्यां स्थोर्ध्वायाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/026_dixu_AtmaraxA/06_yesyAM_sthordhvAyAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येस्यां᳓ स्थो᳓र्ध्वा᳓यां दिश्य᳓वस्वन्तो ना᳓म देवा᳓स्ते᳓षां वो बृ᳓हस्प᳓तिरि᳓षवः।  
+ये᳓स्यां᳓ स्थो᳓र्ध्वा᳓यां दिश्य᳓वस्वन्तो ना᳓म देवा᳓स्ते᳓षां वो बृ᳓हस्प᳓तिरि᳓षवः।  
 ते᳓ नो मृडत ते᳓ नो᳓ऽधि ब्रूत ते᳓भ्यो वो न᳓मस्ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/026_dixu_AtmaraxA/06_yesyAM_sthordhvAyAm.md">
-<details open><summary><h3>०६ येस्यां स्थोर्ध्वायाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ येस्यां स्थोर्ध्वायाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Ye gods that are in this upward quarter, helpful (*ávasvant*) by  
 name—of you there the arrows are Brihaspati: do ye be etc. etc.
 
-##### Notes
+###### Notes
 In this quarter (*upári*) according to TS., the name is "overlords," and  
 the arrows "rain, the helpful one." Ppp. adds at the end *iti  
 rakṣāmantram*, and our verse viii. 3. 1 follows. TS. adds an  
@@ -669,10 +669,10 @@ mṛḍayata té yáṁ dviṣmó yáś ca no dvéṣṭi táṁ vo jámbhe dadh
 Ye Gods whose home is in this upmost region, Yearners by name, Brihaspati forms your arrows. Be kind and gracious unto us and bless us. To you be reverence, to you be welcome!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑स्यां स्थोर्ध्वायां॑ दि॒श्यव॑स्वन्तो॒ नाम॑ दे॒वास्तेषां॑ वो॒ बृह॒स्पति॒रिष॑वः।  
-ते नो॑ मृडत॒ ते नोऽधि॑ ब्रूत॒ तेभ्यो॑ वो॒ नम॒स्तेभ्यो॑ वः॒ स्वाहा॑ ॥
+ये᳙३ ऽस्यां᳓ स्थो᳓र्ध्वा᳓यां दिश्य् अ᳓वस्वन्तो ना᳓म देवा᳓स् ते᳓षां वो बृ᳓हस्प᳓तिर् इ᳓षवः ।  
+ते᳓ नो मृडत ते᳓ नो᳓ ऽधि ब्रूत ते᳓भ्यो वो न᳓मस् ते᳓भ्यो वः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

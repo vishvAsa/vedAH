@@ -42,15 +42,15 @@ On the means to obtain immunity from taxation in the next world
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/01_sahRdayaM_sAmmanasyamavidveSham.md">
-<details open><summary><h3>०१ सहृदयं साम्मनस्यमविद्वेषम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सहृदयं साम्मनस्यमविद्वेषम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Like-heartedness, like-mindedness, non-hostility do I make for you;  
 do ye show affection (*hary*) the one toward the other, as the  
 inviolable \[cow\] toward her calf when born.
 
-##### Notes
+###### Notes
 Ppp. has *sāmnasyam* in **a**, and in **c** *anyo ‘nyam*, as demanded by  
 the meter. The comm. also reads the latter, and for the former  
 *sāmmanuṣyam;* and he ends the verse with *aghnyās*.
@@ -61,10 +61,10 @@ the meter. The comm. also reads the latter, and for the former
 Freedom from hate I bring to you, concord and unanimity. Love one another as the cow loveth the calf that she hath borne.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सहृ॑दयं सांमन॒स्यमवि॑द्वेषं कृणोमि वः।  
-अ॒न्यो अ॒न्यम॒भि ह॑र्यत व॒त्सं जा॒तमि॑वा॒घ्न्या ॥
+स᳓हृदयं सांमनस्य᳓म् अ᳓विद्वेषं कृणोमि वः ।  
+अन्यो᳓ अन्य᳓म् अभि᳓ हर्यत वत्सं᳓ जात᳓म् इवाघ्न्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,14 +127,14 @@ Freedom from hate I bring to you, concord and unanimity. Love one another as the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/02_anuvrataH_pituH.md">
-<details open><summary><h3>०२ अनुव्रतः पितुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अनुव्रतः पितुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Be the son submissive to the father, like-minded with the mother; let  
 the wife to the husband speak words (*vā́c*) full of honey, wealful.
 
-##### Notes
+###### Notes
 The translation implies at the end *śaṁtivā́m* ⌊BR. vii. 60⌋, which SPP.  
 admits as emendation into his text, it being plainly called for by the  
 sense, and read by the comm. (and by SPP's oral reciter K, who follows  
@@ -148,10 +148,10 @@ the coram.); this ⌊not *śaṁtivā́m*⌋ is given also by Ppp. (cf. xii. 1.
 One-minded with his mother let the son be loyal to his sire. Let the wife, calm and gentle, speak words sweet as honey to her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑व्रतः पि॒तुः पु॒त्रो मा॒त्रा भ॑वतु॒ संम॑नाः।  
-जा॒या पत्ये॒ मधु॑मतीं॒ वाचं॑ वदतु शन्ति॒वाम् ॥
+अ᳓नुव्रतः पितुः᳓ पुत्रो᳓ मात्रा᳓ भवतु सं᳓मनाः ।  
+जाया᳓ प᳓त्ये म᳓धुमतीं वा᳓चं वदतु शन्तिवा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -240,14 +240,14 @@ One-minded with his mother let the son be loyal to his sire. Let the wife, calm 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/03_mA_bhrAtA.md">
-<details open><summary><h3>०३ मा भ्राता ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मा भ्राता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let not brother hate brother, nor sister sister; becoming accordant  
 (*samyáñc*), of like courses, speak ye words auspiciously (*bhadráyā*).
 
-##### Notes
+###### Notes
 The comm. reads *dviṣyāt* in **a**. The majority of SPP's *pada*-mss.  
 give *sá॰vratā* (instead of *-tāḥ*) in **c**. The comm. further reads  
 *vadatu* in **d**, explaining it to mean *vadantu*.
@@ -258,10 +258,10 @@ give *sá॰vratā* (instead of *-tāḥ*) in **c**. The comm. further reads
 No brother hate his brother, no sister to sister be unkind. Unanimous, with one intent, speak ye your speech in friend- liness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा भ्राता॒ भ्रात॑रं द्विक्ष॒न्मा स्वसा॑रमु॒त स्वसा॑।  
-स॒म्यञ्चः॒ सव्र॑ता भू॒त्वा वाचं॑ वदत भ॒द्रया॑ ॥
+मा᳓ भ्रा᳓ता भ्रा᳓तरं द्विक्षन् मा᳓ स्व᳓सारम् उत᳓ स्व᳓सा ।  
+सम्य᳓ञ्चः स᳓व्रता भूत्वा᳓ वा᳓चं वदत भद्र᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -326,15 +326,15 @@ No brother hate his brother, no sister to sister be unkind. Unanimous, with one 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/04_yena_devA.md">
-<details open><summary><h3>०४ येन देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ येन देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. That incantation in virtue of which the gods do not go apart, nor  
 hate one another mutually, we perform in your house, concord for  
 \[your\] men (*púruṣa*).
 
-##### Notes
+###### Notes
 Weber suggests that "gods" here perhaps means "Brāhmans," but there is  
 no authority nor occasion for such an understanding; the comm. also says  
 "Indra etc."
@@ -345,10 +345,10 @@ no authority nor occasion for such an understanding; the comm. also says
 That spell through which Gods sever not, nor ever bear each other hate, That spell we lay upon your home, a bond of union for the men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वा न वि॒यन्ति॒ नो च॑ विद्वि॒षते॑ मि॒थः।  
-तत्कृ॑ण्मो॒ ब्रह्म॑ वो गृ॒हे सं॒ज्ञानं॒ पुरु॑षेभ्यः ॥
+ये᳓न देवा᳓ न᳓ विय᳓न्ति नो᳓ च विद्विष᳓ते मिथः᳓ ।  
+त᳓त् कृण्मो ब्र᳓ह्म वो गृहे᳓ संज्ञा᳓नं पु᳓रुषेभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -414,16 +414,16 @@ That spell through which Gods sever not, nor ever bear each other hate, That spe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/05_jyAyasvantashchittino_mA.md">
-<details open><summary><h3>०५ ज्यायस्वन्तश्चित्तिनो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ज्यायस्वन्तश्चित्तिनो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Having superiors (*jyā́yasvant*), intentful, be ye not divided,  
 accomplishing together, moving on with joint labor (*sádhura*); come  
 hither speaking what is agreeable one to another; I make you united  
 (*sadhrīcī́na*), like-minded.
 
-##### Notes
+###### Notes
 Ppp. reads *sudhirās* in **b**, combines *anyo ‘nyasmāi* (as does the  
 comm., and as the meter requires) in **c**, and inserts *samagrāstha*  
 before *sadhrīcīnān* in **d**; the comm. further has *āita* for *eta* in  
@@ -444,10 +444,10 @@ thus we get an orderly *triṣṭubh*.⌋
 Intelligent, submissive, rest united, friendly and kind, bearing the yoke together. Come, speaking sweetly each one to the other. I make you one- intentioned and one-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्याय॑स्वन्तश्चि॒त्तिनो॒ मा वि यौ॑ष्ट संरा॒धय॑न्तः॒ सधु॑रा॒श्चर॑न्तः।  
-अ॒न्यो अ॒न्यस्मै॑ व॒ल्गु वद॑न्त॒ एत॑ सध्री॒चीना॑न्वः॒ संम॑नसस्कृणोमि ॥
+ज्या᳓यस्वन्तश् चित्ति᳓नो मा᳓ वि᳓ यौष्ट संराध᳓यन्तः स᳓धुराश् च᳓रन्तः ।  
+अन्यो᳓ अन्य᳓स्मै वल्गु᳓ व᳓दन्त ए᳓त सध्रीची᳓नान् वः सं᳓मनसस् क्र्णोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -515,15 +515,15 @@ Intelligent, submissive, rest united, friendly and kind, bearing the yoke togeth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/06_samAnI_prapA.md">
-<details open><summary><h3>०६ समानी प्रपा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ समानी प्रपा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Your drinking (*prapā́*) \[be\] the same, in common your share of  
 food; in the same harness (*yóktra*) do I join ⌊*yuj*⌋ you together;  
 worship ye Agni united, like spokes about a nave.
 
-##### Notes
+###### Notes
 The comm. explains *prapā* as "drinking saloon" (*pānīyaśālā*). Two of  
 our mss. (P.M.) read at the beginning *samānī́ṁ*. ⌊To reproduce (as W.  
 usually does) the radical connection (here between *yóktra* and *yuj*),  
@@ -536,10 +536,10 @@ we may render 'do I harness you.' The Anukr. seems to scan 12 + 11: 9 +
 Let what you drink, your share of food be common together, with one common bond I bid you. Serve Agni, gathered round him like the spokes about the chariot nave.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नी प्र॒पा स॒ह वो॑ऽन्नभा॒गः स॑मा॒ने योक्त्रे॑ स॒ह वो॑ युनज्मि।  
-स॒म्यञ्चो॒ऽग्निं स॑पर्यता॒रा नाभि॑मिवा॒भितः॑ ॥
+समानी᳓ प्रपा᳓ सह᳓ वो ऽन्नभागः᳓ समाने᳓ यो᳓क्त्रे सह᳓ वो युनज्मि ।  
+सम्य᳓ञ्चो ऽग्निं᳓ सपर्यतारा᳓ ना᳓भिम् इवाभि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -606,15 +606,15 @@ Let what you drink, your share of food be common together, with one common bond 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/030_sAMmanasyam/07_sadhrIchInAnvaH_sammanasaskRNomyekashnuShTIntsa.md">
-<details open><summary><h3>०७ सध्रीचीनान्वः सम्मनसस्कृणोम्येकश्नुष्टीन्त्संवननेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ सध्रीचीनान्वः सम्मनसस्कृणोम्येकश्नुष्टीन्त्संवननेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. United, like-minded I make you, of one bunch, all of you, by \[my\]  
 conciliation; \[be\] like the gods defending immortality (*amṛ́ta*); late  
 and early be well-willing yours.
 
-##### Notes
+###### Notes
 We had the first pāda above as vs. 5 **d**; emendation to *sadhrī́cas*  
 would rectify the meter; the Anukr. takes no note of the metrical  
 irregularity; it is only by bad scanning that he makes out any  
@@ -632,10 +632,10 @@ have plainly *-śr-*: cf. the note to 17. 2 above. Ppp. has at the end
 With binding charm I make you all united, obeying one sole leader and one-minded. Even as the Gods who watch and guard the Amrit, at morn and eve may ye be kindly-hearted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑ध्री॒चीना॑न्वः॒ संम॑नसस्कृणो॒म्येक॑श्नुष्टीन्त्सं॒वन॑नेन॒ सर्वा॑न्।  
-दे॒वा इ॑वा॒मृतं॒ रक्ष॑माणाः सा॒यंप्रा॑तः सौमन॒सो वो॑ अस्तु ॥
+सध्रीची᳓नान् वः सं᳓मनसस् कृणोम्य् ए᳓कश्नुष्टीन्त् संव᳓ननेन स᳓र्वान् ।  
+देवा᳓ इवामृ᳓तं र᳓क्षमाणाः सायं᳓प्रातः सौमनसो᳓ वो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

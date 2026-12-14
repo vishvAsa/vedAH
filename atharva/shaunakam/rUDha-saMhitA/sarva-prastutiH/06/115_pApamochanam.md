@@ -41,14 +41,14 @@ Translated: Ludwig, p. 443; Zimmer, p. 182 (vss. 2, 3); Grill, 46, 172; Griffith
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/01_yadvidvAMso_yadavidvAMsa.md">
-<details open><summary><h3>०१ यद्विद्वांसो यदविद्वांस ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यद्विद्वांसो यदविद्वांस ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. If knowing, if unknowing, we have committed sins, do ye free us from  
 that, O all gods, accordant.
 
-##### Notes
+###### Notes
 The reading *sajóṣasas* at the end in our text is, though evidently  
 preferable, hardly more than an emendation, since it is read only by our  
 P.M.T.; SPP. gives *sajoṣasas;* the comm. takes the word as a  
@@ -61,10 +61,10 @@ redundant syllable in **a** is ignored by the Anukr.
 Whatever wrong we wittingly or in our ignorance have done, Do ye deliver us therefrom, O all ye Gods, of one accord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वि॒द्वांसो॒ यदवि॑द्वांस॒ एनां॑सि चकृ॒मा व॒यम्।  
-यू॒यं न॒स्तस्मा॑न्मुञ्चत॒ विश्वे॑ देवाः सजोषसः ॥
+य᳓द् विद्वा᳓म्सो य᳓द् अ᳓विद्वांस ए᳓नांसि चकृमा᳓ वय᳓म् ।  
+यूयं᳓ नस् त᳓स्मान् मुञ्चत वि᳓श्वे देवाः सजोषसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ Whatever wrong we wittingly or in our ignorance have done, Do ye deliver us ther
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/02_yadi_jAgradyadi.md">
-<details open><summary><h3>०२ यदि जाग्रद्यदि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यदि जाग्रद्यदि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. If waking, if sleeping, I sinful have committed sin, let what is and  
 what is to be free me from that, as from a post (*drupadá*).
 
-##### Notes
+###### Notes
 The verse nearly corresponds with one in TB. ii. 4. 4⁹, which reads in  
 **a** *y. dívā y. náktam, ákarat* at end of **b**, and *muñcatuḥ*  
 (*-tu*?) at end of **d**. With **a, b** is to be compared VS. xx. 16  
@@ -181,10 +181,10 @@ explains *drupada*, doubtless correctly, by *pādabandhanārtho drumaḥ*.
 If I, a sinner, when awake or sleeping have committed sin, Free me therefrom as from a stake, from present and from future guilt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ जाग्र॒द्यदि॒ स्वप॒न्नेन॑ एन॒स्योऽक॑रम्।  
-भू॒तं मा॒ तस्मा॒द्भव्यं॑ च द्रुप॒दादि॑व मुञ्चताम् ॥
+य᳓दि जा᳓ग्रद् य᳓दि स्व᳓पन्न् ए᳓न एनस्यो᳓ ऽकरम् ।  
+भूतं᳓ मा त᳓स्माद् भ᳓व्यं च द्रुपदा᳓द् इव मुञ्चताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -249,15 +249,15 @@ If I, a sinner, when awake or sleeping have committed sin, Free me therefrom as 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/115_pApamochanam/03_drupadAdiva_mumuchAnaH.md">
-<details open><summary><h3>०३ द्रुपदादिव मुमुचानः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ द्रुपदादिव मुमुचानः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Being freed as if from a post, as one that has sweated from filth on  
 bathing, like sacrificial butter purified by a purifier—let all cleanse  
 (*śumbh*) me of sin.
 
-##### Notes
+###### Notes
 This verse is found in several Yajus texts: in VS. (xx. 20), TB. (ii. 4.  
 4⁹), K. (xxxviii. 5), and MS. (iii. 11. 10). TB.MS. add *íd* after *iva*  
 in **a**; in **b**, for *snatvā́*, VS. gives *snātás*, and MS. *snātvī́;*  
@@ -276,10 +276,10 @@ snātvó*.⌋ ⌊As to *śumbh*, see BR. vii. 261 top.⌋
 As one unfastened from a stake, or cleansed by bathing after toil, As butter which the sieve hath cleansed, so all shall purge me from the sin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्रु॑प॒दादि॑व मुमुचा॒नः स्वि॒न्नः स्ना॒त्वा मला॑दिव।  
-पू॒तं प॒वित्रे॑णे॒वाज्यं॒ विश्वे॑ शुम्भन्तु॒ मैन॑सः ॥
+द्रुपदा᳓द् इव मुमुचानः᳓ स्विन्नः᳓ स्नात्वा᳓ म᳓लाद् इव ।  
+पूतं᳓ पवि᳓त्रेणेवा᳓ज्यं वि᳓श्वे शुम्भन्तु मै᳓नसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

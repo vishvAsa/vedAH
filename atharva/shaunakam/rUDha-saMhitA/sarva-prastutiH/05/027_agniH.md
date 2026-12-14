@@ -49,15 +49,15 @@ An Apri or Propitiatory hymn
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/01_UrdhvA_asya.md">
-<details open><summary><h3>०१ ऊर्ध्वा अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऊर्ध्वा अस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Uplifted becomes his fuel, uplifted the bright burnings of Agni, most  
 brilliant; of beautiful aspect, with his son,—\[2.\] son of himself  
 (*tánūnápāt*), *ásura*, many-handed,—
 
-##### Notes
+###### Notes
 All the Yajur-Veda texts agree in ending the verse with the third pāda,  
 and in reading at the end *suprátikasya sūnóḥ;* of this our text is a  
 palpable corruption, and apparently made after the addition to this  
@@ -105,10 +105,10 @@ set the *avāsana*-mark next before *pathás*.
 Uplifted be this sacrificer's fuel: lofty and brilliant be the flames of Agni! Splendidly bright, fair-faced, with all his offspring, Tanunapat the Asura, many-handed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वा अ॑स्य स॒मिधो॑ भवन्त्यू॒र्ध्वा शु॒क्रा शो॒चींष्य॒ग्नेः।  
-द्यु॒मत्त॑मा सु॒प्रती॑कः॒ ससू॑नु॒स्तनू॒नपा॒दसु॑रो॒ भूरि॑पाणिः ॥
+ऊर्ध्वा᳓ अस्य समि᳓धो भवन्त्य् ऊर्ध्वा᳓ शुक्रा᳓ शोची᳓ष्य् अग्नेः᳓ ।  
+द्युम᳓त्तमा सुप्र᳓तीकः स᳓सूनुस् त᳓नून᳓पाद् अ᳓सुरो भू᳓रिपाणिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -172,7 +172,7 @@ Uplifted be this sacrificer's fuel: lofty and brilliant be the flames of Agni! S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/02_devo_deveShu.md">
-<details open><summary><h3>०२ देवो देवेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ देवो देवेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 दे॒वो दे॒वेषु॑ दे॒वः प॒थो अ॑नक्ति॒ मध्वा॑ घृ॒तेन॑ ॥२॥
@@ -183,9 +183,9 @@ Uplifted be this sacrificer's fuel: lofty and brilliant be the flames of Agni! S
 God among Gods, the God bedews the paths with fatness and' with mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो दे॒वेषु॑ दे॒वः प॒थो अ॑नक्ति॒ मध्वा॑ घृ॒तेन॑ ॥
+देवो᳓ देवे᳓षु देवः᳓ पथो᳓ अनक्ति म᳓ध्वा घृते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -242,15 +242,15 @@ God among Gods, the God bedews the paths with fatness and' with mead.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/03_madhvA_yajnam.md">
-<details open><summary><h3>०३ मध्वा यज्ञम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मध्वा यज्ञम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With honey he attains the sacrifice, pleased, the praised of men  
 (*nárāśáṅsa*), Agni the well-doing, the heavenly impeller (*savitár*),  
 having all choice things.
 
-##### Notes
+###### Notes
 All the other texts, including Ppp., read in **a** *prīṇānás*, of which  
 our *prāiṇ-* is doubtless to be regarded as a blundering corruption.  
 VS.TS. have before it *nakṣase;* and, in **b**, *agne*, with  
@@ -277,9 +277,9 @@ Delighting, as Naraśansa, O Agni,
 The kindly god Savitr, with every boon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्वा॑ य॒ज्ञं न॑क्षति प्रैणा॒नो नरा॒शंसो॑ अ॒ग्निः सु॒कृद्दे॒वः स॑वि॒ता वि॒श्ववा॑रः ॥
+म᳓ध्वा यज्ञ᳓म् नक्षति प्रैणानो᳓ न᳓राशं᳓सो अग्निः᳓ सुकृ᳓द् देवः᳓ सविता᳓ विश्व᳓वारः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -505,14 +505,14 @@ The kindly god Savitr, with every boon.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/04_achChAyameti_shavasA.md">
-<details open><summary><h3>०४ अच्छायमेति शवसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अच्छायमेति शवसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Here he cometh with might (*śávas*) unto the various ghees, praising,  
 he the carrier, with homage,—
 
-##### Notes
+###### Notes
 It needs the first part of the next verse to end off this, and the other  
 texts so divide. They have also the much easier reading *ghṛténa* for  
 *ghṛtā́ cit;* Ppp. gives *ghṛtena īḍe vahniṁ námasā ’gniṁ sruco* etc.  
@@ -656,9 +656,9 @@ count 11 + 9 + 8: 11 + 14 = 53, mechanically a *bhurig atijagatī*.
 Hither he comes with power and fatness also, the luminous,. implored with adoration.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अच्छा॒यमे॑ति॒ शव॑सा घृ॒ता चि॒दीडा॑नो॒ वह्नि॒र्नम॑सा ॥
+अ᳓छाय᳓म् एति श᳓वसा घृता᳓ चिद् ई᳓दानो व᳓ह्निर् न᳓मसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -670,7 +670,7 @@ Hither he comes with power and fatness also, the luminous,. implored with adorat
 
 - अ᳓च्छ
 - अय᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - श᳓वसा
 - घृता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - चित् (अनुदात्तम्, पा॰ ८.१.१८)
@@ -717,7 +717,7 @@ Hither he comes with power and fatness also, the luminous,. implored with adorat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/05_agniH_srucho.md">
-<details open><summary><h3>०५ अग्निः स्रुचो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अग्निः स्रुचो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 अ॒ग्निः स्रुचो॑ अध्व॒रेषु॑ प्र॒यक्षु॒ स य॑क्षदस्य महि॒मान॑म॒ग्नेः ॥५॥
@@ -728,9 +728,9 @@ Hither he comes with power and fatness also, the luminous,. implored with adorat
 At holy rites and offerings Agni loveth the scoops: let this man worship Agni's greatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः स्रुचो॑ अध्व॒रेषु॑ प्र॒यक्षु॒ स य॑क्षदस्य महि॒मान॑म॒ग्नेः ॥
+अग्निः᳓ स्रु᳓चो अध्वरे᳓षु प्रय᳓क्षु स᳓ यक्षद् अस्य महिमा᳓नम् अग्नेः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -789,7 +789,7 @@ At holy rites and offerings Agni loveth the scoops: let this man worship Agni's 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/06_tarI_mandrAsu.md">
-<details open><summary><h3>०६ तरी मन्द्रासु ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तरी मन्द्रासु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 त॒री म॒न्द्रासु॑ प्र॒यक्षु॒ वस॑व॒श्चाति॑ष्ठन् वसु॒धात॑रश्च ॥६॥
@@ -800,9 +800,9 @@ At holy rites and offerings Agni loveth the scoops: let this man worship Agni's 
 He is the furtherer at glad oblations: there stood the Vasus and the treasure-givers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒री म॒न्द्रासु॑ प्र॒यक्षु॒ वस॑व॒श्चाति॑ष्ठन्वसु॒धात॑रश्च ॥
+तरी᳓ मन्द्रा᳓सु प्रय᳓क्षु व᳓सवश् चा᳓तिष्ठन् वसुधा᳓तरश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -860,7 +860,7 @@ He is the furtherer at glad oblations: there stood the Vasus and the treasure-gi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/07_dvAro_devIranvasya.md">
-<details open><summary><h3>०७ द्वारो देवीरन्वस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ द्वारो देवीरन्वस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 द्वारो॑ दे॒वीरन्व॑स्य॒ विश्वे॑ व्र॒तं र॑क्षन्ति वि॒श्वहा॑ ॥७॥
@@ -871,9 +871,9 @@ He is the furtherer at glad oblations: there stood the Vasus and the treasure-gi
 Ever the Doors divine, and all protect this worshipper's holy work.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वारो॑ दे॒वीरन्व॑स्य॒ विश्वे॑ व्र॒तं र॑क्षन्ति वि॒श्वहा॑ ॥
+द्वा᳓रो देवी᳓र् अ᳓न्व् अस्य वि᳓श्वे व्रतं᳓ रक्षन्ति विश्व᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -932,7 +932,7 @@ Ever the Doors divine, and all protect this worshipper's holy work.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/08_uruvyachasAgnerdhAmnA_patyamAne.md">
-<details open><summary><h3>०८ उरुव्यचसाग्नेर्धाम्ना पत्यमाने ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उरुव्यचसाग्नेर्धाम्ना पत्यमाने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 उ॒रु॒व्यच॑सा॒ऽग्नेर्धाम्ना॒ पत्य॑माने ।  
@@ -944,10 +944,10 @@ Ever the Doors divine, and all protect this worshipper's holy work.
 Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding near us, aid this our sacrificial ceremony.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑रु॒व्यच॑सा॒ग्नेर्धाम्ना॒ पत्य॑माने।  
-आ सु॒ष्वय॑न्ती यज॒ते उ॒पाके॑ उ॒षासा॒नक्तेमं य॒ज्ञम॑वतामध्व॒रं नः॑ ॥
+उरुव्य᳓चसाग्ने᳓र् धा᳓म्ना प᳓त्यमाने ।  
+आ᳓ सुष्व᳓यन्ती यजते᳓ उपा᳓के उषा᳓सान᳓क्ते᳓मं᳓ यज्ञ᳓म् अवताम् अध्वर᳓म् नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -963,6 +963,7 @@ Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding 
 - प᳓त्यमाने
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सुस्व᳓यन्ती
+- यजते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उपा᳓के
 - उष᳓सान᳓क्ता
 - इम᳓म्
@@ -1011,7 +1012,7 @@ Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/09_daivA_hotAra.md">
-<details open><summary><h3>०९ दैवा होतार ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ दैवा होतार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 दैवा॒ होता॑र ऊ॒र्ध्वम॑ध्व॒रं नो॒ऽग्नेर्जि॒ह्वया॒भि गृ॑णत गृ॒नता॑ नः॒ स्विऽष्टये ।  
@@ -1023,10 +1024,10 @@ Far-reaching, ruling by the Law of Agni, May Dawn and Night, the holy, speeding 
 Celestial Hotars, with the tongues of Agni praise and extol our lofty ceremony, so that our sacrifice be well conducted!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैवा॒ होता॑र ऊ॒र्ध्वम॑ध्व॒रं नो॒ऽग्नेर्जि॒ह्वया॒भि गृ॑णत गृ॒णता॑ नः॒ स्वि॑ष्टये।  
-ति॒स्रो दे॒वीर्ब॒र्हिरेदं स॑दन्ता॒मिडा॒ सर॑स्वती म॒ही भार॑ती गृणा॒ना ॥
+दै᳓वा हो᳓तार ऊर्ध्व᳓म् अध्वरं᳓ नो ऽग्ने᳓र् जिह्व᳓याभि᳓ गृनत गृन᳓ता नः स्वि᳙ष्टये ।  
+तिस्रो᳓ देवी᳓र् बर्हि᳓र् ए᳓दं᳓ सदन्ताम् इ᳓डा स᳓रस्वती मही᳓ भा᳓रती गृणाना᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1093,21 +1094,21 @@ Celestial Hotars, with the tongues of Agni praise and extol our lofty ceremony, 
 
 ## १० तन्नस्तुरीपमद्भुतं पुरुक्षु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/027_agniH/10_tannasturIpamadbhutaM_puruxu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓न्नस्तुरी᳓पम᳓द्भुतं पुरुक्षु᳓।  
-दे᳓व त्वष्टा राय᳓स्पोषं वि᳓ ष्य ना᳓भिमस्य ॥
+दे᳓व त्वष्टा राय᳓स्पो᳓षं वि᳓ ष्य ना᳓भिमस्य ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/10_tannasturIpamadbhutaM_puruxu.md">
-<details open><summary><h3>१० तन्नस्तुरीपमद्भुतं पुरुक्षु ...{Loading}...</h3></summary>
+<details open><summary><h6>१० तन्नस्तुरीपमद्भुतं पुरुक्षु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. That wonderful seminal fluid (*turī́pam*) of ours, abounding in food,  
 O god Tvashṭar, abundance of wealth, release thou the navel of it.
 
-##### Notes
+###### Notes
 The other texts (including Ppp.) omit *deva* and read *tváṣṭā* (but MS.  
 *tváṣṭar*), adding after it *suvī́ryam\*;* all also have at the end  
 *asmé* instead of the senseless *asyá*, and all but MS. have *ṣyatu* for  
@@ -1125,10 +1126,10 @@ out of place). \*⌊But TS. *suviram.*⌋
 Three Goddesses upon this grass, be seated, Ida, Sarasvati, Mahi, and Bharati adored with praise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तन्न॑स्तु॒रीप॒मद्भु॑तं पुरु॒क्षु।  
-देव॑ त्वष्टा रा॒यस्पो॑षं॒ वि ष्य॒ नाभि॑मस्य ॥
+त᳓न् नस् तुरी᳓पम् अ᳓द्भुतं पुरुक्षु᳓ ।  
+दे᳓व त्वष्टा राय᳓स् पो᳓षं वि᳓ ष्य ना᳓भिम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1192,14 +1193,14 @@ Three Goddesses upon this grass, be seated, Ida, Sarasvati, Mahi, and Bharati ad
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/11_vanaspate-va_sRjA.md">
-<details open><summary><h3>११ वनस्पतेऽव सृजा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ वनस्पतेऽव सृजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. O forest-tree, let thou loose, bestowing; let Agni \[as\] queller  
 willingly sweeten the oblation for the gods.
 
-##### Notes
+###### Notes
 Ppp. reads *sumanā* for *tmanā;* also, at the end, *sūdayāti*, with the  
 Yajus-texts. The latter also have (except MS.) *devéṣu* for *devébhyas*,  
 and after it they all put their mark of interpunction. The Yajus and  
@@ -1213,10 +1214,10 @@ syllables.
 This our nutritious genial flow, God Tvashtar! and growth of wealth, pour down on this man's kindred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॑स्प॒तेऽव॑ सृजा॒ ररा॑णः।  
-त्मना॑ दे॒वेभ्यो॑ अ॒ग्निर्ह॒व्यं श॑मि॒ता स्व॑दयतु ॥
+व᳓नस्पते᳓ ऽव सृजा र᳓राणः ।  
+त्म᳓ना देवे᳓भ्यो अग्नि᳓र् हव्यं᳓ शमिता᳓ स्वदयतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1277,14 +1278,14 @@ This our nutritious genial flow, God Tvashtar! and growth of wealth, pour down o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/027_agniH/12_agne_svAhA.md">
-<details open><summary><h3>१२ अग्ने स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ अग्ने स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. O Agni, hail! make thou, O Jātavedas, the sacrifice for Indra; let  
 all the gods enjoy this oblation.
 
-##### Notes
+###### Notes
 The Yajus-texts put the pause in its proper place before *víśve*. For  
 *yajñám*, TS.VS. read *havyám*, and MS. has *devébhyas;* Ppp. has  
 *bhāgam*. This "*purauṣṇih*" counts (if we divide the last two pādas as  
@@ -1313,10 +1314,10 @@ O Agni, Jātavedas, utter 'svāhā' to the oblation for Indra;
 may all the gods enjoy this offering.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्ने॒ स्वाहा॑ कृणुहि जातवेदः।  
-इन्द्रा॑य य॒ज्ञं विश्वे॑ दे॒वा ह॒विरि॒दं जु॑षन्ताम् ॥
+अ᳓ग्ने स्वा᳓हा कृणुहि जातवेदः ।  
+इ᳓न्द्राय यज्ञं᳓ वि᳓श्वे देवा᳓ हवि᳓र् इदं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

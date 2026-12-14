@@ -38,15 +38,15 @@ The hymn is wanting in Pāipp. Kāuś. (36. 12) uses it in a women's rite, with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/01_nyastikA_rurohitha.md">
-<details open><summary><h3>०१ न्यस्तिका रुरोहिथ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ न्यस्तिका रुरोहिथ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. *Nyastikā́* hast thou grown up, my good-fortune maker; a hundred  
 \[are\] thy forth-stretchers, three and thirty thy down-stretchers. With  
 this thousand-leafed \[herb\] I make dry thy heart.
 
-##### Notes
+###### Notes
 The great majority of mss. (including of ours all but Bp.D.R.Kp.) read  
 *subhāgaṁk-* in **b**, and this appears to be probably the true  
 *saṁhitā*-reading, with *-bhag-* for *pada*-reading, although neither  
@@ -66,11 +66,11 @@ ends vs. 1 with the fourth pāda, adding the other two to vs. 2.
 Thou hast grown up, a source of joy to bless me with pros- perity. A hundred are thy tendrils, three-and-thirty thy descending shoots. With this that bears a thousand leaves I dry thy heart and wither it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न्य॑स्ति॒का रु॑रोहिथ सुभगं॒कर॑णी॒ मम॑।  
-श॒तं तव॑ प्रता॒नास्त्रय॑स्त्रिंशन्निता॒नाः।  
-तया॑ सहस्रप॒र्ण्या हृद॑यं शोषयामि ते ॥
+न्यस्तिका᳓ रुरोहिथ सुभगंक᳓रणी म᳓म ।  
+शतं᳓ त᳓व प्रताना᳓स् त्र᳓यस्त्रिंशन् नितानाः᳓ ॥  
+त᳓या सहस्रपर्ण्या᳓ हृ᳓दयं शोषयामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -135,14 +135,14 @@ Thou hast grown up, a source of joy to bless me with pros- perity. A hundred are
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/02_shuShyatu_mayi.md">
-<details open><summary><h3>०२ शुष्यतु मयि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शुष्यतु मयि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let thy heart dry up on me, then let \[thy\] mouth dry up; then dry  
 thou up by loving me; then go thou about dry-mouthed.
 
-##### Notes
+###### Notes
 Read perhaps rather *māṁ-kāména*. Two pādas count an extra syllable  
 each.
 </details>
@@ -152,10 +152,10 @@ each.
 Let thy heart wither for my love and let thy month be dry for me. Parch and dry up with longing, go with lips that love of me hath dried.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुष्य॑तु॒ मयि॑ ते॒ हृद॑य॒मथो॑ शुष्यत्वा॒स्य᳡म्।  
-अथो॒ नि शु॑ष्य॒ मां कामे॒नाथो॒ शुष्का॑स्या चर ॥
+शु᳓ष्यतु म᳓यि ते हृ᳓दयम् अ᳓थो शुष्यत्व् आस्य᳙म् ।  
+अ᳓थो नि᳓ शुष्य मां᳓ का᳓मेना᳓थो शु᳓ष्कास्या चर ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -221,15 +221,15 @@ Let thy heart wither for my love and let thy month be dry for me. Parch and dry 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/03_saMvananI_samuShpalA.md">
-<details open><summary><h3>०३ संवननी समुष्पला ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ संवननी समुष्पला ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A conciliator, a love-awakener (?), do thou, O brown, beauteous one,  
 push together; push together both yon woman and me; make \[our\] heart  
 the same.
 
-##### Notes
+###### Notes
 The mss. hardly distinguish *ṣy* and *ṣp*, but ours, in general, seem,  
 as distinctly as the case admits, to read *samuṣyalā́* in **a**; yet SPP.  
 has *-uṣpa-* (noting one ms. as reading *-uṣya-*), and, as he has living  
@@ -246,10 +246,10 @@ note of Mr. Whitney's suggests?⌋ Our P.M.I. read *amúm* at beginning of
 Drive us together, tawny! fair! a go-between who wakens love. Drive us together, him and me, and give us both one heart and mind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒वन॑नी समुष्प॒ला बभ्रु॒ कल्या॑णि॒ सं नु॑द।  
-अ॒मूं च॒ मां च॒ सं नु॑द समा॒नं हृद॑यं कृधि ॥
+संव᳓ननी समुष्पला᳓ ब᳓भ्रु क᳓ल्याणि सं᳓ नुद ।  
+अमूं᳓ च मां᳓ च सं᳓ नुद समानं᳓ हृ᳓दयं कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -315,14 +315,14 @@ Drive us together, tawny! fair! a go-between who wakens love. Drive us together,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/04_yathodakamapapuSho-pashuShyatyAsyam_evA.md">
-<details open><summary><h3>०४ यथोदकमपपुषोऽपशुष्यत्यास्यम् एवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यथोदकमपपुषोऽपशुष्यत्यास्यम् एवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As the mouth of one who has not drunk water dries away, so dry thou  
 up by loving me, then go thou about dry-mouthed.
 
-##### Notes
+###### Notes
 The third pāda has a redundant syllable.
 </details>
 
@@ -331,10 +331,10 @@ The third pāda has a redundant syllable.
 Even as his mouth is parched who finds no water for his burn- ing thirst, So parch and burn with longing, go with lips that love of me hath dried.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथो॑द॒कमप॑पुषोऽप॒शुष्य॑त्या॒स्य᳡म्।  
-ए॒वा नि शु॑ष्य॒ मां कामे॒नाथो॒ शुष्का॑स्या चर ॥
+य᳓थोदक᳓म् अ᳓पपुषो ऽपशु᳓ष्यत्य् आस्य᳙म् ।  
+एवा᳓ नि᳓ शुष्य मां᳓ का᳓मेना᳓थो शु᳓ष्कास्या चर ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -398,14 +398,14 @@ Even as his mouth is parched who finds no water for his burn- ing thirst, So par
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/139_saubhAgyavardhanam/05_yathA_nakulo.md">
-<details open><summary><h3>०५ यथा नकुलो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यथा नकुलो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. As a mongoos, having cut apart, puts together again a snake, so, O  
 powerful \[herb\], put together the divided of love.
 
-##### Notes
+###### Notes
 This capacity of the mongoos is unknown to naturalists, nor have any  
 references to it been noted elsewhere.
 </details>
@@ -415,10 +415,10 @@ references to it been noted elsewhere.
 Even as the Mungoose bites and rends and then restores the wounded snake, So do thou, Mighty one, restore the fracture of our severed love.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ नकु॒लो वि॒च्छिद्य॑ सं॒दधा॒त्यहिं॒ पुनः॑।  
-ए॒वा काम॑स्य॒ विच्छि॑न्नं॒ सं धे॑हि वीर्यावति ॥
+य᳓था नकुलो᳓ विछि᳓द्य संद᳓धात्य् अ᳓हिं पु᳓नः ।  
+एवा᳓ का᳓मस्य वि᳓छिन्नं सं᳓ धेहि वीर्यावति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

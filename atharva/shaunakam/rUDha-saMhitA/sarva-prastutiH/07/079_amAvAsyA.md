@@ -46,15 +46,15 @@ A hymn to the New Moon
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
-<details open><summary><h3>०१ यत्ते देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यत्ते देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What portion (*bhāgadhéya*) the gods made for thee, O Amāvāsyā,  
 dwelling together with might, therewith fill our offering, O thou of all  
 choice things; assign to us, O fortunate one, wealth rich in heroes.
 
-##### Notes
+###### Notes
 The verse occurs in TS. (iii. 5. 1¹), with *ádadhus* for *ákṛṇvan* in  
 **a**, and ⌊rectifying the meter⌋ *sā́* for *ténā* in **c**. Ppp.  
 combines *devā ’kṛṇvan* in **a**, and has *saṁvadantas* in **b**, and  
@@ -82,10 +82,10 @@ In greatness bestowed on thee, O new moon,
 Grant us wealth of good heroes, O fortunate one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दे॒वा अकृ॑ण्वन्भाग॒धेय॒ममा॑वास्ये सं॒वस॑न्तो महि॒त्वा।  
-तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+य᳓त् ते देवा᳓ अ᳓कृण्वन् भागधे᳓यम् अ᳓मावास्ये संव᳓सन्तो महित्वा᳓ ।  
+ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -240,15 +240,15 @@ ________________
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/02_ahamevAsmyamAvAsyA_mAmA.md">
-<details open><summary><h3>०२ अहमेवास्म्यमावास्या मामा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अहमेवास्म्यमावास्या मामा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I myself am Amāvāsyā; on me, in me dwell these well-doers; in me  
 came together all, of both classes, the gods and the *sādhyás*, with  
 Indra as chief (*jyéṣṭa*).
 
-##### Notes
+###### Notes
 The Petersburg Lexicon\* suggests the plausible emendation of *mā́m ā́* to  
 *amā́* at beginning of **b**: if it is not rather *ā́ mā vasanti* intended  
 as a play on *amāvāsyā̀*. For the *sādhyas*, see note to vii. 5. 1. The  
@@ -260,10 +260,10 @@ Anukr. overlooks the irregularity of **a**. \*⌊vi. 832.⌋
 I am the New Moon's Night, the good and pious are my in- habitants, these dwell within me. In me have Gods of both the spheres, and Sadhyas, with Indra as their chief, all met together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमे॒वास्म्य॑मावा॒स्या॒३॒॑ मामा व॑सन्ति सु॒कृतो॒ मयी॒मे।  
-मयि॑ दे॒वा उ॒भये॑ सा॒ध्याश्चेन्द्र॑ज्येष्ठाः॒ सम॑गच्छन्त॒ सर्वे॑ ॥
+अह᳓म् एवा᳓स्म्य् अमावास्या᳙३ मा᳓म् आ᳓ वसन्ति सुकृ᳓तो म᳓यीमे᳓ ।  
+म᳓यि देवा᳓ उभ᳓ये साध्या᳓श् चे᳓न्द्रज्येष्ठाः स᳓म् अगछन्त स᳓र्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -365,15 +365,15 @@ I am the New Moon's Night, the good and pious are my in- habitants, these dwell 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/03_AganrAtrI_sangamanI.md">
-<details open><summary><h3>०३ आगन्रात्री सङ्गमनी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आगन्रात्री सङ्गमनी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The night hath come, assembler of good things, causing sustenance,  
 prosperity, \[and\] good to enter in; we would worship Amāvāsyā with  
 oblation; yielding (*duh*) sustenance with milk is she come to us.
 
-##### Notes
+###### Notes
 TS. has (iii. 5. 1¹) a verse quite accordant with this in general  
 meaning, but too different in detail to be called the same; it reads  
 *nivéśanī saṁgámanī vásūnāṁ víśvā rūpā́ṇi vásūny āveśáyantī: sahasrapoṣáṁ  
@@ -392,10 +392,10 @@ ends here: cf. p. 389.⌋
 The Night hath come, the gatherer of treasures, bestowing strength, prosperity, and riches. To New Moon's Night let us present oblation: pouring out strength, with milk hath she come hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आग॒न्रात्री॑ स॒ङ्गम॑नी॒ वसू॑ना॒मूर्जं॑ पु॒ष्टं वस्वा॑वे॒शय॑न्ती।  
-अ॑मावा॒स्या᳡यै ह॒विषा॑ विधे॒मोर्जं॒ दुहा॑ना॒ पय॑सा न॒ आग॑न् ॥
+आ᳓गन् रा᳓त्री सङ्ग᳓मनी व᳓सूनाम् ऊ᳓र्जं पुष्टं᳓ व᳓स्व् आवेश᳓यन्ती ।  
+अमावास्या᳙यै हवि᳓षा विधेमो᳓र्जं दु᳓हाना प᳓यसा न आ᳓गन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -494,15 +494,15 @@ The Night hath come, the gatherer of treasures, bestowing strength, prosperity, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/04_amAvAsye_na.md">
-<details open><summary><h3>०४ अमावास्ये न ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अमावास्ये न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O Amāvāsyā, no other than thou, encompassing, gave birth to all these  
 forms; what desiring we make libation to thee, be that ours; may we be  
 lords of wealth.
 
-##### Notes
+###### Notes
 This is, with alteration of the first word only, a repetition in advance  
 of 80. 3. For the parallels etc., see under that verse.
 </details>
@@ -512,10 +512,10 @@ of 80. 3. For the parallels etc., see under that verse.
 Night of New Moon! ne'er hath been born another than thou embracing all these forms and natures, May we have what we longed for when we brought thee obla- tions: may we be the lords of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अमा॑वास्ये॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॑ परि॒भूर्ज॑जान।  
-यत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+अ᳓मावास्ये न᳓ त्व᳓द् एता᳓न्य् अन्यो᳓ वि᳓श्वा रूपा᳓णि परिभू᳓र् जजान ।  
+य᳓त्कामास् ते जुहुम᳓स् त᳓न् नो अस्तु वयं᳓ स्याम प᳓तयो रयिणा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

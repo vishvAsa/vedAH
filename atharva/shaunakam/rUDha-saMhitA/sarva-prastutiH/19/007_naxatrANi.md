@@ -42,15 +42,15 @@ A Prayer to the Lunar Mansions and other Powers for protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/01_chitrANi_sAkam.md">
-<details open><summary><h3>०१ चित्राणि साकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ चित्राणि साकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Seeking favor of the twenty-eight-fold (?) wondrous ones, shining in  
 the sky together, ever-moving, hasting in the creation (*bhúvana*), I  
 worship (*sapary*) with songs the days, the firmament (*nā́ka*).
 
-##### Notes
+###### Notes
 The translation implies our conjectural emendation of *turmíśam* ⌊two of  
 W's mss., *-mich-*⌋ in **c** to *aṣṭāviṅśám* (or *-śā́*). ⌊This is  
 supported by the textually unimpeachable *aṣṭaviṅśā́ni* of 8. 2 **a**,  
@@ -75,10 +75,10 @@ full *triṣṭubh*.
 The brilliant lights shining in heaven together, which through the world glide on with rapid motion. And Days, and Firmament with songs I worship, seeking the Twenty-eight-fold for its favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चि॒त्राणि॑ सा॒कं दि॒वि रो॑च॒नानि॑ सरीसृ॒पाणि॒ भुव॑ने ज॒वानि॑।  
-तु॒र्मिशं॑ सुम॒तिमि॒च्छमा॑नो॒ अहा॑नि गी॒र्भिः स॑पर्यामि॒ नाक॑म् ॥
+चित्रा᳓णि साकं᳓ दिवि᳓ रोचना᳓नि सरीसृपा᳓णि भु᳓वने जवा᳓नि ।  
+तुर्मि᳓शं सुमति᳓म् इछ᳓मानो अ᳓हानि गीर्भिः᳓ सपर्यामि ना᳓कम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -143,16 +143,16 @@ The brilliant lights shining in heaven together, which through the world glide o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/02_suhavamagne_kRttikA.md">
-<details open><summary><h3>०२ सुहवमग्ने कृत्तिका ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सुहवमग्ने कृत्तिका ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Easy of invocation for me \[be\] the Kṛittikās and Rohiṇī; be  
 Mṛigaśiras excellent, \[and\] Ārdrā healthful (*śám*) be the two  
 Punarvasus pleasantness, Pushya what is agreeable, the Āśleshās light  
 (*bhānú*), the Maghās progress (*áyana*) ⌊for me⌋.
 
-##### Notes
+###### Notes
 The translation again implies in **a** the emendation *me* for *agne*,  
 made in our text, for the improvement both of sense and of meter; SPP.  
 reads *agne;* and the comm. points out that Agni is invoked here because  
@@ -172,10 +172,10 @@ astronomical language, *ayana*, by abbreviation for *ayanānta* 'end of a
 Krittikas, Rohini be swift to hear me! Let Mrigasiras bless me, help me Ardra! Punarvasu and Sunrita, fair Pushya, the Sun, Asleshas, Magha lead me onward!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒हव॑मग्ने॒ कृत्ति॑का॒ रोहि॑णी॒ चास्तु॑ भ॒द्रं मृ॒गशि॑रः॒ शमा॒र्द्रा।  
-पुन॑र्वसू सू॒नृता॒ चारु॒ पुष्यो॑ भा॒नुरा॑श्ले॒षा अय॑नं म॒घा मे॑ ॥
+सुह᳓वम् अग्ने कृ᳓त्तिका रो᳓हिणी चा᳓स्तु भद्रं᳓ मृग᳓शिरः श᳓म् आर्द्रा᳓ ।  
+पु᳓नर्वसू सूनृ᳓ता चा᳓रु पु᳓ष्यो भानु᳓र् आश्लेषा᳓ अ᳓यनं मघा᳓ मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -245,16 +245,16 @@ Krittikas, Rohini be swift to hear me! Let Mrigasiras bless me, help me Ardra! P
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/03_puNyaM_pUrvA.md">
-<details open><summary><h3>०३ पुण्यं पूर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पुण्यं पूर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Be the former Phalgunīs and Hasta here auspicious (*púṇyam*); be  
 Chitrā propitious, and Svāti easy (*sukhá*) for me; be the two Viśākhās  
 bestowal (*rā́dhas*), Anurādhā easy of invocation, Jyeshṭhā a good  
 asterism, Mūla uninjured.
 
-##### Notes
+###### Notes
 There are sundry difficulties in this verse, in part attempted to be  
 removed by emendation in our edition. It is very strange to find in  
 **a** the former Phalgunīs distinctly mentioned, and the latter  
@@ -291,10 +291,10 @@ anūrādhā́ḥ*, TB. i. 5. 2⁸), but was thought of as meaning the one 'after
 My bliss be Svati and benignant Chitra, my right First Phalgunis and present Hasta. Radhas, Visakhas, gracious Anuradha, Jyeshtha and happy- starred uninjured Mula.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुण्यं॒ पूर्वा॒ फल्गु॑न्यौ॒ चात्र॒ हस्त॑श्चि॒त्रा शि॒वा स्वा॒ति सु॒खो मे॑ अस्तु।  
-राधे॑ वि॒शाखे॑ सु॒हवा॑नुरा॒धा ज्येष्ठा॑ सु॒नक्ष॑त्र॒मरि॑ष्ट॒ मूल॑म् ॥
+पु᳓ण्यं पू᳓र्वा फ᳓ल्गुन्यौ चा᳓त्र ह᳓स्तश् चित्रा᳓ शिवा᳓ स्वाति᳓ सुखो᳓ मे अस्तु ।  
+रा᳓धे विशा᳓खे सुह᳓वानुराधा᳓ ज्ये᳓ष्ठा सुन᳓क्षत्रम् अ᳓रिष्ट मू᳓लम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -365,15 +365,15 @@ My bliss be Svati and benignant Chitra, my right First Phalgunis and present Has
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/04_annaM_pUrvA.md">
-<details open><summary><h3>०४ अन्नं पूर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अन्नं पूर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the former Ashāḍhās give me food; let the latter ones bring  
 refreshment; let Abhijit give me what is auspicious; let śravaṇa \[and\]  
 the śravishṭhās make good prosperity.
 
-##### Notes
+###### Notes
 Here are more bad readings: in **a**, the mss. give *pū́rvā rāsatām*, and  
 SPP. accepts the reading, as if *rāsatām* could be 3d du. act., which,  
 in view of all the circumstances, is absurd; our emendation to *-ntām*  
@@ -442,10 +442,10 @@ left, over *hyu* from over *tta*.⌋
 Food shall be earlier Ashadhas grant me; let those that follow bring me strength and vigour; With virtuous merit Abhijit endow me! Sravana and Sravishthas make me prosper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्नं॒ पूर्वा॑ रासतां मे अषा॒ढा ऊर्जं॑ दे॒व्युत्त॑रा॒ आ व॑हन्तु।  
-अ॑भि॒जिन्मे॑ रासतां॒ पुण्य॑मे॒व श्रव॑णः॒ श्रवि॑ष्ठाः कुर्वतां सुपु॒ष्टिम् ॥
+अ᳓न्नं पू᳓र्वा रासतां मे अषाढा᳓ ऊ᳓र्जं देव्य् उ᳓त्तरा आ᳓ वहन्तु ।  
+अभिजि᳓न् मे रासतां पु᳓ण्यम् एव᳓ श्र᳓वणः श्र᳓विष्ठाः कुर्वतां सुपुष्टि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -515,16 +515,16 @@ Food shall be earlier Ashadhas grant me; let those that follow bring me strength
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/007_naxatrANi/05_A_me.md">
-<details open><summary><h3>०५ आ मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आ मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let śatabhishaj \[bring\] to me what is great widely; let the double  
 Proshṭhapadās \[bring\] to me good protection (*suśárman*); let Revatī  
 and the two Aśvayuj \[bring\] fortune to me; let the Bharaṇīs bring to  
 me wealth.
 
-##### Notes
+###### Notes
 There are no difficulties or variants in this verse.
 </details>
 
@@ -533,10 +533,10 @@ There are no difficulties or variants in this verse.
 Satabhishak afford me ample freedom, and both the Proshtha- padas guard me safely. Revati and the Asvayujas bring me luck, and the Bharanis abundant riches!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मे॑ म॒हच्छ॒तभि॑ष॒ग्वरी॑य॒ आ मे॑ द्व॒या प्रोष्ठ॑पदा सु॒शर्म॑।  
-आ रे॒वती॑ चाश्व॒युजौ॒ भगं॑ म॒ आ मे॑ र॒यिं भर॑ण्य॒ आ व॑हन्तु ॥
+आ᳓ मे मह᳓च् छत᳓भिषग् व᳓रीय आ᳓ मे द्वया᳓ प्रो᳓ष्ठपदा सुश᳓र्म ।  
+आ᳓ रेव᳓ती चाश्वयु᳓जौ भ᳓गं म आ᳓ मे रयिं᳓ भ᳓रण्य आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

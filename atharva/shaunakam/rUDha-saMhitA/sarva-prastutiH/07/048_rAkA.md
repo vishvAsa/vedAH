@@ -46,7 +46,7 @@ A prayer for prosperity and the birth of a son
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/04_rAkAmahaM_suhavAM.md">
-<details open><summary><h3>०१ राकामहं सुहवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ राकामहं सुहवा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राका
@@ -137,10 +137,10 @@ vīrám ← vīrá- (nominal stem)
 सीव्य॒त्वपः॑ सू॒च्याच्छि॑द्यमानया॒ ददा॑तु वी॒रं श॒तदा॑यमु॒क्थ्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॒काम॒हं सु॒हवा॑ सुष्टु॒ती हु॑वे शृ॒णोतु॑ नः सु॒भगा॒ बोध॑तु॒ त्मना॑।  
-सीव्य॒त्वपः॑ सू॒च्याच्छि॑द्यमानया॒ ददा॑तु वी॒रं श॒तदा॑यमु॒क्थ्य॑म् ॥
+राका᳓म् अहं᳓ सुह᳓वा सुष्टुती᳓ हुवे शृणो᳓तु नः सुभ᳓गा बो᳓धतु त्म᳓ना ।  
+सी᳓व्यत्व् अ᳓पः सूच्या᳓छिद्यमानया द᳓दातु वीरं᳓ शत᳓दायम् उक्थ्य᳙म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -415,13 +415,13 @@ Ich rufe die leicht zu rufende Raka mit schönem Loblied; die Holde soll uns erh
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Rākā I call with good call, with good praise; let the fortunate one  
 hear us; let her willingly note; let her sew the work with a needle that  
 does not come apart; let her give a hero of hundred-fold value, worthy  
 of praise.
 
-##### Notes
+**Notes**
 The other texts agree throughout,\* and differ from ours only by reading  
 in **a** *suhávām*, which Ppp. also has, and the comm. The latter  
 explains Rākā as *sampūrṇacandrā pāurṇamāsi*. ⌊Our **d** repeats 47. 1  
@@ -505,7 +505,7 @@ Die gern erhört, die Rākā ruf' ich mit Gesang, es höre uns die reiche und be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/05_yAste_rAke.md">
-<details open><summary><h3>०२ यास्ते राके ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यास्ते राके ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राका
@@ -607,10 +607,10 @@ subhage ← subhága- (nominal stem)
 सहस्रपोषं सुभगे रराणा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ राके सुम॒तयः॑ सु॒पेश॑सो॒ याभि॒र्ददा॑सि दा॒शुषे॒ वसू॑नि।  
-ताभि॑र्नो अ॒द्य सु॒मना॑ उ॒पाग॑हि सहस्रापो॒षं सु॑भगे॒ ररा॑णा ॥
+या᳓स् ते राके सुमत᳓यः सुपे᳓शसो या᳓भिर् द᳓दासि दाशु᳓षे व᳓सूनि ।  
+ता᳓भिर् नो अद्य᳓ सुम᳓ना उपा᳓गहि सहस्रापोष᳓म् सुभगे र᳓राणा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -903,12 +903,12 @@ Deine ausgezeichneten Gnaden, o Raka, mit denen du dem Opferspendenden Schätze 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. The well-adorned favors that are thine, O Rākā, wherewith thou givest  
 good things to thy worshiper,—with them do thou come to us today  
 favoring, granting, O fortunate one, thousand-fold prosperity.
 
-##### Notes
+**Notes**
 The other texts agree throughout and differ from ours only by reading in  
 **d** *sahasrapoṣám*, which is given also by the comm., and by three of  
 SPP's (ten) authorities. The meter is mixed *triṣṭubh* and *jagatī*.

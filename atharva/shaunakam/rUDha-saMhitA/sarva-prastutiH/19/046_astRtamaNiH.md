@@ -46,15 +46,15 @@ A charm accompanying investiture with an amulet that ensures safety and victory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/01_prajApatiShTvA_badhnAtprathamamastRtam.md">
-<details open><summary><h3>०१ प्रजापतिष्ट्वा बध्नात्प्रथममस्तृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रजापतिष्ट्वा बध्नात्प्रथममस्तृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Prajāpati bound thee first \[as\] unsubdued (*ástṛta*), in order to  
 heroism; it do I bind for thee in order to life-time, to splendor, and  
 to force and to strength: let the unsubdued one defend thee.
 
-##### Notes
+###### Notes
 *Astṛta* is literally 'not laid low.' In the two occurrences above (i.  
 20. 4: v. 9. 7) it is accented on the final; but, as *ástṛta* would be  
 the normal accent, it is left here unchanged in our text, as well as in  
@@ -75,10 +75,10 @@ cf. iv. 10. 7 **c, d**.⌋
 For manly strength Prajapati bound thee on first, invincible. This for long life on thee I bind for splendour, strength, and energy. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिष्ट्वा बध्नात्प्रथ॒ममस्तृ॑तं वी॒र्या᳡य॒ कम्।  
-तत्ते॑ बध्ना॒म्यायु॑षे॒ वर्च॑स॒ ओज॑से च॒ बला॑य॒ चास्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+प्रजा᳓पतिष् ट्वा बध्नात् प्रथम᳓म् अ᳓स्तृतं वीर्या᳙य क᳓म् ।  
+त᳓त् ते बध्नाम्य् आ᳓युषे व᳓र्चस ओ᳓जसे च ब᳓लाय चा᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -184,16 +184,16 @@ For manly strength Prajapati bound thee on first, invincible. This for long life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/02_UrdhvastiShThatu_raxannapramAdamastRtemam.md">
-<details open><summary><h3>०२ ऊर्ध्वस्तिष्ठतु रक्षन्नप्रमादमस्तृतेमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ऊर्ध्वस्तिष्ठतु रक्षन्नप्रमादमस्तृतेमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Standing upright, defend thou this man unremittingly, O unsubdued  
 one; let not the Paṇis, the sorcerers, damage thee; as Indra the  
 barbarians, \[so\] do thou shake down them that fight \[us\]; overpower  
 and scatter (*ví*) all our rivals: let the unsubdued one defend thee.
 
-##### Notes
+###### Notes
 All the mss. ⌊with unimportant variants⌋ read in **a** *tiṣṭhanta;* SPP.  
 emends to *tiṣṭhatu*, because the comm. reads the latter; our *tíṣṭhan*  
 suits the connection decidedly better. ⌊The vocative *astṛta* and the  
@@ -215,10 +215,10 @@ apparently means us to scan thus: 11 + 4 + 11: 15 + 8 + 8 = 57.
 Erect, invincible, be this man's watchful keeper: let not the Panis or the sorcerers harm thee. Shake off thy foes as Indra scattered Dasyus: quell all enemies. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वस्ति॑ष्ठतु॒ रक्ष॒न्नप्र॑माद॒मस्तृ॑ते॒मं मा त्वा॑ दभन्प॒णयो॑ यातु॒धानाः॑।  
-इन्द्र॑ इव॒ दस्यू॒नव॑ धूनुष्व पृतन्य॒तः सर्वा॒ञ्छत्रू॒न्वि ष॑ह॒स्वास्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+ऊर्ध्व᳓स् तिष्ठतु र᳓क्षन्न् अ᳓प्रमादम् अ᳓स्तृतेम᳓म् मा᳓ त्वा दभन् पण᳓यो यातुधा᳓नाः ।  
+इ᳓न्द्र इव द᳓स्यून् अ᳓व धूनुष्व पृतन्यतः᳓ स᳓र्वां छ᳓त्रून् वि᳓ षहस्वा᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -334,15 +334,15 @@ Erect, invincible, be this man's watchful keeper: let not the Panis or the sorce
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/03_shataM_cha.md">
-<details open><summary><h3>०३ शतं च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शतं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whom even a hundred, hurling (*pra-hṛ*), smiting down, have not  
 subdued (*stṛ*), to him Indra committed sight, breath, also strength:  
 let the unsubdued one defend thee.
 
-##### Notes
+###### Notes
 In **a**, the *pada*-mss. wrongly divide *ca: ná*, and SPP. follows  
 them. In **b**, about a third of SPP's authorities read *vighnántas;*  
 Ppp. has *bhijanto*. The *yám* that follows it is our emendation,  
@@ -369,10 +369,10 @@ good *pan̄kti*, as defined by the Anukr.
 Indra hath lent the power of sight, and vital breath and strength to this. Whom even a hundred combatants, striking, have failed to over- come. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं च॑ न प्र॒हर॑न्तो नि॒घ्नन्तो॒ न त॑स्ति॒रे।  
-तस्मि॒न्निन्द्रः॒ पर्य॑दत्त॒ चक्षुः॑ प्रा॒णमथो॒ बल॒मस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+शतं᳓ च न प्रह᳓रन्तो निघ्न᳓न्तो न᳓ तस्तिरे᳓ ।  
+त᳓स्मिन्न् इ᳓न्द्रः प᳓र्य् अदत्त च᳓क्षुः प्राण᳓म् अ᳓थो ब᳓लम् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -475,15 +475,15 @@ Indra hath lent the power of sight, and vital breath and strength to this. Whom 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/04_indrasya_tvA.md">
-<details open><summary><h3>०४ इन्द्रस्य त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इन्द्रस्य त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. With Indra's defense (*várman*) we surround thee, who became  
 over-king of the gods; let all the gods lead thee forward again; let the  
 unsubdued one defend thee.
 
-##### Notes
+###### Notes
 A part of the verse ⌊pāda **b**, it would seem?⌋ has fallen out in Ppp.;  
 ⌊this has *dhāmāi* for *dhāpayāmo*⌋. The meter is insufficiently defined  
 by the Anukr. (13 + 11: 11 + 8 = 43): ⌊see introduction, above⌋.
@@ -494,10 +494,10 @@ by the Anukr. (13 + 11: 11 + 8 = 43): ⌊see introduction, above⌋.
 Around thy limbs I place the mail of Indra who hath become the Gods' imperial Sovran. Again let all the Deities bring thee hither. Invincible let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य त्वा॒ वर्म॑णा॒ परि॑ धापयामो॒ यो दे॒वाना॑मधिरा॒जो ब॒भूव॑।  
-पुन॑स्त्वा दे॒वाः प्र ण॑यन्तु॒ सर्वेऽस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+इ᳓न्द्रस्य त्वा व᳓र्मणा प᳓रि धापयामो यो᳓ देवा᳓नाम् अधिराजो᳓ बभू᳓व ।  
+पु᳓नस् त्वा देवाः᳓ प्र᳓ णयन्तु स᳓र्वे᳓ ऽस्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -600,16 +600,16 @@ Around thy limbs I place the mail of Indra who hath become the Gods' imperial So
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/05_asminmaNAvekashataM_vIryANi.md">
-<details open><summary><h3>०५ अस्मिन्मणावेकशतं वीर्याणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अस्मिन्मणावेकशतं वीर्याणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. In this amulet \[are\] a hundred and one heroisms; a thousand breaths  
 in this unsubdued one; a tiger, do thou attack (*abhi-sthā*) all \[our\]  
 rivals; whoso shall fight against thee, be he inferior (*ádhara*): let  
 the unsubdued one defend thee.
 
-##### Notes
+###### Notes
 SPP. reads in **b** *asmin;* our *asmín* is given by a small minority of  
 the mss.; the majority have *ásmin*, some *asmin*, one *asmìn*. ⌊The vs.  
 (11 + 10: 11 + 11 + 8 = 51) is a *triṣṭubh* (defective in **b**), with  
@@ -621,10 +621,10 @@ the refrain added: see introd.⌋
 One and a hundred manly powers, a thousand lives hath this Amulet, unconquered ever. Go forth a tiger, strike down all thy foemen: let him who would oppose fall low beneath thee. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्म॒णावेक॑शतं वी॒र्या᳡णि स॒हस्रं॑ प्रा॒णा अ॑स्मि॒न्नस्तृ॑ते।  
-व्या॒घ्रः शत्रू॑न॒भि ति॑ष्ठ॒ सर्वा॒न्यस्त्वा॑ पृतन्या॒दध॑रः॒ सो अ॒स्त्वस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+अस्मि᳓न् मणा᳓व् ए᳓कशतं वीर्या᳙णि सह᳓स्रं प्राणा᳓ अस्मिन्न् अ᳓स्तृते ।  
+व्याघ्रः᳓ श᳓त्रून् अभि᳓ तिष्ठ स᳓र्वान् य᳓स् त्वा पृतन्याद् अ᳓धरः सो᳓ अस्त्व् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -736,16 +736,16 @@ One and a hundred manly powers, a thousand lives hath this Amulet, unconquered e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/06_ghRtAdullupto_madhumAnpayasvAntsahasraprANaH.md">
-<details open><summary><h3>०६ घृतादुल्लुप्तो मधुमान्पयस्वान्त्सहस्रप्राणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ घृतादुल्लुप्तो मधुमान्पयस्वान्त्सहस्रप्राणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Snatched out of ghee, rich in honey, rich in milk, thousand-breathed,  
 hundred-wombed (? *-yóni*), vigor-imparting, both wealful and  
 delightful, both rich in refreshment and rich in milk—let the unsubdued  
 one defend thee.
 
-##### Notes
+###### Notes
 ⌊We had **a** at 33. 2 **a**, above: cf. v. 28. 14.⌋ Ppp. reads at the  
 beginning *ullabdhas*; one or two of SPP's mss. have *dúrluptas* ⌊cf.  
 note to xviii. 2. 3⌋, *úrluptas*. In **b**, all the authorities (save  
@@ -771,10 +771,10 @@ plainly the *sahásram prāṇā́ḥ* of vs. 5 **b**.⌋
 Drawn forth from butter, rich in milk and sweetness, hundred- lived, thousand-homed, bestowing vigour, Kindly, delightsome, full of sap, and mighty, invincible let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तादुल्लु॑प्तो॒ मधु॑मा॒न्पय॑स्वान्त्स॒हस्र॑प्राणः श॒तयो॑निर्वयो॒धाः।  
-श॒म्भूश्च॑ मयो॒भूश्चोर्ज॑स्वांश्च॒ पय॑स्वां॒श्चास्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+घृता᳓द् उ᳓ल्लुप्तो म᳓धुमान् प᳓यस्वान्त् सह᳓स्रप्राणः शत᳓योनिर् वयोधाः᳓ ।  
+शम्भू᳓श् च मयोभू᳓श् चो᳓र्जस्वांश् च प᳓यस्वांश् चा᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -853,15 +853,15 @@ Drawn forth from butter, rich in milk and sweetness, hundred- lived, thousand-ho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/07_yathA_tvamuttaro-so.md">
-<details open><summary><h3>०७ यथा त्वमुत्तरोऽसो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यथा त्वमुत्तरोऽसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. That thou mayest be superior, free from rivals, rival-slaying—mayest  
 be controler of thy fellows—so may Savitar make thee: let the unsubdued  
 one defend thee.
 
-##### Notes
+###### Notes
 The mss., and SPP., read in **a** *uttarás* (p. *ut॰taráḥ*); our text  
 makes the necessary emendation to *úttaras*. In **c**, the same read  
 *asat;* we emended to *asas*, and ought to have gone a step further and  
@@ -876,10 +876,10 @@ in **c**, with us, *asas*. Ppp. further combines *‘so ‘sapatnaḥ* in
 That thou mayst be pre-eminent, slayer of rivals, rivalless, May Savitar cause thee to be chief and controller of thy kin. Invincible, let it guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ त्वमु॑त्त॒रोऽसो॑ असप॒त्नः स॑पत्न॒हा।  
-स॑जा॒ताना॑मसद्व॒शी तथा॑ त्वा सवि॒ता क॑र॒दस्तृ॑तस्त्वा॒भि र॑क्षतु ॥
+य᳓था त्व᳓म् उत्तरो᳓ ऽसो असपत्नः᳓ सपत्नहा᳓ ।  
+सजाता᳓नाम् असद् वशी᳓ त᳓था त्वा सविता᳓ करद् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

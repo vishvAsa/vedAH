@@ -41,15 +41,15 @@ Translated: Zimmer, p. 321; Grill, 49, 176; Griffith, i. 323; Bloomfield, 110, 5
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/01_yau_vyAghrAvavarUDhau.md">
-<details open><summary><h3>०१ यौ व्याघ्राववरूढौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यौ व्याघ्राववरूढौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The (two) tigers that, having grown down, desire to devour father  
 and mother—those (two) teeth, O Brahmaṇaspati, make thou propitious, O  
 Jātavedas.
 
-##### Notes
+###### Notes
 Our P.M.W. read *kṛṇuhi* in **d**. Ppp., instead of **d**, gives the  
 refrain of 2, 3: *mā hiṅs-* etc.
 </details>
@@ -59,10 +59,10 @@ refrain of 2, 3: *mā hiṅs-* etc.
 Two tigers have grown up who long to eat the mother and the sire: Soothe, Brahmanaspati, and thou, O Jatavedas, both these teeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ व्या॒घ्रावव॑रूढौ॒ जिघ॑त्सतः पि॒तरं॑ मा॒तरं॑ च।  
-तौ दन्तौ॑ ब्रह्मणस्पते शि॒वौ कृ॑णु जातवेदः ॥
+यौ᳓ व्याघ्रा᳓व् अ᳓वरूधौ जि᳓घत्सतः पित᳓रं मात᳓रं च ।  
+तौ᳓ द᳓न्तं ब्रह्मणस् पते शिवौ᳓ कृणु जातवेदः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,15 +127,15 @@ Two tigers have grown up who long to eat the mother and the sire: Soothe, Brahma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/02_vrIhimattaM_yavamattamatho.md">
-<details open><summary><h3>०२ व्रीहिमत्तं यवमत्तमथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ व्रीहिमत्तं यवमत्तमथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Eat ye (two) rice; eat ye barley; then beans, then sesame; this is  
 your deposited (*níhita*) portion for treasuring, ye (two) teeth; do not  
 injure father and mother.
 
-##### Notes
+###### Notes
 Instead of *atho māṣam* in **b**, Ppp. has *māṣām attam;* it begins  
 **c** with *sa* for *eṣa*, and reads *-dheyam* in **d**. The comm.  
 paraphrases *ratnadheyāya* by *ramaṇīyaphalāya*. The verse (8 + 8: 8 +  
@@ -148,10 +148,10 @@ paraphrases *ratnadheyāya* by *ramaṇīyaphalāya*. The verse (8 + 8: 8 +
 Let rice and barley be your food, eat also beans and sesamum. This is the share allotted you, to be your portion, ye two Teeth. Harm not your mother and your sire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्री॒हिम॑त्तं॒ यव॑मत्त॒मथो॒ माष॒मथो॒ तिल॑म्।  
-ए॒ष वां॑ भा॒गो निहि॑तो रत्न॒धेया॑य दन्तौ॒ मा हिं॑सिष्टं पि॒तरं॑ मा॒तरं॑ च ॥
+व्रीहि᳓म् अत्तं य᳓वम् अत्तम् अ᳓थो मा᳓षम् अ᳓थो ति᳓लम् ।  
+एष᳓ वां भागो᳓ नि᳓हितो रत्नधे᳓याय दन्तौ मा᳓ हिंसिष्टं पित᳓रम् मात᳓रं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -221,15 +221,15 @@ Let rice and barley be your food, eat also beans and sesamum. This is the share 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/140_sumangalau_dantau/03_upahUtau_sayujau.md">
-<details open><summary><h3>०३ उपहूतौ सयुजौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उपहूतौ सयुजौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Invoked \[are\] the two conjoint, pleasant, very propitious teeth;  
 let what is terrible of your selves (*tanū́*) go away elsewhere, ye  
 teeth; do not injure father and mother.
 
-##### Notes
+###### Notes
 Ppp. reads *aghorāu sayujā saṁvidānāu*, and adds at the end *anyatra vāṁ  
 tanvo ghoratn astu*. The comm. reads *tanvās* in **c**. The definition  
 of the Anukr. fits the verse (7 + 8: 13 + 11) very ill. ⌊Whitney's notes  
@@ -244,10 +244,10 @@ SPP. and the comm. and Ppp. Correct the *Index* accordingly.⌋
 Both fellow teeth have been invoked, gentle and bringing happi- ness. Else whither let the fierceness of your nature turn away, O Teeth! Harm not your mother or your sire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूतौ स॒युजौ॑ स्यो॒नौ दन्तौ॑ सुम॒ङ्गलौ॑।  
-अ॒न्यत्र॑ वां घो॒रं त॒न्वः१॒॑ परै॑तु दन्तौ॒ मा हिं॑सिष्टं पि॒तरं॑ मा॒तरं॑ च ॥
+उ᳓पहूतौ सयु᳓जौ स्योनौ᳓ द᳓न्तौ सुमङ्ग᳓लौ ।  
+अन्य᳓त्र वां घोरं᳓ तन्वः᳙ प᳓रैतु दन्तौ मा᳓ हिंसिष्टं पित᳓रं मात᳓रं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

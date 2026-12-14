@@ -46,7 +46,7 @@ A prayer for riches
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/027/03_indro_rAjA.md">
-<details open><summary><h3>०१ इन्द्रो राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रो राजा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -145,10 +145,10 @@ rā́dhaḥ ← rā́dhas- (nominal stem)
 चोद॒द्राध॒ उप॑स्तुतश्चिद॒र्वाक् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ राजा॒ जग॑तश्चर्षणी॒नामधि॑ क्षमि॒ विषु॑रूपं॒ यद॑स्ति।  
-ततो॑ ददाति दा॒शुषे॒ वसू॑नि॒ चोद॒द्राध॒ उप॑स्तुतश्चिद॒र्वाक् ॥
+इ᳓न्द्रो रा᳓जा ज᳓गतश् चर्षणीना᳓म् अ᳓धि क्ष᳓मि वि᳓षुरूपं य᳓द् अ᳓स्ति ।  
+त᳓तो ददाति दाशु᳓षे व᳓सूनि चो᳓दद् रा᳓ध उ᳓पस्तुतश् चिद् अर्वा᳓क् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -382,13 +382,13 @@ Indra ist König über die Welt, über die Völker, über das Mannigfaltige, das
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Indra \[is\] king of the moving creation (*jágat*), of human beings  
 (*carṣaṇí*), whatever of various form is upon the earth (*kṣám*); thence  
 he gives good things to his worshiper (*dāśvā́ṅs*); may he, whenever  
 praised, urge (*cud*) hitherward bestowal (*rā́dhas*).
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Gemini 3.8 Flash</summary>

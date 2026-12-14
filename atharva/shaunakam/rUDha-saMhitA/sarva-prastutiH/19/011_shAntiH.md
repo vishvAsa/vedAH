@@ -48,7 +48,7 @@ A continuation of Hymn 10
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/12_shaM_naH.md">
-<details open><summary><h3>०१ शं नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शं नः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -151,10 +151,10 @@ pitáraḥ ← pitár- (nominal stem)
 शं न॑ ऋ॒भवः॑ सु॒कृतः॑ सु॒हस्ताः॒ शं नो॑ भवन्तु पि॒तरो॒ हवे॑षु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नः॑ स॒त्यस्य॒ पत॑यो भवन्तु॒ शं नो॒ अर्व॑न्तः॒ शमु॑ सन्तु॒ गावः॑।  
-शं न॑ ऋ॒भवः॑ सु॒कृतः॑ सु॒हस्ताः॒ शं नो॑ भवन्तु पि॒तरो॒ हवे॑षु ॥
+शं᳓ नः सत्य᳓स्य प᳓तयो भवन्तु शं᳓ नो अ᳓र्वन्तः श᳓म् उ सन्तु गा᳓वः ।  
+शं᳓ न ऋभ᳓वः सुकृ᳓तः सुह᳓स्ताः शं᳓ नो भवतु पित᳓रो ह᳓वेषु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -174,7 +174,7 @@ pitáraḥ ← pitár- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अ᳓र्वन्तः (शतृ पा॰ ३.१.४ / ६.१.१९७)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - गा᳓वः
 - श᳓म्
@@ -417,12 +417,12 @@ Zum Glück sollen uns die Herren der Wahrheit sein, zum Glück sollen uns die Re
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Weal for us be the lords of truth; weal for us the coursers and weal  
 be the kine; weal for us the Ṛibhus, well-doers, having good hands; weal  
 for us be the Fathers at our invocations.
 
-##### Notes
+**Notes**
 This verse and the following one are found in RV. in inverted order (as  
 vss. 12 and 11). The comm. quotes sundry RV. verses illustrating the  
 character of the Ṛibhus, and is uncertain whether *háva* at the end  
@@ -503,7 +503,7 @@ Zum Heile seien uns die Herrn der Wahrheit, zum Heile uns die Rosse und die Rind
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/11_shaM_no.md">
-<details open><summary><h3>०२ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -614,10 +614,10 @@ pā́rthivāḥ ← pā́rthiva- (nominal stem)
 शन्नो॑ दि॒व्याᳶ पार्थि॑वा॒श्शन्नो॒ अप्याः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वा वि॒श्वदे॑वा भवन्तु॒ शं सर॑स्वती स॒ह धी॒भिर॑स्तु।  
-शम॑भि॒षाचः॒ शमु॑ राति॒षाचः॒ शं नो॑ दि॒व्याः पार्थि॑वाः॒ शं नो॒ अप्याः॑ ॥
+शं᳓ नो देवा᳓ विश्व᳓देवा भवन्तु शं᳓ स᳓रस्वती सह᳓ धीभि᳓र् अस्तु ।  
+श᳓म् अभिषा᳓चः श᳓म् उ रातिषा᳓चः शं᳓ नो दिव्याः᳓ पा᳓र्थिवाः शं᳓ नो अ᳓प्याः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -641,7 +641,7 @@ pā́rthivāḥ ← pā́rthiva- (nominal stem)
 - श᳓म्
 - अभि-सा᳓चः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - राति-सा᳓चः
 - श᳓म्
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -881,13 +881,13 @@ Zum Glück sollen uns die Götter, die Allgötter sein, zum Glück Sarasvati mit
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Weal for us be the gods, the all-gods; weal be Sarasvatī with the  
 prayers (*dhī́*); weal the followers (? *abhiṣác*) and weal the  
 gift-following (*rātiṣác*); weal for us they of the sky, they of the  
 earth, weal for us they of the waters.
 
-##### Notes
+**Notes**
 This verse is found, without variant, also in TB. ii. 8. 6³ and MS. iv.  
 14. 11. The comm. declares *devā́ viśvádevās* to mean *bahustotrakā  
 indrādayaḥ; abhiṣā́cas, yajñam abhitaḥ samavayanto devāḥ;* and  
@@ -975,7 +975,7 @@ Uns sein zum Heil der Götterallheit Götter, Sarasvati mit Göttinnen der Andac
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/13_shaM_no.md">
-<details open><summary><h3>०३ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1081,10 +1081,10 @@ pŕ̥śniḥ ← pŕ̥śni- (nominal stem)
 शं नो॑ अ॒पां नपा॑त्पे॒रुर॑स्तु॒ शं नः॒ पृश्नि॑र्भवतु दे॒वगो॑पा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ अ॒ज एक॑पाद्दे॒वो अ॑स्तु॒ शमहि॑र्बु॒ध्न्यः१॒॑ शं स॑मु॒द्रः।  
-शं नो॑ अ॒पां नपा॑त्पे॒रुर॑स्तु॒ शं नः॒ पृष्णि॑र्भवतु दे॒वगो॑पा ॥
+शं᳓ नो अज᳓ ए᳓कपाद् देवो᳓ अस्तु श᳓म् अ᳓हिर् बुध्न्य᳙१ः शं᳓ समुद्रः᳓ ।  
+शं᳓ नो अपां᳓ न᳓पात् पेरु᳓र् अस्तु शं᳓ नः पृ᳓ष्णिर् भवतु देव᳓गोपा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1389,13 +1389,13 @@ Zum Glück soll uns der einfüßige Ungeborene Gott sein, zum Glück uns der Dra
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Weal for us be the divine (*devá*) one-footed goat (*ajá ékapad*),  
 weal the bottom snake (*áhi budhnyà*), weal the ocean; weal for us be  
 Peru, grandson of the waters (*apā́ṁ nápāt*); weal for us be the spotted  
 one (*pṛ́śni*), guarded by the gods.
 
-##### Notes
+**Notes**
 The RV. version reads in **b** *śáṁ nó ‘hir b-*, and at the end *-gopāḥ*  
 ⌊Müller's 2d quarto ed. and Aufrecht's 2d ed. have *-gopā:* as for the  
 form, see my Noun-Inflection, p. 445⌋; Ppp. agrees with RV. in **b**,  
@@ -1477,7 +1477,7 @@ Zum Heil der Gott uns, der einfüss'ge Treiber, zum Heil des Wetters Drache und 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/14_AdityA_rudrA.md">
-<details open><summary><h3>०४ आदित्या रुद्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ आदित्या रुद्रा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1562,10 +1562,10 @@ yé ← yá- (pronoun)
 शृ॒ण्वन्तु॑ नो दि॒व्याः पार्थि॑वासो॒ गोजा॑ता उ॒त ये य॒ज्ञिया॑सः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑दि॒त्या रु॒द्रा वस॑वो जुषन्तामि॒दं ब्रह्म॑ क्रि॒यमा॑णं॒ नवी॑यः।  
-शृ॒ण्वन्तु॑ नो दि॒व्याः पार्थि॑वासो॒ गोजा॑ता उ॒त ये य॒ज्ञिया॑सः ॥
+आदित्या᳓ रुद्रा᳓ व᳓सवो जुषन्ताम् इदं᳓ ब्र᳓ह्म क्रिय᳓माणं न᳓वीयः ।  
+सृण्व᳓न्तु नो दिव्याः᳓ पा᳓र्थिवासो गो᳓जाता उत᳓ ये᳓ यज्ञि᳓यासः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1774,8 +1774,8 @@ The Ādityas, the Rudras, the Vasus enjoy this sacred formulation being  made he
 Let them hear us—the Heavenly ones, the Earthly ones, the Cow-Born  ones, and those who are worthy of the sacrifice.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/035/14-15.md">
-<details><summary><h2>14-15 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/035/14-15.md">
+<details><summary><h6>14-15 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1798,12 +1798,12 @@ Die Aditya´s, Rudra´s, Vasu´s sollen an diesem neusten getanen Segen Gefallen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Let the Ādityas, the Rudras, the Vasus enjoy this very new worship  
 (*bráhman*) as it is performed; let there hear us them of the sky, them  
 of the earth, also the kine-born, who are worshipful.
 
-##### Notes
+**Notes**
 The RV. version ⌊vs. 14⌋ reads at end of **a** *juṣanta*. The comm.  
 explains *gojātās* as the Maruts, born of Pṛśni.
 </details>
@@ -1880,15 +1880,15 @@ Aditja's, Rudra's und die Vasu's mögen dies neugemachte Andachtslied geniessen,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/011_shAntiH/05_ye_devAnAmRtvijo.md">
-<details open><summary><h3>०५ ये देवानामृत्विजो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ये देवानामृत्विजो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. They who are the worshipful priests (*ṛtvíj*) of the gods, to be  
 worshiped of man (*mánu*), immortal, right-knowing—let them bestow on us  
 today wide passage (*urugāyá*): do ye protect us ever with blessings.
 
-##### Notes
+###### Notes
 RV. reads in **a** *devā́nāṁ yajñíyā yajñíyānām*. The comm. apparently  
 takes *-gāya* as from *gā* 'sing,' as he glosses *urugāyám* with  
 *prabhūtāṁ kīrtim*, and does not even, as is his wont in such cases,  
@@ -1900,10 +1900,10 @@ give an alternative explanation implying *gā* 'go.'
 Priests of the Gods, worthy of sacrifices, immortal, knowing Law, whom man must worship. May these to-day give us broad paths to travel. Preserve us evermore, ye Gods, with blessings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वाना॑मृ॒त्विजो॑ य॒ज्ञिया॑सो॒ मनो॒र्यज॑त्रा अ॒मृता॑ ऋत॒ज्ञाः।  
-ते नो॑ रासन्तामुरुगा॒यम॒द्य यू॒यं पा॑त स्व॒स्तिभिः॒ सदा॑ नः ॥
+ये᳓ देवा᳓नाम् ऋत्वि᳓जो यज्ञि᳓यासो म᳓नोर् य᳓जत्रा अमृ᳓ता ऋतज्ञाः᳓ ।  
+ते᳓ नो रासन्ताम् उरुगाय᳓म् अद्य᳓ यूयं᳓ पात स्वस्ति᳓भिः स᳓दा नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1974,7 +1974,7 @@ Priests of the Gods, worthy of sacrifices, immortal, knowing Law, whom man must 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/047/07_tadastu_mitrAvaruNA.md">
-<details open><summary><h3>०६ तदस्तु मित्रावरुणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तदस्तु मित्रावरुणा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2076,10 +2076,10 @@ sā́danāya ← sā́dana- (nominal stem)
 नमो दिवे बृहते सादनाय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॑स्तु मित्रावरुणा॒ तद॑ग्ने॒ शं योर॒स्मभ्य॑मि॒दम॑स्तु श॒स्तम्।  
-अ॑शी॒महि॑ गा॒धमु॒त प्र॑ति॒ष्ठां नमो॑ दि॒वे बृ॑ह॒ते साद॑नाय ॥
+त᳓द् अस्तु मित्रावरुणा त᳓द् अग्ने शं᳓ यो᳓र् अस्म᳓भ्यम् इद᳓म् अस्तु शस्त᳓म् ।  
+अशीम᳓हि गाध᳓म् उत᳓ प्रतिष्ठां᳓ न᳓मो दिवे᳓ बृहते᳓ सा᳓दनाय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2338,12 +2338,12 @@ Das soll geschehen, Mitra und Varuna, das, o Agni; dieses Leid sei uns zu Glück
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Be it so, O Mitra-and-Varuṇa, so, O Agni: weal \[and\] profit for us  
 be this praise (*śastá*); may we reach sounding (*gādhá*) and firm  
 standing; homage to the great sky, \[our\] seat.
 
-##### Notes
+**Notes**
 The verse is found, without variant, as RV. v. 47. 7. The comm. takes  
 *śastam* in **b** as adjective to *śaṁ yos*, which is perhaps better;  
 also it connects *bṛhate* with *sādanāya*, and understands by this the  

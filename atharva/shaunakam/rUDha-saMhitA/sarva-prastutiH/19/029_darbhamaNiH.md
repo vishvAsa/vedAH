@@ -46,14 +46,14 @@ A charm for the destruction of enemies, continued from 28
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/01_nixa_darbha.md">
-<details open><summary><h3>०१ निक्ष दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ निक्ष दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Gore, O *darbhá*, my rivals; gore those that fight against me; gore  
 all my enemies; gore my haters, O amulet.
 
-##### Notes
+###### Notes
 Half the mss. accent in this verse *nikṣá*. The comm. follows the  
 *dhātupāṭha* in interpreting it to mean *cumba* 'kiss'! ⌊He intends  
 rather the root *cumb* 'harm,' *hiṅsāyām*, not *cumb, vaktrasaṁyoge.*⌋
@@ -64,10 +64,10 @@ rather the root *cumb* 'harm,' *hiṅsāyām*, not *cumb, vaktrasaṁyoge.*⌋
 Pierce thou my rivals, Darbha, pierce the men who fain would fight with me. Pierce all who wish me evil, pierce the men who hate me,. Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निक्ष॑ दर्भ स॒पत्ना॑न्मे॒ निक्ष॑ मे पृतनाय॒तः।  
-निक्ष॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ निक्ष॑ मे द्विष॒तो म॑णे ॥
+नि᳓क्ष दर्भ सप᳓त्नान् मे नि᳓क्ष मे पृतनायतः᳓ ।  
+नि᳓क्ष मे स᳓र्वान् दुर्हा᳓र्दो नि᳓क्ष मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,13 +133,13 @@ Pierce thou my rivals, Darbha, pierce the men who fain would fight with me. Pier
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/02_tRnddhi_darbha.md">
-<details open><summary><h3>०२ तृन्द्धि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तृन्द्धि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Bore, O *darbhá*, my rivals; bore those etc. etc.
 
-##### Notes
+###### Notes
 The comm. glosses the verb with *nāśaya*.
 </details>
 
@@ -148,10 +148,10 @@ The comm. glosses the verb with *nāśaya*.
 Split thou my rivals, Darbha, etc. (as in 1, with 'split' for 'pierce' throughout).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॒न्द्धि द॑र्भ स॒पत्ना॑न्मे तृ॒न्द्धि मे॑ पृतनाय॒तः।  
-तृ॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ तृ॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+तृन्द्धि᳓ दर्भ सप᳓त्नान् मे तृन्द्धि᳓ मे पृतनायतः᳓ ।  
+तृन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो तृन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -246,13 +246,13 @@ Split thou my rivals, Darbha, etc. (as in 1, with 'split' for 'pierce' throughou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/03_runddhi_darbha.md">
-<details open><summary><h3>०३ रुन्द्धि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ रुन्द्धि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Obstruct, O *darbhá*, my rivals; obstruct those etc. etc.
 
-##### Notes
+###### Notes
   
   
   
@@ -270,10 +270,10 @@ is accordingly only a careless misreading. Ppp. has *bhaṅkti*.
 Check thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒न्द्धि द॑र्भ स॒पत्ना॑न्मे रु॒न्द्धि मे॑ पृतनाय॒तः।  
-रु॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ रु॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+रुन्द्धि᳓ दर्भ सप᳓त्नान् मे रुन्द्धि᳓ मे पृतनायतः᳓ ।  
+रुन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो रुन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -339,13 +339,13 @@ Check thou, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/04_mRNa_darbha.md">
-<details open><summary><h3>०४ मृण दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ मृण दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Kill, O *darbhá*, my rivals; kill those etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -353,10 +353,10 @@ Check thou, etc.
 Crush thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒ण द॑र्भ स॒पत्ना॑न्मे मृ॒ण मे॑ पृतनाय॒तः।  
-मृ॒ण मे॒ सर्वा॑न्दु॒र्हार्दो॑ मृ॒ण मे॑ द्विष॒तो म॑णे ॥
+मृण᳓ दर्भ सप᳓त्नान् मे मृण᳓ मे पृतनायतः᳓ ।  
+मृण᳓ मे स᳓र्वान् दुर्हा᳓र्दो मृण᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -422,13 +422,13 @@ Crush thou, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/05_mantha_darbha.md">
-<details open><summary><h3>०५ मन्थ दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मन्थ दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Grind, O *darbhá*, my rivals; grind those etc. etc.
 
-##### Notes
+###### Notes
 About half the mss. accent *manthá*. The comm. gives, as if from the  
 *dhātupāṭha, mantha loḍane* (Westergaard and Böhtlingk *viloḍane*).
 </details>
@@ -438,10 +438,10 @@ About half the mss. accent *manthá*. The comm. gives, as if from the
 Shake thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन्थ॑ दर्भ स॒पत्ना॑न्मे॒ मन्थ॑ मे पृतनाय॒तः।  
-मन्थ॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ मन्थ॑ मे द्विष॒तो म॑णे ॥
+म᳓न्थ दर्भ सप᳓त्नान् मे म᳓न्थ मे पृतनायतः᳓ ।  
+म᳓न्थ मे स᳓र्वान् दुर्हा᳓र्दो म᳓न्थ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -507,13 +507,13 @@ Shake thou, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/06_piNDDhi_darbha.md">
-<details open><summary><h3>०६ पिण्ड्ढि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ पिण्ड्ढि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Crush (*piṣ*), O *darbhá*, my rivals; crush those etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *piṇḍi*.
 </details>
 
@@ -522,10 +522,10 @@ Ppp. reads *piṇḍi*.
 Bruise thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒ण्ड्ढि द॑र्भ स॒पत्ना॑न्मे पि॒ण्ड्ढि मे॑ पृतनाय॒तः।  
-पि॒ण्ड्ढि मे॒ सर्वा॑न्दु॒र्हार्दो॑ पि॒ण्ड्ढि मे॑ द्विष॒तो म॑णे ॥
+पिण्ड्ढि᳓ दर्भ सप᳓त्नान् मे पिण्ड्ढि᳓ मे पृतनायतः᳓ ।  
+पिण्ड्ढि᳓ मे स᳓र्वान् दुर्हा᳓र्दो पिण्ड्ढि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -620,13 +620,13 @@ Bruise thou, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/07_oSha_darbha.md">
-<details open><summary><h3>०७ ओष दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ओष दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Scorch (*uṣ*), O *darbhá*, my rivals; scorch those etc. etc.
 
-##### Notes
+###### Notes
 The majority of mss. combine in **a-b** *me óṣa*, and SPP. follows them.
 </details>
 
@@ -635,10 +635,10 @@ The majority of mss. combine in **a-b** *me óṣa*, and SPP. follows them.
 Burn thou, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑ दर्भ स॒पत्ना॑न्मे॒ ओष॑ मे पृतनाय॒तः।  
-ओष॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ ओष॑ मे द्विष॒तो म॑णे ॥
+ओ᳓ष दर्भ सप᳓त्नान् मे ओ᳓ष मे पृतनायतः᳓ ।  
+ओ᳓ष मे स᳓र्वान् दुर्हा᳓र्दो ओ᳓ष मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -712,13 +712,13 @@ Burn thou, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/08_daha_darbha.md">
-<details open><summary><h3>०८ दह दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ दह दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Burn, O *darbhá*, my rivals; burn those etc. etc.
 
-##### Notes
+###### Notes
 The decided majority of mss. accent *dahá*.
 </details>
 
@@ -727,10 +727,10 @@ The decided majority of mss. accent *dahá*.
 Consume, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दह॑ दर्भ स॒पत्ना॑न्मे॒ दह॑ मे पृतनाय॒तः।  
-दह॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ दह॑ मे द्विष॒तो म॑णे ॥
+द᳓ह दर्भ सप᳓त्नान् मे द᳓ह मे पृतनायतः᳓ ।  
+द᳓ह मे स᳓र्वान् दुर्हा᳓र्दो द᳓ह मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -796,13 +796,13 @@ Consume, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/029_darbhamaNiH/09_jahi_darbha.md">
-<details open><summary><h3>०९ जहि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ जहि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Slay, O *darbhá*, my rivals; slay those etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -810,10 +810,10 @@ Consume, etc.
 Slay thou my rivals. Darbha, slay the men who fain would fight with me. Slay all who wish me evil, slay the men who hate me, Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒हि द॑र्भ स॒पत्ना॑न्मे ज॒हि मे॑ पृतनाय॒तः।  
-ज॒हि मे॒ सर्वा॑न्दु॒र्हार्दो॑ ज॒हि मे॑ द्विष॒तो म॑णे ॥
+जहि᳓ दर्भ सप᳓त्नान् मे जहि᳓ मे पृतनायतः᳓ ।  
+जहि᳓ मे स᳓र्वान् दुर्हा᳓र्दो जहि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

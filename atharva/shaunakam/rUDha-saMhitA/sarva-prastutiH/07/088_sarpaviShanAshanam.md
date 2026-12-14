@@ -46,15 +46,15 @@ A charm to cure a snake-bite
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/088_sarpaviShanAshanam/01_apehyarirasyarirvA_asi.md">
-<details open><summary><h3>०१ अपेह्यरिरस्यरिर्वा असि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपेह्यरिरस्यरिर्वा असि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Go away! enemy (*ári*) art thou; enemy verily art thou; in poison  
 hast thou mixed poison; poison verily hast thou mixed; go away straight  
 to the snake; smite that!
 
-##### Notes
+###### Notes
 It can be seen in Ppp. that the combination *arir vā ’si* is made.  
 Addressed to the poison (comm.), or to the wisp of grass that wipes it  
 off (Henry)—or otherwise. The "verse" (12: 14: 10 = 36) is *bṛhatī* only  
@@ -68,10 +68,10 @@ snake-venoms, see note to v. 13. 4.⌋
 Depart! thou art a foe, a foe. Poison with poison hast thou mixt, yea, verily poison hast thou mixt. Go to the serpent: strike him dead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒ह्यरि॑र॒स्यरि॒र्वा अ॑सि वि॒षे वि॒षम॑पृक्था वि॒षमिद्वा अ॑पृक्थाः।  
-अहि॑मे॒वाभ्यपे॑हि॒ तं ज॑हि ॥
+अ᳓पेह्य् अ᳓रिर् अस्य् अ᳓रिर् वा᳓ असि विषे᳓ विष᳓म् अपृक्था विष᳓म् इ᳓द् वा᳓ अपृक्थाः ।  
+अ᳓हिम् एवा᳓भ्य᳓पेहि तं᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

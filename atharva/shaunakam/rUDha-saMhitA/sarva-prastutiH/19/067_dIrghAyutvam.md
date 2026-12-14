@@ -45,13 +45,13 @@ A prayer for long life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/01_pashyema_sharadaH.md">
-<details open><summary><h3>०१ पश्येम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पश्येम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. May we see a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -59,9 +59,9 @@ A prayer for long life
 A hundred autumns may we see.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पश्ये॑म श॒रदः॑ श॒तम् ॥
+प᳓श्येम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -114,13 +114,13 @@ A hundred autumns may we see.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/02_jIvema_sharadaH.md">
-<details open><summary><h3>०२ जीवेम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ जीवेम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. May we live a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -128,9 +128,9 @@ A hundred autumns may we see.
 A hundred autumns may we live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जीवे॑म श॒रदः॑ श॒तम् ॥
+जी᳓वेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -183,13 +183,13 @@ A hundred autumns may we live.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/03_budhyema_sharadaH.md">
-<details open><summary><h3>०३ बुध्येम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ बुध्येम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May we wake a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -197,9 +197,9 @@ A hundred autumns may we live.
 A hundred autumns may we know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बुध्ये॑म श॒रदः॑ श॒तम् ॥
+बु᳓ध्येम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -252,13 +252,13 @@ A hundred autumns may we know.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/04_rohema_sharadaH.md">
-<details open><summary><h3>०४ रोहेम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ रोहेम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. May we ascend (*ruh*) a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -266,9 +266,9 @@ A hundred autumns may we know.
 A hundred autumns may we grow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोहे॑म श॒रदः॑ श॒तम् ॥
+रो᳓हेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -321,13 +321,13 @@ A hundred autumns may we grow.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/05_pUShema_sharadaH.md">
-<details open><summary><h3>०५ पूषेम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पूषेम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. May we prosper a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -335,9 +335,9 @@ A hundred autumns may we grow.
 A hundred autumns may we thrive.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूषे॑म श॒रदः॑ श॒तम् ॥
+पू᳓षेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -390,13 +390,13 @@ A hundred autumns may we thrive.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/06_bhavema_sharadaH.md">
-<details open><summary><h3>०६ भवेम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ भवेम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. May we be a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -404,9 +404,9 @@ A hundred autumns may we thrive.
 A hundred autumns may we be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भवे॑म श॒रदः॑ श॒तम् ॥
+भ᳓वेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -459,13 +459,13 @@ A hundred autumns may we be.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/07_bhUyema_sharadaH.md">
-<details open><summary><h3>०७ भूयेम शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ भूयेम शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. May we adorn a hundred autumns.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -473,9 +473,9 @@ A hundred autumns may we be.
 A hundred autumns may we bide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूये॑म श॒रदः॑ श॒तम् ॥
+भू᳓षेम शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -528,13 +528,13 @@ A hundred autumns may we bide.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/067_dIrghAyutvam/08_bhUyasIH_sharadaH.md">
-<details open><summary><h3>०८ भूयसीः शरदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ भूयसीः शरदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. More autumns than a hundred.
 
-##### Notes
+###### Notes
 The comm.\* reckons the hymn as only one verse; the Anukr. and all the  
 mss. ⌊see SPP's ed., p. 543, note 1⌋ count eight verses, and SPP. also  
 adopts this. The first two verses are the last two pādas of RV. vii. 66.  
@@ -567,9 +567,9 @@ as we had done before. \*⌊At p. 543⁹.⌋
 A hundred, yea, and even more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूय॑सीः श॒रदः॑ श॒तात् ॥
+भू᳓यसीः शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

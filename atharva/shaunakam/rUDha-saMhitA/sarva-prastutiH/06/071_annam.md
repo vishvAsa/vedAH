@@ -46,15 +46,15 @@ A priest's benediction after meat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/01_yadannamadmi_bahudhA.md">
-<details open><summary><h3>०१ यदन्नमद्मि बहुधा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदन्नमद्मि बहुधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What food of various form I eat oftentimes (*bahudhā́*)—gold, horse,  
 also cow, she-goat, sheep, just whatsoever I have accepted—let Agni the  
 offerer (*hótar*) make that well-offered.
 
-##### Notes
+###### Notes
 Ppp. has, in **c**, *kiṁ cit*, and for **d**, *a. t. viśvād agadaṁ k.*  
 TA. (ii. 6. 2¹²) has pādas **a, b, c** as **a, b, d** of a verse of five  
 pādas: in **b** it inserts *vā́sas* (Ppp. *vāusu*) before *híraṇyam* and  
@@ -70,10 +70,10 @@ cákṣuṣy ā́go ásti;* in **c** it contracts *-jagráhā ’hám* into
 What food I eat of varied form and nature, food whether gold, or horse, sheep, goat, or bullock, Whatever gift I have received, may Agni the Hotar make it sacrifice well-offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदन्न॒मद्मि॑ बहु॒धा विरू॑पं॒ हिर॑ण्य॒मश्व॑मु॒त गाम॒जामवि॑म्।  
-यदे॒व किं च॑ प्रतिज॒ग्रहा॒हम॒ग्निष्टद्धोता॒ सुहु॑तं कृणोतु ॥
+य᳓द् अ᳓न्नम् अ᳓द्मि बहुधा᳓ वि᳓रूपं हि᳓रण्यम् अ᳓श्वम् उत᳓ गा᳓म् अजा᳓म् अ᳓विम् ।  
+य᳓द् एव᳓ किं᳓ च प्रतिजग्र᳓हाह᳓म् अग्नि᳓ष् ट᳓द् धो᳓ता सु᳓हुतं कृनोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -146,15 +146,15 @@ What food I eat of varied form and nature, food whether gold, or horse, sheep, g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/02_yanmA_hutamahutamAjagAma.md">
-<details open><summary><h3>०२ यन्मा हुतमहुतमाजगाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यन्मा हुतमहुतमाजगाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whatever, offered \[or\] unoffered, hath come to me, given by the  
 Fathers, assented to by human beings (*manuṣyà*), what my mind is as it  
 were excited at—let Agni the offerer make that well-offered.
 
-##### Notes
+###### Notes
 The comm. reads *rārajītu* in **c**, but explains it as an indicative.  
 The mss. are divided between *manuṣyāìḥ* (which both editions give) and  
 -*yāíḥ* at the end of **b** (our Bp.P.M.H.T.K. have the latter). Ppp.  
@@ -170,10 +170,10 @@ of TA's **c** given under vs. 1 above) *yad devānāṁ cakṣuṣākaśīnā*,
 Whatever, sacrificed or not, hath reached me, bestowed by men and sanctioned by the Fathers, Whereby my heart seems to leap up, may Agni the Hotar make that sacrifice well-offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मा॑ हु॒तमहु॑तमाज॒गाम॑ द॒त्तं पि॒तृभि॒रनु॑मतं मनु॒ष्यैः᳡।  
-यस्मा॑न्मे॒ मन॒ उदि॑व॒ रार॑जीत्य॒ग्निष्टद्धोता॒ सुहु॑तं कृणोतु ॥
+य᳓न् मा हुत᳓म् अ᳓हुतम् आजगा᳓म दत्तं᳓ पितृ᳓भिर् अ᳓नुमतं मनुष्यैः᳓ ।  
+य᳓स्मान् मे म᳓न उ᳓द् इव रा᳓रजीत्य् अग्नि᳓ष् ट᳓द् धो᳓ता सु᳓हुतं कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -243,15 +243,15 @@ Whatever, sacrificed or not, hath reached me, bestowed by men and sanctioned by 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/071_annam/03_yadannamadmyanRtena_devA.md">
-<details open><summary><h3>०३ यदन्नमद्म्यनृतेन देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदन्नमद्म्यनृतेन देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What food I eat unrighteously, O gods, and promise, intending to give  
 \[or\] not intending to give—by the greatness of the great Vāiśvānara  
 let \[it\] be propitious honeyed food for me.
 
-##### Notes
+###### Notes
 TA. (11. 6. 2¹¹) has the first half-verse, adding the same three pādas  
 as above (see under vs. 1). For the doubtful *saṁgṛṇā́mi* it reads *vā  
 kariṣyán*, and Ppp. has the same, also omitting (perhaps by accident)  
@@ -266,10 +266,10 @@ substitutes for 3 **c, d** our 53. 2 **c, d**, *vāiśvānaro no ad-*, etc.
 What food I eat unjustly, Gods! or, doubtful between bestow- ing and refusing, swallow, Through greatness of Vaisvanara the mighty may that same food be sweet to me and blessed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदन्न॒मद्म्यनृ॑तेन देवा दा॒स्यन्नदा॑स्यन्नु॒त सं॑गृ॒णामि॑।  
-वै॑श्वान॒रस्य॑ मह॒तो म॑हि॒म्ना शि॒वं मह्यं॒ मधु॑मद॒स्त्वन्न॑म् ॥
+य᳓द् अ᳓न्नम् अ᳓द्म्य् अ᳓नृतेन देवा दास्य᳓न्न् अ᳓दास्यन्न् उत᳓ संगृणा᳓मि ।  
+वैश्वानर᳓स्य महतो᳓ महिम्ना᳓ शिवं᳓ म᳓ह्यं म᳓धुमद् अस्त्व् अ᳓न्नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

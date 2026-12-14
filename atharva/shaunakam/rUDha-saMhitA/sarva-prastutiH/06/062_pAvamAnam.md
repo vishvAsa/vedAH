@@ -46,15 +46,15 @@ A prayer for purification and riches
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/01_vaishvAnaro_rashmibhirnaH.md">
-<details open><summary><h3>०१ वैश्वानरो रश्मिभिर्नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वैश्वानरो रश्मिभिर्नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Vāiśvānara (Agni) by his rays purify us, the wind, lively with  
 mists (? *nábhas*), by his breath; let heaven-and-earth, rich in milk,  
 righteous, worshipful, purify us by milk.
 
-##### Notes
+###### Notes
 The verse is found also in TB. (i. 4. 8³) and MS. (iii. 11. 10). They  
 read *mā* for *nas* in **a** and **d**, *mayobhū́s* (which is decidedly  
 better) for *nábhobhis* at end of **b**, and *páyobhis* for *páyasvatī*  
@@ -66,10 +66,10 @@ in **c**. Pāda **c** is *jagatī*.
 Cleanse us Vaisvanara with rays of splendour! With breath and clouds let quickening Vayu cleanse us. And, rich in milky rain, let Earth and Heaven, worshipful, holy, cleanse us with their water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रो र॒श्मिभि॑र्नः पुनातु॒ वातः॑ प्रा॒णेने॑षि॒रो नभो॑भिः।  
-द्यावा॑पृथि॒वी पय॑सा॒ पय॑स्वती ऋ॒ताव॑री यज्ञिये नः पुनीताम् ॥
+वैश्वानरो᳓ रश्मि᳓भिर् नः पुनातु वा᳓तः प्राणे᳓नेषिरो᳓ न᳓भोभिः ।  
+द्या᳓वापृथिवी᳓ प᳓यसा प᳓यस्वती ऋता᳓वरी यज्ञिये न पुनीताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -102,6 +102,7 @@ Cleanse us Vaisvanara with rays of splendour! With breath and clouds let quicken
 - द्या᳓वापृथिवी᳓
 - प᳓यसा
 - प᳓यस्वती (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- ऋत᳓-वरी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - यज्ञि᳓ये
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - पुनीताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -167,15 +168,15 @@ Cleanse us Vaisvanara with rays of splendour! With breath and clouds let quicken
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/02_vaishvAnarIM_sUnRtAmA.md">
-<details open><summary><h3>०२ वैश्वानरीं सूनृतामा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वैश्वानरीं सूनृतामा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Take ye hold upon the pleasantness of Vāiśvānara, of which the  
 regions are the smooth-backed bodies; with that, singing in joint  
 revelings, may we be lords of wealth (pl.).
 
-##### Notes
+###### Notes
 The sense, especially of **b**, is obscure, and the version mechanical;  
 **b** is perhaps a reminiscence of RV. i. 162. 7 **b**. Found,  
 considerably altered in **a, b**, in VS. (xix. 44), and TB.MS. (as  
@@ -195,10 +196,10 @@ as often elsewhere, the hopelessness of a rendering.
 Lay hold on Sunrita whose forms and regions have fair smooth backs, her who is all men's treasure. Through her may we, in sacrificial banquets singing her glory, be the lords of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रीं सू॒नृता॒मा र॑भध्वं॒ यस्या॒ आशा॑स्त॒न्वो᳡ वी॒तपृ॑ष्ठाः।  
-तया॑ गृ॒णन्तः॑ सध॒मादे॑षु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+वैश्वानरीं᳓ सूनृ᳓ताम् आ᳓ रभध्वं य᳓स्या आ᳓शास् तन्वो᳙ वीत᳓पृष्ठाः ।  
+त᳓या गृण᳓न्तः सधमा᳓देषु वयं᳓ स्याम प᳓तयो रयीना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,15 +265,15 @@ Lay hold on Sunrita whose forms and regions have fair smooth backs, her who is a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/062_pAvamAnam/03_vaishvAnarIM_varchasa.md">
-<details open><summary><h3>०३ वैश्वानरीं वर्चस ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वैश्वानरीं वर्चस ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Take ye hold upon that (f.) of Vāiśvānara in order to splendor,  
 becoming cleansed, clear, purifying; here, reveling in joint reveling  
 with Iḍā, may we long see the sun going up.
 
-##### Notes
+###### Notes
   
   
   
@@ -291,10 +292,10 @@ sadh-*.
 For splendour, seize on her whom all men worship, becoming pure yourselves, and bright, and brilliant. Here, through our prayer rejoicing in the banquet, long may we look upon the Sun ascending.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रीं वर्च॑स॒ आ र॑भध्वं शु॒द्धा भव॑न्तः॒ शुच॑यः पाव॒काः।  
-इ॒हेड॑या सध॒मादं॒ मद॑न्तो॒ ज्योक्प॑श्येम॒ सूर्य॑मु॒च्चर॑न्तम् ॥
+वैश्वानरीं᳓ व᳓र्चस आ᳓ रभध्वं शुद्धा᳓ भ᳓वन्तः शु᳓चयः पावकाः᳓ ।  
+इहे᳓डया सधमा᳓दं म᳓दन्तो ज्यो᳓क् पश्येम सू᳓र्यम् उच्च᳓रन्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

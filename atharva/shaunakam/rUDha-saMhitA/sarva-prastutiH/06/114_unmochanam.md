@@ -37,15 +37,15 @@ The whole hymn is found in TB. (in ii. 4. 48-9), with mā for nas in c as the on
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/01_yaddevA_devaheDanam.md">
-<details open><summary><h3>०१ यद्देवा देवहेडनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यद्देवा देवहेडनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O gods! whatever cause of the wrath of the gods we, O gods, have  
 committed—from that do ye, O Ādityas, release us by right of right  
 (*ṛtá*).
 
-##### Notes
+###### Notes
 The whole hymn is found in TB. (in ii. 4. 4⁸⁻⁹), with *mā* for *nas* in  
 **c** as the only variant in this verse. Then this verse occurs again  
 with a somewhat different version of **c, d** in TB. ii. 6. 6¹, with  
@@ -75,10 +75,10 @@ from that, O Ādityas,
 release me through the cosmic order of the cosmic order!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दे॑वा देव॒हेड॑नं॒ देवा॑सश्चकृमा व॒यम्।  
-आदि॑त्या॒स्तस्मा॑न्नो यू॒यमृ॒तस्य॒र्तेन॑ मुञ्चत ॥
+य᳓द् देवा देवहे᳓दनं दे᳓वासश् चकृम वय᳓म् ।  
+आ᳓दित्यास् त᳓स्मान् नो युय᳓म् ऋत᳓स्य ऋते᳓न मुञ्चत ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -153,22 +153,22 @@ release me through the cosmic order of the cosmic order!
 
 ## ०२ ऋतस्यर्तेनादित्या यजत्रा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/114_unmochanam/02_RtasyartenAdityA_yajatrA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ऋत᳓स्यर्ते᳓नादित्या य᳓जत्रा मुञ्च᳓तेह᳓ नः।  
-यज्ञं᳓ य᳓द्यज्ञवाहसः शिक्षन्तो नो᳓पशेकिम᳓ ॥
+यज्ञं᳓ य᳓द्यज्ञवाहसः शि᳓क्षन्तो नो᳓पशेकिम᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/02_RtasyartenAdityA_yajatrA.md">
-<details open><summary><h3>०२ ऋतस्यर्तेनादित्या यजत्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ऋतस्यर्तेनादित्या यजत्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. By right of right, O Ādityas, worshipful ones, release ye us here, in  
 that, O ye carriers of the sacrifice, we, desirous of accomplishing  
 (*śak*) the sacrifice, have not accomplished it.
 
-##### Notes
+###### Notes
 Both editions read at the end, as is necessary, *-ekimá*, although only  
 two\* of our mss. (I.D.), and a small minority of SPP's authorities,  
 accent the *a* (the *pada* mss. absurdly reading *úpa॰śekima*). Ppp. has  
@@ -185,10 +185,10 @@ collations seem clearly to give Bp.²p.m.I.H.D. as reading *-śekimá.⌋*
 Here set us free, O holy ones, Adityas, by the right of Law. When striving, bringing sacrifice, we failed to offer it aright.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तस्य॒र्तेना॑दित्या॒ यज॑त्रा मु॒ञ्चते॒ह नः॑।  
-य॒ज्ञं यद्य॑ज्ञवाहसः शिक्षन्तो॒ नोप॑शेकि॒म ॥
+ऋत᳓स्य ऋते᳓नादित्या य᳓जत्रा मुञ्च᳓तेह᳓ नः ।  
+यज्ञं᳓ य᳓द् यज्ञवाहसः शि᳓क्षन्तो नो᳓पशेकिम᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -252,15 +252,15 @@ Here set us free, O holy ones, Adityas, by the right of Law. When striving, brin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/114_unmochanam/03_medasvatA_yajamAnAH.md">
-<details open><summary><h3>०३ मेदस्वता यजमानाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मेदस्वता यजमानाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Sacrificing with what is rich in fat, making oblations of sacrificial  
 butter (*ā́jya*) with the spoon, without desire, to you, O all gods,  
 desirous of accomplishing we have not been able to accomplish.
 
-##### Notes
+###### Notes
 Part of the mss. (including our P.M.I.) accent *víśve* in **c**, and the  
 decided majority (not our Bp.M.W.R.s.m.T.) accent *śekimá* at the end  
 (by a contrary blunder to that in 2 **d**), which SPP., accordingly,  
@@ -282,10 +282,10 @@ offering with the ladle with clarified butter,
 involuntarily, O All-Gods,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मेद॑स्वता॒ यज॑मानाः स्रु॒चाज्या॑नि॒ जुह्व॑तः।  
-अ॑का॒मा वि॑श्वे वो देवाः॒ शिक्ष॑न्तो॒ नोप॑ शेकिम ॥
+मे᳓दस्वता य᳓जमानाः स्रुचा᳓ज्यानि जु᳓ह्वतः ।  
+अकामा᳓ विश्वे वो देवाः शि᳓क्षन्तो नो᳓प शेकिम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

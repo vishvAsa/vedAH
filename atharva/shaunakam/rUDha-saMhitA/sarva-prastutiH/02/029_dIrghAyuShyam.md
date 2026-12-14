@@ -47,15 +47,15 @@ A benediction on a sick man
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/01_pArthivasya_rase.md">
-<details open><summary><h3>०१ पार्थिवस्य रसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पार्थिवस्य रसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In the sap of what is earthly, O gods, in the strength of Bhaga's  
 self (*tanū́*)—length of life to this man may Agni, Sūrya—splendor may  
 Brihaspati impart.
 
-##### Notes
+###### Notes
 Or it might be 'in the sap of earthly portion, in strength of body'  
 (**a, b**); 'what is earthly' would refer to some characteristic product  
 of earth applied in the rite; the comm. understands the god Bhaga, but  
@@ -72,10 +72,10 @@ takes *devās* in **a** for a nominative.
 Gods, give him all that earth hath best with bodily strength and happy fate. Agni and Surya grant him life, Brihaspati give him eminence!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पार्थि॑वस्य॒ रसे॑ देवा॒ भग॑स्य त॒न्वो॑३ बले॑।  
-आ॑यु॒ष्य॑म॒स्मा अ॒ग्निः सूर्यो॒ वर्च॒ आ धा॒द्बृह॒स्पतिः॑ ॥
+पा᳓र्थिवस्य र᳓से देवा भ᳓गस्य तन्वो᳙३ ब᳓ले ।  
+आयुष्य᳙म् अस्मा᳓ अग्निः᳓ सू᳓र्यो व᳓र्च आ᳓ धाद् बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,22 +133,22 @@ Gods, give him all that earth hath best with bodily strength and happy fate. Agn
 
 ## ०२ आयुरस्मै धेहि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/029_dIrghAyuShyam/02_Ayurasmai_dhehi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 आ᳓युरस्मै᳓ धेहि जातवेदः प्रजां᳓ त्वष्टरधिनि᳓धेह्यस्मै᳓।  
-राय᳓स्पो᳓षं सवितरा᳓ सुवास्मै᳓ शतं᳓ जीवा᳓ति शर᳓दस्त᳓वाय᳓म् ॥
+राय᳓स्पो᳓षं सवितरा᳓ सुवास्मै᳓ शतं᳓ जीवाति शर᳓दस्त᳓वाय᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/02_Ayurasmai_dhehi.md">
-<details open><summary><h3>०२ आयुरस्मै धेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आयुरस्मै धेहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Length of life to him assign thou, O Jātavedas; progeny, O Tvashṭar,  
 do thou bestow on him; abundance of wealth, O Savitar ('impeller'), do  
 thou impel to him; may he live a hundred autumns of thee.
 
-##### Notes
+###### Notes
 The construction of a dative with *adhi-ni-dhā* in **b** seems hardly  
 admissible; BR. ⌊iii. 917⌋, in quoting the passage, reads *asmé*,  
 apparently by an intended emendation, which, however, does not suit the  
@@ -160,10 +160,10 @@ connection; *asmín* is the only real help.
 Bestow thou life on him, O Jatavedas. Store him with future progeny, O Tvashtar. Send him, O Savitar, full growth of riches. Let this thy servant live a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑र॒स्मै धे॑हि जातवेदः प्र॒जां त्व॑ष्टरधि॒निधे॑ह्य॒स्मै।  
-रा॒यस्पोषं॑ सवित॒रा सु॑वा॒स्मै श॒तं जी॒वाति॑ श॒रद॒स्तवा॒यम् ॥
+आ᳓युर् अस्मै᳓ धेहि जातवेदः प्रजां᳓ त्वष्टर् अधिनि᳓धेहि अस्मै᳓ ।  
+राय᳓स् पो᳓षं सवितर् आ᳓ सुवास्मै᳓ शतं᳓ जीवाति शर᳓दस् त᳓वाय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -272,16 +272,16 @@ Bestow thou life on him, O Jatavedas. Store him with future progeny, O Tvashtar.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/03_AshIrNa_Urjamuta.md">
-<details open><summary><h3>०३ आशीर्ण ऊर्जमुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आशीर्ण ऊर्जमुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Our blessing \[assign him\] refreshment, possession of excellent  
 progeny; do ye (two), accordant, assign \[him\] dexterity, property  
 (*dráviṇa*); \[let\] this man \[be\] conquering fields with power, O  
 Indra, putting (*kṛ*) other rivals beneath him.
 
-##### Notes
+###### Notes
 The verse is difficult, and, as the parallel texts show, badly  
 corrupted. *Āśī́r ṇas* (for which Weber ingeniously suggested *ā́śīrṇe*)  
 is supported by *āśī́r nas* in MS. (iv. 12. 3) and *āśī́r me* in TS. (iii.  
@@ -308,10 +308,10 @@ from *āśír* 'milk'⌋. He regards the *āu* of *sāupra-* in **a** as simply
 May this our prayer bring strength and goodly offspring. Give, both of you one-minded, strength and riches. Let him with might win fields and victory, Indra! setting beneath his feet the rest, his rivals.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒शीर्ण॒ ऊर्ज॑मु॒त सौ॑प्रजा॒स्त्वं दक्षं॑ धत्तं॒ द्रवि॑णं॒ सचे॑तसौ।  
-जयं॒ क्षेत्रा॑णि॒ सह॑सा॒यमि॑न्द्र कृण्वा॒नो अ॒न्यानध॑रान्त्स॒पत्ना॑न् ॥
+आशी᳓र् ण ऊ᳓र्जम् उत᳓ सौप्रजास्त्वं᳓ द᳓क्षं धत्तं द्र᳓विणं स᳓चेतसौ ।  
+ज᳓यम् क्षे᳓त्राणि स᳓हसाय᳓म् इन्द्र कृण्वानो᳓ अन्या᳓न् अ᳓धरान्त् सप᳓त्नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -380,15 +380,15 @@ May this our prayer bring strength and goodly offspring. Give, both of you one-m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/04_indreNa_datto.md">
-<details open><summary><h3>०४ इन्द्रेण दत्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इन्द्रेण दत्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Given by Indra, instructed by Varuṇa, sent forth by the Maruts, hath  
 the formidable one come to us; let this man, in your lap, O  
 heaven-and-earth, not hunger, not thirst.
 
-##### Notes
+###### Notes
 The "thirst" of the patient in Kāuś. has no more substantial foundation  
 than the last two words of this verse. The text in Ppp. is defaced, but  
 shows *sṛṣṭas* for *śiṣṭas* in **a**, and in **c, d**, after *-thivī,  
@@ -402,10 +402,10 @@ correctly, after that word.
 As Indra's gift, by Varuna instructed the fierce one came to us sent by the Maruts. Let him, O Heaven and Earth, rest in your bosom. Let him not hunger, let him not be thirsty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॑ण द॒त्तो वरु॑णेन शि॒ष्टो म॒रुद्भि॑रु॒ग्रः प्रहि॑तो नो॒ आग॑न्।  
-ए॒ष वां॑ द्यावापृथिवी उ॒पस्थे॒ मा क्षु॑ध॒न्मा तृ॑षत् ॥
+इ᳓न्द्रेण दत्तो᳓ व᳓रुणेन शिष्टो᳓ मरु᳓द्भिर् उग्रः᳓ प्र᳓हितो नो आ᳓गन् ।  
+एष᳓ वां द्यावापृथिवी उप᳓स्थे मा᳓ क्षुधन् मा᳓ तृषत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -427,6 +427,7 @@ As Indra's gift, by Varuna instructed the fierce one came to us sent by the Maru
 - अगन्
 - एषः᳓
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
+- द्यावापृथिवी
 - उप᳓-स्थे
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - क्षुधत्
@@ -473,16 +474,16 @@ As Indra's gift, by Varuna instructed the fierce one came to us sent by the Maru
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/05_UrjamasmA_UrjasvatI.md">
-<details open><summary><h3>०५ ऊर्जमस्मा ऊर्जस्वती ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ऊर्जमस्मा ऊर्जस्वती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Assign refreshment to him, ye (two) that are rich in refreshment;  
 assign milk to him, ye rich in milk; refreshment have heaven-and-earth  
 assigned to him, \[have\] all the gods, the Maruts, refreshment \[have\]  
 the waters.
 
-##### Notes
+###### Notes
 'Refreshment' is the conventional rendering selected for the ambiguous  
 word *ūrj* and its varieties. Nearly all our mss. (all save P. M.), and  
 all of SPP's, have the false accentuation *devās* in **d**; both  
@@ -500,10 +501,10 @@ editions. The verse (10 + 10: 12 + 11 = 43) is far from being a good
 Ye twain endowed with vigour, grant him vigour. Ye who are rich in milk, give milk to feed him. These twain have given him vigour, Earth and Heaven, and all the Gods, the Maruts, and the Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ज॑मस्मा ऊर्जस्वती धत्तं॒ पयो॑ अस्मै पयस्वती धत्तम्।  
-ऊर्ज॑म॒स्मै द्याव॑पृथि॒वी अ॑धातां॒ विश्वे॑ दे॒वा म॒रुत॒ ऊर्ज॒मापः॑ ॥
+ऊ᳓र्जम् अस्मा ऊर्जस्वती धत्तं प᳓यो अस्मै पयस्वती धत्तम् ।  
+ऊ᳓र्जम् अस्मै᳓ द्या᳓वपृथिवी᳓ अधातां वि᳓श्वे देवा᳓ मरु᳓त ऊ᳓र्जम् आ᳓पः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -523,9 +524,11 @@ Ye twain endowed with vigour, grant him vigour. Ye who are rich in milk, give mi
 
 - ऊ᳓र्जम्
 - अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- ऊर्जस्वती
 - धत्तम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - प᳓यः
 - अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
+- पयस्वती
 - धत्तम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ऊ᳓र्जम्
 - अस्मै᳓
@@ -600,16 +603,16 @@ Ye twain endowed with vigour, grant him vigour. Ye who are rich in milk, give mi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/06_shivAbhiShTe_hRdayam.md">
-<details open><summary><h3>०६ शिवाभिष्टे हृदयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शिवाभिष्टे हृदयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. With propitious things (f.) I gratify thy heart; mayest thou enjoy  
 thyself (*mud*) free from disease, very splendid; let the two that dwell  
 together (? *savāsín*) drink this stir-about (*manthá*), putting on  
 \[as\] magic the form of the (two) Aśvins.
 
-##### Notes
+###### Notes
 The second half-verse is said apparently of a married pair, who are by  
 supernatural means to become as beautiful as the Aśvins. Of course, the  
 comm. follows Kāuś. in understanding it of the sick and well man, and  
@@ -624,10 +627,10 @@ Several of SPP's mss. give *mathám* in **c**.
 With health-bestowing drops thine heart I comfort: all-bright again, and undiseased, enjoy them. Drest in like robes let these two drink the mixture, wearing the Asvins' form as an illusion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वाभि॑ष्टे॒ हृद॑यं तर्पयाम्यनमी॒वो मो॑दिषीष्ठाः सु॒वर्चाः॑।  
-स॑वा॒सिनौ॑ पिबतां म॒न्थमे॒तम॒श्विनो॑ रू॒पं प॑रि॒धाय॑ मा॒याम् ॥
+शिवा᳓भिष् टे हृ᳓दयं तर्पयाम्य् अनमीवो᳓ मोदिषीष्ठाः सुव᳓र्चाः ।  
+सवासि᳓नौ पिबतां मन्थ᳓म् एत᳓म् अश्वि᳓नो रूपं᳓ परिधा᳓य माया᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -686,23 +689,23 @@ With health-bestowing drops thine heart I comfort: all-bright again, and undisea
 
 ## ०७ इन्द्र एताम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/029_dIrghAyuShyam/07_indra_etAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 इ᳓न्द्र एतां᳓ ससृजे विद्धो᳓ अ᳓ग्र ऊर्जां᳓ स्वधा᳓मज᳓रां सा᳓ त एषा᳓।  
-त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रो᳓द्भिष᳓जस्ते अक्रन् ॥
+त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रोद्भिष᳓जस्ते अक्रन् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/029_dIrghAyuShyam/07_indra_etAm.md">
-<details open><summary><h3>०७ इन्द्र एताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इन्द्र एताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Indra in the beginning, being pierced, created this refreshment,  
 \[this\] unaging *svadhā́;* it is thine here; by it live thou for  
 autumns, very splendid; be there no flux of thee; the healers have made  
 \[it\] for thee.
 
-##### Notes
+###### Notes
 In **d**, *ā́ susrot* is here rendered as if it involved the idea of  
 *āsrāva* 'flux'; the **d** seems to forbid its being taken to mean "let  
 it not be spilled "; the comm., however, so understands it: *pracyuto mā  
@@ -716,10 +719,10 @@ svadhām ajatām etam eṣā.*
 Erst Indra, wounded, made this strengthening portion, eternal food: thine is it, here presented. With this live full of vigour through the autumns. Let not thy strength be drained. Leeches have helped thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ ए॒तां स॑सृजे वि॒द्धो अग्र॑ ऊ॒र्जां स्व॒धाम॒जरां॒ सा त॑ ए॒षा।  
-तया॒ त्वं जी॑व श॒रदः॑ सु॒वर्चा॒ मा त॒ आ सु॒स्रोद्भि॒षज॑स्ते अक्रन् ॥
+इ᳓न्द्र एतां᳓ ससृजे विद्धो᳓ अ᳓ग्र ऊर्जां᳓ स्वधा᳓म् अज᳓रां सा᳓ त एषा᳓ ।  
+त᳓या त्वं᳓ जीव शर᳓दः सुव᳓र्चा मा᳓ त आ᳓ सुस्रोद् भिष᳓जस् ते अक्रन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

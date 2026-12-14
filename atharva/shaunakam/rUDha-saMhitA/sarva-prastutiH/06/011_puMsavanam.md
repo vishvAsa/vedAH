@@ -46,15 +46,15 @@ An epithalamian charm to ensure the birth of a boy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/01_samImashvattha_ArUDhastatra.md">
-<details open><summary><h3>०१ समीमश्वत्थ आरूढस्तत्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ समीमश्वत्थ आरूढस्तत्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *aśvatthá* \[has\] mounted upon the *śamī́;* there is made the  
 generation of a male; that verily is the obtainment of a son; that we  
 bring into women.
 
-##### Notes
+###### Notes
   
   
   
@@ -71,10 +71,10 @@ that they put this into women.'
 Asvattha on the Sami-tree. There a male birth is certified. There is the finding of a son: this bring we to the women-folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समीम॑श्व॒त्थ आरू॑ढ॒स्तत्र॑ पुं॒सुव॑नं कृ॒तम्।  
-तद्वै पु॒त्रस्य॒ वेद॑नं॒ तत्स्त्री॒ष्वा भ॑रामसि ॥
+स᳓मी᳓म् अश्वत्थ᳓ आ᳓रूढस् त᳓त्र पुंसु᳓वनं कृत᳓म् ।  
+त᳓द् वै᳓ पुत्र᳓स्य वे᳓दनं त᳓त् स्त्रीष्व् आ᳓ भरामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,15 +138,15 @@ Asvattha on the Sami-tree. There a male birth is certified. There is the finding
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/02_puMsi_vai.md">
-<details open><summary><h3>०२ पुंसि वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पुंसि वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In the male, indeed, grows (*bhū*) the seed; that is poured along  
 into the woman; that verily is the obtainment of a son; that Prajāpati  
 said.
 
-##### Notes
+###### Notes
 Several of our mss. (Bp.P.M.W.E.H.) read *pūṁsí* at the beginning. śGS.  
 has (i. 19) a nearly corresponding verse: *puṁsi vāi puruṣe retas tat  
 striyām anu ṣiñcatu: tathā tad abravīd dhātā tat prajāpatir abravīt*.
@@ -157,10 +157,10 @@ striyām anu ṣiñcatu: tathā tad abravīd dhātā tat prajāpatir abravīt*.
 The father sows the genial seed, the woman tends and fosters it. This is the finding of a son: thus hath Prajapati declared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुं॒सि वै रेतो॑ भवति॒ तत्स्त्रि॒यामनु॑ षिच्यते।  
-तद्वै पु॒त्रस्य॒ वेद॑नं॒ तत्प्र॒जाप॑तिरब्रवीत् ॥
+पुंसि᳓ वै᳓ रे᳓तो भवति त᳓त् स्त्रिया᳓म् अ᳓नु षिच्यते ।  
+त᳓द् वै᳓ पुत्र᳓स्य वे᳓दनं त᳓त् प्रजा᳓पतिर् अब्रवीत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,14 +226,14 @@ The father sows the genial seed, the woman tends and fosters it. This is the fin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/011_puMsavanam/03_prajApatiranumatiH_sinIvAlyachIklRpat.md">
-<details open><summary><h3>०३ प्रजापतिरनुमतिः सिनीवाल्यचीक्लृपत् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रजापतिरनुमतिः सिनीवाल्यचीक्लृपत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Prajāpati, Anumati, Sinīvālī hath shaped; may he put elsewhere  
 woman-birth; but may he put here a male.
 
-##### Notes
+###### Notes
 Ppp. has in **c** *triṣūyam* 'triple birth' (or for *strīṣūyam?*). Two  
 of the Prāt. rules (ii. 88, iv. 83) mention *strāísūyam* (p.  
 *strāísūyam*). śGS. has for this verse also a correspondent (i. 19):  
@@ -246,10 +246,10 @@ of the Prāt. rules (ii. 88, iv. 83) mention *strāísūyam* (p.
 Prajapati, Anumati, Sinivali have ordered it. Elsewhere may he effect the birth of maids, but here prepare a boy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑ति॒रनु॑मतिः सिनीवा॒ल्य॑चीक्लृपत्।  
-स्त्रैषू॑यम॒न्यत्र॒ दध॒त्पुमां॑समु दधदि॒ह ॥
+प्रजा᳓पतिर् अ᳓नुमतिः सिनीवाल्य् अ᳙चीक्ळ्पत् ।  
+स्त्रै᳓षूयम् अन्य᳓त्र द᳓धत् पु᳓मांसम् उ दधत् इह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -275,7 +275,7 @@ Prajapati, Anumati, Sinivali have ordered it. Elsewhere may he effect the birth 
 - अन्य᳓त्र (त्रल् लिति पा॰ ६.१.१९३)
 - द᳓धत्
 - पु᳓मांसम्
-- ऊं᳓
+- ऊं
 - दधत्
 - इह᳓
 </details>

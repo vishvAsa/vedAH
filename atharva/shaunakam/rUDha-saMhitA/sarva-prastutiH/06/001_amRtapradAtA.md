@@ -42,14 +42,14 @@ In praise of Savitar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/01_doSho_gAya.md">
-<details open><summary><h3>०१ दोषो गाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दोषो गाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Sing at evening; sing greatly; put clearly, O son of Atharvan; praise  
 god Savitar.
 
-##### Notes
+###### Notes
 All the mss.—and SPP., following them—put the *avasāna*-mark after  
 *dhehi*, thus falsely dividing the irregular *gāyatrī* into two pādas  
 ⌊12: 12⌋; hence, of course, they accent *ā́tharvaṇa;* and most of the  
@@ -71,10 +71,10 @@ in **c** is lost.
 Sing, Atharvana, at eve, sing loudly, bring a splendid present: hymn God Savitar with praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दो॒षो गा॑य बृ॒हद्गा॑य द्यु॒मद्धे॑ह्याथ॑र्वण।  
-स्तु॒हि दे॒वं स॑वि॒तार॑म् ॥
+दोषो᳓ गाय बृह᳓द् गाय द्युम᳓द् धेहि ।  
+आ᳓थर्वण स्तुहि᳓ देवं᳓ सविता᳓रम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -91,6 +91,7 @@ Sing, Atharvana, at eve, sing loudly, bring a splendid present: hymn God Savitar
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- दोषो᳓
 - गाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - बृह᳓त्
 - गाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -157,14 +158,14 @@ Sing, Atharvana, at eve, sing loudly, bring a splendid present: hymn God Savitar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/02_tamu_ShTuhi.md">
-<details open><summary><h3>०२ तमु ष्टुहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तमु ष्टुहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Praise thou him who is within the river, son of truth (*satyá*),  
 \[him\] the young, of unhateful speech, very propitious.
 
-##### Notes
+###### Notes
 Again all the mss. spoil the structure of the verse by putting the  
 division-mark after *sūnúḥ*. In both verses, SPP's text follows the  
 mss., while ours emends in accordance with the true sense—which is now  
@@ -183,10 +184,10 @@ the sun is seen rising," and foolishly gives as alternative sense of
 Yea, praise him whose home is in the river, Son of Truth, the youthful, gracious friend whose word is guileless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमु॑ ष्टुहि॒ यो अ॒न्तः सिन्धौ॑ सू॒नुः स॒त्यस्य॒ युवा॑न॒म्।  
-अद्रो॑घवाचं सु॒शेव॑म् ॥
+त᳓म् उ ष्टुहि यो᳓ अन्तः᳓ सि᳓न्धौ सूनुः᳓ ।  
+सत्य᳓स्य यु᳓वानम् अ᳓द्रोघवाचं सुशे᳓वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -197,7 +198,7 @@ Yea, praise him whose home is in the river, Son of Truth, the youthful, gracious
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓म्
-- ऊं᳓
+- ऊं
 - स्तुहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - यः᳓
 - अन्तः᳓
@@ -248,14 +249,14 @@ Yea, praise him whose home is in the river, Son of Truth, the youthful, gracious
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/001_amRtapradAtA/03_sa_ghA.md">
-<details open><summary><h3>०३ स घा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स घा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May he, indeed, god Savitar, impel (*sū*) for us many amrtas, both  
 the good praises, unto welfare.
 
-##### Notes
+###### Notes
 The division of the mss. is this time that also of our text; but the  
 meter is pretty hopeless (*bhū́ri amṛ́tā* would rectify **b**), and **c**  
 apparently corrupt. Ppp. has, for **b**, *sāviṣad vasupatir vasūni*  
@@ -277,10 +278,10 @@ read *sā́viṣat*, with accent. The Anukr. seems to scan 11 + 6: 9 = 26.
 Savitar our God shall send us many everlasting treasures, that both paths may well be travelled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स घा॑ नो दे॒वः स॑वि॒ता सा॑विषद॒मृता॑नि॒ भूरि॑।  
-उ॒भे सु॑ष्टु॒ती सु॒गात॑वे ॥
+स᳓ घा नो देवः᳓ सविता᳓ साविषद् अमृ᳓तानि भू᳓रि ।  
+उभे᳓ सुष्टुती᳓ सुगा᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

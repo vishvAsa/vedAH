@@ -46,15 +46,15 @@ A charm to mend a broken bone
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/01_rAtrI_mAtA.md">
-<details open><summary><h3>०१ रात्री माता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ रात्री माता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Night \[is thy\] mother, cloud (*nábhas*) \[thy\] father, Aryaman thy  
 grandfather; *silācī́*, verily, by name art thou; thou art sister of the  
 gods.
 
-##### Notes
+###### Notes
   
   
   
@@ -69,10 +69,10 @@ below as vi. 100. 3 **b**; and cf. vii. 46. 1 **b**.
 Aryaman is thy grandsire, Night thy mother, and the Cloud thy sire. Thy name is called Silachi. Thou, thyself, art sister of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्री॑ मा॒ता नभः॑ पि॒तार्य॒मा ते॑ पिताम॒हः।  
-सि॑ला॒ची नाम॒ वा अ॑सि॒ सा दे॒वाना॑मसि॒ स्वसा॑ ॥
+रा᳓त्री माता᳓ न᳓भः पिता᳓र्यमा᳓ ते पितामहः᳓ ।  
+सिलाची᳓ ना᳓म वा᳓ असि सा᳓ देवा᳓नाम् असि स्व᳓सा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -167,15 +167,15 @@ Aryaman is thy grandsire, Night thy mother, and the Cloud thy sire. Thy name is 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/02_yastvA_pibati.md">
-<details open><summary><h3>०२ यस्त्वा पिबति ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यस्त्वा पिबति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who drinketh thee liveth; thou rescuest a man (*púruṣa*); for thou  
 art a sustainer (*bhartrī́*) of all, and a hiding-place (? *nyáñcanī*) of  
 people.
 
-##### Notes
+###### Notes
 'Of all,' (*śaśvatām*, lit. 'of constant ones,' i.e. of as many as  
 constantly come to thee. Ppp. reads *dhartrī ca* for *bhartrī hi* in  
 **c**, and, for **d**, *śaśvatām bhyatvaṁcanī*.
@@ -186,10 +186,10 @@ constantly come to thee. Ppp. reads *dhartrī ca* for *bhartrī hi* in
 Whoever drinketh thee hath life: thou savest and protectest man. As nursing mother of mankind, thou takest all upon thy lap.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॒ पिब॑ति॒ जीव॑ति॒ त्राय॑से॒ पुरु॑षं॒ त्वम्।  
-भ॒र्त्री हि शश्व॑ता॒मसि॒ जना॑नां च॒ न्यञ्च॑नी ॥
+य᳓स् त्वा पि᳓बति जी᳓वति त्रा᳓यसे पु᳓रुषं त्व᳓म् ।  
+भर्त्री᳓ हि᳓ श᳓श्वताम् अ᳓सि ज᳓नानां च न्य᳓ञ्चनी ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -282,15 +282,15 @@ Whoever drinketh thee hath life: thou savest and protectest man. As nursing moth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/03_vRxaMvRxamA_rohasi.md">
-<details open><summary><h3>०३ वृक्षंवृक्षमा रोहसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वृक्षंवृक्षमा रोहसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Tree after tree thou climbest, like a lustful girl; conquering,  
 standing by (? *pratyā-sthā*), winner (*spáraṇī*) verily by name art  
 thou.
 
-##### Notes
+###### Notes
 Ppp. reads, for **d**, *saṁjayā nāma vā ’si*.
 </details>
 
@@ -299,10 +299,10 @@ Ppp. reads, for **d**, *saṁjayā nāma vā ’si*.
 Thou clingest close to every tree, as a fond damsel clasps her love. Thy name is called The Conqueror, She who Stands Fast, The Rescuer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॒क्षंवृ॑क्ष॒मा रो॑हसि वृष॒ण्यन्ती॑व क॒न्यला॑।  
-जय॑न्ती प्रत्या॒तिष्ठ॑न्ती॒ स्पर॑णी॒ नाम॒ वा अ॑सि ॥
+वृक्षं᳓वृक्षम् आ᳓ रोहसि वृषण्य᳓न्तीव कन्य᳓ला ।  
+ज᳓यन्ती प्रत्याति᳓ष्ठन्ती स्प᳓रणी ना᳓म वा᳓ असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -364,14 +364,14 @@ Thou clingest close to every tree, as a fond damsel clasps her love. Thy name is
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/04_yaddaNDena_yadiShvA.md">
-<details open><summary><h3>०४ यद्दण्डेन यदिष्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यद्दण्डेन यदिष्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. If (*yát*) by a staff, if by an arrow, or if by flame (? *háras*) a  
 sore is made, of that thou art relief; relieve thou this man.
 
-##### Notes
+###### Notes
 The two examples of *niṣ* before *k* are quoted under Prāt. ii. 65. Ppp.  
 reads in **c, d**: *asi bhīṣajī niṣkṛtir nāma vā ’si:* cf. 6 **d**  
 below.
@@ -382,10 +382,10 @@ below.
 Whatever wound the arrow, or the staff, or violence inflicts, Thereof thou art the remedy: as such restore this man to health.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्द॒ण्डेन॒ यदिष्वा॒ यद्वारु॒र्हर॑सा कृ॒तम्।  
-तस्य॒ त्वम॑सि॒ निष्कृ॑तिः॒ सेमं निष्कृ॑धि॒ पूरु॑षम् ॥
+य᳓द् दण्डे᳓न य᳓द् इ᳓ष्वा य᳓द् वा᳓रुर् ह᳓रसा कृत᳓म् ।  
+त᳓स्य त्व᳓म् असि नि᳓ष्कृतिः से᳓मं᳓ नि᳓ष् कृधि पू᳓रुषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -454,15 +454,15 @@ Whatever wound the arrow, or the staff, or violence inflicts, Thereof thou art t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/05_bhadrAtplaxAnnistiShThasyashvatthAtkhadirAddhav.md">
-<details open><summary><h3>०५ भद्रात्प्लक्षान्निस्तिष्ठस्यश्वत्थात्खदिराद्धवात् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ भद्रात्प्लक्षान्निस्तिष्ठस्यश्वत्थात्खदिराद्धवात् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Out of the excellent *plakṣá* thou arisest, out of the *aśvatthá*,  
 the *khadirá*, the *dhavá*, the excellent banyan (*nyagródha*), the  
 *parṇá;* do thou come to us, O *arundhatī́*.
 
-##### Notes
+###### Notes
 These are names of various trees. Ppp. combines *ne ’hi* in **d**.
 </details>
 
@@ -471,10 +471,10 @@ These are names of various trees. Ppp. combines *ne ’hi* in **d**.
 Thou springest from blest Plaxa, or Asvattha, Dhava, Khadira, Parna, or blest Nyagrodha, so come thou to use, Arundhati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रात्प्ल॒क्षान्निस्ति॑ष्ठस्यश्व॒त्थात्ख॑दि॒राद्ध॒वात्।  
-भ॒द्रान्न्य॒ग्रोधा॑त्प॒र्णात्सा न॒ एह्य॑रुन्धति ॥
+भद्रा᳓त् प्लक्षा᳓न् नि᳓स् तिष्ठस्य् अश्वत्था᳓त् खदिरा᳓द् धवा᳓त् ।  
+भद्रा᳓न् न्यग्रो᳓धात् पर्णा᳓त् सा᳓ न ए᳓ह्य् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -540,15 +540,15 @@ Thou springest from blest Plaxa, or Asvattha, Dhava, Khadira, Parna, or blest Ny
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/06_hiraNyavarNe_subhage.md">
-<details open><summary><h3>०६ हिरण्यवर्णे सुभगे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ हिरण्यवर्णे सुभगे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thou gold-colored, fortunate, sun-colored one, of most wondrous  
 forms; mayest thou go to the hurt (? *rutá*), O relief; relief, verily,  
 by name art thou.
 
-##### Notes
+###### Notes
 *Vapuṣṭame* (p. *vapuḥ-tame*) is quoted as an example under Prāt. ii.  
 83. In **c**, P. reads *ruttám*, and H. (and Bp.?) *ṛtám;* it might be  
 from root *ru* 'cry out': 'come to our call.' Ppp. reads at the  
@@ -561,10 +561,10 @@ beginning *hiraṇyabāhū*, and, for **d**, *se ’maṁ niṣkṛdhi pāuruṣ
 Gold-coloured, bringing happy fate, most lovely, brilliant as the Sun, Mayst thou, O Healing! come unto the fracture: Healing is thy name.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णे॒ सुभ॑गे॒ सूर्य॑वर्णे॒ वपु॑ष्टमे।  
-रु॒तं ग॑च्छासि निष्कृते॒ निष्कृ॑ति॒र्नाम॒ वा अ॑सि ॥
+हि᳓रण्यवर्णे सु᳓भगे सू᳓र्यवर्णे व᳓पुष्टमे ।  
+रुतं᳓ गछासि निष्कृते नि᳓ष्कृतिर् ना᳓म वा᳓ असि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -626,14 +626,14 @@ Gold-coloured, bringing happy fate, most lovely, brilliant as the Sun, Mayst tho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/07_hiraNyavarNe_subhage.md">
-<details open><summary><h3>०७ हिरण्यवर्णे सुभगे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ हिरण्यवर्णे सुभगे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Thou gold-colored, fortunate, vehement (? *śúṣmā*), hairy-bellied  
 one—sister of the waters art thou, O *lākṣā;* the wind was thy soul.
 
-##### Notes
+###### Notes
 *Lākṣā* is not elsewhere met with as name or epithet of a plant: the  
 Anukr. takes it as the principal name: *pūrveṇa* \[*sūktena*\] *lākṣām  
 astāut*. Ppp. reads *yuvate* for *subhage* in **a**. ⌊Cf. Pischel, *Ved.  
@@ -645,10 +645,10 @@ Stud.* i. 178; Bloomfield, ZDMG. xlviii. 574.⌋
 Gold-coloured, bringing happy fate, odorous, hairy-bodied one, The sister of the Waters art thou, Laksha! and thy soul is Wind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णे॒ सुभ॑गे॒ शुष्मे॒ लोम॑शवक्षणे।  
-अ॒पाम॑सि॒ स्वसा॑ लाक्षे॒ वातो॑ हा॒त्मा ब॑भूव ते ॥
+हि᳓रण्यवर्णे सु᳓भगे शु᳓ष्मे लो᳓मशवक्षने ।  
+अपा᳓म् असि स्व᳓सा लाक्षे वा᳓तो हात्मा᳓ बभूव ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -739,15 +739,15 @@ Gold-coloured, bringing happy fate, odorous, hairy-bodied one, The sister of the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/08_silAchI_nAma.md">
-<details open><summary><h3>०८ सिलाची नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ सिलाची नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. *Silācī́* by name—thy father, O goat-brown one, is a maid's son;  
 Yama's horse that is dark brown (*śyāvá*)—with its mouth (? blood?) art  
 thou sprinkled.
 
-##### Notes
+###### Notes
 The first line is translated in accordance with the text as it stands;  
 Grill emends to *kānīnā́ ’jábabhruḥ* ⌊accent, *Gram.* §1268: *ájababhru*  
 could only be vocative⌋. The *pada*-text reads *āsnā́* in **d** ⌊SPP.  
@@ -761,10 +761,10 @@ kānīno ’ta babhrū pitā tava*.
 Silachi is thy name: thy sire, O goat-brown! is a damsel's son. Thou hast been sprinkled by the mouth of Yama's tawny- coloured horse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सि॑ला॒ची नाम॑ कानी॒नोऽज॑बभ्रु पि॒ता तव॑।  
-अश्वो॑ य॒मस्य॒ यः श्या॒वस्तस्य॑ हा॒स्नास्यु॑क्षि॒ता ॥
+सिलाची᳓ ना᳓म कानीनो᳓ ऽजबभ्रु पिता᳓ त᳓व ।  
+अ᳓श्वो यम᳓स्य यः᳓ श्याव᳓स् त᳓स्य हास्ना᳓स्य् उक्षिता᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -852,21 +852,21 @@ Silachi is thy name: thy sire, O goat-brown! is a damsel's son. Thou hast been s
 
 ## ०९ अश्वस्यास्नः सम्पतिता
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/005_lAxA/09_ashvasyAsnaH_sampatitA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓श्वस्यास्नः᳓ सं᳓पतिता सा᳓ वृक्षाँ᳓ अभि᳓ सिष्यदे।  
-सरा᳓ पतत्रिणी भूत्वा᳓ सा᳓ न ए᳓ह्यरुन्धति ॥
+सरा᳓ पतत्रि᳓णी भूत्वा᳓ सा᳓ न ए᳓ह्यरुन्धति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/005_lAxA/09_ashvasyAsnaH_sampatitA.md">
-<details open><summary><h3>०९ अश्वस्यास्नः सम्पतिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अश्वस्यास्नः सम्पतिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Fallen from the horse's mouth, she invaded the trees; having become a  
 winged brook (? *sarā́*), do thou come to us, O *arundhatī́*.
 
-##### Notes
+###### Notes
   
   
   
@@ -889,10 +889,10 @@ says *dviṣaḍbhir ādyaḥ* (i.e. twice six short of 60 verses).
 Issuing from the horse's blood away she glided to the trees. Become a winged water-brook, and come to us, Arundhati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑स्या॒स्नः संप॑तिता॒ सा वृ॒क्षाँ अ॒भि सि॑ष्यदे।  
-स॒रा प॑तत्रिणी भू॒त्वा सा न॒ एह्य॑रुन्धति ॥
+अ᳓श्वस्यास्नः᳓ सं᳓पतिता सा᳓ वृक्षाँ᳓ अभि᳓ सिष्यदे ।  
+सरा᳓ पतत्रि᳓णी भूत्वा᳓ सा᳓ न ए᳓ह्य् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

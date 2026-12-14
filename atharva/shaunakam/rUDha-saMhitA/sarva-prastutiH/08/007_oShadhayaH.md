@@ -51,15 +51,15 @@ A charm to restore a sick man to health
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/01_yA_babhravo.md">
-<details open><summary><h3>०१ या बभ्रवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ या बभ्रवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Those that are brown, and that are bright (śukrá), the red and the  
 spotted, the swarthy, the black herbs—all \[of them\] do we address  
 (*acka-ā-vad*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -67,10 +67,10 @@ spotted, the swarthy, the black herbs—all \[of them\] do we address
 The tawny-coloured, and the pale, the variegated and the red, The dusky-tinted, and the black,--all Plants we summon hither- ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ब॒भ्रवो॒ याश्च॑ शु॒क्रा रोहि॑णीरु॒त पृश्न॑यः।  
-असि॑क्नीः कृ॒ष्णा ओष॑धीः॒ सर्वा॑ अ॒च्छाव॑दामसि ॥
+या᳓ बभ्र᳓वो या᳓श् च शुक्रा᳓ रो᳓हिणीर् उत᳓ पृ᳓श्नयः ।  
+अ᳓सिक्नीः कृष्णा᳓ ओ᳓षधीः स᳓र्वा अछा᳓वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,15 +134,15 @@ The tawny-coloured, and the pale, the variegated and the red, The dusky-tinted, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/02_trAyantAmimaM_puruSham.md">
-<details open><summary><h3>०२ त्रायन्तामिमं पुरुषम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्रायन्तामिमं पुरुषम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let them save (*trā*) this man from the *yákṣma* sent by the  
 gods—the plants of which heaven has been the father, earth the mother,  
 ocean the root.
 
-##### Notes
+###### Notes
 The second half-verse was found above, as iii. 23. 6 **a, b**. This time  
 it is also in Ppp. In **c**, *dyāúṣ* is read by W.I.R.T. We should  
 expect *pū́ruṣam* in **a**.
@@ -153,10 +153,10 @@ expect *pū́ruṣam* in **a**.
 This man let them deliver from Consumption which the Gods have sent. The father of these Herbs was Heaven, their mother Earth, the Sea their root.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्राय॑न्तामि॒मं पुरु॑षं॒ यक्ष्मा॑द्दे॒वेषि॑ता॒दधि॑।  
-यासां॒ द्यौष्पि॒ता पृ॑थि॒वी मा॒ता स॑मु॒द्रो मूलं॑ वी॒रुधां॑ ब॒भूव॑ ॥
+त्रा᳓यन्ताम् इमं᳓ पु᳓रुसं य᳓क्ष्माद् देवे᳓षिताद् अ᳓धि ।  
+या᳓साम् द्यौः᳓ पिता᳓ पृथिवी᳓ माता᳓ समुद्रो᳓ मू᳓लं वीरु᳓धां बभू᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,14 +222,14 @@ This man let them deliver from Consumption which the Gods have sent. The father 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/03_Apo_agram.md">
-<details open><summary><h3>०३ आपो अग्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आपो अग्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Waters \[were\] the beginning, heavenly herbs; they have made  
 disappear from every limb thy sinful (*enasyà*) *yákṣma*.
 
-##### Notes
+###### Notes
 The first pāda is a fragment, in meter and in construction; the omission  
 of *ágram* would fairly rectify both. As in sundry other like cases,  
 most of the mss. read at the end *anīnaśam* (or *-śaṁ*); only P.M.W.  
@@ -241,10 +241,10 @@ have *-śan*.
 The Waters are the best, and heavenly Plants. From every limb of thine have they removed Consumption caused by sin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ अग्रं॑ दि॒व्या ओष॑धयः।  
-तास्ते॒ यक्ष्म॑मेन॒स्य१॒॑मङ्गा॑दङ्गादनीनशन् ॥
+आ᳓पो अ᳓ग्रं दिव्या᳓ ओ᳓षधयः ।  
+ता᳓स् ते य᳓क्ष्मम् एनस्य᳙१म् अ᳓ङ्गादङ्गाद् अनीनशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -305,16 +305,16 @@ The Waters are the best, and heavenly Plants. From every limb of thine have they
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/04_prastRNatI_stambinIrekashungAH.md">
-<details open><summary><h3>०४ प्रस्तृणती स्तम्बिनीरेकशुङ्गाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्रस्तृणती स्तम्बिनीरेकशुङ्गाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The spreading, the bushy, the one-spathed, the extending herbs do I  
 address; those rich in shoots, jointed (*kāṇḍín*), that have spreading  
 branches (*víśākha*); I call for thee the plants that belong to all the  
 gods, formidable, giving life to men.
 
-##### Notes
+###### Notes
 *Viśākha* might also signify 'branchless.' Ppp. reads in **a-b**  
 *ekaśṛn̄gāṣ pradhanvatīr*.
 </details>
@@ -324,10 +324,10 @@ gods, formidable, giving life to men.
 I speak to Healing Herbs spreading, and bushy, to creepers, and to those whose sheath is single, I call for thee the fibrous and the reed-like, and branching. Plants, dear to the Visve Devas, powerful, giving life to men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑स्तृण॒ती स्त॒म्बिनी॒रेक॑शुङ्गाः प्रतन्व॒तीरोष॑धी॒रा व॑दामि।  
-अं॑शु॒मतीः॑ का॒ण्डिनी॒र्या विशा॑खा॒ ह्वया॑मि ते वी॒रुधो॑ वैश्वदे॒वीरु॒ग्राः पु॑रुष॒जीव॑नीः ॥
+प्रस्तृणती᳓ स्तम्बि᳓नीर् ए᳓कशुङ्गाः प्रतन्वती᳓र् ओ᳓षधीर् आ᳓ वदामि ।  
+अंशुम᳓तीः कण्डि᳓नीर् या᳓ वि᳓शाखा ह्व᳓यामि ते वीरु᳓धो वैश्वदेवी᳓र् उग्राः᳓ पुरुषजी᳓वनीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -428,15 +428,15 @@ I speak to Healing Herbs spreading, and bushy, to creepers, and to those whose s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/05_yadvaH_sahaH.md">
-<details open><summary><h3>०५ यद्वः सहः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यद्वः सहः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. What power \[is\] yours, ye powerful ones, \[what\] heroism and what  
 strength \[is\] yours, therewith, O herbs, free ye this man from this  
 *yákṣma;* now (*átho*) do I make a remedy.
 
-##### Notes
+###### Notes
 The last pāda is wanting in Ppp.
 </details>
 
@@ -445,10 +445,10 @@ The last pāda is wanting in Ppp.
 The conquering strength, the power and might which ye, victo- rious Plants, possess, Therewith deliver this man here from this Consumption, O ye Plants: so I prepare the remedy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वः॒ सहः॑ सहमाना वी॒र्यं१॒॑ यच्च॑ वो॒ बल॑म्।  
-तेने॒मम॒स्माद्यक्ष्मा॒त्पुरु॑षं मुञ्चतौषधी॒रथो॑ कृणोमि भेष॒जम् ॥
+य᳓द् वः स᳓हः सहमाना वीर्यं᳙१ य᳓च् च वो ब᳓लम् ।  
+ते᳓नेम᳓म् अस्मा᳓द् य᳓क्ष्मात् पु᳓रुषं मुञ्चतौषधीर् अ᳓थो कृणोमि भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -518,15 +518,15 @@ The conquering strength, the power and might which ye, victo- rious Plants, poss
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/06_jIvalAM_naghAriShAm.md">
-<details open><summary><h3>०६ जीवलां नघारिषाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ जीवलां नघारिषाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The lively, by-no-means-harming, living herb, the non-obstructing,  
 up-guiding, flourishing (? *puṣyá*) one, rich in sweets, do I call  
 hither, for this man's freedom from harm.
 
-##### Notes
+###### Notes
 Compare 2. 6, with which this agrees in the first two pādas and in most  
 of the last two. The mss. again are much at variance as to the reading  
 of *naghāriṣā́m;* Bp.P.M.p.m.E.p.m.O. read ⌊Bp. with *-ghā-*⌋  
@@ -541,10 +541,10 @@ plant.
 The living Plant that giveth life, that driveth malady away, Arundhatr, the rescuer, strengthening, rich a sweets I call, to free this man from scath and harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॑व॒लां न॑घारि॒षां जी॑व॒न्तीमोष॑धीम॒हम्।  
-अ॑रुन्ध॒तीमु॒न्नय॑न्तीं पु॒ष्पां मधु॑मतीमि॒ह हु॑वे॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+जीवलां᳓ नघारिषां᳓ जीवन्ती᳓म् ओ᳓षधीम् अह᳓म् ।  
+अरुन्धती᳓म् उन्न᳓यन्तीं पुष्पा᳓म् म᳓धुमतीम् इह᳓ हुवे ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -608,14 +608,14 @@ The living Plant that giveth life, that driveth malady away, Arundhatr, the resc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/07_ihA_yantu.md">
-<details open><summary><h3>०७ इहा यन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इहा यन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let the forethoughtful ones come hither, allies (*medín*) of my spell  
 (*vácas*), that we may make this man pass forth out of difficulty.
 
-##### Notes
+###### Notes
 Read *medínīr* in **b** (two accent-signs slipped out of place  
 leftward).
 </details>
@@ -625,10 +625,10 @@ leftward).
 Hitherward let the sapient come, the friendly sharers o f my speech. That we may give this man relief and raise him from his evil plight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हा य॑न्तु॒ प्रचे॑तसो मे॒दिनी॒र्वच॑सो॒ मम॑।  
-यथे॒मं पा॒रया॑मसि॒ पुरु॑षं दुरि॒तादधि॑ ॥
+इहा᳓ यन्तु प्र᳓चेतसो मेदि᳓नीर् व᳓चसो म᳓म ।  
+य᳓थेमं᳓ पार᳓यामसि पु᳓रुषं दुरिता᳓द् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -692,14 +692,14 @@ Hitherward let the sapient come, the friendly sharers o f my speech. That we may
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/08_agnerghAso_apAm.md">
-<details open><summary><h3>०८ अग्नेर्घासो अपाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अग्नेर्घासो अपाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Food of fire, embryo of the waters, they that grow up renewed, fixed,  
 thousand-named—be they remedial \[when\] brought.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -707,10 +707,10 @@ thousand-named—be they remedial \[when\] brought.
 Germ of the Waters, Agni's food, Plants ever growing fresh and new, Sure, healing, bearing thousand names, let them be all collected here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेर्घा॒सो अ॒पां गर्भो॒ या रोह॑न्ति॒ पुन॑र्णवाः।  
-ध्रु॒वाः स॒हस्र॑ना॒म्नीर्भे॑ष॒जीः स॒न्त्वाभृ॑ताः ॥
+अग्ने᳓र् घासो᳓ अपां᳓ ग᳓र्भो या᳓ रो᳓हन्ति पु᳓नर्णवाः ।  
+ध्रुवाः᳓ सह᳓स्रनाम्नी᳓र् भेषजीः᳓ सन्त्व् आ᳓भृताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -773,14 +773,14 @@ Germ of the Waters, Agni's food, Plants ever growing fresh and new, Sure, healin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/09_avakolbA_udakAtmAna.md">
-<details open><summary><h3>०९ अवकोल्बा उदकात्मान ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अवकोल्बा उदकात्मान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Wrapped in *ávakā*, water-natured, let the herbs, sharp-horned,  
 thrust away difficulty.
 
-##### Notes
+###### Notes
 Literally, 'having the *avakā* as fœtal envelop.'
 </details>
 
@@ -789,10 +789,10 @@ Literally, 'having the *avakā* as fœtal envelop.'
 Let Plants whose soul is water, girt with Avakas, piercing with their sharp horns expel the malady.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒वको॑ल्बा उ॒दका॑त्मान॒ ओष॑धयः।  
-व्यृ᳡षन्तु दुरि॒तं ती॑क्ष्णशृ॒ङ्ग्यः᳡ ॥
+अव᳓कोल्बा उद᳓कात्मान ओ᳓षधयः ।  
+व्यृ᳙षन्तु दुरितं᳓ तीक्ष्णशृङ्ग्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -869,15 +869,15 @@ Let Plants whose soul is water, girt with Avakas, piercing with their sharp horn
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/10_unmunchantIrvivaruNA_ugrA.md">
-<details open><summary><h3>१० उन्मुञ्चन्तीर्विवरुणा उग्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० उन्मुञ्चन्तीर्विवरुणा उग्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Releasing, free from Varuṇa, formidable, that are poison-spoiling,  
 also *balā́sa*-dispelling, and that are witchcraft-spoiling—let those  
 herbs come hither.
 
-##### Notes
+###### Notes
 'Free from Varuṇa': i.e., doubtless, 'freeing from the bonds of Varuṇa,'  
 with which he visits guilt on the guilty. Ppp. reads in **c-d**  
 *balāsanāśinī rakṣonāśanīṣ kṛtyād-*. Read in our text *kṛtyāduṣaṇīś*  
@@ -889,10 +889,10 @@ with which he visits guilt on the guilty. Ppp. reads in **c-d**
 Strong, antidotes of poison, those releasers, free from Varuna, And those that drive away Catarrh, and those that frustrate magic arts, let all those Plants come hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑न्मु॒ञ्चन्ती॑र्विवरु॒णा उ॒ग्रा या वि॑ष॒दूष॑णीः।  
-अथो॑ बलास॒नाश॑नीः कृत्या॒दूष॑णीश्च॒ यास्ता इ॒हा य॒न्त्वोष॑धीः ॥
+उन्मुञ्च᳓न्तीर् विवरुणा᳓ उग्रा᳓ या᳓ विषदू᳓षनीः ।  
+अ᳓थो बलासना᳓शनीः कृत्यादू᳓षणीश् च या᳓स् ता᳓ इहा᳓ यन्त्व् ओ᳓षधीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -990,14 +990,14 @@ Strong, antidotes of poison, those releasers, free from Varuna, And those that d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/11_apakrItAH_sahIyasIrvIrudho.md">
-<details open><summary><h3>११ अपक्रीताः सहीयसीर्वीरुधो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ अपक्रीताः सहीयसीर्वीरुधो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Let the purchased, very powerful plants that are praised save in  
 this village cow, horse, man, beast.
 
-##### Notes
+###### Notes
 Ppp. prefixes an additional pāda to each half-verse: *śivās te santv  
 oṣadhir apak-;* and *apā sarasvatī jyeṣṭhaṁ trāy-*.
 </details>
@@ -1007,10 +1007,10 @@ oṣadhir apak-;* and *apā sarasvatī jyeṣṭhaṁ trāy-*.
 Let purchased Plants of mightier power, Plants that are praised for excellence. Here in this village safely keep cattle and horses, man and beast.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपक्री॒ताः सही॑यसीर्वी॒रुधो॒ या अ॒भिष्टु॑ताः।  
-त्राय॑न्ताम॒स्मिन्ग्रामे॒ गामश्वं॒ पुरु॑षं प॒शुम् ॥
+अपक्रीताः᳓ स᳓हीयसीर् वीरु᳓धो या᳓ अभि᳓ष्टुताः ।  
+त्रा᳓यन्ताम् अस्मि᳓न् ग्रा᳓मे गा᳓म् अ᳓श्वं पु᳓रुषं पशु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1073,17 +1073,17 @@ Let purchased Plants of mightier power, Plants that are praised for excellence. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/12_madhumanmUlaM_madhumadagramAsAm.md">
-<details open><summary><h3>१२ मधुमन्मूलं मधुमदग्रमासाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ मधुमन्मूलं मधुमदग्रमासाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Rich in sweets the root, rich in sweets the tip of them, rich in  
 sweets was the middle of the plants; rich in sweets the leaf, rich in  
 sweets the flower of them; partaking of sweet, a drink of nectar  
 (*amṛ́ta*), let them milk out ghee, food, with milk (*gó-*) as chief  
 (*-purogavá*).
 
-##### Notes
+###### Notes
 The mss. (except D. and R.s.m.?) agree in the unmotived accent *babhū́va*  
 at end of **b**. Ppp. has instead *balena;* also, for *sambhaktās,  
 sambhūtās* 'originated,' which is easier.
@@ -1094,10 +1094,10 @@ sambhūtās* 'originated,' which is easier.
 Sweet is their root, sweet are these Plants' top branches, sweet also is their intermediate portion; Sweet is their foliage, and sweet their blossom, combined with sweetness is their taste of Amrit: food, fatness let them yield, with kine preceding.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑म॒न्मूलं॒ मधु॑म॒दग्र॑मासां॒ मधु॑म॒न्मध्यं॑ वी॒रुधां॑ बभूव।  
-मधु॑मत्प॒र्णं मधु॑म॒त्पुष्प॑मासां॒ मधोः॒ सम्भ॑क्ता अ॒मृत॑स्य भ॒क्षो घृ॒तमन्नं॑ दुह्रतां॒ गोपु॑रोगवम् ॥
+म᳓धुमन् मू᳓लं म᳓धुमद् अ᳓ग्रम् आसाम् म᳓धुमन् म᳓ध्यं वीरु᳓धां बभूव ।  
+म᳓धुमत् पर्णं᳓ म᳓धुमत् पु᳓ष्पम् आसां म᳓धोः स᳓म्भक्ता अमृ᳓तस्य भक्षो᳓ घृत᳓म् अ᳓न्नं दुह्रतां गो᳓पुरोगवम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1207,14 +1207,14 @@ Sweet is their root, sweet are these Plants' top branches, sweet also is their i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/13_yAvatIH_kiyatIshchemAH.md">
-<details open><summary><h3>१३ यावतीः कियतीश्चेमाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यावतीः कियतीश्चेमाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. However many \[may be\] these herbs upon the earth, let them,  
 thousand-leafed, free me from death, from distress.
 
-##### Notes
+###### Notes
 All the mss. leave *oṣadhīs* unaccented at end of **b**; and most (all  
 save P.M.D.R.T.) accent *-parṇyás* at end of **c**. ⌊Cf. Caland, KZ.  
 xxxi. 265.⌋
@@ -1225,10 +1225,10 @@ xxxi. 265.⌋
 These Plants that grow upon the earth, whate'er their number and their size, Let these with all their thousand leaves free me from Death and misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीः॒ किय॑तीश्चे॒माः पृ॑थि॒व्यामध्योष॑धीः।  
-ता मा॑ सहस्रप॒र्ण्यो᳡ मृ॒त्योर्मु॑ञ्च॒न्त्वंह॑सः ॥
+या᳓वतीः कि᳓यतीश् चेमाः᳓ पृथिव्या᳓म् अ᳓ध्य् ओ᳓षधीः ।  
+ता᳓ मा सहस्रपर्ण्यो᳙ मृत्यो᳓र् मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1319,14 +1319,14 @@ These Plants that grow upon the earth, whate'er their number and their size, Let
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/14_vaiyAghro_maNirvIrudhAm.md">
-<details open><summary><h3>१४ वैयाघ्रो मणिर्वीरुधाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ वैयाघ्रो मणिर्वीरुधाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Let the tigerish amulet of plants, saving, protecting from  
 imprecation, smite far away from us diseases \[and\] all demons.
 
-##### Notes
+###### Notes
 The *pada*-text reads *sárvā* (not *sárvāḥ*) in **c**, and the  
 translation follows it. Ppp. has *vyāghro* in **a**, and *asmāt* at the  
 end. *Adhi* in **d** is redundant in respect both to sense and to meter.
@@ -1337,10 +1337,10 @@ end. *Adhi* in **d** is redundant in respect both to sense and to meter.
 May the Plants' Tiger-amulet, protective, guardian from the curse, Beat off the brood of demons, drive all maladies afar from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वैया॑घ्रो म॒णिर्वी॒रुधां॒ त्राय॑माणोऽभिशस्ति॒पाः।  
-अमी॑वाः॒ सर्वा॒ रक्षां॒स्यप॑ ह॒न्त्वधि॑ दू॒रम॒स्मत् ॥
+वै᳓याघ्रो मणि᳓र् वीरु᳓धां त्रा᳓यमानो ऽभिशस्तिपाः᳓ ।  
+अ᳓मीवाः स᳓र्वा र᳓क्षांस्य् अ᳓प हन्त्व् अ᳓धि दूर᳓म् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1404,15 +1404,15 @@ May the Plants' Tiger-amulet, protective, guardian from the curse, Beat off the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/15_siMhasyeva_stanathoH.md">
-<details open><summary><h3>१५ सिंहस्येव स्तनथोः ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ सिंहस्येव स्तनथोः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. As at the roaring of a lion do they quake; as at fire do they  
 tremble at \[the herbs when\] brought; let the *yákṣma* of kine, of men,  
 go driven by the plants beyond navigable streams.
 
-##### Notes
+###### Notes
 The usual expression is 'beyond ninety-nine' such streams. Ppp. reads  
 *oṣadhīnām* for *saṁ vijante* in **a**. ⌊Over "quake" W. interlines  
 "shrink with fear." He would probably have changed it to "they are all  
@@ -1424,10 +1424,10 @@ in a tremble," as in v. 21. 4, 6.⌋
 Before the gathered Plants they fly and scatter, as though a lion's roar or fire dismayed them. Expelled by Plants, let men's and kine's Consumption pass from us to the navigable rivers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिंह॑स्येव स्त॒नथोः॒ सं वि॑जन्ते॒ऽग्नेरि॑व विजन्ते॒ आभृ॑ताभ्यः।  
-गवां॒ यक्ष्मः॒ पुरु॑षाणां वी॒रुद्भि॒रति॑नुत्तो ना॒व्या᳡ एतु स्रो॒त्याः ॥
+सिं᳓हस्येव स्तन᳓थोः सं᳓ विजन्ते ऽग्ने᳓र् इव विजन्ते आ᳓भृताभ्यः ।  
+ग᳓वां य᳓क्ष्मः पु᳓रुषाणां वीरु᳓द्भिर् अ᳓तिनुत्तो नाव्या᳙ एतु स्रोत्याः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1523,14 +1523,14 @@ Before the gathered Plants they fly and scatter, as though a lion's roar or fire
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/16_mumuchAnA_oShadhayo-gnervaishvAnarAdadhi.md">
-<details open><summary><h3>१६ मुमुचाना ओषधयोऽग्नेर्वैश्वानरादधि ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ मुमुचाना ओषधयोऽग्नेर्वैश्वानरादधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The herbs, becoming freed from Agni Vāiśvānara—go ye stretching over  
 the earth, \[ye\] whose king is the forest-tree.
 
-##### Notes
+###### Notes
 We should expect vocatives instead of nominatives in the first line.
 </details>
 
@@ -1539,10 +1539,10 @@ We should expect vocatives instead of nominatives in the first line.
 Emancipated from the sway of Agni, of Vaisvanara, go, covering the earth, ye Plants whose ruler is Vanaspati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॑मुचा॒ना ओष॑धयो॒ऽग्नेर्वै॑श्वान॒रादधि॑।  
-भूमिं॑ सन्तन्व॒तीरि॑त॒ यासां॒ राजा॒ वन॒स्पतिः॑ ॥
+मुमुचाना᳓ ओ᳓षधयो ऽग्ने᳓र् वैश्वानरा᳓द् अ᳓धि ।  
+भू᳓मिं संतवती᳓र् इत या᳓सां रा᳓जा व᳓नस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1612,14 +1612,14 @@ Emancipated from the sway of Agni, of Vaisvanara, go, covering the earth, ye Pla
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/17_yA_rohantyAngirasIH.md">
-<details open><summary><h3>१७ या रोहन्त्याङ्गिरसीः ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ या रोहन्त्याङ्गिरसीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. They who, belonging to the An̄girases, grow on mountains and on  
 plains—let those herbs, rich in milk, propitious, be weal to our heart.
 
-##### Notes
+###### Notes
 In Ppp. this verse follows our vs. 19. ⌊Ppp. inserts after **b**  
 *vírudho viśvabheṣajīs*, and continues *tā no mayasvatīś śivāḥ: o. s. ś.  
 h.*⌋
@@ -1630,10 +1630,10 @@ h.*⌋
 May these be pleasant to our heart, auspicious, rich in store of milk, These Plants of the Angirases which grow on mountains and on plains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या रोह॑न्त्याङ्गिर॒सीः पर्व॑तेषु स॒मेषु॑ च।  
-ता नः॒ पय॑स्वतीः शि॒वा ओष॑धीः सन्तु॒ शं हृ॒दे ॥
+या᳓ रो᳓हन्त्य् आङ्गिरसीः᳓ प᳓र्वतेषु समे᳓षु च ।  
+ता᳓ नः प᳓यस्वतीः शिवा᳓ ओ᳓षधीः सन्तु शं᳓ हृदे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1698,15 +1698,15 @@ May these be pleasant to our heart, auspicious, rich in store of milk, These Pla
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/18_yAshchAhaM_veda.md">
-<details open><summary><h3>१८ याश्चाहं वेद ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ याश्चाहं वेद ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Both what plants I know, and what I see with the eye, the unknown  
 and what we are acquainted with, and those in which we know what is  
 brought together—
 
-##### Notes
+###### Notes
 That is, probably, their collected or concentrated virtue. Ppp. reads in  
 **c** *janīmasi* for *jānīmaś ca.* ⌊We might render *ájñātās* by 'what  
 we are not acquainted with,' to correspond with W's version of  
@@ -1718,10 +1718,10 @@ we are not acquainted with,' to correspond with W's version of
 The Plants I know myself, the plants that with mine eye I look upon, Plants yet unknown, and those we know, wherein we find that power is stored,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याश्चा॒हं वेद॑ वी॒रुधो॒ याश्च॒ पश्या॑मि॒ चक्षु॑षा।  
-अज्ञा॑ता जानी॒मश्च॒ या यासु॑ वि॒द्म च॒ संभृ॑तम् ॥
+या᳓श् चाहं᳓ वे᳓द वीरु᳓धो या᳓श् च प᳓श्यामि च᳓क्षुषा ।  
+अ᳓ज्ञाता जानीम᳓श् च या᳓ या᳓सु विद्म᳓ च सं᳓भृतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1789,14 +1789,14 @@ The Plants I know myself, the plants that with mine eye I look upon, Plants yet 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/19_sarvAH_samagrA.md">
-<details open><summary><h3>१९ सर्वाः समग्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ सर्वाः समग्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Let all the entire herbs note (*budh*) my spell (*vácas*), that we  
 may make this man pass forth out of difficulty.
 
-##### Notes
+###### Notes
 Ppp. omits the second half-verse; it is identical with 7 **c, d**,  
 above.
 </details>
@@ -1806,10 +1806,10 @@ above.
 Let all the congregated Plants attend and mark mine utterance, That we may rescue this man here and save him from severe distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वाः॑ सम॒ग्रा ओष॑धी॒र्बोध॑न्तु॒ वच॑सो॒ मम॑।  
-यथे॒मं पा॒रया॑मसि॒ पुरु॑षं दुरि॒तादधि॑ ॥
+स᳓र्वाः समग्रा᳓ ओ᳓षधीर् बो᳓धन्तु व᳓चसो म᳓म ।  
+य᳓थेमं᳓ पार᳓यामसि पु᳓रुषम् दुरिता᳓द् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1872,14 +1872,14 @@ Let all the congregated Plants attend and mark mine utterance, That we may rescu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/20_ashvattho_darbho.md">
-<details open><summary><h3>२० अश्वत्थो दर्भो ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अश्वत्थो दर्भो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The *aśvatthá*, the *darbhá*, *sóma* king of plants, immortal  
 oblation—rice and barley \[are\] remedial, immortal sons of heaven.
 
-##### Notes
+###### Notes
 Ppp. reads *yavasya bheṣajo* in **c**.
 </details>
 
@@ -1888,10 +1888,10 @@ Ppp. reads *yavasya bheṣajo* in **c**.
 Asvattha, Darbha, King of Plants, is Soma, deathless sacrifice Barley and Rice are healing balms, the sons of Heaven who never die.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो द॒र्भो वी॒रुधां॒ सोमो॒ राजा॒मृतं॑ ह॒विः।  
-व्री॒हिर्यव॑श्च भेष॒जौ दि॒व॒स्पु॒त्रावम॑र्त्यौ ॥
+अश्वत्थो᳓ दर्भो᳓ वीरु᳓धां सो᳓मो रा᳓जामृ᳓तं हविः᳓ ।  
+व्रीहि᳓र् य᳓वश् च भेषजौ᳓ दिव᳓सि पुत्रा᳓व् अ᳓मर्त्यौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1956,14 +1956,14 @@ Asvattha, Darbha, King of Plants, is Soma, deathless sacrifice Barley and Rice a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/21_ujjihIdhve_stanayatyabhikrandatyoShadhIH.md">
-<details open><summary><h3>२१ उज्जिहीध्वे स्तनयत्यभिक्रन्दत्योषधीः ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ उज्जिहीध्वे स्तनयत्यभिक्रन्दत्योषधीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Ye rise up (*ud-hā*); it thunders, it roars at \[you\], O herbs!  
 when, O ye children of the spotted one, Parjanya favors you with seed.
 
-##### Notes
+###### Notes
 With the second half-verse is to be compared RV. v. 83. 4 **c, d**.  
 *Pṛśnimātṛ* is elsewhere epithet only of the Maruts. The accent  
 *abhikrándati* is unmotived ⌊unless, indeed, with Henry, we bring it,  
@@ -1975,10 +1975,10 @@ with *stanáyati*, under the domain of *yadā́*⌋.
 Lift yourselves up, ye Healing Plants, loud is the thunder's crash and roar. When with full flow Parjanya, ye Children of Prisni! blesseth; you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उज्जि॑हीध्वे स्त॒नय॑त्यभि॒क्रन्द॑त्योषधीः।  
-य॒दा वः॑ पृश्निमातरः प॒र्जन्यो॒ रेत॒साव॑ति ॥
+उ᳓ज् जिहीध्वे स्तन᳓यत्य् अभिक्र᳓न्दत्य् ओषधीः ।  
+यदा᳓ वः पृश्निमातरः पर्ज᳓न्यो रे᳓तसा᳓वति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2066,14 +2066,14 @@ Lift yourselves up, ye Healing Plants, loud is the thunder's crash and roar. Whe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/22_tasyAmRtasyemaM_balam.md">
-<details open><summary><h3>२२ तस्यामृतस्येमं बलम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ तस्यामृतस्येमं बलम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Of this *amṛ́ta* we make this man to drink the strength; now do I  
 make a remedy, that he may be one of a hundred years (*-hāyaná*).
 
-##### Notes
+###### Notes
 W. and O.s.m. xkaA. *pārayāmasi* at end of **b**; Ppp. has  
 *phalayāmasi*.
 </details>
@@ -2083,10 +2083,10 @@ W. and O.s.m. xkaA. *pārayāmasi* at end of **b**; Ppp. has
 We give the essence of that stream of nectar of this man to drink: So I prepare a remedy that he may live a hundred years.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒मृत॑स्ये॒मं बलं॒ पुरु॑षं पाययामसि।  
-अथो॑ कृणोमि भेष॒जं यथास॑च्छ॒तहा॑यनः ॥
+त᳓स्यामृ᳓तस्येमं᳓ ब᳓लं पु᳓रुषं पययामसि ।  
+अ᳓थो कृणोमि भेषजं᳓ य᳓था᳓सच् छत᳓हायनः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2175,15 +2175,15 @@ We give the essence of that stream of nectar of this man to drink: So I prepare 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/23_varAho_veda.md">
-<details open><summary><h3>२३ वराहो वेद ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ वराहो वेद ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. The boar knows the plant; the mongoos knows the remedial \[herb\];  
 what ones the serpents, the Gandharvas know, those I call to aid for  
 him.
 
-##### Notes
+###### Notes
 One or two of our mss. (Bp.M. ⌊only one, Bp., if I understand W's  
 Collation-book⌋) read *vīrúdhām* at end of **a**. Ppp. puts *sarpās*  
 after *gandharvās* in **c**, and has for **d** *tā ihā ”yantv oṣadhīḥ*.
@@ -2194,10 +2194,10 @@ after *gandharvās* in **c**, and has for **d** *tā ihā ”yantv oṣadhīḥ*
 Well doth the wild boar know a Plant, the mungoose knows the Healing Herb. I call, to aid this man, the Plants which Serpents and Gandhar- vas know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑रा॒हो वे॑द वी॒रुधं॑ नकु॒लो वे॑द भेष॒जीम्।  
-स॒र्पा ग॑न्ध॒र्वा या वि॒दुस्ता अ॒स्मा अव॑से हुवे ॥
+वराहो᳓ वेद वीरु᳓धं नकुलो᳓ वेद भेषजी᳓म् ।  
+सर्पा᳓ गन्धर्वा᳓ या᳓ विदु᳓स् ता᳓ अस्मा᳓ अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2263,16 +2263,16 @@ Well doth the wild boar know a Plant, the mungoose knows the Healing Herb. I cal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/24_yAH_suparNA.md">
-<details open><summary><h3>२४ याः सुपर्णा ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ याः सुपर्णा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. What \[herbs\] of the An̄girases the eagles \[know\], what heavenly  
 ones the *ragháṭs* know, what ones the birds, the swans know, and what  
 all the winged ones, what herbs the wild beasts know—those I call to aid  
 for him.
 
-##### Notes
+###### Notes
 *Ragháṭ* (which *divyā́s* 'heavenly' might also qualify) is elsewhere  
 unknown; Ppp. reads instead *vagh-*; the major Pet. Lex. suggests  
 emendation ⌊apparently withdrawn in the minor: see *ragháṭ*⌋ to  
@@ -2287,11 +2287,11 @@ intolerable. Cf. JAOS. xix., 2d half, p. 154.⌋
 Plants of Angirases which hawks, celestial Plants which eagles. know; Plants known to swans and lesser fowl, Plants known to all the birds that fly. Plants that are known to sylvan beasts,--I call them all to aid this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः सु॑प॒र्णा आ॑ङ्गिर॒सीर्दि॒व्या या र॒घटो॑ वि॒दुः।  
-वयां॑सि हं॒सा या वि॒दुर्याश्च॒ सर्वे॑ पत॒त्त्रिणः॑।  
-मृ॒गा या वि॒दुरोष॑धी॒स्ता अ॒स्मा अव॑से हुवे ॥
+याः᳓ सुपर्णा᳓ आङ्गिरसी᳓र् दिव्या᳓ या᳓ रघ᳓तो विदुः᳓ ।  
+व᳓यांसि हंसा᳓ या᳓ विदु᳓र् या᳓स् च स᳓र्वे पतत्रि᳓णः ।  
+मृगा᳓ या᳓ विदु᳓र् ओ᳓षधीस् ता᳓ अस्मा᳓ अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2375,15 +2375,15 @@ Plants of Angirases which hawks, celestial Plants which eagles. know; Plants kno
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/25_yAvatInAmoShadhInAM_gAvaH.md">
-<details open><summary><h3>२५ यावतीनामोषधीनां गावः ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ यावतीनामोषधीनां गावः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Of how many herbs the inviolable kine partake (*pra-āś*), of how  
 many the goats and sheep, let so many herbs, being brought, extend  
 protection to thee.
 
-##### Notes
+###### Notes
 Ppp. exchanges the second halves of vss. 25 and 26, and makes *ābhṛtās*  
 and *oṣadhīs* change places.
 </details>
@@ -2393,10 +2393,10 @@ and *oṣadhīs* change places.
 The multitude of herbs whereon the Cows whom none may slaughter feed, all that are food for goats and sheep, So many Plants, brought hitherward, give shelter and defence to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीना॒मोष॑धीनां॒ गावः॑ प्रा॒श्नन्त्य॒घ्न्या याव॑तीनामजा॒वयः॑।  
-ताव॑ती॒स्तुभ्य॒मोष॑धीः॒ शर्म॒ यच्छ॒न्त्वाभृ॑ताः ॥
+या᳓वतीनाम् ओ᳓षधीनां गा᳓वः प्राश्न᳓न्त्य् अघ्न्या᳓ य᳓वतीनाम् अजाव᳓यः ।  
+ता᳓वतीस् तु᳓भ्यम् ओ᳓षधीः श᳓र्म य᳓छन्त्व् आ᳓भृताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2460,14 +2460,14 @@ The multitude of herbs whereon the Cows whom none may slaughter feed, all that a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/26_yAvatIShu_manuShyA.md">
-<details open><summary><h3>२६ यावतीषु मनुष्या ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ यावतीषु मनुष्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. In how many ⌊herbs⌋ human physicians (*bhiṣáj*) know a remedy, so  
 many, all-remedial, do I bring unto thee.
 
-##### Notes
+###### Notes
 Ppp. ⌊see under vs. 25⌋ reads at the end *iti* for *abhi*.
 </details>
 
@@ -2476,10 +2476,10 @@ Ppp. ⌊see under vs. 25⌋ reads at the end *iti* for *abhi*.
 Hitherward unto thee I bring the Plants that cure all maladies, All Plants wherein physicians have discovered health-bestowing power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑तीषु मनु॒ष्या᳡ भेष॒जं भि॒षजो॑ वि॒दुः।  
-ताव॑तीर्वि॒श्वभे॑षजी॒रा भ॑रामि॒ त्वाम॒भि ॥
+या᳓वतीषु मनुष्या᳙ भेषजं᳓ भिष᳓जो विदुः᳓ ।  
+ता᳓वतीर् विश्व᳓भेषजीर् आ᳓ भरामि त्वा᳓म् अभि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2541,15 +2541,15 @@ Hitherward unto thee I bring the Plants that cure all maladies, All Plants where
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/27_puShpavatIH_prasUmatIH.md">
-<details open><summary><h3>२७ पुष्पवतीः प्रसूमतीः ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ पुष्पवतीः प्रसूमतीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Rich in flowers, rich in shoots (*prasū́-*), rich in fruits, also  
 those lacking fruits—like joint mothers, let them milk unto this man in  
 order to his freedom from harm.
 
-##### Notes
+###### Notes
 Ppp. combines *saṁmātarāi ’va* in **c**. The first pāda is nearly  
 identical with RV. x. 97. 3 **b**.
 </details>
@@ -2559,10 +2559,10 @@ identical with RV. x. 97. 3 **b**.
 Let Plants with flower and Plants with bud, the fruitful and the fruitless, all, Like children of one mother, yield their stores for this man's perfeet health.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुष्प॑वतीः प्र॒सूम॑तीः फ॒लिनी॑रफ॒ला उ॒त।  
-सं॑मा॒तर॑ इव दुह्राम॒स्मा अ॑रि॒ष्टता॑तये ॥
+पु᳓ष्पवतीः प्रसू᳓मतीः फलि᳓नीर् अफला᳓ उत᳓ ।  
+संमात᳓र इव दुह्राम् अस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2622,15 +2622,15 @@ Let Plants with flower and Plants with bud, the fruitful and the fruitless, all,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/007_oShadhayaH/28_uttvAhArShaM_panchashalAdatho.md">
-<details open><summary><h3>२८ उत्त्वाहार्षं पञ्चशलादथो ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ उत्त्वाहार्षं पञ्चशलादथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. I have taken thee up out of what has five *śalas*, and also out of  
 what has ten *śalas*, also out of Yama's fetter, out of all offense  
 against the gods.
 
-##### Notes
+###### Notes
   
   
   
@@ -2652,10 +2652,10 @@ says *sa saptamaṁ vṛddhiviṅśatim ṛco ’ṣṭa cā ’parāḥ* (uncle
 From the Five-arrowed, from the Ten-arrowed have I delivered thee, Freed thee from Yama's fetter and from all offence against the Gods,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॑हार्षं॒ पञ्च॑शला॒दथो॒ दश॑शलादु॒त।  
-अथो॒ यम॑स्य॒ पड्वी॑शा॒द्विश्व॑स्माद्देवकिल्बि॒षात् ॥
+उ᳓त् त्वाहार्षं प᳓ञ्चशलाद् अ᳓थो द᳓शशलाद् उत᳓ ।  
+अ᳓थो य᳓मस्य प᳓ड्वीशाद् वि᳓श्वस्माद् देवकिल्बिषा᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

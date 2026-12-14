@@ -46,14 +46,14 @@ A prayer to Lightning, for happiness
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/01_namaste_astu.md">
-<details open><summary><h3>०१ नमस्ते अस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नमस्ते अस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Homage be to thy lightning, homage to thy thunder; homage be to thy  
 bolt (*áśman*), with which thou hurlest at the impious one (*dūḍáś*).
 
-##### Notes
+###### Notes
 The version of this verse in Ppp. xix. is like ours; in xv., **d** reads  
 *yenā dūrāt pradijassasi* (*pratyasyasi?*). The first half-verse is  
 found also in VS. (xxxvi. 21 a, b). The irregular combination *dūḍā́śe*  
@@ -70,10 +70,10 @@ of *áśmane*.
 Homage to thee, the Lightning's flash, homage to thee, the Thunder's roar! Homage to thee, the Stone which thou hurlest against the undevout!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु वि॒द्युते॒ नम॑स्ते स्तनयि॒त्नवे॑।  
-नम॑स्ते अ॒स्त्वश्म॑ने॒ येना॑ दू॒डाशे॒ अस्य॑सि ॥
+न᳓मस् ते अस्तु विद्यु᳓ते न᳓मस् ते स्तनयित्न᳓वे ।  
+न᳓मस् ते अस्त्व् अ᳓श्मने ये᳓ना दूडा᳓शे अ᳓स्यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,15 +138,15 @@ Homage to thee, the Lightning's flash, homage to thee, the Thunder's roar! Homag
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/02_namaste_pravato.md">
-<details open><summary><h3>०२ नमस्ते प्रवतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नमस्ते प्रवतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Homage to thee, child of the height (*pravát*), whence thou gatherest  
 (*sam-ūh*) heat (*tápas*); be merciful to ourselves; do kindness  
 (*máyas*) to our offspring (*toká*).
 
-##### Notes
+###### Notes
 Ppp. has *śaṁ nas* for *máyas* in **d**. The first half-verse forms in  
 VS. (xxxvi. 21 c, d) one verse with our 1 **a, b**; but VS. has ⌊for  
 **a** *námas te bhagavann astu;* and⌋ for **b** *yátaḣ svàḥ samī́hase*  
@@ -160,10 +160,10 @@ reading is corrupt. ⌊Pischel discusses *pravát* (= 'stream') at length,
 Homage to thee, Child of the Flood whence thou collectest fer- vent heat! Be gracious to our bodies, give our children happiness and joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते प्रवतो नपा॒द्यत॒स्तपः॑ स॒मूह॑सि।  
-मृ॒डया॑ नस्त॒नूभ्यो॒ मय॑स्तो॒केभ्य॑स्कृधि ॥
+न᳓मस् ते प्रवतो नपाद् य᳓तस् त᳓पः समू᳓हसि ।  
+मृड᳓या नस् तनू᳓भ्यो म᳓यस् तोके᳓भ्यस् कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -255,15 +255,15 @@ Homage to thee, Child of the Flood whence thou collectest fer- vent heat! Be gra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/03_pravato_napAnnama.md">
-<details open><summary><h3>०३ प्रवतो नपान्नम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रवतो नपान्नम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Child of the height, be homage to thee; homage we pay to thy missile  
 (*hetí*) and heat (*tápus*); we know thy highest abode (*dhā́man*) that  
 is in secret; thou art set as navel within the \[cloud-\]ocean.
 
-##### Notes
+###### Notes
 ⌊The *te* in **b** is superfluous.⌋ Ppp. rectifies the meter of **a** by  
 omitting *eva;* its other pādas are more or less corrupt: *namas te hete  
 tipuṣyāi* in **b** (which ends there); *gandharvo nāma par-* in **c**;  
@@ -276,10 +276,10 @@ verse is scanned by the Anukr. as 12 + 12: 11 + 11 = 46 syllables.
 Yea, homage be to thee, O Offspring of the Flood! Homage we pay to thee, the dart and fiery flame: For well we know thy secret and sublimest home, where thou as central point art buried in the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रव॑तो नपा॒न्नम॑ ए॒वास्तु॒ तुभ्यं॒ नम॑स्ते हे॒तये॒ तपु॑षे च कृण्मः।  
-वि॒द्म ते॒ धाम॑ पर॒मं गुहा॒ यत्स॑मु॒द्रे अ॒न्तर्निहि॑तासि॒ नाभिः॑ ॥
+प्र᳓वतो नपान् न᳓म एवा᳓स्तु तु᳓भ्यं न᳓मस् ते हेत᳓ये त᳓पुषे च कृण्मः ।  
+विद्म᳓ ते धा᳓म परमं᳓ गु᳓हा य᳓त् समुद्रे᳓ अन्त᳓र् नि᳓हितासि ना᳓भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -387,15 +387,15 @@ Yea, homage be to thee, O Offspring of the Flood! Homage we pay to thee, the dar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/013_vidyut/04_yAM_tvA.md">
-<details open><summary><h3>०४ यां त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यां त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou whom all the gods did create, the bold one, ⌊\[the gods\]⌋  
 making an arrow for hurling—do thou, besung in the council (*vidátha*),  
 be merciful to us; to thee as such be homage, O goddess.
 
-##### Notes
+###### Notes
 *Dhṛṣṇum* in **b** might qualify *íṣum* directly. The comm. supplies *he  
 aśane* 'O thunderbolt' as addressed. He reads *mṛla* in **c**. Ppp.  
 reads for **a, b** *yaṁ tvā devā ajanayanta viśveṣāṁ kṛnvānā aśanāya  
@@ -411,10 +411,10 @@ Foy, KZ. xxxiv. 226.⌋
 Thou, Arrow, which the host of Gods created, making it strong and mighty for the shooting, Be gracious, lauded thus, to our assembly. To thee, that Arrow,. be our homage, Goddess!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां त्वा॑ दे॒वा असृ॑जन्त॒ विश्व॒ इषुं॑ कृण्वा॒ना अस॑नाय धृ॒ष्णुम्।  
-सा नो॑ मृड वि॒दथे॑ गृणा॒ना तस्यै॑ ते॒ नमो॑ अस्तु देवि ॥
+यां᳓ त्वा देवा᳓ अ᳓सृजन्त वि᳓श्व इ᳓षुं कृण्वाना᳓ अ᳓सनाय धृष्णु᳓म् ।  
+सा᳓ नो मृड विद᳓थे गृणाना᳓ त᳓स्यै ते न᳓मो अस्तु देवि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

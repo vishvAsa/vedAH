@@ -42,14 +42,14 @@ A protective charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/01_na_tam.md">
-<details open><summary><h3>०१ न तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ न तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. *Yákṣmas* obstruct him not, a curse attains him not, whom the  
 agreeable odor of the healing *gúggulu* attains.
 
-##### Notes
+###### Notes
 All the mss., and SPP., read in **a** *árundhate*, which our text emends  
 to *ar-*; but the form is obviously false; *ā́ rundhate* would be the  
 simplest and easiest change. Ppp. has *yakṣmā ru-* ⌊i.e. *yakṣmāru-*:  
@@ -69,10 +69,10 @@ half-verse.⌋
 Never Consumption, never curse touches the man, Arundhati! Whom the delicious odour of the healing Bdellium penetrates
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न तं यक्ष्मा॒ अरु॑न्धते॒ नैनं॑ श॒पथो॑ अश्नुते।  
-यं भे॑ष॒जस्य॑ गुल्गु॒लोः सु॑र॒भिर्ग॒न्धो अ॑श्नु॒ते ॥
+न᳓ तं᳓ य᳓क्ष्मा अ᳓रुन्धते नै᳓नं शप᳓थो अश्नुते ।  
+यं᳓ भेषज᳓स्य गुल्गुलोः᳓ सुरभि᳓र् गन्धो᳓ अश्नुते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,16 +137,16 @@ Never Consumption, never curse touches the man, Arundhati! Whom the delicious od
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/02_viShvanchastasmAdyaxmA_mRgA.md">
-<details open><summary><h3>०२ विष्वञ्चस्तस्माद्यक्ष्मा मृगा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विष्वञ्चस्तस्माद्यक्ष्मा मृगा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. From him the *yákṣmas* scatter away, like antelopes from a wild  
 beast. If, O *gúggulu*, thou art from the river, or if also from the  
 ocean, the name of both have I taken (*grah*), that this man may be  
 uninjured.
 
-##### Notes
+###### Notes
 There is discordance among the authorities as to the division and  
 numbering of the verses of this hymn. The Anukr. makes three verses,  
 reckoning the last two pādas as third verse, and SPP. follows it,  
@@ -187,10 +187,10 @@ text of the comm. has *’py asi*.⌋ \*⌊But W's P.M.W., *mṛgā́ṁ*.⌋
 Consumptions flee apart from it as from a wild beast fly the deer. If thou, O Bdellium, art produced from Sindhu or hast come from sea, The quality of both have I taken to keep this man unscathed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्व॑ञ्च॒स्तस्मा॒द्यक्ष्मा॑ मृ॒गा अश्वा॑ इवेरते।  
-यद्गु॑ल्गु॒लु सै॑न्ध॒वं यद्वाप्यसि॑ समु॒द्रिय॑म् ॥
+वि᳓ष्वञ्चस् त᳓स्माद् य᳓क्ष्मा मृगा᳓ अ᳓श्वा इवेरते ।  
+य᳓द् गुल्गुलु᳓ सैन्धवं᳓ य᳓द् वा᳓प्य् अ᳓सि समुद्रि᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -254,7 +254,7 @@ Consumptions flee apart from it as from a wild beast fly the deer. If thou, O Bd
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/038_yaxamanAshanam/03_ubhayoragrabhaM_nAmAsmA.md">
-<details open><summary><h3>०३ उभयोरग्रभं नामास्मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उभयोरग्रभं नामास्मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 उ॒भयो॑रग्रभं॒ नामा॒स्मा अ॑रि॒ष्टता॑तये ॥३॥
@@ -265,9 +265,9 @@ Consumptions flee apart from it as from a wild beast fly the deer. If thou, O Bd
 उ॒भयो॑रग्रभं॒ नामा॒स्मा अ॑रि॒ष्टता॑तये ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒भयो॑रग्रभं॒ नामा॒स्मा अ॑रि॒ष्टता॑तये ॥
+उभ᳓योर् अग्रभं ना᳓मास्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

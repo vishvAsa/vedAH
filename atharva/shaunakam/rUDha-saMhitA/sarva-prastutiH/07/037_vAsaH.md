@@ -46,14 +46,14 @@ A nuptial charm to be spoken by the bride
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/037_vAsaH/01_abhi_tvA.md">
-<details open><summary><h3>०१ अभि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अभि त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I bridle (*abhi-dhā*) thee with my Manu-born garment, that thou  
 mayest be wholly mine, mayest not make mention of other women.
 
-##### Notes
+###### Notes
 The comm. explains *manu-* alternatively by *mantreṇa*, and takes  
 *kīrtayās* as = *uccares;* and he supplies *nāmadheyam* as the latter's  
 direct object, governing *anyāsām*. "Manu-born" is a strange epithet for  
@@ -67,10 +67,10 @@ be not too poetic. The second half-verse is nearly identical with 38. 4
 With this my robe, inherited from Manu, I envelop thee, So that thou mayst be all mine own and give no thought to other dames.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॒ मनु॑जातेन॒ दधा॑मि॒ मम॒ वास॑सा।  
-यथाऽसो॒ मम॒ केव॑लो॒ नान्यासां॑ की॒र्तया॑श्च॒न ॥
+अभि᳓ त्वा म᳓नुजातेन द᳓धामि म᳓म वा᳓ससा ।  
+या᳓था᳓ ऽसो म᳓म के᳓वलो ना᳓न्या᳓सां कीर्त᳓याश् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

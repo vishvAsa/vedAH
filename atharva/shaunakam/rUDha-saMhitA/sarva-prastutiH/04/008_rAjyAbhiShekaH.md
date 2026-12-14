@@ -47,15 +47,15 @@ A benediction at the consecration of a King
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/01_bhUto_bhUteShu.md">
-<details open><summary><h3>०१ भूतो भूतेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भूतो भूतेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The being (*bhūtá*) sets milk in beings; he has become the overlord  
 of beings; Death attends (*car*) the royal consecration (*rājasū́ya*) of  
 him; let him, as king, approve this royalty.
 
-##### Notes
+###### Notes
 The meaning is obscure. Very possibly *bhūtá* is taken here in more than  
 one of its senses, by a kind of play upon the word. Weber renders it the  
 first time by "powerful" (*kräftig*), nearly as the comm., whose gloss  
@@ -77,10 +77,10 @@ interpretation. Ppp. reads in **c** *sa te* for *tásya*.
 The Being lays the sap of life in beings: he hath become the sovran Lord of creatures. Death comes to this man's royal consecration: let him as King own and allow this kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तो भू॒तेषु॒ पय॒ आ द॑धाति॒ स भू॒ताना॒मधि॑पतिर्बभूव।  
-तस्य॑ मृ॒त्युश्च॑रति राज॒सूयं॒ स राजा॒ रा॒ज्यमनु॑ मन्यतामि॒दम् ॥
+भूतो᳓ भूते᳓षु प᳓य आ᳓ दधाति स᳓ भूता᳓नाम् अ᳓धिपतिर् बभूव ।  
+त᳓स्य मृत्यु᳓श् चरति राजसू᳓यं स᳓ रा᳓जा अ᳓नु मन्यताम् इदं᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -183,15 +183,15 @@ The Being lays the sap of life in beings: he hath become the sovran Lord of crea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/02_abhi_prehi.md">
-<details open><summary><h3>०२ अभि प्रेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अभि प्रेहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Go forward unto \[it\]; do not long (? *ven*) away, a stern (*ugrá*)  
 corrector (*cettár*), rival-slayer; approach (*ā-sthā*), O increaser of  
 friends; may the gods bless (*adhi-brū*) thee.
 
-##### Notes
+###### Notes
 Found, with vs. 3, in TB. (in ii. 7. 8¹), and also, with the remainder  
 of the hymn, in K. (xxxvii. 9). ⌊It seems to be a reminiscence of the  
 Indra-verse, RV. v. 31. 2, applied, like vs. 3 of this hymn, to the  
@@ -217,10 +217,10 @@ Advance, display your heroism; formidable, mindful, slayer of rivals;
 mount [the chariot], strengthener of friends; the gods have spoken on your behalf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि प्रेहि॒ माप॑ वेन उ॒ग्रश्चे॒त्ता स॑पत्न॒हा।  
-आ ति॑ष्ठ मित्रवर्धन॒ तुभ्यं॑ दे॒वा अधि॑ ब्रुवन् ॥
+अभि᳓ प्रे᳓हि मा᳓प वेन उग्र᳓श् चेत्ता᳓ सपत्नहा᳓ ।  
+आ᳓ तिष्ठ मित्रवर्धन तु᳓भ्यम् देवा᳓ अ᳓धि ब्रुवन् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -350,7 +350,7 @@ mount [the chariot], strengthener of friends; the gods have spoken on your behal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/038/04_AtiShThantaM_pari.md">
-<details open><summary><h3>०३ आतिष्ठन्तं परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आतिष्ठन्तं परि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -446,10 +446,10 @@ viśvárūpaḥ ← viśvárūpa- (nominal stem)
 आ वि॒श्वरू॑पो अ॒मृता॑नि तस्थौ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒तिष्ठ॑न्तं॒ परि॒ विश्वे॑ अभूषं॒ छ्रियं॒ वसा॑नश्चरति॒ स्वरो॑चिः।  
-म॒हत्तद्वृष्णो॒ असु॑रस्य॒ नामा वि॒श्वरू॑पो अ॒मृता॑नि तस्थौ ॥
+आति᳓ष्ठन्तं प᳓रि वि᳓श्वे अभूषं छ्रि᳓यं व᳓सानश् चरति स्व᳓रोचिः ।  
+मह᳓त् त᳓द् वृ᳓ष्णो अ᳓सुरस्य ना᳓मा᳓ विश्व᳓रूपो अमृ᳓तानि तस्थौ ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -875,13 +875,13 @@ Alle umringten ihn, als er den Wagen bestieg. Seine Herrlichkeiten anlegend wand
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Him approaching all waited upon (*pari-bhūṣ*); clothing himself in  
 fortune, he goes about (*car*), having own brightness; great is that  
 name of the virile (*vṛ́ṣan*) Asura; having all forms, he approached  
 immortal things.
 
-##### Notes
+**Notes**
 This is a RV. verse (iii. 38. 4: repeated without variant as VS. xxxiii.  
 22), transferred from Indra to the king; RV. reads, as does Ppp.,  
 *śṛíyas* in **b**. TB. (as above) has *svárocās* at end of **b**, and  
@@ -991,15 +991,15 @@ Sie alle schmückten den, der nun emporstieg [die Sonne]; in Glanz gekleidet wan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/04_vyAghro_adhi.md">
-<details open><summary><h3>०४ व्याघ्रो अधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ व्याघ्रो अधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. A tiger, upon the tiger's \[skin\], do thou stride out unto the great  
 quarters; let all the people (*víśas*) want thee, the waters of heaven,  
 rich in milk.
 
-##### Notes
+###### Notes
 That is, let the rains not desert thee (so the comm. also). This verse  
 and the two following are found, in the same order, in TB. ii. 7. 15³⁻⁴;  
 it puts *ádhi* after *vāiyyāghré* (*sic*) in **a**, reads *śrayasva* in  
@@ -1019,10 +1019,10 @@ As a tiger, step wide upon the tiger-[skin] toward the great quarters;
 let all the clans desire you, [and] the heavenly, rich-milked waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॒घ्रो अधि॒ वैया॑घ्रे॒ वि क्र॑मस्व॒ दिशो॑ म॒हीः।  
-विश॑स्त्वा॒ सर्वा॑ वाञ्छ॒न्त्वापो॑ दि॒व्याः पय॑स्वतीः ॥
+व्याघ्रो᳓ अ᳓धि वै᳓याघ्रे वि᳓ क्रमस्व दि᳓शो महीः᳓ ।  
+वि᳓शस् त्वा स᳓र्वा वाञ्छन्त्व् आ᳓पो दिव्याः᳓ प᳓यस्वतीः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -1151,15 +1151,15 @@ let all the clans desire you, [and] the heavenly, rich-milked waters.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/05_yA_Apo.md">
-<details open><summary><h3>०५ या आपो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ या आपो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The waters of heaven that revel with milk, in the atmosphere or also  
 on the earth—with the splendor of all those waters do I pour upon  
 (*abhi-sic*) thee.
 
-##### Notes
+###### Notes
   
   
   
@@ -1189,10 +1189,10 @@ vigor of the waters of all three worlds.⌋
 Heaven's waters joyous in their milk, the waters of middle air, and those that earth containeth- I with the gathered power and might of all these waters sprinkle thee,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या आपो॑ दि॒व्याः पय॑सा॒ मद॑न्त्य॒न्तरि॑क्ष उ॒त वा॑ पृथि॒व्याम्।  
-तासां॑ त्वा॒ सर्वा॑साम॒पाम॒भि षि॑ञ्चामि॒ वर्च॑सा ॥
+या᳓ आ᳓पो दिव्याः᳓ प᳓यसा म᳓दन्त्य् अन्त᳓रिक्ष उत᳓ वा पृथिव्या᳓म् ।  
+ता᳓सां त्वा स᳓र्वासाम् अपा᳓म् अभि᳓ षिञ्चामि व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1290,15 +1290,15 @@ Heaven's waters joyous in their milk, the waters of middle air, and those that e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/06_abhi_tvA.md">
-<details open><summary><h3>०६ अभि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अभि त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The heavenly waters, rich in milk, have poured upon thee with  
 splendor; that thou be an increaser of friends, so shall Savitar make  
 thee.
 
-##### Notes
+###### Notes
 Instead of our *asiñcan*, SPP. gives, as the reading of all his  
 authorities, *asican*, which is decidedly preferable, and implied in the  
 translation (our Bp. is doubtful; other mss. possibly overlooked at this  
@@ -1313,10 +1313,10 @@ in **c** TB. has *rāṣṭravárdh-,* which is better, and before it
 The heavenly waters rich in milk have sprinkled thee with power and might. To be the gladdener of thy friends. May Savitar so fashion thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॒ वर्च॑सासिच॒न्नापो॑ दि॒व्याः पय॑स्वतीः।  
-यथासो॑ मित्र॒वर्ध॑न॒स्तथा॑ त्वा सवि॒ता क॑रत् ॥
+अभि᳓ त्वा व᳓र्चसासिचन्न् आ᳓पो दिव्याः᳓ प᳓यस्वतीः ।  
+य᳓था᳓सो मित्रव᳓र्धनस् त᳓था त्वा सविता᳓ करत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1374,22 +1374,22 @@ The heavenly waters rich in milk have sprinkled thee with power and might. To be
 
 ## ०७ एना व्याघ्रम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/008_rAjyAbhiShekaH/07_enA_vyAghram.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 एना᳓ व्याघ्रं᳓ परिषस्वजानाः᳓ सिंहं᳓ हिन्वन्ति महते᳓ सौ᳓भगाय।  
-समुद्रं᳓ न सुभु᳓वस्तस्थिवां᳓सं मर्मृज्य᳓न्ते द्वीपि᳓नमप्स्व᳙न्तः᳓ ॥
+समुद्रं᳓ न᳓ सुभु᳓वस्तस्थिवां᳓सं मर्मृज्य᳓न्ते द्वीपि᳓नमप्स्व᳙न्तः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/008_rAjyAbhiShekaH/07_enA_vyAghram.md">
-<details open><summary><h3>०७ एना व्याघ्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ एना व्याघ्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Thus, embracing the tiger, they incite (*hi*) the lion unto great  
 good-fortune; as the well-being ones (*subhū́*) the ocean that stands, do  
 they rub thoroughly down the leopard amid the waters.
 
-##### Notes
+###### Notes
 Found also in TB. (ii. 7. 16⁴) and MS. (ii. 1. 9: besides K.). In **b**,  
 MS. has *mṛjanti* for *hinvanti*, and *dhánāya* (which rectifies the  
 meter) for *sāúbhagāya*. For **c**, MS. has a much less unmanageable  
@@ -1424,10 +1424,10 @@ they urge the lion toward great good fortune;
 like the easily invoked sea standing firm,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ना व्या॒घ्रं प॑रिषस्वजा॒नाः सिं॒हं हि॑न्वन्ति मह॒ते सौभ॑गाय।  
-स॑मु॒द्रं न॑ सु॒भुव॑स्तस्थि॒वांसं॑ मर्मृ॒ज्यन्ते॑ द्वी॒पिन॑म॒प्स्व१॒॑न्तः ॥
+एना᳓ व्याघ्रं᳓ परिषस्वजानाः᳓ सिंहं᳓ हिन्वन्ति महते᳓ सौ᳓भगाय ।  
+समुद्रं᳓ न᳓ सुभु᳓वस् तस्थिवां᳓सं मर्मृज्य᳓न्ते द्वीपि᳓नम् अप्स्व् अ᳙१न्तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

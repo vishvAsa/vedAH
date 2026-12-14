@@ -46,16 +46,16 @@ A hymn of prayer and praise to Indra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/01_indrasya_manmahe.md">
-<details open><summary><h3>०१ इन्द्रस्य मन्महे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रस्य मन्महे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. We reverence Indra; constantly do we reverence him; these  
 praise-hymns (*stoma*) of the Vṛtra-slayer have come unto me; he who  
 goes to the call of the worshiper (*dāśvā́ṅs*), of the well-doer—let him  
 free us from distress.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *indrasya manve śaśvad yasya manvire*, which is  
 better, in both sense and meter. TS. and MS. (agreeing throughout) read  
 *índrasya manve prathamásya prácetasaḥ* in **a**; in **b**, *úpa mā́m upā́  
@@ -69,10 +69,10 @@ addition *śakvarīgarbhā*.
 I think of Indra, only him for ever, fiend-slayer, May these lauds of mine come near him. He cometh to the pious offerer's calling. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य मन्महे॒ शश्व॒दिद॑स्य मन्महे वृत्र॒घ्न स्तोमा॒ उप॑ मे॒म आगुः॑।  
-यो दा॒शुषः॑ सु॒कृतो॒ हव॒मेति॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+इ᳓न्द्रस्य मन्महे श᳓श्वद् इ᳓द् अस्य मन्महे वृत्रघ्न᳓ स्तो᳓मा उ᳓प मेम᳓ आ᳓गुः ।  
+यो᳓ दाशु᳓षः सुकृ᳓तो ह᳓वम् ए᳓ति स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -180,16 +180,16 @@ I think of Indra, only him for ever, fiend-slayer, May these lauds of mine come 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/02_ya_ugrINAmugrabAhuryayuryo.md">
-<details open><summary><h3>०२ य उग्रीणामुग्रबाहुर्ययुर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ य उग्रीणामुग्रबाहुर्ययुर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who, having formidable arms, is repeller (? *yayú*) of the  
 formidable ones (f.); who battered the strength of the Dānavas; by whom  
 are conquered the rivers, by whom the kine—let him free us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *yo ‘graṇāṁ* and omits, *yayus;* and at end of **b**  
 it reads *āsasāda*. The first pāda is full of questionable points, and  
 probably corrupt; the comm. explains *yuyus* (though SPP. says in a note  
@@ -202,10 +202,10 @@ that his text reads *yayus*), and by *yāvayitā pṛthakkartā;* to
 Who with strong arms o'ercame his strong opponents, who broke and crushed the power of the demons, Who won the rivers and the kine in battle. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒ग्रीणा॑मु॒ग्रबा॑हुर्य॒युर्यो दा॑न॒वानां॒ बल॑मारु॒रोज॑।  
-येन॑ जि॒ताः सिन्ध॑वो॒ येन॒ गावः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓ उग्री᳓णाम् उग्र᳓बाहुर् ययु᳓र् यो᳓ दानवा᳓नां ब᳓लम् आरुरो᳓ज ।  
+ये᳓न जिताः᳓ सि᳓न्धवो ये᳓न गा᳓वः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -305,16 +305,16 @@ Who with strong arms o'ercame his strong opponents, who broke and crushed the po
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/03_yashcharShaNipro_vRShabhaH.md">
-<details open><summary><h3>०३ यश्चर्षणिप्रो वृषभः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यश्चर्षणिप्रो वृषभः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who is filler of people (*carṣaṇí-*), bull, heaven-finder  
 (*svarvíd*); for whom the pressing-stones proclaim \[his\] manliness;  
 whose is the sacrifice with seven priests, most intoxicating—let him  
 free us from distress.
 
-##### Notes
+###### Notes
 Ppp. has *carṣaṇi* instead of *vṛṣabhas* in **a**, and, for **c**,  
 *yasyā ’dhvaryus saptahotā mudicyut*. The comm. renders *carṣaṇi-* by  
 *manusya-*.
@@ -325,10 +325,10 @@ Ppp. has *carṣaṇi* instead of *vṛṣabhas* in **a**, and, for **c**,
 Ruler of men, finder of light, the hero: the pressing-stones declare his valour, master. Of sweetest sacrifice with seven Hotars. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑र्षणि॒प्रो वृ॑ष॒भः स्व॒र्विद्यस्मै॒ ग्रावा॑णः प्र॒वद॑न्ति नृ॒म्णम्।  
-यस्या॑ध्व॒रः स॒प्तहो॑ता॒ मदि॑ष्ठः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓श् चर्षणिप्रो᳓ वृषभः᳓ स्वर्वि᳓द् य᳓स्मै ग्रा᳓वाणः प्रव᳓दन्ति नृम्ण᳓म् ।  
+य᳓स्याध्वरः᳓ सप्त᳓होता म᳓दिष्ठः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -426,16 +426,16 @@ Ruler of men, finder of light, the hero: the pressing-stones declare his valour,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/04_yasya_vashAsa.md">
-<details open><summary><h3>०४ यस्य वशास ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यस्य वशास ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whose are cows (*vaśā́*), bulls, oxen; for whom, the heaven-finder,  
 sacrificial posts (*sváru*) are set up; for whom the bright (*śukrá*)  
 \[soma\] purifies itself, adorned with sacred words (*bráhma-*)—let him  
 free us from distress.
 
-##### Notes
+###### Notes
 Ppp. has in **c** *yasmiṅ śukras pravartate*. The comm. explains *vaśā*  
 in **a** as "barren cow" (*vandhyā gāuḥ*), and *svaru* as  
 *yūpāvatakṣaṇaśakala*, used for *yūpa*. ⌊Cf. RV. vi. 16. 47.⌋
@@ -446,10 +446,10 @@ in **a** as "barren cow" (*vandhyā gāuḥ*), and *svaru* as
 The lord of barren cows and bulls and oxen, finder of light for whom the posts are planted, For whom the bright juice flows cleansed by devotion. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ व॒शास॑ ऋष॒भास॑ उ॒क्षणो॒ यस्मै॑ मी॒यन्ते॒ स्वर॑वः स्व॒र्विदे॑।  
-यस्मै॑ शु॒क्रः पव॑ते॒ ब्रह्म॑शुम्भितः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓स्य वशा᳓स ऋषभा᳓स उक्ष᳓णो य᳓स्मै मीय᳓न्ते स्व᳓रवः स्वर्वि᳓दे ।  
+य᳓स्मै शुक्रः᳓ प᳓वते ब्र᳓ह्मशुम्भितः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -515,15 +515,15 @@ The lord of barren cows and bulls and oxen, finder of light for whom the posts a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/05_yasya_juShTim.md">
-<details open><summary><h3>०५ यस्य जुष्टिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्य जुष्टिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He whose enjoyment (*júṣṭi*) the offerers of soma desire; whom,  
 possessed of arrows, men call on in the cattle-raid (*gáviṣṭi*); on whom  
 depends song (? *arká*), on whom force—let him free us from distress.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *iṣuvantam*. Prāt. ii. 23 teaches the form of  
 *gaviṣṭi*. The comm. explains *arkas* as *arcanasādhanabhūto mantraḥ  
 stutaśastrādilakṣaṇaḥ*.
@@ -534,10 +534,10 @@ stutaśastrādilakṣaṇaḥ*.
 Whose favour those desire who offer Soma, whom, arrow-bearer, men invoke in battle, On whom the hymn depends, in whom is power, May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ जुष्टिं॑ सो॒मिनः॑ का॒मय॑न्ते॒ यं हव॑न्त॒ इषु॑मन्तं॒ गवि॑ष्टौ।  
-यस्मि॑न्न॒र्कः शि॑श्रि॒ये यस्मि॒न्नोजः॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓स्य जु᳓ष्टिं सोमि᳓नः काम᳓यन्ते यं᳓ ह᳓वन्त इ᳓षुमन्तं ग᳓विष्टौ ।  
+य᳓स्मिन्न् अर्कः᳓ शिश्रिये᳓ य᳓स्मिन्न् ओ᳓जः स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -629,22 +629,22 @@ Whose favour those desire who offer Soma, whom, arrow-bearer, men invoke in batt
 
 ## ०६ यः प्रथमः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/024_pApamochanam/06_yaH_prathamaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यः᳓ प्रथमः᳓ कर्मकृ᳓त्याय जज्ञे᳓ य᳓स्य वीर्यं᳓ प्र᳓थम᳓स्या᳓नुबुद्धम्।  
+यः᳓ प्रथमः᳓ कर्मकृ᳓त्याय जज्ञे᳓ य᳓स्य वीर्यं᳓ प्रथम᳓स्या᳓नुबुद्धम्।  
 ये᳓नो᳓द्यतो व᳓ज्रोऽभ्या᳓यता᳓हिं स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/06_yaH_prathamaH.md">
-<details open><summary><h3>०६ यः प्रथमः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यः प्रथमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. He who was born first for the doing of deeds; of whom first the  
 heroism was noted; by whom brandished (*ud-yam*) the thunderbolt went at  
 (*abhi-i*) the dragon—let him free us from distress.
 
-##### Notes
+###### Notes
 As in one or two other cases,\* the mss. have in **a** *yajñé* instead  
 of *jajñé;* but one or two of SPP's follow the comm., who reads *jajñé*,  
 as does also Ppp.; and both of the editions give this. In **b** the  
@@ -661,10 +661,10 @@ subject and with acc., Whitney has noted the excellent parallel, RV. i.
 Why was born, first, for active operation, whose valour as the first hath been awakened, Who raised his bolt when he encountered Ahi. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्र॑थ॒मः क॑र्म॒कृत्या॑य ज॒ज्ञे यस्य॑ वी॒र्यं प्रथ॒मस्यानु॑बुद्धम्।  
-येनोद्य॑तो॒ वज्रो॒ऽभ्याय॒ताहिं॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+यः᳓ प्रथमः᳓ कर्मकृ᳓त्याय जज्ञे᳓ य᳓स्य वीर्य᳙म् प्रथम᳓स्या᳓नुबुद्धम् ।  
+ये᳓नो᳓द्यतो व᳓ज्रो ऽभ्या᳓यता᳓हिं स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -756,23 +756,23 @@ Why was born, first, for active operation, whose valour as the first hath been a
 
 ## ०७ यः सङ्ग्रामान्नयति
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/024_pApamochanam/07_yaH_sangrAmAnnayati.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यः᳓ संग्रामा᳓न्नयति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि।  
+यः᳓ संग्रामा᳓न्न᳓यति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि।  
 स्तौ᳓मी᳓न्द्रं नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्वं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/024_pApamochanam/07_yaH_sangrAmAnnayati.md">
-<details open><summary><h3>०७ यः सङ्ग्रामान्नयति ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यः सङ्ग्रामान्नयति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. He who, controlling, leads together hosts (*saṁgrāmá*) for fighting;  
 who mingles (*sam-sṛj*) the possessions (*puṣṭá*) of the two parties—I  
 praise Indra, \[as a\] suppliant I call loudly on \[him\]: let him free  
 us from distress.
 
-##### Notes
+###### Notes
 Ppp. has in **b** *puṣṭyā nas*. TS. and MS. read in **a** (as does also  
 the comm.) the sing. *saṁgrānám*, and they put *yudhé* after *vaśī́;* at  
 end of **b** they give *trayā́ṇi* instead of *dvayā́ni*. The comm. thinks  
@@ -798,10 +798,10 @@ Who wins the battle, who is in control through combat, who unites the three pros
 distressed, I praise Indra, I call upon him repeatedly: may he release us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सं॑ग्रा॒मान्न॑यति॒ सं यु॒धे व॒शी यः पु॒ष्टानि॑ संसृ॒जति॑ द्व॒यानि॑।  
-स्तौमीन्द्रं॑ नाथि॒तो जो॑हवीमि॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+यः᳓ संग्रामा᳓न् न᳓यति सं᳓ युधे᳓ वशी᳓ यः᳓ पुष्टा᳓नि संसृज᳓ति द्वया᳓नि ।  
+स्तौ᳓मी᳓न्द्रं नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्व् अंहसः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -850,6 +850,7 @@ distressed, I praise Indra, I call upon him repeatedly: may he release us from d
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सम्-ग्राम᳓म् (समासस्य पा॰ ६.१.२२३)
 - त्रया᳓णि (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अँ᳓हसः
 </details>

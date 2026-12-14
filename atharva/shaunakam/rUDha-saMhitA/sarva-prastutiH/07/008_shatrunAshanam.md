@@ -46,15 +46,15 @@ Godspeed to a departing traveller
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/008_shatrunAshanam/01_bhadrAdadhi_shreyaH.md">
-<details open><summary><h3>०१ भद्रादधि श्रेयः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भद्रादधि श्रेयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Go thou forth from what is excellent to what is better; be Brihaspati  
 thy forerunner. Then do thou make this man, on the width of this earth,  
 remote from foes, with all his heroes.
 
-##### Notes
+###### Notes
 Literally (**d**) 'having his foes at a distance, having his heroes  
 whole.' The verse occurs also in TS. (i. 2. 3³), śśS. (v. 6. 2), and  
 AśS. (iv. 4. 2), with *abhí* for *ádhi* in **a**, and, as **c, d**,  
@@ -70,10 +70,10 @@ being *triṣṭubh*.
 Go forward on thy way from good to better: Brihaspati pre- cede thy steps and guide thee! Place this man here, within this earth's enclosure, afar from foes with all his men about him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रादधि॒ श्रेयः॒ प्रेहि॒ बृह॒स्पतिः॑ पुरए॒ता ते॑ अस्तु।  
-अथे॒मम॒स्या वर॒ आ पृ॑थि॒व्या आ॒रेश॑त्रुं कृणुहि॒ सर्व॑वीरम् ॥
+भद्रा᳓द् अ᳓धि श्रे᳓यः प्रे᳓हि बृ᳓हस्प᳓तिः पुरएता᳓ ते अस्तु ।  
+अ᳓थेम᳓म् अस्या᳓ व᳓र आ᳓ पृथिव्या᳓ आरे᳓शत्रुं कृणुहि स᳓र्ववीरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

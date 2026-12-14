@@ -46,14 +46,14 @@ A charm for long life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/070_pUrNAyuH/01_indra_jIva.md">
-<details open><summary><h3>०१ इन्द्र जीव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्र जीव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Live, O Indra; live, O Sūrya; live ye, O gods; may I live; may I live  
 my whole life-time.
 
-##### Notes
+###### Notes
 The mss. reads *jī́vās* after *dévās*, and SPP. retains it, false accent  
 and all. The comm. explains it by adding a *bhavata*.
 </details>
@@ -63,10 +63,10 @@ and all. The comm. explains it by adding a *bhavata*.
 Live, Indra. Live Surya. Live, ye Gods. I fain would live. Fain would I live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ जीव॒ सूर्य॒ जीव॒ देवा॒ जीवा॑ जी॒व्यास॑म॒हम्।  
-सर्व॒मायु॑र्जीव्यासम् ॥
+इ᳓न्द्र जी᳓व सू᳓र्य जी᳓व दे᳓वा जी᳓वा जीव्या᳓सम् अह᳓म् ।  
+स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

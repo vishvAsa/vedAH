@@ -46,15 +46,15 @@ A benediction addressed to a newly elected King
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
-<details open><summary><h3>०१ ध्रुवा द्यौर्ध्रुवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ध्रुवा द्यौर्ध्रुवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Fixed \[is\] the sky, fixed the earth, fixed all this world of living  
 beings (*jágat*), fixed these mountains; fixed \[is\] this king of the  
 people (*viśā́m*).
 
-##### Notes
+###### Notes
 RV. varies from this only in the order of pādas, which is **a, c, b,  
 d**. TB. (ii. 4. 2⁸) and ĀpśS. (xiv. 27. 7) follow our order, but have  
 *dhruvā́ ha* for *dhruvā́sas* in **c**; MB. (i. 3. 7) has our **a, b, c**.
@@ -65,10 +65,10 @@ d**. TB. (ii. 4. 2⁸) and ĀpśS. (xiv. 27. 7) follow our order, but have
 Firm is the sky, firm is the earth, and firm is all this living world; Firm are these mountains on their base, and stedfast is this King of men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वा द्यौर्ध्रु॒वा पृ॑थि॒वी ध्रु॒वं विश्व॑मि॒दं जग॑त्।  
-ध्रु॒वासः॒ पर्व॑ता इ॒मे ध्रु॒वो राजा॑ वि॒शाम॒यम् ॥
+ध्रुवा᳓ द्यौ᳓र् ध्रुवा᳓ पृथिवी᳓ ध्रुवं᳓ वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+ध्रुवा᳓सः प᳓र्वता इमे᳓ ध्रुवो᳓ रा᳓जा विशा᳓म् अय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -147,7 +147,7 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/05_dhruvaM_te.md">
-<details open><summary><h3>०२ ध्रुवं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ध्रुवं ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -232,10 +232,10 @@ rāṣṭrám ← rāṣṭrá- (nominal stem)
 ध्रु॒वं त॒ इन्द्र॑श्चा॒ग्निश्च॑ रा॒ष्ट्रं धा॑रयतां ध्रु॒वम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वं ते॒ राजा॒ वरु॑णो ध्रु॒वम्दे॒वो बृह॒स्पतिः॑।  
-ध्रु॒वं त॒ इन्द्र॒श्चाग्निश्च॑ रा॒ष्ट्रं धा॑रयतां ध्रु॒वम् ॥
+ध्रुवं᳓ ते रा᳓जा व᳓रुणो ध्रुव᳓म् देवो᳓ बृ᳓हस्प᳓तिः ।  
+ध्रुवं᳓ त इ᳓न्द्रश् चा᳓ग्नि᳓श् च राष्ट्रं᳓ धारयतां ध्रुव᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -444,11 +444,11 @@ Fest doll König Varuna, fest Gott Brihaspati, fest Indra und Agni deine Herrsch
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Fixed for thee let king Varuṇa, fixed let divine Brihaspati, fixed  
 for thee let both Indra and Agni maintain royalty fixed.
 
-##### Notes
+**Notes**
 The RV. verse differs in no respect from this.
 </details>
 
@@ -499,16 +499,16 @@ Fest mög dir König Varuna, und fest der Gott Brihaspati, Und fest dir Indra, A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/03_dhruvo-chyutaH_pra.md">
-<details open><summary><h3>०३ ध्रुवोऽच्युतः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ध्रुवोऽच्युतः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Fixed, unmoved, do thou slaughter the foes; make them that play the  
 foe fall below \[thee\]; \[be\] all the quarters (*díś*) like-minded,  
 concordant (*sadhryàñc*); let the gathering (*sámiti*) here suit (*kḷp*)  
 thee \[who art\] fixed.
 
-##### Notes
+###### Notes
 With **d** compare v. 19. 15 **c**. The comm. reads *pātayasva* at end  
 of **b**. The last pāda is *jagatī*. The comm. renders *kalpatām* by  
 *samarthā bhavatu*.
@@ -519,10 +519,10 @@ of **b**. The last pāda is *jagatī*. The comm. renders *kalpatām* by
 Firm, never to be shaken, crush thy foemen, under thy feet lay those who strive against thee. One-minded, true to thee be all the regions: faithful to thee, the firm, be this assembly!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वोऽच्यु॑तः॒ प्र मृ॑णीहि॒ शत्रू॑न्छत्रूय॒तोऽध॑रान्पादयस्व।  
-सर्वा॒ दिशः॒ संम॑नसः स॒ध्रीची॑र्ध्रु॒वाय॑ ते॒ समि॑तिः कल्पतामि॒ह ॥
+ध्रुवो᳓ ऽच्युतः प्र᳓ मृणीहि श᳓त्रून् छत्रूयतो᳓ ऽधरान् पादयस्व ।  
+स᳓र्वा दि᳓शः सं᳓मनसः सध्री᳓चीर् ध्रुवा᳓य ते स᳓मितिः कल्पताम् इह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ Invitation to, and praise of Indra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/01_indra_juShasva.md">
-<details open><summary><h3>०१ इन्द्र जुषस्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्र जुषस्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Indra, enjoy thou—drive on;—come, O hero—with thy two bays;—drink  
 of the pressed \[soma\]—intoxicated here—loving the sweet \[draught\],  
 fair one, unto intoxication.
 
-##### Notes
+###### Notes
 Ppp. omits the three interpolations (as Weber reports certain  
 Sūtra-works to assert of the Atharvan texts in general), and reads  
 *indra juṣasva yāhi śūra pibā sutaś śa a madhoś cakāna cārum madathaḥ.*  
@@ -76,10 +76,10 @@ the second half-verse scans as 8 + 11 syllables, instead of 9 + 10.
 Indra, be gracious, drive thou forth, come, Hero, with thy two bay steeds. Taste the libation, hither, enjoying meath and the hymn, come, fair, to the banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ जु॒षस्व॒ प्र व॒हा या॑हि शूर॒ हरि॑भ्याम्।  
-पिबा॑ सु॒तस्य॑ म॒तेरि॒ह म॒धोश्च॑का॒नश्चारु॒र्मदा॑य ॥
+इ᳓न्द्र जुष᳓स्व प्र᳓ वहा᳓ याहि शूर ह᳓रिभ्याम् ।  
+पि᳓बा सुत᳓स्य मते᳓र् इह᳓ मधो᳓श् चकान᳓श् चा᳓रुर् म᳓दाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -146,15 +146,15 @@ Indra, be gracious, drive thou forth, come, Hero, with thy two bay steeds. Taste
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/02_indra_jaTharam.md">
-<details open><summary><h3>०२ इन्द्र जठरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इन्द्र जठरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Indra, \[thy\] belly—like one to be praised—fill thou with the  
 sweet \[draught\]—like the heavens—with this soma—like the sky  
 (*svàr*)—; unto thee have gone the well-voiced intoxications.
 
-##### Notes
+###### Notes
 The omission of this verse in Ppp. is perhaps only an accidental one,  
 due to the scribe. The first interpolation in the other texts is *návyaṁ  
 ná;* to get a sense, Weber boldly emends to *nāvyaṁ na* 'like \[the  
@@ -176,10 +176,10 @@ as 8 + 8: 8 + 10 = 34 syllables.
 O Indra, even as one athirst, fill thee with meath as 'twere from heaven. Sweet-toned, the raptures of this juice have come to thee as to the light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ ज॒ठरं॑ न॒व्यो न पृ॒णस्व॒ मधो॑र्दि॒वो न।  
-अ॒स्य सु॒तस्य॒ स्व॑१र्णोप॑ त्वा॒ मदाः॑ सु॒वाचो॑ अगुः ॥
+इ᳓न्द्र जठ᳓रं नव्यो᳓ न᳓ पृण᳓स्व म᳓धोर् दिवो᳓ न᳓ ।  
+अस्य᳓ सुत᳓स्य स्व᳙१र् णो᳓प त्वा म᳓दाः सुवा᳓चो अगुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -245,15 +245,15 @@ O Indra, even as one athirst, fill thee with meath as 'twere from heaven. Sweet-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/03_indrasturAShANmitro_vRtram.md">
-<details open><summary><h3>०३ इन्द्रस्तुराषाण्मित्रो वृत्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्रस्तुराषाण्मित्रो वृत्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Indra, a swiftly-overcoming friend, who slew Vritra—like moving  
 \[streams\]—, \[who\] split Vala—like Bhṛgu—, who overpowered his foes  
 in the intoxication of soma.
 
-##### Notes
+###### Notes
 The translation follows closely our text, though this, as the other  
 versions show, is badly corrupted in **a, b**, even to the partial  
 effacement of the first interpolation. The others read accordantly:  
@@ -279,10 +279,10 @@ implies the division 9 + 7: 8 + 10 = 34 syllables.
 Swift-conquering Indra, Mitra like, smote, as a Yati, Vritra dead. Like Bhrigu he cleft Vala through, and quelled his foes in Soma's rapturous joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्तुरा॒षाण्मि॒त्रो वृ॒त्रं यो ज॒घान॑ य॒तीर्न।  
-बि॒भेद॑ व॒लं भृगु॒र्न स॑सहे॒ शत्रू॒न्मदे॒ सोम॑स्य ॥
+इ᳓न्द्रस् तुराषा᳓ण् मित्रो᳓ वृत्रं᳓ यो᳓ जघा᳓न यती᳓र् न᳓ ।  
+बिभे᳓द वलं᳓ भृ᳓गुर् न᳓ ससहे श᳓त्रून् म᳓दे सो᳓मस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -349,16 +349,16 @@ Swift-conquering Indra, Mitra like, smote, as a Yati, Vritra dead. Like Bhrigu h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/005_indrasya_vIryANi/04_A_tvA.md">
-<details open><summary><h3>०४ आ त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ आ त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the pressed \[somas\] enter thee, O Indra; fill thy (two)  
 paunches; help, O mighty one! for our prayer (*dhī́*) come to us; hear  
 \[my\] call, enjoy my songs; hither, O Indra, with self-harnessed  
 \[steeds\]; revel here unto great joy.
 
-##### Notes
+###### Notes
 This verse is really, as AśS. plainly shows, made up of two like the  
 preceding three, of five five-syllabled pādas each, but without  
 interpolations. The first half-verse is vs. 5 in AśS., where it reads  
@@ -393,10 +393,10 @@ five-syllabled pādas.
 O Indra, let the juices enter thee. Fill full thy belly, sate thee, mighty one! Let the hymn bring thee. Hear thou my call, accept the song I sing, here, Indra, with thy friends enjoy thyself, to height of rapture.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ विशन्तु सु॒तास॑ इन्द्र पृ॒णस्व॑ कु॒क्षी वि॒ड्ढि श॑क्र धि॒येह्या नः॑।  
-श्रु॒धी हवं॒ गिरो॑ मे जुष॒स्वेन्द्र॑ स्व॒युग्भि॒र्मत्स्वे॒ह म॒हे रणा॑य ॥
+आ᳓ त्वा विशन्तु सुता᳓स इन्द्र पृण᳓स्व कुक्षी᳓ विड्ढि᳓ शक्र धिये᳓ह्य् आ᳓ नः ।  
+श्रुधी᳓ ह᳓वं गि᳓रो मे जुषस्वे᳓न्द्र स्वयु᳓ग्भिर् म᳓त्स्वेह᳓ महे᳓ र᳓णाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -472,7 +472,7 @@ O Indra, let the juices enter thee. Fill full thy belly, sate thee, mighty one! 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/01_indrasya_nu.md">
-<details open><summary><h3>०५ इन्द्रस्य नु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ इन्द्रस्य नु ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -579,10 +579,10 @@ vakṣáṇāḥ ← vakṣáṇā- (nominal stem)
 प्र वक्षणा अभिनत् पर्वतानाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ नु प्रा वो॑चं वी॒र्या॑णि॒ यानि॑ च॒कार॑ प्रथ॒मानि॑ व॒ज्री।  
-अह॒न्नहि॒मन्व॒पस्त॑तर्द॒ प्र व॒क्षणा॑ अभिन॒त्पर्व॑तानाम् ॥
+इ᳓न्द्रस्य नु᳓ प्र᳓ वोचं वीर्या᳙णि या᳓नि चका᳓र प्रथमा᳓नि वज्री᳓ ।  
+अ᳓हन्न् अ᳓हिम् अ᳓नु अप᳓स् ततर्द प्र᳓ वक्ष᳓णा अभिनत् प᳓र्वतानाम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -828,12 +828,12 @@ Des Indra Heldentaten will ich nun verkünden, die ersten, die der Keulenträger
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Now will I proclaim the heroisms of Indra, which first he of the  
 thunderbolt (*vajrín*) did; he slew the dragon (*áhi*); he penetrated to  
 the waters; he split ⌊forth⌋ the bellies (*vakṣáṇā*) of the mountains.
 
-##### Notes
+**Notes**
 Verses 5-7 are RV. 1. 32. 1-3; and found also in TB. (11. 5. 4¹⁻²); vss.  
 5 and 6 further in MS. iv. 14. 13, and vs. 5 in SV. (i. 613): in these  
 texts without any variant from the RV. reading; they all have in 5 **a**  
@@ -929,7 +929,7 @@ Jetzt will ich Indra's Heldenthaten singen, die ersten, die des Blitzes Herr vol
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/02_ahannahiM_parvate.md">
-<details open><summary><h3>०६ अहन्नहिं पर्वते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अहन्नहिं पर्वते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1028,10 +1028,10 @@ samudrám ← samudrá- (nominal stem)
 अञ्ज॑स्समु॒द्रमव॑ जग्मु॒रापः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अह॒न्नहिं॒ पर्व॑ते शिश्रिया॒णं त्वष्टा॑स्मै॒ वज्रं॑ स्व॒र्यं॑ ततक्ष।  
-वा॒श्रा इ॑व धे॒नवः॒ स्यन्द॑माना॒ अञ्जः॑ समु॒द्रमव॑ जग्मु॒रापः॑ ॥
+अ᳓हन्न् अ᳓हिं प᳓र्वते शिश्रियाणं᳓ त्व᳓ष्टास्मै व᳓ज्रं स्वर्यं᳙ ततक्ष ।  
+वाश्रा᳓ इव धेन᳓वः स्य᳓न्दमाना अ᳓ञ्जः समुद्र᳓म् अ᳓व जग्मुर् आ᳓पः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1256,12 +1256,12 @@ Er erschlug den Drachen, der sich auf dem Berge gelagert hatte. Tvastri hatte ih
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. He slew the dragon that had resorted (*śri*) to the mountain;  
 Tvashṭar fashioned for him the whizzing (?) thunderbolt; like lowing  
 kine, flowing (*syand*), at once the waters went down to the ocean.
 
-##### Notes
+**Notes**
 The text is precisely the same as in the other passages. The comm.  
 explains *svaryà* as *suṣṭhu preraṇīya* (from *su* + root *ṛ*), and  
 *tatakṣa* as *tikṣṇaṁ cakāra!*
@@ -1356,7 +1356,7 @@ Er schlug den Drachen, welcher auf dem Berg lag; die Waffe saust, die Tvaschtar 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/032/03_vRShAyamANo_avRNIta_somaM.md">
-<details open><summary><h3>०७ वृषायमाणो अवृणीत ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ वृषायमाणो अवृणीत ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1454,10 +1454,10 @@ prathamajā́m ← prathamajā́- (nominal stem)
 अहन्न् एनं प्रथमजाम् अहीनम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॑षा॒यमा॑णो अवृणीत॒ सोमं॒ त्रिक॑द्रुकेषु अपिबत्सु॒तस्य॑।  
-आ साय॑कं म॒घवा॑दत्त॒ वज्र॒मह॑न्नेनं प्रथम॒जामही॑नाम् ॥
+वृषाय᳓माणो अवृणीत सो᳓मं त्रि᳓कद्रुकेषु अपिबत् सुत᳓स्य ।  
+आ᳓ सा᳓यकं मघ᳓वादत्त व᳓ज्रम् अ᳓हन्न् एनं प्रथमजा᳓म् अ᳓हीनाम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1704,12 +1704,12 @@ Gierig wie ein Stier erwählte er sich den Soma; in den Trikadruka´s trank er v
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Acting like a bull, he chose the soma; he drank of the pressed  
 \[draught\] in the *tríkadrukas;* the bounteous one (*maghávan*) took  
 his missile thunderbolt; he slew that first-born of dragons.
 
-##### Notes
+**Notes**
 RV. (and TB.) combines in **a** *-ṇo ‘vṛṇīta*, and some of the mss.  
 (including our O.) do the same. The comm. understands the *trikadrukas*  
 as the three *abhiplava* days. ⌊For **d**, rather, 'smote him, the  

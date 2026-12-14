@@ -48,7 +48,7 @@ A charm for offspring and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/06_sinIvAli_pRthuShTuke.md">
-<details open><summary><h3>०१ सिनीवालि पृथुष्टुके ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सिनीवालि पृथुष्टुके ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सिनीवाली
@@ -142,10 +142,10 @@ prajā́m ← prajā́- (nominal stem)
 जु॒षस्व॑ ह॒व्यम् [37]  आहु॑तम्प्र॒जान्दे॑वि दिदिड्ढि नः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिनी॑वालि॒ पृथु॑ष्टुके॒ या दे॒वाना॒मसि॒ स्वसा॑।  
-जु॒षस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि दिदिड्ढि नः ॥
+सि᳓नीवालि पृ᳓थुष्टुके या᳓ देवा᳓नाम् अ᳓सि स्व᳓सा ।  
+जुष᳓स्व हव्य᳓म् आ᳓हुतं प्रजां᳓ देवि दिदिड्ढि नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -466,11 +466,11 @@ Sinivali mit breitem Zopfe, die du Schwester der Götter bist, genieße die geop
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. O Sinīvālī, of the broad braids, that art sister of the gods! enjoy  
 thou the offered oblation; appoint us progeny, O goddess.
 
-##### Notes
+**Notes**
 Some of the mss. (including our Bp.P.) wrongly leave *ási* unaccented in  
 **b**. Most of our mss. read *didiḍhḍhi* in **d**, but SPP. reports  
 nothing of the kind from his authorities; Ppp. gives *didiḍhi*. The  
@@ -561,7 +561,7 @@ Breitflechtige Sinīvālī, die du der Götter Schwester bist, Geniess' den darg
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/02/032/07_yA_subAhuH.md">
-<details open><summary><h3>०२ या सुबाहुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ या सुबाहुः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सिनीवाली
@@ -642,10 +642,10 @@ sinīvālyaí ← sinīvālī́- (nominal stem)
 सिनीवाल्यै जुहोतन ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या सु॑बा॒हुः स्व॑ङ्गु॒रिः सु॒षूमा॑ बहु॒सूव॑री।  
-तस्यै॑ वि॒श्पत्न्यै॑ ह॒विः सि॑नीवा॒ल्यै जु॑होतन ॥
+या᳓ सुबाहुः᳓ स्वङ्गुरिः᳓ सुषू᳓मा बहुसू᳓वरी ।  
+त᳓स्यै विश्प᳓त्न्यै हविः᳓ सिनीवाल्यै᳓ जुहोतन ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -720,6 +720,7 @@ sinīvālyaí ← sinīvālī́- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सु-पाणिः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - विश्प᳓त्नियै
 </details>
 
@@ -888,11 +889,11 @@ Sinivali mit schönen Armen, schönen Fingern, die leicht gebärende, viel gebä
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. She that is of good arms, of good fingers, bearing well, giving birth  
 to many—to that Sinīvālī, mistress of the people, offer ye oblation.
 
-##### Notes
+**Notes**
 The verse is RV. ii. 32. 7, without variant (also TS.MS., as above, both  
 with *supāṇís* for *subāhús*). Ppp. reads in **a, b** *suman̄galis  
 suṣumā*.
@@ -985,7 +986,7 @@ Die schön an Fingern, schön an Arm, die leicht gebiert, die viel gebiert, Der 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/046_sinIvAlI/03_yA_vishpatnIndramasi.md">
-<details open><summary><h3>०३ या विश्पत्नीन्द्रमसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ या विश्पत्नीन्द्रमसि ...{Loading}...</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The Queen of the folks, you are Indra’s equal, the goddess with a thousand tresses, coming to us. O wife of Viṣṇu, to you, these offerings \[are\] made. O goddess, urge your husband to be liberal \[towards us\].
@@ -993,12 +994,12 @@ The Queen of the folks, you are Indra’s equal, the goddess with a thousand tre
 
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Who, mistress of the people, art a match for (? *pratī́cī*) Indra,  
 the thousand-braided goddess coming on, to thee, O spouse of Vishṇu, are  
 the oblations given; stir up thy husband, O goddess, unto bestowal.
 
-##### Notes
+###### Notes
 Ppp. reads *viśvatas* (for *viśpatnī*) in **a**, *sahasrastutā* in  
 **b**, and *rādhasā* in **d**. Henry acutely points out that this verse  
 probably belongs to Anumati, who is else left unaddressed in this group  
@@ -1011,10 +1012,10 @@ her.
 Thou who as Queen of men art Indra's equal, a Goddess coming with a thousand tresses, To thee our sacrifices are performed, O Consort of Vishnu Goddess, urge thy Lord to bounty!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या वि॒श्पत्नीन्द्र॒मसि॑ प्र॒तीची॑ स॒हस्र॑स्तुकाभि॒यन्ती॑ दे॒वी।  
-विष्णोः॑ पत्नि॒ तुभ्यं॑ रा॒ता ह॒वींषि॒ पतिं॑ देवि॒ राध॑से चोदयस्व ॥
+या᳓ विश्प᳓त्नी᳓न्द्रम् अ᳓सि प्रती᳓ची सह᳓स्रस्तुकाभिय᳓न्ती देवी᳓ ।  
+वि᳓ष्णोः पत्नि तु᳓भ्यं राता᳓ हवीं᳓षि प᳓तिं देवि रा᳓धसे चोदयस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

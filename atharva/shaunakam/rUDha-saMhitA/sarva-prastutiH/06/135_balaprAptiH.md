@@ -41,15 +41,15 @@ Translated: Griffith, i. 321.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/01_yadashnAmi_balam.md">
-<details open><summary><h3>०१ यदश्नामि बलम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदश्नामि बलम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. When (*yát*) I eat, I make strength; thus do I take the thunderbolt,  
 cutting to pieces (*śat*) the shoulders of him yonder, as Cachīpati of  
 Vritra.
 
-##### Notes
+###### Notes
 *Skandhá* 'shoulder' is always plural ⌊in AV.⌋, and so is not precisely  
 equivalent to the word used to render it. Ppp. has for **b**, *vajram  
 anupātayati*. Pāda **b** is deficient unless we read *va-jṛ-am*.
@@ -60,10 +60,10 @@ anupātayati*. Pāda **b** is deficient unless we read *va-jṛ-am*.
 Whate'er I eat I turn to strength, and thus I grasp the Thunder- bolt, Rending the shoulders of that man as Indra shattered Vritra's neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒श्नामि॒ बलं॑ कुर्व इ॒त्थं वज्र॒मा द॑दे।  
-स्क॒न्धान॒मुष्य॑ शा॒तय॑न्वृ॒त्रस्ये॑व॒ शची॒पतिः॑ ॥
+य᳓द् अश्ना᳓मि ब᳓लं कुर्व इत्थं᳓ व᳓ज्रम् आ᳓ ददे ।  
+स्कन्धा᳓न् अमु᳓ष्य शात᳓यन् वृत्र᳓स्येव श᳓चीप᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -155,14 +155,14 @@ Whate'er I eat I turn to strength, and thus I grasp the Thunder- bolt, Rending t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/02_yatpibAmi_sam.md">
-<details open><summary><h3>०२ यत्पिबामि सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यत्पिबामि सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. When I drink, I drink up, an up-drinker like the ocean; drinking up  
 the breath of him yonder, we drink him up.
 
-##### Notes
+###### Notes
 Ppp. combines *samudrāi ’va* in **b**, and reads, in **c, d**, *saṁpivāṁ  
 saṁpivāmy ahaṁ pivā*.
 </details>
@@ -172,10 +172,10 @@ saṁpivāmy ahaṁ pivā*.
 I drink together what I drink, even as the sea that swallows all. Drinking the life-breath of that man, we drink that man and swallow him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पिबा॑मि॒ सं पि॑बामि समु॒द्र इ॑व संपि॒बः।  
-प्रा॒णान॒मुष्य॑ सं॒पाय॒ सं पि॑बामो अ॒मुं व॒यम् ॥
+य᳓त् पि᳓बामि सं᳓ पिबामि समुद्र᳓ इव संपिबः᳓ ।  
+प्राणा᳓न् अमु᳓ष्य संपा᳓य सं᳓ पिबामो अमुं᳓ वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,21 +232,21 @@ I drink together what I drink, even as the sea that swallows all. Drinking the l
 
 ## ०३ यद्गिरामि सम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/135_balaprAptiH/03_yadgirAmi_sam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓द्गि᳓रामि सं᳓ गि᳓रामि समुद्र᳓ इव संगिरः᳓।  
+य᳓द्गि᳓रामि सं᳓ गिरामि समुद्र᳓ इव संगिरः᳓।  
 प्राणा᳓नमु᳓ष्य संगी᳓र्य सं᳓ गिरामो अमुं᳓ वय᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/135_balaprAptiH/03_yadgirAmi_sam.md">
-<details open><summary><h3>०३ यद्गिरामि सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यद्गिरामि सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. When I swallow, I swallow up, a swallower-up like the ocean;  
 swallowing up the breath of him yonder, we swallow him up.
 
-##### Notes
+###### Notes
 Ppp. reads, for **c, d**, *prāṇam amuṣya saṁgiraṁ saṁgirāmy ahaṁ giraṁ*.  
 The accent *gírāmi* in our text is doubtless wrong (read *girā́mi*), but  
 it is read by all the authorities, and accordingly is adopted in both  
@@ -258,10 +258,10 @@ editions.
 Whate'er I eat I swallow up, even as the sea that swallows all. Swallowing that man's vital breath, we swallow him completely up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्गिरा॑मि॒ सं गिरा॑मि समु॒द्र इ॑व संगि॒रः।  
-प्रा॒णान॒मुष्य॑ सं॒गीर्य॒ सं गि॑रामो अ॒मुं व॒यम् ॥
+य᳓द् गि᳓रामि सं᳓ गिरामि समुद्र᳓ इव संगिरः᳓ ।  
+प्राणा᳓न् अमु᳓ष्य संगी᳓र्य सं᳓ गिरामो अमु᳓म् वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

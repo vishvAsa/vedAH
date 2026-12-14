@@ -41,15 +41,15 @@ Translated: Ludwig, p. 442; Griffith, i. 310.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/01_yadadIvyannRNamahaM_kRNomyadAsyannagna.md">
-<details open><summary><h3>०१ यददीव्यन्नृणमहं कृणोम्यदास्यन्नग्न ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यददीव्यन्नृणमहं कृणोम्यदास्यन्नग्न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. If (*yát*), not playing, I make debt, also, O Agni, promise  
 (*sam-gṛ*) not intending to give, may Vāiśvānara, our best over-ruler,  
 verily lead us up to the world of the well-done.
 
-##### Notes
+###### Notes
 Ppp. puts *aham* before *ṛṇam* in **a**, and reads *urum* for *ud it* in  
 **d**. The first half-verse has correspondents in TB. (iii. 7. 12³) and  
 TA. (ii. 4. 1¹). In **a**, TB. reads *cakā́ra* and TA. *babhū́va* for  
@@ -63,10 +63,10 @@ TA. (ii. 4. 1¹). In **a**, TB. reads *cakā́ra* and TA. *babhū́va* for
 The debt which I incur, not gaming, Agni! and, not intending to repay, acknowledge, That may Vaisvanara, the best, our sovran, carry away into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यददी॑व्यन्नृ॒णम॒हं कृ॒णोम्यदा॑स्यन्नग्न उ॒त सं॑गृ॒णामि॑।  
-वै॑श्वान॒रो नो॑ अधि॒पा वसि॑ष्ठ॒ उदिन्न॑याति सुकृ॒तस्य॑ लो॒कम् ॥
+य᳓द् अ᳓दीव्यन्न् ऋण᳓म् अहं᳓ कृणो᳓म्य् अ᳓दास्यन्न् अग्ने उत᳓ संगृणा᳓मि ।  
+वैश्वानरो᳓ नो अधिपा᳓ व᳓सिष्ठ उ᳓द् इ᳓न् नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -168,15 +168,15 @@ The debt which I incur, not gaming, Agni! and, not intending to repay, acknowled
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/02_vaishvAnarAya_prati.md">
-<details open><summary><h3>०२ वैश्वानराय प्रति ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वैश्वानराय प्रति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I make it known to Vāiśvānara, if \[there is on my part\] promise of  
 debt to the deities; he knows how to unfasten all these bonds; so may we  
 be united with what is cooked (*pakvá*).
 
-##### Notes
+###### Notes
 The first three pādas have correspondents in TA. (ii. 6. 1¹), which  
 reads, in **a, b**, *vedayāmo yádī nṛṇám*, and, in **c**, *pā́śān  
 pramúcan* (i.e. *-cam*) *prá veda;* Ppp. also has *pra veda* instead of  
@@ -192,10 +192,10 @@ The Anukr. seems to allow the contraction *sāi ‘tān* in **c**.
 I cause Vaisvanara to know, confessing the debt whose payment to the Gods is promised. He knows to tear asunder all these nooses: so may we dwell with him the gentle-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒राय॒ प्रति॑ वेदयामि॒ यद्यृ॒णं सं॑ग॒रो दे॒वता॑सु।  
-स ए॒तान्पाशा॑न्वि॒चृतं॑ वेद॒ सर्वा॒नथ॑ प॒क्वेन॑ स॒ह सं भ॑वेम ॥
+वैश्वानरा᳓य प्र᳓ति वेदयामि य᳓दि ऋणं᳓ संगरो᳓ देव᳓तासु ।  
+स᳓ एता᳓न् पा᳓शान् विचृ᳓तम् वेद स᳓र्वान् अ᳓थ पक्वे᳓न सह᳓ सं᳓ भवेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -297,15 +297,15 @@ I cause Vaisvanara to know, confessing the debt whose payment to the Gods is pro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/119_AnRNyam/03_vaishvAnaraH_pavitA.md">
-<details open><summary><h3>०३ वैश्वानरः पविता ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वैश्वानरः पविता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let Vāiśvānara the purifier purify me, if (*yát*) I run against a  
 promise, an expectation (*ācā́*), not acknowledging, begging with my  
 mind; what sin is therein, that I impel away.
 
-##### Notes
+###### Notes
 The whole verse, this time, has its correspondent in TA. (ii. 6. 1²),  
 which, however, reads for **a** *v. pávayān naḥ pavítrāir* (Ppp. means  
 the same, but substitutes *pāvayā naṣ*); and has, in **d**, *átra* for  
@@ -324,10 +324,10 @@ counter-example; the comm. explains it by *devādīnām abhilāṣam*.
 Vaisvanara the Purifier purge me when I oppose their hope and break my promise, Unknowing in my heart. With supplication, whatever guilt there is in that, I banish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रः प॑वि॒ता मा॑ पुनातु॒ यत्सं॑ग॒रम॑भि॒धावा॑म्या॒शाम्।  
-अना॑जान॒न्मन॑सा॒ याच॑मानो॒ यत्तत्रैनो॒ अप॒ तत्सु॑वामि ॥
+वैश्वानरः᳓ पविता᳓ मा पुनातु य᳓त् संगर᳓म् अभिधा᳓वाम्य् आशा᳓म् ।  
+अ᳓नाजानन् म᳓नसा या᳓चमानो य᳓त् त᳓त्रै᳓नो अ᳓प त᳓त् सुवामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

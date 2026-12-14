@@ -42,14 +42,14 @@ The purusha-Sukta, on the mystical Sacrifice of Purusha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/01_sahasrabAhuH_puruShaH.md">
-<details open><summary><h3>०१ सहस्रबाहुः पुरुषः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सहस्रबाहुः पुरुषः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thousand-armed is Purusha, thousand-eyed, thousand-footed; he,  
 covering the earth entirely, exceeded it by ten fingers' breadth.
 
-##### Notes
+###### Notes
 ⌊The verse is RV. x. 90. 1; VS. xxxi. 1; SV. i. 618; TA. iii. 12. 1.⌋  
 All the other texts begin with *sahásraśīrṣā* (SV. *-rṣāḥ*); SV.VS.  
 ⌊KaṭhaB.⌋ have in **c** *sarvátas*, and VS. after it *spṛtvā́;* ⌊von  
@@ -67,10 +67,10 @@ have only 500 heads"! But even the AV. comm. glosses *sahasrākṣaḥ* by
 Purusha hath a thousand arms, a thousand eyes, a thousand feet. On every side pervading earth he fills a space ten fingers wide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑बाहुः॒ पुरु॑षः सहस्रा॒क्षः स॒हस्र॑पात्।  
-स भूमिं॑ वि॒श्वतो॑ वृ॒त्वात्यति॑ष्ठद्दशाङ्गु॒लम् ॥
+सह᳓स्रबाहुः पु᳓रुषः सहस्राक्षः᳓ सह᳓स्रपात् ।  
+स᳓ भू᳓मिं विश्व᳓तो वृत्वा᳓त्य् अ᳓तिष्ठद् दशाङ्गुल᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -132,14 +132,14 @@ Purusha hath a thousand arms, a thousand eyes, a thousand feet. On every side pe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/02_tribhiH_padbhirdyAmarohatpAdasyehAbhavatpunaH.md">
-<details open><summary><h3>०२ त्रिभिः पद्भिर्द्यामरोहत्पादस्येहाभवत्पुनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्रिभिः पद्भिर्द्यामरोहत्पादस्येहाभवत्पुनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With three feet he ascended the sky; a foot of him, again, was here;  
 so he strode out asunder, after eating and non-eating.
 
-##### Notes
+###### Notes
 ⌊RV. x. 90. 4; VS. xxxi. 4; SV. i. 619; TA. iii. 12. 2.⌋ RV. has a quite  
 different text: *tripā́d ūrdhvá úd āit púruṣaḥ pā́do ‘sye ’hā́ ’bhavat  
 púnaḥ: táto víṣvan̄ vy* *àkrāmat sāśanānaśané abhí;* VS. agrees with  
@@ -166,10 +166,10 @@ else "the intelligent (*cetana*) and unintelligent creation."
 He with three quarters rose to heaven here reappeared a fourth of him. Thence he strode forth on every side to all that eats not and that eats.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॒भिः प॒द्भिर्द्याम॑रोह॒त्पाद॑स्ये॒हाभ॑व॒त्पुनः॑।  
-तथा॒ व्य᳡क्राम॒द्विष्व॑ङ्ङशनानश॒ने अनु॑ ॥
+त्रिभिः᳓ पद्भि᳓र् द्या᳓म् अरोहत् पा᳓द् अस्येहा᳓भवत् पु᳓नः ।  
+त᳓था व्य् अ᳙क्रामद् वि᳓ष्वङ् अशनानशने᳓ अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -191,6 +191,7 @@ He with three quarters rose to heaven here reappeared a fourth of him. Thence he
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अक्रामत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वि᳓ष्वङ्
+- अशन-अनशने᳓ (समासस्य पा॰ ६.१.२२३)
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 </details>
 
@@ -233,7 +234,7 @@ He with three quarters rose to heaven here reappeared a fourth of him. Thence he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/03_etAvAnasya_mahimAto.md">
-<details open><summary><h3>०३ तावन्तो अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तावन्तो अस्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -315,10 +316,10 @@ tripā́t ← tripád- (nominal stem)
 पादो॑ऽस्य॒ विश्वा॑ भू॒तानि॑ त्रि॒पाद॑स्या॒मृतं॑ दि॒वि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ताव॑न्तो अस्य महि॒मान॒स्ततो॒ ज्यायां॑श्च॒ पूरु॑षः।  
-पादो॑ऽस्य॒ विश्वा॑ भू॒तानि॑ त्रि॒पाद॑स्या॒मृतं॑ दि॒वि ॥
+ता᳓वन्तो अस्य महिमा᳓नस् त᳓तो ज्या᳓यांश् च पू᳓रुषः ।  
+पा᳓दो ऽस्य वि᳓श्वा भूता᳓नि त्रिपा᳓द् अस्यामृ᳓तं दिवि᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -652,12 +653,12 @@ Solches ist seine Größe und noch gewaltiger als dies ist Purusa. Ein Viertel v
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. So many are his greatnesses; and Purusha is superior (*jyā́jān*) to  
 that; a foot of him is all beings (*bhūtá*); three feet of him are what  
 is immortal in the sky.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 3; VS. xxxi. 3; SV. i. 621; TA. iii. 12. 1; ChU. iii. 12.  
 6.⌋ RV. reads in **a, b**: *etā́vān asya mahimā́ ’to jy-*; VS.TA. agree  
 with RV. (but TA. ⌊in the Calc. ed. only⌋ shortens the *ū* of *pū́ruṣaḥ*  
@@ -753,6 +754,90 @@ So bedeutend ist seine Grösse, und noch grösser ist der Urmensch; ein Viertel 
 
 पदार्थान्वयभाषाः -  (एतावान्-महिमा-अस्य) एतावान् जडजङ्गमरूपः प्रसारः संसारो वाऽस्य परमपुरुषस्य परमात्मनो महिमा महत्त्वसूचको व्यापारः (अतः-ज्यायान् पूरुषः) अस्माज्ज्येष्ठः स परमात्मा (विश्वा-भूतानि-अस्य पादः) सर्वाणि भूतानि जडजङ्गमानि वस्तूनि खल्वस्य पाद एव (अस्य त्रिपात्-दिवि-अमृतम्) अस्य परमात्मनस्त्रिपाद्रूपं द्योतनात्मके स्वरूपेऽमृतं विद्यते ॥३॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+एतावानस्य महिमा। अतो ज्याया~श्च पूरुषः।  
+पादोऽस्य विश्वा भूतानि। त्रिपादस्यामृतं दिवि॥ ३॥  
+etAvAnasya mahimA । ato jyAyAgumSca pUrushaH ।  
+pAdo'sya viSvA bhUtAni । tripAdasyAmrtam divi ॥ 3 ॥  
+
+Word by word meaning: etAvAn ‐ whatever is seen here, asya mahimA ‐ all are His mahAtmyam/Vaibhavam.
+
+ataH purushaSca jyAyAn ‐ Beyond all that is seen, the Purushan is much more. viSvA bhUtAni asya pAdaH ‐ whatever in this world that has been created is one fourth of this Parama Purushan (i.e.), the nAma rUpa prapancam is one fourth in dimension. asya tripAd amrtam divi ‐ The three fourth of this Parama Purushan’s wealth (vibhUti) stays immortal and
+
+changeless in His Supreme abode.The three parts (pAdams) referred to here are sat (सत्), cit (चित् ) and  
+
+Ananadam (sacchidAnanda mayam). sat is comprehended by all. cit is grasped by the viveki alone and Anandam is experienced only by the yogi, who is fully awake and has pUrNa bodham (knolwdge, perception). The passage in the adhyAtma kANDam of Satapata brAhmaNam salutes the vaibhavam and mystery of this Parama Purushan by reconciling the mutually contradictory attributes and displays agaDita gaTanA [[P9]] sAmarthyam (reference is to swAmi NammAzhvAr’s pAsurams on TiruviNNagarappan). He stays both as the gigantic one as well as the atomic sized one in vyApti (yatA ayam nArAyaNAkhyaH purusho mahAn bhavati, tadAnImevANur bhavati); He pervades everywhere as well as limits Himself to a finite, small place/ hrdayAkASam (yatAyam vyApto bhavati tadaiva prAdeSiko bhavati); He occupies the Supreme abode just as He occupies this earth (yadaiva bhUmau tadaiva parame vyomni bhavati); He stays singular and at the same time remains as many (yadAyam eko bhavati, tadAnImeva aneko bhavati); He stays as prakrti made up of panca bhUtams and at the same time displays His state of not being bound by prakrti (yadaiva prAkrti bhavati, tadaiva aprAkrto bhavati); He gets separated from the prapancam while staying united with it (yatA prapancAt bhinno bhavati, tadaiva abhinno bhavati); He stays bound while also staying liberated (yadaiva bandhako bhavati, tadaiva mokshako bhavati); whatever that is of dual and opposing in nature, all of these are completely absorbed in Him (tasmAt yAni viruddha‐svabhAvAni, tAni sarvANi tadAnImeva tasmin lInAni bhavati). Therefore, He is beyond calibration as of this kind or the other and is beyond comprehension, description or meditation (tasmAt ayamIdrSa iti durj~nAno, durvacano, durdhyAnaH). From this we conclude that His superiority/primacy is beyond one’s speech and mind (tasmAdasya jyaishTyam vAngmanasAgocaram).
+
+In the first mantram, it was stated that the ParamAtmA, the Supreme Purushan pervades everywhere and He is beyond the mathematical rules of counting on ten fingers. In the second mantram, it was revealed that all that was seen in the past and those seen now and the ones to be seen in the future are all this eternal Parama Purushan. The annamaya paryAya of taittirIrya samhitA’s Anandavalli passage overlays this insight on the first mantram and extends it to the second mantram. The appropriate passage from Anandavalli section is:
+
+स वा एष पुरुषोऽन्नरसमयः। .... अयमात्मा .... अन्नाद्वै प्रजाः प्रजायन्ते .... अन्न‡ हि भूतानां ज्येष्ठम् ....  
+अन्नाद्भƒतानि जायन्ते.... जातान्यन्नेन वर्धन्ते। अद्यतेऽत्ति च भूतानि। तस्मादन्नं तदुच्यत इति।  
+sa vA esha prusho'nnarasamayaH । .... ayamAtmA .... annAdvai prajAH prajAyante .... annagum hi bhUtAnAm  
+jyeshTham .... annAdbhUtAni jAyante ... jAtAnyannena vardhante । adyate'tti ca bhUtAni । tasmAdannam  
+taducyata iti ।  
+
+Meaning according to Dr. NSA swAmi: That body, such as it is, is the product of the essence of Food ‐‐ This is the Self (chief Part) ‐‐ All people that are on earth are born from food ‐‐ that food is verily the greatest of all creatures ‐‐ Beings are born of Food ‐‐ Those that are born grow by Food. It is eaten and it eats the creatures. Therefore it is called Food. The second Purusha sUkta mantram instructs us: purusha evedam sarvam – utA amrutatvasya ISAnaH, yat annena atirohati ‐in this context celebrating annamaya Purushan.
+
+In the third mantram, the distinctions between nAma rUpa prapancam and the rest of the three fourths of the brahma svarUpam are pointed out.
+
+SaayaNa’s commentary is: “tripAd svarUpam amrtam, vinASa rahitam, sat, divi‐dyotamAnAtmake svaprakASa‐rUpe'vatishThate, jagaditam brahma svarUpApekSayA –atyalpam iti vivakshitayA pAdatvopanyAsaH” [[P10]] The fourth mantram celebrates this Parama Purushan pervading the region above Prapancam and His reoccurence in the Prapancam as His one fourth form. In the fifth mantram, the creation of every thing from from BrahmANDam, Brahmaa, BhUmi and the jIva rAsis from that virAD Purushan are covered.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P13]] LORD'S TRANSCENDENCE (lOkAteetatvam)
+
+E-tA-vA-nas-ya
+
+ma-hi-mA ।  
+
+a -tO JyA-yA-g~ -shcha pU-ru
+
+-SHa-ha ।  
+
+pA-dO-O -sya vish-vA bhU -tA-ni
+
+।  
+
+tri-pA-da -syA-mR~-tan
+
+di-vi ॥3॥  
+
+E-tA-vAn (all that is)
+
+as-ya (His)
+
+ma-hi -mA (greatness; glory) ।  
+
+a-tah (and then)
+
+JyA-yAn (Elder; great)
+
+cha (also)
+
+pU-ru-SHaha (puruSHa) ।  
+
+pA-dah (one quarter)
+
+a-sya (His)
+
+vish-vA (in the world)
+
+bhU-tA-ni (entities)।  
+
+tri-pA-dah (three quarters)
+
+as-yA (His)
+
+a-mR~ -tam [pronounced as a-mR~ -tan] (eternal)
+
+di-vi (in heaven) ॥3॥  
+
+All there is, is but His glory. He is more than all of this. All of creation is just a quarter of Him, while three quarters of Him are eternally in heaven. (Mantra 3)
+
+</details>
 </details>
 </div>
 
@@ -765,14 +850,14 @@ So bedeutend ist seine Grösse, und noch grösser ist der Urmensch; ein Viertel 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/04_puruSha_evedam.md">
-<details open><summary><h3>०४ पुरुष एवेदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पुरुष एवेदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Purusha is just this all, what is and what is to be; also \[is he\]  
 lord (*īśvará*) of immortality, which was together with another.
 
-##### Notes
+###### Notes
 ⌊RV. X. 90. 2; VS. xxxi. 2; SV. i. 620; TA. iii. 12. 1.⌋ The wholly  
 obscure last pāda is doubtless a mere corruption, all the other texts  
 reading instead *yád ánnenā ’tiróhati* (which is itself obscure enough).  
@@ -790,10 +875,10 @@ has *bhavyam*, and, in **d**, *annena*. Some of the mss. accent
 Purusha is in truth this All, what hath been and what yet shall; be Lord, too, of immortality--and what hath grown with some- what else.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुरु॑ष ए॒वेदं सर्वं॒ यद्भू॒तं यच्च॑ भा॒व्य᳡म्।  
-उ॒तामृ॑त॒त्वस्ये॑श्व॒रो यद॒न्येनाभ॑वत्स॒ह ॥
+पु᳓रुष एवे᳓दं᳓ स᳓र्वं य᳓द् भूतं᳓ य᳓च् च भाव्य᳙म् ।  
+उता᳓मृतत्व᳓स्येश्वरो᳓ य᳓द् अन्ये᳓ना᳓भवत् सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -890,7 +975,7 @@ Purusha is in truth this All, what hath been and what yet shall; be Lord, too, o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/12_yatpuruShaM_vyadadhuH.md">
-<details open><summary><h3>०५ यत्पुरुषं व्यदधुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यत्पुरुषं व्यदधुः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -972,10 +1057,10 @@ padbhyā́m ← pád- (nominal stem)
 मुखं॒ किम॑स्य॒ कौ बा॒हू का ऊ॒रू पादा॑ उच्येते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य᳡कल्पयन्।  
-मुखं॒ किम॑स्य॒ किं बा॒हू किमू॒रू पादा॑ उच्यते ॥
+य᳓त् पु᳓रुषं व्य् अ᳓दधुः कतिधा᳓ व्य् अ᳙कल्पयन् ।  
+मु᳓खं कि᳓म् अस्य कि᳓म् बाहू᳓ कि᳓म् ऊरू᳓ पा᳓दा उच्यते ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1021,6 +1106,7 @@ padbhyā́m ← pád- (nominal stem)
 - कौ᳓
 - ऊरू᳓
 - पा᳓दौ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- उच्येते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -1041,7 +1127,6 @@ padbhyā́m ← pád- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - आसीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- उच्येते-इ᳓त्युच्येते
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -1216,12 +1301,12 @@ Sein Mund ward zum Brahmanen, seine beiden Arme wurden zum Rajanya gemacht, sein
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. When they separated (*vi-dhā*) Purusha, in how many parts did they  
 distribute (*vi-kḷp*) him? what was his face? what his (two) arms? what  
 are called his (two) thighs \[and\] feet?
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 11; VS. xxxi. 10; TA. iii. 12. 5.⌋ The mss. vary between  
 *vyádadhus* and *vy àdadhus;* the *pada*-mss., between *ví: ad-* and  
 *ví: ád-*: the latter is (without any good reason: cf. my *Skt. Gr.*²  
@@ -1380,6 +1465,62 @@ Sein Mund ward zum Brahmanen, seine Arme zum Rādschanja, seine Schenkel zum Vai
 - निचृदनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**Part III: The primordial differentiation**
+
+[[P22]] yat-pu-ru -SHam vya
+
+-da-dhu-hu ।  
+
+ka-ti -dhA vya
+
+-kal-pa-yann~ ।  
+
+mu-khan^ ki-mas
+
+-ya kau bA-hU ।  
+
+kA-vU-rU pA-dA
+
+-vu-chyE-tE ॥12॥  
+
+yat (that)
+
+pu-ru-SHam (PuruSHa)
+
+vya-da-dhu-hu (when they divided)।  
+
+ka-ti-dhA (how many ways)
+
+vya-kal-pa-yan (did they imagine) ।  
+
+mu-kham [pronounced as mu-khan^](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090Mouth)
+
+kim (what)
+
+as-ya (His)
+
+kau (what are?)
+
+bA-hU (arms)।  
+
+kAh (what)
+
+vU-rU (thighs)
+
+pA-dAh (feet)
+
+u-chyE-tE (call them now) ॥12॥  
+
+How many ways did they envision to dismember (divide) the puruSHa? What came of his mouth? What did the arms become?
+
+What became of His thighs and feet?
+
+(Mantra 12)
+
+</details>
 </details>
 </div>
 
@@ -1392,15 +1533,15 @@ Sein Mund ward zum Brahmanen, seine Arme zum Rādschanja, seine Schenkel zum Vai
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/06_brAhmaNo-sya_mukhamAsIdbAhU.md">
-<details open><summary><h3>०६ ब्राह्मणोऽस्य मुखमासीद्बाहू ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ब्राह्मणोऽस्य मुखमासीद्बाहू ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The Brahman was his face; the Kshatriya (*rājanyà*) became his (two)  
 arms; the Vāiśya \[was\] his middle; from his (two) feet was born the  
 śūdra.
 
-##### Notes
+###### Notes
 ⌊RV. x. 90. 12; VS. xxxi. 11; TA. iii. 12. 5.⌋ The other three texts  
 read in **b** *rājanyàḥ kṛtáḥ*, and in **c** *ūrū́* (for *mádhyam*).
 </details>
@@ -1410,10 +1551,10 @@ read in **b** *rājanyàḥ kṛtáḥ*, and in **c** *ūrū́* (for *mádhyam*)
 The Brahman was his mouth, of both his arms was the Rajanya made. His waist became the Vaisya, from his feet the Sudra was produced.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णो᳡ऽस्य॒ मुख॑मासीद्बा॒हू रा॑ज॒न्यो᳡ऽभवत्।  
-मध्यं॒ तद॑स्य॒ यद्वैश्यः॑ प॒द्भ्यां शू॒द्रो अ॑जायत ॥
+ब्राह्मणो᳓ ऽस्य मु᳓खम् आसीद् बाहू᳓ राजन्यो᳙ ऽभवत् ।  
+म᳓ध्यं त᳓द् अस्य य᳓द् वै᳓श्यः पद्भ्यां᳓ शूद्रो᳓ अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1479,7 +1620,7 @@ The Brahman was his mouth, of both his arms was the Rajanya made. His waist beca
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/14_chandramA_manaso.md">
-<details open><summary><h3>०७ चन्द्रमा मनसो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ चन्द्रमा मनसो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -1558,10 +1699,10 @@ táthā ← táthā (invariable)
 मुखा॒दिन्द्र॑श्चा॒ग्निश्च॑ प्रा॒णाद्वा॒युर॑जायत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒न्द्रमा॒ मन॑सो जा॒तश्चक्षोः॒ सूर्यो॑ अजायत।  
-मुखा॒दिन्द्र॑श्चा॒ग्निश्च॑ प्रा॒णाद्वा॒युर॑जायत ॥
+चन्द्र᳓मा म᳓नसो जात᳓श् च᳓क्षोः सू᳓र्यो अजायत ।  
+मु᳓खाद् इ᳓न्द्रश् चाग्नि᳓श् च प्राणा᳓द् वायु᳓र् अजायत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1736,11 +1877,11 @@ Aus dem Nabel ward der Luftraum, aus dem Haupte ging der Himmel hervor, aus den 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. The moon \[is\] born from his mind; from his eye the sun was born;  
 from his mouth both Indra and Agni; from his breath Vāyu was born.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 13; VS. xxxi. 12; TA. iii. 12. 6.⌋ RV.TA. have no variant  
 from our text; VS. reads for the second line *śrótrād vāyúś ca prāṇáś ca  
 múkhād agnír ajāyata*. ⌊KaṭhaB. has for **b** the much better *cákṣuṣor  
@@ -1822,6 +1963,60 @@ Aus seinem Nabel ward die Luft, aus seinem Kopf entstand der Himmel, aus seinen 
 
 पदार्थान्वयभाषाः -  (नाभ्याः-अन्तरिक्षम्-आसीत्) तस्य परमात्मनोऽवकाशसामर्थ्यात् खल्वन्तरिक्षं प्रादुरभवत् अन्तरिक्षं दृष्ट्वा तस्यावकाशप्रदानशक्तिं जानीयात् (शीर्ष्णः-द्यौः-सम् अवर्तत) तस्य शिरोवदुत्कृष्टसामर्थ्यात् द्युलोकः सम्यग्वर्त्तमानो जातः, द्युलोकं दृष्ट्वा तस्योत्कृष्टशक्तिर्विज्ञेया (पद्भ्यां-भूमिः) पादस्थानीयस्थिरत्वसामर्थ्याद्भूमिरुत्पन्ना, भूमिं दृष्ट्वा तस्य स्थिरत्वकारणशक्तिं जानीयात् (श्रोत्रात्-दिशः-तथा लोकान्-अकल्पयन्) तस्यावकाशसामर्थ्यात्-लोकान् दिशश्च मनसि धारितवन्तः, लोकान् दिशश्च दृष्ट्वा तस्य महती व्यापकताऽनुभूता ॥१४॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P24]] FATHOMING OF THE UNIVERSE  
+
+chan-dra-mA ma-na
+
+-sO JA- ta-ha ।  
+
+cha-xOs-sUr-yO
+
+a-JA-ya-ta ।  
+
+mu-khA-dind-rash -chA-gnish-cha
+
+।  
+
+prA-NAd-vA-yu-ra
+
+-JA-ya-ta ॥14॥  
+
+chan-dra-mA (the Moon)
+
+ma-na-sah (from mind)
+
+JA-ta-ha (was born) ।  
+
+cha-xOh (from eyes)
+
+sUr-yah (the Sun)
+
+a-JA-ya-ta (born) ।  
+
+mu-khAt (from mouth)
+
+in-drah (indra)
+
+cha (and)
+
+a-gnih (the fire)
+
+cha (also) ।  
+
+prA-NAt (from vital breath)
+
+vA-yuh (the breeze)
+
+a-JA-ya-ta (was born) ॥14॥  
+
+The moon proceeded from his mind, and from the eyes the Sun arose. in-d-ra and fire came forth from the mouth. The breeze emanated from the vital breath.
+
+(Mantra 14)
+
+</details>
 </details>
 </div>
 
@@ -1834,7 +2029,7 @@ Aus seinem Nabel ward die Luft, aus seinem Kopf entstand der Himmel, aus seinen 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/15_nAbhyA_AsIdantarixaM.md">
-<details open><summary><h3>०८ नाभ्या आसीदन्तरिक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ नाभ्या आसीदन्तरिक्षम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -1916,10 +2111,10 @@ púruṣam ← púruṣa- (nominal stem)
 प॒द्भ्यां भूमि॒र्दिशः॒ श्रोत्रा॒त्तथा॑ लो॒काँ अ॑कल्पयन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाभ्या॑ आसीद॒न्तरि॑क्षं शी॒र्ष्णो द्यौः सम॑वर्तत।  
-प॒द्भ्यां भूमि॒र्दिशः॒ श्रोत्रा॒त्तथा॑ लो॒काँ अ॑कल्पयन् ॥
+ना᳓भ्या आसीद् अन्त᳓रिक्षं शीर्ष्णो᳓ द्यौः᳓ स᳓म् अवर्तत ।  
+पद्भ्यां᳓ भू᳓मिर् दि᳓शः श्रो᳓त्रात् त᳓था लोकाँ᳓ अकल्पयन् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2162,12 +2357,12 @@ Sieben waren seine Umleghölzer, dreimal sieben Brennhölzer wurden gemacht, als
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. From his navel was the atmosphere; from his head the sky came into  
 being (*sam-vṛt*); from his (two) feet the earth, the quarters from his  
 ear (*śrótra*): so shaped they the worlds.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 14; VS. xxxi. 13; TA. iii. 12. 6.⌋ The three other texts  
 agree with ours throughout.
 </details>
@@ -2325,6 +2520,53 @@ Sieben Umschlusshölzer waren ihm, dreimal sieben Schichten des Brennholzes wurd
 
 पदार्थान्वयभाषाः -  (अस्य) अस्य मानसयज्ञस्य यद्वा अध्यात्मयज्ञस्य (सप्त परिधयः-आसन्) “भूः भुवः स्वः महः जनः तपः सत्यम्, इति सप्त लोकाः परिधयः सन्ति” “इमे वै लोकाः परिधयः” [तै० ३।८।१८।४] एषां विवेचने यज्ञोऽयं प्रवर्त्तते, एषामन्तरे प्रवेशात्-खलु यजनीयदेवस्य परमात्मनः साक्षात्कारो भवति (त्रिः सप्त समिधः कृताः) त्रिगुणीकृतसप्तसंख्याका-एकविंशतिः कृताः समिधः प्राणादयो दश प्राणाः-इन्द्रियाणि वा दश, “प्राणा वै समिधः” [श० ९।२।३।४९] “प्राणा इन्द्रियाणि” [तां० २।१४।२] मनश्चेत्येकविंशतिः (समिध्यन्ते) हूयन्ते तस्मात् समिधः (यत्) यतः (देवाः-यज्ञं तन्वानाः) विद्वांसोऽध्यात्मयज्ञमनुतिष्ठन्तः (पशुं पुरुषम्-अबध्नन्) सर्वद्रष्टारं परमात्मानं स्वात्मनि बध्नन्ति धारयन्ति “बन्ध बन्धने” [क्र्यादि०] ॥१५॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P25]] nAbh-yA A-see-dan-ta-ri
+
+-xam~ ।  
+
+sheer -SHNO dyaus-sa-ma
+
+-var-ta-ta ।  
+pad-bhyAm bhU-mir-di-sha-sh-shrO-trA-A-t~।  
+
+ta-thA lO-kA-g~m a
+
+-kal-pa-yann~ ॥15॥  
+
+nAbh-yAh (from navel)
+
+A-seet (appear)
+
+a-n-ta-ri-xam (space) ।  
+
+sheer-SH-Nah (from head)
+
+dyauh (heaven)
+
+sa-ma-var-ta-ta (fashioned, put together) ।  
+
+pad-bhyAm (from feet)
+
+bhU-mih (the Earth or ground)
+
+di-shah (the directions)
+
+shrO-trAt (from ears)।  
+
+ta-thA (thus)
+
+lO-kAn [pronounced as lo-kAg~m] (all the realms)
+
+a-kal-pa-yann (established) ॥15॥  
+
+From (the puruSHa’s) navel the space emerged, from his head the heavens arose, the Earth was fashioned from the feet, and the cardinal directions from the ears. Thus all the realms were established.
+
+(Mantra 15)
+
+</details>
 </details>
 </div>
 
@@ -2337,14 +2579,14 @@ Sieben Umschlusshölzer waren ihm, dreimal sieben Schichten des Brennholzes wurd
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/09_virADagre_samabhavadvirAjo.md">
-<details open><summary><h3>०९ विराडग्रे समभवद्विराजो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ विराडग्रे समभवद्विराजो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Virāj in the beginning came into being (*sam-bhū*); out of Virāj,  
 Purusha; it, when born, exceeded the earth behind, also in front.
 
-##### Notes
+###### Notes
 ⌊RV. x. 90. 5; VS. xxxi. 5; SV. i. 622; TA. iii. 12. 2.⌋ RV.TA. read,  
 for **a**, *tásmād virā́ḍ ajāyata;* SV.VS. ⌊and KaṭhaB. read⌋ the same,  
 save *tátas* for *tásmāt*. Ppp. reads in **b** *pāuruṣāt*, and in **d**  
@@ -2356,10 +2598,10 @@ save *tátas* for *tásmāt*. Ppp. reads in **b** *pāuruṣāt*, and in **d**
 In the beginning rose Viraj: Purusha from Viraj was born. As soon as he was born he spread westward and eastward o'er the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राडग्रे॒ सम॑भवद्वि॒राजो॒ अधि॒ पूरु॑षः।  
-स जा॒तो अत्य॑रिच्यत प॒श्चाद्भूमि॒मथो॑ पु॒रः ॥
+विरा᳓ड् अ᳓ग्रे स᳓म् अभवद् विरा᳓जो अ᳓धि पू᳓रुषः ।  
+स᳓ जातो᳓ अ᳓त्य् अरिच्यत पश्चा᳓द् भू᳓मिम् अ᳓थो पुरः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2425,7 +2667,7 @@ In the beginning rose Viraj: Purusha from Viraj was born. As soon as he was born
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/06_yatpuruSheNa_haviShA.md">
-<details open><summary><h3>१० यत्पुरुषेण हविषा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यत्पुरुषेण हविषा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -2504,10 +2746,10 @@ idhmáḥ ← idhmá- (nominal stem)
 व॒स॒न्तो अ॑स्यासी॒दाज्यं॑ ग्री॒ष्म इ॒ध्मः श॒रद्ध॒विः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पुरु॑षेण ह॒विषा॑ दे॒वा य॒ज्ञमत॑न्वत।  
-व॑स॒न्तो अ॑स्यासी॒दाज्यं॑ ग्री॒ष्म इ॒ध्मः श॒रद्ध॒विः ॥
+य᳓त् पु᳓रुषेण हवि᳓षा देवा᳓ यज्ञ᳓म् अ᳓तन्वत ।  
+वसन्तो᳓ अस्यासीद् आ᳓ज्यं ग्रीष्म᳓ इध्मः᳓ शर᳓द् धविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2692,11 +2934,11 @@ Als die Götter mit Purusa das Opfer vollzogen, da war der Frühling dessen Schm
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. When, with Purusha as oblation, the gods extended the sacrifice,  
 spring was its sacrificial butter, summer its fuel, autumn its oblation.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 6; VS. xxxi. 14; TA. iii. 12. 3.⌋ ⌊The first half-verse is  
 our vii. 5. 4 **a, b**, where, however, *devā́s* follows *yajñám*.⌋ Of  
 the other three texts, the only variant is *vasantò ‘sy-* in VS.
@@ -2883,6 +3125,62 @@ Als die Götter ihr Opfer mit dem Urmenschen als dem Opfertrank kunstvoll bereit
 
 पदार्थान्वयभाषाः -  (यत्) यदा (देवाः) सृष्टेरारम्भे वेदप्रकाशकाः परमर्षयोऽग्निप्रभृतयः (पुरुषेण हविषा यज्ञम्-अतन्वत) निजात्मनि धारयितुं योग्येन परमात्मना मानसं यज्ञमन्वतिष्ठन् (अस्य) एतस्य यज्ञस्य (वसन्तः-आज्यम्-आसीत्) वसन्तर्तुर्धृतमासीत्-वसन्ते खल्वोषधय उत्पद्यन्तेऽतोऽध्यात्मयज्ञं प्रबोधयन्ति (ग्रीष्मः-इध्मः) ग्रीष्मर्तुरिन्धनमासीत्-यतो ग्रीष्मे वनस्पतयो वर्धन्ते (शरत्-हविः) शरदृतुर्हव्यद्रव्यमासीत्-शरदि वनस्पतयः समृध्यन्ते तस्मादध्यात्म-यज्ञस्य समृद्धिकारणं भवति शरत् ॥६॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**PART II: The Sacrifice of the puruSHa**
+
+[[P16]] POST CREATION (uttara sR~ SHTi)
+
+yat-pu-ru -SHE-Na
+
+ha-vi-SHA-A ।  
+
+dE-vA ya-gn^ya-ma-tan
+
+-va-ta ।  
+
+va-san-tO a -syA-see-dA-Jyam-m~
+
+।  
+
+gree-sh-ma
+
+i-dh-ma-shsha-rad-dha-vi-hi ॥ 6॥  
+
+yat (That)
+
+pu-ru-SHE-Na (with puruSHa)
+
+ha-vi-SHAh (as havis; oblation)।  
+
+dE-vAh (celestials)
+
+ya-gn^yam (yagn^ya)
+
+a-tan-va-ta (performed)।  
+
+va-san-tah (Spring)
+
+a-sya (its)
+
+A-seet (became)
+
+A- Jyam (ghee)।  
+
+gree-SH-ma (Summer)
+
+i-dh-mah (fuel sticks, fire wood)
+
+sha -radah (Autumn)
+
+ha-vi-hi (burnt offering, oblation) ॥6॥  
+
+The dEvAs (celestials) performed a Yagn^ya using puruSHa as the offering, in which Spring was the ghee, Summer the fire wood and Autumn the oblation.
+
+[Note: Ghee is poured on the fire to make it burn brighter. Fire speeds towards heaven carrying with it the offerings. Spring brightens creation as the ghee brightens fire. Twigs of samit (palASH, “flame of the forest”) are fed to the fire, to make it hotter (summer). Autumn with its brilliant hues was offered into the fire as the offering (havis). Every offering is concluded with the phrase: “idam na ma-ma”, meaning “this is not mine” thus imbibing the spirit of letting go gracefully just as the trees shed their leaves gracefully in autumn] [Note: Milk is plentiful in the spring season (best time to prepare ghee for later use as well), trees are strong and lush in Summer (best time to harvest fire wood), and Autumn is time for harvest (best time for giving)] (Mantra 6)
+
+</details>
 </details>
 </div>
 
@@ -2895,15 +3193,15 @@ Als die Götter ihr Opfer mit dem Urmenschen als dem Opfertrank kunstvoll bereit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/11_taM_yajnam.md">
-<details open><summary><h3>११ तं यज्ञम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ तं यज्ञम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. They sprinkled with the early rain (*prāvṛ́ṣ*) that sacrifice,  
 Purusha, born in the beginning; therewith the gods sacrificed, the  
 Perfectibles (*sādhyá*) and they that are Vasus.
 
-##### Notes
+###### Notes
 ⌊RV. x. 90. 7; VS. xxxi. 9; TA. iii. 12. 3.⌋ The other three texts agree  
 in reading in **a** *barhíṣi* (for *prāvṛ́ṣā*), in **b** *agratás*, in  
 **d** *ṛ́ṣayas* (for *vásavas*). Ppp. has in **d** *sādhyā ca*. One or  
@@ -2916,10 +3214,10 @@ authorities accent *áyajanta* ⌊as does also TA.⌋.
 That sacrifice, first-born Purusha, they hallowed with the sprink- led Rains. The Deities, the Sadhyas, all the Vasus sacrificed with him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं य॒ज्ञं प्रा॒वृषा॒ प्रौक्ष॒न्पुरु॑षं जा॒तम॑ग्र॒शः।  
-तेन॑ दे॒वा अ॑यजन्त सा॒ध्या वस॑वश्च॒ ये ॥
+तं᳓ यज्ञं᳓ प्रावृ᳓षा प्रौ᳓क्षन् पु᳓रुषं जात᳓म् अग्रशः᳓ ।  
+ते᳓न देवा᳓ अयजन्त साध्या᳓ व᳓सवश् च ये᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2985,7 +3283,7 @@ That sacrifice, first-born Purusha, they hallowed with the sprink- led Rains. Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/11_tasmAdashvA_ajAyanta.md">
-<details open><summary><h3>१२ तस्मादश्वा अजायन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ तस्मादश्वा अजायन्त ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -3070,10 +3368,10 @@ ucyete ← √vac- (root)
 गावो॑ ह जज्ञिरे॒ तस्मा॒त्तस्मा॑ज्जा॒ता अ॑जा॒वयः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒दश्वा॑ अजायन्त॒ ये च॒ के चो॑भ॒याद॑तः।  
-गावो॑ ह जज्ञिरे॒ तस्मा॒त्तस्मा॑ज्जा॒ता अ॑जा॒वयः॑ ॥
+त᳓स्माद् अ᳓श्वा अजायन्त ये᳓ च के᳓ चोभया᳓दतः ।  
+गा᳓वो ह जज्ञिरे त᳓स्मात् त᳓स्माज् जाता᳓ अजाव᳓यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3105,6 +3403,11 @@ ucyete ← √vac- (root)
 तस्मा॑त्। अश्वाः॑। अ॒जा॒य॒न्त॒। ये। के। च॒। उ॒भ॒याद॑तः। उ॒भ॒याद॑त॒ इत्यु॑भ॒यऽद॑तः। गावः॑। ह॒। ज॒ज्ञि॒रे॒। तस्मा॑त्। तस्मा॑त्। जा॒ताः। अ॒जा॒वयः॑। ८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- उभय᳓-दतः
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 तस्मा॑त्। अश्वाः॑। अ॒जा॒य॒न्त॒। ये। के। च॒। उ॒भ॒याद॑तः। उ॒भ॒याद॑त॒। इत्यु॑भ॒यऽद॑तः। गावः॑। ह॒। ज॒ज्ञि॒रे॒। तस्मा॑त्। तस्मा॑त्। जा॒ताः। अ॒जा॒वयः॑। ८।
@@ -3112,7 +3415,7 @@ ucyete ← √vac- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- उभया᳓दत (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
+- उभय᳓-दतः
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -3352,12 +3655,12 @@ Als sie den Purusa auseinander legten, in wie viele Teile teilten sie ihn? Was w
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 12. From that were born horses, and whatever \[animals\] have teeth in  
 both jaws; kine were born from that; from that \[are\] born goats and  
 sheep.
 
-##### Notes
+**Notes**
   
   
   
@@ -3430,6 +3733,101 @@ Als sie den Urmenschen umgestalteten, wie vielfach wandelten sie ihn um? Was war
 - निचृदनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्मादश्वा अजायन्त। ये के चोभयादतः।  
+गावो ह जज्ञिरे तस्मात्। तस्माज्जाता अजावयः॥ ११॥  
+tasmAtaSvA ajAyanta । ye ke cobhayAdataH ।  
+gAvo ha jaj~nire tasmAt । tasmAjjAtA ajAvayaH ॥ 11 ॥  
+
+Word for word meanings: tasmAt aSvA ajAyanta ‐ from that yajn~am arose horses.
+
+ye ke ca ubhayAdataH jaj~nire ‐ from that Yajn~am arose animals with one row of teeth and the two (upper and lower) rows of teeth emerged.
+
+gAvaH tasmAt jaj~nire ‐ The cows came out of this yajn~am. tasmAt ajAH, AvayaH jAtAH ‐ out of this sarvahut yaj~nam came the goats (ajAH) and sheep (ajAvayaH) veLLADus (ajA) and semmaRiyADus (ajAvayaH) arose from this yaj~nam. The 12th to 15th mantrams:
+
+यत्पुरुषं व्यदधुः। कतिधा व्यकल्पयन्।  
+मुखं किमस्य कौ बाहू। कावूरू पादावुच्येते॥ १२॥  
+[[P17]] yatpurusham vyadadhuH । katidhA vyakalpayan ।  
+mukham kimasya kau bAhU । kAvUrU pAdAvucyate ॥ 12 ॥  
+ब्राह्मणोऽस्य मुखमासीत्। बाहू राजन्यः कृतः।  
+ऊरू तदस्य यद्वैश्यः। पद्भ्या‡ शूद्रो अजायत॥ १३॥  
+brahmaNo'sya mukhamAIt । bAhU rAjanyaH krtaH ।  
+UrU tadasya yadvaiSyaH । padbhyAgum SUdro ajAyata ॥ 13 ॥  
+चन्द्रमा मनसो जातः। चक्षोः सूर्यो अजायत।  
+मुखादिन्द्रश्चाग्निश्च। प्राणाद्वायुरजायत॥ १४॥  
+candramA manaso jAtaH । caksho sUryo ajAyata ।  
+mukhAdindraScAgniSca । prANAt vAyurajAyata ॥ 14 ॥  
+नाभ्या आसीदन्तरिक्षम्। शीर्ष्णो द्यौः समवर्तत।  
+पद्भ्यां भूमिर्दिशः श्रोत्रात्। तथा लोका‡ अकल्पयन्॥ १५॥  
+nAbhyA AsIt antariksham । SIrshNo dyauH samavartata ।  
+padbhyAm bhUmirdiSa: SrotrAt । tathA lokAgum akalpayan ॥ 15 ॥  
+
+Introduction and word by word meanings for mantram 12 to 15: SaayaNa’s overall observation on “yatpurusham vyadadhuH” is in the form of question and answer, the creation of BrahmaNAs and others. The BrahmavAdins experience a doubt here: At what stage (when) did the devAs, who are the prANa rUpam of PrajApati created VirAD Purushan through their sankalpam? (prajApateH praNarUpA devA yat yadA purusham virAD rUpam vyadadhuH? sankalpenotpAtivantaH tadAnIm katidhA gatibhiH prAkArair‐vyakalpayat vividham kalpitavantaH, esha sAmAnya rUpaH praSnaH mukham kimityAdayo viSesha praSnaH”). Word by word meaning of mantram 12 yat ‐ When yat purusham vyadadhuH? ‐ When did the devAs of the form of prANan created the VirAD Purushan through their sankalpam?
+
+(tat) katidhA vyakalpayan? ‐ at that time, what are the forms in which they created Him (His limbs)? asya mukham kim AsIt? ‐ What form did the face of this Purushan take? bAhU kau ucyate? ‐ Who are described as His arms?
+
+UrU pAdau kau ucyate? ‐ Who are His thighs and feet?
+
+[[P18]] Word by word meaning of mantram 13 asya mukham brAhmaNaH AsIt ‐ VirAD Purushan’s (His) face became BrahmaNa jAti bAhU rAjanyaH krtaH ‐ His hands were made to become the Kshatriya jAti asya UrU yat tat vaiSya: ‐ His thighs became the VaiSya jAti padbhyAm SUdrO ajAyata ‐ From His feet arose the SUdra jAti Word by word meaning of mantram 14 manasaH ‐from the mind, candramA jAtaH ‐ the Moon was born.
+
+cakshoH: sUrya ajAyata ‐ from the eyes arose sUryan.
+
+mukhAt indraH agniSca ‐ from the face were born Indran and Agni. prANAt vAyuH ajAyata ‐ from the PrANan (life breath), vAyu manifested. Word by word meaning of mantram 15 nAbhyAH antariksham AsIt ‐ from the navel, interstellar space (antariksham) appeared. SIrshNaH dyau samavartata ‐ from the head, the svarga lokam got established well. padbhyAm bUmiH ‐ from the feet, the earth arose.
+
+SrotrAt diSaH ‐ from the ears of the VirAD Purushan, the directions came to be. tathA lokAn akalpayan ‐ In this manner of mere sanklapam, all the nAma rUpa prapancam were created.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P21]] tas-mA-da-sh-vA
+
+a-JA-yan-ta ।  
+
+yE kE chO -bha-yA-da
+
+-ta-ha ।  
+
+gA-vO ha Ja-gn^i-rE
+
+tas-mA-A-t~ ।  
+
+ta-smA-A -J-JA-tA a
+
+-JA -va-ya-ha ॥11॥  
+
+tas-mAt (from that)
+
+a-sh-vA (horses)
+
+a-JA-yan-ta (were born)।  
+
+yE kE cha (also those who)
+
+u-bha-yA-da-ta-ha (with two rows of teeth)।  
+
+gA-vah (cattle)
+
+ha (elephant)
+
+Ja-gn^i-rE (come forth)
+
+tas-mAt (from that)।  
+
+tas-mAt (from that)
+
+JA-tA (were born)
+
+a-Jah (goat)
+
+a-va-ya-ha (sheep) ॥11॥  
+
+And from that yagn^ya was born horses, cattle, elephant, goats, sheep, and other animals with two rows of teeth !
+
+(Mantra 11)
+
+</details>
 </details>
 </div>
 
@@ -3442,7 +3840,7 @@ Als sie den Urmenschen umgestalteten, wie vielfach wandelten sie ihn um? Was war
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/10_tasmAdyajnAtsarvahuta_RchaH.md">
-<details open><summary><h3>१३ तस्माद्यज्ञात्सर्वहुत ऋचः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ तस्माद्यज्ञात्सर्वहुत ऋचः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -3527,10 +3925,10 @@ tásmāt ← sá- ~ tá- (pronoun)
 छन्दाँ॑सि जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ॥७ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द्य॒ज्ञात्स॑र्व॒हुत॒ ऋचः॒ सामा॑नि जज्ञिरे।  
-छन्दो॑ ह जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ॥
+त᳓स्माद् यज्ञा᳓त् सर्वहु᳓त ऋ᳓चः सा᳓मानि जज्ञिरे ।  
+छ᳓न्दो ह जज्ञिरे त᳓स्माद् य᳓जुस् त᳓स्माद् अजायत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3848,12 +4246,12 @@ Aus ihm entstanden die Rosse und alle Tiere mit doppelter Zahnreihe, aus ihm ent
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 13. From that all-sacrificing sacrifice were born the verses (*ṛ́c*), the  
 chants (*sā́man*); meter ⌊sic!⌋ were born from that; sacrificial formula  
 was born from that.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 9; VS. xxxi. 7; TA. iii. 12. 4.⌋ The other texts have at  
 beginning of **c** *chándāṅsi*, and our edition gives the same; but the  
 mss., except one of ours p. m. and two of SPP's, read instead *chándo  
@@ -3927,6 +4325,63 @@ Aus ihm entsprangen die Rosse und alle mit zwei Zahnreihen versehenen Thiere; au
 - अनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्यज्ञात्सर्वहुतः। ऋचः सामानि जज्ञिरे।  
+छन्दा‡सि जज्ञिरे तस्मात्। यजुस्तस्मादजायत॥ १०॥  
+tasmAt yaj~nAt sarvahutaH । rcaH sAmAni jaj~nire ।  
+chandAgumsi jaj~nire tasmAt । yajustasmAt ajAyata ॥ 10 ॥  
+
+Word by word Meanings: sarvahutaH tasmAt yaj~nAt rcaH sAmAni jaj~nire ‐ from that yaj~nam named 'sarvahut', rg Veda mantrams and sAma Veda mantrams arose.
+
+tasmAt chandAgumsi jaj~nire ‐ out of that sarvahut homam, the chandas like GaayatrI manifested. tasmAt yajuH ajAyata ‐ from that yaj~nam, yajur Vedam came to be.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P20]] ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha ।  
+
+R~-chas-sA-mA-ni
+
+Ja-gn^i-rE ।  
+
+cHan-dA-g~m -si Ja-gn^i -rE
+
+ta-s-mA-A-t~ ।  
+ya-Jus-tas-mA-da-JA-ya-ta ॥10॥  
+
+ta-smAt (from that)
+
+ya-gn^yAt (yagn^ya)
+
+sar-va-hu-ta-ha (took every A-hu-ti or offerings)।  
+
+R~chah (the R~g-vE-da)
+
+sA-mA-ni (sA-ma-vE-da)
+
+Ja-gn^i-rE (come forth)।  
+
+cHan-dA-msi (meters too)
+
+Ja-gn^i -rE (come forth)
+
+tas-mAt (from that)।  
+
+ya-Juh (ya-Jur-vE-da)
+
+tas-mAt (from that)
+
+a-JA- ya-ta (was born) ॥10॥  
+
+After everything was consumed (sarvAhut), R~g, sAma, YaJur and the poetic meters arose from that sacred rite (yagn^ya). [Note: Of the vEdAs, the R~g concerns itself with recited hymns, in praise of nature and its deities, such as agni, indra, the AdityAs, the maruts, and so on. The sAma chants are those of song, the basis of music; yaJur, the vEda of the adhvaryu priests, is that of the methods, and formulas for the rite. Along with these come forth cHa-n-das, the meter or rhythm of hymning. The poetic meters include: gAyatree, triSHTup, bR~hatee, pankti, uSHNuk, anushtup, and Jagatee. The mantras 1-15, and 22-23 of the puruSHa sUktam are in the anushtup meter, whereas the mantras 16-21 are in the triSHTup].
+
+(Mantra 10)
+
+</details>
 </details>
 </div>
 
@@ -3939,7 +4394,7 @@ Aus ihm entsprangen die Rosse und alle mit zwei Zahnreihen versehenen Thiere; au
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/09_tasmAdyajnAtsarvahutaH_sambhRtaM.md">
-<details open><summary><h3>१४ तस्माद्यज्ञात्सर्वहुतः सम्भृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ तस्माद्यज्ञात्सर्वहुतः सम्भृतम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -4026,10 +4481,10 @@ yájuḥ ← yájus- (nominal stem)
 आरण्यान् ग्राम्याश् च ये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द्य॒ज्ञात्स॑र्व॒हुतः॒ संभृ॑तं पृषदा॒ज्य᳡म्।  
-प॒शूंस्तांश्च॑क्रे वाय॒व्या᳡नार॒ण्या ग्रा॒म्याश्च॒ ये ॥
+त᳓स्माद् यज्ञा᳓त् सर्वहु᳓तः सं᳓भृतं पृषदाज्य᳓म् ।  
+पशूं᳓स् तां᳓श् चक्रे वायव्या᳙न् आरण्या᳓ ग्राम्या᳓श् च ये᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4418,12 +4873,12 @@ Aus diesem vollständig geopferten Opfer entstanden die Verse und Sangesweisen, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 14. From that all-sacrificing sacrifice was collected the speckled  
 butter (*pṛṣadājyá*); it made those cattle belonging to Vāyu—those that  
 are of the forest and of the village.
 
-##### Notes
+**Notes**
 That is, the wild and the tame. ⌊The verse is RV. x. 90. 8; VS. xxxi. 6;  
 TA. iii. 12. 4.⌋ RV. alone combines in **c** *paśū́n tā́-*; in **d**, RV.  
 and TA. read *āraṇyā́n*. SPP. unaccountably accents at end of **b**  
@@ -4510,6 +4965,68 @@ Aus diesem vollständig dargebrachten Opfer entsprangen die Hymnen [des Rig-Veda
 
 पदार्थान्वयभाषाः -  (तस्मात् सर्वहुतः-यज्ञात्) तस्मात् पूर्वोक्तात् सर्वहुतः सङ्गमनीयात् परमात्मनः (ऋचः सामानि-जज्ञिरे) ऋग्वेदमन्त्राः-सामवेदमन्त्राः-उत्पन्नाः-प्रादुर्भूताः। (तस्मात्-छन्दांसि जज्ञिरे) तस्मादेव-अथर्ववेदमन्त्राः प्रादुर्भूताः “यदिदं किञ्च ऋचो यजूंषि सामानि-छन्दांसि [बृह० १।२।५] (तस्मात्-यजुः-अजायत) तस्मात् परमात्मनो यजुर्वेदः प्रादुर्भूतः ॥९॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्यज्ञात्सर्वहुतः। संभृतं पृषदाज्यम्।  
+पशू‡स्ता~ श्चक्रे वायव्यान्। आरण्यान्ग्राम्याश्च ये॥ ९॥  
+tasmAt yaj~nAt sarvahutaH । sambhrtam prshadAjyam ।  
+paSugumstAgum cakre vAyavyAn । AraNyAn grAmyAmSca ye ॥ 9 ॥  
+
+Word by word meanings and comments: sarvahutaH tasmAt yaj~nAt prshadAjyam sambhrtam ‐ From that sarvahut yaj~nam, arose curd with ghee . tAn paSUn, vAyavyAn, AraNyAan ye grAmyASca, cakre ‐ then, BrahmA created the animals (paSUn), which are fit for the yaj~nam. He created the birds that move in the air (vAyavyAn). He created the animals that live in the forests (AraNyAn). He created also the animals that roam in the villages (grAmyASca ye). srshTi yaj~na prakAram is described here. Here, the word 'yajn~am' refers to the havis that is offered in the yaj~nam. 'barhis' is the term used to refer to prakrti. According to SrI RanganAtha Muni, Yoga Ratnam states that VirAD, barhis and prakrti have the same meaning. The sAdhya devAs place the first born yAga paSu on the prakrti pITham named 'barhis' and perform prokshaNa samskArams. After that, they used the Purusha paSu as havis and performed the dhyAna yaj~nam. The homam was done in the aniruddha nArAyaNa agni. srshTi yaj~na prakAram is thus outlined.
+
+SrI Ranganatha Muni continues commenting on 'sambhrtam prshadAjyam'. The amalgam of curd with ghee used in the homams is generally known as 'prushadAjyam'. What is being referred to here as 'prshadhAjyam' is the "vicitra varNa vIryam” as per Yoga Ratnam text. After the prshadAjyam was assembled, BrahmA created the birds traveling in the air, the lion roaming in the forest and the domesticated cats. sarvahutaH ‐ SaayaNa bhAshyam comments on this srshTi from the mAnasa yAgam this way: sarvAtmakaH purushaH asmin yaj~ne hUyate (worshipped). soyam sarvahutas‐tAdrSAt pUrvoktAta mAnasAt [[P16]] yaj~nAt prshadAjyam ‐‐dadhiSAjyam ca ityevamAdi bhogya jAtam sampAditam ityarthaH; vAyavyAn ‐ vAyudevatAkAn lokaprasiddhAn; AraNyAn paSUn ‐ paSUnAm antarikshadhvArA vAyudevatyatvam (vAyavastetyAha vai paSavaH vAyavaH evainAn paridadhAti
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P19]] ONE THAT BECAME “ONE and ALL” (EkAnEka)
+
+ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha ।  
+
+sam-bhR~
+
+-tam pR~ -SHa-dA- Jyam ।  
+
+pa-shU-g~-stA-g~-shcha -krE vA-ya-vyA -n~
+
+।  
+
+A-raN-yAn grAm-yAsh-cha
+
+yE ॥9॥  
+
+ta-smAt (from that)
+
+ya-gn^yAt (yagn^ya)
+
+sar-va-hu-ta-ha (took every Ahuti or offerings)।  
+
+sam-bhR~-tam (was earned)
+
+pR~-SHa-dA-Jyam (ghee mixed with yogurt) ।  
+
+pa-shUm-sta (beasts)
+
+cha (and, too)
+
+cha-krE (created)
+
+vA-ya –vyAn (of the air) ।  
+
+A-raN-yAn (of the forest )
+
+grAm-yAt (of domestic)
+
+cha (also)
+
+yE (who are) ॥9॥  
+
+After everything was consumed (sarvAhut), butter, curds, birds, forest and domestic animals emerged from that sacred fire ceremony (yagn^ya). [Note: sarvahut is the yagn^ya in which puruSHa, the soul of all, is offered] (Mantra 9)
+
+</details>
 </details>
 </div>
 
@@ -4522,7 +5039,7 @@ Aus diesem vollständig dargebrachten Opfer entsprangen die Hymnen [des Rig-Veda
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/07_saptAsyAsanparidhayastriH_sapta.md">
-<details open><summary><h3>१५ सप्तास्यासन्परिधयस्त्रिः सप्त ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ सप्तास्यासन्परिधयस्त्रिः सप्त ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -4604,10 +5121,10 @@ yé ← yá- (pronoun)
 दे॒वा यद्य॒ज्ञं त॑न्वा॒ना अब॑ध्न॒न्पुरु॑षं प॒शुम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्तास्या॑सन्परि॒धय॒स्त्रिः स॒प्त स॒मिधः॑ कृ॒ताः।  
-दे॒वा यद्य॒ज्ञं त॑न्वा॒ना अब॑ध्न॒न्पुरु॑षं प॒शुम् ॥
+सप्ता᳓स्यासन् परिध᳓यस् त्रिः᳓ सप्त᳓ समि᳓धः कृताः᳓ ।  
+देवा᳓ य᳓द् यज्ञं᳓ तन्वाना᳓ अ᳓बध्नन् पु᳓रुषं पशु᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -4655,11 +5172,6 @@ yé ← yá- (pronoun)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 स॒प्त। अ॒स्य॒। आ॒स॒न्। प॒रि॒धय॒। इति॑ परि॒ऽधयः॑। त्रिः। स॒प्त। स॒मिध॒ इति॑ स॒म्ऽइधः॑। कृ॒ताः। दे॒वाः। यत्। य॒ज्ञम्। त॒न्वा॒नाः। अब॑ध्नन्। पुरु॑षम्। प॒शुम्। १५।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
-
-- परिध᳓य
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -4810,12 +5322,12 @@ Ihn besprengten, weihten sie als Opfer auf dem Barhis, den am Anfang geborenen P
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 15. Seven were made its enclosing sticks (*paridhí*), thrice seven its  
 pieces of fuel, when the gods, extending the sacrifice, bound Purusha as  
 victim.
 
-##### Notes
+**Notes**
 ⌊RV. x. 90. 15; VS. xxxi. 15; TA. iii. 12. 3.⌋ The other three texts  
 offer no variant. In connection with the 'seven,' the comm. of course  
 thinks of the meters; of the 'twenty-one' he gives more than one  
@@ -4979,6 +5491,70 @@ Diesen zuerst geborenen Urmenschen benetzten sie als ihr Opfer auf der heiligen 
 
 पदार्थान्वयभाषाः -  (अग्रतः-जातं तं यज्ञं पुरुषम्) पूर्वतः प्रसिद्धं तं यजनीयं सङ्गमनीयं परमात्मानं (बर्हिषि-प्र औक्षन्) हृदयाकाशे-“बर्हिः-अन्तरिक्षनाम” [निघं० १।३] आर्द्रभावनाभिः सिञ्चन्ति-प्रसादयन्ति (च) तथा (तेन) पुरुषेण परमात्मना-तं लक्षयित्वा (देवाः) अन्यविद्वांसः (ये) ये खलु (साध्याः-ऋषयः) साधनापरायणाः-मन्त्रद्रष्टारः (अयजन्त) अध्यात्मयज्ञं कृतवन्तः ॥७॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+सप्तास्यासन्परिधयः। त्रिः सप्त समिधः कृताः।  
+देवा यद्यज्ञं तन्वानाः। अबध्नन्पुरुषं पशुम्॥ ७॥  
+saptAsyAsan paridhayaH । trissapta samidhaH krtAH ।  
+devA yadyaj~nam tanvAnAH । abaghnan purusham paSum ॥ 7 ॥  
+
+Word by word meaning: saptAsyAsan paridhayaH ‐ For this srshTi yaj~nam, the seven chandas like GaayatrI serve as paridhayaH. Because they are placed around the agni, they are named 'paridhi‐s". The Satapata BrahmaNam describes what these seven paridhis are: There are three in uttara vedhi; three more are around the AhavanIyAgni. Adityan is the seventh paridhi. In MaitrAyaNi upanishat, the seven paridhi‐s are: 1) prthvI, 2) appu, 3) teyu, 4) vAyu, 5) AkASam, 6) ahankAram, and 7) buddhi triH sapta ‐ The twenty one samidhs are identified in Paingi BrahmaNam as panca bhUtams, five tanmAtrais, five j~nAnedriyams, five karmendriyams and antaH karaNam (4x5+1=21). devAH (yadyaj~nam tanvAnaH) ‐ The devAs performed the yaj~nam. The devAs referred to here are those in SrI VaikuNTham. The other name for this group of devAs residing in SrI VaikunTham is 'sAdhyA‐s". SrI RanganAtha Muni identifies another class of devAs, who reside at svargam. sAdhyAs alone are referred to in this mantram by the deva padam.
+
+abaghnan purusham paSum ‐ during the process of performing the yaj~nam, the devAs tied up the Purushan described as BrahmA as the homa PaSu.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P17]] YAGNYA METAPHOR (yagn^ya rUpakam)
+
+sa-ptAs-yA-san pa-ri -dha-ya
+
+-ha ।  
+
+tri-ssa-pta sa-mi-dhah
+
+kR~-tA-ha ।  
+
+dE-vA yad-ya-gn^yan tan
+
+-vA-nA-ha ।  
+
+a-badh -nan pu-ru
+
+-SHam pa-shum ॥7॥  
+
+sa-ptah (seven)
+
+a-sya (its)
+
+a-san (became)
+
+pa-ri-dha-ya-ha (boundary, borders)।  
+
+trih (thrice)
+
+sa-ptah (seven)
+
+sa-mi-dhah (fuel sticks)
+
+kR~ -tA-ha (made) ।  
+
+dE-vAh (celestials)
+
+yat + ya-gn^yam [pronounced as ya-gn^yan] (for the yagn^ya)
+
+tan-vA-nA-ha (as performers)।  
+
+a-badh-nan (bound)
+
+pu-ru-SHam (puruSHa)
+
+pa-shum [(sacrificial) animal, offering] ॥7॥  
+
+dEvAs (celestials) as performers of yagn^ya bound puruSHa as the offering. For the yagn^ya, a seven sided altar and 21 fuel sticks were assigned. [Note: The 7 sided boundary includes the 5 elements (pancha bhUta), day and night. The 5 ements are: bhUmi (earth), Apa (water), agni (fire), vAyu (wind), and AkAsha (space). The 21 fuel sticks represent 5 sense organs [(gnAnEndriya): Eye, nose, mouth, ear and skin], 5 organs of work [(karmEndriya): Speech, grasping, walking, reproductive, and excretory functions], 5 vital breaths [(pancha prANa): prANa, apAna, vyAna, udAna, and samAna], 4 sub-stratums [(antahkaraNa): manah (mind), buddhih (intellect), chitta (conscience), ahamkAra (ego)], 2 motivations: dharma (right/good) and adharma (wrong/bad). Interestingly, these are the 7 outer & 21 inner limits within which we lead our own life yagn^ya]. (Mantra 7)
+
+</details>
 </details>
 </div>
 
@@ -4991,14 +5567,14 @@ Diesen zuerst geborenen Urmenschen benetzten sie als ihr Opfer auf der heiligen 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/006_jagadbIja_puruShaH/16_mUrdhno_devasya.md">
-<details open><summary><h3>१६ मूर्ध्नो देवस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ मूर्ध्नो देवस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Seven times seventy rays (*aṅśú*) were born from the head of the  
 great god, of king Soma, when born out of Purusha.
 
-##### Notes
+###### Notes
 This verse is found nowhere else. The RV. has also a 16th verse, an  
 appendage to the hymn in a different meter, which was earlier found as  
 RV. i. 164. 50, and is our vii. 5. 1, besides occurring in a number of  
@@ -5013,10 +5589,10 @@ a thousand, those of the moon are four hundred and ninety.
 Forth from head of the high God seven-and-seventy bright beams. Sprang into being, of the King Soma produced from Purusha.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्ध्नो दे॒वस्य॑ बृह॒तो अं॒शवः॑ स॒प्त स॑प्त॒तीः।  
-राज्ञः॒ सोम॑स्याजायन्त जा॒तस्य॒ पुरु॑षा॒दधि॑ ॥
+मूर्ध्नो᳓ देव᳓स्य बृहतो᳓ अंश᳓वः सप्त᳓ सप्ततीः᳓ ।  
+रा᳓ज्ञः सो᳓मस्याजायन्त जात᳓स्य पु᳓रुषाद् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

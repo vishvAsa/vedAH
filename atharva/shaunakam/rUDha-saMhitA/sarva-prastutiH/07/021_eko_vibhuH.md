@@ -46,16 +46,16 @@ A funeral stanza
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/021_eko_vibhuH/01_sameta_vishve.md">
-<details open><summary><h3>०१ समेत विश्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ समेत विश्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Come ye together all with address (*vácas*) to the lord of the sky;  
 \[he is\] the one mighty (*vibhū́*) guest of people; may he, ancient,  
 conciliate the present one; him, being one, the track hath much turned  
 after.
 
-##### Notes
+###### Notes
 The verse is here literally rendered according to the AV. version, but  
 comparison with SV. and Ppp. shows plainly that its readings are very  
 corrupt. SV. reads, in **a**, *s. víśvā ójasā;* it has at beginning of  
@@ -71,10 +71,10 @@ corrupt. SV. reads, in **a**, *s. víśvā ójasā;* it has at beginning of
 With prayer come all together to the Lord of Heaven: he is the peerless one, far-reaching, guest of men. He, God of ancient time, hath gained a recent thrall; to him alone is turned the path which all must tread.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मेत॒ विश्वे॒ वच॑सा॒ पतिं॑ दि॒व एको॑ वि॒भूरति॑थि॒र्जना॑नाम्।  
-स पू॒र्व्यो नूत॑नमा॒विवा॑स॒त्तं व॑र्त॒निरनु॑ वावृत॒ एक॒मित्पु॒रु ॥
+समे᳓त वि᳓श्वे व᳓चसा प᳓तिं दिव᳓ ए᳓को विभू᳓र् अ᳓तिथिर् ज᳓नानाम् ।  
+स᳓ पूर्व्यो᳓ नू᳓तनम् आवि᳓वासत् तं᳓ वर्तनि᳓र् अ᳓नु वावृत ए᳓कम् इ᳓त् पुरु᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

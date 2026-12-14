@@ -46,15 +46,15 @@ A hymn to the War-drum and various deities for victory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/01_vihRdayaM_vaimanasyam.md">
-<details open><summary><h3>०१ विहृदयं वैमनस्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विहृदयं वैमनस्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Division of hearts, division of minds speak thou among our enemies, O  
 drum; mutual hate, confusion, fear, we put into our enemies: smite them  
 down, O drum.
 
-##### Notes
+###### Notes
 Pāda **a** might also be understood as 'heartlessness, mindlessness.'  
 *Káśmaśa* (in **c**) occurs here only, and is very possibly only a  
 misreading for *kaśmala*, as equivalent to which it is here translated.
@@ -65,10 +65,10 @@ misreading for *kaśmala*, as equivalent to which it is here translated.
 Speak to our enemies, O Drum, discouragement and wild dismay. We bring upon our foemen fear and discord and discomfiture. Drum! drive these enemies away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विहृ॑दयं वैमन॒स्यं वदा॒मित्रे॑षु दुन्दुभे।  
-वि॑द्वे॒षं कश्म॑शं भ॒यम॒मित्रे॑षु॒ नि द॑ध्म॒स्यव॑ एनान्दुन्दुभे जहि ॥
+वि᳓हृदयं वैमनस्यं᳓ व᳓दामि᳓त्रेषु दुन्दुभे ।  
+विद्वेषं᳓ क᳓श्मशं भय᳓म् अमि᳓त्रेषु नि᳓ दध्मस्य् अ᳓व एनान् दुन्दुभे जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,14 +134,14 @@ Speak to our enemies, O Drum, discouragement and wild dismay. We bring upon our 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/02_udvepamAnA_manasA.md">
-<details open><summary><h3>०२ उद्वेपमाना मनसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उद्वेपमाना मनसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Quaking with mind, with sight, and with heart, let our enemies run  
 fearing with alarm (*pratrāsá*) when the sacrificial butter is offered.
 
-##### Notes
+###### Notes
 The *pada*-mss. unaccountably read *ut॰vépamānā* (instead of -*nāḥ*) in  
 **a**.
 </details>
@@ -151,10 +151,10 @@ The *pada*-mss. unaccountably read *ut॰vépamānā* (instead of -*nāḥ*) in
 When sacrificial butter hath been offered, let our foemen flee. Through consternation, terrified, trembling in mind and eye and heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्वेप॑माना॒ मन॑सा॒ चक्षु॑षा॒ हृद॑येन च।  
-धाव॑न्तु॒ बिभ्य॑तो॒ऽमित्राः॑ प्रत्रा॒सेनाज्ये॑ हु॒ते ॥
+उद्वे᳓पमाना म᳓नसा च᳓क्षुषा हृ᳓दयेन च ।  
+धा᳓वन्तु बि᳓भ्यतो ऽमि᳓त्राः प्रत्रासे᳓ना᳓ज्ये हुते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -216,15 +216,15 @@ When sacrificial butter hath been offered, let our foemen flee. Through constern
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/03_vAnaspatyaH_sambhRta.md">
-<details open><summary><h3>०३ वानस्पत्यः सम्भृत ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वानस्पत्यः सम्भृत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Made of forest-tree, brought together with the ruddy \[kine\],  
 belonging to all the families (*-gotrá-*), speak thou alarm for our  
 enemies, being smeared with sacrificial butter.
 
-##### Notes
+###### Notes
 The metrical structure is very irregular, though the right number of  
 syllables can be forced out, if the divisions of pādas be overridden;  
 the Anukr. takes no heed. The first three words constituted 20. 1 **b**.  
@@ -237,10 +237,10 @@ lacking in Bp. In **c**, we may pronounce *pratrāsā́mít-*.⌋
 Wrought out of wood, compact with straps of leather, dear to all the clan, Bedewed with sacrificial oil, speak terror to our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑नस्प॒त्यः संभृ॑त उ॒स्रिया॑भिर्वि॒श्वगो॑त्र्यः।  
-प्र॑त्रा॒सम॒मित्रे॑भ्यो व॒दाज्ये॑ना॒भिघा॑रितः ॥
+वानस्पत्यः᳓ सं᳓भृत उस्रि᳓याभिर् विश्व᳓गोत्र्यः ।  
+प्रत्रास᳓म् अमि᳓त्रेभ्यो वदा᳓ज्येनाभि᳓घारितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -300,15 +300,15 @@ Wrought out of wood, compact with straps of leather, dear to all the clan, Bedew
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/04_yathA_mRgAH.md">
-<details open><summary><h3>०४ यथा मृगाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यथा मृगाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As the wild beasts of the forest are all in a tremble at man, so do  
 thou, O drum, roar at \[and\] alarm our enemies, then confound their  
 intents.
 
-##### Notes
+###### Notes
 Read in **c** *‘mítrān* in our text (an accent-sign lost over *trā*).
 </details>
 
@@ -317,10 +317,10 @@ Read in **c** *‘mítrān* in our text (an accent-sign lost over *trā*).
 As the wild creatures of the wood flee in their terror from a man, Even so do thou, O Drum, roar out against our foes to frighten them, and then bewilder thou their thoughts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ मृ॒गाः सं॑वि॒जन्त॑ आर॒ण्याः पुरु॑षा॒दधि॑।  
-ए॒वा त्वं दु॑न्दुभे॒ऽमित्रा॑न॒भि क्र॑न्द॒ प्र त्रा॑स॒याथो॑ चि॒त्तानि॑ मोहय ॥
+य᳓था मृगाः᳓ संविज᳓न्त आरण्याः᳓ पु᳓रुषाद् अ᳓धि ।  
+एव᳓ त्वं᳓ दुन्दुभे ऽमि᳓त्रान् अभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -388,14 +388,14 @@ As the wild creatures of the wood flee in their terror from a man, Even so do th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/05_yathA_vRkAdajAvayo.md">
-<details open><summary><h3>०५ यथा वृकादजावयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यथा वृकादजावयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. As the goats-and-sheep run greatly fearing the wolf, so do thou, O  
 drum etc. etc.
 
-##### Notes
+###### Notes
 Or 'run from the wolf, greatly fearing.' A sign of punctuation is  
 omitted in our text after *bíbhyatīḥ*.
 </details>
@@ -405,10 +405,10 @@ omitted in our text after *bíbhyatīḥ*.
 As, when the wolf approaches, goats and sheep run sorely terrified, Even so do thou, O Drum, roar out against our foes to frighten them, and then bewilder thou their thoughts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वृका॑दजा॒वयो॒ धाव॑न्ति ब॒हु बिभ्य॑तीः।  
-ए॒वा त्वं दु॑न्दुभे॒ऽमित्रा॑न॒भि क्र॑न्द॒ प्र त्रा॑स॒याथो॑ चि॒त्तानि॑ मोहय ॥
+य᳓था वृ᳓काद् अजाव᳓यो धा᳓वन्ति बहु᳓ बि᳓भ्यतीः ।  
+एव᳓ त्वं᳓ दुन्दुभे ऽमि᳓त्रान् अभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -476,14 +476,14 @@ As, when the wolf approaches, goats and sheep run sorely terrified, Even so do t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/06_yathA_shyenAtpatatriNaH.md">
-<details open><summary><h3>०६ यथा श्येनात्पतत्रिणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यथा श्येनात्पतत्रिणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. As the birds (*patatrín*) are all in a tremble at the falcon, day by  
 day; as at the thundering of the lion, so do thou, O drum etc. etc.
 
-##### Notes
+###### Notes
 Pāda **c** ⌊as the sense shows⌋ seems to have dropped in here by  
 accident out of vs. 5 (or possibly 4), where alone it fits the  
 connection. *Ahardivi* occurs again in Pāipp. v. 3. 1, 3: *indrāgnī  
@@ -498,10 +498,10 @@ usually adds in such a case.
 As birds of air, day after day, fly in wild terror from the hawk, as from a roaring lion's voice, Even so do thou, O Drum, roar out against our foes to frighten them, and then bewilder thou their thoughts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ श्ये॒नात्प॑त॒त्रिणः॑ संवि॒जन्ते॒ अह॑र्दिवि सिं॒हस्य॑ स्त॒नथो॒र्यथा॑।  
-ए॒वा त्वं दु॑न्दुभे॒ऽमित्रा॑न॒भि क्र॑न्द॒ प्र त्रा॑स॒याथो॑ चि॒त्तानि॑ मोहय ॥
+य᳓था श्येना᳓त् पतत्रि᳓णः संविज᳓न्ते अ᳓हर्दिवि सिंह᳓स्य स्तन᳓थोर् य᳓था ।  
+एव᳓ त्वं᳓ दुन्दुभे ऽमि᳓त्रान् अभि᳓ क्रन्द प्र᳓ त्रासया᳓थो चित्ता᳓नि मोहय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -571,14 +571,14 @@ As birds of air, day after day, fly in wild terror from the hawk, as from a roar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/07_parAmitrAndundubhinA_hariNasyAjinena.md">
-<details open><summary><h3>०७ परामित्रान्दुन्दुभिना हरिणस्याजिनेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ परामित्रान्दुन्दुभिना हरिणस्याजिनेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Away have all the gods alarmed our enemies by the drum and the skin  
 of the gazelle—\[the gods\] who are masters of the host.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -586,10 +586,10 @@ of the gazelle—\[the gods\] who are masters of the host.
 May all the deities whose might controls the fortune of the fray Frighten away our enemies with Drum and skin of antelope.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॒मित्रा॑न्दुन्दु॒भिना॑ हरि॒णस्या॒जिने॑न च।  
-सर्वे॑ दे॒वा अ॑तित्रस॒न्ये सं॑ग्रा॒मस्येश॑ते ॥
+प᳓रामि᳓त्रान् दुन्दुभि᳓ना हरिण᳓स्याजि᳓नेन च ।  
+स᳓र्वे देवा᳓ अतित्रसन् ये᳓ संग्राम᳓स्ये᳓षते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -652,14 +652,14 @@ May all the deities whose might controls the fortune of the fray Frighten away o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/08_yairindraH_prakrIDate.md">
-<details open><summary><h3>०८ यैरिन्द्रः प्रक्रीडते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यैरिन्द्रः प्रक्रीडते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. With what foot-noises Indra plays together with shadow, by those let  
 our enemies be alarmed who go yonder in troops (*anīkaśás*).
 
-##### Notes
+###### Notes
 The playful tactics of Indra here are not very clear.
 </details>
 
@@ -668,10 +668,10 @@ The playful tactics of Indra here are not very clear.
 Let those our enemies who go yonder in their battalions shake. In fear at shadows and the sounds of feet which Indra sporteth with.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यैरिन्द्रः॑ प्र॒क्रीड॑ते पद्घो॒षैश्छा॒यया॑ स॒ह।  
-तैर॒मित्रा॑स्त्रसन्तु नो॒ऽमी ये यन्त्य॑नीक॒शः ॥
+यै᳓र् इ᳓न्द्रः प्रक्री᳓डते पद्घोषै᳓श् छाय᳓या सह᳓ ।  
+तै᳓र् अमि᳓त्रास् त्रसन्तु नो ऽमी᳓ ये᳓ य᳓न्त्य् अनीकशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -736,14 +736,14 @@ Let those our enemies who go yonder in their battalions shake. In fear at shadow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/09_jyAghoShA_dundubhayo-bhi.md">
-<details open><summary><h3>०९ ज्याघोषा दुन्दुभयोऽभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ज्याघोषा दुन्दुभयोऽभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let the drums, with bow-string noises, yell toward all (*yā́s*) the  
 quarters—the armies of our enemies going conquered in troops.
 
-##### Notes
+###### Notes
 Or *jyāghoṣā́s* (as indicated by its accent) is independent noun, 'the  
 noises of the bow-strings.' The verse seems rather out of order.
 </details>
@@ -753,10 +753,10 @@ noises of the bow-strings.' The verse seems rather out of order.
 To all the quarters of the sky let clang of bowstrings and our Drums. Cry out to hosts of foes that go discomfited in serried ranks.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्या॑घो॒षा दु॑न्दु॒भयो॒ऽभि क्रो॑शन्तु॒ या दिशः॑।  
-सेनाः॒ परा॑जिता य॒तीर॒मित्रा॑णामनीक॒शः ॥
+ज्याघोषा᳓ दुन्दुभ᳓यो ऽभि᳓ क्रोशन्तु या᳓ दि᳓शः ।  
+से᳓नाः प᳓राजिता यती᳓र् अमि᳓त्राणाम् अनीकशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -818,15 +818,15 @@ To all the quarters of the sky let clang of bowstrings and our Drums. Cry out to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/10_Aditya_chaxurA.md">
-<details open><summary><h3>१० आदित्य चक्षुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० आदित्य चक्षुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. O Āditya, take \[away their\] sight; ye beams, run after; let them  
 that have foot-fastenings fasten on, the arm-power (*-vīryà*) being gone  
 away.
 
-##### Notes
+###### Notes
 We should expect a passive verb in **c**, if *patsan̄gínīs*, as seems  
 necessary, refers back to *sénās* in 9 **c**. It is apparently the enemy  
 who are to be hampered in going, after losing their power of arm.
@@ -837,10 +837,10 @@ who are to be hampered in going, after losing their power of arm.
 Aditya, take their sight away! Follow them close, ye motes of light. Let them cleave fast to foot-bound hosts when strength of arm hath past away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदि॑त्य॒ चक्षु॒रा द॑त्स्व॒ मरी॑च॒योऽनु॑ धावत।  
-प॑त्स॒ङ्गिनी॒रा स॑जन्तु॒ विग॑ते बाहुवी॒र्ये॑ ॥
+आ᳓दित्य च᳓क्षुर् आ᳓ दत्स्व म᳓रीचयो᳓ ऽनु धावत ।  
+पत्सङ्गि᳓नीर् आ᳓ सजन्तु वि᳓गते बाहुवीर्ये᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -903,14 +903,14 @@ Aditya, take their sight away! Follow them close, ye motes of light. Let them cl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/11_yUyamugrA_marutaH.md">
-<details open><summary><h3>११ यूयमुग्रा मरुतः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यूयमुग्रा मरुतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Do ye \[who are\] formidable, O Maruts, sons of the spotted mother,  
 with Indra as ally, slaughter our foes.
 
-##### Notes
+###### Notes
 King Soma, king Varuṇa, the great god, also Death, Indra—  
   
   
@@ -932,10 +932,10 @@ constituting one paragraph (unmetrical) with our vs. 12.
 Do ye, O mighty Maruts, sons of Prisni, crush down, with Indra for ally, our foemen. King Soma. Varuna, great God and sovran, Indra too, aye, Death,--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यमु॒ग्रा म॑रुतः पृश्निमातर॒ इन्द्रे॑ण यु॒जा प्र मृ॑णीत॒ शत्रू॑न्।  
-सोमो॒ राजा॒ वरु॑णो॒ राजा॑ महादे॒व उ॒त मृ॒त्युरिन्द्रः॑ ॥
+यूय᳓म् उग्रा᳓ मरुतः पृश्निमातर इ᳓न्द्रेण युजा᳓ प्र᳓ मृनीत श᳓त्रून् ।  
+सो᳓मो रा᳓जा व᳓रुणो रा᳓जा महादेव᳓ उत᳓ मृत्यु᳓र् इ᳓न्द्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1003,14 +1003,14 @@ Do ye, O mighty Maruts, sons of Prisni, crush down, with Indra for ally, our foe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/021_shatrusenAtrAsanam/12_etA_devasenAH.md">
-<details open><summary><h3>१२ एता देवसेनाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ एता देवसेनाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Let these armies of the gods, sun-bannered, accordant, conquer our  
 enemies: hail!
 
-##### Notes
+###### Notes
 This bit of prose, since it counts 24 syllables (6 + 9: 9), is called by  
 the Anukr. a *gāyatrī*, and ill described as *yavamadhyā*, although its  
 pādas **b** and **c** are equal. It is enumerated in the *gaṇamālā* (see  
@@ -1026,10 +1026,10 @@ first part is obscure.
 May these embattled Gods, brilliant as Surya--All hail!--one- minded conquer those who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ता दे॑वसे॒नाः सूर्य॑केतवः॒ सचे॑तसः।  
-अ॒मित्रा॑न्नो जयन्तु॒ स्वाहा॑ ॥
+एता᳓ देवसेनाः᳓ सू᳓र्यकेतवः स᳓चेतसः ।  
+अमि᳓त्रान् नो जयन्तु स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A man's love-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/01_uttudastvottudatu_mA.md">
-<details open><summary><h3>०१ उत्तुदस्त्वोत्तुदतु मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत्तुदस्त्वोत्तुदतु मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the up-thruster thrust (*tud*) thee up; do not abide (*dhṛ*) in  
 thine own lair; the arrow of love (*kā́ma*) that is terrible, therewith I  
 pierce thee in the heart.
 
-##### Notes
+###### Notes
 Pāda **a** evidently suggests the finger-thrust of Kāuś.; what *uttudá*  
 really designates is matter for guessing, and the translators guess  
 differently; the comm. says "a god so named." The comm. has the bad  
@@ -66,10 +66,10 @@ reading *dṛthās* in **b**.
 Let the Impeller goad thee on. Rest not in peace upon thy bed. Terrible is the shaft of Love: therewith I pierce thee to the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्तु॒दस्त्वोत्तु॑दतु॒ मा धृ॑थाः॒ शय॑ने॒ स्वे।  
-इषुः॒ काम॑स्य॒ या भी॒मा तया॑ विध्यामि त्वा हृ॒दि ॥
+उत्तुद᳓स् त्वो᳓त् तुदतु मा᳓ धृथाः श᳓यने स्वे᳓ ।  
+इ᳓षुः का᳓मस्य या᳓ भीमा᳓ त᳓या विध्यामि त्वा हृदि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,15 +141,15 @@ Let the Impeller goad thee on. Rest not in peace upon thy bed. Terrible is the s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/02_AdhIparNAM_kAmashalyAmiShum.md">
-<details open><summary><h3>०२ आधीपर्णां कामशल्यामिषुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आधीपर्णां कामशल्यामिषुम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The arrow feathered with longing (*ādhī́*), tipped with love, necked  
 with resolve (? *saṁkalpá-*)—having made that well-straightened, let  
 love pierce thee in the heart.
 
-##### Notes
+###### Notes
 According to the comm., *ādhī́* means *mānasī pīḍā; śalyam* is *bāṇāgre  
 protam āyasam; kulmalam* is *dāruśalyayoḥ saṁśleṣadravyam* ⌊thing (like  
 a ferrule?) to fasten the tip to the shaft⌋. Our P.M.W. read *tā́* for  
@@ -162,10 +162,10 @@ a ferrule?) to fasten the tip to the shaft⌋. Our P.M.W. read *tā́* for
 That arrow winged with longing thought, its stem Desire, its neck, Resolve, Let Kama, having truly aimed, shoot forth and pierce thee in the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒धीप॑र्णां॒ काम॑शल्या॒मिषुं॑ संक॒ल्पकु॑ल्मलाम्।  
-तां सुसं॑नतां कृ॒त्वा कामो॑ विध्यतु त्वा हृ॒दि ॥
+आधी᳓पर्णां का᳓मशल्याम् इ᳓षुं संकल्प᳓कुल्मलाम् ।  
+तां᳓ सु᳓संनतां कृत्वा᳓ का᳓मो विध्यतु त्वा हृदि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,15 +227,15 @@ That arrow winged with longing thought, its stem Desire, its neck, Resolve, Let 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/03_yA_plIhAnam.md">
-<details open><summary><h3>०३ या प्लीहानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ या प्लीहानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The well-straightened arrow of love which dries the spleen,  
 forward-winged, consuming (*vyòṣa*)—therewith I pierce thee in the  
 heart.
 
-##### Notes
+###### Notes
 The accent of *vyòṣa* is anomalous ⌊*Skt. Gram.* §1148 n⌋, being rather  
 that of a possessive compound ⌊§1305 a⌋; ⌊cf. vs. 4⌋. The comm. appears  
 to take *plīhan* as signifying 'lung'; the obscure *prācīnapakṣa* he  
@@ -247,10 +247,10 @@ makes equivalent to *ṛjavaḥ pakṣā yasyāḥ.*
 The shaft of Kama, pointed well, that withers and consumes the spleen. With hasty feathers, all aglow, therewith I pierce thee to the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या प्ली॒हानं॑ शो॒षय॑ति॒ काम॒स्येषुः॒ सुसं॑नता।  
-प्रा॒चीन॑पक्षा॒ व्यो॑षा॒ तया॑ विध्यामि त्वा हृ॒दि ॥
+या᳓ प्लीहा᳓नं शोष᳓यति का᳓मस्ये᳓षुः सु᳓संनता ।  
+प्राची᳓नपक्षा व्यो᳙षा त᳓या विध्यामि त्वा हृदि᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -306,22 +306,22 @@ The shaft of Kama, pointed well, that withers and consumes the spleen. With hast
 
 ## ०४ शुचा विद्धा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/025_kAmasya_iShuH/04_shuchA_viddhA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-शुचा᳓ विद्धा᳓ व्योषया शु᳓ष्कास्याभि᳓ सर्प मा।  
+शुचा᳓ विद्धा᳓ व्यो᳙षया शु᳓ष्कास्याभि᳓ सर्प मा।  
 मृदु᳓र्नि᳓मन्युः के᳓वली प्रियवादि᳓न्य᳓नुव्रता ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/04_shuchA_viddhA.md">
-<details open><summary><h3>०४ शुचा विद्धा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शुचा विद्धा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Pierced with consuming pain (*śúc*), dry-mouthed, do thou come  
 creeping to me, gentle, with fury allayed, entirely \[mine\],  
 pleasant-spoken, submissive.
 
-##### Notes
+###### Notes
 The great majority of mss. (including our Bp.P.M. W.E.I.) accent *vyóṣa*  
 in this verse, which is preferable; but both editions give *vyòṣa*,  
 because the mss. are unanimously for it in vs. 3 **c**. The comm.  
@@ -334,10 +334,10 @@ M.W. read *vyóṣa*⌋.
 Pierced through with fiercely-burning heat, steal to me with thy parching lips, Gentle and humble, all mine own, devoted, with sweet words of love.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒चा वि॒द्धा व्यो॑षया॒ शुष्का॑स्या॒भि स॑र्प मा।  
-मृ॒दुर्निम॑न्युः॒ केव॑ली प्रियवा॒दिन्यनु॑व्रता ॥
+शुचा᳓ विद्धा᳓ व्यो᳙षया शु᳓ष्कास्याभि᳓ सर्प मा ।  
+मृदु᳓र् नि᳓मन्युः के᳓वली प्रियवादि᳓न्य् अ᳓नुव्रता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -400,15 +400,15 @@ Pierced through with fiercely-burning heat, steal to me with thy parching lips, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/05_AjAmi_tvAjanyA.md">
-<details open><summary><h3>०५ आजामि त्वाजन्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आजामि त्वाजन्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I goad thee hither with a goad (*ā́janī*), away from mother, likewise  
 from father, that thou mayest be in my power (*krátu*), mayest come unto  
 my intent.
 
-##### Notes
+###### Notes
 The second half-verse is identical with vi. 9. 2 **c, d**, and nearly so  
 with i. 34. 2 **c, d**.
 </details>
@@ -418,10 +418,10 @@ with i. 34. 2 **c, d**.
 Away Lfrom mother and from sire I drive thee hither with a whip, That thou mayst be at my command and yield to every wish of mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आजा॑मि॒ त्वाज॑न्या॒ परि॑ मा॒तुरथो॑ पि॒तुः।  
-यथा॒ मम॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+आ᳓जामि त्वा᳓जन्या प᳓रि मातु᳓र् अ᳓थो पितुः᳓ ।  
+य᳓था म᳓म क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -487,14 +487,14 @@ Away Lfrom mother and from sire I drive thee hither with a whip, That thou mayst
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/025_kAmasya_iShuH/06_vyasyai_mitrAvaruNau.md">
-<details open><summary><h3>०६ व्यस्यै मित्रावरुणौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ व्यस्यै मित्रावरुणौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Do ye, O Mitra-and-Varuṇa, cast out the intents from her heart; then,  
 making her powerless, make her \[to be\] in my own control.
 
-##### Notes
+###### Notes
 P.M.W. begin **c** with *yáthā*. *Asyāi* in **a** is doubtless to be  
 understood as a genitive (cf. iv. 5. 6), though the comm. says "a dative  
 in genitive sense." ⌊Cf. Lanman, JAOS. X. 359, end.⌋  
@@ -508,10 +508,10 @@ The fifth *anuvāka* has 5 hymns and 35 verses. The quoted Anukr. says
 Mitra and Varuna, expel all thought and purpose from her heart. Deprive her of her own free will and make her subject unto me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्य॑स्यै मित्रावरुणौ हृ॒दश्चि॒त्तान्य॑स्यतम्।  
-अथै॑नामक्र॒तुं कृ॒त्वा ममै॒व कृ॑णुतं॒ वशे॑ ॥
+व्य् अ᳙स्यै मित्रावरुणौ हृद᳓श् चित्ता᳓न्य् अस्यतम् ।  
+अ᳓थैनाम् अक्रतुं᳓ कृत्वा᳓ म᳓मैव᳓ कृणुतं व᳓शे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

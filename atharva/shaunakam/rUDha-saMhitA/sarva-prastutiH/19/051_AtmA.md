@@ -45,15 +45,15 @@ A sacrificial formula
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/01_ayuto-hamayuto_ma.md">
-<details open><summary><h3>०१ अयुतोऽहमयुतो म ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयुतोऽहमयुतो म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Unrepelled (? *áyuta*) am I, unrepelled my soul, unrepelled my sight,  
 unrepelled my hearing, unrepelled my breath, unrepelled my expiration,  
 unrepelled my out-breathing, unrepelled the whole of me.
 
-##### Notes
+###### Notes
 We unfortunately lack the comm's interpretation of *áyuta*, there being  
 a lacuna in the ms. at this point; SPP. supplies *sampūrṇa*, it does not  
 appear on what authority, but certainly without the least particle of  
@@ -66,9 +66,10 @@ restoration of all the elided *a*'s.⌋
 Undisturbed am I, undisturbed is my soul, undisturbed mine eye, undisturbed mine ear, undisturbed is mine in-breathing, undisturbed mine out-breathing, undisturbed my diffusive- breath, undisturbed the whole of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयु॑तो॒ऽहमयु॑तो म आ॒त्मायु॑तं मे॒ चक्षु॒रयु॑तं मे॒ श्रोत्र॑मयु॑तो मे प्रा॒णोऽयु॑तो मेऽपा॒नोऽयु॑तो मे व्या॒नोऽयु॑तो॒ऽहं सर्वः॑ ॥
+अ᳓युतो ऽह᳓म् अ᳓युतो म आत्मा᳓युतं मे च᳓क्षुर् अ᳓युतं मे श्रो᳓त्रम् ।  
+अ᳓युतो मे प्राणो᳓ ऽयुतो मे ऽपानो᳓ ऽयुतो मे व्यानो᳓ ऽयुतो ऽहं᳓ स᳓र्वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -174,14 +175,14 @@ Undisturbed am I, undisturbed is my soul, undisturbed mine eye, undisturbed mine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/051_AtmA/02_devasya_tvA.md">
-<details open><summary><h3>०२ देवस्य त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ देवस्य त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In the impulse of the heavenly impeller (*savitṛ́*), with the arms of  
 the Aśvins, with the hands of Pūshan, I, impelled, take hold of thee.
 
-##### Notes
+###### Notes
 To render (in the first clause) 'of god Savitar' would hide the  
 word-play between *prasava* and *savitṛ*. The syllables (if the *a* of  
 *aśvinos* is restored) count 10 + 11 + 6 = 27: a pretty poor *uṣṇih*.
@@ -192,9 +193,9 @@ word-play between *prasava* and *savitṛ*. The syllables (if the *a* of
 Under the impulse of the God Savitar, sent forth from the arms- of the Asvins and both hands of Pushan I have taken thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वस्य॑ त्वा सवि॒तुः प्र॑स॒वेऽश्विनो॑र्बा॒हुभ्यां॑ पू॒ष्णो हस्ता॑भ्यां॒ प्रसू॑त॒ आ र॑भे ॥
+देव᳓स्य त्वा सवितुः᳓ प्रसवे᳓ ऽश्वि᳓नोर् बाहु᳓भ्यां पूष्णो᳓ ह᳓स्ताभ्यां प्र᳓सूत आ᳓ रभे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

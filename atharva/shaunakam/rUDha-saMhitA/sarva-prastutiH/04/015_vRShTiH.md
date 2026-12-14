@@ -46,15 +46,15 @@ A charm to hasten the coming of the rains
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/01_samutpatantu_pradisho.md">
-<details open><summary><h3>०१ समुत्पतन्तु प्रदिशो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ समुत्पतन्तु प्रदिशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the directions, full of mist (*nábhasvant*), fly up together; let  
 clouds, wind-hurried, come together; let the lowing \[cows\] of the  
 resounding misty great bull, the waters, gratify the earth.
 
-##### Notes
+###### Notes
 Ppp. combines in **d** *vāśrā ”paḥ;* the comm., in **c**, *maharṣ-* ⌊as  
 the meter requires⌋; this happens to be a case where all the mss. agree  
 in *makaṛṣ-*. The meaning in **a** probably is the confusion of the  
@@ -69,10 +69,10 @@ at 5, below; see note.⌋
 Let all the misty regions fly together, let all the rain-clouds sped by wind, assemble. Let waters satisfy the earth, the voices of the great mist-enve- loped Bull who roareth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मुत्प॑तन्तु प्र॒दिशो॒ नभ॑स्वतीः॒ सम॒भ्राणि॒ वात॑जूतानि यन्तु।  
-म॑हऋष॒भस्य॒ नद॑तो॒ नभ॑स्वतो वा॒श्रा आपः॑ पृथि॒वीं त॑र्पयन्तु ॥
+समु᳓त्पतन्तु प्रदि᳓शो न᳓भस्वतीः स᳓म् अभ्रा᳓णि वा᳓तजूतानि यन्तु ।  
+महऋषभ᳓स्य न᳓दतो न᳓भस्वतो वाश्रा᳓ आ᳓पः पृथिवीं᳓ तर्पयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -167,16 +167,16 @@ Let all the misty regions fly together, let all the rain-clouds sped by wind, as
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/02_samIxayantu_taviShAH.md">
-<details open><summary><h3>०२ समीक्षयन्तु तविषाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ समीक्षयन्तु तविषाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let the mighty (*taviṣá*), liberal (*sudā́nu*) ones cause to behold  
 together; let the juices (*rása*) of the waters attach themselves  
 (*sac*) to the herbs; let gushes (*sárga*) of rain gladden (*mahay-*)  
 the earth; let herbs of all forms be born here and there (*pṛ́thak*).
 
-##### Notes
+###### Notes
 The "mighty ones" in **a** are doubtless the Maruts; *īkṣay-* is perhaps  
 an error which has blundered in from the next verse, for *ukṣay-*  
 (though no causative of *ukṣ* occurs elsewhere in AV.); the comm.  
@@ -192,10 +192,10 @@ meter of **d** by reading *óṣadhīr vírūpaḥ;* **a** is the only real
 Let them show forth, the strong, the bounteous Maruts: let plants and shrubs be hung with drops of moisture. Let floods of rain refresh the ground with gladness and herbs spring various with each form and colour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समी॑क्षयन्तु तवि॒षाः सु॒दान॑वो॒ऽपां रसा॒ ओष॑धीभिः सचन्ताम्।  
-व॒र्षस्य॒ सर्गा॑ महयन्तु॒ भूमिं॒ पृथ॑ग्जायन्ता॒मोष॑धयो वि॒श्वरू॑पाः ॥
+स᳓म् ईक्षयन्तु तविषाः᳓ सुदा᳓नवो ऽपां᳓ र᳓सा ओ᳓षधीभिः सचन्ताम् ।  
+वर्ष᳓स्य स᳓र्गा महयन्तु भू᳓मिं पृ᳓थग् जायन्ताम् ओ᳓षधयो विश्व᳓रूपाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -262,16 +262,16 @@ Let them show forth, the strong, the bounteous Maruts: let plants and shrubs be 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/03_samIxayasva_gAyato.md">
-<details open><summary><h3>०३ समीक्षयस्व गायतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ समीक्षयस्व गायतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Do thou make the singers (*gā́yant*) to behold together the mists;  
 let rushes (*véga*) of waters rush (*vij*) up here and there; let  
 gushes of rain gladden the earth; let plants of all forms be born here  
 and there.
 
-##### Notes
+###### Notes
 Ppp. has for **a** *samikṣad viśvag vāto napāṅsy;* at end of **b**,  
 *patantu* for *vijantām;* in **d**, *oṣadhayas* (as in 2 **d** ⌊of the  
 editions⌋). The comm. regards **a** as addressed to the Maruts (*he  
@@ -285,10 +285,10 @@ as "swift stream." The Anukr. ignores the extra syllable in **d**
 Cause us who sing to see the gathering vapours: out burst in many a place the rush of waters! Let floods of rain refresh the ground with gladness; and herbs spring various with each form and colour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समी॑क्षयस्व॒ गाय॑तो॒ नभां॑स्य॒पां वेगा॑सः॒ पृथ॒गुद्वि॑जन्ताम्।  
-व॒र्षस्य॒ सर्गा॑ महयन्तु॒ भूमिं॒ पृथ॑ग्जायन्तां वी॒रुधो॑ वि॒श्वरू॑पाः ॥
+स᳓म् ईक्षयस्व गा᳓यतो न᳓भांस्य् अपा᳓म् वे᳓गासः पृ᳓थग् उ᳓द् विजन्ताम् ।  
+वर्ष᳓स्य स᳓र्गा महयन्तु भू᳓मिं पृ᳓थग् जायन्ताम् वीरु᳓धो विश्व᳓रूपाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -356,14 +356,14 @@ Cause us who sing to see the gathering vapours: out burst in many a place the ru
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/04_gaNAstvopa_gAyantu.md">
-<details open><summary><h3>०४ गणास्त्वोप गायन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ गणास्त्वोप गायन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the troops of Maruts sing unto thee, O Parjanya, noisy here and  
 there; let gushes of raining rain rain along the earth.
 
-##### Notes
+###### Notes
 *Pṛ́thak*, lit. 'severally, separately,' is used in these verses rather  
 in the sense of 'all about, everywhere.' Ppp. has in **d** *sṛjantu* for  
 *varṣantu*. The Anukr. makes the pāda-division after *mā́rutās*, and the  
@@ -378,10 +378,10 @@ so the meter indicates. The comm. gives in **c** *varṣantas*.
 Apart, Parjanya! let the troops of Maruts, roaring, swell the song. Let pouring torrents of the rain that raineth rain upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॒णास्त्वोप॑ गायन्तु॒ मारु॑ताः पर्जन्य घो॒षिणः॒ पृथ॑क्।  
-सर्गा॑ व॒र्षस्य॒ वर्ष॑तो॒ वर्ष॑न्तु पृथि॒वीमनु॑ ॥
+गणा᳓स् त्वो᳓प गायन्तु मा᳓रुताः पर्जन्य घोषि᳓णः पृ᳓थक् ।  
+स᳓र्गा वर्ष᳓स्य व᳓र्षतो व᳓र्षन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -474,15 +474,15 @@ Apart, Parjanya! let the troops of Maruts, roaring, swell the song. Let pouring 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/05_udIrayata_marutaH.md">
-<details open><summary><h3>०५ उदीरयत मरुतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ उदीरयत मरुतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Send up, O Maruts, from the ocean; brilliant \[is\] the song; ye make  
 the mist fly up; let the lowing \[cows\] of the resounding misty great  
 bull, the waters, gratify the earth.
 
-##### Notes
+###### Notes
 We had the second half-verse as 1 **c, d**; but Ppp. gives an original  
 half-verse instead: *pra varṣayanti tamiṣā sudānavo ‘paṁ rasīr oṣadhī  
 sacantām*. The first half is translated literally as it stands; but it  
@@ -503,10 +503,10 @@ the rest of the verse being wholly different. A couple of our mss.
 Up from the sea lift your dread might, ye Maruts: as light and splendour, send the vapour upward! Let waters satisfy the earth, the voices of the great mist-enve- loped Bull who roareth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑रयत मरुतः समुद्र॒तस्त्वे॒षो अ॒र्को नभ॒ उत्पा॑तयाथ।  
-म॑हऋष॒भस्य॒ नद॑तो॒ नभ॑स्वतो वा॒श्रा आपः॑ पृथि॒वीं त॑र्पयन्तु ॥
+उ᳓द् ईरयत मरुतः समुद्रत᳓स् त्वेषो᳓ अर्को᳓ न᳓भ उ᳓त् पातयाथ ।  
+महऋषभ᳓स्य न᳓दतो न᳓भस्वतो वाश्रा᳓ आ᳓पः पृथिवीं᳓ तर्पयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -573,15 +573,15 @@ Up from the sea lift your dread might, ye Maruts: as light and splendour, send t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/06_abhi_kranda.md">
-<details open><summary><h3>०६ अभि क्रन्द ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अभि क्रन्द ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Roar on, thunder, excite (*ard*) the water-holder; anoint the earth,  
 O Parjanya, with milk; by thee poured out, let abundant rain come; let  
 him of lean kine, seeking refuge, go home.
 
-##### Notes
+###### Notes
 That is, let the herdsman whose animals have been thinned by the  
 drought, now be even driven to shelter by the abundance of rain. Ppp.  
 makes *sṛṣṭam* and *varṣam* change places, and is defaced at the end.  
@@ -600,10 +600,10 @@ xv. (1884), p. vii.⌋
 Roar, thunder, set the sea in agitation, bedew the ground with thy sweet rain, Parjanya! Send plenteous showers on him who seeketh shelter, and let the owner of lean kine go homeward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि क्र॑न्द स्त॒नया॒र्दयो॑द॒धिं भूमिं॑ पर्जन्य॒ पय॑सा॒ सम॑ङ्धि।  
-त्वया॑ सृ॒ष्टं ब॑हु॒लमैतु॑ व॒र्षमा॑शारै॒षी कृ॒शगु॑रे॒त्वस्त॑म् ॥
+अभि᳓ क्रन्द स्तन᳓यार्द᳓योदधिं᳓ भू᳓मिं पर्जन्य प᳓यसा स᳓म् अङ्धि ।  
+त्व᳓या सृष्टं᳓ बहुल᳓म् ऐ᳓तु वर्ष᳓म् आशारैषी᳓ कृश᳓गुर् एत्व् अ᳓स्तम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -707,15 +707,15 @@ Roar, thunder, set the sea in agitation, bedew the ground with thy sweet rain, P
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/07_saM_vo-vantu.md">
-<details open><summary><h3>०७ सं वोऽवन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ सं वोऽवन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let the liberal ones favor (*sam-av*) you, also the fountains, great  
 serpents (*ajagará*); let the clouds, started forward by the Maruts,  
 rain along the earth.
 
-##### Notes
+###### Notes
 Ppp. omits *vas* in **a**, and combines *sudānavo ’tsā ’jagarā;* and its  
 second half-verse is *vātā varṣasya varṣatuṣ pravahantu pṛthivīm anu*.  
 The comm. renders *avantu* by *tarpayantu;* *ajagarās* here by  
@@ -730,10 +730,10 @@ its accent.
 Let the boon Maruts, let the springs and coiling serpents tend! you well. Urged by the Maruts let the clouds pour down their rain upon. the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॑ऽवन्तु सु॒दान॑व॒ उत्सा॑ अजग॒रा उ॒त।  
-म॒रुद्भिः॒ प्रच्यु॑ता मे॒घा वर्ष॑न्तु पृथि॒वीमनु॑ ॥
+सं᳓ वो ऽवन्तु सुदा᳓नव उ᳓त्सा अजगरा᳓ उत᳓ ।  
+मरु᳓द्भिः प्र᳓च्युता मेघा᳓ व᳓र्षन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -797,15 +797,15 @@ Let the boon Maruts, let the springs and coiling serpents tend! you well. Urged 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/08_AshAmAshAM_vi.md">
-<details open><summary><h3>०८ आशामाशां वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आशामाशां वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let it lighten to every region (*ā́śā*); let the winds blow to  
 (from?) every quarter; let the clouds, started forward by the Maruts,  
 come together along the earth.
 
-##### Notes
+###### Notes
 Ppp. has in **d** *varṣantu*, as our text in the preceding verse. The  
 comm. also points out the possibility of taking *diśás* as either accus.  
 pl. or abl. sing. The Anukr. somehow omits to define the metrical  
@@ -817,10 +817,10 @@ character of this verse and of vs. 14.
 Let lightning flash on every side: from all the regions blow the winds! Urged by the Maruts let the clouds pour down their rain upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आशा॑माशां॒ वि द्यो॑ततां॒ वाता॑ वान्तु दि॒शोदि॑शः।  
-म॒रुद्भिः॒ प्रच्यु॑ता मे॒घाः सं य॑न्तु पृथि॒वीमनु॑ ॥
+आ᳓शामाशां वि᳓ द्योततां वा᳓ता वान्तु दिशो᳓दिशः ।  
+मरु᳓द्भिः प्र᳓च्युता मेघाः᳓ सं᳓ यन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -910,15 +910,15 @@ Let lightning flash on every side: from all the regions blow the winds! Urged by
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/09_Apo_vidyudabhram.md">
-<details open><summary><h3>०९ आपो विद्युदभ्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ आपो विद्युदभ्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Waters, lightning, cloud, rain—let the liberal ones favor you, also  
 the fountains, great serpents; let the clouds, started forward by the  
 Maruts, show favor (*pra-av*) along the earth.
 
-##### Notes
+###### Notes
 Ppp. begins with *vātas* instead of *āpas*, and omits (as in 7 **a**)  
 *vas* in **b**; and, for the last two pādas, it reads *prā pyāyasva pra  
 pitṛsva saṁ bhūmiṁ payasā sṛja*. The comm. again takes *sudānavas* as  
@@ -933,10 +933,10 @@ Pāṇini viii. 2. 19⌋.
 May waters, lightning, cloud, and rain, boon springs and serpents tend you well. Urged by the Maruts let the clouds pour down their rain upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ वि॒द्युद॒भ्रं व॒र्षं सं वो॑ऽवन्तु सु॒दान॑व॒ उत्सा॑ अजग॒रा उ॒त।  
-म॒रुद्भिः॒ प्रच्यु॑ता मे॒घाः प्राव॑न्तु पृथि॒वीमनु॑ ॥
+आ᳓पो विद्यु᳓द् अभ्रं᳓ वर्षं᳓ सं᳓ वो ऽवन्तु सुदा᳓नव उ᳓त्सा अजगरा᳓ उत᳓ ।  
+मरु᳓द्भिः प्र᳓च्युता मेघाः᳓ प्रा᳓वन्तु पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1005,15 +1005,15 @@ May waters, lightning, cloud, and rain, boon springs and serpents tend you well.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/10_apAmagnistanUbhiH_saMvidAno.md">
-<details open><summary><h3>१० अपामग्निस्तनूभिः संविदानो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अपामग्निस्तनूभिः संविदानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Agni, who, in unison with the waters' selves (*tanū́*), hath become  
 overlord of the herbs—let him, Jātavedas, win (*van*) for us rain,  
 breath for \[our\] progeny, *amṛ́ta* out of the sky.
 
-##### Notes
+###### Notes
 The comm. paraphrases *amṛtam* with *amṛtatvaprāpakam*. The Anukr. duly  
 notes the redundant syllable in **d**.
 </details>
@@ -1023,10 +1023,10 @@ notes the redundant syllable in **d**.
 May he who hath become the plants' high regent, suiting our bodies, Agni of the Waters, May Jatavedas send us rain from heaven, Amrit and vital breath to earthly creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पाम॒ग्निस्त॒नूभिः॑ संविदा॒नो य ओष॑धीनामधि॒पा ब॒भूव॑।  
-स नो॑ व॒र्षं व॑नुतां जा॒तवे॑दाः प्रा॒णं प्र॒जाभ्यो॑ अ॒मृतं॑ दि॒वस्परि॑ ॥
+अपा᳓म् अग्नि᳓स् तनू᳓भिः संविदानो᳓ य᳓ ओ᳓षधीनाम् अधिपा᳓ बभू᳓व ।  
+स᳓ नो वर्षं᳓ वनुतां जात᳓वेदाः प्राणं᳓ प्रजा᳓भ्यो अमृ᳓तं दिव᳓स् प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1095,15 +1095,15 @@ May he who hath become the plants' high regent, suiting our bodies, Agni of the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/11_prajApatiH_salilAdAH.md">
-<details open><summary><h3>११ प्रजापतिः सलिलादाः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ प्रजापतिः सलिलादाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. May Prajāpati from the sea, the ocean, sending waters, excite the  
 water-holder; let the seed of the stallion (*vṛ́ṣan áśva*) be filled up;  
 come hitherward with that thunder,—
 
-##### Notes
+###### Notes
 To this verse really belongs the first pāda of our vs. 12, as the sense  
 plainly shows, as well as its association in RV. (v. 83. 6 **b, c, d**)  
 with the two closing pādas here. ⌊Cf. Lanman, *Reader*, p. 370;  
@@ -1124,10 +1124,10 @@ iii. 38, note.⌋
 Sending up waters from the flood and ocean Prajapati move the sea to agitation! Forth flow the moisture of the vigorous stallion! With this thy roar of thunder come thou hither,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिः सलि॒लादाः स॑मु॒द्रादाप॑ ई॒रय॑न्नुद॒धिम॑र्दयाति।  
-प्र प्या॑यतां॒ वृष्णो॒ अश्व॑स्य॒ रेतो॒ऽर्वाङे॒तेन॑ स्तनयि॒त्नुनेहि॑ ॥
+प्रजा᳓पतिः सलिला᳓द् आ᳓ समुद्रा᳓द् आ᳓प ईर᳓यन्न् उदधि᳓म् अर्दयाति ।  
+प्र᳓ प्यायतां वृ᳓ष्णो अ᳓श्वस्य रे᳓तो ऽर्वा᳓न् एते᳓न स्तनयित्नु᳓ने᳓हि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1196,13 +1196,13 @@ Sending up waters from the flood and ocean Prajapati move the sea to agitation! 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/12_apo_niShinchannasuraH.md">
-<details open><summary><h3>१२ अपो निषिञ्चन्नसुरः ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ अपो निषिञ्चन्नसुरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Pouring down waters, our Asura father.
 
-##### Notes
+###### Notes
 Let the gurgles of the waters puff, O Varuṇa; let down the descending  
 waters; let the speckled-armed frogs croak (*vad*) along the  
 water-courses (*íriṇa*).  
@@ -1231,10 +1231,10 @@ ii. 223.⌋
 Our father, Lord divine pouring the torrents. Let the streams breathe, O Varuna, of the waters. Pour the floods down: along the brooks and channels let frogs with speckled arms send out their voices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो नि॑षि॒ञ्चन्नसु॑रः पि॒ता नः॒ श्वस॑न्तु॒ गर्ग॑रा अ॒पां व॑रु॒णाव॒ नीची॑र॒पः सृ॑ज।  
-वद॑न्तु॒ पृश्नि॑बाहवो म॒ण्डूका॒ इरि॒णानु॑ ॥
+अपो᳓ निषिञ्च᳓न्न् अ᳓सुरः पिता᳓ नः श्व᳓सन्तु ग᳓र्गरा अपां᳓ वरुणा᳓व नी᳓चीर् अपः᳓ सृज ।  
+व᳓दन्तु पृ᳓श्निबाहवो मण्डू᳓का इ᳓रिणा᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1305,7 +1305,7 @@ Our father, Lord divine pouring the torrents. Let the streams breathe, O Varuna,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/103/01_saMvatsaraM_shashayAnA.md">
-<details open><summary><h3>१३ संवत्सरं शशयाना ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ संवत्सरं शशयाना ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मंडूकाः
@@ -1377,10 +1377,10 @@ prá ← prá (invariable)
 प्र मण्डूका अवादिषुः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रं श॑शया॒ना ब्रा॑ह्म॒णा व्र॑तचा॒रिणः॑।  
-वाचं॑ प॒र्जन्य॑जिन्वितां॒ प्र म॒ण्डूका॑ अवादिषुः ॥
+संवत्सरं᳓ शशयाना᳓ ब्राह्मणा᳓ व्रतचारि᳓णः ।  
+वा᳓चम् पर्ज᳓न्यजिन्वितां प्र᳓ मण्दू᳓का अवादिषुः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1594,11 +1594,11 @@ Nachdem sie ein Jahr lang still dalagen wie Brahmanen, die ein Gelübde einhalte
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 13. Having lain for a year, \[like\] Brahmans performing a vow, the  
 frogs have spoken forth a voice quickened by Parjanya.
 
-##### Notes
+**Notes**
 The mss. (except one of SPP's, which follows the comm.) absurdly read  
 *vā́tam* at beginning of **c**; both editions emend to *vā́cam*, which the  
 comm. gives, and which is also read in the corresponding RV. verse, vii.  
@@ -1664,14 +1664,14 @@ Ein Jahr lang haben sie geruht, die Priester dem Gelübde treu, Die Frösche sti
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/14_upapravada_maNDUki.md">
-<details open><summary><h3>१४ उपप्रवद मण्डूकि ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ उपप्रवद मण्डूकि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Speak forth unto \[it\], O she-frog; speak to the rain, O *tādurī;*  
 swim in the midst of the pool, spreading thy four feet.
 
-##### Notes
+###### Notes
 Many of our mss. (P.M.E.I.H.K.) accent *úpa* ⌊cf. Prāt. iv. 3⌋ at the  
 beginning. Ppp. reads *māṇḍūki* in **a**, and *tāṁdhuri* in **b**. The  
 comm. defines *tādurī* as "she-offspring of the *tadura*," but gives no  
@@ -1686,10 +1686,10 @@ definition of 14, see vs. 8 n.⌋
 Speak forth a welcome, female frog! Do thou O frog, accost the rain. Stretch thy four feet apart, and swim in the middle of the lake.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒प्रव॑द मण्डूकि व॒र्षमा आ व॑द तादुरि।  
-मध्ये॑ ह्र॒दस्य॑ प्लवस्व वि॒गृह्य॑ च॒तुरः॑ प॒दः ॥
+उपप्र᳓वद मण्डूकि वर्षं᳓ आ᳓ वद तादुरि ।  
+म᳓ध्ये ह्रद᳓स्य प्लवस्व विगृ᳓ह्य चतु᳓रः पदः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1780,14 +1780,14 @@ Speak forth a welcome, female frog! Do thou O frog, accost the rain. Stretch thy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/15_khaNvakhA3i_khaimakhA3i.md">
-<details open><summary><h3>१५ खण्वखा३इ खैमखा३इ ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ खण्वखा३इ खैमखा३इ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. O *khaṇvakhā!* O *khāimakhā!* in the middle, O *tadurī!* win ye  
 rain, O Fathers; seek the favor (*mánas*) of the Maruts.
 
-##### Notes
+###### Notes
 The verse (as already noted) is unfortunately wanting in Ppp. The first  
 pāda is misprinted as regards accentuation in our edition, being marked  
 as if the final syllables were *kampa*, instead of mere protractions.  
@@ -1824,10 +1824,10 @@ appears doubtful. ⌊The Anukr. scans 8 + 5: 8 + 8.⌋
 Khanvakha, ho! Khaimakha, ho! thou in the middle, Taduri! Fathers, enjoy the rain from one who strives to win the Marutes heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ख॑ण्व॒खा३इ॑ खैम॒खा३इ॒ मध्ये॑ तदुरि।  
-व॒र्षं व॑नुध्वं पितरो म॒रुतां॒ मन॑ इच्छत ॥
+खण्वखा᳓३इ खैमखा᳓३इ म᳓ध्ये तदुरि ।  
+वर्षं᳓ वनुध्वं पितरो मरु᳓तां म᳓न इछत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1888,15 +1888,15 @@ Khanvakha, ho! Khaimakha, ho! thou in the middle, Taduri! Fathers, enjoy the rai
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/015_vRShTiH/16_mahAntaM_koshamudachAbhi.md">
-<details open><summary><h3>१६ महान्तं कोशमुदचाभि ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ महान्तं कोशमुदचाभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The great vessel (*kóśa*) do thou draw up (*ud-ac*); pour on; let   
 there be lightnings; let the wind blow; let them extend the sacrifice,  
 being manifoldly let loose; let the herbs become full of delight.
 
-##### Notes
+###### Notes
 Ppp. reads *mahantam* at beginning of **a**, and *visṛṣṭam* at end of  
 **c**. The first pāda is nearly RV. v. 83. 8 **a**, which, however,  
 reads *úd acā ní ṣiñca*. Our P.M.W. read *tanvántām* in **c**. The  
@@ -1915,10 +1915,10 @@ Anukr. says *ekaviṅśatiḥ*.
 Lift up the mighty cask and pour down water; let the wind blow, and lightnings flash around us. Let sacrifice be paid, and, widely scattered, let herbs and plants be full of joy and gladness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हान्तं॒ कोश॒मुद॑चा॒भि षि॑ञ्च सविद्यु॒तं भ॑वतु॒ वातु॒ वातः॑।  
-त॒न्वतां॑ य॒ज्ञं ब॑हु॒धा विसृ॑ष्टा आन॒न्दिनी॒रोष॑धयो भवन्तु ॥
+महा᳓न्तं को᳓शम् उ᳓द् अचाभि᳓ षिञ्च सविद्युतं᳓ भवतु वा᳓तु वा᳓तः ।  
+तन्व᳓तां यज्ञं᳓ बहुधा᳓ वि᳓सृष्टा आनन्दि᳓नीर् ओ᳓षधयो भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

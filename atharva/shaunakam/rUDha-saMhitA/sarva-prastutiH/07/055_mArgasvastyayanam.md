@@ -46,15 +46,15 @@ A charm to ensure a prosperous journey
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/055_mArgasvastyayanam/01_ye_te.md">
-<details open><summary><h3>०१ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1 (57. 2). The paths which are thine, downward from the sky, by which  
 thou didst send the all—by those, O Vasu, do thou set us in what is  
 pleasant.
 
-##### Notes
+###### Notes
 The first two pādas nearly correspond to SV. i. 172 **a, b**: *yé te  
 pánthā adhó divó yébhir vyàśvam āírayaḥ;* with the wholly different  
 close *utá śroṣantu no bhúvaḥ*. The comm. (as also the Anukr.) regards  
@@ -70,10 +70,10 @@ irregular verse (8 + 7: 10 = 25) is but ill defined by the Anukr.
 Thy downward paths from heaven, whereby thou hast raised all the world to life, Give us in gracious love, good Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ पन्था॑नोऽव दि॒वो येभि॒र्विश्व॒मैर॑यः।  
-तेभिः॑ सुम्न॒या धे॑हि नो वसो ॥
+ये᳓ ते प᳓न्थानो ऽव दिवो᳓ ये᳓भिर् वि᳓श्वम् ऐ᳓रयः ।  
+ते᳓भिः सुम्नया᳓ धेहि नो वसो ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -96,6 +96,7 @@ Thy downward paths from heaven, whereby thou hast raised all the world to life, 
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धेहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
+- वसो
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

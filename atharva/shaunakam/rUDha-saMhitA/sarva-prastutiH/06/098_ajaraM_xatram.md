@@ -41,15 +41,15 @@ Translated: Griffith, i. 299.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/01_indro_jayAti.md">
-<details open><summary><h3>०१ इन्द्रो जयाति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रो जयाति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. May Indra conquer, may he not be conquered; may he king it as  
 over-king among kings; be thou here one to be famed, to be praised, to  
 be greeted, to be waited on, and to be reverenced.
 
-##### Notes
+###### Notes
 The verse is found also in TS. (ii. 4. 14²) and MS. (iv. 12. 3), but  
 with a very different second half: **c**, TS. *víśvā hí bhūyā́ḥ pṛ́tanā  
 abhiṣṭī́r, MS. víśvā abhiṣṭíḥ pṛ́tanā jayaty;* **d**, both *upasádyo  
@@ -64,10 +64,10 @@ through the hymn. ⌊MS. has *jayati* for *jayāti*.⌋
 Indra be victor, never to be vanquished, to reign among the Kings as sovran ruler! Here be thou meet for praise and supplication, to be revered and waited on and worshipped.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ जयाति॒ न परा॑ जयाता अधिरा॒जो राज॑सु राजयातै।  
-च॒र्कृत्य॒ ईड्यो॒ वन्द्य॑श्चोप॒सद्यो॑ नमस्यो᳡ भवे॒ह ॥
+इ᳓न्द्रो जयाति न᳓ प᳓रा जयाता अधिराजो᳓ रा᳓जसु राजयातै ।  
+चर्कृ᳓त्य ई᳓ड्यो व᳓न्द्यश् चोपस᳓द्यो नमस्य्श् भवेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -158,22 +158,22 @@ Indra be victor, never to be vanquished, to reign among the Kings as sovran rule
 
 ## ०२ त्वमिन्द्राधिराजः श्रवस्युस्त्वम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/098_ajaraM_xatram/02_tvamindrAdhirAjaH_shravasyustvam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त्व᳓मिन्द्राधिराजः᳓ श्रवस्यु᳓स्त्वं᳓ भूरभि᳓भूतिर्ज᳓नानाम्।  
-त्वं᳓ दै᳓वीर्विश इमा᳓ वि᳓ राजा᳓युष्मत्क्षत्र᳓मज᳓रं ते अस्तु ॥
+त्वं᳓ दै᳓वीर्वि᳓श इमा᳓ वि᳓ राजा᳓युष्मत्क्षत्र᳓मज᳓रं ते अस्तु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/02_tvamindrAdhirAjaH_shravasyustvam.md">
-<details open><summary><h3>०२ त्वमिन्द्राधिराजः श्रवस्युस्त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्वमिन्द्राधिराजः श्रवस्युस्त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thou, O Indra, art over-king, ambitious (*śravasyú*), thou art the  
 overcomer of people; do thou rule over these folk (*viśás*) of the gods;  
 long-lived, unfading (*ajára*) dominion be thine.
 
-##### Notes
+###### Notes
   
   
   
@@ -190,10 +190,10 @@ definition of the Anukr. is not very successful.
 Thou fain for glory, an imperial ruler, hast won dominion over men, O Indra, Of these celestial tribes be thou the sovran: long-lasting be thy sway and undecaying!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्राधिरा॒जः श्र॑व॒स्युस्त्वं भू॑र॒भिभू॑ति॒र्जना॑नाम्।  
-त्वं दैवी॑र्विश इ॒मा वि रा॒जायु॑ष्मत्क्ष॒त्रम॒जरं॑ ते अस्तु ॥
+त्व᳓म् इन्द्राधिराजः᳓ श्रवस्यु᳓स् त्वं᳓ भूर् अभि᳓भूतिर् ज᳓नानाम् ।  
+त्वं᳓ दै᳓वीर् वि᳓श इमा᳓ वि᳓ राजा᳓युष्मत् क्षत्र᳓म् अज᳓रं ते अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -296,16 +296,16 @@ Thou fain for glory, an imperial ruler, hast won dominion over men, O Indra, Of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/098_ajaraM_xatram/03_prAchyA_dishastvamindrAsi.md">
-<details open><summary><h3>०३ प्राच्या दिशस्त्वमिन्द्रासि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्राच्या दिशस्त्वमिन्द्रासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Of the eastern quarter thou, O Indra, art king; also of the northern  
 quarter art thou, O Vritra-slayer, slayer of foes; where the streams go,  
 that is thy conquest; in the south, as bull, thou goest worthy of  
 invocation.
 
-##### Notes
+###### Notes
 The verse is found in TS. (ii. 4. 14¹) and MS. (iv. 12. 2). Both begin  
 with *prā́cyāṁ diśí*, and have *údīcyām* (without ⌊the meter-disturbing⌋  
 *diśáḥ*) in **b**, ending with *vṛtrahā́ ’si;* in **d**, TS. has (better)  
@@ -322,10 +322,10 @@ Thou hast won all, far as the rivers wander. Bull, called to
 help, on our right hand thou goest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राच्या॑ दि॒शस्त्वमि॑न्द्रासि॒ राजो॒तोदी॑च्या दि॒शो वृ॑त्रहञ्छत्रु॒हो᳡सि॑।  
-यत्र॒ यन्ति॑ स्रो॒त्यास्तज्जि॒तं ते॑ दक्षिण॒तो वृ॑ष॒भ ए॑षि॒ हव्यः॑ ॥
+प्रा᳓च्या दिश᳓स् त्व᳓म् इन्द्रासि रा᳓जोतो᳓दीच्या दिशो᳓ वृत्रहन् छत्रुहो᳓ ऽसि ।  
+य᳓त्र य᳓न्ति स्रोत्या᳓स् त᳓ज् जितं᳓ ते दक्षिणतो᳓ वृषभ᳓ एषि ह᳓व्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

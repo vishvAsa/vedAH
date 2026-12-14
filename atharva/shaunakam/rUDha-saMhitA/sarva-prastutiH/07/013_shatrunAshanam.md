@@ -46,15 +46,15 @@ A charm to win superiority over foes and rivals
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/01_yathA_sUryo.md">
-<details open><summary><h3>०१ यथा सूर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा सूर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the sun rising takes to itself the brilliancies (*téjas*) of the  
 asterisms, so of both women and men that hate me I take to myself the  
 splendor.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -62,10 +62,10 @@ splendor.
 As the Sun, rising, taketh to himself the brightness of the stars,. So I assume the glory of women and men mine enemies. All ye amang my rivals who behold me as I come to you, I seize the glory of my foes as the Sun, rising, theirs who sleep.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्यो॒ नक्ष॑त्राणामु॒द्यंस्तेजां॑स्याद॒दे।  
-ए॒वा स्त्री॒णां च॑ पुं॒सां च॑ द्विष॒तां वर्च॒ आ द॑दे ॥
+य᳓था सू᳓र्यो न᳓क्षत्राणाम् उद्यं᳓स् ते᳓जांस्य् आददे᳓ ।  
+एवा᳓ स्त्रीणां᳓ च पुंसां᳓ च द्विषतां᳓ व᳓र्च आ᳓ ददे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,14 +131,14 @@ As the Sun, rising, taketh to himself the brightness of the stars,. So I assume 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/013_shatrunAshanam/02_yAvanto_mA.md">
-<details open><summary><h3>०२ यावन्तो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यावन्तो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye, as many of my rivals as look upon me coming—as the rising sun  
 that of sleepers, do I take to myself the splendor of them that hate me.
 
-##### Notes
+###### Notes
 ⌊Ppp. reads *varcāṅsi yavater iva: evā sapatnānām ahaṁ varca indriyam ā  
 dadhe.*⌋ *Pratipaśyatha*, literally 'that meet me with your looks' as I  
 come. The comm. reads *-paśyata*. The Anukr. appears to allow the  
@@ -156,10 +156,10 @@ thus approving the division made in our edition.
 उ॒द्यन्त्सूर्य॑ इव सु॒प्तानां॑ द्विष॒तां वर्च॒ आ द॑दे ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑न्तो मा स॒पत्ना॑नामा॒यन्तं॑ प्रति॒पश्य॑थ।  
-उ॒द्यन्त्सूर्य॑ इव सु॒प्तानां॑ द्विष॒तां वर्च॒ आ द॑दे ॥
+या᳓वन्तो मा सप᳓त्नानाम् आय᳓न्तं प्रतिप᳓श्यथ ।  
+उद्य᳓न्त् सू᳓र्य इव सुप्ता᳓नां द्विषता᳓म् व᳓र्च आ᳓ ददे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

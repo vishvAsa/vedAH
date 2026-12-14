@@ -41,15 +41,15 @@ Translated: Ludwig, p. 469; Zimmer, p. 234; Griffith, i. 324.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/141_gokarNayorlaxyakaraNam/01_vAyurenAH_samAkarattvaShTA.md">
-<details open><summary><h3>०१ वायुरेनाः समाकरत्त्वष्टा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वायुरेनाः समाकरत्त्वष्टा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. May Vāyu collect them; let Tvashṭar stay fast in order to \[their\]  
 prosperity; may Indra bless them; let Rudra take care for \[their\]  
 numbers.
 
-##### Notes
+###### Notes
 *Samā́karat* (p. *sam॰ā́karat*) might, of course, also be indicative  
 (*sam-ā́-akarat*). Ppp., in **c**, combines *indrā ”bhyo*, and reads  
 *bruvat;* in **d**, it has *‘va gachatu* for *cikitsatu*. The comm.  
@@ -62,10 +62,10 @@ renders *dhriyatām* by *dhārayatu*, and **d** by
 Vayu collected these: to find their sustenance be Tvashtar's care: May Indra bless and comfort them, and Rudra look that they increase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युरे॑नाः स॒माक॑र॒त्त्वष्टा॒ पोषा॑य ध्रियताम्।  
-इन्द्र॑ आभ्यो॒ अधि॑ ब्रवद्रु॒द्रो भू॒म्ने चि॑कित्सतु ॥
+वायु᳓र् एनाः समा᳓करत् त्व᳓ष्टा पो᳓षाय ध्रियताम् ।  
+इ᳓न्द्र आभ्यो अ᳓धि ब्रवद् रुद्रो᳓ भूम्ने᳓ चिकित्सतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -156,15 +156,15 @@ Vayu collected these: to find their sustenance be Tvashtar's care: May Indra ble
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/141_gokarNayorlaxyakaraNam/02_lohitena_svadhitinA.md">
-<details open><summary><h3>०२ लोहितेन स्वधितिना ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ लोहितेन स्वधितिना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With the red knife (*svádhiti*), make thou a pair (*mithuná*) on  
 \[their\] two ears; the Aśvins have made the mark; be that numerous by  
 progeny.
 
-##### Notes
+###### Notes
 The comm. explains *mithunam* as *strīpuṅsātmakaṁ cihnam*, and regards  
 it as applied to the calf's ears. ⌊If the comm. is correct on this  
 point, as is altogether likely, this marking the cattle's ears with  
@@ -179,10 +179,10 @@ MB. (i. 8. 7) has the first half-verse, with *kṛtam* for *kṛdhi*.
 Take thou the iron axe and make a pair by marks upon their ears. This sign the Asvins have impressed: let these increase and multiply.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लोहि॑तेन॒ स्वधि॑तिना मिथु॒नं कर्ण॑योः कृधि।  
-अक॑र्तामश्विना॒ लक्ष्म॒ तद॑स्तु प्र॒जया॑ ब॒हु ॥
+लो᳓हितेन स्व᳓धितिना मिथुनं᳓ क᳓र्णयोः कृधि ।  
+अ᳓कर्ताम् अश्विना ल᳓क्ष्म त᳓द् अस्तु प्रज᳓या बहु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -245,14 +245,14 @@ Take thou the iron axe and make a pair by marks upon their ears. This sign the A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/141_gokarNayorlaxyakaraNam/03_yathA_chakrurdevAsurA.md">
-<details open><summary><h3>०३ यथा चक्रुर्देवासुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा चक्रुर्देवासुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As the gods and Asuras made \[it\], as human beings also, so, O  
 Aśvins, make ye the mark, in order to thousand-fold prosperity.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -260,10 +260,10 @@ Aśvins, make ye the mark, in order to thousand-fold prosperity.
 Even as Gods and Asuras, even as mortal men have done, Do ye, that these may multiply in thousands, Asvins! make the mark.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ च॒क्रुर्दे॑वासु॒रा यथा॑ मनु॒ष्या᳡ उ॒त।  
-ए॒वा स॑हस्रपो॒षाय॑ कृणु॒तं लक्ष्मा॑श्विना ॥
+य᳓था चक्रु᳓र् देवासुरा᳓ य᳓था मनुष्या᳙ उत᳓ ।  
+एवा᳓ सहस्रपोषा᳓य कृणुतं᳓ ल᳓क्ष्माश्विना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

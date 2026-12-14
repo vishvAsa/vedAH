@@ -46,15 +46,15 @@ A charm to be used at child-birth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/01_vaShaTte_pUShannasmintsUtAvaryamA.md">
-<details open><summary><h3>०१ वषट्ते पूषन्नस्मिन्त्सूतावर्यमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वषट्ते पूषन्नस्मिन्त्सूतावर्यमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. At this birth, O Pūshan, let Aryaman \[as\] efficient (*vedhás*)  
 invoker utter *váṣaṭ* for thee; let the woman, rightly engendered, be  
 relaxed; let her joints go apart in order to birth.
 
-##### Notes
+###### Notes
 The translation of **c** implies emendation of the text to *ví sisṛtām*.  
 Roth formerly preferred *sísṛtām nāry ṛtáprajātaḥ* 'let a timely child  
 come forth, O woman'; Weber leaves *sísratām* as pl. with indefinite  
@@ -78,10 +78,10 @@ solely in virtue of the ⌊aggregate⌋ number of its syllables.
 Vashat to thee. O Pushan At this birth let Aryaman the Sage perform as Hotar-priest, As one who bears in season let this dame be ready to bring forth her child.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वष॑ट्ते पूषन्न॒स्मिन्त्सूता॑वर्य॒मा होता॑ कृणोतु वे॒धाः।  
-सिस्र॑तां॒ नार्यृ॒तप्र॑जाता॒ वि पर्वा॑णि जिहतां सूत॒वा उ॑ ॥
+व᳓षट् ते पूषन्न् अस्मि᳓न्त् सू᳓ताव् अर्यमा᳓ हो᳓ता कृणोतु वेधाः᳓ ।  
+सि᳓स्रतां ना᳓र्य् ऋत᳓प्रजाता वि᳓ प᳓र्वाणि जिहतां सूतवा᳓ उ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -149,14 +149,14 @@ Vashat to thee. O Pushan At this birth let Aryaman the Sage perform as Hotar-pri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/02_chatasro_divaH.md">
-<details open><summary><h3>०२ चतस्रो दिवः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ चतस्रो दिवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Four \[are\] the directions of the sky, four also of the earth: the  
 gods sent together the fœtus; let them unclose her in order to birth.
 
-##### Notes
+###### Notes
 Or 'unclose it,' *tám*, which SPP. reads in text and comm. (the latter  
 omits the word itself in the paraphrase) with the minority of his mss.,  
 but against all of ours; Weber and Roth prefer *tám*. The word and its  
@@ -173,10 +173,10 @@ but does not appear to intend any variants from our reading.
 Four are the regions of the sky, and four the regions of the earth: The Gods have brought the babe; let them prepare the woman for the birth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चत॑स्रो दि॒वः प्र॒दिश॒श्चत॑स्रो॒ भूम्या॑ उ॒त।  
-दे॒वा गर्भं॒ समै॑रय॒न्तं व्यू॑र्णुवन्तु॒ सूत॑वे ॥
+च᳓तस्रो दिवः᳓ प्रदि᳓शश् च᳓तस्रो भू᳓म्या उत᳓ ।  
+देवा᳓ ग᳓र्भं स᳓म् ऐरयन् तं᳓ व्य् ऊ᳙र्णुवन्तु सू᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -269,14 +269,14 @@ Four are the regions of the sky, and four the regions of the earth: The Gods hav
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/03_sUShA_vyUrNotu.md">
-<details open><summary><h3>०३ सूषा व्यूर्णोतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सूषा व्यूर्णोतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let Pūshan (?) unclose \[her or it\]; we make the *yóni* go apart; do  
 thou, *sūṣaṇā*, loosen; do thou, *biṣkalā*, let go.
 
-##### Notes
+###### Notes
 The translation implies a very venturesome emendation in **a**, *pūṣā́*  
 for *sūṣā́* (all the authorities have the latter): Pūshan, referred to in  
 vs. 1 as principal officiating deity, might well be called on to do in  
@@ -299,10 +299,10 @@ omitted at the beginning would make a good *anuṣṭubh*.
 Puerpera (infatem) detegat: nos uterum aperimus. Lexa teipsam, puerpera. Tu, parturiens! emitte eum non carni, non adipi, non medullae adhaerntem.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒षा व्यू॑र्णोतु॒ वि योनिं॑ हापयामसि।  
-श्र॒थया॑ सूषणे॒ त्वमव॒ त्वं बि॑ष्कले सृज ॥
+सूषा᳓ व्य् ऊर्णोतु वि᳓ यो᳓निं हापयामसि ।  
+श्रथ᳓या सूषणे त्व᳓म् अ᳓व त्वं᳓ बिष्कले सृज ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -394,15 +394,15 @@ Puerpera (infatem) detegat: nos uterum aperimus. Lexa teipsam, puerpera. Tu, par
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/04_neva_mAMse.md">
-<details open><summary><h3>०४ नेव मांसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नेव मांसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Not as it were stuck (*ā́hata*) in the flesh, not in the fat, not as  
 it were in the marrows, let the spotted slimy (?) afterbirth come down,  
 for the dog to eat; let the afterbirth descend.
 
-##### Notes
+###### Notes
 SPP. reads in **a** *pī́vasi*, with the comm. and a small minority of his  
 mss.; three of ours (H. O. Op.) have *píbasi*. Ppp. has a very different  
 text (preserved in the *nāgarī* copy, though lost in the original text):  
@@ -428,10 +428,10 @@ ii. 11. 19, 20, has the verse with variants.⌋
 Descendat viscosa placenta, cani, comedenda placenta; decidat placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नेव॑ मां॒से न पीव॑सि॒ नेव॑ म॒ज्जस्वाह॑तम्।  
-अवै॑तु॒ पृश्नि॒ शेव॑लं॒ शुने॑ ज॒राय्वत्त॒वेऽव॑ ज॒रायु॑ पद्यताम् ॥
+ने᳓व मांसे᳓ न᳓ पी᳓वसि ने᳓व मज्ज᳓स्व् आ᳓हतम् ।  
+अ᳓वैतु पृ᳓श्नि शे᳓वलं सु᳓ने जरा᳓य्व् अ᳓त्तवे᳓ ऽव जरा᳓यु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -499,15 +499,15 @@ Descendat viscosa placenta, cani, comedenda placenta; decidat placenta.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/05_vi_te.md">
-<details open><summary><h3>०५ वि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ वि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I split apart thy urinator, apart the *yóni*, apart the \[two\]  
 groins, apart both the mother and the child, apart the boy from the  
 afterbirth; let the afterbirth descend.
 
-##### Notes
+###### Notes
 Ppp. (xx.) has for **a, b** *vi te cṛtāmi tagariṁ v' yoni vi gavenyāu;*  
 for **d**, *vi garbhaṁ ca jarāyujaḥ;* and TS. (iii. 3-10¹) presents a  
 version nearly accordant with this, but with *takarī́m, gavīnyāù*, and  
@@ -519,10 +519,10 @@ version nearly accordant with this, but with *takarī́m, gavīnyāù*, and
 Diffindo tuum urinae ductum, diffindo vaginam, diffindo inguina. Matrem natumque divido, puerum a placenta divido: decidat placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॑ भिनद्मि॒ मेह॑नं॒ वि योनिं॒ वि ग॒वीनि॑के।  
-वि मा॒तरं॑ च पु॒त्रं च॒ वि कु॑मा॒रं ज॒रायु॒णाव॑ ज॒रायु॑ पद्यताम् ॥
+वि᳓ ते भिनद्मि मे᳓हनं वि᳓ यो᳓निं वि᳓ गवी᳓निके ।  
+वि᳓ मात᳓रं च पुत्रं᳓ च वि᳓ कुमारं᳓ जरा᳓युणा᳓व जरा᳓यु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -592,14 +592,14 @@ Diffindo tuum urinae ductum, diffindo vaginam, diffindo inguina. Matrem natumque
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/011_nArIsukhaprasUtiH/06_yathA_vAto.md">
-<details open><summary><h3>०६ यथा वातो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यथा वातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. As the wind, as the mind, as fly the birds, so do thou, O ten months'  
 \[child\], fly along with the afterbirth; let the afterbirth descend.
 
-##### Notes
+###### Notes
 Ppp. has the version *yathā vāto yathā dagha yathā saṣadroyajanta: evā  
 te garbha ejatu nir āitu daśamāsyo bahir jarāyuṇā saha*. For 'do thou  
 fly' might be given 'do thou fall,' the verb having both meanings. ⌊Ten  
@@ -617,10 +617,10 @@ of *an.* 1 belongs rather here than there).
 Sicut ventus, sicut mens, sicut alites volant, sic, decem mensium puer, cum placenta descende: descendat placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वातो॒ यथा॒ मनो॒ यथा॒ पत॑न्ति प॒क्षिणः॑।  
-ए॒वा त्वं द॑शमास्य सा॒कं ज॒रायु॑णा प॒ताव॑ ज॒रायु॑ पद्यताम् ॥
+य᳓था वा᳓तो य᳓था म᳓नो य᳓था प᳓तन्ति पक्षि᳓णः ।  
+एवा᳓ त्वं᳓ दशमास्य साकं᳓ जरा᳓युणा पता᳓व जरा᳓यु पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

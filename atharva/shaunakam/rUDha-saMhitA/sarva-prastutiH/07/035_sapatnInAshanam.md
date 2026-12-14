@@ -46,15 +46,15 @@ A prayer for the prosperity of a King and his kingdom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/01_prAnyAntsapatnAntsahasA_sahasva.md">
-<details open><summary><h3>०१ प्रान्यान्त्सपत्नान्त्सहसा सहस्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रान्यान्त्सपत्नान्त्सहसा सहस्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Overpower away with power \[our\] other rivals; thrust back, O  
 Jātavedas, those unborn; fill this royalty unto good fortune; let all  
 the gods revel after him.
 
-##### Notes
+###### Notes
 Of this verse also the first half, with a wholly different second half,  
 is found in VS. (xv. 2), TS. (iv. 3. 12¹), and MS. (ii. 8. 7); all read,  
 for **a**, *sáhasā jātā́n prá ṇudā naḥ sapátnān*. Our second half,  
@@ -69,10 +69,10 @@ The comm. explains *rāṣṭram* by *asmadīyaṁ janapadam*, and *enam* by
 Subdue with conquering might his other rivals, those yet unborn repel, O Jatavedas. For great felicity protect this kingdom, and in this man let all the Gods be joyful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रान्यान्त्स॒पत्ना॒न्त्सह॑सा॒ सह॑स्व॒ प्रत्यजा॑ताञ्जातवेदो नुदस्व।  
-इ॒दं रा॒ष्ट्रं पि॑पृहि॒ सौभ॑गाय॒ विश्व॑ एन॒मनु॑ मदन्तु दे॒वाः ॥
+प्रा᳓न्या᳓न्त् सप᳓त्नान्त् स᳓हसा स᳓हस्व प्र᳓त्य् अ᳓जातान् जातवेदो नुदस्व ।  
+इदं᳓ राष्ट्रं᳓ पिपृहि सौ᳓भगाय वि᳓श्व एनम् अ᳓नु मदन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,14 +141,14 @@ Subdue with conquering might his other rivals, those yet unborn repel, O Jataved
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/02_imA_yAste.md">
-<details open><summary><h3>०२ इमा यास्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इमा यास्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. These hundred veins that are thine, and the thousand tubes—of them  
 all of thine I have covered the opening with a stone.
 
-##### Notes
+###### Notes
 Ppp. reads *sākam* for *aham* in **c**. The comm. regards the verse as  
 addressed to a *vidveṣiṇī strī*. To him the *hirās* are the minute, and  
 the *dhamanīs* the large vessels.
@@ -159,10 +159,10 @@ the *dhamanīs* the large vessels.
 Hae quot tibi sunt venae atque arteriae harum omnium os tibi lapide occlusi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा यास्ते॑ श॒तं हि॒राः स॒हस्रं॑ ध॒मनी॑रु॒त।  
-तासां॑ ते॒ सर्वा॑साम॒हमश्म॑ना॒ बिल॒मप्य॑धाम् ॥
+इमा᳓ या᳓स् ते शतं᳓ हिराः᳓ सह᳓स्रं धम᳓नीर् उत᳓ ।  
+ता᳓सां ते स᳓र्वासाम् अह᳓म् अ᳓श्मना बि᳓लम् अ᳓प्य् अधाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -259,15 +259,15 @@ Hae quot tibi sunt venae atque arteriae harum omnium os tibi lapide occlusi.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/035_sapatnInAshanam/03_paraM_yoneravaram.md">
-<details open><summary><h3>०३ परं योनेरवरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ परं योनेरवरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The upper part of thy womb I make the lower; let there not be progeny  
 to thee, nor birth; I make thee barren (*asū́*), without progeny; I make  
 a stone thy cover.
 
-##### Notes
+###### Notes
 The mss. are divided between *sū́tuḥ* and *sū́nuḥ* at end of **b** (our  
 Bp.D. read *sū́nuḥ*), and SPP. adopts *sū́nuḥ* (following half his  
 authorities and the comm.), but wrongly, as the accent plainly shows.\*  
@@ -288,10 +288,10 @@ is no disagreement among the authorities with regard to the division.
 Uteri tui summam partem inferam facio: ne tibi soboles neque filius eveniat. Sterilem et infecundam te facio: lapidem tuum, operimentum facio.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परं॒ योने॒रव॑रं ते कृणोमि॒ मा त्वा॑ प्र॒जाभि भू॒न्मोत सूनुः॑।  
-अ॒स्वं१॒॑ त्वाप्र॑जसं कृणो॒म्यश्मा॑नं ते अपि॒धानं॑ कृणोमि ॥
+प᳓रं यो᳓नेर् अ᳓वरं ते कृणोमि मा᳓ त्वा प्रजा᳓भि᳓ भून् मो᳓त᳓ सू᳓तुः ।  
+अस्व᳙१ं त्वा᳓प्रजसं कृणोम्य् अ᳓श्मानं ते अपिधा᳓नम् कृणोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

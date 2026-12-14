@@ -47,15 +47,15 @@ Purusha, Primeval Man or humanity personified
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/01_ayaM_me.md">
-<details open><summary><h3>०१ अयं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This *varaṇá* \[is\] my rival-destroying, virile (*vṛ́ṣan*) amulet;  
 with it do thou take hold of thy foes, slaughter thy injurers  
 (*durasy-*).
 
-##### Notes
+###### Notes
 The *varaṇa* is a tree, the *Cratœva Roxburghii* found throughout India.  
 The name comes doubtless from the root *vṛ* 'cover, protect, ward off';  
 and the hymn is full of allusions to a connection with that root; ⌊cf.  
@@ -68,10 +68,10 @@ which is also in later Skt. recognized as a form of the tree-name.
 Here is my charm the Varana, slayer of rivals, strong in act. With this grasp thou thine enemies, crush those who fain would injure thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं मे॑ वर॒णो म॒णिः स॑पत्न॒क्षय॑णो॒ वृषा॑।  
-ते॒ना र॑भस्व॒ त्वं शत्रू॒न्प्र मृ॑णीहि दुरस्य॒तः ॥
+अयं᳓ मे वरणो᳓ मणिः᳓ सपत्नक्ष᳓यणो वृ᳓षा ।  
+तेना᳓ रभस्व त्वं᳓ श᳓त्रून् प्र᳓ मृणीहि दुरस्यतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -162,15 +162,15 @@ Here is my charm the Varana, slayer of rivals, strong in act. With this grasp th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/02_praiNAnChRNIhi_pra.md">
-<details open><summary><h3>०२ प्रैणाञ्छृणीहि प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्रैणाञ्छृणीहि प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Crush them, slaughter, take hold; be the amulet thy forerunner in  
 front; the gods by the *varaṇá* warded off the hostile practice  
 (*abhyācārá*) of the Asuras from one morrow to another.
 
-##### Notes
+###### Notes
 The comm. to Prāt. iii. 80 quotes the beginning of the verse as example  
 of *eṇa* after *pra*. It is unnecessary to view, with the Anukr., the  
 verse as redundant. Ppp. combines *te ‘stu* in **b**.
@@ -181,10 +181,10 @@ verse as redundant. Ppp. combines *te ‘stu* in **b**.
 Break them in pieces; grasp them and destroy them. This Amu- let shall go before and lead thee. With Varana the Gods, from morn to morning, have warded off the Asuras' enchantment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रैणा॑ञ्छृणीहि॒ प्र मृ॒णा र॑भस्व म॒णिस्ते॑ अस्तु पुरए॒ता पु॒रस्ता॑त्।  
-अवा॑रयन्त वर॒णेन॑ दे॒वा अ॑भ्याचा॒रमसु॑राणां॒ श्वः श्वः॑ ॥
+प्रै᳓णान् छृणीहि प्र᳓ मृणा᳓ रभस्व मणि᳓स् ते अस्तु पुरएता᳓ पुर᳓स्तात् ।  
+अ᳓वारयन्त वरणे᳓न देवा᳓ अभ्याचार᳓म् अ᳓सुराणां श्वः᳓श्वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -253,15 +253,15 @@ Break them in pieces; grasp them and destroy them. This Amu- let shall go before
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/03_ayaM_maNirvaraNo.md">
-<details open><summary><h3>०३ अयं मणिर्वरणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अयं मणिर्वरणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. This amulet, the *varaṇá*, all-healing, thousand-eyed, yellow,  
 golden—it shall make thy foes go downward; do thou, in front, damage  
 them that hate thee.
 
-##### Notes
+###### Notes
 Ppp. reads *hiraṇmayaḥ* at end of **b**, and *yas* for *sa* at beginning  
 of **c**. The verse is rather *svarāj* than *bhurij*.
 </details>
@@ -271,10 +271,10 @@ of **c**. The verse is rather *svarāj* than *bhurij*.
 This charm, this Varana healeth all diseases, bright with a thou- sand eyes and golden glister. This charm shall conquer and cast down thy foemen. Be thou the first to slay the men who hate thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं म॒णिर्व॑र॒णो वि॒श्वभे॑षजः सहस्रा॒क्षो हरि॑तो हिर॒ण्ययः॑।  
-स ते॒ शत्रू॒नध॑रान्पादयाति॒ पूर्व॒स्तान्द॑भ्नुहि॒ ये त्वा॑ द्वि॒षन्ति॑ ॥
+अयं᳓ मणि᳓र् वरणो᳓ विश्व᳓भेषजः सहस्राक्षो᳓ ह᳓रितो हिरण्य᳓यः ।  
+स᳓ ते श᳓त्रून् अ᳓धरान् पादयाति पू᳓र्वस् ता᳓न् दभ्नुहि ये᳓ त्वा द्विष᳓न्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -343,15 +343,15 @@ This charm, this Varana healeth all diseases, bright with a thou- sand eyes and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/04_ayaM_te.md">
-<details open><summary><h3>०४ अयं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अयं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. This *varaṇá* \[shall ward off\] the witchcraft extended for thee;  
 this shall shield thee against fear arising from men, this against all  
 evil.
 
-##### Notes
+###### Notes
 Ppp. preserves unity of construction through the verse, by reading, for  
 **b, c**: *pāuruṣeyam ayaṁ vadham: ayaṁ te sarvaṁ pāpmānaṁ*.
 </details>
@@ -361,10 +361,10 @@ Ppp. preserves unity of construction through the verse, by reading, for
 This will stay witchcraft wrought for thee, will guard thee from the fear of man: From all distress and misery this Varana will shield thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॑ कृ॒त्यां वित॑तां॒ पौरु॑षेयाद॒यं भ॒यात्।  
-अ॒यं त्वा॒ सर्व॑स्मात्पा॒पाद्व॑र॒णो वा॑रयिष्यते ॥
+अयं᳓ ते कृत्यां᳓ वि᳓तताम् पौ᳓रुषेयाद् अयं᳓ भया᳓त् ।  
+अयं᳓ त्वा स᳓र्वस्मात् पापा᳓द् वरणो᳓ वारयिष्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -428,14 +428,14 @@ This will stay witchcraft wrought for thee, will guard thee from the fear of man
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/05_varaNo_vArayAtA.md">
-<details open><summary><h3>०५ वरणो वारयाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ वरणो वारयाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The *varaṇá*, this divine forest-tree, shall ward off; the *yákṣma*  
 that has entered into this man—that have the gods warded off.
 
-##### Notes
+###### Notes
 We had this verse above, as vi. 85. 1. The Anukr. takes no notice in  
 either place of the deficient syllable in **a**. Ppp. reads here, for  
 **b**, *idaṁ devo bṛhaspatiḥ;* and, for **c**, *yakṣmā pratiṣṭhā yo  
@@ -447,10 +447,10 @@ either place of the deficient syllable in **a**. Ppp. reads here, for
 Guard against ill of varied kind is Varana this heavenly Plant. The Gods have stayed and driven off Consumption which had seized this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑र॒णो वा॑रयाता अ॒यं दे॒वो वन॒स्पतिः॑।  
-यक्ष्मो॒ यो अ॒स्मिन्नावि॑ष्ट॒स्तमु॑ दे॒वा अ॑वीवरन् ॥
+वरणो᳓ वारयाता अयं᳓ देवो᳓ व᳓नस्प᳓तिः ।  
+य᳓क्ष्मो यो᳓ अस्मि᳓न्न् आ᳓विष्टस् त᳓म् उ देवा᳓ अवीवरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -470,7 +470,7 @@ Guard against ill of varied kind is Varana this heavenly Plant. The Gods have st
 - अस्मि᳓न्
 - आ᳓-विष्टः (गतिरनन्तरः पा॰ ६.२.४९)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अवीवरन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -514,16 +514,16 @@ Guard against ill of varied kind is Varana this heavenly Plant. The Gods have st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/06_svapnaM_suptvA.md">
-<details open><summary><h3>०६ स्वप्नं सुप्त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स्वप्नं सुप्त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. If, having slept, thou shalt see an evil dream; if a wild beast  
 (*mṛgá*) shall run a disagreeable course—from overmuch (? pari-)  
 sneezing, from the evil utterance of a bird (*śakúni*), this amulet, the  
 *varaṇá*, shall shield thee.
 
-##### Notes
+###### Notes
 The translation implies in **b** emendation of *yáti* to *yádi*, which  
 seems unavoidable. Ppp., however, appears to have *yati;* it reads  
 further in **b** *mṛgaśrutaṁ* and *ajuṣṭaṁ*, in **c** *paricchavā*, ⌊and  
@@ -536,10 +536,10 @@ gaṇa:* see note to Kāuś. 46. 9.
 If in thy sleep thou see an evil vision, oft as the beast repeats his loathed approaches, This Amulet, this Varana will guard thee from sneeze, and from the bird's ill-omened message.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्नं॑ सु॒प्त्वा यदि॒ पश्या॑सि पा॒पं मृ॒गः सृ॒तिं यति॒ धावा॒दजु॑ष्टाम्।  
-प॑रिक्ष॒वाच्छ॒कुनेः॑ पापवा॒दाद॒यं म॒णिर्व॑र॒णो वा॑रयिष्यते ॥
+स्व᳓प्नं सुप्त्वा᳓ य᳓दि प᳓श्यासि पापं᳓ मृगः᳓ सृतिं᳓ य᳓ति धा᳓वाद् अ᳓जुष्टाम् ।  
+परिक्षवा᳓च् छकु᳓नेः पापवादा᳓द् अयं᳓ मणि᳓र् वरणो᳓ वारयिष्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -607,14 +607,14 @@ If in thy sleep thou see an evil vision, oft as the beast repeats his loathed ap
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/07_arAtyAstvA_nirRtyA.md">
-<details open><summary><h3>०७ अरात्यास्त्वा निरृत्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अरात्यास्त्वा निरृत्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. From the niggard, from perdition, from sorcery, also from fear, from  
 the more violent deadly weapon of death, the *varaṇá* shall shield thee.
 
-##### Notes
+###### Notes
 Ppp. reads, for **d**, *tvaṁ varuṇo vāraya*.
 </details>
 
@@ -623,10 +623,10 @@ Ppp. reads, for **d**, *tvaṁ varuṇo vāraya*.
 From Mischief, from Malignity, from incantation, from alarm, From death, from stronger foeman's stroke the Varana will guard thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अरा॑त्यास्त्वा॒ निरृ॑त्या अभिचा॒रादथो॑ भ॒यात्।  
-मृ॒त्योरोजी॑यसो व॒धाद्व॑र॒णो वा॑रयिष्यते ॥
+अ᳓रात्यास् त्वा नि᳓रृत्या अभिचारा᳓द् अ᳓थो भया᳓त् ।  
+मृत्यो᳓र् ओ᳓जीयसो वधा᳓द् वरणो᳓ वारयिष्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -688,14 +688,14 @@ From Mischief, from Malignity, from incantation, from alarm, From death, from st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/08_yanme_mAtA.md">
-<details open><summary><h3>०८ यन्मे माता ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यन्मे माता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. What sin my mother, what my father, and what my own brothers, what we  
 ourselves have done, from that shall this divine forest-tree shield us.
 
-##### Notes
+###### Notes
 Ppp. reads *tasmāt* for *tatas* in **d**, and, for **e**, *idaṁ deva  
 bṛhaspatiḥ:* compare its version of 5 **b**.
 </details>
@@ -705,10 +705,10 @@ bṛhaspatiḥ:* compare its version of 5 **b**.
 Each sinful act that we have done,--my mother, father, and my friends,-- From all the guilt this heavenly Plant will be our guard and sure defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॑ मा॒ता यन्मे॑ पि॒ता भ्रात॑रो॒ यच्च॑ मे॒ स्वा यदेन॑श्चकृ॒मा व॒यम्।  
-ततो॑ नो वारयिष्यते॒ऽयं दे॒वो वन॒स्पतिः॑ ॥
+य᳓न् मे माता᳓ य᳓न् मे पिता᳓ भ्रा᳓तरो य᳓च् च मे स्वा᳓ य᳓द् ए᳓नश् चकृमा᳓ वय᳓म् ।  
+त᳓तो नो वारयिष्यते ऽयं᳓ देवो᳓ व᳓नस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -813,15 +813,15 @@ Each sinful act that we have done,--my mother, father, and my friends,-- From al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/09_varaNena_pravyathitA.md">
-<details open><summary><h3>०९ वरणेन प्रव्यथिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ वरणेन प्रव्यथिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Driven (*vyath*) forth by the *varaṇá*, my enemies (*bhrā́tṛvya*)  
 \[who are my\] kinsmen have gone unto unlighted (? *asū́rta*) space  
 (*rájas*); let them go to lowest darkness.
 
-##### Notes
+###### Notes
 ⌊Bloomfield discusses *asū́rta*, JAOS. xvi., p. clxii = PAOS. Dec. 1894.⌋
 </details>
 
@@ -830,10 +830,10 @@ Each sinful act that we have done,--my mother, father, and my friends,-- From al
 Affrighted by the Varana let my rivals near akin to me Pass to the region void of light: to deepest darkness let them go.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑र॒णेन॒ प्रव्य॑थिता॒ भ्रातृ॑व्या मे॒ सब॑न्धवः।  
-अ॒सूर्तं॒ रजो॒ अप्य॑गु॒स्ते य॑न्त्वध॒मं तमः॑ ॥
+वरणे᳓न प्र᳓व्यथिता भ्रा᳓तृव्या मे स᳓बन्धवः ।  
+असू᳓र्तं र᳓जो अ᳓प्य् अगुस् ते᳓ यन्त्व् अधमं᳓ त᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -890,22 +890,22 @@ Affrighted by the Varana let my rivals near akin to me Pass to the region void o
 
 ## १० अरिष्टोऽहमरिष्टगुरायुष्मान्त्सर्वपूरुषः तम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/003_sapatnatxayaNo_varaNamaNiH/10_ariShTo-hamariShTagurAyuShmAntsarvapUruShaH_tam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓रिष्टोऽह᳓म᳓रिष्टगुरा᳓युष्मान्त्स᳓र्वपूरुषः।  
-तं᳓ मा᳓यं᳓ वरणो᳓ मणिः᳓ प᳓रि पातु दिशो᳓दिशः ॥
+तं᳓ मायं᳓ वरणो᳓ मणिः᳓ प᳓रि पातु दिशो᳓दिशः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/10_ariShTo-hamariShTagurAyuShmAntsarvapUruShaH_tam.md">
-<details open><summary><h3>१० अरिष्टोऽहमरिष्टगुरायुष्मान्त्सर्वपूरुषः तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अरिष्टोऽहमरिष्टगुरायुष्मान्त्सर्वपूरुषः तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Unharmed \[am\] I, with unharmed kine, long-lived, having all my  
 men; let this amulet, the *varaṇá*, protect me, being such, from every  
 quarter.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *-pāuruṣaḥ* (as usual, where *pūr-* and not *pur-*  
 is meant).
 </details>
@@ -915,10 +915,10 @@ is meant).
 Safe are my cattle, safe am I, long-lived with all my men around. This Varana, mine Amulet, shall guard me well on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अरि॑ष्टो॒ऽहमरि॑ष्टगु॒रायु॑ष्मा॒न्त्सर्व॑पूरुषः।  
-तं मायं व॑र॒णो म॒णिः परि॑ पातु दि॒शोदि॑शः ॥
+अ᳓रिष्टो ऽह᳓म् अ᳓रिष्टगुर् आ᳓युष्मान्त् स᳓र्वपूरुषः ।  
+त᳓म् मायं᳓ वरणो᳓ मणिः᳓ प᳓रि पातु दिशो᳓दिशः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1009,14 +1009,14 @@ Safe are my cattle, safe am I, long-lived with all my men around. This Varana, m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/11_ayaM_me.md">
-<details open><summary><h3>११ अयं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>११ अयं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. This *varaṇá* on my breast, king, divine forest-tree—let it drive  
 (*bādh*) away my foes, as Indra the barbarians, the Asuras.
 
-##### Notes
+###### Notes
 The verse is quoted in the schol. to Kāuś. 10. 2. Ppp. combines *varuṇo  
 ’rasi*, as the meter requires, but as the Anukr. takes pains not to  
 authorize. Ppp. also exchanges the second halves of vss. 11 and 12.
@@ -1027,10 +1027,10 @@ authorize. Ppp. also exchanges the second halves of vss. 11 and 12.
 This Varana is on my breast, the sovran, the celestial Plant. Let it afflict my foemen as Indra quelled fiends and Asuras.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं मे॑ वर॒ण उर॑सि॒ राजा॑ दे॒वो वन॒स्पतिः॑।  
-स मे॒ शत्रू॒न्वि बा॑धता॒मिन्द्रो॒ दस्यू॑नि॒वासु॑रान् ॥
+अयं᳓ मे वरण᳓ उ᳓रसि रा᳓जा देवो᳓ व᳓नस्प᳓तिः ।  
+स᳓ मे श᳓त्रून् वि᳓ बाधताम् इ᳓न्द्रो द᳓स्यून् इवा᳓सुरान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1096,14 +1096,14 @@ This Varana is on my breast, the sovran, the celestial Plant. Let it afflict my 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/12_imaM_bibharmi.md">
-<details open><summary><h3>१२ इमं बिभर्मि ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ इमं बिभर्मि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. I bear this *varaṇá* being long-lived, one of a hundred autumns; may  
 it assign to me both kingdom and authority, to me cattle and force.
 
-##### Notes
+###### Notes
 Ppp., as noted above, reads for the second half of this verse our 11  
 **c, d**, and *vice versa*.
 </details>
@@ -1113,10 +1113,10 @@ Ppp., as noted above, reads for the second half of this verse our 11
 Through hundred autumn seasons, long to live, I wear this Varana. May it bestow on me great strength, cattle, and royalty and power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं बि॑भर्मि वर॒णमायु॑ष्माञ्छ॒तशा॑रदः।  
-स मे॑ रा॒ष्ट्रं च॑ क्ष॒त्रं च॑ प॒शूनोज॑श्च मे दधत् ॥
+इमं᳓ बिभर्मि वरण᳓म् आ᳓युष्मान् छत᳓शारदः ।  
+स᳓ मे राष्ट्रं᳓ च क्षत्रं᳓ च पशू᳓न् ओ᳓जश् च मे दधत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1183,15 +1183,15 @@ Through hundred autumn seasons, long to live, I wear this Varana. May it bestow 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/13_yathA_vAto.md">
-<details open><summary><h3>१३ यथा वातो ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यथा वातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. As the wind breaks with force the trees, the forest-trees, so do  
 thou break my rivals, those born before and after; let the *varaṇá*  
 defend thee.
 
-##### Notes
+###### Notes
 Ppp. reads *jīrṇān* for *vṛkṣān* in **b**; and, in **c**, *-tnāṅs tvaṁ  
 bhan̄dhi*. ⌊With **d**, cf. the Ppp. vs. cited under iii. 6. 2.⌋
 </details>
@@ -1201,10 +1201,10 @@ bhan̄dhi*. ⌊With **d**, cf. the Ppp. vs. cited under iii. 6. 2.⌋
 As with its might the wind breaks down the trees, the sovrans of the wood, So break and rend my rivals, born before me and born after. Let the Varana protect thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वातो॒ वन॒स्पती॑न्वृ॒क्षान्भ॒नक्त्योज॑सा।  
-ए॒वा स॒पत्ना॑न्मे भङ्ग्धि॒ पूर्वा॑ञ्जा॒ताँ उ॒ताप॑रान्वर॒णस्त्वा॒भि र॑क्षतु ॥
+य᳓था वा᳓तो व᳓नस्प᳓तीन् वृक्षा᳓न् भन᳓क्त्य् ओ᳓जसा ।  
+एवा᳓ सप᳓त्नान् मे भङ्ग्धि पू᳓र्वान् जाताँ᳓ उता᳓परान् वरण᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1273,14 +1273,14 @@ As with its might the wind breaks down the trees, the sovrans of the wood, So br
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/14_yathA_vAtashchAgnishcha.md">
-<details open><summary><h3>१४ यथा वातश्चाग्निश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यथा वातश्चाग्निश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. As both wind and fire devour (*psā*) the trees, the forest-trees, so  
 do thou devour my rivals, those born etc. etc.
 
-##### Notes
+###### Notes
 Ppp. again relieves the redundancy of expression by reading *sarvān*  
 instead of *vṛkṣān* in **b**; also it has in **c** *-tnāṅs tvam* for  
 *-tnān me*.
@@ -1291,10 +1291,10 @@ instead of *vṛkṣān* in **b**; also it has in **c** *-tnāṅs tvam* for
 As Agni and the wind devour the trees, the sovrans of the wood, Even so devour my rivals, born before me and born after. Let the Varana protect thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वात॑श्चा॒ग्निश्च॑ वृ॒क्षान्प्सा॒तो वन॒स्पती॑न्।  
-ए॒वा स॒पत्ना॑न्मे प्साहि॒ पूर्वा॑ञ्जा॒ताँ उ॒ताप॑रान्वर॒णस्त्वा॒भि र॑क्षतु ॥
+य᳓था वा᳓तश् चाग्नि᳓श् च वृक्षा᳓न् प्सातो᳓ व᳓नस्प᳓तीन् ।  
+एवा᳓ सप᳓त्नान् मे प्साहि पू᳓र्वान् जाताँ᳓ उता᳓परान् वरण᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1401,14 +1401,14 @@ As Agni and the wind devour the trees, the sovrans of the wood, Even so devour m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/15_yathA_vAtena.md">
-<details open><summary><h3>१५ यथा वातेन ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यथा वातेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. As, destroyed by the wind, the trees lie prostrate (*nyàrpita*), so  
 do thou destroy, prostrate my rivals, those born etc. etc.
 
-##### Notes
+###### Notes
 Ppp. is quite corrupt in this verse, but does not appear to offer any  
 variant. *Prá kṣiṇīhi* properly ought to be divided in our text.
 </details>
@@ -1418,11 +1418,11 @@ variant. *Prá kṣiṇīhi* properly ought to be divided in our text.
 As, shattered by the tempest, trees lie withering ruined on the ground. Thus over throw my rivals thou, so crush them down and ruin. them, those born before and after. Let this Varana protect thee well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वाते॑न॒ प्रक्षी॑णा वृ॒क्षाः शेरे॒ न्य᳡र्पिताः।  
-ए॒वा स॒पत्नां॒स्त्वं मम॒ प्र क्षि॑णीहि॒ न्य᳡र्पय।  
-पूर्वा॑ञ्जा॒ताँ उ॒ताप॑रान्वर॒णस्त्वा॒भि र॑क्षतु ॥
+य᳓था वा᳓तेन प्र᳓क्षीणा वृक्षाः᳓ शे᳓रे न्य᳙र्पिताः ।  
+एवा᳓ सप᳓त्नांस् त्वं᳓ म᳓म प्र᳓ क्षिणीहि न्य् अ᳙र्पय ।  
+पू᳓र्वान् जाताँ᳓ उता᳓परान् वरण᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1533,16 +1533,16 @@ As, shattered by the tempest, trees lie withering ruined on the ground. Thus ove
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/16_tAMstvaM_pra.md">
-<details open><summary><h3>१६ तांस्त्वं प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ तांस्त्वं प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Them, O *varaṇá*, do thou cut off (*pra-chid*), before what is  
 appointed (*diṣṭá*), before \[the end of\] their life-time—them who  
 strive to damage him in respect to cattle, and who are intent to damage  
 his kingdom.
 
-##### Notes
+###### Notes
 Ppp. reads, for **b**, *purā dṛṣṭān parā ”yuṣaḥ*. ⌊In **c**, pronounce  
 *yāí ’nam*.⌋
 </details>
@@ -1552,10 +1552,10 @@ Ppp. reads, for **b**, *purā dṛṣṭān parā ”yuṣaḥ*. ⌊In **c**, pr
 Cut them in pieces, Varana! before their destined term of life, Those who would hurt his cattle, those who fain would harm. the realm he rules.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तांस्त्वं प्र च्छि॑न्द्धि वरण पु॒रा दि॒ष्टात्पु॒रायु॑षः।  
-य ए॑नं प॒शुषु॒ दिप्स॑न्ति॒ ये चा॑स्य राष्ट्रदि॒प्सवः॑ ॥
+तां᳓स् त्वं᳓ प्र᳓ छिन्द्धि वरण पुरा᳓ दिष्टा᳓त् पुरा᳓युषः ।  
+य᳓ एनं पशु᳓षु दि᳓प्सन्ति ये᳓ चास्य राष्ट्रदिप्स᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1655,15 +1655,15 @@ Cut them in pieces, Varana! before their destined term of life, Those who would 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/17_yathA_sUryo.md">
-<details open><summary><h3>१७ यथा सूर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ यथा सूर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. As the sun shines exceedingly, as in it brilliancy is set, so let  
 the *varaṇá* amulet fix (*ni-yam*) in me fame \[and\] growth; let it  
 sprinkle me with brilliancy; let it anoint me with glory.
 
-##### Notes
+###### Notes
 Part of the mss. (P.M.D.) accent *asmín* in **b**. Ppp. reads, for **c**  
 etc., *evā sapatnāṅs tvaṁ sarvān ati bhāhi syaśvo varuṇas tvā ’bhi  
 rakṣatu*. ⌊Either Mr. Whitney took *me* as locative (*Gram.* §492 a); or  
@@ -1675,11 +1675,11 @@ else his 'in me' is an inadvertence for 'for me.'⌋
 As Surya shines with brightest sheen, as splendour hath been stored in him, So may the Charm, the Varana, give me prosperity and fame. With lustre let it sprinkle me, and balm me with magni- ficence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्यो॑ अति॒भाति॒ यथा॑स्मि॒न्तेज॒ आहि॑तम्।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था सू᳓र्यो अतिभा᳓ति य᳓थास्मिन् ते᳓ज आ᳓हितम् ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1754,14 +1754,14 @@ As Surya shines with brightest sheen, as splendour hath been stored in him, So m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/18_yathA_yashashchandramasyAditye.md">
-<details open><summary><h3>१८ यथा यशश्चन्द्रमस्यादित्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यथा यशश्चन्द्रमस्यादित्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. As glory \[is\] in the moon, and in the men-beholding Āditya, so let  
 the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 From here on, Ppp. has the same refrain ⌊as the Berlin text⌋, only  
 reading at the end *mām*.
 </details>
@@ -1771,11 +1771,11 @@ reading at the end *mām*.
 As glory dwelleth in the Moon and in the Sun who vieweth men, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यश॑श्च॒न्द्रम॑स्यादि॒त्ये च॑ नृ॒चक्ष॑सि।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शश् चन्द्र᳓मस्य् आदित्ये᳓ च नृच᳓क्षसि ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1884,14 +1884,14 @@ As glory dwelleth in the Moon and in the Sun who vieweth men, So may the Charm, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/19_yathA_yashaH.md">
-<details open><summary><h3>१९ यथा यशः ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ यथा यशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. As glory \[is\] in the earth, as in this Jātavedas, so let the  
 *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1899,11 +1899,11 @@ As glory dwelleth in the Moon and in the Sun who vieweth men, So may the Charm, 
 As glory dwelleth in the Earth, and in this Jatavedas here, So may the Charm etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशः॑ पृथि॒व्यां यथा॒स्मिञ्जा॒तवे॑दसि।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शः पृथिव्यां᳓ य᳓थास्मि᳓न् जात᳓वेदसि ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1987,14 +1987,14 @@ As glory dwelleth in the Earth, and in this Jatavedas here, So may the Charm etc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/20_yathA_yashaH.md">
-<details open><summary><h3>२० यथा यशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२० यथा यशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. As glory \[is\] in the maiden, as in this constructed (*sámbhṛta*)  
 chariot, so let the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2002,11 +2002,11 @@ chariot, so let the *varaṇá* amulet etc. etc.
 As glory dwelleth in a maid, and in this well-constructed car, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशः॑ क॒न्या᳡यां॒ यथा॒स्मिन्त्संभृ॑ते॒ रथे॑।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शः कन्या᳙यां य᳓थास्मि᳓न्त् सं᳓भृते र᳓थे ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2117,14 +2117,14 @@ As glory dwelleth in a maid, and in this well-constructed car, So may the Charm,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/21_yathA_yashaH.md">
-<details open><summary><h3>२१ यथा यशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ यथा यशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. As glory \[is\] in Soma-drink, as in honey-mixture \[is\] glory, so  
 let the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2132,11 +2132,11 @@ let the *varaṇá* amulet etc. etc.
 As glory dwelleth in the draught of Soma and the honeyed. drink, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशः॑ सोमपी॒थे म॑धुप॒र्के यथा॒ यशः॑।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शः सोमपीथे᳓ मधुपर्के᳓ य᳓था य᳓शः ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2245,14 +2245,14 @@ As glory dwelleth in the draught of Soma and the honeyed. drink, So may the Char
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/22_yathA_yasho-gnihotre.md">
-<details open><summary><h3>२२ यथा यशोऽग्निहोत्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यथा यशोऽग्निहोत्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. As glory \[is\] in the agnihotrá, as in the *váṣaṭ*-utterance  
 \[is\] glory, so let the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 All the mss. save P.M.O. have *yaśo ‘gnihotre* in **a**, and this is  
 accordingly the better-supported reading.
 </details>
@@ -2262,11 +2262,11 @@ accordingly the better-supported reading.
 As glory dwells in sacrifice to Agni, and the hallowing word, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशो॑ऽग्निहो॒त्रे व॑षट्का॒रे यथा॒ यशः॑।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शो ऽग्निहोत्रे᳓ वषट्कारे᳓ य᳓था य᳓शः ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2375,14 +2375,14 @@ As glory dwells in sacrifice to Agni, and the hallowing word, So may the Charm, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/23_yathA_yasho.md">
-<details open><summary><h3>२३ यथा यशो ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यथा यशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. As glory \[is\] set in the sacrificer, as in this sacrifice, so let  
 the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 Wanting in Ppp., as above noted.
 </details>
 
@@ -2391,11 +2391,11 @@ Wanting in Ppp., as above noted.
 As glory is bestowed upon the patron and this sacrifice, So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशो॒ यज॑माने॒ यथा॒स्मिन्य॒ज्ञ आहि॑तम्।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शो य᳓जमाने य᳓थास्मि᳓न् यज्ञ᳓ आ᳓हितम् ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2470,14 +2470,14 @@ As glory is bestowed upon the patron and this sacrifice, So may the Charm, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/24_yathA_yashaH.md">
-<details open><summary><h3>२४ यथा यशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यथा यशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. As glory \[is\] in Prajāpati, as in this most exalted one, so let  
 the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *jātavedasi* instead of *parameṣṭhini*.
 </details>
 
@@ -2486,11 +2486,11 @@ Ppp. reads *jātavedasi* instead of *parameṣṭhini*.
 As glory dwelleth in the Lord of Life and in this God Supreme,. So may the Charm, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ यशः॑ प्र॒जाप॑तौ॒ यथा॒स्मिन्प॑रमे॒ष्ठिनि॑।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था य᳓शः प्रजा᳓पतौ य᳓थास्मि᳓न् परमेष्ठि᳓नि ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2599,14 +2599,14 @@ As glory dwelleth in the Lord of Life and in this God Supreme,. So may the Charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/003_sapatnatxayaNo_varaNamaNiH/25_yathA_deveShvamRtam.md">
-<details open><summary><h3>२५ यथा देवेष्वमृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ यथा देवेष्वमृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. As in the gods \[is\] immortality (*amṛ́ta*), as in them is set  
 truth, so let the *varaṇá* amulet etc. etc.
 
-##### Notes
+###### Notes
 ⌊The quoted Anukr. seems to say "varaṇāu" (intending *varaṇo?*).⌋
 </details>
 
@@ -2615,11 +2615,11 @@ truth, so let the *varaṇá* amulet etc. etc.
 As immortality and truth have been established in the Gods, So may the Charm, the Varana, give me prosperity and fame. With lustre let it sprinkle me, and balm me with magnificence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ दे॒वेष्व॒मृतं॒ यथै॑षु स॒त्यमाहि॑तम्।  
-ए॒वा मे॑ वर॒णो म॒णिः की॒र्तिं भूतिं॒ नि य॑च्छतु।  
-तेज॑सा मा॒ समु॑क्षतु॒ यश॑सा॒ सम॑नक्तु मा ॥
+य᳓था देवे᳓ष्व् अमृ᳓तं य᳓थैषु सत्य᳓म् आ᳓हितम् ।  
+एवा᳓ मे वरणो᳓ मणिः᳓ कीर्तिं᳓ भू᳓तिं नि᳓ यछतु ।  
+ते᳓जसा मा स᳓म् उक्षतु य᳓शसा स᳓म् अनक्तु मा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

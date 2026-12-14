@@ -41,14 +41,14 @@ Translated: Weber, Ind. Stud. v. 265; Henry, 45, 123; Griffith, i. 383.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/114_shatrunAshanam/01_A_te.md">
-<details open><summary><h3>०१ आ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I take from thy entrails (*vakṣáṇā*), I take from thy heart, from the  
 aspect of thy face, I take all thy splendor.
 
-##### Notes
+###### Notes
 Ppp. has, for **b**, *ā dade hṛdayād adhi*, and, for the second  
 half-verse, *ā te mukhasya yad varca āśaṁ mā abhyatṛpsasi*. The comm.  
 says *ūrusaṁdhir van̄kṣaṇa ity ucyate;* or, alternatively, the *vakṣaṇās*  
@@ -61,10 +61,10 @@ hymn 113, as vs. 2 with 115.
 I have extracted from thy sides, I have extracted from thy heart, I have extracted from thy face the strength and splendour that were thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ ददे व॒क्षणा॑भ्य॒ आ ते॒ऽहं हृद॑याद्ददे।  
-आ ते॒ मुख॑स्य॒ सङ्का॑शा॒त्सर्वं॑ ते॒ वर्च॒ आ द॑दे ॥
+आ᳓ ते ददे वक्ष᳓णाभ्य आ᳓ ते ऽहं᳓ हृ᳓दयाद् ददे ।  
+आ᳓ ते मु᳓खस्य स᳓ङ्काशात् स᳓र्वं ते व᳓र्च आ᳓ ददे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,15 +133,15 @@ I have extracted from thy sides, I have extracted from thy heart, I have extract
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/114_shatrunAshanam/02_preto_yantu.md">
-<details open><summary><h3>०२ प्रेतो यन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्रेतो यन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Forth from here let anxieties go, forth regrets (? *anudhyā́*), and  
 forth imprecations; let Agni smite the she-demoniacs; let Soma smite the  
 abusers (f.).
 
-##### Notes
+###### Notes
 ⌊in the edition, the final *r*-sign of *rakṣasvínīr* has slipped to the  
 left from its place over the syllable *ha-*. The vs. seems to belong to  
 h. 115: see note to the preceding vs.⌋
@@ -152,10 +152,10 @@ h. 115: see note to the preceding vs.⌋
 Let pain and suffering pass away, let cares and curses vanish. hence. Let Agni slay the fiendish hags, Soma kill bags who trouble us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेतो य॑न्तु॒ व्या᳡ध्यः॒ प्रानु॒ध्याः प्रो अश॑स्तयः।  
-अ॒ग्नी र॑क्ष॒स्विनी॑र्हन्तु॒ सोमो॑ हन्तु दुरस्य॒तीः ॥
+प्रे᳓तो᳓ यन्तु व्या᳙ध्यः प्रा᳓नुध्याः᳓ प्रो᳓ अ᳓शस्तयः ।  
+अग्नी᳓ रक्षस्वि᳓नीर् हन्तु सो᳓मो हन्तु दुरस्यतीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

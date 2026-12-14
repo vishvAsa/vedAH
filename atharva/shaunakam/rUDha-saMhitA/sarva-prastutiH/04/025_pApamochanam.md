@@ -46,15 +46,15 @@ A hymn of prayer and praise to Vayu and Savitar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/01_vAyoH_saviturvidathAni.md">
-<details open><summary><h3>०१ वायोः सवितुर्विदथानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वायोः सवितुर्विदथानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of Vāyu, of Savitar we reverence the counsels (*vidátha*): ye who  
 enter and who defend what has life (*ātmanvánt*); ye who have become  
 encompassers of the all—do ye free us from distress.
 
-##### Notes
+###### Notes
 TS. and MS. read *bibhṛtás* (for *viśáthas*) and *rákṣatas* in **b**,  
 and TS. *babhūvátus* in **c**; and both have *ā́gasas* in the refrain.  
 MS. further combines *yā́ āt-* in **b**, and has *tā́ no m-* in the  
@@ -91,10 +91,10 @@ We think of the ordinances of Vāyu and Savitṛ, [ye] who sustain that which ha
 who have become the two overlords of all: release us from transgression.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒योः स॑वि॒तुर्वि॒दथा॑नि मन्महे॒ यावा॑त्म॒न्वद्वि॒शथो॒ यौ च॒ रक्ष॑थः।  
-यौ विश्व॑स्य परि॒भू ब॑भू॒वथु॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+वायोः᳓ सवितु᳓र् विद᳓थानि मन्महे या᳓व् आत्मन्व᳓द् विश᳓थो यौ᳓ च र᳓क्षथः ।  
+यौ᳓ वि᳓श्वस्य परिभू᳓ बभूव᳓थुस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -280,15 +280,15 @@ who have become the two overlords of all: release us from transgression.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/02_yayoH_sankhyAtA.md">
-<details open><summary><h3>०२ ययोः सङ्ख्याता ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ययोः सङ्ख्याता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Of whom are numbered the widths of the earth; by whom the welkin  
 (*rájas*) is made fast (*yup*) in the atmosphere; whose progress no one  
 soever has reached (*anu-aś*)—do ye free us from distress.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *varimāṇi pārthivā*, which improves the meter; also  
 *gusthitām* for *yupitam* in **b**, and *prayām* for *prāyam* in **c**.  
 *Yupitám* (perhaps 'smoothed out, spread uniformly' ⌊cf. Bloomfield AJP.  
@@ -303,10 +303,10 @@ authority of only one of his mss., unaccountably substitutes *pra॰ayám*
 Ye who have counted up the earth's expanses, and in the sky smoothed out the air's mid-region, Whose going-forth hath ne'er been reached by any, deliver us, ye two, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययोः॒ संख्या॑ता॒ वरि॑मा॒ पार्थि॑वानि॒ याभ्यां॒ रजो॑ युपि॒तम॒न्तरि॑क्षे।  
-ययोः॑ प्रा॒यं नान्वा॑नशे॒ कश्च॒न तौ नो॑ मुञ्चत॒मंह॑सः ॥
+य᳓योः सं᳓ख्याता व᳓रिमा पा᳓र्हिवानि या᳓भ्यां र᳓जो युपित᳓म् अन्त᳓रिक्षे ।  
+य᳓योः प्रायं᳓ ना᳓न्व् आनशे क᳓श् चन᳓ तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -375,15 +375,15 @@ Ye who have counted up the earth's expanses, and in the sky smoothed out the air
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/03_tava_vrate.md">
-<details open><summary><h3>०३ तव व्रते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तव व्रते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In \[conformity with\] thy course (*vratá*) people (*jána*) go to  
 rest; when thou art risen, they go forth, O thou of beauteous luster;  
 ye, O Vāyu and Savitar, defend beings—do ye free us from distress.
 
-##### Notes
+###### Notes
 Ppp. has *yachatas* for *rakṣathas* at end of **c**; the comm., with a  
 couple of SPP's mss., reads *rakṣatas;* and he paraphrases it, without a  
 word of remark, with *pālayathas*.
@@ -394,10 +394,10 @@ word of remark, with *pālayathas*.
 Beauteously bright! men rest in thy dominion when thou hast risen up and hastened onward. Ye, Vayu, Savitar, preserve all creatures. Deliver us, ye, twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तव॑ व्र॒ते नि वि॑शन्ते॒ जना॑स॒स्त्वय्युदि॑ते॒ प्रेर॑ते चित्रभानो।  
-यु॒वं वा॑यो सवि॒ता च॒ भुव॑नानि रक्षथ॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+त᳓व व्रते᳓ नि᳓ विशन्ते ज᳓नासस् त्व᳓य्य् उ᳓दिते प्रे᳓रते चित्रभानो ।  
+युवं᳓ वायो सविता᳓ च भु᳓वनानि रक्षथस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -416,7 +416,9 @@ Beauteously bright! men rest in thy dominion when thou hast risen up and hastene
 - उ᳓त्-इते (गतिरनन्तरः पा॰ ६.२.४९)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ईरते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- चित्र-भानो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - युव᳓म्
+- वायो
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - भु᳓वनानि
@@ -466,15 +468,15 @@ Beauteously bright! men rest in thy dominion when thou hast risen up and hastene
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/04_apeto_vAyo.md">
-<details open><summary><h3>०४ अपेतो वायो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अपेतो वायो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Away from here, O Vāyu and Savitar, drive (*sidh*) ye what is  
 ill-done, away the demons and śimidā; for ye unite (*sam-sṛj*) \[men\]  
 with refreshment (*ūrjā́*), with strength—do ye free us from distress.
 
-##### Notes
+###### Notes
 Nearly all the mss. read in **c** *sṛjátha* (instead of *-thas*). The  
 comm., with two or three of SPP's mss., reads *samidām* (for *śímidām*)  
 in his text in **b**, but explains *samidhām* (by *saṁdīpāṁ kṛtyāṁ ca*);  
@@ -488,10 +490,10 @@ comm. takes it as accented (= *asmadīyam pāpam*).
 Hence, Vayu, Savitar drive evil action, chase Simida away, drive off the demons. Ye give us store of energy and power. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒तो वा॑यो सवि॒ता च॑ दुष्कृ॒तमप॒ रक्षां॑सि॒ शिमि॑दां च सेधतम्।  
-सं ह्यू॒३॒॑र्जया॑ सृ॒जथः॒ सं बले॑न॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+अ᳓पेतो᳓ वायो सविता᳓ च दुष्कृत᳓म् अ᳓प र᳓क्षांसि शि᳓मिदां च सेधतम् ।  
+सं᳓ ह्य् ऊर्ज᳓या सृज᳓थः सं᳓ ब᳓लेन तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -511,6 +513,7 @@ Hence, Vayu, Savitar drive evil action, chase Simida away, drive off the demons.
 
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इतः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- वायो
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - दुः-कृत᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
@@ -597,15 +600,15 @@ Hence, Vayu, Savitar drive evil action, chase Simida away, drive off the demons.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/05_rayiM_me.md">
-<details open><summary><h3>०५ रयिं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ रयिं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let Savitar and Vāyu engender (*ā-sū*) in my body (*tanū́*) wealth,  
 prosperity, very propitious dexterity; do ye put here freedom from  
 *yákṣma*, greatness; do ye free us from distress.
 
-##### Notes
+###### Notes
 *Tanū́* in **b** is translated as a locative because so regarded by the  
 Prāt. (under i. 74), as it is also by the comm. (= *tanvām, asmadīye  
 śarīre*); it might be nom. dual; or, yet better, it might be emended to  
@@ -618,10 +621,10 @@ comm. paraphrases *ā́ suvatām* with *prerayatām prayacchatām*.
 Of their own selves let Savitar and Vayu send favourable strength and wealth and plenty. Here give us perfect freedom from consumption. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-र॒यिं मे॒ पोषं॑ सवि॒तोत वा॒युस्त॒नू दक्ष॒मा सु॑वतां सु॒शेव॑म्।  
-अ॑य॒क्ष्मता॑तिं॒ मह॑ इ॒ह ध॑त्तं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+रयिं᳓ मे पो᳓षं सवितो᳓त᳓ वायु᳓स् तनू᳓ द᳓क्षम् आ᳓ सुवतां सुशे᳓वम् ।  
+अयक्ष्म᳓तातिं म᳓ह इह᳓ धत्तं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -725,16 +728,16 @@ Of their own selves let Savitar and Vayu send favourable strength and wealth and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/06_pra_sumatim.md">
-<details open><summary><h3>०६ प्र सुमतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ प्र सुमतिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. O Savitar, Vāyu, \[give\] forth favor in order to aid; ye cause to  
 revel in the intoxicating jovial \[soma\]; hitherward from the height  
 (*pravát*) confirm ye of what is pleasant (*vāmá*); do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 The strong ellipses in the first half-verse are filled by the comm. in  
 accordance with the translation. Ppp. reads in **b** *mādayetām*, and in  
 **c** *pravatā ni yachatas*. The comm. makes *pravátas* (=  
@@ -749,10 +752,10 @@ etc.—Render the subjunctive in **b** by 'cause ye' etc.?⌋
 Ye, Savitar and Vayu, to assist us, enjoy the hymn and the delightful cheerer. Come hither downward from the stream of blessing. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र सु॑म॒तिं स॑वितर्वाय ऊ॒तये॒ मह॑स्वन्तं मत्स॒रं मा॑दयाथः।  
-अ॒र्वाग्वा॒मस्य॑ प्र॒वतो॒ नि य॑च्छतं॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+प्र᳓ सुमतिं᳓ सवितर् वाय ऊत᳓ये म᳓हस्वन्तं मत्सरं᳓ मादयाथः ।  
+अर्वा᳓ग् वाम᳓स्य प्रव᳓तो नि᳓ यछतं तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -773,6 +776,7 @@ Ye, Savitar and Vayu, to assist us, enjoy the hymn and the delightful cheerer. C
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सु-मति᳓म् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - सवितः
+- वायो
 - ऊत᳓ये
 - म᳓हस्वन्तम्
 - मत्सर᳓म्
@@ -844,22 +848,22 @@ Ye, Savitar and Vayu, to assist us, enjoy the hymn and the delightful cheerer. C
 
 ## ०७ उप श्रेष्ठा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/025_pApamochanam/07_upa_shreShThA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-उप᳓ श्रे᳓ष्ठा न आशि᳓षो देव᳓योर्धा᳓मन्नस्थिरन्।  
+उ᳓प श्रे᳓ष्ठा न आशि᳓षो देव᳓योर्धा᳓मन्नस्थिरन्।  
 स्तौ᳓मि देवं᳓ सविता᳓रं च वायुं᳓ तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/025_pApamochanam/07_upa_shreShThA.md">
-<details open><summary><h3>०७ उप श्रेष्ठा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उप श्रेष्ठा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The best blessings (*āśís*) have come unto us in the domain  
 (*dhā́man*) of the two gods; I praise god Savitar and Vāyu: do ye free us  
 from distress.
 
-##### Notes
+###### Notes
 Ppp. combines to *nā ”śiṣo* in **a**. MS. reads *āśíras* for *āśíṣas;*  
 for *dhā́man* in **b** it has *dhármās*, and TS. *dhárme;* for **c**,  
 both give *stāúmi vāyúṁ savitā́raṁ nāthitó johavīmi;* and, as in vs. 1,  
@@ -874,10 +878,10 @@ has 5 hymns and 35 verses; and the old Anukr. says *aparāḥ pañca*.
 Like noblest benisons they have stayed in the God loving man's abode. I glorify bright Savitar and Vayu. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒प श्रेष्ठा॑ न आ॒शिषो॑ दे॒वयो॒र्धाम॑न्नस्थिरन्।  
-स्तौमि॑ दे॒वं स॑वि॒तारं॑ च वा॒युं तौ नो॑ मुञ्चत॒मंह॑सः ॥
+उ᳓प श्रे᳓ष्ठा न आशि᳓षो देव᳓योर् धा᳓मन्न् अस्थिरन् ।  
+स्तौ᳓मि देवं᳓ सविता᳓रं च वायुं᳓ तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

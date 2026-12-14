@@ -41,14 +41,14 @@ Translated: Ludwig, p. 506; Grill, 38, 168; Griffith, i. 297; Bloomfield, 44, 50
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/01_yA_oShadhayaH.md">
-<details open><summary><h3>०१ या ओषधयः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ या ओषधयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The herbs whose king is Soma, numerous, of hundred-fold aspect (?  
 *vicakṣaṇa*), impelled by Brihaspati—let them free us from distress.
 
-##### Notes
+###### Notes
 The first half-verse is RV. x. 97. 18 **a, b** (with *óṣadhīs* ⌊which  
 makes better meter⌋ for *-dhayas*) and VS. xii. 92 **a, b** (like RV.);  
 TS. iv. 2. 6⁴ agrees only in **a** (with *-dhayas*). The second  
@@ -64,10 +64,10 @@ follows the RV. version of our **a, b**.⌋
 The many plants of hundred shapes and forms that Soma rules as King, Commanded by Brihaspati, deliver us from grief and woe!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ओष॑धयः॒ सोम॑राज्ञीर्ब॒ह्वीः श॒तवि॑चक्षणाः।  
-बृह॒स्पति॑प्रसूता॒स्ता नो॑ मुञ्च॒न्त्वंह॑सः ॥
+या᳓ ओ᳓षधयः सो᳓मराज्ञीर् बह्वीः᳓ शत᳓विचक्षणाः ।  
+बृ᳓हस्प᳓तिप्रसूतास् ता᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,7 +128,7 @@ The many plants of hundred shapes and forms that Soma rules as King, Commanded b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/16_munchantu_mA.md">
-<details open><summary><h3>०२ मुञ्चन्तु मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मुञ्चन्तु मा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -200,7 +200,7 @@ sárvasmāt ← sárva- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या॑दु॒त ।  
+मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या॑दु॒त ।  
 अथो॑ य॒मस्य॒ पड्बी॑शा॒त्सर्व॑स्माद्देवकिल्बि॒षात् ॥
 </details>
 
@@ -216,10 +216,10 @@ sárvasmāt ← sárva- (nominal stem)
 अथो॑ य॒मस्य॒ पड्वी॑शा॒त्सर्व॑स्माद्देवकिल्बि॒षात् ॥१६॥ ९१
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या᳡दु॒त।  
-अथो॑ य॒मस्य॒ पड्वी॑शा॒द्विश्व॑स्माद्देवकिल्बि॒षात् ॥
+मुञ्च᳓न्तु मा शपथ्या᳙३द् अ᳓थो वरुण्या᳙द् उत᳓ ।  
+अ᳓थो यम᳓स्य प᳓ड्वीशाद् वि᳓श्वस्माद् देवकिल्बिषा᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -251,6 +251,7 @@ sárvasmāt ← sárva- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - प᳓ड्वीशात्
+- देव-किल्विषा᳓त् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -437,7 +438,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  वे [ओषधे] (मा) मुझको (शपथ्यात्) शपथसम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) इन्द्रियों के दोष से (मुञ्चन्तु) मुक्त करें ॥२॥  
+पदार्थान्वयभाषाः -  वे [ओषधे] (मा) मुझको (शपथ्यात्) शपथसम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) इन्द्रियों के दोष से (मुञ्चन्तु) मुक्त करें ॥२॥  
 पदार्थान्वयभाषाः -  वे [व्यापनशील इन्द्रियाँ-म० १] (मा) मुझको (शपथ्यात्) शपथ सम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) परमेश्वर के प्रति अपराध से (मुञ्चन्तु) मुक्त करें ॥२॥
 </details>
 
@@ -515,12 +516,12 @@ Sie sollen mich von den Folgen eines Fluches erlösen und von der Schlinge des V
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Let them free me from that which comes from a curse, then also from  
 that which is of Varuṇa, then from Yama's fetter, from all offense  
 against the gods.
 
-##### Notes
+**Notes**
 The verse is repeated below, as vii. 112. 2. It is RV. x. 97. 16, VS.  
 xii. 90, which have *sárvasmāt* in **d**; and Ppp. reads the same; and  
 LśS. ii. 2. 11, ĀpśS. vii. 21. 6 are to be compared. Whether *paḍbīśāt*  
@@ -528,12 +529,12 @@ or *paḍvīśāt* should be read is here, as elsewhere, a matter of
 question; our edited text gives *-b-*, but most of our mss. read *-v-*,  
 as also the great majority of SPP's authorities, and he prints (rightly  
 enough) *-v-*; VS. has *-v-*, RV. *-b-*; the comm. has *-b-*.  
-##### Translation
+**Translation**
 2. Let them free me from that which comes from a curse, then also from  
 that which is of Varuṇa, then from Yama's fetter, from all offense  
 against the gods.
 
-##### Notes
+**Notes**
 This verse is a repetition of vi. 96. 2.
 </details>
 
@@ -594,15 +595,15 @@ Befreit mich von des Fluches Drang und von dem Strick des Varuna, Von Jama's Net
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/096_chikitsA/03_yachchaxuShA_manasA.md">
-<details open><summary><h3>०३ यच्चक्षुषा मनसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यच्चक्षुषा मनसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If (*yát*) with eye, with mind, and if with speech we have offended  
 (*upa-ṛ*) waking, if sleeping, let Soma purify those things for us with  
 *svadhā́*.
 
-##### Notes
+###### Notes
 Compare vi. 45. 2, of which the second pāda agrees with ours. Ppp.  
 inserts another *yat* before *manasā* in **a**, and has, for **c, d**,  
 *somo mā tasmād enasaḥ svadhayā punāti vidvān*.
@@ -613,10 +614,10 @@ inserts another *yat* before *manasā* in **a**, and has, for **c, d**,
 From every fault in look, in word, in spirit that we, awake or sleeping, have committed, May Soma, with his godlike nature, cleanse us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्चक्षु॑षा॒ मन॑सा॒ यच्च॑ वा॒चोपा॑रि॒म जाग्र॑तो॒ यत्स्व॒पन्तः॑।  
-सोम॒स्तानि॑ स्व॒धया॑ नः पुनातु ॥
+य᳓च् च᳓क्षुषा म᳓नसा य᳓च् च वाचो᳓पारिम᳓ जा᳓ग्रतो य᳓त् स्वप᳓न्तः ।  
+सो᳓मस् ता᳓नि स्वध᳓या नः पुनातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

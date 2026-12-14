@@ -46,14 +46,14 @@ A man's love charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/01_idaM_yatpreNyaH.md">
-<details open><summary><h3>०१ इदं यत्प्रेण्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं यत्प्रेण्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This head that is love's (? *preṇí*), virility given by Soma—by what  
 is engendered out of that, do we pain (*śocaya*) thy heart.
 
-##### Notes
+###### Notes
 *Preṇí* is as obscure to the comm. as to us; he paraphrases it by  
 *premaprāpaka* 'that obtains (or causes to obtain) affection.' He takes  
 *vṛṣṇya* as adj., treats *pari prajātena* in **c** as one word, and  
@@ -65,10 +65,10 @@ supplies to it *snehaviśeṣeṣa*. ⌊Whitney's O. combines *tátas pári*.⌋
 This strength that Soma hath bestowed, the head of her who gladdeneth,-- With that which thence hath been produced we make thy spirit sorrowful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्प्रे॒ण्यः शिरो॑ द॒त्तं सोमे॑न॒ वृष्ण्य॑म्।  
-ततः॒ परि॒ प्रजा॑तेन॒ हार्दिं॑ ते शोचयामसि ॥
+इदं᳓ य᳓त् प्रेण्यः᳓ शि᳓रो दत्तं᳓ सो᳓मेन वृ᳓ष्ण्यम् ।  
+त᳓तः प᳓रि प्र᳓जातेन हा᳓र्दिं ते शोचयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -132,14 +132,14 @@ This strength that Soma hath bestowed, the head of her who gladdeneth,-- With th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/02_shochayAmasi_te.md">
-<details open><summary><h3>०२ शोचयामसि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शोचयामसि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We pain thy heart; we pain thy mind; as smoke the wind, close upon it  
 (*sadhryàñc*), so let thy mind go after me.
 
-##### Notes
+###### Notes
 The sign in our text denoting *kampa* in *sadhryàñ* should have been,  
 for consistency's sake, 1 (as in SPP's text) and not 3; the mss., as  
 usual, vary between 1 and 3 and nothing. The comm. reads *sadhrim*.
@@ -150,10 +150,10 @@ usual, vary between 1 and 3 and nothing. The comm. reads *sadhrim*.
 We make thy spirit sorrowful, we fill thy mind with pain and grief. As smoke accompanies the wind, so let thy fancy follow me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शो॒चया॑मसि ते॒ हार्दिं॑ शो॒चया॑मसि ते॒ मनः॑।  
-वातं॑ धू॒म इ॑व स॒ध्र्य१॒॑ङ्मामे॒वान्वे॑तु ये॒ मनः॑ ॥
+शोच᳓यामसि ते हा᳓र्दिं शोच᳓यामसि ते म᳓नः ।  
+वा᳓तं धूम᳓ इव सध्र्य᳙१ङ् मा᳓म् एवा᳓न्व् एतु ये म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,14 +219,14 @@ We make thy spirit sorrowful, we fill thy mind with pain and grief. As smoke acc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/089_prItisaMjananam/03_mahyaM_tvA.md">
-<details open><summary><h3>०३ मह्यं त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मह्यं त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unto me let Mitra-and-Varuṇa, unto me divine Sarasvatī, unto me let  
 the middle of the earth, let both \[its\] ends fling (*sam-as*) thee.
 
-##### Notes
+###### Notes
 The comm. renders *samasyatām* by *saṁyojayatām*.
 </details>
 
@@ -235,10 +235,10 @@ The comm. renders *samasyatām* by *saṁyojayatām*.
 May Varuna and Mitra, may Sarasvati the Goddess, May the centre of the earth, and both her limits bring thee close to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मह्यं॑ त्वा मि॒त्रावरु॑णौ॒ मह्यं॑ दे॒वी सर॑स्वती।  
-मह्यं॑ त्वा॒ मध्यं॒ भूम्या॑ उ॒भावन्तौ॒ सम॑स्यताम् ॥
+म᳓ह्यं त्वा मित्रा᳓व᳓रुणौ म᳓ह्यं देवी᳓ स᳓रस्वती ।  
+म᳓ह्यं त्वा म᳓ध्यं भू᳓म्या उभा᳓व् अ᳓न्तौ स᳓म् अस्यताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

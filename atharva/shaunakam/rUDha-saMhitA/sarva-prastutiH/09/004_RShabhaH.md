@@ -47,16 +47,16 @@ A glorification of the typical sacrificial bull
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/01_sAhasrastveSha_RShabhaH.md">
-<details open><summary><h3>०१ साहस्रस्त्वेष ऋषभः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ साहस्रस्त्वेष ऋषभः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The bright bull of a thousand, rich in milk, bearing all forms in his  
 bellies, desiring to accomplish (? *śikṣ*) what is excellent for his  
 giver, the sacrificer—he, the ruddy one of Brihaspati, hath stretched  
 ⌊*ā-tan*⌋ the line (*tántu*).
 
-##### Notes
+###### Notes
 That is, doubtless, 'has extended or performed the sacrifice.'
 </details>
 
@@ -65,10 +65,10 @@ That is, doubtless, 'has extended or performed the sacrifice.'
 The Bull, fierce, thousandfold, filled full of vigour, bearing within his flanks all forms and natures, Brihaspati's Steer, hath stretched the thread, bestowing bliss on the worshipper, the liberal giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-साह॒स्रस्त्वे॒ष ऋ॑ष॒भः पय॑स्वा॒न्विश्वा॑ रू॒पाणि॑ व॒क्षणा॑सु॒ बिभ्र॑त्।  
-भ॒द्रं दा॒त्रे यज॑मानाय शिक्षन्बार्हस्प॒त्य उ॒स्रिय॒स्तन्तु॒माता॑न् ॥
+साहस्र᳓स् त्वेष᳓ ऋषभः᳓ प᳓यस्वान् वि᳓श्वा रूपा᳓णि वक्ष᳓णासु बि᳓भ्रत् ।  
+भद्रं᳓ दात्रे᳓ य᳓जमानाय शीक्षन् बार्हस्पत्य᳓ उस्रि᳓यस् त᳓न्तुम् आ᳓तान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,16 +136,16 @@ The Bull, fierce, thousandfold, filled full of vigour, bearing within his flanks
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/02_apAM_yo.md">
-<details open><summary><h3>०२ अपां यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अपां यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who in the beginning became the counterpart (pratimā́) of the  
 waters, prevailing (*prabhū́*) for everything, like the divine earth,  
 father of young (*vatsá*), lord of the inviolable \[kine\]—let him set  
 (*kṛ*) us in thousandfold prosperity.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -153,10 +153,10 @@ father of young (*vatsá*), lord of the inviolable \[kine\]—let him set
 He who at first became the Waters' model, a match for everyone, like Earth the Goddess; The husband of the cows, the young calves' father, may be secure us thousandfold abundance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पां यो अग्ने॑ प्रति॒मा ब॒भूव॑ प्र॒भूः सर्व॑स्मै पृथि॒वीव॑ दे॒वी।  
-पि॒ता व॒त्सानां॒ पति॑र॒घ्न्यानां॑ साह॒स्रे पोषे॒ अपि॑ नः कृणोतु ॥
+अपां᳓ यो᳓ अ᳓ग्ने प्रतिमा᳓ बभू᳓व प्रभूः᳓ स᳓र्वस्मै पृथिवी᳓व देवी᳓ ।  
+पिता᳓ वत्सा᳓नां प᳓तिर् अघ्न्या᳓नां साहस्रे᳓ पो᳓षे अ᳓पि नः कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -258,15 +258,15 @@ He who at first became the Waters' model, a match for everyone, like Earth the G
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/03_pumAnantarvAntsthaviraH_payasvAnvasoH.md">
-<details open><summary><h3>०३ पुमानन्तर्वान्त्स्थविरः पयस्वान्वसोः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पुमानन्तर्वान्त्स्थविरः पयस्वान्वसोः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A male (*púmāṅs*), \[yet\] pregnant, big (*sthávira*), rich in milk,  
 the bull bears a trunk (*kábandha*) of good (*vásu*); him, sacrificed to  
 Indra, let Agni Jātavedas carry by the roads traveled by the gods.
 
-##### Notes
+###### Notes
 W. reads in **b** *vásoṣ ká-*.
 </details>
 
@@ -275,10 +275,10 @@ W. reads in **b** *vásoṣ ká-*.
 Masculine, pregnant, stedfast. full of vigour, the Bull sustains a trunk of goodly treasure. May Agni Jatavedas bear him offered, on pathways traversed by the Gods, to Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमा॑न॒न्तर्वा॒न्त्स्थवि॑रः॒ पय॑स्वा॒न्वसोः॒ कब॑न्धमृष॒भो बि॑भर्ति।  
-तमिन्द्रा॑य प॒थिभि॑र्देव॒यानै॑र्हु॒तम॒ग्निर्व॑हतु जा॒तवे॑दाः ॥
+पु᳓मान् अन्त᳓र्वान्त् स्थ᳓विरः प᳓यस्वान् व᳓सोः क᳓बन्धं ऋषभो᳓ बिभर्ति ।  
+त᳓म् इ᳓न्द्राय पथि᳓भिर् देवया᳓नैर् हुत᳓म् अग्नि᳓र् वहतु जात᳓वेदाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -375,15 +375,15 @@ Masculine, pregnant, stedfast. full of vigour, the Bull sustains a trunk of good
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/04_pitA_vatsAnAm.md">
-<details open><summary><h3>०४ पिता वत्सानाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पिता वत्सानाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Father of calves, lord of the inviolable \[kine\], also father of  
 great gulfs (*gárgara*); calf, afterbirth, fresh milk, beestings, curd,  
 ghee—that \[is\] his seed.
 
-##### Notes
+###### Notes
 The verse occurs also in TS. (iii. 3. 9²), MS. (ii. 5. 10), and K.  
 (xiii. 9). In **b**, MS. reads *utā́ ’yám* for *átho;* for **d**, TS. has  
 *āmíkṣā mástu ghṛtám asya rétaḥ*, and MS. the same, save *yóniḥ* for  
@@ -395,10 +395,10 @@ The verse occurs also in TS. (iii. 3. 9²), MS. (ii. 5. 10), and K.
 The husband of the cows, the young calves' father, father is he of mighty water-eddies. Calf, after-birth, new milk drawn hot, and biestings, curds, butter, that is his best genial humour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒ता व॒त्सानां॒ पति॑र॒घ्न्याना॒मथो॑ पि॒ता म॑ह॒तां गर्ग॑राणाम्।  
-व॒त्सो ज॒रायु॑ प्रति॒धुक्पी॒यूष॑ आ॒मिक्षा॑ घृ॒तं तद्व॑स्य॒ रेतः॑ ॥
+पिता᳓ वत्सा᳓नां प᳓तिर् अघ्न्या᳓नां अ᳓थो पिता᳓ महतां᳓ ग᳓र्गराणाम् ।  
+वत्सो᳓ जरा᳓यु प्रतिधु᳓क् पीयू᳓ष आमि᳓क्षा घृतं᳓ त᳓द् व् अस्य रे᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -431,7 +431,7 @@ The husband of the cows, the young calves' father, father is he of mighty water-
 - आमि᳓क्षा
 - घृत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - रे᳓तः
 </details>
@@ -499,15 +499,15 @@ The husband of the cows, the young calves' father, father is he of mighty water-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/05_devAnAM_bhAga.md">
-<details open><summary><h3>०५ देवानां भाग ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ देवानां भाग ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The gods' portion \[was\] that load, the sap of waters, of plants,  
 of ghee; the mighty one (*śakrá*) chose a drink of soma; a great stone  
 became what \[was his\] body.
 
-##### Notes
+###### Notes
 This verse also is found in TS. and MS. (as above), in both texts  
 preceding our vs. 4 (in MS. one other verse intervenes, our xviii. 4.  
 28). Both have, for **a**, *devā́nām eṣá upanāhá āsīt;* for **b**, TS.  
@@ -522,10 +522,10 @@ has *apā́ṁ gárbha óṣahīṣu nyàktaḥ*, and MS. *apā́m pátir vṛ�
 He is the Gods' allotted share and bundle, essence of waters, and of plants, and butter. Sakra elected him, the draught of Soma. What was his body was a lofty mountain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॑ भा॒ग उ॑पना॒ह ए॒षो॒३॒॑पां रस॒ ओष॑धीनां घृ॒तस्य॑।  
-सोम॑स्य भ॒क्षम॑वृणीत श॒क्रो बृ॒हन्नद्रि॑रभव॒द्यच्छरी॑रम् ॥
+देवा᳓नां भाग᳓ उपनाह᳓ एषो᳓ ऽपां᳓ र᳓स ओ᳓षधीनां घृत᳓स्य ।  
+सो᳓मस्य भक्ष᳓म् अवृणीत शक्रो᳓ बृह᳓न्न् अ᳓द्रिर् अभवद् य᳓च् छ᳓रीरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -624,15 +624,15 @@ He is the Gods' allotted share and bundle, essence of waters, and of plants, and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/06_somena_pUrNam.md">
-<details open><summary><h3>०६ सोमेन पूर्णम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ सोमेन पूर्णम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thou bearest a vessel filled with soma, shaper (*tvástṛ*) of forms,  
 generator of cattle; propitious to thee be these pudenda (? *prajanū́*)  
 that are here; to us, O ax, confirm those that are yonder.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *somasya;* its second half-verse is  
 unintelligible. The verse is with no propriety called a *jagatī* (11 +  
 11: 13 + 12 = 47).
@@ -643,10 +643,10 @@ unintelligible. The verse is with no propriety called a *jagatī* (11 +
 A beaker filled with Soma juice thou bearest. framer of forms, begetter of the cattle. Kindly to us be these thy wombs here present, and stay for us, O Axe, those that are yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमे॑न पू॒र्णं क॒लशं॑ बिभर्षि॒ त्वष्टा॑ रू॒पाणां॑ जनि॒ता प॑शू॒नाम्।  
-शि॒वास्ते॑ सन्तु प्रज॒न्व᳡ इ॒ह या इ॒मा न्य१॒॑स्मभ्यं॑ स्वधिते यच्छ॒ या अ॒मूः ॥
+सो᳓मेन पूर्णं᳓ कल᳓शं बिभर्षि त्व᳓स्ता रुपा᳓णां जनिता᳓ पशूना᳓म् ।  
+शिवा᳓स् ते सन्तु प्रजन्व᳙ इह᳓ या᳓ इमा᳓ न्य् अ᳙स्म᳓भ्यं स्वधिते यछ या᳓ अमूः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -750,15 +750,15 @@ A beaker filled with Soma juice thou bearest. framer of forms, begetter of the c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/07_AjyaM_bibharti.md">
-<details open><summary><h3>०७ आज्यं बिभर्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ आज्यं बिभर्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Sacrificial butter he bears; ghee \[is\] his seed; thousandfold  
 prosperity—that they call the sacrifice; the bull, clothing himself in  
 Indra's form—let him, O gods, come propitious to us, being given.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *sahasrapoṣas*, and in **d** *‘smā* and *śivāi ’tu*.
 </details>
 
@@ -767,10 +767,10 @@ Ppp. reads in **b** *sahasrapoṣas*, and in **d** *‘smā* and *śivāi ’tu*
 He bears oblation, and his seed is butter. Thousand-fold plenty; sacrifice they call him. May he, the Bull, wearing the shape of Indra, come unto us, O Gods, bestowed, with blessing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आज्यं॑ बिभर्ति घृ॒तम॑स्य॒ रेतः॑ साह॒स्रः पोष॒स्तमु॑ य॒ज्ञमा॑हुः।  
-इन्द्र॑स्य रू॒पमृ॑ष॒भो वसा॑नः॒ सो अ॒स्मान्दे॑वाः शि॒व ऐतु॑ द॒त्तः ॥
+आ᳓जं बिभर्ति घृत᳓म् अस्य रे᳓तः साहस्रः᳓ पो᳓षस् त᳓म् उ यज्ञ᳓म् आहुः ।  
+इ᳓न्द्रस्य रूप᳓म् ऋषभो᳓ व᳓सानः सो᳓ अस्मा᳓न् देवाः शिव᳓ ऐ᳓तु दत्तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -796,7 +796,7 @@ He bears oblation, and his seed is butter. Thousand-fold plenty; sacrifice they 
 - साहस्रः᳓
 - पो᳓षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - यज्ञ᳓म् (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - आहुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इ᳓न्द्रस्य (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -851,15 +851,15 @@ He bears oblation, and his seed is butter. Thousand-fold plenty; sacrifice they 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/08_indrasyaujo_varuNasya.md">
-<details open><summary><h3>०८ इन्द्रस्यौजो वरुणस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इन्द्रस्यौजो वरुणस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Indra's force, Varuṇa's two arms, the Aśvins' two shoulders, of the  
 Maruts this hump; they who are wise, poets, who are skilful (*manīṣín*),  
 call him Brihaspati brought together.
 
-##### Notes
+###### Notes
 The verse has two *jagatī*-pādas, though called by the Anukr. simply  
 *bhurij*. Read at the end of **b** *kakút*.
 </details>
@@ -869,10 +869,10 @@ The verse has two *jagatī*-pādas, though called by the Anukr. simply
 Both arms of Varuna, and Indra's vigour, the Maruts' hump is he, the Asvins' shoulders. They who are sages, bards endowed with wisdom, call him Brihaspati compact and heightened.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒स्यौजो॒ वरु॑णस्य बा॒हू अ॒श्विनो॒रंसौ॑ म॒रुता॑मि॒यं क॒कुत्।  
-बृह॒स्पतिं॒ संभृ॑तमे॒तमा॑हु॒र्ये धीरा॑सः क॒वयो॒ ये म॑नी॒षिणः॑ ॥
+इ᳓न्द्रस्यौ᳓जो व᳓रुणस्य बाहू᳓ अश्वि᳓नोर् अं᳓सौ मरु᳓ताम् इयं᳓ ककु᳓त् ।  
+बृ᳓हस्प᳓तिं सं᳓भृतम् एत᳓म् आहुर् ये᳓ धी᳓रासः कव᳓यो ये᳓ मनीषि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -973,15 +973,15 @@ Both arms of Varuna, and Indra's vigour, the Maruts' hump is he, the Asvins' sho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/09_daivIrvishaH_payasvAnA.md">
-<details open><summary><h3>०९ दैवीर्विशः पयस्वाना ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ दैवीर्विशः पयस्वाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Rich in milk, thou stretchest unto the people (*víś*) of the gods;  
 thee they call Indra, thee Sarasvant; he gives a thousand \[kine\] with  
 one face who makes offering (*ā-hu*) of a bull to a Brahman.
 
-##### Notes
+###### Notes
 ⌊Cf. Oldenberg, IFA. vi. 183.⌋
 </details>
 
@@ -990,10 +990,10 @@ one face who makes offering (*ā-hu*) of a bull to a Brahman.
 Thou, vigorous, reachest to the tribes of heaven. Thee they call Indra, thee they call Sarasvan. Turned to one aim, that Brahman gives a thousand who offers up the Bull as his oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैवी॒र्विशः॒ पय॑स्वा॒ना त॑नोषि॒ त्वामिन्द्रं॒ त्वां सर॑स्वन्तमाहुः।  
-स॒हस्रं॒ स एक॑मुखा ददाति॒ यो ब्रा॑ह्म॒ण ऋ॑ष॒भमा॑जु॒होति॑ ॥
+दै᳓वीर् वि᳓शः प᳓यस्वान् आ᳓ तनोषि त्वा᳓म् इ᳓न्द्रं त्वां᳓ स᳓रस्वन्तम् आहुः ।  
+सह᳓स्रं स᳓ ए᳓कमुखा ददाति यो᳓ ब्राह्मण᳓ ऋषभ᳓म् आजुहो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1062,16 +1062,16 @@ Thou, vigorous, reachest to the tribes of heaven. Thee they call Indra, thee the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/10_bRhaspatiH_savitA.md">
-<details open><summary><h3>१० बृहस्पतिः सविता ...{Loading}...</h3></summary>
+<details open><summary><h6>१० बृहस्पतिः सविता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Brihaspati, Savitar bestowed on thee vigor (*váyas*); from Tvashṭar,  
 from Vāyu was brought forth thy soul (*ātmán*); with mind in the  
 atmosphere I make offering (*hu*) of thee; let heaven-and-earth both be  
 thy *barhís*.
 
-##### Notes
+###### Notes
 Ppp. reads *manas* for *vayas* in **a**. The Anukr. calls the verse  
 *jagatī*, though two of its pādas are *triṣṭubh*.
 </details>
@@ -1081,10 +1081,10 @@ Ppp. reads *manas* for *vayas* in **a**. The Anukr. calls the verse
 Brihaspati, Savitar gave thee vital vigour: thy breath was brought from Tvashtar and from Vayu. In thought I offer thee in air's mid-region. Thy sacrificial grass be Earth and Heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिः॑ सवि॒ता ते॒ वयो॑ दधौ॒ त्वष्टु॑र्वा॒योः पर्या॒त्मा त॒ आभृ॑तः।  
-अ॒न्तरि॑क्षे॒ मन॑सा त्वा जुहोमि ब॒र्हिष्टे॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म् ॥
+बृ᳓हस्प᳓तिः सविता᳓ ते व᳓यो दधौ त्व᳓ष्टुर् वायोः᳓ प᳓र्य् आत्मा᳓ त आ᳓भृतः ।  
+अन्त᳓रिक्षे म᳓नसा त्वा जुहोमि बर्हि᳓ष् टे द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1181,22 +1181,22 @@ Brihaspati, Savitar gave thee vital vigour: thy breath was brought from Tvashtar
 
 ## ११ य इन्द्र
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/004_RShabhaH/11_ya_indra.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓ इ᳓न्द्र इव देवे᳓षु गो᳓ष्वेति विवा᳓वदत्।  
+य᳓ इ᳓न्द्र इव देवे᳓षु गो᳓ष्वे᳓ति विवा᳓वदत्।  
 त᳓स्य ऋषभ᳓स्या᳓ङ्गानि ब्रह्मा᳓ सं᳓ स्तौतु भद्र᳓या ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/11_ya_indra.md">
-<details open><summary><h3>११ य इन्द्र ...{Loading}...</h3></summary>
+<details open><summary><h6>११ य इन्द्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. He who goes speaking out greatly among the kine, like Indra among  
 the gods—of that bull let the worshiper (*brahmán*) praise together the  
 members excellently.
 
-##### Notes
+###### Notes
 All our mss. (save O.) read, like the edition, *tásya ṛṣa-* in **c**,  
 although the passage is quoted as example under the Prāt. rule (iii. 46)  
 that *a* or *ā* + *ṛ* make *ar*. Ppp. reads in **a** *āindrī ’va*. The  
@@ -1209,10 +1209,10 @@ ear of the released bull.
 Let the priest joyfully extol the limbs and members of the Bull Who moved and roared among the kine as Indra moves among the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इन्द्र॑ इव दे॒वेषु॒ गोष्वे॑ति वि॒वाव॑दत्।  
-तस्य॑ ऋष॒भस्याङ्गा॑नि ब्र॒ह्मा सं स्तौ॑तु भ॒द्रया॑ ॥
+य᳓ इ᳓न्द्र इव देवे᳓षु गो᳓ष्व् ए᳓ति विवा᳓वदत् ।  
+त᳓स्य ऋषभ᳓स्या᳓ङ्गानि ब्रह्मा᳓ सं᳓ स्तौतु भद्र᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1304,14 +1304,14 @@ Let the priest joyfully extol the limbs and members of the Bull Who moved and ro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/12_pArshve_AstAmanumatyA.md">
-<details open><summary><h3>१२ पार्श्वे आस्तामनुमत्या ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ पार्श्वे आस्तामनुमत्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. His sides were Anumati's; his flanks (? *anūvṛ́j*) were Bhaga's; of  
 his knees (*aṣṭhīvánt*) Mitra said: those are wholly mine.
 
-##### Notes
+###### Notes
 All the nouns are duals. The Anukr. takes no notice of the redundant  
 syllable in **c**. ⌊Henry would emend thus: -*vántābrav*-, i.e. -*vántā  
 abrav*-. Ppp. reads at the beginning *pārśvay āstām*.
@@ -1322,10 +1322,10 @@ abrav*-. Ppp. reads at the beginning *pārśvay āstām*.
 The sides must be Anumati's, and both rib-pieces Bhaga's share, Of the knee-bones hath Mitra said, Both these are mine, and only mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒र्श्वे आ॑स्ता॒मनु॑मत्या॒ भग॑स्यास्तामनू॒वृजौ॑।  
-अ॑ष्ठी॒वन्ता॑वब्रवीन्मि॒त्रो ममै॒तौ केव॑ला॒विति॑ ॥
+पार्श्वे᳓ आस्ताम् अ᳓नुमत्या भ᳓गस्यास्ताम् अनूवृ᳓जौ ।  
+अष्ठीव᳓न्ताव् अब्रवीन् मित्रो᳓ म᳓मैतौ᳓ के᳓वलाव् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1389,14 +1389,14 @@ The sides must be Anumati's, and both rib-pieces Bhaga's share, Of the knee-bone
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/13_bhasadAsIdAdityAnAM_shroNI.md">
-<details open><summary><h3>१३ भसदासीदादित्यानां श्रोणी ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ भसदासीदादित्यानां श्रोणी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. His rump was the Ādityas'; his two thighs were Brihaspati's; his  
 tail \[was\] the heavenly wind's; therewith he shakes the herbs.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *śroṇīy āstām*.
 </details>
 
@@ -1405,10 +1405,10 @@ Ppp. reads in **b** *śroṇīy āstām*.
 The Adityas claim the hinder parts, the loins must be Brihas- pati's. Vata, the God, receives the tail: he stirs the plants and herbs therewith,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒सदा॑सीदादि॒त्यानां॒ श्रोणी॑ आस्तां॒ बृह॒स्पतेः॑।  
-पुच्छं॒ वात॑स्य दे॒वस्य॒ तेन॑ धूनो॒त्योष॑धीः ॥
+भस᳓द् आसीद् आदित्या᳓नां श्रो᳓णी आस्तां बृ᳓हस्प᳓तेः ।  
+पु᳓छं वा᳓तस्य देव᳓स्य ते᳓न धूनोत्य् ओ᳓षधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1471,7 +1471,7 @@ The Adityas claim the hinder parts, the loins must be Brihas- pati's. Vata, the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/14_gudA_AsantsinIvAlyAH.md">
-<details open><summary><h3>१४ गुदा आसन्त्सिनीवाल्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ गुदा आसन्त्सिनीवाल्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 गुदा॑ आसन्त्सिनीवा॒ल्याः सू॒र्याया॒स्त्वच॑मब्रुवन्।  
@@ -1483,10 +1483,10 @@ The Adityas claim the hinder parts, the loins must be Brihas- pati's. Vata, the 
 To Surya they assigned the skin, to Sinivali inward parts. The Slaughterer hath the feet, they said, when they distributed the Bull.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गुदा॑ आसन्त्सिनीवा॒ल्याः सू॒र्याया॒स्त्वच॑मब्रुवन्।  
-उ॑त्था॒तुर॑ब्रुवन्प॒द ऋ॑ष॒भं यदक॑ल्पयन् ॥
+गु᳓दा आसन्त् सिनीवाल्याः᳓ सूर्या᳓यास् त्व᳓चम् अब्रुवन् ।  
+उत्थातु᳓र् अब्रुवन् पद᳓ ऋषभं᳓ य᳓द् अ᳓कल्पयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1549,15 +1549,15 @@ To Surya they assigned the skin, to Sinivali inward parts. The Slaughterer hath 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/15_kroDa_AsIjjAmishaMsasya.md">
-<details open><summary><h3>१५ क्रोड आसीज्जामिशंसस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ क्रोड आसीज्जामिशंसस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. His breast (*kroḍá*) was Jāmiśaṅsa's; his vessel \[was\] maintained  
 as Soma's, when all the gods, coming together, distributed  
 (*vi-kalpay-*) the bull.
 
-##### Notes
+###### Notes
 We had *jāmiśaṅsa* above (ii. 10. 1) as 'imprecation of sisters'; the  
 word does not occur elsewhere. What part of the bull is his 'vessel' is  
 obscure. The first pāda has a redundant syllable.
@@ -1568,10 +1568,10 @@ obscure. The first pāda has a redundant syllable.
 They made a jest of kindred's curse: a jar of Soma juice was set, What time the deities, convened, assigned the Bull's divided parts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रो॒ड आ॑सीज्जामिशं॒सस्य॒ सोम॑स्य॒ क॒लशो॑ धृ॒तः।  
-दे॒वाः सं॒गत्य॒ यत्सर्व॑ ऋष॒भं व्यक॑ल्पयन् ॥
+क्रोड᳓ आसीज् जामिशंस᳓स्य सो᳓मस्य क्ल᳓शो धृतः᳓ ।  
+देवाः᳓ संग᳓त्य य᳓त् स᳓र्व ऋषभं᳓ व्य᳓कल्पयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1634,15 +1634,15 @@ They made a jest of kindred's curse: a jar of Soma juice was set, What time the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/16_te_kuShThikAH.md">
-<details open><summary><h3>१६ ते कुष्ठिकाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ ते कुष्ठिकाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Those dew-claws (*kúṣṭhikā*) \[were\] Saramā's; they assigned the  
 hoofs to the tortoises (*kūrmá*); the content of his bowels they  
 maintained for the worms, the *śavartás*.
 
-##### Notes
+###### Notes
 The mss. are divided between *śavarta* (P.s.m.I.O.R.p.m.T.D.Kp.) and  
 *śvavarta* (Bp.E.R.s.m.); while M. and P.p.m. have *śvaśavarta*, and W.  
 *śaśavarta*. The occurrence of *śavartá* in TS. (v. 7. 23¹: also in  
@@ -1659,10 +1659,10 @@ suggests that *śavarta* may be for *śavavarta* 'Aaswurm, Made.'⌋
 They gave the hooves to tortoises, to Sarama scraps of the feet: His undigested food they gave to worms and things that creep and crawl.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते कुष्ठि॑काः स॒रमा॑यै कु॒र्मेभ्यो॑ अदधुः श॒फान्।  
-ऊब॑ध्यमस्य की॒टेभ्यः॑ श्वव॒र्तेभ्यो॑ अधारयन् ॥
+ते᳓ कु᳓ष्ठिकाः सर᳓मायै कुर्मे᳓भ्यो अदधुः शफा᳓न् ।  
+ऊ᳓बध्यम् अस्य कीते᳓भ्यः श्ववर्ते᳓भ्यो अधारयन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1749,15 +1749,15 @@ They gave the hooves to tortoises, to Sarama scraps of the feet: His undigested 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/17_shRngAbhyAM_raxa.md">
-<details open><summary><h3>१७ शृङ्गाभ्यां रक्ष ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ शृङ्गाभ्यां रक्ष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. With his horns he pushes the demon; with his eye he slays ruin; with  
 his ears he hears what is excellent—he who is the inviolable lord of  
 kine.
 
-##### Notes
+###### Notes
 Ppp. reads in **a, b** *rakṣa riṣad rātī*. The Prāt. (ii. 70) notes that  
 the reading in **d** is not *yás pát-*. Some of the mss. (Bp.I.K.)  
 accent *aghnyàs*.
@@ -1768,10 +1768,10 @@ accent *aghnyàs*.
 That Bull, the husband of the kine, pierces the demons with his horns, Banishes famine with his eye, and hears good tidings with his ears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृङ्गा॑भ्यां॒ रक्ष॑ ऋष॒त्यव॑र्तिं हन्ति॒ चक्षु॑षा।  
-शृ॒णोति॑ भ॒द्रं कर्णा॑भ्यां॒ गवां॒ यः पति॑र॒घ्न्यः ॥
+शृ᳓ङ्गाभ्यां र᳓क्ष ऋषत्य् अ᳓वर्तिम् हन्ति च᳓क्षुषा ।  
+शृणो᳓ति भद्रं᳓ क᳓र्णाभ्यां ग᳓वां यः᳓ प᳓तिर् अघ्न्यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1862,14 +1862,14 @@ That Bull, the husband of the kine, pierces the demons with his horns, Banishes 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/18_shatayAjaM_sa.md">
-<details open><summary><h3>१८ शतयाजं स ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ शतयाजं स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. With a hundred-fold sacrifice he sacrifices; the fires burn him not;  
 all the gods quicken him, who makes offering of a bull to a Brahman.
 
-##### Notes
+###### Notes
 The last pāda is the same with 9 **d**. Ppp. has *sarve* instead of  
 *viśve* in **c**.
 </details>
@@ -1879,10 +1879,10 @@ The last pāda is the same with 9 **d**. Ppp. has *sarve* instead of
 With hundred sacrifices he worships: the fires consume him not: All Gods promote the Braman who offers the Bull in sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑त॒याजं॒ स य॑जते॒ नैनं॑ दुन्वन्त्य॒ग्नयः॑।  
-जिन्व॑न्ति॒ विश्वे॒ तं दे॒वा यो ब्रा॑ह्म॒ण ऋ॑ष॒भमा॑जु॒होति॑ ॥
+शतया᳓जं स᳓ यजते नै᳓नं दुन्वन्त्य् अग्न᳓यः ।  
+जि᳓न्वन्ति वि᳓श्वे तं᳓ देवा᳓ यो᳓ ब्राह्मण᳓ ऋषभ᳓म् आजुहो᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1978,15 +1978,15 @@ With hundred sacrifices he worships: the fires consume him not: All Gods promote
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/19_brAhmaNebhya_RShabham.md">
-<details open><summary><h3>१९ ब्राह्मणेभ्य ऋषभम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ब्राह्मणेभ्य ऋषभम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Having given a bull to Brahmans, one makes his mind wider; he  
 beholds (*ava-paś*) prosperity of the inviolable \[kine\] in his own  
 stall.
 
-##### Notes
+###### Notes
   
   
   
@@ -2001,10 +2001,10 @@ Ppp. reads in **a** *brāhmaṇāya vṛṣabhaṁ*, and in **d** *vi paśyatu*.
 He who hath given away the Bull to Brahmans frees and cheers his soul. In his own cattle-pen he sees the growth and increase of his cows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णेभ्य॑ ऋष॒भं द॒त्त्वा वरी॑यः कृणुते॒ मनः॑।  
-पुष्टिं॒ सो अ॒घ्न्यानां॒ स्वे गो॒ष्ठेऽव॑ पश्यते ॥
+ब्राह्मणे᳓भ्य ऋषभं᳓ दत्त्वा᳓ व᳓रीयः कृणुते म᳓नः ।  
+पु᳓ष्टिं सो᳓ अघ्न्या᳓नां स्वे᳓ गोष्ठे᳓ ऽव पश्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2095,14 +2095,14 @@ He who hath given away the Bull to Brahmans frees and cheers his soul. In his ow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/20_gAvaH_santu.md">
-<details open><summary><h3>२० गावः सन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>२० गावः सन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Let there be kine, let there be progeny, also let there be own  
 strength; let the gods approve all that for the giver of a bull.
 
-##### Notes
+###### Notes
 Ppp. puts *tat* after *sarvam* in **c**.
 </details>
 
@@ -2111,10 +2111,10 @@ Ppp. puts *tat* after *sarvam* in **c**.
 Let there be cattle, let there be bodily strength and progeny: All this may the Gods kindly grant to him who gives away the Bull.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गावः॑ सन्तु प्र॒जाः स॒न्त्वथो॑ अस्तु तनूब॒लम्।  
-तत्सर्व॒मनु॑ मन्यन्तां दे॒वा ऋ॑षभदा॒यिने॑ ॥
+गा᳓वः सन्तु प्रजाः᳓ सन्त्व् अ᳓थो अस्तु तनूबल᳓म् ।  
+त᳓त् स᳓र्वम् अ᳓नु मन्यन्तां देवा᳓ ऋषभदायि᳓ने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2198,22 +2198,22 @@ Let there be cattle, let there be bodily strength and progeny: All this may the 
 
 ## २१ अयं पिपान
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/004_RShabhaH/21_ayaM_pipAna.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अयं᳓ पिपान इ᳓न्द्र इ᳓द्रयिं᳓ दधातु चेतनी᳓म्।  
+अयं᳓ पि᳓पान इ᳓न्द्र इ᳓द्रयिं᳓ दधातु चेतनी᳓म्।  
 अयं᳓ धेनुं᳓ सुदु᳓घां नि᳓त्यवत्सां व᳓शं दुहां विपश्चि᳓तं परो᳓ दिवः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/21_ayaM_pipAna.md">
-<details open><summary><h3>२१ अयं पिपान ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ अयं पिपान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Let this burly (*pípāna*) one, a very Indra, bestow conspicuous  
 wealth; let this one \[bestow\] a well-milking cow, constantly with  
 calf; let him yield (*duh*) inspired will beyond the sky.
 
-##### Notes
+###### Notes
 Ppp. has very different readings, which in part are less unacceptable  
 than those of our text: for **a, b**, *ayaṁ pipānā indriyaṁ gayāṁ  
 bibharti tejanī:* in **d**, *vipaśyataṁ puro divaḥ*. ⌊For *pípāna*, cf.  
@@ -2225,10 +2225,10 @@ Bloomfield, AJP. xii. 443.⌋
 Indra here verily hath rejoiced: let him bestow conspicuous wealth. May he draw forth at will from yonder side of heaven a deft cow, good to milk, whose calf is never wanting.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं पि॑पान॒ इन्द्र॒ इद्र॒यिं द॑धातु चेत॒नीम्।  
-अ॒यं धे॒नुं सु॒दुघां॒ नित्य॑वत्सां॒ वशं॑ दुहां विप॒श्चितं॑ प॒रो दि॒वः ॥
+अयं᳓ पि᳓पान इ᳓न्द्र इ᳓द् रयिं᳓ दधातु चेतनी᳓म् ।  
+अयं᳓ धेनुं᳓ सुदु᳓घां नि᳓त्यवत्सां व᳓शं दुहां विपश्चि᳓तं परो᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2295,16 +2295,16 @@ Indra here verily hath rejoiced: let him bestow conspicuous wealth. May he draw 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/22_pishangarUpo_nabhaso.md">
-<details open><summary><h3>२२ पिशङ्गरूपो नभसो ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ पिशङ्गरूपो नभसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Of reddish form, clouded (? *nabhasá*), vigor-giving, vehemence of  
 Indra, all-formed, he hath come to us, assigning to us life-time and  
 progeny; and with abundances of wealth let him attach himself to  
 (*abhi-sac*) us.
 
-##### Notes
+###### Notes
 The last half-verse agrees nearly with xviii. 4. 62 **c, d**, where  
 *dádhatas* and *sacadhvam* make better meter. It is not impossible to  
 resolve *asmábhi-am* in **c**, but *sacantām*, which some of the mss.  
@@ -2320,10 +2320,10 @@ but overlooks the accent of *nabhasó:* cf. *támas-ā* and *tamasā́*
 With close connexion mingle with the cows in this our cattle- pen: Mingle, the Bull's prolific flow, and, Indra! thine heroic strength!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒शङ्ग॑रूपो नभ॒सो व॑यो॒धा ऐ॒न्द्रः शुष्मो॑ वि॒श्वरू॑पो न॒ आग॑न्।  
-आयु॑र॒स्मभ्यं॒ दध॑त्प्र॒जां च॑ रा॒यश्च॒ पोषै॑र॒भि नः॑ सचताम् ॥
+पिश᳓ङ्गरूपो नभसो᳓ वयोधा᳓ ऐन्द्रः᳓ शु᳓ष्मो विश्व᳓रूपो न आ᳓गन् ।  
+आ᳓युर् अस्म᳓भ्यं द᳓धत् प्रजां᳓ च राय᳓श् च पो᳓षैर् अभि᳓ नः सचताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2394,15 +2394,15 @@ With close connexion mingle with the cows in this our cattle- pen: Mingle, the B
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/23_upehopaparchanAsmingoShTha_upa.md">
-<details open><summary><h3>२३ उपेहोपपर्चनास्मिन्गोष्ठ उप ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ उपेहोपपर्चनास्मिन्गोष्ठ उप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Here in this stall, O closeness (*upapárcana*), be thou close unto  
 us; unto \[us\] what seed the bull has; unto \[us\], O Indra, thy  
 heroism.
 
-##### Notes
+###### Notes
 This is a variant of RV. vi. 28. 8 (with which TB. ii. 8. 8¹² and LśS.  
 iii. 3. 4 precisely agree); RV. has, for **a, b**, *úpe ’dám upapárcanam  
 āsú góṣū́ ’pa pṛcyatām*, with *rétasi* for *yád rétas* in **c**, and  
@@ -2417,10 +2417,10 @@ Anukr. does not heed the irregularity.
 Here we restore this Bull, your youthful leader: sporting with him, go, wander at your pleasure. Ne'er, wealthy ones! may he be reft of offspring; and do ye favour us with growth of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपे॒होप॑पर्चना॒स्मिन्गो॒ष्ठ उप॑ पृञ्च नः।  
-उप॑ ऋष॒भस्य॒ यद्रेत॒ उपे॑न्द्र॒ तव॑ वी॒र्य᳡म् ॥
+उ᳓पेहो᳓पपर्चनास्मि᳓न् गोष्ठ᳓ उ᳓प पृञ्च नः ।  
+उ᳓प ऋषभ᳓स्य य᳓द् रे᳓त उ᳓पेन्द्र त᳓व वीर्य᳙म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2517,16 +2517,16 @@ Here we restore this Bull, your youthful leader: sporting with him, go, wander a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/004_RShabhaH/24_etaM_vo.md">
-<details open><summary><h3>२४ एतं वो ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ एतं वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. This young male we set toward you here; with him go ye (fem.)  
 playing according to your wills; abandon us not with birth, ye  
 wellportioned ones; and with abundances of wealth attach yourselves to  
 us.
 
-##### Notes
+###### Notes
 The last pāda is the same with xviii. 4. 62 **d**. The verse is found,  
 in much more acceptable form, in TS. (iii. 3. 9¹, followed, after one  
 intervening verse, by our vss. 5, 4 above) and PGS. (iii. 9. 6,  
@@ -2552,10 +2552,10 @@ Anukr. says "*sāhasre*"⌋
 मा नो॑ हासिष्ट ज॒नुषा॑ सुभागा रा॒यश्च॒ पोषै॑र॒भि नः॑ सचध्वम्॥२४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तं वो॒ युवा॑नं॒ प्रति॑ दध्मो॒ अत्र॒ तेन॒ क्रीड॑न्तीश्चरत॒ वशाँ॒ अनु॑।  
-मा नो॑ हासिष्ट ज॒नुषा॑ सुभागा रा॒यश्च॒ पोषै॑र॒भि नः॑ सचध्वम् ॥
+एतं᳓ वो यु᳓वानं प्र᳓ति दध्मो अ᳓त्र ते᳓न क्री᳓डन्तीश् चरत व᳓शाँ अ᳓नु ।  
+मा᳓ नो हासिष्ट जनु᳓षा सुभागा राय᳓श् च पो᳓षैर् अभि᳓ नः सचध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

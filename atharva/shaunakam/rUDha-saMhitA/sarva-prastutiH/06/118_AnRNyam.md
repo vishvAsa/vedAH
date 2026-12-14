@@ -41,16 +41,16 @@ Translated: Ludwig, p. 455; Griffith, i. 310.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/01_yaddhastAbhyAM_chakRma.md">
-<details open><summary><h3>०१ यद्धस्ताभ्यां चकृम ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यद्धस्ताभ्यां चकृम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. If (*yát*) with our hands we have done offenses, desiring to take up  
 the course (?) of the dice, let the two Apsarases,  
 fierce-(*ugrá-*)seeing, fierce-conquering, forgive today that guilt  
 (*ṛṇá*) of ours.
 
-##### Notes
+###### Notes
 Our mss., like SPP's, waver in **b** between *gatnúm* and *gattúm* or  
 *gantúm*, but it is a mere indistinctness of writing, and *gatnúm*  
 (which not even Böhtlingk's last supplement gives) is doubtless the  
@@ -76,10 +76,10 @@ b**, *kilviṣam akṣam aktam avilipsamānāḥ*.
 If we have sinned with both our hands, desiring to take the host of dice for our possession, May both Apsarases to-day forgive us that debt, the fiercely- conquering, fiercely-looking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्धस्ता॑भ्यां चकृ॒म किल्बि॑षाण्य॒क्षाणां॑ ग॒त्नुमु॑प॒लिप्स॑मानाः।  
-उ॑ग्रंप॒श्ये उ॑ग्र॒जितौ॒ तद॒द्याप्स॒रसा॒वनु॑ दत्तामृ॒णं नः॑ ॥
+य᳓द् ध᳓स्ताभ्यां चकृम᳓ कि᳓ल्बिषान्य् अक्षा᳓नां गत्नु᳓म् उपलि᳓प्समानाः ।  
+उग्रंपश्ये᳓ उग्रजि᳓तौ त᳓द् अद्या᳓प्सर᳓साव् अ᳓नु दत्ताम् ऋणं᳓ नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -104,7 +104,7 @@ If we have sinned with both our hands, desiring to take the host of dice for our
 - अक्षा᳓णाम्
 - गत्नु᳓म्
 - उप-लि᳓प्समानाः
-- उग्रंपश्ये᳓
+- उग्रम्-पश्ये᳓ (समासस्य पा॰ ६.१.२२३)
 - उग्र-जि᳓तौ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - त᳓त्
 - अद्य᳓
@@ -176,16 +176,16 @@ If we have sinned with both our hands, desiring to take the host of dice for our
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/02_ugrampashye_rAShTrabhRtkilbiShANi.md">
-<details open><summary><h3>०२ उग्रम्पश्ये राष्ट्रभृत्किल्बिषाणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उग्रम्पश्ये राष्ट्रभृत्किल्बिषाणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O fierce-seeing one! realm-bearing one! \[our\] offenses, what  
 happened at the dice—forgive ye that to us; may there not come in Yama's  
 world one having a rope on, desiring to win from us debt (*ṛṇá*) from  
 debt.
 
-##### Notes
+###### Notes
 Two of the other texts (TA.MS., as above) have this verse also, and with  
 unimportant variations in the first half: TA. simply omits *nas* in  
 **b**, thus rectifying the meter; MS. does the same, but it is also  
@@ -212,10 +212,10 @@ perhaps *níd ṛṇám*.⌋
 Stern viewers of their sins who rule the people, forgive us what hash happened as we gambled. Not urging us to pay the debt we owed him, he with a cord hath gone to Yama's kingdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उग्रं॑पश्ये॒ राष्ट्र॑भृ॒त्किल्बि॑षाणि॒ यद॒क्षवृ॑त्त॒मनु॑ दत्तं न ए॒तत्।  
-ऋ॒णान्नो॒ नर्णमेर्त्स॑मानो य॒मस्य॑ लो॒के अधि॑रज्जु॒राय॑त् ॥
+उ᳓ग्रंपश्ये रा᳓ष्ट्रभृत् कि᳓ल्बिषाणि य᳓द् अक्ष᳓वृत्तम् अ᳓नु दत्तम् न एत᳓त् ।  
+ऋणा᳓न् नो न᳓ ऋण᳓म् ए᳓र्त्समानो यम᳓स्य लोके᳓ अ᳓धिरज्जुर् आ᳓यत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -233,6 +233,7 @@ Stern viewers of their sins who rule the people, forgive us what hash happened a
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- उ᳓ग्रम्-पश्ये
 - रा᳓ष्ट्र-भृत्
 - कि᳓ल्बिषाणि
 - य᳓त्
@@ -316,15 +317,15 @@ Stern viewers of their sins who rule the people, forgive us what hash happened a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/118_AnRNyam/03_yasmA_RNam.md">
-<details open><summary><h3>०३ यस्मा ऋणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्मा ऋणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. To whom \[I owe\] debt, whose wife I approach, to whom I go begging  
 (*yāc*), O gods—let them not speak words superior to me; ye (two)  
 Apsarases, wives of gods, take notice!
 
-##### Notes
+###### Notes
 Ppp. has a different version (mostly corrupt) of **b, c, d**: *yaṁ  
 yājamānāu abhyetnahe: vāte vājin vājibhir mo ’ttarām mad devapatnī  
 apsarasāpadītam*. The comm. reads *abhyemi* in **b**. By analogy with  
@@ -338,10 +339,10 @@ paraphrases *adhī ’tam* with *madvijñāpanaṁ citte ‘vadhārayatam*.
 My creditor, the man whose wife I visit, he, Gods! whom I approach with supplication, Let not these men dominate me in speaking. Mind this, ye two Apsarases, Gods' Consorts!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॑ ऋ॒णं यस्य॑ जा॒यामु॒पैमि॒ यं याच॑मानो अ॒भ्यैमि॑ देवाः।  
-ते वाचं॑ वादिषु॒र्मोत्त॑रां॒ मद्देव॑पत्नी॒ अप्स॑रसा॒वधी॑तम् ॥
+य᳓स्मा ऋणं᳓ य᳓स्य जाया᳓म् उपै᳓मि यं᳓ या᳓चमानो अभ्यै᳓मि देवाः ।  
+ते᳓ वा᳓चं वादिषुर् मो᳓त्तरां म᳓द् दे᳓वपत्नी अ᳓प्सरसाव् अ᳓धीतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

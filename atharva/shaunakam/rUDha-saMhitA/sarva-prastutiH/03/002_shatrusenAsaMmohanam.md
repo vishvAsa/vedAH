@@ -46,15 +46,15 @@ A rifaccimento or recension of I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/01_agnirno_dUtaH.md">
-<details open><summary><h3>०१ अग्निर्नो दूतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्निर्नो दूतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Agni our messenger, knowing, go against \[them\], burning against  
 the imprecator, the niggard; let him confound the intents of our  
 adversaries; and may Jātavedas make them handless.
 
-##### Notes
+###### Notes
 All the mss. have in **a** the false accent *praty étu* (seemingly  
 imitated from 1. 2 **d**, where *hí* requires it), and SPP. retains it;  
 our edition makes the necessary emendation to *práty etu*. Ppp. appears  
@@ -66,10 +66,10 @@ to have *śatrūn* instead of *vidvān* at end of **a**.
 May Agni, he who knows, our envoy, meet them, burning against ill-will and imprecation. May he bewilder our opponent's senses. May Jatavedas smite and make them handless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्नो॑ दू॒तः प्र॒त्येतु॑ वि॒द्वान्प्र॑ति॒दह॑न्न॒भिश॑स्ति॒मरा॑तिम्।  
-स चि॒त्तानि॑ मोहयतु॒ परे॑षां॒ निर्ह॑स्तांश्च कृणवज्जा॒तवे॑दाः ॥
+अग्नि᳓र् नो दूतः᳓ प्र᳓त्येतु विद्वा᳓न् प्रतिद᳓हन्न् अभि᳓शस्तिम् अ᳓रातिम् ।  
+स᳓ चित्ता᳓नि मोहयतु प᳓रेषां नि᳓र्हस्तांश् च कृणवज् जात᳓वेदाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -168,15 +168,15 @@ May Agni, he who knows, our envoy, meet them, burning against ill-will and impre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/02_ayamagniramUmuhadyAni_chittAni.md">
-<details open><summary><h3>०२ अयमग्निरमूमुहद्यानि चित्तानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अयमग्निरमूमुहद्यानि चित्तानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Agni here hath confounded the intents that are in your heart; let him  
 blow (*dham*) you away from \[our\] home; let him blow you forth in  
 every direction.
 
-##### Notes
+###### Notes
 Ppp. has *dhamātu* for *-matu* both times. The comm. renders *amūmuhat*  
 by *mohayatu*, in accordance with his doctrine that one verbal form is  
 equivalent to another.
@@ -187,10 +187,10 @@ equivalent to another.
 This Agni hath bewildered all the senses that were in your hearts: Now let him blast you from your home, blast you away from every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यम॒ग्निर॑मूमुह॒द्यानि॑ चि॒त्तानि॑ वो हृ॒दि।  
-वि वो॑ धम॒त्वोक॑सः॒ प्र वो॑ धमतु स॒र्वतः॑ ॥
+अय᳓म् अग्नि᳓र् अमूमुहद् या᳓नि चित्ता᳓नि वो हृदि᳓ ।  
+वि᳓ वो धमत्व् ओ᳓कसः प्र᳓ वो धमतु सर्व᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -285,15 +285,15 @@ This Agni hath bewildered all the senses that were in your hearts: Now let him b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/03_indra_chittAni.md">
-<details open><summary><h3>०३ इन्द्र चित्तानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्र चित्तानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O Indra! confounding \[their\] intents, move hitherward with  
 \[their\] design (*ā́kūti*); with the blast of fire, of wind, make them  
 disappear, scattering.
 
-##### Notes
+###### Notes
 The second half-verse is identical with 1. 5 **b, c**. Pāda **b**  
 apparently means 'take away their design, make them purposeless'; the  
 comm., distorting the sense of *arvān̄*, makes it signify "go against  
@@ -307,10 +307,10 @@ accent-mark over the *-dra* of *índra* in **a.**
 Dazing their senses, Indra, come hitherward with the wish and will. With Agni's, Vata's furious rush drive them to every side away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ चि॒त्तानि॑ मो॒हय॑न्न॒र्वाङाकू॑त्या चर।  
-अ॒ग्नेर्वात॑स्य॒ ध्राज्या॒ तान्विषू॑चो॒ वि ना॑शय ॥
+इ᳓न्द्र चित्ता᳓नि मोह᳓यन्न् अर्वा᳓ङ् आ᳓कूत्या चर ।  
+अग्ने᳓र् वा᳓तस्य ध्रा᳓ज्या ता᳓न् वि᳓षूचो वि᳓ नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -401,14 +401,14 @@ Dazing their senses, Indra, come hitherward with the wish and will. With Agni's,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/04_vyAkUtaya_eShAmitAtho.md">
-<details open><summary><h3>०४ व्याकूतय एषामिताथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ व्याकूतय एषामिताथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Go asunder, ye designs of them; also, ye intents, be confounded; also  
 what is today in their heart, that smite thou out from them.
 
-##### Notes
+###### Notes
 All the mss. have in **b** *cittā́ni*, as if not vocative, and SPP.  
 retains the accent, while our text emends to *cittāni;* the comm.  
 understands a vocative. The comm. further takes *vyākūtayas* as one  
@@ -422,10 +422,10 @@ rather, 'that of them smite thou out from \[them\].'⌋
 Vanish, ye hopes and plans of theirs, be ye confounded, all their thoughts! Whatever wish is in their heart, do thou expel it utterly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॑कूतय एषामि॒ताथो॑ चि॒त्तानि॑ मुह्यत।  
-अथो॒ यद॒द्यैषां॑ हृ॒दि तदे॑षां॒ परि॒ निर्ज॑हि ॥
+व्य् आ᳙कूतय एषाम् इता᳓थो चित्ता᳓नि मुह्यत ।  
+अ᳓थो य᳓द् अद्यै᳓षां हृदि᳓ त᳓द् एषां प᳓रि नि᳓र् जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -493,16 +493,16 @@ Vanish, ye hopes and plans of theirs, be ye confounded, all their thoughts! What
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/05_amIShAM_chittAni.md">
-<details open><summary><h3>०५ अमीषां चित्तानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अमीषां चित्तानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Confounding the intents of those yonder, seizing their limbs, O Apvā,  
 go away; go forth against \[them\]; consume \[them\] in their hearts  
 with pangs (*śóka*); pierce the enemies with seizure (*grā́hi*), the foes  
 with darkness.
 
-##### Notes
+###### Notes
 The verse is RV. x. 103. 12, which reads in **a** *cittám  
 pratilobháyantī*, and, for **d**, *andhéna ’mítrās támasā sacantām;* and  
 SV. (ii. 1211) and VS. (xvii. 44) agree with RV. Both *pada*-texts give  
@@ -525,10 +525,10 @@ emendation to *cittā́* would remove it.
 Bewildering the senses of our foemen, seize on their bodies and depart, O Apva! Go meet them, flame within their hearts and burn them. Smite thou the foes with darkness and amazement.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मीषां॑ चि॒त्तानि॑ प्रतिमो॒हय॑न्ती गृहा॒णाङ्गा॑न्यप्वे॒ परे॑हि।  
-अ॒भि प्रेहि॒ निर्द॑ह हृ॒त्सु शोकै॒र्ग्राह्या॒मित्रां॒स्तम॑सा विध्य॒ शत्रू॑न् ॥
+अमी᳓षां चित्ता᳓नि प्रतिमोह᳓यन्ती गृहाणा᳓ङ्गान्य् अप्वे प᳓रेहि ।  
+अभि᳓ प्रे᳓हि नि᳓र् दह हृत्सु᳓ शो᳓कैर् ग्रा᳓ह्यामि᳓त्रांस् त᳓मसा विध्य श᳓त्रून् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -598,15 +598,15 @@ Bewildering the senses of our foemen, seize on their bodies and depart, O Apva! 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/002_shatrusenAsaMmohanam/06_asau_yA.md">
-<details open><summary><h3>०६ असौ या ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ असौ या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Yonder army of our adversaries, O Maruts, that comes contending  
 against us with force—pierce ye it with baffling darkness, that one of  
 them may not know another.
 
-##### Notes
+###### Notes
 The verse is an addition (as vs. 14) to RV. x. 103 ⌊Aufrecht, 2d ed'n,  
 vol. ii. p. 682⌋, but forms a proper part of SV. (ii. 1210) and VS.  
 (xvii. 47). RV. VS. read in **b** *abhyāíti nas* (for *asmā́n āíty  
@@ -622,10 +622,10 @@ into a *triṣṭubh* pāda.
 That army of our enemies, O Maruts, that comes against us with' its might, contending-- Meet ye and strike it with unwelcome darkness so that not one. of them may know another.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सौ या सेना॑ मरुतः॒ परे॑षाम॒स्मानैत्य॒भ्योज॑सा॒ स्पर्ध॑माना।  
-तां वि॑ध्यत॒ तम॒साप॑व्रतेन॒ यथै॑षाम॒न्यो अ॒न्यं न जा॒नात् ॥
+असौ᳓ या᳓ से᳓ना मरुतः प᳓रेषाम् अस्मा᳓न् ऐ᳓त्य् अभ्य् ओ᳓जसा स्प᳓र्धमाना ।  
+ता᳓म् विध्यत त᳓मसा᳓पव्रतेन य᳓थैषाम् अन्यो᳓ अन्यं᳓ न᳓ जाना᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -46,15 +46,15 @@ A blessing on cows
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/01_prajAvatIH_sUyavase.md">
-<details open><summary><h3>०१ प्रजावतीः सूयवसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रजावतीः सूयवसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Rich in progeny, shining in good pasture, drinking clear waters at a  
 good watering-place—let not the thief master you, nor the evil-plotter;  
 let Rudra's weapon avoid you.
 
-##### Notes
+###### Notes
 Repeated here from iv. 21. 7; for the parallel passages with their  
 variants etc., see the note to that verse.
 </details>
@@ -64,10 +64,10 @@ variants etc., see the note to that verse.
 Let not a thief or wicked man possess you: let not the dart of Rudra come anear you, Prolific, shining in the goodly pasture, drinking at pleasant pools the limpid water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाव॑तीः सू॒यव॑से रु॒शन्तीः॑ शु॒द्धा अ॒पः सु॑प्रपा॒णे पिब॑न्तीः।  
-मा व॑ स्ते॒न ई॑शत॒ माघशं॑सः॒ परि॑ वो रु॒द्रस्य॑ हे॒तिर्वृ॑णक्तु ॥
+प्रजा᳓वतीः सूय᳓वसे रुश᳓न्तीः शुद्धा᳓ अपः᳓ सुप्रपाणे᳓ पि᳓बन्तीः ।  
+मा᳓ व स्तेन᳓ ईशत मा᳓घ᳓शंसः प᳓रि वो रुद्र᳓स्य हेति᳓र् वृणक्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,15 +137,15 @@ Let not a thief or wicked man possess you: let not the dart of Rudra come anear 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/075_aghnyAH/02_padajnA_stha.md">
-<details open><summary><h3>०२ पदज्ञा स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पदज्ञा स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Track-knowing are ye, staying (*rámati*), united, all-named; come  
 unto me, ye divine ones, with the gods; to this stall, this seat;  
 sprinkle us over with ghee.
 
-##### Notes
+###### Notes
 *Ramati* is called by the comm. a *gonāman;* to "united" he adds "with  
 their calves, or with other kine." ⌊The Anukr. seems to scan 8 + 7: 10:  
 8 + 8.⌋
@@ -156,11 +156,11 @@ their calves, or with other kine." ⌊The Anukr. seems to scan 8 + 7: 10:
 Ye know the place and rest content, close-gathered, called by many a name. Come to me, Goddesses, with Gods Bedew with streams of fatness us, this cattle-pen, and all this place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑द॒ज्ञा स्थ॒ रम॑तयः॒ संहि॑ता वि॒श्वना॑म्नीः।  
-उप॑ मा देवीर्दे॒वेभि॒रेत॑।  
-इ॒मं गो॒ष्ठमि॒दं सदो॑ घृ॒तेना॒स्मान्त्समु॑क्षत ॥
+पदज्ञा᳓ स्थ र᳓मतयः सं᳓हिता विश्व᳓नाम्नीः ।  
+उ᳓प मा देवीर् देवे᳓भिर् ए᳓त ।  
+इमं᳓ गोष्ठ᳓म् इदं᳓ स᳓दो घृते᳓नास्मा᳓न्त् स᳓म् उक्षत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

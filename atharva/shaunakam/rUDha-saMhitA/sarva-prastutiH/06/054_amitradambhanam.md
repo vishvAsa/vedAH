@@ -46,15 +46,15 @@ A benediction on a newly elected King
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/01_idaM_tadyuja.md">
-<details open><summary><h3>०१ इदं तद्युज ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं तद्युज ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Now do I adorn this man as superior to his fellow, for attainment of  
 Indra; do thou increase his authority, his great fortune, as the rain  
 the grass.
 
-##### Notes
+###### Notes
 The first half-verse is very obscure, and the rendering given only  
 tentative; it implies the emendation of *tát* in **a** to *tám*, or else  
 of *idám* to *imám* (as antecedent to *asyá* in **c**), and the  
@@ -79,10 +79,10 @@ mere omission of the accent by which he distinguishes the palatal sonant
 Win the love of Indra that his friend may reach yet higher state. Increase, as rain the grass, this man's dominion and his lofty fame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तद्यु॒ज उत्त॑र॒मिन्द्रं॑ शुम्भा॒म्यष्ट॑ये।  
-अ॒स्य क्ष॒त्रं श्रियं॑ म॒हीं वृ॒ष्टिरि॑व वर्धया॒ तृण॑म् ॥
+इदं᳓ त᳓द् युज᳓ उ᳓त्तरम् इ᳓न्द्रं शुम्भाम्य् अ᳓ष्टये ।  
+अस्य᳓ क्षत्रं᳓ श्रि᳓यं महीं᳓ वृष्टि᳓र् इव वर्धया तृ᳓णम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,14 +177,14 @@ Win the love of Indra that his friend may reach yet higher state. Increase, as r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/02_asmai_xatramagnIShomAvasmai.md">
-<details open><summary><h3>०२ अस्मै क्षत्रमग्नीषोमावस्मै ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अस्मै क्षत्रमग्नीषोमावस्मै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. For him, O Agni-and-Soma, maintain ye dominion, for him wealth; in  
 the sphere of royalty make ye him superior to his fellow.
 
-##### Notes
+###### Notes
 Two or three of our mss. have in **b** the bad reading *dhārayatām;*  
 and, in **c**, even the majority of them give *-vargre* (as Bp. at iii.  
 5. 2, and B. Kp. at xi. 2. 4: but SPP. reports nothing of the sort in  
@@ -198,10 +198,10 @@ the second, and *vardhayatas* for *dhārayatam* in **b**; also *aho* for
 Confirm the princely power in him, Agni and Soma! grant him wealth. In all the circuit of his rule make him yet higher for your friend.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै क्ष॒त्रम॑ग्नीषोमाव॒स्मै धा॑रयतं र॒यिम्।  
-इ॒मं रा॒ष्ट्रस्या॑भीव॒र्गे कृ॑णु॒तं यु॒ज उत्त॑रम् ॥
+अस्मै᳓ क्षत्र᳓म् अग्नीषोमाव् अस्मै᳓ धारयतं रयि᳓म् ।  
+इमं᳓ राष्ट्र᳓स्याभीवर्गे᳓ कृणुत᳓म् युज᳓ उ᳓त्तरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -290,14 +290,14 @@ Confirm the princely power in him, Agni and Soma! grant him wealth. In all the c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/054_amitradambhanam/03_sabandhushchAsabandhushcha_yo.md">
-<details open><summary><h3>०३ सबन्धुश्चासबन्धुश्च यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सबन्धुश्चासबन्धुश्च यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whoever, both related and unrelated, assails us—every such one  
 mayest thou make subject to me, the sacrificer, the soma-presser.
 
-##### Notes
+###### Notes
 The first half-verse is also 15. 2 **a, b**, above; the last half-verse  
 is also 6. 1 **c, d**. Ppp. has, for **b**, *yo jāto yaś ca niṣṭyaḥ;* it  
 further puts **d** before **c**, in the form *sarvaṁ īvaṁ rīradhāsi  
@@ -309,10 +309,10 @@ naḥ*.
 The man who shows us enmity, whether a stranger or akin, Thou wilt give up entire to me who sacrifice and press the juice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सब॑न्धु॒श्चास॑बन्धुश्च॒ यो अ॒स्माँ अ॑भि॒दास॑ति।  
-सर्वं॒ तं र॑न्धयासि मे॒ यज॑मानाय सुन्व॒ते ॥
+स᳓बन्धुश् चा᳓सबन्धुश् च यो᳓ अस्माँ᳓ अभिदा᳓सति ।  
+स᳓र्वं तं᳓ रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

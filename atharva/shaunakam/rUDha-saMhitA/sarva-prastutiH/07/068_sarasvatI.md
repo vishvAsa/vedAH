@@ -46,14 +46,14 @@ A prayer for children and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/01_sarasvati_vrateShu.md">
-<details open><summary><h3>०१ सरस्वति व्रतेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सरस्वति व्रतेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Sarasvatī, in thy courses, in thy heavenly domains, O goddess,  
 enjoy thou the offered oblation; grant us progeny, O goddess.
 
-##### Notes
+###### Notes
 The second half-verse is the same with 20. 2 **c, d**, and nearly so  
 with 46. i **c, d**.
 </details>
@@ -63,10 +63,10 @@ with 46. i **c, d**.
 Sarasvati, in thy decrees, Goddess, in thy celestial laws, Accept the offered sacrifice, and, Goddess, grant us progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वति व्र॒तेषु॑ ते दि॒व्येषु॑ देवि॒ धाम॑सु।  
-जु॒षस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि ररास्व नः ॥
+स᳓रस्वति व्रते᳓षु ते दिव्ये᳓षु देवि धा᳓मसु ।  
+जुष᳓स्व हव्य᳓म् आ᳓हुतं प्रजा᳓म् देवि ररास्व नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,15 +130,15 @@ Sarasvati, in thy decrees, Goddess, in thy celestial laws, Accept the offered sa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/02_idaM_te.md">
-<details open><summary><h3>०२ इदं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इदं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This \[is\] thine oblation, rich in ghee, O Sarasvatī; this the  
 oblation of the Fathers that is to be consumed (?); these thy most  
 wealful utterances; by them may we be rich in sweet.
 
-##### Notes
+###### Notes
 The translation implies the emendation of *āsyàm* in **c** to *āśyàm;*  
 the comm. makes it from the root as 'throw,' and = *kṣepanīyam*. Perhaps  
 (Roth) *ājyam* is the true reading; Henry understands *yát* as pple:  
@@ -150,10 +150,10 @@ the comm. makes it from the root as 'throw,' and = *kṣepanīyam*. Perhaps
 Here is, Sarasvati, thy fat libation, this sacrifice passing to the mouth of Fathers. These most auspicious offerings have ascended to thee: through, these may we be full of sweetness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ते॑ ह॒व्यं घृ॒तव॑त्सरस्वती॒दं पि॑तॄ॒णां ह॒विरा॒स्यं१॒॑ यत्।  
-इ॒मानि॑ त उदि॒ता शम्त॑मानि॒ तेभि॑र्व॒यं मधु॑मन्तः स्याम ॥
+इदं᳓ ते हव्यं᳓ घृत᳓वत् सरस्वतीदं᳓ पितॄणां᳓ हवि᳓र् आस्य᳙१ं य᳓त् ।  
+इमा᳓नि त उदिता᳓ श᳓म्तमानि ते᳓भिर् वयं᳓ म᳓धुमन्तः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,14 +222,14 @@ Here is, Sarasvati, thy fat libation, this sacrifice passing to the mouth of Fat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/068_sarasvatI/03_shivA_naH.md">
-<details open><summary><h3>०३ शिवा नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शिवा नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3 (71. 1). Be thou propitious, most wealful to us, very gracious, O  
 Sarasvatī; let us not be separated from sight of thee.
 
-##### Notes
+###### Notes
 The verse occurs in TA. iv. 42. 1 and AA. i. 1. 1, with the variant, for  
 **c**, *mā́ te vyòma saṁdṛ́śi;* and LśS. v. 3. 2 has the same, but with  
 *saṁdaśas* (misprint for *-dṛś-*?) at the end. In i. 1. 3, TA. has  
@@ -243,10 +243,10 @@ expanded to *bhavantu divyā́ ā́pa óṣadhayaḥ*. ⌊Cf. also *Kaṭha-hss.
 Be kind and most auspicious, be gracious to us, Sarasvati, May we be ever in thy sight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वा नः॒ शंत॑मा भव सुमृडी॒का स॑रस्वति।  
-मा ते॑ युयोम सं॒दृशः॑ ॥
+शिवा᳓ नः शं᳓तमा भव सुमृडीका᳓ सरस्वति ।  
+मा᳓ ते युयोम संदृ᳓शः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A prayer for the prosperity of an institutor of sacrifice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/015_puShTikarma/01_saM_sam.md">
-<details open><summary><h3>०१ सं सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Together, together let the rivers flow, together the winds, together  
 the birds (*patatrín*); this my sacrifice let them enjoy of old; I offer  
 with a confluent (*saṁsrāvyà*) oblation.
 
-##### Notes
+###### Notes
 The verse is nearly identical with xix. 1. 1, and in less degree with  
 ii. 26. 3. From xix. 1. 3 **c** it may be conjectured that we should  
 read *pradíśas* in **c**. ⌊If we do read *pradívas*, why not render it  
@@ -73,10 +73,10 @@ Anukr. text (which reads *ādyā dvitīyā bhurik* etc.).
 Let the streams, flow together, let the winds and birds assembled come. Let this my sacrifice delight them always. I offer it with duly mixt oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं सं स्र॑वन्तु॒ सिन्ध॑वः॒ सं वाताः॒ सं प॑त॒त्रिणः॑।  
-इ॒मं य॒ज्ञं प्र॒दिवो॑ मे जुषन्तां संस्रा॒व्ये॑ण ह॒विषा॑ जुहोमि ॥
+सं᳓ सं᳓ स्रवन्तु सि᳓न्धवः सं᳓ वा᳓ताः सं᳓ पतत्रि᳓णः ।  
+इमं᳓ यज्ञं᳓ प्रदि᳓वो मे जुषन्तां संस्राव्ये᳙ण हवि᳓षा जुहोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,15 +142,15 @@ Let the streams, flow together, let the winds and birds assembled come. Let this
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/015_puShTikarma/02_ihaiva_havamA.md">
-<details open><summary><h3>०२ इहैव हवमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इहैव हवमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Come straight hither to my call, hither ye confluents also; increase  
 this man, ye songs; let every beast (*paśú*) there is come hither; let  
 what wealth (*rayí*) there is stay (*sthā*) with him.
 
-##### Notes
+###### Notes
 The *pada*-mss. all give *yā́ḥ* in **e**. Ppp. has in **a, b** *idaṁ  
 havyā ttpetane 'daṁ*, and, for **c**, *asya vardhayato rayim*. The last  
 pāda is nearly RV. x. 19. 3 **d**. ⌊Render 'with this man let' etc.⌋ The  
@@ -162,10 +162,10 @@ omission of *evá* in **a** would make the verse regular.
 Come to my call, Blent Offerings, come ye very nigh. And, singers, do ye strengthen and increase this man. Hither come every animal: with this man let all wealth abide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव हव॒मा या॑त म इ॒ह सं॑स्रावणा उ॒तेमं व॑र्धयता गिरः।  
-इ॒हैतु॒ सर्वो॒ यः प॒शुर॒स्मिन्ति॑ष्ठतु॒ या र॒यिः ॥
+इहै᳓व᳓ ह᳓वम् आ᳓ यात म इह᳓ संस्रावणा उते᳓मं᳓ वर्धयता गिरः ।  
+इहै᳓तु स᳓र्वो यः᳓ पशु᳓र् अस्मि᳓न् तिष्ठतु या᳓ रयिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -238,14 +238,14 @@ Come to my call, Blent Offerings, come ye very nigh. And, singers, do ye strengt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/015_puShTikarma/03_ye_nadInAm.md">
-<details open><summary><h3>०३ ये नदीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये नदीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  3. What fountains of the streams flow together, ever unexhausted, with  
 all those confluences we make riches (*dhána*) flow together for me.
 
-##### Notes
+###### Notes
 Ppp. has in **a, b** *ye nadībhyas saṁsravanty ucchāmas saram akṣikā.*  
 The comm. gives the verse twice, each time with a separate explanation.
 </details>
@@ -255,10 +255,10 @@ The comm. gives the verse twice, each time with a separate explanation.
 All river founts that blend their streams for ever inexhaustible-- With all these confluent streams of mine we make abundant riches flow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये न॒दीनां॑ सं॒स्रव॒न्त्युत्सा॑सः॒ सद॒मक्षि॑ताः।  
-तेभि॑र्मे॒ सर्वैः॑ संस्रा॒वैर्धनं॒ सं स्रा॑वयामसि ॥
+ये᳓ नदी᳓नां संस्र᳓वन्त्य् उ᳓त्सासः स᳓दम् अ᳓क्षिताः ।  
+ते᳓भिर् मे स᳓र्वैः संस्रावै᳓र् ध᳓नं सं᳓ स्रावयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -350,15 +350,15 @@ All river founts that blend their streams for ever inexhaustible-- With all thes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/015_puShTikarma/04_ye_sarpiShaH.md">
-<details open><summary><h3>०४ ये सर्पिषः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ये सर्पिषः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. What \[fountains\] of butter (*sarpís*) flow together, and of milk,  
 and of water, with all those confluences we make riches flow together  
 for me.
 
-##### Notes
+###### Notes
 Ppp. reads *saṁsrāvās* for *sarpiṣas* in **a.** The comm. supphes first  
 *avayavās* as omitted subject in the verse, but afterwards *utsāsas*  
 from vs. 3, which is of course right.
@@ -369,10 +369,10 @@ from vs. 3, which is of course right.
 All streams of melted butter, and all streams of water and of milk With all these confluent streams of mine we make abundant riches flow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स॒र्पिषः॑ सं॒स्रव॑न्ति क्षी॒रस्य॑ चोद॒कस्य॑ च।  
-तेभि॑र्मे॒ सर्वैः॑ संस्रा॒वैर्धनं॒ सं स्रा॑वयामसि ॥
+ये᳓ सर्पि᳓षः संस्र᳓वन्ति क्षीर᳓स्य चोदक᳓स्य च ।  
+ते᳓भिर् मे स᳓र्वैः संस्रावै᳓र् ध᳓नं सं᳓ स्रावयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

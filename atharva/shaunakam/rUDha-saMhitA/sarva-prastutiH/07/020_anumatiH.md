@@ -46,14 +46,14 @@ A prayer for prosperity and happiness
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/01_anvadya_no-numatiryajnam.md">
-<details open><summary><h3>०१ अन्वद्य नोऽनुमतिर्यज्ञम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अन्वद्य नोऽनुमतिर्यज्ञम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Anumati ('approval') approve ⌊*anu-man*⌋ today our sacrifice  
 among the gods; and let Agni be oblation-carrier of me worshiping.
 
-##### Notes
+###### Notes
 Ppp's only variant is *yachatām* for *manyatām* at end of **b**. The  
 verse is found in various other texts: VS. (xxxiv. 9), TS. (iii. 3.  
 11³), MS. (iii. 16. 4), AśS. (iv. 12. 2), and śśS. (ix. 27. 2). In  
@@ -82,10 +82,10 @@ May Anumati today approve our sacrifice among the gods;
 And may Agni, carrier of oblations, be a joy to the worshipper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्व॒द्य नोऽनु॑मतिर्य॒ज्ञं दे॒वेषु॑ मन्यताम्।  
-अ॒ग्निश्च॑ हव्य॒वाह॑नो॒ भव॑तां दा॒शुषे॒ मम॑ ॥
+अ᳓न्व् अद्य᳓ नो᳓ ऽनुमतिर् यज्ञं᳓ देवे᳓षु मन्यताम् ।  
+अग्नि᳓श् च हव्यवा᳓हनो भ᳓वतां दाशु᳓षे म᳓म ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -194,21 +194,21 @@ And may Agni, carrier of oblations, be a joy to the worshipper.
 
 ## ०२ अन्विदनुमते त्वम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/020_anumatiH/02_anvidanumate_tvam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓न्वि᳓दनुमते त्वं᳓ मं᳓ससे शं᳓ च नस्कृधि।  
-जु᳓ष᳓स्व हव्य᳓मा᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
+जुष᳓स्व हव्य᳓मा᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/02_anvidanumate_tvam.md">
-<details open><summary><h3>०२ अन्विदनुमते त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अन्विदनुमते त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Mayest thou, indeed, O Anumati, approve, and do thou make weal for  
 us; enjoy thou the offered oblation; grant us progeny, O goddess.
 
-##### Notes
+###### Notes
 The first half-verse, with a wholly different second half, is found in  
 the same texts that have vs. 1 (VS. xxxiv. 8; the others as quoted  
 above: also K. xiii. 16): all read *mányāsāi* instead of *máṅsase*, and  
@@ -225,10 +225,10 @@ also 68. 1 **c, d**, and nearly 46. 1 **c, d**. \*⌊But VS.TS.śśS. have
 Do thou, Anumati! approve, and grant us health and happiness. Accept the offered sacrifice, and, Goddess, give us progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्विद॑नुमते॒ त्वं मंस॑से॒ शं च॑ नस्कृधि।  
-जुषस्व॑ ह॒व्यमाहु॑तं प्र॒जां दे॑वि ररास्व नः ॥
+अ᳓न्व् इ᳓द् अनुमते त्वं᳓ मं᳓ससे शं᳓ च नस् कृधि ।  
+जुष᳓स्व हव्य᳓म् आ᳓हुतं प्रजां᳓ देवि ररास्व नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -295,15 +295,15 @@ Do thou, Anumati! approve, and grant us health and happiness. Accept the offered
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/03_anu_manyatAmanumanyamAnaH.md">
-<details open><summary><h3>०३ अनु मन्यतामनुमन्यमानः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अनु मन्यतामनुमन्यमानः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let him, approving, approve wealth rich in progeny, not being  
 exhausted; let us not come to be within his wrath; may we be in his very  
 gracious favor.
 
-##### Notes
+###### Notes
 The first three pādas correspond to that part of a verse in TS. iii. 3.  
 11⁴ (to which the comm., by an almost isolated proceeding, refers, with  
 notice of the differences of reading) which preserves the consistency of  
@@ -319,10 +319,10 @@ corruption. Our **d** is nearly RV. viii. 48. 12 **d**.
 May he approving in return accord us wealth inexhaustible with store of children. Never may we be subject to his anger, but rest in his benevo- lence and mercy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ मन्यतामनु॒मन्य॑मानः प्र॒जाव॑न्तं र॒यिमक्षी॑यमाणम्।  
-तस्य॑ व॒यं हेड॑सि॒ मापि॑ भूम सुमृडी॒के अ॑स्य सुम॒तौ स्या॑म ॥
+अ᳓नु मन्यताम् अनुम᳓न्यमानः प्रजा᳓वन्तं रयि᳓म् अ᳓क्षीयमाणम् ।  
+त᳓स्य वयं᳓ हे᳓डसि मा᳓पि भूम सुमृडीके᳓ अस्य सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -389,15 +389,15 @@ May he approving in return accord us wealth inexhaustible with store of children
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/04_yatte_nAma.md">
-<details open><summary><h3>०४ यत्ते नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यत्ते नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The easily-invoked, approved, generous (*sudā́nu*) name that is  
 thine, O well-conducting Anumati—therewith fill our sacrifice, O thou of  
 all choice things; assign us, O fortunate one, wealth rich in heroes.
 
-##### Notes
+###### Notes
 Ppp. reads *sudāvas* at end of **b**, and has a wholly different second  
 half-verse: *tena tvaṁ sumatiṁ devy asma iṣaṁ pinva viśvavāraṁ suvīram*.  
 The last half-verse is repeated below as 79. 1 **c, d**. ⌊In **c**, *no*  
@@ -409,10 +409,10 @@ is superfluous.⌋
 Thy name is easy to invoke, good leader! approved, Anumati and rich in bounty. Source of all bonds! fill up therewith our worship, and, Blest One! grant us wealth with goodly heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ नाम॑ सु॒हवं॑ सुप्रणी॒तेऽनु॑मते॒ अनु॑मतं सु॒दानु॑।  
-तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+य᳓त् ते ना᳓म सुह᳓वं सुप्रणीते᳓ ऽनुमते अ᳓नुमतं सुदा᳓नु ।  
+ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -483,15 +483,15 @@ Thy name is easy to invoke, good leader! approved, Anumati and rich in bounty. S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/05_emaM_yajnamanumatirjagAma.md">
-<details open><summary><h3>०५ एमं यज्ञमनुमतिर्जगाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ एमं यज्ञमनुमतिर्जगाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Anumati hath come unto this well-born offering, in order to \[our\]  
 abounding in fields and in heroes; for her forethought (*prámati*) hath  
 been excellent; let her, god-shepherded, aid this offering.
 
-##### Notes
+###### Notes
 Ppp. has a different first half: *ā no devy anumatir jagamyāt sukṣatrā  
 vīratā yā sujātā;* ⌊its **d** appears to be *sa imaṁ yajñaṁ bhavatu  
 nevajuṣṭā*, intending perhaps *avatu devajuṣṭam:* Roth's collation is  
@@ -514,10 +514,10 @@ may she protect this rite with divine protection
 Anumati hath come to this our worship well-formed to give good lands and valiant heroes: For her kind care hath blessed us. God-protected, may she assist the sacrifice we offer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमं य॒ज्ञमनु॑मतिर्जगाम सुक्षे॒त्रता॑यै सुवी॒रता॑यै॒ सुजा॑तम्।  
-भ॒द्रा ह्य᳡स्याः॒ प्रम॑तिर्ब॒भूव॒ सेमं य॒ज्ञम॑वतु दे॒वगो॑पा ॥
+ए᳓मं᳓ यज्ञ᳓म् अ᳓नुमतिर् जगाम सुक्षेत्र᳓तायै सुवीर᳓तायै सु᳓जातम् ।  
+भद्रा᳓ ह्य् अ᳙स्याः प्र᳓मतिर् बभू᳓व से᳓म᳓म् यज्ञ᳓म् अवतु देव᳓गोपा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -586,15 +586,15 @@ Anumati hath come to this our worship well-formed to give good lands and valiant
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/020_anumatiH/06_anumatiH_sarvamidam.md">
-<details open><summary><h3>०६ अनुमतिः सर्वमिदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अनुमतिः सर्वमिदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Anumati hath become all this—what stands, moves, and all that stirs;  
 may we be in the favor ⌊*sumatí⌋ of thee as such, O goddess; O Anumati,  
 for mayest thou approve us.*
 
-##### Notes
+###### Notes
 Ppp. has, for **a**, *anumatir viśvam idaṁ jajāna;* ⌊in **b** (omitting  
 *u* and *viśvam*), it reads *yad ejati carati yac ca tiṣṭhati*, thus  
 rectifying the meter⌋.
@@ -605,10 +605,10 @@ rectifying the meter⌋.
 Anumati became this All, whatever standeth or walketh, every- thing that moveth. May we enjoy thy gracious love, O Goddess. Regard us, O Anu- mati, with favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑मतिः॒ सर्व॑मि॒दं ब॑भूव॒ यत्तिष्ठ॑ति॒ चर॑ति॒ यदु॑ च॒ विश्व॒मेज॑ति।  
-तस्या॑स्ते देवि सुम॒तौ स्या॒मानु॑मते॒ अनु॒ हि मंस॑से नः ॥
+अ᳓नुमतिः स᳓र्वम् इदं᳓ बभूव य᳓त् ति᳓ष्ठति च᳓रति य᳓द् उ च वि᳓श्वम् ए᳓जति ।  
+त᳓स्यास् ते देवि सुमतौ᳓ स्यामा᳓नुमते अ᳓नु हि᳓ मं᳓ससे नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -626,7 +626,7 @@ Anumati became this All, whatever standeth or walketh, every- thing that moveth.
 - ति᳓ष्ठति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
 - च᳓रति (शप् अनुदात्त पा॰ ३.१.४)
 - य᳓त्
-- ऊं᳓
+- ऊं
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - ए᳓जति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)

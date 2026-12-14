@@ -25,20 +25,20 @@ title = "००६ अध्यात्मम्"
 
 ## ०१ ब्रह्म च
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/006_adhyAtmam/01_brahma_cha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ब्र᳓ह्म च त᳓पश्च कीर्ति᳓श्च य᳓शश्चाम्भश्च न᳓भश्च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
+ब्र᳓ह्म च त᳓पश्च कीर्ति᳓श्च य᳓शश्चा᳓म्भश्च न᳓भश्च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/01_brahma_cha.md">
-<details open><summary><h3>०१ ब्रह्म च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ब्रह्म च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Both worship (*bráhman*) and penance and fame and glory and water  
 and cloud-mass and Brahman-splendor and food and food-eating—
 
-##### Notes
+###### Notes
 This is vs. 14 over again, with two more items prefixed.
 </details>
 
@@ -48,9 +48,9 @@ This is vs. 14 over again, with two more items prefixed.
 य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ च॒ तप॑श्च की॒र्तिश्च॒ यश॑श्चाम्भश्च॒ नभ॑श्च ब्राह्मणवर्च॒सं चान्नं॑ चा॒न्नाद्यं॑ च ॥
+ब्र᳓ह्म च त᳓पश् च कीर्ति᳓श् च य᳓शश् चा᳓म्भश् च न᳓भश् च ब्राह्मणवर्चसं᳓ चा᳓न्नं चान्ना᳓द्यं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -118,14 +118,14 @@ This is vs. 14 over again, with two more items prefixed.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/02_bhUtaM_cha.md">
-<details open><summary><h3>०२ भूतं च ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ भूतं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. And what is and what shall be and faith and sheen and heaven  
 (*svargá*) and *svadhā́*.
 
-##### Notes
+###### Notes
 The mss. vary between *bhavyàm* (Bp.), *bhávyam* (Bs.p.m.D.), and  
 *bhavyám* (Bs.s.m., and all the rest). ⌊SPP's authorities show a similar  
 disagreement. He reads *bhávyam;* and the same reading⌋ in our text is  
@@ -137,9 +137,9 @@ evidently called for.
 भू॒तं च॒ भव्यं॑ च श्र॒द्धा च॒ रुचि॑श्च स्व॒र्गश्च॑ स्व॒धा च॑। य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तं च॒ भव्यं॑ च श्र॒द्धा च॒ रुचि॑श्च स्व॒र्गश्च॑ स्व॒धा च॑ ॥
+भूतं᳓ च भ᳓व्यं च श्रद्धा᳓ च रु᳓चिश् च स्वर्ग᳓श् च स्वधा᳓ च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -201,13 +201,13 @@ evidently called for.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/03_ya_etam.md">
-<details open><summary><h3>०३ य एतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ य एतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. He who knows this single god—
 
-##### Notes
+###### Notes
 This verse is identical with vs. 15 above, and is accordingly not  
 separately described by the Anukr.
 </details>
@@ -217,9 +217,9 @@ separately described by the Anukr.
 य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥२४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒तं दे॒वमे॑क॒वृतं॒ वेद॑ ॥
+य᳓ एतं᳓ देव᳓म् एकवृ᳓तं वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -274,14 +274,14 @@ separately described by the Anukr.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/04_sa_eva.md">
-<details open><summary><h3>०४ स एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स एव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. He verily \[is\] death, he immortality (*amṛ́ta*), he the monster  
 (*abhvà*), he the demon.
 
-##### Notes
+###### Notes
 The verse is probably quoted under Prāt. iii. 65 (see the note there).  
 In order to make out the fifteen syllables of the Anukr., we have to  
 read *só amṛ́taṁ só abhvàm.*
@@ -292,9 +292,9 @@ read *só amṛ́taṁ só abhvàm.*
 स ए॒व मृ॒त्युः सो॒३ऽमृतं॒ सो॒३ऽभ्वं॑१ स रक्षः॑ ॥२५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॒व मृ॒त्युः सो॒३॒॑मृतं॒ सो॒३॒॑भ्वं१॒॑ स रक्षः॑ ॥
+स᳓ एव᳓ मृत्युः᳓ सो᳙३ ऽमृ᳓तं सो᳙३ ऽभ्व᳙१ं स᳓ र᳓क्षः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -353,15 +353,15 @@ read *só amṛ́taṁ só abhvàm.*
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/05_sa_rudro.md">
-<details open><summary><h3>०५ स रुद्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ स रुद्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. He \[is\] Rudra, winner of good, in the giving of good; in the  
 expression of homage, \[he is\] the utterance *váṣaṭ*, put together  
 after.
 
-##### Notes
+###### Notes
 The connection here is very doubtful. Henry understands it as above;  
 Muir (iv. 338) quite differently. The verse is very peculiarly treated  
 by the Anukr.; first it is quoted in its proper place thus: *sa rudra  
@@ -377,9 +377,9 @@ we restore *-kāró ánu*.
 स रु॒द्रो व॑सु॒वनि॑र्वसु॒देये॑ नमोवा॒के व॑षट्का॒रोऽनु॒ संहि॑तः ॥२६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स रु॒द्रो व॑सु॒वनि॑र्वसु॒देये॑ नमोवा॒के व॑षट्का॒रोऽनु॒ संहि॑तः ॥
+स᳓ रुद्रो᳓ वसुव᳓निर् वसुदे᳓ये नमोवाके᳓ वषट्कारो᳓ ऽनु सं᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -437,14 +437,14 @@ we restore *-kāró ánu*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/06_tasyeme_sarve.md">
-<details open><summary><h3>०६ तस्येमे सर्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तस्येमे सर्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. All these familiar demons (*yātú*) wait upon his direction  
 (*praśís*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -452,9 +452,9 @@ we restore *-kāró ánu*.
 तस्ये॒मे सर्वे॑ या॒तव॒ उप॑ प्र॒शिष॑मासते ॥२७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्ये॒मे सर्वे॑ या॒तव॒ उप॑ प्र॒शिष॑मासते ॥
+त᳓स्येमे᳓ स᳓र्वे यात᳓व उ᳓प प्रशि᳓षम् आसते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -511,13 +511,13 @@ we restore *-kāró ánu*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/006_adhyAtmam/07_tasyAmU_sarvA.md">
-<details open><summary><h3>०७ तस्यामू सर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तस्यामू सर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. In his control are all yon asterisms, together with the moon.
 
-##### Notes
+###### Notes
 \[**Paryāya IV.**—*saptadaśa. 29, 33, 39, 40, 45. āsurī gāyatrī; 30, 32,  
 35, 36, 42. prājāpatyā ’nuṣṭubh; 31. virāḍ gāyatrī; 34, 37, 38. sāmny  
 uṣṇih; 41. sāmnī bṛhatī; 43. ārṣī gāyatrī; 44. sāmny anuṣṭubh.*\]
@@ -528,9 +528,9 @@ uṣṇih; 41. sāmnī bṛhatī; 43. ārṣī gāyatrī; 44. sāmny anuṣṭub
 तस्या॒मू सर्वा॒ नक्ष॑त्रा॒ वशे॑ च॒न्द्रम॑सा स॒ह॥२८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒मू सर्वा॒ नक्ष॑त्रा॒ वशे॑ च॒न्द्रम॑सा स॒ह ॥
+त᳓स्यामू᳓ स᳓र्वा न᳓क्षत्रा व᳓शे चन्द्र᳓मसा सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

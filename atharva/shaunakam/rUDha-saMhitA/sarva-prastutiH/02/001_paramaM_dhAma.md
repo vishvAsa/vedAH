@@ -48,7 +48,7 @@ Glorification of the prime cause of all things
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/01_venastatpashyatparamaM_guhA.md">
-<details open><summary><h3>०१ वेनस्तत्पश्यत्परमं गुहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वेनस्तत्पश्यत्परमं गुहा ...{Loading}...</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 vena [1] beholds that highest which is hidden [2],  
@@ -65,10 +65,10 @@ as the light-knowing troops [4] extolled her.
 
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1 . Vena (the longing one?) saw that which is highest in secret, where everything becomes of one form; this the spotted one (pṛ́çni) milked [when] born; the heaven-(svàr-)knowing troops (vrá) have shouted at it.
 
-##### Notes
+###### Notes
 A bit of labored obscurity, like the verses that follow; books iv. and v. begin similarly; no attempt will be made here to solve the riddles. The comm. explains at great length (nine 4to pages), but evidently without any traditional or other understanding; he guesses and etymologizes this way and that, giving in part wholly discordant alternative interpretations. In this verse he first takes véna as = Āditya; and then, after a complete exposition on this basis, he says: yadvā: venaḥ parjanyātmā madhyamasthāno devaḥ, and gives another; pṛçni to him is "the common name of sky and sun." The translation given implies emendation in c of jā́yamānās to -nā; but the epithet might belong to vrā́s (so Ludwig and the comm.), or be the second object of aduhat (so Weber). The variants of the parallel versions of other texts make the impression (as often in other cases) of rather aimless stumbling over matters not understood.
 
 VS. (xxxii. 8) and TA. (x. 1. 3) have the first half-verse: VS. reads in a paçyan níhitaṁ gúhā sád, and TA. páçyan víçvā bhúvanāni vidvā́n; both have ékanīḍam at end of b. The pratīka is quoted in ÇÇS. xv. 3. 8, with the addition iti pañca, apparently referring to this hymn. Ppp. has padam for guhā in a, ekanaḍam in b, dhenur for pṛçnis in c (with -nās at the end), and, for d, svarvido 'bhyanuktir virāṭ. The phrase abhy ànūṣata vrā́ḥ occurs also in RV. iv. 1. 16 d; Pischel (Ved. Stud. ii. 121 ⌊and 321⌋) takes vrā́s to mean "women"; the comm. etymologizes it as āvṛtātmānaḥ prajāḥ. ⌊Cf. RV. x. 123. 2.⌋
@@ -79,10 +79,10 @@ VS. (xxxii. 8) and TA. (x. 1. 3) have the first half-verse: VS. reads in a paçy
 Vena beholds That Highest which lies hidden, wherein this All resumes one form and fashion. Thence Prisni milked all life that had existence: the hosts that know the light with songs extolled her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वे॒नस्तत्प॑श्यत्पर॒मं गुहा॒ यद्यत्र॒ विश्वं॒ भव॒त्येक॑रूपम्।  
-इ॒दं पृश्नि॑रदुह॒ज्जाय॑मानाः स्व॒र्विदो॑ अ॒भ्य॑नूषत॒ व्राः ॥
+वेन᳓स् त᳓त् पश्यत् परमं᳓ गु᳓हा य᳓द् य᳓त्र वि᳓श्वं भ᳓वत्य् ए᳓करूपम् ।  
+इदं᳓ पृ᳓श्निर् अदुहज् जा᳓यमानाः स्वर्वि᳓दो अभ्य् अ᳙नूषत व्राः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -151,15 +151,15 @@ Vena beholds That Highest which lies hidden, wherein this All resumes one form a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/02_pra_tadvochedamRtasya.md">
-<details open><summary><h3>०२ प्र तद्वोचेदमृतस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्र तद्वोचेदमृतस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. May the Gandharva, knowing of the immortal, proclaim that highest  
 abode that is in secret; three quarters (*padá*) of it \[are\] deposited  
 in secret; whoso knoweth them, he shall be the father's father.
 
-##### Notes
+###### Notes
 Ppp. begins with *pṛthag* (for *pra tad*), and for *amṛtasya* has *-taṁ  
 na*, probably intending the *amṛ́taṁ nú* of VS. (xxxii. 9) and TA. (x. 1.  
 3-4: TA. reads also *voce*). In **b**, TA. gives *nā́ma* (for *dhā́ma*);  
@@ -185,10 +185,10 @@ Knowing Eternity, may the Gandharva declare to us that highest secret station. T
 Knowing Eternity, may the Gandharva declare that station, parted, kept in secret. Three steps thereof in mystery are hidden: he who knows these shall be the father's father.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र तद्वो॑चेद॒मृत॑स्य वि॒द्वान् ग॑न्ध॒र्वो धाम॑ पर॒मं गुहा॒ यत्।  
-त्रीणि॑ प॒दानि॒ निहि॑ता॒ गुहा॑स्य॒ यस्तानि॒ वेद॒ स पि॒तुष्पि॒तास॑त् ॥
+प्र᳓ त᳓द् वोचेद् अमृ᳓तस्य विद्वा᳓न् गन्धर्वो᳓ धा᳓म परमं᳓ गु᳓हा य᳓त् ।  
+त्री᳓णि पदा᳓नि नि᳓हिता गु᳓हास्य य᳓स् ता᳓नि वे᳓द स᳓ पितु᳓ष् पिता᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -245,6 +245,7 @@ Knowing Eternity, may the Gandharva declare that station, parted, kept in secret
 
 - अमृ᳓तम्
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- वि᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - स᳓त्
 </details>
 
@@ -257,6 +258,7 @@ Knowing Eternity, may the Gandharva declare that station, parted, kept in secret
 
 - अमृ᳓तम्
 - नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- वि᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - स᳓त्
 </details>
 
@@ -440,15 +442,15 @@ Knowing Eternity, may the Gandharva declare that station, parted, kept in secret
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/03_sa_naH.md">
-<details open><summary><h3>०३ स नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He, of us the father, the generator, and he the connection  
 (*bándhu*), knoweth the abodes, the beings all; who of the gods is the  
 sole nomenclator, of him all beings come to inquire.
 
-##### Notes
+###### Notes
 Here, as usual elsewhere ⌊cf. BR. iv. 1088, citations from TB., TS.,  
 AB.⌋, *-praśnam* is of infinitival value. Ppp. begins quite differently:  
 *sa no bandhur janitā sa vidhartā dhārmaṇi veda* etc.; its **c, d** are  
@@ -473,10 +475,10 @@ regular *triṣṭubh.*
 He is our kinsman, father, and begetter: he knows all beings and all Ordinances. He only gave the Gods their appellations: all creatures go to him to ask direction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नः॑ पि॒ता ज॑नि॒ता स उ॒त बन्धु॒र्धामा॑नि वेद॒ भुव॑नानि॒ विश्वा॑।  
-यो दे॒वानां॑ नाम॒ध एक॑ ए॒व तं सं॑प्र॒श्नं भुव॑ना यन्ति॒ सर्वा॑ ॥
+स᳓ नः पिता᳓ जनिता᳓ स᳓ उत᳓ ब᳓न्धुर् धा᳓मानि वेद भु᳓वनानि वि᳓श्वा ।  
+यो᳓ देवा᳓नां नामध᳓ ए᳓क एव᳓ तं᳓ संप्रश्नं᳓ भु᳓वना यन्ति स᳓र्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -548,15 +550,15 @@ He is our kinsman, father, and begetter: he knows all beings and all Ordinances.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/04_pari_dyAvApRthivI.md">
-<details open><summary><h3>०४ परि द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ परि द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. About heaven-and-earth at once I went; I approached (*upa-sthā*) the  
 first-born of righteousness (*ṛtá*), abiding in beings as speech in the  
 speaker; eager (?) is he; is he not Agni (fire)?
 
-##### Notes
+###### Notes
 Of this verse, only the first pāda is found in VS. (xxxii. 12 **a**) and  
 TA. (x. i. 4), VS. reading *itvā́* for *āyam,* and TA. having at the end  
 *yanti sadyáḥ*. Ppp. has for first half *pari viśvā bhuvanāny āyam  
@@ -578,10 +580,10 @@ has *-tiṣṭhet.*
 I have gone forth around the earth and heaven, I have approached the first-born Son of Order. He, putting voice, as 'twere, within the speaker, stands in the world, he, verily is Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ द्यावा॑पृथि॒वी स॒द्य आ॑य॒मुपा॑तिष्ठे प्रथम॒जामृ॒तस्य॑।  
-वाच॑मिव व॒क्तरि॑ भुवने॒ष्ठा धा॒स्युरे॒ष न॒न्वे॑३षो अ॒ग्निः ॥
+प᳓रि द्या᳓वापृथिवी᳓ सद्य᳓ आयम् उ᳓पातिष्ठे प्रथमजा᳓म् ऋत᳓स्य ।  
+वा᳓चम् इव वक्त᳓रि भुवनेष्ठा᳓ धास्यु᳓र् एष᳓ नन्व् ए᳙३षो᳓ अग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -648,16 +650,16 @@ I have gone forth around the earth and heaven, I have approached the first-born 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/001_paramaM_dhAma/05_pari_vishvA.md">
-<details open><summary><h3>०५ परि विश्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ परि विश्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Around all beings I went, the web (*tántu*) of righteousness  
 stretched out for beholding, where the gods, having attained immortality  
 (*amṛ́ta*) bestirred themselves (?*īraya-*) upon the same place of union  
 (*yóni*).
 
-##### Notes
+###### Notes
 The proper rendering of **d** is especially doubtful, but *ádhi*, by its  
 independent accent (which is established by Prāt. iv. 5), is clearly  
 only a strengthener of the locative sense of *yónāu*. In **b**, perhaps  
@@ -678,10 +680,10 @@ resolution *vi-śu-ā* to make it full ⌊*víśvāni* would be easier⌋.
 I round the circumjacent worlds have travelled to see the far- extended thread of Order. Wherein the Gods, obtaining life eternal, have risen upward to one common birthplace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ विश्वा॒ भुव॑नान्यायमृ॒तस्य॒ तन्तुं॒ वित॑तं दृ॒शे कम्।  
-यत्र॑ दे॒वा अ॒मृत॑मानशा॒नाः स॑मा॒ने योना॒वध्यैर॑यन्त ॥
+प᳓रि वि᳓श्वा भु᳓वनान्य् आयम् ऋत᳓स्य त᳓न्तुं वि᳓ततं दृशे᳓ क᳓म् ।  
+य᳓त्र देवा᳓ अमृ᳓तम् आनशानाः᳓ समाने᳓ यो᳓नाव् अ᳓ध्य् ऐ᳓रयन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

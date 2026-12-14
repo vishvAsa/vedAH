@@ -39,21 +39,21 @@ A protective charm
 
 ## ०१ ऐतु देवस्त्रायमाणः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/039_kuShThanAshanam/01_aitu_devastrAyamANaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ऐ᳓तु देव᳓स्त्रायमाणः कु᳓ष्ठो हिम᳓वतस्प᳓रि।  
+ऐ᳓तु देव᳓स्त्रा᳓यमाणः कु᳓ष्ठो हिम᳓वतस्प᳓रि।  
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙  ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/01_aitu_devastrAyamANaH.md">
-<details open><summary><h3>०१ ऐतु देवस्त्रायमाणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऐतु देवस्त्रायमाणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the heavenly rescuing *kúṣṭha* come hither from off the snowy  
 \[mountain\]; do thou make vanish all *takmán* and all the sorceresses.
 
-##### Notes
+###### Notes
 Of course, *himávant* may also be rendered 'Himālaya.' ⌊For *-tas pari*,  
 cf. note to Prāt. ii. 67.⌋ Emendation in **c** to *nāśáyan* is suggested  
 as acceptable; ⌊and *nāśayaṁ* is the reading of Ppp., both here and in 5  
@@ -66,10 +66,10 @@ have blunderingly *āitu* instead of *ā́: etu;* SPP. emends to the latter.
 Let Kushtha from the Hill of Snow come, a divine deliverer. Banish thou all Consumption, drive all sorceresses far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐतु॑ दे॒वस्त्रा॑यमाणः॒ कुष्ठो॑ हि॒मव॑त॒स्परि॑।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡  ॥
+ऐ᳓तु देव᳓स् त्रा᳓यमाणः कु᳓ष्ठो हिम᳓वतस् प᳓रि ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -161,16 +161,16 @@ Let Kushtha from the Hill of Snow come, a divine deliverer. Banish thou all Cons
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/02_trINi_te.md">
-<details open><summary><h3>०२ त्रीणि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्रीणि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Three names are thine, O *kúṣṭha:* by-no-means-killing,  
 by-no-means-harming:—by no means may this man take harm, for whom I  
 bespeak (*pari-brū*) thee, at evening and in the morning, likewise by  
 day.
 
-##### Notes
+###### Notes
 In **a**, part of the mss. accent *kúṣṭha*. In **b, c**, SPP. reads  
 *nadyamāró nadyā́riṣaḥ: nádyā ’yám* etc. There is hardly any ms. that  
 distinguishes *dya* and *gha* in such a manner that confidence can be  
@@ -215,11 +215,11 @@ us in emending the accent to *paribrávīmi*. The comm. repeats *nadyā
 Kushtha, three several names hast thou, Naghamara, Nagharisha: let not mishap befall this man, For whom I make a charm of thee at eve, at morning, and by day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॑ ते कुष्ठ॒ नामा॑नि नद्यमा॒रो न॒द्यारि॑षः।  
-नद्या॒यं पुरु॑सो रिषत्।  
-यस्मै॑ परि॒ब्रवी॑मि त्वा सा॒यंप्रा॑त॒रथो॒ दिवा॑ ॥
+त्री᳓णि ते कुष्ठ ना᳓मानि नद्यमारो᳓ नद्या᳓रिषः ।  
+न᳓द्यायं᳓ पु᳓रुसो रिषत् ।  
+य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर् अ᳓थो दि᳓वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -322,14 +322,14 @@ Kushtha, three several names hast thou, Naghamara, Nagharisha: let not mishap be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/03_jIvalA_nAma.md">
-<details open><summary><h3>०३ जीवला नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ जीवला नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. "Lively" by name is thy mother; "living" by name is thy father:—by no  
 means may etc. etc.
 
-##### Notes
+###### Notes
 All the mss., the comm., and Ppp., read in **b** *jīvantás*, and so of  
 course SPP.; there was doubtless no sufficient reason for altering to  
 *jīvalás* in our text. Ppp. adds further, after *pitā*, *mārṣa nāma te  
@@ -341,11 +341,11 @@ svasā*. With **a, b** compare i. 24. 3 **a, b**.
 Jivala is thy mother's name, thy father's name is Jivala; let not mishap, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॑व॒ला नाम॑ ते मा॒ता जी॑व॒न्तो नाम॑ ते पि॒ता।  
-नद्या॒यं पुरु॑षो रिषत्।  
-यस्मै॑ परि॒ब्रवी॑मि त्वा सा॒यंप्रा॑त॒रथो॒ दिवा॑ ॥
+जीवला᳓ ना᳓म ते माता᳓ जीवन्तो᳓ ना᳓म ते पिता᳓ ।  
+न᳓द्यायं᳓ पु᳓रुषो रिषत् ।  
+य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर् अ᳓थो दि᳓वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -444,23 +444,23 @@ Jivala is thy mother's name, thy father's name is Jivala; let not mishap, etc.
 
 ## ०४ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/039_kuShThanAshanam/04_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 उत्तमो᳓ अस्यो᳓षधीनामनड्वा᳓ञ्ज᳓गतामिव व्याघ्रः᳓ श्व᳓पदामिव।  
 न᳓द्यायं᳓ पु᳓रुषो रिषत्।  
-य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर᳓थो दिवा ॥
+य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर᳓थो दि᳓वा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/04_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
-<details open><summary><h3>०४ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou art the highest (*uttamá*) of herbs, as the draft-ox of moving  
 creatures (*jágat*), as the tiger of beasts of prey:—by no means may  
 etc. etc.
 
-##### Notes
+###### Notes
 ⌊Pādas **a-c** are repeated from viii. 5. 11: see note.⌋ Ppp. combines  
 *uttamo ‘sy oṣ-*. It repeats in the refrain its readings *asmāi* and  
 *divaḥ* (see note to vs. 2).
@@ -471,11 +471,11 @@ etc. etc.
 Thou art the best amid the plants, even as the ox is best of tame, the tiger of rapacious beasts: let not mishap, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मो अ॒स्योष॑धीनामन॒ड्वाञ्जग॑तामिव व्या॒घ्रः श्वप॑दामिव।  
-नद्या॒यं पुरु॑षो रिषत्।  
-यस्मै॑ परि॒ब्रवी॑मि त्वा सा॒यंप्रा॑त॒रथो॑ दिवा ॥
+उत्तमो᳓ अस्य् ओ᳓षधीनाम् अनड्वा᳓न् ज᳓गताम् इव व्याघ्रः᳓ श्व᳓पदाम् इव ।  
+न᳓द्यायं᳓ पु᳓रुषो रिषत् ।  
+य᳓स्मै परिब्र᳓वीमि त्वा सायं᳓प्रातर् अ᳓थो दि᳓वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -581,16 +581,16 @@ Thou art the best amid the plants, even as the ox is best of tame, the tiger of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/05_triH_shAmbubhyo.md">
-<details open><summary><h3>०५ त्रिः शाम्बुभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्रिः शाम्बुभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thrice from the śāmbus, from the An̄girases, thrice from the Ādityas,  
 thrice from the All-Gods art thou born; this all-healing *kúṣṭha* stands  
 along with soma; do thou make vanish all the *takmán* and all the  
 sorceresses.
 
-##### Notes
+###### Notes
 All the authorities ⌊save Ppp.⌋ agree in *śā́mbubhyas*, and our  
 alteration to *bhṛ́gubhyas* is not to be approved. All our  
 *saṁhitā*-mss., and the majority of SPP's *saṁhitā*-authorities, with  
@@ -611,12 +611,12 @@ have it.
 Born thrice from the Adityas, thrice from Bhrigus, thrice from Angiras' sons, born from the Visve Devas thrice, Healer of every malady, that Kushtha stands by Soma's side. Banish thou all Consumption, drive all sorceresses far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिः शाम्बु॑भ्यो॒ अङ्गि॑रेभ्य॒स्त्रिरा॑दि॒त्येभ्य॒स्परि॑।  
-त्रिर्जा॒तो वि॒श्वदे॑वेभ्यः।  
-स कुष्ठो॑ वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+त्रिः᳓ शा᳓म्बुभ्यो अ᳓ङ्गिरेभ्यस् त्रि᳓र् आदित्ये᳓भ्यस् प᳓रि ।  
+त्रि᳓र् जतो᳓ विश्व᳓देवेभ्यः ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -729,15 +729,15 @@ Born thrice from the Adityas, thrice from Bhrigus, thrice from Angiras' sons, bo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/06_ashvattho_devasadanastRtIyasyAmito.md">
-<details open><summary><h3>०६ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The *aśvatthá*, seat of the gods, in the third heaven from here:  
 there \[is\] the sight (*cákṣaṇa*) of immortality; thence was born the  
 *kúṣṭha*.
 
-##### Notes
+###### Notes
 This verse and the next correspond nearly with v. 4. 3, 4 (repeated as  
 vi. 95. 1, 2). Most of the mss. accent in **d** *kuṣṭhás*. SPP. adds to  
 this verse and the next the last four pādas of vs. 5, as a refrain  
@@ -754,12 +754,12 @@ it. ⌊Ppp. has *jayatāt saḥ:* presumably answering to the end of pāda
 In the third heaven above us stands the Asvattha tree, the seat of Gods: There is embodiment of life that dies not: thence was Kushtha born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो दे॑व॒सद॑नस्तृ॒तीय॑स्यामि॒तो दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं॒ ततः॒ कुष्ठो॑ अजायत।  
-स कुष्ठो॑ वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+अश्वत्थो᳓ देवस᳓दनस् तृती᳓यस्याम् इतो᳓ दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -873,14 +873,14 @@ In the third heaven above us stands the Asvattha tree, the seat of Gods: There i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/07_hiraNyayI_nauracharaddhiraNyabandhanA.md">
-<details open><summary><h3>०७ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. A golden ship, of golden tackle, moved about in the sky; there \[is\]  
 the sight etc. etc.
 
-##### Notes
+###### Notes
 As to the correspondence and the extent of this verse, see the note to  
 vs. 6. Ppp. reads *hiraṇyena nāur* ⌊and omits **c, d**⌋.
 </details>
@@ -890,12 +890,12 @@ vs. 6. Ppp. reads *hiraṇyena nāur* ⌊and omits **c, d**⌋.
 There moved through heaven a golden ship, a ship with cordage wrought of gold: There is embodiment of life that dies not; thence was Kushtha born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययी॒ नौर॑चर॒द्धिर॑ण्यबन्धना दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं॒ ततः॒ कुष्ठो॑ अजायत।  
-स कुष्ठो॑ वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+हिरण्य᳓यी नौ᳓र् अचरद् धि᳓रण्यबन्धना दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -997,24 +997,24 @@ There moved through heaven a golden ship, a ship with cordage wrought of gold: T
 
 ## ०८ यत्र नावप्रभ्रंशनम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/039_kuShThanAshanam/08_yatra_nAvaprabhraMshanam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 य᳓त्र ना᳓वप्रभ्रं᳓शनं य᳓त्र हिम᳓वतः शि᳓रः।  
 त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत।  
-स᳓ कुष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति।  
 तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश्च यातुधान्यः᳙ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/08_yatra_nAvaprabhraMshanam.md">
-<details open><summary><h3>०८ यत्र नावप्रभ्रंशनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यत्र नावप्रभ्रंशनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Where there is no falling downward (?), where the head of the snowy  
 \[mountain\], there is the sight of immortality; thence was born the  
 *kúṣṭha:*—this all-healing *kúṣṭha* etc. etc. (as vs. 5).
 
-##### Notes
+###### Notes
   
   
   
@@ -1042,12 +1042,12 @@ paribhraśanaṁ*.
 Where is the Sinking of the Ship, the summit of the Hill of Snow, There is embodiment of life that dies not: thence was Kustha born. Healer of every malady, that Kushtha stands by Soma's side. Banish thou all Consumption, drive all sorceresses far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॒ नाव॑प्र॒भ्रंश॑नं॒ यत्र॑ हि॒मव॑तः॒ शिरः॑।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं॒ ततः॒ कुष्ठो॑ अजायत।  
-स कु॑ष्ठो वि॒श्वभे॑षजः सा॒कं सोमे॑न तिष्ठति।  
-त॒क्मानं॒ सर्वं॑ नाशय॒ सर्वा॑श्च यातुधा॒न्यः᳡ ॥
+य᳓त्र ना᳓वप्रभ्रं᳓शनं य᳓त्र हिम᳓वतः शि᳓रः ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं त᳓तः कु᳓ष्ठो अजायत ।  
+स᳓ कु᳓ष्ठो विश्व᳓भेषजः साकं᳓ सो᳓मेन तिष्ठति ।  
+तक्मा᳓नं स᳓र्वं नाशय स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1165,14 +1165,14 @@ Where is the Sinking of the Ship, the summit of the Hill of Snow, There is embod
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/09_yaM_tvA.md">
-<details open><summary><h3>०९ यं त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यं त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Thou whom Ikshvāku of old knew, or thou whom Kushṭhakāmya \[knew\],  
 whom Vāyasa, whom Mātsya—thereby art thou all-healing.
 
-##### Notes
+###### Notes
 There is almost nothing here that is not very questionable. Only the  
 comm. has *ikṣvākus* in **a**; the majority of mss. give *íṣvākas*, but  
 some (which SPP. follows) *íkṣvākas*. In **b** the *pada*-mss. divide  
@@ -1192,10 +1192,10 @@ ahiśyāvaso anusāricchas tenā-* etc.—too corrupt to give any help.
 Thou whom Ikshvaku's ancestor, whom he who well-loved Kushtha, knew, Whom Vayasa and Matsya knew, hence healer of all ills art thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं त्वा॒ वेद॒ पूर्व॒ इक्ष्वा॑को॒ यं वा॑ त्वा कुष्ठ का॒म्यः᳡।  
-यं वा॒ वसो॒ यमात्स्य॒स्तेना॑सि वि॒श्वभे॑षजः ॥
+यं᳓ त्वा वे᳓द पू᳓र्व इ᳓क्ष्वाको यं᳓ वा त्वा कुष्ठ काम्यः᳙ ।  
+यं᳓ वा व᳓सो य᳓म् आ᳓त्स्यस् ते᳓नासि विश्व᳓भेषजः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1289,22 +1289,22 @@ Thou whom Ikshvaku's ancestor, whom he who well-loved Kushtha, knew, Whom Vayasa
 
 ## १० शीर्षलोकं तृतीयकम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/039_kuShThanAshanam/10_shIrShalokaM_tRtIyakam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-शीर्षलोकं᳓ तृ᳓तीयकं सदन्दि᳓र्य᳓श्च हायनः᳓।  
+शीर्षलोकं᳓ तृती᳓यकं सदन्दि᳓र्य᳓श्च हायनः᳓।  
 तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुव ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/039_kuShThanAshanam/10_shIrShalokaM_tRtIyakam.md">
-<details open><summary><h3>१० शीर्षलोकं तृतीयकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० शीर्षलोकं तृतीयकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The head-paining, the tertian, ⌊and⌋ that which is constant, is  
 hibernal—the *takmán*, O thou of power in every direction, do thou impel  
 (*sū*) away downward.
 
-##### Notes
+###### Notes
 The last half-verse is identical with v. 22. 3 **c, d**, above. The mss.  
 read in **a** *śīrṣalokám* (p. *-ṣa॰lo-*); and the comm. understands it  
 as two words, *śīrṣa lokam*, translating "they call thy head the third  
@@ -1324,10 +1324,10 @@ instead *sadantī*.
 O thou who hast all-reaching might drive away Fever, drive it down, racking Fever, tertian, continual, lasting for a year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शी॑र्षलो॒कं तृती॑यकं सद॒न्दिर्यश्च॑ हाय॒नः।  
-त॒क्मानं॑ विश्वधावीर्याध॒राञ्चं॒ परा॑ सुव ॥
+शीर्षशोकं᳓ तृती᳓यकं सदंदि᳓र् य᳓श् च हायनः᳓ ।  
+तक्मा᳓नं विश्वधावीर्याधरा᳓ञ्चं प᳓रा सुव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

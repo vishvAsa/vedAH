@@ -46,16 +46,16 @@ A protective and benedictive charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/01_sahasrArghaH_shatakANDaH.md">
-<details open><summary><h3>०१ सहस्रार्घः शतकाण्डः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सहस्रार्घः शतकाण्डः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of thousand-fold worth, hundred-jointed, rich in milk, fire of the  
 waters, consecration (*rājasū́ya*) of plants—let this *darbhá* here  
 protect us all about; may the divine amulet unite us with \[prolonged\]  
 life-time.
 
-##### Notes
+###### Notes
 SPP. accents in **a** *sahasrārghás*, with the minority of mss.; Ppp.  
 has *-ghyas*. The comm. reads *sahasvān* (for *pay-*), and renders  
 *sahasrārghas* by *bahumūlyas*. Ppp. reads in **d** *dāivas* and  
@@ -69,10 +69,10 @@ is identical with 32. 10 **c**.⌋ \*⌊Other forms like *sṛjātu* under 7.
 Hundred stemmed, succulent, and worth a thousand, the Royal Rite of plants, the Water's Agni, Let this same Darbha guard us from all quarters. This Godlike Amulet shall with life endow us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒र्घः श॒तका॑ण्डः॒ पय॑स्वान॒पाम॒ग्निर्वी॒रुधां॑ राज॒सूय॑म्।  
-स नो॒ऽयं द॒र्भः परि॑ पातु वि॒श्वतो॑ दे॒वो म॒णिरायु॑षा॒ सं सृ॑जाति नः ॥
+सहस्रार्घः᳓ शत᳓काण्डः प᳓यस्वान् अपा᳓म् अग्नि᳓र् वीरु᳓धां राजसू᳓यम् ।  
+स᳓ नो ऽयं᳓ दर्भः᳓ प᳓रि पातु विश्व᳓तो देवो᳓ मणि᳓र् आ᳓युषा सं᳓ सृजाति नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,16 +177,16 @@ Hundred stemmed, succulent, and worth a thousand, the Royal Rite of plants, the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/02_ghRtAdullupto.md">
-<details open><summary><h3>०२ घृतादुल्लुप्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ घृतादुल्लुप्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Snatched out of ghee, rich in honey, rich in milk,  
 earth-establishing, unstirred, stirring \[other things\], thrusting away  
 and putting down rivals—ascend thou, O *darbhá*, with the energy  
 (*indriyá*) of the great ones.
 
-##### Notes
+###### Notes
   
   
   
@@ -203,10 +203,10 @@ mahendriyeṇa*. The verse is a sort of variation of v. 28. 14, above;
 Drawn forth from butter, juicy, sweetly-flavoured, firm as the earth, unshaken, overthrowing. Driving off foes and casting them beneath me, mount with the strength of mighty Ones, O Darbha.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तादुल्लु॑प्तो॒ मधु॑मा॒न्पय॑स्वान्भूमिदृं॒होऽच्यु॑तश्च्यावयि॒ष्णुः।  
-नु॒दन्त्स॒पत्ना॒नध॑रांश्च कृ॒ण्वन्दर्भा रो॑ह मह॒तामि॑न्द्रि॒येण॑ ॥
+घृता᳓द् उ᳓ल्लुप्तो म᳓धुमान् प᳓यस्वान् भूमिदृंहो᳓ ऽच्युतश् च्यावयिष्णुः᳓ ।  
+नुद᳓न्त् सप᳓त्नान् अ᳓धरांश् च कृण्व᳓न् द᳓र्भा᳓ रोह महता᳓म् इन्द्रिये᳓ण ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -298,22 +298,22 @@ Drawn forth from butter, juicy, sweetly-flavoured, firm as the earth, unshaken, 
 
 ## ०३ त्वं भूमिमत्येष्योजसा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/033_darbhaH/03_tvaM_bhUmimatyeShyojasA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-त्वं᳓ भूमिम᳓त्येष्यो᳓जसा त्वं᳓ वे᳓द्यां सीदसि चा᳓रुरध्वरे᳓।  
+त्वं᳓ भू᳓मिम᳓त्येष्यो᳓जसा त्वं᳓ वे᳓द्यां सीदसि चा᳓रुरध्वरे᳓।  
 त्वां᳓ पवि᳓त्रमृ᳓षयोऽभरन्त त्वं᳓ पुनीहि दुरिता᳓न्यस्म᳓त् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/03_tvaM_bhUmimatyeShyojasA.md">
-<details open><summary><h3>०३ त्वं भूमिमत्येष्योजसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्वं भूमिमत्येष्योजसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou goest across the earth with force; thou sittest beauteous  
 (*cā́ru*) on the sacrificial hearth at the sacrifice; the seers bore thee  
 \[as\] purifier; do thou purify us from difficulties.
 
-##### Notes
+###### Notes
 Literally, 'purify (remove, strain out) difficulties from us.' ⌊As to  
 **a**, Griffith notes appositely that "the \[darbha\] grass spreads with  
 great rapidity, re-rooting itself continually."⌋ In **c**, the  
@@ -334,10 +334,10 @@ see Bloomfield's notes to the passages of Kāuś.⌋
 Thou movest o'er the earth with vigour: lovely in sacrifice thou sittest on the altar. The Rishis bear thee as a purifier: cleanse thou us from all evil deeds' defilement.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं भू॑मि॒मत्ये॒ष्योज॑सा॒ त्वं वेद्यां॑ सीदसि॒ चारु॑रध्व॒रे।  
-त्वां प॒वित्र॒मृष॑योऽभरन्त॒ त्वं पु॑नीहि दुरि॒तान्य॒स्मत् ॥
+त्वं᳓ भू᳓मिम् अ᳓त्य् एष्य् ओ᳓जसा त्वं᳓ वे᳓द्यां सीदसि चा᳓रुर् अध्वरे᳓ ।  
+त्वां᳓ पवि᳓त्रम् ऋ᳓षयो ऽभरन्त त्वं᳓ पुनीहि दुरिता᳓न्य् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -406,15 +406,15 @@ Thou movest o'er the earth with vigour: lovely in sacrifice thou sittest on the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/04_tIxNo_rAjA.md">
-<details open><summary><h3>०४ तीक्ष्णो राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ तीक्ष्णो राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. A keen (*tīkṣṇá*) king, of mighty power, demon-slaying, belonging to  
 all men (*-carṣaṇí*), force of the gods, formidable strength \[is\]  
 that; I bind it on thee in order to old age, to well-being.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *tejas* for *ojas*, and in **d** *tat* for *tam*.
 </details>
 
@@ -423,10 +423,10 @@ Ppp. reads in **c** *tejas* for *ojas*, and in **d** *tat* for *tam*.
 A stern and all-victorious king, foe-queller, dear to every man-- That energy of Gods and mighty power, I bind this on thee for long life and welfare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ती॒क्ष्णो राजा॑ विषास॒ही र॑क्षो॒हा वि॒श्वच॑र्षणिः।  
-ओजो॑ दे॒वानां॒ बल॑मु॒ग्रमे॒तत्तं ते॑ बध्नामि ज॒रसे॑ स्व॒स्तये॑ ॥
+तीक्ष्णो᳓ रा᳓जा विषासही᳓ रक्षोहा᳓ विश्व᳓चर्षणिः ।  
+ओ᳓जो देवा᳓नां ब᳓लम् उग्र᳓म् एत᳓त् तं᳓ ते बध्नामि जर᳓से स्वस्त᳓ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -521,15 +521,15 @@ A stern and all-victorious king, foe-queller, dear to every man-- That energy of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/033_darbhaH/05_darbheNa_tvam.md">
-<details open><summary><h3>०५ दर्भेण त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ दर्भेण त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With the *darbhá* thou shalt do heroic deeds; wearing the *darbhá*,  
 do thou not stagger by thyself; excelling (*ati-sthā*) over others with  
 splendor, shine thou like the sun unto the four quarters.
 
-##### Notes
+###### Notes
 Our *kṛṇávas* is an emendation; all the mss., and SPP., give *kṛṇávat*  
 or *kṛṇavat*, which the comm. also reads ⌊and renders by *kuryās*⌋  
 (without spending a word of explanation on the grammatical anomaly; it  
@@ -555,10 +555,10 @@ reckoned 27. 14-15 as 3 verses, the sum would be 69.⌋
 Achieve heroic deeds with Darbha, wearing this Darbha never let thy soul be troubled. In splendour and precedence over others illumine like the Sun the heaven's four regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्भेण॒ त्वं कृ॑णवद्वी॒र्या᳡णि द॒र्भं बिभ्र॑दा॒त्मना॒ मा व्य॑थिष्ठाः।  
-अ॑ति॒ष्ठाय॒ वर्च॒साधा॒न्यान्त्सूर्य॑ इ॒वा भा॑हि प्र॒दिश॒श्चत॑स्रः ॥
+दर्भे᳓ण त्वं᳓ कृणवद् वीर्या᳙णि दर्भं᳓ बि᳓भ्रद् आत्म᳓ना मा᳓ व्यथिष्ठाः ।  
+अतिष्ठा᳓य व᳓र्चसा᳓धान्या᳓न्त् सू᳓र्य इवा᳓ भाहि प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

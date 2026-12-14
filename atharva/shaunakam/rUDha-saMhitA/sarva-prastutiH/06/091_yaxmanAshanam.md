@@ -41,14 +41,14 @@ Translated: Grill, 14, 168; Griffith, i. 295; Bloomfield, 40, 507.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/01_imaM_yavamaShTAyogaiH.md">
-<details open><summary><h3>०१ इमं यवमष्टायोगैः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इमं यवमष्टायोगैः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This barley they plowed mightily with yokes of eight, with yokes of  
 six; therewith I unwrap away the complaint (*rápas*) of thy body.
 
-##### Notes
+###### Notes
 The last half-verse is defaced in Ppp.; it appears to end *pratīcīna  
 apahvayatā*.
 </details>
@@ -58,10 +58,10 @@ apahvayatā*.
 They made this barley ready with a team of eight, a team of six. With this I drive to westward, far away, thy bodily disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं यव॑मष्टायो॒गैः ष॑ड्यो॒गेभि॑रचर्कृषुः।  
-तेना॑ ते त॒न्वो॒३॒॑ रपो॑ऽपा॒चीन॒मप॑ व्यये ॥
+इमं᳓ य᳓वम् अष्टायोगैः᳓ षद्योगे᳓भिर् अचर्कृषुः ।  
+ते᳓ना ते तन्वो᳙३ र᳓पो ऽपाची᳓नम् अ᳓प व्यये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -124,14 +124,14 @@ They made this barley ready with a team of eight, a team of six. With this I dri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/091_yaxmanAshanam/02_nyagvAto_vAti.md">
-<details open><summary><h3>०२ न्यग्वातो वाति ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ न्यग्वातो वाति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Downward blows the wind; downward burns the sun; downward the  
 inviolable \[cow\] milks; downward be thy complaint.
 
-##### Notes
+###### Notes
 This verse is RV. x. 60. 11; the latter rectifies the meter of **a** by  
 introducing *áva* (*‘va*) before *vāti* ⌊or rather, by not being guilty  
 of the haplography which spoils our AV. text: cf. note to iv. 5. 5⌋. The  
@@ -143,10 +143,10 @@ Anukr. ignores the deficiency of our text.
 Vita breathes downward from above, and downward Surya sends his heat: Downward is drawn the milch-cow's milk: so downward go thy malady!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न्य१॒॑ग्वातो॑ वाति॒ न्य᳡क्तपति॒ सूर्यः॑।  
-नी॒चीन॑म॒घ्न्या दु॑हे॒ न्य᳡ग्भवतु ते॒ रपः॑ ॥
+न्य᳙१ग् वा᳓तो वाति न्य᳙क् तपति सू᳓र्यः ।  
+नीची᳓नम् अघ्न्या᳓ दुहे न्य᳙ग् भवतु ते र᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -212,7 +212,7 @@ Vita breathes downward from above, and downward Surya sends his heat: Downward i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/06_Apa_idvA.md">
-<details open><summary><h3>०३ आप इद्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आप इद्वा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -291,10 +291,10 @@ te ← tvám (pronoun)
 आपः॒ सर्व॑स्य भेष॒जीस्तास्ते॑ कृण्वन्तु भेष॒जम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आप॒ इद्वा उ॑ भेष॒जीरापो॑ अमीव॒चात॑नीः।  
-आपो॒ विश्व॑स्य भेष॒जीस्तास्ते॑ कृण्वन्तु भेष॒जम् ॥
+आ᳓प इ᳓द् वा उ भेषजी᳓र् आ᳓पो अमीवचा᳓तनीः ।  
+आ᳓पो वि᳓श्वस्य भेषजी᳓स् ता᳓स् ते कृण्वन्तु भेषज᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -308,7 +308,7 @@ te ← tvám (pronoun)
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
-- ऊं᳓
+- ऊं
 - भेषजीः᳓
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अमीव-चा᳓तनीः
@@ -502,11 +502,11 @@ Die Wasser sind fürwahr die Heilenden, die Wasser die Krankheitvertreibenden. D
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. The waters verily are remedial; the waters are disease-expelling; the  
 waters are remedial of everything; let them make remedy for thee.
 
-##### Notes
+**Notes**
 The first three-pādas are the same with those of iii. 7. 5, above; and  
 the whole verse corresponds with RV. x. 137. 6, which differs only by  
 reading *sárvasya* for *víśvasya* in **c**. Ppp. has a wholly original  

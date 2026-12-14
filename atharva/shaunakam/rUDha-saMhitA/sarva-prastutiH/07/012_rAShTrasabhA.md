@@ -46,16 +46,16 @@ A prayer for influence at deliberative and religious meetings
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/01_sabhA_cha.md">
-<details open><summary><h3>०१ सभा च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सभा च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let both assembly (*sabhā́*) and gathering (*sámiti*), the two  
 daughters of Prajāpati, accordant, favor me; with whom I shall come  
 together, may he desire to aid (? *upa-śikṣ*) me; may I speak what is  
 pleasant among those who have come together, O Fathers.
 
-##### Notes
+###### Notes
 Ppp's version of **c, d** is very different: *yena vadāṁ upa mā sa  
 tiṣṭhā ’ntar vadāmi hṛdaye janānām*. The verse is also found in PGS.  
 (iii. 13. 3), with much variation: *ubhe* for *avatām* in **a**,  
@@ -72,10 +72,10 @@ Henry renders *upa-śikṣ* by "pay homage," and emends *pitaras* to
 In concord may Prajapati's two daughters, Gathering and As- sembly, both protect me. May every man I meet respect and aid me. Fair be my words, O Fathers, at the meetings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒भा च॑ मा॒ समि॑तिश्चावतां प्र॒जाप॑तेर्दुहि॒तरौ॑ संविदा॒ने।  
-येना॑ सं॒गच्छा॒ उप॑ मा॒ स शि॑क्षा॒च्चारु॑ वदानि पितरः॒ संग॑तेषु ॥
+सभा᳓ च मा स᳓मितिश् चावतां प्रजा᳓पतेर् दुहित᳓रौ संविदाने᳓ ।  
+ये᳓ना संग᳓छा उ᳓प मा स᳓ शिक्षाच् चा᳓रु वदानि पितरः सं᳓गतेषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -145,15 +145,15 @@ In concord may Prajapati's two daughters, Gathering and As- sembly, both protect
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/02_vidma_te.md">
-<details open><summary><h3>०२ विद्म ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विद्म ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We know thy name, O assembly; verily sport (*naríṣṭā*) by name art  
 thou; whoever are thine assembly-sitters, let them be of like speech  
 with me.
 
-##### Notes
+###### Notes
 Ppp. reads very differently: *veda vāi sabhe te nāma subhadrā ’si  
 sarasvati: atho ye te sabhāsadaḥ suvācasaḥ*. Our Bp. also reads  
 *súvācasas*. The comm. takes *nariṣṭā* as *na-riṣṭā* 'not injured.' The  
@@ -165,10 +165,10 @@ Anukr. ignores the deficiency of **a**, as the redundancy of 3 **a**.
 We know thy name, O Conference: thy name is interchange of talk. Let all the company who join the Conference agree with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॑ सभे॒ नाम॑ न॒रिष्टा॒ नाम॒ वा अ॑सि।  
-ये ते॒ के च॑ सभा॒सद॑स्ते मे सन्तु॒ सवा॑चसः ॥
+विद्म᳓ ते सभे ना᳓म नरि᳓ष्टा ना᳓म वा᳓ असि ।  
+ये᳓ ते के᳓ च सभास᳓दस् ते मे सन्तु स᳓वाचसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -236,15 +236,15 @@ We know thy name, O Conference: thy name is interchange of talk. Let all the com
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/03_eShAmahaM_samAsInAnAm.md">
-<details open><summary><h3>०३ एषामहं समासीनानाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ एषामहं समासीनानाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Of these that sit together I take to myself the splendor, the  
 discernment (*vijñā́na*); of this whole gathering (*saṁsád*) make me, O  
 Indra, possessor of the fortune (*bhagín*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -252,10 +252,10 @@ Indra, possessor of the fortune (*bhagín*).
 Of these men seated here I make the splendour and the lore mine own. Indra, make me conspicuous in all this gathered company.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षाम॒हं स॒मासी॑नानां॒ वर्चो॑ वि॒ज्ञान॒मा द॑दे।  
-अ॒स्याः सर्व॑स्याः सं॒सदो॒ मामि॑न्द्र भ॒गिनं॑ कृणु ॥
+एषा᳓म् अहं᳓ समा᳓सीनानां व᳓र्चो विज्ञा᳓नम् आ᳓ ददे ।  
+अस्याः᳓ स᳓र्वस्याः संस᳓दो मा᳓म् इन्द्र भगि᳓नं कृणु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -320,14 +320,14 @@ Of these men seated here I make the splendour and the lore mine own. Indra, make
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/012_rAShTrasabhA/04_yadvo_manaH.md">
-<details open><summary><h3>०४ यद्वो मनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यद्वो मनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Your mind that is gone away, that is bound either here or here—that  
 of you we cause to turn hither; in me let your mind rest.
 
-##### Notes
+###### Notes
 This verse does not appear to have anything to do with the rest of the  
 hymn.
 </details>
@@ -337,10 +337,10 @@ hymn.
 Whether your thoughts are turned away, or bound and fastened here or there, We draw them hitherward again: let your mind firmly rest on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॒ मनः॒ परा॑गतं॒ यद्ब॒द्धमि॒ह वे॒ह वा॑।  
-तद्व॒ आ व॑र्तयामसि॒ मयि॑ वो रमतां॒ मनः॑ ॥
+य᳓द् वो म᳓नः प᳓रागतं य᳓द् बद्ध᳓म् इह᳓ वेह᳓ वा ।  
+त᳓द् व आ᳓ वर्तयामसि म᳓यि वो रमतां म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

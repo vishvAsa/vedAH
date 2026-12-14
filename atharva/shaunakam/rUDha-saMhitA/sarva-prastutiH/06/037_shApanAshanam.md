@@ -46,15 +46,15 @@ A charm to divert Imprecation personified
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/01_upa_prAgAtsahasrAxo.md">
-<details open><summary><h3>०१ उप प्रागात्सहस्राक्षो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उप प्रागात्सहस्राक्षो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hither hath come forth, having harnessed his chariot, the  
 thousand-eyed curse, seeking after my curser, as a wolf the house of a  
 sheepowner.
 
-##### Notes
+###### Notes
 Ppp. has, in **a**, *abhi* (which is better) for *upa;* in **c**, *yāti*  
 for *mama;* and, in **d**, it combines *vṛkāi ’va*—which contraction the  
 Anukr. appears to ratify. *Yuktvā́ya* would fill out **b** more  
@@ -66,10 +66,10 @@ acceptably.
 Hitherward, having yoked his steeds, came Imprecation, thousand-eyed, Seeking my curser, as a wolf the home of one who owneth sheep.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ प्रागा॑त्सहस्रा॒क्षो यु॒क्त्वा श॒पथो॒ रथ॑म्।  
-श॒प्तार॑मन्वि॒च्छन्मम॒ वृक॑ इ॒वावि॑मतो गृ॒हम् ॥
+उ᳓प प्रा᳓गात् सहस्राक्षो᳓ युक्त्वा᳓ शप᳓थो र᳓थम् ।  
+शप्ता᳓रम् अन्विछ᳓न् म᳓म वृ᳓क इवा᳓विमतो गृह᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -162,14 +162,14 @@ Hitherward, having yoked his steeds, came Imprecation, thousand-eyed, Seeking my
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/02_pari_No.md">
-<details open><summary><h3>०२ परि णो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परि णो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Avoid us, O curse, as a burning fire a pond; smite our curser here,  
 as the bolt from heaven a tree.
 
-##### Notes
+###### Notes
 The distinction of *hṛ* and *hra* in manuscripts is so slight that some  
 of our mss. might be viewed as reading *hṛdám* in **b**, and SPP.  
 estimates most of his authorities as giving it (and the comm. *idam*),  
@@ -182,10 +182,10 @@ and *tvam* for *nas* in **c**, and *divyā* for *divás* in **d**.
 Avoid us, Imprecation! as consuming fire avoids the lake. Smite thou the man who curses us, as the sky's lightning strikes the tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ णो वृङ्ग्धि शपथ ह्र॒दम॒ग्निरि॑वा॒ दह॑न्।  
-श॒प्तार॒मत्र॑ नो जहि दि॒वो वृ॒क्षमि॑वा॒शनिः॑ ॥
+प᳓रि णो वृङ्ग्धि शपथ ह्रद᳓म् अग्नि᳓र् इवा द᳓हन् ।  
+शप्ता᳓रम् अ᳓त्र नो जहि दिवो᳓ वृक्ष᳓म् इवाश᳓निः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -278,15 +278,15 @@ Avoid us, Imprecation! as consuming fire avoids the lake. Smite thou the man who
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/037_shApanAshanam/03_yo_naH.md">
-<details open><summary><h3>०३ यो नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whoever shall curse us not cursing, and whoever shall curse us  
 cursing, him, withered (?), I cast forth for death, as a bone (?) for a  
 dog.
 
-##### Notes
+###### Notes
 The first half-verse is repeated below, as vii. 59. 1 **a, b**, with a  
 different second half; it is also found, with still another ending, in  
 TB. (iii. 7. 6²³), TA. (ii. 5. 2¹¹), and Āp. (iv. 15. 1): these three  
@@ -308,10 +308,10 @@ appears to ratify the contraction *-ṭram ’va* in **c**. ⌊Pada **d** = v.
 Who curses us, himself uncursed, or, cursed, who curses us again, Him cast I as a sop to Death, as to a dog one throws a bone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॒ शपा॒दश॑पतः॒ शप॑तो॒ यश्च॑ नः॒ शपा॑त्।  
-शुने॒ पेष्ट्र॑मि॒वाव॑क्षामं॒ तं प्रत्य॑स्यामि मृ॒त्यवे॑ ॥
+यो᳓ नः श᳓पाद् अ᳓शपतः श᳓पतो य᳓श् च नः श᳓पात् ।  
+शु᳓ने पे᳓ष्ट्रम् इवा᳓वक्षामं तं᳓ प्र᳓त्य् अस्यामि मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

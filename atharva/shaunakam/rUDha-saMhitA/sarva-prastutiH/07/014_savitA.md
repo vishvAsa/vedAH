@@ -46,15 +46,15 @@ A prayer to Savitar for prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/01_abhi_tyam.md">
-<details open><summary><h3>०१ अभि त्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अभि त्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Unto this god Savitar, of poets' skill (*-krátu*), of true impulse,  
 treasure-bestowing, unto the dear one, I, in the two *oṇí*'s, sing  
 (*arc*) \[my\] prayer.
 
-##### Notes
+###### Notes
 VS.śśS.ACS. add at the end *kavím*, and MS. has *satyásavasam* (for  
 *-savam*). Two or three of the mss. (including our O.) read  
 *satyásavām*, as if agreeing with *matím*. The comm. explains *oṇyòs* as  
@@ -83,10 +83,10 @@ Towards that divine Savitṛ within the two halves [of the world], possessing th
 I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्यं दे॒वं स॑वि॒तार॑मो॒ण्योः᳡ क॒विक्र॑तुम्।  
-अर्चा॑मि स॒त्यस॑वं रत्न॒धाम॒भि प्रि॒यं म॒तिम् ॥
+अभि᳓ त्यं᳓ देवं᳓ सविता᳓रम् ओण्योः᳙ कवि᳓क्रतुम् ।  
+अ᳓र्चामि सत्य᳓सवं रत्नधा᳓म् अभि᳓ प्रियं᳓ मति᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -123,6 +123,7 @@ I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - ओ᳓ण्योः
+- रत्नधा᳓म्
 - कवि᳓म्
 </details>
 
@@ -134,6 +135,7 @@ I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ओ᳓ण्योः
+- रत्नधा᳓म्
 - कवि᳓म्
 </details>
 
@@ -228,15 +230,15 @@ I sing, of true instigation, bestower of jewels, towards [his] beloved thought.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/02_urdhvA_yasyAmatirbhA.md">
-<details open><summary><h3>०२ उर्ध्वा यस्यामतिर्भा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उर्ध्वा यस्यामतिर्भा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He whose lofty light (*amáti*), gleam, shone brightly in his  
 impelling—he, gold-handed, of good insight, fashioned the heaven with  
 beauty.
 
-##### Notes
+###### Notes
 The translation assumes at the end the emended reading *kṛpā́*, which is  
 that of all the other texts and of the comm., and is also given by one  
 or two of the AV. mss. (including our O.\*); SPP. adopts *kṛpā́t*.  
@@ -268,10 +270,10 @@ golden-handed, of good insight, he measured out the heaven with [his] fair shape
 --he at whose impulse the resplendent light shone high, the golden-handed sage hath measured the ether with his form.'
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒र्ध्वा यस्या॒मति॒र्भा अदि॑द्युत॒त्सवी॑मनि।  
-हिर॑ण्यपाणिरमिमीत सु॒क्रतुः॑ कृ॒पात्स्वः᳡ ॥
+उर्ध्वा᳓ य᳓स्याम᳓तिर् भा᳓ अ᳓दिद्युतत् स᳓वीमनि ।  
+हि᳓रण्यपाणिर् अमिमीत सुक्र᳓तुः कृपा᳓त् स्वः᳙ ॥
 </details>
 
 <details><summary>मूलम् - काण्वम्</summary>
@@ -418,15 +420,15 @@ golden-handed, of good insight, he measured out the heaven with [his] fair shape
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/03_sAvIrhi_deva.md">
-<details open><summary><h3>०३ सावीर्हि देव ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सावीर्हि देव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. For thou didst impel, O god, for the first father—height for him,  
 width for him; then unto us, O Savitar (impeller), do thou day by day  
 impel desirable things, abundance of cattle.
 
-##### Notes
+###### Notes
 The verse is found also in TB. (ii. 7. 15¹), AśS. (iv. 10. 1), and śśS.  
 (v. 14. 8); all read, in **c, d**, *savitaḥ sarvátātā divé-diva ā́;* and  
 in **a** TB. has *prasavā́ya* instead of *prathamā́ya*. With **d** compare  
@@ -444,10 +446,10 @@ For you have impelled, O god, for the first father, height for him, expanse for 
 then impel for us, O Savitṛ, desirable things day by day, abundant in cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सावी॒र्हि दे॑व प्रथ॒माय॑ पि॒त्रे व॒र्ष्माण॑मस्मै वरि॒माण॑मस्मै।  
-अथा॒स्मभ्यं॑ सवित॒र्वार्या॑णि दि॒वोदि॑व॒ आ सु॑वा॒ भूरि॑ प॒श्वः ॥
+सा᳓वीर् हि᳓ देव प्रथमा᳓य पित्रे᳓ वर्ष्मा᳓णम् अस्मै वरिमा᳓णम् अस्मै ।  
+अ᳓थास्म᳓भ्यं सवितर् वा᳓र्याणि दिवो᳓दिव आ᳓ सुवा भू᳓रि पश्वः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -608,16 +610,16 @@ then impel for us, O Savitṛ, desirable things day by day, abundant in cattle.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/014_savitA/04_damUnA_devaH.md">
-<details open><summary><h3>०४ दमूना देवः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ दमूना देवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. May the household god, the desirable Savitar, assign to the Fathers  
 treasure, dexterity, life-times; may he drink the soma; may \[it\]  
 exhilarate him at the sacrifice; any wanderer walks (*kram*) in his  
 ordinance.
 
-##### Notes
+###### Notes
 Ppp. differs only by combining *pitṛbhyā ’yūṅṣi* in **b**; but AśS. (v.  
 18. 2) and śśS. (viii. 3. 4: AB. iii. 29. 4 quotes the *pratīka* only)  
 have important and in part preferable variants, especially in the  
@@ -632,10 +634,10 @@ second line, where they read *amadann enam iṣṭayaḥ*, and *ramate* for
 Savitar, God, our household friend, most precious, hath sent our fathers life and power and riches. Let him drink Soma and rejoice when worshipped. Under his law even the Wanderer travels.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दमू॑ना दे॒वः स॑वि॒ता वरे॑ण्यो॒ दध॒द्रत्नं॑ पि॒तृभ्य॒ आयूं॑षि।  
-पिबा॒त्सोमं॑ म॒मद॑देनमि॒ष्टे परि॑ज्मा चित्क्रमते अस्य॒ धर्म॑णि ॥
+द᳓मूना देवः᳓ सविता᳓ व᳓रेण्यो द᳓धद् र᳓त्नं पितृ᳓भ्य आ᳓यूंषि ।  
+पि᳓बात् सो᳓मं मम᳓दद् एनम् इष्टे᳓ प᳓रिज्मा चित् क्रमते अस्य ध᳓र्मणि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

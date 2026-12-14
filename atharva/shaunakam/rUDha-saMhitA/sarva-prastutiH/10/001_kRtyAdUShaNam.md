@@ -46,14 +46,14 @@ A charm against witchcraft
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/01_yAM_kalpayanti.md">
-<details open><summary><h3>०१ यां कल्पयन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यां कल्पयन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. She whom the adepts {*cikitsú*) prepare, all-formed, hand-made, like  
 a bride at a wedding—let her go far off; we push her away.
 
-##### Notes
+###### Notes
 'She,' because kṛtyā 'witchcraft' is feminine. The name, *mahābṛhatī*,  
 given to the verse, is improperly applied, ⌊if we understand it as  
 defined by RV. Prāt. xvi. 48: here is meant rather that defined as of  
@@ -65,10 +65,10 @@ three *jāgata* pādas (12 + 12: 11) at *Ind. Stud.* viii. 243⌋.
 Afar let her depart: away we drive her whom, made with hands, all-beautiful, Skilled men prepare and fashion like a bride amid her nuptial train.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां क॒ल्पय॑न्ति वह॒तौ व॒धूमि॑व वि॒श्वरू॑पां॒ हस्त॑कृतां चिकि॒त्सवः॑।  
-सारादे॒त्वप॑ नुदाम एनाम् ॥
+यां᳓ कल्प᳓यन्ति वहतौ᳓ वधू᳓म् इव विश्व᳓रूपां ह᳓स्तकृतां चिकित्स᳓वः ।  
+सा᳓रा᳓द् एत्व् अ᳓प नुदाम एनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -159,14 +159,14 @@ Afar let her depart: away we drive her whom, made with hands, all-beautiful, Ski
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/02_shIrShaNvatI_nasvatI.md">
-<details open><summary><h3>०२ शीर्षण्वती नस्वती ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शीर्षण्वती नस्वती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Having a head, having a nose, having ears, put together, all-formed,  
 by the witchcraft-maker—let her go far off; we push her away.
 
-##### Notes
+###### Notes
 The addition of a *ca* at the end of a would rectify the meter, and  
 justify the Anukr. The *pada*-reading *śīrṣaṇ॰vátī* is by Prāt. iv. 99,  
 and the word is quoted there in the comment as an example. Ppp. puts the  
@@ -179,10 +179,10 @@ hiṇmasi yaś cakāra tum ṛcchatu:* cf. vs. 5 **c** and v. 14. 11 **c**.
 Complete, with head and nose and ears, all-beauteous, wrought with magic skill Afar let her depart: away we drive her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शी॑र्ष॒ण्वती॑ न॒स्वती॑ क॒र्णिनी॑ कृत्या॒कृता॒ संभृ॑ता वि॒श्वरू॑पा।  
-सारादे॒त्वप॑ नुदाम एनाम् ॥
+शीर्षण्व᳓ती नस्व᳓ती कर्णि᳓णी कृत्याकृ᳓ता सं᳓भृता विश्व᳓रूपा ।  
+सा᳓रा᳓द् एत्व् अ᳓प नुदाम एनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -245,15 +245,15 @@ Complete, with head and nose and ears, all-beauteous, wrought with magic skill A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/03_shUdrakRtA_rAjakRtA.md">
-<details open><summary><h3>०३ शूद्रकृता राजकृता ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शूद्रकृता राजकृता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. śūdra-made, king-made, woman-made, made by Brahmans (*brahmán*), like  
 a wife expelled (*nuttá*) by her husband, let her go to her maker, as  
 connection.
 
-##### Notes
+###### Notes
 Either 'as her' or 'as his connection'; Ppp. decides for the former,  
 reading *bandhum* ⌊for our bándhu⌋. ⌊W's alternative seems to be:  
 *bándhum* must be in apposition with *kartā́ram;* but *bándhv* (p.  
@@ -266,10 +266,10 @@ the subject-nominative, *kṛtyā́* understood.⌋
 Made by a Sidra or a Prince, by priests or women let her go. Back to her maker as her kin, like a dame banished by her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शू॒द्रकृ॑ता॒ राज॑कृता॒ स्त्रीकृ॑ता ब्र॒ह्मभिः॑ कृ॒ता।  
-जा॒या पत्या॑ नु॒त्तेव॑ क॒र्तारं॒ बन्ध्वृ॑च्छतु ॥
+शूद्र᳓कृता रा᳓जकृता स्त्री᳓कृता ब्रह्म᳓भिः कृता᳓ ।  
+जाया᳓ प᳓त्या नुत्ते᳓व कर्ता᳓रं ब᳓न्ध्व् ऋछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -338,14 +338,14 @@ Made by a Sidra or a Prince, by priests or women let her go. Back to her maker a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/04_anayAhamoShadhyA_sarvAH.md">
-<details open><summary><h3>०४ अनयाहमोषध्या सर्वाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अनयाहमोषध्या सर्वाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. With this herb have I spoiled all witchcrafts—what one they have made  
 in the field, what in the kine, or what in thy men.
 
-##### Notes
+###### Notes
 This is a repetition of iv. 18. 5, above. The Anukr. here, as there,  
 takes no notice of the defective last pāda.
 </details>
@@ -355,10 +355,10 @@ takes no notice of the defective last pāda.
 I with this salutary herb have ruined all their magic arts, The spell which they have cast upon thy field, thy cattle, or thy men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒नया॒हमोष॑ध्या॒ सर्वाः॑ कृ॒त्या अ॑दूदुषम्।  
-यां क्षेत्रे॑ च॒क्रुर्यां गोषु॒ यां वा॑ ते॒ पुरु॑षेषु ॥
+अन᳓याह᳓म् ओ᳓षध्या स᳓र्वाः कृत्या᳓ अदूदुषम् ।  
+यां᳓ क्षे᳓त्रे चक्रु᳓र् यां᳓ गो᳓षु यां᳓ वा ते पु᳓रुषेषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -424,14 +424,14 @@ I with this salutary herb have ruined all their magic arts, The spell which they
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/05_aghamastvaghakRte_shapathaH.md">
-<details open><summary><h3>०५ अघमस्त्वघकृते शपथः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अघमस्त्वघकृते शपथः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let evil be to the evil-doer, a curse to the curser; backward we send  
 \[her\] forth back, that she may slay the witchcraft-maker.
 
-##### Notes
+###### Notes
 Ppp. reads for **a** *kṛtyās santu kṛtyākṛte*, and, for **c, d**  
 *pratyak pratipravartaya yaś cakāra turn ṛcchatu*. To read in our **c**  
 *hiṇmasi* (as Ppp. in vs. 2 **c**) would rectify the meter, of whose  
@@ -445,10 +445,10 @@ comment as example.
 Ill fall on him who doeth ill, on him who curseth fall the curse! We drive her back that she may slay the man who wrought the witchery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घम॑स्त्वघ॒कृते॑ श॒पथः॑ शपथीय॒ते।  
-प्र॒त्यक्प्र॑ति॒प्रहि॑ण्मो॒ यथा॑ कृत्या॒कृतं॒ हन॑त् ॥
+अघ᳓म् अस्त्व् अघकृ᳓ते शप᳓थः शपथीयते᳓ ।  
+प्रत्य᳓क् प्रतिप्र᳓हिण्मो य᳓था कृत्याकृ᳓तं ह᳓नत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -507,15 +507,15 @@ Ill fall on him who doeth ill, on him who curseth fall the curse! We drive her b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/06_pratIchIna_Angiraso-dhyaxo.md">
-<details open><summary><h3>०६ प्रतीचीन आङ्गिरसोऽध्यक्षो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ प्रतीचीन आङ्गिरसोऽध्यक्षो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Opposed \[is\] the Ān̄girasa, our appointed (*puróhita*) overseer; do  
 thou, having turned the witchcrafts in the opposite direction, slay  
 yonder witchcraft-makers.
 
-##### Notes
+###### Notes
 Ppp. is corrupt, mixing up our verses 6 and 7. It combines *pratīcīnā  
 ”n̄gi-* in 6 **a**.
 </details>
@@ -525,10 +525,10 @@ Ppp. is corrupt, mixing up our verses 6 and 7. It combines *pratīcīnā
 Against her comes the Angirasa, the Priest whose eye is over us. Turn back all witcheries and slay those practisers of magic arts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑ती॒चीन॑ आङ्गिर॒सोऽध्य॑क्षो नः पु॒रोहि॑तः।  
-प्र॒तीचीः॑ कृ॒त्या आ॒कृत्या॒मून्कृ॑त्या॒कृतो॑ जहि ॥
+प्रतीची᳓न आङ्गिरसो᳓ ऽध्यक्षो नः पुरो᳓हितः ।  
+प्रती᳓चीः कृत्या᳓ आकृ᳓त्यामू᳓न् कृत्याकृ᳓तो जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -615,14 +615,14 @@ Against her comes the Angirasa, the Priest whose eye is over us. Turn back all w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/07_yastvovAcha_parehIti.md">
-<details open><summary><h3>०७ यस्त्वोवाच परेहीति ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यस्त्वोवाच परेहीति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. He who said to thee "go forth," against the current, up-stream, him,  
 O witchcraft, do thou return against; seek not us who are innocent.
 
-##### Notes
+###### Notes
 Of this verse is legible in Ppp. *udāyyam* in **b**; as for our mss.,  
 they cannot be relied upon in the least to distinguish *pya* and *yya*,  
 but the majority rather favor *udāyyàm*, while P. reads *-āryyàm*, D.  
@@ -635,10 +635,10 @@ but doubtless *udāpyàm* is the true form.
 Whoever said to thee, Go forth against the foeman up the stream, To him, O Kritya, go thou back. Pursue not us, the sinless ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वो॒वाच॒ परे॒हीति॑ प्रति॒कूल॑मुदा॒य्य᳡म्।  
-तं कृ॑त्येऽभि॒निव॑र्तस्व॒ मास्मानि॑च्छो अना॒गसः॑ ॥
+य᳓स् त्वोवा᳓च प᳓रेही᳓ति प्रतिकू᳓लम् उदाय्य᳙म् ।  
+तं᳓ कृत्ये ऽभिनि᳓वर्तस्व मा᳓स्मा᳓न् इछो अनाग᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -704,15 +704,15 @@ Whoever said to thee, Go forth against the foeman up the stream, To him, O Krity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/08_yaste_parUMShi.md">
-<details open><summary><h3>०८ यस्ते परूंषि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यस्ते परूंषि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. He who put together thy joints, as an *ṛbhú* \[those\] of a chariot  
 with skill (*dhī́*), unto him go thou; there is thy going; this person is  
 unknown to thee.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. read *-va rbhur* in **b**.
 </details>
 
@@ -721,10 +721,10 @@ All the *saṁhitā*-mss. read *-va rbhur* in **b**.
 He who composed thy limbs with thought as a deft joiner builds a car, Go to him: thither lies thy way. This man is all unknown to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ परूं॑षि संद॒धौ रथ॑स्येव॒र्भुर्धि॒या।  
-तं ग॑च्छ॒ तत्र॒ तेऽय॑न॒मज्ञा॑तस्ते॒ऽयं जनः॑ ॥
+य᳓स् ते प᳓रूंषि संदधौ᳓ र᳓थस्येव र्भु᳓र् धिया᳓ ।  
+तं᳓ गछ त᳓त्र ते᳓ ऽयनम् अ᳓ज्ञातस् ते ऽयं᳓ ज᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -823,15 +823,15 @@ He who composed thy limbs with thought as a deft joiner builds a car, Go to him:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/09_ye_tvA.md">
-<details open><summary><h3>०९ ये त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ये त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. They who, having made, took hold of thee, cunning sorcerers—this is a  
 healthful (*śambhú*) spoiler of witchcraft, counteracting, reverting;  
 therewith do we bathe thee.
 
-##### Notes
+###### Notes
   
   
   
@@ -848,10 +848,10 @@ although all the mss. happen to agree here in lengthening the *i*.
 The cunning men, the sorcerers who fashioned thee and held thee fast,-- This cures and mars their witchery, this, repellent, drives it back the way it came. With this we make thee swim.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्वा॑ कृ॒त्वाले॑भि॒रे वि॑द्व॒ला अ॑भिचा॒रिणः॑।  
-शं॒भ्वी॒३॒॑दं कृ॑त्या॒दूष॑णं प्रतिव॒र्त्म पु॑नःस॒रं तेन॑ त्वा स्नपयामसि ॥
+ये᳓ त्वा कृत्वा᳓लेभिरे᳓ विद्वला᳓ अभिचारि᳓णः ।  
+शंभ्व् इ᳙३दं᳓ कृत्यादू᳓षणं प्रतिवर्त्म᳓ पुनःसरं᳓ ते᳓न त्वा स्नपयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -946,15 +946,15 @@ The cunning men, the sorcerers who fashioned thee and held thee fast,-- This cur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/10_yaddurbhagAM_prasnapitAm.md">
-<details open><summary><h3>१० यद्दुर्भगां प्रस्नपिताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यद्दुर्भगां प्रस्नपिताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. In that we have come upon the ill-portioned one (fem.), bathed  
 forth, whose young (*-vatsá*) is dead—let all ill (*pāpá*) go away from  
 me; let property come unto (*upa-sthā*) me.
 
-##### Notes
+###### Notes
 The *pada*-mss. have in **b** *upa॰eyimá*, and combination to *upeyimá*  
 falls under the rule Prāt. iii. 38, although the *ā* contained in  
 *eyimá* (= *ā-īmiyá*) does not appear ⌊as *ā*⌋ in the *pada*-text. ⌊Ppp.  
@@ -966,10 +966,10 @@ ends a corruptly with *pṛṣṇipathāṁ*.⌋
 When we have found her ducked and drenched, a hapless cow whose calf hath died, Let all my woe depart and let abundant riches come to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दु॒र्भगां॒ प्रस्न॑पितां मृ॒तव॑त्सामुपेयि॒म।  
-अपै॑तु॒ सर्वं॒ मत्पा॒पं द्रवि॑णं॒ मोप॑ तिष्ठतु ॥
+य᳓द् दुर्भ᳓गां प्र᳓स्नपितां मृत᳓वत्साम् उपेयिम᳓ ।  
+अ᳓पैतु स᳓र्वं म᳓त् पापं᳓ द्र᳓विणं मो᳓प तिष्ठतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1034,15 +1034,15 @@ When we have found her ducked and drenched, a hapless cow whose calf hath died, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/11_yatte_pitRbhyo.md">
-<details open><summary><h3>११ यत्ते पितृभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यत्ते पितृभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. In that they have taken (*grah*) the name of thee giving to the  
 Fathers, or at the sacrifice—let these plants free thee from all ill  
 that is designed (? *saṁdeśyà*).
 
-##### Notes
+###### Notes
 It might be also (in **a, b**) 'those giving to the Fathers have taken  
 the name of thee' (Ludwig, 'thy Fathers'). *Saṁdeśyà* is very obscure.  
 The first half-verse is wholly corrupt in Ppp.
@@ -1053,10 +1053,10 @@ The first half-verse is wholly corrupt in Ppp.
 If, as they gave thy parents aught, they named thee, or at sacri- fice, From all their purposed evil let these healing herbs deliver thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ पि॒तृभ्यो॒ दद॑तो य॒ज्ञे वा॒ नाम॑ जगृ॒हुः।  
-सं॑दे॒श्या॒३॒॑त्सर्व॑स्मात्पा॒पादि॒मा मु॑ञ्चन्तु॒ त्वौष॑धीः ॥
+य᳓त् ते पितृ᳓भ्यो द᳓दतो यज्ञे᳓ वा ना᳓म जगृहुः᳓ ।  
+संदेश्या᳙३त् स᳓र्वस्मात् पापा᳓द् इमा᳓ मुञ्चन्तु त्वौ᳓षधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1122,16 +1122,16 @@ If, as they gave thy parents aught, they named thee, or at sacri- fice, From all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/12_devainasAtpitryAnnAmagrAhAtsandeshyAdabhiniShkR.md">
-<details open><summary><h3>१२ देवैनसात्पित्र्यान्नामग्राहात्सन्देश्यादभिनिष्कृतात् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ देवैनसात्पित्र्यान्नामग्राहात्सन्देश्यादभिनिष्कृतात् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. From sin against the gods, against the Fathers, from name-taking,  
 that is designed, that is devised against \[any one\], let the plants  
 free thee by their energy (*vīryà*), with spell (*bráhman*), with  
 verses, with milk of the seers.
 
-##### Notes
+###### Notes
 'Milk' (*páyas*) in the last pāda looks like a corrupt reading, but Ppp.  
 appears to have the same; Bp.E. accent *payasā́*. ⌊As for the  
 combinations of *-ā ṛ-*, see note to Prāt. iii. 46.⌋ Several mss.  
@@ -1146,10 +1146,10 @@ nearly (and can easily be reduced to precisely) 40 syllables.
 From mention of thy name, from sin against the Fathers or the Gods, These herbs of healing shall by prayer release thee, by power, by holy texts, the milk of .Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वैन॒सात्पित्र्या॑न्नामग्रा॒हात्सं॑दे॒श्या᳡दभि॒निष्कृ॑तात्।  
-मु॒ञ्चन्तु॑ त्वा वी॒रुधो॑ वीर्ये᳡ण॒ ब्रह्म॑णा ऋ॒ग्भिः पय॑स॒ ऋषी॑णाम् ॥
+देवैनसा᳓त् पि᳓त्र्यान् नामग्राहा᳓त् संदेश्या᳙द् अभिनि᳓ष्कृतात् ।  
+मुञ्च᳓न्तु त्वा वीरु᳓धो वीर्ये᳙ण ब्र᳓ह्मणा ऋग्भिः᳓ प᳓यसा ऋ᳓षीणाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1240,15 +1240,15 @@ From mention of thy name, from sin against the Fathers or the Gods, These herbs 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/13_yathA_vAtashchyAvayati.md">
-<details open><summary><h3>१३ यथा वातश्च्यावयति ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यथा वातश्च्यावयति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. As the wind sets in motion the dust from the earth and the cloud  
 (*abhrá*) from the atmosphere, so from me may everything of evil nature  
 go away, pushed by the spell (*bráhman*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1256,10 +1256,10 @@ go away, pushed by the spell (*bráhman*).
 As the wind stirs the dust from earth and drives the rain cloud from the sky, So, chased and banished by the spell, all misery departs from me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ वात॑श्च्या॒वय॑ति॒ भूम्या॑ रे॒णुम॒न्तरि॑क्षाच्चा॒भ्रम्।  
-ए॒वा मत्सर्वं॑ दुर्भू॒तं ब्रह्म॑नुत्त॒मपा॑यति ॥
+य᳓था वा᳓तश् च्याव᳓यति भू᳓म्या रेणु᳓म् अन्त᳓रिक्षाच् चाभ्र᳓म् ।  
+एवा᳓ म᳓त् स᳓र्वं दुर्भूतं᳓ ब्र᳓ह्मनुत्तम् अ᳓पायति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1354,14 +1354,14 @@ As the wind stirs the dust from earth and drives the rain cloud from the sky, So
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/14_apa_krAma.md">
-<details open><summary><h3>१४ अप क्राम ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ अप क्राम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Step away, making much noise, like an unfastened she-ass; attain  
 thy makers, pushed hence by an energetic spell.
 
-##### Notes
+###### Notes
 Some of the mss. (O.p.m.K.) read *kartrén* in **c**, as in other such  
 cases.
 </details>
@@ -1371,10 +1371,10 @@ cases.
 Go with a resonant cry, depart, like a she-ass whose cords are loosed. Go to thy makers: hence! away! Go driven by the potent spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ क्राम॒ नान॑दती॒ विन॑द्धा गर्द॒भीव॑।  
-क॒र्तॄन्न॑क्षस्वे॒तो नु॒त्ता ब्रह्म॑णा वी॒र्या᳡वता ॥
+अ᳓प क्राम ना᳓नदती वि᳓नद्धा गर्दभी᳓व ।  
+कर्तॄ᳓न् नक्षस्वेतो᳓ नुत्ता᳓ ब्र᳓ह्मणा वीर्या᳙वता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1436,16 +1436,16 @@ Go with a resonant cry, depart, like a she-ass whose cords are loosed. Go to thy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/15_ayaM_panthAH.md">
-<details open><summary><h3>१५ अयं पन्थाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ अयं पन्थाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Saying "this is the road, O witchcraft," we conduct thee; thee that  
 wast sent forth against \[us\] we send forth back again; by that  
 \[road\] go against \[them\], breaking, like a draft-cow with a cart,  
 all-formed, wearing a wreath (? *kurūṭín*).
 
-##### Notes
+###### Notes
 The last word is found only here, and has to be rendered conjecturally  
 (with the Pet. Lexx.). All the *saṁhitā*-mss. ⌊or rather, most of them:  
 see also note to Prāt. iii. 35⌋ combine *kṛtyé ’ti* ⌊and thus indeed the  
@@ -1463,10 +1463,10 @@ prahitāṁ prati* etc.; in **c** ⌊or rather **c-d**⌋, *tuñjaty anasvinī
 This, Kritya, is thy path, we say, and guide thee. We drive thee back who hast been sent against us. Go by this pathway, breaking loose for onslaught even as a host complete with cars and horses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं पन्थाः॑ कृ॒त्य॒ इति॑ त्वा नयामोऽभि॒प्रहि॑तां॒ प्रति॑ त्वा॒ प्र हि॑ण्मः।  
-तेना॒भि या॑हि भञ्ज॒त्यन॑स्वतीव वा॒हिनी॑ वि॒श्वरू॑पा कुरू॒टिनी॑ ॥
+अयं᳓ प᳓न्थाः कृत्ये᳓ति त्वा नयामो ऽभिप्र᳓हितां प्र᳓ति त्वा प्र᳓ हिण्मः ।  
+ते᳓नाभि᳓ याहि भञ्जत्य् अ᳓नस्वतीव वाहि᳓नी विश्व᳓रूपा कुरूति᳓नी ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1536,16 +1536,16 @@ This, Kritya, is thy path, we say, and guide thee. We drive thee back who hast b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/16_parAkte_jyotirapatham.md">
-<details open><summary><h3>१६ पराक्ते ज्योतिरपथम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ पराक्ते ज्योतिरपथम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Offward is light for thee, hitherward is no road for thee; make thy  
 goings elsewhere than \[toward\] us; go thou by a distant \[road\]  
 beyond ninety difficult navigable streams; do not wound thyself; go  
 away.
 
-##### Notes
+###### Notes
 One would like to emend *kṣaṇiṣṭhās* in **d**, perhaps to *kṣamiṣṭhās*  
 'be patient' i.e. 'linger'; Ppp. has instead *ghāniṣṭhās*, which  
 unfortunately gives no help. Ppp. also combines *nāvyā ’ti* in **c**;  
@@ -1557,10 +1557,10 @@ and the description of the Anukr. appears to sanction it.
 No path leads hitherward for thee to travel. Turn thee from us: far off, thy light is yonder. Fly hence across the ninety floods, the rivers most hard to pass. Begone, and be not wounded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑क्ते॒ ज्योति॒रप॑थं ते अ॒र्वाग॒न्यत्रा॒स्मदय॑ना कृणुष्व।  
-परे॑णेहि नव॒तिं ना॒व्या॒३॒॑ अति॑ दु॒र्गाः स्रो॒त्या मा क्ष॑णिष्ठाः॒ परे॑हि ॥
+प᳓राक् ते ज्यो᳓तिर् अ᳓पथं ते अर्वा᳓ग् अन्य᳓त्रास्म᳓द् अ᳓यना कृणुष्व ।  
+प᳓रेणेहि नवतिं᳓ नाव्या᳙३ अ᳓ति दुर्गाः᳓ स्रोत्या᳓ मा᳓ क्षणिष्ठाः प᳓रेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1639,15 +1639,15 @@ No path leads hitherward for thee to travel. Turn thee from us: far off, thy lig
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/17_vAta_iva.md">
-<details open><summary><h3>१७ वात इव ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ वात इव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. As the wind the trees, do thou crush (*mṛ*) down, cause to fall; do  
 not leave of them cow, horse, man; turning back, O witchcraft, from here  
 to thy makers, awaken them unto childlessness.
 
-##### Notes
+###### Notes
 Here, in **c**, even a majority of the mss. (W.I.O.D.T.K.) read  
 *kartrén*. Ppp. combines at the beginning *vāte ’va*, as the meter  
 demands, and as the Anukr. assumes; *úchiṣāi ’ṣām* is doubtless also the  
@@ -1659,10 +1659,10 @@ real reading in **b**.
 As wind the trees, so smite and overthrow them: leave not cow, horse, or man of them surviving Return, O Kritya, unto those who made thee. Wake them from sleep to find that they are childless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वात॑ इव वृ॒क्षान्नि मृ॑णीहि पा॒दय॒ मा गामश्वं॒ पुरु॑ष॒मुच्छि॑ष एषाम्।  
-क॒र्तॄन्नि॒वृत्ये॒तः कृ॑त्येऽप्रजा॒स्त्वाय॑ बोधय ॥
+वा᳓त इव वृक्षा᳓न् नि᳓ मृणीहि पाद᳓य मा᳓ गा᳓म् अ᳓श्वं पु᳓रुषम् उ᳓च् छिष एषाम् ।  
+कर्तॄ᳓न् निवृ᳓त्येतः᳓ कृत्ये ऽप्रजास्त्वा᳓य बोधय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1764,16 +1764,16 @@ As wind the trees, so smite and overthrow them: leave not cow, horse, or man of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/18_yAM_te.md">
-<details open><summary><h3>१८ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. What \[witchcraft\] they buried for thee in the *barhís*, what in  
 the cemetery, \[what\] witchcraft or secret spell (*valagá*) in the  
 field, or practised against thee in the householders' fire—they, being  
 wiser, \[against thee\] who art simple, innocent.
 
-##### Notes
+###### Notes
 Ppp. helps both meter and sense by inserting *cakrus* before *barhiṣi*  
 in **a**; it also arranges *kṛtyāṁ kṣetre* in **b**, combines *dhīratarā  
 ’nāg-* at the end, and adds, to complete the verse, *tam* ⌊so Roth's  
@@ -1786,10 +1786,10 @@ deficiency in **a** nor the redundancy in **d**.
 The charm or secret power which they have buried for thee in sacred grass, field, cemetery, Or spell in household fire which men more cunning have wrought against thee innocent and simple,--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ ब॒र्हिषि॒ यां श्म॑शा॒ने क्षेत्रे॑ कृ॒त्यां व॑ल॒गं वा॑ निच॒ख्नुः।  
-अ॒ग्नौ वा॑ त्वा॒ गार्ह॑पत्येऽभिचे॒रुः पाकं॒ सन्तं॒ धीर॑तरा अना॒गस॑म् ॥
+यां᳓ ते बर्हि᳓षि यां᳓ श्मशाने᳓ क्षे᳓त्रे कृत्यां᳓ वलगं᳓ वा निचख्नुः᳓ ।  
+अग्नौ᳓ वा त्वा गा᳓र्हपत्ये ऽभिचेरुः᳓ पा᳓कं स᳓न्तं धी᳓रतरा अनाग᳓सम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1859,16 +1859,16 @@ The charm or secret power which they have buried for thee in sacred grass, field
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/19_upAhRtamanubuddhaM_nikhAtam.md">
-<details open><summary><h3>१९ उपाहृतमनुबुद्धं निखातम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ उपाहृतमनुबुद्धं निखातम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. We have found out (*anu-vid*) the hostile sneaking magic (?  
 *kártra*) that was applied, perceived (? *anu-budh*), buried: let that  
 go whence it was brought; there let it roll about like a horse; let it  
 slay the progeny of the witchcraft -maker.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *āgatam* for *ābhṛtam*, and combines in **d** *aśve  
 ’va*, as called for by the meter. The Anukr. is as bad in its treatment  
 of this verse as of 15.
@@ -1879,10 +1879,10 @@ of this verse as of 15.
 That tool of hatred, understood, made ready, stealthy and buried deep, have we discovered, Let that go back to whence it came, turn thither like a horse and kill the children of the sorcerer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒पाहृ॑त॒मनु॑बुद्धं॒ निखा॑तं॒ वैरं॑ त्सा॒र्यन्व॑विदाम॒ कर्त्र॑म्।  
-तदे॑तु॒ यत॒ आभृ॑तं॒ तत्राश्व॑ इव॒ वि व॑र्ततां॒ हन्तु॑ कृत्या॒कृतः॑ प्र॒जाम् ॥
+उपा᳓हृतम् अ᳓नुबुद्धं नि᳓खातं वै᳓रं त्सार्य् अ᳓न्व् अविदाम क᳓र्त्रम् ।  
+त᳓द् एतु य᳓त आ᳓भृतं त᳓त्रा᳓श्व इव वि᳓ वर्ततां ह᳓न्तु कृत्याकृ᳓तः प्रजा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1985,15 +1985,15 @@ That tool of hatred, understood, made ready, stealthy and buried deep, have we d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/20_svAyasA_asayaH.md">
-<details open><summary><h3>२० स्वायसा असयः ...{Loading}...</h3></summary>
+<details open><summary><h6>२० स्वायसा असयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. There are knives of good metal in our house; we know thy joints, O  
 witchcraft, how many they are; just stand up; go away from here; unknown  
 one, what seekest thou here?
 
-##### Notes
+###### Notes
 That is, 'thou who art no acquaintance of ours.' The Anukr. is much more  
 scrupulous than usual in calling the verse (12 + 11: 8 + 8 = 39) *virāj*  
 ⌊scanning a perhaps as 11⌋. Ppp. begins with *svayasā*. The third pāda  
@@ -2005,10 +2005,10 @@ is quoted in Kāuś. 39. 19.
 Within our house are swords of goodly iron. Kritya, we know thy joints and all their places. Arise this instant and begone! What, stranger! art thou seek- ing here?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वा॑य॒सा अ॒सयः॑ सन्ति नो गृ॒हे वि॒द्मा ते॑ कृत्ये यति॒धा परूं॑षि।  
-उत्ति॑ष्ठै॒व परे॑ही॒तोऽज्ञा॑ते॒ किमि॒हेच्छ॑सि ॥
+स्वायसा᳓ अस᳓यः सन्ति नो गृहे᳓ विद्मा᳓ ते कृत्ये यतिधा᳓ प᳓रूंषि ।  
+उ᳓त् तिष्ठैव᳓ प᳓रेहीतो᳓ ऽज्ञाते कि᳓म् इहे᳓छसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2079,15 +2079,15 @@ Within our house are swords of goodly iron. Kritya, we know thy joints and all t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/21_grIvAste_kRtye.md">
-<details open><summary><h3>२१ ग्रीवास्ते कृत्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ ग्रीवास्ते कृत्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Thy neck-bones (*grīvā́*), O witchcraft, and thy (two) feet I will  
 cut up; run thou out; let Indra-and-Agni defend us, they who are of  
 progeny rich in progeny.
 
-##### Notes
+###### Notes
 *Prajā́vatī* at the end looks like a corruption of *prajā́patī*, which  
 Ppp. reads ⌊R's collation has *prajapatī*⌋. Ppp. also has in **c** *enāṁ  
 vṛścatā*. But Kāuś., which quotes the last half-verse in full in 5. 2,  
@@ -2100,10 +2100,10 @@ Vāit. 8. 6 (unless Vāit. takes it rather from Kāuś.).
 O Kritya, I will cut thy throat and hew thy feet off. Run, be- gone! Indra and Agni, Guardian Lords of living creatures, shield us well!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒वास्ते॑ कृत्ये॒ पादौ॒ चापि॑ कर्त्स्यामि॒ निर्द्र॑व।  
-इ॑न्द्रा॒ग्नी अ॒स्मान्र॑क्षतां॒ यौ प्र॒जानां॑ प्र॒जाव॑ती ॥
+ग्रीवा᳓स् ते कृत्ये पा᳓दौ चा᳓पि कर्त्स्यामि नि᳓र् द्रव ।  
+इन्द्राग्नी᳓ अस्मा᳓न् रक्षतां यौ᳓ प्रजा᳓नां प्रजा᳓वती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2168,14 +2168,14 @@ O Kritya, I will cut thy throat and hew thy feet off. Run, be- gone! Indra and A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/22_somo_rAjAdhipA.md">
-<details open><summary><h3>२२ सोमो राजाधिपा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ सोमो राजाधिपा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. King Soma \[is\] our over-ruler and favorer (*mṛḍitṛ́*); let the  
 lords of being favor us.
 
-##### Notes
+###### Notes
 The verse properly contains 22 syllables (11 + 11), and should therefore  
 be called a *sāmnī triṣṭubh*. Ppp. reads in **b** *ṛtasya naṣ*.
 </details>
@@ -2185,9 +2185,9 @@ be called a *sāmnī triṣṭubh*. Ppp. reads in **b** *ṛtasya naṣ*.
 May Soma, gracious friend, imperial Sovran, and the world's Masters look on us with favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॒ राजा॑धि॒पा मृ॑डि॒ता च॑ भू॒तस्य॑ नः॒ पत॑यो मृडयन्तु ॥
+सो᳓मो रा᳓जाधिपा᳓ मृडिता᳓ च भूत᳓स्य नः प᳓तयो मृडयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2247,14 +2247,14 @@ May Soma, gracious friend, imperial Sovran, and the world's Masters look on us w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/23_bhavAsharvAvasyatAM_pApakRte.md">
-<details open><summary><h3>२३ भवाशर्वावस्यतां पापकृते ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ भवाशर्वावस्यतां पापकृते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Let Bhava-and-śarva hurl (*as*) at the evil-doer, the  
 witchcraft-maker, the ill-doer, the missile of the gods, the lightning.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *pāpakṛtvane* ⌊which is metrically much better⌋. The  
 definition of the verse by the Anukr. is very stupid; it is plainly two  
 *triṣṭubh* pādas, with an intruded word of three syllables (either  
@@ -2267,10 +2267,10 @@ cesura-mark after *kṛtyākṛ́te*.
 Bhava and Sarva cast the flash of lightning, the weapon of the Gods, against the sinner who made the evil thing, who deals in witchcraft!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑वाश॒र्वाव॑स्यतां पाप॒कृते॑ कृत्या॒कृते॑।  
-दु॒ष्कृते॑ वि॒द्युतं॑ देवहे॒तिम् ॥
+भवाशर्वा᳓व् अस्यतां पापकृ᳓ते कृत्याकृ᳓ते ।  
+दुष्कृ᳓ते विद्यु᳓तं देवहेति᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2348,15 +2348,15 @@ Bhava and Sarva cast the flash of lightning, the weapon of the Gods, against the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/24_yadyeyatha_dvipadI.md">
-<details open><summary><h3>२४ यद्येयथ द्विपदी ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यद्येयथ द्विपदी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. If thou camest \[as\] biped, as quadruped, put together by the  
 witchcraft-maker, all-formed, do thou, becoming octoped, go away again  
 from here, O misfortune!
 
-##### Notes
+###### Notes
 The verse has the same structure as 20. The *pada*-text here and in vs.  
 28 reads *ā॰iyátha*.
 </details>
@@ -2366,10 +2366,10 @@ The verse has the same structure as 20. The *pada*-text here and in vs.
 If thou hast come two-footed or four-footed, made by the sorcerer, wrought in perfect beauty, Become eight-footed and go hence. Speed back again, thou evil one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ये॒यथ॑ द्वि॒पदी॒ चतु॑ष्पदी कृत्या॒कृता॒ संभृ॑ता वि॒श्वरू॑पा।  
-सेतो॒३॒॑ष्टाप॑दी भू॒त्वा पुनः॒ परे॑हि दुच्छुने ॥
+य᳓द्य् एय᳓थ द्विप᳓दी च᳓तुष्पदी कृत्याकृ᳓ता सं᳓भृता विश्व᳓रूपा ।  
+से᳓तो᳓ ऽष्टा᳓पदी भूत्वा᳓ पु᳓नः प᳓रेहि दुछुने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2443,15 +2443,15 @@ If thou hast come two-footed or four-footed, made by the sorcerer, wrought in pe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/25_abhyaktAktA_svarankRtA.md">
-<details open><summary><h3>२५ अभ्यक्ताक्ता स्वरङ्कृता ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ अभ्यक्ताक्ता स्वरङ्कृता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Anointed, smeared, well-adorned, bearing all difficulty, go thou  
 away; recognize (*jñā*), O witchcraft, thy maker, as a daughter her own  
 father.
 
-##### Notes
+###### Notes
 The definition of this verse appears to be omitted in the Anukr., as we  
 can hardly be meant to take it for an *anuṣṭubh*. The first pāda is  
 capable of being crowded together into 8 syllables, or expanded into 12  
@@ -2464,10 +2464,10 @@ an *urobṛhatī* or a *prastārapan̄kti*. It is quoted in Kāuś. 39. 18.
 Anointed, balmed, and well adorned, bearing all trouble with thee, go. Even as a daughter knows her sire, so know thy marker, Kritya, thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्य१॒॑क्ताक्ता॒ स्व॑रंकृता॒ सर्वं॒ भर॑न्ती दुरि॒तं परे॑हि।  
-जा॑नीहि कृत्ये क॒र्तारं॑ दुहि॒तेव॑ पि॒तरं॒ स्वम् ॥
+अभ्य᳙क्ता᳓क्ता स्व᳙रंकृता स᳓र्वं भ᳓रन्ती दुरितं᳓ प᳓रेहि ।  
+जानीहि कृत्ये कर्ता᳓रं दुहिते᳓व पित᳓रं स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2532,15 +2532,15 @@ Anointed, balmed, and well adorned, bearing all trouble with thee, go. Even as a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/26_parehi_kRtye.md">
-<details open><summary><h3>२६ परेहि कृत्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ परेहि कृत्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Go away, O witchcraft; stand not; lead, as it were, the track of one  
 pierced; it is a deer, thou a deer-hunter; it is unable to put thee  
 down.
 
-##### Notes
+###### Notes
 'Lead,' in **b**, appears to be used in the sense of 'follow'; the  
 'track' is doubtless that of the maker: ⌊cf. note to xi. 2. 13⌋. The  
 *pada*-text divides *mṛga॰yúḥ:* cf. Prāt. iii. 18.
@@ -2551,10 +2551,10 @@ down.
 Kritya, begone, stay not. Pursue as 'twere the wounded crea- ture's track. He is the chase, the hunter thou he may not slight or humble thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परे॑हि कृत्ये॒ मा ति॑ष्ठो वि॒द्धस्ये॑व प॒दं न॑य।  
-मृ॒गः स मृ॑ग॒युस्त्वं न त्वा॒ निक॑र्तुमर्हति ॥
+प᳓रेहि कृत्ये मा᳓ तिष्ठो विद्ध᳓स्येव पदं᳓ नय ।  
+मृगः᳓ स᳓ मृगयु᳓स् त्वं᳓ न᳓ त्वा नि᳓कर्तुम् अर्हति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2621,15 +2621,15 @@ Kritya, begone, stay not. Pursue as 'twere the wounded crea- ture's track. He is
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/27_uta_hanti.md">
-<details open><summary><h3>२७ उत हन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ उत हन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Also the after one (*ápara*) slays with an arrow, fitting it (?),  
 the one shooting (*-āsin*) in front; also of the front one, smiting  
 down, the after one smites down in return.
 
-##### Notes
+###### Notes
 This obscure and probably corrupt verse gets no help from Ppp., which  
 merely reads *uto* for *uta* in **c**. The Pet. Lex. suggests emendation  
 of *-dā́ya* to *-dhā́ya* in **b**, and the translation implies the change.
@@ -2640,10 +2640,10 @@ of *-dā́ya* to *-dhā́ya* in **b**, and the translation implies the change.
 He waits, and aiming with his shaft smites him who first would shoot at him, And, when the foeman deals a blow before him, following strikes him down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त ह॑न्ति पूर्वा॒सिनं॑ प्रत्या॒दायाप॑र॒ इष्वा॑।  
-उ॒त पूर्व॑स्य निघ्न॒तो नि ह॒न्त्यप॑रः॒ प्रति॑ ॥
+उत᳓ हन्ति पूर्वासि᳓नं प्रत्यादा᳓या᳓पर इ᳓ष्वा ।  
+उत᳓ पू᳓र्वस्य निघ्नतो᳓ नि᳓ हन्त्य् अ᳓परः प्र᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2735,14 +2735,14 @@ He waits, and aiming with his shaft smites him who first would shoot at him, And
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/28_etaddhi_shRNu.md">
-<details open><summary><h3>२८ एतद्धि शृणु ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ एतद्धि शृणु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Hear thou, verily, these words of mine; then go whence thou camest,  
 to meet him who made thee.
 
-##### Notes
+###### Notes
 Ppp. reads at the end *punaḥ* for *prati*.
 </details>
 
@@ -2751,10 +2751,10 @@ Ppp. reads at the end *punaḥ* for *prati*.
 Hearken to this my word; then go thither away whence thou hast come; to him who made thee go thou back.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्धि शृ॒णु मे॒ वचोऽथे॑हि॒ यत॑ ए॒यथ॑।  
-यस्त्वा॑ च॒कार॒ तं प्रति॑ ॥
+एत᳓द् धि᳓ शृणु᳓ मे व᳓चो᳓ ऽथेहि य᳓त एय᳓थ ।  
+य᳓स् त्वा चका᳓र तं᳓ प्र᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2846,15 +2846,15 @@ Hearken to this my word; then go thither away whence thou hast come; to him who 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/29_anAgohatyA_vai.md">
-<details open><summary><h3>२९ अनागोहत्या वै ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ अनागोहत्या वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. The slaying of an innocent person is indeed fearful, O witchcraft;  
 slay thou not our cow, horse, man; wheresoever thou art set down, from  
 there we make thee stand up; become thou lighter than a leaf.
 
-##### Notes
+###### Notes
   
   
   
@@ -2871,10 +2871,10 @@ very badly defined by the Anukr. Ppp. reads in **a** *-hatyam* and
 The slaughter of an innocent, O Kritya, is an awful deed. Slay not cow, horse, or man of ours. In whatsoever place thou art concealed we rouse thee up there- from: become thou lighter than a leaf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नागोह॒त्या वै भी॒मा कृ॑त्ये॒ मा नो॒ गामश्वं॒ पुरु॑षं वधीः।  
-यत्र॑य॒त्रासि॒ निहि॑ता॒ तत॒स्त्वोत्था॑पयामसि प॒र्णाल्लघी॑यसी भव ॥
+अनागोहत्या᳓ वै᳓ भीमा᳓ कृत्ये मा᳓ नो गा᳓म् अ᳓श्वं पु᳓रुषं वधीः ।  
+य᳓त्रयत्रा᳓सि नि᳓हिता त᳓तस् त्वो᳓त् थापयामसि पर्णा᳓ल् ल᳓घीयसी भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2945,15 +2945,15 @@ The slaughter of an innocent, O Kritya, is an awful deed. Slay not cow, horse, o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/30_yadi_stha.md">
-<details open><summary><h3>३० यदि स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>३० यदि स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. If ye are covered (*ā-vṛ*) with darkness, like those who are girt  
 (*abhi-dhā*) with a net—having torn up (*sam-lup*) all witchcrafts from  
 here, we send them forth again to the maker.
 
-##### Notes
+###### Notes
 The *pada*-txt strangely reads *ā́॰vṛtā* in **a**, instead of *-tāḥ*.
 </details>
 
@@ -2962,10 +2962,10 @@ The *pada*-txt strangely reads *ā́॰vṛtā* in **a**, instead of *-tāḥ*.
 If ye be girt about with clouds of darkness, bound as with a net. We rend and tear all witcheries hence and to their maker send them back.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ स्थ तम॒सावृ॑ता॒ जाले॑न॒भिहि॑ता इव।  
-सर्वाः॑ सं॒लुप्ये॒तः कृ॒त्याः पुनः॑ क॒र्त्रे प्र हि॑ण्मसि ॥
+य᳓दि स्थ᳓ त᳓मसा᳓वृता जा᳓लेनभि᳓हिता इव ।  
+स᳓र्वाः संलु᳓प्येतः᳓ कृत्याः᳓ पु᳓नः कर्त्रे᳓ प्र᳓ हिण्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3057,15 +3057,15 @@ If ye be girt about with clouds of darkness, bound as with a net. We rend and te
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/31_kRtyAkRto_valagino-bhiniShkAriNaH.md">
-<details open><summary><h3>३१ कृत्याकृतो वलगिनोऽभिनिष्कारिणः ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ कृत्याकृतो वलगिनोऽभिनिष्कारिणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. The progeny of the witchcraft-maker, of him of secret spells, of him  
 that devises against \[others\], O witchcraft, do thou kill; do not  
 leave \[them alive\]; slay yonder witchcraft-makers.
 
-##### Notes
+###### Notes
 Ppp. uses the singular in **d**.
 </details>
 
@@ -3074,10 +3074,10 @@ Ppp. uses the singular in **d**.
 The brood of wizard, sorcerer, the purposer of evil deed. Crush thou, O Kritya spare not, kill those practisers of magic arts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒कृतो॑ वल॒गिनो॑ऽभिनिष्का॒रिणः॑ प्र॒जाम्।  
-मृ॑णी॒हि कृ॑त्ये॒ मोच्छि॑षो॒ऽमून्कृ॑त्या॒कृतो॑ जहि ॥
+कृत्याकृ᳓तो वलगि᳓नो ऽभिनिष्कारि᳓णः प्रजा᳓म् ।  
+मृणीहि᳓ कृत्ये मो᳓च् छिषो ऽमू᳓न् कृत्याकृ᳓तो जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3140,15 +3140,15 @@ The brood of wizard, sorcerer, the purposer of evil deed. Crush thou, O Kritya s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/001_kRtyAdUShaNam/32_yathA_sUryo.md">
-<details open><summary><h3>३२ यथा सूर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ यथा सूर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. As the sun is freed out of darkness, \[and\] quits the night and the  
 ensigns of the dawn, so do I quit all evil-natured magic made by the  
 witchcraft-maker, as an elephant the difficult haze (? *rájas*).
 
-##### Notes
+###### Notes
 Ppp. puts *tamasas* before *mucyate* in **a**, reads *ketum* at end of  
 **b**, and omits **d** altogether. The verse (12 + 11: 8 + 8 + 11 = 50)  
 lacks two syllables of being a full *atijagatī* (52). The *pratīka*  
@@ -3163,10 +3163,10 @@ lacks two syllables of being a full *atijagatī* (52). The *pratīka*
 As Surya frees himself from depth of darkness, and casts away the night and rays of morning, So I repel each baleful charm which an enchanter hath pre- pared; And, as an elephant shakes off the dust, I cast the plague aside.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्यो॑ मु॒च्यते॒ तम॑स॒स्परि॒ रात्रिं॒ जहा॑त्यु॒षस॑श्च के॒तून्।  
-ए॒वाहं सर्वं॑ दुर्भू॒तं कर्त्रं॑ कृत्या॒कृता॑ कृ॒तं ह॒स्तीव॒ रजो॑ दुरि॒तं ज॑हामि ॥
+य᳓था सू᳓र्यो मुच्य᳓ते त᳓मसस् प᳓रि रा᳓त्रिं ज᳓हात्य् उष᳓सश्च केतू᳓न् ।  
+एवा᳓हं᳓ स᳓र्वं दुर्भूतं᳓ क᳓र्त्रं कृत्याकृ᳓ता कृतं᳓ हस्ती᳓व र᳓जो दुरितं᳓ जहामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

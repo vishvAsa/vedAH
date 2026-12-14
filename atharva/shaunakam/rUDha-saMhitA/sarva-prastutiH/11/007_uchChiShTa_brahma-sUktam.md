@@ -46,15 +46,15 @@ A glorification of the Uchchhishta or Residue of Sacrifice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/01_uchChiShTe_nAma.md">
-<details open><summary><h3>०१ उच्छिष्टे नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उच्छिष्टे नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In the remnant \[are set\] name and form, in the remnant \[is\] set  
 the world; within the remnant both Indra and Agni, everything is set  
 together.
 
-##### Notes
+###### Notes
 The comm. connects the hymn with hymn 3, above, making the *ucchiṣṭa*  
 the remnant of Aditi's rice-dish; he quotes Tāitt. Brah. i. 1. 9¹, where  
 it says "they gave her what remained" (*uccheṣaṇa*) etc. Ppp. reads  
@@ -66,10 +66,10 @@ it says "they gave her what remained" (*uccheṣaṇa*) etc. Ppp. reads
 The Residue of Sacrifice containeth name, and from, and world: Indra and Agni and the whole universe are comprised therein.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छि॑ष्टे॒ नाम॑ रू॒पं चोच्छि॑ष्टे लो॒क आहि॑तः।  
-उच्छि॑ष्ट॒ इन्द्र॑श्चा॒ग्निश्च॒ विश्व॑म॒न्तः स॒माहि॑तम् ॥
+उ᳓च्छिष्टे ना᳓म रूपं᳓ चो᳓च्छिष्टे लोक᳓ आ᳓हितः ।  
+उ᳓च्छिष्ट इ᳓न्द्रश् चाग्नि᳓श् च वि᳓श्वम् अन्तः᳓ समा᳓हितम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -163,14 +163,14 @@ The Residue of Sacrifice containeth name, and from, and world: Indra and Agni an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/02_uchChiShTe_dyAvApRthivI.md">
-<details open><summary><h3>०२ उच्छिष्टे द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उच्छिष्टे द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In the remnant heaven-and-earth, all existence is set together; in  
 the remnant the waters, the ocean, the moon, the wind is set.
 
-##### Notes
+###### Notes
 Ppp. combines at the end *vātā ”hitaḥ*.
 </details>
 
@@ -179,10 +179,10 @@ Ppp. combines at the end *vātā ”hitaḥ*.
 The Residue of Sacrifice holdeth Earth, Heaven, and all that is: The Residue of Sacrifice holdeth sea, waters, Moon, and Wind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छि॑ष्टे॒ द्यावा॑पृथि॒वी विश्वं॑ भू॒तं स॒माहि॑तम्।  
-आपः॑ समु॒द्र उच्छि॑ष्टे च॒न्द्रमा॒ वात॒ आहि॑तः ॥
+उ᳓च्छिष्टे द्या᳓वापृथिवी᳓ वि᳓श्वं भूतं᳓ समा᳓हितम् ।  
+आ᳓पः समुद्र᳓ उ᳓च्छिष्टे चन्द्र᳓मा वा᳓त आ᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -244,16 +244,16 @@ The Residue of Sacrifice holdeth Earth, Heaven, and all that is: The Residue of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/03_sannuchChiShTe_asaMshchobhau.md">
-<details open><summary><h3>०३ सन्नुच्छिष्टे असंश्चोभौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सन्नुच्छिष्टे असंश्चोभौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In the remnant \[are\] the being one and the non-being one, both,  
 death, vigor, Prajāpati; they of the world (*lāukyá*) are supported  
 (*ā-yat*) on the remnant, both *vrá* and *drá;* also fortune (*śrī́*) in  
 me.
 
-##### Notes
+###### Notes
 Ppp. reads *‘saṅś;* ⌊for *asaṅś*⌋ in **a**; in **d**, where we should  
 welcome its aid in making sense, it is corrupt, reading  
 *pṛścadṛścāvṛścīr mayi;* it also combines *ucchiṣṭā ”yattās* in **c**.  
@@ -268,10 +268,10 @@ The comm. has *āhitās* again instead of *āyattās* in **c**; he supplies
 Real, non-real, both are there, Prajapati, and Death, and strength: Thereon depend the worldly ones: in me are glory Dra and Vra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सन्नुच्छि॑ष्टे॒ असं॑श्चो॒भौ मृ॒त्युर्वाजः॑ प्र॒जाप॑तिः।  
-लौ॒क्या उच्छि॑ष्ट॒ आय॑त्ता॒ व्रश्च॒ द्रश्चापि॒ श्रीर्मयि॑ ॥
+स᳓न्न् उ᳓च्छिष्टे अ᳓संश् च उभौ᳓ मृत्यु᳓र् वा᳓जः प्रजा᳓पतिः ।  
+लैक्या᳓ उ᳓च्छिष्ट आ᳓यत्ता व्र᳓श् च द्र᳓श् चा᳓पि श्री᳓र् म᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -340,15 +340,15 @@ Real, non-real, both are there, Prajapati, and Death, and strength: Thereon depe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/04_dRDho_dRMhasthiro.md">
-<details open><summary><h3>०४ दृढो दृंहस्थिरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ दृढो दृंहस्थिरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Being fixed, fix thou, being stanch, *nyá*, the *bráhman*, the ten  
 all-creators; as the wheel on all sides of the nave, the divinities  
 \[are\] set (*śritá*) in the remnant.
 
-##### Notes
+###### Notes
 Ppp. gives no variant in **a**; at the end it has *devatā hitāḥ* (i.e.  
 *”hitāḥ?*). SPP., against the authority of all the *pada*-mss., combines  
 *dṛṅhasthiras* into one word, merely because the comm. so explains it  
@@ -362,10 +362,10 @@ which gives us no help.
 The firm, the fast, the strong, the hard, Brahma, the All-creating Ten. Gods, as a wheel about the nave, are fixed all round the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृ॒ढो दृं॑हस्थि॒रो न्यो ब्रह्म॑ विश्व॒सृजो॒ दश॑।  
-नाभि॑मिव स॒र्वत॑श्च॒क्रमुच्छि॑ष्टे दे॒वताः॑ श्रि॒ताः ॥
+दृढो᳓ दृंहस्थिरो᳓ न्यो᳓ ब्र᳓ह्म विश्वसृ᳓जः द᳓श ।  
+ना᳓भिम् इव सर्व᳓तः चक्र᳓म् उ᳓च्छिष्टे देव᳓तास् श्रिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -428,17 +428,17 @@ The firm, the fast, the strong, the hard, Brahma, the All-creating Ten. Gods, as
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/05_RksAma_yajuruchChiShTa.md">
-<details open><summary><h3>०५ ऋक्साम यजुरुच्छिष्ट ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ऋक्साम यजुरुच्छिष्ट ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The verse (*ṛ́c*), the chant (*sā́man*), the formula (*yájus*) \[are\]  
 in the remnant, \[also\] the song (*udgīthá*), the introductory praise  
 (*prástuta*),the praise (*stutá*); the sound *hing* \[is\] in the  
 remnant, the tone (*svára*), and the ring (? *meḍí*) of the chant; that  
 in me.
 
-##### Notes
+###### Notes
 The comm. gives alternative explanations of *svára* and *meḍí*, showing  
 that their technical meaning was doubtful to him, as to us. Ppp. has for  
 **b** *udgītaṣ prastutaṁ sthitam;* in **d** it has *mīḍhus* for *meḍis*.  
@@ -450,10 +450,10 @@ that their technical meaning was doubtful to him, as to us. Ppp. has for
 Verse, Song, and Sacrificial Text, chanting, the prelude, and the laud, The hum is in the Residue, the tone, the murmur of the psalm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋक्साम॒ यजु॒रुच्छि॑ष्ट उद्गी॒थः प्रस्तु॑तं स्तु॒तम्।  
-हि॑ङ्का॒र उच्छि॑ष्टे॒ स्वरः॒ साम्नो॑ मे॒डिश्च॒ तन्मयि॑ ॥
+ऋ᳓क् सा᳓म य᳓जुर् उ᳓च्छिष्ट उद्गीथः᳓ प्र᳓स्तुतम् स्तुत᳓म् ।  
+हिङ्कार᳓ उ᳓च्छिष्टे स्व᳓रः सा᳓म्नो मेदि᳓श् च त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -549,16 +549,16 @@ Verse, Song, and Sacrificial Text, chanting, the prelude, and the laud, The hum 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/06_aindrAgnaM_pAvamAnam.md">
-<details open><summary><h3>०६ ऐन्द्राग्नं पावमानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ऐन्द्राग्नं पावमानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. That relating to Indra-and-Agni, that to the purifying \[Soma\]  
 (*pāvamāná*), the great-named ones (f., *mahā́nāmnīs*), the great  
 ceremony (*makāvratá*)—within the remnant are \[all\] the members of the  
 sacrifice, like an embryo within a mother.
 
-##### Notes
+###### Notes
 The *āindrāgna* and *pāvamāna* are explained by the comm. as two  
 *sāmans;* for the *mahānāmnīs* he refers to Āit. Ār. iv. 1.
 </details>
@@ -568,10 +568,10 @@ The *āindrāgna* and *pāvamāna* are explained by the comm. as two
 Within the Residue, like babes unborn, the parts of sacrifice, Aindragne Pavamana lie. Mahanamni, Mahavrata.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐ॒न्द्रा॒ग्नं पा॑वमा॒नं म॒हाना॑म्नीर्महाव्र॒तम्।  
-उच्छि॑ष्टे य॒ज्ञस्याङ्गा॑न्य॒न्तर्गर्भ॑ इव मा॒तरि॑ ॥
+ऐन्द्राग्नं᳓ पावमानं᳓ महा᳓नाम्नीर् महाव्रत᳓म् ।  
+उ᳓च्छिष्टे यज्ञ᳓स्या᳓ङ्गान्य् अन्त᳓र् ग᳓र्भ इव मात᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -632,16 +632,16 @@ Within the Residue, like babes unborn, the parts of sacrifice, Aindragne Pavaman
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/07_rAjasUyaM_vAjapeyamagniShTomastadadhvaraH.md">
-<details open><summary><h3>०७ राजसूयं वाजपेयमग्निष्टोमस्तदध्वरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ राजसूयं वाजपेयमग्निष्टोमस्तदध्वरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The *rājasūya* (royal consecration), the *vājapéya* (vigor-drinking),  
 the *agniṣṭomá* (fire-praise), then the sacrifice (*adhvará*), the  
 *arká* and *aśvamedhá* (horse-sacrifice) \[are\] in the remnant, the one  
 having a living *barhís*, most intoxicating.
 
-##### Notes
+###### Notes
 Ppp. has in **b** the preferable reading *tato ‘dhvaraḥ*.
 </details>
 
@@ -650,10 +650,10 @@ Ppp. has in **b** the preferable reading *tato ‘dhvaraḥ*.
 The Vajapeya, Royal Rite, the Agnishoma and its forms, Hymns, joyfullest with living grass the Asvamedha, are therein,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॑ज॒सूयं॑ वाज॒पेय॑मग्निष्टो॒मस्तद॑ध्व॒रः।  
-अ॑र्काश्वमे॒धावुच्छि॑ष्टे जी॒वब॑र्हिर्म॒दिन्त॑मः ॥
+राजसू᳓यं वाजपे᳓यम् अग्निष्टोमः᳓ त᳓द् अध्वरः᳓ ।  
+अर्काश्वमेधा᳓व् उ᳓च्छिष्टे जीव᳓बर्हिर् मदि᳓न्तमः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -736,16 +736,16 @@ The Vajapeya, Royal Rite, the Agnishoma and its forms, Hymns, joyfullest with li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/08_agnyAdheyamatho_dIxA.md">
-<details open><summary><h3>०८ अग्न्याधेयमथो दीक्षा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अग्न्याधेयमथो दीक्षा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The establishing of a fire, also the consecration, the  
 desire-fulfiller, together with the meter (*chándas*); the removed (?  
 *útsanna*) sacrifices, the sacrificial sessions (*sattrá*), are set  
 together in the remnant.
 
-##### Notes
+###### Notes
 All the *pada*-mss. read in **b** *kāma॰práḥ: chándasā:*, but no  
 *saṁhitā*-ms. gives correspondingly *kāmapráś chán-* they vary between  
 *-prá chán-* (thus the majority) and *-práḥ chán-* (including our I.K.);  
@@ -760,10 +760,10 @@ knowledge.
 Diksha and Agnyadheya rite that sates the wish, with magic- hymn, Suspended rites, long sessions, are contained within the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्न्या॒धेय॒मथो॑ दी॒क्षा का॑म॒प्रश्छन्द॑सा स॒ह।  
-उत्स॑न्ना य॒ज्ञाः स॒त्राण्युच्छि॒ष्टेऽधि॑ स॒माहि॑ताः ॥
+अग्न्याधे᳓यम् अ᳓थो दीक्षा᳓ कामप्र᳓श् छ᳓न्दसा सह᳓ ।  
+उ᳓त्सन्ना यज्ञाः᳓ सत्रा᳓ण्य् उ᳓च्छिष्टे᳓ ऽधि समा᳓हिताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -834,16 +834,16 @@ Diksha and Agnyadheya rite that sates the wish, with magic- hymn, Suspended rite
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/09_agnihotraM_cha.md">
-<details open><summary><h3>०९ अग्निहोत्रं च ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अग्निहोत्रं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Both the fire-offering (*agnihotrá*) and faith, the  
 *váshaṭ*-exclamation, the vow (*vratá*), penance, the sacrificial gift  
 (*dákṣiṇā*), what is offered (*iṣṭá*) and what is bestowed (*pūrtá*)—are  
 set together in the remnant.
 
-##### Notes
+###### Notes
   
   
   
@@ -859,10 +859,10 @@ vāpīkūpataṭākadevāyatanārāmādinirmāṇam*.
 Faith fire-oblation, fervent zeal, service, and sacrificial cry, Guerdon, good works and their reward, are stored within the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ग्निहो॒त्रं च॑ श्र॒द्धा च॑ वषट्का॒रो व्र॒तं तपः॑।  
-दक्षि॑णे॒ष्टं पू॒र्तं चोच्छि॒ष्टेऽधि॑ स॒माहि॑ताः ॥
+अग्निहोत्रं᳓ च श्रद्धा᳓ च वषट्कारो᳓ व्रतं᳓ त᳓पः ।  
+द᳓क्षिणेष्टं᳓ पूर्तं᳓ चो᳓च्छिष्टे᳓ ऽधि समा᳓हिताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -927,16 +927,16 @@ Faith fire-oblation, fervent zeal, service, and sacrificial cry, Guerdon, good w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/10_ekarAtro_dvirAtraH.md">
-<details open><summary><h3>१० एकरात्रो द्विरात्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० एकरात्रो द्विरात्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The one-night \[sacrifice\], the two-night, the same-day-purchase  
 (*sadyaḥkrī́*), the purchasable (? *prakrī́*), the praiseworthy  
 (*ukthyà*)—\[it\] is woven, deposited, in the remnant; the minute things  
 of the sacrifice, by wisdom.
 
-##### Notes
+###### Notes
 Ppp. betters the grammar of the last half-verse by reading for **d**  
 *yajñasyā ’no nu vidyayā*. The comm. reads in **b** *sadyaskrīḥ;*  
 *sadyaḥkrī* is especially prescribed by Prāt. ii. 62.
@@ -947,10 +947,10 @@ Ppp. betters the grammar of the last half-verse by reading for **d**
 Sacrifice of one night, or two, Sadyaskri, Ukthya, and Prakri, Call, deep-toned summons are therein, fine parts, through lore, of sacrifice,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑करा॒त्रो द्वि॑रा॒त्रः स॑द्यः॒क्रीः प्र॒क्रीरु॒क्थ्यः᳡।  
-ओतं॒ निहि॑त॒मुच्छि॑ष्टे य॒ज्ञस्या॒णूनि॑ वि॒द्यया॑ ॥
+एकरात्रो᳓ द्विरात्रः᳓ सद्यःक्रीः᳓ प्रक्री᳓र् उक्थ्यः᳙ ।  
+ओ᳓तं नि᳓हितम् उ᳓च्छिष्टे यज्ञ᳓स्याणू᳓नि विद्य᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1038,16 +1038,16 @@ Sacrifice of one night, or two, Sadyaskri, Ukthya, and Prakri, Call, deep-toned 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/11_chatUrAtraH_pancharAtraH.md">
-<details open><summary><h3>११ चतूरात्रः पञ्चरात्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ चतूरात्रः पञ्चरात्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The four-night \[sacrifice\], the five-night, and the six-night, of  
 both kinds, together, the one of sixteen (*ṣoḍaśín*), and the  
 seven-night—from the remnant were born all the sacrifices that are put  
 in immortality.
 
-##### Notes
+###### Notes
 Ppp. combines *yajñā ’mṛte* near the end. The comm. understands by  
 *ubhayas* in **b** the doubles of the numbers of nights given. *Ṣoḍaśin*  
 is the subject of Prāt. iv. 51, and *catūrātra* (p. *catuḥ॰rātraḥ*) of  
@@ -1059,10 +1059,10 @@ Prāt. iv. 80.
 Sacrifice of four nights, of five, of six nights, day and night conjoined, Shodai, seven-night sacrifice, all these sprang from the Residue, these which the Immortal One contains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतूरा॒त्रः प॑ञ्चरा॒त्रः ष॑ड्रा॒त्रश्चो॒भयः॑ स॒ह।  
-षो॑ड॒शी स॑प्तरा॒त्रश्चोच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॒ ये य॒ज्ञा अ॒मृते॑ हि॒ताः ॥
+चतूरात्रः᳓ पञ्चरात्रः᳓ षड्रात्र᳓श् चोभ᳓यः सह᳓ ।  
+षोडशी᳓ सप्तरात्र᳓श् चो᳓च्छिष्टाज् जज्ञिरे स᳓र्वे ये᳓ यज्ञा᳓ अमृ᳓ते हिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1129,16 +1129,16 @@ Sacrifice of four nights, of five, of six nights, day and night conjoined, Shoda
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/12_pratIhAro_nidhanam.md">
-<details open><summary><h3>१२ प्रतीहारो निधनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ प्रतीहारो निधनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The response (*pratīhārá*), the conclusion (*nidhánd*), both the  
 all-conquering and the on-conquering (*abhijít*) one, the same-day and  
 overnight ones \[are\] in the remnant, the twelve-day one: also that in  
 me.
 
-##### Notes
+###### Notes
 Ppp. has at the beginning *pratihāro*. ⌊The comm. joins the "also" to  
 what precedes and says that "that in me" (supply *bhavatu*) is to be  
 understood as a prayer: cf. vss. 5, 14.⌋
@@ -1149,10 +1149,10 @@ understood as a prayer: cf. vss. 5, 14.⌋
 Pratihara and Nidhanam, the Visvajit, the Abhijit, The two Sahnatiratras and Twelve-day rite are stored therein.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑तीहा॒रो नि॒धनं॑ विश्व॒जिच्चा॑भि॒जिच्च॒ यः।  
-सा॑ह्नातिरा॒त्रावुच्छि॑ष्टे द्वादशा॒होऽपि॒ तन्मयि॑ ॥
+प्रतीहारो᳓ निध᳓नं विश्वजि᳓च् चाभिजि᳓च् च यः᳓ ।  
+साह्नातिरात्रा᳓व् उ᳓च्छिष्टे द्वादशाहो᳓ ऽपि त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1243,15 +1243,15 @@ Pratihara and Nidhanam, the Visvajit, the Abhijit, The two Sahnatiratras and Twe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/13_sUnRtA_sannatiH.md">
-<details open><summary><h3>१३ सूनृता सन्नतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ सूनृता सन्नतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Pleasantness, compliance (*sáṁnati*), comfort (*kṣéma*), custom (?  
 *svadhā́*), refreshment, immortality, power—in the remnant all occurring  
 (*pratyáñc*) desires are satisfied with desire.
 
-##### Notes
+###### Notes
 Ppp. reads at the end *tṛmpanti*. Most of the *pada*-mss. and many of  
 the *saṁhitā*-mss. read simply *kṣéma* in **a** (including our  
 Bp.O.D.R.K.Kp.).
@@ -1262,10 +1262,10 @@ Bp.O.D.R.K.Kp.).
 Pleasantness, reverence, peace, and power, strength, vigour, immortality All forward wishes are with love satisfied in the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒नृता॒ संन॑तिः॒ क्षेमः॑ स्व॒धोर्जामृतं॒ सहः॑।  
-उच्छि॑ष्टे॒ सर्वे॑ प्र॒त्यञ्चः॒ कामाः॒ कामे॑न तातृपुः ॥
+सूनृ᳓ता स᳓म्नतिः क्षे᳓मः स्वधो᳓र्जा᳓मृ᳓तं स᳓हः ।  
+उ᳓च्छिष्टे स᳓र्वे प्रत्य᳓ञ्चः का᳓माः का᳓मेन ततृपुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1329,14 +1329,14 @@ Pleasantness, reverence, peace, and power, strength, vigour, immortality All for
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/14_nava_bhUmIH.md">
-<details open><summary><h3>१४ नव भूमीः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ नव भूमीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. The nine earths, oceans, skies, are set (*śritá*) in the remnant;  
 the sun shines in the remnant; day-and-night: also that in me.
 
-##### Notes
+###### Notes
 The *pada*-mss. in general read simply *śritā́* (or *śṛtā́*) in **b**. Two  
 or three mss. (including our O.) read *‘pi* in **d**. Ppp. reads in **a,  
 b** *bhūmyāṁ samudrasyo ’chiṣṭe*, and has *ca* for *api* in **d**. ⌊The  
@@ -1348,10 +1348,10 @@ comm. treats the last words of the vs. as under vs. 12.⌋
 Nine several oceans, earths, and skies are set within, the Residue, Bright shines the Sun therein, in me, the Residue, are Day and Night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नव॒ भूमीः॑ समु॒द्रा उच्छि॑ष्टेऽधि॑ श्रि॒ता दिवः॑।  
-आ॒ सूर्यो॑ भा॒त्युच्छि॑ष्टेऽहोरा॒त्रे अपि॒ तन्मयि॑ ॥
+न᳓व भू᳓मीः समुद्रा᳓ उ᳓च्छिस्टे अ᳓धि श्रिता᳓ दि᳓वः ।  
+आ᳓ सू᳓र्यो भात्य् उ᳓च्छिष्टे ऽहोरात्रे᳓ अ᳓पि त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1447,15 +1447,15 @@ Nine several oceans, earths, and skies are set within, the Residue, Bright shine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/15_upahavyaM_viShUvantam.md">
-<details open><summary><h3>१५ उपहव्यं विषूवन्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ उपहव्यं विषूवन्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The added oblation (*upahávya*), the dividing \[day\], and the  
 sacrifices that are put in secret, the remnant bears, bearer of all,  
 father of the generator.
 
-##### Notes
+###### Notes
 Ppp. reads *divi śrutaḥ* ⌊intending *śritāḥ?*⌋ for *guhā hitāḥ* in  
 **b**. The mss. are divided between *upahávyam* and *upahavyám;* the  
 latter is read by our B.W.O.s.m.D.R.T.; and K. has *-havyàm*.
@@ -1466,10 +1466,10 @@ latter is read by our B.W.O.s.m.D.R.T.; and K. has *-havyàm*.
 The Residue the Father's sire, who bears this universe, supports Vishuvan, Upahavya, and all worship offered secretly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒हव्यं॑ विषू॒वन्तं॒ ये च॑ य॒ज्ञा गुहा॑ हि॒ताः।  
-बिभ॑र्ति भ॒र्ता विश्व॒स्योच्छि॑ष्टो जनि॒तुः पि॒ता ॥
+उपह᳓व्यं विषूव᳓न्तं ये᳓ च यज्ञा᳓ गु᳓हा हिताः᳓ ।  
+बि᳓भर्ति भर्ता᳓ वि᳓श्वस्यो᳓च्छिष्टो जनितुः᳓ पिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1533,15 +1533,15 @@ The Residue the Father's sire, who bears this universe, supports Vishuvan, Upaha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/16_pitA_janituruchChiShTo-soH.md">
-<details open><summary><h3>१६ पिता जनितुरुच्छिष्टोऽसोः ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ पिता जनितुरुच्छिष्टोऽसोः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The remnant, father of the generator, of breath (*ásu*) the  
 grandson, grandfather—he dwells, ruler of all, an overpowering (?  
 *atighnyà*) bull upon the earth.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *‘sāu putraś ca*, which, without the *ca*, is an  
 acceptable improvement.
 </details>
@@ -1551,10 +1551,10 @@ acceptable improvement.
 The Father's sire, the Residue, grandson of Spirit, primal Sire, Lord of the universe, the Bull, dwells on the earth victorious.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒ता ज॑नि॒तुरुच्छि॒ष्टोऽसोः॒ पौत्रः॑ पिताम॒हः।  
-स क्षि॑यति॒ विश्व॒स्येशा॑नो॒ वृषा॒ भूम्या॑मति॒घ्न्यः᳡ ॥
+पिता᳓ जनितु᳓र् उ᳓च्छिस्टो᳓ ऽसोः पौ᳓त्रः पितामहः᳓ ।  
+स᳓ क्षियति वि᳓श्वस्ये᳓शानो वृ᳓षा भू᳓म्याम् अतिघ्न्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1645,15 +1645,15 @@ The Father's sire, the Residue, grandson of Spirit, primal Sire, Lord of the uni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/17_RtaM_satyam.md">
-<details open><summary><h3>१७ ऋतं सत्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ऋतं सत्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Righteousness, truth, penance, kingship, toil, and virtue  
 (*dhárma*) and deed (*kárman*), being (*bhūtá*), what will be, \[is\] in  
 the remnant; heroism, fortune (*lakṣmī́*), strength in strength.
 
-##### Notes
+###### Notes
 Ppp. has *dīkṣā* for *rāṣṭram* in **a**: a better reading. The comm.  
 explains *ṛta* here by *manasā yathārthasaṁkalpanam* 'right conception';  
 *bale* at the end he makes = *balavati tasminn ucchiṣṭe*.
@@ -1664,10 +1664,10 @@ explains *ṛta* here by *manasā yathārthasaṁkalpanam* 'right conception';
 Right, truth, dominion, fervent zeal, toil, duty, action, future, past, Valour; prosperity, and strength dwell in the Residue in strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तं स॒त्यं तपो॑ रा॒ष्ट्रं श्रमो॒ धर्म॑श्च॒ कर्म॑ च।  
-भू॒तं भ॑वि॒ष्यदुच्छि॑ष्टे वी॒र्यं᳡ ल॒क्ष्मीर्बलं॒ बले॑ ॥
+ऋतं᳓ सत्यं᳓ त᳓पो रास्ट्रं᳓ श्र᳓मो ध᳓र्मश् च क᳓र्म च ।  
+भूतं᳓ भविष्य᳓द् उ᳓च्छिष्टे वीर्यं᳙ लक्ष्मी᳓र् ब᳓लं ब᳓ले ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1764,15 +1764,15 @@ Right, truth, dominion, fervent zeal, toil, duty, action, future, past, Valour; 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/18_samRddhiroja_AkUtiH.md">
-<details open><summary><h3>१८ समृद्धिरोज आकूतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ समृद्धिरोज आकूतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Success, force, design, dominion, kingship, the six wide  
 \[quarters\], the year \[is\] in the remnant, *íḍā*, the orders  
 (*prāiṣá*), the dips (*gráha*), the oblation.
 
-##### Notes
+###### Notes
 Ppp. combines *ojā ”hūtiḥ* in **a**. ⌊W. interlines 'potions' as an  
 alternative for 'dips.'⌋
 </details>
@@ -1782,10 +1782,10 @@ alternative for 'dips.'⌋
 Welfare, resolve and energy, the six expanses, kingship, sway, Prayer, and direction, and the year, oblation, planets, are there- in;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समृ॑द्धि॒रोज॒ आकू॑तिः क्ष॒त्रं रा॒ष्ट्रं षडु॒र्व्यः᳡।  
-सं॑वत्स॒रोऽध्युच्छि॑ष्ट॒ इडा॑ प्रै॒षा ग्रहा॑ ह॒विः ॥
+स᳓मृद्धिर् ओ᳓ज आ᳓कुतिः क्षत्रं᳓ राष्ट्रं᳓ ष᳓ड् उर्व्यः᳙ ।  
+संवत्सरो᳓ ऽध्य् उ᳓च्छिस्त इ᳓डा प्रैषा᳓ ग्र᳓हा हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1880,16 +1880,16 @@ Welfare, resolve and energy, the six expanses, kingship, sway, Prayer, and direc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/19_chaturhotAra_ApriyashchAturmAsyAni.md">
-<details open><summary><h3>१९ चतुर्होतार आप्रियश्चातुर्मास्यानि ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ चतुर्होतार आप्रियश्चातुर्मास्यानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. The four-priest (*cátur-hotṛ*) \[sacrifices\], the *āprī́s*, the  
 seasonal \[oblations\], the *nivíds*—in the remnant \[are\] the  
 sacrifices, the invocations, the victim-offerings (*paśubandhá*), then  
 the offerings (*íṣṭi*).
 
-##### Notes
+###### Notes
 Tádiṣṭayaḥ at the end in our edition is a misprint for *tád íṣṭayaḥ*.
 </details>
 
@@ -1898,10 +1898,10 @@ Tádiṣṭayaḥ at the end in our edition is a misprint for *tád íṣṭaya�
 And the four Hotars, Apri hymns, the Nivids, and Four- monthly rites, Oblations, sacrifices, and animal offerings, and their forms.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतु॑र्होतार आ॒प्रिय॑श्चातुर्मा॒स्यानि॑ नी॒विदः॑।  
-उच्छि॑ष्टे य॒ज्ञा होत्राः॑ पशुब॒न्धास्तदिष्ट॑यः ॥
+च᳓तुर्होतार आप्रि᳓यश् चातुर्मास्या᳓नि नीवि᳓दः ।  
+उ᳓च्छिष्टे यज्ञाः᳓ हो᳓त्राः पशुबन्धा᳓स् त᳓द् इ᳓ष्टयः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1987,15 +1987,15 @@ And the four Hotars, Apri hymns, the Nivids, and Four- monthly rites, Oblations,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/20_ardhamAsAshcha_mAsAshchArtavA.md">
-<details open><summary><h3>२० अर्धमासाश्च मासाश्चार्तवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अर्धमासाश्च मासाश्चार्तवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Both the half-months and the months, the year-divisions (*ārtavá*)  
 with the seasons; in the remnant \[are\] the noisy waters, the thunder,  
 the great sound (? *śrúti*).
 
-##### Notes
+###### Notes
 The comm. reads *śuci* in **d**, so we lack his conjecture as to the  
 meaning of *śruti*.
 </details>
@@ -2005,10 +2005,10 @@ meaning of *śruti*.
 Months, half-months, sections of the year, seasons are in the Residue, The waters resonant afar, the thunder, and the mighty noise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्धमा॒साश्च॒ मासा॑श्चार्त॒वा ऋ॒तुभिः॑ स॒ह।  
-उच्छि॑ष्टे घो॒षिणी॒रापः॑ स्तनयि॒त्नुः श्रुति॑र्म॒ही ॥
+अर्धमासा᳓श् च मा᳓साश् चार्तवा᳓ ऋतु᳓भिः सह᳓ ।  
+उ᳓च्छिष्टे घोषि᳓णीर् आ᳓पः स्तनयित्नुः᳓ श्रु᳓तिर् मही᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2099,14 +2099,14 @@ Months, half-months, sections of the year, seasons are in the Residue, The water
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/21_sharkarAH_sikatA.md">
-<details open><summary><h3>२१ शर्कराः सिकता ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ शर्कराः सिकता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Pebbles, gravel, stones, herbs, plants, grasses, clouds, lightnings,  
 rain—in the remnant \[are they\] set together, set.
 
-##### Notes
+###### Notes
 Ppp. combines *sikatā ’śm-* in **a**. ⌊Read *oṣadhīr?*⌋
 </details>
 
@@ -2115,10 +2115,10 @@ Ppp. combines *sikatā ’śm-* in **a**. ⌊Read *oṣadhīr?*⌋
 Pebbles, sand, stones, and herbs, and plants, and grass are in the Residue, Closely embraced and laid therein are lightnings and the clouds and rain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्क॑राः॒ सिक॑ता॒ अश्मा॑न॒ ओष॑धयो वी॒रुध॒स्तृणा॑।  
-अ॒भ्राणि॑ वि॒द्युतो॑ व॒र्षमुच्छि॑ष्टे॒ संश्रि॑ता श्रि॒ता ॥
+श᳓र्कराः सि᳓कता अ᳓श्मान ओ᳓षधयो वीरु᳓धस् तृ᳓णा ।  
+अभ्रा᳓णि विद्यु᳓तो वर्ष᳓म् उ᳓च्छिष्टे सं᳓श्रिता श्रिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2181,15 +2181,15 @@ Pebbles, sand, stones, and herbs, and plants, and grass are in the Residue, Clos
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/22_rAddhiH_prAptiH.md">
-<details open><summary><h3>२२ राद्धिः प्राप्तिः ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ राद्धिः प्राप्तिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Success (*rā́ddhi*), attainment, obtainment, permeation, greatness,  
 prosperity ⌊*edhatú*⌋—in the remnant over-attainment and growth  
 (*bhū́ti*) \[is\] put in, put down, put.
 
-##### Notes
+###### Notes
 Several of our mss. (P.M.W.I.O.) accent *vyā́pti* in **b**. All the mss.  
 save one or two (including our B.) leave *edhatuḥ* unaccented, as if it  
 were taken for a 3d dual perfect; both editions read *edhatúḥ*. The  
@@ -2202,10 +2202,10 @@ three words of **d** singular⌋.
 Gain, acquisition, and success, fulness, complete prosperity. Great gain and wealth, are laid, concealed and treasured, in the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-राद्धिः॒ प्राप्तिः॒ समा॑प्ति॒र्व्या᳡प्ति॒र्मह॑ एध॒तुः।  
-अत्या॑प्ति॒रुच्छि॑ष्टे॒ भूति॒श्चाहि॑ता॒ निहि॑ता हि॒ता ॥
+रा᳓द्धिः प्रा᳓प्तिः स᳓माप्तिर् व्या᳙प्तिर् म᳓ह एधतुः᳓ ।  
+अ᳓त्याप्तिर् उ᳓च्छिष्टे भू᳓तिश् चा᳓हिता नि᳓हिता हिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2269,14 +2269,14 @@ Gain, acquisition, and success, fulness, complete prosperity. Great gain and wea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/23_yachcha_prANati.md">
-<details open><summary><h3>२३ यच्च प्राणति ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यच्च प्राणति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Both what breathes with breath and what sees with sight: from the  
 remnant were born all the gods in heaven, heaven-resorters.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2284,10 +2284,10 @@ remnant were born all the gods in heaven, heaven-resorters.
 All things that breathe the breath of life, all creatures that have eyes to see, All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्च॑ प्रा॒णति॑ प्रा॒णेन॒ यच्च॒ पश्य॑ति॒ चक्षु॑षा।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+य᳓च् च प्राण᳓ति प्राणे᳓न य᳓च् च प᳓श्यति च᳓क्षुषा ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2352,15 +2352,15 @@ All things that breathe the breath of life, all creatures that have eyes to see,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/24_RchaH_sAmAni.md">
-<details open><summary><h3>२४ ऋचः सामानि ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ ऋचः सामानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. The verses (*ṛ́c*), the chants, the meters, the ancient (*purāṇá*),  
 together with the formula (*yájus*): from the remnant were born etc.  
 etc.
 
-##### Notes
+###### Notes
 Ppp. reads, for *ṛcaḥ sāmāni, ṛgyajussāmāni*, and also prefixes to the  
 verse our 27 **a, b** (combining *devāṣ pit-*).
 </details>
@@ -2370,10 +2370,10 @@ verse our 27 **a, b** (combining *devāṣ pit-*).
 Verses, and Songs, and magic hymns, Purana, sacrificial text. All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋचः॒ सामा॑नि॒ च्छन्दां॑सि पुरा॒णं यजु॑षा स॒ह।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+ऋ᳓चः सा᳓मानि छ᳓न्दांसि पुराणं᳓ य᳓जुषा सह᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2436,14 +2436,14 @@ Verses, and Songs, and magic hymns, Purana, sacrificial text. All the celestial 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/25_prANApAnau_chaxuH.md">
-<details open><summary><h3>२५ प्राणापानौ चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ प्राणापानौ चक्षुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Breath-and-expiration, sight, hearing, indestructibleness and  
 destruction: from the remnant etc. etc.
 
-##### Notes
+###### Notes
 The first half-verse is found below as 8. 4 **a, b**, 26 **a, b**. The  
 verse, as noted above, is wanting in Ppp.
 </details>
@@ -2453,10 +2453,10 @@ verse, as noted above, is wanting in Ppp.
 Inbreath and outbreath, eye and ear, decay and freedom from decay, All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+प्राणापानौ᳓ च᳓क्षुः श्रो᳓त्रम् अ᳓क्षितिश् च क्षि᳓तिश् च या᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2521,14 +2521,14 @@ Inbreath and outbreath, eye and ear, decay and freedom from decay, All the celes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/26_AnandA_modAH.md">
-<details open><summary><h3>२६ आनन्दा मोदाः ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ आनन्दा मोदाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Delights, joys, enjoyments, and they that enjoy enjoyments—from the  
 remnant etc. etc.
 
-##### Notes
+###### Notes
   
   
   
@@ -2543,10 +2543,10 @@ there should be a space between *módāḥ* and *pra-*.⌋
 All pleasures and enjoyments, all delights and rapturous ecsta- sies, All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑न॒न्दा मोदाः॑ प्र॒मुदो॑ऽभिमोद॒मुद॑श्च॒ ये।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+आनन्दा᳓ मो᳓दाः प्रमु᳓दो ऽभिमोदमु᳓दश् च ये᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2609,14 +2609,14 @@ All pleasures and enjoyments, all delights and rapturous ecsta- sies, All the ce
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/007_uchChiShTa_brahma-sUktam/27_devAH_pitaro.md">
-<details open><summary><h3>२७ देवाः पितरो ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ देवाः पितरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. The gods, the Fathers, human beings, and they that are  
 Gandharvas-and-Apsarases: from the remnant etc. etc.
 
-##### Notes
+###### Notes
 ⌊The quoted Anukr. says "*uchiṣṭe*."⌋
 </details>
 
@@ -2625,10 +2625,10 @@ Gandharvas-and-Apsarases: from the remnant etc. etc.
 The Deities, the Fathers, men, Gandharvas, and Apsarases. All the celestial Gods whose home is heaven sprang from the Residue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाः पि॒तरो॑ मनु॒ष्या᳡ गन्धर्वाप्स॒रस॑श्च॒ ये।  
-उच्छि॑ष्टाज्जज्ञिरे॒ सर्वे॑ दि॒वि दे॒वा दि॑वि॒श्रितः॑ ॥
+देवाः᳓ पित᳓रो मनुष्या᳙ गन्धर्वाप्सर᳓सश् च ये᳓ ।  
+उ᳓च्छिष्टाज् जज्ञिरे स᳓र्वे दिवि᳓ देवा᳓ दिविश्रि᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

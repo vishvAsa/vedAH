@@ -46,7 +46,7 @@ A charm to ensure victory in battle
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/178/01_tyamU_Shu.md">
-<details open><summary><h3>०१ त्यमू षु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ त्यमू षु ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - तार्क्ष्यः
@@ -128,10 +128,10 @@ tā́rkṣyam ← tā́rkṣya- (nominal stem)
 अरि॑ष्टनेमिं पृत॒नाज॑मा॒शुं स्व॒स्तये॒ तार्क्ष्य॑मि॒हा हु॑वेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्यमू॒ षु वा॒जिनं॑ दे॒वजू॑तं॒ सहो॑वानं तरु॒तारं॒ रथा॑नाम्।  
-अरि॑ष्टनेमिं पृतना॒जिमा॒शुं स्व॒स्तये॒ तार्क्ष्य॑मि॒हा हु॑वेम ॥
+त्य᳓म् ऊ षु᳓ वाजि᳓नं देव᳓जूतं स᳓होवानं तरुता᳓रं र᳓थानाम् ।  
+अ᳓रिष्टनेमिं पृतनाजि᳓म् आशुं᳓ स्वस्त᳓ये ता᳓र्क्ष्यम् इहा᳓ हुवेम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -143,7 +143,7 @@ tā́rkṣyam ← tā́rkṣya- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्य᳓म्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वाजि᳓नम्
 - देव᳓-जूतम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
@@ -347,12 +347,12 @@ Jenen Preisrenner, den gottgetriebenen, überlegenen, der die Wagen überholt, d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. We would fain call hither for \[our\] welfare Tārkshya, this  
 vigorous, god-quickened, powerful overcomer of chariots, ⌊Tārkshya,⌋  
 having uninjured tires, fight-conquering, swift.
 
-##### Notes
+**Notes**
 The verse is RV. x. 178. 1 and SV. i. 332. For our *sáhovānam*, in  
 **b**, RV. reads *sahā́vānam* and SV. *sahovā́nam;* both have *pṛtanā́jam*  
 (undivided in RV. *pada*-text) in **c** instead of *-ājím* (p. *-ā॰jím*)  

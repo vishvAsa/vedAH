@@ -42,7 +42,7 @@ The abduction and restoration of a Brahman's wife
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/01_te_avadanprathamA_brahmakilbiShe_akUpAraH.md">
-<details open><summary><h3>०१ तेऽवदन्प्रथमा ब्रह्मकिल्बिषेऽकूपारः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तेऽवदन्प्रथमा ब्रह्मकिल्बिषेऽकूपारः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -124,10 +124,10 @@ r̥téna ← r̥tá- (nominal stem)
 वी॒ळुह॑रा॒स्तप॑ उ॒ग्रो म॑यो॒भूरापो॑ दे॒वीः प्र॑थम॒जा ऋ॒तेन॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेऽव॒दन्प्र॑थ॒मा ब्र॑ह्मकिल्बि॒षेऽकू॑पारः सलि॒लो मा॑तरिश्वा।  
-वी॒डुह॑रा॒स्तप॑ उ॒ग्रं म॑यो॒भूरापो॑ दे॒वीः प्र॑थम॒जा ऋ॒तस्य॑ ॥
+ते᳓ ऽवद᳓न् प्रथमा᳓ ब्रह्मकिल्बिषे᳓ ऽकूपारः सलिलो᳓ मातरि᳓श्वा ।  
+वीडु᳓हरास् त᳓प उग्रं᳓ मयोभू᳓र् आ᳓पो देवीः᳓ प्रथमजा᳓ ऋत᳓स्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -394,13 +394,13 @@ Diese besprachen sich zuerst über die Versündigung an dem Brahmanen: der flute
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. These spoke first at the offense against the Brahman (*bráhman-*):  
 the boundless sea, Mātariśvan, he of stout rage (*-háras*), formidable  
 fervor, the kindly one, the heavenly waters, first-born of right  
 (*ṛtá*).
 
-##### Notes
+**Notes**
 RV. reads *ugrás* in **c**, and *ṛténa* at the end. Ppp. reads *-haras*  
 and *-bhuvas* in **c**, and *apas* in **d**. The first pāda is properly  
 *jagatī*, though the Anukr. takes no notice of the fact.
@@ -465,7 +465,7 @@ Diese sprachen zuerst, als das Vergehen gegen den Brahmanen ausgeführt war: das
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/02_somo_rAjA.md">
-<details open><summary><h3>०२ सोमो राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सोमो राजा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -553,10 +553,10 @@ nināya ← √nī- (root)
 अ॒न्व॒र्ति॒ता वरु॑णो मि॒त्र आ॑सीद॒ग्निर्होता॑ हस्त॒गृह्या नि॑नाय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॒ राजा॑ प्रथ॒मो ब्र॑ह्मजा॒यां पुनः॒ प्राय॑च्छ॒दहृ॑णीयमानः।  
-अ॑न्वर्ति॒ता वरु॑णो मि॒त्र आ॑सीद॒ग्निर्होता॑ हस्त॒गृह्या नि॑नाय ॥
+सो᳓मो रा᳓जा प्रथमो᳓ ब्रह्मजायां᳓ पु᳓नः प्रा᳓यछद् अ᳓हृणीयमानः ।  
+अन्वर्तिता᳓ व᳓रुणो मित्र᳓ आसीद् अग्नि᳓र् हो᳓ता हस्तगृ᳓ह्या᳓ निनाय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -786,12 +786,12 @@ König Soma gab zuerst ohne Groll des Brahmanen Weib zurück, Varuna und Mitra w
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. King Soma first gave (*pra-yam*) back the Brahman's wife, not bearing  
 enmity; he who went after \[her\] was Varuṇa, Mitra; Agni, invoker,  
 conducted \[her\] hither, seizing her hand.
 
-##### Notes
+**Notes**
 Ppp. reads *mitro ā-* in **c**. *Anvartitár* ⌊*Gram.* §233 a⌋ is  
 doubtful; perhaps 'one who disputes possession': cf. MS. iii. 7. 3 (p.  
 78. 1).
@@ -844,7 +844,7 @@ König Soma gab zuerst die Gattin des Brahmanen zurück, ohne Zürnen, Brautwerb
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/03_hastenaiva_grAhya.md">
-<details open><summary><h3>०३ हस्तेनैव ग्राह्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ हस्तेनैव ग्राह्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -941,10 +941,10 @@ táthā ← táthā (invariable)
 न दू॒ताय॑ प्र॒ह्ये॑ तस्थ ए॒षा तथा॑ रा॒ष्ट्रं गु॑पि॒तं क्ष॒त्रिय॑स्य ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हस्ते॑नै॒व ग्रा॒ह्य॑ आ॒धिर॑स्या ब्रह्मजा॒येति॒ चेदवो॑चत्।  
-न दू॒ताय॑ प्र॒हेया॑ तस्थ ए॒षा तथा॑ रा॒ष्ट्रं गु॑पि॒तं क्ष॒त्रिय॑स्य ॥
+ह᳓स्तेनैव᳓ ग्राह्य᳙ आधि᳓र् अस्या ब्रह्मजाये᳓ति चे᳓द् अ᳓वोचत् ।  
+न᳓ दूता᳓य प्रहे᳓या तस्थ एषा᳓ त᳓था राष्ट्रं᳓ गुपितं᳓ क्षत्रि᳓यस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1220,13 +1220,13 @@ Mit der eigenen Hand muß er ihr Pfand fassen, wenn sie entschieden haben: Dies 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. To be seized by the hand indeed is the pledge (? *ādhí*) of her, if  
 one has said "\[she is\] the Brahman's wife"; she stood not to be sent  
 forth for a messenger: so is made safe (*gupitá*) the kingdom of the  
 Kshatriya.}}
 
-##### Notes
+**Notes**
 The sense of **a** and **c** is obscure; perhaps we ought to read  
 *háste* (or *-tena*) *nāí ’vá* in **a**, 'nothing of hers is to be  
 meddled with, when once she is declared the Brahman's.' The mss. vary  
@@ -1284,16 +1284,16 @@ identicjil meaning; emendation to *dūtyā̀ya* is desirable. Ppp. reads
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/04_yAmAhustArakaiShA_vikeshIti.md">
-<details open><summary><h3>०४ यामाहुस्तारकैषा विकेशीति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यामाहुस्तारकैषा विकेशीति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The misfortune, descending (*ava-pad*) upon the village, of which  
 they say "this is a star with disheveled hair"—as such, the Brahman's  
 wife burns up the kingdom, where hath gone forth a hare (? *śaśá*)  
 accompanied with meteors (*ulkuṣī́*-).
 
-##### Notes
+###### Notes
 That is, such apparent portents are really the woman, that has been  
 misused. A very awkwardly constructed verse. Ppp. reads in **a**  
 *tārakāṁ vik-*, and, in **c**, *tinotu* for *dunoti*. It is, of course,  
@@ -1306,10 +1306,10 @@ Kāuś. 126.
 She whom they call the star with loosened tresses, descending as. misfortune on the village, The Brahman's consort, she disturbs the kingdom where hath appeared the hare with fiery flashing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामा॒हुस्तार॑कै॒षा वि॑के॒शीति॑ दु॒च्छुनां॒ ग्राम॑मव॒पद्य॑मानाम्।  
-सा ब्र॑ह्मजा॒या वि दु॑नोति रा॒ष्ट्रं यत्र॒ प्रापा॑दि श॒श उ॑ल्कु॒षीमा॑न् ॥
+या᳓म् आहु᳓स् ता᳓रकैषा᳓ विकेशी᳓ति दुछु᳓नां ग्रा᳓मम् अवप᳓द्यमानाम् ।  
+सा᳓ ब्रह्मजाया᳓ वि᳓ दुनोति राष्ट्रं᳓ य᳓त्र प्रा᳓पादि शश᳓ उल्कुषी᳓मान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1410,7 +1410,7 @@ She whom they call the star with loosened tresses, descending as. misfortune on 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/05_brahmachArI_charati.md">
-<details open><summary><h3>०५ ब्रह्मचारी चरति ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ब्रह्मचारी चरति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1501,13 +1501,13 @@ sómena ← sóma- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 ब्र॒ह्म॒चा॒री च॑रति॒ वेवि॑ष॒द्विषः॒ स दे॒वानां॑ भव॒त्येक॒मङ्ग॑म् ।  
-तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
+तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒री च॑रति॒ वेवि॑ष॒द्विषः॒ स दे॒वानां॑ भव॒त्येक॒मङ्ग॑म्।  
-तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
+ब्रह्मचारी᳓ चरति वे᳓विषद् वि᳓षः स᳓ देवा᳓नां भवत्य् ए᳓कम् अ᳓ङ्गम् ।  
+ते᳓न जाया᳓म् अ᳓न्व् अविन्दद् बृ᳓हस्प᳓तिः सो᳓मेन नीतां᳓ जुह्व᳙१ं न᳓ देवाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1744,12 +1744,12 @@ Er lebt als Brahmanschüler seine Dienste verrichtend, er wird ein Glied der Gö
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. The Vedic student (*brahmacārin*) goes about serving (*viṣ*) much  
 service; he becomes one limb of the gods; by him Brihaspati discovered  
 the wife, conducted by Soma, like the sacrificial spoon, O gods.
 
-##### Notes
+**Notes**
 In **d** RV. has the doubtless better reading *devā́s*, 'as the gods  
 \[discovered\] the sacrificial spoon.' For *nītā́m* Ppp. reads *nihatām*.  
 Though called a *triṣṭubh*, the verse has two *jagatī* pādas.
@@ -1802,7 +1802,7 @@ Der, welcher das Brahmanengelübde abgelegt hat, geht als geschäftiger Diener w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/04_devA_etasyAmavadanta.md">
-<details open><summary><h3>०६ देवा वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ देवा वा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1895,10 +1895,10 @@ vyòman ← vyòman- (nominal stem)
 दुर्धां दधाति परमे व्योमन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा वा ए॒तस्या॑मवदन्त॒ पूर्वे॑ सप्तऋ॒षय॒स्तप॑सा॒ ये नि॑षे॒दुः।  
-भी॒मा जा॒या ब्रा॑ह्म॒णस्योप॑नीता दु॒र्धां द॑धाति पर॒मे व्यो॑मन् ॥
+देवा᳓ वा᳓ एत᳓स्याम् अवदन्त पू᳓र्वे सप्तऋष᳓यस् त᳓पसा ये᳓ निषेदुः᳓ ।  
+भीमा᳓ जाया᳓ ब्राह्मण᳓स्या᳓पनीता दुर्धां᳓ दधाति परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2139,13 +2139,13 @@ Die Götter, die sieben Rishi´s, die sich zur Kasteiung niedergesetzt hatten, b
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. The gods of old verily spoke about her, the seven seers who sat down  
 with penance (*tápas*); fearful \[is\] the wife of the Brahman when led  
 away; she makes (*dhā*) discomfort (*durdhā́*) in the highest firmament  
 (*vyòman*).
 
-##### Notes
+**Notes**
   
   
   
@@ -2208,15 +2208,15 @@ Die Götter und die sieben alten Sänger, welche sich zur Busse niedergesetzt ha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/07_ye_garbhA.md">
-<details open><summary><h3>०७ ये गर्भा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ये गर्भा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What embryos are aborted (*ava-pad*), what living creatures (*jágat*)  
 are torn away (*apa-lup*), what heroes are mutually shattered—them the  
 Brahman's wife injures.
 
-##### Notes
+###### Notes
 B. reads *nṛtyánte* in **c**, P.M. *tṛhyáte*, D. *nūhyante*. That is,  
 all this mischief is the consequence of her ill-treatment. Ppp. combines  
 *garbhā ’vap-* in **a**, and reads *abhilupyate* in **b**, and  
@@ -2228,10 +2228,10 @@ all this mischief is the consequence of her ill-treatment. Ppp. combines
 When infants die, untimely born, when herds of cattle waste away, When heroes strike each other dead, the Brahman's wife destroyeth them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये गर्भा॑ अव॒पद्य॑न्ते॒ जग॒द्यच्चा॑पलु॒प्यते॑।  
-वी॒रा ये तृ॒ह्यन्ते॑ मि॒थो ब्र॑ह्मजा॒या हि॑नस्ति॒ तान् ॥
+ये᳓ ग᳓र्भा अवप᳓द्यन्ते ज᳓गद् य᳓च् चापलुप्य᳓ते ।  
+वीरा᳓ ये᳓ तृह्य᳓न्ते मिथो᳓ ब्रह्मजाया᳓ हिनस्ति ता᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2319,22 +2319,22 @@ When infants die, untimely born, when herds of cattle waste away, When heroes st
 
 ## ०८ उत यत्पतयो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/017_brahmajAyA/08_uta_yatpatayo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 उत᳓ य᳓त्प᳓तयो द᳓श स्त्रियाः᳓ पू᳓र्वे अ᳓ब्राह्मणाः।  
-ब्रह्मा᳓ चेद्ध᳓स्तम᳓ग्रहीत्स᳓ एव᳓ प᳓तिरेकधा᳓ ॥
+ब्रह्मा᳓ चे᳓द्ध᳓स्तम᳓ग्रहीत्स᳓ एव᳓ प᳓तिरेकधा᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/08_uta_yatpatayo.md">
-<details open><summary><h3>०८ उत यत्पतयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उत यत्पतयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. And if \[there were\] ten former husbands of a woman, not  
 Brahmans—provided a Brahman has seized her hand, he is alone her  
 husband.
 
-##### Notes
+###### Notes
 This verse is wanting in Ppp.
 </details>
 
@@ -2343,10 +2343,10 @@ This verse is wanting in Ppp.
 Even if ten former husbands--none a Brahman--had espoused a dame, And then a Brahman took her hand, he is her husband, only he,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त यत्पत॑यो॒ दश॑ स्त्रि॒याः पूर्वे॒ अब्रा॑ह्मणाः।  
-ब्र॒ह्मा चे॒द्धस्त॒मग्र॑ही॒त्स ए॒व पति॑रेक॒धा ॥
+उत᳓ य᳓त् प᳓तयो द᳓श स्त्रियाः᳓ पू᳓र्वे अ᳓ब्राह्मणाः ।  
+ब्रह्मा᳓ चे᳓द् ध᳓स्तम् अ᳓ग्रहीत् स᳓ एव᳓ प᳓तिर् एकधा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2442,15 +2442,15 @@ Even if ten former husbands--none a Brahman--had espoused a dame, And then a Bra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/09_brAhmaNa_eva.md">
-<details open><summary><h3>०९ ब्राह्मण एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ब्राह्मण एव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. A Brahman \[is\] indeed her husband, not a noble (*rājanyà*), not a  
 Vāiśya: this the sun goes proclaiming to the five races of men  
 (*mānavá*).
 
-##### Notes
+###### Notes
 The Anukr. does not notice the deficient syllable in **a** (unless we  
 are to syllabize *bṛ-āh-*, which is very harsh). Ppp. combines *brāhmaṇe  
 ’va* in **a**, and puts the verse at the end of the hymn.
@@ -2461,10 +2461,10 @@ are to syllabize *bṛ-āh-*, which is very harsh). Ppp. combines *brāhmaṇe
 Not Vaisya, not Rajanya, no, the Brahman is indeed her lord: This Surya in his course proclaims to the Five Races of man- kind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒ण ए॒व पति॒र्न रा॑ज॒न्यो॒३॒॑ न वैश्यः॑।  
-तत्सूर्यः॑ प्रब्रु॒वन्ने॑ति प॒ञ्चभ्यो॑ मान॒वेभ्यः॑ ॥
+ब्राह्मण᳓ एव᳓ प᳓तिर् न᳓ राजन्यो᳙३ न᳓ वै᳓श्यः ।  
+त᳓त् सू᳓र्यः प्रब्रुव᳓न्न् एति पञ्च᳓भ्यो मानवे᳓भ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2492,7 +2492,7 @@ Not Vaisya, not Rajanya, no, the Brahman is indeed her lord: This Surya in his c
 - त᳓त्
 - सू᳓र्यः
 - प्र-ब्रुव᳓न् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - पञ्च᳓-भ्यः
 - मानवे᳓भ्यः
 </details>
@@ -2556,14 +2556,14 @@ Not Vaisya, not Rajanya, no, the Brahman is indeed her lord: This Surya in his c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/10_punarvai_devA.md">
-<details open><summary><h3>१० पुनर्वै देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० पुनर्वै देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The gods verily gave back; men (*manuṣyà*) gave back; kings,  
 apprehending (*grah*) truth, gave back the Brahman's wife.
 
-##### Notes
+###### Notes
 RV. has *utá* instead of the repeated *adadus* in **b**; and it gives  
 the better reading *kṛṇvānā́s* in **c**. And in both points Ppp. agrees  
 with it ⌊but with *-no* for *-nās*⌋.
@@ -2574,10 +2574,10 @@ with it ⌊but with *-no* for *-nās*⌋.
 So then the Gods restored her, so men gave the woman back again. Princes who kept their promises restored the Brahman's wedded wife.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॒र्वै दे॒वा अ॑ददुः॒ पुन॑र्मनु॒ष्या॑ अददुः।  
-राजा॑नः स॒त्यं गृ॑ह्णा॒ना ब्र॑ह्मजा॒यां पुन॑र्ददुः ॥
+पु᳓नर् वै᳓ देवा᳓ अददुः पु᳓नर् मनुष्या᳙ अददुः ।  
+रा᳓जानः सत्यं᳓ गृह्णाना᳓ ब्रह्मजायां᳓ पु᳓नर् ददुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2641,7 +2641,7 @@ So then the Gods restored her, so men gave the woman back again. Princes who kep
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/109/07_punardAya_brahmajAyAM.md">
-<details open><summary><h3>११ पुनर्दाय ब्रह्मजायाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ पुनर्दाय ब्रह्मजायाम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2711,10 +2711,10 @@ urugāyám ← urugāyá- (nominal stem)
 ऊर्जं॑ पृथि॒व्या भ॒क्त्वायो॑रुगा॒यमुपा॑सते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॑न॒र्दाय॑ ब्रह्मजा॒यां कृ॒त्वा दे॒वैर्नि॑किल्बि॒षम्।  
-ऊर्जं॑ पृथि॒व्या भ॒क्त्वोरु॑गा॒यमुपा॑सते ॥
+पुनर्दा᳓य ब्रह्मजायां᳓ कृत्वा᳓ देवै᳓र् निकिल्बिष᳓म् ।  
+ऊ᳓र्जं पृथिव्या᳓ भक्त्वो᳓रुगाय᳓म् उ᳓पासते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2926,12 +2926,12 @@ Nachdem sie des Brahmanen Weib zurückgegeben und durch die Götter Entsühnung 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Having given back the Brahman's wife, having brought about (*kṛ*)  
 freedom of offense with the gods, sharing (*bhaj*) the refreshment  
 (*ū́rj*) of the earth, they occupy (*upa-ās*) broad space (*urugyá*).
 
-##### Notes
+**Notes**
 RV. has the more antique forms *kṛtvī́* and *bhaktvā́ya* in **b** and  
 **c**. P.M.W. read *nakilb-* in **b**.
 </details>
@@ -2983,14 +2983,14 @@ Wenn sie des Brahmanen Gattin zurückgegeben und durch die Götter ihre Entsünd
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/12_nAsya_jAyA.md">
-<details open><summary><h3>१२ नास्य जाया ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ नास्य जाया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Not on his couch lies a beautiful hundred-bringing (*-vāhī́*) wife,  
 in whose kingdom the Brahman's wife is obstructed through ignorance.
 
-##### Notes
+###### Notes
 Literally, 'in what kingdom'; 'obstructed,' i.e. 'kept from him.'  
 'Hundred,' i.e., probably, 'a rich dowry' (so the Pet. Lex.). The mss.  
 have, as is usual in such cases, *ácityā*.
@@ -3001,10 +3001,10 @@ have, as is usual in such cases, *ácityā*.
 No lovely wife who brings her dower in hundreds rests upon his bed, Within whose kingdom is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ जा॒या श॑तवा॒ही क॑ल्या॒णी तल्प॒मा श॑ये।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्य जाया᳓ शतवाही᳓ कल्याणी᳓ त᳓ल्पम् आ᳓ शये ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3068,14 +3068,14 @@ No lovely wife who brings her dower in hundreds rests upon his bed, Within whose
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/13_na_vikarNaH.md">
-<details open><summary><h3>१३ न विकर्णः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ न विकर्णः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. A wide-eared, broad-headed \[ox?\] is not born in that dwelling, in  
 whose etc. etc.
 
-##### Notes
+###### Notes
 Muir understands a "son" of such description.
 </details>
 
@@ -3084,10 +3084,10 @@ Muir understands a "son" of such description.
 No broad-browed calf with wide-set ears is ever in his homestead born. Within whose kingdom is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वि॑क॒र्णः पृ॒थुशि॑रा॒स्तस्मि॒न्वेश्म॑नि जायते।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+न᳓ विकर्णः᳓ पृथु᳓शिरास् त᳓स्मिन् वे᳓श्मनि जायते ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3149,14 +3149,14 @@ No broad-browed calf with wide-set ears is ever in his homestead born. Within wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/14_nAsya_xattA.md">
-<details open><summary><h3>१४ नास्य क्षत्ता ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ नास्य क्षत्ता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. A distributer (*kṣattár*) with necklaced neck goes not at the head  
 of his crates (? *sūnā́*) \[of food\], in whose etc. etc.
 
-##### Notes
+###### Notes
 The meaning is not undisputed: Muir renders "charioteer" and "hosts"  
 (emending to *sénā*); Ludwig, "*kṣattar*" and "slaughter-bench."
 </details>
@@ -3166,10 +3166,10 @@ The meaning is not undisputed: Muir renders "charioteer" and "hosts"
 No steward, golden-necklaced, goes before the meat-trays of the man. Within whose kingdom is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ क्ष॒त्ता नि॒ष्कग्री॑वः सू॒नाना॑मेत्यग्र॒तः।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्य क्षत्ता᳓ निष्क᳓ग्रीवः सूना᳓नाम् एत्य् अग्रतः᳓ ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3184,7 +3184,7 @@ No steward, golden-necklaced, goes before the meat-trays of the man. Within whos
 - क्षत्ता᳓
 - निष्क᳓-ग्रीवः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - सूना᳓नाम् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - अग्रतः᳓
 - य᳓स्मिन्
 - राष्ट्रे᳓
@@ -3232,14 +3232,14 @@ No steward, golden-necklaced, goes before the meat-trays of the man. Within whos
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/15_nAsya_shvetaH.md">
-<details open><summary><h3>१५ नास्य श्वेतः ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ नास्य श्वेतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. A white, black-eared \[horse\] does not make a show (*mahīy*),  
 harnessed to his \[chariot-\] pole, in whose etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3247,10 +3247,10 @@ harnessed to his \[chariot-\] pole, in whose etc. etc.
 No black-eared courser, white of hue, moves proudly, harnessed to his car, In whose dominion is detained, through want of sense, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ श्वे॒तः कृ॑ष्ण॒कर्णो॑ धु॒रि यु॒क्तो म॑हीयते।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्य श्वेतः᳓ कृष्णक᳓र्णो धुरि᳓ युक्तो᳓ महीयते ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3306,21 +3306,21 @@ No black-eared courser, white of hue, moves proudly, harnessed to his car, In wh
 
 ## १६ नास्य क्षेत्रे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/017_brahmajAyA/16_nAsya_xetre.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ना᳓स्य क्षे᳓त्रे पुष्करि᳓णी नाण्डी᳓कं जायते बि᳓सम्।  
+ना᳓स्य क्षे᳓त्रे पुष्करि᳓णी ना᳓ण्डी᳓कं जायते बि᳓सम्।  
 य᳓स्मिन्राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/16_nAsya_xetre.md">
-<details open><summary><h3>१६ नास्य क्षेत्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ नास्य क्षेत्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Not in his field \[is\] a lotus-pond, the bulb (? *bísa*) of the  
 bulb-bearing lotus is not produced (*jan*), in whose etc. etc.
 
-##### Notes
+###### Notes
 Compare iv. 34. 5, and note; *āṇḍī́ka* and *bísa* are perhaps rather to  
 be rendered independently.
 </details>
@@ -3330,10 +3330,10 @@ be rendered independently.
 No lily grows with oval bulbs, no lotus-pool is in his field, In whose dominion is detained, through senseless love, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॒ क्षेत्रे॑ पुष्क॒रिणी॑ ना॒ण्डीकं॑ जायते॒ बिस॑म्।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्य क्षे᳓त्रे पुष्करि᳓णी ना᳓ण्डी᳓कं जायते बि᳓सम् ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3397,14 +3397,14 @@ No lily grows with oval bulbs, no lotus-pool is in his field, In whose dominion 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/17_nAsmai_pRshnim.md">
-<details open><summary><h3>१७ नास्मै पृश्निम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ नास्मै पृश्निम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Not for him do they who attend to (*upa-ās*) her milking milk out  
 the spotted \[cow\], in whose etc. etc.
 
-##### Notes
+###### Notes
 In **b**, P. begins *yò ‘syā*, I.H. *yé ‘syā*.
 </details>
 
@@ -3413,10 +3413,10 @@ In **b**, P. begins *yò ‘syā*, I.H. *yé ‘syā*.
 The men whose task it is to milk drain not the brindled cow for him, In whose dominion is detained, through senseless love, a Brahman's dame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्मै॒ पृश्निं॒ वि दु॑हन्ति॒ येऽस्या॒ दोह॑मु॒पास॑ते।  
-यस्मि॑न्रा॒ष्ट्रे नि॑रु॒ध्यते॑ ब्रह्मजा॒याचि॑त्त्या ॥
+ना᳓स्मै पृ᳓श्निं वि᳓ दुहन्ति ये᳓ ऽस्या दो᳓हम् उपा᳓सते ।  
+य᳓स्मिन् राष्ट्रे᳓ निरुध्य᳓ते ब्रह्मजाया᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3481,15 +3481,15 @@ The men whose task it is to milk drain not the brindled cow for him, In whose do
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/017_brahmajAyA/18_nAsya_dhenuH.md">
-<details open><summary><h3>१८ नास्य धेनुः ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ नास्य धेनुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Not his \[is\] a beautiful milch-cow, \[his\] draft-ox endures not  
 the pole, where a Brahman stays a night miserably (*pāpáyā*) without a  
 wife (*-jāni*).
 
-##### Notes
+###### Notes
 Ppp. reads for **a** *na tatra dhenur dohena*. ⌊See BR. vi. 1023.⌋
 </details>
 
@@ -3498,10 +3498,10 @@ Ppp. reads for **a** *na tatra dhenur dohena*. ⌊See BR. vi. 1023.⌋
 His milch-cow doth not profit one, his draught-ox masters not the yoke, Wherever, severed from his wife, a Brahman spends the mourn- ful night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॑ धे॒नुः क॑ल्या॒णी नान॒ड्वान्त्स॑हते॒ धुर॑म्।  
-विजा॑नि॒र्यत्र॑ ब्राह्म॒णो रात्रिं॒ वस॑ति पा॒पया॑ ॥
+ना᳓स्य धेनुः᳓ कल्याणी᳓ ना᳓नड्वा᳓न्त् सहते धु᳓रम् ।  
+वि᳓जानिर् य᳓त्र ब्रह्मणो᳓ रा᳓त्रिं व᳓सति पाप᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

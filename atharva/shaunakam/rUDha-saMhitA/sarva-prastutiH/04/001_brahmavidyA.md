@@ -45,16 +45,16 @@ Cosmogonical and mystico-theological doctrine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/01_brahma_jajnAnam.md">
-<details open><summary><h3>०१ ब्रह्म जज्ञानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ब्रह्म जज्ञानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *bráhman* that was first born of old (*purástāt;* in the east?)  
 Vena hath unclosed from the well-shining edge (*sīmatás;* horizon?); he  
 unclosed the fundamental nearest shapes (*viṣṭhā́*) of it, the womb  
 (*yóni*) of the existent and of the non-existent.
 
-##### Notes
+###### Notes
 The verse occurs in a large number of other texts: SV. (i. 321), VS.  
 (xiii. 3), TS. (iv. 2. 8²), TB. (ii. 8. 8⁸), TA. (x. 1, vs. 42), MS.  
 (ii. 7. 15), K. (xvi. 15 et al.), Kap. (25. 5 et al.), śśS. (v. 9. 5),  
@@ -104,10 +104,10 @@ The holy power that was first born in the east, Vena has uncovered from the bril
 he uncovered its highest and lowest stations, the womb of being and of non-being.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ जज्ञा॒नं प्र॑थ॒मं पु॒रस्ता॒द्वि सी॑म॒तः सु॒रुचो॑ वे॒न आ॑वः।  
-स बु॒ध्न्या॑ उप॒मा अ॑स्य वि॒ष्ठाः स॒तश्च॒ योनि॒मस॑तश्च॒ वि वः॑ ॥
+ब्र᳓ह्म जज्ञानं᳓ प्रथमं᳓ पुर᳓स्ताद् वि᳓ सीमतः᳓ सुरु᳓चो वेन᳓ आवः ।  
+स᳓ बुध्न्या᳙ उपमा᳓ अस्य विष्ठाः᳓ सत᳓श् च यो᳓निम् अ᳓सतश् च वि᳓ वः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -183,7 +183,6 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- आवरि᳓त्यावः
 - विष्ठाः᳓
 </details>
 
@@ -195,12 +194,9 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- आवरि᳓त्यावः
-- आवरि᳓त्यावः
 - बु᳓ध्न्यः
-- उपमा᳓
+- उपमाः᳓
 - विष्ठाः᳓
-- वि-स्था᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -427,17 +423,17 @@ he uncovered its highest and lowest stations, the womb of being and of non-being
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/02_iyaM_pitryA.md">
-<details open><summary><h3>०२ इयं पित्र्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इयं पित्र्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let this queen of the Fathers (? *pítrya*) go in the beginning  
 (*ágre*) for the first birth (*janús;* race?), standing in the creation;  
 for it (him?) have I sent (*hi*) this well-shining sinuous one (?  
 *hvārá*); let them mix (*śrī;* boil?) the hot drink for the first  
 thirsty one (? *dhāsyú*).
 
-##### Notes
+###### Notes
 The connection of the pādas is here yet more obscure than their separate  
 interpretation; the third pāda may perhaps signify the lightning. The  
 verse, with variants, is found in śśS. (v. 9. 6) and AśS. (iv. 6. 3),  
@@ -460,10 +456,10 @@ adjective, either *gantavyam*, from the root *ah* 'go,' or "daily," from
 Let this Queen come in front, her Father's daughter, found in the worlds for earliest generation. For him they set this radiant vault in motion. Let them prepare warm milk for him who first would drink.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं पित्र्या॒ राष्ट्र्ये॒त्वग्रे॑ प्रथ॒माय॑ ज॒नुषे॑ भुवने॒ष्ठाः।  
-तस्मा॑ ए॒तं सु॒रुचं॑ ह्वा॒रम॑ह्यं घ॒र्मं श्री॑णन्तु प्रथ॒माय॑ धा॒स्यवे॑ ॥
+इयं᳓ पि᳓त्र्या रा᳓ष्ट्र्य् एत्व् अ᳓ग्रे प्रथमा᳓य जनु᳓षे भुवनेष्ठाः᳓ ।  
+त᳓स्मा एतं᳓ सुरु᳓चं ह्वार᳓म् अह्यं घर्मं᳓ श्रीणन्तु प्रथमा᳓य धास्य᳓वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -539,7 +535,7 @@ Let this Queen come in front, her Father's daughter, found in the worlds for ear
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (पित्र्या) पिता [जगत् पिता परमेश्वर] से आई हुई, (भुवनेष्ठाः) सब जगत् में ठहरी हुई (इयम्) यह (राष्ट्री) राजराजेश्वरी शक्ति [वेद वाणी] (प्रथमाय) सबसे उत्तम (जनुषे) जन्म के लिये (अग्रे) हमारे आगे (एतु) आवे, [अर्थात्](../../../sarvASh_TIkAH/04/001_brahmavidyA/तस्मै) उस (प्रथमाय) सबसे ऊपर विराजमान (धास्यवे) संसार का धारण पोषण चाहनेवाले परमात्मा के लिए (एतम्) इस (सुरुचम्) बड़े रुचिर (ह्वारम्) अनिष्ट को झुका देनेवाले (अह्यम्) प्राप्ति के योग्य, वा प्रति दिन वर्तमान (घर्मम्) यज्ञ को (श्रीणन्तु) सब लोग परिपक्व करें ॥२॥
+पदार्थान्वयभाषाः -  (पित्र्या) पिता [जगत् पिता परमेश्वर] से आई हुई, (भुवनेष्ठाः) सब जगत् में ठहरी हुई (इयम्) यह (राष्ट्री) राजराजेश्वरी शक्ति [वेद वाणी] (प्रथमाय) सबसे उत्तम (जनुषे) जन्म के लिये (अग्रे) हमारे आगे (एतु) आवे, [अर्थात्](../../../sarvASh_TIkAH/04/001_brahmavidyAतस्मै) उस (प्रथमाय) सबसे ऊपर विराजमान (धास्यवे) संसार का धारण पोषण चाहनेवाले परमात्मा के लिए (एतम्) इस (सुरुचम्) बड़े रुचिर (ह्वारम्) अनिष्ट को झुका देनेवाले (अह्यम्) प्राप्ति के योग्य, वा प्रति दिन वर्तमान (घर्मम्) यज्ञ को (श्रीणन्तु) सब लोग परिपक्व करें ॥२॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -563,15 +559,15 @@ Let this Queen come in front, her Father's daughter, found in the worlds for ear
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/03_pra_yo.md">
-<details open><summary><h3>०३ प्र यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्र यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who was born forth the knowing relative of it speaks all the  
 births (*jániman*) of the gods; he bore up the *bráhman* from the midst  
 of the *bráhman;* downward, upward, he set forth unto the *svadhā́s*.
 
-##### Notes
+###### Notes
 This is found elsewhere only in TS. (ii. 3. 14⁶), which, in **a, b**,  
 has the less unmanageable *asyá bándhuṁ víśvāni devó ján-;* and, in  
 **d**, *nīcā́d uccā́ svadháyā ’bhi*. Ppp. seems to aim at nearly the same  
@@ -603,10 +599,10 @@ He who was born as the wise one, knowing his kinship, proclaims all the births o
 he drew up the sacred word from the midst of the Brahman; from below, upward he stood forth according to his nature.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यो ज॒ज्ञे वि॒द्वान॑स्य॒ बन्धु॒र्विश्वा॑ दे॒वानां॒ जनि॑मा विवक्ति।  
-ब्रह्म॒ ब्रह्म॑ण॒ उज्ज॑भार॒ मध्या॑न्नी॒चैरु॒च्चैः स्व॒धा अ॒भि प्र त॑स्थौ ॥
+प्र᳓ यो᳓ जज्ञे᳓ विद्वा᳓न् अस्य ब᳓न्धुर् वि᳓श्वा देवा᳓नां ज᳓निमा विवक्ति ।  
+ब्र᳓ह्म ब्र᳓ह्मण उ᳓ज् जभार म᳓ध्यान् निचै᳓र् उच्चैः᳓ स्वधा᳓ अभि᳓ प्र᳓ तस्थौ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -673,6 +669,7 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 - ज᳓निमा
 - नीचा᳓
 - उच्चा᳓
+- स्व-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -782,16 +779,16 @@ he drew up the sacred word from the midst of the Brahman; from below, upward he 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/04_sa_hi.md">
-<details open><summary><h3>०४ स हि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. For he of the heaven, he of the earth the right-stander, fixed  
 (*skabh*) \[as his\] abode (*kṣéma*) the (two) great firmaments  
 (*ródasī*) the great one, when born, fixed apart the (two) great ones,  
 the heaven \[as\] seat (*sádman*) and the earthly space (*rájas*).
 
-##### Notes
+###### Notes
 Ppp., after our vs. 3, makes a verse out of our 4 **c, d** and 5 **a,  
 b**; and then, after our vs. 6, another verse out of our 4 **a, b** and  
 5 **c, d**; and TS. (ii. 3. 14⁶) and AśS. (iv. 6. 3) combine our 4 **c,  
@@ -814,10 +811,10 @@ viṣkabhāyati*, and as giving *jitaḥ* for *sádma* in **d**.⌋
 For he, true to the law of Earth and Heaven, established both the mighty worlds securely. Mighty when born, he propped apart the mighty, the sky, our earthly home, and air's mid-region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स हि दि॒वः स पृ॑थि॒व्या ऋ॑त॒स्था म॒ही क्षेमं॒ रोद॑सी अस्कभायत्।  
-म॒हान्म॒ही अस्क॑भाय॒द्वि जा॒तो द्यां सद्म॒ पार्थि॑वं च॒ रजः॑ ॥
+स᳓ हि᳓ विदः᳓ स᳓ पृथिव्या᳓ ऋतस्था᳓ मही᳓ क्षे᳓मं रो᳓दसी अस्कभायत् ।  
+महा᳓न् मही᳓ अ᳓स्कभायद् वि᳓ जातो᳓ द्यां᳓ स᳓द्म पा᳓र्थिवं च र᳓जः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -888,17 +885,17 @@ For he, true to the law of Earth and Heaven, established both the mighty worlds 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/05_sa_budhnyAdAShTra.md">
-<details open><summary><h3>०५ स बुध्न्यादाष्ट्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ स बुध्न्यादाष्ट्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He from the fundamental birth (*janús*) hath attained (*aś*) unto  
 (*abhi*) the summit; Brihaspati, the universal ruler, \[is\] the  
 divinity of him; since the bright (*śukrá*) day was born of light, then  
 let the shining (*dyumánt*) seers (*vípra*) fade out (? *vi-vas*) ⌊shine  
 out?⌋.
 
-##### Notes
+###### Notes
 ⌊Whitney's prior draft reads "dwell apart." This he has changed (by a  
 slip? cf. ii. 8. 2) to "fade out," from *vas* 'shine.' In this case *ví  
 vasantu* would be irregular, for *ví uchantu;* see Weber's note, p. 7.⌋  
@@ -921,10 +918,10 @@ There is no reason for calling the verse *bhurij*. ⌊AśS. reads *ugnam*
 He from the depth hath been reborn for ever, Brihaspati the world's sole Lord and Ruler. From light was born the Day with all its lustre: through this let sages live endowed with splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स बु॒ध्न्यादा॑ष्ट्र ज॒नुषो॒ऽभ्यग्रं॒ बृह॒स्पति॑र्दे॒वता॒ तस्य॑ स॒म्राट्।  
-अह॒र्यच्छु॒क्रं ज्योति॑षो॒ जनि॒ष्टाथ॑ द्यु॒मन्तो॒ वि व॑सन्तु॒ विप्राः॑ ॥
+स᳓ भुध्न्या᳓द् आष्ट्र जनु᳓षो ऽभ्य् अ᳓ग्रम् बृ᳓हस्प᳓तिर् देव᳓ता त᳓स्य सम्रा᳓ट् ।  
+अ᳓हर् य᳓च् छुक्रं᳓ ज्यो᳓तिषो ज᳓निष्टा᳓थ द्युम᳓न्तो वि᳓ वसन्तु वि᳓प्राः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -995,15 +992,15 @@ He from the depth hath been reborn for ever, Brihaspati the world's sole Lord an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/06_nUnaM_tadasya.md">
-<details open><summary><h3>०६ नूनं तदस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ नूनं तदस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Verily doth the *kāvyá* further (*hi*) that of him—the abode (?  
 *dhā́man*) of the great god of old (*pūrvyá*); he was born together with  
 many thus, sleeping now in the loosened (*vi-si*) eastern half.
 
-##### Notes
+###### Notes
 No other text has this verse—save Ppp., which has for **d** *pūrvādarād  
 aviduraś ca sahruḥ*. The comm. reads in **b** *pūrvasya,* and two or  
 three mss. (including our P.) agree with him. Some mss. (including our  
@@ -1021,10 +1018,10 @@ a syllable, unless we resolve *pū́-ru-e*.
 The sage and poet verily advanceth the statute of that mighty God primeval. He was born here with many more beside him: they slumbered when the foremost side was opened.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नू॒नं तद॑स्य का॒व्यो हि॑नोति म॒हो दे॒वस्य॑ पू॒र्व्यस्य॒ धाम॑।  
-ए॒ष ज॑ज्ञे ब॒हुभिः॑ सा॒कमि॒त्था पूर्वे॒ अर्धे॒ विषि॑ते स॒सन्नु ॥
+नूनं᳓ त᳓द् अस्य काव्यो᳓ हिनोति महो᳓ देव᳓स्य पूर्व्य᳓स्य धा᳓म ।  
+एष᳓ जज्ञे बहु᳓भिः साक᳓म् इत्था᳓ पू᳓र्वे अ᳓र्धे वि᳓षिते सस᳓न् नु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1092,15 +1089,15 @@ The sage and poet verily advanceth the statute of that mighty God primeval. He w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/001_brahmavidyA/07_yo-tharvANaM_pitaram.md">
-<details open><summary><h3>०७ योऽथर्वाणं पितरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ योऽथर्वाणं पितरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Whoso shall approach (? *ava-gam*) with homage father Atharvan,  
 relative of the gods, Brihaspati—in order that thou mayest be generator  
 of all, poet, god, not to be harmed, self-ruling (? *svadhā́vant*).
 
-##### Notes
+###### Notes
 The translation implies in **d** emendation of *dábhāyat* to *dábhāya;*  
 both editions have the former, with all the mss. and the comm. (who  
 comfortably explains it by *dabhnoti* or *hinasti*). The comm. also  
@@ -1115,10 +1112,10 @@ and *svadhāvān* as 'joined with food in the form of oblation."
 The man who seeks the friend of Gods, Atharvan the father, and Brihaspati, with worship, Crying to him, Be thou all things' creator! the wise God, self- dependent, never injures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योऽथ॑र्वाणं पि॒तरं॑ दे॒वब॑न्धुं॒ बृह॒स्पतिं॒ नम॒साव॑ च॒ गच्छा॑त्।  
-त्वं विश्वे॑षां जनि॒ता यथासः॑ क॒विर्दे॒वो न दभा॑यत्स्व॒धावा॑न् ॥
+यो᳓ ऽथर्वाणं पित᳓रं देव᳓बन्धुं बृ᳓हस्प᳓तिं न᳓मसा᳓व च ग᳓छात् ।  
+त्वं᳓ वि᳓श्वेषां जनिता᳓ य᳓था᳓सः कवि᳓र् देवो᳓ न᳓ द᳓भायत् स्वधा᳓वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

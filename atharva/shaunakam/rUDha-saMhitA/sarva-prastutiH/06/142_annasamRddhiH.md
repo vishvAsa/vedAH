@@ -41,15 +41,15 @@ Translated: Ludwig, p. 463; Zimmer, p. 237; Grill, 66, 177; Griffith, i. 324; Bl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/01_uchChrayasva_bahurbhava.md">
-<details open><summary><h3>०१ उच्छ्रयस्व बहुर्भव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उच्छ्रयस्व बहुर्भव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Rise up (*ut-śri*), become abundant (*bahú*) with thine own  
 greatness, O barley; ruin (*mṛ*) all receptacles; let not the bolt from  
 heaven smite thee.
 
-##### Notes
+###### Notes
 Instead of *mṛṇīhi* in **c**, the comm. reads *vṛṇīhi*, which he says  
 is, 'by letter-substitution,' for *pṛṇīhi* 'fill'! *Pṛṇīhi* would be an  
 easier reading, and was conjectured by Ludwig, and before him by  
@@ -62,10 +62,10 @@ burst.'⌋
 Spring high, O Barley, and become much through thine own magnificence: Burst all the vessels; let the bolt from heaven forbear to strike thee down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छ्र॑यस्व ब॒हुर्भ॑व॒ स्वेन॒ मह॑सा यव।  
-मृ॑णी॒हि विश्वा॒ पात्रा॑णि॒ मा त्वा॑ दि॒व्याशनि॑र्वधीत् ॥
+उ᳓च् छ्रयस्व बहु᳓र् भव स्वे᳓न म᳓हसा यव ।  
+मृणीहि᳓ वि᳓श्वा पा᳓त्राणि मा᳓ त्वा दिव्या᳓श᳓निर् वधीत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -160,14 +160,14 @@ Spring high, O Barley, and become much through thine own magnificence: Burst all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/02_AshRNvantaM_yavam.md">
-<details open><summary><h3>०२ आशृण्वन्तं यवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आशृण्वन्तं यवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Where we appeal unto thee, the divine barley that listens, there  
 (*tát*) rise up, like the sky; be unexhausted, like the ocean.
 
-##### Notes
+###### Notes
 The comm., in **b**, reads *tatra* and *achavad-*.
 </details>
 
@@ -176,10 +176,10 @@ The comm., in **b**, reads *tatra* and *achavad-*.
 As we invite and call to thee, Barley, a God who heareth us, Raise thyself up like heaven on high and be exhaustless as the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑शृ॒ण्वन्तं॒ यवं॑ दे॒वं यत्र॑ त्वाच्छा॒वदा॑मसि।  
-तदुच्छ्र॑यस्व॒ द्यौरि॑व समु॒द्र इ॑वै॒ध्यक्षि॑तः ॥
+आशृण्व᳓न्तं य᳓वं देवं᳓ य᳓त्र त्वाछाव᳓दामसि ।  
+त᳓द् उ᳓च् छ्रयस्व द्यौ᳓र् इव समुद्र᳓ इवैध्य् अ᳓क्षितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -243,14 +243,14 @@ As we invite and call to thee, Barley, a God who heareth us, Raise thyself up li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/142_annasamRddhiH/03_axitAsta_upasado-xitAH.md">
-<details open><summary><h3>०३ अक्षितास्त उपसदोऽक्षिताः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अक्षितास्त उपसदोऽक्षिताः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unexhausted be thine attendants (? *upasád*), unexhausted thy heaps;  
 thy bestowers be unexhausted; thy eaters be unexhausted.
 
-##### Notes
+###### Notes
 The comm. explains *upasadas* as here rendered (= *upagantāraḥ  
 karmakarāḥ*); the translators conjecture 'piles,' a meaning which cannot  
 properly be found in the word.  
@@ -270,10 +270,10 @@ Some of the mss. sum up the book correctly as containing 142 hymns and
 Exhaustless let thine out-turns be, exhaustless be thy gathered heaps, Exhaustless be thy givers, and exhaustless those who eat of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षि॑तास्त उप॒सदोऽक्षि॑ताः सन्तु रा॒शयः॑।  
-पृ॒णन्तो॒ अक्षि॑ताः सन्त्व॒त्तारः॑ स॒न्त्वक्षि॑ताः ॥
+अ᳓क्षितास् त उपस᳓दो᳓ ऽक्षिताः सन्तु राश᳓यः ।  
+पृण᳓न्तो अ᳓क्षिताः सन्त्व् अत्ता᳓रः सन्त्व् अ᳓क्षिताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

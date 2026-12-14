@@ -46,14 +46,14 @@ A charm to avert an evil omen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/01_idaM_yatkRShNaH.md">
-<details open><summary><h3>०१ इदं यत्कृष्णः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं यत्कृष्णः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What here the black bird, flying out upon \[it\], has made fall—let  
 the waters protect me from all that difficulty, from distress.
 
-##### Notes
+###### Notes
 Ppp. reads thus: *yad asmān kṛṣṇaśakunir niṣpatann ānaśe: ā. m. t. enaso  
 d. p. viśvataḥ*. The second half occurs also in LśS. ii. 2. 11, which  
 (like Ppp.) has *viśvataḥ* at the end.\* Prāt. iv. 77 appears to require  
@@ -69,10 +69,10 @@ again as x. 5. 22 **c, d**. The comm. says that the bird is a crow.
 From all that woe and trouble may the Waters save and rescue me, Whate'er the Raven, black of hue, flying out hither ward, hath dropped.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्कृ॒ष्णः श॒कुनि॑रभिनि॒ष्पत॒न्नपी॑पतत्।  
-आपो॑ मा॒ तस्मा॒त्सर्व॑स्माद्दुरि॒तात्पा॒न्त्वंह॑सः ॥
+इदं᳓ य᳓त् कृष्णः᳓ शकु᳓निर् अभिनिष्प᳓तन्न् अ᳓पीपतत् ।  
+आ᳓पो मा त᳓स्मात् स᳓र्वस्माद् दुरिता᳓त् पान्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,14 +136,14 @@ From all that woe and trouble may the Waters save and rescue me, Whate'er the Ra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/064_pApamochanam/02_idaM_yatkRShNaH.md">
-<details open><summary><h3>०२ इदं यत्कृष्णः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इदं यत्कृष्णः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What here the black bird hath stroked down with thy mouth, O  
 perdition—let the householder's fire release me from that sin.
 
-##### Notes
+###### Notes
 Ppp. has instead: *yadi vā ’mṛkṣata kṛṣṇaśakunir mukhena nirṛte tava:  
 agniṣ tat sarvaṁ śundhatu havyavān̄ ghṛtasúdanaḥ*, which is the same with  
 ĀpśS. ix. 17. 4 (only this begins *yad apā ’mṛkṣac chakunir*, rectifying  
@@ -160,10 +160,10 @@ Anukr. an *urobṛhatī*.
 May Agni Garhapatya save and set me free from all this guilt. Which the black Raven with thy mouth, O Nirriti, hath wiped away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्कृ॒ष्णः श॒कुनि॑र॒वामृ॑क्षन्निरृते ते॒ मुखे॑न।  
-अ॒ग्निर्मा॒ तस्मा॒देन॑सो॒ गार्ह॑पत्यः॒ प्र मु॑ञ्चतु ॥
+इदं᳓ य᳓त् कृष्णः᳓ शकु᳓निर् अवा᳓मृक्षन् निरृते ते मु᳓खेन ।  
+अग्नि᳓र् मा त᳓स्माद् ए᳓नसो गा᳓र्हपत्यः प्र᳓ मुञ्चतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

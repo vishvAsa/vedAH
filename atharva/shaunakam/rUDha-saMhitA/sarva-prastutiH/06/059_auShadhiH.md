@@ -46,15 +46,15 @@ A charm to protect cattle and men
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/01_anaDudbhyastvaM_prathamam.md">
-<details open><summary><h3>०१ अनडुद्भ्यस्त्वं प्रथमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अनडुद्भ्यस्त्वं प्रथमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To the draft-oxen ⌊do thou⌋ first, to the milch kine ⌊do thou⌋, O  
 *arundhatī́*, to the non-milch cow, in order to vigor (*váyas*), to  
 four-footed creatures do thou yield protection.
 
-##### Notes
+###### Notes
 For the *arundhatī́* cf. iv. 12 and v. 5; the comm. identifies it with  
 the *sahadevī*. Instead of *tvam* in **a**, Ppp. reads *nas*, which is  
 better. The sense of **c** is very doubtful; Grill conjectures  
@@ -70,10 +70,10 @@ defective by a syllable.
 First, O Arundhati, protect our oxen and milky kine: Protect each one that is infirm, each quadruped that yields no milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒डुद्भ्य॒स्त्वं प्र॑थ॒मं धे॒नुभ्य॒स्त्वम॑रुन्धति।  
-अधे॑नवे॒ वय॑से॒ शर्म॑ यच्छ॒ चतु॑ष्पदे ॥
+अनडु᳓द्भ्यस् त्वं᳓ प्रथमं᳓ धेनु᳓भ्यस् त्व᳓म् अरुन्धति ।  
+अ᳓धेनवे व᳓यसे श᳓र्म यछ च᳓तुष्पदे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -160,15 +160,15 @@ First, O Arundhati, protect our oxen and milky kine: Protect each one that is in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/02_sharma_yachChatvoShadhiH.md">
-<details open><summary><h3>०२ शर्म यच्छत्वोषधिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शर्म यच्छत्वोषधिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let the herb, the *arundhatī́*, allied with the gods (?), yield  
 protection; may it make the cow-stall rich in milk, and the men  
 (*púruṣa*) free from disease (*yákṣma*).
 
-##### Notes
+###### Notes
 The translation implies the emendation of *sahá devī́s* in **b** to  
 *sahádevī;* this the comm. gives (it is conjectured also by Grill); it  
 may be here simply the name of the plant, but yet probably with pregnant  
@@ -181,10 +181,10 @@ implication of its etymological sense. Ppp., in **d**, reads *-mām* and
 Let the Plant give us sheltering aid, Arundhati allied with Gods; Avert Consumption from our men and make our cow-pen rich in milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शर्म॑ यच्छ॒त्वोष॑धिः स॒ह दे॒वीर॑रुन्ध॒ती।  
-कर॒त्पय॑स्वन्तं गो॒ष्ठम॑य॒क्ष्माँ उ॒त पूरु॑षान् ॥
+श᳓र्म यछत्व् ओ᳓षधिः सह᳓ देवी᳓र् अरुन्धती᳓ ।  
+क᳓रत् प᳓यस्वन्तं गोष्ठ᳓म् अयक्ष्माँ᳓ उत᳓ पू᳓रुषान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -274,14 +274,14 @@ Let the Plant give us sheltering aid, Arundhati allied with Gods; Avert Consumpt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/059_auShadhiH/03_vishvarUpAM_subhagAmachChAvadAmi.md">
-<details open><summary><h3>०३ विश्वरूपां सुभगामच्छावदामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ विश्वरूपां सुभगामच्छावदामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I appeal to the all-formed, well-portioned, vivifying one; let it  
 conduct the hurled missile of Rudra far away from our kine.
 
-##### Notes
+###### Notes
 The comm. understands, in **b**, *achā vadāmi*, and explains *jīvalām*  
 as *jīvanaṁ lāti dadāti*.
 </details>
@@ -291,10 +291,10 @@ as *jīvanaṁ lāti dadāti*.
 I welcome the auspicious Plant, life-giving, wearing every hue. Far from our cattle may it turn the deadly dart which Rudra casts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वरू॑पां सु॒भगा॑म॒च्छाव॑दामि जीव॒लाम्।  
-सा नो॑ रु॒द्रस्या॒स्तां हे॒तिं दू॒रं न॑यतु॒ गोभ्यः॑ ॥
+विश्व᳓रूपां सुभ᳓गाम् अछा᳓वदामि जीवला᳓म् ।  
+सा᳓ नो रुद्र᳓स्यास्तां᳓ हेतिं᳓ दूरं᳓ नयतु गो᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,14 +46,14 @@ A charm against Gandharvas and Apsarases
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/01_tvayA_pUrvamatharvANo.md">
-<details open><summary><h3>०१ त्वया पूर्वमथर्वाणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ त्वया पूर्वमथर्वाणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By thee of old the Atharvans slew the demons, O herb; by thee did  
 Kaśyapa slay; by thee Kaṇva, Agastya.
 
-##### Notes
+###### Notes
 The comm. explains that one or other of the specified plants, the  
 *sahamānā* etc., is here addressed.
 </details>
@@ -63,10 +63,10 @@ The comm. explains that one or other of the specified plants, the
 With thee, O Plant, in olden time Atharvans smote and slew the fiends. Kasyapa smote with thee, with thee did Kanava and Agastya smite.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॒ पूर्व॒मथ॑र्वाणो ज॒घ्नू रक्षां॑स्योषधे।  
-त्वया॑ जघान क॒श्यप॒स्त्वया॒ कण्वो॑ अ॒गस्त्यः॑ ॥
+त्व᳓या पू᳓र्वम् अ᳓थर्वाणो जघ्नू᳓ र᳓क्षांस्य् ओषधे ।  
+त्व᳓या जघान कश्य᳓पस् त्व᳓या क᳓ण्वो अग᳓स्त्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -156,14 +156,14 @@ With thee, O Plant, in olden time Atharvans smote and slew the fiends. Kasyapa s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/02_tvayA_vayamapsaraso.md">
-<details open><summary><h3>०२ त्वया वयमप्सरसो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्वया वयमप्सरसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. By thee do we expel (*cat*) the Apsarases, the Gandharvas; O  
 goat-horned one, drive the demon; make all disappear by \[thy\] smell.
 
-##### Notes
+###### Notes
 'Drive' (*aja*) in **c** is a play upon the name goat (*aja-*) in  
 'goat-horned.' The comm. declares the epithet to be equivalent to  
 *viṣāṇin* (*Odina pinnata*), and to be given on account of the shape of  
@@ -177,10 +177,10 @@ instead of *-mahe*.
 With thee we scare and drive away Gandharvas and Apsarases. O Ajasringi, chase the fiends. Cause all to vanish with thy smell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॑ व॒यम॑प्स॒रसो॑ गन्ध॒र्वांश्चा॑तयामहे।  
-अज॑शृ॒ङ्ग्यज॒ रक्षः॒ सर्वा॑न् ग॒न्धेन॑ नाशय ॥
+त्व᳓या वय᳓म् अप्सर᳓सो गन्धर्वां᳓स् चातयामहे ।  
+अ᳓जशृङ्ग्य् अ᳓ज र᳓क्षः स᳓र्वान् गन्धे᳓न नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -268,15 +268,15 @@ With thee we scare and drive away Gandharvas and Apsarases. O Ajasringi, chase t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/03_nadIM_yantvapsaraso-pAm.md">
-<details open><summary><h3>०३ नदीं यन्त्वप्सरसोऽपाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नदीं यन्त्वप्सरसोऽपाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let the Apsarases go to the stream, to the loud (?) down-blowing of  
 the waters: Guggulū, Pīlā, Naladī, Āukṣagandhi, Pramandanī: so go away,  
 ye Apsarases; ye have been recognized.
 
-##### Notes
+###### Notes
 ⌊See Weber's note and reference to Rumpelstilzchen.⌋ *Tārá* in **b** is  
 rendered "crossing"; but as this sense is found nowhere else, it seems  
 safer to take the word as the adjective, common later; the comm. glosses  
@@ -312,11 +312,11 @@ and implying *ava* = 'away'; but rejects them.⌋
 Let the Apsarases, puffed away, go to the river, to the ford,-- Guggulu, Pila, Naladi, Aukshagandhi, Pramandini. Ye have become attentive since the Apsarases have past away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒दीं य॑न्त्वप्स॒रसो॒ऽपां ता॒रम॑वश्व॒सम्।  
-गु॑ल्गु॒लूः पीला॑ नल॒द्यौ॒३॒॑क्षग॑न्धिः प्रमन्द॒नी।  
-तत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ॥
+नदीं᳓ यन्त्व् अप्सर᳓सो ऽपां᳓ तार᳓म् अवश्वस᳓म् ।  
+गुल्गुलूः᳓ पी᳓ला नलद्य् औ᳙३क्ष᳓गन्धिः प्रमन्दनी᳓ ।  
+त᳓त् प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -384,14 +384,14 @@ Let the Apsarases, puffed away, go to the river, to the ford,-- Guggulu, Pila, N
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/04_yatrAshvatthA_nyagrodhA.md">
-<details open><summary><h3>०४ यत्राश्वत्था न्यग्रोधा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यत्राश्वत्था न्यग्रोधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Where \[are\] the *aśvatthás*, the *nyagródhas*, great trees, with  
 crests: thither go away, ye Apsarases; ye have been recognized.
 
-##### Notes
+###### Notes
 The division and numbering in our edition of this verse and the two next  
 following is faulty, owing to the unclearness of the mss. first used;  
 the correct division, agreeing with the Anukr., is given by SPP., and  
@@ -409,10 +409,10 @@ are the houses of Gandharvas and Apsarases.
 Where great trees are, Asvatthas and Nyagrodhas with their leafy crests, There where your swings are green and bright, and lutes and cymbals sound in tune, 'Ye have become attentive since the Apsarases have past away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑श्व॒त्था न्य॒ग्रोधा॑ महावृ॒क्षाः शि॑ख॒ण्डिनः॑।  
-तत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ॥
+य᳓त्राश्वत्था᳓ न्यग्रो᳓धा महावृक्षाः᳓ शिखण्डि᳓नः ।  
+त᳓त् प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -498,15 +498,15 @@ Where great trees are, Asvatthas and Nyagrodhas with their leafy crests, There w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/05_yatra_vaH.md">
-<details open><summary><h3>०५ यत्र वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यत्र वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Where \[are\] your swings, green and whitish; where cymbals \[and\]  
 lutes sound together—thither go away, ye Apsarases; ye have been  
 recognized.
 
-##### Notes
+###### Notes
 ⌊Change the number 4 to 5 at the end of the first line of p. 74 of the  
 edition.⌋ The accent *karkaryás* as nom. plur. is false, and must be  
 emended to *-ryàs*, as read by SPP. with half of his mss., and a part  
@@ -521,10 +521,10 @@ The first half-verse (13 + 11: 8 + 8) is irregular.
 Hither hath come this one, the most effectual of herbs and plants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ वः प्रे॒ङ्खा हरि॑ता॒ अर्जु॑ना उ॒त यत्रा॑घा॒टाः क॑र्क॒र्यः॑ सं॒वद॑न्ति।  
-तत्परे॑ताप्सरसः॒ प्रति॑बुद्धा अभूतन ॥
+य᳓त्र वः प्रेङ्खा᳓ ह᳓रिता अ᳓र्जुना उत᳓ य᳓त्राघाताः᳓ कर्कर्यः᳙ संव᳓दन्ति ।  
+त᳓त् प᳓रेताप्सरसः प्र᳓तिबुद्धा अभूतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -584,21 +584,21 @@ Hither hath come this one, the most effectual of herbs and plants.
 
 ## ०६ एयमगन्नोषधीनां वीरुधाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/037_kRminAshanam/06_eyamagannoShadhInAM_vIrudhAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ए᳓य᳓मगन्नो᳓षधीनां वीरु᳓धां वीर्या᳙वती।  
-अजशृङ्ग्य᳙राटकी᳓ तीक्ष्णशृङ्गी᳓ व्यृषतु ॥
+अजशृङ्ग्य᳙राटकी᳓ तीक्ष्णशृङ्गी᳓ व्यृ᳙षतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/06_eyamagannoShadhInAM_vIrudhAm.md">
-<details open><summary><h3>०६ एयमगन्नोषधीनां वीरुधाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ एयमगन्नोषधीनां वीरुधाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Hither hath come this mighty one (*vīryàvant*) of the herbs, of the  
 plants; let the goat-horned *arāṭakī́*, the sharp-horned, push out.
 
-##### Notes
+###### Notes
 ⌊Put a simple *avasāna*-mark in place of the number 5.⌋ *Arāṭakī* seems  
 to be used here as specific name of the herb in question; but the comm.  
 takes it as epithet, deriving it from *a-rā* 'non-giving' with a  
@@ -611,10 +611,10 @@ two more pādas: *ape ’te ’to ‘psaraso gandharvā yatra vo gṛhāḥ.*
 Let Ajasringi penetrate, Ara4aki with sharpened horn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एयम॑ग॒न्नोष॑धीनां वी॒रुधां॑ वी॒र्या॑वती।  
-अ॑जशृ॒ङ्ग्य॑राट॒की ती॑क्ष्णशृ॒ङ्गी व्यृ॑षतु ॥
+ए᳓य᳓म् अगन्न् ओ᳓षधीनां वीरु᳓धाम् वीर्या᳙वती ।  
+अजशृङ्ग्य् अ᳙राटकी᳓ तीक्ष्णशृङ्गी᳓ व्यृ᳙षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -701,14 +701,14 @@ Let Ajasringi penetrate, Ara4aki with sharpened horn.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/07_AnRtyataH_shikhaNDino.md">
-<details open><summary><h3>०७ आनृत्यतः शिखण्डिनो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ आनृत्यतः शिखण्डिनो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Of the hither-dancing, crested Gandharva, Apsaras-lord, I split the  
 testicles, I bind fast (?) the member.
 
-##### Notes
+###### Notes
 All the mss. read in **c** *ápi yāmi*, which SPP. accordingly retains;  
 our emendation to *dyāmi* is unsatisfactory, both as regards the sense  
 and because *dā* is not elsewhere used with *api* (neither is *yā*); one  
@@ -725,10 +725,10 @@ chikh-*. ⌊If the definition of the Anukr. (8 + 8: 12) is right, pāda
 From the Gandharva, dancing near, the lord of the Apsarases, Wearing the tuft of hair, I take all manhood and virility.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒नृत्य॑तः शिख॒ण्डिनो॑ गन्ध॒र्वस्या॑प्सराप॒तेः।  
-भि॒नद्मि॑ मु॒ष्कावपि॑ यामि॒ शेपः॑ ॥
+आनृ᳓त्यतः शिखण्डि᳓नो गन्धर्व᳓स्याप्सरापतेः᳓ ।  
+भिन᳓द्मि मुष्का᳓व् अ᳓पि यामि शे᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -781,22 +781,22 @@ From the Gandharva, dancing near, the lord of the Apsarases, Wearing the tuft of
 
 ## ०८ भीमा इन्द्रस्य
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/037_kRminAshanam/08_bhImA_indrasya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 भीमा᳓ इ᳓न्द्रस्य हेत᳓यः शतं᳓ ऋष्टी᳓रयस्म᳓यीः।  
-ता᳓भिर्हविरदा᳓न्गन्धर्वा᳓नवकादा᳓न्व्यृषतु ॥
+ता᳓भिर्हविरदा᳓न्गन्धर्वा᳓नवकादा᳓न्व्यृ᳙षतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/08_bhImA_indrasya.md">
-<details open><summary><h3>०८ भीमा इन्द्रस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ भीमा इन्द्रस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Terrible are Indra's missiles (*hetí*), a hundred spears of iron;  
 with them let him push out the oblation-eating, *ávakā*-eating  
 Gandharvas.
 
-##### Notes
+###### Notes
 Half our mss., and the large majority of SPP's, read at the end of this  
 verse *ṛṣata;* both editions give *ṛṣatu*, as in the next verse. *Avakā*  
 is defined as a certain grass-like marsh-plant, *Blyxa octandra*, the  
@@ -813,10 +813,10 @@ in **c** (also in 9 **c**).
 With those dread hundred iron spears, the darts of Indra, let it pierce. The Blyxa-fed Gandharvas, those who bring no sacrificial gift.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भी॒मा इन्द्र॑स्य हे॒तयः॑ श॒तं ऋ॒ष्टीर॑य॒स्मयीः॑।  
-ताभि॑र्हविर॒दान्ग॑न्ध॒र्वान॑वका॒दान्व्यृ॑षतु ॥
+भीमा᳓ इ᳓न्द्रस्य हेत᳓यः शतं᳓ ऋष्टी᳓र् अयस्म᳓यीः ।  
+ता᳓भिर् हविरदा᳓न् गन्धर्वा᳓न् अवकादा᳓न् व्यृ᳙षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -872,21 +872,21 @@ With those dread hundred iron spears, the darts of Indra, let it pierce. The Bly
 
 ## ०९ भीमा इन्द्रस्य
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/037_kRminAshanam/09_bhImA_indrasya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 भीमा᳓ इ᳓न्द्रस्य हेत᳓यः शतं᳓ ऋष्टी᳓र्हिरण्य᳓यीः।  
-ता᳓भिर्हविरदा᳓न्गन्धर्वा᳓नवकादा᳓न्व्यृषतु ॥
+ता᳓भिर्हविरदा᳓न्गन्धर्वा᳓नवकादा᳓न्व्यृ᳙षतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/09_bhImA_indrasya.md">
-<details open><summary><h3>०९ भीमा इन्द्रस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ भीमा इन्द्रस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Terrible are Indra's missiles, a hundred spears of gold; with them  
 let him push out the oblation-eating, *ávakā*-eating Gandharvas.
 
-##### Notes
+###### Notes
 This very slightly varied repetition of vs. 8 is wanting in Ppp. All the  
 mss. have *ṛṣatu* at the end here.
 </details>
@@ -896,10 +896,10 @@ mss. have *ṛṣatu* at the end here.
 With those dread hundred golden spears, the darts of Indra, let it pierce. The Blyxa-fed Gandharvas, those who bring no sacrificial gift.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भी॒मा इन्द्र॑स्य हे॒तयः॑ श॒तं ऋ॒ष्टीर्हि॑र॒ण्ययीः॑।  
-ताभि॑र्हविर॒दान्ग॑न्ध॒र्वान॑वका॒दान्व्यृ॑षतु ॥
+भीमा᳓ इ᳓न्द्रस्य हेत᳓यः शतं᳓ ऋष्टी᳓र् हिरण्य᳓यीः ।  
+ता᳓भिर् हविरदा᳓न् गन्धर्वा᳓न् अवकादा᳓न् व्यृ᳙षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -962,14 +962,14 @@ With those dread hundred golden spears, the darts of Indra, let it pierce. The B
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/10_avakAdAnabhishochAnapsu_jyotaya.md">
-<details open><summary><h3>१० अवकादानभिशोचानप्सु ज्योतय ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अवकादानभिशोचानप्सु ज्योतय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The *ávakā*-eating ones, scorching, making light (?) in the  
 waters—all the *piśācás*, O herb, do thou slaughter and overpower.
 
-##### Notes
+###### Notes
 All our *pada*—mss. read in **b** *jyotaya॰māmakā́n* as a compound, and  
 it seems very strange that SPP. gives in both forms of text *jyotaya  
 māmakā́n*, as two independent words, and reports nothing different as  
@@ -995,10 +995,10 @@ to ii. 3. 1.⌋
 O Plant, be thou victorious, crush the Pisachas, one and all, Blyxa-fed, shining in the floods, illumining the selfish ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वका॒दान॑भिशो॒चान॒प्सु ज्यो॑तय माम॒कान्।  
-पि॑शा॒चान्त्सर्वा॑नोषधे॒ प्र मृ॑णीहि॒ सह॑स्व च ॥
+अवकादा᳓न् अभिशोचा᳓न् अप्सु᳓ ज्योतय मामका᳓न् ।  
+पिशाचा᳓न्त् स᳓र्वान् ओषधे प्र᳓ मृणीहि स᳓हस्व च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1054,23 +1054,23 @@ O Plant, be thou victorious, crush the Pisachas, one and all, Blyxa-fed, shining
 
 ## ११ श्वेवैकः कपिरिवैकः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/037_kRminAshanam/11_shvevaikaH_kapirivaikaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 श्वे᳓वै᳓कः कपि᳓रिवै᳓कः कुमारः᳓ सर्वकेशकः᳓।  
-प्रियो᳓ दृश᳓ इव भूत्वा᳓ गन्धर्वः᳓ सचते स्त्रि᳓यस्तमितो᳓ नाशयामसि ब्र᳓ह्मणा वीर्या᳙वता ॥
+प्रियो᳓ दृश᳓ इव भूत्वा᳓ गन्धर्वः᳓ सचते स्त्रि᳓यस्त᳓मितो᳓ नाशयामसि ब्र᳓ह्मणा वीर्या᳙वता ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/11_shvevaikaH_kapirivaikaH.md">
-<details open><summary><h3>११ श्वेवैकः कपिरिवैकः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ श्वेवैकः कपिरिवैकः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. One as it were a dog, one as it were an ape, a boy all hairy—having  
 become as it were dear to see, the Gandharva fastens upon (*sac*) women;  
 him we make disappear from here by \[our\] mighty (*vīryàvant*)  
 incantation (*bráhman*).
 
-##### Notes
+###### Notes
 In our edition, *stríyam* at the end of **d** is a misprint for  
 *stríyas*, which all the mss. have, with no *avasāna*-mark following,  
 though distinctly called for by the sense, and therefore supplied by us;  
@@ -1084,10 +1084,11 @@ absence of interpunction after *stríyas.*
 Youthful, completely decked with hair, one monkey-like, one like a dog,-- So the Gandharva, putting on a lovely look, pursues a dame. Him with an efficacious charm we scare and cause to vanish hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्वेवैकः॑ क॒पिरि॒वैकः॑ कुमा॒रः स॑र्वकेश॒कः।  
-प्रि॒यो दृ॒श इ॑व भू॒त्वा ग॑न्ध॒र्वः स॑चते॒ स्त्रिय॑स्तमि॒तो ना॑शयामसि॒ ब्रह्म॑णा वी॒र्या॑वता ॥
+श्वे᳓वै᳓कः कपि᳓र् इवै᳓कः कुमारः᳓ सर्वकेशकः᳓ ।  
+प्रियो᳓ दृश᳓ इव भूत्वा᳓ गन्धर्वः᳓ सचते स्त्रि᳓यस् ।  
+त᳓म् इतो᳓ नाशयामसि ब्र᳓ह्मणा वीर्या᳙वता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1155,14 +1156,14 @@ Youthful, completely decked with hair, one monkey-like, one like a dog,-- So the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/037_kRminAshanam/12_jAyA_idvo.md">
-<details open><summary><h3>१२ जाया इद्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ जाया इद्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Your wives, verily, are the Apsarases; O Gandharvas, ye are  
 \[their\] husbands; run away, O immortal ones; fasten not on mortals.
 
-##### Notes
+###### Notes
 All the pada-mss. commit in **c** the palpable error of dividing  
 *dhāvatāmartyā*(*ḥ*) into *dhāvata: martyāḥ*, as if the *ā* which  
 follows *dhāvat-* were one of the common prolongations of a final vowel  
@@ -1176,10 +1177,10 @@ admits this by emendation into his *pada*-text. Ppp. has for **c**
 Your wives are the Apsarases, and ye, Gandharvas, are their lords. Run ye, immortal ones, away: forbear to interfere with men!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॒या इद्वो॑ अप्स॒रसो॒ गन्ध॑र्वाः॒ पत॑यो यू॒यम्।  
-अप॑ धावतामर्त्या॒ मर्त्या॒न्मा स॑चध्वम् ॥
+जाया᳓ इ᳓द् वो अप्सर᳓सो ग᳓न्धर्वाः प᳓तयो युय᳓म् ।  
+अ᳓प धावतामर्त्या म᳓र्त्यान् मा᳓ सचध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

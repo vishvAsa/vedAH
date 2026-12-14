@@ -41,15 +41,15 @@ Translated: Henry, 44, 122; Griffith, i. 382.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/112_pApanAshanam/01_shumbhanI_dyAvApRthivI.md">
-<details open><summary><h3>०१ शुम्भनी द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शुम्भनी द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Beautiful (*śúmbhanī*) \[are\] heaven and earth, pleasant near by, of  
 great vows; seven divine waters have flowed; let them free us from  
 distress.
 
-##### Notes
+###### Notes
 The epithets in the first half-verse are found only here,\* and are  
 obscure; for *ántisumne* the comm. substitutes *antaḥsvapne;*  
 *śúmbhanī*† he renders by *śobhākāriṇyāu*, and *mahivrate* by *mahat  
@@ -63,10 +63,10 @@ elsewhere.⌋ †⌊BR. conjecture *śúndhanī:* cf. note to vi. 115. 3.⌋
 Radiant with light are Heaven and Earth, whose grace is nigh, whose sway is vast. Seven Goddesses have flowed to us: may they deliver us from woe;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुम्भ॑नी॒ द्यावा॑पृथि॒वी अन्ति॑सुम्ने॒ महि॑व्रते।  
-आपः॑ स॒प्त सु॑स्रुवुर्दे॒वीस्ता नो॑ मुञ्च॒न्त्वंह॑सः ॥
+शु᳓म्भनी द्या᳓वापृथिवी᳓ अ᳓न्तिसुम्ने म᳓हिव्रते ।  
+आ᳓पः सप्त᳓ सुस्रुवुर् देवी᳓स् ता᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -86,6 +86,7 @@ Radiant with light are Heaven and Earth, whose grace is nigh, whose sway is vast
 
 - शु᳓म्भनी
 - द्या᳓वापृथिवी᳓
+- अ᳓न्ति-सुम्ने (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - म᳓हि-व्रते (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - सप्त᳓
@@ -153,7 +154,7 @@ Radiant with light are Heaven and Earth, whose grace is nigh, whose sway is vast
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/097/16_munchantu_mA.md">
-<details open><summary><h3>०२ मुञ्चन्तु मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मुञ्चन्तु मा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ओषधीस्तुतिः
@@ -225,7 +226,7 @@ sárvasmāt ← sárva- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या॑दु॒त ।  
+मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या॑दु॒त ।  
 अथो॑ य॒मस्य॒ पड्बी॑शा॒त्सर्व॑स्माद्देवकिल्बि॒षात् ॥
 </details>
 
@@ -241,10 +242,10 @@ sárvasmāt ← sárva- (nominal stem)
 अथो॑ य॒मस्य॒ पड्वी॑शा॒त्सर्व॑स्माद्देवकिल्बि॒षात् ॥१६॥ ९१
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या᳡दु॒त।  
-अथो॑ य॒मस्य॒ पड्वी॑शा॒द्विश्व॑स्माद्देवकिल्बि॒षात् ॥
+मुञ्च᳓न्तु मा शपथ्या᳙३द् अ᳓थो वरुण्या᳙द् उत᳓ ।  
+अ᳓थो यम᳓स्य प᳓ड्वीशाद् वि᳓श्वस्माद् देवकिल्बिषा᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -276,6 +277,7 @@ sárvasmāt ← sárva- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - प᳓ड्वीशात्
+- देव-किल्विषा᳓त् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -462,7 +464,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  वे [ओषधे] (मा) मुझको (शपथ्यात्) शपथसम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) इन्द्रियों के दोष से (मुञ्चन्तु) मुक्त करें ॥२॥  
+पदार्थान्वयभाषाः -  वे [ओषधे] (मा) मुझको (शपथ्यात्) शपथसम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) इन्द्रियों के दोष से (मुञ्चन्तु) मुक्त करें ॥२॥  
 पदार्थान्वयभाषाः -  वे [व्यापनशील इन्द्रियाँ-म० १] (मा) मुझको (शपथ्यात्) शपथ सम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) परमेश्वर के प्रति अपराध से (मुञ्चन्तु) मुक्त करें ॥२॥
 </details>
 
@@ -540,12 +542,12 @@ Sie sollen mich von den Folgen eines Fluches erlösen und von der Schlinge des V
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Let them free me from that which comes from a curse, then also from  
 that which is of Varuṇa, then from Yama's fetter, from all offense  
 against the gods.
 
-##### Notes
+**Notes**
 The verse is repeated below, as vii. 112. 2. It is RV. x. 97. 16, VS.  
 xii. 90, which have *sárvasmāt* in **d**; and Ppp. reads the same; and  
 LśS. ii. 2. 11, ĀpśS. vii. 21. 6 are to be compared. Whether *paḍbīśāt*  
@@ -553,12 +555,12 @@ or *paḍvīśāt* should be read is here, as elsewhere, a matter of
 question; our edited text gives *-b-*, but most of our mss. read *-v-*,  
 as also the great majority of SPP's authorities, and he prints (rightly  
 enough) *-v-*; VS. has *-v-*, RV. *-b-*; the comm. has *-b-*.  
-##### Translation
+**Translation**
 2. Let them free me from that which comes from a curse, then also from  
 that which is of Varuṇa, then from Yama's fetter, from all offense  
 against the gods.
 
-##### Notes
+**Notes**
 This verse is a repetition of vi. 96. 2.
 </details>
 

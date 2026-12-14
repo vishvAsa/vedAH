@@ -46,15 +46,15 @@ A counter-charm and charm to secure general protection.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/01_uto_asyabandhukRduto.md">
-<details open><summary><h3>०१ उतो अस्यबन्धुकृदुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उतो अस्यबन्धुकृदुतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Both art thou not relative-making, and now art thou kin-making; also  
 do thou cut off (? *ā-chid*) the progeny of the witchcraft-maker, like a  
 reed of the rainy season (*vā́rṣika*).
 
-##### Notes
+###### Notes
 Or, perhaps, 'a last year's reed' (but comm., *varṣāsu bhavam*). The  
 first half-verse is very obscure, and the translation follows the text  
 as closely as possible (Ppp. differs only by beginning *ute ’vā ’sy*),  
@@ -72,10 +72,10 @@ The Anukr. seems to sanction abbreviation to *’va* in **d**.
 Thou breakest ties of kith and kin, thou causest, too, relation- ship: So bruise the sorcerer's offspring, like a reed that groweth in the Rains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तो अ॒स्यब॑न्धुकृदु॒तो अ॑सि॒ नु जा॑मि॒कृत्।  
-उ॒तो कृ॑त्या॒कृतः॑ प्र॒जां न॒डमि॒वा च्छि॑न्धि॒ वार्षि॑कम् ॥
+उतो᳓ अस्य् अ᳓बन्धुकृद् उतो᳓ असि नु᳓ जामिकृ᳓त् ।  
+उतो᳓ कृत्याकृ᳓तः प्रजां᳓ नद᳓म् इवा᳓ छिन्धि वा᳓र्षिकम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -168,15 +168,15 @@ Thou breakest ties of kith and kin, thou causest, too, relation- ship: So bruise
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/02_brAhmaNena_paryuktAsi.md">
-<details open><summary><h3>०२ ब्राह्मणेन पर्युक्तासि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ब्राह्मणेन पर्युक्तासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thou art bespoken (?) by a Brāhman, by Kaṇva son of Nṛshad; thou  
 goest like a brilliant army (?); there is no fear (*bhayá*) there where  
 thou arrivest (*pra-āp*), O herb.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *pariyukto ‘si*, and this is very probably the true  
 form of the word here used; the difficulty is that neither *yuj* nor  
 *vac* is anywhere else found used with *pari;* *prayukta* ⌊'employed'⌋  
@@ -202,10 +202,10 @@ gives *ásti* in *saṁhitā-*, but *asti* in *pada*-text. ⌊Are not
 Thou hast been blessed with blessing by the Brahman, Kanva Narshada. Thou fliest like a flashing dart: there is no fear or danger, Plant! within the limit of thy range.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णेन॒ पर्यु॑क्तासि॒ कण्वे॑न नार्ष॒देन॑।  
-सेने॑वैषि॒ त्विषी॑मती॒ न तत्र॑ भ॒यम॑स्ति॒ यत्र॑ प्रा॒प्नोष्यो॑षधे ॥
+ब्राह्मणे᳓न प᳓र्युक्तासि क᳓ण्वेन नार्षदे᳓न ।  
+से᳓नेवैषि त्वि᳓षीमती न᳓ त᳓त्र भय᳓म् अस्ति य᳓त्र प्राप्नो᳓ष्य् ओषधे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -303,15 +303,15 @@ Thou hast been blessed with blessing by the Brahman, Kanva Narshada. Thou fliest
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/03_agrameShyoShadhInAM_jyotiShevAbhidIpayan.md">
-<details open><summary><h3>०३ अग्रमेष्योषधीनां ज्योतिषेवाभिदीपयन् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अग्रमेष्योषधीनां ज्योतिषेवाभिदीपयन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou goest to the head (*ágra*) of the herbs, causing to shine  
 (*dīp*) upon \[us\] as it were with light; also rescuer art thou of the  
 simple (*pā́ka*), likewise slayer art thou of the demoniac.
 
-##### Notes
+###### Notes
 Ppp. puts *pākasya* before *trātā* in **c**; the comm. paraphrases it  
 with *paktavyaprajñasya* ⌊'one whose wisdom (*prajñā*) is yet to be  
 matured'⌋ *durbalasya*.
@@ -322,10 +322,10 @@ matured'⌋ *durbalasya*.
 Illumining, as 'twere, with light, thou movest at the head of plants. The saviour of the simple man art thou, and slayer of the fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्र॑मे॒ष्योष॑धीनां॒ ज्योति॑षेवाभिदी॒पय॑न्।  
-उ॒त त्रा॒तासि॒ पाक॒स्याथो॑ ह॒न्तासि॑ र॒क्षसः॑ ॥
+अ᳓ग्रम् एष्य् ओ᳓षधीनां ज्यो᳓तिषेवाभिदीप᳓यन् ।  
+उत᳓ त्राता᳓सि पा᳓कस्या᳓थो हन्ता᳓सि रक्ष᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -389,14 +389,14 @@ Illumining, as 'twere, with light, thou movest at the head of plants. The saviou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/04_yadado_devA.md">
-<details open><summary><h3>०४ यददो देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यददो देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. When yonder, in the beginning, the gods by thee removed (*nis-kṛ*)  
 the Asuras, from thence, O herb, wast thou born, an off-wiper.
 
-##### Notes
+###### Notes
 Ppp. has in **b** the older form *akṛṇvata*, and for **c** reads *tasmād  
 dhi tvam oṣadhe ap-*. The comm. takes *adhi* in **c** as meaning *upari  
 vartamānaḥ* or *śreṣṭhaḥ san*.
@@ -407,10 +407,10 @@ vartamānaḥ* or *śreṣṭhaḥ san*.
 As once when time began the Gods with thee expelled the Asuras, Even thence, O Plant, wast thou produced as one who wipes and sweeps away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒दो दे॒वा असु॑रां॒स्त्वयाग्रे॑ नि॒रकु॑र्वत।  
-तत॒स्त्वमध्यो॑षधेऽपामा॒र्गो अ॑जायथाः ॥
+य᳓द् अदो᳓ देवा᳓ अ᳓सुरांस् त्व᳓या᳓ग्रे निर᳓कुर्वत ।  
+त᳓तस् त्व᳓म् अ᳓ध्य् ओषधे ऽपामार्गो᳓ अजायथाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -502,15 +502,15 @@ As once when time began the Gods with thee expelled the Asuras, Even thence, O P
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/05_vibhindatI_shatashAkhA.md">
-<details open><summary><h3>०५ विभिन्दती शतशाखा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ विभिन्दती शतशाखा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Splitting apart (*vi-bhid*), hundred-branched—"splitting apart" by  
 name is thy father; in return (*pratyák*), do thou split apart him who  
 assails us.
 
-##### Notes
+###### Notes
 Ppp. has sundry corruptions: *vivindatī* in **a**, *vibinda* in **b**,  
 *taṁ tvā* at end of **c**. The comm. omits *vi* in **c**. Pāda **c**  
 needs some such emendation as to *táṁ tu-ám*.
@@ -521,10 +521,10 @@ needs some such emendation as to *táṁ tu-ám*.
 Thy father's name was Cleaver. Thou with thousand branches cleavest all. Do thou, turned backward, cleave and rend the man who treateth us as foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑भिन्द॒ती श॒तशा॑खा विभि॒न्दन्नाम॑ ते पि॒ता।  
-प्र॒त्यग्वि भि॑न्धि॒ त्वं तं यो अ॒स्माँ अ॑भि॒दास॑ति ॥
+विभिन्दती᳓ शत᳓शाखा विभिन्द᳓न् ना᳓म ते पिता᳓ ।  
+प्रत्य᳓ग् वि᳓ भिन्धि त्वं᳓ तं᳓ यो᳓ अस्मां᳓ अभिदा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -618,15 +618,15 @@ Thy father's name was Cleaver. Thou with thousand branches cleavest all. Do thou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/06_asadbhUmyAH_samabhavattadyAmeti.md">
-<details open><summary><h3>०६ असद्भूम्याः समभवत्तद्यामेति ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ असद्भूम्याः समभवत्तद्यामेति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The non-existent came into being (*sam-bhū*) from the earth; that   
 goes to the sky, the great expanse (*vyácas*); let that, verily, fuming  
 abroad, come back thence on the maker.
 
-##### Notes
+###### Notes
 The translation implies the obvious emendation, made in our text, of  
 *tád dyā́m* for *tád yā́m*, which is read by all the mss. and by the  
 comm., and retained in SPP's text, though in a note he approves our  
@@ -648,10 +648,10 @@ water in exhaling from the earth and coming back as rain.
 The evil sprang from earth; it mounts to heaven and spreads to vast extent. Reverted, shaking him with might, thence on its maker let it fall.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॒द्भूम्याः॒ सम॑भव॒त्तद्यामे॑ति म॒हद्व्यचः॑।  
-तद्वै ततो॑ विधूपा॒यत्प्र॒त्यक्क॒र्तार॑मृच्छतु ॥
+अ᳓सद् भू᳓म्याः स᳓म् अभवत् त᳓द् या᳓म् एति मह᳓द् व्य᳓चः ।  
+त᳓द् वै᳓ त᳓तो विधूपाय᳓त् प्रत्य᳓क् कर्ता᳓रम् ऋछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -675,7 +675,7 @@ The evil sprang from earth; it mounts to heaven and spreads to vast extent. Reve
 - अभवत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓त्
 - या᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - मह᳓त्
 - व्य᳓चः
 - त᳓त्
@@ -749,15 +749,15 @@ The evil sprang from earth; it mounts to heaven and spreads to vast extent. Reve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/07_pratya~Nhi_sambabhUvitha.md">
-<details open><summary><h3>०७ प्रत्यङ्हि सम्बभूविथ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ प्रत्यङ्हि सम्बभूविथ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Since thou hast come into being reverted (*pratyáñc*), having  
 reverted fruit, do thou repel (*yu*) from me all curses, \[repel\] very  
 far the deadly weapon.
 
-##### Notes
+###### Notes
 The verse is nearly repeated as vii. 65. i. Ppp. has for **c, d**.  
 *pratīṣkṛtyā amuṁ kṛtyākṛtaṁ jahi*. The comm. reads in **b** *-phala*,  
 vocative; regarding, of course, the *apāmārga* plant as addressed.
@@ -768,10 +768,10 @@ vocative; regarding, of course, the *apāmārga* plant as addressed.
 For thou hast grown reverted, and turned backward also is thy fruit. Remove all curses far from me, keep most remote the stroke of death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यङ्हि सं॑ब॒भूवि॑थ प्रती॒चीन॑फल॒स्त्वम्।  
-सर्वा॒न्मच्छ॒पथाँ अधि॒ वरी॑यो यावया व॒धम् ॥
+प्रत्य᳓ङ् हि᳓ संबभू᳓विथ प्रतीची᳓नफलस् त्व᳓म् ।  
+स᳓र्वान् म᳓च् छप᳓थाम् अ᳓धि व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -834,15 +834,15 @@ For thou hast grown reverted, and turned backward also is thy fruit. Remove all 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/019_apAmArgaH/08_shatena_mA.md">
-<details open><summary><h3>०८ शतेन मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ शतेन मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Protect me around with a hundred; defend me with a thousand; may the  
 forceful (*ugrá*) Indra, O lord of the plants, assign force (*ojmán*)  
 unto thee.
 
-##### Notes
+###### Notes
 Ppp. has for **d** *bhadro ’jmānam ā dadhuḥ*. It can hardly be that the  
 writer does not use here *ugrá* and *ojmán* as words felt to be related;  
 but the comm. gives for the former his standing and always repeated  
@@ -854,10 +854,10 @@ but the comm. gives for the former his standing and always repeated
 Preserve me with a hundred, yea, protect me with a thousand aids. May mighty Indra, Lord of Plants! give store of strength and. power to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तेन॑ मा॒ परि॑ पाहि स॒हस्रे॑णा॒भि र॑क्ष मा।  
-इन्द्र॑स्ते वीरुधां पत उ॒ग्र ओ॒ज्मान॒मा द॑धत् ॥
+शते᳓न मा प᳓रि पाहि सह᳓स्रेणाभि᳓ रक्षा मा ।  
+इ᳓न्द्रस् ते वीरुधां पत उग्र᳓ ओज्मा᳓नम् आ᳓ दधत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

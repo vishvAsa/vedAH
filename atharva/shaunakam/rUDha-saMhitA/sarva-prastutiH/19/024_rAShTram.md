@@ -46,14 +46,14 @@ A benediction on a newly elected King
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/01_yena_devam.md">
-<details open><summary><h3>०१ येन देवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ येन देवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. With what \[garment\] the gods caused to wrap god Savitar, with that,  
 O Brahmaṇaspati, do ye wrap this man in order to royalty.
 
-##### Notes
+###### Notes
 The translation implies emendation in **b** of *ádhārayan* to  
 *ádhāpayan;* this, obviously suggested by the whole sense of the hymn  
 (and proposed in the Pet. Lex.), is supported by the Ppp. text, which  
@@ -69,10 +69,10 @@ verb in the second half-verse is plural.
 Do ye, O Brahmanaspati, invest for the royal sway this man. With that wherewith the Deities invested Savitar the God.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वं स॑वि॒तारं॒ परि॑ दे॒वा अधा॑रयन्।  
-तेने॒मं ब्र॑ह्मणस्पते॒ परि॑ रा॒ष्ट्राय॑ धत्तन ॥
+ये᳓न देवं᳓ सविता᳓रं प᳓रि देवा᳓ अ᳓धारयन् ।  
+ते᳓नेमं᳓ ब्रह्मणस् पते प᳓रि राष्ट्रा᳓य धत्तन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,15 +136,15 @@ Do ye, O Brahmanaspati, invest for the royal sway this man. With that wherewith 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/02_parImamindramAyuShe_mahe.md">
-<details open><summary><h3>०२ परीममिन्द्रमायुषे महे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परीममिन्द्रमायुषे महे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Wrap ye this man \[as\] Indra in order to life-time, to great  
 dominion, that \[it\] may conduct him unto old age; may he long watch  
 over dominion.
 
-##### Notes
+###### Notes
 All the mss., both here and in the next verse, read at end of **c**  
 *nayā́m*, which SPP. therefore accepts, although both form and accent are  
 indefensible; the comm. has both times *naya;* the translation implies  
@@ -168,10 +168,10 @@ an easier and better text; ⌊his *mā* goes easily as an appositive with
 Invest this Indra for long life, invest him for great princely power, That I may lead him on to eld, that the man watch his princedom long.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒ममिन्द्र॒मायु॑षे म॒हे क्ष॒त्राय॑ धत्तन।  
-यथै॑नं ज॒रसे॒ नयां ज्योक्क्ष॒त्रेऽधि॑ जागरत् ॥
+प᳓रीम᳓म् इ᳓न्द्रम् आ᳓युषे महे᳓ क्षत्रा᳓य धत्तन ।  
+य᳓थैनं जर᳓से न᳓याज् ज्यो᳓क् क्षत्रे᳓ ऽधि जागरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -245,15 +245,15 @@ Invest this Indra for long life, invest him for great princely power, That I may
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/03_parImaM_somamAyuShe.md">
-<details open><summary><h3>०३ परीमं सोममायुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ परीमं सोममायुषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Wrap ye this man \[as\] Soma in order to life-time, to great  
 instruction (*śrótra*), that \[it\] may conduct him unto old age; may he  
 long watch over instruction.
 
-##### Notes
+###### Notes
 It is perhaps only by an accident that vs. 2 is omitted in Ppp.; at any  
 rate, this verse shows what would have been read for verse 2 by it; it  
 has *somam*, not *soma*, in **a**;\* and *naya*, with the comm., in  
@@ -267,10 +267,10 @@ as appears under vs. 2, which see.⌋
 Invest this Soma for long life, invest him for great hearing power. That I may lead him on to eld, that he may watch o'er hearing long.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒मं सोम॒मायु॑षे म॒हे श्रोत्रा॑य धत्तन।  
-यथै॑नं ज॒रसे॑ न॒यां ज्योक्श्रोत्रेऽधि॑ जागरत्॥
+प᳓रीम᳓म् इ᳓न्द्रम् आ᳓युषे महे᳓ श्रो᳓त्राय धत्तन ।  
+य᳓थैनं जर᳓से न᳓याज् ज्यो᳓क् श्रो᳓त्रे᳓ ऽधि जागरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -336,15 +336,15 @@ Invest this Soma for long life, invest him for great hearing power. That I may l
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/04_pari_dhatta.md">
-<details open><summary><h3>०४ परि धत्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ परि धत्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Wrap, set ye him for us with splendor; make him one to die of old  
 age; \[make\] long life-time; Bṛihaspati furnished (*pra-yam*) this  
 garment to king Soma for wrapping himself.
 
-##### Notes
+###### Notes
 This is a repetition of ii. 13. 2, above. The comm. mentions that the  
 verse has been already explained where it first occurred, but adds: "the  
 sense, however, is compendiously this," and proceeds to give the same  
@@ -358,10 +358,10 @@ note to ii. 13. 2.
 For us, surround him, cover him with splendour, give him long life, and death when age removes him. This garment hath Brihaspati presented to Soma, to the King, to wrap about him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ धत्त ध॒त्त नो॒ वर्च॑से॒मं ज॒रामृ॑त्युं कृणुत दी॒र्घमायुः॑।  
-बृह॒स्पतिः॒ प्राय॑च्छ॒द्वास॑ ए॒तत्सोमा॑य॒ राज्ञे॒ परि॑धात॒वा उ॑ ॥
+प᳓रि धत्त धत्त᳓ नो व᳓र्चसेमं᳓ जरा᳓मृत्युं कृणुत दीर्घ᳓म् आ᳓युः ।  
+बृ᳓हस्प᳓तिः प्रा᳓यछद् वा᳓स एत᳓त् सो᳓माय रा᳓ज्ञे प᳓रिधातवा᳓ उ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -389,7 +389,7 @@ For us, surround him, cover him with splendour, give him long life, and death wh
 - सो᳓माय (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - रा᳓ज्ञे (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - प᳓रि-धातवै᳓ (अन्तश्च तवै युगपत् पा॰ ६.१.२००)
-- ऊं᳓
+- ऊं
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -431,16 +431,16 @@ For us, surround him, cover him with splendour, give him long life, and death wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/05_jarAM_su.md">
-<details open><summary><h3>०५ जरां सु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ जरां सु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Go thou safely (*sú*) unto old age; wrap thyself in the garment;  
 become thou protector of the people (?) against imprecation; and live  
 thou a hundred numerous autumns; and wrap further about (*upa-sam-vyā*)  
 thee abundance of wealth.
 
-##### Notes
+###### Notes
 ⌊The verse is found in PGS. (i. 4. 12), HGS. (i. 4. 2), and MP. (ii. 2.  
 7). In **a**, PGS. omits *sú*, while HGS.MP. have *jarā́ṁ gacchāsi;* in  
 **b**, all three texts read *kṛṣṭīnā́m* and *abhiśastipā́vā;* all three  
@@ -463,10 +463,10 @@ elsewhere.⌋
 Advance to good old age: endue the mantle. Be thou our heifers' guard from imprecation. Live thou a hundred full and plenteous autumns, and wrap thee in prosperity of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒रां सु ग॑च्छ॒ परि॑ धत्स्व॒ वासो॒ भवा॑ गृष्टी॒नाम॑भिशस्ति॒पा उ॑।  
-श॒तं च॒ जीव॑ श॒रदः॑ पुरू॒ची रा॒यश्च॒ पोष॑मुप॒संव्य॑यस्व ॥
+जरां᳓ सु᳓ गछ प᳓रि धत्स्व वा᳓सो भ᳓वा गृष्टीना᳓म् अभिशस्तिपा᳓ उ ।  
+शतं᳓ च जी᳓व शर᳓दः पुरूची᳓ राय᳓श् च पो᳓षम् उपसं᳓व्ययस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -493,7 +493,7 @@ Advance to good old age: endue the mantle. Be thou our heifers' guard from impre
 - भ᳓व
 - गृष्टीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - अभिशस्ति-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
-- ऊं᳓
+- ऊं
 - शत᳓म्
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - जी᳓व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -570,16 +570,16 @@ Advance to good old age: endue the mantle. Be thou our heifers' guard from impre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/06_parIdaM_vAso.md">
-<details open><summary><h3>०६ परीदं वासो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ परीदं वासो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thou hast wrapped thyself in this garment in order to well-being;  
 thou hast become protector of thine allies (?) against imprecation; and  
 live thou a hundred numerous autumns; living, pleasant (*cā́ru*), thou  
 shalt share out good things.
 
-##### Notes
+###### Notes
 The translation implies in **b** *ábhūr āpīnā́m* ⌊see below⌋, or else an  
 analysis of the ms. reading *vāpīnā́m* ⌊misprinted *vap-* in foot-note of  
 Berlin ed.⌋ into *u* and *āpīnā́m* (the *pada*-mss. have *ábhūḥ:  
@@ -608,10 +608,10 @@ with *suvarcās*, and **d**, reading *cārye*.⌋ \*⌊Misprinted *vaśānā́m*
 Thou for weal hast clothed thee in this garment: thou hast become our cows' sure guard from curses. Live thou a hundred full and plenteous autumns: then living, fair thyself, shalt deal forth treasures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒दं वासो॑ अधिथाः स्व॒स्तयेऽभू॑र्वापी॒नाम॑भिशस्ति॒पा उ॑।  
-श॒तं च॒ जीव॑ श॒रदः॑ पुरू॒चीर्वसू॑नि॒ चारु॒र्वि भ॑जासि॒ जीव॑न् ॥
+प᳓रीदं᳓ वा᳓सो अधिथाः स्वस्त᳓ये᳓ ऽभूर् वापीना᳓म् अभिशस्तिपा᳓ उ ।  
+शतं᳓ च जी᳓व शर᳓दः पुरूची᳓र् व᳓सूनि चा᳓रुर् वि᳓ भजासि जी᳓वन् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -643,7 +643,7 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 - अ᳓भूः
 - वापीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - अभिशस्ति-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
-- ऊं᳓
+- ऊं
 - शत᳓म्
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - जी᳓व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -753,7 +753,7 @@ Thou for weal hast clothed thee in this garment: thou hast become our cows' sure
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/030/07_yogeyoge_tavastaraM.md">
-<details open><summary><h3>०७ योगेयोगे तवस्तरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ योगेयोगे तवस्तरम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -828,10 +828,10 @@ sákhāyaḥ ← sákhi- (nominal stem)
 सखाय इन्द्रम् ऊतये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योगे॑योगे त॒वस्त॑रं॒ वाजे॑वाजे हवामहे।  
-सखा॑य॒ इन्द्र॑मू॒तये॑ ॥
+यो᳓गेयोगे तव᳓स्तरं वा᳓जेवाजे हवामहे ।  
+स᳓खाय इ᳓न्द्रम् ऊत᳓ये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1159,11 +1159,11 @@ Indra, der bei jedem Unternehmen der Stärkere ist, bei jedem Entscheidungskampf
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. We, companions, call to aid Indra the very mighty at every  
 conjuncture, in every contest (? *vā́ja*).
 
-##### Notes
+**Notes**
 This verse is, without variant, RV. i. 30.7; also found in SV. (i. 163;  
 ii. 93), VS. (xi. 14), TS. (in iv. 1. 2¹), MS. (in ii. 7. 2), ⌊MP. i. 6.  
 3⌋. *Sákhāyas*, in **c**, which might be either nominative or vocative,  
@@ -1241,15 +1241,15 @@ In jeder Arbeit, jedem Kampf, o Freunde, rufen Indra wir, Den kräftigsten zur H
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/024_rAShTram/08_hiraNyavarNo_ajaraH.md">
-<details open><summary><h3>०८ हिरण्यवर्णो अजरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ हिरण्यवर्णो अजरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Of golden color, unaging, of excellent heroes, having old age as  
 death, do thou enter into union (*sam-viś*) with progeny: this Agni  
 says, and this Soma says, this Bṛihaspati, Savitar, Indra.
 
-##### Notes
+###### Notes
 The second half-verse we had above as viii. 5. 5 **a, b** ⌊which see;  
 and pāda **c** occurred at xvi. 9. 2⌋; the comm. does not notice the  
 repetition. He explains *saṁ viśa* as used in the sense of *nirviśa*  
@@ -1262,10 +1262,10 @@ reads in **a** *ajayas suv-*.
 Gold-coloured, undecaying, blest with heroes, dwell, dying in old age, with children round thee. This is the spoken word of Agni, Soma, Brihaspati and Savitar, and Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णो अ॒जरः॑ सु॒वीरो॑ ज॒रामृ॑त्युः प्र॒जया॒ सं वि॑शस्व।  
-तद॒ग्निरा॑ह॒ तदु॒ सोम॑ आह॒ बृह॒स्पतिः॑ सवि॒ता तदिन्द्रः॑ ॥
+हि᳓रण्यवर्णो अज᳓रः सुवी᳓रो जरा᳓मृत्युः प्रज᳓या सं᳓ विशस्व ।  
+त᳓द् अग्नि᳓र् आह त᳓द् उ सो᳓म आह बृ᳓हस्प᳓तिः सविता᳓ त᳓द् इ᳓न्द्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1286,7 +1286,7 @@ Gold-coloured, undecaying, blest with heroes, dwell, dying in old age, with chil
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - बृ᳓हस्प᳓तिः

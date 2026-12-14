@@ -39,21 +39,21 @@ A charm for the destruction and plunder of enemies
 
 ## ०१ परि वर्त्मानि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/067_shatrunAshanam/01_pari_vartmAni.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 प᳓रि व᳓र्त्मानि सर्व᳓त इ᳓न्द्रः पूषा᳓ च सस्रतुः।  
-मु᳓ह्यन्त्वद्या᳓मूः᳓ से᳓ना अमित्राणां परस्तरा᳓म् ॥
+मु᳓ह्यन्त्वद्या᳓मूः᳓ से᳓ना अमि᳓त्राणां परस्तरा᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/01_pari_vartmAni.md">
-<details open><summary><h3>०१ परि वर्त्मानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ परि वर्त्मानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Everywhere about the routes Indra and Pūshan have gone; let yonder  
 armies of our enemies today be confounded further away.
 
-##### Notes
+###### Notes
 That is (**a**), to prevent access to our villages. The comm. takes  
 *parastarām* as simply = *atiśayena*.
 </details>
@@ -63,10 +63,10 @@ That is (**a**), to prevent access to our villages. The comm. takes
 Indra and Pushan have gone forth along the ways on every side. To-day those hosts of enemies must flee bewildered far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ वर्त्मा॑नि स॒र्वत॒ इन्द्रः॑ पू॒षा च॑ सस्रतुः।  
-मुह्य॑न्त्व॒द्यामूः सेना॑ अमित्राणां परस्त॒राम् ॥
+प᳓रि व᳓र्त्मानि सर्व᳓त इ᳓न्द्रः पूषा᳓ च सस्रतुः ।  
+मु᳓ह्यन्त्व् अद्या᳓मूः᳓ से᳓ना अमि᳓त्राणां परस्तरा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ Indra and Pushan have gone forth along the ways on every side. To-day those host
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/02_mUDhA_amitrAshcharatAshIrShANa.md">
-<details open><summary><h3>०२ मूढा अमित्राश्चरताशीर्षाण ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मूढा अमित्राश्चरताशीर्षाण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Go about confounded, ye enemies, like headless snakes; of you there,  
 confounded by Agni, let Indra slay each best man (*vára*).
 
-##### Notes
+###### Notes
 This verse is SV. ii. 1221, and one of the supplementary verses to a RV.  
 hymn (RV. x. 103. 15). SV. has, for **a, b**, *andhā́ amitrā bhavatā  
 ’śīrṣāṇó ‘haya iva*, and, in **c**, *agnínunnānām*. The RV. version (see  
@@ -182,10 +182,10 @@ anything in particular.
 Ye foes, come hitherward dismayed like serpents when their heads are gone. Let Indra slay each bravest one of you whom Agni hath con- fused.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒ढा अ॒मित्रा॑श्चरताशी॒र्षाण॑ इ॒वाह॑यः।  
-तेषां॑ वो अ॒ग्निमू॑ढाना॒मिन्द्रो॑ हन्तु॒ वरं॑वरम् ॥
+मूढा᳓ अमि᳓त्राश् चरताशीर्षा᳓ण इवा᳓हयः ।  
+ते᳓षां वो अग्नि᳓मूढानाम् इ᳓न्द्रो हन्तु व᳓रंवरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -247,15 +247,15 @@ Ye foes, come hitherward dismayed like serpents when their heads are gone. Let I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/067_shatrunAshanam/03_aiShu_nahya.md">
-<details open><summary><h3>०३ ऐषु नह्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ऐषु नह्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Fasten thou, as bull, the skin upon them; make the fear of the  
 fallow-deer; let the enemy hasten (*eṣ*) away; let the cow hasten hither  
 to us.
 
-##### Notes
+###### Notes
 The sense of **a** is very obscure. One is tempted to combine  
 *vṛṣājinam* into one word. The comm. makes *hariṇasya* (=  
 *kṛṣṇamṛgasya*) depend on *ajínam*, which cannot well be right, though  
@@ -273,10 +273,10 @@ marginal note, W. compares *mitra-tū́rya*, v. 20. 7.⌋
 Gird thou a bullock's hide on these, make those as timid as the deer. Let the foe flee away, and let his kine come hither-ward to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐषु॑ नह्य॒ वृषा॒जिनं॑ हरि॒णस्या॒ भियं॑ कृधि।  
-परा॑ङ॒मित्र॒ एष॑त्व॒र्वाची॒ गौरुपे॑षतु ॥
+ऐ᳓षु नह्य वृ᳓षाजि᳓नं हरिण᳓स्य भि᳓यं कृधि ।  
+प᳓राङ् अमि᳓त्र ए᳓षत्व् अर्वा᳓ची गौ᳓र् उ᳓पेषतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

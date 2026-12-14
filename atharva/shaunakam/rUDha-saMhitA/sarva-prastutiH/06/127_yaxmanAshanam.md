@@ -41,14 +41,14 @@ Translated: Zimmer, p. 386 (with comment on the diseases); Griffith, i. 315; Blo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/01_vidradhasya_balAsasya.md">
-<details open><summary><h3>०१ विद्रधस्य बलासस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विद्रधस्य बलासस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of the *vidradhá*, of the red *balā́sa*, O forest-tree, of the  
 *visálpaka*, O herb, do thou not leave even a bit (? *piśitá*).
 
-##### Notes
+###### Notes
 Or *lóhitasya* may be a separate disease (so rendered by Zimmer: the  
 comm. takes it as either "red" or "\[a disease of\] the blood"). The  
 form *visálpaka* is given here on the strength of SPP's authorities  
@@ -70,10 +70,10 @@ his authorities.⌋
 Of abscess, of decline, of inflammation of the eyes. O Plant, Of penetrating pain, thou Herb, let not a particle remain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑द्र॒धस्य॑ ब॒लास॑स्य॒ लोहि॑तस्य वनस्पते।  
-वि॒सल्प॑कस्योषधे॒ मोच्छि॑षः पिशि॒तं च॒न ॥
+विद्रध᳓स्य बला᳓सस्य लो᳓हितस्य वनस्पते ।  
+विस᳓ल्पकस्योषधे मो᳓च् छिषः पिशितं᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -135,15 +135,15 @@ Of abscess, of decline, of inflammation of the eyes. O Plant, Of penetrating pai
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/02_yau_te.md">
-<details open><summary><h3>०२ यौ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यौ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The two testicles that are thine, O *balā́sa*, laid away in thine  
 armpit (? *kákṣa*)—I know the remedy for that, the *cīpúdru*, a  
 looking-upon.
 
-##### Notes
+###### Notes
 By a blundering confusion of *c* and *ś* in transcription, in our text  
 and in the *Index Verborum* founded upon it, the form *śīpúdru* instead  
 of *cī-* has been adopted for this verse. The comm. reads *cīpadru*, and  
@@ -158,10 +158,10 @@ in **b** (= *apakṛṣṭam āśritāu;* and *kakṣe* = *bāhumūle*, comm.).
 Those nerves of thine, Consumption! which stand closely hidden in thy groin I know the balm for that disease: the magic cure is Sipudru.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ बलास॒ तिष्ठ॑तः॒ कक्षे॑ मु॒ष्कावप॑श्रितौ।  
-वेदा॒हं तस्य॑ भेष॒जं ची॒पुद्रु॑रभि॒चक्ष॑णम् ॥
+यौ᳓ ते बलास ति᳓ष्ठतः क᳓क्षे मुष्का᳓व् अ᳓पश्रितौ ।  
+वे᳓दाहं᳓ त᳓स्य भेषजं᳓ चीपु᳓द्रुर् अभिच᳓क्षणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,15 +226,15 @@ Those nerves of thine, Consumption! which stand closely hidden in thy groin I kn
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/127_yaxmanAshanam/03_yo_angyo.md">
-<details open><summary><h3>०३ यो अङ्ग्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो अङ्ग्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The *visálpaka* that is of the limbs, that is of the ears, that is in  
 the eyes—we eject the *visálpaka*, the *vidradhá*, the heart-disease; we  
 impel away downward that unknown *yákṣma*.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -242,11 +242,11 @@ impel away downward that unknown *yákṣma*.
 We draw from thee piercing pain that penetrates and racks thy limbs, That pierces ears, that pierces eyes, the abscess, and the heart's disease. Downward and far away from thee we banish that unknown. decline.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अङ्ग्यो॒ यः कर्ण्यो॒ यो अ॒क्ष्योर्वि॒सल्प॑कः।  
-वि वृ॑हामो वि॒सल्प॑कं विद्र॒धं हृ॑दयाम॒यम्।  
-परा॒ तमज्ञा॑तं॒ यक्ष्म॑मध॒राञ्चं॑ सुवामसि ॥
+यो᳓ अ᳓ङ्ग्यो यः᳓ क᳓र्ण्यो यो᳓ अक्ष्यो᳓र् विस᳓ल्पकः ।  
+वि᳓ वृहामो विस᳓ल्पकं विद्रधं᳓ हृदयामय᳓म् ।  
+प᳓रा त᳓म् अ᳓ज्ञातम् य᳓क्ष्मम् अधरा᳓ञ्चं सुवामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

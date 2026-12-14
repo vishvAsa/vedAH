@@ -37,15 +37,15 @@ In Pāipp. ⌊i.⌋ is found only the first half-verse, much corrupted. It is em
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/01_trite_devA.md">
-<details open><summary><h3>०१ त्रिते देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ त्रिते देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. On Trita the gods wiped off that sin; Trita wiped it off on human  
 beings; if from that the seizure hath reached thee, let the gods make it  
 disappear for thee by the incantation *bráhman*).
 
-##### Notes
+###### Notes
 SPP. properly emends the name, here and in vs. 3, to *tritá*, though all  
 his authorities, like ours, read *tṛtá;* he also, with equal reason,  
 emends *enam* to *enat* (*enan*) in **b**. TB. has (in iii. 7. 12⁵) what  
@@ -66,10 +66,10 @@ meter. \*⌊And *māmṛje*.⌋
 This sin the Gods wiped off and laid on Trita, and Trita wiped it off on human beings. Thence if the female fiend hath made thee captive, the Gods by prayer shall banish her and free thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॒ते दे॒वा अ॑मृजतै॒तदेन॑स्त्रि॒त ए॑नन्मनु॒ष्ये᳡षु ममृजे।  
-ततो॒ यदि॑ त्वा॒ ग्राहि॑रान॒शे तां ते॑ दे॒वा ब्रह्म॑णा नाशयन्तु ॥
+त्रिते᳓ देवा᳓ अमृजतैत᳓द् ए᳓नस् त्रित᳓ एनन् मनुष्ये᳙षु ममृजे ।  
+त᳓तो य᳓दि त्वा ग्रा᳓हिर् आनशे᳓ तां᳓ ते देवा᳓ ब्र᳓ह्मणा नाशयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ This sin the Gods wiped off and laid on Trita, and Trita wiped it off on human b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/02_marIchIrdhUmAnpra_vishAnu.md">
-<details open><summary><h3>०२ मरीचीर्धूमान्प्र विशानु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मरीचीर्धूमान्प्र विशानु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Enter thou after the beams, the smokes, O evil; go unto the mists or  
 also the fogs; disappear along those foams of the rivers: wipe off  
 difficulties, O Pūshan, on the embryo-slayer.
 
-##### Notes
+###### Notes
 The last pāda is a repetition of 112. 3 **d**, and discordant with the  
 rest of the verse. Some of SPP's authorities read *naśyan* at end of  
 **c**. The comm. has instead *vikṣva*. The comm. explains *marīcīr* by  
@@ -160,10 +160,10 @@ pariṇatāṅs tān* (*dhūmān*), and *nīhārān* by *tajjanyān avaśyāyān
 Enter the particles of light and vapours, go to the rising fogs or mists, O Evil! Hence! vanish in the foams of rivers. Pushan, wipe woes away upon the babe-destroyer!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मरी॑चीर्धू॒मान्प्र वि॒शानु॑ पाप्मन्नुदा॒रान्ग॑च्छो॒त वा॑ नीहा॒रान्।  
-न॒दीनां॒ फेनाँ॒ अनु॒ तान्वि न॑श्य भ्रूण॒घ्नि पू॑षन्दुरि॒तानि॑ मृक्ष्व ॥
+म᳓रीचीर् धूमा᳓न् प्र᳓ विशा᳓नु पाप्मन्न् उदारा᳓न् गछोत᳓ वा नीहारा᳓न् ।  
+नदी᳓नं फे᳓नाम् अ᳓नु ता᳓न् वि᳓ नश्य भ्रूणघ्नि᳓ पूषन् दुरिता᳓नि मृक्ष्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -235,15 +235,15 @@ Enter the particles of light and vapours, go to the rising fogs or mists, O Evil
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/113_pApanAshanam/03_dvAdashadhA_nihitam.md">
-<details open><summary><h3>०३ द्वादशधा निहितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ द्वादशधा निहितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Twelvefold is deposited what was wiped off by Trita—sins of human  
 beings; if from that the seizure hath reached thee, let the gods make it  
 disappear for thee by the incantation.
 
-##### Notes
+###### Notes
 'Twelvefold': i.e., apparently, in twelve different places, or classes,  
 or individuals. TB. (l.c.) specifies eight offenders to whom the  
 transference was successively made; and the "twelve" is made up,  
@@ -259,10 +259,10 @@ eleventh *anuvāka;* the Anukr. says: *prāk tasmāt saptatriṅśaḥ*.
 Stored in twelve separate places lies what Trita hath wiped away, the sins of human beings. Thence if the female fiend hath made thee captive, the Gods by prayer shall banish her and free thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वा॑दश॒धा निहि॑तं त्रि॒तस्याप॑मृष्टं मनुष्यैन॒सानि॑।  
-ततो॒ यदि॑ त्वा॒ ग्राहि॑रान॒शे तां ते॑ दे॒वा ब्रह्म॑णा नाशयन्तु ॥
+द्वादशधा᳓ नि᳓हितं त्रित᳓स्या᳓पमृष्टम् मनुष्यैनसा᳓नि ।  
+त᳓तो य᳓दि त्वा ग्रा᳓हिर् आनशे᳓ तां᳓ ते देवा᳓ ब्र᳓ह्मणा नाशयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

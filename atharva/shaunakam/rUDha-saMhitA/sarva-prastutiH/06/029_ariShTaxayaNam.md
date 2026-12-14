@@ -46,15 +46,15 @@ A charm to avert misfortune foreshown by the coming of a dove and an owl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/029_ariShTaxayaNam/01_amUnhetiH_patatriNI.md">
-<details open><summary><h3>०१ अमून्हेतिः पतत्रिणी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अमून्हेतिः पतत्रिणी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Them yonder let the winged missile come upon; what the owl utters,  
 \[be\] that to no purpose, or that the dove makes its track (*padá*) at  
 the fire.
 
-##### Notes
+###### Notes
 The second and third pādas are RV. x. 165. 4 **a, b** (we had **d** in  
 the last verse of the preceding hymn); RV. omits *vā* in **c**; its  
 addition damages the meter of the *pāda*, but the Anukr. overlooks this.  
@@ -66,10 +66,10 @@ addition damages the meter of the *pāda*, but the Anukr. overlooks this.
 On these men yonder fall the winged missile: the screeching of the Owl is ineffective, And that the Dove beside the fire hath settled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मून्हे॒तिः प॑त॒त्रिणी॒ न्ये᳡तु॒ यदुलू॑को॒ वद॑ति मो॒घमे॒तत्।  
-यद्वा॑ क॒पोतः॑ प॒दम॒ग्नौ कृ॒णोति॑ ॥
+अमू᳓न् हेतिः᳓ पतत्रि᳓णी न्य् ए᳙तु य᳓द् उ᳓लूको व᳓दति मोघ᳓म् एत᳓त् ।  
+य᳓द् वा कपो᳓त पद᳓म् अग्नौ᳓ कृणो᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,14 +136,14 @@ On these men yonder fall the winged missile: the screeching of the Owl is ineffe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/029_ariShTaxayaNam/02_yau_te.md">
-<details open><summary><h3>०२ यौ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यौ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thy two messengers, O perdition, that come hither, not sent forth or  
 sent forth, to our house—for the dove and owl be this no place.
 
-##### Notes
+###### Notes
 The comm. reads *etāu* for *etás* in **a**; he renders *ápadam* by  
 *anāśrayabhūtam*.
 </details>
@@ -153,10 +153,10 @@ The comm. reads *etāu* for *etás* in **a**; he renders *ápadam* by
 Thine envoys who came hither, O Destruction, sent or not sent by thee unto our dwelling, The Dove and Owl, effectless be their visit!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ दू॒तौ नि॑रृत इ॒दमे॒तोऽप्र॑हितौ॒ प्रहि॑तौ वा गृ॒हं नः॑।  
-क॑पोतोलू॒काभ्या॒मप॑दं॒ तद॑स्तु ॥
+यौ᳓ ते दूतौ᳓ निरृत इद᳓म् एतो᳓ ऽप्रहितौ प्र᳓हितौ वा गृहं᳓ नः ।  
+कपोतोलूका᳓भ्याम् अ᳓पदं त᳓द् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -223,17 +223,17 @@ Thine envoys who came hither, O Destruction, sent or not sent by thee unto our d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/029_ariShTaxayaNam/03_avairahatyAyedamA_papatyAtsuvIratAyA.md">
-<details open><summary><h3>०३ अवैरहत्यायेदमा पपत्यात्सुवीरताया ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अवैरहत्यायेदमा पपत्यात्सुवीरताया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May it fly hither in order to non-destruction of heroes; may it  
 settle (*ā-sad*) here in order to abundance of heroes; turned away, do  
 thou speak away, toward a distant stretch (? *saṁvát*); so that in  
 Yama's house they may look upon thee \[as\] sapless, may look upon  
 \[thee as\] empty (*ābhū́ka*).
 
-##### Notes
+###### Notes
 The sense would favor the accent *ávāirahatya* in **a**; and  
 *avīrahatyāyāi*, which the comm. reads, would be a further improvement.  
 The comm. also has *papadyāt* at end of **a**, and, for **c**, *parām  
@@ -249,11 +249,11 @@ For *cā́kaśān*, see *Gram.* §1008 b.⌋
 Oft may it fly to us to save our heroes from slaughter, oft perch here to bring fair offspring, Turn thee and send thy voice afar: cry to the region far away; That I may see thee in the home of Yama reft of all thy power, that I may see thee impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वैरह॒त्याये॒दमा प॑पत्यात्सुवी॒रता॑या इ॒दमा स॑सद्यात्।  
-परा॑ङे॒व परा॑ वद॒ परा॑ची॒मनु॑ सं॒वत॑म्।  
-यथा॑ य॒मस्य॑ त्वा गृ॒हेऽर॒सं प्र॑ति॒चाक॑शाना॒भूकं॑ प्रति॒चाक॑शान् ॥
+अवैरहत्या᳓येद᳓म् आ᳓ पपत्यात् सुवीर᳓ताया इद᳓म् आ᳓ ससद्यात् ।  
+प᳓राङ् एव᳓ प᳓रा वद प᳓राचीम् अ᳓नु संव᳓तम् ।  
+य᳓था यम᳓स्य त्वा गृहे᳓ ऽरसं᳓ प्रतिचा᳓कशान् आभू᳓कं प्रतिचा᳓कशान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

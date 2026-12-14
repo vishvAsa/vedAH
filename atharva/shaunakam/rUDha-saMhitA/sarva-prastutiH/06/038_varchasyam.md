@@ -46,15 +46,15 @@ A prayer for surpassing strength and energy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/01_siMhe_vyAghra.md">
-<details open><summary><h3>०१ सिंहे व्याघ्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सिंहे व्याघ्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What brilliancy (*tvíṣi*) is in lion, in tiger, and what in adder, in  
 fire, in the Brāhman, what in the sun: the fortunate goddess that gave  
 birth to Indra—let her come to us, in union with splendor.
 
-##### Notes
+###### Notes
 Ppp. reads *vavardha* for *jajāna* in **c**, and *sā ā ni ’tu* in **d**.  
 TB. has in the refrain *ā́ ’gan* (or *ā́ gan*) for *āt ’tu*.
 </details>
@@ -73,10 +73,10 @@ the fortunate goddess who brought forth Indra, she has come here, harmonizing wi
 You are a ruler.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒हे व्या॒घ्र उ॒त या पृदा॑कौ॒ त्विषि॑र॒ग्नौ ब्रा॑ह्म॒णे सूर्ये॒ या।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+सिँहे᳓ व्याघ्र᳓ उत᳓ या᳓ पृ᳓दाकौ त्वि᳓षिर् अग्नौ᳓ ब्राह्मणे᳓ सू᳓र्ये या᳓ ।  
+इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -236,14 +236,14 @@ You are a ruler.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/02_yA_hastini.md">
-<details open><summary><h3>०२ या हस्तिनि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ या हस्तिनि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What brilliancy is in elephant, in leopard, what in gold, in waters,  
 in kine, what in men (*púruṣa*): the fortunate goddess etc. etc.
 
-##### Notes
+###### Notes
 Ppp. and TB. agree in reading *áśveṣu púruṣeṣu góṣu* in **b**.
 </details>
 
@@ -252,10 +252,10 @@ Ppp. and TB. agree in reading *áśveṣu púruṣeṣu góṣu* in **b**.
 All energy of elephant and panther, all energy of gold, men, kine, and waters, And the blest Goddess who gave birth to Indra come unto us conjoined with strength and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ह॒स्तिनि॑ द्वी॒पिनि॒ या हिर॑ण्ये॒ त्विषि॑र॒प्सु गोषु॒ या पुरु॑षेषु।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+या᳓ हस्ति᳓नि द्वीपि᳓नि या᳓ हि᳓रण्ये त्वि᳓षिर् अप्सु᳓ गो᳓षु या᳓ पु᳓रुषेषु ।  
+इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -337,15 +337,15 @@ All energy of elephant and panther, all energy of gold, men, kine, and waters, A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/03_rathe_axeShvRShabhasya.md">
-<details open><summary><h3>०३ रथे अक्षेष्वृषभस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ रथे अक्षेष्वृषभस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In chariot, in dice, in the bull's strength (*vā́ja*), in wind, in  
 rain-god, in Varuṇa's vehemence (*śúṣma*): the fortunate goddess etc.  
 etc.
 
-##### Notes
+###### Notes
 Ppp. inverts the order of *vā́te* and *parjánye* in **b**; TB. ⌊and  
 comm.⌋ read *vṛṣabhásya* in **a**.
 </details>
@@ -361,10 +361,10 @@ In the chariot, in the dice, in the vigor of the bull, in the wind, in Parjanya,
 the fortunate goddess who brought forth Indra, she has come here, harmonizing with luster.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रथे॑ अ॒क्षेष्वृ॑ष॒भस्य॒ वाजे॒ वाते॑ प॒र्जन्ये॒ वरु॑णस्य॒ शुष्मे॑।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+र᳓थे अक्षे᳓ष्व् ऋषभ᳓स्य वा᳓जे वा᳓ते पर्ज᳓न्ये व᳓रुणस्य शु᳓ष्मे ।  
+इ᳓न्द्रम् या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -521,21 +521,21 @@ the fortunate goddess who brought forth Indra, she has come here, harmonizing wi
 
 ## ०४ राजन्ये दुन्दुभावायतायामश्वस्य
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/038_varchasyam/04_rAjanye_dundubhAvAyatAyAmashvasya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-रा᳙जन्ये᳙ दुन्दुभा᳓वा᳓यतायाम᳓श्वस्य वा᳓जे पु᳓रुषस्य मायौ᳓।  
+राजन्ये᳙ दुन्दुभा᳓वा᳓यतायाम᳓श्वस्य वा᳓जे पु᳓रुषस्य मायौ᳓।  
 इ᳓न्द्रं या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा संविदाना᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/038_varchasyam/04_rAjanye_dundubhAvAyatAyAmashvasya.md">
-<details open><summary><h3>०४ राजन्ये दुन्दुभावायतायामश्वस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ राजन्ये दुन्दुभावायतायामश्वस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. In a noble (*rājanyà*), in the drum, in the drawn \[arrow\], in the  
 horse's vigor, in man's roar (?): the fortunate goddess etc. etc.
 
-##### Notes
+###### Notes
 Ppp. and TB. agree in prefixing *yā́* at the beginning of the verse, and  
 TB. has *krándye* for *vā́je* in **b**, while Ppp. has, for **b**,  
 *tviṣir aśve māyāṁ stanayitna goṣu yā*. *Māyú* is not properly used of  
@@ -564,10 +564,10 @@ For sap-rich Indra, I mix you sap-rich.
 For long-lived Indra, I mix you long-lived.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॑ज॒न्ये᳡ दुन्दु॒भावाय॑ताया॒मश्व॑स्य॒ वाजे॒ पुरु॑षस्य मा॒यौ।  
-इन्द्रं॒ या दे॒वी सु॒भगा॑ ज॒जान॒ सा न॒ ऐतु॒ वर्च॑सा संविदा॒ना ॥
+राजन्ये᳙ दुन्दुभा᳓व् आ᳓यतायाम् अ᳓श्वस्य वा᳓जे पु᳓रुषस्य मायौ᳓ ।  
+इ᳓न्द्रम् या᳓ देवी᳓ सुभ᳓गा जजा᳓न सा᳓ न ऐ᳓तु व᳓र्चसा सम्विदाना᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

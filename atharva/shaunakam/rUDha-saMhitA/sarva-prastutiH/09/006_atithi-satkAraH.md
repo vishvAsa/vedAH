@@ -64,14 +64,14 @@ A glorification of hospitable reception of guests
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/01_yo_vidyAdbrahma.md">
-<details open><summary><h3>०१ यो विद्याद्ब्रह्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यो विद्याद्ब्रह्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Whoever may know the obvious (*pratyákṣa*) *bráhman*, whose joints  
 are the preparations (*sambhārá*), whose spine the verses (*ṛ́c*);
 
-##### Notes
+###### Notes
 Ppp. reads, instead of our **a**, as follows: *yo vā ekaṁ brahmā ’nuṣṭhā  
 vidyāt sadya mahadvate*, making an *anuṣṭubh* of the verse. The Anukr.  
 is corrupt at this point, one ms. appearing to call the verse *nāgī nāma  
@@ -83,9 +83,9 @@ tripād gāyatrū;* one sees no reason why.
 Whoso will know Prayer with immediate knowledge, whose mem- bers are the stuff, whose spine the verses:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वि॒द्याद्ब्रह्म॑ प्र॒त्यक्षं॒ परूं॑षि॒ यस्य॑ संभा॒रा ऋचो॒ यस्या॑नूक्य᳡म् ॥
+यो᳓ विद्या᳓द् ब्र᳓ह्म प्रत्य᳓क्षं प᳓रूंषि य᳓स्य संभारा᳓ ऋ᳓चो य᳓स्यानूक्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -145,15 +145,15 @@ Whoso will know Prayer with immediate knowledge, whose mem- bers are the stuff, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/02_sAmAni_yasya.md">
-<details open><summary><h3>०२ सामानि यस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सामानि यस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whose hairs the chants (*sā́man*), \[whose\] heart the sacrificial  
 formula (*yájus*) is called, \[whose\] litter (*paristáraṇa*) the  
 oblation.
 
-##### Notes
+###### Notes
 Ppp. reads *chandāṅsi* for *sāmāni* in **a**, and puts **c** before  
 **b**. The unlingualized *st* of *paristáraṇam* is noted under Prāt. ii.  
 105. The 'obvious *bráhman*,' or '*bráhman* in visible presence,' thus  
@@ -166,9 +166,9 @@ hymn proceeds to glorify by identifying them with sacred acts.
 Whose hairs are psalms, whose heart is called the Yajus, whose coverlet is verily oblation--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सामा॑नि॒ यस्य॒ लोमा॑नि॒ यजु॒र्हृद॑यमु॒च्यते॑ परि॒स्तर॑ण॒मिद्ध॒विः ॥
+सा᳓मानि य᳓स्य लो᳓मानि य᳓जुर् हृ᳓दयम् उच्य᳓ते परिस्त᳓रणम् इ᳓द् धविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,14 +227,14 @@ Whose hairs are psalms, whose heart is called the Yajus, whose coverlet is veril
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/03_yadvA_atithipatiratithInpratipashyati.md">
-<details open><summary><h3>०३ यद्वा अतिथिपतिरतिथीन्प्रतिपश्यति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यद्वा अतिथिपतिरतिथीन्प्रतिपश्यति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. When in truth the lord of guests meets with his eyes the guests, he  
 looks at a sacrificing to the gods.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *yad atithipatiḥ preṣyate*. The verse has  
 one syllable too many for a regular *sāmnī triṣṭubh;* but the system of  
 nomenclature affords no ⌊simple⌋ name for one of 23 syllables.
@@ -245,9 +245,9 @@ nomenclature affords no ⌊simple⌋ name for one of 23 syllables.
 Verily when a host looks at his guests he looks at the place of sacrifice to the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा अति॑थिपति॒रति॑थीन्प्रति॒पश्य॑ति देव॒यज॑नं॒ प्रेक्ष॑ते ॥
+य᳓द् वा᳓ अ᳓तिथिपतिर् अ᳓तिथीन् प्रतिप᳓श्यति देवय᳓जनं प्रे᳓क्षते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -323,14 +323,14 @@ Verily when a host looks at his guests he looks at the place of sacrifice to the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/04_yadabhivadati_dIxAmupaiti.md">
-<details open><summary><h3>०४ यदभिवदति दीक्षामुपैति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यदभिवदति दीक्षामुपैति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. When he greets them, he enters upon consecration; when he offers  
 (*yāc*) water, he brings forward the \[sacrificial\] waters.
 
-##### Notes
+###### Notes
 *Prá ṇayati* is quoted as an example under Prāt. iii. 79. We have to  
 read *yā́cati apáḥ* to make out the defined meter.
 </details>
@@ -340,9 +340,9 @@ read *yā́cati apáḥ* to make out the defined meter.
 When he salutes them reverently he undergoes preparation for a religious ceremony: when he calls for water, he solemnly brings sacrificial water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑भि॒वद॑ति दी॒क्षामुपै॑ति॒ यदु॑द॒कं याच॑त्य॒पः प्र ण॑यति ॥
+य᳓द् अभिव᳓दति दीक्षा᳓म् उ᳓पैति य᳓द् उदकं᳓ या᳓चत्य् अपः᳓ प्र᳓ णयति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -356,7 +356,7 @@ When he salutes them reverently he undergoes preparation for a religious ceremon
 - अभि-व᳓दति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, शप् अनुदात्त पा॰ ३.१.४)
 - दीक्षा᳓म्
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - य᳓त्
 - उदक᳓म्
 - या᳓चति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; शप् अनुदात्त पा॰ ३.१.४)
@@ -403,14 +403,14 @@ When he salutes them reverently he undergoes preparation for a religious ceremon
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/05_yA_eva.md">
-<details open><summary><h3>०५ या एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ या एव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Just what waters are brought in at the sacrifice, those are the very  
 ones.
 
-##### Notes
+###### Notes
 *Praṇīyánte* also is quoted under Prāt. iii. 79.
 </details>
 
@@ -419,9 +419,9 @@ ones.
 The water that is solemnly brought at a sacrifice is this same water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ए॒व य॒ज्ञ आपः॑ प्रणी॒यन्ते॒ ता ए॒व ताः ॥
+या᳓ एव᳓ यज्ञ᳓ आ᳓पः प्रणीय᳓न्ते ता᳓ एव᳓ ताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -479,14 +479,14 @@ The water that is solemnly brought at a sacrifice is this same water.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/06_yattarpaNamAharanti_ya.md">
-<details open><summary><h3>०६ यत्तर्पणमाहरन्ति य ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यत्तर्पणमाहरन्ति य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. When they fetch a gratification (*tárpaṇa*)—that is just the same as  
 an animal for Agni-and-Soma that is bound \[for sacrifice\].
 
-##### Notes
+###### Notes
 Ppp. adds after this verse *yat khātam āharanti puroḍāśā eva te*.
 </details>
 
@@ -495,9 +495,9 @@ Ppp. adds after this verse *yat khātam āharanti puroḍāśā eva te*.
 The libation which they bring; the sacrificial victim dedicated to Agni and Soma which is tied to the post, that, verily, is this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्तर्प॑णमा॒हर॑न्ति॒ य ए॒वाग्नी॑षो॒मीयः॑ प॒शुर्ब॒ध्यते॒ स ए॒व सः ॥
+य᳓त् त᳓र्पणम् आह᳓रन्ति य᳓ एवा᳓ग्नीषोमी᳓यः पशु᳓र् बध्य᳓ते स᳓ एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -580,14 +580,14 @@ The libation which they bring; the sacrificial victim dedicated to Agni and Soma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/07_yadAvasathAnkalpayanti_sadohavirdhAnAnyeva.md">
-<details open><summary><h3>०७ यदावसथान्कल्पयन्ति सदोहविर्धानान्येव ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यदावसथान्कल्पयन्ति सदोहविर्धानान्येव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. In that they prepare lodgings, they so prepare the seat (*sádas*) and  
 oblation-holders (*havirdhā́na*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -595,9 +595,9 @@ oblation-holders (*havirdhā́na*).
 When they arrange dwelling-rooms they arrange the sacred chamber and the shed for housing the Soma cars.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑वस॒थान्क॒ल्पय॑न्ति सदोहविर्धा॒नान्ये॒व तत्क॑ल्पयन्ति ॥
+य᳓द् आवसथा᳓न् कल्प᳓यन्ति सदोहविर्धाना᳓न्य् एव᳓ त᳓त् कल्पयन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -654,13 +654,13 @@ When they arrange dwelling-rooms they arrange the sacred chamber and the shed fo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/08_yadupastRNanti_barhireva.md">
-<details open><summary><h3>०८ यदुपस्तृणन्ति बर्हिरेव ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यदुपस्तृणन्ति बर्हिरेव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. In that they strew \[a couch\], that is a *barhís*.
 
-##### Notes
+###### Notes
   
   
   
@@ -675,9 +675,9 @@ Ppp. omits the second clause of vs. 7, and reads *pari-* for *upa-* in
 What they spread upon the floor is just Sacrificial Grass.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॑पस्तृ॒णन्ति॑ ब॒र्हिरे॒व तत् ॥
+य᳓द् उपस्तृण᳓न्ति बर्हि᳓र् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -732,14 +732,14 @@ What they spread upon the floor is just Sacrificial Grass.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/09_yaduparishayanamAharanti_svargameva.md">
-<details open><summary><h3>०९ यदुपरिशयनमाहरन्ति स्वर्गमेव ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यदुपरिशयनमाहरन्ति स्वर्गमेव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. In that they fetch a coverlet (? *upariśayaná*), thereby one gains  
 possession of the heavenly (*svargá*) world.
 
-##### Notes
+###### Notes
 *Upariśayaná*, lit. 'above-lying,' occurs only here; ⌊but cf.  
 *upariśaya*, OB. iv. 296 **c**⌋. The minor Pet. Lex. renders it 'an  
 elevated couch.' The verse lacks a syllable.
@@ -750,9 +750,9 @@ elevated couch.' The verse lacks a syllable.
 With the couch that the men bring, he wins for himself the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॑परिशय॒नमा॒हर॑न्ति स्व॒र्गमे॒व तेन॑ लो॒कमव॑ रुन्द्धे ॥
+य᳓द् उपरिशयन᳓म् आह᳓रन्ति स्वर्ग᳓म् एव᳓ ते᳓न लोक᳓म् अ᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -811,14 +811,14 @@ With the couch that the men bring, he wins for himself the world of Svarga.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/10_yatkashipUpabarhaNamAharanti_paridhaya.md">
-<details open><summary><h3>१० यत्कशिपूपबर्हणमाहरन्ति परिधय ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यत्कशिपूपबर्हणमाहरन्ति परिधय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. In that they fetch mattress and pillow, those are the enclosures  
 (*paridhí*).
 
-##### Notes
+###### Notes
 That is, the sticks laid about the altar-fire to shut it in. In this  
 verse, the extra syllable is noted by the Anukr. Ppp. reads *-barhaṇāni*  
 and *paridhe ’va te;* and it adds its version of 9: *yat parṣeṇam*  
@@ -830,9 +830,9 @@ and *paridhe ’va te;* and it adds its version of 9: *yat parṣeṇam*
 The pillow-coverings that they bring are the green sticks that surround the sacrificial altar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्क॑शिपूपबर्ह॒णमा॒हर॑न्ति परि॒धय॑ ए॒व ते ॥
+य᳓त् कशिपूपबर्हण᳓म् आह᳓रन्ति परिध᳓य एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -888,13 +888,13 @@ The pillow-coverings that they bring are the green sticks that surround the sacr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/11_yadAnjanAbhyanjanamAharantyAjyameva_tat.md">
-<details open><summary><h3>११ यदाञ्जनाभ्यञ्जनमाहरन्त्याज्यमेव तत् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यदाञ्जनाभ्यञ्जनमाहरन्त्याज्यमेव तत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. In that they fetch ointment and unguent, that is sacrificial butter.
 
-##### Notes
+###### Notes
 The *pada*-reading *āñjana॰abhyañjanā* is quoted under Prāt. iv. 42, as  
 example of words that lose their own individual division in favor of  
 separation from each other. Ppp. omits *āñjana*. The Anukr. reads 16  
@@ -907,9 +907,9 @@ syllables, which may be obtained in more than one way (most probably
 The ointment that they bring for injunction is just clarified liquid butter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑ञ्जनाभ्यञ्ज॒नमा॒हर॒न्त्याज्य॑मे॒व तत् ॥
+य᳓द् आञ्जनाभ्यञ्जन᳓म् आह᳓रन्त्य् आ᳓ज्यम् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -965,14 +965,14 @@ The ointment that they bring for injunction is just clarified liquid butter.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/12_yatpurA_pariveShAtkhAdamAharanti.md">
-<details open><summary><h3>१२ यत्पुरा परिवेषात्खादमाहरन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ यत्पुरा परिवेषात्खादमाहरन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. In that they fetch a morsel (*khādá*) before the serving-up  
 (*pariveṣá*), that is the two sacrificial cakes.
 
-##### Notes
+###### Notes
 *Khādá* is perhaps a special bit or bite, anticipatory of the proper  
 meal. The verse is wanting in Ppp.
 </details>
@@ -982,9 +982,9 @@ meal. The verse is wanting in Ppp.
 The food they bring before the general distribution represents the two sacrificial cakes of rice meal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पु॒रा प॑रिवे॒षात्खा॒दमा॒हर॑न्ति पुरो॒डाशा॑वे॒व तौ ॥
+य᳓त् पुरा᳓ परिवेषा᳓त् स्वाद᳓म् आह᳓रन्ति पुरोदा᳓शाव् एव᳓ तौ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1042,14 +1042,14 @@ The food they bring before the general distribution represents the two sacrifici
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/13_yadashanakRtaM_hvayanti.md">
-<details open><summary><h3>१३ यदशनकृतं ह्वयन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यदशनकृतं ह्वयन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. In that they call the food-maker (*aśanakṛ́t*), they so call the  
 maker of oblations.
 
-##### Notes
+###### Notes
 Some of the mss. read *haviḥkṛ́tam*.
 </details>
 
@@ -1058,9 +1058,9 @@ Some of the mss. read *haviḥkṛ́tam*.
 When they call the man who prepares food they summon the preparer of oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑शन॒कृतं॒ ह्वय॑न्ति हवि॒ष्कृत॑मे॒व तद्ध्व॑यन्ति ॥
+य᳓द् अशनकृ᳓तं ह्व᳓यन्ति हविष्कृ᳓तम् एव᳓ त᳓द् ध्वयन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1117,14 +1117,14 @@ When they call the man who prepares food they summon the preparer of oblation.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/14_ye_vrIhayo.md">
-<details open><summary><h3>१४ ये व्रीहयो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ ये व्रीहयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. The grains of rice, of barley, that are scattered out—those are  
 soma-shoots (*aṅśú*).
 
-##### Notes
+###### Notes
 The Anukr. requires *-yante aṅś-* to be read, although the passage is  
 quoted under Prāt. i. 69 as an example of the elision of initial *a*  
 with the transfer of its nasalization to the eliding *e*. Ppp. reads at  
@@ -1136,9 +1136,9 @@ the end *aṅśava eva te ‘nūpyante*.
 The grains of rice and barley that are selected are just filaments of the Soma plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये व्री॒हयो॒ यवा॑ निरु॒प्यन्तें॒ऽशव॑ ए॒व ते ॥
+ये᳓ व्रीह᳓यो य᳓वा निरुप्य᳓न्ते ऽंश᳓व एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1195,13 +1195,13 @@ The grains of rice and barley that are selected are just filaments of the Soma p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/15_yAnyulUkhalamusalAni_grAvANa.md">
-<details open><summary><h3>१५ यान्युलूखलमुसलानि ग्रावाण ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यान्युलूखलमुसलानि ग्रावाण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The mortar and pestles—those are the pressing-stones.
 
-##### Notes
+###### Notes
 The Anukr. expects us to read *yā́ni ul-*. Ppp. omits *yāni* and reads  
 *-musalam*, which is easier; it also omits *eva te* at the end.
 </details>
@@ -1211,9 +1211,9 @@ The Anukr. expects us to read *yā́ni ul-*. Ppp. omits *yāni* and reads
 The pestle and mortar are really the stones of the Soma press.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यान्यु॑लूखलमुस॒लानि॒ ग्रावा॑ण ए॒व ते ॥
+या᳓न्य् उलूखलमुसला᳓नि ग्रा᳓वाण एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1268,14 +1268,14 @@ The pestle and mortar are really the stones of the Soma press.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/16_shUrpaM_pavitram.md">
-<details open><summary><h3>१६ शूर्पं पवित्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ शूर्पं पवित्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The sieve ⌊*śū́rpa*⌋ is the soma-strainer (*pavítra*); the chaff is  
 the pomace (*ṛjīṣā́*); the waters are those of pressing.
 
-##### Notes
+###### Notes
 That is, ⌊the waters are⌋ those used in facilitating the pressing of the  
 Soma. ⌊Is not *śū́rpa* rather 'winnowing-basket'?⌋ The 'pomace' is the  
 refuse stalks from which the soma has been pressed. ⌊All of SPP's and of  
@@ -1288,9 +1288,9 @@ W's *pada*-mss. seem to agree in reading *ṛjīṣā́* as fem.⌋ Ppp. reads
 The winnowing-basket is the filter, the chaff the Soma dregs, the water, the pressing-gear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शूर्पं॑ प॒वित्रं॒ तुषा॑ ऋजी॒षाभि॒षव॑णी॒रापः॑ ॥
+शू᳓र्पं पवि᳓त्रं तु᳓षा ऋजीषा᳓भिष᳓वणीर् आ᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1346,15 +1346,15 @@ The winnowing-basket is the filter, the chaff the Soma dregs, the water, the pre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/17_srugdarvirnexaNamAyavanaM_droNakalashAH.md">
-<details open><summary><h3>१७ स्रुग्दर्विर्नेक्षणमायवनं द्रोणकलशाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ स्रुग्दर्विर्नेक्षणमायवनं द्रोणकलशाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The spoon is the sacrificial spoon, the stirring-stick the spit (?  
 *nékṣaṇa*), the kettles the wooden vessels, the drinking-vessels those  
 of Vāyu, this \[earth\] itself the black antelope's skin.
 
-##### Notes
+###### Notes
   
   
   
@@ -1391,9 +1391,9 @@ sāmny anuṣṭubh.*⌋
 Spoon, ladle, fork, stirring-prong are the wooden Soma tubs; the earthen cooking-pots are the mortar-shaped Soma vessels; this earth is just the black-antelope's skin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्रुग्दर्वि॒र्नेक्ष॑णमा॒यव॑नं द्रोणकल॒शाः कु॒म्भ्यो᳡ वाय॒व्या᳡नि॒ पात्रा॑णी॒यमे॒व कृ॑ष्णाजि॒नम् ॥
+स्रु᳓ग् द᳓र्विर् ने᳓क्षणम् आय᳓वनं द्रोणकलशाः᳓ कुम्भ्यो᳙ वायव्या᳙नि पा᳓त्राणीय᳓म् एव᳓ कृष्णाजिन᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1454,15 +1454,15 @@ Spoon, ladle, fork, stirring-prong are the wooden Soma tubs; the earthen cooking
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/18_yajamAnabrAhmaNaM_vA.md">
-<details open><summary><h3>१८ यजमानब्राह्मणं वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यजमानब्राह्मणं वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. The lord of guests verily makes for himself a sacrificer's  
 *brā́hmaṇa* in that he looks at the \[portions\] to be partaken of,  
 saying "is this larger, or this?"
 
-##### Notes
+###### Notes
 Several of the mss. (O.R.D.) accent at the end *bhū́yā́s* (D. *bhū́yā́ḥ* 3),  
 which is the far preferable reading; *bhū́yās* (read by I.) could be  
 borne, since in RV. and AV. the usage does not seem yet established that  
@@ -1481,9 +1481,9 @@ rather 10 + 8 + 8 + 8 with the Anukr.⌋ Ppp. reads *kṛṇute* and
 Or the host acts in this way to a Yajamana's Brahman: when he looks at the furniture and utensils he says, More here t yet more here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यजमानब्राह्म॒णं वा ए॒तदति॑थिपतिः कुरुते॒ यदा॑हा॒र्या᳡णि॒ प्रेक्ष॑त इ॒दं भूया३ इ॒दा३मिति॑ ॥
+यजमानब्राह्मणं᳓ वा᳓ एत᳓द् अ᳓तिथिपतिः कुरुते य᳓द् आहार्या᳙णि प्रे᳓क्षत इदं᳓ भू᳓या३ इदा᳓३म् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1545,14 +1545,14 @@ Or the host acts in this way to a Yajamana's Brahman: when he looks at the furni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/19_yadAha_bhUya.md">
-<details open><summary><h3>१९ यदाह भूय ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ यदाह भूय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. In that he says "take up the larger one," he thereby makes his  
 breath longer (*várṣīyāṅs*).
 
-##### Notes
+###### Notes
 Ppp. has a quite different text: *yad āha bhūyo ’ddhara te prajāṁ cāt  
 ’va paśūṅś ca vardhayate...* (?) prāṇaṁ kṛṇute: yat saṁpṛchati kāmam eva  
 tenā ’va rundhe: kāmo ha pṛṣṭo yājāti: yad udakam upasiñcaty apa eva  
@@ -1564,9 +1564,9 @@ tenā ’va rundhe. ⌊Then follows 20.⌋
 When he says, Bring out more, he lengthens his life thereby.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदाह॒ भूय॒ उद्ध॒रेति॑ प्रा॒णमे॒व तेन॒ वर्षी॑यांसं कुरुते ॥
+य᳓द् आ᳓ह भू᳓य उ᳓द् धरे᳓ति प्राण᳓म् एव᳓ ते᳓न व᳓र्षीयांसं कुरुते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1627,13 +1627,13 @@ When he says, Bring out more, he lengthens his life thereby.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/20_upa_harati.md">
-<details open><summary><h3>२० उप हरति ...{Loading}...</h3></summary>
+<details open><summary><h6>२० उप हरति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. \[In that\] he presents \[it\], he brings libations near.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1641,9 +1641,9 @@ When he says, Bring out more, he lengthens his life thereby.
 He brings oblations: he makes the men sit down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ हरति ह॒वींष्या सा॑दयति ॥
+उ᳓प हरति हवीं᳓ष्य् आ᳓ सादयति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1698,13 +1698,13 @@ He brings oblations: he makes the men sit down.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/21_teShAmAsannAnAmatithirAtmanjuhoti.md">
-<details open><summary><h3>२१ तेषामासन्नानामतिथिरात्मञ्जुहोति ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ तेषामासन्नानामतिथिरात्मञ्जुहोति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Of them, brought near, the guest makes libations in himself;
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1712,9 +1712,9 @@ He brings oblations: he makes the men sit down.
 As the guest of the seated company he himself offers up sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषा॒मास॑न्नाना॒मति॑थिरा॒त्मञ्जु॑होति ॥
+ते᳓षाम् आ᳓सन्नानाम् अ᳓तिथिर् आत्म᳓न् जुहोति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1769,14 +1769,14 @@ As the guest of the seated company he himself offers up sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/22_sruchA_hastena.md">
-<details open><summary><h3>२२ स्रुचा हस्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ स्रुचा हस्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. With his hand as sacrificial spoon, at his breath as stake, with  
 the sound of swallowing as utterance of *váṣaṭ*.
 
-##### Notes
+###### Notes
 'The sound of swallowing,' lit. the sound *sruk*. Ppp. reads in 21  
 *ātmani j-* for *ātmáṅ j-* and has in 22 *śulkāreṇa vaṣaṭkāreṇa srucā  
 hastena*.
@@ -1787,9 +1787,9 @@ hastena*.
 With ladle, with hand, in life, at the sacrificial post, with cry of Ladle! with exclamation of Vashat!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्रु॒चा हस्ते॑न प्रा॒णे यूपे॑ स्रुक्का॒रेण॑ वषट्का॒रेण॑ ॥
+स्रुचा᳓ ह᳓स्तेन प्राणे᳓ यू᳓पे स्रुक्कारे᳓ण वषट्कारे᳓ण ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1845,14 +1845,14 @@ With ladle, with hand, in life, at the sacrificial post, with cry of Ladle! with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/23_ete_vai.md">
-<details open><summary><h3>२३ एते वै ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ एते वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. These same guests, both loved (*priyá*) and unloved, \[as\] priests  
 (*ṛtvíj*), make \[one\] go to the heavenly world.
 
-##### Notes
+###### Notes
 This verse is wanting here in Ppp.; but it is inserted below, just  
 before our vs. 49 ⌊and without variant except *cārtvijas*, which may be  
 a slip of Roth's pen for *cartvijas*⌋.
@@ -1863,9 +1863,9 @@ a slip of Roth's pen for *cartvijas*⌋.
 Now these guests, as priests beloved or not beloved, bring one to the world of Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ते वै प्रि॒याश्चाप्रि॑याश्च॒र्त्विजः॑ स्व॒र्गं लो॒कं ग॑मयन्ति॒ यदति॑थयः ॥
+एते᳓ वै᳓ प्रिया᳓श् चा᳓प्रियाश् च र्त्वि᳓जः स्वर्गं᳓ लोकं᳓ गमयन्ति य᳓द् अ᳓तिथयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1927,15 +1927,15 @@ Now these guests, as priests beloved or not beloved, bring one to the world of S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/24_sa_ya.md">
-<details open><summary><h3>२४ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. He who, knowing thus, shall partake, not hating, he shall not  
 partake the food of one hating, not of one that is doubted, nor of one  
 doubting (?).
 
-##### Notes
+###### Notes
 We must emend at the end either to *mī́māṅsamānasya* or to  
 *mīmāṅsyámānasya;* the translation assumes the former. Bp.¹ reads  
 *vidyā́t* for *vidvā́n*, and it would be a welcome improvement; the same  
@@ -1952,9 +1952,9 @@ both requiring 34 syllables (which implies restoration of *‘nnam* to
 He who hath this knowledge should not eat hating, should not eat the food of one who hates him, nor of one who is doubt- ful, nor of one who is undecided.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान्न द्वि॒षन्न॑श्नीया॒न्न द्वि॑ष॒तोऽन्न॑मश्नीया॒न्न मी॑मांसि॒तस्य॒ न मी॑मां॒समा॑नस्य ॥
+स᳓ य᳓ एवं᳓ विद्वा᳓न् न᳓ द्विष᳓न्न् अश्नीयान् न᳓ द्विषतो᳓ ऽन्नम् अश्नीयान् न᳓ मीमांसित᳓स्य न᳓ मीमांस᳓मानस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2019,14 +2019,14 @@ He who hath this knowledge should not eat hating, should not eat the food of one
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/25_sarvo_vA.md">
-<details open><summary><h3>२५ सर्वो वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ सर्वो वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Verily every such one has his sin devoured, whose food they partake  
 of.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2034,9 +2034,9 @@ of.
 This man whose food they eat hath all his wickedness blotted out.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वो॒ वा ए॒ष ज॒ग्धपा॑प्मा॒ यस्यान्न॑म॒श्नन्ति॑ ॥
+स᳓र्वो वा᳓ एष᳓ जग्ध᳓पाप्मा य᳓स्या᳓न्नम् अश्न᳓न्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2099,14 +2099,14 @@ This man whose food they eat hath all his wickedness blotted out.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/26_sarvo_vA.md">
-<details open><summary><h3>२६ सर्वो वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ सर्वो वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Verily every such one has his sin undevoured whose food they  
 partake not of.
 
-##### Notes
+###### Notes
 'Devoured,' doubtless 'destroyed, removed' by the eating of the guests.  
 Ppp. reads for vs. 26 *sarvā upaśo jagdhapāpmānaṁ yasyā ’nnam aśnāti*.  
 One of the Anukr. mss. (but doubtless by a misreading ⌊?⌋) calls 25 as  
@@ -2120,9 +2120,9 @@ out).
 All that man's sin whose food they do not eat remains unblot- ted out.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वो॒ वा ए॒षोऽज॒ग्धपा॑प्मा॒ यस्यान्नं॒ नाश्नन्ति॑ ॥
+स᳓र्वो वा᳓ एसो᳓ ऽजग्ध᳓पाप्मा य᳓स्या᳓न्नम् ना᳓श्न᳓न्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2201,15 +2201,15 @@ All that man's sin whose food they do not eat remains unblot- ted out.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/27_sarvadA_vA.md">
-<details open><summary><h3>२७ सर्वदा वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ सर्वदा वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Verily he who presents \[the food\] hath always his pressing-stones  
 harnessed, his cleanser wet, his sacrifice extended, his ceremony of  
 offering assumed.
 
-##### Notes
+###### Notes
 Ppp. reads *sutasomas* instead of *yuktagrāvā*, and puts *vitatādhvaras*  
 as last of the four epithets; it also sets the whole paragraph after our  
 28.
@@ -2220,9 +2220,9 @@ as last of the four epithets; it also sets the whole paragraph after our
 The man who supplies food hath always pressing stones adjusted, a wet Soma filter, well prepared religious rites, and mental power to complete the arranged sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑र्व॒दा वा ए॒ष यु॒क्तग्रा॑वा॒र्द्रप॑वित्रो॒ वित॑ताध्वर॒ आहृ॑तयज्ञक्रतु॒र्य उ॑प॒हर॑ति ॥
+सर्वदा᳓ वा᳓ एष᳓ युक्त᳓ग्रावार्द्र᳓पवित्रो वि᳓तताध्वर आ᳓हृतयज्ञक्रतुर् य᳓ उपह᳓रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2281,13 +2281,13 @@ The man who supplies food hath always pressing stones adjusted, a wet Soma filte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/28_prAjApatyo_vA.md">
-<details open><summary><h3>२८ प्राजापत्यो वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ प्राजापत्यो वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. To Prajāpati, verily, is his offering extended who presents.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2295,9 +2295,9 @@ The man who supplies food hath always pressing stones adjusted, a wet Soma filte
 The arranged sacrifice of the man who offers food is a sacrifice to Prajapati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑जाप॒त्यो वा ए॒तस्य॑ य॒ज्ञो वित॑तो॒ य उ॑प॒हर॑ति ॥
+प्राजापत्यो᳓ वा᳓ एत᳓स्य यज्ञो᳓ वि᳓ततो य᳓ उपह᳓रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2354,13 +2354,13 @@ The arranged sacrifice of the man who offers food is a sacrifice to Prajapati.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/29_prajApatervA_eSha.md">
-<details open><summary><h3>२९ प्रजापतेर्वा एष ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ प्रजापतेर्वा एष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. He who presents verily strides Prajāpati's strides after \[him\].
 
-##### Notes
+###### Notes
 This verse is wanting in Ppp.
 </details>
 
@@ -2369,9 +2369,9 @@ This verse is wanting in Ppp.
 The man who offers food follows the steps of Prajapati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑ते॒र्वा ए॒ष वि॑क्र॒मान॑नु॒विक्र॑मते॒ य उ॑प॒हर॑ति ॥
+प्रजा᳓पतेर् वा᳓ एष᳓ विक्रमा᳓न् अनुवि᳓क्रमते य᳓ उपह᳓रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2447,16 +2447,16 @@ The man who offers food follows the steps of Prajapati.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/30_yo-tithInAM_sa.md">
-<details open><summary><h3>३० योऽतिथीनां स ...{Loading}...</h3></summary>
+<details open><summary><h6>३० योऽतिथीनां स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. \[The fire\] that is the guests', that is the fire of libations  
 (*āhavanī́ya*); the one in the dwelling (*véśman*), that is the  
 householder's fire (*gā́rhapatya*); the one in which they cook, that is  
 the southern fire (*dakṣiṇāgní*).
 
-##### Notes
+###### Notes
 Ppp. reads *sā ”havanīyo yo ‘nnakaraṇasya* ⌊intending *-karaṇas sa?*⌋  
 *dakṣiṇāgnir yo veś- sa gār-*. The metrical definition of the Anukr.  
 requires us to restore at the beginning *yó átith-*.  
@@ -2472,9 +2472,9 @@ requires us to restore at the beginning *yó átith-*.
 The fire of the guests is the Ahavaniya, the fire in the dwelling is the Garhapatya, that whereon they cook food is the South- ern Sacrificial Fire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-योऽति॑थीनां॒ स आ॑हव॒नीयो॒ यो वेश्म॑नि॒ स गार्ह॑पत्यो॒ यस्मि॒न्पच॑न्ति॒ स द॑क्षिणा॒ग्निः ॥
+यो᳓ ऽतिथीनां स᳓ आहवनी᳓यो यो᳓ वे᳓श्मनि स᳓ गा᳓र्हपत्यो य᳓स्मिन् प᳓चन्ति स᳓ दक्षिणाग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2536,14 +2536,14 @@ The fire of the guests is the Ahavaniya, the fire in the dwelling is the Garhapa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/31_iShTaM_cha.md">
-<details open><summary><h3>३१ इष्टं च ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ इष्टं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Verily both what is sacrificed and what is bestowed of the houses  
 doth he partake of who partakes before a guest.
 
-##### Notes
+###### Notes
 That is, doubtless, 'doth he eat up, devour, destroy.' Ppp. omits  
 *gṛhāṇām*, and puts next vss. 34 and 33, omitting 35 and 39 ⌊and 32 and  
 36 also⌋. The Anukr. describes the paragraphs as if they were metrical,  
@@ -2555,9 +2555,9 @@ and defines them as if the text read *pū́rvo átither*.
 Now that man who eats before the guest eats up the sacrifice and the merit of the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ष्टं च॒ वा ए॒ष पू॒र्तं च॑ गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+इष्टं᳓ च वा᳓ एष᳓ पूर्तं᳓ च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2642,13 +2642,13 @@ Now that man who eats before the guest eats up the sacrifice and the merit of th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/32_payashcha_vA.md">
-<details open><summary><h3>३२ पयश्च वा ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ पयश्च वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. Verily both the milk and the sap of the houses doth he etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2656,9 +2656,9 @@ Now that man who eats before the guest eats up the sacrifice and the merit of th
 He devours the milk and the sap:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑श्च॒ वा ए॒ष रसं॑ च गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+प᳓यश् च वा᳓ एष᳓ र᳓सं च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2720,14 +2720,14 @@ He devours the milk and the sap:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/33_UrjAM_cha.md">
-<details open><summary><h3>३३ ऊर्जां च ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ ऊर्जां च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. Verily both the refreshment and the fatness of the houses doth he  
 etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *payas* instead of *sphātim*.
 </details>
 
@@ -2736,9 +2736,9 @@ Ppp. reads *payas* instead of *sphātim*.
 And the vigour and prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्जां च॒ वा ए॒ष स्फा॒तिं च॑ गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+ऊर्जां᳓ च वा᳓ एष᳓ स्फातिं᳓ च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2800,14 +2800,14 @@ And the vigour and prosperity.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/34_prajAM_cha.md">
-<details open><summary><h3>३४ प्रजां च ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ प्रजां च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. Verily both the progeny and the cattle of the houses doth he etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2815,9 +2815,9 @@ etc.
 And the progeny and the cattle:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जां च॒ वा ए॒ष प॒शूंश्च॑ गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+प्रजां᳓ वा᳓ एष᳓ पशूं᳓श् च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2902,13 +2902,13 @@ And the progeny and the cattle:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/35_kIrtiM_cha.md">
-<details open><summary><h3>३५ कीर्तिं च ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ कीर्तिं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. Verily both the fame and the glory of the houses doth he etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2916,9 +2916,9 @@ And the progeny and the cattle:
 And the fame and reputation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-की॒र्तिं च॒ वा ए॒ष यश॑श्च गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+कीर्तिं᳓ वा᳓ एष᳓ य᳓शश् च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3004,14 +3004,14 @@ And the fame and reputation.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/36_shriyaM_cha.md">
-<details open><summary><h3>३६ श्रियं च ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ श्रियं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. Verily both the fortune (*śrī́*) and the alliance (? *saṁvíd*) of  
 the houses doth he etc. etc.
 
-##### Notes
+###### Notes
 The Pet. Lexx. interpret *saṁvíd* as 'possessions.'
 </details>
 
@@ -3020,9 +3020,9 @@ The Pet. Lexx. interpret *saṁvíd* as 'possessions.'
 The man who eats before the guest eats up the glory and the understanding of the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रियं॒ च॒ वा ए॒ष सं॒विदं॑ च गृ॒हाणा॑मश्नाति॒ यः पूर्वोऽति॑थेर॒श्नाति॑ ॥
+श्रि᳓यं वा᳓ एष᳓ संवि᳓दं च गृहा᳓णाम् अश्नाति यः᳓ पू᳓र्वो᳓ ऽतिथेर् अश्ना᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3084,14 +3084,14 @@ The man who eats before the guest eats up the glory and the understanding of the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/37_eSha_vA.md">
-<details open><summary><h3>३७ एष वा ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ एष वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. He verily is a guest, namely (*yát*) one versed in sacred learning  
 (*śrótriya*); before him one should not partake.
 
-##### Notes
+###### Notes
 The meaning intended ought to be that a guest is the equivalent of such  
 a sage; but the literal sense is as translated. The verse lacks one  
 syllable (unless we read *ná aśnīyāt*) of being full measure.
@@ -3102,9 +3102,9 @@ syllable (unless we read *ná aśnīyāt*) of being full measure.
 The man should not eat before the guest who is a Brahman versed in holy lore.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष वा अति॑थि॒र्यच्छ्रोत्रि॑य॒स्तस्मा॒त्पूर्वो॒ नाश्नी॑यात् ॥
+एष᳓ वा᳓ अ᳓तिथिर् य᳓च् छ्रो᳓त्रियस् त᳓स्मात् पू᳓र्वो ना᳓श्नीयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3164,15 +3164,15 @@ The man should not eat before the guest who is a Brahman versed in holy lore.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/38_ashitAvatyatithAvashnIyAdyajnasya_sAtmatvAya.md">
-<details open><summary><h3>३८ अशितावत्यतिथावश्नीयाद्यज्ञस्य सात्मत्वाय ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ अशितावत्यतिथावश्नीयाद्यज्ञस्य सात्मत्वाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. When the guest hath partaken he should partake, in order to the  
 soulfulness of the sacrifice, in order to the integrity of the  
 sacrifice; that is the \[proper\] course.
 
-##### Notes
+###### Notes
 The verse is an *uṣṇih* only as containing (if we resolve *aśitā́vati  
 át-*) 28 syllables (11 + 14 + 3). The *pada*-text reads *aśītá॰vati*.  
 Ppp. has *aśitāvaty aśnīyāt tad vrataṁ yajñasyā ’vichedāya yajñasya  
@@ -3185,10 +3185,9 @@ Gram.* §960.⌋
 When the guest hath eaten he should eat. This is the rule for the animation of the sacrifice and the preservation of its continuity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑शि॒ताव॒त्यति॑थावश्नीयाद्य॒ज्ञस्य॑ सात्म॒त्वाय॑।  
-य॒ज्ञस्यावि॑च्छेदाय॒ तद्व्र॒तम् ॥
+अशिता᳓वत्य् अ᳓तिथाव् अश्नीयाद् यज्ञ᳓स्य सात्मत्वा᳓य यज्ञ᳓स्या᳓विछेदाय त᳓द् व्रत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3247,15 +3246,15 @@ When the guest hath eaten he should eat. This is the rule for the animation of t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/39_etadvA_u.md">
-<details open><summary><h3>३९ एतद्वा उ ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ एतद्वा उ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. That verily is specially sweet which comes from the cow  
 (*adhigavá*), either milk (*kṣīrá*) or flesh; that he should not partake  
 of.
 
-##### Notes
+###### Notes
 That is, doubtless, he should leave it for his guest. The verse is  
 wanting in Ppp. The so-called *gāyatrī* is to be thus divided: 7 + 11 +  
 6 = 24.  
@@ -3272,9 +3271,9 @@ wanting in Ppp. The so-called *gāyatrī* is to be thus divided: 7 + 11 +
 Now the sweetest portion, the produce of the cow, milk, or flesh, that verily he should not eat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वा उ॒ स्वादी॑यो॒ यद॑धिग॒वं क्षी॒रं वा मां॒सं वा तदे॒व नाश्नी॑यात् ॥
+एत᳓द् वा᳓ उ स्वा᳓दीयो य᳓द् अधिगवं᳓ क्षीरं᳓ वा᳓ मांसं᳓ वा᳓ त᳓द् एव᳓ ना᳓श्नीयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3286,7 +3285,7 @@ Now the sweetest portion, the produce of the cow, milk, or flesh, that verily he
 
 - एत᳓त्
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - स्वा᳓दीयः (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - य᳓त्
 - अधि-गव᳓म् (समासस्य पा॰ ६.१.२२३)
@@ -3339,15 +3338,15 @@ Now the sweetest portion, the produce of the cow, milk, or flesh, that verily he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/40_sa_ya.md">
-<details open><summary><h3>४० स य ...{Loading}...</h3></summary>
+<details open><summary><h6>४० स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. He who, thus knowing, pouring out milk, presents \[it\]—as much as,  
 having sacrificed with a very successful *agniṣṭomá*, one gets  
 possession of, of so much thereby does he get possession.
 
-##### Notes
+###### Notes
 The mss. are divided between reckoning ten verses (with the Anukr. ⌊cf.  
 the quotations etc. at the end of the hymn⌋) in this section, or only  
 five, with two parts to each; the latter method was adopted in our  
@@ -3363,10 +3362,10 @@ sapṛṣṭhene ’ṣṭvā ’varundhe*.
 The man who having this knowledge pours out milk and offers it wins for himself as much thereby as he gains by the perfor- mance of a very successful Agnishtoma sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान्क्षी॒रमु॑प॒सिच्यो॑प॒हर॑ति।  
-याव॑दग्निष्टो॒मेने॒ष्ट्वा सुस॑मृद्धेनावरु॒न्द्धे ताव॑देने॒नाव॑ रुन्द्धे ॥ ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् क्षीर᳓म् उपसि᳓च्योपह᳓रति ।  
+या᳓वद् अग्निष्टोमे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3434,15 +3433,15 @@ The man who having this knowledge pours out milk and offers it wins for himself 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/41_sa_ya.md">
-<details open><summary><h3>४१ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. He who, thus knowing, pouring out butter (*sarpís*), presents  
 \[it\]—as much as, having sacrificed with a very successful *atirātrá*,  
 one gets etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *āhnena samṛddhena* for *atirātreṇa*.
 </details>
 
@@ -3451,10 +3450,10 @@ Ppp. reads in **b** *āhnena samṛddhena* for *atirātreṇa*.
 The man who having this knowledge pours out clarified butter and offers it wins for himself thereby as much as he gains by the performance of a very successful Atiratra sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान्त्स॒र्पिरु॑प॒सिच्यो॑प॒हर॑ति ।  
-याव॑दतिरा॒त्रेणे॒ष्ट्वा सुस॑मृद्धेनावरु॒न्धे ताव॑देने॒नाव॑ रुन्धे ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न्त् सर्पि᳓र् उपसि᳓च्योपह᳓रति ।  
+या᳓वद् अतिरात्रे᳓णेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3517,15 +3516,15 @@ The man who having this knowledge pours out clarified butter and offers it wins 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/42_sa_ya.md">
-<details open><summary><h3>४२ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. He who, thus knowing, pouring out honey, offers \[it\]—as much as,  
 having sacrificed with a very successful session-sitting, one gets etc.  
 etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *rātreṇa samṛddhena*. The Anukr. expects, of course,  
 the resolution *mádhu up-*.
 </details>
@@ -3535,10 +3534,10 @@ the resolution *mádhu up-*.
 He who pours out mead and offers it wins for himself thereby as much as he gains by the performance of a very successful Sattrasadya sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान् मधू॑प॒सिच्यो॑प॒हर॑ति ।  
-याव॑त् सत्त्र॒सद्ये॑ने॒ष्ट्वा सुस॑मृद्धेनावरु॒न्धे ताव॑देने॒नाव॑ रुन्धे ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् म᳓धूपसि᳓च्योपह᳓रति ।  
+या᳓वद् सत्त्रस᳓द्येनेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3594,22 +3593,22 @@ He who pours out mead and offers it wins for himself thereby as much as he gains
 
 ## ४३ स य
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/006_atithi-satkAraH/43_sa_ya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 स᳓ य᳓ एवं᳓ विद्वा᳓न् मांस᳓मुपसि᳓च्योपह᳓रति ।  
-या᳓वद् द्वादशाहे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्धे᳓ ता᳓वदे᳓ने᳓ना᳓व रुन्धे ।
+या᳓वद् द्वादशाहे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्धे᳓ ता᳓वदेनेना᳓व रुन्धे ।
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/43_sa_ya.md">
-<details open><summary><h3>४३ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. He who, thus knowing, pouring out meat, presents \[it\]—as much as,  
 having sacrificed with a very successful twelve-day sacrifice, one gets  
 etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3617,10 +3616,10 @@ etc. etc.
 He who having this knowledge besprinkles flesh and offers it wins for himself thereby as much as he gains by the perfor- mance of a very successful Twelve-Day sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वान् मां॒समु॑प॒सिच्यो॑प॒हर॑ति ।  
-याव॑द् द्वादशा॒हेने॒ष्ट्वा सुस॑मृद्धेनावरु॒न्धे ताव॑देनेनाव॑ रुन्धे ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् मांस᳓म् उपसि᳓च्योपह᳓रति ।  
+या᳓वद् द्वादशाहे᳓नेष्ट्वा᳓ सु᳓समृद्धेनावरुन्द्धे᳓ ता᳓वद् एनेना᳓व रुन्द्धे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3688,16 +3687,16 @@ He who having this knowledge besprinkles flesh and offers it wins for himself th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/44_sa_ya.md">
-<details open><summary><h3>४४ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. He who, thus knowing, pouring out water, presents \[it\]—he arrives  
 at (*gam*) firm standing in order to the generating of progeny; he  
 becomes loved of progeny—he who, thus knowing, pouring out water,  
 presents \[it\].
 
-##### Notes
+###### Notes
 The second part of the verse, though not metrical ⌊seems to be scanned  
 as 11 + 11 + 8 + 8 by the Anukr. (which, with the mss., reckons  
 *pratiṣṭā́m* to the second pāda!)⌋. Ppp. reads in **b** *gachati sarvam  
@@ -3717,10 +3716,10 @@ gāyatrī;* 47 **b**. 3-p. *virāḍ viṣamā nāma gāyatrī;* 48 **a**. 3-p.
 The man who having this knowledge pours out water and offers it obtains a resting-place for the procreation of living beings and becomes dear to living beings, even the man who having this knowledge pours out water and offers it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒द्वानु॑द॒कमु॑प॒सिच्यो॑प॒हर॑ति ।  
-प्र॒जानां॑ प्र॒जन॑नाय गच्छति प्रति॒ष्ठां प्रि॒यः प्र॒जानां॑ भवति॒ य ए॒वं वि॒द्वानु॑द॒कमु॑प॒सिच्यो॑प॒हर॑ति ।
+स᳓ य᳓ एवं᳓ विद्वा᳓न् उदक᳓म् उपसि᳓च्योपह᳓रति ।  
+प्रजा᳓नां प्रज᳓ननाय गछति प्रतिष्ठां᳓ प्रियः᳓ प्रजा᳓नां भवति य᳓ एवं᳓ विद्वा᳓न् उपसि᳓च्योपह᳓रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3793,17 +3792,17 @@ The man who having this knowledge pours out water and offers it obtains a restin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/45_tasmA_uShA.md">
-<details open><summary><h3>४५ तस्मा उषा ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ तस्मा उषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 45. For him the dawn utters *hing;* Savitar preludes (*pra-stu*);  
 Brihaspati with refreshment (*ūrjáyā*) sings the *udgīthá;* Tvashṭar  
 with prosperity responds (*prati-hṛ*); all the gods \[are\] the  
 conclusion (*nidhána*); the conclusion of thrift, of progeny, of cattle  
 becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 Here and in the following verses ⌊cf. PB. iv. 9. 9⌋ are had in view the  
 five successive parts or divisions of a *sāman*, of which the *udgītha*  
 is the central and principal: cf. Chānd. Upan. ii. 2 ff. In this section  
@@ -3826,11 +3825,11 @@ and reads *ūrjā* for *ūrjayā*.
 For him Dawn murmurs, and Savitar sings the prelude; Brihas- pati chants with vigour, and Tvashtar joins in with increase; the Visve Devah take up conclusion. He who hath this know- ledge is the abiding-place of welfare, of progeny, and of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑ उ॒षा हिङ्कृ॑णोति सवि॒ता प्र स्तौ॑ति ।  
-बृह॒स्पति॑रू॒र्जयोद्गा॑यति॒ त्वष्टा॒ पुष्ट्या॒ प्रति॑ हरति॒ विश्वे॑ दे॒वा नि॒धन॑म्।  
-नि॒धनं॒ भूत्याः॑ प्र॒जायाः॑ पशू॒नां भ॑वति॒ य ए॒वं वेद॑ ।
+त᳓स्मा उषा᳓ हि᳓ङ् कृणोति सविता᳓ प्र᳓ स्तौति ।  
+बृ᳓हस्प᳓तिर् ऊर्ज᳓यो᳓द् गायति त्व᳓ष्टा पु᳓ष्ट्या प्र᳓ति हरति वि᳓श्वे देवा᳓ निध᳓नम् ॥  
+निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3952,15 +3951,15 @@ For him Dawn murmurs, and Savitar sings the prelude; Brihas- pati chants with vi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/46_tasmA_udyantsUryo.md">
-<details open><summary><h3>४६ तस्मा उद्यन्त्सूर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ तस्मा उद्यन्त्सूर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 46. For him the rising sun utters *hing;* cow-gathering time (*saṁgavá*)  
 preludes; noon sings the *udgīthá;* afternoon responds; the setting  
 \[sun is\] the conclusion: the conclusion of etc. etc.
 
-##### Notes
+###### Notes
 Ppp. combines *madhyandino ’d*. The ⌊*nicṛt*⌋ "dissimilar *gāyatrī*,"  
 **b**, divides as 8 + 9 + 6 = 23.
 </details>
@@ -3970,11 +3969,11 @@ Ppp. combines *madhyandino ’d*. The ⌊*nicṛt*⌋ "dissimilar *gāyatrī*,"
 For him the rising Sun murmurs, and Early Morning sings the prelude; Noon chants the psalm, Afternoon joins in; the setting Sun takes up the conclusion. He who hath this know- ledge is the abiding place of welfare, of progeny, and of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑ उ॒द्यन्त्सूर्यो॒ हिङ्कृ॑णोति संग॒वः प्र स्तौ॑ति ।  
-म॒ध्यन्दि॑न॒ उद्गा॑यत्यपरा॒ह्णः प्रति॑ हरत्यस्तं॒यन् नि॒धन॑म्।  
-नि॒धनं॒ भूत्याः॑ प्र॒जायाः॑ पशू॒नां भ॑वति॒ य ए॒वं वेद॑ ।
+त᳓स्मा उद्य᳓न्त् सू᳓र्यो हि᳓ङ् कृणोति संगवः᳓ प्र᳓ स्तौति ।  
+मध्य᳓न्दिन उ᳓द् गायत्य् अपराह्णः᳓ प्र᳓ति हरत्य् अस्तंय᳓न् निध᳓नम् ।  
+निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4052,15 +4051,15 @@ For him the rising Sun murmurs, and Early Morning sings the prelude; Noon chants
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/47_tasmA_abhro.md">
-<details open><summary><h3>४७ तस्मा अभ्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ तस्मा अभ्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. For him the cloud, forming (*bhū*), utters *hing;* thundering, it  
 preludes; lightenng, it responds; raining, it sings the *udgīthá;*  
 holding up, it is the conclusion: the conclusion of etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *vidyotamānaḥ pra stāuti stanayann ud gāyati aparāhṇa prati  
 harati astaṁyaṁ nidhanam*. The "dissimilar *gāyatrī*," **b**, is this  
 time 10 + 6 + 6 = 22. Bp.Bp.²p.m.D. read *várṣam*, and several of the  
@@ -4072,12 +4071,11 @@ time 10 + 6 + 6 = 22. Bp.Bp.²p.m.D. read *várṣam*, and several of the
 For him the Rain-cloud murmurs when present, sings the pre- lude when thundering, joins in when lightening, chants the psalm when raining, and takes up the conclusion when it stays the downpour. He who hath this knowledge is the abiding- place of welfare, of progeny, and of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑ अ॒भ्रो भव॒न् हिङ्कृ॑णोति स्त॒नय॒न् प्र स्तौ॑ति ।  
-वि॒द्योत॑मानः॒ प्रति॑ हरति॒ वर्ष॒न्नुद्गा॑यत्युद्गृह्णन् नि॒धन॑म्।  
-नि॒धनं॒ भूत्याः॑ प्र॒जायाः॑ पशू॒नां भ॑वति॒ य ए॒वं वेद॑ ।  
-अति॑थी॒न् प्रति॑ पश्यति॒ हिङ्कृ॑णोत्य॒भि व॑दति॒ प्र स्तौ॑त्युद॒कं याच॒त्युद्गा॑यति ।
+त᳓स्मा अभ्रो᳓ भ᳓वन् हि᳓ङ् कृणोति स्तन᳓यन् प्र᳓ स्तौति ।  
+विद्यो᳓तमानः प्र᳓ति हरति व᳓र्षन्न् उ᳓द् गायत्य् उद्गृह्ण᳓न् निध᳓नम् ।  
+निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4153,17 +4151,17 @@ For him the Rain-cloud murmurs when present, sings the pre- lude when thundering
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/48_upa_harati.md">
-<details open><summary><h3>४८ उप हरति ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ उप हरति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 48. \[When\] he meets the guests with his eyes, he utters hing;  
 \[when\] he greets \[them\], he preludes; \[when\] he offers water, he  
 sings the *udgīthá;* \[when\] he presents \[food\], he responds; the  
 remnant (*úchiṣṭa*) \[of the food\] is the conclusion: the conclusion of  
 etc. etc.
 
-##### Notes
+###### Notes
 Ppp. seems again to mix in matter from vs. 46, reading *yācaty udakavaty  
 aparāhṇa\* prati harati*. ⌊See also note to vs. 23.⌋ The first  
 subdivision makes the 30 syllables required by the Anukr. if we give  
@@ -4185,10 +4183,11 @@ uṣṇih.*\]
 He looks at the guests, he utters a gentle sound; he speaks, he signs the prelude; he calls for water, he chants the psalm; he offers the residue of the sacrifice, he takes up the conclusion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ हरति॒ प्रति॑ हर॒त्युच्छि॑ष्टं नि॒धन॑म्।  
-नि॒धनं॒ भूत्याः॑ प्र॒जायाः॑ पशू॒नां भ॑वति॒ य ए॒वं वेद॑ ।
+अ᳓तिथीन् प्र᳓ति पश्यति हि᳓ङ् कृणोत्य् अभि᳓ वदति प्र᳓ स्तौत्य् उदक᳓म् याचत्य् उ᳓द् गायति ।  
+उ᳓प हरति प्र᳓ति हरत्य् उ᳓च्छिष्टं निध᳓नम् ।  
+निध᳓नं भू᳓त्याः प्रजा᳓याः पशूनां᳓ भवति य᳓ एव᳓म् वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4267,14 +4266,14 @@ He looks at the guests, he utters a gentle sound; he speaks, he signs the prelud
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/49_yatxattAraM_hvayatyA.md">
-<details open><summary><h3>४९ यत्क्षत्तारं ह्वयत्या ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ यत्क्षत्तारं ह्वयत्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 49. When (*yát*) he calls the distributor, then he is just summoning  
 (*ā-śrāvay-*).
 
-##### Notes
+###### Notes
 That is, he is virtually an *adhvaryu* summoning the *agnīdh* to do his  
 duty. The verse is made an *āsurī gāyatrī* by resolving *-ty* twice.  
 Ppp. inserts before this verse our vs. 23 above; and it omits *eva tat*.
@@ -4285,9 +4284,9 @@ Ppp. inserts before this verse our vs. 23 above; and it omits *eva tat*.
 When he summons the door-keeper he gives instruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्क्ष॒त्तारं॒ ह्वय॒त्या श्रा॑वयत्ये॒व तत् ॥
+य᳓त् क्षत्ता᳓रं ह्व᳓यत्य् आ᳓ श्रावयत्य् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4344,14 +4343,14 @@ When he summons the door-keeper he gives instruction.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/50_yatpratishRNoti_pratyAshrAvayatyeva.md">
-<details open><summary><h3>५० यत्प्रतिशृणोति प्रत्याश्रावयत्येव ...{Loading}...</h3></summary>
+<details open><summary><h6>५० यत्प्रतिशृणोति प्रत्याश्रावयत्येव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 50. When \[the distributor\] assents, then he is just answering the  
 summons.
 
-##### Notes
+###### Notes
 That is, as an *agnīdh*. Again, to justify the definition of the Anukr.,  
 we must read *prati-ā́śrāvayati evá*. ⌊A hyphen is missing after the  
 *pra* of *pratyā́śr-*.⌋ Ppp. again omits *eva tat* at the end.
@@ -4362,9 +4361,9 @@ we must read *prati-ā́śrāvayati evá*. ⌊A hyphen is missing after the
 He (the door-keeper) pronounces the sacrificial formula in his answer to what he hears.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्र॑तिशृ॒णोति॑ प्र॒त्याश्रा॑वयत्ये॒व तत् ॥
+य᳓त् प्रतिशृणो᳓ति प्रत्या᳓श्रावयत्य् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4419,14 +4418,14 @@ He (the door-keeper) pronounces the sacrificial formula in his answer to what he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/51_yatpariveShTAraH_pAtrahastAH.md">
-<details open><summary><h3>५१ यत्परिवेष्टारः पात्रहस्ताः ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ यत्परिवेष्टारः पात्रहस्ताः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 51. When the servers, with drinking-vessels in their hands, both the  
 former and the latter, go forward, they are just cup-bearing priests.
 
-##### Notes
+###### Notes
 Bp. gives the false accentuation *camasa॰ádh-* (instead of *-sá॰adh-*).  
 Ppp. reads *yat pariveṣṭārā ’vasatāṁ prabhibhyante cam-.* To make 30  
 syllables, we must resolve *ca ápare* (or else *camasá-adh-*).
@@ -4437,9 +4436,9 @@ syllables, we must resolve *ca ápare* (or else *camasá-adh-*).
 When the attendants with vessels in their hands, foremost and hindmost, come in, they are just the priests who manage the Soma cups.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प॑रिवे॒ष्टारः॒ पात्र॑हस्ताः॒ पूर्वे॒ चाप॑रे च प्र॒पद्य॑न्ते चम॒साध्व॑र्यव ए॒व ते ॥
+य᳓त् परिवेष्टा᳓रः पा᳓त्रहस्ताः पू᳓र्वे चा᳓परे च प्रप᳓द्यन्ते चमसा᳓ध्वर्यव एव᳓ ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4500,13 +4499,13 @@ When the attendants with vessels in their hands, foremost and hindmost, come in,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/52_teShAM_na.md">
-<details open><summary><h3>५२ तेषां न ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ तेषां न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 52. Of them, none soever is not an invoker (*áhotṛ*).
 
-##### Notes
+###### Notes
 Ppp. reads *vāi* instead of *na;* and then it adds as follows: *yat  
 prātar upaharati prātassavanam eva tat: yad yavo ’paharati mādhyadinam  
 eva tat savanam: yat sāyam upaharati tṛtīyam eva tad yad atithipatir  
@@ -4519,9 +4518,9 @@ expressly note such omission⌋.
 Not one of them is incompetent to sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषां॒ न कश्च॒नाहो॑ता ॥
+ते᳓षां न᳓ क᳓श् चना᳓होता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4576,15 +4575,15 @@ Not one of them is incompetent to sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/53_yadvA_atithipatiratithInpariviShya.md">
-<details open><summary><h3>५३ यद्वा अतिथिपतिरतिथीन्परिविष्य ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ यद्वा अतिथिपतिरतिथीन्परिविष्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 53. Verily when the lord of guests goes up unto the houses serving the  
 guests, then he is even going down unto the purifactory bath  
 (*avabhṛ́tha*).
 
-##### Notes
+###### Notes
 ⌊Ppp. omits *eva tat.*⌋
 </details>
 
@@ -4593,9 +4592,9 @@ guests, then he is even going down unto the purifactory bath
 Or if the host, having offered food to his guest, goes up to the house, he virtually enters the bath of purification.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा अति॑थिपति॒रति॑थीन्परि॒विष्य॑ गृ॒हानु॑पो॒दैत्य॑व॒भृथ॑मे॒व तदु॒पावै॑ति ॥
+य᳓द् वा᳓ अ᳓तिथिपतिर् अ᳓तिथीन् परिवि᳓ष्य गृहा᳓न् उपोदै᳓त्य् अवभृ᳓थम् एव᳓ त᳓द् उपा᳓वैति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4656,15 +4655,15 @@ Or if the host, having offered food to his guest, goes up to the house, he virtu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/54_yatsabhAgayati_daxiNAH.md">
-<details open><summary><h3>५४ यत्सभागयति दक्षिणाः ...{Loading}...</h3></summary>
+<details open><summary><h6>५४ यत्सभागयति दक्षिणाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 54. When he apportions \[them\], he is apportioning sacrificial fees;  
 when he follows \[them\], then he is even shifting the place of  
 sacrifice (*ud-ava-sā*).
 
-##### Notes
+###### Notes
 ⌊Ppp. omits *eva tat*.⌋ ⌊Cf. Oldenberg, IFA. vi. 183.⌋
 </details>
 
@@ -4673,9 +4672,9 @@ sacrifice (*ud-ava-sā*).
 When he distributes food he distributes priestly fees; what he performs he asks as favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्स॑भा॒गय॑ति॒ दक्षि॑णाः सभागयति॒ यद॑नु॒तिष्ठ॑त उ॒दव॑स्यत्ये॒व तत् ॥
+य᳓त् सभाग᳓यति द᳓क्षिणाः सभागयति य᳓द् अनुति᳓ष्ठत उद᳓वस्यत्य् एव᳓ त᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4758,15 +4757,15 @@ When he distributes food he distributes priestly fees; what he performs he asks 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/55_sa_upahUtaH.md">
-<details open><summary><h3>५५ स उपहूतः ...{Loading}...</h3></summary>
+<details open><summary><h6>५५ स उपहूतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 55. He ⌊the guest?⌋, being invited (*úpahūta*), feeds (*bhakṣay-*) on  
 the earth; in him ⌊locative⌋, invited ⌊nominative⌋, \[he ⌊the host?⌋  
 feeds on\] what of every form \[there is\] on the earth.
 
-##### Notes
+###### Notes
 ⌊Whitney's first "on" is intended as a rendering of the locative  
 relation of "earth"; his second "on" goes with "feeds." He has tried to  
 indicate this by putting the first after the parenthesis and the second  
@@ -4789,9 +4788,9 @@ syllables (a number for which the system affords no separate name), and
 He having been invited on earth, regales, invited in that, which wears all various forms on earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतः पृथि॒व्यां भ॑क्षय॒त्युप॑हूत॒स्तस्मि॒न्यत्पृ॑थि॒व्यां वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतः पृथिव्यां᳓ भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓त् पृथिव्यां᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4850,14 +4849,14 @@ He having been invited on earth, regales, invited in that, which wears all vario
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/56_sa_upahUto-ntarixe.md">
-<details open><summary><h3>५६ स उपहूतोऽन्तरिक्षे ...{Loading}...</h3></summary>
+<details open><summary><h6>५६ स उपहूतोऽन्तरिक्षे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 56. He, being invited, feeds in the atmosphere; in him, invited, \[he  
 feeds on\] what of every form \[there is\] in the atmosphere.
 
-##### Notes
+###### Notes
 Ppp. adds *antarikṣe patanty antarikṣā ”bhāti* ⌊*svargo* etc.⌋.
 </details>
 
@@ -4866,9 +4865,9 @@ Ppp. adds *antarikṣe patanty antarikṣā ”bhāti* ⌊*svargo* etc.⌋.
 He, having been invited in air, regales, invited, in that which wears all various forms in air.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो॒ऽन्तरि॑क्षे भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यद॒न्तरि॑क्षे वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतो ऽन्त᳓रिक्षे भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4927,14 +4926,14 @@ He, having been invited in air, regales, invited, in that which wears all variou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/57_sa_upahUto.md">
-<details open><summary><h3>५७ स उपहूतो ...{Loading}...</h3></summary>
+<details open><summary><h6>५७ स उपहूतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 57. He, being invited, feeds in the sky (*dív*); in him, invited, \[he  
 feeds on\] what of every form \[there is\] in the sky.
 
-##### Notes
+###### Notes
 Ppp. adds *divi tapati divy ā bhāti* ⌊*svargo* etc.⌋.
 </details>
 
@@ -4943,9 +4942,9 @@ Ppp. adds *divi tapati divy ā bhāti* ⌊*svargo* etc.⌋.
 He having been invited in the sky, regales, invited, in that which wears all various forms in the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो दि॒वि भ॑क्षय॒त्युप॑हूत॒स्तस्मि॒न्यद्दि॒वि वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतो दिवि᳓ भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5004,14 +5003,14 @@ He having been invited in the sky, regales, invited, in that which wears all var
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/58_sa_upahUto.md">
-<details open><summary><h3>५८ स उपहूतो ...{Loading}...</h3></summary>
+<details open><summary><h6>५८ स उपहूतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 58. He, being invited, feeds in the worlds; in him, invited, \[he feeds  
 on\] what of every form \[there is\] in the worlds.
 
-##### Notes
+###### Notes
 Ppp. adds *lokeṣu patati lokeṣu bhāti* ⌊*svargo loko bhavati ya evaṁ  
 veda*⌋.
 </details>
@@ -5021,9 +5020,9 @@ veda*⌋.
 He, having been invited among the gods, regales, invited in that which wears all various forms among the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो दे॒वेषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यद्दे॒वेषु॑ वि॒श्वरू॑पम् ॥
+स᳓ उ᳓पहूतो देवे᳓षु भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5076,13 +5075,13 @@ He, having been invited among the gods, regales, invited in that which wears all
 
 ## ५९ स उपहूतो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/006_atithi-satkAraH/59_sa_upahUto.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓ल्लोके᳓षु वि᳓श्व᳓रूपम् ॥
+स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्यु᳓पहूतस्त᳓स्मिन्य᳓ल्लोके᳓षु विश्व᳓रूपम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/59_sa_upahUto.md">
-<details open><summary><h3>५९ स उपहूतो ...{Loading}...</h3></summary>
+<details open><summary><h6>५९ स उपहूतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 स उप॑हूतो लो॒केषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्य यल्लो॒केषु॑ वि॒श्वरू॑पम् ।११। ५९॥
@@ -5093,9 +5092,9 @@ He, having been invited among the gods, regales, invited in that which wears all
 He, having been invited in the worlds, regales, invited, in that which wears all various forms in the worlds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूतो लो॒केषु॑ भक्षय॒त्युप॑हूत॒स्तस्मि॒न्यल्लो॒केषु॑ विश्वरू॑पम् ॥
+स᳓ उ᳓पहूतो लोके᳓षु भक्षयत्य् उ᳓पहूतस् त᳓स्मिन् य᳓द् दिवि᳓ विश्व᳓रूपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5154,13 +5153,13 @@ He, having been invited in the worlds, regales, invited, in that which wears all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/60_sa_upahUta.md">
-<details open><summary><h3>६० स उपहूत ...{Loading}...</h3></summary>
+<details open><summary><h6>६० स उपहूत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 60. He, whoever invited,—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5168,9 +5167,9 @@ He, having been invited in the worlds, regales, invited, in that which wears all
 He, having been invited hath been invited.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उप॑हूत॒ उप॑हूतः ॥
+स᳓ उ᳓पहूत उ᳓पहूतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5223,13 +5222,13 @@ He, having been invited hath been invited.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/61_ApnotImaM_lokamApnotyamum.md">
-<details open><summary><h3>६१ आप्नोतीमं लोकमाप्नोत्यमुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>६१ आप्नोतीमं लोकमाप्नोत्यमुम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 61. Obtains this world, obtains yon \[world\].
 
-##### Notes
+###### Notes
 The translation implies emendation in 60 to *úpahāta-upahūtaḥ* (as  
 repeated word); it seems impossible to give the verse a meaning as it  
 stands. Vss. 60-62 are wanting in Ppp. The metrical definition of 61  
@@ -5241,9 +5240,9 @@ demands the resolution *-ti amúm*.
 He gains this world and the world yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒प्नोती॒मं लो॒कमा॒प्नोत्य॒मुम् ॥
+आप्नो᳓तीमं᳓ लोक᳓म् आप्नो᳓त्य् अमु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5298,13 +5297,13 @@ He gains this world and the world yonder.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/006_atithi-satkAraH/62_jyotiShmato_lokAnjayati.md">
-<details open><summary><h3>६२ ज्योतिष्मतो लोकाञ्जयति ...{Loading}...</h3></summary>
+<details open><summary><h6>६२ ज्योतिष्मतो लोकाञ्जयति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 62. Worlds rich in light conquereth he who knoweth thus.
 
-##### Notes
+###### Notes
 ⌊The quotations from the Old Anukr. for the six *paryāyas* may here be  
 given together: I. *yo vidyāyāṁ daśa sapta ca pūrvaḥ syāt;* II.  
 *dvitīyaḥ syāt trayodaśa;* III. *tṛtīyo navako dṛṣṭaḥ;* IV. and V.  
@@ -5327,9 +5326,9 @@ follows: I. *av.*, 17; II. *av.*, 13; III. *av.*, 9; IV. *av.*, 5;
 He who hath this knowledge wins the luminous spheres.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्योति॑ष्मतो लो॒काञ्ज॑यति॒ य ए॒वं वेद॑ ॥
+ज्यो᳓तिष्मतो लोका᳓न् जयति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

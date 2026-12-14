@@ -47,16 +47,16 @@ The Sataudana or Hundredfold Oblation
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/01_aghAyatAmapi_nahyA.md">
-<details open><summary><h3>०१ अघायतामपि नह्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अघायतामपि नह्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Fasten thou up the mouths of the mischief-making ⌊ones⌋; bring  
 (*arpay-*) this thunderbolt upon our rivals; given by Indra, first, with  
 a hundred rice-dishes, cousin-slaying, the success (*gātú*) of the  
 sacrificer.
 
-##### Notes
+###### Notes
 It is a cow (f.) accompanied by a whole hundred of *odanas* or offerings  
 of boiled rice, that is here the subject; we had in various places above  
 a goat (m.) with five such additions. Ppp. reads in **d** *yajamānāya*.  
@@ -68,10 +68,10 @@ The Anukr. does not heed that the third pāda is *jagatī*.
 Binding the mouths of those who threaten mischief, against my rivals cast this bolt of thunder, Indra first gave the Hundredfold Oblation, welfare of him who worships, foe-destroying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघाय॒तामपि॑ नह्या॒ मुखा॑नि स॒पत्ने॑षु॒ वज्र॑मर्पयै॒तम्।  
-इन्द्रे॑ण द॒त्ता प्र॑थ॒मा श॒तौद॑ना भ्रातृव्य॒घ्नी यज॑मानस्य गा॒तुः ॥
+अघायता᳓म् अ᳓पि नह्या मु᳓खानि सप᳓त्नेषु व᳓ज्रम् अर्पयैत᳓म् ।  
+इ᳓न्द्रेण दत्ता᳓ प्रथमा᳓ शतौ᳓दना भ्रातृव्यघ्नी᳓ य᳓जमानस्य गातुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -167,15 +167,15 @@ Binding the mouths of those who threaten mischief, against my rivals cast this b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/02_vediShTe_charma.md">
-<details open><summary><h3>०२ वेदिष्टे चर्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वेदिष्टे चर्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Be thy skin the sacrificial hearth, \[be\] the hairs which \[are\]  
 thine the *barhís;* this rein (*raśanā́*) hath seized thee; let this  
 pressing-stone dance over thee.
 
-##### Notes
+###### Notes
 The parts of this and the preceding verse are prescribed in Kāuc. 65.  
 1-3 to be used to accompany certain sacrificial acts to which they are  
 adapted.
@@ -186,10 +186,10 @@ adapted.
 Thy skin shall be the Altar; let thine hair become the Sacred Grass. This cord hath held thee firmly: let this pressing-stone dance round on thee:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदि॑ष्टे॒ चर्म॑ भवतु ब॒र्हिर्लोमा॑नि॒ यानि॑ ते।  
-ए॒षा त्वा॑ रश॒नाग्र॑भी॒द्ग्रावा॑ त्वै॒षोऽधि॑ नृत्यतु ॥
+वे᳓दिष् टे च᳓र्म भवतु बर्हि᳓र् लो᳓मानि या᳓नि ते ।  
+एषा᳓ त्वा रशना᳓ग्रभीद् ग्रा᳓वा त्वैषो᳓ ऽधि नृत्यतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -288,15 +288,15 @@ Thy skin shall be the Altar; let thine hair become the Sacred Grass. This cord h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/03_bAlAste_proxaNIH.md">
-<details open><summary><h3>०३ बालास्ते प्रोक्षणीः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ बालास्ते प्रोक्षणीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Be thy tail-tuft the sprinklers; let thy tongue do the cleansing, O  
 inviolable one; do thou, having become clean, fit for sacrifice, go on  
 to heaven, O thou of the hundred rice-dishes.
 
-##### Notes
+###### Notes
 The form *bā́las* (which Ppp. also reads) ⌊as against *vā́las*⌋ is vouched  
 for ⌊incidentally⌋ by the comm. to Prāt. i. 66 ⌊in its discussion of the  
 exchange of *r* and *l*⌋. The verse is quoted in Kāuś. 65.9. *Sam  
@@ -308,10 +308,10 @@ mārṣṭu* = 'serve as *sammārjana*.'
 The holy water be thy hair: let thy tongue make thee clean, O Cow. Go, Hundredfold Oblation, made bright and adorable, to hea- ven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बाला॑स्ते॒ प्रोक्ष॑णीः सन्तु जि॒ह्वा सं मा॑र्ष्ट्वघ्न्ये।  
-शु॒द्धा त्वं य॒ज्ञिया॑ भू॒त्वा दिवं॒ प्रेहि॑ शतौदने ॥
+बा᳓लास् ते प्रो᳓क्षणीः सन्तु जीह्वा᳓ सं᳓ मार्ष्टु अघ्न्ये ।  
+शुद्धा᳓ त्वं᳓ यज्ञि᳓या भूत्वा᳓ दि᳓वं प्रे᳓हि शतौदने ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -378,15 +378,15 @@ The holy water be thy hair: let thy tongue make thee clean, O Cow. Go, Hundredfo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/04_yaH_shataudanAm.md">
-<details open><summary><h3>०४ यः शतौदनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यः शतौदनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whoso cooks her of the hundred rice-dishes, he is adapted to the  
 fulfilment of wishes; for all his priests (*ṛtvíj*), being gratified, go  
 as they should.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. read in **c** *asya rtv-*.
 </details>
 
@@ -395,10 +395,10 @@ All the *saṁhitā*-mss. read in **c** *asya rtv-*.
 He who prepares the Hundredfold Oblation gains each wish thereby: For all his ministering priests, contented, move as fitteth them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः श॒तौद॑नां॒ पच॑ति काम॒प्रेण॒ स क॑ल्पते।  
-प्री॒ता ह्य᳡स्य ऋ॒त्विजः॒ सर्वे॒ यन्ति॑ यथाय॒थम् ॥
+यः᳓ शतौ᳓दनां प᳓चति कामप्रे᳓ण स᳓ कल्पते ।  
+प्रीता᳓ ह्य् अ᳙स्य ऋत्वि᳓जः स᳓र्वे य᳓न्ति यथायथ᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -462,15 +462,15 @@ He who prepares the Hundredfold Oblation gains each wish thereby: For all his mi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/05_sa_svargamA.md">
-<details open><summary><h3>०५ स स्वर्गमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ स स्वर्गमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He ascends the heavenly road (*svargá*), where is yon triple heaven  
 of the heaven (*dív*), who, making \[her\] cake-naveled, gives her of  
 the hundred rice-dishes.
 
-##### Notes
+###### Notes
 The meaning and connection of **c** are not very clear. Ludwig renders  
 "and makes her the middle point of the *apūpa*," which is against the  
 accent; probably 'adding cakes numerous enough to cover her.' ⌊Is it not  
@@ -485,10 +485,10 @@ regular *anuṣṭubh*, is rather harsh.
 He rises up to heaven, ascends to younder third celestial height. Whoever gives the Hundredfold Oblation with the central cake.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स स्व॒र्गमा रो॑हति॒ यत्रा॒दस्त्रि॑दि॒वं दि॒वः।  
-अ॑पू॒पना॑भिं कृ॒त्वा यो ददा॑ति श॒तौद॑नाम् ॥
+स᳓ स्वर्ग᳓म् आ᳓ रोहति य᳓त्राद᳓स् त्रिदिवं᳓ दिवः᳓ ।  
+अपूप᳓नाभिं कृत्वा᳓ यो᳓ द᳓दाति शतौ᳓दनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -552,15 +552,15 @@ He rises up to heaven, ascends to younder third celestial height. Whoever gives 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/06_sa_tAMllokAntsamApnoti.md">
-<details open><summary><h3>०६ स तांल्लोकान्त्समाप्नोति ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स तांल्लोकान्त्समाप्नोति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. He obtains those worlds, \[those\] which are heavenly and ⌊those⌋  
 which are earthly, who, having made \[her\] lighted with gold, gives her  
 of the hundred rice-dishes.
 
-##### Notes
+###### Notes
 Ppp. reads for **b** *yeṣa devās samāsate*, and has *apūanābhim* here in  
 **c**, instead of in 5 **c**.
 </details>
@@ -570,10 +570,10 @@ Ppp. reads for **b** *yeṣa devās samāsate*, and has *apūanābhim* here in
 That man completely wins those worlds, both of the heavens and of the earth, Whoever pays the Hundredfold. Oblation with its golden light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स तांल्लो॒कान्त्समा॑प्नोति॒ ये दि॒व्या ये च॒ पार्थि॑वाः।  
-हिर॑ण्यज्योतिषं कृ॒त्वा यो ददा॑ति श॒तौद॑नाम् ॥
+स᳓ तां᳓ल् लोका᳓न्त् स᳓म् आप्नोति ये᳓ दिव्या᳓ ये᳓ च पा᳓र्थिवाः ।  
+हि᳓रण्यज्योतिषं कृत्वा᳓ यो᳓ द᳓दाति शतौ᳓दनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -639,15 +639,15 @@ That man completely wins those worlds, both of the heavens and of the earth, Who
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/07_ye_te.md">
-<details open><summary><h3>०७ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What people are thy quellers, O heavenly one ⌊f.⌋, and what thy  
 cookers, they shall all guard thee: be not afraid of them, thou of the  
 hundred rice-dishes.
 
-##### Notes
+###### Notes
 Ppp. puts this verse before our 5.
 </details>
 
@@ -656,10 +656,10 @@ Ppp. puts this verse before our 5.
 Thine Immolators, Goddess! and the men who dress thee for the feast, all these will guard thee, Hundredfold Oblation! Have no fear of them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ देवि शमि॒तारः॑ प॒क्तारो॒ ये च॑ ते॒ जनाः॑।  
-ते त्वा॒ सर्वे॑ गोप्स्यन्ति॒ मैभ्यो॑ भैषीः शतौदने ॥
+ये᳓ ते देवि शमिता᳓रः पक्ता᳓रो ये᳓ च ते ज᳓नाः ।  
+ते᳓ त्वा स᳓र्वे गोप्स्यन्ति मै᳓भ्यो भैषीः शतौदने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -758,14 +758,14 @@ Thine Immolators, Goddess! and the men who dress thee for the feast, all these w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/08_vasavastvA_daxiNata.md">
-<details open><summary><h3>०८ वसवस्त्वा दक्षिणत ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ वसवस्त्वा दक्षिणत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The Vasus shall guard thee on the right, thee the Maruts on the left  
 (*uttarā́t*), the Ādityas behind; do thou run beyond the Agnishṭoma.
 
-##### Notes
+###### Notes
 That is, probably, exceed or surpass even this important ceremony.
 </details>
 
@@ -774,10 +774,10 @@ That is, probably, exceed or surpass even this important ceremony.
 The Vasus from the South will be thy guards, the Maruts from the North, Adityas from the West; o'ertake and pass the Agnishtoma, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वस॑वस्त्वा दक्षिण॒त उ॑त्त॒रान्म॒रुत॑स्त्वा।  
-आ॑दि॒त्याः प॒श्चाद्गो॑प्स्यन्ति॒ साग्नि॑ष्टो॒ममति॑ द्रव ॥
+व᳓सवस् त्वा दक्षिणत᳓ उत्तरा᳓न् मरु᳓तस् त्वा ।  
+आदित्याः᳓ पश्चा᳓द् गोप्स्यन्ति सा᳓ग्निष्टोम᳓म् अ᳓ति द्रव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -868,15 +868,15 @@ The Vasus from the South will be thy guards, the Maruts from the North, Adityas 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/09_devAH_pitaro.md">
-<details open><summary><h3>०९ देवाः पितरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ देवाः पितरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The gods, the Fathers, men (*manuṣyà*), and they that are  
 Gandharvas-and-Apsarases—they shall all guard thee; do thou run beyond  
 the over-night sacrifice (*atirātrá*).
 
-##### Notes
+###### Notes
 Ppp. reads *gandharvāpsaraso devā rudrān̄girasas tvā*. ⌊Cf. note to vs.  
 8.⌋
 </details>
@@ -886,10 +886,10 @@ Ppp. reads *gandharvāpsaraso devā rudrān̄girasas tvā*. ⌊Cf. note to vs.
 The Gods, the Fathers, mortal men, Gandharvas, and Apsara- ses, All these will be the guards: o'ertake and pass the Atiratra, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाः पि॒तरो॑ मनु॒ष्या᳡ गन्धर्वाप्स॒रस॑श्च॒ ये।  
-ते त्वा॒ सर्वे॑ गोप्स्यन्ति॒ साति॑रा॒त्रमति॑ द्रव ॥
+देवाः᳓ पित᳓रो मनुष्या᳙ गन्धर्वाप्सर᳓सश् च ये᳓ ।  
+ते᳓ त्वा स᳓र्वे गोप्स्यन्ति सा᳓तिरात्र᳓म् अ᳓ति द्रव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -953,15 +953,15 @@ The Gods, the Fathers, mortal men, Gandharvas, and Apsara- ses, All these will b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/10_antarixaM_divam.md">
-<details open><summary><h3>१० अन्तरिक्षं दिवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अन्तरिक्षं दिवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. He obtains the atmosphere, the sky, the earth, the Ādityas, the  
 Maruts, the quarters, all worlds, who gives her of the hundred  
 rice-dishes.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -969,10 +969,10 @@ rice-dishes.
 The man who pays the Hundredfold Oblation winneth all the worlds, Air, heaven, and earth, Adityas, and Maruts, and regions of the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षं॒ दिवं॒ भूमि॑मादि॒त्यान्म॒रुतो॒ दिशः॑।  
-लो॒कान्त्स सर्वा॑नाप्नोति॒ यो ददा॑ति श॒तौद॑नाम् ॥
+अन्त᳓रिक्षं दि᳓वं भू᳓मिम् आदित्या᳓न् मरु᳓तो दि᳓शः ।  
+लोका᳓न्त् स᳓ स᳓र्वान् आप्नोति यो᳓ द᳓दाति शतौ᳓दनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1062,15 +1062,15 @@ The man who pays the Hundredfold Oblation winneth all the worlds, Air, heaven, a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/11_ghRtaM_proxantI.md">
-<details open><summary><h3>११ घृतं प्रोक्षन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>११ घृतं प्रोक्षन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Sprinkling forth ghee, well-portioned, the divine one will go to  
 the gods; hurt not him who cooks thee, O inviolable one; go on to  
 heaven, O thou of the hundred rice-dishes.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *devāṅ devī*.
 </details>
 
@@ -1079,10 +1079,10 @@ Ppp. reads in **b** *devāṅ devī*.
 Sprinkling down fatness, to the Gods will the beneficent God- dess go. Harm not thy dresser, Cow! To heaven, O Hundredfold Obla- tion, speed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तं प्रो॒क्षन्ती॑ सु॒भगा॑ दे॒वी दे॒वान्ग॑मिष्यति।  
-प॒क्तार॑मघ्न्ये॒ मा हिं॑सी॒र्दिवं॒ प्रेहि॑ शतौदने ॥
+घृतं᳓ प्रोक्ष᳓न्ती सुभ᳓गा देवी᳓ देवा᳓न् गमिष्यति ।  
+पक्ता᳓रम् अघ्न्ये मा᳓ हिंसीर् दि᳓वं प्रे᳓हि शतौदने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1175,15 +1175,15 @@ Sprinkling down fatness, to the Gods will the beneficent God- dess go. Harm not 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/12_ye_devA.md">
-<details open><summary><h3>१२ ये देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ ये देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The gods that are stationed (*-sad*) in the sky, and that are  
 stationed in the atmosphere, and these that are upon the earth—to them  
 do thou always yield (*duh*) milk, butter, also honey.
 
-##### Notes
+###### Notes
 Several of the mss., with a carelessness common in such cases, read  
 *dhukṣa* in **d**. We have to resolve *deva-ā* in **a**, in order to  
 make a normal pāda. Ppp. rectifies the meter of **a** by reading instead  
@@ -1195,10 +1195,10 @@ make a normal pāda. Ppp. rectifies the meter of **a** by reading instead
 From all the Gods enthroned in heaven, in air, from those who dwell on earth, Draw forth for evermore a stream of milk, of butter, and of mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वा दि॑वि॒षदो॑ अन्तरिक्ष॒सद॑श्च॒ ये ये चे॒मे भूम्या॒मधि॑।  
-तेभ्य॒स्त्वं धु॑क्ष्व सर्व॒दा क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+ये᳓ देवा᳓ दिविष᳓दो अन्तरिक्षस᳓दश् च ये᳓ ये᳓ चेमे᳓ भू᳓म्याम् अ᳓धि ।  
+ते᳓भ्यस् त्वं᳓ धुक्ष्व सर्वदा᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1268,14 +1268,14 @@ From all the Gods enthroned in heaven, in air, from those who dwell on earth, Dr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/13_yatte_shiro.md">
-<details open><summary><h3>१३ यत्ते शिरो ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यत्ते शिरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. What head is thine, what mouth is thine, what ears and what jaws are  
 thine—let them yield to thy giver curd, milk, butter, also honey.
 
-##### Notes
+###### Notes
 Ppp. reads *ye te śṛn̄ge* for second half of **a**, and so for second  
 part of **b** *yāu ca te akṣāu* ⌊cf. vs. 14⌋.
 </details>
@@ -1285,10 +1285,10 @@ part of **b** *yāu ca te akṣāu* ⌊cf. vs. 14⌋.
 Let thy head, let thy mouth, let both thine ears, and those two jaws of thine. Pour for the giver mingled curd, and flowing butter, milk, and mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ शिरो॒ यत्ते॒ मुखं॒ यौ कर्णौ॒ ये च॑ ते॒ हनू॑।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते शि᳓रो य᳓त् ते मु᳓खं यौ᳓ क᳓र्णौ ये᳓ च ते ह᳓नू ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1358,14 +1358,14 @@ Let thy head, let thy mouth, let both thine ears, and those two jaws of thine. P
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/14_yau_ta.md">
-<details open><summary><h3>१४ यौ त ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यौ त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. What lips are thine, what nostrils, what horns, and what thine  
 eyes—let them yield etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads instead *yat te mukhaṁ yā te jihvā ye dantā yā ca te hanū*.
 </details>
 
@@ -1374,10 +1374,10 @@ Ppp. reads instead *yat te mukhaṁ yā te jihvā ye dantā yā ca te hanū*.
 Let both thy lips, thy nostrils, both thy horns, and these two eyes of thine. Pour for the given, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ त॒ ओष्ठौ॒ ये नासि॑के॒ ये शृङ्गे॒ ये च॒ तेऽक्षि॑णी।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+यौ᳓ त ओ᳓ष्ठौ ये᳓ ना᳓सिके ये᳓ शृ᳓ङ्गे ये᳓ च ते᳓ ऽक्षिणी ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1448,14 +1448,14 @@ Let both thy lips, thy nostrils, both thy horns, and these two eyes of thine. Po
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/15_yatte_klomA.md">
-<details open><summary><h3>१५ यत्ते क्लोमा ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यत्ते क्लोमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. What lungs are thine, what heart, the *purītát* with the throat—let  
 them yield etc. etc.
 
-##### Notes
+###### Notes
 *Yás* at the beginning is emended from *yát*, which all the mss. ⌊both  
 W's and SPP's⌋ read.
 </details>
@@ -1465,10 +1465,10 @@ W's and SPP's⌋ read.
 Let heart and pericardium, let thy lungs with all the bronchial tubes, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ क्लो॒मा यद्धृद॑यं पुरी॒तत्स॒हक॑ण्ठिका।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते क्लोमा᳓ य᳓द् धृ᳓दयं पुरीत᳓त् सह᳓कण्ठिका ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1533,14 +1533,14 @@ Let heart and pericardium, let thy lungs with all the bronchial tubes, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/16_yatte_yakRdye.md">
-<details open><summary><h3>१६ यत्ते यकृद्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यत्ते यकृद्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. What liver is thine, what two *mátasnās*, what entrail, and what  
 thine intestines—let them yield etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *yā ”ntrāṇi*.
 </details>
 
@@ -1549,10 +1549,10 @@ Ppp. reads in **b** *yā ”ntrāṇi*.
 Let liver, and let kidneys, let thine entrails, and the parts within, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ यकृ॒द्ये मत॑स्ने॒ यदा॒न्त्रं याश्च॑ ते॒ गुदाः॑।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते य᳓कृद् ये᳓ म᳓तस्ने य᳓द् आन्त्र᳓म् या᳓श् च ते गु᳓दाः ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1651,14 +1651,14 @@ Let liver, and let kidneys, let thine entrails, and the parts within, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/17_yaste_plAshiryo.md">
-<details open><summary><h3>१७ यस्ते प्लाशिर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ यस्ते प्लाशिर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. What *plāśí* is thine, what rectum (? *vaniṣṭhú*), what (two)  
 paunches, and what thy skin—let them yield etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1666,10 +1666,10 @@ paunches, and what thy skin—let them yield etc. etc.
 Let rectum and omentum, let thy belly's hollows, and thy skin, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ प्ला॒शिर्यो व॑नि॒ष्ठुर्यौ कु॒क्षी यच्च॒ चर्म॑ ते।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓स् ते प्लाशि᳓र् यो᳓ वनिष्ठु᳓र् यौ᳓ कुक्षी᳓ य᳓च् च च᳓र्म ते ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1769,14 +1769,14 @@ Let rectum and omentum, let thy belly's hollows, and thy skin, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/18_yatte_majjA.md">
-<details open><summary><h3>१८ यत्ते मज्जा ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यत्ते मज्जा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. What marrow is thine, what bone, what flesh, and what blood—let  
 them yield etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *yāny asthīni*, thus rectifying the meter. The  
 Anukr. does not notice the lacking syllable in the pāda. *Yás* at the  
 beginning is again emendation for the *yát* of all the mss. ⌊both W's  
@@ -1788,10 +1788,10 @@ and SPP's⌋.
 Let all thy marrow, every bone, let all thy flesh, and all thy blood, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ म॒ज्जा यदस्थि॒ यन्मां॒सं यच्च॒ लोहि॑तम्।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते मज्जा᳓ य᳓द् अ᳓स्थि य᳓न् मंसं᳓ य᳓च् च लो᳓हितम् ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1889,14 +1889,14 @@ Let all thy marrow, every bone, let all thy flesh, and all thy blood, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/19_yau_te.md">
-<details open><summary><h3>१९ यौ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ यौ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. What fore-legs (*bāhú*) are thine, what shanks (*doṣán*), what  
 shoulders ⌊*áṅsa*⌋, and what thy hump—let them yield etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads, after *bāhū, yāu te aṅsāu dūhanaṁ yā ca* etc.
 </details>
 
@@ -1905,10 +1905,10 @@ Ppp. reads, after *bāhū, yāu te aṅsāu dūhanaṁ yā ca* etc.
 Let both thy shoulders and thy hump, thy forelegs, and their lower parts, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ बा॒हू ये दो॒षणी॒ यावंसौ॒ या च॑ ते क॒कुत्।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+यौ᳓ ते बाहू᳓ ये᳓ दोष᳓णी या᳓व् अं᳓सौ या᳓ च ते ककु᳓त् ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2008,15 +2008,15 @@ Let both thy shoulders and thy hump, thy forelegs, and their lower parts, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/20_yAste_grIvA.md">
-<details open><summary><h3>२० यास्ते ग्रीवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० यास्ते ग्रीवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. What neck-bones (*grīvā́*) are thine, what shoulder-bones  
 ⌊*skandhá*⌋, what side-bones (*pṛṣṭí*), and what ribs (*párśu*)—let them  
 yield etc. etc.
 
-##### Notes
+###### Notes
 The Anukr. does not notice the lacking syllable in **a**.
 </details>
 
@@ -2025,10 +2025,10 @@ The Anukr. does not notice the lacking syllable in **a**.
 Let neck and nape and shoulder-joints, thy ribs and inter-costal parts, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ ग्री॒वा ये स्क॒न्धा याः पृ॒ष्टीर्याश्च॒ पर्श॑वः।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+या᳓स् ते ग्रीवा᳓ ये᳓ स्कन्धा᳓ याः᳓ पृष्टी᳓र् या᳓श् च प᳓र्शवः ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2096,14 +2096,14 @@ Let neck and nape and shoulder-joints, thy ribs and inter-costal parts, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/21_yau_ta.md">
-<details open><summary><h3>२१ यौ त ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ यौ त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. What thighs are thine, knee-joints, what hips, and what thy rump—let  
 them yield etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2111,10 +2111,10 @@ them yield etc. etc.
 So let thy thighs and thy knee-bones, thy hinder quarters, and thy hips, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ त॑ उ॒रू अ॑ष्ठी॒वन्तौ॒ ये श्रोणी॒ या च॑ ते भ॒सत्।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+यौ᳓ त उरू᳓ अष्ठीव᳓न्तौ ये᳓ श्रो᳓णी या᳓ च ते भस᳓त् ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2212,14 +2212,14 @@ So let thy thighs and thy knee-bones, thy hinder quarters, and thy hips, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/22_yatte_puchCham.md">
-<details open><summary><h3>२२ यत्ते पुच्छम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यत्ते पुच्छम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. What tail is thine, what thy tail-tuft, what udder, and what thy  
 teats—let them yield etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2227,10 +2227,10 @@ teats—let them yield etc. etc.
 So let thy tail and all the hairs thereof, thine udder, and thy teats, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ पुच्छं॒ ये ते॒ बाला॒ यदूधो॒ ये च॑ ते॒ स्तनाः॑।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते पु᳓छं ये᳓ ते बा᳓ला य᳓द् ऊ᳓धो ये᳓ च ते स्त᳓नाः ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2300,14 +2300,14 @@ So let thy tail and all the hairs thereof, thine udder, and thy teats, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/23_yAste_janghA.md">
-<details open><summary><h3>२३ यास्ते जङ्घा ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यास्ते जङ्घा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. What hind-thighs are thine, what dew-claws, \[what\] pasterns  
 (*ṛchára*), and what thy hoofs—let them yield etc. etc.
 
-##### Notes
+###### Notes
 One of our mss. (O.) reads in **b** *ṛtsárās*, and Ppp. supports it by  
 giving *kṛtsarās*.  
   
@@ -2326,10 +2326,10 @@ good right to assume also at iii. 12. 4, in case of the much-discussed
 Let all thy legs, the refuse of thy feet, thy heelropes, and thy hooves. Pour for the giver mingled curd, and flowing butter milk, and mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॒ जङ्घा॒ याः कुष्ठि॑का ऋ॒च्छरा॒ ये च॑ ते श॒फाः।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+या᳓स् ते ज᳓ङ्घाः याः᳓ कु᳓ष्ठिका ऋछ᳓रा ये᳓ च ते शफाः᳓ ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2427,14 +2427,14 @@ Let all thy legs, the refuse of thy feet, thy heelropes, and thy hooves. Pour fo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/24_yatte_charma.md">
-<details open><summary><h3>२४ यत्ते चर्म ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यत्ते चर्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. What hide is thine, O thou of the hundred rice-dishes, what hairs, O  
 inviolable one—let them yield etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2442,10 +2442,10 @@ inviolable one—let them yield etc. etc.
 Let all thy skin, Sataudana! let every hair thou hast, O Cow, Pour for the giver mingled curd, and flowing butter, milk, and mead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ चर्म॑ शतौदने॒ यानि॒ लोमा॑न्यघ्न्ये।  
-आ॒मिक्षां॑ दुह्रतां दा॒त्रे क्षी॒रं स॒र्पिरथो॒ मधु॑ ॥
+य᳓त् ते च᳓र्म शतौदने या᳓नि लो᳓मान्य् अघ्न्ये ।  
+आमि᳓क्षां दुह्रतां दात्रे᳓ क्षीरं᳓ सर्पि᳓र् अ᳓थो म᳓धु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2510,15 +2510,15 @@ Let all thy skin, Sataudana! let every hair thou hast, O Cow, Pour for the giver
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/25_kroDau_te.md">
-<details open><summary><h3>२५ क्रोडौ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ क्रोडौ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Let thy two breasts (*kroḍá*) be sacrificial cakes, smeared over  
 with sacrificial butter; having made them wings, O divine one, do thou  
 carry him who cooks thee to heaven (*dív*).
 
-##### Notes
+###### Notes
 The Anukr. very strangely ignores the two resolutions in **b** and  
 **c**, and reckons the pādas as 7 syllables each.
 </details>
@@ -2528,10 +2528,10 @@ The Anukr. very strangely ignores the two resolutions in **b** and
 Sprinkled with molten butter, let the two meal-cakes be sport for thee. Make them thy wings, O Goddess, and bear him who dresses thee to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रो॒डौ ते॑ स्तां पुरो॒डाशा॒वाज्ये॑ना॒भिघा॑रितौ।  
-तौ प॒क्षौ दे॑वि कृ॒त्वा सा प॒क्तारं॒ दिवं॑ वह ॥
+क्रोडौ᳓ ते स्तां पुरोदा᳓शाव् आ᳓ज्येनाभि᳓घारितौ ।  
+तौ᳓ पक्षौ᳓ देवि कृत्वा᳓ सा᳓ पक्ता᳓रं दि᳓वं वह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2624,16 +2624,16 @@ Sprinkled with molten butter, let the two meal-cakes be sport for thee. Make the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/26_ulUkhale_musale.md">
-<details open><summary><h3>२६ उलूखले मुसले ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ उलूखले मुसले ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. What in the mortar, on the pestle, and on the hide, or what  
 rice-grain, \[what\] kernel in the winnowing-basket, or what the wind,  
 Mātariśvan, blowing (*pū*), shook (*math*)—let Agni as *hótar* make that  
 well-offered.
 
-##### Notes
+###### Notes
   
   
   
@@ -2653,10 +2653,10 @@ Ppp. reads in **b** *ye vā śūrpe taṇḍulāṣ kaṇāḥ*.
 Each grain of rice in mortar or on pestle, all on the skin or in the winnowing-basket, Whatever purifying Matarisvan, the Wind, hath sifted, let the Hotar Agni make of it an acceptable oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒लूख॑ले॒ मुस॑ले॒ यश्च॒ चर्म॑णि॒ यो वा॒ शूर्पे॑ तण्डु॒लः कणः॑।  
-यं वा॒ वातो॑ मात॒रिश्वा॒ पव॑मानो म॒माथा॒ग्निष्टद्धोता॒ सुहु॑तं कृणोतु ॥
+उलू᳓खले मु᳓सले य᳓श् च च᳓र्मणि यो᳓ वा शू᳓र्पे तण्डुलः᳓ क᳓णः ।  
+यं᳓ वा वा᳓तो मातरि᳓श्वा प᳓वमानो ममा᳓थाग्नि᳓ष् ट᳓द् धो᳓ता सु᳓हुतं कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2762,16 +2762,16 @@ Each grain of rice in mortar or on pestle, all on the skin or in the winnowing-b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/009_shataudanA_gauH/27_apo_devIrmadhumatIrghRtashchuto.md">
-<details open><summary><h3>२७ अपो देवीर्मधुमतीर्घृतश्चुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ अपो देवीर्मधुमतीर्घृतश्चुतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. The heavenly waters, rich in honey, dripping with ghee, I seat in  
 separate succession in the hands of the priests (*brahmán*); with what  
 desire I now pour you on, let all that fall to my lot; may we be lords  
 of wealth.
 
-##### Notes
+###### Notes
 Ppp. begins **a** with *imā āpo madh-*, and **c** with *yatkāme ’dam*.  
 Compare the verses vi. 122. 5 and xi. 1. 27, which are in part  
 coincident with this; ⌊also MGS. i. 5. 4 and Index under *devīr āpo*.  
@@ -2787,10 +2787,10 @@ definition of the Anukr. suits well enough.
 In the priest's hands I lay, in separate order, the sweet celestial Waters, dropping fatness. As here I sprinkle them may all my wishes be granted unto me in perfect fulness. May we have ample wealth in our posses- sion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो दे॒वीर्मधु॑मतीर्घृत॒श्चुतो॑ ब्र॒ह्मणां॒ हस्ते॑षु प्रपृ॒थक्सा॑दयामि।  
-यत्का॑म इ॒दम॑भिषि॒ञ्चामि॑ वो॒ऽहं तन्मे॒ सर्वं॒ सं प॑द्यतां व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+अपो᳓ देवी᳓र् म᳓धुमतीर् घृतश्चु᳓तो ब्रह्म᳓णां ह᳓स्तेषु प्रपृथ᳓क् सादयामि ।  
+य᳓त्काम इद᳓म् अभिषिञ्चा᳓मि वो ऽहं᳓ त᳓न् मे स᳓र्वं सं᳓ पद्यतां वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

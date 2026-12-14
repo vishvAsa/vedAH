@@ -46,7 +46,7 @@ An invitation to Indra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/01_uttiShThatAva_pashyatendrasya.md">
-<details open><summary><h3>०१ उत्तिष्ठताव पश्यतेन्द्रस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत्तिष्ठताव पश्यतेन्द्रस्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -122,10 +122,10 @@ yádi ← yádi (invariable)
 यदि॑ श्रा॒तो जु॒होत॑न॒ यद्यश्रा॑तो मम॒त्तन॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ॒ताव॑ पश्य॒तेन्द्र॑स्य भा॒गमृ॒त्विय॑म्।  
-यदि॑ श्रा॒तं जु॒होत॑न॒ यद्यश्रा॑तं म॒मत्त॑न ॥
+उ᳓त् तिष्ठता᳓व पश्यते᳓न्द्रस्य भाग᳓म् ऋत्वि᳓यम् ।  
+य᳓दि श्रात᳓म् जुहो᳓तन य᳓द्य् अ᳓श्रातं ममत्त᳓न ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -320,11 +320,11 @@ Erhebet euch, schaut rechtzeitig nach dem Opferanteil des Indra! Wenn er gar ist
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Stand ye up; look down at Indra's seasonable portion; if cooked, do  
 ye offer \[it\]: if uncooked, do ye wait (*mad*).
 
-##### Notes
+**Notes**
 RV. makes the construction in the second half-verse more distinct by  
 reading *śrātás* and *áśrātas*, nominatives; the comm. regards our  
 *śrātám* (= *pakvam*) and *áśrātam* as made neuter to qualify a *havis*  
@@ -396,7 +396,7 @@ Erhebet euch und blicket hin auf Indra's Theil, der ihm gebührt, Ist er gekocht
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/02_shrAtaM_haviro.md">
-<details open><summary><h3>०२ श्रातं हविरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ श्रातं हविरो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -496,10 +496,10 @@ vrājápatim ← vrājápati- (nominal stem)
 परि॑ त्वासते नि॒धिभिः॒ सखा॑यः कुल॒पा न व्रा॒जप॑तिं॒ चर॑न्तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रा॒तं ह॒विरो ष्वि॑न्द्र॒ प्र या॑हि ज॒गाम॒ सूरो॒ अध्व॑नो॒ वि मध्य॑म्।  
-परि॑ त्वासते नि॒धिभिः॒ सखा॑यः कुल॒पा न व्रा॑जप॒त चर॑न्तम् ॥
+श्रात᳓म् हवि᳓र् ओ᳓ ष्व् इ᳙न्द्र प्र᳓ याहि जगा᳓म सू᳓रो अ᳓ध्वनो वि᳓ म᳓ध्यम् ।  
+प᳓रि त्वासते निधि᳓भिः स᳓खायः कुलपा᳓ न᳓ व्राज᳓पतिम् च᳓रन्तम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -760,13 +760,13 @@ Die Opferspende ist gar, komm fein, Indra! Die Sonne ist in die Mitte ihres Wege
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. The oblation \[is\] cooked; hither, O Indra, please come forward; the  
 sun hath gone to the mid-point of his way; \[thy\] companions wait upon  
 (*pari-ās*) thee with treasures (*nidhí*), as heads of families on a  
 chieftain (*vrājapatí*) as he goes about.
 
-##### Notes
+**Notes**
 RV. reads in **b** *vímadhyam*, for which our text is only a corruption,  
 and accents ⌊cf. *Gram*. § 1267 a⌋ *vrājápatim* in **d**. The comm.  
 explains *vimadhyam* as *vikalam madhyam, īṣadūnam madhyabhāgam;* he  
@@ -825,7 +825,7 @@ Gar ist der Trank, nun, Indra, schreite vorwärts; die Sonne ist auf ihres Laufe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/179/03_shrAtaM_manya.md">
-<details open><summary><h3>०३ श्रातं मन्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ श्रातं मन्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -916,10 +916,10 @@ vajrin ← vajrín- (nominal stem)
 माध्यं॑दिनस्य॒ सव॑नस्य द॒ध्नः पिबे॑न्द्र वज्रिन्पुरुकृज्जुषा॒णः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रा॒तं म॑न्य॒ ऊध॑नि श्रा॒तम॒ग्नौ सुशृ॑तं मन्ये॒ तदृ॒तं नवी॑यः।  
-माध्य॑न्दिनस्य॒ सव॑नस्य द॒ध्नः पिबे॑न्द्र वज्रिन्पुरु॒कृज्जु॑षा॒णः ॥
+श्रातं᳓ मन्य ऊ᳓धनि श्रात᳓म् अग्नौ᳓ सु᳓शृतं मन्ये त᳓द् ऋतं᳓ न᳓वीयः ।  
+मा᳓ध्यन्दिनस्य स᳓वनस्य दध्नः᳓ पि᳓बेन्द्र वज्रिन् पुरुकृ᳓ज् जुषाणः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1161,13 +1161,13 @@ Ich meine, sie ist im Euter gekocht, sie ist am Feuer gekocht; ich meine, daß d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3 (76. 1). Cooked I think \[it\] in the udder, cooked in the fire; well  
 cooked I think \[it\], that newer rite (? *ṛtá*); of the curds of the  
 midday libation drink thou, O thunderbolt-bearing Indra, much-doing,  
 enjoying \[it\].
 
-##### Notes
+**Notes**
 RV. reads *súśrātam* in **b**, and *purukṛd* (vocative) in **d**. ⌊For  
 **a**, cf. Aufrecht's *Rigveda*² i. p. xvii, preface.⌋
 </details>

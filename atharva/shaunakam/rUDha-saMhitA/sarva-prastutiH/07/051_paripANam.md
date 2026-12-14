@@ -45,7 +45,7 @@ A prayer for Brihaspati's and Indra's protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/042/11_bRhaspatirnaH_pari.md">
-<details open><summary><h3>०१ बृहस्पतिर्नः परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ बृहस्पतिर्नः परि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -142,16 +142,16 @@ várivaḥ ← várivas- (nominal stem)
 इ᳓न्द्रः पुर᳓स्तादुत᳓ मध्यतो᳓ नस्स᳓खा स᳓खिभ्यो व᳓रिवः कृणोतु
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑र्नः॒ परि॑ पातु प॒श्चादु॒तोत्त॑रस्मा॒दध॑रादघा॒योः।  
-इन्द्रः॑ पु॒रस्ता॑दु॒त म॑ध्य॒तो नः॒ सखा॒ सखि॑भ्यो॒ वरी॑यः कृणोतु ॥  
-बृह॒स्पति॑र्नः॒ परि॑ पातु प॒श्चादु॒तोत्त॑रस्मा॒दध॑रादघा॒योः।  
-इन्द्रः॑ पु॒रस्ता॑दु॒त म॑ध्य॒तो नः॒ सखा॒ सखि॑भ्यो॒ वरि॑वः कृणोतु ॥  
-बृह॒स्पति॑र्नः॒ परि॑ पातु प॒श्चादु॒तोत्त॑रस्मा॒दध॑रादघा॒योः।  
-इन्द्रः॑ पु॒रस्ता॑दु॒त म॑ध्य॒तो नः॒ सखा॒ सखि॑भ्यो॒ वरी॑यः कृणोतु ॥  
-बृह॒स्पति॑र्नः॒ परि॑ पातु प॒श्चादु॒तोत्त॑रस्मा॒दध॑रादघा॒योः।  
-इन्द्रः॑ पु॒रस्ता॑दु॒त म॑ध्य॒तो नः॒ सखा॒ सखि॑भ्यो॒ वरि॑वः कृणोतु ॥
+बृ᳓हस्प᳓तिर् नः प᳓रि पातु पश्चा᳓द् उतो᳓त्तरस्माद् अ᳓धराद् अघयोः᳓ ।  
+इ᳓न्द्रः पुर᳓स्ताद् उत᳓ मध्यतो᳓ नः स᳓खा स᳓खिभ्यो व᳓रीयः कृणोतु ॥
+
+बृ᳓हस्प᳓तिर् नः प᳓रि पातु पश्चा᳓द् उतो᳓त्तरस्माद् अ᳓धराद् अघायोः᳓ ।  
+इ᳓न्द्रः पुर᳓स्ताद् उत᳓ मध्यतो᳓ नः स᳓खा स᳓खिभ्यः व᳓रिवः कृणोतु ॥
+
+बृ᳓हस्प᳓तिर् नः प᳓रि पातु पश्चा᳓द् उतो᳓त्तरस्माद् अ᳓धराद् अघयोः᳓ ।  
+इ᳓न्द्रः पुर᳓स्ताद् उत᳓ मध्यतो᳓ नः स᳓खा स᳓खिभ्यो व᳓रिवः कृणोतु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -422,12 +422,12 @@ Brihaspati soll uns von hinten und von oben, von unten vor dem Übelwollenden sc
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Let Brihaspati protect us round about from behind, also from above,  
 from below, against the malignant one; let Indra from in front and from  
 midway make wide space for us, a companion for companions.
 
-##### Notes
+**Notes**
 The directions admit also of being understood as from west, north,  
 south, and east. RV. (and TS.) reads *várivas* in **d**, and so does  
 Ppp. (*varivaṣ kṛṇotu*).  

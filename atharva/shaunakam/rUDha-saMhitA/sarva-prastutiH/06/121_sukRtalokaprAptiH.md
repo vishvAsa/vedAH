@@ -41,15 +41,15 @@ Translated: Ludwig, p. 442; Zimmer, p. 182 (3 vss.); Griffith, i. 311.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/01_viShANA_pAshAnvi.md">
-<details open><summary><h3>०१ विषाणा पाशान्वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विषाणा पाशान्वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. An untier, do thou untie off us the fetters that are highest, lowest,  
 that are Varuṇa's; remove (*nis-sū*) from us evil-dreaming \[and\]  
 difficulty; then may we go to the world of the well-done.
 
-##### Notes
+###### Notes
 *Viṣā́ṇā* (p. *vi॰sā́nā*) is doubtless 'antler' here, as at iii. 7. 1, 2  
 ⌊which see⌋ (though neither Kāuś. nor the schol. nor our comm. make  
 mention of such an article as used here); but it was necessary to render  
@@ -73,10 +73,10 @@ occurrences of the words as a whole in AV.⌋
 Spreading them out, untie the snares that hold us, Varuna's bonds, the upper and the lower. Drive from us evil dream, drive off misfortune; then let us go in- to the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षाणा॒ पाशा॒न्वि ष्याध्य॒स्मद्य उ॑त्त॒मा अ॑ध॒मा वा॑रु॒णा ये।  
-दु॒ष्वप्न्यं॑ दुरि॒तं निःष्वा॒स्मदथ॑ गच्छेम सुकृ॒तस्य॑ लो॒कम् ॥
+विषा᳓णा पा᳓शान् वि᳓ ष्या᳓ध्य् अस्म᳓द् य᳓ उत्तमा᳓ अधमा᳓ वारुणा᳓ ये᳓ ।  
+दुष्व᳓प्न्यं दुरितं᳓ नि᳓ ष्वास्म᳓द् अ᳓थ गछेम सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -147,15 +147,15 @@ Spreading them out, untie the snares that hold us, Varuna's bonds, the upper and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/02_yaddAruNi_badhyase.md">
-<details open><summary><h3>०२ यद्दारुणि बध्यसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यद्दारुणि बध्यसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. If (*yát*) thou art bound in wood, and if in a rope; if thou art  
 bound in the earth, and if by a spell (*vā́c*)—may this  
 householder's-fire lead us up from that to the world of the well-done.
 
-##### Notes
+###### Notes
 The second half-verse here is the same with 120. 1 **c, d**, and seems  
 unconnected with the first half. Ppp. reads, in **a**, *dāruṇā* and  
 *rajvā*, and omits the second half-verse, thus reducing the hymn to  
@@ -167,10 +167,10 @@ three verses, the norm of the book.
 If thou art bound with cord or tied to timber, fixt in the earth, or by a word imprisoned, Our Agni Garhapatya here shall free thee, and lead thee up into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दारु॑णि ब॒ध्यसे॒ यच्च॒ रज्ज्वां॒ यद्भूम्यां॑ ब॒ध्यसे॒ यच्च॑ वा॒चा।  
-अ॒यं तस्मा॒द्गार्ह॑पत्यो नो अ॒ग्निरुदिन्न॑याति सुकृ॒तस्य॑ लो॒कम् ॥
+य᳓द् दा᳓रुणि बध्य᳓से य᳓च् च र᳓ज्ज्वां य᳓द् भू᳓म्यां बध्य᳓से य᳓च् च वाचा᳓ ।  
+अयं᳓ त᳓स्माद् गा᳓र्हपत्यो नो अग्नि᳓र् उ᳓द् इ᳓न् नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -243,15 +243,15 @@ If thou art bound with cord or tied to timber, fixt in the earth, or by a word i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/03_udagAtAM_bhagavatI.md">
-<details open><summary><h3>०३ उदगातां भगवती ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उदगातां भगवती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Arisen are the two blessed stars named the Unfasteners; let them  
 bestow here of immortality (*amṛ́ta*); let the releaser of the bound  
 advance.
 
-##### Notes
+###### Notes
 The first half-verse is the same with ii. 8. 1 **a, b**; compare also  
 iii. 7. 4 **a, b**. The verse corresponds to TA. ii. 6. 1³, which has,  
 for **a**, *amī́* ⌊AV. iii. 7. 4, *amū́*⌋*yé subháge diví*, and, in **d**,  
@@ -263,10 +263,10 @@ for **a**, *amī́* ⌊AV. iii. 7. 4, *amū́*⌋*yé subháge diví*, and, in *
 The two auspicious stars whose name is called Releasers have gone up. Send Amrit hither, let it come freeing the captive from his bonds!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑गातां॒ भग॑वती वि॒चृतौ॒ नाम॒ तार॑के।  
-प्रेहामृत॑स्य यच्छतां॒ प्रैतु॑ बद्धक॒मोच॑नम् ॥
+उ᳓द् अगातां भ᳓गवती विचृ᳓तौ ना᳓म ता᳓रके ।  
+प्रे᳓हा᳓मृ᳓तस्य यछतां प्रै᳓तु बद्धकमो᳓चनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -357,15 +357,15 @@ The two auspicious stars whose name is called Releasers have gone up. Send Amrit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/121_sukRtalokaprAptiH/04_vi_jihIShva.md">
-<details open><summary><h3>०४ वि जिहीष्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वि जिहीष्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Go thou apart; make room; mayest thou free the bound one from the  
 bond; like a young fallen out of the womb, do thou dwell along all  
 roads.
 
-##### Notes
+###### Notes
 A corresponding verse is found in TA. (ii. 6. 1⁴), which has, for **a**,  
 *ví jihīrṣva lokā́n kṛdhi*,\* and, at the end, *ánu ṣva* (also *pathás*  
 after *sárvān*). Ppp. reads at the end *anu gacha*, and this is what the  
@@ -379,10 +379,10 @@ the contraction *yonye ’va* in **c**. \*⌊In **c**, *yónes* for
 Open thyself, make room: from bonds thou shalt release the prisoner. Freed, like an infant newly born, dwell in all pathways where thou wilt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि जि॑हीष्व लो॒कं कृ॑णु ब॒न्धान्मु॑ञ्चासि॒ बद्ध॑कम्।  
-योन्या॑ इव॒ प्रच्यु॑तो॒ गर्भः॑ प॒थः सर्वाँ॒ अनु॑ क्षिय ॥
+वि᳓ जिहीष्व लोक᳓म् कृणु बन्धा᳓न् मुञ्चासि ब᳓द्धकम् ।  
+यो᳓न्या इव प्र᳓च्युतो ग᳓र्भः पथः᳓ स᳓र्वाँ अ᳓नु क्षिय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

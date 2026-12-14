@@ -39,22 +39,22 @@ The same
 
 ## ०१ त्रातारमिन्द्रमवितारमिन्द्रं हवेहवे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/086_trAtA_indraH/01_trAtAramindramavitAramindraM_havehave.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त्राता᳓रमि᳓न्द्रमविता᳓रमि᳓न्द्रं ह᳓वेहवे सुह᳓वं शू᳓रमि᳓न्द्रम्।  
-हुवे᳓ नु शक्रं᳓ पुरुहूत᳓मि᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान्कृणोतु ॥
+हुवे᳓ नु᳓ शक्रं᳓ पुरुहूत᳓मि᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान्कृणोतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/086_trAtA_indraH/01_trAtAramindramavitAramindraM_havehave.md">
-<details open><summary><h3>०१ त्रातारमिन्द्रमवितारमिन्द्रं हवेहवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ त्रातारमिन्द्रमवितारमिन्द्रं हवेहवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The savior Indra, the helper Indra, the hero Indra, of easy call at  
 every call—I call now on the mighty (*śakrá*), much-called Indra; let  
 the bounteous (*maghávan*) Indra make well-being for us.
 
-##### Notes
+###### Notes
 The verse is RV. vi. 47. 11, also SV. i. 333, VS. xx. 50, TS. i. 6. 12⁵,  
 MS. iv. 9. 27 et al. In **a**, TS. accents *ávitāram;* in **c**, RV.VS.  
 begin *hváyāmi* (for *huvé nú*); for **d**, they all read *svastí no*  
@@ -67,10 +67,10 @@ MGS. i. 11. 16, and p. 150.⌋
 Indra the rescuer, Indra the helper, Indra the brave who hears each invocation, Sakra I call, Indra invoked of many. May Indra Maghavan pros- per and bless us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रा॒तार॒मिन्द्र॑मवि॒तार॒मिन्द्रं॒ हवे॑हवे सु॒हवं॒ शूर॒मिन्द्र॑म्।  
-हु॒वे नु॑ श॒क्रं पु॑रुहू॒तमिन्द्रं॑ स्व॒स्ति न॒ इन्द्रो॑ म॒घवा॑न्कृणोतु ॥
+त्राता᳓रम् इ᳓न्द्रम् अविता᳓रम् इ᳓न्द्रं ह᳓वेहवे सुह᳓वं शू᳓रम् इ᳓न्द्रम् ।  
+हुवे᳓ नु᳓ शक्रं᳓ पुरुहूत᳓म् इ᳓न्द्रं स्वस्ति᳓ न इ᳓न्द्रो मघ᳓वान् कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

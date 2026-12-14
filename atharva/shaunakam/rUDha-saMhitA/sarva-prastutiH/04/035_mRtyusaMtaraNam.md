@@ -46,15 +46,15 @@ Magnification of the Odana or oblation of milk and rice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/01_yamodanaM_prathamajA.md">
-<details open><summary><h3>०१ यमोदनं प्रथमजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यमोदनं प्रथमजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The rice-mess which Prajāpati, first-born of righteousness, cooked  
 with fervor (*tápas*) for Brahmán; which, separator of the worlds, shall  
 not harm (?)—by that rice-mess let me overpass death.
 
-##### Notes
+###### Notes
 For the obscure and questionable *nā́ ’bhiréṣāt* in **c** (no tense-stem  
 *réṣa* occurs elsewhere in AV.) the comm. reads *nābhir ekā;* Ludwig,  
 ignoring accent and *pada*-text (*ná: abhi॰réṣāt*), understands  
@@ -69,10 +69,10 @@ not note that **b** is *jagatī*.
 Odana which Prajapati, the firstborn of Order, dressed with fervour for the Brahman, which guards the worlds from breaking atIthe centre,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमो॑द॒नं प्र॑थम॒जा ऋ॒तस्य॑ प्र॒जाप॑ति॒स्तप॑सा ब्र॒ह्मणेऽप॑चत्।  
-यो लो॒कानां॒ विधृ॑ति॒र्नाभि॒रेषा॒त्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+य᳓म् ओदनं᳓ प्रथमजा᳓ ऋत᳓स्य प्रजा᳓पतिस् त᳓पसा ब्रह्म᳓णे᳓ ऽपचत् ।  
+यो᳓ लोका᳓नां वि᳓धृतिर् ना᳓भिरे᳓षात् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,15 +141,15 @@ Odana which Prajapati, the firstborn of Order, dressed with fervour for the Brah
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/02_yenAtaranbhUtakRto-ti_mRtyum.md">
-<details open><summary><h3>०२ येनातरन्भूतकृतोऽति मृत्युम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येनातरन्भूतकृतोऽति मृत्युम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. That by which the being-makers overpassed death; which they  
 discovered by fervor, by toil (*śráma*); which the *bráhman* of old  
 cooked for Brahmán—by that rice-mess let me overpass death.
 
-##### Notes
+###### Notes
 The comm. explains *bhūtakṛ́tas* as *prāṇināṁ kartāro devāḥ*, but  
 *ṛṣayas* is always the noun used with it.
 </details>
@@ -159,10 +159,10 @@ The comm. explains *bhūtakṛ́tas* as *prāṇināṁ kartāro devāḥ*, but
 Whereby the World-Creators vanquished Mrityu, that which they found by fervour, toil and trouble, That which prayer first made ready for the Brahman,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येनात॑रन्भूत॒कृतोऽति॑ मृ॒त्युं यम॒न्ववि॑न्द॒न्तप॑सा॒ श्रमे॑ण।  
-यं प॒पाच॑ ब्र॒ह्मणे॒ ब्रह्म॒ पूर्वं॒ तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+ये᳓ना᳓तरन् भूतकृ᳓तो᳓ ऽति मृत्युं᳓ य᳓म् अन्व᳓विन्दन् त᳓पसा श्र᳓मेण ।  
+यं᳓ पपा᳓च ब्रह्म᳓णे ब्र᳓ह्म पू᳓र्वं ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,15 +232,15 @@ Whereby the World-Creators vanquished Mrityu, that which they found by fervour, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/03_yo_dAdhAra.md">
-<details open><summary><h3>०३ यो दाधार ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो दाधार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. That which sustained the all-nourishing earth; which filled the  
 atmosphere with sap; which, uplifted, established the sky with might—by  
 that rice-mess let me overpass death.
 
-##### Notes
+###### Notes
 The comm. explains *viśvabhojasam* by *kṛtsnasya prāṇijātasya  
 bkogyabhūtām*.
 </details>
@@ -250,10 +250,10 @@ bkogyabhūtām*.
 That which upholds the Earth, the all-sustainer, that which hath filled air's middle realm with moisture, Which, raised on high in grandeur, stablished heaven,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो दा॒धार॑ पृथि॒वीं वि॒श्वभो॑जसं॒ यो अ॒न्तरि॑क्ष॒मापृ॑णा॒द्रसे॑न।  
-यो अस्त॑भ्ना॒द्दिव॑मू॒र्ध्वो म॑हि॒म्ना ते॑नौद॒नेनाति॑ तराणि मृ॒त्युम् ॥
+यो᳓ दाधा᳓र पृथिवीं᳓ विश्व᳓भोजसं यो᳓ अन्त᳓रिक्षम् आ᳓पृणाद् र᳓सेन ।  
+यो᳓ अ᳓स्तभ्नाद् दि᳓वम् ऊर्ध्वो᳓ महिम्ना᳓ तेनौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -322,15 +322,15 @@ That which upholds the Earth, the all-sustainer, that which hath filled air's mi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/04_yasmAnmAsA_nirmitAstriMshadarAH.md">
-<details open><summary><h3>०४ यस्मान्मासा निर्मितास्त्रिंशदराः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यस्मान्मासा निर्मितास्त्रिंशदराः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. That out of which were fashioned the thirty-spoked months; out of  
 which was fashioned the twelve-spoked year; that which circling  
 days-and-nights did not attain—by that rice-mess let me overpass death.
 
-##### Notes
+###### Notes
 SPP. gives in **c** the *pada*-reading *ahorātrā́ḥ*, as required by the  
 participle *pariyántas;* all the *pada*-mss. have *-trā́;* the comm. has  
 *paryantas*, but explains it as *paryāvartamānās*, and says nothing  
@@ -344,10 +344,10 @@ regular.
 From which the months with thirty spokes were moulded, from which the twelve-spoked year was formed and fashioned. Which circling day and night have ne'er o'ertaken,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒न्मासा॒ निर्मि॑तास्त्रिं॒शद॑राः संवत्स॒रो यस्मा॒न्निर्मि॑तो॒ द्वाद॑शारः।  
-अ॑होरा॒त्रा यं प॑रि॒यन्तो॒ नापुस्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+य᳓स्मान् मा᳓सा नि᳓र्मितास् त्रिंश᳓दराः संवत्सरो᳓ य᳓स्मान् नि᳓र्मितो द्वा᳓दशारः ।  
+अहोरात्रा᳓ यं᳓ परिय᳓न्तो ना᳓पु᳓स् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -416,15 +416,15 @@ From which the months with thirty spokes were moulded, from which the twelve-spo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/05_yaH_prANadaH.md">
-<details open><summary><h3>०५ यः प्राणदः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यः प्राणदः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. That which became breath-giving, possessing breath-giving ones (?);  
 for which worlds rich in ghee flow; whose are all the light-filled  
 directions—by that rice-mess let me overpass death.
 
-##### Notes
+###### Notes
 The *pada*-text does not divide *prāṇadáḥ*, and it makes the division  
 *prāṇadá॰vān*, which the translation follows; our text (either by a  
 misprint or by an unsuccessful  
@@ -487,10 +487,10 @@ attempt at emendation) reads
 Which hath become breath-giver, life-bestower; to which the worlds flow full of oil and fatness, To whom belong all the refulgent regions,--I with this Odana will conquer Mrityu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्रा॑ण॒दः प्रा॑ण॒दवा॑न्ब॒भूव॒ यस्मै॑ लो॒का घृ॒तव॑न्तः॒ क्षर॑न्ति।  
-ज्योति॑ष्मतीः प्र॒दिशो॒ यस्य॒ सर्वा॒स्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+यः᳓ प्राणदः᳓ प्राणद᳓वान् बभू᳓व य᳓स्मै लोका᳓ घृत᳓वन्तः क्ष᳓रन्ति ।  
+ज्यो᳓तिष्मतीः प्रदि᳓शो य᳓स्य स᳓र्वास् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -558,7 +558,7 @@ Which hath become breath-giver, life-bestower; to which the worlds flow full of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/06_yasmAtpakvAdamRtaM_sambabhUva.md">
-<details open><summary><h3>०६ यस्मात्पक्वादमृतं सम्बभूव ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यस्मात्पक्वादमृतं सम्बभूव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 यस्मा॑त् प॒क्वाद॒मृतं॑ संब॒भूव॒ यो गा॑य॒त्र्या अधि॑पतिर्ब॒भूव॑ ।  
@@ -570,10 +570,10 @@ Which hath become breath-giver, life-bestower; to which the worlds flow full of 
 From which, matured, sprang Amrit into being, which hath become Gayatris lord and ruler, In which the perfect Vedas have been treasured,--I with this Odana will conquer Mrityu,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॑त्प॒क्वाद॒मृतं॑ संब॒भूव॒ यो गा॑य॒त्र्या अधि॑पतिर्ब॒भूव॑।  
-यस्मि॒न्वेदा॒ निहि॑ता वि॒श्वरू॑पा॒स्तेनौ॑द॒नेनाति॑ तराणि मृ॒त्युम् ॥
+य᳓स्मात् पक्वा᳓द् अमृ᳓तं संबभू᳓व यो᳓ गायत्र्या᳓ अ᳓धिपतिर् बभू᳓व ।  
+य᳓स्मिन् वे᳓दा नि᳓हिता विश्व᳓रूपास् ते᳓नौदने᳓ना᳓ति तराणि मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -641,7 +641,7 @@ From which, matured, sprang Amrit into being, which hath become Gayatris lord an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/035_mRtyusaMtaraNam/07_ava_bAdhe.md">
-<details open><summary><h3>०७ अव बाधे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अव बाधे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 अव॑ बाधे द्वि॒षन्तं॑ देवपी॒युं स॒पत्ना॒ ये मेऽप॒ ते भ॑वन्तु ।  
@@ -653,10 +653,10 @@ From which, matured, sprang Amrit into being, which hath become Gayatris lord an
 I drive away the hostile God-despiser: far off be those who are mine adversaries, I dress Brahmaudana that winneth all things. May the Gods hear me who believe and trust them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ बाधे द्वि॒षन्तं॑ देवपी॒युं स॒पत्ना॒ ये मेऽप॑ ते भवन्तु।  
-ब्र॑ह्मौद॒नं वि॑श्व॒जितं॑ पचामि शृ॒ण्वन्तु॑ मे श्र॒द्दधा॑नस्य दे॒वाः ॥
+अ᳓व बाधे द्विष᳓न्तं देवपीयुं᳓ सप᳓त्ना ये᳓ मे᳓ ऽप ते भवन्तु ।  
+ब्रह्मौदनं᳓ विश्वजि᳓तं पचामि शृण्व᳓न्तु मे श्रद्द᳓धानस्य देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

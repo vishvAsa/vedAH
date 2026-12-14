@@ -39,22 +39,22 @@ To the Maruts or Storm-Gods
 
 ## ०१ कृष्णं नियानम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/022_bhaiShajyam/01_kRShNaM_niyAnam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 कृष्णं᳓ निया᳓नं ह᳓रयः सुपर्णा᳓ अपो᳓ व᳓साना दि᳓वमु᳓त्पतन्ति।  
-त᳓ आ᳓ववृत्रन्त्स᳓दनादृत᳓स्या᳓दि᳓द्घृते᳓न पृथिवीं᳓ व्यूदुः ॥
+त᳓ आ᳓ववृत्रन्त्स᳓दनादृत᳓स्या᳓दि᳓द्घृते᳓न पृथिवीं᳓ व्यू᳙दुः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/01_kRShNaM_niyAnam.md">
-<details open><summary><h3>०१ कृष्णं नियानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कृष्णं नियानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Black the down-track, the yellow eagles, clothing themselves in  
 waters, fly up to the sky; they have come hither from the seat of  
 righteousness (*ṛtá*); then, forsooth, with ghee they deluged the earth.
 
-##### Notes
+###### Notes
 The verse comes from the mystic and obscure hymn RV. i. 164 (vs. 47),  
 and is found again twice below (ix. 10. 22, which see; xiii. 3. 9). It  
 is also found in several of the Black Yajus texts: TS. (iii. 1. 11⁴),  
@@ -70,10 +70,10 @@ verse, and it combines, in its frequent way, *suparṇā ’po*.
 Dark the descent; the strong-winged birds are golden: they fly aloft to heaven, enrobed in waters. They have come hither from the seat of Order, and inundated earth with streams of fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒ष्णं नि॒यानं॒ हर॑यः सुप॒र्णा अ॒पो वसा॑ना॒ दिव॒मुत्प॑तन्ति।  
-त आव॑वृत्र॒न्त्सद॑नादृ॒तस्यादिद्घृ॒तेन॑ पृथि॒वीं व्यू॑दुः ॥
+कृष्णं᳓ निया᳓नं ह᳓रयः सुपर्णा᳓ अपो᳓ व᳓साना दि᳓वम् उ᳓त् पतन्ति ।  
+त᳓ आ᳓ववृत्रन्त् स᳓दनाद् ऋत᳓स्या᳓द् इ᳓द् घृते᳓न पृथिवीं᳓ व्य् ऊ᳙दुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -178,15 +178,15 @@ Dark the descent; the strong-winged birds are golden: they fly aloft to heaven, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/02_payasvatIH_kRNuthApa.md">
-<details open><summary><h3>०२ पयस्वतीः कृणुथाप ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पयस्वतीः कृणुथाप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye make the waters rich in milk, the herbs propitious, when ye bestir  
 yourselves, O golden-backed Maruts; do ye lavish (*pinv*) both  
 sustenance and good-will there, where, O manly Maruts, ye pour honey.
 
-##### Notes
+###### Notes
 The first, third, and fourth pādas are found as **b, c, d** of a verse  
 in TS. iii. 1. 11⁸; TS. reads *kṛṇuta* (as does also Ppp.), and it omits  
 *śivā́s;* it also has, with the comm., *pinvatha* in **c** (which is  
@@ -199,10 +199,10 @@ better). Ppp. further reads *yamās* for *śivās*, and *ejati* for *-thā*;
 Ye make floods rich in milk, make plants propitious, what time ye stir, O golden-breasted Maruts! Pour down your showers of vigorous strength and favour there where ye sprinkle mead, O Maruts, heroes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑स्वतीः कृणुथा॒प ओष॑धीः शि॒वा यदेज॑था मरुतो रुक्मवक्षसः।  
-ऊर्जं॑ च॒ तत्र॑ सुम॒तिं च॑ पिन्वत॒ यत्रा॑ नरो मरुतः सि॒ञ्चथा॒ मधु॑ ॥
+प᳓यस्वतीः कृणुथाप᳓ ओ᳓षधीः शिवा᳓ य᳓द् ए᳓जथा मरुतो रुक्मवक्षसः ।  
+ऊ᳓र्जं च त᳓त्र सुमतिं᳓ च पिन्वत य᳓त्रा नरो मरुतः सिञ्च᳓था म᳓धु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -308,15 +308,15 @@ Ye make floods rich in milk, make plants propitious, what time ye stir, O golden
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/022_bhaiShajyam/03_udapruto_marutastA.N.md">
-<details open><summary><h3>०३ उदप्रुतो मरुतस्ताँ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उदप्रुतो मरुतस्ताँ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Water-swimming \[are\] the Maruts; send ye that rain which shall fill  
 all the hollows; the *gláhā* shall bestir itself, like a girl that is  
 thrust, thrusting the *éru*, like wife with husband.
 
-##### Notes
+###### Notes
 The text of this verse is hopelessly corrupt, and all attempts to make  
 connected sense of the second half must apparently be (like that of  
 Pischel in *Ved. Stud.* i. 81 ff.) forced and unsuccessful. ⌊Baunack,  
@@ -357,10 +357,10 @@ shaking of the dice-holder and the agitatio of a female at the *coitus*.
 O Maruts, send ye down, streaming with water rain which, may, filling all the sloping valleys, Leap like a bold girl in a man's embraces, or like a matron tumbled by her husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द॒प्रुतो॑ म॒रुत॒स्ताँ इ॑यर्त वृ॒ष्टिर्या विश्वा॑ नि॒वत॑स्पृ॒णाति॑।  
-एजा॑ति॒ ग्लहा॑ क॒न्ये॑व तु॒न्नैरुं॑ तुन्दा॒ना पत्ये॑व जा॒या ॥
+उदप्रु᳓तो मरु᳓तस् ताँ᳓ इयर्त वृष्टि᳓र् या᳓ वि᳓श्वा निव᳓तस् पृणा᳓ति ।  
+ए᳓जाति ग्ल᳓हा कन्ये᳙व तुन्नै᳓रुं तुन्दाना᳓ प᳓त्येव जाया᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -46,15 +46,15 @@ A charm against fiends who cause abortion
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/01_shaM_no.md">
-<details open><summary><h3>०१ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Weal for us, woe (*áśam*) for Nirṛti ('perdition') hath the divine  
 spotted-leaf made; since it is a formidable grinder-up (*-jámbhana*) of  
 *káṇvas*, it, the powerful, have I used (*bhaj*).
 
-##### Notes
+###### Notes
 The comm. makes no attempt to identify the *pṛśniparṇī* as any  
 particular plant, but simply paraphrases it with *citraparṇy oṣadhiḥ.*  
 R. discusses the word as follows: "the *pṛśniparṇī* is, 1. according to  
@@ -82,10 +82,10 @@ Mythol.* i. 207.⌋ Ppp. reads in **b** *nirṛtaye karat*, and in **d**
 The Goddess Prisniparni hath blest us, and troubled Nirriti. Fierce crusher of the Kanvas she: her have I gained, the mighty one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वी पृ॑श्निप॒र्ण्यशं॒ निरृ॑त्या अकः।  
-उ॒ग्रा हि क॑ण्व॒जम्भ॑नी॒ ताम॑भक्षि॒ सह॑स्वतीम् ॥
+शं᳓ नो देवी᳓ पृश्निपर्ण्य् अ᳓शं नि᳓रृत्या अकः ।  
+उग्रा᳓ हि᳓ कण्वज᳓म्भनी ता᳓म् अभक्षि स᳓हस्वतीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -149,14 +149,14 @@ The Goddess Prisniparni hath blest us, and troubled Nirriti. Fierce crusher of t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/02_sahamAneyaM_prathamA.md">
-<details open><summary><h3>०२ सहमानेयं प्रथमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सहमानेयं प्रथमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This spotted-leaf was first born overpowering; with it do I hew  
 \[off\] the head of the ill-named ones, as of a bird (*śakúni*).
 
-##### Notes
+###### Notes
 ⌊*śakú-* is misprinted *śakṛ́-*.⌋ The reading *vṛścāmi*, without accent  
 (which is given in both editions, on the authority of all the mss.)  
 implies that the fourth pāda begins with *śíras*, the preceding three  
@@ -174,10 +174,10 @@ as *dadruvisarpakaśvitrādikuṣṭharogaviśeṣās*, or varieties of leprosy.
 Victorious in the olden time this Prisniparni was brought forth: With her I cleave, as 'twere a bird's, the head of the Detestables.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सह॑माने॒यं प्र॑थ॒मा पृ॑श्निप॒र्ण्य॑जायत।  
-तया॒हं दु॒र्णाम्नां॒ शिरो॑ वृ॒श्चामि॑ श॒कुने॑रिव ॥
+स᳓हमानेयं᳓ प्रथमा᳓ पृश्निपर्ण्य् अ᳙जायत ।  
+त᳓याहं᳓ दुर्णा᳓म्नां शि᳓रो वृश्चा᳓मि शकु᳓नेर् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -239,15 +239,15 @@ Victorious in the olden time this Prisniparni was brought forth: With her I clea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/03_arAyamasRkpAvAnaM_yashcha.md">
-<details open><summary><h3>०३ अरायमसृक्पावानं यश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अरायमसृक्पावानं यश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The blood-drinking wizard, and whoso wants to take away fatness, the  
 embryo-eating *káṇva* do thou make disappear, O spotted-leaf, and  
 overpower.
 
-##### Notes
+###### Notes
 One or two of our mss. (W.I.), and several of SPP's, read in **b**  
 *jíhīriṣati* ⌊I. has *-īrīṣ-*.⌋ Ppp. has at the end *sahasvatī.*
 </details>
@@ -258,10 +258,10 @@ One or two of our mss. (W.I.), and several of SPP's, read in **b**
 ग॒र्भा॒दं कण्वं॑ नाशय॒ पृश्नि॑पर्णि॒ सह॑स्व च ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒राय॑मसृ॒क्पावा॑नं॒ यश्च॑ स्फा॒तिं जिही॑र्षति।  
-ग॑र्भा॒दं कण्वं॑ नाशय॒ पृश्नि॑पर्णि॒ सह॑स्व च ॥
+अरा᳓यम् असृक्पा᳓वानं य᳓श् च स्फातिं᳓ जि᳓हीर्षति ।  
+गर्भादं᳓ क᳓ण्वं नाशय पृ᳓श्निपर्णि स᳓हस्व च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -349,15 +349,15 @@ One or two of our mss. (W.I.), and several of SPP's, read in **b**
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/04_girimenA.N_A.md">
-<details open><summary><h3>०४ गिरिमेनाँ आ ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ गिरिमेनाँ आ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Make them enter the mountain, the life-obstructing (*-yopana*)  
 *káṇvas;* do thou, O divine spotted-leaf, go burning after them like  
 fire.
 
-##### Notes
+###### Notes
 ⌊As to *kaṇvāṅ,* cf. i. 19. 4 n. As to *-yopana,* see Bloomfield, AJP.  
 xii. 423.⌋ This verse and the next are too much defaced in Ppp. to admit  
 comparison in detail; but its text differs somewhat from ours. The  
@@ -370,10 +370,10 @@ Anukr. refuses to sanction the common abbreviation to *agnir ’va* in
 The hateful fiend who drinks the blood, and him who take away the growth, The Kanva who devours the germ, quell, Prisniparni! and! destroy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒रिमे॑नाँ॒ आ वे॑शय॒ कण्वा॑ञ्जीवित॒योप॑नान्।  
-तांस्त्वं दे॑वि॒ पृश्नि॑पर्ण्य॒ग्निरि॑वानु॒दह॑न्निहि ॥
+गिरि᳓म् एनाँ आ᳓ वेशय क᳓ण्वान् जीवितयो᳓पनान् ।  
+तां᳓स् त्वं᳓ देवि पृ᳓श्निपर्ण्य् अग्नि᳓र् इवानुद᳓हन्न् इहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -437,14 +437,14 @@ The hateful fiend who drinks the blood, and him who take away the growth, The Ka
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/025_pRshniparNI/05_parAcha_enAnpra.md">
-<details open><summary><h3>०५ पराच एनान्प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पराच एनान्प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thrust them forth to a distance, the life-obstructing *káṇvas;* where  
 the darknesses go, there have I made the flesh-eaters go.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -452,10 +452,10 @@ the darknesses go, there have I made the flesh-eaters go.
 Drive and imprison in a hill these Kanvas harassers of life: Follow them Prisniparni, thou Goddess, like fire consuming. them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑च एना॒न्प्र णु॑द॒ कण्वा॑ञ्जीवित॒योप॑नान्।  
-तमां॑सि॒ यत्र॒ गछ॑न्ति॒ तत्क्र॒व्यादो॑ अजीगमम् ॥
+प᳓राच एनान् प्र᳓ णुद क᳓ण्वान् जीवितयो᳓पनान् ।  
+त᳓मांसि य᳓त्र ग᳓छन्ति त᳓त् क्रव्या᳓दो अजीगमम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

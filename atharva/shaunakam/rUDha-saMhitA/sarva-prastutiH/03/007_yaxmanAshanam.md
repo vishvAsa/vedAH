@@ -46,14 +46,14 @@ A charm with an amulet of buck horn to drive away hereditary disease
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/01_hariNasya_raghuShyado-dhi.md">
-<details open><summary><h3>०१ हरिणस्य रघुष्यदोऽधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ हरिणस्य रघुष्यदोऽधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. On the head of the swift-running gazelle (*hariṇá*) is a remedy; he  
 by his horn hath made the *kṣetriyá* disappear, dispersing.
 
-##### Notes
+###### Notes
 *Viṣā́ṇā* is divided (*vi॰sā́nā*) in the *pada*-text, as if from *vi* +  
 *sā* 'unfasten'—which is, indeed, in all probability its true  
 derivation, as designating primarily a deciduous horn, one that is  
@@ -71,10 +71,10 @@ above, ii. 8.
 The fleet-foot Roebuck wears upon his head a healing remedy. Innate disease he drives away to all directions with his horn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑रि॒णस्य॑ रघु॒ष्यदोऽधि॑ शी॒र्षणि॑ भेष॒जम्।  
-स क्षे॑त्रि॒यं वि॒षाण॑या विषू॒चीन॑मनीनशत् ॥
+हरिण᳓स्य रघुष्य᳓दो᳓ ऽधि शीर्ष᳓णि भेषज᳓म् ।  
+स᳓ क्षेत्रियं᳓ विषा᳓णया विषूची᳓नम् अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -158,15 +158,15 @@ The fleet-foot Roebuck wears upon his head a healing remedy. Innate disease he d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/02_anu_tvA.md">
-<details open><summary><h3>०२ अनु त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अनु त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. After thee hath the bull-gazelle stridden with his four feet; O  
 horn, do thou unfasten (*vi-sā*) the *kṣetriyá* that is compacted (?) in  
 his heart.
 
-##### Notes
+###### Notes
 Ppp. has a different **d**: *yadi kiṁcit kṣetriyaṁ hṛdi.* The word-play  
 in **c**, between *viṣāṇā* and *vi-sā*, is obvious; that any was  
 intended with *viṣūcīna* in 1 **d** is very questionable. This verse,  
@@ -186,10 +186,10 @@ connection with the use of a deer's horn.
 With his four feet the vigorous Buck hath bounded in pursuit of thee. Unbind the chronic sickness, Horn! deeply inwoven in the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ त्वा हरि॒णो वृषा॑ प॒द्भिश्च॒तुर्भि॑रक्रमीत्।  
-विषा॑णे॒ वि ष्य॑ गुष्पि॒तं यद॑स्य क्षेत्रि॒यं हृ॒दि ॥
+अ᳓नु त्वा हरिणो᳓ वृ᳓षा पद्भि᳓श् चतु᳓र्भिर् अक्रमीत् ।  
+वि᳓षाणे वि᳓ ष्य गुष्पितं᳓ य᳓द् अस्य क्षेत्रियं᳓ हृदि᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -285,14 +285,14 @@ With his four feet the vigorous Buck hath bounded in pursuit of thee. Unbind the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/03_ado_yadavarochate.md">
-<details open><summary><h3>०३ अदो यदवरोचते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अदो यदवरोचते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What shines down yonder, like a four-sided roof (*chadís*), therewith  
 we make all the *kṣetriyá* disappear from thy limbs.
 
-##### Notes
+###### Notes
 In our edition, *téna* in **c** should be *ténā*, as read by nearly all  
 the *saṁhitā*-mss. (all save our P.M.), and by SPP. The sense of **a,  
 b** is obscure to the comm., as to us; he guesses first that it is "the  
@@ -312,10 +312,10 @@ Scorpionis⌋.
 That which shines younder, like a roof resting on four walls, down on us,-- Therewith from out thy body we drive all the chronic malady,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यद॑व॒रोच॑ते॒ चतु॑ष्पक्षमिव छ॒दिः।  
-तेना॑ ते॒ सर्वं॑ क्षेत्रि॒यमङ्गे॑भ्यो नाशयामसि ॥
+अदो᳓ य᳓द् अवरो᳓चते च᳓तुष्पक्षम् इव छदिः᳓ ।  
+ते᳓ना ते स᳓र्वं क्षेत्रिय᳓म् अ᳓ङ्गेभ्यो नाशयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -404,15 +404,15 @@ That which shines younder, like a roof resting on four walls, down on us,-- Ther
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/04_amU_ye.md">
-<details open><summary><h3>०४ अमू ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अमू ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The two blessed stars named Unfasteners (*vicṛ́t*), that are yonder in  
 the sky—let them unfasten of the *kṣetriyá* the lowest, the highest  
 fetter.
 
-##### Notes
+###### Notes
 The verse is nearly identical with ii. 8. 1 above, which see ⌊**b**  
 recurs at vi. 121. 3 **b**; v. Schroeder gives the Kaṭha version of **a,  
 b**, *Zwei hss.*, p. 15, and *Tübinger Kaṭha-hss.*, p. 75⌋. Ppp. makes  
@@ -426,10 +426,10 @@ its end and part of vs. 6 (which next follows) are defaced.
 May those twin stars, auspicious, named Releasers, up in yonder sky. Loose of the chronic malady the uppermost and lowest bond.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मू ये दि॒वि सु॒भगे॑ वि॒चृतौ॒ नाम॒ तार॑के।  
-वि क्षे॑त्रि॒यस्य॑ मुञ्चतामध॒मं पाश॑मुत्त॒मम् ॥
+अमू᳓ ये᳓ दिवि᳓ सुभ᳓गे विचृ᳓तौ ना᳓म ता᳓रके ।  
+वि᳓ क्षेत्रिय᳓स्य मुञ्चताम् अधमं᳓ पा᳓शम् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -494,14 +494,14 @@ May those twin stars, auspicious, named Releasers, up in yonder sky. Loose of th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/05_Apa_idvA.md">
-<details open><summary><h3>०५ आप इद्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आप इद्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The waters verily \[are\] remedial, the waters disease-expelling, the  
 waters remedial of everything; let them release thee from *kṣetriyá*.
 
-##### Notes
+###### Notes
 The first three pādas are RV. x. 137. 6 **a, b, c**, save that RV. has  
 *sárvasya* in **c**; but vi. 91. 3 below represents the same verse yet  
 more closely.
@@ -512,10 +512,10 @@ more closely.
 Water, indeed, hath power to heal, Water drives malady away. May water--for it healeth all--free thee from permanent disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आप॒ इद्वा उ॑ भेष॒जीरापो॑ अमीव॒चात॑नीः।  
-आपो॒ विश्व॑स्य भेष॒जीस्तास्त्वा॑ मुञ्चन्तु क्षेत्रि॒यात् ॥
+आ᳓प इ᳓द् वा᳓ उ भेषजी᳓र् आ᳓पो अमीवचा᳓तनीः ।  
+आ᳓पो वि᳓श्वस्य भेषजी᳓स् ता᳓स् त्वा मुञ्चन्तु क्षेत्रिया᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -528,7 +528,7 @@ Water, indeed, hath power to heal, Water drives malady away. May water--for it h
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - भेषजीः᳓
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अमीव-चा᳓तनीः
@@ -580,15 +580,15 @@ Water, indeed, hath power to heal, Water drives malady away. May water--for it h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/06_yadAsuteH_kriyamANAyAH.md">
-<details open><summary><h3>०६ यदासुतेः क्रियमाणायाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यदासुतेः क्रियमाणायाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. If from the drink (? *āsutí*) that was being made the *kṣetriyá* hath  
 come upon (*vi-aś*) thee, I know the remedy of it; I make the *kṣetriyá*  
 disappear from thee.
 
-##### Notes
+###### Notes
 The word *āsutí* is of doubtful and disputed sense; Weber says "infusio  
 seminis" ⌊as immediate cause of the "Erb-übel," which is Weber's version  
 of *kṣetriyá*⌋; Grill, "gekochter Zaubertrank"; the comm., *dravībhūtam  
@@ -600,10 +600,10 @@ annam* 'liquidized food.'
 Hath some prepared decoction brought inveterate disease on thee, I know the balm that healeth it: we drive the malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑सु॒तेः क्रि॒यमा॑णायाः क्षेत्रि॒यं त्वा॑ व्यान॒शे।  
-वेदा॒हं तस्य॑ भेष॒जं क्षे॑त्रि॒यं ना॑शयामि॒ त्वत् ॥
+य᳓द् आसुतेः᳓ क्रिय᳓मानायाः क्षेत्रियं᳓ त्वा व्यानशे᳓ ।  
+वे᳓दाहं᳓ त᳓स्य भेषजं᳓ क्षेत्रियं᳓ नाशयामि त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -695,15 +695,15 @@ Hath some prepared decoction brought inveterate disease on thee, I know the balm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/007_yaxmanAshanam/07_apavAse_naxatrANAmapavAsa.md">
-<details open><summary><h3>०७ अपवासे नक्षत्राणामपवास ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अपवासे नक्षत्राणामपवास ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. In the fading-out of the asterisms, in the fading-out of the dawns  
 also, from us \[fade\] out all that is of evil nature, fade out  
 (*apa-vas*) the *kṣetriyá.*
 
-##### Notes
+###### Notes
 Ppp. has *tato ’ṣasām* at end of **b**, and in **c** *āmayat* for  
 *durbhūtam.* Emendation of *asmát* in **c** to *asmāt* (as suggested by  
 Weber) would notably improve the sense. The second pāda has a syllable  
@@ -715,10 +715,10 @@ too many, unless we make the double combination *vāsó ’ṣásām.*
 What time the starlight disappears, what time the gleams of Dawn depart, May evil fortune pass from us, the chronic sickness disappear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पवा॒से नक्ष॑त्राणामपवा॒स उ॒षसा॑मु॒त।  
-अपा॒स्मत्सर्वं॑ दुर्भू॒तमप॑ क्षेत्रि॒यमु॑च्छतु ॥
+अपवासे᳓ न᳓क्षत्राणाम् अपवास᳓ उष᳓साम् उत᳓ ।  
+अ᳓पास्म᳓त् स᳓र्वं दुर्भूत᳓म् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

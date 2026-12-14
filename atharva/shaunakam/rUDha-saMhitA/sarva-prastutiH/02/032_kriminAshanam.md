@@ -49,14 +49,14 @@ A charm against worms or bots in cows
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/01_udyannAdityaH_krimInhantu.md">
-<details open><summary><h3>०१ उद्यन्नादित्यः क्रिमीन्हन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उद्यन्नादित्यः क्रिमीन्हन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the sun (*ādityá*), rising, smite the worms; setting, let him  
 smite \[them\] with his rays—the worms that are within the cow.
 
-##### Notes
+###### Notes
   
   
   
@@ -72,10 +72,10 @@ hantu;* and for **c** it has *ye ‘ntaṣ krimayo gavī naḥ.*
 Uprising let the Sun destroy, and when he sinketh, with his beams. The Worms that live within the cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒द्यन्ना॑दि॒त्यः क्रिमी॑न्हन्तु नि॒म्रोच॑न्हन्तु र॒श्मिभिः॑।  
-ये अ॒न्तः क्रिम॑यो॒ गवि॑ ॥
+उद्य᳓न्न् आदित्यः᳓ क्रि᳓मीन् हन्तु निम्रो᳓चन् हन्तु रश्मि᳓भिः ।  
+ये᳓ अन्तः᳓ क्रि᳓मयो ग᳓वि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,14 +137,14 @@ Uprising let the Sun destroy, and when he sinketh, with his beams. The Worms tha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/02_vishvarUpaM_chaturaxam.md">
-<details open><summary><h3>०२ विश्वरूपं चतुरक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विश्वरूपं चतुरक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The worm of all forms, the four-eyed, the variegated, the whitish—I  
 crush (*śṛ*) the ribs of it; I hew at (*api-vraśc*) what is its head.
 
-##### Notes
+###### Notes
 The mss., as usual, vary between *pṛṣṭī́s* and *pṛṣṭhī́s* in **c**. Ppp.  
 has a different version of the first half-verse: *yo dviśīrṣā caturakṣaṣ  
 krimiś śārgo arjunaḥ*, with our 4 **c, d** as second half. The Anukr.  
@@ -156,10 +156,10 @@ expects us to make the unusual resolution *a-si-a* in **c**.
 The four-eyed worm, of every shape, the variegated, and the white I break and crush the creature's ribs, and tear away its head besides.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वरू॑पं चतुर॒क्षं क्रिमिं॑ सा॒रङ्ग॒मर्जु॑नम्।  
-शृ॒णाम्य॑स्य पृ॒ष्टीरपि॑ वृश्चामि॒ यच्छिरः॑ ॥
+विश्व᳓रूपं चतुरक्षं᳓ क्रि᳓मिं सार᳓ङ्गम् अ᳓र्जुनम् ।  
+शृणा᳓म्य् अस्य पृष्टी᳓र् अ᳓पि वृश्चामि य᳓च् छि᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,14 +222,14 @@ The four-eyed worm, of every shape, the variegated, and the white I break and cr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/03_atrivadvaH_krimayo.md">
-<details open><summary><h3>०३ अत्रिवद्वः क्रिमयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अत्रिवद्वः क्रिमयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Like Atri I slay you, O worms, like Kaṇva, like Jamadagni; with the  
 incantation of Agastya I mash together the worms.
 
-##### Notes
+###### Notes
 Ppp. rectifies the meter of **a** by reading *tvā kṛme;* it has  
 *agastyaṁ* in **c**, and, for **d**, our 5 **d**. The Anukr. ignores the  
 redundant syllable in our **a**. Compare TA. iv. 36 (which the comm.  
@@ -244,10 +244,10 @@ b**: *hatas te atriṇā krimir hatas te jainadagninā.* SPP. writes in
 Like Atri I destroy you, Worms! in Kanva's, Jamadagni's way: I bray and bruise the creeping things to pieces with Agastya's* spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑त्रि॒वद्वः॑ क्रिमयो हन्मि कण्व॒वज्ज॑मदग्नि॒वत्।  
-अ॒गस्त्य॑स्य॒ ब्रह्म॑णा॒ सं पि॑नष्म्य॒हं क्रिमी॑न् ॥
+अत्रिव᳓द् वः क्रिमयो हन्मि कण्वव᳓ज् जमदग्निव᳓त् ।  
+अग᳓स्त्यस्य ब्र᳓ह्मणा सं᳓ पिनष्म्य् अहं᳓ क्रि᳓मीन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -310,15 +310,15 @@ Like Atri I destroy you, Worms! in Kanva's, Jamadagni's way: I bray and bruise t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/04_hato_rAjA.md">
-<details open><summary><h3>०४ हतो राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ हतो राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Slain is the king of the worms, also the chief (*sthapáti*) of them  
 is slain; slain is the worm, having its mother slain, its brother slain,  
 its sister slain.
 
-##### Notes
+###### Notes
 Ppp. has in **b** *sthapacis*, and in **c, d** (its 2 **c, d**) *-trātā*  
 for *-mātā*, and *-mahatā* for *bhrātā.* TA. (iv. 36) has again a  
 parallel verse: *hatáḥ krímīṇāṁ rā́jā ápy eṣāṁ sthapátir hatáḥ: átho mātā́  
@@ -331,10 +331,10 @@ hatā mātā hataḥ pitā.* The comm. explains *sthapati* by *saciva.*
 Slain is the sovran of these Worms, yea, their controlling lord is slain: Slain is the Worm, his mother slain, brother and sister both are slain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तो राजा॒ क्रिमी॑णामु॒तैषां॑ स्थ॒पति॑र्ह॒तः।  
-ह॒तो ह॒तमा॑ता॒ क्रिमि॑र्ह॒तभ्रा॑ता ह॒तस्व॑सा ॥
+हतो᳓ रा᳓जा क्रि᳓मीणाम् उतै᳓षां स्थप᳓तिर् हतः᳓ ।  
+हतो᳓ हत᳓माता क्रि᳓मिर् हत᳓भ्राता हत᳓स्वसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -397,15 +397,15 @@ Slain is the sovran of these Worms, yea, their controlling lord is slain: Slain 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/05_hatAso_asya.md">
-<details open><summary><h3>०५ हतासो अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ हतासो अस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Slain are its neighbors (? *veśás*), slain its further neighbors (?  
 *páriveśas*), also those that are petty (*kṣullaká), as it were—all  
 those worms are slain.*
 
-##### Notes
+###### Notes
 The translation of **d** implies the emendation of *te* to *té;* all the  
 mss. have the former, but SPP. receives the latter into his text on the  
 authority of the comm., who so understands the word. Ppp. reads in **a,  
@@ -422,10 +422,10 @@ suspect *-veṣ-*, from root *viṣ*, and so 'attendants, servants.'
 Slain are his ministers, and slain his followers and retinue: Yes, those that seemed the tiniest things, the Worms have all been put to death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तासो॑ अस्य वे॒शसो॑ ह॒तासः॒ परि॑वेशसः।  
-अथो॒ ये क्षु॑ल्ल॒का इ॑व॒ सर्वे॒ ते क्रिम॑यो ह॒ताः ॥
+हता᳓सो अस्य वेश᳓सो हता᳓सः प᳓रिवेशसः ।  
+अ᳓थो ये᳓ क्षुल्लका᳓ इव स᳓र्वे ते᳓ क्रि᳓मयो हताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -488,14 +488,14 @@ Slain are his ministers, and slain his followers and retinue: Yes, those that se
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/032_kriminAshanam/06_pra_te.md">
-<details open><summary><h3>०६ प्र ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ प्र ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. I crush up (*pra-śṛ*) thy (two) horns, with which thou thrustest; I  
 split thy receptacle (?), which is thy poison-holder.
 
-##### Notes
+###### Notes
 The decided majority, both of our mss. and of SPP's, give in **c**  
 *kuṣúmbham*, which is accordingly accepted in both editions; other  
 sporadic readings are *kuṁṣúṁbham, kuṣábham, kaśábham, kuṣúbham,  
@@ -514,10 +514,10 @@ is only mechanically correct.
 I break in pieces both thy horns wherewith thou pushest here and there: I cleave and rend the bag which holds the venom which is* stored in thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र ते॑ शृणामि॒ शृङ्गे॒ याभ्यां॑ वितुदा॒यसि॑।  
-भि॒नद्मि॑ ते कु॒षुम्भं॒ यस्ते॑ विष॒धानः॑ ॥
+प्र᳓ ते शृणामि शृ᳓ङ्गे या᳓भ्यां वितुदाय᳓सि ।  
+भिना᳓द्मि ते कुषु᳓म्भं य᳓स् ते विषधा᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

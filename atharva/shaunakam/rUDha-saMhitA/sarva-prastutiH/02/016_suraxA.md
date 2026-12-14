@@ -45,13 +45,13 @@ A prayer for general protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/01_prANApAnau_mRtyormA.md">
-<details open><summary><h3>०१ प्राणापानौ मृत्योर्मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्राणापानौ मृत्योर्मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O breath-and-expiration, protect me from death: hail (*svā́hā*)!
 
-##### Notes
+###### Notes
 The first extension of the notion of *prāṇa* 'breath,' lit.  
 'forth-breathing,' is by addition of *apāna*, which also is lit.  
 'breathing away,' and so, when distinguished from the generalized  
@@ -69,9 +69,9 @@ together if viewed as of the same meter.
 Guard me from death, Inhaling and Exhaling! All bliss to you!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राणा॑पानौ मृ॒त्योर्मा॑ पातं॒ स्वाहा॑ ॥
+प्रा᳓णापानौ मृत्यो᳓र् मा पातं स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -126,13 +126,13 @@ Guard me from death, Inhaling and Exhaling! All bliss to you!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/02_dyAvApRthivI_upashrutyA.md">
-<details open><summary><h3>०२ द्यावापृथिवी उपश्रुत्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ द्यावापृथिवी उपश्रुत्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O heaven-and-earth, protect me by listening (*úpaśruti*): hail!
 
-##### Notes
+###### Notes
 The *pada*-mss. read úpa॰śrutyā (not *-yāḥ*), and, in the obscurity of  
 the prayer, it is perhaps best to follow them ⌊'by overhearing' the  
 plans of my enemies?⌋; otherwise, 'from being overheard' ⌊by my  
@@ -149,9 +149,9 @@ Guard me from overhearing, Earth and Heaven! All hail to
 you!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथिवी॒ उप॑श्रुत्या मा पातं॒ स्वाहा॑ ॥
+द्या᳓वापृथिवी उ᳓पश्रुत्या मा पातं स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -222,13 +222,13 @@ you!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/03_sUrya_chaxuShA.md">
-<details open><summary><h3>०३ सूर्य चक्षुषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सूर्य चक्षुषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O sun, protect me by sight: hail!
 
-##### Notes
+###### Notes
 Ppp. has *cakṣuṣī* '(protect my) two eyes.' Our O.Op., with some of  
 SPP's mss., read *sūryas* for *-ya.*
 </details>
@@ -239,9 +239,9 @@ Do thou, O Sūrya, with thine eye protect me! All hail to
 thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ चक्षु॑षा मा पाहि॒ स्वाहा॑ ॥
+सू᳓र्य च᳓क्षुषा मा पाहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -296,13 +296,13 @@ thee!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/04_agne_vaishvAnara.md">
-<details open><summary><h3>०४ अग्ने वैश्वानर ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अग्ने वैश्वानर ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O Agni Vāiśvānara, protect me with all the gods: hail!
 
-##### Notes
+###### Notes
 Ppp. makes, as it were, one verse out of our 4 and 5, by reading *agne  
 viśvambhara viśvato mā pāhi svāhā.* The comm. gives several different  
 explanations of *vāiśvānara* 'belonging to all men,' one of them as  
@@ -314,9 +314,9 @@ explanations of *vāiśvānara* 'belonging to all men,' one of them as
 Agni Vaisvānara, with all Gods preserve me! All hail to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ वैश्वानर॒ विश्वै॑र्मा दे॒वैः पा॑हि॒ स्वाहा॑ ॥
+अ᳓ग्ने वैश्वानर वि᳓श्वैर् मा देवैः᳓ पाहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -373,13 +373,13 @@ Agni Vaisvānara, with all Gods preserve me! All hail to thee!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/016_suraxA/05_vishvambhara_vishvena.md">
-<details open><summary><h3>०५ विश्वम्भर विश्वेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ विश्वम्भर विश्वेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O all-bearing one, protect me with all bearing (*bháras*): hail!
 
-##### Notes
+###### Notes
 The sense is obscure; at xii. 1. 6 the epithet 'all-bearing' is, very  
 properly, applied to the earth; but here the word is masculine. The  
 comm. understands Agni to be meant (and this the Ppp. reading favors);  
@@ -396,9 +396,9 @@ last two verses should be called of two pādas.
 Preserve me with all care. O All-Sustainer! All hail to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑म्भर॒ विश्वे॑न मा॒ भर॑सा पाहि॒ स्वाहा॑ ॥
+वि᳓श्वम्भर वि᳓श्वेन मा भ᳓रसा पाहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

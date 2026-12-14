@@ -41,15 +41,15 @@ Translated: Ludwig, p. 498; Henry, 40, 115; Griffith, i. 378.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/100_duHShvapnanAshanam/01_paryAvarte_duHShvapnyAtpApAtsvapnyAdabhUtyAH.md">
-<details open><summary><h3>०१ पर्यावर्ते दुःष्वप्न्यात्पापात्स्वप्न्यादभूत्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पर्यावर्ते दुःष्वप्न्यात्पापात्स्वप्न्यादभूत्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I turn away from evil-dreaming, from bad dreaming, from ill-success  
 (*ábhūti*); I make *bráhman* my inner \[defense\]; \[I put\] away the  
 pains having the aspect of dreams.
 
-##### Notes
+###### Notes
 The comm. (also Ppp.) reads *svapnāt* in **b**. A corresponding verse is  
 found in KśS. xxv. 11. 20: for **b** it has *pāpaḥ svapnād abhūtyāi;* it  
 reads *karave* for *kṛṇve* in **c**, and, for **d**, *paraḥ svapnamukhā  
@@ -65,10 +65,10 @@ and v. 8. 6.⌋
 I turn away from evil dream, from dream of sin, from indigence. I make the prayer mine inmost friend. Hence! torturing. dreamy phantasies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒र्याव॑र्ते दुः॒ष्वप्न्या॑त्पा॒पात्स्वप्न्या॒दभू॑त्याः।  
-ब्रह्मा॒हमन्त॑रं कृण्वे॒ परा॒ स्वप्न॑मुखाः॒ शुचः॑ ॥
+पर्या᳓वर्ते दुष्व᳓प्न्यात् पापा᳓त् स्व᳓प्न्याद् अ᳓भूत्याः ।  
+ब्र᳓ह्माह᳓म् अ᳓न्तरं कृण्वे प᳓रा स्व᳓प्नमुखाः शु᳓चः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

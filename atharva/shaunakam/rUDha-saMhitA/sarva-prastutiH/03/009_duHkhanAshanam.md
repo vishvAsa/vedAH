@@ -46,15 +46,15 @@ A charm against rheumatism (vishkondha)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/01_karshaphasya_vishaphasya.md">
-<details open><summary><h3>०१ कर्शफस्य विशफस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कर्शफस्य विशफस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of the *karśápha*, of the *viśaphá*, heaven \[is\] father, earth  
 mother: as, O gods, ye have inflicted (*abhi-kṛ*), so do ye remove  
 (*apa-kṛ*) again.
 
-##### Notes
+###### Notes
 The whole hymn contains much that is obscure and difficult, and the  
 comm. gives no real help anywhere, being as much reduced to guessing as  
 we are. Ppp. begins with *karṣabhasya viṣabhyasya*, which rather favors  
@@ -73,10 +73,10 @@ Ppp. further omits *abhi* in **c**, and reads *api* for *apa* in **d**.
 Heaven is the sire, the mother Earth, of Karsapha and Visapha. As ye have brought them hither, Gods! so do ye move therm hence away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒र्शफ॑स्य विश॒फस्य॒ द्यौः पि॒ता पृ॑थि॒वी मा॒ता।  
-यथा॑भिच॒क्र दे॒वास्तथाप॑ कृणुता॒ पुनः॑ ॥
+कर्श᳓फस्य विशफ᳓स्य द्यौः᳓ पिता᳓ पृथिवी᳓ माता᳓ ।  
+य᳓थाभिचक्र᳓ देवा᳓स् त᳓था᳓प कृणुता पु᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -168,14 +168,14 @@ Heaven is the sire, the mother Earth, of Karsapha and Visapha. As ye have brough
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/02_ashreShmANo_adhArayantathA.md">
-<details open><summary><h3>०२ अश्रेष्माणो अधारयन्तथा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अश्रेष्माणो अधारयन्तथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Without claspers they held fast (*dhāraya*); that was so done by  
 Manu; I make the *víṣkandha* impotent, like a castrater of bulls.
 
-##### Notes
+###### Notes
 Ppp. begins with *aśleṣamāṇo ‘dh-;* some of the mss. (including our O.)  
 also give *aśleṣmā́ṇas*, and it is the reading of the comm.; he gives two  
 different and equally artificial explanations; and, what is surprising  
@@ -191,10 +191,10 @@ way.
 The bands hold fast without a knot: this is the way that Manu- used. I make Vishkandha impotent as one emasculateth bulls.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्रे॒ष्माणो॑ अधारय॒न्तथा॒ तन्मनु॑ना कृ॒तम्।  
-कृ॒णोमि॒ वध्रि॒ विष्क॑न्धं मुष्काब॒र्हो गवा॑मिव ॥
+अश्रेष्मा᳓णो अधारयन् त᳓था त᳓न् म᳓नुना कृत᳓म् ।  
+कृणो᳓मि व᳓ध्रि वि᳓ष्कन्धं मुष्काबर्हो᳓ ग᳓वाम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -282,14 +282,14 @@ The bands hold fast without a knot: this is the way that Manu- used. I make Vish
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/03_pishange_sUtre.md">
-<details open><summary><h3>०३ पिशङ्गे सूत्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पिशङ्गे सूत्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. On a reddish string a *khṛ́gala*—that the pious (*vedhás*) bind on;  
 let the binders (?) make impotent the flowing (?), puffing (?) *kābavá*.
 
-##### Notes
+###### Notes
 All obscure and questionable. Ppp's version is: for **a**, *sūtre  
 piśun̄khe khugilaṁ;* in **b**, *yad* for *tad;* for **c**, *śravasyaṁ  
 śuṣma kābabam* (the nāgarī copyist writes *kāvardham*). The comm. also  
@@ -309,10 +309,10 @@ us."
 Then to a tawny-coloured string the wise and skilful bind a brush. Let bandages make impotent the strong and active Kabava.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒शङ्गे॒ सूत्रे॒ खृग॑लं॒ तदा ब॑ध्नन्ति वे॒धसः॑।  
-श्र॑व॒स्युं शुष्मं॑ काब॒वं वध्रिं॑ कृण्वन्तु ब॒न्धुरः॑ ॥
+पिश᳓ङ्गे सू᳓त्रे खृ᳓गलं त᳓द् आ᳓ बध्नन्ति वेध᳓सः ।  
+श्रवस्युं᳓ शु᳓ष्मं काबवं᳓ व᳓ध्रिं कृण्वन्तु बन्धु᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -376,7 +376,7 @@ Then to a tawny-coloured string the wise and skilful bind a brush. Let bandages 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/04_yenA_shravasyavashcharatha.md">
-<details open><summary><h3>०४ येना श्रवस्यवश्चरथ ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ येना श्रवस्यवश्चरथ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 येना॑ श्रवस्यव॒श्चर॑थ दे॒वा इ॑वासुरमा॒यया॑ ।  
@@ -388,10 +388,10 @@ Then to a tawny-coloured string the wise and skilful bind a brush. Let bandages 
 Ye who move active in your strength like Gods with Asuras' magic powers, Even as the monkey scorns the dogs, Bandages! scorn the Kabava.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑ श्रवस्यव॒श्चर॑थ दे॒वा इ॑वासुरमा॒यया॑।  
-शुनां॑ क॒पिरि॑व॒ दूष॑णो॒ बन्धु॑रा काब॒वस्य॑ च ॥
+ये᳓ना श्रवस्यवश् च᳓रथ देवा᳓ इवासुरमाय᳓या ।  
+शु᳓नां कपि᳓र् इव दू᳓षणो ब᳓न्धुरा काबव᳓स्य च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -480,14 +480,14 @@ Ye who move active in your strength like Gods with Asuras' magic powers, Even as
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/05_duShTyai_hi.md">
-<details open><summary><h3>०५ दुष्ट्यै हि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ दुष्ट्यै हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Since I shall bind thee \[on\] for spoiling, I shall spoil the  
 *kābavá;* ye shall go up with curses, like swift chariots.
 
-##### Notes
+###### Notes
 The translation implies emendation of *bhartsyā́mi* (our edition) or  
 *bhatsyā́mi* (SPP's and the comm.) to *bhantsyā́mi*, from root *bandh*,  
 which seems plainly indicated as called for; the comm. explains *bhats-*  
@@ -504,10 +504,10 @@ raised for going."
 Yea, I will chide thee to thy shame, I will disgrace the Kabava. Under our impracations ye, like rapid cars, shall pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दुष्ट्यै॒ हि त्वा॑ भ॒र्त्स्यामि॑ दूषयि॒ष्यामि॑ काब॒वम्।  
-उदा॒शवो॒ रथा॑ इव श॒पथे॑भिः सरिष्यथ ॥
+दु᳓ष्ट्यै हि᳓ त्वा भत्स्या᳓मि दूषयिष्या᳓मि काबव᳓म् ।  
+उ᳓द् आश᳓वो र᳓था इव शप᳓थेभिः सरिष्यथ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -595,14 +595,14 @@ Yea, I will chide thee to thy shame, I will disgrace the Kabava. Under our impra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/009_duHkhanAshanam/06_ekashataM_viShkandhAni.md">
-<details open><summary><h3>०६ एकशतं विष्कन्धानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ एकशतं विष्कन्धानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. A hundred and one *víṣkandhas* \[are\] distributed over the earth;  
 thee have they first taken up, of them the *víṣkandha-*spoiling amulet.
 
-##### Notes
+###### Notes
 That is, 'an amulet that spoils those *víṣkandhas*' (Weber otherwise).  
 In **c**, for the *jaharus* of all the mss. and of both editions, we  
 ought of course to have *jahrus;* this the comm. reads: such expansions  
@@ -620,10 +620,10 @@ different connection, as MB. ii. 8. 4 **b**. The comment on Prāt. ii.
 One and one hundred over earth are the Vishkandhas spread abroad. Before these have they fetched thee forth. Vishkandha quelling Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑शतं॒ विष्क॑न्धानि॒ विष्ठि॑ता पृथि॒वीमनु॑।  
-तेषां॒ त्वामग्र॒ उज्ज॑हरुर्म॒णिं वि॑ष्कन्ध॒दूष॑णम् ॥
+ए᳓कशतं वि᳓ष्कन्धानि वि᳓ष्ठिता पृथिवी᳓म् अ᳓नु ।  
+ते᳓षां त्वा᳓म् अ᳓ग्रे उ᳓ज् जहरुर् मणिं᳓ विष्कन्धदू᳓षणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

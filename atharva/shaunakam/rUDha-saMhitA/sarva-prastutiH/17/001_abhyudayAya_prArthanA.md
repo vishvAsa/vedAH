@@ -57,16 +57,16 @@ A prayer to Indra, Identified with Vishnu and the Sun, for the love of Gods, men
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/01_viShAsahiMsahamAnaM_sAsahAnam.md">
-<details open><summary><h3>०१ विषासहिंसहमानं सासहानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विषासहिंसहमानं सासहानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Indra of mighty power, overpowering, having overpowered, very  
 powerful, overpowering, power-winning (*saho-jít*), heaven-winning,  
 kine-winning, booty-winning, to be praised (*īḍ*), by name, do I call:  
 may I be long-lived.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -74,11 +74,11 @@ may I be long-lived.
 Vanquishing, overpowering, a conqueror, exceeding strong, Victorious, winner of the light, winner of cattle and of spoil,. Indra by name, adorable, I call: a long, long life be mine!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒हिंसह॑मानं सासहा॒नं सही॑यांसम्।  
-सह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑संधना॒जित॑म्।  
-ईड्यं॒ नाम॑ ह्व॒ इन्द्र॒मायु॑ष्मान्भूयासम् ॥
+विषासहिं᳓ स᳓हमानं सासहानं᳓ स᳓हीयांसम् ।  
+स᳓हमानं सहोजि᳓तं स्वर्जि᳓तं गोजि᳓तं संधनाजि᳓तम् ।  
+ई᳓ड्यं ना᳓म ह्व इ᳓न्द्रम् आ᳓युष्मान् भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -145,14 +145,14 @@ Vanquishing, overpowering, a conqueror, exceeding strong, Victorious, winner of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/02_viShAsahiMsahamAnaM_sAsahAnam.md">
-<details open><summary><h3>०२ विषासहिंसहमानं सासहानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विषासहिंसहमानं सासहानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Indra of mighty power etc. etc. do I call: may I be dear to the  
 gods.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -160,11 +160,11 @@ gods.
 Vanquishing etc. Indra by name, adorable I call: May I be dear to Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒हिंसह॑मानं सासहा॒नं सही॑यांसम्।  
-सह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑संधना॒जित॑म्।  
-ईड्यं॒ नाम॑ ह्व॒ इन्द्रं॑ प्रि॒यो दे॒वानां॑ भूयासम् ॥
+विषासहिं᳓ स᳓हमानं सासहानं᳓ स᳓हीयांसम् ।  
+स᳓हमानं सहोजि᳓तं स्वर्जि᳓तं गोजि᳓तं संधनाजि᳓तम् ।  
+ई᳓ड्यं ना᳓म ह्व इ᳓न्द्रम् प्रियो᳓ देवा᳓नां भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,14 +232,14 @@ Vanquishing etc. Indra by name, adorable I call: May I be dear to Gods.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/03_viShAsahiMsahamAnaM_sAsahAnam.md">
-<details open><summary><h3>०३ विषासहिंसहमानं सासहानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ विषासहिंसहमानं सासहानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Indra of mighty power etc. etc. do I call: may I be dear to living  
 beings (*prajā́*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -247,11 +247,11 @@ beings (*prajā́*).
 Vanquishing, etc. Indra by name, adorable, I call: may creatures love me well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒हिंसह॑मानं सासहा॒नं सही॑यांसम्।  
-सह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑संधना॒जित॑म्।  
-ईड्यं॒ नाम॑ ह्व॒ इन्द्रं॑ प्रि॒यः प्र॒जानां॑ भूयासम् ॥
+विषासहिं᳓ स᳓हमानं सासहानं᳓ स᳓हीयांसम् ।  
+स᳓हमानं सहोजि᳓तं स्वर्जि᳓तं गोजि᳓तं संधनाजि᳓तम् ।  
+ई᳓ड्यं ना᳓म ह्व इ᳓न्द्रम् प्रियः᳓ प्रजा᳓नां भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -319,13 +319,13 @@ Vanquishing, etc. Indra by name, adorable, I call: may creatures love me well.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/04_viShAsahiMsahamAnaM_sAsahAnam.md">
-<details open><summary><h3>०४ विषासहिंसहमानं सासहानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ विषासहिंसहमानं सासहानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Indra of mighty power etc. etc. do I call: may I be dear to cattle.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -333,11 +333,11 @@ Vanquishing, etc. Indra by name, adorable, I call: may creatures love me well.
 Vanquishing, etc. Indra by name, adorable, I call: may cattle hold me dear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒हिंसह॑मानं सासहा॒नं सही॑यांसम्।  
-सह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑संधना॒जित॑म्।  
-ईड्यं॒ नाम॑ ह्व॒ इन्द्रं॑ प्रि॒यः प॑शू॒नां भू॑यासम् ॥
+विषासहिं᳓ स᳓हमानं सासहानं᳓ स᳓हीयांसम् ।  
+स᳓हमानं सहोजि᳓तं स्वर्जि᳓तं गोजि᳓तं संधनाजि᳓तम् ।  
+ई᳓ड्यं ना᳓म ह्व इ᳓न्द्रम् प्रियः᳓ पशूनां᳓ भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -405,14 +405,14 @@ Vanquishing, etc. Indra by name, adorable, I call: may cattle hold me dear.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/05_viShAsahiMsahamAnaM_sAsahAnam.md">
-<details open><summary><h3>०५ विषासहिंसहमानं सासहानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ विषासहिंसहमानं सासहानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Indra of mighty power etc. etc. do I call: may I be dear to my  
 equals (*samāná*).
 
-##### Notes
+###### Notes
 Ppp. reads ⌊in the above 5 verses⌋ every time *viṣāsahyam;* and, for  
 **c-f**, *s. s. viśvajitaṁ svarjitam abhijitaṁ vasujitaṁ gojitaṁ  
 saṁjitaṁ saṁdhanājitaṁ: īḍyaṁ nāma bhūyā indram āyuṣmān priyā bhūyāsam;*  
@@ -428,11 +428,11 @@ structure and count of the vss., see above, p. 805, ¶ 4.⌋
 Vanquishing, etc. Indra by name, adorable, I call: may equals love me well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒हिंसह॑मानं सासहा॒नं सही॑यांसम्।  
-सह॑मानं सहो॒जितं॑ स्व॒र्जितं॑ गो॒जितं॑संधना॒जित॑म्।  
-ईड्यं॒ नाम॑ ह्व॒ इन्द्रं॑ प्रि॒यः स॑मा॒नानां॑ भूयासम् ॥
+विषासहिं᳓ स᳓हमानं सासहानं᳓ स᳓हीयांसम् ।  
+स᳓हमानं सहोजि᳓तं स्वर्जि᳓तं गोजि᳓तं संधनाजि᳓तम् ।  
+ई᳓ड्यं ना᳓म ह्व इ᳓न्द्रम् प्रियः᳓ समाना᳓नां भूयासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -500,16 +500,16 @@ Vanquishing, etc. Indra by name, adorable, I call: may equals love me well.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/06_udihyudihisUrya_varchasA.md">
-<details open><summary><h3>०६ उदिह्युदिहिसूर्य वर्चसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उदिह्युदिहिसूर्य वर्चसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Arise, arise, O sun; arise upon me with splendor; both let my hater  
 be subject to me, and let not me be subject to my hater.—Thine, O  
 Vishṇu, are heroisms manifold; do thou fill us with cattle of all forms;  
 set me in comfort in the highest firmament (*vyòman*).
 
-##### Notes
+###### Notes
 Ppp. reads in the concluding pāda of the refrain *svadhāyāṁ no dh-*; the  
 comm. also has *svadhāyām*. The mss. commit the absurdity throughout of  
 setting no *avasāna* between the verse proper and the refrain; we have,  
@@ -537,11 +537,11 @@ looseness of their connection, is not to be called harsh.⌋
 Rise up, O Surya, rise thou up; with strength and splendour rise on me. Let him who hates me be my thrall; let me not be a thrall to him. Manifold are thy great deeds, thine, O Vishnu. Sate us with cattle of all forms and colours: set me in happiness, in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदि॒ह्युदि॑हिसूर्य॒ वर्च॑सा मा॒भ्युदि॑हि।  
-द्वि॒षंश्च॒ मह्यं॒ रध्य॑तु॒ मा चा॒हं द्वि॑ष॒तेर॑धं॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैःसु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+उ᳓द् इह्य् उ᳓द् इहि सूर्य व᳓र्चसा माभ्यु᳓दिहि ।  
+द्विषं᳓श् च म᳓ह्यं र᳓ध्यतु मा᳓ चाहं᳓ द्विषते᳓ रधं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -580,6 +580,7 @@ Rise up, O Surya, rise thou up; with strength and splendour rise on me. Let him 
 - रधम्
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -675,15 +676,15 @@ Rise up, O Surya, rise thou up; with strength and splendour rise on me. Let him 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/07_udihyudihisUrya_varchasA.md">
-<details open><summary><h3>०७ उदिह्युदिहिसूर्य वर्चसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उदिह्युदिहिसूर्य वर्चसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Arise, arise, O sun; arise upon me with splendor; both those whom I  
 see and those whom I do not—among them make thou favor for me. Thine, O  
 Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 We should expect *me* for *mā* in **d**; and the comm., on account of  
 *mā*, takes *sumatím* as an adjective (= *śobhanabuddhiyuktam*)—which is  
 not grammatically impossible, but against all Vedic usage. Verses 6 and  
@@ -700,11 +701,11 @@ the_refrain, see notes to vs. 6.⌋
 Rise up, O Surya, rise thou up; with strength and splendour rise on me. Make me the favourite of all, of those I see and do not see. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदि॒ह्युदि॑हिसूर्य॒ वर्च॑सा मा॒भ्युदि॑हि।  
-यांश्च॒ पश्या॑मि॒ यांश्च॒ न तेषु॑ मा सुम॒तिंकृ॑धि॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैःसु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+उ᳓द् इह्य् उ᳓द् इहि सूर्य व᳓र्चसा माभ्यु᳓दिहि ।  
+आं᳓श् च प᳓श्यामि यां᳓श् च न᳓ ते᳓षु मा सुमतिं᳓ कृधि त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -744,6 +745,7 @@ Rise up, O Surya, rise thou up; with strength and splendour rise on me. Make me 
 - कृधि
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -840,16 +842,16 @@ Rise up, O Surya, rise thou up; with strength and splendour rise on me. Make me 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/08_mA_tvAdabhantsalile.md">
-<details open><summary><h3>०८ मा त्वादभन्त्सलिले ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ मा त्वादभन्त्सलिले ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let them not damage thee in the sea, within the waters—they who  
 approach there having fetters; quitting imprecation, thou hast ascended  
 that sky; be thou then gracious to us; may we be in thy favor.—Thine, O  
 Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *pāśinam*, and in **c** *ā ruha etān*. The verse  
 counts most naturally 78 syllables (11 × 4: 34); a proper *atidhṛti* has  
 76. Bp. reads in d *ā́; rukṣaḥ;* D.Kp. and all SPP's authorities have *ā́;  
@@ -861,11 +863,11 @@ ar-*, which is doubtless the true *pada*-text.
 Let not the fowlers who are standing ready injure thee in the flood, within the waters. Ascend this heaven, leaving each curse behind thee, Favour us: let thy gracious love attend us. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑दभन्त्सलि॒ले अ॒प्स्व१॒॑न्तर्ये पा॒शिन॑ उप॒तिष्ठ॒न्त्यत्र॑।  
-हि॒त्वाश॑स्तिं॒दिव॒मारु॑क्ष ए॒तां स नो॑ मृड सुम॒तौ ते॑ स्याम॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+मा᳓ त्वा दभन्त् सलिले᳓ अप्स्व् अ᳙१न्त᳓र् ये᳓ पाशि᳓न उपति᳓ष्ठन्त्य् अ᳓त्र ।  
+हित्वा᳓शस्तिं दि᳓वम् आ᳓रुक्ष एतां᳓ स᳓ नो मृड सुमतौ᳓ ते स्याम त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -910,6 +912,7 @@ Let not the fowlers who are standing ready injure thee in the flood, within the 
 - स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1007,14 +1010,14 @@ Let not the fowlers who are standing ready injure thee in the flood, within the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/09_tvaM_na.md">
-<details open><summary><h3>०९ त्वं न ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ त्वं न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Do thou, O Indra, in order to great good-fortune, protect us about  
 with unharmed rays.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 The comm. takes *aktúbhis* in its sense of 'night.' Ppp. reads  
 *adabdhāiṣ pari* in **b**.
 </details>
@@ -1024,10 +1027,10 @@ The comm. takes *aktúbhis* in its sense of 'night.' Ppp. reads
 Do thou, O Indra, for our great good fortune, with thine in- violable rays protect us. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं न॑ इन्द्रमह॒ते सौभ॑गा॒याद॑ब्धेभिः॒ परि॑ पाह्य॒क्तुभि॒स्तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्विश्वरूपैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्वं᳓ न इन्द्र महते᳓ सौ᳓भगाया᳓दब्धेभिः प᳓रि पाह्य् अक्तु᳓भिस् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्वरूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1057,6 +1060,7 @@ Do thou, O Indra, for our great good fortune, with thine in- violable rays prote
 - अक्तु᳓-भिः
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1142,16 +1146,16 @@ Do thou, O Indra, for our great good fortune, with thine in- violable rays prote
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/10_tvaM_naindrotibhiH.md">
-<details open><summary><h3>१० त्वं नइन्द्रोतिभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० त्वं नइन्द्रोतिभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Do thou, O Indra, with propitious aids, be most wealful to  
 us—ascending to the triple heaven of the heaven (*dív*), besung unto  
 soma-drinking, having a dear abode (*-dhā́man*) unto well-being.—Thine, O  
 Vishnu etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *indro adbhiś* (*ś-*). The comm. gives us our choice  
 between *-sthāna* and *-tejas* as meanings of *-dhāman* in **e**. The  
 verse has two syllables too many for a regular *dhṛti* (72); ⌊it reads  
@@ -1163,11 +1167,11 @@ properly as 5 × 8 and 34; but pāda **a** may be read as 6⌋.
 Be thou most gracious unto us, Indra, with favourable aid, Rising to heaven's third sphere, invoked with song to quaff the Soma juice, loving thy home to make us blest. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं न॑इन्द्रो॒तिभिः॑ शि॒वाभिः॒ शन्त॑मो भव।  
-आ॒रोहं॑स्त्रिदि॒वं दि॒वो गृ॑णा॒नःसोम॑पीतये प्रि॒यधा॑मा स्व॒स्तये॒ तवेद्वि॑ष्णो बहु॒धा वी॒र्या᳡णि।  
-त्वं नः॑पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्वं᳓ न इन्द्रोति᳓भिः शिवा᳓भिः शं᳓तमो भव ।  
+आरो᳓हंस् त्रिदिवं᳓ दिवो᳓ गृणानः᳓ सो᳓मपीतये प्रिय᳓धामा स्वस्त᳓ये त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙नि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1205,6 +1209,7 @@ Be thou most gracious unto us, Indra, with favourable aid, Rising to heaven's th
 - स्वस्त᳓ये (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1296,16 +1301,16 @@ Be thou most gracious unto us, Indra, with favourable aid, Rising to heaven's th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/11_tvamindrAsivishvajitsarvavitpuruhUtastvamindra.md">
-<details open><summary><h3>११ त्वमिन्द्रासिविश्वजित्सर्ववित्पुरुहूतस्त्वमिन्द्र ...{Loading}...</h3></summary>
+<details open><summary><h6>११ त्वमिन्द्रासिविश्वजित्सर्ववित्पुरुहूतस्त्वमिन्द्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Thou, O Indra, art all-conquering, all-gaining (*sarva-víd*); much  
 invoked \[art\] thou, O Indra; do thou, O Indra, send onward this  
 well-invoking praise; be thou gracious to us; may we be in thy  
 favor.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *viśvavit;* and instead of our **d** (= 8 **d**) it  
 has *śivābhis tanubhir abhi nas sajasva*. The verse is a true *atidhṛti*  
 by number of syllables, but very irregular in structure (8 + 10: 13 +  
@@ -1317,11 +1322,11 @@ by number of syllables, but very irregular in structure (8 + 10: 13 +
 Thou art the vanquisher of all, O Indra, omniscient Indra, and invoked of many. Indra, send forth this hymn that fitly lauds thee. Favour us let thy gracious love attend us. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्रासिविश्व॒जित्स॑र्व॒वित्पु॑रुहू॒तस्त्वमि॑न्द्र।  
-त्वमि॑न्द्रे॒मं सु॒हवं॒स्तोम॒मेर॑यस्व॒ स नो॑ मृड सुम॒तौ ते॑ स्याम॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्व᳓म् इन्द्रासि विश्वजि᳓त् सर्ववि᳓त् पुरुहूत᳓स् त्व᳓म् इन्द्र ।  
+त्व᳓म् इन्द्रेमं᳓ सुह᳓वं स्तो᳓मम् ए᳓रयस्व स᳓ नो मृड सुमतौ᳓ ते स्याम त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1354,6 +1359,7 @@ Thou art the vanquisher of all, O Indra, omniscient Indra, and invoked of many. 
 - स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1408,16 +1414,16 @@ Thou art the vanquisher of all, O Indra, omniscient Indra, and invoked of many. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/12_adabdho_divipRthivyAmutAsi.md">
-<details open><summary><h3>१२ अदब्धो दिविपृथिव्यामुतासि ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ अदब्धो दिविपृथिव्यामुतासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Unharmed in the heaven (*dív*), also on earth, art thou; they have  
 not attained thy greatness in the atmosphere; increasing with unharmed  
 worship (*bráhman*), do thou there, O Indra, being in the heaven  
 (*dív*), bestow protection (*śárman*) on us.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *divaṣ p-* in **a**. ⌊in **d**, all of SPP's authorities give  
 *ṣáṅ* or *sán:* and W's Collation Book notes nothing to the contrary;  
 but⌋ the comm. omits the word, as the meter plainly requires. The verse  
@@ -1429,11 +1435,11 @@ but⌋ the comm. omits the word, as the meter plainly requires. The verse
 In heaven and on the earth thou art uninjured, none reach thy greatness in the air's mid region. Increasing by inviolate devotion as such in heaven grant us pro- tection, Indra. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अद॑ब्धो दि॒विपृ॑थि॒व्यामु॒तासि॒ न त॑ आपुर्महि॒मान॑म॒न्तरि॑क्षे।  
-अ॑दब्धेन॒ ब्रह्म॑णावावृधा॒नः स त्वं न॑ इन्द्र दि॒वि षञ्च्छर्म॑ यच्छ॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+अ᳓दब्धो दिवि᳓ पृथिव्या᳓म् उता᳓सि न᳓ त आपुर् महिमा᳓नम् अन्त᳓रिक्षे ।  
+अ᳓दब्धेन ब्र᳓ह्मणा वावृधानः᳓ स᳓ त्वं᳓ न इन्द्र दिवि᳓ सं᳓ छ᳓र्म यछ त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1477,6 +1483,7 @@ In heaven and on the earth thou art uninjured, none reach thy greatness in the a
 - यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1574,17 +1581,17 @@ In heaven and on the earth thou art uninjured, none reach thy greatness in the a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/13_yA_ta.md">
-<details open><summary><h3>१३ या त ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ या त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. What body of thine, O Indra, is in the waters, what on the earth,  
 what within the fire; what of thine, O Indra, is in the heaven-gaining  
 (*svarvíd*) purifying one (*pávamāna*); with what body, O Indra, thou  
 didst permeate (*vi-āp*) the atmosphere—with that body, O Indra, bestow  
 thou protection upon us.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 In nearly all our mss. (all save D. and R.p.m.) *vyāpitha* (p.  
 *vi॰āpitha*) is most strangely left unaccented, and the reading was in  
 our text emended to *vyā́pitha*, in accordance with the invariable  
@@ -1601,11 +1608,11 @@ than a proper *prakṛti*.
 Grant us protection, Indra, with that body of thine that is on earth, in fire, in waters, That dwells within light-finding Pavamana, wherewith thou hast pervaded air's mid region. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या त॑ इन्द्रत॒नूर॒प्सु या पृ॑थि॒व्यां यान्तर॒ग्नौ या त॑ इन्द्र॒ पव॑माने स्व॒र्विदि॑।  
-यये॑न्द्र त॒न्वा॒३॒॑न्तरि॑क्षं व्यापि॒थ तया॑ न इन्द्र त॒न्वा॒३॒॑ शर्म॒ यच्छ॒तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैःसु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+या᳓ त इन्द्र तनू᳓र् अप्सु᳓ या᳓ पृथिव्यां᳓ या᳓न्त᳓र् अग्नौ᳓ या᳓ ते इन्द्र प᳓वमाने स्वर्वि᳓दि ।  
+य᳓येन्द्र तन्वा᳙३ ऽन्त᳓रिक्षं व्यापिथ᳓ त᳓या न इन्द्र तन्वा᳙३ श᳓र्म य᳓छ त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1643,6 +1650,7 @@ Grant us protection, Indra, with that body of thine that is on earth, in fire, i
 - यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1696,15 +1704,15 @@ Grant us protection, Indra, with that body of thine that is on earth, in fire, i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/14_tvAmindrabrahmaNA_vardhayantaH.md">
-<details open><summary><h3>१४ त्वामिन्द्रब्रह्मणा वर्धयन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ त्वामिन्द्रब्रह्मणा वर्धयन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Increasing thee, O Indra, with worship (*bráhman*), the imploring  
 seers have sat down \[for\] the session (*sattrá*).—Thine, O Vishṇu etc.  
 etc.
 
-##### Notes
+###### Notes
 The verse (11 + 12: 34 = 57) has one more syllable than a regular  
 *śakvarī*. ⌊Verses 13 and 14, as was noted above, are wanting in Ppp.⌋
 </details>
@@ -1714,10 +1722,10 @@ The verse (11 + 12: 34 = 57) has one more syllable than a regular
 Indra, exalting thee with prayer, imploring, Rishis have sat them down in holy Session. Manifold are thy great deeds, thine, O Vishnu,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वामि॑न्द्र॒ब्रह्म॑णा व॒र्धय॑न्तः स॒त्त्रं नि षे॑दु॒रृष॑यो॒ नाध॑माना॒स्तवेद्वि॑ष्णोबहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहिपर॒मे व्यो᳡मन् ॥
+त्वा᳓म् इन्द्र ब्र᳓ह्मणा वर्ध᳓यन्तः सत्त्रं᳓ नि᳓ षेदुर् ऋ᳓षयो ना᳓धमानास् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1745,6 +1753,7 @@ Indra, exalting thee with prayer, imploring, Rishis have sat them down in holy S
 - ना᳓धमानाः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1828,14 +1837,14 @@ Indra, exalting thee with prayer, imploring, Rishis have sat them down in holy S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/15_tvaM_tRtam.md">
-<details open><summary><h3>१५ त्वं तृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ त्वं तृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Thou goest about Tṛita (?), thou about the fountain of a thousand  
 streams, the heaven-gaining council.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 All the mss., and hence both editions, read *tṛtám* in **a**; but the  
 ms. of the comm. has *tritam*, and we cannot well believe that the  
 latter is not the true reading; though the sense of the whole verse is  
@@ -1850,10 +1859,10 @@ it after our verse 17.
 Round Trita, round the spring with thousand currents thou goest, round the light-finding assembly. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं तृ॒तं त्वंपर्ये॒ष्युत्सं॑ स॒हस्र॑धारं वि॒दथं॑ स्व॒र्विदं॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मेव्यो᳡मन् ॥
+त्वं᳓ तृतं᳓ त्वं᳓ प᳓र्य् एष्य् उ᳓त्सं सह᳓स्रधारं विद᳓थं स्वर्वि᳓दं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1874,6 +1883,7 @@ Round Trita, round the spring with thousand currents thou goest, round the light
 - स्वः-वि᳓दम्
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -1928,16 +1938,16 @@ Round Trita, round the spring with thousand currents thou goest, round the light
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/16_tvaM_raxasepradishashchatasrastvam.md">
-<details open><summary><h3>१६ त्वं रक्षसेप्रदिशश्चतस्रस्त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ त्वं रक्षसेप्रदिशश्चतस्रस्त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Thou defendest the four directions; thou shinest abroad with  
 brightness (*śocis*) unto the two firmaments (*nábhas*); thou pursuest  
 (*anusthā*) all these beings; thou, knowing, followest (*anu-i*) the way  
 of righteousness.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 The *saṁhitā*-mss. read *vidvā́ṅs távé ’d* between verse and refrain. The  
 whole (11 + 11: 12 + 11: 34 = 79) reads naturally as three more  
 syllables than belong to an *atidhṛti*.
@@ -1948,11 +1958,11 @@ syllables than belong to an *atidhṛti*.
 Thou guardest well the four celestial regions, pervading heaven, and earth with light and splendour. Thou givest help to all these living creatures, and, knowing,. followest the path of Order. Manifold are thy great deed, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं र॑क्षसेप्र॒दिश॒श्चत॑स्र॒स्त्वं शो॒चिषा॒ नभ॑सी॒ वि भा॑सि।  
-त्वमि॒मा विश्वा॒ भुव॒नानु॑तिष्ठस ऋ॒तस्य॒ पन्था॒मन्वे॑षि वि॒द्वांस्तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वंनः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्वं᳓ रक्षसे प्रदि᳓शश् च᳓तस्रस् त्वं᳓ शोचि᳓षा न᳓भसी वि᳓ भासि ।  
+त्व᳓म् इमा᳓ वि᳓श्वा भु᳓वना᳓नु तिष्ठस ऋत᳓स्य प᳓न्थाम् अ᳓न्व् एषि विद्वां᳓स् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1984,6 +1994,7 @@ Thou guardest well the four celestial regions, pervading heaven, and earth with 
 - विद्वा᳓न्
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -2037,15 +2048,15 @@ Thou guardest well the four celestial regions, pervading heaven, and earth with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/17_panchabhiHparA~N_tapasyekayArvA~NashastimeShi.md">
-<details open><summary><h3>१७ पञ्चभिःपराङ् तपस्येकयार्वाङशस्तिमेषि ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ पञ्चभिःपराङ् तपस्येकयार्वाङशस्तिमेषि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. With five thou heatest upward (*párān̄*), with one hitherward; thou  
 goest driving off the imprecation in good weather (*sudína*).—Thine, O  
 Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 The comm. supplies, as is natural, *dīdhiti* or *marīci* 'ray' for the  
 missing noun, and explains the five as required in order to illuminate  
 so many worlds beyond the sun. But Ppp. reads instead *saptabhiṣ p-*  
@@ -2060,10 +2071,10 @@ in **a** in order to make 58 syllables in the verse.
 With five thou sendest heat: with one removing the curse thou comest in bright sunshine hither. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒ञ्चभिः॒परा॑ङ् तप॒स्येक॑या॒र्वाङश॑स्तिमेषि सु॒दिने॒ बाध॑मान॒स्तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मेव्यो᳡मन् ॥
+पञ्च᳓भिः प᳓राङ् तपस्य् ए᳓कयार्वा᳓ङ् अ᳓शस्तिम् एषि सुदि᳓ने बा᳓धमानस् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2084,6 +2095,7 @@ With five thou sendest heat: with one removing the curse thou comest in bright s
 - बा᳓धमानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -2138,15 +2150,15 @@ With five thou sendest heat: with one removing the curse thou comest in bright s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/18_tvamindrastvaM_mahendrastvam.md">
-<details open><summary><h3>१८ त्वमिन्द्रस्त्वं महेन्द्रस्त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ त्वमिन्द्रस्त्वं महेन्द्रस्त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Thou art Indra, thou great Indra, thou the world, thou Prajāpati;  
 for thee the sacrifice is extended; to thee the offerers make  
 oblation.—Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *viṣṇus* for *lokas* in **b**, and, in **c** *yajāyate* for  
 *vi tāyate*. Our Bp.P.M.W. T.R.p.m. also have *jāyate* for *tāyate*. To  
 make the verse only *bhurig aṣṭi* (65 syll.), we have to read the first  
@@ -2161,11 +2173,11 @@ Indra, in the *darśapūrṇamāsa* ceremony. In our edition, the *ṁ* of
 Indra art thou, Mahendra thou, thou art the world, the Lord of Life. To thee is sacrifice performed: worshippers offer gifts to thee. Manifold are thy great deeds, thine, O Vishnu.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमिन्द्र॒स्त्वं म॑हे॒न्द्रस्त्वं लो॒कस्त्वं प्र॒जाप॑तिः।  
-तुभ्यं॑ य॒ज्ञो विता॑यते॒ तुभ्यं॑ जुह्वति॒ जुह्व॑त॒स्तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑पृणीहि प॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+त्व᳓म् इ᳓न्द्रस् त्व᳓म् महेन्द्र᳓स् त्वं᳓ लोक᳓स् त्वं᳓ प्रजा᳓पतिः ।  
+तु᳓भ्यं यज्ञो᳓ वि᳓ तायते तु᳓भ्यं जुह्वति जु᳓ह्वतस् त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2203,6 +2215,7 @@ Indra art thou, Mahendra thou, thou art the world, the Lord of Life. To thee is 
 - जु᳓ह्वतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -2294,15 +2307,15 @@ Indra art thou, Mahendra thou, thou art the world, the Lord of Life. To thee is 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/19_asatisatpratiShThitaM_sati.md">
-<details open><summary><h3>१९ असतिसत्प्रतिष्ठितं सति ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ असतिसत्प्रतिष्ठितं सति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. In the non-existent is the existent made firm; in the existent is  
 being (*bhūtá*) made firm; being is set in what is to be; what is to be  
 is made firm in being. Thine, O Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 Ppp. combines *bhavyā ”hitam* ⌊double sandhi after *-e* as at ix. 1. 14⌋  
 in **c**, and has *samāhitam* for *pratiṣṭhitam* in **d**. The verse,  
 like 6 and 7, lacks two syllables of a full *atyaṣṭi;* ⌊but see note to  
@@ -2314,11 +2327,11 @@ vs. 7 and p. 806, ¶ 6, note 3, above⌋.
 What is based on what is not: the present lies on that which is.. Present on future is imposed and future on the present based. Manifold are thy great deeds, thine, O Vishnu. Sate us with cattle of all varied colour. Set me in happiness, in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॑ति॒सत्प्रति॑ष्ठितं स॒ति भू॒तं प्रति॑ष्ठितम्।  
-भू॒तं ह॒ भव्य॒ आहि॑तं॒ भव्यं॑भू॒ते प्रति॑ष्ठितं॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहिप॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+अ᳓सति स᳓त् प्र᳓तिष्ठितं सति᳓ भूतं᳓ प्र᳓तिष्ठितम् ।  
+भूत᳓म् ह भ᳓व्य आ᳓हितं भ᳓व्यं भूते᳓ प्र᳓तिष्ठितं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2354,6 +2367,7 @@ What is based on what is not: the present lies on that which is.. Present on fut
 - प्र᳓ति-स्थितम् (गतिरनन्तरः पा॰ ६.२.४९)
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -2442,14 +2456,14 @@ What is based on what is not: the present lies on that which is.. Present on fut
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/20_shukro-sibhrAjo-si_sa.md">
-<details open><summary><h3>२० शुक्रोऽसिभ्राजोऽसि स ...{Loading}...</h3></summary>
+<details open><summary><h6>२० शुक्रोऽसिभ्राजोऽसि स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Brilliant (*śukrá*) art thou; shiny art thou; as thou art shiny by  
 the shining one (*bhrā́jant*), so may I by the shining one shine.
 
-##### Notes
+###### Notes
 The Ppp. text of this verse is in confusion. Our P.M.I.T. combine  
 (second time) *bhrājò ‘si*, as if we had here, as the first time, *asi*  
 (instead of *ási*). The first pāda is the same with the beginning of ii.  
@@ -2463,10 +2477,10 @@ This prose bit is a queer *kakubh:* ⌊the *kakubh* calls for 8 + 12 + 8 =
 Bright art thou, and refulgent: as thou shinest with splendour so I fain would shine with splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒क्रोऽसि॑भ्रा॒जोऽसि॑।  
-स यथा॒ त्वं भ्राज॑ता भ्रा॒जोऽस्ये॒वाहं भ्राज॑ता भ्राज्यासम्॥
+शुक्रो᳓ ऽसि भ्राजो᳓ ऽसि ।  
+स᳓ य᳓था त्वं᳓ भ्रा᳓जता भ्राजो᳓ ऽस्य् एवा᳓हं᳓ भ्रा᳓जता भ्राज्यासम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2558,14 +2572,14 @@ Bright art thou, and refulgent: as thou shinest with splendour so I fain would s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/21_ruchirasi_rocho-si.md">
-<details open><summary><h3>२१ रुचिरसि रोचोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ रुचिरसि रोचोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Brightness art thou, bright art thou; as thou by brightness art  
 bright, so may I by both cattle and Brahman-splendor be bright (*ruc*).
 
-##### Notes
+###### Notes
 Our P.M.T. have again (second time) *rocò ‘si;* ⌊and one of SPP's  
 *pada*-mss. has correspondingly *asi* without accent⌋. The MS. version  
 is in some respects better: *rucír asi rucò* (or *rocyò*) *‘si sá yáthā  
@@ -2582,10 +2596,10 @@ either in **a** or in **b**. It is used in Vāit. 14. 2, in the
 Lustre art thou, illuming: as thou glowest with lustre so I too would shine with cattle, with all the lustre of a Brahman's station.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रुचि॑रसि रो॒चोऽसि॑।  
-स यथा॒ त्वं रुच्या॑ रो॒चोऽस्ये॒वाहं प॒शुभि॑श्च ब्राह्मणवर्च॒सेन॑ चरुचिषीय ॥
+रु᳓चिर् असि रोचो᳓ ऽसि ।  
+स᳓ य᳓था त्वं᳓ रु᳓च्या रोचो᳓ ऽस्य् एवा᳓हं᳓ पशु᳓भिश् च ब्राह्मणवर्चसे᳓न च रुचिषीय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2683,16 +2697,16 @@ Lustre art thou, illuming: as thou glowest with lustre so I too would shine with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/22_udyate_namaudAyate.md">
-<details open><summary><h3>२२ उद्यते नमउदायते ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ उद्यते नमउदायते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. To the rising one be obeisance; to the one coming up be obeisance;  
 to the arisen one be obeisance; to the wide ruler (*virā́j*) be  
 obeisance; to the self-ruler (*svarā́j*) be obeisance; to the universal  
 ruler (*samrā́j*) be obeisance.
 
-##### Notes
+###### Notes
 We should expect, by the analogy of the next verse, *udeṣyaté* for  
 *udāyaté*. The comm. explains the latter by *ūrdhvam īṣad gacchate*. In  
 Vāit. 11. 16, the verse accompanies worship of the rising sun in the  
@@ -2707,10 +2721,10 @@ xvi. 8. 1 **a**.⌋
 Glory to him when rising, when ascending! Glory to him when he hath reached the zenith! To him far-shining, him the self-refulgent, to him the Sovran Lord and King be glory!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द्य॒ते नम॑उदाय॒ते नम॒ उदि॑ताय॒ नमः॑।  
-वि॒राजे॒ नमः॑ स्व॒राजे॒ नमः॑ स॒म्राजे॒ नमः॑॥
+उद्यते᳓ न᳓म उदायते᳓ न᳓म उ᳓दिताय न᳓मः ।  
+विरा᳓जे न᳓मः स्वरा᳓जे न᳓मः सम्रा᳓जे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2773,16 +2787,16 @@ Glory to him when rising, when ascending! Glory to him when he hath reached the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/23_astaMyate_namo-stameShyate.md">
-<details open><summary><h3>२३ अस्तंयते नमोऽस्तमेष्यते ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ अस्तंयते नमोऽस्तमेष्यते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. To the setting one be obeisance; to the one about to set be  
 obeisance; to the one that has set be obeisance; to the wide ruler be  
 obeisance; to the self-ruler be obeisance; to the universal ruler be  
 obeisance.
 
-##### Notes
+###### Notes
 In Vāit. 11. 13, the verse accompanies worship of the setting sun in the  
 *agniṣṭoma* ceremony. The Anukr. restores both the elided initial *a*'s  
 in the first half-verse, thus counting 35 syllables.
@@ -2793,10 +2807,10 @@ in the first half-verse, thus counting 35 syllables.
 Worship to him when he is turning westward, to him when set- ting, and when set be worship! To him far-shining, him the self-refulgent, to him the Sovran Lord and King be glory!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्तंय॒ते नमो॑ऽस्तमेष्य॒ते नमो॑ऽस्तमिताय॒ नमः॑।  
-वि॒राजे॒ नमः॑ स्व॒राजे॒ नमः॑ स॒म्राजे॒नमः॑ ॥
+अस्तंयते᳓ न᳓मो ऽस्तमेष्यते᳓ न᳓मो ऽस्तमिताय न᳓मः ।  
+विरा᳓जे न᳓मः स्वरा᳓जे न᳓मः सम्रा᳓जे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2860,15 +2874,15 @@ Worship to him when he is turning westward, to him when set- ting, and when set 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/24_udagAdayamAdityo_vishvena.md">
-<details open><summary><h3>२४ उदगादयमादित्यो विश्वेन ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ उदगादयमादित्यो विश्वेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. This Āditya hath arisen, together with all ardor (*tápas*), making  
 subject to me my rivals; and let me not be subject to my hater.—Thine, O  
 Vishṇu etc. etc.
 
-##### Notes
+###### Notes
 We have repeated here once more the refrain of vss. 6-19. The verse is  
 wanting in Ppp. Pādas **c, d** are nearly identical with our 6 **c, d**  
 above. ⌊The main stock of the vs., without the refrain, corresponds to⌋  
@@ -2886,11 +2900,11 @@ aright in the Poona ed., p. 1105.⌋
 With all his fiery fervour this Aditya hath gone up on high, Giving my foes into my hand. Let me not by my foeman's prey. Manifold are thy great deeds, thine, O Vishnu. Sate us with cattle of all varied colours. Set me in happiness, in loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑गाद॒यमा॑दि॒त्यो विश्वे॑न॒ तप॑सा स॒ह।  
-स॒पत्ना॒न्मह्यं॑ र॒न्धय॒न्मा चा॒हंद्वि॑ष॒ते र॑धं॒ तवेद्वि॑ष्णो बहु॒धावी॒र्या᳡णि।  
-त्वं नः॑ पृणीहिप॒शुभि॑र्वि॒श्वरू॑पैः सु॒धायां॑ मा धेहि पर॒मे व्यो᳡मन् ॥
+उ᳓द् अगाद् अय᳓म् आदित्यो᳓ वि᳓श्वेन त᳓पसा सह᳓ ।  
+सप᳓त्नान् म᳓ह्यं रन्ध᳓यन् मा᳓ चाहं᳓ द्विषते᳓ रधं त᳓वे᳓द् विष्णो बहूधा᳓ वीर्या᳙णि ।  
+त्वं᳓ नः पृणीहि पशु᳓भिर् विश्व᳓रूपैः सुधा᳓यां मा धेहि परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2917,6 +2931,7 @@ With all his fiery fervour this Aditya hath gone up on high, Giving my foes into
 - रधम्
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
+- विष्णो
 - बहु-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - वीर्या᳙णि (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - त्व᳓म्
@@ -2970,15 +2985,15 @@ With all his fiery fervour this Aditya hath gone up on high, Giving my foes into
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/25_AdityanAvamAruxaH_shatAritrAm.md">
-<details open><summary><h3>२५ आदित्यनावमारुक्षः शतारित्राम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ आदित्यनावमारुक्षः शतारित्राम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. O Āditya, thou hast ascended a boat of a hundred oars in order to  
 well-being; thou hast made me to pass over the day, make thou me  
 likewise (*satrā́*) to pass over the night.
 
-##### Notes
+###### Notes
 The comm. explains *satrā́* by *sahāi ’va, ahnā saha;* he gives also as  
 admissible alternative explanation "I have ascended thee as a boat"  
 etc., understanding the second person to be used as a first! Ppp. reads,  
@@ -2990,10 +3005,10 @@ in fact, *ā ’ruham;* and, in **c**, *ahar ṇo ‘ty*.
 Thou for our weal, Aditya, hast mounted thy ship with hundred oars. Thou hast transported me to day: so bear me evermore to night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदि॑त्य॒नाव॒मारु॑क्षः श॒तारि॑त्रां स्व॒स्तये॑।  
-अह॒र्मात्य॑पीपरो॒ रात्रिं॑ स॒त्राति॑पारय ॥
+आ᳓दित्य ना᳓वम् आ᳓रुक्षः शता᳓रित्रां स्वस्त᳓ये ।  
+अ᳓हर् मा᳓त्य् अपीपरो रा᳓त्रिं सत्रा᳓ति पारय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3051,22 +3066,22 @@ Thou for our weal, Aditya, hast mounted thy ship with hundred oars. Thou hast tr
 
 ## २६ सूर्यनावमारुक्षः शतारित्राम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/17/001_abhyudayAya_prArthanA/26_sUryanAvamAruxaH_shatAritrAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-सू᳓र्यनावमारुक्षः शता᳓रित्रां स्वस्त᳓ये।  
+सू᳓र्यना᳓वमा᳓रुक्षः शता᳓रित्रां स्वस्त᳓ये।  
 रा᳓त्रिं मा᳓त्यपीपरो᳓ऽहः सत्रा᳓तिपारय ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/26_sUryanAvamAruxaH_shatAritrAm.md">
-<details open><summary><h3>२६ सूर्यनावमारुक्षः शतारित्राम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ सूर्यनावमारुक्षः शतारित्राम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. O sun, thou hast ascended a boat of a hundred oars in order to  
 well-being; thou hast made me to pass over the night, make thou me  
 likewise to pass over the day.
 
-##### Notes
+###### Notes
 Passages analogous and in part accordant with the two preceding verses  
 are found in MB. ii. 5. 13, 14. Ppp. reads in **a** *ā ’rikṣam;* and, in  
 **c**, *rātrī ṇo ‘ty*.
@@ -3077,10 +3092,10 @@ are found in MB. ii. 5. 13, 14. Ppp. reads in **a** *ā ’rikṣam;* and, in
 Thou for our weal, O Surya, hast mounted thy ship with hundred oars. Thou hast transported me to night: so bear me evermore to day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॑र्यनावमारुक्षः श॒तारि॑त्रां स्व॒स्तये॑।  
-रात्रिं॒ मात्य॑पीप॒रोऽहः॑ स॒त्राति॑पारय ॥
+सू᳓र्य ना᳓वम् आ᳓रुक्षः शता᳓रित्रां स्वस्त᳓ये ।  
+रा᳓त्रिं मा᳓त्य् अपीपरो᳓ ऽहः सत्रा᳓ति पारय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3145,16 +3160,16 @@ Thou for our weal, O Surya, hast mounted thy ship with hundred oars. Thou hast t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/27_prajApaterAvRto_brahmaNA.md">
-<details open><summary><h3>२७ प्रजापतेरावृतो ब्रह्मणा ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ प्रजापतेरावृतो ब्रह्मणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. With Prajāpati's worship (*bráhman*) \[as\] defense am I covered,  
 with Kaśyapa's light and splendor; long-lived, of finished heroism,  
 vigorous (? *víhāyas*), having a thousand life-times, well-made, may I  
 go about.
 
-##### Notes
+###### Notes
 ⌊Or, to bring out the connection between *varman* and *āvṛta*, one may  
 render, 'with P's defense am I defended,' 'with P's covering am I  
 covered.'⌋ It is plain that *bráhmaṇā*, which is metrically redundant,  
@@ -3171,10 +3186,10 @@ perfectly good *triṣṭubh*⌋.
 Encompassed by Prajapati's devotion as shield, with Kasyapa's bright light and splendour, Reaching old age, may I made strong and mighty live through a thousand years with happy fortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑ते॒रावृ॑तो॒ ब्रह्म॑णा॒ वर्म॑णा॒हं क॒श्यप॑स्य॒ ज्योति॑षा॒ वर्च॑सा च।  
-ज॒रद॑ष्टिः कृ॒तवी॑र्यो॒ विहा॑याः स॒हस्रा॑युः॒ सुकृ॑तश्चरेयम् ॥
+प्रजा᳓पतेर् आ᳓वृतो ब्र᳓ह्मणा व᳓र्मणाहं᳓ कश्य᳓पस्य ज्यो᳓तिषा व᳓र्चसा च ।  
+जर᳓दष्टिः कृत᳓वीर्यो वि᳓हायाः सह᳓स्रायुः सु᳓कृतश् चरेयम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3233,22 +3248,22 @@ Encompassed by Prajapati's devotion as shield, with Kasyapa's bright light and s
 
 ## २८ परिवृतोब्रह्मणा वर्मणाहम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/17/001_abhyudayAya_prArthanA/28_parivRtobrahmaNA_varmaNAham.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-प᳓रिवृतोब्र᳓ह्मणा व᳓र्मणाहं᳓ कश्यपस्य ज्यो᳓तिषा व᳓र्चसा च।  
+प᳓रिवृतोब्र᳓ह्मणा व᳓र्मणाहं᳓ कश्य᳓पस्य ज्यो᳓तिषा व᳓र्चसा च।  
 मा᳓ माप्रा᳓पन्नि᳓षवो दै᳓व्या या᳓ मा᳓ मा᳓नुषीर᳓वसृष्टाः वधा᳓य ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/28_parivRtobrahmaNA_varmaNAham.md">
-<details open><summary><h3>२८ परिवृतोब्रह्मणा वर्मणाहम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ परिवृतोब्रह्मणा वर्मणाहम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Encompassed with worship \[as\] defense am I, with Kaśyapa's light  
 and splendor; let not the arrows that are the gods' attain me, nor those  
 of men, let loose in order to slay (*vadhyā́ya*).
 
-##### Notes
+###### Notes
   
   
   
@@ -3265,10 +3280,10 @@ give *áva॰sṛṣṭā* instead of *-ṭāḥ* in **d**. The comm. adds the
 Compassed am I with prayer, my shield and armour; compassed with Kasyapa's bright light and splendour. Let not shafts reach me shot from heaven against me, nor those sent forth by men for my destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑वृतो॒ब्रह्म॑णा॒ वर्म॑णा॒हं क॑श्यपस्य॒ ज्योति॑षा॒ वर्च॑सा च।  
-मा मा॒प्राप॒न्निष॑वो॒ दैव्या॒ या मा मानु॑षी॒रव॑सृष्टाः व॒धाय॑ ॥
+प᳓रिवृतो ब्र᳓ह्मणा व᳓र्मणाह᳓म् कश्य᳓पस्य ज्यो᳓तिषा व᳓र्चसा च ।  
+मा᳓ मा प्रा᳓पन्न् इ᳓षवो दै᳓व्या या᳓ मा᳓ मा᳓नुषीर् अ᳓वसृष्टाः वधा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3338,15 +3353,15 @@ Compassed am I with prayer, my shield and armour; compassed with Kasyapa's brigh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/29_Rtena_guptaRtubhishcha.md">
-<details open><summary><h3>२९ ऋतेन गुप्तऋतुभिश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ ऋतेन गुप्तऋतुभिश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. Guarded by righteousness and by all the seasons, guarded by what is  
 and by what is to be am I; let not evil attain me, nor death; I  
 interpose with a sea of speech.
 
-##### Notes
+###### Notes
 That is, I set my uttered charms like a sea between me and them.
 </details>
 
@@ -3355,10 +3370,10 @@ That is, I set my uttered charms like a sea between me and them.
 Guarded am I by Order and the Seasons, protected by the past and by the future. Let not distress, yea, let not Death come nigh me: with water of my speech have I o'erwhelmed them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तेन॑ गु॒प्तऋ॒तुभि॑श्च॒ सर्वै॑र्भू॒तेन॑ गु॒प्तो भव्ये॑न चा॒हम्।  
-मा मा॒ प्राप॑त्पा॒प्मामोत मृ॒त्युर॒न्तर्द॑धे॒ऽहं स॑लि॒लेन॑ वा॒चः ॥
+ऋते᳓न गुप्त᳓ ऋतु᳓भिश् च स᳓र्वैर् भूते᳓न गुप्तो᳓ भ᳓व्येन चाह᳓म् ।  
+मा᳓ मा प्रा᳓पत् पाप्मा᳓ मो᳓त᳓ मृत्यु᳓र् अन्त᳓र् दधे ऽहं᳓ सलिले᳓न वाचः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3432,15 +3447,15 @@ Guarded am I by Order and the Seasons, protected by the past and by the future. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/17/001_abhyudayAya_prArthanA/30_agnirmAgoptA_pari.md">
-<details open><summary><h3>३० अग्निर्मागोप्ता परि ...{Loading}...</h3></summary>
+<details open><summary><h6>३० अग्निर्मागोप्ता परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Let Agni \[as\] guardian protect me all about; let the sun, rising,  
 thrust \[away\] the fetters of death; out-shining dawns, firm  
 mountains—let a thousand breaths abide (*ā-yat*) in me.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *gopaṣ pari*, transposes pādas **b** and **c**  
 (corrupting to *vicchantīr*, and combining *uṣasaṣ p-*), and ends **d**  
 with *mayu te ramantām;* and it then adds our xviii. 4. 49. The  
@@ -3461,10 +3476,10 @@ are found in several of W's mss. The quotation from the Old Anukr. is
 On every side let Agni guard and keep me; the rising Sun drive off the snares of Mrityu! Let brightly flushing Mornings, firm-set mountains, and lives a thousand be with me united.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्मा॑गो॒प्ता परि॑ पातु वि॒श्वत॑ उ॒द्यन्त्सूर्यो॑ नुदतां मृत्युपा॒शान्।  
-व्यु॒छन्ती॑रु॒षसः॒ पर्व॑ता ध्रु॒वाः स॒हस्रं॑ प्रा॒णा मय्या य॑तन्ताम् ॥
+अग्नि᳓र् मा गोप्ता᳓ प᳓रि पातु विश्व᳓तः उद्य᳓न्त् सू᳓र्यो नुदतां मृत्युपाशा᳓न् ।  
+व्युछ᳓न्तीर् उष᳓सः प᳓र्वता ध्रुवाः᳓ सह᳓स्रं प्राणा᳓ म᳓य्य् आ᳓ यतन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

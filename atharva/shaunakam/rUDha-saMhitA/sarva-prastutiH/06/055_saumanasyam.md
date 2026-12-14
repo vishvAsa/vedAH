@@ -46,15 +46,15 @@ A prayer for general protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/01_ye_panthAno.md">
-<details open><summary><h3>०१ ये पन्थानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये पन्थानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The many paths, traveled by the gods, that go between  
 heaven-and-earth—whichever of them shall carry \[one\] to unscathedness,  
 to that one, O gods, do ye all here give me over.
 
-##### Notes
+###### Notes
 The first half-verse is also iii. 15. 2 **a, b**. TS. begins *yé  
 catvā́raḥ patháyo*, and ends **b** with *viyánti* (metrically better);  
 its **c** is *téṣāṁ yó ájyānim ájītim āváhāt;* and in **d** it has *nas*  
@@ -70,10 +70,10 @@ Both this verse and vs. 3 are incomplete as *jagatī*.
 Of all the many God-frequented pathways that traverse realms between the earth and heaven, Consign me, all ye Gods to that which leadeth to perfect and inviolable safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पन्था॑नो ब॒हवो॑ देव॒याना॑ अन्त॒रा द्यावा॑पृथि॒वी सं॒चर॑न्ति।  
-तेषा॒मज्या॑निं यत॒मो वहा॑ति॒ तस्मै॑ मा देवाः॒ परि॑ धत्ते॒ह सर्वे॑ ॥
+ये᳓ प᳓न्थानो बह᳓वो देवया᳓ना अन्तरा᳓ द्या᳓वापृथिवी᳓ संच᳓रन्ति ।  
+ते᳓षाम् अ᳓ज्यानिं यतमो᳓ व᳓हाति त᳓स्मै मा देवाः प᳓रि दत्तेह᳓ स᳓र्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -175,15 +175,15 @@ Of all the many God-frequented pathways that traverse realms between the earth a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/02_grIShmo_hemantaH.md">
-<details open><summary><h3>०२ ग्रीष्मो हेमन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ग्रीष्मो हेमन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Hot season, winter, cool season, spring, autumn, rains—do ye set us  
 in welfare (*svitá*); portion ye us in kine, in progeny; may we verily  
 be in your windless shelter.
 
-##### Notes
+###### Notes
 TS. and MB. (ii. 1. 11) read *utá nas* for *śíśiras* in **a**, end **b**  
 with *suvitáṁ no astu*, and have, for **c, d**, *téṣām ṛtūṇā́ḿ  
 śatáśāradānāṁ nivātá eṣām ábhaye syāma*. ⌊See also MGS. ii. 8. 6 **a**,  
@@ -196,10 +196,10 @@ ends with *vasema* and has for **b** *śivā varṣā abhayā śaran naḥ*.⌋
 Maintain us in well-being Summer, Winter Dew-time and Spring, Autumn, and Rainy Season Give us our share of cattle and of Children. May we enjoy your unassailed protection.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒ष्मो हे॑म॒न्तः शिशि॑रो वस॒न्तः श॒रद्व॒र्षाः स्वि॒ते नो॑ दधात।  
-आ नो॒ गोषु॒ भज॒ता प्र॒जायां॑ निवा॒त इद्वः॑ शर॒णे स्या॑म ॥
+ग्रीष्मो᳓ हेमन्तः᳓ शि᳓शिरो वसन्तः᳓ शर᳓द् वर्षाः᳓ स्विते᳓ नो दधात ।  
+आ᳓ नो गो᳓षु भ᳓जता᳓ प्रजा᳓यां निवात᳓ इ᳓द् वः शरणे᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -270,15 +270,15 @@ Maintain us in well-being Summer, Winter Dew-time and Spring, Autumn, and Rainy 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/055_saumanasyam/03_idAvatsarAya_parivatsarAya.md">
-<details open><summary><h3>०३ इदावत्सराय परिवत्सराय ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इदावत्सराय परिवत्सराय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unto the *idā*-year, the *pari*-year, the *sam*-year, pay ye great  
 homage; may we be in the favor of these worshipful ones, likewise in  
 their auspicious well-willing.
 
-##### Notes
+###### Notes
 TS. begins with the *idvatsara* or *id*-year (in the form *iduvat-*),  
 and has, for **d**, *jyóg ájītā áhatāḥ syāma;* MB. (ii. 1. 12) differs  
 from it only in the form *idvat-;* PGS. (iii. 2. 2) also agrees except  
@@ -298,10 +298,10 @@ changes; and verbatim at x. 14. 6.⌋
 Pay to the Year your lofty adoration, to the first Year, the second, and the present. Many we abide in the auspicious favour and gracious love of these who claim our worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑दावत्स॒राय॑ परिवत्स॒राय॑ संवत्स॒राय॑ कृणुता बृ॒हन्नमः॑।  
-तेषां॑ व॒यं सु॑म॒तौ य॒ज्ञिया॑ना॒मपि॑ भ॒द्रे सौ॑मन॒से स्या॑म ॥
+इदावत्सरा᳓य परिवत्सरा᳓य संवत्सरा᳓य कृणुता बृह᳓न् न᳓मः ।  
+ते᳓षां वयं᳓ सुमतौ᳓ यज्ञि᳓यानाम् अ᳓पि भद्रे᳓ सौ मनसे᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

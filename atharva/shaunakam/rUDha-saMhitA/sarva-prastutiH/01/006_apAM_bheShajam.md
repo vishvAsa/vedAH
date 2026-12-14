@@ -46,7 +46,7 @@ To the waters, for health and wealth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/04_shaM_no.md">
-<details open><summary><h3>०१ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -136,10 +136,10 @@ yós ← yós (invariable)
 शय्ँयोर् अ॒भि स्र॑वन्तु नः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑।  
-शं योर॒भि स्र॑वन्तु नः ॥
+शं᳓ नो देवी᳓र् अभि᳓ष्टय आ᳓पो भवन्तु पीत᳓ये ।  
+शं᳓ यो᳓र् अभि᳓ स्रवन्तु नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -416,11 +416,11 @@ Die Göttinnen sollen uns zu recht naher Hilfe, die Gewässer zum Trunke sein; W
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Be the divine waters weal for us in order to assistance, to drink;  
 weal \[and\] health flow they unto us.
 
-##### Notes
+**Notes**
 The verse occurs further, without variants, in VS. (xxxvi. 12), TB. (i.  
 2. 1¹ et al.), TA. (iv. 42. 4), and Āp. (v. 4. 1); in SV. (i. 33) is  
 repeated *śáṁ nas* (instead of *ā́pas*) at beginning of **b**. The comm.  
@@ -467,7 +467,7 @@ Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström'
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
+पदार्थान्वयभाषाः -  (देवीः-आपः) दिव्यगुणवत्यो दृश्यमानाः-स्नानार्हाः पानार्हा आपः (नः) अस्माकं (अभिष्टये) स्नानक्रियायै ‘अभिपूर्वात्ष्टै वेष्टने [भ्वादिः]ततः किः प्रत्ययः’। (पीतये) पानक्रियायै (शं भवन्तु) कल्याणरूपाः कल्याणकारिण्यो भवन्तु,ताः आपः (शंयोः) रोगाणां शमनं भयानां यावनं पृथक्करणं“शमनं च रोगाणां यावनं च भयानाम्” [निरु० ४।२१](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009अभिस्रवन्तु) अभितः-उभयतः स्रावयन्तु वाहयन्तु ॥४॥
 </details>
 </details>
 </div>
@@ -481,7 +481,7 @@ Zur Hülfe seien heilvoll uns die Himmelswasser und zum Trunk, Von ihnen ström'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/06_apsu_me.md">
-<details open><summary><h3>०२ अप्सु मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अप्सु मे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -546,10 +546,10 @@ viśváśambhuvam ← viśváśambhū- (nominal stem)
 अ॒ग्निं च॑ वि॒श्वश॑म्भुवम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु मे॒ सोमो॑ अब्रवीद॒न्तर्विश्वा॑नि भेष॒जा।  
-अ॒ग्निं च॑ वि॒श्वशं॑भुवम् ॥
+अप्सु᳓ मे सो᳓मो अब्रवीद् अन्त᳓र् वि᳓श्वानि भेषजा᳓ ।  
+अग्निं᳓ च विश्व᳓शंभुवम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -750,11 +750,11 @@ In den Gewässern, so belehrte mich Soma, sind alle Arzeneien, und der allen ers
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Within the waters, Soma told me, are all remedies, and Agni (fire)  
 wealful for all.
 
-##### Notes
+**Notes**
 Found also in TB. (ii. 5. 8⁶), without variants, and in MS. (iv. 10. 4),  
 with, for **c**, *ā́paś ca viśváśambhuvaḥ*.
 </details>
@@ -806,7 +806,7 @@ Im Wasser, sagte Soma mir, ist alle Arzenei vereint Und Agni, der das All erquic
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/009/07_ApaH_pRNIta.md">
-<details open><summary><h3>०३ आपः पृणीत ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आपः पृणीत ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -867,7 +867,7 @@ sū́ryam ← sū́rya- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॒३॒॑ मम॑ ।  
+आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॒३॒॑ मम॑ ।  
 ज्योक्च॒ सूर्यं॑ दृ॒शे ॥
 </details>
 
@@ -877,10 +877,10 @@ sū́ryam ← sū́rya- (nominal stem)
 ज्यो᳓क् च सू᳓र्य हशे᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॑३ मम॑।  
-ज्योक्च॒ सूर्यं॑ दृ॒शे ॥
+आ᳓पः पृणीत᳓ भेषजं᳓ व᳓रूथं तन्वे᳙३ म᳓म ।  
+ज्यो᳓क् च सू᳓र्यं दृशे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1051,11 +1051,11 @@ Ihr Gewässer, spendet reichlich Arzenei als Schutz für meinen Leib, und das ic
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. O waters, bestow a remedy, protection (*várūtha*) for my body, and  
 long to see the sun.
 
-##### Notes
+**Notes**
 Only RV. has this verse.
 </details>
 
@@ -1106,15 +1106,15 @@ O Wasser, füllet Arzenei, Beschirmung meinem Leibe zu Dass lang' ich noch die S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/006_apAM_bheShajam/04_shaM_na.md">
-<details open><summary><h3>०४ शं न ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शं न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Weal for us the waters of the plains, and weal be those of the  
 marshes, weal for us the waters won by digging, and weal what are  
 brought in a vessel; propitious to us be those of the rain.
 
-##### Notes
+###### Notes
 Pādas **a—d** are nearly repeated in xix. 2. 2.  
   
     
@@ -1129,11 +1129,11 @@ the verses exceed by 9 the assumed norm of the chapters, which is 20.
 The Waters bless us, all that rise in desert lands or marshy pools! Bless us the Waters dug from earth, bless us the Waters brought in jars, bless us the Waters of the Rains!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं न॒ आपो॑ धन्व॒न्या॑३॒॑ शमु॑ सन्त्वनू॒प्याः॑।  
-शं नः॑ खनि॒त्रिमा॒ आपः॒ शमु॒ याः कु॒म्भ आभृ॑ताः।  
-शि॒वा नः॑ सन्तु॒ वार्षि॑कीः ॥
+शं᳓ न आ᳓पो धन्वन्या᳙३ः श᳓म् उ सन्त्व् अनूप्याः᳙ ।  
+शं᳓ नः खनित्रि᳓मा आ᳓पः श᳓म् उ याः᳓ कुम्भ᳓ आ᳓भृताः ।  
+शिवा᳓ नः सन्तु वा᳓र्षिकीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1148,7 +1148,7 @@ The Waters bless us, all that rise in desert lands or marshy pools! Bless us the
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - धन्वन्याः᳓
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अनूप्याः᳓
 - श᳓म्
@@ -1156,7 +1156,7 @@ The Waters bless us, all that rise in desert lands or marshy pools! Bless us the
 - खनित्रि᳓माः
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - आ᳓-भृताः (गतिरनन्तरः पा॰ ६.२.४९)
 - शिवाः᳓

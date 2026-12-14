@@ -49,15 +49,15 @@ A charm for the destruction of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/01_imaM_badhnAmi.md">
-<details open><summary><h3>०१ इमं बध्नामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इमं बध्नामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I bind for thee this amulet, in order to long life, to brilliancy—the  
 *darbhá*, damager of rivals, burner (*tápana*) of the heart of the  
 hater.
 
-##### Notes
+###### Notes
 Nearly all the mss. accent *dárbham*. Ppp. reads in **b** *varcase*, and  
 in **c** *-jambhanā*.
 </details>
@@ -67,10 +67,10 @@ in **c** *-jambhanā*.
 On thee I bind this Amulet for lengthened life and brilliancy. The rival-quelling Darbha grass that burns the spirit of a foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं ब॑ध्नामि ते म॒णिं दी॑र्घायु॒त्वाय॒ तेज॑से।  
-द॒र्भं स॑पत्न॒दम्भ॑नं द्विष॒तस्तप॑नं हृ॒दः ॥
+इम᳓म् बध्नामि ते मणिं᳓ दीर्घायुत्वा᳓य ते᳓जसे ।  
+दर्भं᳓ सपत्नद᳓म्भनं द्विषत᳓स् त᳓पनं हृदः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -158,15 +158,15 @@ On thee I bind this Amulet for lengthened life and brilliancy. The rival-quellin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/02_dviShatastApayanhRdaH_shatrUNAm.md">
-<details open><summary><h3>०२ द्विषतस्तापयन्हृदः शत्रूणाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ द्विषतस्तापयन्हृदः शत्रूणाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Burner of the heart of the hater, causing to burn the mind of foes,  
 do thou, O *darbhá*, burn together like heat (*gharmá*) against all the  
 evil-hearted.
 
-##### Notes
+###### Notes
 The mss., and hence SPP., read for **a** *dviṣatás tāpáyan hṛdáḥ*, as if  
 *hṛdás* could be an accus. sing.; and the comm. has the same, and  
 glosses *hṣdas* with *hṛdayam*. ⌊By some oversight, SPP. says on p. 384,  
@@ -195,10 +195,10 @@ and 3 **d**, Ppp. combines to suit the meter, *gharme ’va, indrāi ’va*.
 Burning the spirit of the foe, vexing the heart of enemies. Darbha, on every side, like heat, inflame all evil-hearted men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वि॑ष॒तस्ता॒पय॑न्हृ॒दः शत्रू॑णां ता॒पय॒न्मनः॑।  
-दु॒र्हार्दः॒ सर्वां॒स्त्वं द॑र्भ घ॒र्म इ॑वा॒भीन्त्सं॑ता॒पय॑न् ॥
+द्विषत᳓स् ताप᳓यन् हृदः᳓ श᳓त्रूणां ताप᳓यन् म᳓नः ।  
+दुर्हा᳓र्दः स᳓र्वांस् त्वं᳓ दर्भ घर्म᳓ इवाभी᳓न्त् संताप᳓यन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -292,15 +292,15 @@ Burning the spirit of the foe, vexing the heart of enemies. Darbha, on every sid
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/03_gharma_ivAbhitapandarbha.md">
-<details open><summary><h3>०३ घर्म इवाभितपन्दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ घर्म इवाभितपन्दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Burning against \[them\] like heat, O *darbhá*, burning down the  
 haters, O amulet, split thou our rivals to the heart, like Indra  
 breaking apart Vala.
 
-##### Notes
+###### Notes
 The translation implies emendation in **d** to *valám*, as made in our  
 edition; SPP. follows the mss. and comm. in accepting *balám*, in spite  
 of its false accent. Nearly all the mss. read *virujám* (p. *vi॰rujám*),  
@@ -323,10 +323,10 @@ also W's O.D.L.), and completes it secunda manu, giving *sapátnānām*.⌋
 O Darbha, burning round like heat, consuming foes, O Amulet,. Like Indra rending Vala cleave mine adversaries' hearts in twain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घ॒र्म इ॑वाभि॒तप॑न्दर्भ द्विष॒तो नि॒तप॑न्मणे।  
-हृ॒दः स॒पत्ना॑नां भि॒न्द्धीन्द्र॑ इव विरु॒जन् ब॒लम् ॥
+घर्म᳓ इवाभित᳓पन् दर्भ द्विषतो᳓ नित᳓पन् मणे ।  
+हृदः᳓ सप᳓त्नानां भिन्द्धी᳓न्द्र इव विरुजं᳓ बल᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -417,15 +417,15 @@ O Darbha, burning round like heat, consuming foes, O Amulet,. Like Indra rending
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/04_bhinddhi_darbha.md">
-<details open><summary><h3>०४ भिन्द्धि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ भिन्द्धि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Split, O *darbhá*, the heart of our rivals, of our haters, O amulet;  
 make their head fly apart, as the rising \[sun\] does the skin of the  
 earth.
 
-##### Notes
+###### Notes
 The comm. reads and explains *ni pātaya* in **d** (though the ms. gives  
 *vi p-*). The obscure and perhaps corrupt third pāda is thus explained:  
 *udyann ūrdhvaṁ gacchan bhujādipradeśam adhitiṣṭhan tvam bhūmyās tvacam*  
@@ -438,10 +438,10 @@ gṛhādinirmāṇārthaṁ loke*.
 Cleave through. O Darbha, Amulet, my foes', mine adversaries'. heart. Rise thou and batter down their heads like growth that coverethl the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भि॒न्द्धि द॑र्भ स॒पत्ना॑नां॒ हृद॑यं द्विष॒तां म॑णे।  
-उ॒द्यन्त्वच॑मिव॒ भूम्याः॒ शिर॑ ए॒षां वि पा॑तय ॥
+भिन्द्धि᳓ दर्भ सप᳓त्नानां हृ᳓दयः द्विषतां᳓ मणे ।  
+उद्य᳓न् त्व᳓चम् इव भू᳓म्याः शि᳓र एषां᳓ वि᳓ पातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -533,14 +533,14 @@ Cleave through. O Darbha, Amulet, my foes', mine adversaries'. heart. Rise thou 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/05_bhinddhi_darbha.md">
-<details open><summary><h3>०५ भिन्द्धि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ भिन्द्धि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Split, O *darbhá*, my rivals; split those that fight against me;  
 split all my enemies (*durhā́rd*); split my haters, O amulet.
 
-##### Notes
+###### Notes
 In the following fourteen verses, of this hymn and the one that follows  
 it, only the verb in each pāda is changed. In **c**, Ppp. blunderingly  
 reads *chindhi*, anticipating the next verse.
@@ -551,10 +551,10 @@ reads *chindhi*, anticipating the next verse.
 Cleave thou my rivals, Darbha, cleave the men who fain would, fight with me. Cleave all who wish me evil, cleave the men who hate me,. Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भि॒न्द्धि द॑र्भ स॒पत्ना॑न्मे भि॒न्द्धि मे॑ पृतनाय॒तः।  
-भि॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ भि॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+भिन्द्धि᳓ दर्भ सप᳓त्नान् मे भिन्द्धि᳓ मे पृतनायतः᳓ ।  
+भिन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो भिन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -649,13 +649,13 @@ Cleave thou my rivals, Darbha, cleave the men who fain would, fight with me. Cle
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/06_Chinddhi_darbha.md">
-<details open><summary><h3>०६ छिन्द्धि दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ छिन्द्धि दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Sever, O *darbhá*, my rivals; sever those etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -663,10 +663,10 @@ Cleave thou my rivals, Darbha, cleave the men who fain would, fight with me. Cle
 Wound thou, my rivals, Darbha, etc. (as in 5, substituting. 'wound' for cleave.)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छि॒न्द्धि द॑र्भ स॒पत्ना॑न्मे छि॒न्द्धि मे॑ पृतनाय॒तः।  
-छि॒न्द्धि मे॒ सर्वा॑न्दु॒र्हार्दो॑ छि॒न्द्धि मे॑ द्विष॒तो म॑णे ॥
+छिन्द्धि᳓ दर्भ सप᳓त्नान् मे छिन्द्धि᳓ मे पृतनायतः᳓ ।  
+छिन्द्धि᳓ मे स᳓र्वान् दुर्हा᳓र्दो छिन्द्धि᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -761,13 +761,13 @@ Wound thou, my rivals, Darbha, etc. (as in 5, substituting. 'wound' for cleave.)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/07_vRshcha_darbha.md">
-<details open><summary><h3>०७ वृश्च दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ वृश्च दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Hew down (*vraśc*), O *darbhá*, my rivals; hew down those etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -775,10 +775,10 @@ Wound thou, my rivals, Darbha, etc. (as in 5, substituting. 'wound' for cleave.)
 Tear thou my rivals, Darbha, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॒श्च द॑र्भ स॒पत्ना॑न्मे वृ॒श्च मे॑ पृतनाय॒तः।  
-वृ॒श्च मे॒ सर्वा॑न्दु॒र्हार्दो॑ वृ॒श्च मे॑ द्विष॒तो म॑णे ॥
+वृश्च᳓ दर्भ सप᳓त्नान् मे वृश्च᳓ मे पृतनायतः᳓ ।  
+वृश्च᳓ मे स᳓र्वान् दुर्हा᳓र्दो वृश्च᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -844,13 +844,13 @@ Tear thou my rivals, Darbha, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/08_kRnta_darbha.md">
-<details open><summary><h3>०८ कृन्त दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ कृन्त दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Cut, O *darbhá*, my rivals; cut those etc. etc.
 
-##### Notes
+###### Notes
 In verses 6, 8, 9, 10 of this hymn, also in 29. 2 below, a part of the  
 mss. read durhā́rdān instead of *-das* in **c**; and SPP. strangely  
 follows them in 28. 6, 8.
@@ -861,10 +861,10 @@ follows them in 28. 6, 8.
 How thou my rivals, Darbha, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒न्त द॑र्भ स॒पत्ना॑न्मे कृ॒न्त मे॑ पृतनाय॒तः।  
-कृ॒न्त मे॒ सर्वा॑न्दु॒र्हार्दो॑ कृ॒न्त मे॑ द्विष॒तो म॑णे ॥
+कृन्त᳓ दर्भ सप᳓त्नान् मे कृन्त᳓ मे पृतनायतः᳓ ।  
+कृन्त᳓ मे स᳓र्वान् दुर्हा᳓र्दो कृन्त᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -959,13 +959,13 @@ How thou my rivals, Darbha, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/09_piMsha_darbha.md">
-<details open><summary><h3>०९ पिंश दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ पिंश दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Carve (?), O *darbhá*, my rivals; carve those etc. etc.
 
-##### Notes
+###### Notes
 The Pet. Lex. (under root *piṣ*) proposes to emend in this verse *pinśá*  
 to *piṅsá*. As, however, we have root *piṣ* below in 29. 6, there seems  
 to be no sufficient reason for substituting it here. One of SPP's mss.  
@@ -977,10 +977,10 @@ reads here *pīṅṣá* p.m. ⌊*piṅśá* s.m.⌋.
 Carve thou my rivals, Darbha, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पिं॒श द॑र्भ स॒पत्ना॑न्मे पिं॒श मे॑ पृतनाय॒तः।  
-पिं॒श मे॒ सर्वा॑न्दु॒र्हार्दो॑ पिं॒श मे॑ द्विष॒तो म॑णे ॥
+पिंश᳓ दर्भ सप᳓त्नान् मे पिंश᳓ मे पृतनायतः᳓ ।  
+पिंश᳓ मे स᳓र्वान् दुर्हा᳓र्दो पिंश᳓ मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1054,13 +1054,13 @@ Carve thou my rivals, Darbha, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/028_darbhamaNiH/10_vidhya_darbha.md">
-<details open><summary><h3>१० विध्य दर्भ ...{Loading}...</h3></summary>
+<details open><summary><h6>१० विध्य दर्भ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Pierce, O *darbhá*, my rivals; pierce those etc. etc.
 
-##### Notes
+###### Notes
 The mss. vary here between *vídhya* and *vidhyá*. ⌊Ppp. reads *viddhi*.⌋
 </details>
 
@@ -1069,10 +1069,10 @@ The mss. vary here between *vídhya* and *vidhyá*. ⌊Ppp. reads *viddhi*.⌋
 Pierce thou my rivals, Darbha, pierce the men who fain would fight with me. Pierce those who wish me evil, pierce the men who hate me, Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विध्य॑ दर्भ स॒पत्ना॑न्मे॒ विध्य॑ मे पृतनाय॒तः।  
-विध्य॑ मे॒ सर्वा॑न्दु॒र्हार्दो॒ विध्य॑ मे द्विष॒तो म॑णे ॥
+वि᳓ध्य दर्भ सप᳓त्नान् मे वि᳓ध्य मे पृतनायतः᳓ ।  
+वि᳓ध्य मे स᳓र्वान् दुर्हा᳓र्दो वि᳓ध्य मे द्विषतो᳓ मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

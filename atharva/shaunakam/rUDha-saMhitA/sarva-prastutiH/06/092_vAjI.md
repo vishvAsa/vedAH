@@ -34,23 +34,23 @@ Translated: Ludwig, p. 459; Griffith, i. 295; Bloomfield, 145, 507.
 
 ## ०१ वातरंहा भव
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/092_vAjI/01_vAtaraMhA_bhava.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 वा᳓तरंहा भव वाजिन्युज्य᳓मान इ᳓न्द्रस्य याहि प्रसवे᳓ म᳓नोजवाः।  
-युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓ ते त्व᳓ष्टा᳓ पत्सु᳓ जवं᳓ दधातु ॥
+युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓ ते त्व᳓ष्टा पत्सु᳓ जवं᳓ दधातु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/01_vAtaraMhA_bhava.md">
-<details open><summary><h3>०१ वातरंहा भव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वातरंहा भव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Be thou, O steed (*vājín*), of wind-swiftness, being harnessed  
 (*yuj*) go in Indra's impulse, with mind-quickness; let the  
 all-possessing Maruts harness thee; let Tvashṭar put quickness in thy  
 feet.
 
-##### Notes
+###### Notes
 The verse is also VS. ix. 8, where, for **b**, is read *índrasye ’va  
 dákṣiṇaḥ śriyāt ’dhi*. Ppp. puts *bhava* after *vājin* in **a**, and  
 reads *dāivyasya* for *viśvavedasas* in **c**. The comm. gives an  
@@ -64,10 +64,10 @@ takes no note of the *triṣṭubh* pāda **d**.
 Be fleet as wind, Strong Steed, when thou art harnessed; go forth as swift as thought at lndra's sending. Let the possessors of all wealth, the Maruts, yoke thee, and Tvashtar in thy feet lay swiftness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वात॑रंहा भव वाजिन्यु॒ज्यमा॑न॒ इन्द्र॑स्य याहि प्रस॒वे मनो॑जवाः।  
-यु॒ञ्जन्तु॑ त्वा म॒रुतो॑ वि॒श्ववे॑दस॒ आ ते॒ त्वष्टा प॒त्सु ज॒वं द॑धातु ॥
+वा᳓तरँहा भव वाजिन् युज᳓मान इ᳓न्द्रस्य याहि प्रसवे᳓ म᳓नोजवाः ।  
+युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓ ते त्व᳓स्ता पत्सु᳓ जवं᳓ दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -169,15 +169,15 @@ Be fleet as wind, Strong Steed, when thou art harnessed; go forth as swift as th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/092_vAjI/02_javaste_arvannihito.md">
-<details open><summary><h3>०२ जवस्ते अर्वन्निहितो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ जवस्ते अर्वन्निहितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The quickness, O courser, that is put in thee in secret, also that  
 went about committed to the hawk, to the wind—with that strength do  
 thou, O steed, being strong, win the race, rescuing in the conflict.
 
-##### Notes
+###### Notes
 This verse also is found in VS. (ix. 9 a), with considerable variants:  
 at the beginning, *javó yás te vājin;* for **b**, *śyené páritto ácarac  
 ca vā́te;* in **c**, *nas* for *tvám;* for **d**, *vājajíc ca bháva  
@@ -194,10 +194,10 @@ ii. 314, and Baunack, KZ. xxxv. 516.⌋
 That speed, that lies concealed in thee, O Charger, speed granted to the hawk or wind that wandered, Therewith, Strong Steed, saving in shock of battle endowed with might by might win thou the contest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒वस्ते॑ अर्व॒न्निहि॑तो॒ गुहा॒ यः श्ये॒ने वात॑ उ॒त योऽच॑र॒त्परी॑त्तः।  
-तेन॒ त्वं वा॑जि॒न्बल॑वा॒न्बले॑ना॒जिं ज॑य॒ सम॑ने पारयि॒ष्णुः ॥
+जव᳓स् ते अर्वन् नि᳓हितो गु᳓हा यः᳓ श्येने᳓ वा᳓ते उत᳓ यो᳓ ऽचरत् प᳓रीत्तः ।  
+ते᳓न त्वं᳓ वाजिन् ब᳓लवान् ब᳓लेनाजिं᳓ जय स᳓मने परयिष्णुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -269,7 +269,7 @@ That speed, that lies concealed in thee, O Charger, speed granted to the hawk or
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/056/02_tanUShTe_vAjintanvaM1.md">
-<details open><summary><h3>०३ तनूष्टे वाजिन्तन्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तनूष्टे वाजिन्तन्वम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -362,14 +362,14 @@ svám ← svá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-त॒नूष्टे॑ वाजिन्त॒न्वं१॒॑ नय॑न्ती वा॒मम॒स्मभ्यं॒ धातु॒ शर्म॒ तुभ्य॑म् ।  
+त॒नूष्टे॑ वाजिन्त॒न्वं१॒॑ नय॑न्ती वा॒मम॒स्मभ्यं॒ धातु॒ शर्म॒ तुभ्य॑म् ।  
 अह्रु॑तो म॒हो ध॒रुणा॑य दे॒वान्दि॒वी॑व॒ ज्योतिः॒ स्वमा मि॑मीयाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒नूष्टे॑ वाजिन्त॒न्वं१॒॑ नय॑न्ती वा॒मम॒स्मभ्यं॒ धाव॑तु॒ शर्म॒ तुभ्य॑म्।  
-अह्रु॑तो म॒हो ध॒रुणा॑य दे॒वो दि॒वी᳡व॒ ज्योतिः॒ स्वमा मि॑मीयात् ॥
+तनू᳓ष् टे वाजिन् तन्व᳙१ं न᳓यन्ती वाम᳓म् अस्म᳓भ्यं धा᳓वतु श᳓र्म तु᳓भ्यम् ।  
+अ᳓ह्रुतो महो᳓ धरु᳓णाय देवो᳓ दिवी᳓व ज्यो᳓तिः स्व᳓म् आ᳓ मिमीयात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -572,7 +572,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (वाजिन्) हे बलवान् राजन् ! (ते) तेरा (तनूः) शरीर (तन्वम्) हमारे शरीर को (नयन्ती) ले चलता हुआ (अस्मभ्यम्) हमारे लिये और (तुभ्यम्) तेरे लिये (वामम्) सेवनीय धन और (शर्म) सुख (धावतु) शीघ्र पहुँचावे। (अह्रुतः) कुटिलता रहित (देवः) विजय चाहनेवाले आप (धरुणाय) हमारे धारण के लिये (महः) बड़ी (त्वम्) अपनी (ज्योतिः) ज्योति (आ) भले प्रकार (मिमीयात्) निर्माण करें (दिवि इव) जैसे सूर्यमण्डल में [ज्योति] ॥३॥
+पदार्थान्वयभाषाः -  (वाजिन्) हे बलवान् राजन् ! (ते) तेरा (तनूः) शरीर (तन्वम्) हमारे शरीर को (नयन्ती) ले चलता हुआ (अस्मभ्यम्) हमारे लिये और (तुभ्यम्) तेरे लिये (वामम्) सेवनीय धन और (शर्म) सुख (धावतु) शीघ्र पहुँचावे। (अह्रुतः) कुटिलता रहित (देवः) विजय चाहनेवाले आप (धरुणाय) हमारे धारण के लिये (महः) बड़ी (त्वम्) अपनी (ज्योतिः) ज्योति (आ) भले प्रकार (मिमीयात्) निर्माण करें (दिवि इव) जैसे सूर्यमण्डल में [ज्योति] ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -612,12 +612,12 @@ Dein Leib, du sieghafter Renner, der einen Leib führt, möge uns Glück bringen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Let thy body, O steed, conducting a body, run pleasance (*vāmá*) for  
 us, protection for thyself; uninjured, great, a god for maintaining, may  
 he set up his own light in the sky, as it were.
 
-##### Notes
+**Notes**
 This is translated literally according to the AV. text, although  
 comparison with the corresponding RV. verse (x. 56. 2) shows that its  
 readings are in part pure corruptions. So, in **b**, RV. makes ⌊the  

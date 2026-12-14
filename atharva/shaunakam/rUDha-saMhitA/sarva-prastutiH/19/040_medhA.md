@@ -46,15 +46,15 @@ A prayer for pardon of error in sacrifice, and for wisdom, strength, and life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/040_medhA/01_yanme_Chidram.md">
-<details open><summary><h3>०१ यन्मे छिद्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यन्मे छिद्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What that is defective (*chidrá*) of my mind, and what of my voice  
 hath found (? *jagā́ma*) Sarasvatī enraged, let Bṛihaspati, in concord  
 with all the gods, mend (*sam-dhā*) that.
 
-##### Notes
+###### Notes
 The meaning of **b** is extremely doubtful. SPP. reads *sárasvatī*  
 against the large majority of his authorities and all of ours, which  
 have *-tīm*. Our *hárasvantam* was a conjecture, and perhaps not a  
@@ -74,10 +74,10 @@ yac ca me hṛdaḥ: ayaṁ devo bṛhaspatiḥ saṁ tat siñcatu rādhasā*.
 For each defect of mine in voice and spirit I have approached One vehement and ardent. With all the Deities, fully approving, Brihaspati supply the want!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॑ छि॒द्रं मन॑सो॒ यच्च॑ वा॒चः सर॑स्वती मन्यु॒मन्तं॑ ज॒गाम॑।  
-विश्वै॒स्तद्दे॒वैः स॒ह सं॑विदा॒नः सं द॑धातु॒ बृह॒स्पतिः॑ ॥
+य᳓न् मे छिद्रं᳓ म᳓नसो य᳓च् च वाचः᳓ स᳓रस्वती मन्युम᳓न्तं जगा᳓म ।  
+वि᳓श्वैस् त᳓द् देवैः᳓ सह᳓ संविदानः᳓ सं᳓ दधातु बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -179,15 +179,15 @@ For each defect of mine in voice and spirit I have approached One vehement and a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/040_medhA/02_mA_na.md">
-<details open><summary><h3>०२ मा न ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मा न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Do not ye, O waters, devastate (*pra-math*) our wisdom nor our  
 *bráhman;* come ye flowing with easy flow, being invoked; \[be\] I of  
 good wisdom, having splendor.
 
-##### Notes
+###### Notes
 All the mss. accent *ā́pas* in **a**, and SPP. refuses to follow us in  
 the obvious emendation to *āpas*, although the comm. also takes the word  
 as vocative. At the end of **b**, the comm., followed by three of SPP's  
@@ -212,10 +212,10 @@ accent ⌊so as to read⌋ *sumedhā́s*. \*⌊The Anukr. would scan as 6 + 8: 8
 Disturb ye not our intellect, O Waters, nor the power of prayer_ Glide on your way, strength-giving, invocated: may I be vigor- ous and wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा न॑ आपो मे॒धां मा ब्रह्म॒ प्र म॑थिष्टन।  
-सु॑ष्य॒दा यू॒यं स्य॑न्दध्व॒मुप॑हूतो॒ऽहं सु॒मेधा॑ वर्च॒स्वी ॥
+मा᳓ न आपो मेधां᳓ मा᳓ ब्र᳓ह्म प्र᳓ मथिष्टन ।  
+सुष्यदा᳓ यूयं᳓ स्यन्दध्वम् उ᳓पहूतो ऽहं᳓ सुमे᳓धा वर्चस्वी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -281,15 +281,15 @@ Disturb ye not our intellect, O Waters, nor the power of prayer_ Glide on your w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/040_medhA/03_mA_no.md">
-<details open><summary><h3>०३ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Do not ye injure our wisdom, nor our consecration, nor what ardor  
 (*tápas*) is ours; be they propitious to us in order to \[prolonged\]  
 life-time; let them become \[our\] propitious mothers.
 
-##### Notes
+###### Notes
 The mss. have in **b** *hiṅsiṣṭam*, and SPP. does not follow our  
 obviously acceptable emendation to *-ṣṭa*. The comm., too, has *-ṣṭam*,  
 and explains it by calling ⌊into service⌋ that everlasting pair  
@@ -313,10 +313,10 @@ can be read as eight syllables in either form.
 Mar not our consecrating rite, our intellect, or fervent zeal. Gracious to us for lengthened life, propitious let the Mothers be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ मे॒धां मा नो॑ दी॒क्षां मा नो॑ हिंसिष्टं॒ यत्तपः॑।  
-शि॒वा नः॒ शं स॒न्त्वायु॑षे शि॒वा भ॑वन्तु मा॒तरः॑ ॥
+मा᳓ नो मेधां᳓ मा᳓ नो दीक्षां᳓ मा᳓ नो हिंसिष्टं य᳓त् त᳓पः ।  
+शिवा᳓ नः शं᳓ सन्त्व् आ᳓युषे शिवा᳓ भवन्तु मात᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -386,7 +386,7 @@ Mar not our consecrating rite, our intellect, or fervent zeal. Gracious to us fo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/046/06_yA_naH.md">
-<details open><summary><h3>०४ या नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ या नः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अश्विनौ
@@ -454,10 +454,10 @@ tā́m ← sá- ~ tá- (pronoun)
 ताम॒स्मे रा॑साथा॒मिष॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या नः॒ पीप॑रद॒श्विना॒ ज्योति॑ष्मती॒ तम॑स्ति॒रः।  
-ताम॒स्मे रा॑सता॒मिष॑म् ॥
+या᳓ नः पी᳓परद् अश्विना ज्यो᳓तिष्मती त᳓मस् तिरः᳓ ।  
+ता᳓म् अस्मे᳓ रासताम् इ᳓षम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -658,11 +658,11 @@ Das lichtreiche Labsal, das uns über die Finsternis hinwegbringen soll, das gew
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. That food (? *íṣ*) O Aśvins, which, full of light, shall make us  
 pass through the darkness, may ye give (*rā*) to us.
 
-##### Notes
+**Notes**
 The verse corresponds to RV. i. 46. 6, and is translated from the RV.  
 text, the AV. version being utterly corrupt, and offering a very  
 noteworthy measure of what this nineteenth book can do in the way of  

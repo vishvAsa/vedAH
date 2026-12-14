@@ -51,15 +51,15 @@ The same
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/01_A_rabhasvemAmamRtasya.md">
-<details open><summary><h3>०१ आ रभस्वेमाममृतस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ रभस्वेमाममृतस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Take thou hold. on this bundle (?) of immortality; unsevered length  
 of life be thine; I bring back thy life, \[thy\] life-time; go not to  
 the welkin (*rájas*), to darkness; do not perish.
 
-##### Notes
+###### Notes
 SPP. with all his authorities save one (which has *snú-*) reads  
 *śnúṣṭim* in **a**, and this must doubtless be regarded as the true AV.  
 text: compare iii. 17. 2. The comm. glosses it here with *prasnuti* 'a  
@@ -75,10 +75,10 @@ is, indeed, a little startling to find the two names here side by side.
 Seize to thyself this trust of life for ever: thine be longevity which nothing shortens. Thy spirit and thy life again I bring thee: die not, nor vanish into mist and darkness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ र॑भस्वे॒माम॒मृत॑स्य॒ श्नुष्टि॒मच्छि॑द्यमाना ज॒रद॑ष्टिरस्तु ते।  
-असुं॑ त॒ आयुः॒ पुन॒रा भ॑रामि॒ रज॒स्तमो॒ मोप॑ गा॒ मा प्र मे॑ष्ठाः ॥
+आ᳓ रभस्वेमा᳓म् अमृ᳓तस्य श्नु᳓ष्टिम् अ᳓छिद्यमाना जर᳓दष्टिर् अस्तु ते ।  
+अ᳓सुं त आ᳓युः पु᳓नर् आ᳓ भरामि र᳓जस् त᳓मो मो᳓प गा मा᳓ प्र᳓ मेष्ठाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -152,15 +152,15 @@ Seize to thyself this trust of life for ever: thine be longevity which nothing s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/02_jIvatAM_jyotirabhyehyarvA~NA.md">
-<details open><summary><h3>०२ जीवतां ज्योतिरभ्येह्यर्वाङा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ जीवतां ज्योतिरभ्येह्यर्वाङा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Come thou hitherward unto the light of the living; I take thee in  
 order to life for a hundred autumns; loosening down the fetters of  
 death, imprecation, I set for thee further a longer life-time.
 
-##### Notes
+###### Notes
   
   
   
@@ -175,10 +175,10 @@ the order of **c** and **d**, and reads *lokam* for *arvān̄* in **a**.
 Come to the light of living men, come hither: I draw thee to a life of hundred autumns. Loosing the bonds of Death, the curse that holds thee, I give thee age of very long duration.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जीव॑तां॒ ज्योति॑र॒भ्येह्य॒र्वाङा त्वा॑ हरामि श॒तशा॑रदाय।  
-अ॑वमु॒ञ्चन्मृ॑त्युपा॒शानश॑स्तिं॒ द्राघी॑य॒ आयुः॑ प्रत॒रं ते॑ दधामि ॥
+जी᳓वतां ज्यो᳓तिर् अभ्ये᳓ह्य् अर्वा᳓ङ् आ᳓ त्वा हरामि शत᳓शारदाय ।  
+अवमुञ्च᳓न् मृत्युपाशा᳓न् अ᳓शस्तिं द्रा᳓घीय आ᳓युः प्रतरं᳓ ते दधामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -245,15 +245,15 @@ Come to the light of living men, come hither: I draw thee to a life of hundred a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/03_vAtAtte_prANamavidam.md">
-<details open><summary><h3>०३ वातात्ते प्राणमविदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वातात्ते प्राणमविदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. From the wind have I found thy breath, from the sun I thy sight; what  
 is thy mind, that I maintain in thee; be in concord with thy limbs;  
 speak with thy tongue, not babbling.
 
-##### Notes
+###### Notes
 The comm. reads in **d** *viśvān̄gāis* and *ālapan*.
 </details>
 
@@ -262,10 +262,10 @@ The comm. reads in **d** *viśvān̄gāis* and *ālapan*.
 Thy breath have I recovered from the Wind, thy vision from the Sun. Thy mind I stablish and secure within thee: feel in thy members,. use thy tongue, conversing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाता॑त्ते प्रा॒णम॑विदं॒ सूर्या॒च्चक्षु॑र॒हं तव॑।  
-यत्ते॒ मन॒स्त्वयि॒ तद्धा॑रयामि॒ सं वि॒त्स्वाङ्गै॒र्वद॑ जि॒ह्वयाल॑पन् ॥
+वा᳓तात् ते प्रान᳓म् अविदं सू᳓र्याच् च᳓क्षुर् अहं᳓ त᳓व ।  
+य᳓त् ते म᳓नस् त्व᳓यि त᳓द् धारयामि सं᳓ वित्स्वा᳓ङ्गैर् व᳓द जिह्व᳓या᳓लपन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -370,15 +370,15 @@ Thy breath have I recovered from the Wind, thy vision from the Sun. Thy mind I s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/04_prANena_tvA.md">
-<details open><summary><h3>०४ प्राणेन त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्राणेन त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. I blow together upon thee with the breath of bipeds \[and\]  
 quadrupeds as upon \[new-\] born fire; homage, O death, to thy sight,  
 homage to thy breath have I made.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -386,10 +386,10 @@ homage to thy breath have I made.
 I blow upon thee with the breath of bipeds and quadrupeds, as on a fire new-kindled. To thee, O Death, and to thy sight and breath have I paid reverence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेन॑ त्वा द्वि॒पदां॒ चतु॑ष्पदाम॒ग्निमि॑व जा॒तम॒भि सं ध॑मामि।  
-नम॑स्ते मृत्यो॒ चक्षु॑षे॒ नमः॑ प्रा॒णाय॑ तेऽकरम् ॥
+प्राणे᳓न त्वा द्विप᳓दां च᳓तुष्पदाम् अग्नि᳓म् इव जात᳓म् अभि᳓ सं᳓ धमामि ।  
+न᳓मस् ते मृत्यो च᳓क्षुषे न᳓मः प्राणा᳓य ते ऽकरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -418,6 +418,7 @@ I blow upon thee with the breath of bipeds and quadrupeds, as on a fire new-kind
 - धमामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - न᳓मः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- मृत्यो
 - च᳓क्षुषे
 - न᳓मः
 - प्राणा᳓य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
@@ -488,14 +489,14 @@ I blow upon thee with the breath of bipeds and quadrupeds, as on a fire new-kind
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/05_ayaM_jIvatu.md">
-<details open><summary><h3>०५ अयं जीवतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अयं जीवतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let this man live; let him not die; him we send together; I make a  
 remedy for him; death, do not slay the man.
 
-##### Notes
+###### Notes
 The majority of the mss. (including all ours save Bp.O.) leave *mṛtyo*  
 in **d** accentless. ⌊Both editions read *mṛ́tyo*.⌋
 </details>
@@ -505,10 +506,10 @@ in **d** accentless. ⌊Both editions read *mṛ́tyo*.⌋
 Let this man live, let him not die: we raise him, we recover him. I make for him a healing balm. O Death, forbear to slay this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं जी॑वतु॒ मा मृ॑ते॒मं समी॑रयामसि।  
-कृ॒णोम्य॑स्मै भेष॒जं मृत्यो॒ मा पुरु॑षं वधीः ॥
+अयं᳓ जीवतु मा᳓ मृतेमं᳓ स᳓म् ईरयामसि ।  
+कृणो᳓म्य् अस्मै भेषजं᳓ मृ᳓त्यो मा᳓ पु᳓रुषं वधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -573,15 +574,15 @@ Let this man live, let him not die: we raise him, we recover him. I make for him
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/06_jIvalAM_naghAriShAm.md">
-<details open><summary><h3>०६ जीवलां नघारिषाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ जीवलां नघारिषाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The lively, by-no-means-harming, living herb, the preserving,  
 overpowering, powerful, do I call hither, for this man's freedom from  
 harm.
 
-##### Notes
+###### Notes
 ⌊Pādas **a** and **b** are repeated at viii. 7. 6.⌋ The accent of the  
 two participles *jīvantī́m* and *trāyamāṇā́m* seems to mark them as  
 appellatives rather than proper participles. *Naghāriṣá*, like  
@@ -602,10 +603,10 @@ The long *ī* in *óṣadhīm* is expressly taught by Prāt. iii. 6;
 Here for sound health I invocate a living animating plant, Preserving, queller of disease, victorious, full of power and might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॑व॒लां न॑घारि॒षां जी॑व॒न्तीमोष॑धीम॒हम्।  
-त्रा॑यमा॒णां सह॑मानां॒ सह॑स्वतीमि॒ह हु॑वे॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+जीवलां᳓ नघारिषां᳓ जीवन्ती᳓म् ओ᳓षधीम् अह᳓म् ।  
+त्रायमाणां᳓ स᳓हमानां स᳓हस्वतीम् इह᳓ हुवे ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -696,16 +697,16 @@ Here for sound health I invocate a living animating plant, Preserving, queller o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/07_adhi_brUhi.md">
-<details open><summary><h3>०७ अधि ब्रूहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अधि ब्रूहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Bless thou \[him\]; do not take hold; let him loose; even being  
 thine, let him be one of completed years (?) here; O Bhava-and-śarva, be  
 ye gracious; yield protection; driving away difficulty, bestow ye  
 life-time.
 
-##### Notes
+###### Notes
 The obscure *-hāyas* in **b** is translated here as if akin with  
 *hāyana* ⌊cf. vs. 8 **d**⌋; the comm. glosses *sarvahāyas* with  
 *sarvagati;* the Petersburg Lexicons conjecture 'having complete  
@@ -718,10 +719,10 @@ with *sṛjā́*, supplying *prāṇāis*⌋.
 Seize him not, but encourage and release him: here let him stay, though thine, in all his vigour. Bhava and Sarva, pity and protect him: give him full life and drive away misfortunes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधि॑ ब्रूहि॒ मा र॑भथाः सृ॒जेमं तवै॒व सन्त्सर्व॑हाया इ॒हास्तु॑।  
-भवा॑शर्वौ मृ॒डतं॒ शर्म॑ यच्छतमप॒सिध्य॑ दुरि॒तं ध॑त्त॒मायुः॑ ॥
+अ᳓धि ब्रूहि मा᳓ रभथाः सृजे᳓मं᳓ त᳓वैव᳓ स᳓न्त् स᳓र्वहायाः इहा᳓स्तु ।  
+भ᳓वाशर्वौ मृड᳓तं श᳓र्म यछतम् अपसि᳓ध्य दुरितं᳓ धत्तम् आ᳓युः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -793,15 +794,15 @@ Seize him not, but encourage and release him: here let him stay, though thine, i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/08_asmai_mRtyo.md">
-<details open><summary><h3>०८ अस्मै मृत्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अस्मै मृत्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Bless thou this man, O death; pity him; let him go up from here;  
 unharmed, whole-limbed, well-hearing, hundred-yeared by old age, let him  
 attain enjoyment with himself.
 
-##### Notes
+###### Notes
 Ppp. reads *him* for *’yam* in **b**, and combines in **d-e** *-hāyanā  
 ”tm-*. The comm. paraphrases *ātmánā* in **d** with *ananyāpekṣaḥ san*.  
 ⌊Read as 8 + 11: 8 + 8 + 8.⌋
@@ -812,10 +813,10 @@ Ppp. reads *him* for *’yam* in **b**, and combines in **d-e** *-hāyanā
 Comfort him, Death, and pity him: let him arise and pass away, Unharmed, with all his members, hearing well, with old, may he through hundred years win profit with his soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै मृ॑त्यो॒ अधि॑ ब्रूही॒मं द॑य॒स्वोदि॒तो॒३॒॑ऽयमे॑तु।  
-अरि॑ष्टः॒ सर्वा॑ङ्गः सु॒श्रुज्ज॒रसा॑ श॒तहा॑यन आ॒त्मना॒ भुज॑मश्नुताम् ॥
+अस्मै᳓ मृत्यो अ᳓धि ब्रूहीमं᳓ दयस्वो᳓द् इतो᳓ ऽय᳓म् एतु ।  
+अ᳓रिष्टः स᳓र्वाङ्गः सुश्रु᳓ज् जर᳓सा शत᳓हायन आत्म᳓ना भु᳓जम् अश्नुताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -834,6 +835,7 @@ Comfort him, Death, and pity him: let him arise and pass away, Unharmed, with al
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अस्मै᳓
+- मृत्यो
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ब्रूहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इम᳓म्
@@ -915,15 +917,15 @@ Comfort him, Death, and pity him: let him arise and pass away, Unharmed, with al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/09_devAnAM_hetiH.md">
-<details open><summary><h3>०९ देवानां हेतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ देवानां हेतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let the missile of the gods avoid thee; I make thee pass from the  
 welkin (*rájas*); I have made thee pass up out of death; removing afar  
 the flesh-eating Agni, I set for thee an enclosure in order to living.
 
-##### Notes
+###### Notes
   
   
   
@@ -943,10 +945,10 @@ second half of this.⌋
 May the Gods' missile pass thee by. I bring thee safe from the mist: from death have I preserved thee. Far have I banished flesh-consuming Agni: I place a rampart for thy life's protection.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॑ हे॒तिः परि॑ त्वा वृणक्तु पा॒रया॑मि त्वा॒ रज॑स॒ उत्त्वा॑ मृ॒त्योर॑पीपरम्।  
-आ॒राद॒ग्निं क्र॒व्यादं॑ नि॒रूहं॑ जी॒वात॑वे ते परि॒धिं द॑धामि ॥
+देवा᳓नां हेतिः᳓ प᳓रि त्वा वृणक्तु पार᳓यामि त्वा र᳓जस उ᳓त् त्वा मृत्यो᳓र् अपीपरम् ।  
+आरा᳓द् अग्निं᳓ क्रव्या᳓दं निरू᳓हं जीवा᳓तवे ते परिधिं᳓ दधामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1050,15 +1052,15 @@ May the Gods' missile pass thee by. I bring thee safe from the mist: from death 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/10_yatte_niyAnam.md">
-<details open><summary><h3>१० यत्ते नियानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यत्ते नियानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The down-going in the welkin, not to be ventured down upon, which is  
 thine, O death—from that road defending this man, we make *bráhman* a  
 covering (*varman*) for him.
 
-##### Notes
+###### Notes
 The comm. reads in **b** *anavadhṛṣyam;* root *dhṛṣ*+ *ava* is found  
 only in these two derivatives. For *rajasám* ⌊cf. *Gram.* §1209 b⌋ Ppp.  
 has *rajasas;* the comm. simply paraphrases the former by *rajomayam*.  
@@ -1072,10 +1074,10 @@ combines *pathāi ’maṁ* (satisfying the meter).
 Saving him from that misty path of thine which cannot be defined. From that descent of thine, O Death, we make for him a shield of prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ नि॒यानं॑ रज॒सं मृत्यो॑ अनवध॒र्ष्य᳡म्।  
-प॒थ इ॒मं तस्मा॒द्रक्ष॑न्तो॒ ब्रह्मा॑स्मै॒ वर्म॑ कृण्मसि ॥
+य᳓त् ते निया᳓नं रजसं᳓ मृ᳓त्यो अनवधर्ष्य᳙म् ।  
+पथ᳓ इमं᳓ त᳓स्माद् र᳓क्षन्तो ब्र᳓ह्मास्मै व᳓र्म कृण्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1169,15 +1171,15 @@ Saving him from that misty path of thine which cannot be defined. From that desc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/11_kRNomi_te.md">
-<details open><summary><h3>११ कृणोमि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>११ कृणोमि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. I make for thee breath-and-expiration, old age as \[mode of\] death,  
 long life-time, welfare; all the messengers of Yama, sent forth by  
 Vivasvant's son, moving about, I drive away.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *jarāmṛtyum*, and, in **d**, *caratā ”rān* (i.e.  
 *carata ārād?*) *apa*.
 </details>
@@ -1187,10 +1189,10 @@ Ppp. reads in **b** *jarāmṛtyum*, and, in **d**, *caratā ”rān* (i.e.
 I give thee both the acts of breath, health, lengthened life, and death by age. All Yama's messengers who roam around, sent by Vaivasvata, I chase away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒णोमि॑ ते प्राणापा॒नौ ज॒रां मृ॒त्युं दी॒र्घमायुः॑ स्व॒स्ति।  
-वै॑वस्व॒तेन॒ प्रहि॑तान्यमदू॒तांश्च॑र॒तोऽप॑ सेधामि॒ सर्वा॑न् ॥
+कृणो᳓मि ते प्राणापानौ᳓ जरां᳓ मृत्युं᳓ दीर्घ᳓म् आ᳓युः स्वस्ति᳓ ।  
+वैवस्वते᳓न प्र᳓हितान् यमदूतां᳓श् चरतो᳓ ऽप सेधामि स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1288,15 +1290,15 @@ I give thee both the acts of breath, health, lengthened life, and death by age. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/12_ArAdarAtiM_nirRtim.md">
-<details open><summary><h3>१२ आरादरातिं निरृतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ आरादरातिं निरृतिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Afar niggardliness, perdition, away seizure (*grā́hi*), the  
 flesh-eating *piśācás*, every demon that is of evil nature—that we smite  
 away, as it were into darkness.
 
-##### Notes
+###### Notes
 Or 'like darkness.' The comm. reads in **b** *purogrāhim*, and, in  
 **d**, *eva* for *iva*. Ppp. has *tavāi ’va* for *tat tama iva*. 'Afar'  
 and 'away' in **a, b** anticipate as it were the 'we smite away' of  
@@ -1308,10 +1310,10 @@ and 'away' in **a, b** anticipate as it were the 'we smite away' of
 Far off we drive Malignity, Destruction, Pisachas banqueters on flesh, and Grahi. And all the demon kind, the brood of sin, like darkness, we dispel.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रादरा॑तिं॒ निरृ॑तिं प॒रो ग्राहिं॑ क्र॒व्यादः॑ पिशा॒चान्।  
-रक्षो॒ यत्सर्वं॑ दुर्भू॒तं तत्तम॑ इ॒वाप॑ हन्मसि ॥
+आरा᳓द् अ᳓रातिं नि᳓रृतिं परो᳓ ग्रा᳓हिं क्रव्या᳓दः पिशाचा᳓न् ।  
+र᳓क्षो य᳓त् स᳓र्वं दुर्भूतं᳓ त᳓त् त᳓म इवा᳓प हन्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1408,15 +1410,15 @@ Far off we drive Malignity, Destruction, Pisachas banqueters on flesh, and Grahi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/13_agneShTe_prANamamRtAdAyuShmato.md">
-<details open><summary><h3>१३ अग्नेष्टे प्राणममृतादायुष्मतो ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ अग्नेष्टे प्राणममृतादायुष्मतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Thy breath I win from immortal Agni, from long-lived Jātavedas, that  
 thou mayest take no harm, mayest be immortal in alliance \[with him\]:  
 that I make for thee; let that prove successful for thee.
 
-##### Notes
+###### Notes
 A number of the mss. (including our Bp.E.D.) read *ṛ́ṣyās* in **c**. Ppp.  
 has *vanave* for *vanve* in **b**, and *yatrā* at beginning of **c**.
 </details>
@@ -1426,10 +1428,10 @@ has *vanave* for *vanve* in **b**, and *yatrā* at beginning of **c**.
 I win thy life from Agni, from the living everlasting Jatavedas. This I procure for thee, that thou, undying, mayst not suffer harm, that thou mayst be content, that all be well with thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेष्टे॑ प्रा॒णम॒मृता॒दायु॑ष्मतो वन्वे जा॒तवे॑दसः।  
-यथा॒ न रिष्या॑ अ॒मृतः॑ स॒जूरस॒स्तत्ते॑ कृणोमि॒ तदु॑ ते॒ समृ॑ध्यताम् ॥
+अग्ने᳓ष् ट प्रान᳓म् अमृ᳓ताद् आ᳓युष्मतो वन्वे जात᳓वेदसः ।  
+य᳓था न᳓ रि᳓ष्या अमृ᳓तः सजू᳓र् अ᳓सस् त᳓त् ते कृणोमि त᳓द् उ ते स᳓म् ऋध्यताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1464,7 +1466,7 @@ I win thy life from Agni, from the living everlasting Jatavedas. This I procure 
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - कृणोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ऋध्यताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1537,16 +1539,16 @@ I win thy life from Agni, from the living everlasting Jatavedas. This I procure 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/14_shive_te.md">
-<details open><summary><h3>१४ शिवे ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ शिवे ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Let heaven-and-earth be propitious to thee, not distressing,  
 conferring fortune (? *abhiśrī́*); let the sun burn weal unto thee; let  
 the wind blow weal to thy heart; let the heavenly waters, rich in  
 fatness (*páyas*), flow propitious upon thee.
 
-##### Notes
+###### Notes
 Ppp. combines *sūryā ”tapatu* in **c**, reads *kṣaranti* in **e**, and  
 adds further at the end *śivās te santv oṣadhīḥ*. The comm. gives  
 *adhiśriyāu* in **b**, glossing it with *prāptaśrīke śrīprade*.
@@ -1557,11 +1559,11 @@ adds further at the end *śivās te santv oṣadhīḥ*. The comm. gives
 Gracious to thee be Heaven and Earth, bringing no grief, and drawing nigh! Pleasantly shine the Sun for thee, the Wind blow sweetly to thy heart! Let the celestial Waters full of milk flow happily for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वे ते॑ स्तां॒ द्यावा॑पृथि॒वी अ॑संता॒पे अ॑भि॒श्रियौ॑।  
-शं ते॒ सूर्य॒ आ त॑पतु॒ शं वातो॑ वातु ते हृ॒दे।  
-शि॒वा अ॒भि क्ष॑रन्तु॒ त्वापो॑ दि॒व्याः पय॑स्वतीः ॥
+शिवे᳓ ते स्तां द्या᳓वापृथिवी᳓ असंतापे᳓ अभिश्रि᳓यौ ।  
+शं᳓ ते सू᳓र्य आ᳓ तपतु शं᳓ वा᳓तो वातु ते हृदे᳓ ।  
+शिवा᳓ अभि᳓ क्षरन्तु त्वा᳓पो दिव्याः᳓ प᳓यस्वतीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1571,10 +1573,11 @@ Gracious to thee be Heaven and Earth, bringing no grief, and drawing nigh! Pleas
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- शि᳓वे᳓
+- शिवे᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - स्ताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - द्या᳓वापृथिवी᳓
+- असम्-तापे᳓ (समासस्य पा॰ ६.१.२२३)
 - अभि-श्रि᳓यौ
 - श᳓म्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
@@ -1634,15 +1637,15 @@ Gracious to thee be Heaven and Earth, bringing no grief, and drawing nigh! Pleas
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/15_shivAste_santvoShadhaya.md">
-<details open><summary><h3>१५ शिवास्ते सन्त्वोषधय ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ शिवास्ते सन्त्वोषधय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Propitious to thee be the herbs; I have caught thee up from the  
 lower unto the upper earth; there let both the Ādityas, sun and moon,  
 defend thee.
 
-##### Notes
+###### Notes
 Ppp. reads *ā ’hāriṣam* in **b**, and *ati* for *abhi* in **c**, and  
 combines *-masā ubhā* at the end.
 </details>
@@ -1652,10 +1655,10 @@ combines *-masā ubhā* at the end.
 Auspicious be the Plants to thee! I have upraised thee, borne thee from the lower to the upper earth: Let the two Sons of Aditi, the Sun and Moon, protect thee there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वास्ते॑ स॒न्त्वोष॑धय॒ उत्त्वा॑हार्ष॒मध॑रस्या॒ उत्त॑रां पृथि॒वीम॒भि।  
-तत्र॑ त्वादि॒त्यौ र॑क्षतां सूर्याचन्द्र॒मसा॑वु॒भा ॥
+शिवा᳓स् ते सन्त्व् ओ᳓षधय उ᳓त् त्वाहार्षम् अ᳓धरस्या उ᳓त्तरां पृथिवी᳓म् अभि᳓ ।  
+त᳓त्र त्वादित्यौ᳓ रक्षतां सूर्याचन्द्रम᳓साव् उभा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1723,15 +1726,15 @@ Auspicious be the Plants to thee! I have upraised thee, borne thee from the lowe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/16_yatte_vAsaH.md">
-<details open><summary><h3>१६ यत्ते वासः ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यत्ते वासः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. What enveloping (*paridhā́na*) garment thou hast, what inner wrap  
 (*nīví*) thou makest for thyself, that we make propitious unto thy body;  
 be it not harsh to thy touch.
 
-##### Notes
+###### Notes
 SPP. reads, "with all his authorities," *ádrūkṣṇam* in **d**. Our mss.  
 might doubtless all be understood in the same way, but some of them look  
 more like *-ḍū-* or *-dū-;* *-rū-*, which our text unfortunately gives,  
@@ -1746,10 +1749,10 @@ the vs. in the *paśubandha* on draping the sacrificial post.⌋
 Whatever robe to cover thee or zone thou makest for thyself, We make it pleasant to thy frame: may it be soft and smooth to touch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ वासः॑ परि॒धानं॒ यां नी॒विं कृ॑णु॒षे त्वम्।  
-शि॒वं ते॑ त॒न्वि॒३॒॑ तत्कृ॑ण्मः संस्प॒र्शेऽद्रू॑क्ष्णमस्तु ते ॥
+य᳓त् ते वा᳓सः परिधा᳓नं यां᳓ नीविं᳓ कृणुषे᳓ त्व᳓म् ।  
+शिवं᳓ ते तन्वे᳙३ त᳓त् कृण्मः संस्पर्शे᳓ ऽद्रूक्ष्णम् अस्तु ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1848,15 +1851,15 @@ Whatever robe to cover thee or zone thou makest for thyself, We make it pleasant
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/17_yatxureNa_marchayatA.md">
-<details open><summary><h3>१७ यत्क्षुरेण मर्चयता ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ यत्क्षुरेण मर्चयता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. In that with a dangerous (? *marcáyant*) very sharp (*sutejás*)  
 razor thou, a hair-dresser, shearest hair and beard, adorning the face,  
 do not thou steal away our life-time.
 
-##### Notes
+###### Notes
 The translation given implies in **c** the reading *śúmbhan*, which, it  
 can hardly be questioned, is the true one, although it is read by only  
 one ms. (our W.) and by Ppp.; the rest of our mss. all have, and our  
@@ -1884,10 +1887,10 @@ IFA. vi. 184.⌋
 When, with a very keen and cleasing razor, our hair and beards thou shavest as a barber, Smoothing our face steal not our vital forces.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्क्षु॒रेण॑ म॒र्चय॑ता सुते॒जसा॒ वप्ता॒ वप॑सि केशश्म॒श्रु।  
-शुभं॒ मुखं॒ मा न॒ आयुः॒ प्र मो॑षीः ॥
+य᳓त् क्षुरे᳓ण मर्च᳓यता सुतेज᳓सा व᳓प्ता व᳓पसि केशश्मश्रु᳓ ।  
+शु᳓भं मु᳓खं मा᳓ न आ᳓युः प्र᳓ मोषीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1981,14 +1984,14 @@ When, with a very keen and cleasing razor, our hair and beards thou shavest as a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/18_shivau_te.md">
-<details open><summary><h3>१८ शिवौ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ शिवौ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Propitious to thee be rice and barley, free from *balā́sa*, causing  
 no burning (?); these drive off the *yákṣma;* these free from distress.
 
-##### Notes
+###### Notes
 Compare Grohmann in *Ind. Stud.* ix. 399. The comm. does not connect  
 *abalāsāú* with *balā́sa*, but regards it as *a-bala-asa*, and glosses it  
 with *śārīrabalasyā ’kṣeptārāu*. *Adomadhāú* (cf. *adomadám*, vi. 63. 1,  
@@ -2003,10 +2006,10 @@ and note) is very obscure; Ppp. reads instead *adhomadhāu;* the comm.
 Auspicious unto thee be rice and barley, causing no painful sick- ness or consumption, these deliver from calamity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वौ ते॑ स्तां व्रीहिय॒वाव॑बला॒साव॑दोम॒धौ।  
-ए॒तौ यक्ष्मं॒ वि बा॑धेते ए॒तौ मु॑ञ्चतो॒ अंह॑सः ॥
+शिवौ᳓ ते स्तां व्रीहियवा᳓व् अबलासा᳓व् अदोमधौ᳓ ।  
+एतौ᳓ य᳓क्ष्मं वि᳓ बाधेते एतौ᳓ मुञ्चतो अँ᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2025,6 +2028,7 @@ Auspicious unto thee be rice and barley, causing no painful sick- ness or consum
 - एतौ᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
 - य᳓क्ष्मम्
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- बाधेते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एतौ᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
 - मुञ्चतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अं᳓हसः
@@ -2062,22 +2066,22 @@ Auspicious unto thee be rice and barley, causing no painful sick- ness or consum
 
 ## १९ यदश्नासि यत्पिबसि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/002_dIrghAyuHprAptiH/19_yadashnAsi_yatpibasi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓दश्ना᳓सि य᳓त्पिबसि धान्यं᳙ कृष्याः᳓ प᳓यः।  
+य᳓दश्ना᳓सि य᳓त्पि᳓बसि धान्यं᳙ कृष्याः᳓ प᳓यः।  
 य᳓दाद्यं᳙ य᳓दनाद्यं᳓ स᳓र्वं ते अ᳓न्नमविषं᳓ कृणोमि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/19_yadashnAsi_yatpibasi.md">
-<details open><summary><h3>१९ यदश्नासि यत्पिबसि ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ यदश्नासि यत्पिबसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. What thou eatest (*aś*), what thou drinkest, of grain, milk of the  
 plowing—what should be eaten, what should not be eaten—all food I make  
 for thee poisonless.
 
-##### Notes
+###### Notes
 The comm. reads strangely *kṛchrāt* instead of *kṣsyās* in **b**.
 </details>
 
@@ -2086,10 +2090,10 @@ The comm. reads strangely *kṛchrāt* instead of *kṣsyās* in **b**.
 Thy food, thy drink, whate'er they be corn grown by cultivation, milk, Food eatable, uneatable, I make all poisonless for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒श्नासि॒ यत्पि॑बसि धा॒न्यं᳡ कृ॒ष्याः पयः॑।  
-यदा॒द्यं१॒॑ यद॑ना॒द्यं सर्वं॑ ते॒ अन्न॑मवि॒षं कृ॑णोमि ॥
+य᳓द् अश्ना᳓सि य᳓त् पि᳓बसि धान्यं᳙ कृष्याः᳓ प᳓यः ।  
+य᳓द् आद्य᳙१ं य᳓द् अनाद्यं᳓ स᳓र्वं ते अ᳓न्नम् अविषं᳓ कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2186,14 +2190,14 @@ Thy food, thy drink, whate'er they be corn grown by cultivation, milk, Food eata
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/20_ahne_cha.md">
-<details open><summary><h3>२० अह्ने च ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अह्ने च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Both to day and to night, to them both we commit thee. Defend ye  
 this man for me from the *arā́yas* that seek to devour \[him\].
 
-##### Notes
+###### Notes
 Some of SPP's authorities, also the comm. and Ppp., read *dadhmasi* at  
 end of **b**. Ppp. further has *rāyebhyas* at beginning of **c**, and  
 *nas* (for *me*) in **d**. The comm. explains *arāyebhyas* as =  
@@ -2205,10 +2209,10 @@ end of **b**. Ppp. further has *rāyebhyas* at beginning of **c**, and
 We give thee over as a charge to Day and Night, in trust to both. Keep him for me from stingy fiends, from those who fain would feed on him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अह्ने॑ च त्वा॒ रात्र॑ये चो॒भाभ्यां॒ परि॑ दद्मसि।  
-अ॒राये॑भ्यो जिघ॒त्सुभ्य॑ इ॒मं मे॒ परि॑ रक्षत ॥
+अ᳓ह्ने च त्वा रा᳓त्रये चोभा᳓भ्यां प᳓रि दद्मसि ।  
+अरा᳓येभ्यो जिघत्सु᳓भ्य इमं᳓ मे प᳓रि रक्षत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2301,15 +2305,15 @@ We give thee over as a charge to Day and Night, in trust to both. Keep him for m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/21_shataM_te-yutam.md">
-<details open><summary><h3>२१ शतं तेऽयुतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ शतं तेऽयुतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. A hundred, a myriad years, two periods (*yugá*), three, four, we  
 make for thee; let Indra-and-Agni, let all the gods, approve thee, not  
 showing enmity.
 
-##### Notes
+###### Notes
 The second half-verse is i. 35. 4 **c, d**. The 'periods' here are not  
 at all likely to be those of the later chronology, though the comm.  
 naturally thinks them so. ⌊Alternatively, he makes *yugé* =  
@@ -2323,10 +2327,10 @@ under i. 35. 4. ⌊We had a "*sataḥpan̄kti*" at vi. 20. 3.⌋
 A hundred, yea, ten thousand years we give thee, ages two, three, four. May Indra, Agni, all the Gods, with willing favour look on thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं ते॒ऽयुतं॑ हाय॒नान्द्वे यु॒गे त्रीणि॑ च॒त्वारि॑ कृण्मः।  
-इ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्तेऽनु॑ मन्यन्ता॒महृ॑णीयमानाः ॥
+शतं᳓ ते ऽयु᳓तं हायना᳓न् द्वे᳓ युगे᳓ त्री᳓णि चत्वा᳓रि कृण्मः ।  
+इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स् ते᳓ ऽनु मन्यन्ताम् अ᳓हृणीयमानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2422,14 +2426,14 @@ A hundred, yea, ten thousand years we give thee, ages two, three, four. May Indr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/22_sharade_tvA.md">
-<details open><summary><h3>२२ शरदे त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ शरदे त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Unto autumn, unto winter, unto spring, unto summer, we commit thee;  
 \[be\] the rains pleasant to thee, in which the herbs grow.
 
-##### Notes
+###### Notes
 Ppp. has again *dadhmasi* in **b**.
 </details>
 
@@ -2438,10 +2442,10 @@ Ppp. has again *dadhmasi* in **b**.
 To Autumn we deliver thee, to Winter, Spring and Summer's care. We trust thee with auspicious years wherein the plants and herbs grow up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒रदे॑ त्वा हेम॒न्ताय॑ वस॒न्ताय॑ ग्री॒ष्माय॒ परि॑ दद्मसि।  
-व॒र्षाणि॒ तुभ्यं॑ स्यो॒नानि॒ येषु॒ वर्ध॑न्त॒ ओष॑धीः ॥
+शर᳓दे त्वा हेमन्ता᳓य वसन्ता᳓य ग्रीष्मा᳓य प᳓रि दद्मसि ।  
+वर्षा᳓णि तु᳓भ्यं स्योना᳓नि ये᳓षु व᳓र्धन्त ओ᳓षधीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2532,14 +2536,14 @@ To Autumn we deliver thee, to Winter, Spring and Summer's care. We trust thee wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/23_mRtyurIshe_dvipadAm.md">
-<details open><summary><h3>२३ मृत्युरीशे द्विपदाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ मृत्युरीशे द्विपदाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Death is master of bipeds; death is master of quadrupeds; from that  
 death, lord of kine, I bear thee up; ⌊so⌋ do thou not be afraid.
 
-##### Notes
+###### Notes
 Ppp. reads for **d** *ud dharāmi sa mā mṛta* ⌊intending *mṛthās?*⌋.
 </details>
 
@@ -2548,10 +2552,10 @@ Ppp. reads for **d** *ud dharāmi sa mā mṛta* ⌊intending *mṛthās?*⌋.
 Death is the lord of bipeds, Death is sovran lord of quadrupeds. Away I bear thee from that: Death the ruler: be not thou afraid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्युरी॑शे द्वि॒पदां॑ मृ॒त्युरी॑शे॒ चतु॑ष्पदाम्।  
-तस्मा॒त्त्वां मृ॒त्योर्गोप॑ते॒रुद्भ॑रामि॒ स मा बि॑भेः ॥
+मृत्यु᳓र् ईशे द्विप᳓दां मृत्यु᳓र् ईशे च᳓तुष्पदाम् ।  
+त᳓स्मात् त्वां᳓ मृत्यो᳓र् गो᳓पतेर् उ᳓द् भरामि स᳓ मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2617,14 +2621,14 @@ Death is the lord of bipeds, Death is sovran lord of quadrupeds. Away I bear the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/24_soriShTa_na.md">
-<details open><summary><h3>२४ सोरिष्ट न ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ सोरिष्ट न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Thou, unharmed one, shalt not die; thou shalt not die, be not  
 afraid; \[men\] die not there, nor go to lowest darkness.
 
-##### Notes
+###### Notes
 Ppp. gives in **c** *pra mīyante*—a better reading, as rectifying the  
 meter. ⌊Pāda **b** occurs as vs. 1 **a** of a *khila* to RV. i. 191,  
 with the two clauses inverted.⌋
@@ -2635,10 +2639,10 @@ with the two clauses inverted.⌋
 Thou, still uninjured, shalt not die: be not afraid; thou shalt not die. Here where I am men do not die or go to lowest depths of gloom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡रि॑ष्ट॒ न म॑रिष्यसि॒ न म॑रिष्यसि॒ मा बि॑भेः।  
-न वै तत्र॑ म्रियन्ते॒ नो य॑न्ति अध॒मं तमः॑ ॥
+सो᳓ ऽरिष्ट न᳓ मरिष्यसि न᳓ मरिष्यसि मा᳓ बिभेः ।  
+न᳓ वै᳓ त᳓त्र म्रियन्ते नो᳓ यन्ति अधमं᳓ त᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2705,14 +2709,14 @@ Thou, still uninjured, shalt not die: be not afraid; thou shalt not die. Here wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/25_sarvo_vai.md">
-<details open><summary><h3>२५ सर्वो वै ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ सर्वो वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Every one, verily, lives there—ox, horse, man, beast—where this  
 charm (*bráhman*) is performed, a defense (*paridhí*) unto living.
 
-##### Notes
+###### Notes
 The verse has a correspondent in TA. (vi. 11. 12), but with a different  
 first pāda: TA. makes it *nā vāí tátra prá mīyate* (nearly as our 24  
 **c** in Ppp.).
@@ -2723,10 +2727,10 @@ first pāda: TA. makes it *nā vāí tátra prá mīyate* (nearly as our 24
 Here verily all creatures live, the cow, the horse, the man, the beast, Here where this holy prayer is used, a rampart that protecteth life. Let it preserve thee from thy peers, from incantation, from thy friends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वो॒ वै तत्र॑ जीवति॒ गौरश्वः॒ पुरु॑षः प॒शुः।  
-यत्रे॒दं ब्रह्म॑ क्रि॒यते॑ परि॒धिर्जीव॑नाय॒ कम् ॥
+स᳓र्वो वै᳓ त᳓त्र जीवति गौ᳓र् अ᳓श्वः पु᳓रुषः पशुः᳓ ।  
+य᳓त्रेदं᳓ ब्र᳓ह्म क्रिय᳓ते परिधि᳓र् जी᳓वनाय क᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2792,15 +2796,15 @@ Here verily all creatures live, the cow, the horse, the man, the beast, Here whe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/26_pari_tvA.md">
-<details open><summary><h3>२६ परि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ परि त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Let it protect thee from thy fellows, from witchcraft, from thy  
 kinsmen; be thou undying, immortal, surviving; let not thy life-breaths  
 (*ásu*) leave thy body.
 
-##### Notes
+###### Notes
 Ppp. reads *sugantubhyas* at end of **b**.
 </details>
 
@@ -2809,10 +2813,10 @@ Ppp. reads *sugantubhyas* at end of **b**.
 Live very long, be healthy, be immortal: let not the vital breath forsake thy body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वा पातु समा॒नेभ्यो॑ऽभिचा॒रात्सब॑न्धुभ्यः।  
-अम॑म्रिर्भवा॒मृतो॑ऽतिजी॒वो मा ते॑ हासिषु॒रस॑वः॒ शरी॑रम् ॥
+प᳓रि त्वा पातु समाने᳓भ्यो ऽभिचारा᳓त् स᳓बन्धुभ्यः ।  
+अ᳓मम्रिर् भवामृ᳓तो ऽतिजीवो᳓ मा᳓ ते हासिषुर् अ᳓सवः श᳓रीरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2878,15 +2882,15 @@ Live very long, be healthy, be immortal: let not the vital breath forsake thy bo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/27_ye_mRtyava.md">
-<details open><summary><h3>२७ ये मृत्यव ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ ये मृत्यव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. The deaths that are a hundred and one, the perditions (*nāṣṭrā́*)  
 that are to be over-passed—from that let the gods free thee, from Agni  
 Vāiśvānara.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *nāṣṭrātta* (*-tu?*) *jīvyāḥ*. ⌊See note to iii. 11.  
 5 for "101 deaths."⌋
 </details>
@@ -2896,10 +2900,10 @@ Ppp. reads in **b** *nāṣṭrātta* (*-tu?*) *jīvyāḥ*. ⌊See note to iii.
 One and a hundred modes of death, dangers that may be over- come, May Gods deliver thee from this when Agni, dear to all men, bids.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये मृ॒त्यव॒ एक॑शतं॒ या ना॒ष्ट्रा अ॑तिता॒र्याः᳡।  
-मु॒ञ्चन्तु॒ तस्मा॒त्त्वां दे॒वा अ॒ग्नेर्वै॑श्वान॒रादधि॑ ॥
+ये᳓ मृत्य᳓व ए᳓कशतं या᳓ नाष्ट्रा᳓ अतितार्याः᳙ ।  
+मुञ्च᳓न्तु त᳓स्मात् त्वां᳓ देवा᳓ अग्ने᳓र् वैश्वानरा᳓द् अ᳓धि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2990,15 +2994,15 @@ One and a hundred modes of death, dangers that may be over- come, May Gods deliv
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/002_dIrghAyuHprAptiH/28_agneH_sharIramasi.md">
-<details open><summary><h3>२८ अग्नेः शरीरमसि ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ अग्नेः शरीरमसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Agni's body art thou, successful (*pārayiṣṇú*); demon-slayer art  
 thou, rival-slayer, likewise expeller of disease, a remedy *pūtúdru* by  
 name.
 
-##### Notes
+###### Notes
 *Pūtúdru* is (OB.) *Acacia catechu* or *Pittus deodora;* the comm. reads  
 *pūtadru* and does not attempt ⌊on p. 587⌋ to identify it.\* The mss.  
 vary between *-ṇú* and *-ṇús* at end of **a**; our edition reads *-ṇús*  
@@ -3019,10 +3023,10 @@ Anukr. (cf. end of h. 1) says *ādyasahitam*.⌋
 Body of Agni prompt to save, slayer of fiends and foes art thou, Yea, banisher of malady, the healing balm called Putudru.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेः शरी॑रमसि पारयि॒ष्णु र॑क्षो॒हासि॑ सपत्न॒हा।  
-अथो॑ अमीव॒चात॑नः पू॒तुद्रु॒र्नाम॑ भेष॒जम् ॥
+अग्नेः᳓ श᳓रीरम् असि पारयिष्णु᳓ रक्षोहा᳓सि सपत्नहा᳓ ।  
+अ᳓थो अमीवचा᳓तनः पूतु᳓द्रुर् ना᳓म भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

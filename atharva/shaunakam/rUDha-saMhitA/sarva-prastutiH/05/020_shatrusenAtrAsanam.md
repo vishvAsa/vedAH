@@ -46,16 +46,16 @@ A hymn to the War-drum to secure victory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/01_uchchairghoSho_dundubhiH.md">
-<details open><summary><h3>०१ उच्चैर्घोषो दुन्दुभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उच्चैर्घोषो दुन्दुभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The loud-noised drum, warrior-like, of forest-tree, brought together  
 (*sámbhṛta*) with the ruddy \[kine\], whetting the voice, dominating our  
 rivals; thunder thou loudly against \[them\] like a lion, about to  
 conquer.
 
-##### Notes
+###### Notes
   
   
   
@@ -78,10 +78,10 @@ dveṣaṁn* (= *hreṣann?*) *abhi taṅstanayati*.
 Formed out of wood, compact with straps of leather, loud is the: War-drum as he plays the hero. Whetting thy voice and vanquishing opponents, roar at them like a lion fain to conquer!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒च्चैर्घो॑षो दुन्दु॒भिः स॑त्वना॒यन्वा॑नस्प॒त्यः संभृ॑त उ॒स्रिया॑भिः।  
-वाचं॑ क्षुणुवा॒नो द॒मय॑न्त्स॒पत्ना॑न्त्सिं॒ह इ॑व जे॒ष्यन्न॒भि तं॑स्तनीहि ॥
+उच्चै᳓र्घोषो दुन्दुभिः᳓ सत्वनाय᳓न् वानस्पत्यः᳓ सं᳓भृत उसृइ᳓याभिः ।  
+वा᳓चं क्षुणुवानो᳓ दम᳓यन्त् सप᳓त्नान्त् सिंह᳓ इव जेष्य᳓न्न् अभि᳓ तंस्तनीहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,16 +177,16 @@ Formed out of wood, compact with straps of leather, loud is the: War-drum as he 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/02_siMha_ivAstAnIddruvayo.md">
-<details open><summary><h3>०२ सिंह इवास्तानीद्द्रुवयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सिंह इवास्तानीद्द्रुवयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Like a lion hath thundered the wooden one, stretched (*vi-bandh*),  
 like a bull roaring at a longing cow; virile (*vṛ́ṣan*) \[art\] thou,  
 impotent thy rivals; Indra-like \[is\] thy vehemence (*śúṣma*),  
 overpowering hostile plotters.
 
-##### Notes
+###### Notes
 The translation implies emendation to *vāśitā́m* in **b**, as made in our  
 edition; the mss. *vāsitā́m*. All the *saṁhitā*-mss. (after their usual  
 custom: see my *Skt. Gr.* §232) abbreviate in **a** to *-nīdruv-*, and  
@@ -204,10 +204,10 @@ in both **a** and **b**.
 The fastened frame hath roared as 'twere a lion, like a bull bel- lowing to meet the heifer. Thou art a bull, thine enemies are weaklings: thine is the foe- subduing strength of Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒ह इ॑वास्तानीद्द्रु॒वयो॒ विब॑द्धोऽभि॒क्रन्द॑न्नृष॒भो वा॑सि॒तामि॑व।  
-वृषा॒ त्वं वध्र॑यस्ते स॒पत्ना॑ ऐ॒न्द्रस्ते॒ शुष्मो॑ अभिमातिषा॒हः ॥
+सिंह᳓ इवास्तानीद् द्रुव᳓यो वि᳓बद्धो ऽभिक्र᳓न्दन्न् ऋषभो᳓ वासिता᳓म् इव ।  
+वृ᳓षा त्वं᳓ व᳓ध्रयस् ते सप᳓त्ना ऐन्द्र᳓स् ते शु᳓ष्मो अभिमातिषाहः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -307,16 +307,16 @@ The fastened frame hath roared as 'twere a lion, like a bull bel- lowing to meet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/03_vRSheva_yUthe.md">
-<details open><summary><h3>०३ वृषेव यूथे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वृषेव यूथे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Found (*vidāná*) suddenly (*sáhasā*) like a bull in a herd, do thou,  
 seeking kine, bellow (*ru*) at \[them\], winning booty; pierce thou with  
 pain the heart of our adversaries; let our foes, leaving their villages,  
 go urged forth (*pra-cyu*).
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *yūthaṁ saha sa-*, and in **c** *viddhi*. The Anukr.  
 notes no irregularity in the verse, although **d** is clearly  
 *jagatī*-pada, and to resolve *vidhia* in **c** is contrary to all  
@@ -328,10 +328,10 @@ analogy.
 Like a bull marked by strength among the cattle, roar seeking kine and gathering up the booty. Pierce through our adversaries' heart with sorrow, and let our routed foes desert their hamlets.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषे॑व यू॒थे सह॑सा विदा॒नो ग॒व्यन्न॒भि रु॑व संधनाजित्।  
-शु॒चा वि॑ध्य॒ हृद॑यं॒ परे॑षां हि॒त्वा ग्रामा॒न्प्रच्यु॑ता यन्तु॒ शत्र॑वः ॥
+वृ᳓षेव यूथे᳓ स᳓हसा विदानो᳓ गव्य᳓न्न् अभि᳓ रुव संधनाजित् ।  
+शुचा᳓ विध्य हृ᳓दयं प᳓रेषां हित्वा᳓ ग्रा᳓मान् प्र᳓च्युता यन्तु श᳓त्रवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -431,16 +431,16 @@ Like a bull marked by strength among the cattle, roar seeking kine and gathering
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/04_sanjayanpRtanA_UrdhvamAyurgRhyA.md">
-<details open><summary><h3>०४ सञ्जयन्पृतना ऊर्ध्वमायुर्गृह्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सञ्जयन्पृतना ऊर्ध्वमायुर्गृह्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Wholly conquering the fighters, shrill-crying, do thou, seizing those  
 that are to be seized, look abroad on many sides; respond (? *ā-gur*), O  
 drum, devout, to the voice of the gods; bring the possession of our  
 foes.
 
-##### Notes
+###### Notes
 *Vedhā́s* is as superfluous to the sense in **c** as it is redundant in  
 meter. The Anukr. takes no notice of the irregularity, nor of the  
 deficiency in **a** (*ūrdhua-* being very harsh, and not found in RV.).  
@@ -454,10 +454,10 @@ apparently the thunder.
 Victorious in the battle, loudly roaring, seizing what may be seized, look all around thee. Utter, O Drum, thy heavenly voice with triumph. Bring, as a priest, our enemies' possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒जय॒न्पृत॑ना ऊ॒र्ध्वमा॑यु॒र्गृह्या॑ गृह्णा॒नो ब॑हु॒धा वि च॑क्ष्व।  
-दैवीं॒ वाचं॑ दुन्दुभ॒ आ गु॑रस्व वे॒धाः शत्रू॑णा॒मुप॑ भरस्व॒ वेदः॑ ॥
+संज᳓यन् पृ᳓तना ऊर्ध्व᳓मायुर् गृ᳓ह्या गृह्णानो᳓ बहुधा᳓ वि᳓ चक्ष्व ।  
+दै᳓वीं वा᳓चं दुन्दुभ आ᳓ गुरस्व वेधाः᳓ श᳓त्रूणाम् उ᳓प भरस्व वे᳓दः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -558,15 +558,15 @@ Victorious in the battle, loudly roaring, seizing what may be seized, look all a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/05_dundubhervAchaM_prayatAm.md">
-<details open><summary><h3>०५ दुन्दुभेर्वाचं प्रयताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ दुन्दुभेर्वाचं प्रयताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Hearing the uttered (*pra-yam*) voice of the drum speaking, let the  
 woman, suppliant, noise-wakened, run to her son, seizing his hand—our  
 enemy, frightened in the conflict of deadly weapons.
 
-##### Notes
+###### Notes
 One might conjecture in **a** *prayatā́m* 'of \[us\] advancing.' This  
 verse and 6 and 9 are really the only regular *triṣṭubhs* of the hymn.
 </details>
@@ -576,10 +576,10 @@ verse and 6 and 9 are really the only regular *triṣṭubhs* of the hymn.
 Hearing the Drum's far-reaching voice resounding, let the foe's dame, waked by the roar, afflicted, Grasping her son, run forward in her terror amid the conflict of the deadly weapons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॑न्दु॒भेर्वाचं॒ प्रय॑तां॒ वद॑न्तीमाशृण्व॒ती ना॑थि॒ता घोष॑बुद्धा।  
-नारी॑ पु॒त्रं धा॑वतु हस्त॒गृह्या॑मि॒त्री भी॒ता स॑म॒रे व॒धाना॑म् ॥
+दुन्दुभे᳓र् वा᳓चं प्र᳓यतां व᳓दन्तीम् आशृण्वती᳓ नाथिता᳓ घो᳓षबुद्धा ।  
+ना᳓री पुत्रं᳓ धावतु हस्तगृ᳓ह्यामित्री᳓ भीता᳓ समरे᳓ वधा᳓नाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -675,16 +675,16 @@ Hearing the Drum's far-reaching voice resounding, let the foe's dame, waked by t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/06_pUrvo_dundubhe.md">
-<details open><summary><h3>०६ पूर्वो दुन्दुभे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ पूर्वो दुन्दुभे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Mayest thou first (*pū́rva*), O drum, speak forth thy voice; on the  
 back of earth speak thou, shining (*ruc*); opening wide the jaws  
 (*jabh*) on the army of our enemies, speak thou clearly, O drum,  
 pleasantly (*sūnṛ́tāvat*).
 
-##### Notes
+###### Notes
   
   
   
@@ -701,10 +701,10 @@ exchange places with 8 **c, d**.
 Thou, first of all, O Drum, thy voice shalt utter: over the ridge of earth speak forth exultant. Crunching with might the army of the foemen, declare thy message pleasantly and clearly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूर्वो॑ दुन्दुभे॒ प्र व॑दासि॒ वाचं॒ भूम्याः॑ पृ॒ष्ठे व॑द॒ रोच॑मानः।  
-अ॑मित्रसे॒नाम॑भि॒जञ्ज॑भानो द्यु॒मद्व॑द दुन्दुभे सू॒नृता॑वत् ॥
+पू᳓र्वो दुन्दुभे प्र᳓ वदासि वा᳓चं भू᳓म्याः पृष्ठे᳓ वद रो᳓चमानः ।  
+अमित्रसेना᳓म् अभिज᳓ञ्जभानो द्युम᳓द् वद दुन्दुभे सूनृ᳓तावत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -770,16 +770,16 @@ Thou, first of all, O Drum, thy voice shalt utter: over the ridge of earth speak
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/07_antareme_nabhasI.md">
-<details open><summary><h3>०७ अन्तरेमे नभसी ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अन्तरेमे नभसी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let there be noise between these two firmaments (*nábhas*); severally  
 let thy sounds (*dhvaní*) go swiftly; roar at \[them\], thunder,  
 truculent (?), resounding (*ślokakṛ́t*) unto the victory of our friends,  
 a good partizan.
 
-##### Notes
+###### Notes
 *Mitra* in *mitratū́rya* has to be taken as subjective instead of  
 objective genitive. It is only with difficulty (*iantu?*) that **b** can  
 be made metrically complete ⌊unless we read *táva* for *te*⌋. Ppp. reads  
@@ -791,10 +791,10 @@ at the end *śraddhī*. ⌊Bloomfield discusses *utpípāna*, AJP. xii. 441.⌋
 Loud be thy roar between the earth and heaven. Swift let thy sounds go forth in all directions. Neigh at them, thunder, set in opposition, song-maker, good ally that friends may conquer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्त॒रेमे नभ॑सी॒ घोषो॑ अस्तु॒ पृथ॑क्ते ध्व॒नयो॑ यन्तु॒ शीभ॑म्।  
-अ॒भि क्र॑न्द स्त॒नयो॒त्पिपा॑नः श्लोक॒कृन्मि॑त्र॒तूर्या॑य स्व॒र्धी ॥
+अन्तरे᳓मे᳓ न᳓भसी घो᳓षो अस्तु पृ᳓थक् ते ध्वन᳓यो यन्तु शी᳓भम् ।  
+अभि᳓ क्रन्द स्तन᳓योत्पि᳓पानः श्लोककृ᳓न् मित्रतू᳓र्याय स्वर्धी᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -894,15 +894,15 @@ Loud be thy roar between the earth and heaven. Swift let thy sounds go forth in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/08_dhIbhiH_kRtaH.md">
-<details open><summary><h3>०८ धीभिः कृतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ धीभिः कृतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Made by devices (*dhī́*), may it speak forth its voice; excite thou  
 the weapons of the warriors; allied with Indra, call in the warriors; by  
 friends smite mightily down the enemies.
 
-##### Notes
+###### Notes
 'By devices': i.e., apparently, with art. Emendation of *vadāti* to  
 *vadāsi* in **a** is very desirable; Ppp. has the 2d pers. *bharasva*  
 instead; and, as noted above, it substitutes our 6 **c, d** for the  
@@ -914,10 +914,10 @@ second half-verse. There is a syllable lacking in **a**.
 He shall send forth his voice whom art hath fashioned. Make thou the weapons of our warriors bristle. With Indra for ally call out our heroes, and with thy friends scatter and chase the foemen
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धी॒भिः कृ॒तः प्र व॑दाति॒ वाच॒मुद्ध॑र्षय॒ सत्व॑ना॒मायु॑धानि।  
-इन्द्र॑मेदी॒ सत्व॑नो॒ नि ह्व॑यस्व मि॒त्रैर॒मित्राँ॒ अव॑ जङ्घनीहि ॥
+धीभिः᳓ कृतः᳓ प्र᳓ वदाति वा᳓चम् उ᳓द् धर्षय स᳓त्वनाम् आ᳓युधानि ।  
+इ᳓न्द्रमेदी स᳓त्वनो नि᳓ ह्वयस्व मित्रै᳓र् अमि᳓त्राँ अ᳓व जङ्घनीहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -985,16 +985,16 @@ He shall send forth his voice whom art hath fashioned. Make thou the weapons of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/09_sankrandanaH_pravado.md">
-<details open><summary><h3>०९ सङ्क्रन्दनः प्रवदो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ सङ्क्रन्दनः प्रवदो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. A vociferating herald (? *pravadá*), with bold army, making proclaim  
 in many places, sounding through the villages, winning advantage,  
 knowing the ways, do thou distribute (*vi-hṛ*) fame to many in the  
 \[battle\] of two kings.
 
-##### Notes
+###### Notes
 The verse seems to relate to the proclamation of victory and of the  
 desert of those to whom it is due: see Roth, *Festgruss an Böhtlingk*,  
 p. 99. Ppp. reads *prasraveṇo* for *pravadó* in **a**, and *bhaja* for  
@@ -1006,10 +1006,10 @@ p. 99. Ppp. reads *prasraveṇo* for *pravadó* in **a**, and *bhaja* for
 Resonant, roaring, with thy powerful weapons, warning, and heard by troops in many places, Knowing all rules and winning us advantage, deal fame to many where two kings are fighting.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒क्रन्द॑नः प्रव॒दो धृ॒ष्णुषे॑णः प्रवेद॒कृद्ब॑हु॒धा ग्रा॑मघो॒षी।  
-श्रेयो॑ वन्व॒नो व॒युना॑नि वि॒द्वान्की॒र्तिं ब॒हुभ्यो॒ वि ह॑र द्विरा॒जे ॥
+संक्र᳓न्दनः प्रवदो᳓ धृष्णु᳓षेणः प्रवेदकृ᳓द् बहुधा᳓ ग्रामघोषी᳓ ।  
+श्रि᳓यो वन्वनो᳓ वयु᳓नानि विद्वा᳓न् कीर्ति᳓म् बहु᳓भ्यो वि᳓ हर द्विराजे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1104,16 +1104,16 @@ Resonant, roaring, with thy powerful weapons, warning, and heard by troops in ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/10_shreyaHketo_vasujitsahIyAntsangrAmajitsaMshito.md">
-<details open><summary><h3>१० श्रेयःकेतो वसुजित्सहीयान्त्सङ्ग्रामजित्संशितो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० श्रेयःकेतो वसुजित्सहीयान्त्सङ्ग्रामजित्संशितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Aiming at advantage, conquering good things, very powerful,  
 conquering a host, thou art sharpened by *bráhman;* as the  
 pressing-stone on the \[soma-\] stalks in the press, do thou, O drum,  
 dance on \[their\] possession, seeking booty (*gavyán*).
 
-##### Notes
+###### Notes
 The translation implies emendation of *gavyám* (read by all our mss.) in  
 **d** to *gavyán* as made in our edited text; but *gavyám védas* might  
 perhaps mean 'their possession in kine.' Prāt. ii. 62 prescribes  
@@ -1130,10 +1130,10 @@ beginning; in the third we have to read *’va* ⌊or *‘driḥ*⌋.
 Bent on advantage, mightier, gaining treasures, victor in war, the spell hath made thee keener. As, in the press, the stone to stalks of Soma, thus, Drum! go dancing to our foes' possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रेयः॑केतो वसु॒जित्सही॑यान्त्संग्राम॒जित्संशि॑तो॒ ब्रह्म॑णासि।  
-अं॒शूनि॑व॒ ग्रावा॑धि॒षव॑णे॒ अद्रि॑र्ग॒व्यन्दु॑न्दु॒भेऽधि॑ नृत्य॒ वेदः॑ ॥
+श्रे᳓यःकेतो वसुजि᳓त् स᳓हीयान्त् संग्रामजि᳓त् सं᳓शितो ब्र᳓ह्मणासि ।  
+अंशू᳓न् इव ग्रा᳓वाधिष᳓वणे अ᳓द्रिर् गव्य᳓न् दुन्दुभे᳓ऽधि नृत्य वे᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1200,16 +1200,16 @@ Bent on advantage, mightier, gaining treasures, victor in war, the spell hath ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/11_shatrUShANnIShADabhimAtiShAho_gaveShaNaH.md">
-<details open><summary><h3>११ शत्रूषाण्नीषाडभिमातिषाहो गवेषणः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ शत्रूषाण्नीषाडभिमातिषाहो गवेषणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Overpowering foes, overpowering and putting down, overpowering  
 hostile plotters, seeking kine, overpowering, up-shooting, bring forth  
 thy voice as a speaker (*vāgvín*) his discourse (*mántra*); speak up  
 force (? *íṣ*) here in order to the conquering of the host.
 
-##### Notes
+###### Notes
 *Sā́ṁgram-* in our text is a misprint for *sā́ṁgrām-*. Ppp. offers no  
 variants. The words *śatrūṣā́ṭ* and *nīṣā́ṭ* (both unchanged in  
 *pada*-text) fall under Prāt. ii. 82; iii. 1; iv. 70. *Gavéṣaṇa* (p.  
@@ -1222,10 +1222,10 @@ syllable.
 Foe-conqueror, victor, vanquishing opponents, seeker of booty, mastering, destroying. Speak out as a skilled speaker tells his counsel, speak strength to us that we may win the battle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शत्रू॑षाण्नी॒षाड॑भिमातिषा॒हो ग॒वेष॑णः॒ सह॑मान उ॒द्भित्।  
-वा॒ग्वीव॒ मन्त्रं॒ प्र भ॑रस्व॒ वाचं सांग्रा॑मजित्या॒येष॒मुद्व॑दे॒ह ॥
+श᳓त्रूषाण् नीषा᳓द् अभिमातिषाहो᳓ गवे᳓षणः स᳓हमान उद्भि᳓त् ।  
+वाग्वी᳓व म᳓न्त्रं प्र᳓ भरस्व वा᳓चम् सां᳓ग्रामजित्याये᳓षम् उ᳓द् वदेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1320,16 +1320,16 @@ Foe-conqueror, victor, vanquishing opponents, seeker of booty, mastering, destro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/020_shatrusenAtrAsanam/12_achyutachyutsamado_gamiShTho.md">
-<details open><summary><h3>१२ अच्युतच्युत्समदो गमिष्ठो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ अच्युतच्युत्समदो गमिष्ठो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Stirring (*cyu*) the unstirred, going oftenest into contests,  
 conquering scorners, going in front, unsubduable, made safe by Indra,  
 noting counsels (? *vidátha*), burning the hearts of our adversaries, go  
 thou quickly.
 
-##### Notes
+###### Notes
 The abbreviated combination *hṛdyo-* for *hṛddyo-* has led here, as at  
 i. 22. 1, to the *pada*-reading *hṛ॰dyótanaḥ* in **d**. The defective  
 meter of **a** (which is not to be honestly removed by resolving *cy*  
@@ -1344,10 +1344,10 @@ Geldner, ZDMG. lii. 746⌋.
 Shaker of things unshaken, readiest corner to battles; conquer- ing foes, resistless leader, Guarded by Indra, watching our assemblies, go quickly, breaker of their hearts who hate us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑च्युत॒च्युत्स॒मदो॒ गमि॑ष्ठो॒ मृधो॒ जेता॑ पुरए॒तायो॒ध्यः।  
-इन्द्रे॑ण गु॒प्तो वि॒दथा॑ निचिक्यद्धृ॒द्द्योत॑नो द्विष॒तां या॑हि॒ शीभ॑म् ॥
+अच्युतच्यु᳓त् सम᳓दो ग᳓मिष्ठो मृ᳓धो जे᳓ता पुरएता᳓योध्यः᳓ ।  
+इ᳓न्द्रेण गुप्तो᳓ विद᳓था निचिक्यद् धृद्द्यो᳓तनो द्विषतां᳓ याहि शी᳓भम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -50,15 +50,15 @@ Prayer and praise to Bhava, Sarva and Rudra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/01_bhavAsharvau_mRDatam.md">
-<details open><summary><h3>०१ भवाशर्वौ मृडतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भवाशर्वौ मृडतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Bhava-and-śarva, be gracious; do not go against \[us\]; ye lords of  
 beings, lords of cattle, homage to you! \[the arrow\] that is fitted,  
 that is drawn, do not let fly; do not harm our bipeds nor quadrupeds.
 
-##### Notes
+###### Notes
 The comm. first explains *mā́* in **a** as if it were *mā*, object of  
 *abhí yātam*, and then, alternatively, in its proper sense. ⌊For  
 *ā́yata*, see note to vi. 65. 1.⌋
@@ -69,10 +69,10 @@ The comm. first explains *mā́* in **a** as if it were *mā*, object of
 Bhava and Sarva, spare us, be not hostile. Homage to you, twin Lords of beasts and spirits! Shoot not the arrow aimed and drawn against us: forbear to harm our quadrupeds and bipeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भवा॑शर्वौ मृ॒डतं॒ माभि या॑तं॒ भूत॑पती॒ पशु॑पती॒ नमो॑ वाम्।  
-प्रति॑हिता॒माय॑तां॒ मा वि स्रा॑ष्टं॒ मा नो॑ हिंसिष्टं द्वि॒पदो॒ मा चतु॑ष्पदः ॥
+भ᳓वाशर्वौ मृड᳓तं मा᳓भि᳓ यातं भू᳓तपती प᳓शुपती न᳓मो वाम् ।  
+प्र᳓तिहिताम् आ᳓यतां मा᳓ वि᳓ स्राष्टम् मा᳓ नो हिंसिष्टं द्विप᳓दो मा᳓ च᳓तुष्पदः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,16 +177,16 @@ Bhava and Sarva, spare us, be not hostile. Homage to you, twin Lords of beasts a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/02_shune_kroShTre.md">
-<details open><summary><h3>०२ शुने क्रोष्ट्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शुने क्रोष्ट्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Make ye not bodies for the dog, the jackal, for the buzzards (?  
 *alíklava*), the vultures, and them that are black \[and\] greedy  
 (*aviṣyú*); let thy flies, lord of cattle, let thy birds not find  
 themselves at food.
 
-##### Notes
+###### Notes
 'Bodies' (*śarīra*) must be taken here in the sense of 'dead bodies.'  
 The accent of *kártam* is, though rather strange, not indefensible, as  
 in the former of two parallel clauses; the comm. reads instead kartum*.*  
@@ -204,10 +204,10 @@ mā viśyantu*.
 Cast not our bodies to the dog or jackal, nor, Lord of Beasts! to carrion-kites or vultures. Let not thy black voracious flies attack them; let not thy birds obtain them for their banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुने॑ क्रो॒ष्ट्रे मा शरी॑राणि॒ कर्त॑म॒लिक्ल॑वेभ्यो॒ गृध्रे॑भ्यो॒ ये च॑ कृ॒ष्णा अ॑वि॒ष्यवः॑।  
-मक्षि॑कास्ते पशुपते॒ वयां॑सि ते विघ॒से मा वि॑दन्त ॥
+शु᳓ने क्रोष्ट्रे᳓ मा᳓ श᳓रीराणि क᳓र्तम् अलि᳓क्लवेभ्यो गृ᳓ध्रेभ्यो ये᳓ च कृष्णा᳓ अविष्य᳓वः ।  
+म᳓क्षिकास् ते पशुपते व᳓यांसि ते विघसे᳓ मा᳓ विदन्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -310,15 +310,15 @@ Cast not our bodies to the dog or jackal, nor, Lord of Beasts! to carrion-kites 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/03_krandAya_te.md">
-<details open><summary><h3>०३ क्रन्दाय ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ क्रन्दाय ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unto thy noise (? *kránda*), \[thy\] breath, and what pangs (?  
 *rópi*) are thine, O Bhava—homage we pay to thee that art thousand-eyed,  
 O Rudra, immortal one.
 
-##### Notes
+###### Notes
   
   
   
@@ -334,10 +334,10 @@ explaining it as used for a dative.
 We offer homage to thy shout, Bhava! thy breath, thy racking pains: Homage, Immortal One! to thee, to Rudra of the thousand eyes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रन्दा॑य ते प्रा॒णाय॒ याश्च॑ ते भव॒ रोप॑यः।  
-नम॑स्ते रुद्र कृण्मः सहस्रा॒क्षाया॑मर्त्य ॥
+क्र᳓न्दाय ते प्राणा᳓य या᳓श् च ते भव रो᳓पयः ।  
+न᳓मस् ते रुद्र कृण्मः सहस्राक्षा᳓यामर्त्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -431,14 +431,14 @@ We offer homage to thy shout, Bhava! thy breath, thy racking pains: Homage, Immo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/04_purastAtte_namaH.md">
-<details open><summary><h3>०४ पुरस्तात्ते नमः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पुरस्तात्ते नमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. We pay thee homage in front, above, also below; forth from the sphere  
 of the sky, homage \[be\] to thine atmosphere.
 
-##### Notes
+###### Notes
 The comm. explains *abhīvargá* as = *avakāśātmaka ākāśaḥ*. The verse is  
 mostly wanting in Ppp.
 </details>
@@ -448,10 +448,10 @@ mostly wanting in Ppp.
 We offer reverence to thee from eastward, and from north and south, From all the compass of the sky, to thee and to the firmament.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒रस्ता॑त्ते॒ नमः॑ कृण्म उत्त॒राद॑ध॒रादु॒त।  
-अ॑भीव॒र्गाद्दि॒वस्पर्य॒न्तरि॑क्षाय ते॒ नमः॑ ॥
+पुर᳓स्तात् ते न᳓मः कृण्म उत्तरा᳓द् अधरा᳓द् उत᳓ ।  
+अभीवर्गा᳓द् दिव᳓स् प᳓र्य् अन्त᳓रिक्षाय ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -515,14 +515,14 @@ We offer reverence to thee from eastward, and from north and south, From all the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/05_mukhAya_te.md">
-<details open><summary><h3>०५ मुखाय ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मुखाय ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. To thy face, O lord of cattle; the eyes that thou hast, O Bhava; to  
 \[thy\] skin, form, aspect, to thee standing opposite \[be\] homage.
 
-##### Notes
+###### Notes
 Or 'to thy mouth,' instead of 'face.' The comm. paraphrases  
 *pratīcīnāya* with *pratyagātmarūpiṇe*.
 </details>
@@ -532,10 +532,10 @@ Or 'to thy mouth,' instead of 'face.' The comm. paraphrases
 Homage, O Bhava, Lord of Beasts, unto thy face and all thine eyes, To skin, and hue, and aspect, and to thee when looked at from behind!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मुखा॑य ते पशुपते॒ यानि॒ चक्षूं॑षि ते भव।  
-त्व॒चे रू॒पाय॑ सं॒दृशे॑ प्रती॒चीना॑य ते॒ नमः॑ ॥
+मु᳓खाय ते पशुपते या᳓नि च᳓क्षूंषि ते भव ।  
+त्वचे᳓ रूपा᳓य संदृ᳓शे प्रतीची᳓नाय ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -599,14 +599,14 @@ Homage, O Bhava, Lord of Beasts, unto thy face and all thine eyes, To skin, and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/06_angebhyasta_udarAya.md">
-<details open><summary><h3>०६ अङ्गेभ्यस्त उदराय ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अङ्गेभ्यस्त उदराय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. To thy members, belly, tongue, thy mouth, to thy teeth, smell, \[be\]  
 homage.
 
-##### Notes
+###### Notes
 Ppp. (omitting the first *te*) combines *an̄gebhyo ’darāya* and *jihvāyā  
 ”syāya* ⌊and reads *ca* for *te* at end of **b**⌋.
 </details>
@@ -616,10 +616,10 @@ Ppp. (omitting the first *te*) combines *an̄gebhyo ’darāya* and *jihvāyā
 We offer homage to thy limbs, thy belly, and thy tongue, and mouth we offer homage to thy smell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गे॑भ्यस्त उ॒दरा॑य जि॒ह्वाया॑ आ॒स्या᳡य ते।  
-द॒द्भ्यो ग॒न्धाय॑ ते॒ नमः॑ ॥
+अ᳓ङ्गेभ्यस् त उद᳓राय जिह्वा᳓या आस्या᳙य ते ।  
+दद्भ्यो᳓ गन्धा᳓य ते न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -702,14 +702,14 @@ We offer homage to thy limbs, thy belly, and thy tongue, and mouth we offer homa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/07_astrA_nIlashikhaNDena.md">
-<details open><summary><h3>०७ अस्त्रा नीलशिखण्डेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अस्त्रा नीलशिखण्डेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. With the blue-locked archer, the thousand-eyed, vigorous, with Rudra,  
 the half-smiter (?)—with him may we not come into collision (*sam-ṛ*).
 
-##### Notes
+###### Notes
 *Ardhaka-ghātin*, in **c**, is met with only here, and is of obscure  
 meaning; the comm. says senāyā *ardhaṁ hantuṁ śīlam asya*, i.e. 'able to  
 destroy half an army at once.' No variant is reported from Ppp. ⌊in the  
@@ -725,10 +725,10 @@ now be taken into account; and that has in fact *adhvaga-*: see
 Never may we contend with him, the mighty archer, thousand- eyed. Rudra who wears black tufts of hair, the slaughterer of Ardhaka.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्त्रा॒ नील॑शिखण्डेन सहस्रा॒क्षेण॑ वा॒जिना॑।  
-रु॒द्रेणा॑र्धकघा॒तिना॒ तेन॒ मा सम॑रामहि ॥
+अ᳓स्त्रा नी᳓लशिखण्डेन सहस्राक्षे᳓ण वाजि᳓ना ।  
+रुद्रे᳓णार्धकघाति᳓ना ते᳓न मा᳓ स᳓म् अरामहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -814,14 +814,14 @@ Never may we contend with him, the mighty archer, thousand- eyed. Rudra who wear
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/08_sa_no.md">
-<details open><summary><h3>०८ स नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ स नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let this Bhava avoid us on every side; as fire the waters, let Bhava  
 avoid us; let him not plot against us; homage be to him.
 
-##### Notes
+###### Notes
 Ppp. reads *āpāi ’vā ’gniṣ pari* in **b**, and combines *no abhi* in  
 **c**. The comm. has in **c** the regular form *maṅsta;* but long *ā* in  
 this tense occurs a couple of times in other texts also.
@@ -832,10 +832,10 @@ this tense occurs a couple of times in other texts also.
 May he, may Bhava from all sides avoid us, avoid us even as fire avoids the waters. Let him not threaten us. To him be homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नो॑ भ॒वः परि॑ वृणक्तु वि॒श्वत॒ आप॑ इवा॒ग्निः परि॑ वृणक्तु नो भ॒वः।  
-मा नो॒ऽभि मां॑स्त॒ नमो॑ अस्त्वस्मै ॥
+स᳓ नो भवः᳓ प᳓रि वृणक्तु विश्व᳓त आ᳓प इवाग्निः᳓ प᳓रि वृणक्तु नो भवः᳓ ।  
+मा᳓ नो ऽभि᳓ मांस्त न᳓मो अस्त्व् अस्मै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -939,15 +939,15 @@ May he, may Bhava from all sides avoid us, avoid us even as fire avoids the wate
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/09_chaturnamo_aShTakRtvo.md">
-<details open><summary><h3>०९ चतुर्नमो अष्टकृत्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ चतुर्नमो अष्टकृत्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Four times ⌊*catús*⌋ homage, eight times, to Bhava; ten times, O lord  
 of cattle, be homage to thee; thine are shared out these five creatures  
 (*paśú*)—cows, horses, men, sheep and goats.
 
-##### Notes
+###### Notes
 All the mss. agree in the inconsistent readings *aṣṭakṛ́tvas* and *dáśa  
 kṛ́tvas* (cf. Prāt. iv. 27); SPP. regards the comm. as having  
 *daśakṛtvas* as a compound, but I do not see on what ground. Ppp. reads  
@@ -959,10 +959,10 @@ in **d** *gāvo ‘śvāṣ puruṣāṅd aj-*.
 Four times, eight times be homage paid to Bhava, yea, Lord of Beasts, ten times be reverence paid thee! Thine are these animals, five several classes, oxen, and goats and sheep, and men, and horses
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒तुर्नमो॑ अष्ट॒कृत्वो॑ भ॒वाय॒ दश॒ कृत्वः॑ पशुपते॒ नम॑स्ते।  
-तवे॒मे पञ्च॑ प॒शवो॒ विभ॑क्ता॒ गावो॒ अश्वाः॒ पुरु॑षा अजा॒वयः॑ ॥
+चतु᳓र् न᳓मो अष्टकृ᳓त्वो भवा᳓य द᳓श कृ᳓त्वः पशुपते न᳓मस् ते ।  
+त᳓वेमे᳓ प᳓ञ्च पश᳓वो वि᳓भक्ता गा᳓वो अ᳓श्वाः पु᳓रुषा अजाव᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1064,15 +1064,15 @@ Four times, eight times be homage paid to Bhava, yea, Lord of Beasts, ten times 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/10_tava_chatasraH.md">
-<details open><summary><h3>१० तव चतस्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० तव चतस्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Thine are the four directions, thine the heaven, thine the earth,  
 thine, O formidable one, this wide atmosphere, thine is all this that  
 has life (*ātmán*), that is breathing upon (*ánu*) the earth.
 
-##### Notes
+###### Notes
 Ppp. omits *tava pṛthivī*, thus rectifying the meter; and it has for  
 **d** *yad ejad adhi bhūmyām*.
 </details>
@@ -1082,10 +1082,10 @@ Ppp. omits *tava pṛthivī*, thus rectifying the meter; and it has for
 Thine the four regions, thine are earth and heaven, thine, Mighty One, this firmament between them; Thine everything with soul and breath here on the surface of the land.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तव॒ चत॑स्रः प्र॒दिश॒स्तव॒ द्यौस्तव॑ पृथि॒वी तवे॒दमु॑ग्रो॒र्व१॒॑न्तरि॑क्षम्।  
-तवे॒दं सर्व॑मात्म॒न्वद्यत्प्रा॒णत्पृ॑थि॒वीमनु॑ ॥
+त᳓व च᳓तस्रः प्रदि᳓शस् त᳓व द्यौ᳓स् त᳓व पृथिवी᳓ त᳓वेद᳓म् उग्रोर्व् अ᳙न्त᳓रिक्षम् ।  
+त᳓वेदं᳓ स᳓र्वम् आत्मन्व᳓द् य᳓त् प्राण᳓त् पृथिवी᳓म् अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1155,16 +1155,16 @@ Thine the four regions, thine are earth and heaven, thine, Mighty One, this firm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/11_uruH_kosho.md">
-<details open><summary><h3>११ उरुः कोशो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ उरुः कोशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. This wide vessel, holder of good things, is thine, within which are  
 all these beings; do thou be gracious to us, O lord of cattle; homage to  
 thee; away let the jackals, the portents (*abhibhā́*), the dogs go, away  
 the weepers of evil with disheveled hair.
 
-##### Notes
+###### Notes
 The comm. identifies the vessel (*kośa*) with the *aṇḍakaṭāha*, the  
 shell of the world-egg. He takes *abhibhā́s* as = *abhibhavitāras*, and  
 epithet of *kroṣṭāras*, and *agharudas* as = *aman̄galaṁ yathā bhavati  
@@ -1178,10 +1178,10 @@ víśvā*.⌋
 Thine is this ample wealth-containing storehouse that holds with- in it all these living creatures. Favour us, Lord of Beasts, to thee be homage! Far from us go ill-omens, dogs, and jackals, and wild-haired women with their horrid shrieking!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒रुः कोशो॑ वसु॒धान॒स्तवा॒यं यस्मि॑न्नि॒मा विश्वा॒ भुव॑नान्य॒न्तः।  
-स नो॑ मृड पशुपते॒ नम॑स्ते प॒रः क्रो॒ष्टारो॑ अभि॒भाः श्वानः॑ प॒रो य॑न्त्वघ॒रुदो॑ विके॒श्यः᳡ ॥
+उरुः᳓ को᳓शो वसुधा᳓नस् त᳓वायं᳓ य᳓स्मिन्न् इमा᳓ वि᳓श्वा भु᳓वनान्य् अन्तः᳓ ।  
+स᳓ नो मृड पशुपते न᳓मस् ते परः᳓ क्रोष्टा᳓रो अभिभाः᳓ श्वा᳓नः परो᳓ यन्त्व् अघरु᳓दो विकेश्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1295,15 +1295,15 @@ Thine is this ample wealth-containing storehouse that holds with- in it all thes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/12_dhanurbibharShi_haritam.md">
-<details open><summary><h3>१२ धनुर्बिभर्षि हरितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ धनुर्बिभर्षि हरितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Thou bearest a yellow golden bow, a thousand-slaying,  
 hundred-weaponed, O tufted one; Rudra's arrow goes, a god-missile; to  
 that be homage, in whichever direction from here.
 
-##### Notes
+###### Notes
 SPP. reads in **b** *sahasraghní*, with the majority of his authorities;  
 none of ours have it, but P.M.W. have *-ghnyám*, with two of SPP's mss.,  
 and with the comm. ⌊cf. note to x. 4. 7 and Henry's note⌋; Ppp. gives  
@@ -1315,10 +1315,10 @@ and with the comm. ⌊cf. note to x. 4. 7 and Henry's note⌋; Ppp. gives
 A yellow bow of gold thou wieldest, slaying its hundred, tufted God! smiting its thousand. Weapon of Gods, far flies the shaft of Rudra: wherever it may be, we pay it homage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धनु॑र्बिभर्षि॒ हरि॑तं हिर॒ण्ययं॑ सहस्र॒घ्नि श॒तव॑धं शिखण्डिन्।  
-रु॒द्रस्येषु॑श्चरति देवहे॒तिस्तस्यै॒ नमो॑ यत॒मस्यां॑ दि॒शी॒३॒॑तः ॥
+ध᳓नुर् बिभर्षि ह᳓रितं हिरण्य᳓यं सहस्रघ्नि᳓ शत᳓वधं शिखण्डिन् ।  
+रुद्र᳓स्ये᳓षुश् चरति देवहेति᳓स् त᳓स्यै न᳓मो यतम᳓स्यां दिशी᳓तः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1408,22 +1408,22 @@ A yellow bow of gold thou wieldest, slaying its hundred, tufted God! smiting its
 
 ## १३ योभियातो निलयते
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/002_rudraH/13_yobhiyAto_nilayate.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-योभि᳓यातो निल᳓यते त्वां᳓ रुद्र निचि᳓कीर्षति।  
+यो᳓भि᳓यातो निल᳓यते त्वां᳓ रुद्र निचि᳓कीर्षति।  
 पश्चा᳓दनुप्र᳓युङ्क्षे तं᳓ विद्ध᳓स्य पदनी᳓रिव ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/13_yobhiyAto_nilayate.md">
-<details open><summary><h3>१३ योभियातो निलयते ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ योभियातो निलयते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. He who, attacked (*abhi-yā*), hides himself, \[who\] tries to put  
 thee down, O Rudra, him from behind thou pursuest, like the tracker (?  
 *padanī́*) of one that is pierced.
 
-##### Notes
+###### Notes
 With the last pāda compare x. 1. 26 **b**; the expression is apparently  
 a familiar or proverbial one: ⌊cf. Manu viii. 44, 'as the hunter follows  
 the track (*padaṁ nayati*) of a deer by the drops of blood'; also  
@@ -1436,10 +1436,10 @@ Dhammapada, vss. 179, 180⌋. Ppp. reads *ugra* instead of *rudra* in
 Thou, Rudra, followest close the foe who lies in wait to conquer thee. Even as a hunter who pursues the footsteps of the wounded game.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑भिया॑तो नि॒लय॑ते॒ त्वां रु॑द्र नि॒चिकी॑र्षति।  
-प॒श्चाद॑नु॒प्रयु॑ङ्क्षे॒ तं वि॒द्धस्य॑ पद॒नीरि॑व ॥
+यो᳙ ऽभि᳓यातो निल᳓यते त्वां᳓ रुद्र निचि᳓कीर्षति ।  
+पश्चा᳓द् अनुप्र᳓युङ्क्षे तं᳓ विद्ध᳓स्य पदनी᳓र् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1528,14 +1528,14 @@ Thou, Rudra, followest close the foe who lies in wait to conquer thee. Even as a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/14_bhavArudrau_sayujA.md">
-<details open><summary><h3>१४ भवारुद्रौ सयुजा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ भवारुद्रौ सयुजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Bhava-and-Rudra, allied, in concord, both go about, formidable, unto  
 heroism; to them be homage, in whichever direction from here.
 
-##### Notes
+###### Notes
 Ppp., instead of repeating vs. 12 **d**, reads *tayor bhūmim antarikṣaṁ  
 svar dyāus tābhyāṁ namo bhavamatyāya* ⌊cf. vs. 19 **a**?⌋ *kṛṇva*. The  
 comm. explains *vīryāya* ⌊altematively⌋ by *svavīryaprakaṭanārtham*,  
@@ -1547,10 +1547,10 @@ which is doubtless correct.
 Accordant and allies, Bhava and Rudra, with mighty strength ye go to deeds of valour. Wherever they may be, we pay them homage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑वारु॒द्रौ स॒युजा॑ संविदा॒नावु॒भावु॒ग्रौ च॑रतो वी॒र्या᳡य।  
-ताभ्यां॒ नमो॑ यत॒मस्यां॑ दि॒शी॒३॒॑तः ॥
+भवारुद्रौ᳓ सयु᳓जा संविदाना᳓व् उभा᳓व् उग्रौ᳓ चरतो वीर्या᳙य ।  
+त᳓भ्यां न᳓मो यतम᳓स्याम् दिशी᳓तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1613,14 +1613,14 @@ Accordant and allies, Bhava and Rudra, with mighty strength ye go to deeds of va
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/15_namaste-stvAyate_namo.md">
-<details open><summary><h3>१५ नमस्तेऽस्त्वायते नमो ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ नमस्तेऽस्त्वायते नमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Homage be to thee coming, homage be \[to thee\] going away; homage  
 to thee, O Rudra, standing; to thee sitting also \[be\] homage.
 
-##### Notes
+###### Notes
 SPP's text has in **a** *te ‘stv*, with about half of his authorities.  
 The verse is repeated as 4. 7, below, with *prāṇa* for *rudra* in **c**;  
 Ppp. reads *prāṇa* in both places. The first half-verse is found in AśS.  
@@ -1632,10 +1632,10 @@ i. 12. 34 and Āp. ix. 2. 9, in both with *rudra* for *astu* in **b**.
 Be homage, Rudra, unto thee approaching and departing hence! Homage to thee when standing still, to thee when seated and at rest!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्तेऽस्त्वाय॒ते नमो॑ अस्तु पराय॒ते।  
-नम॑स्ते रुद्र॒ तिष्ठ॑त॒ आसी॑नायो॒त ते॒ नमः॑ ॥
+न᳓मस् ते ऽस्त्व् आयते᳓ न᳓मो अस्तु परायते᳓ ।  
+न᳓मस् ते रुद्र ति᳓ष्ठत आ᳓सीनायोत᳓ ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1701,14 +1701,14 @@ Be homage, Rudra, unto thee approaching and departing hence! Homage to thee when
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/16_namaH_sAyam.md">
-<details open><summary><h3>१६ नमः सायम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ नमः सायम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Homage in the evening, homage in the morning, homage by night,  
 homage by day; to Bhava and to śarva, to both have I paid homage.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1716,10 +1716,10 @@ homage by day; to Bhava and to śarva, to both have I paid homage.
 Homage at evening and at morn, homage at night, homage by day . To Bhava and to Sarva, both, have I paid lowly reverence,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमः॑ सा॒यं नमः॑ प्रा॒तर्नमो॒ रात्र्या॒ नमो॒ दिवा॑।  
-भ॒वाय॑ च श॒र्वाय॑ चो॒भाभ्या॑मकरं॒ नमः॑ ॥
+न᳓मः सायं᳓ न᳓मः प्रात᳓र् न᳓मो रा᳓त्र्या न᳓मो दि᳓वा ।  
+भवा᳓य च शर्वा᳓य चोभा᳓भ्याम् अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1785,15 +1785,15 @@ Homage at evening and at morn, homage at night, homage by day . To Bhava and to 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/17_sahasrAxamatipashyaM_purastAdrudramasyantam.md">
-<details open><summary><h3>१७ सहस्राक्षमतिपश्यं पुरस्ताद्रुद्रमस्यन्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ सहस्राक्षमतिपश्यं पुरस्ताद्रुद्रमस्यन्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. With the thousand-eyed one, seeing across in front, with Rudra,  
 hurling in many places, inspired one, may we not come in collision, as  
 he goes about (*ī́ya-*) with the tongue.
 
-##### Notes
+###### Notes
 The comm. paraphrases *atipaśyám* with *atiśayenā ’tikramya vā paśyati*  
 (the word is omitted in both Pet. Lexx.), and connects *purastāt* either  
 with it or with *asyantam;* *jihváyé ”yamānam* he explains as  
@@ -1807,10 +1807,10 @@ rather absurd; perhaps *jihvayā* (so Ludwig) belongs rather to 'we':
 Let us not outrage with our tongue far-seeing Rudra, thousand- eyed, Inspired with varied lore, who shoots his arrows forward, far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒क्षम॑तिप॒श्यं पु॒रस्ता॑द्रु॒द्रमस्य॑न्तं बहु॒धा वि॑प॒श्चित॑म्।  
-मोपा॑राम जि॒ह्वयेय॑मानम् ॥
+सहस्राक्ष᳓म् अतिपश्यं᳓ पुर᳓स्ताद् रुद्र᳓म् अ᳓स्यन्तं बहुधा᳓ विपश्चि᳓तम् ।  
+मो᳓पाराम जिह्व᳓ये᳓यमानम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1873,15 +1873,15 @@ Let us not outrage with our tongue far-seeing Rudra, thousand- eyed, Inspired wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/18_shyAvAshvaM_kRShNamasitam.md">
-<details open><summary><h3>१८ श्यावाश्वं कृष्णमसितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ श्यावाश्वं कृष्णमसितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. We go forward (*pū́rva*) to meet him of dark horses, black, swarthy,  
 killing, fearful, making to fall the chariot of the hairy one (*keśín*);  
 homage be to him.
 
-##### Notes
+###### Notes
 The comm. understands the connection as here given, making *keśín* the  
 name of an Asura; Ludwig takes *ratham* as object of *pratī ’mas* and  
 the other words as its epithets. ⌊Ppp. reads śyāvāsyaṁ at the beginning,  
@@ -1893,10 +1893,10 @@ and has, in **b**, *bhīmo* and *pārayantam*.⌋
 Foremost we go to meet his car, the chariot of the long-haired God, Drawn by brown horses, dusky, black, o'erthrowing, slaying, terrible. Let reverence be paid to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒वाश्वं॑ कृ॒ष्णमसि॑तं मृ॒णन्तं॑ भी॒मं रथं॑ के॒शिनः॑ पा॒दय॑न्तम्।  
-पूर्वे॒ प्रती॑मो॒ नमो॑ अस्त्वस्मै ॥
+श्यावा᳓श्वं कृष्ण᳓म् अ᳓सितं मृण᳓न्तं भीमं᳓ र᳓थं केशि᳓नः पाद᳓यन्तम् ।  
+पू᳓र्वे प्र᳓तीमो न᳓मो अस्त्व् अस्मै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1992,15 +1992,15 @@ Foremost we go to meet his car, the chariot of the long-haired God, Drawn by bro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/19_mA_no-bhi.md">
-<details open><summary><h3>१९ मा नोऽभि ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ मा नोऽभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Do not let fly at us the club (? *matyà*), the god-missile; be not  
 angry at us, O lord of cattle; homage to thee; elsewhere than \[over\]  
 us shake out the heavenly bough.
 
-##### Notes
+###### Notes
 The bough, namely (so it would seem), from which the portents that fall  
 from the sky appear to be shaken by a hostile divinity. The comm. reads  
 *martyam* instead of *matyam* in **a**. He recognizes that *srās* (i.e.  
@@ -2013,10 +2013,10 @@ devahitam* in **a**.
 Cast not thy club at us, thy heavenly weapon. Lord of Beasts, be not wroth with us. Let reverence be paid to thee. Shake thy celestial branch above some others elsewhere, not o'er us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॒ऽभि स्रा॑ म॒त्यं᳡ देवहे॒तिं मा नः॑ क्रुधः पशुपते॒ नम॑स्ते।  
-अ॒न्यत्रा॒स्मद्दि॒व्यां शाखां॒ वि धू॑नु ॥
+मा᳓ नो ऽभि᳓ स्रा मत्यं᳙ देवहेतिं᳓ मा᳓ नः क्रुधः पशुपते न᳓मस् ते ।  
+अन्य᳓त्रास्म᳓द् दिव्यां᳓ शा᳓खां वि᳓ धूनु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2085,14 +2085,14 @@ Cast not thy club at us, thy heavenly weapon. Lord of Beasts, be not wroth with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/20_mA_no.md">
-<details open><summary><h3>२० मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>२० मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Do not harm us; bless us; avoid us; be not angry; let us not come  
 into collision with thee.
 
-##### Notes
+###### Notes
 Ppp. omits *nas* before *brūhi* in **a**, and has at the end *arāmasi*  
 (as in vs. 7).
 </details>
@@ -2102,10 +2102,10 @@ Ppp. omits *nas* before *brūhi* in **a**, and has at the end *arāmasi*
 Do us no harm, but comfort us: avoid thou us, and be not wroth. Never let us contend with thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ हिंसी॒रधि॑ नो ब्रूहि॒ परि॑ णो वृङ्ग्धि॒ मा क्रु॑धः।  
-मा त्वया॒ सम॑रामहि ॥
+मा᳓ नो हिंसीर् अ᳓धि नो ब्रूहि प᳓रि णो वृङ्ग्धि मा᳓ क्रुधः ।  
+मा᳓ त्व᳓या स᳓म् अरामहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2198,15 +2198,15 @@ Do us no harm, but comfort us: avoid thou us, and be not wroth. Never let us con
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/21_mA_no.md">
-<details open><summary><h3>२१ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. \[Be\] not \[greedy\] for our kine, our men; be not greedy for our  
 goats and sheep; elsewhere, O formidable one, roll forth \[thy  
 missile\]; smite the progeny of the mockers (*píyāru*).
 
-##### Notes
+###### Notes
 The insertion in **c** seems unavoidable; the comm. ⌊in a passage  
 restored by SPP.?⌋ supplies *tava hetim;* Ludwig, *deinen Pfeil.* ⌊Ppp.  
 inserts *‘śveṣu* before *goṣu*.⌋
@@ -2217,10 +2217,10 @@ inserts *‘śveṣu* before *goṣu*.⌋
 Covet not thou our kine or men, covet not thou our goats or sheep. Elsewhither, strong One! turn thine aim: destroy the mockers' family.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॒ गोषु॒ पुरु॑षेषु॒ मा गृ॑धो नो अजा॒विषु॑।  
-अ॒न्यत्रो॑ग्र॒ वि व॑र्तय॒ पिया॑रूणां प्र॒जां ज॑हि ॥
+मा᳓ नो गो᳓षु पु᳓रुषेषु मा᳓ गृधो नो अजावि᳓षु ।  
+अन्य᳓त्रोग्र वि᳓ वर्तय पि᳓यारूणां प्रजां᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2286,14 +2286,14 @@ Covet not thou our kine or men, covet not thou our goats or sheep. Elsewhither, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/22_yasya_takmA.md">
-<details open><summary><h3>२२ यस्य तक्मा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यस्य तक्मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Of whom the *takmán*, the *kā́sikā*, goes as one weapon, like the  
 noise of a stallion horse, to him, leading out in succession, be homage.
 
-##### Notes
+###### Notes
 The verse is very obscure, and the translation mechanical; Ppp. reads,  
 in **a-b**, *eka ’śvasya*, and this reading is followed; the comm.  
 supplies, to *ekam*, *apakāriṇam puruṣam*, and makes it object of *eti*  
@@ -2306,10 +2306,10 @@ the quiver.' ⌊As for *vṛ́ṣaṇas*, cf. JAOS. x. 534, 524.⌋
 Homage to him whose weapon, Cough or Fever, assails one like the neighing of a stallion; to him who draws one forth and then another!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ त॒क्मा कासि॑का हे॒तिरेक॒मश्व॑स्येव॒ वृष॑णः॒ क्रन्द॒ एति॑।  
-अ॑भिपू॒र्वं नि॒र्णय॑ते॒ नमो॑ अस्त्वस्मै ॥
+य᳓स्य तक्मा᳓ का᳓सिका हेति᳓र् ए᳓कम् अ᳓श्वस्येव वृ᳓षणः क्र᳓न्द ए᳓ति ।  
+अभिपूर्वं᳓ निर्ण᳓यते न᳓मो अस्त्व् अस्मै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2397,22 +2397,22 @@ Homage to him whose weapon, Cough or Fever, assails one like the neighing of a s
 
 ## २३ योन्तरिक्षे तिष्ठति
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/002_rudraH/23_yontarixe_tiShThati.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-योन्त᳓रिक्षे ति᳓ष्ठति वि᳓ष्टभितो᳓ऽयज्वनः प्रमृण᳓न्देवपीयू᳓न्।  
+यो᳓न्त᳓रिक्षे ति᳓ष्ठति वि᳓ष्टभितो᳓ऽयज्वनः प्रमृण᳓न्देवपीयू᳓न्।  
 त᳓स्मै न᳓मो दश᳓भिः श᳓क्वरीभिः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/23_yontarixe_tiShThati.md">
-<details open><summary><h3>२३ योन्तरिक्षे तिष्ठति ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ योन्तरिक्षे तिष्ठति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. He who stands propped up in the atmosphere, killing the  
 non-sacrificing, the god-mockers—to him be homage with the ten clever  
 ones (*śákvarī*).
 
-##### Notes
+###### Notes
 The 'ten clever ones' are probably the fingers: cf. v. 28. 11; the comm.  
 glosses the word with *an̄gulibhis*, as = *karmasu śaktābhiḥ*. Ppp.  
 begins *yas tiṣṭhati viśvabhṛto antarikṣe ‘yajvanaṣ pra-*.
@@ -2423,10 +2423,10 @@ begins *yas tiṣṭhati viśvabhṛto antarikṣe ‘yajvanaṣ pra-*.
 Homage be paid him with ten Sakvari verses who stands established in the air's mid-region, slaying non-sacrificing God-despisers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑न्तरि॑क्षे॒ तिष्ठ॑ति॒ विष्ट॑भि॒तोऽय॑ज्वनः प्रमृ॒णन्दे॑वपी॒यून्।  
-तस्मै॒ नमो॑ द॒शभिः॒ शक्व॑रीभिः ॥
+यो᳙ ऽन्त᳓रिक्षे ति᳓ष्ठति वि᳓ष्टभितो᳓ ऽयज्वनः प्रमृण᳓न् देवपीयू᳓न् ।  
+त᳓स्मै न᳓मो दश᳓भिः श᳓क्वरीभिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2488,16 +2488,16 @@ Homage be paid him with ten Sakvari verses who stands established in the air's m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/24_tubhyamAraNyAH_pashavo.md">
-<details open><summary><h3>२४ तुभ्यमारण्याः पशवो ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ तुभ्यमारण्याः पशवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. To thee are assigned the forest animals ⌊paśú⌋, the wild beasts in  
 the woods, the geese (*haṅsá*), eagles, hawks, birds; thine, O lord of  
 cattle, is the monster (? *yakṣá*) within the waters; for thine increase  
 flow the waters of the heaven.
 
-##### Notes
+###### Notes
 Ppp. reads, for **b**, *tubhyaṁ vayāṅsi śakunāṣ patatriṇaḥ*, elides the  
 *a* of *apsu* in **c**, and combines *divyā ”po* in **d**. The comm. has  
 *mṛdhe* at the end, explaining it as = *undanāya*. He takes *yakṣam* as  
@@ -2512,10 +2512,10 @@ of a dissyllable), and **b** is precisely xii. 1. 51 **b**: for
 For thee were forest beasts and sylvan creatures placed in the wood, and small birds, swans, and eagles. Floods, Lord of Beasts! contain thy living beings: to swell thy strength flow the celestial Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॑मार॒ण्याः प॒शवो॑ मृ॒गा वने॑ हि॒ता हं॒साः सु॑प॒र्णाः श॑कु॒ना वयां॑सि।  
-तव॑ य॒क्षं प॑शुपते अ॒प्स्व१॒॑न्तस्तुभ्यं॑ क्षरन्ति दि॒व्या आपो॑ वृ॒धे ॥
+तु᳓भ्यम् आरण्याः᳓ पश᳓वो मृगा᳓ व᳓ने हिता᳓ हंसाः᳓ सुपर्णाः᳓ शकुना᳓ व᳓यांसि ।  
+त᳓व यक्षं᳓ पशुपते अप्स्व् अ᳙न्त᳓स् तु᳓भ्यं क्षरन्ति दिव्या᳓ आ᳓पो वृधे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2586,16 +2586,16 @@ For thee were forest beasts and sylvan creatures placed in the wood, and small b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/25_shiMshumArA_ajagarAH.md">
-<details open><summary><h3>२५ शिंशुमारा अजगराः ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ शिंशुमारा अजगराः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. The dolphins (*śiṅśumā́ra*), boas (*ajagará*), *purīkáyas*, *jashás*,  
 fishes, rajasás, at which thou hurlest: there is no distance for thee  
 nor hindrance for thee, O Bhava; at once thou loolcest over the whole  
 earth; from the eastern thou smitest in the northern ocean.
 
-##### Notes
+###### Notes
 Ppp. begins *siśumārā 'jagarāḥ purīṣayā jagā mat-*. The comm. has  
 *pulīkayās* (like MS.); he takes *rajasā́* (p. *-sā́ḥ*) as if it were the  
 instr. sing, *rájasā;* he passes *jaṣā́s* and *mátsyās* without mention,  
@@ -2619,10 +2619,10 @@ leaves it out.
 Porpoises, serpents, strange aquatic monsters, fishes, and things unclean at which thou shootest. Nothing is far for thee, naught checks thee, Bhava! The whole earth in a moment thou surveyest. From the east sea thou smitest in the northern.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शिं॒शु॒मारा॑ अजग॒राः पु॑री॒कया॑ ज॒षा मत्स्या॑ रज॒सा येभ्यो॒ अस्य॑सि।  
-न ते॑ दू॒रं न प॑रि॒ष्ठास्ति॑ ते भव स॒द्यः सर्वा॒न्परि॑ पश्यसि॒ भूमिं॒ पूर्व॑स्माद्धं॒स्युत्त॑रस्मिन्समु॒द्रे ॥
+शिशुमा᳓रा अजगराः᳓ पुरीक᳓या जषा᳓ म᳓त्स्या रजसा᳓ ये᳓भ्यो अ᳓स्यसि ।  
+न᳓ ते दूरं᳓ न᳓ परिष्ठा᳓स्ति ते भव सद्यः᳓ स᳓र्वान् प᳓रि पश्यसि भू᳓मिं पू᳓र्वस्माद् धंस्य् उ᳓त्तरस्मिन् समुद्रे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2698,15 +2698,15 @@ Porpoises, serpents, strange aquatic monsters, fishes, and things unclean at whi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/26_mA_no.md">
-<details open><summary><h3>२६ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Do not, O Rudra, unite (*sam-sṛj*) us with the *takmán*, not with  
 poison, not with the fire of heaven; elsewhere than \[on\] us make that  
 lightning fall.
 
-##### Notes
+###### Notes
 The comm. again correctly paraphrases *saṁ srāḥ* with *saṁ sṛja*.
 </details>
 
@@ -2715,10 +2715,10 @@ The comm. again correctly paraphrases *saṁ srāḥ* with *saṁ sṛja*.
 O'erwhelm us not with Fever or with poison, nor, Rudra! with the fire that comes from heaven. Elsewhere, and not on us, cast down this lightning.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ रुद्र त॒क्मना॒ मा वि॒षेण॒ मा नः॒ सं स्रा॑ दि॒व्येना॒ग्निना॑।  
-अ॒न्यत्रा॒स्मद्वि॒द्युतं॑ पातयै॒ताम् ॥
+मा᳓ नो रुद्र तक्म᳓ना मा᳓ विसे᳓ण मा᳓ नः सं᳓ स्रा दिव्ये᳓नाग्नि᳓ना ।  
+अन्य᳓त्रास्म᳓द् विद्यु᳓तं पातयैता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2786,15 +2786,15 @@ O'erwhelm us not with Fever or with poison, nor, Rudra! with the fire that comes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/27_bhavo_divo.md">
-<details open><summary><h3>२७ भवो दिवो ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ भवो दिवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Bhava is master (*īś*) of the heaven, Bhava of the earth; Bhava has  
 filled the wide atmosphere; to him be homage, in whichever direction  
 from here.
 
-##### Notes
+###### Notes
 All our mss., and nearly all SPP's, strangely read *tásyāi* at beginning  
 of **c**, as if governed by the example of vs. 12 **d**. SPP. emends to  
 *tásmāi* in his text, with the comm. and less than a quarter of his  
@@ -2808,10 +2808,10 @@ kā cane ’ha;* it also combines *bhavā ”papra* ⌊*urv*⌋ in **b**.
 Ruler of heaven and Lord of earth is Bhava: Bhava hath filled the spacious air's mid-region. Where'er he be, to him be paid our homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒वो दि॒वो भ॒व ई॑शे पृथि॒व्या भ॒व आ प॑प्र उ॒र्व१॒॑न्तरि॑क्षम्।  
-तस्मै॒ नमो॑ यत॒मस्यां॑ दि॒शी॒३॒॑तः ॥
+भवो᳓ दिवो᳓ भव᳓ ईशे पृथिव्या᳓ भव᳓ आ᳓ पप्र उर्व् अ᳙न्त᳓रिक्षम् ।  
+त᳓स्मै न᳓मो यतम᳓स्यां दिशी᳓तः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2877,15 +2877,15 @@ Ruler of heaven and Lord of earth is Bhava: Bhava hath filled the spacious air's
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/28_bhava_rAjanyajamAnAya.md">
-<details open><summary><h3>२८ भव राजन्यजमानाय ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ भव राजन्यजमानाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. O king Bhava, be gracious to the sacrificer, for thou hast become  
 cattle-lord of cattle; whoever has faith, saying "the gods are," be thou  
 gracious to his bipeds \[and\] quadrupeds.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2893,10 +2893,10 @@ gracious to his bipeds \[and\] quadrupeds.
 King Bhava, favour him who offers worship, for thou art Pasupati, Lord of victims. Be gracious to the quadruped and biped of the believer in the Gods' existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भव॑ राज॒न्यज॑मानाय मृड पशू॒नां हि प॑शु॒पति॑र्ब॒भूथ॑।  
-यः श्र॒द्दधा॑ति॒ सन्ति॑ दे॒वा इति॒ चतु॑ष्पदे द्वि॒पदे॑ऽस्य मृड ॥
+भ᳓व रजन् य᳓जमानाय मृड पशूनां᳓ हि᳓ पशुप᳓तिर् बभू᳓थ ।  
+यः᳓ श्रद्द᳓धाति स᳓न्ति देवा᳓ इ᳓ति च᳓तुष्पदे द्विप᳓दे ऽस्य मृड ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2964,15 +2964,15 @@ King Bhava, favour him who offers worship, for thou art Pasupati, Lord of victim
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/29_mA_no.md">
-<details open><summary><h3>२९ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. Not our great one, and not our small, not our carrying one, and not  
 those that will carry, not our father and mother do thou harm; our own  
 self (*tanū́*), O Rudra, do not injure.
 
-##### Notes
+###### Notes
 The verse occurs also as RV. i. 114. 7; VS. xvi. 15; TS. iv. 5. 10²; TA.  
 x. 52, with *úkṣantam* and *ukṣitám* for *váhantam* and *vakṣyatás* in  
 **b**; *vadhīs* for *hiṅsīs* and *mó ’tá mātáram* for *mātáraṁ ca* in  
@@ -2986,10 +2986,10 @@ rudra rīriṣaḥ*. The comm. has *vakṣatas* in **b**. ⌊Ppp. has, for **b**
 Harm thou among us neither great nor little, not one who bears us, not our future bearers. Injure no sire among us, harm no mother. Forbear to injure our own bodies, Rudra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ म॒हान्त॑मु॒त मा नो॑ अर्भ॒कं मा नो॒ वह॑न्तमु॒त मा नो॑ वक्ष्य॒तः।  
-मा नो॑ हिंसीः पि॒तरं॑ मा॒तरं॑ च॒ स्वां त॒न्वं᳡ रुद्र॒ मा री॑रिषो नः ॥
+मा᳓ नो महा᳓न्तम् उत᳓ मा᳓ नो अर्भकं᳓ मा᳓ नो व᳓हन्तम् उत᳓ मा᳓ नो वक्ष्यतः᳓ ।  
+मा᳓ नो हिंसीः पित᳓रं मात᳓रं च स्वां᳓ तन्वं᳙ रुद्र मा᳓ रीरिसो नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3109,14 +3109,14 @@ Harm thou among us neither great nor little, not one who bears us, not our futur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/30_rudrasyailabakArebhyo-saMsUktagilebhyaH_idam.md">
-<details open><summary><h3>३० रुद्रस्यैलबकारेभ्योऽसंसूक्तगिलेभ्यः इदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३० रुद्रस्यैलबकारेभ्योऽसंसूक्तगिलेभ्यः इदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. To Rudra's howl-making, unhymned-swallowing (?), great-mouthed dogs  
 I have paid this homage.
 
-##### Notes
+###### Notes
 The obscure *asaṁsūktagilá* (Ppp. *-girebhyas*) is paraphrased by the  
 comm. with *asamīcīnam aśobhanavacanaṁ gṛṇanti bhāṣante*. How  
 *asaṁsūkta* should come to mean 'unmasticated,' as given in the Pet.  
@@ -3129,10 +3129,10 @@ hymn with it.' The comm. reads *elavak-* in **a**.
 This lowly reverence have I paid to Rudra's dogs with mighty mouths, Hounds terrible with bark and howl, who gorge unmasticated food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒द्रस्यै॑लबका॒रेभ्यो॑ऽसंसूक्तगि॒लेभ्यः॑।  
-इ॒दं म॒हास्ये॑भ्यः॒ श्वभ्यो॑ अकरं॒ नमः॑ ॥
+रुद्र᳓स्यैलबकारे᳓भ्यो ऽसंसूक्तगिले᳓भ्यः ।  
+इदं᳓ महा᳓स्येभ्यः श्व᳓भ्यो अकरं न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3215,16 +3215,16 @@ This lowly reverence have I paid to Rudra's dogs with mighty mouths, Hounds terr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/002_rudraH/31_namaste_ghoShiNIbhyo.md">
-<details open><summary><h3>३१ नमस्ते घोषिणीभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ नमस्ते घोषिणीभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Homage to thy noisy ones, homage to thy hairy ones, homage to those  
 to whom homage is paid, homage to the jointly-enjoying—homage,  
 \[namely\], O god, to thine armies; welfare \[be\] to us, and  
 fearlessness to us.
 
-##### Notes
+###### Notes
 The adjectives are fem., as belonging to *senābhyas*. Ppp. disagrees  
 with our text in the last two thirds of the verse, but is corrupt. The  
 comm. reads *cana* at the end. ⌊The vs., as noted above, is quoted in  
@@ -3240,11 +3240,11 @@ hymn as a "Rudra-hymn."⌋
 Homage to thy loud-shouting hosts and thy long-haired followers! Homage to hosts that are adored, homage to armies that enjoy Homage to all thy troops, O God. Security and bliss be ours!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते घो॒षिणी॑भ्यो॒ नम॑स्ते के॒शिनी॑भ्यः।  
-नमो॒ नम॑स्कृताभ्यो॒ नमः॑ संभुञ्ज॒तीभ्यः॑।  
-नम॑स्ते देव॒ सेना॑भ्यः स्व॒स्ति नो॒ अभ॑यं च नः ॥
+न᳓मस् ते घोषि᳓णीभ्यो न᳓मस् ते केशि᳓नीभ्यः ।  
+न᳓मो न᳓मस्कृताभ्यो न᳓मः संभुञ्जती᳓भ्यः ।  
+न᳓मस् ते देव से᳓नाभ्यः स्वस्ति᳓ नो अ᳓भयं च नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

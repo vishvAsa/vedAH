@@ -41,15 +41,15 @@ Translated: Ludwig, p. 269; Henry, 41, 116; Griffith, i. 378.—Cf. Bloomfield, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/103_xatriyaH/01_ko_asyA.md">
-<details open><summary><h3>०१ को अस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ को अस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What Kshatriya, seeking betterment, shall lead us up out of this  
 reproachful hate—who that desires sacrifice, or who that desires  
 bestowal? who wins long life-time among the gods?
 
-##### Notes
+###### Notes
 This is apparently the appeal of a Brahman seeking employment (so Ludwig  
 also). The comm. (also Ppp.) reads *vanate* in **d**; he gives  
 alternative conjectural explanations, and tries, of course, on account  
@@ -63,10 +63,10 @@ of the repeated *ka*, to bring the verse into connection with Prajāpati
 What princely warrior, seeking higher fortune, will free us from this shameful fiend of mischief? What friend of sacrifice? What guerdon-lover? Who winneth: 'mid the Gods a long existence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॒स्या नो॑ द्रु॒हो᳡व॒द्यव॑त्या॒ उन्ने॑ष्यति क्ष॒त्रियो॒ वस्य॑ इ॒च्छन्।  
-को य॒ज्ञका॑मः॒ क उ॒ पूर्ति॑कामः॒ को दे॒वेषु॑ वनुते दी॒र्घमायुः॑ ॥
+को᳓ अस्या᳓ नो द्रुहो᳓ ऽवद्य᳓वत्या उ᳓न् नेष्यति क्षत्रि᳓यो व᳓स्य इछ᳓न् ।  
+को᳓ यज्ञ᳓कामः क᳓ उ पू᳓र्तिकामः को᳓ देवे᳓षु वनुते दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -89,7 +89,7 @@ What princely warrior, seeking higher fortune, will free us from this shameful f
 - कः᳓
 - यज्ञ᳓-कामः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - कः᳓
-- ऊं᳓
+- ऊं
 - पू᳓र्ति-कामः
 - कः᳓
 - देवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)

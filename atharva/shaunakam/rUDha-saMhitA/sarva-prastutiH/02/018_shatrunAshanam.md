@@ -45,14 +45,14 @@ A charm against enemies, goblins, and other evil creatures
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/01_bhrAtRvyaxayaNamasi_bhrAtRvyachAtanam.md">
-<details open><summary><h3>०१ भ्रातृव्यक्षयणमसि भ्रातृव्यचातनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भ्रातृव्यक्षयणमसि भ्रातृव्यचातनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Adversary-destroying art thou; adversary-expulsion mayest thou give  
 me: hail!
 
-##### Notes
+###### Notes
 'Adversary' is lit. 'nephew' or 'brother's son' (*bhrātṛvyd*). The Ppp.  
 phrases are after this model: *bhātṛvyakṣīṇam asi bhrātṛvyajambhanam asi  
 svāhā*, and concern successively the *piśācas, sadānvās*, and  
@@ -67,9 +67,9 @@ aprārthayat.* ⌊Instead of "destroying" W. has interlined "destruction."⌋
 Destruction of the foe art thou, give me the scaring of my foes. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ्रा॑तृव्य॒क्षय॑णमसि भ्रातृव्य॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+भ्रातृव्यक्ष᳓यणम् असि भ्रातृव्यचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -125,13 +125,13 @@ Destruction of the foe art thou, give me the scaring of my foes. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/02_sapatnaxayaNamasi_sapatnachAtanam.md">
-<details open><summary><h3>०२ सपत्नक्षयणमसि सपत्नचातनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सपत्नक्षयणमसि सपत्नचातनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Rival-destroying art thou; rival-expulsion mayest thou give me: hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -139,9 +139,9 @@ Destruction of the foe art thou, give me the scaring of my foes. All hail!
 The rival's ruiner art thou, give me to drive my rivals off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒क्षय॑णमसि सपत्न॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+सपत्नक्ष᳓यणम् असि सपत्नचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -197,14 +197,14 @@ The rival's ruiner art thou, give me to drive my rivals off. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/03_arAyaxayaNamasyarAyachAtanaM_me.md">
-<details open><summary><h3>०३ अरायक्षयणमस्यरायचातनं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अरायक्षयणमस्यरायचातनं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Wizard- (? *arā́ya-*) destroying art thou; wizard-expulsion mayest  
 thou give me: hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -212,9 +212,9 @@ thou give me: hail!
 Arayis' ruiner art thou, give me to drive Arayis off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑राय॒क्षय॑णमस्यराय॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+अरायक्ष᳓यणम् अस्य् अरायचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -270,14 +270,14 @@ Arayis' ruiner art thou, give me to drive Arayis off. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/04_pishAchaxayaNamasi_pishAchachAtanam.md">
-<details open><summary><h3>०४ पिशाचक्षयणमसि पिशाचचातनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पिशाचक्षयणमसि पिशाचचातनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. *Piśācá*-destroying art thou; *piśācá*-expulsion mayest thou give me:  
 hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -285,9 +285,9 @@ hail!
 Pisa-chas' ruiner art thou, give me to drive Pisachas off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॑शाच॒क्षय॑णमसि पिशाच॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+पिशाचक्ष᳓यणम् असि पिशाचचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -343,14 +343,14 @@ Pisa-chas' ruiner art thou, give me to drive Pisachas off. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/018_shatrunAshanam/05_sadAnvAxayaNamasi_sadAnvAchAtanam.md">
-<details open><summary><h3>०५ सदान्वाक्षयणमसि सदान्वाचातनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सदान्वाक्षयणमसि सदान्वाचातनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. *Sadā́nvā*-destroy'mg art thou; *sadā́nvā*-expulsion mayest thou give  
 me: hail!
 
-##### Notes
+###### Notes
 Read in our edition *sadānvācā́t-*.
 </details>
 
@@ -359,9 +359,9 @@ Read in our edition *sadānvācā́t-*.
 Sadanvas' ruiner art thou, give me to drive Sadanvas off. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑दान्वा॒क्षय॑णमसि सदान्वा॒चात॑नं मे दाः॒ स्वाहा॑ ॥
+सदान्वाक्ष᳓यणम् असि सदान्वाचा᳓तनं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A man's love-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/01_yathA_vRxam.md">
-<details open><summary><h3>०१ यथा वृक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा वृक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the creeper (*líbujā*) has completely embraced the tree, so do  
 thou embrace me—that thou mayest be one loving me, that thou mayest be  
 one not going away from me.
 
-##### Notes
+###### Notes
 The refrain of the hymn is found twice above, at the end of i. 34. 5;  
 ii. 30. 1. SPP. here again, in opposition to his mss., gives the  
 *pada*-reading *ápa॰gāḥ* in **e**. The Anukr. takes no notice of the  
@@ -66,10 +66,10 @@ metrical deficiency of **a** ⌊but see note to 7. 1⌋.
 Like as the creeper throws, her arms on every side around the tree, So hold thou me in thine embrace that thou mayst be in love with me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ वृ॒क्षं लिबु॑जा सम॒न्तं प॑रिषस्व॒जे।  
-ए॒वा परि॑ ष्वजस्व॒ मां यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓था वृक्षं᳓ लि᳓बुजा समन्तं᳓ परिषस्वजे᳓ ।  
+एवा᳓ प᳓रि ष्वजस्व मां᳓ य᳓था मां᳓ कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,14 +138,14 @@ Like as the creeper throws, her arms on every side around the tree, So hold thou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/02_yathA_suparNaH.md">
-<details open><summary><h3>०२ यथा सुपर्णः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथा सुपर्णः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As the eagle, flying forth, beats down his wings upon the earth, so  
 do I beat down thy mind—that thou etc. etc.
 
-##### Notes
+###### Notes
 The comparison here is a strikingly ineffective one, and the attempts of  
 the translators to give it aptness are to no purpose.
 </details>
@@ -155,10 +155,10 @@ the translators to give it aptness are to no purpose.
 As, when he mounts, the eagle strikes his pinions downward on the earth, So do I strike thy spirit down that thou mayst be in love with me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ सुप॒र्णः प्र॒पत॑न्प॒क्षौ नि॒हन्ति॒ भूम्या॑म्।  
-ए॒वा नि ह॑न्मि ते॒ मनो॒ यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓था सुपर्णः᳓ प्रप᳓तन् पक्षौ᳓ निह᳓न्ति भू᳓म्याम् ।  
+एवा᳓ नि᳓ हन्मि ते म᳓नो य᳓था मां᳓ कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -229,14 +229,14 @@ As, when he mounts, the eagle strikes his pinions downward on the earth, So do I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/008_kAmAtmA/03_yatheme_dyAvApRthivI.md">
-<details open><summary><h3>०३ यथेमे द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथेमे द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As the sun goeth at once about heaven-and-earth here, so do I go  
 about thy mind—that thou etc. etc.
 
-##### Notes
+###### Notes
 Part of SPP's mss. read *paryāíti* in **b**. The comm. gives *śīghram*  
 'swiftly' as the meaning of *sadyas*.
 </details>
@@ -246,10 +246,10 @@ Part of SPP's mss. read *paryāíti* in **b**. The comm. gives *śīghram*
 As in his rapid course the Sun encompasses the heaven and: earth, So do I compass round thy mind that thou mayst be in love with. me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒मे द्यावा॑पृथि॒वी स॒द्यः प॒र्येति॒ सूर्यः॑।  
-ए॒वा पर्ये॑मि ते॒ मनो॒ यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓थेमे᳓ द्या᳓वापृथिवी᳓ सद्यः᳓ पर्ये᳓ति सू᳓र्यः ।  
+एवा᳓ प᳓र्य् एमि ते म᳓नो य᳓था मा᳓म् कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

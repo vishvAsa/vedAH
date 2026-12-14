@@ -41,15 +41,15 @@ Translated: Ludwig, p. 434; Henry, 40, 113; Griffith, i. 377.—Henry gives an e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/099_vedI/01_pari_stRNIhi.md">
-<details open><summary><h3>०१ परि स्तृणीहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ परि स्तृणीहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Strew thou around, enclose the sacrificial hearth (*védi*) do not rob  
 the sister lying down yonder; the *hótar's* seat \[is\] yellow, golden;  
 those \[are\] jewels (*niṣká*) in the sacrificer's world.
 
-##### Notes
+###### Notes
 The comm. regards the bunch of *darbha* grass as addressed. Ludwig  
 conjectures the 'sister' to be the *uttaravedi;* and Henry also  
 understands the same; it is perhaps rather the grass that lies about;  
@@ -65,10 +65,10 @@ for *loké*.
 Strew thou the Grass, and spread it on the Altar: rob not the sister who is lying yonder. The Hotar's seat is green and golden: these are gold necklets. in the plaee of him who worships.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ स्तृणीहि॒ परि॑ धेहि॒ वेदिं॒ मा जा॒मिं मो॑षीरमु॒या शया॑नाम्।  
-हो॑तृ॒षद॑नं॒ हरि॑तं हिर॒ण्ययं॑ नि॒ष्का ए॒ते यज॑मानस्य लो॒के ॥
+प᳓रि स्तृणीहि प᳓रि धेहि वे᳓दिं मा᳓ जामिं᳓ मोषीर् अमुया᳓ श᳓यानाम् ।  
+होतृष᳓दनम् ह᳓रितं हिरण्य᳓यं निष्का᳓ एते᳓ य᳓जमानस्य लोके᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

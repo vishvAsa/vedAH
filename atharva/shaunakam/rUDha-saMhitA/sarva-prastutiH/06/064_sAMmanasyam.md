@@ -46,14 +46,14 @@ To promote unanimity in an assembly
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/01_saM_jAnIdhvam.md">
-<details open><summary><h3>०१ सं जानीध्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं जानीध्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Do ye concur; be ye closely combined; let your minds be concurrent,  
 as the gods of old sat concurrent about their portion.
 
-##### Notes
+###### Notes
 The other texts begin *sáṁ gachadhvaṁ sáṁ vadadhvam* (but MS.  
 *jānīdhvam*); at the end, TB. reads (if it be not a misprint) *upā́sata;*  
 the *pū́rve* gives, at any rate, a past meaning to *-te*.  
@@ -66,10 +66,10 @@ the *pū́rve* gives, at any rate, a past meaning to *-te*.
 Agree and be united: let your minds be all of one accord, Even as the Gods of ancient days, unanimous, await their share.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं जा॑नीध्वं॒ सं पृ॑च्यध्वं॒ सं वो॒ मनां॑सि जानताम्।  
-दे॒वा भा॒गं यथा॒ पूर्वे॑ संजाना॒ना उ॒पास॑ते ॥
+सं᳓ जानीध्वं सं᳓ पृच्यध्वं सं᳓ वो म᳓नांसि जानताम् ।  
+देवा᳓ भागं᳓ य᳓था पू᳓र्वे सम्जानाना᳓ उपा᳓सते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,16 +134,16 @@ Agree and be united: let your minds be all of one accord, Even as the Gods of an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/064_sAMmanasyam/02_samAno_mantraH.md">
-<details open><summary><h3>०२ समानो मन्त्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ समानो मन्त्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. \[Be\] their counsel (*mántra*) the same, their gathering the same,  
 their course (*vratá*) the same, their intent alike (*sahá*); I offer  
 for you with the same oblation; do ye enter together into the same  
 thought (*cétas*).
 
-##### Notes
+###### Notes
 The other texts differ from ours in the first half-verse only in this,  
 that RV.TB. read *mánas* instead of *vratám* in **b**; but our **c** is  
 their **d** (TB.\* having *saṁjñā́nena* for *samānéna*), and their **c**  
@@ -159,10 +159,10 @@ and omits **d**. The Anukr. omits to describe the verse, as a
 The rede is common, common the assembly, common the law, so be their thoughts united. I offer up your general oblation: together entertain one common purpose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नो मन्त्रः॒ समि॑तिः समा॒नी स॑मा॒नं व्र॒तं स॒ह चि॒त्तमे॑षाम्।  
-स॑मा॒नेन॑ वो ह॒विषा॑ जुहोमि समा॒नं चेतो॑ अभि॒संवि॑शध्वम् ॥
+समानो᳓ म᳓न्त्रः स᳓मितिः समानी᳓ समानं᳓ व्रतं᳓ सह᳓ चित्त᳓म् एषाम् ।  
+समाने᳓न वो हवि᳓षा जुहोमि समानं᳓ चे᳓तो अभिसं᳓विशध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -231,7 +231,7 @@ The rede is common, common the assembly, common the law, so be their thoughts un
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/04_samAnI_va.md">
-<details open><summary><h3>०३ समानी व ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ समानी व ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - संज्ञानं
@@ -330,10 +330,10 @@ yáthā ← yáthā (invariable)
 समानमस्तु वो मनो यथा वस्सुसहासति
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नी व॒ आकू॑तिः समा॒ना हृद॑यानि वः।  
-स॑मा॒नम॑स्तु वो॒ मनो॒ यथा॑ वः॒ सुस॒हास॑ति ॥
+समानी᳓ व आ᳓कूतिः समाना᳓ हृ᳓दयानि वः ।  
+समान᳓म् अस्तु वो म᳓नः य᳓था वः सु᳓सहा᳓सति ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -599,11 +599,11 @@ Einig sei euer Vorhaben, einig eure Herzen; einig soll euer Sinn sein, auf daß 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Be your design the same, your hearts the same, your mind the same,  
 that it may be well for you together.
 
-##### Notes
+**Notes**
 MS. has, for **a**, *samānā́ vā* (i.e. *vas*) *ā́kūtāni*. The comm.  
 appears to understand *su saha* as two independent words in **d**. ⌊See  
 MGS. i. 8. 10 and p. 156, s.v. *samānā*.⌋ ⌊Pāda **a** lacks a syllable,  

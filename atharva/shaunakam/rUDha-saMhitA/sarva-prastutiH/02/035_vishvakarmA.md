@@ -46,17 +46,17 @@ Expiation for an imperfectly performed sacrifice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/01_ye_bhaxayanto.md">
-<details open><summary><h3>०१ ये भक्षयन्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये भक्षयन्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They who, partaking \[of soma\] (*bhakṣ*), did not prosper (*ṛdh*) in  
 good things, whom the fires of the sacrificial hearth were distressed  
 about (*anu-tapya-*)—what was the expiation (*avayá*) of their  
 ill-sacrifice, may Viśvakarman ('the all-worker') make that for us a  
 good sacrifice.
 
-##### Notes
+###### Notes
 The translation implies emendation of *dúriṣṭis* in **c** to *-ṭes*, and  
 of *tā́n* in **d** to *tā́m;* *tā́m* is read by the comm., as well as by  
 TS. and MS., and SPP. even admits it into his text, though nearly all  
@@ -92,10 +92,10 @@ That is their offering to expiate the ill sacrifice
 A good sacrifice for us may Viśvakarman make it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये भ॒क्षय॑न्तो॒ न वसू॑न्यानृ॒धुर्यान॒ग्नयो॑ अ॒न्वत॑प्यन्त॒ धिष्ण्याः॑।  
-या तेषा॑मव॒या दुरि॑ष्टिः॒ स्वि॑ष्टिं न॒स्तां कृ॑णवद्वि॒श्वक॑र्मा ॥
+ये᳓ भक्ष᳓यन्तो न᳓ व᳓सून्य् आनृधु᳓र् या᳓न् अग्न᳓यो अन्व᳓तप्यन्त धि᳓ष्ण्याः ।  
+या᳓ ते᳓षाम् अवया᳓ दु᳓रिष्टिः स्वि᳙ष्टिं नस् तां᳓ कृणवद् विश्व᳓कर्मा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -192,16 +192,16 @@ A good sacrifice for us may Viśvakarman make it.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/02_yajnapatimRShayaH_enasAhurnirbhaktam.md">
-<details open><summary><h3>०२ यज्ञपतिमृषयः एनसाहुर्निर्भक्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यज्ञपतिमृषयः एनसाहुर्निर्भक्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The seers declare the master (*-páti*) of the sacrifice by reason of  
 sin disportioned, distressed about \[his\] offspring. What honeyed drops  
 he offended in (? *apa-rādh*), with them let Viśvakarman unite  
 (*sam-sṛj*) us.
 
-##### Notes
+###### Notes
   
   
   
@@ -231,10 +231,10 @@ drops he failed of"—that is, 'missed.'⌋
 Rishis have called the sacrifice's patron amerced through sin, sorrowing for his offspring. Those drops of meath whereof the missed enjoyment,--may Visvakarman with those drops unite us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञप॑ति॒मृष॑यः॒ एन॑साहु॒र्निर्भ॑क्तं प्र॒जा अ॑नुत॒प्यमा॑नम्।  
-म॑थ॒व्या॑न्त्स्तो॒कानप॒ यान्र॒राध॒ सं न॒ष्टेभिः॑ सृजतु वि॒श्वक॑र्मा ॥
+यज्ञ᳓पतिम् ऋ᳓षयः ए᳓नसाहुर् नि᳓र्भक्तं प्रजा᳓ अनुतप्य᳓मानम् ।  
+मथव्या᳙न्त् स्तोका᳓न् अ᳓प या᳓न् ररा᳓ध सं᳓ नष् टे᳓भिः सृजतु विश्व᳓कर्मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -302,16 +302,16 @@ Rishis have called the sacrifice's patron amerced through sin, sorrowing for his
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/03_adAnyAntsomapAnmanyamAno_yajnasya.md">
-<details open><summary><h3>०३ अदान्यान्त्सोमपान्मन्यमानो यज्ञस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अदान्यान्त्सोमपान्मन्यमानो यज्ञस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thinking the soma-drinkers to be unworthy of gifts (? *adānyá*),  
 \[though\] knowing of the sacrifice, \[he is\] not wise (*dhī́ra*) in the  
 conjuncture (*samayá*); in that this man is bound having committed a  
 sin, do thou, O Viśvakarman, release him for his well-being.
 
-##### Notes
+###### Notes
 The offense here had in view is far from clear. Instead of *adānyá*  
 (which occurs only here), TS. has the apparently unintelligent  
 *ananyā́n;* MS. reads *ayajñiyā́ṅ yajñíyān mány-* 'thinking the unfit for  
@@ -332,10 +332,10 @@ irregularities which the Anukr. ignores.
 Regarding niggard churls as Soma-drinkers, skilful in sacrifice, weak at the meeting, Whatever sin the captive hath committed, do thou for weal release him, Visvakarman!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑दा॒न्यान्त्सो॑म॒पान्मन्य॑मानो य॒ज्ञस्य॑ वि॒द्वान्त्स॑म॒ये न धीरः॑।  
-यदेन॑श्चकृ॒वान्ब॒द्ध ए॒ष तं वि॑श्वकर्म॒न्प्र मु॑ञ्चा स्व॒स्तये॑ ॥
+अदान्या᳓न्त् सोमपा᳓न् म᳓न्यमानो यज्ञ᳓स्य विद्वा᳓न्त् समये᳓ न᳓ धी᳓रः ।  
+य᳓द् ए᳓नश् चकृवा᳓न् बद्ध᳓ एष᳓ तं᳓ विश्वकर्मन् प्र᳓ मुञ्चा स्वस्त᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -403,16 +403,16 @@ Regarding niggard churls as Soma-drinkers, skilful in sacrifice, weak at the mee
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/04_ghorA_RShayo.md">
-<details open><summary><h3>०४ घोरा ऋषयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ घोरा ऋषयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Terrible \[are\] the seers; homage be to them! what sight \[is\]  
 theirs, and the actuality (*satyá*) of their mind. For Brihaspati, O  
 bull (*mahiṣá*), \[be\] bright (*dyumánt*) homage; O Viśvakarman, homage  
 to thee! protect thou us.
 
-##### Notes
+###### Notes
 The translation follows our text, though this is plainly corrupted. TS.  
 makes **b** less unintelligible by reading *cákṣuṣas* for *cákṣur yát*,  
 and *saṁdhāú* for *satyám;* Ppp. has in the half-verse only minor  
@@ -433,10 +433,10 @@ interpretation the use in Kāuś. 38. 22, "against faults of vision."
 Awful are Rishis: unto them be homage, and to their eye and truthfulness of spirit! Loud homage to Brihaspati, O mighty! Homage to thee, O Visvakarman! Guard us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घो॒रा ऋष॑यो॒ नमो॑ अस्त्वेभ्य॒श्चक्षु॒र्यदे॑षां॒ मन॑सश्च स॒त्यम्।  
-बृह॒स्पत॑ये महिष द्यु॒मन्नमो॒ विश्व॑कर्म॒न्नम॑स्ते पा॒ह्य१॒॑स्मान् ॥
+घोरा᳓ ऋ᳓षयो न᳓मो अस्त्व् एभ्यश् च᳓क्षुर् य᳓द् एषां म᳓नसश् च सत्य᳓म् ।  
+बृ᳓हस्प᳓तये महिष द्युम᳓न्न् न᳓मो वि᳓श्वकर्मन् न᳓मस् ते पाह्य् अ᳙१स्मा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -507,15 +507,15 @@ Awful are Rishis: unto them be homage, and to their eye and truthfulness of spir
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/035_vishvakarmA/05_yajnasya_chaxuH.md">
-<details open><summary><h3>०५ यज्ञस्य चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यज्ञस्य चक्षुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The sacrifice's eye, commencement, and face: with voice, hearing,  
 mind I make oblation. To this sacrifice, extended by Viśvakarman, let  
 the gods come, well-willing.
 
-##### Notes
+###### Notes
   
   
   
@@ -534,10 +534,10 @@ them objects to *juhomi.*
 The eye of sacrifice, source, and beginning--with voice, ear, spirit unto him I offer. To this our sacrifice wrought by Visvakarman may the Gods come gracious and kindly-hearted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञस्य॒ चक्षुः॒ प्रभृ॑ति॒र्मुखं॑ च वा॒चा श्रोत्रे॑ण॒ मन॑सा जुहोमि।  
-इ॒मं य॒ज्ञं वित॑तं वि॒श्वक॑र्म॒णा दे॒वा य॑न्तु सुमन॒स्यमा॑नाः ॥
+यज्ञ᳓स्य च᳓क्षुः प्र᳓भृतिर् मु᳓खं च वाचा᳓ श्रो᳓त्रेण म᳓नसा जुहोमि ।  
+इमं᳓ यज्ञं᳓ वि᳓ततं विश्व᳓कर्मणा᳓ देवा᳓ यन्तु सुमनस्य᳓मानाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

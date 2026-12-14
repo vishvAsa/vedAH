@@ -46,7 +46,7 @@ A hymn to the New Moon
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/18_pUrvAparaM_charato.md">
-<details open><summary><h3>०१ पूर्वापरं चरतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पूर्वापरं चरतो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमार्कौ
@@ -151,12 +151,13 @@ vidádhat ← √dhā- 1 (root)
 वि᳓श्वान्य् अन्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायते पु᳓नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॑र्वाप॒रं च॑रतो मा॒ययै॒तौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑ना वि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥  
-पू॑र्वाप॒रंच॑रतो मा॒ययैतौ शिशू॒ क्रीड॑न्तौ॒ परि॑ यातोऽर्ण॒वम्।  
-विश्वा॒न्यो भुव॑नावि॒चष्ट॑ ऋ॒तूँर॒न्यो वि॒दध॑ज्जायसे॒ नवः॑ ॥
+पूर्वापरं᳓ चरतो मय᳓यैतौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूँ᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
+
+पूर्वापरं᳓ चरतो मायै᳓तौ᳓ शि᳓शू क्री᳓डन्तौ प᳓रि यातो ऽर्णव᳓म् ।  
+वि᳓श्वान्यो᳓ भु᳓वना विच᳓ष्ट ऋतूं᳓र् अन्यो᳓ विद᳓धज् जायसे न᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -461,12 +462,12 @@ Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunstst
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. These two move on one after the other by magic (*māyā́*); two playing  
 young ones (*śíśu*), they go about the sea; the one looks abroad upon  
 all beings; thou, the other, disposing the seasons art born new.
 
-##### Notes
+**Notes**
   
   
   
@@ -484,12 +485,12 @@ the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.
 5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
 *triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
 of **c**.⌋  
-##### Translation
+**Translation**
 23. These two move on one after the other by magic; two sporting young  
 ones go about the ocean; the one looks abroad upon all beings; thou, the  
 other, disposing the seasons art born new.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -545,7 +546,7 @@ Nacheinander umwandern mit ihrer Zaubermacht diese beiden munteren Kinder [Sonne
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/085/19_navonavo_bhavati.md">
-<details open><summary><h3>०२ नवोनवो भवसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नवोनवो भवसि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - चन्द्रमाः
@@ -648,10 +649,10 @@ tirate ← √tr̥̄- 1 (root)
 भागं देवेभ्यो विदधात्यायन्प्र चन्द्रमास्तिरते दीर्घम्मायुः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवो॑नवो भवसि॒ जाय॑मा॒नोऽह्नां॑ के॒तुरु॒षसा॑मे॒ष्यग्र॑म्।  
-भा॒गं दे॒वेभ्यो॒ वि द॑धास्या॒यन्प्र च॑न्द्रमस्तिरसे दी॒र्घमायुः॑ ॥
+न᳓वोनवो भवसि जा᳓यमानो᳓ ऽह्नां केतु᳓र् उष᳓साम् एष्य् अ᳓ग्रम् ।  
+भागं᳓ देवे᳓भ्यो वि᳓ दधास्य् आय᳓न् प्र᳓ चन्द्रमस् तिरसे दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -668,7 +669,7 @@ tirate ← √tr̥̄- 1 (root)
 - अ᳓ह्नाम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - केतुः᳓
 - उष᳓साम्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - अ᳓ग्रम् (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भाग᳓म्
 - देवे᳓भ्यः (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -1015,24 +1016,24 @@ Immer wieder wird er neu geboren, als das Wahrzeichen der Tage geht er der Usas 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Ever new art thou, being born; sign (*ketú*) of the days, thou goest  
 to the apex (*ágra*) of the dawns; thou disposest their share to the  
 gods as thou comest; thou stretchest out, O moon, a long life-time.
 
-##### Notes
+**Notes**
 In RV. and MS. (as above), and TS. ii. 4. 14¹, the four verbs are in the  
 third person, and we have *candrámās* nom. in **d**. Further, TS. reads  
 *ágre* at end of **b**, and *tirati* in **d**. The application of **b**  
 to the moon is obscure. The absence of any allusion to the asterisms is  
 not without significance. ⌊Over "stretchest" W. interlines "extendest."⌋  
 ⌊Vss. 1-2 are repeated below as xiv. i. 23-24.⌋  
-##### Translation
+**Translation**
 24. Ever new art thou, being born; sign of the days, thou goest to the  
 apex of the dawns; thou disposest to the gods their share as thou  
 comest; thou extendest, O moon, a long life-time.
 
-##### Notes
+**Notes**
 These two verses are repeated here from vii. 81. 1, 2; ⌊see the notes to  
 those verses: also the Anukr. extracts at p. 739, ¶4. which refer vs. 23  
 to sun and moon and vs. 24 to the moon⌋. Most of verse 23 we had also as  
@@ -1100,15 +1101,15 @@ Immer wieder neu wird er geboren, als der Tage Banner geht er den Morgenröthen 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/03_somasyAMsho_yudhAm.md">
-<details open><summary><h3>०३ सोमस्यांशो युधाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सोमस्यांशो युधाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O stem of soma, lord of fighters! not-deficient verily art thou by  
 name; make me, O first-sight (*darśá*), not-deficient, both by progeny  
 and by riches.
 
-##### Notes
+###### Notes
 The *darśá* is the slender crescent of the new moon when first visible,  
 and here compared with one of the stems or sprouts from which the soma  
 is pressed, and which swell up when wetted, as the crescent grows. The  
@@ -1124,10 +1125,10 @@ supposition that the address is to the moon itself.
 O spray of Soma, Lord of Wars! all-perfect verily art thou. Make me all-perfect, Beauteous One! in riches and in progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्यांशो युधां प॒तेऽनू॑नो॒ नाम॒ वा अ॑सि।  
-अनू॑नं दर्श मा कृधि प्र॒जया॑ च॒ धने॑न च ॥
+सो᳓मस्याम्शो युधां पते᳓ ऽनूनो ना᳓म वा᳓ असि ।  
+अ᳓नूनम् दर्श मा कृधि प्रज᳓या च ध᳓नेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1138,6 +1139,7 @@ O spray of Soma, Lord of Wars! all-perfect verily art thou. Make me all-perfect,
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सो᳓मस्य (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अंशो
 - युधाम्
 - पते
 - अ᳓नूनः
@@ -1193,15 +1195,15 @@ O spray of Soma, Lord of Wars! all-perfect verily art thou. Make me all-perfect,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/04_darshosi_darshatosi.md">
-<details open><summary><h3>०४ दर्शोसि दर्शतोसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ दर्शोसि दर्शतोसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. First sight art thou, worth seeing art thou; complete at point art  
 thou, complete at end; complete at point, complete at end may I be, by  
 kine, by horses, by progeny, by cattle, by houses, by riches.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ Some mss. (including our O.) combine *darśató ‘si*. The  
 *pada*-division *sám॰antaḥ* is prescribed by Prāt. iv. 38.
 </details>
@@ -1211,10 +1213,10 @@ kine, by horses, by progeny, by cattle, by houses, by riches.
 Thou art the New Moon, fair to see, thou art complete in every part. May I be perfect, fully blest in every way in steeds and kine, in children, cattle, home, and wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्शो᳡सि॑ दर्श॒तो᳡सि॒ सम॑ग्रोऽसि॒ सम॑न्तः।  
-सम॑ग्रः॒ सम॑न्तो भूयासं॒ गोभि॒रश्वैः॑ प्र॒जया॑ प॒शुभि॑र्गृ॒हैर्धने॑न ॥
+दर्शो᳓ ऽसि दर्शतो᳓ ऽसि स᳓मग्रो ऽसि स᳓मन्तः ।  
+स᳓मग्रः स᳓मन्तो भूयासं गो᳓भिर् अ᳓श्वैः प्रज᳓या पशु᳓भिर् गृहै᳓र् ध᳓नेन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1281,15 +1283,15 @@ Thou art the New Moon, fair to see, thou art complete in every part. May I be pe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/05_yo3-smAndveShTi_yam.md">
-<details open><summary><h3>०५ यो३ऽस्मान्द्वेष्टि यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यो३ऽस्मान्द्वेष्टि यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He who hateth us, whom we hate—with his breath do thou fill thyself  
 up; may we fill ourselves up with kine, with horses, with progeny, with  
 cattle, with houses, with riches.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ The mss. read in **c** *pyāśiṣīmahi*, which SPP. accordingly  
 adopts in his text, although it is an obvious and palpable misreading  
 for *pyāsiṣīmahi* (which the comm. gives); *pyāsiṣīmahi* is found in  
@@ -1305,10 +1307,10 @@ Anukr.
 Inflate thee with his vital breath who hathes us and whom we detest. May we grow rich in steeds and kine, in children, cattle, houses, wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॑३ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तस्य॒ त्वं प्रा॒णेना प्या॑यस्व।  
-आ व॒यं प्या॑सिषीमहि॒ गोभि॒रश्वैः॑ प्र॒जया॑ प॒शुभि॑र्गृ॒हैर्धने॑न ॥
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् त᳓स्य त्वं᳓ प्राणे᳓ना᳓ प्यायस्व ।  
+आ᳓ वयं᳓ प्यासिषीमहि गो᳓भिर् अ᳓श्वैः प्रज᳓या पशु᳓भिर् गृहै᳓र् ध᳓नेन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1379,15 +1381,15 @@ Inflate thee with his vital breath who hathes us and whom we detest. May we grow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/081_sUryAchandramasau/06_yaM_devA.md">
-<details open><summary><h3>०६ यं देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यं देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The stem which the gods fill up, which, unexhausted, they feed upon  
 unexhausted—therewith let Indra, Varuṇa, Brihaspati, shepherds of  
 existence, fill us up.
 
-##### Notes
+###### Notes
   
   
   
@@ -1414,10 +1416,10 @@ the fifth *anuvāka*, p. 428? thus, *pañcamasaptamāv*⌋ *aṣṭāu*.
 तेना॒स्मानिन्द्रो॒ वरु॑णो॒ बृह॒स्पति॒रा प्या॑ययन्तु॒ भुव॑नस्य गो॒पाः ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं दे॒वा अं॒शुमा॑प्या॒यय॑न्ति॒ यमक्षि॑त॒मक्षि॑ता भ॒क्षय॑न्ति।  
-तेना॒स्मानिन्द्रो॒ वरु॑णो॒ बृह॒स्पति॒रा प्या॑ययन्तु॒ भुव॑नस्य गो॒पाः ॥
+यं᳓ देवा᳓ अंशु᳓म् आप्याय᳓यन्ति य᳓म् अ᳓क्षितम् अ᳓क्षिता भक्ष᳓यन्ति ।  
+ते᳓नास्मा᳓न् इ᳓न्द्रो व᳓रुणो बृ᳓हस्प᳓तिर् आ᳓ प्याययन्तु भु᳓वनस्य गोपाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

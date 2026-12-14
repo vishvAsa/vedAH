@@ -46,15 +46,15 @@ A charm to ensure long life and glory to the wearer of an amulet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/01_yadAbadhnandAxAyaNA_hiraNyam.md">
-<details open><summary><h3>०१ यदाबध्नन्दाक्षायणा हिरण्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदाबध्नन्दाक्षायणा हिरण्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What gold the descendants of Dakṣa, well-willing, bound on for  
 śatānīka, that I bind for thee, in order to life (*ā́yus*), splendor,  
 strength, to length of life for a hundred autumns.
 
-##### Notes
+###### Notes
 It would rectify the meter and improve the sense (considering that  
 *dīrghāyutvá* follows) to omit *ā́yuse* in **c**; the Anukr. notes the  
 redundancy of the pāda (14 syllables). VS. (xxxiv. 52) has the first  
@@ -69,10 +69,10 @@ comm. quotes AB. viii. 21. 5 for śatānīka.
 This Ornament of Gold which Daksha's children bound, with benevolent thoughts, on Satanika, This do I bind on thee for life, for glory, for long life lasting through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदाब॑ध्नन्दाक्षाय॒णा हिर॑ण्यं श॒तानी॑काय सुमन॒स्यमा॑नाः।  
-तत्ते॑ बध्ना॒म्यायु॑षे॒ वर्च॑से॒ बला॑य दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+य᳓द् आ᳓बध्नन् दाक्षायणा᳓ हि᳓रण्यं शता᳓नीकाय सुमनस्य᳓मानाः ।  
+त᳓त् ते बद्नाम्य् आ᳓युषे व᳓र्चसे ब᳓लाय दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,15 +137,15 @@ This Ornament of Gold which Daksha's children bound, with benevolent thoughts, o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/02_nainaM_raxAMsi.md">
-<details open><summary><h3>०२ नैनं रक्षांसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नैनं रक्षांसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Not demons, not *piśācás* overcome him, for this is the first-born  
 force of the gods; whoso bears the gold of the descendants of Dakṣa, he  
 makes for himself long life among the living.
 
-##### Notes
+###### Notes
 VS. (xxxiv. 51) has the verse, reading *tád* for *enam* and *taranti*  
 for *sahante* in **a**, accenting *bibhárti* in **c**, and giving  
 *devéṣu* for *jivéṣu* in **d**; and it repeats **d** with *manuṣyèṣu*  
@@ -159,10 +159,10 @@ the metrical irregularities of **a** and **b**.
 This man no fiends may conquer, no Pisachas, for this is might of Gods, their primal offspring. Whoever wears the Gold of Daksha's children hath a long lengthened life among the living.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॒ रक्षां॑सि॒ न पि॑शा॒चाः स॑हन्ते दे॒वाना॒मोजः॑ प्रथम॒जं ह्ये॒३॒॑तत्।  
-यो बिभ॑र्ति दाक्षाय॒णं हिर॑ण्यं॒ स जी॒वेषु॑ कृणुते दी॒र्घमायुः॑ ॥
+नै᳓नं र᳓क्षांसि न᳓ पिशाचाः᳓ सहन्ते देवा᳓नाम् ओ᳓जः प्रथमज᳓म् ह्य् ए᳙त᳓त् ।  
+यो᳓ बि᳓भर्ति दाक्षायणं᳓ हि᳓रण्यं स᳓ जीवे᳓षु कृणुते दीर्घ᳓म् आ᳓युः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -233,15 +233,15 @@ This man no fiends may conquer, no Pisachas, for this is might of Gods, their pr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/03_apAM_tejo.md">
-<details open><summary><h3>०३ अपां तेजो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अपां तेजो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The waters' brilliancy, light, force, and strength, also the heroic  
 powers (*vīryà*) of the forest trees, do we maintain in him, as in Indra  
 Indra's powers (*indriyá*); this gold shall he, being capable, bear.
 
-##### Notes
+###### Notes
 The comm. explains *dákṣamāṇa* in **d** by *vardhamāna.* Omission of the  
 superfluous *indriyā́ṇi* in **c** would rectify the meter; the  
 *pada*-text marks the division wrongly before *asmín* instead of after  
@@ -254,10 +254,10 @@ as one of 14 syllables!⌋.
 The light, the power, the lustre of the Waters, the strength of Trees, and all their forceful vigour, We lay on him as powers abide in Indra: so let him wear this Gold and show his valour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पां तेजो॒ ज्योति॒रोजो॒ बलं॑ च॒ वन॒स्पती॑नामु॒त वी॒र्या॑णि।  
-इन्द्र॑ इवेन्द्रि॒याण्यधि॑ धारयामो अ॒स्मिन्तद्दक्ष॑माणो बिभर॒द्धिर॑ण्यम् ॥
+अपां᳓ ते᳓जो ज्यो᳓तिर् ओ᳓जो ब᳓लं च व᳓नस्प᳓तीनाम् उत᳓ वीर्या᳙णि ।  
+इ᳓न्द्र इवेन्द्रिया᳓ण्य् अ᳓धि धारयामो अस्मि᳓न् त᳓द् द᳓क्षमाणो बिभरद् धि᳓रण्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -359,15 +359,15 @@ The light, the power, the lustre of the Waters, the strength of Trees, and all t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/035_dIrghAyuHprAptiH/04_samAnAM_mAsAmRtubhiShTvA.md">
-<details open><summary><h3>०४ समानां मासामृतुभिष्ट्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ समानां मासामृतुभिष्ट्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. With seasons of summers (? *sámā*), of months, we \[fill\] thee, with  
 the milk of the year I fill \[thee\]; let Indra-and-Agni, let all the  
 gods, approve thee, not bearing enmity.
 
-##### Notes
+###### Notes
 Emendation to *tvā 'ham* at the end of a would rectify both meter and  
 construction. Between **c** and **d** the *pada-*text wrongly resolves  
 *té 'nu* into *té: ánu* (as again at viii. 2. 21), and the *pada-*mss.  
@@ -391,10 +391,10 @@ Here ends also the second *prapāṭhaka*.
 With monthly and six-monthly times and seasons, with the full year's sweet essence do we fill thee, May Indra, Agni, and all Gods together, showing no anger, grant thee what thou wishest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समा॑नां मा॒सामृ॒तुभि॑ष्ट्वा व॒यं सं॑वत्स॒रस्य॒ पय॑सा पिपर्मि।  
-इ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्ते ऽनु॑ मन्यन्ता॒महृ॑णीयमानाः ॥
+स᳓मानां मासा᳓म् ऋतु᳓भिष् ट्वा वयं᳓ संवत्सर᳓स्य प᳓यसा पिपर्मि ।  
+इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स् ते᳓ ऽनु मन्यन्ताम् अ᳓हृणीयमानाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

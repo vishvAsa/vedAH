@@ -41,15 +41,15 @@ Translated: Henry, 38, 108; Griffith, i. 374.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/092_sutrAmA_indraH/01_sa_sutrAmA.md">
-<details open><summary><h3>०१ स सुत्रामा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ स सुत्रामा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let this Indra, well-saving, well-aiding, keep far away apart from us  
 any hatred; may we be in the favor of him the worshipful, also in his  
 excellent well-willing.
 
-##### Notes
+###### Notes
 The other texts (see under the preceding hymn) invert the order of the  
 two half-verses, and all but MS. read *asmé* at end of (our) **a**. The  
 *saṁhitā*-reading *sanutár* is prescribed by Prāt. ii. 48. The comm.  
@@ -61,10 +61,10 @@ explains the word as = *tirohitān* or *gūḍhān*.
 May this rich Indra as our good protector keep even far away the men who hate us. May we enjoy his favour, his the holy: may we enjoy his blessed loving-kindness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स सु॒त्रामा॒ स्ववाँ॒ इन्द्रो॑ अ॒स्मदा॒राच्चि॒द्द्वेषः॑ सनु॒तर्यु॑योतु।  
-तस्य॑ व॒यं सु॑म॒तौ य॒ज्ञिय॒स्यापि॑ भ॒द्रे सौ॑मन॒से स्या॑म ॥
+स᳓ सुत्रा᳓मा स्व᳓वाँ इ᳓न्द्रो अस्म᳓द् आरा᳓च् चिद् द्वे᳓षः सनुत᳓र् युयोतु ।  
+त᳓स्य वयं᳓ सुमतौ᳓ यज्ञि᳓यस्या᳓पि भद्रे᳓ सौमनसे᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

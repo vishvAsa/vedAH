@@ -45,14 +45,14 @@ A thanksgiving for life, hearing, and sight
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/01_pRthivyai_shrotrAya.md">
-<details open><summary><h3>०१ पृथिव्यै श्रोत्राय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पृथिव्यै श्रोत्राय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To earth, to hearing, to the forest-trees—to Agni \[their\] overlord,  
 hail!
 
-##### Notes
+###### Notes
 It is not easy to read 22 syllables in the verse.
 </details>
 
@@ -61,9 +61,9 @@ It is not easy to read 22 syllables in the verse.
 All hail for hearing to the Earth, to Trees, to Agni, sovran Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒व्यै श्रोत्रा॑य॒ वन॒स्पति॑भ्यो॒ऽग्नयेऽधि॑पतये॒ स्वाहा॑ ॥
+पृथिव्यै᳓ श्रो᳓त्राय व᳓नस्प᳓तिभ्यो ऽग्न᳓ये᳓ ऽधिपतये स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -119,14 +119,14 @@ All hail for hearing to the Earth, to Trees, to Agni, sovran Lord!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/02_prANAyAntarixAya_vayobhyo.md">
-<details open><summary><h3>०२ प्राणायान्तरिक्षाय वयोभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्राणायान्तरिक्षाय वयोभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To breath, to the atmosphere, to the birds—to Vāyu \[their\]  
 overlord, hail!
 
-##### Notes
+###### Notes
 It is strange that in this verse the sphere is placed after the human  
 faculty.
 </details>
@@ -136,9 +136,9 @@ faculty.
 All hail for breath to Air, for power to life to Vayu, sovran Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णाया॒न्तरि॑क्षाय॒ वयो॑भ्यो वा॒यवेऽधि॑पतये॒ स्वाहा॑ ॥
+प्राणा᳓यान्त᳓रिक्षाय व᳓योभ्यो वाय᳓वे᳓ ऽधिपतये स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -194,14 +194,14 @@ All hail for breath to Air, for power to life to Vayu, sovran Lord!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/010_saMproxaNam/03_dive_chaxuShe.md">
-<details open><summary><h3>०३ दिवे चक्षुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दिवे चक्षुषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. To the sky, to sight, to the asterisms—to Sūrya \[their\] overlord,  
 hail!
 
-##### Notes
+###### Notes
 The first *anuvāka*, of 10 hymns and 30 verses, ends here. The quotation  
 is simply *prathama* (or *-mā*): see under the next *anuvāka*.
 </details>
@@ -211,9 +211,9 @@ is simply *prathama* (or *-mā*): see under the next *anuvāka*.
 All hail for vision to the Stars, to Heaven, to Surya, sovran Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वे चक्षु॑षे॒ नक्ष॑त्रेभ्यः॒ सूर्या॒याधि॑पतये॒ स्वाहा॑ ॥
+दिवे᳓ च᳓क्षुषे न᳓क्षत्रेभ्यः सू᳓र्याया᳓धिपतये स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

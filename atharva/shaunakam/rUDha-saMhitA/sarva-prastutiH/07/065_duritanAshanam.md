@@ -46,14 +46,14 @@ A charm against imprecation and threatened evils
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/01_pratIchInaphalo_hi.md">
-<details open><summary><h3>०१ प्रतीचीनफलो हि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रतीचीनफलो हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Since thou, O off-wiper (*apāmārgá*), hast grown with reverted fruit,  
 mayest thou repel (*yu*) from me all curses very far from here.
 
-##### Notes
+###### Notes
 ⌊The verse closely resembles iv. 19. 7.⌋ All the authorities (except one  
 of SPP's) read *apāmārga* without accent at beginning of **b**; both  
 texts make the necessary correction to *áp-*. The comm. understands the  
@@ -66,10 +66,10 @@ fuel.
 With retroverted fruit hast thou, O Apamarga, sprung and grown. Hence into distance most remote drive every curse away from, me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑ती॒चीन॑फलो॒ हि त्वमपा॑मार्ग रु॒रोहि॑थ।  
-सर्वा॒न्मच्छ॒पथाँ॒ अधि॒ वरी॑यो यावया इ॒तः ॥
+प्रतीची᳓नफलो हि᳓ त्व᳓म् अ᳓पामार्ग रुरो᳓हिथ ।  
+स᳓र्वान् म᳓च् छप᳓थाम् अ᳓धि व᳓रीयो यवया इतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -132,15 +132,15 @@ With retroverted fruit hast thou, O Apamarga, sprung and grown. Hence into dista
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/02_yadduShkRtaM_yachChamalam.md">
-<details open><summary><h3>०२ यद्दुष्कृतं यच्छमलम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यद्दुष्कृतं यच्छमलम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What \[is\] ill-done, what pollution, or what we have practised  
 evilly—by thee, O all-ways-facing off-wiper, we wipe that off  
 (*apa-mṛj*).
 
-##### Notes
+###### Notes
 Or (**b**) 'if we have gone about evilly.' All the authorities have  
 *táyā* instead of *tváyā* at beginning of **c**, but both texts make the  
 obviously necessary correction. The comm. reads *tvayā*.
@@ -151,10 +151,10 @@ obviously necessary correction. The comm. reads *tvayā*.
 Whatever evil we have done, whatever vile or sinful act, With thee, O Apamarga, who lookest all ways, we wipe it off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दु॑ष्कृ॒तं यच्छम॑लं॒ यद्वा॑ चेरिम पा॒पया॑।  
-त्वया॒ तद्वि॑श्वतोमु॒खापा॑मा॒र्गाप॑ मृज्महे ॥
+य᳓द् दुष्कृतं᳓ य᳓च् छ᳓मलं य᳓द् वा चेरिम पाप᳓या ।  
+त्व᳓या त᳓द् विश्वतोमुखा᳓पामार्गा᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,14 +219,14 @@ Whatever evil we have done, whatever vile or sinful act, With thee, O Apamarga, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/065_duritanAshanam/03_shyAvadatA_kunakhinA.md">
-<details open><summary><h3>०३ श्यावदता कुनखिना ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ श्यावदता कुनखिना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If we have been together with one dark-toothed, ill-nailed,  
 mutilated, by thee, O off-wiper, we wipe off all that.
 
-##### Notes
+###### Notes
 The comm. reads *vaṇḍena* in **b**; and he has also *āśima* for *āsima*,  
 which is not a bad emendation.
 </details>
@@ -236,10 +236,10 @@ which is not a bad emendation.
 If with the cripple we have lived, whose teeth are black and nails deformed, With thee, O Apamarga, we wipe all that ill away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒वद॑ता कुन॒खिना॑ ब॒ण्डेन॒ यत्स॒हासि॒म।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+श्याव᳓दता कुनखि᳓ना बण्डे᳓न य᳓त् सहा᳓सिम᳓ ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

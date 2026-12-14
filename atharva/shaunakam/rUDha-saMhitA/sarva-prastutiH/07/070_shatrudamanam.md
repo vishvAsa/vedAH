@@ -46,16 +46,16 @@ A charm to frustrate an enemy's sacrifice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/01_yatkiM_chAsau.md">
-<details open><summary><h3>०१ यत्किं चासौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यत्किं चासौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Whatsoever he yonder offers with mind, and what with voice, with  
 sacrifices, with oblation, with sacred formula (*yájus*), that let  
 perdition, in concord with death, smite, his offering, before it comes  
 true.
 
-##### Notes
+###### Notes
 That is, before its objects are realized (comm. *satyabhūtāt karmaphalāt  
 pūrvam*). This verse and the next are found also in TB. ii. 4. 2¹⁻²,  
 which reads here, at end of **b**, *yájuṣā havírbhiḥ* (Ppp. has the  
@@ -69,10 +69,10 @@ asya* intending *dṛṣṭād ājyam?*⌋.
 Whatever sacrifice that man performeth with voice, mind, sacred formula, oblation, May, in accord with Death, Destruction ruin his offering before it gain fulfilment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्किं चा॒सौ मन॑सा॒ यच्च॑ वा॒चा य॒ज्ञैर्जु॒होति॑ ह॒विषा॒ यजु॑षा।  
-तन्मृ॒त्युना॒ निरृ॑तिः संविदा॒ना पु॒रा स॒त्यादाहु॑तिं हन्त्वस्य ॥
+य᳓त् किं᳓ चासौ᳓ म᳓नसा य᳓च् च वाचा᳓ यज्ञै᳓र् जुहो᳓ति हवि᳓षा य᳓जुषा ।  
+त᳓न् मृत्यु᳓ना नि᳓रृतिः संविदाना᳓ पुरा᳓ सत्या᳓द् आ᳓हुतिं हन्त्व् अस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -179,16 +179,16 @@ Whatever sacrifice that man performeth with voice, mind, sacred formula, oblatio
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/02_yAtudhAnA_nirRtirAdu.md">
-<details open><summary><h3>०२ यातुधाना निरृतिरादु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यातुधाना निरृतिरादु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The sorcerers, perdition, also the demon—let them smite his truth  
 with untruth; let the gods, sent by Indra, disturb (*math*) his  
 sacrificial butter; let not that meet with success which he yonder  
 offers.
 
-##### Notes
+###### Notes
 TB. (as above) omits the meter-disturbing *devā́s* in **c**, and reads,  
 in '**d**, *sámṛddhim* (error for *sám ardhi?*), and, at the end,  
 *karóti*. The comm. understands at the beginning *yātudhā́nā* (as fem.  
@@ -200,10 +200,10 @@ sing.). The verse (11 + 11: 13 + 11) is in no proper sense *jagatī*.
 For him may sorcerers, Destruction, demons strike and prevent fulfilment through their falsehood. Let Gods, by Indra sent, destroy his butter, and let his sacrifice be ineffective.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या॑तु॒धाना॒ निरृ॑ति॒रादु॒ रक्ष॒स्ते अ॑स्य घ्न॒न्त्वनृ॑तेन स॒त्यम्।  
-इन्द्रे॑षिता दे॒वा आज॑मस्य मथ्नन्तु॒ मा तत्सं पा॑दि॒ यद॒सौ जु॒होति॑ ॥
+यातुधा᳓ना नि᳓रृतिर् आ᳓द् उ र᳓क्षस् ते᳓ अस्य घ्नन्त्व् अ᳓नृतेन सत्य᳓म् ।  
+इ᳓न्द्रेषिता देवा᳓ आ᳓जम् अस्य मथ्नन्तु मा᳓ त᳓त् सं᳓ पादि य᳓द् असौ᳓ जुहो᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -224,7 +224,7 @@ For him may sorcerers, Destruction, demons strike and prevent fulfilment through
 - यातु-धा᳓नाः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - निः᳓-ऋतिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - आ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - र᳓क्षः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - ते᳓
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
@@ -311,15 +311,15 @@ For him may sorcerers, Destruction, demons strike and prevent fulfilment through
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/03_ajirAdhirAjau_shyenau.md">
-<details open><summary><h3>०३ अजिराधिराजौ श्येनौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अजिराधिराजौ श्येनौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let the two speedy over-kings, like two falcons flying together,  
 smite the sacrificial butter of the foeman, whosoever shows malice  
 against us.
 
-##### Notes
+###### Notes
 The comm. understands in **a**, 'two messengers of death, thus styled';  
 the meaning is obscure. Almost all the authorities (save our R.?T., and  
 this doubtless by accident) have at the end *-aghāyánti;* the comm.,  
@@ -331,10 +331,10 @@ however, reads *-yáti*, as do, by emendation, both the edited texts.
 Let the two Sovrans, swift to come, like falcons swooping on their prey, Destroy the butter of the foe whoever plots to injure us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑जिराधिरा॒जौ श्ये॒नौ सं॑पा॒तिना॑विव।  
-आज्यं॑ पृतन्य॒तो ह॑तां॒ यो नः॒ कश्चा॑भ्यघा॒यति॑ ॥
+अजिराधिराजौ᳓ श्येनौ᳓ संपाति᳓नाव् इव ।  
+आ᳓ज्यं पृतन्यतो᳓ हतां यो᳓ नः क᳓श्चाभ्यघाय᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -395,14 +395,14 @@ Let the two Sovrans, swift to come, like falcons swooping on their prey, Destroy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/04_apAnchau_ta.md">
-<details open><summary><h3>०४ अपाञ्चौ त ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अपाञ्चौ त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Turned away \[are\] both thine arms; I fasten up thy mouth; with the  
 fury of divine Agni—therewith have I smitten thine oblation.
 
-##### Notes
+###### Notes
 The comm. understands *bāhū* in **a** also as object of *nahyāmi*, and  
 understands the arms as fastened behind (*pṛṣṭhabhāgasambaddhāu*). ⌊TB.  
 (ii. 4. 2²) has our **a, b** (with *ápa* for the *ápi* of our **b**) as  
@@ -414,10 +414,10 @@ the **c, d** of a vs. which is immediately followed by our next vs.⌋
 I seize thine arms and draw them back, I bind a bandage on thy mouth. I with the anger of the God Agni have killed thy sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपा॑ञ्चौ त उ॒भौ बा॒हू अपि॑ नह्याम्या॒स्य᳡म्।  
-अ॒ग्नेर्दे॒वस्य॑ म॒न्युना॒ तेन॑ तेऽवधिषं ह॒विः ॥
+अ᳓पाञ्चौ त उभौ᳓ बाहू᳓ अ᳓पि नह्याम्य् आस्य᳙म् ।  
+अग्ने᳓र् देव᳓स्य मन्यु᳓ना ते᳓न ते ऽवधिषं हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -482,14 +482,14 @@ I seize thine arms and draw them back, I bind a bandage on thy mouth. I with the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/070_shatrudamanam/05_api_nahyAmi.md">
-<details open><summary><h3>०५ अपि नह्यामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अपि नह्यामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I fasten back thine arms; I fasten up thy mouth; with the fury of  
 terrible Agni—therewith have I smitten thine oblation.
 
-##### Notes
+###### Notes
 SPP. has at the beginning *ápi*, his authorities being equally divided  
 between *ápi* and *ápa*. The majority of ours (only D. noted to the  
 contrary) have *ápa*, which is decidedly to be preferred, as  
@@ -504,10 +504,10 @@ for *ghorásya manyúnā* in **c**, and *sárvam* for *téna* and *kṛtám* for
 Behind thy back I tie thine arms, I bind a bandage on thy mouth: With the terrific Agni's wrath have I destroyed thy sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपि॑ नह्यामि ते बा॒हू अपि॑ नह्याम्या॒स्य᳡म्।  
-अ॒ग्नेर्घो॒रस्य॑ म॒न्युना॒ तेन॑ तेऽवधिषं ह॒विः ॥
+अ᳓पि नह्यामि ते बाहू᳓ अ᳓पि नह्याम्य् आस्य᳙म् ।  
+अग्ने᳓र् घोर᳓स्य मन्यु᳓ना ते᳓न ऽवधिषं हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

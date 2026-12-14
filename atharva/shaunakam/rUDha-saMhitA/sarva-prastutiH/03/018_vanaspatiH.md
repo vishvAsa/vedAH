@@ -42,7 +42,7 @@ A jealous wife's incantation against a rival
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/01_imAM_khanAmyoShadhiM.md">
-<details open><summary><h3>०१ इमां खनाम्योषधिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इमां खनाम्योषधिम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -112,10 +112,10 @@ yáyā ← yá- (pronoun)
 यया॑ स॒पत्नीं॒ बाध॑ते॒ यया॑ संवि॒न्दते॒ पति॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मां ख॑ना॒म्योष॑धिं वी॒रुधां॒ बल॑वत्तमाम्।  
-यया॑ स॒पत्नीं॒ बाध॑ते॒ यया॑ संवि॒न्दते॒ पति॑म् ॥
+इमां᳓ खनाम्य् ओ᳓षधिं वीरु᳓धां ब᳓लवत्तमाम् ।  
+य᳓या सप᳓त्नीं बा᳓धते य᳓या संविन्द᳓ते प᳓तिम् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -317,12 +317,12 @@ Ich grabe dies Kraut, das kräftigste Gewächs, durch das man die Nebenbuhlerin 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I dig this herb, of plants the strongest, with which one drives off  
 (*bādh*) her rival; with which one wins completely (*sam-vid*) her  
 husband.
 
-##### Notes
+**Notes**
 RV. reads in **b** the accus. *vīrúdham*. For **d**, Ppp. gives *kṛṇute  
 kevalaṁ patim*. The comm. (with our Op.) has *oṣadhīm* in **a**; he  
 understands throughout the herb in question to be the *pāṭhā* (cf. ii.  
@@ -387,7 +387,7 @@ Ich grabe diese Pflanze aus, dies Kraut, das reich an Kräften ist, Durch das di
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/02_uttAnaparNe_subhage.md">
-<details open><summary><h3>०२ उत्तानपर्णे सुभगे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उत्तानपर्णे सुभगे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -460,10 +460,10 @@ pátim ← páti- (nominal stem)
 स॒पत्नीं॑ मे॒ परा॑ धम॒ पतिं॑ मे॒ केव॑लं कुरु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ता॑नपर्णे॒ सुभ॑गे॒ देव॑जूते॒ सह॑स्वति।  
-स॒पत्नीं॑ मे॒ परा॑ णुद॒ पतिं॑ मे॒ केव॑लं कृधि ॥
+उ᳓त्तानपर्णे सु᳓भगे दे᳓वजूते स᳓हस्वति ।  
+सप᳓त्नीं मे प᳓रा णुद प᳓तिं मे के᳓वलं कृधि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -662,11 +662,11 @@ Du Flachblättrige, Glückbringende, Gottgeschickte, Überlegene, blase meine Ne
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. O thou of outstretched leaves, fortunate, god-quickened, powerful, do  
 thou thrust away my rival, make my husband wholly mine.
 
-##### Notes
+**Notes**
 'Outstretched,' lit. supine; horizontal, with the face of the leaf  
 upward. RV. has *dhama* for *nuda* in **c**, and the modern *kuru* for  
 *kṛdhi* at the end. Ppp. offers only the first half-verse, in this form:  
@@ -721,14 +721,14 @@ Breitblättrige, glückselige, du gottgesandte, kräftige, Die Mitfrau blase mir
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/03_nahi_te.md">
-<details open><summary><h3>०३ नहि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नहि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Since he has not named (*grah*) thy name, thou also stayest (*ram*)  
 not with him as husband; unto distant distance make we my rival go.
 
-##### Notes
+###### Notes
 This translation of the first half-verse follows closely our text. RV.  
 has a very different version: *nahy àsyā nā́ma gṛbhṇā́mi nó asmín ramate  
 jáne* 'since I name not her (its?) name, she (it?) also does not stay  
@@ -751,10 +751,10 @@ solution of the difficulty is yet found.
 Indeed he hath not named her name: thou with this husband dalliest not, Far into distance most remote we drive the rival wife away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒हि ते॒ नाम॑ ज॒ग्राह॒ नो अ॒स्मिन्र॑मसे॒ पतौ॑।  
-परा॑मे॒व प॑रा॒वतं॑ स॒पत्नीं॑ गमयामसि ॥
+नहि᳓ ते ना᳓म जग्रा᳓ह नो᳓ अस्मि᳓न् रमसे प᳓तौ ।  
+प᳓राम् एव᳓ पराव᳓तं सप᳓त्नीं गमयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -818,7 +818,7 @@ Indeed he hath not named her name: thou with this husband dalliest not, Far into
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/03_uttarAhamuttara_uttareduttarAbhyaH.md">
-<details open><summary><h3>०४ उत्तराहमुत्तर उत्तरेदुत्तराभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उत्तराहमुत्तर उत्तरेदुत्तराभ्यः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -900,10 +900,10 @@ sā́ ← sá- ~ tá- (pronoun)
 अथा॑ स॒पत्नी॒ या ममाध॑रा॒ साऽध॑राभ्यः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑रा॒हमु॑त्तर॒ उत्त॒रेदुत्त॑राभ्यः।  
-अ॒धः स॒पत्नी॒ या ममाध॑रा॒ साध॑राभ्यः ॥
+उ᳓त्तराह᳓म् उत्तर उ᳓त्तरे᳓द् उ᳓त्तराभ्यः ।  
+अधः᳓ सप᳓त्नी या᳓ म᳓मा᳓धरा सा᳓धराभ्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1104,12 +1104,12 @@ Ich sei die Obere, o Oberster, noch über den Obersten, und meine Nebenbuhlerin 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Superior \[am\] I, O superior one; superior, indeed, to them (f.)  
 that are superior; below \[is\] she that is my rival; lower \[is\] she  
 than they (f.) that are lower.
 
-##### Notes
+**Notes**
 RV. has the better reading *áthā* for *adhás* in **c**, allowing **c**  
 and **d** to be combined into one sentence; and the comm. gives  
 correspondingly *adha*. Ppp. is more discordant and corrupt: *uttarā  
@@ -1166,7 +1166,7 @@ Ich bin voll Macht, o mächtige, und mächt'ger als die mächtigsten; Ohnmächti
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/145/05_ahamasmi_sahamAnAtha.md">
-<details open><summary><h3>०५ अहमस्मि सहमानाथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अहमस्मि सहमानाथो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उपनिषत्सपत्नीबाधनं
@@ -1248,10 +1248,10 @@ sapátnīm ← sapátnī- (nominal stem)
 उ॒भे सह॑स्वती भू॒त्वा स॒पत्नीं॑ मे सहावहै ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हम॑स्मि॒ सह॑मा॒नाथो॒ त्वम॑सि सास॒हिः।  
-उ॒भे सह॑स्वती भू॒त्वा स॒पत्नीं॑ मे सहावहै ॥
+अह᳓म् अस्मि स᳓हमाना᳓थो त्व᳓म् असि सासहिः᳓ ।  
+उभे᳓ स᳓हस्वती भूत्वा᳓ सप᳓त्नीं मे सहावहै ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1463,11 +1463,11 @@ Ich bin die Siegende und du bist die Siegerin. Beide siegesstark geworden wollen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. I am overpowering; likewise art thou very powerful; we both, becoming  
 full of power, will overpower my rival.
 
-##### Notes
+**Notes**
 The verse xix. 32. 5 is a variation on this. RV. reads *átha* for *átho*  
 in **b**, and the older *bhūtvī́* for *bhūtvā́* in **c**.
 </details>
@@ -1519,15 +1519,15 @@ Ich bin es, die den Sieg gewinnt, und du, o Kraut, bist siegreich auch; Wir beid
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/018_vanaspatiH/06_abhi_te-dhAm.md">
-<details open><summary><h3>०६ अभि तेऽधाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अभि तेऽधाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. I have put on (*abhí*) for thee the overpowering one (f.); I have put  
 to (*úpa*) for thee the very powerful one; after me let thy mind run  
 forth as a cow after her calf, run as water on its track.
 
-##### Notes
+###### Notes
 RV. reads *úpa* for *abhí* in **a**, and has for **b** *abhí tvā ’dhāṁ  
 sáhīyasā*. The application of **a** and **b** as made by Kāuś. (see  
 above) would suit the prepositions as found in RV. decidedly better than  
@@ -1545,10 +1545,10 @@ the resolution *ma-ā́m* in **c**.
 I've girt thee with the conquering Plant, beneath thee laid the mightiest one. As a cow hastens to her calf, so let thy spirit speed to me, hasten like water on its way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि ते॑ऽधां॒ सह॑माना॒मुप॑ तेऽधां॒ सही॑यसीम्।  
-मामनु॒ प्र ते॒ मनो॑ व॒त्सं गौरि॑व धावतु प॒था वारि॑व धावतु ॥
+अभि᳓ ते ऽधां स᳓हमानाम् उ᳓प ते ऽधां स᳓हीयसीम् ।  
+मा᳓म् अ᳓नु प्र᳓ ते म᳓नो वत्सं᳓ गौ᳓र् इव धावतु पथा᳓ वा᳓र् इव धावतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

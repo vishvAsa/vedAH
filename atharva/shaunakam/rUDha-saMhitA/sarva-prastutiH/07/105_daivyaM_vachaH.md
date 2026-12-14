@@ -41,15 +41,15 @@ Translated: Henry, 41, 117; Griffith, i. 379.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/105_daivyaM_vachaH/01_apakrAmanpauruSheyAdvRNAno_daivyam.md">
-<details open><summary><h3>०१ अपक्रामन्पौरुषेयाद्वृणानो दैव्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपक्रामन्पौरुषेयाद्वृणानो दैव्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Striding away from what is of men, choosing the words (*vácas*) of  
 the gods, turn thou unto guidances, together with all \[thy\]  
 companions.}}
 
-##### Notes
+###### Notes
 Ppp. reads *saha* for *vacas* in **b**, and, for **d**, *devo devānāṁ  
 sakhyā juṣāṇaḥ*. The comm. paraphrases *praṇītīs* by  
 *prakṛṣṭanayanādivedabrahmacaryaniyatīḥ*.
@@ -60,10 +60,10 @@ sakhyā juṣāṇaḥ*. The comm. paraphrases *praṇītīs* by
 Leaving humanity behind, making the heavenly word thy choice, With all thy friends address thyself to furthering and guiding men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒क्राम॒न्पौरु॑षेयाद्वृणा॒नो दैव्यं॒ वचः॑।  
-प्रणी॑तीर॒भ्याव॑र्तस्व॒ विश्वे॑भिः॒ सखि॑भिः स॒ह ॥
+अपक्रा᳓मन् पौ᳓रुषेयाद् वृणानो᳓ दै᳓व्यं व᳓चः ।  
+प्र᳓णीतीर् अभ्या᳓वर्तस्व वि᳓श्वेभिः स᳓खिभिः सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

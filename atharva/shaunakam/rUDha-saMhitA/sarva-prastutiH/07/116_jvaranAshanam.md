@@ -41,14 +41,14 @@ Translated: Grohmann, Ind. Stud. ix. 386, 414; Zimmer, p. 381; Henry, 45, 124; G
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/01_namo_rUrAya.md">
-<details open><summary><h3>०१ नमो रूराय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नमो रूराय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Homage to the hot, stirring, pushing, bold one; homage to the cold,  
 former-desire-performing one.
 
-##### Notes
+###### Notes
   
   
   
@@ -68,10 +68,10 @@ syllables.
 Homage to him the burning one, shaker, exciter, violent! Homage to him the cold who acts according to his ancient will!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ रू॒राय॒ च्यव॑नाय॒ नोद॑नाय धृ॒ष्णवे॑।  
-नमः॑ शी॒ताय॑ पूर्वकाम॒कृत्व॑ने ॥
+न᳓मो रूरा᳓य च्य᳓वनाय नो᳓दनाय धृष्ण᳓वे ।  
+न᳓मः शीता᳓य पूर्वकामकृ᳓त्वने ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -129,14 +129,14 @@ Homage to him the burning one, shaker, exciter, violent! Homage to him the cold 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/116_jvaranAshanam/02_yo_anyedyurubhayadyurabhyetImam.md">
-<details open><summary><h3>०२ यो अन्येद्युरुभयद्युरभ्येतीमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो अन्येद्युरुभयद्युरभ्येतीमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He that attacks (*abhi-i*) every other day, on both \[intermediate\]  
 days, let him, baffled (*avratá*), attack this frog.
 
-##### Notes
+###### Notes
 The comm. reads *ubhayedyus*. The verse, though really metrical (11 +  
 12) is treated by the Anukr. as prose (24 syllables).
 </details>
@@ -146,9 +146,10 @@ The comm. reads *ubhayedyus*. The verse, though really metrical (11 +
 May he, the lawless one, who comes alternate or two following days, pass over and possess the frog.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑न्ये॒द्युरु॑भय॒द्युर॒भ्येती॒मं म॒ण्डूक॑म॒भ्ये᳡त्वव्र॒तः ॥
+यो᳓ अन्येद्यु᳓र् उभयद्यु᳓र् अभ्ये᳓तीमं᳓ मण्डू᳓कम् ।  
+अभ्य् ए᳙त्व् अव्रतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

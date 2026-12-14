@@ -42,15 +42,15 @@ A charm against jealousy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/01_janAdvishvajanInAtsindhutasparyAbhRtam_dUrAttvA.md">
-<details open><summary><h3>०१ जनाद्विश्वजनीनात्सिन्धुतस्पर्याभृतम् दूरात्त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ जनाद्विश्वजनीनात्सिन्धुतस्पर्याभृतम् दूरात्त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. From a people belonging to all peoples, away from the river  
 (*síndhu*) brought hither, from afar I think thee brought up, a remedy,  
 namely, of jealousy.
 
-##### Notes
+###### Notes
 Very probably (**b**) rather 'from the Indus' (*síndhu*). Ppp. reads  
 *-janīnaṁ viśam arukṣatīnām* (= *urukṣit-*?); its second half-verse is  
 corrupt. The comm. explains *janāt* by *janapadāt* and its epithet by  
@@ -89,10 +89,10 @@ iva vāraye*. ⌊"Do I appease," *śamaye*, would be more natural; cf. Ppp's
 Brought hitherward from Sindhu, from a folk of every mingled race, Fetched from afar, thou art I deem, a balm that cureth. jealousy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जना॑द्विश्वज॒नीना॑त्सिन्धु॒तस्पर्याभृ॑तम्।  
-दू॒रात्त्वा॑ मन्य॒ उद्भृ॑तमी॒र्ष्याया॒ नाम॑ भेष॒जम् ॥
+ज᳓नाद् विश्वजनी᳓नात् सिन्धुत᳓स् प᳓र्य् आ᳓भृतम् ।  
+दूरा᳓त् त्वा मन्य उ᳓द्भृतम् ईर्ष्या᳓या ना᳓म भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -155,7 +155,7 @@ Brought hitherward from Sindhu, from a folk of every mingled race, Fetched from 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/045_IrShyAnivAraNam/02_agnerivAsya_dahato.md">
-<details open><summary><h3>०२ अग्नेरिवास्य दहतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्नेरिवास्य दहतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 अ॒ग्नेरि॑वास्य॒ दह॑तो दा॒वस्य॒ दह॑तः॒ पृथ॑क्।  
@@ -167,10 +167,10 @@ Brought hitherward from Sindhu, from a folk of every mingled race, Fetched from 
 As one with water quencheth fire, so calm this lover's jealousy, Like heat of fire that burneth here, or flame that rageth through the wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेरि॑वास्य॒ दह॑तो दा॒वस्य॒ दह॑तः॒ पृथ॑क्।  
-ए॒तामे॒तस्ये॒र्ष्यामु॒द्नाग्निमि॑व शमय ॥
+अग्ने᳓र् इवास्य द᳓हतो दाव᳓स्य द᳓हतः पृ᳓थक् ।  
+एता᳓म् एत᳓स्येर्ष्या᳓म् उद्रा᳓ग्नि᳓म् इव शमय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

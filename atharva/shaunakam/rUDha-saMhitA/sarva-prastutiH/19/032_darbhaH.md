@@ -46,15 +46,15 @@ A charm, with an amulet of Darbha grass, to subdue enemies and win the affection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/01_shatakANDo_dushchyavanaH.md">
-<details open><summary><h3>०१ शतकाण्डो दुश्च्यवनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शतकाण्डो दुश्च्यवनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hundred-jointed, hard to be stirred, thousand-leaved, uplifting  
 (?)—the *darbhá* that is a formidable herb, that I bind on thee in order  
 to \[prolonged\] life-time.
 
-##### Notes
+###### Notes
 Some of the mss., as usual, read *duścav-* in **a**. Very nearly all  
 read *uttirás* in **b** (p. *ut॰tiráḥ*), and SPP. follows them; and this  
 the translation implies, since it is acceptable enough ⌊cf., for the  
@@ -72,10 +72,10 @@ remark.⌋
 For lengthened life I bind on thee the Darbha grass, the mighty plant. Excellent, hard to overthrow, with hundred stems and thousand blades.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तका॑ण्डो दुश्च्यव॒नः स॒हस्र॑पर्ण उत्ति॒रः।  
-द॒र्भो य उ॒ग्र ओष॑धि॒स्तं ते॑ बध्ना॒म्यायु॑षे ॥
+शत᳓काण्डो दुश्च्यवनः᳓ सह᳓स्रपर्ण उत्तिरः᳓ ।  
+दर्भो᳓ य᳓ उग्र᳓ ओ᳓षधिस् तं᳓ ते बध्नाम्य् आ᳓युषे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,21 +131,21 @@ For lengthened life I bind on thee the Darbha grass, the mighty plant. Excellent
 
 ## ०२ नास्य केशान्प्र
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/032_darbhaH/02_nAsya_keshAnpra.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ना᳓स्य के᳓शान्प्र᳓ वपन्ति नो᳓रसि ताडमा᳓ घ्नते।  
+ना᳓स्य के᳓शान्प्र᳓ वपन्ति नो᳓रसि ता᳓डमा᳓ घ्नते।  
 य᳓स्मा अच्छिन्नपर्णे᳓न दर्भे᳓न श᳓र्म य᳓च्छति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/02_nAsya_keshAnpra.md">
-<details open><summary><h3>०२ नास्य केशान्प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नास्य केशान्प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. His hair they scatter not forth, they smite not blows on their breast  
 \[for him\], to whom one yields refuge by the *darbhá* of uncut leaves.
 
-##### Notes
+###### Notes
 The expression in **a** is a good example for the real identity of roots  
 *vap* 'strew' and *vap* 'shear.' Many of the mss. accent *urási* in  
 **b**. All the mss. leave *yachati* in **d** unaccented, and both  
@@ -163,10 +163,10 @@ very bad.
 They cut not off his hair, they strike blow upon the breast for' him. To whom one gives protection by Darbha that hath uninjured leaves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नास्य॒ केशा॒न्प्र व॑पन्ति॒ नोर॑सि ताड॒मा घ्न॑ते।  
-यस्मा॑ अच्छिन्नप॒र्णेन॑ द॒र्भेन॒ शर्म॒ यच्छ॑ति ॥
+ना᳓स्य के᳓शान् प्र᳓ वपन्ति नो᳓रसि ता᳓डम् आ᳓ घ्नते ।  
+य᳓स्मा अछिन्नपर्णे᳓न दर्भे᳓न श᳓र्म य᳓छति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -240,15 +240,15 @@ They cut not off his hair, they strike blow upon the breast for' him. To whom on
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/03_divi_te.md">
-<details open><summary><h3>०३ दिवि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दिवि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In the sky is thy tuft, O herb; in the earth art thou set  
 (*ni-sthā*); with thee, that hast a thousand joints, do we increase  
 further our life-time.
 
-##### Notes
+###### Notes
 The translation follows the mss., the comm., SPP., and Ppp., all of  
 which read *tū́lam* in **a**. ⌊Cf. ii. 7. 3, which perhaps suggested the  
 wrong emendation of the Berlin text.⌋ In **b**, the comm. has  
@@ -260,10 +260,10 @@ wrong emendation of the Berlin text.⌋ In **b**, the comm. has
 O Plant, thy root is in the sky, and thou art stationed on the earth: With thee who hast a thousand stalks we strengthen all the powers of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वि ते॒ तूल॑मोषधे पृथिव्यामसि॒ निष्ठि॑तः।  
-त्वया॑ स॒हस्र॑काण्डे॒नायुः॒ प्र व॑र्धयामहे ॥
+दिवि᳓ ते तू᳓लम् ओषधे पृथिव्याम् असि नि᳓ष्ठितः ।  
+त्व᳓या सह᳓स्रकाण्डेना᳓युः प्र᳓ वर्धयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -353,15 +353,15 @@ O Plant, thy root is in the sky, and thou art stationed on the earth: With thee 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/04_tisro_divo.md">
-<details open><summary><h3>०४ तिस्रो दिवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ तिस्रो दिवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou didst bore through the three skies, also these three earths; by  
 thee do I bore into my enemy's (*durhā́rd*) tongue \[and\] utterances  
 (*vácas*).
 
-##### Notes
+###### Notes
   
   
   
@@ -382,10 +382,10 @@ emendation.⌋ Ppp. reads in **b** *tisro dyāṁ pṛth-*.
 Through all three skies the plant hath pierced, and the three regions of the earth; With thee I split in twain the tongue and words of the bad- hearted man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो दि॒वो अत्य॑तृणत्ति॒स्र इ॑माः पृथि॒वीरु॒त।  
-त्वया॒हं दु॒र्हार्दो॑ जि॒ह्वां नि तृ॑णद्मि॒ वचां॑सि ॥
+तिस्रो᳓ दिवो᳓ अ᳓त्य् अतृणत् तिस्र᳓ इमाः पृथिवी᳓र् उत᳓ ।  
+त्व᳓याहं᳓ दुर्हा᳓र्दो जिह्वां᳓ नि᳓ तृणद्मि व᳓चांसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -482,14 +482,14 @@ Through all three skies the plant hath pierced, and the three regions of the ear
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/05_tvamasi_sahamAno-hamasmi.md">
-<details open><summary><h3>०५ त्वमसि सहमानोऽहमस्मि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्वमसि सहमानोऽहमस्मि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thou art overpowering; I am full of power; may we, both of us,  
 becoming full of power, overpower our rivals.
 
-##### Notes
+###### Notes
 The comm. reads in **a** *sahamānā;* Ppp. in **a-b**, *-no aham*. To be  
 compared is iii. 18. 5 (RV. x. 145. 5), which ends grammatically with a  
 dual, *sahāvahāi*. Our *sahiṣīvahi* ⌊*Skt. Gram.* §907⌋ was an  
@@ -502,10 +502,10 @@ have *-mahi*.
 Thou art victorious in thy might I am endowed with conquering strength: Possessed of overpowering force we two will quell our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑सि॒ सह॑मानो॒ऽहम॑स्मि॒ सह॑स्वान्।  
-उ॒भौ सह॑स्वन्तौ भू॒त्वा स॒पत्ना॑न्सहिषीमहि ॥
+त्व᳓म् असि स᳓हमानो ऽह᳓म् अस्मि स᳓हस्वान् ।  
+उभौ᳓ स᳓हस्वन्तौ भूत्वा᳓ सप᳓त्नान् सहिषीवहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -592,14 +592,14 @@ Thou art victorious in thy might I am endowed with conquering strength: Possesse
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/06_sahasva_no.md">
-<details open><summary><h3>०६ सहस्व नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ सहस्व नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Do thou overpower our hostile plotter, overpower those that fight us;  
 overpower all enemies (*durhā́rd*); make for me many friends (*suhā́rd*).
 
-##### Notes
+###### Notes
 Most of the mss. read in **d** *bahúm;* Ppp. and the comm. and two of  
 SPP's authorities and one of ours have *bakūn*. Ppp. combines and reads  
 in **a, b** *no ‘bhimātihaṁ sakarvā pṛ-*.
@@ -610,10 +610,10 @@ in **a, b** *no ‘bhimātihaṁ sakarvā pṛ-*.
 Subdue our foeman, overcome the men who fain would fight: with us. Conquer all evil-hearted ones: make many well-disposed to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सह॑स्व नो अ॒भिमा॑तिं॒ सह॑स्व पृतनाय॒तः।  
-सह॑स्व॒ सर्वा॑न्दु॒र्हार्दः॑ सु॒हार्दो॑ मे ब॒हून्कृ॑धि ॥
+स᳓हस्व नो अभि᳓मातिं स᳓हस्व पृतनायतः᳓ ।  
+स᳓हस्व स᳓र्वान् दुर्हा᳓र्दः सुहा᳓र्दो मे बहू᳓न् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -676,14 +676,14 @@ Subdue our foeman, overcome the men who fain would fight: with us. Conquer all e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/07_darbheNa_devajAtena.md">
-<details open><summary><h3>०७ दर्भेण देवजातेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ दर्भेण देवजातेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. With the *darbhá*, god-born, constantly sky-propping—with it I have  
 constantly won and shall win men (*jána*).
 
-##### Notes
+###### Notes
 In a most of the mss. read *devajāténa;* SPP. with us. In **b**, SPP.  
 follows the mss. in giving *diví ṣṭambhéna* (p. *diví: stambhéna*) our  
 emendation to *diviṣṭambhéna* is obviously required, and is assumed by  
@@ -705,10 +705,10 @@ intention.⌋ Ppp. reads *janān asanāṁ*, ⌊and, in **b**, *divaṣṭambhen
 With Darbha that hath sprung from Gods, stationed in heaven, full many a time. With this have I won many men, have won and may I win them still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्भेण॑ दे॒वजा॑तेन दि॒वि ष्ट॒म्भेन॒ शश्व॒दित्।  
-तेना॒हं शश्व॑तो॒ जनाँ॒ अस॑नं॒ सन॑वानि च ॥
+दर्भे᳓ण देव᳓जातेन दिवि᳓ ष्टम्भे᳓न श᳓श्वद् इ᳓त् ।  
+ते᳓नाहं᳓ श᳓श्वतो ज᳓नाँ अ᳓सनं स᳓नवानि च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -799,15 +799,15 @@ With Darbha that hath sprung from Gods, stationed in heaven, full many a time. W
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/08_priyaM_mA.md">
-<details open><summary><h3>०८ प्रियं मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ प्रियं मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Make me, O *darbhá*, dear to Brahman-and-Kshatriya, both to śūdra and  
 to Āryan, and to whomsoever we desire, and to every one that looks  
 abroad.
 
-##### Notes
+###### Notes
 That is, 'every one that has eyes to see.' ⌊Cf. 62. 1, below, and VS.  
 xviii. 48.⌋ A few authorities have the more proper accent *-nyā́bhyām*,  
 but VS. xxvi. 2 (which has this and the following four words together)  
@@ -827,10 +827,10 @@ many for a *purastādbṛhatī*.
 Do thou, O Darbha, make me dear to Brahman and Rajanya, dear to Sudra, and to Arya dear, Yea, dear to every man we love, to every man with eyes to see.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॒यं मा॑ दर्भ कृणु ब्रह्मराज॒न्या᳡भ्यां शू॒द्राय॒ चार्या॑य च।  
-यस्मै॑ च का॒मया॑महे॒ सर्व॑स्मै च वि॒पश्य॑ते ॥
+प्रियं᳓ मा दर्भ कृणु ब्रह्मराजन्या᳙भ्याम् शूद्रा᳓य चा᳓र्याय च ।  
+य᳓स्मै च काम᳓यामहे स᳓र्वस्मै च विप᳓श्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -916,22 +916,22 @@ Do thou, O Darbha, make me dear to Brahman and Rajanya, dear to Sudra, and to Ar
 
 ## ०९ यो जायमानः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/032_darbhaH/09_yo_jAyamAnaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 यो᳓ जा᳓यमानः पृथिवी᳓म᳓दृंहद्यो᳓ अ᳓स्तभ्नादन्त᳓रिक्षं दि᳓वं च।  
-यं᳓ बिभ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नोऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
+यं᳓ बि᳓भ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नोऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/09_yo_jAyamAnaH.md">
-<details open><summary><h3>०९ यो जायमानः ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यो जायमानः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. He that, being born, made firm the earth, that propped (*stabh*) the  
 atmosphere and the sky, whose wearer evil hath not found out—that  
 *darbhá* here \[is\] our supporter \[and\] blessing.
 
-##### Notes
+###### Notes
 Or, 'be our supporter.' Here at the end, the translation follows the  
 very acceptable reading of Ppp., *dharuṇo ‘dhivākaḥ*. All the mss. give  
 *váruṇo* ⌊one, *váruṇó!*⌋ *divā́ kaḥ* (the comm. *divā ’kaḥ*), which was  
@@ -955,10 +955,10 @@ karotu*. ⌊Ppp. begins **b** with *so ‘stabh-*.⌋
 He who first born fixed earth in her position, he who established heaven and air's mid-region, Whom sinner ne'er hath known as his supporter,--this Darbha be our shelter and protection!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो जाय॑मानः पृथि॒वीमदृं॑ह॒द्यो अस्त॑भ्नाद॒न्तरि॑क्षं॒ दिवं॑ च।  
-यं बि॑भ्रतं न॒नु पा॒प्मा वि॑वेद॒ स नो॒ऽयं द॒र्भो वरु॑णो दि॒वा कः॑ ॥
+यो᳓ जा᳓यमानः पृथिवी᳓म् अ᳓दृंहद् यो᳓ अ᳓स्तभ्नाद् अन्त᳓रिक्षं दि᳓वं च ।  
+यं᳓ बि᳓भ्रतं ननु᳓ पाप्मा᳓ विवेद स᳓ नो ऽयं᳓ दर्भो᳓ व᳓रुणो दिवा᳓ कः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1064,15 +1064,15 @@ He who first born fixed earth in her position, he who established heaven and air
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/032_darbhaH/10_sapatnahA_shatakANDaH.md">
-<details open><summary><h3>१० सपत्नहा शतकाण्डः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० सपत्नहा शतकाण्डः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Rival-slaying, hundred-jointed, powerful, came into being the first  
 of plants; let that *darbhá* here protect us all about; by it may I  
 overpower fighters, them that fight \[against me\].
 
-##### Notes
+###### Notes
 In **a-b** the mss. read *sáhasvanāú ’ṣadh-* (p. *-svanā: óṣ-*), but  
 SPP. emends, as we had done, to *-vān óṣadh-*, as is read ⌊by one of his  
 *pada*-mss., p.m.,⌋ by the comm., and also by Ppp. It is a naturally  
@@ -1090,10 +1090,10 @@ second half. ⌊Pāda **c** is identical with 33. 1 **c**.⌋
 First of all plants it sprang into existence, victorious, hundred- stemmed, the foe-subduer, So may this Darbha from all sides protect us: with this may I subdue our foes in battle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒हा श॒तका॑ण्डः॒ सह॑स्वा॒नोष॑धीनां प्रथ॒मः सं ब॑भूव।  
-स नो॒ऽयं द॒र्भः परि॑ पातु वि॒श्वत॒स्तेन॑ साक्षीय॒ पृत॑नाः पृतन्य॒तः ॥
+सपत्नहा᳓ शत᳓काण्डः स᳓हस्वान् ओ᳓षधीनां प्रथमः᳓ सं᳓ बभूव ।  
+स᳓ नो ऽयं᳓ दर्भः᳓ प᳓रि पातु विश्व᳓तस् ते᳓न साक्षीय पृ᳓तनाः पृतन्यतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

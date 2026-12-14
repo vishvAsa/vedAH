@@ -46,15 +46,15 @@ A charm to be used when a young ox is first yoked
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/025_ashvaH/01_ashrAntasya_tvA.md">
-<details open><summary><h3>०१ अश्रान्तस्य त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अश्रान्तस्य त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I harness (*yuj*) thee with the mind of one that is unwearied and  
 that is first; be thou an up-carrier uphill; having carried up, then run  
 thou back.
 
-##### Notes
+###### Notes
 The real sense of the hymn is very obscure; neither the *viniyoga* nor  
 the comm. casts any light upon it. ⌊SPP. regards the comm. as taking  
 *utkūlamudvaho* as one word;⌋ the comm. reads *bhavas* for *bhava:* and  
@@ -72,10 +72,10 @@ accent-mark fallen out).
 I yoke thee with the mind of one unwearied still and first of all. Be thou a bearer up the hill: run hither bearing up thy load.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्रा॑न्तस्य त्वा॒ मन॑सा यु॒नज्मि॑ प्रथ॒मस्य॑ च।  
-उत्कू॑लमुद्व॒हो भ॑वो॒दुह्य॒ प्रति॑ धावतात् ॥
+अ᳓श्रान्तस्य त्वा म᳓नसा युन᳓ज्मि प्रथम᳓स्य च ।  
+उ᳓त्कूलम् उद्वहो᳓ भवोदु᳓ह्य प्र᳓ति धावतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -43,15 +43,15 @@ A charm to exercise evil spirits who beset women
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/01_yau_te.md">
-<details open><summary><h3>०१ यौ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यौ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The two spouse-finders which thy mother rubbed up for thee when born  
 (fem.)—for them ⌊*tátra*⌋ let not the ill-named one be greedy, the  
 *aliṅśa* nor the *vatsápa* (calf-drinker *or* -protector?).
 
-##### Notes
+###### Notes
 Weber (and Zimmer after him: p. 321) conjectures that the two 'winners  
 of a husband ' are the breasts, and that the reference is to the  
 ceremonious washing of the young child. The numerous names of evil  
@@ -67,10 +67,10 @@ fly about like bees⌋.
 Let neither fiend of evil name, Alinsa, Vatsapa, desire Thy pair of husband-wooers which thy mother cleansed when, thou wast born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यौ ते॑ मा॒तोन्म॒मार्ज॑ जा॒तायाः॑ पति॒वेद॑नौ।  
-दु॒र्णामा॒ तत्र॒ मा गृ॑धद॒लिंश॑ उ॒त व॒त्सपः॑ ॥
+यौ᳓ ते मातो᳓न्ममा᳓र्ज जाता᳓याः पतिवे᳓दनौ ।  
+दुर्णा᳓मा त᳓त्र मा᳓ गृधद् अलिं᳓श उत᳓ वत्स᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,15 +134,15 @@ Let neither fiend of evil name, Alinsa, Vatsapa, desire Thy pair of husband-wooe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/02_palAlAnupalAlau_sharkum.md">
-<details open><summary><h3>०२ पलालानुपलालौ शर्कुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पलालानुपलालौ शर्कुम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. *Palāla* (straw) and *anupalāla* (after-straw), *śárku, kóka*  
 (cuckoo), *malimlucá* (robber), *palī́jaka*, the entwiner (*āśréṣa*), the  
 wrap-garmented, the bear-necked, the winking one.
 
-##### Notes
+###### Notes
 Ppp. reads *śulkam* for *śarkum* in **a**; in **b**, *malīmṛtaṁ  
 palītakam;* in **c**, *aśleṣam*, and adds ⌊cf. vss. 5, 23⌋ at the end  
 *muṣkayor apa hanmasi* 'we smite away in the *pudenda*,' which gives a  
@@ -156,10 +156,10 @@ accusatives.
 Palala, Anupalala, Sarku, Koka, Malimlucha, Palijaka Vavri- vasas and Asresha, Rikshagriva and Pramilin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑लालानुपला॒लौ शर्कुं॒ कोकं॑ मलिम्लु॒चं प॒लीज॑कम्।  
-आ॒श्रेषं॑ व॒व्रिवा॑सस॒मृक्ष॑ग्रीवं प्रमी॒लिन॑म् ॥
+पलालानुपलालौ᳓ श᳓र्कुं को᳓कं मलिम्लुचं᳓ पली᳓जकम् ।  
+आश्रे᳓षं वव्रि᳓वाससम् ऋ᳓क्षग्रीवं प्रमीलि᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,15 +219,15 @@ Palala, Anupalala, Sarku, Koka, Malimlucha, Palijaka Vavri- vasas and Asresha, R
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/03_mA_sam.md">
-<details open><summary><h3>०३ मा सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मा सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Approach (*saṁ-vṛt*) thou not; creep thou not on; creep not down  
 between the thighs; I make for her a remedy, the *bajá*, expeller of the  
 ill-named.
 
-##### Notes
+###### Notes
 Ppp. reads *javam* instead of *bajam* in **d**. The comm. identifies  
 *baja* with the white mustard (*śvetasarṣapa*) ⌊see introd.⌋.
 </details>
@@ -237,10 +237,10 @@ Ppp. reads *javam* instead of *bajam* in **d**. The comm. identifies
 Approach not, come not hitherward: creep not thou in-between her thighs. I set, to guard her, Baja, that which chases him of evil name.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा सं वृ॑तो॒ मोप॑ सृप ऊ॒रू माव॑ सृपोऽन्त॒रा।  
-कृ॒णोम्य॑स्यै भेष॒जं ब॒जं दु॑र्णाम॒चात॑नम् ॥
+मा᳓ सं᳓ वृतो मो᳓प सृप ऊरू᳓ मा᳓व सृपो ऽन्तरा᳓ ।  
+कृणो᳓म्य् अस्यै भेषजं᳓ बजं᳓ दुर्णामचा᳓तनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -307,15 +307,15 @@ Approach not, come not hitherward: creep not thou in-between her thighs. I set, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/04_durNAmA_cha.md">
-<details open><summary><h3>०४ दुर्णामा च ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ दुर्णामा च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Both the ill-named and the well-named—both seek approach (*saṁvṛ́t*);  
 the niggards (*arā́ya*) we smite away; let the well-named seek what is  
 woman's (*strāíṇa*).
 
-##### Notes
+###### Notes
 Ppp. reads *icchatām* at end of **b**, and omits the second half-verse.  
 The comm. explains *strāiṇam* as *striyāḥ sambandhy an̄gaṁ strīsamūhaṁ  
 vā;* he takes *-nāman* from root *nam*. The *ṇ* of *durṇāman* is  
@@ -327,10 +327,10 @@ prescribed by Prāt. iii. 84.
 Durnama and Sunama both are eager to converse with her. We drive away Arayas: let Sunama seek the women-folk,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒र्णामा॑ च सु॒नामा॑ चो॒भा सं॒वृत॑मिच्छतः।  
-अ॒राया॒नप॑ हन्मः सु॒नामा॒ स्त्रैण॑मिच्छताम् ॥
+दुर्णा᳓मा च सुना᳓मा चोभा᳓ सम्वृ᳓तम् इछतः ।  
+अरा᳓यान् अ᳓प हन्मः सुना᳓मा स्त्रै᳓णम् इछताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -421,15 +421,15 @@ Durnama and Sunama both are eager to converse with her. We drive away Arayas: le
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/05_yaH_kRShNaH.md">
-<details open><summary><h3>०५ यः कृष्णः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यः कृष्णः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The *ásura* that is black, hairy, tuft-born, also snouted  
 (*túṇḍika*)—the niggards we smite away from her pudenda, from her  
 buttocks (*bhánsas*).
 
-##### Notes
+###### Notes
 Ppp. reads, in **c, d**, *asyā bhaṅsaso muṣkayor apa* ⌊cf. vss. 2, 23⌋.
 </details>
 
@@ -438,10 +438,10 @@ Ppp. reads, in **c, d**, *asyā bhaṅsaso muṣkayor apa* ⌊cf. vss. 2, 23⌋.
 The black and hairy Asura, and Stambaja and Tundika, Arayas from this girl we drive, from bosom, waist, and parts below.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॒ष्णः के॒श्यसु॑र स्तम्ब॒ज उ॒त तुण्डि॑कः।  
-अ॒राया॑नस्या मु॒ष्काभ्यां॒ भंस॒सोऽप॑ हन्मसि ॥
+यः᳓ कृष्णः᳓ केश्य् अ᳓सुर स्तम्बज᳓ उत᳓ तु᳓ण्डिकः ।  
+अरा᳓यान् अस्या मुष्का᳓भ्यां भं᳓ससो᳓ ऽप हन्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -505,15 +505,15 @@ The black and hairy Asura, and Stambaja and Tundika, Arayas from this girl we dr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/06_anujighraM_pramRshantam.md">
-<details open><summary><h3>०६ अनुजिघ्रं प्रमृशन्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अनुजिघ्रं प्रमृशन्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The after-snuffling, fore-feeling, and the much-licking flesh-eater,  
 the niggards, the dog-*kiṣkins*, hath the brown *bajá* made to  
 disappear.
 
-##### Notes
+###### Notes
 Ppp. reads, for **c**, *rāyaś śukaṣkiṇaṁ;* the comm. has *ca kiṣkiṇas*  
 (for *śvakiṣ-*); and he explains *kiṣkin* to mean either 'uttering the  
 sound *kiṣ kiṣ*,' or 'constantly injuring' (from the root *kiṣk*).
@@ -524,10 +524,10 @@ sound *kiṣ kiṣ*,' or 'constantly injuring' (from the root *kiṣk*).
 Sniffer, and Feeler, him who eats raw flesh, and him who licks his lips, Arayas with the tails of dogs, the yellow Baja hath destroyed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नुजि॒घ्रं प्र॑मृ॒शन्तं॑ क्र॒व्याद॑मु॒त रे॑रि॒हम्।  
-अ॒रायां॑छ्वकि॒ष्किणो॑ ब॒जः पि॒ङ्गो अ॑नीनशत् ॥
+अनुजिघ्रं᳓ प्रमृश᳓न्तं क्रव्या᳓दम् उत᳓ रेरिह᳓म् ।  
+अरा᳓यां छ्वकिष्कि᳓णो बजः᳓ पिङ्गो᳓ अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -612,15 +612,15 @@ Sniffer, and Feeler, him who eats raw flesh, and him who licks his lips, Arayas 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/07_yastvA_svapne.md">
-<details open><summary><h3>०७ यस्त्वा स्वप्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यस्त्वा स्वप्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. He who lies with (*ni-pad*) thee in sleep, having become \[like\] a  
 brother and like a father—them, eunuch-formed, tiara-decked (*tirīṭín*),  
 let the *bajá* force (*sah*) from here.
 
-##### Notes
+###### Notes
 *Tirīṭin* = 'womanish,' as wearing a distinctive woman's head-dress; the  
 comm., however, paraphrases the word with *antardhānenā ’ṭataḥ*, as if  
 from *tiraḥ-aṭin!* Ppp. puts the verse after vs. 8, and reads *suptāṁ*  
@@ -633,10 +633,10 @@ kirīṭinam*. ⌊Cf. RV. x. 162. 5-6 with our vss. 7-8.⌋
 Whoever, in thy brother's shape or father's comes to thee in sleep, Let Baja rout and chase them like eunuchs with woman's head- dress on.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॒ स्वप्ने॑ नि॒पद्य॑ते॒ भ्राता॑ भू॒त्वा पि॒तेव॑ च।  
-ब॒जस्तान्त्स॑हतामि॒तः क्ली॒बरू॑पांस्तिरी॒टिनः॑ ॥
+य᳓स् त्वा स्व᳓प्ने निप᳓द्यते भ्रा᳓ता भूत्वा᳓ पिते᳓व च ।  
+बज᳓स् ता᳓न्त् सहताम् इतः᳓ क्लीब᳓रूपांस् तिरीति᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -701,15 +701,15 @@ Whoever, in thy brother's shape or father's comes to thee in sleep, Let Baja rou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/08_yastvA_svapantIm.md">
-<details open><summary><h3>०८ यस्त्वा स्वपन्तीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यस्त्वा स्वपन्तीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. He who surprises (*tsar*) thee sleeping, who tries to harm thee  
 waking—them the circling (*pari-kram*) sun hath made to vanish away like  
 a shadow.
 
-##### Notes
+###### Notes
 Both translators understand the second half-verse to mean 'them hath the  
 *baja* made to vanish, as the sun the shadow,' and the comm. takes it in  
 the same way; but, though that may be the virtual sense, it is not what  
@@ -725,10 +725,10 @@ authorities.
 Whoever steals to thee asleep or thinks to harm thee when awake,-- These hath it banished, as the Sun travelling round drives shade away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ स्व॒पन्तीं॒ त्सर॑ति॒ यस्त्वा॒ दिप्स॑ति॒ जाग्र॑तीम्।  
-छा॒यामि॑व॒ प्र तान्त्सूर्यः॑ परि॒क्राम॑न्ननीनशत् ॥
+य᳓स् त्वा स्वप᳓न्तीं त्स᳓रति य᳓स् त्वा दि᳓प्सति जा᳓ग्रतीम् ।  
+छाया᳓म् इव प्र᳓ ता᳓न्त् सू᳓र्यः परिक्रा᳓मन्न् अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -823,15 +823,15 @@ Whoever steals to thee asleep or thinks to harm thee when awake,-- These hath it
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/09_yaH_kRNoti.md">
-<details open><summary><h3>०९ यः कृणोति ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यः कृणोति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Whoever makes this woman one having a dead child (-*vastá*), or a  
 miscarriage, him, O herb, do thou make disappear, lustful ⌊accusative⌋  
 for her, slippery.
 
-##### Notes
+###### Notes
 The last pāda is very obscure and doubtful, and quite otherwise  
 understood by the translators; the version given follows the Petersburg  
 Lexicon. The comm. interprets *kamalam* by *garbhadvāram*, and *añjivam*  
@@ -847,10 +847,10 @@ quoted under Prāt. iv. 18 as an example of a word made with a
 Whoever causeth her to lose her child or bear untimely fruit,-- Destroy him, O thou Plant, destroy the slippery fiend who lusts for her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॒णोति॑ मृ॒तव॑त्सा॒मव॑तोकामि॒मां स्त्रिय॑म्।  
-तमो॑षधे॒ त्वं ना॑शया॒स्याः क॒मल॑मञ्जि॒वम् ॥
+यः᳓ कृणो᳓ति मृत᳓वत्साम् अ᳓वतोकाम् इमां᳓ स्त्रि᳓यम् ।  
+त᳓म् ओषधे त्वं᳓ नाशयास्याः᳓ कम᳓लम् अञ्जिव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -915,16 +915,16 @@ Whoever causeth her to lose her child or bear untimely fruit,-- Destroy him, O t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/10_ye_shAlAH.md">
-<details open><summary><h3>१० ये शालाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० ये शालाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. They who dance around the dwellings (*śā́lā*) in the evening, making  
 donkey-noises—they that \[are\] *kusū́las* (granaries) and *kukṣilás*  
 (paunchy), exalted (*kakubhá*), *karúmas, srímas*—these, O herb, with  
 thy smell do thou make to disappear scattered.
 
-##### Notes
+###### Notes
 One or two of our mss. (as of SPP's) read *strímāḥ* (I.) or *sṛ́māḥ* (W.)  
 at end of **d**, or omit the *visarga* before it (M.s.m.W.O.). Ppp.  
 reads, for **c, d**, *kuśūlā yaś ca kukṣulā kakubhā svarasā* (*-ramā?*)  
@@ -939,11 +939,11 @@ has interlined "humped?" As for *sríma*, cf. *sṛ́ma* in OB.⌋
 Those who at evening, with the bray of asses, dance around the house, Kukshilas, and Kusfilas, and Kakubhas, Srimas, Karumas, These with thine odour, O thou Plant, drive far away to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये शालाः॑ परि॒नृत्य॑न्ति सा॒यं ग॑र्दभना॒दिनः॑।  
-कु॒सूला॒ ये च॑ कुक्षि॒लाः क॑कु॒भाः क॒रुमाः॒ स्रिमाः॑।  
-तानो॑षधे॒ त्वं ग॒न्धेन॑ विषू॒चीना॒न्वि ना॑शय ॥
+ये᳓ शा᳓लाः परिनृ᳓त्यन्ति सायं᳓ गर्दभनादि᳓नः ।  
+कुसू᳓ला ये᳓ च कुक्षिलाः᳓ ककुभाः᳓ करु᳓माः स्रि᳓माः ।  
+ता᳓न् ओषधे त्वं᳓ गन्धे᳓न विषूची᳓नान् वि᳓ नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1049,15 +1049,15 @@ Those who at evening, with the bray of asses, dance around the house, Kukshilas,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/11_ye_kukundhAH.md">
-<details open><summary><h3>११ ये कुकुन्धाः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ ये कुकुन्धाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The *kukúndhas*, the *kukū́rabhas*, that bear skins (*kṛ́tti*), pelts  
 (? *dūrśá*), dancing on like impotent men, that make a noise in the  
 forest—them we make disappear from here.
 
-##### Notes
+###### Notes
 Ppp. reads *kakundhāṣ karūrabhāṣ kṛtyāir duriśāni bibhrati: klīvāi ’va  
 pr. ghoṣāṁ ye kurvate vane*. The comm. has *kṛkandhāḥ kukūravāḥ kṛtyāir  
 dūṣyāni*.
@@ -1068,10 +1068,10 @@ dūṣyāni*.
 Kukundhas and Kukurabhas who dress themselves in hides and skins, Who dance about like eunuchs, who raise a wild clamour in the wood, all these we banish far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये कु॒कुन्धाः॑ कु॒कूर॑भाः॒ कृत्ती॑र्दू॒र्शानि॒ बिभ्र॑ति।  
-क्ली॒बा इ॑व प्र॒नृत्य॑न्तो॒ वने॒ ये कु॒र्वते॒ घोषं॒ तानि॒तो ना॑शयामसि ॥
+ये᳓ कुकु᳓न्धाः कुकि᳓रभाः कृ᳓त्तीर् दूर्शा᳓नि बि᳓भ्रति ।  
+क्लीबा᳓ इव प्रनृ᳓त्यन्तो व᳓ने ये᳓ कुर्व᳓ते घो᳓षं ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1168,15 +1168,15 @@ Kukundhas and Kukurabhas who dress themselves in hides and skins, Who dance abou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/12_ye_sUryam.md">
-<details open><summary><h3>१२ ये सूर्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ ये सूर्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. They who do not endure yonder sun, burning down from the sky, the  
 niggards, buck-clothed, ill-smelling, red-mouthed, the *mákakas*, we  
 make to disappear.
 
-##### Notes
+###### Notes
   
   
   
@@ -1194,10 +1194,10 @@ Ppp., see above.⌋
 All those who cannot bear the Sun who warms us yonder from the sky, Arayas with the smell of goats, malodorous, with bloody mouths, the Makakas we drive afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये सूर्यं॒ न तिति॑क्षन्त आ॒तप॑न्तम॒मुं दि॒वः।  
-अ॒राया॑न्बस्तवा॒सिनो॑ दु॒र्गन्धीं॒ल्लोहि॑तास्या॒न्मक॑कान्नाशयामसि ॥
+ये᳓ सू᳓र्यं न᳓ ति᳓तिक्षन्त आत᳓पन्तम् अमुं᳓ दिवः᳓ ।  
+अरा᳓यान् बस्तवासि᳓नो दुर्ग᳓न्धींल् लो᳓हितास्यान् म᳓ककान् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1261,15 +1261,15 @@ All those who cannot bear the Sun who warms us yonder from the sky, Arayas with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/13_ya_AtmAnamatimAtramaMsa.md">
-<details open><summary><h3>१३ य आत्मानमतिमात्रमंस ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ य आत्मानमतिमात्रमंस ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. They who, putting their excessive self on the shoulder, carry  
 \[it\], thrusters-forth of women's hips—O Indra, make the demons  
 disappear.
 
-##### Notes
+###### Notes
 The comm. has several different explanations of the first half-verse,  
 the translators as many more; a literal rendering seems admissible  
 enough. Ppp. reads for **b** *ahiṁ mādhāya bibhrati*.
@@ -1280,10 +1280,10 @@ enough. Ppp. reads for **b** *ahiṁ mādhāya bibhrati*.
 All those who on their shoulders bear a head of monstrous magnitude, Who pierce the women's loins with pain,--those demons, Indra drive away!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॒त्मान॑मतिमा॒त्रमंस॑ आ॒धाय॒ बिभ्र॑ति।  
-स्त्री॒णां श्रो॑णिप्रतो॒दिन॒ इन्द्र॒ रक्षां॑सि नाशय ॥
+य᳓ आत्मा᳓नम् अतिमात्र᳓म् अं᳓स आधा᳓य बि᳓भ्रति ।  
+स्त्रीणां᳓ श्रोणिप्रतोदि᳓न इ᳓न्द्र र᳓क्षांसि नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1370,15 +1370,15 @@ All those who on their shoulders bear a head of monstrous magnitude, Who pierce 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/14_ye_pUrve.md">
-<details open><summary><h3>१४ ये पूर्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ ये पूर्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. They who go before a woman, bearing horns (pl.) in the hand, stayers  
 in the oven, laughing out, who make light in the tuft—them we make to  
 disappear from here.
 
-##### Notes
+###### Notes
 All our mss., and nearly all those of SPP., read *badhvàs* in **a**, and  
 our edition follows them. SPP. gives in his text *vadhvàs*, with the  
 commentator. In **c**, he adopts *āpākeṣṭhā́s*, with a small minority of  
@@ -1391,10 +1391,10 @@ One would like to emend to *apāk-* 'standing aloof.'
 Those, bearing horns upon their hands, who first of all approach the brides; Standing in ovens, laughing loud, those who in bushes flash forth light, all these we banish hence away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पूर्वे॑ व॒ध्वो॒३॒॑ यन्ति॒ हस्ते॒ शृङ्गा॑णि॒ बिभ्र॑तः।  
-आ॑पाके॒स्थाः प्र॑हा॒सिन॑ स्त॒म्बे ये कु॒र्वते॒ ज्योति॒स्तानि॒तो ना॑शयामसि ॥
+ये᳓ पू᳓र्वे बध्वो᳙३ य᳓न्ति ह᳓स्ते शृ᳓ङ्गानि बि᳓भ्रतः ।  
+आपाकेस्थाः᳓ प्रहासि᳓न स्तम्बे᳓ ये᳓ कुर्व᳓ते ज्यो᳓तिस् ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1494,16 +1494,16 @@ Those, bearing horns upon their hands, who first of all approach the brides; Sta
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/15_yeShAM_pashchAtprapadAni.md">
-<details open><summary><h3>१५ येषां पश्चात्प्रपदानि ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ येषां पश्चात्प्रपदानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Of whom the front-feet are behind, the heels in front, the faces in  
 front, who are threshing-floor-born, dung-smoke-born, who are *úruṇḍas*  
 and *maṭmaṭás*, pot-testicled, *ayāśús* (impotent?)—these from her, O  
 Brahmaṇaspati, do thou make to disappear by attention (? *pratībodhá*).
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *śākadh-*, in **d** *ye ca mayyajā*, and in **e**  
 combines *-ṣkā ’yāś-*. Some of our mss. (Bp.P.M.W.), as of SPP's, read  
 *múkhāḥ* at end of '**b**. The comm. has, for **d**, *aruṇḍā ye ca  
@@ -1515,11 +1515,11 @@ muṭmuṭāḥ;* he explains *ayāśavas* by *ayo vāyur vāyuvad āśugāmina�
 Those who have retroverted toes, and heels and faces in the front, Khalajas, Sakadhumajas, Urundas, all the Matmatas, impotent Kumbhamushkas, these, Drive thou, O Brahmanaspati, far from this girl with vigilance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येषां॑ प॒श्चात्प्रप॑दानि पु॒रः पार्ष्णीः॑ पु॒रो मुखा॑।  
-ख॑ल॒जाः श॑कधूम॒जा उरु॑ण्डा॒ ये च॑ मट्म॒टाः कु॒म्भमु॑ष्का अया॒शवः॑।  
-तान॒स्या ब्र॑ह्मणस्पते प्रतीबो॒धेन॑ नाशय ॥
+ये᳓षाम् पश्चा᳓त् प्र᳓पदानि पुरः᳓ पा᳓र्ष्णीः पुरो᳓ मु᳓खा ।  
+खलजाः᳓ शकधूमजा᳓ उ᳓रुण्डा ये᳓ च मट्मटाः᳓ कुम्भ᳓मुष्का अयाश᳓वः ।  
+ता᳓न् अस्या᳓ ब्रह्मणस् पते प्रतीबोधे᳓न नाशय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1628,15 +1628,15 @@ Those who have retroverted toes, and heels and faces in the front, Khalajas, Sak
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/16_paryastAxA_aprachankashA.md">
-<details open><summary><h3>१६ पर्यस्ताक्षा अप्रचङ्कशा ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ पर्यस्ताक्षा अप्रचङ्कशा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. With eyes cast about, not looking forward (? *ápracan̄kaśa*),  
 womenless be the eunuchs; make to fall down, O remedy, him who, not her  
 husband, tries to approach this woman that has a husband.
 
-##### Notes
+###### Notes
 The comm. reads in **a** *pracan̄kaśās*, and strangely explains it  
 ⌊alternatively⌋ as = *prakṣīṇorupradeśās;* for *paṇḍagās* in **b** he  
 has *pannagās* (*pādena na gacchantaḥ*); for *pādaya* in **c**,  
@@ -1648,10 +1648,10 @@ has *pannagās* (*pādena na gacchantaḥ*); for *pādaya* in **c**,
 Sightless and with distorted eyes, impotent. woman less be they. O Healing Plant, cast each away who, not her husband, would approach this woman wedded to her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑र्यस्ता॒क्षा अप्र॑चङ्कशा अस्त्रै॒णाः स॑न्तु॒ पण्ड॑गाः।  
-अव॑ भेषज पादय॒ य इ॒मां सं॒विवृ॑त्स॒त्यप॑तिः स्वप॒तिं स्त्रिय॑म् ॥
+पर्यस्ताक्षा᳓ अ᳓प्रचङ्कशा अस्त्रैणाः᳓ सन्तु प᳓ण्डगाः ।  
+अ᳓व भेषज पादय य᳓ इमां᳓ संवि᳓वृत्सत्य् अ᳓पतिः स्वपतिं᳓ स्त्रि᳓यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1748,15 +1748,15 @@ Sightless and with distorted eyes, impotent. woman less be they. O Healing Plant
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/17_uddharShiNaM_munikesham.md">
-<details open><summary><h3>१७ उद्धर्षिणं मुनिकेशम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ उद्धर्षिणं मुनिकेशम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The bristling, hermit-haired, grinding up, much handling one,  
 hastening up, copper-colored, snouted (? *tuṇḍéla*) and *śáluḍa*, pierce  
 thou forth with the foot, with the heel, as a kicking cow a pot.
 
-##### Notes
+###### Notes
 Doubtless the concluding word should be *spandanā́*, as given by SPP., in  
 accordance, as he claims, with all but two of his authorities. The mss.  
 are always so careless and untrustworthy in their distinction of *sp*  
@@ -1778,11 +1778,11 @@ for *udumbalaṁ tuṇḍelam, adaraṁ sulatuṇḍenam*.
 The Bristly-haired, the Maniac-haired, the Biter, and the Groper-fiend, The Creeper-near, the Copper-hued, the Snouty, and the Saluda, With foot and heel kick over, as a hasty cow her milking-pan.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द्ध॒र्षिणं॒ मुनि॑केशं ज॒म्भय॑न्तं मरी॒मृशम्।  
-उ॒पेष॑न्तमुदु॒म्बलं॑ तु॒ण्डेल॑मु॒त शालु॑डम्।  
-प॒दा प्र वि॑ध्य॒ पार्ष्ण्या॑ स्था॒लीं गौरि॑व स्पन्द॒ना ॥
+उद्धर्षि᳓णं मु᳓निकेशं जम्भ᳓यन्तं मरीमृ᳓श᳓म् ।  
+उपे᳓षन्तम् उदुम्ब᳓लं तुण्डे᳓लम् उत᳓ शा᳓लुडम् ।  
+पदा᳓ प्र᳓ विध्य पा᳓र्ष्ण्या स्थालीं᳓ गौ᳓र् इव स्पन्दना᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1883,14 +1883,14 @@ The Bristly-haired, the Maniac-haired, the Biter, and the Groper-fiend, The Cree
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/18_yaste_garbham.md">
-<details open><summary><h3>१८ यस्ते गर्भम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यस्ते गर्भम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Whoever shall handle thy embryo, or shall make it born dead—let the  
 brown one, with formidable bow, make him pierced to the heart.
 
-##### Notes
+###### Notes
 The comm. explains *prati mṛśāt* by *pīḍayet*. The **a** of  
 *hṛdayāvídham*, and its non-division in *pada*-text, are the subject of  
 Prāt. iii. 3, iv. 68. ⌊Delete the accent mark under *tu* in **d**.⌋
@@ -1901,10 +1901,10 @@ Prāt. iii. 3, iv. 68. ⌊Delete the accent mark under *tu* in **d**.⌋
 If one should touch thy coming babe or kill thine infant newly born, The yellow Plant with mighty bow shall pierce him even to the heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ गर्भं॑ प्रतिमृ॒शाज्जा॒तं वा॑ मा॒रया॑ति ते।  
-पि॒ङ्गस्तमु॒ग्रध॑न्वा कृ॒णोतु॑ हृदया॒विध॑म् ॥
+य᳓स् ते ग᳓र्भं प्रतिमृशा᳓ज् जातं᳓ वा मार᳓याति ते ।  
+पिङ्ग᳓स् त᳓म् उग्र᳓धन्वा कृणो᳓तु हृदयावि᳓धम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1968,15 +1968,15 @@ If one should touch thy coming babe or kill thine infant newly born, The yellow 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/19_ye_amno.md">
-<details open><summary><h3>१९ ये अम्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ये अम्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. They who suddenly make die those that are born, \[who\] lie by the  
 bearing \[women\]—the Gandharvas, woman-seekers (?), let the brown one  
 drive, as the wind a cloud.
 
-##### Notes
+###### Notes
 Ppp. begins *ye sto j-*, and ends *abhrāi vātāi ’va rājatu*. The comm.  
 explains *amnojātān* as = *ardhotpannān*. The Prāt., ii. 52, expressly  
 prescribes that the final of *amnáḥ* is not ⌊convertible into⌋ *r*—which  
@@ -1989,10 +1989,10 @@ as being *amnár*.
 Those who kill infants unawares, and near the new-made mothers lie, Let Pinga chase the amorous Gandharvas as wind chases cloud.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॒म्नो ज॒तान्मा॒रय॑न्ति॒ सूति॑का अनु॒शेर॑ते।  
-स्त्रीभा॑गान्पि॒ङ्गो ग॑न्ध॒र्वान्वातो॑ अ॒भ्रमि॑वाजतु ॥
+ये᳓ अम्नो᳓ जता᳓न् मार᳓यन्ति सू᳓तिका अनुशे᳓रते ।  
+स्त्री᳓भागान् पिङ्गो᳓ गन्धर्वा᳓न् वा᳓तो अभ्र᳓म् इवाजतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2055,15 +2055,15 @@ Those who kill infants unawares, and near the new-made mothers lie, Let Pinga ch
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/20_parisRShTaM_dhArayatu.md">
-<details open><summary><h3>२० परिसृष्टं धारयतु ...{Loading}...</h3></summary>
+<details open><summary><h6>२० परिसृष्टं धारयतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Let \[her\] maintain what is left (?); what is set, let not that  
 fall down; let the two formidable remedies, to be borne in the under  
 garment, defend thine embryo.
 
-##### Notes
+###### Notes
 *Parisṛṣṭam* in a is very hard to deal with, both on account of the  
 meaning and because combinations of root *sṛj* with *pari* are hardly  
 met with; the Pet. Lexicon suggests emendation to *-śriṣṭam;* as both  
@@ -2083,10 +2083,10 @@ delivery (cf. i. 11. 4-6).⌋
 Let it maintain the genial seed: let the laid embryo rest secure. Let both strong Healers, to be worn within the girdle, guard the babe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑सृष्टं धारयतु॒ यद्धि॒तं माव॑ पादि॒ तत्।  
-गर्भं॑ त उ॒ग्रौ र॑क्षतां भेष॒जौ नी॑विभा॒र्यौ᳡ ॥
+प᳓रिसृष्टं धरयतु य᳓द् धितं᳓ मा᳓व पादि त᳓त् ।  
+ग᳓र्भं त उग्रौ᳓ रक्षताम् भेषजौ᳓ नीविभार्यौ᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2179,15 +2179,15 @@ Let it maintain the genial seed: let the laid embryo rest secure. Let both stron
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/21_pavInasAttangalvA_chChAyakAduta.md">
-<details open><summary><h3>२१ पवीनसात्तङ्गल्वा च्छायकादुत ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ पवीनसात्तङ्गल्वा च्छायकादुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. From the rim-nosed, the *tan̄galvà*, the shady (? *chā́yaka*) and  
 naked, from the *kimīdín*, let the brown one protect thee about for  
 progeny, for husband.
 
-##### Notes
+###### Notes
 Or *chāyaka* may come from root *chā*, and so signify 'tearing' or the  
 like; the comm. reads instead *sāyakāt*. Ppp. has at the beginning  
 *pavāinasa tan̄-*.
@@ -2198,10 +2198,10 @@ like; the comm. reads instead *sāyakāt*. Ppp. has at the beginning
 From the Kimidin, for thy lord and children, Pinga shield thee well, From Sayaka, and Nagnaka, Tangalva, and Pavinasa.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पवीन॒सात्त॑ङ्ग॒ल्वा॒३॒॑ च्छाय॑कादु॒त नग्न॑कात्।  
-प्र॒जायै॒ पत्ये॑ त्वा पि॒ङ्गः परि॑ पातु किमी॒दिनः॑ ॥
+पवीनसा᳓त् तङ्गल्वा᳙३च् छा᳓यकाद् उत᳓ न᳓ग्नकात् ।  
+प्रजा᳓यै प᳓त्ये त्वा पिङ्गः᳓ प᳓रि पातु किमीदि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2264,15 +2264,15 @@ From the Kimidin, for thy lord and children, Pinga shield thee well, From Sayaka
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/22_dvyAsyAchchaturaxAtpanchapAdAdanangureH_vRntAda.md">
-<details open><summary><h3>२२ द्व्यास्याच्चतुरक्षात्पञ्चपादादनङ्गुरेः वृन्तादभि ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ द्व्यास्याच्चतुरक्षात्पञ्चपादादनङ्गुरेः वृन्तादभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. From the two-mouthed, the four-eyed, the five-footed, the fingerless  
 one, from the much twining twiner (*vṛ́nta*) that creeps forth upon  
 \[one\], do thou protect \[her\] about.
 
-##### Notes
+###### Notes
 All the *pada*-mss. most absurdly divide *anam॰guréḥ* at end of **b**;  
 SPP. properly emends to *anan̄guréḥ*, but why "with Sāyaṇa" is not  
 evident; Ppp. reads *anan̄guleḥ;* and further has, in **c**, *vṛddhād  
@@ -2284,10 +2284,10 @@ adhi pra-*. SPP. seems to regard the comm. as reading *abhiprasarpataḥ*.
 From the five-footed, fingerless, from the four-eyed, the double- faced, From the Close-creeper, from the Worm, from the Quick-roller guard her well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्व्या᳡स्याच्चतुर॒क्षात्पञ्च॑पादादनङ्गु॒रेः।  
-वृन्ता॑द॒भि प्र॒सर्प॑तः॒ परि॑ पाहि वरीवृ॒तात् ॥
+द्व्या᳙स्याच् चतुरक्षा᳓त् प᳓ञ्चपदाद् अनङ्गुरेः᳓ ।  
+वृ᳓न्ताद् अभि᳓ प्रस᳓र्पतः प᳓रि पाहि वरीवृता᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2365,21 +2365,21 @@ From the five-footed, fingerless, from the four-eyed, the double- faced, From th
 
 ## २३ य आमम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/006_garbhadoShanivAraNam/23_ya_Amam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓ आमं᳓ मांस᳓म᳓द᳓न्ति पौ᳓रुषेयं च ये᳓ क्रविः᳓।  
+य᳓ आमं᳓ मांस᳓मद᳓न्ति पौ᳓रुषेयं च ये᳓ क्रविः᳓।  
 ग᳓र्भान्खा᳓दन्ति केशवा᳓स्ता᳓नितो᳓ नाशयामसि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/23_ya_Amam.md">
-<details open><summary><h3>२३ य आमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ य आमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. They who eat raw meat, and who the flesh of men, the hairy ones  
 \[that\] devour embryos—them we make to disappear from here.
 
-##### Notes
+###### Notes
 Ppp. combines at the beginning *yā ”mam*, and has in place of our **d**  
 *’rāyān* ⌊combined *keśavārāyan*⌋ *asyā bhaṅsaso muṣkayor apa hanmasi*  
 (as in its version of our 5 **c, d**—cf. 2). The *pada*-reading  
@@ -2391,10 +2391,10 @@ Ppp. combines at the beginning *yā ”mam*, and has in place of our **d**
 Those who eat flesh uncooked, and those who eat the bleeding flesh of men, Feeders on babes unborn, long-haired, far from this place we banish these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॒मं मां॒समदन्ति॒ पौरु॑षेयं च॒ ये क्र॒विः।  
-गर्भा॒न्खाद॑न्ति केश॒वास्तानि॒तो ना॑शयामसि ॥
+य᳓ आमं᳓ मा᳓म्सम् अद᳓न्ति पौ᳓रुषेयं च ये᳓ क्रविः᳓ ।  
+ग᳓र्भान् खा᳓दन्ति केशवा᳓स् ता᳓न् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2459,15 +2459,15 @@ Those who eat flesh uncooked, and those who eat the bleeding flesh of men, Feede
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/24_ye_sUryAtparisarpanti.md">
-<details open><summary><h3>२४ ये सूर्यात्परिसर्पन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ ये सूर्यात्परिसर्पन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. They that creep away from the sun, as a daughter-in-law away from  
 her father-in-law—let both *bajá* and *pin̄gá* pierce in into their  
 heart.
 
-##### Notes
+###### Notes
 *Pari* in **a**, though compounded with the verb, has the value of a  
 strengthener of the ablative sense of *sū́ryāt*, as *ádhi* in **b** of  
 that of *śváśurāt*. ⌊Cf. Geldner, *Ved. Stud.* i. 270.⌋
@@ -2478,10 +2478,10 @@ that of *śváśurāt*. ⌊Cf. Geldner, *Ved. Stud.* i. 270.⌋
 Shy slinkers from the Sun, as slinks a woman from her husband's sire, Deep down into the heart of these let Baja and let Pinga pierce.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये सूर्या॑त्परि॒सर्प॑न्ति स्नु॒षेव॒ श्वशु॑रा॒दधि॑।  
-ब॒जश्च॒ तेषां॑ पि॒ङ्गश्च॒ हृद॒येऽधि॒ नि वि॑ध्यताम् ॥
+ये᳓ सू᳓र्यात् परिस᳓र्पन्ति स्नुषे᳓व श्व᳓शुराद् अ᳓धि ।  
+बज᳓श् च ते᳓षां पिङ्ग᳓श् च हृ᳓दये᳓ ऽधि नि᳓ विध्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2547,15 +2547,15 @@ Shy slinkers from the Sun, as slinks a woman from her husband's sire, Deep down 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/25_pinga_raxa.md">
-<details open><summary><h3>२५ पिङ्ग रक्ष ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ पिङ्ग रक्ष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. *Pin̄gá*, defend thou \[the child\] in process of birth; let them not  
 make the male female; let not the egg-eaters injure the embryos; drive  
 thou the *kimīdíns* from here.
 
-##### Notes
+###### Notes
 In **b**, lit'ly 'not make the man a woman.' Ppp. puts the *mā* after  
 *pumāṅsam*.
 </details>
@@ -2565,10 +2565,10 @@ In **b**, lit'ly 'not make the man a woman.' Ppp. puts the *mā* after
 Pinga, preserve the babe at birth, make not the boy a female child. Let not Egg-eaters mar the germs: drive the Kimidins far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पिङ्ग॒ रक्ष॒ जाय॑मानं॒ मा पुमां॑सं॒ स्त्रियं॑ क्रन्।  
-आ॒ण्डादो॒ गर्भा॒न्मा द॑भ॒न्बाध॑स्वे॒तः कि॑मी॒दिनः॑ ॥
+पि᳓ङ्ग र᳓क्ष जा᳓यमानं मा᳓ पु᳓मांसं स्त्रि᳓यं क्रन् ।  
+आण्डा᳓दो ग᳓र्भान् मा᳓ दभन् बा᳓धस्वेतः᳓ किमीदि᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2661,15 +2661,15 @@ Pinga, preserve the babe at birth, make not the boy a female child. Let not Egg-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/006_garbhadoShanivAraNam/26_aprajAstvaM_mArtavatsamAdrodamaghamAvayam.md">
-<details open><summary><h3>२६ अप्रजास्त्वं मार्तवत्समाद्रोदमघमावयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ अप्रजास्त्वं मार्तवत्समाद्रोदमघमावयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Childlessness, still-birth, also crying, guilt (*aghá*), barrenness  
 (? *āvayá*)—that do thou attach to \[our\] enemy (*ápriya*), as if  
 having made a garland from a tree.
 
-##### Notes
+###### Notes
 Ppp. reads, in **a, b**, *mārtavatsam āmābhrogham agham ānayam*. The  
 comm. has, for *agham āvayam*, *aghavāvayam*, and paraphrases it with  
 *aghānām pāpānāṁ tatphalabhūtānāṁ duḥkhānāṁ vā ’sakṛd vayanam*. It is  
@@ -2691,10 +2691,10 @@ book xi. 7.
 Sterility, and infants' death, and weeping that announceth woe, Dear! lay them on the fiend as thou wouldst pluck a garland from a tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्र॒जास्त्वं॒ मार्त॑वत्स॒माद्रोद॑म॒घमा॑व॒यम्।  
-वृ॒क्षादि॑व॒ स्रजं॑ कृ॒त्वाप्रि॑ये॒ प्रति॑ मुञ्च॒ तत् ॥
+अप्रजा᳓स्त्वं मा᳓र्तवत्सम् आ᳓द् रो᳓दम् अघ᳓म् आवय᳓म् ।  
+वृक्षा᳓द् इव स्र᳓जम् कृत्वा᳓प्रिये प्र᳓ति मुञ्च त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

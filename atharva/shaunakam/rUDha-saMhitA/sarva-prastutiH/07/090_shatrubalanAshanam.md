@@ -41,14 +41,14 @@ Translated: Henry, 37, 107; Griffith, i. 374 and 475.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/01_api_vRshcha.md">
-<details open><summary><h3>०१ अपि वृश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपि वृश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hew on, after ancient fashion, as it were the knot of a creeper; harm  
 the force of the barbarian (*dāsá*).
 
-##### Notes
+###### Notes
   
   
   
@@ -67,10 +67,10 @@ appeal to Agni. Ppp. reads at end *jambhaya*.
 Tear thou asunder, as of old, like tangles of a creeping plant. Demolish thou the Dasa's might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपि॑ वृश्च पुराण॒वद्व्र॒तते॑रिव गुष्पि॒तम्।  
-ओजो॑ दा॒स्यस्य॑ दम्भय ॥
+अ᳓पि वृश्च पुराणव᳓द् व्रत᳓तेर् इव गुष्पित᳓म् ।  
+ओ᳓जो दास᳓स्य दम्भय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -129,15 +129,15 @@ Tear thou asunder, as of old, like tangles of a creeping plant. Demolish thou th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/02_vayaM_tadasya.md">
-<details open><summary><h3>०२ वयं तदस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वयं तदस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We, by Indra's aid, will share among us this collected good of his; I  
 relax the vigor (? *śibhrám*) of thy member (?) by Varuṇa's vow  
 (*vratá*).
 
-##### Notes
+###### Notes
 In the first half-verse (see above), RV. reads *bhajemahi*. The  
 translation of **c** is tentative only; *śibhrám* (our W. (*śībhram*) is  
 possibly a corruption of *śībham;* for *bhrajás* (understood here as  
@@ -154,10 +154,10 @@ both.
 May we with Indra's help divide the gathered treasure of the foe. I, by the law of Varuna, bring down thy pride and wantonness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यं तद॑स्य॒ सम्भृ॑तं॒ वस्विन्द्रे॑ण॒ वि भ॑जामहै।  
-म्ला॒पया॑मि भ्र॒जः शि॒भ्रं वरु॑णस्य व्र॒तेन॑ ते ॥
+वयं᳓ त᳓द् अस्य स᳓म्भृतं व᳓स्व् इ᳓न्द्रेन वि᳓ भजामहै ।  
+म्लाप᳓यामि भ्रजः᳓ शिभ्रं᳓ व᳓रुणस्य व्रते᳓न ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -223,16 +223,16 @@ May we with Indra's help divide the gathered treasure of the foe. I, by the law 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/090_shatrubalanAshanam/03_yathA_shepo.md">
-<details open><summary><h3>०३ यथा शेपो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा शेपो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. That the member may go off, and may be impotent (? *ánāvayas*) toward  
 women, of the depending, inciting (?), peg-like, in-thrusting one, what  
 is stretched, that do thou unstretch; what is stretched up, that do thou  
 stretch down.
 
-##### Notes
+###### Notes
 The epithets in this verse are very obscure, and are rendered for the  
 most part only at a venture. The comm. explains *anāvayas* as either  
 'not arriving' (from root *vī* = *gam*) or 'not enjoying' (from *ā-vī* =  
@@ -254,11 +254,11 @@ Anukr. says *aṣṭamāu nava*, and *caturviṅśa*. ⌊See p. 1045.⌋
 Ut virga abeat et feminis innocua fiat, (virga) membri humidi, membri quod verberat penetratque, id quod tentum est laxa, id quod sursum tentum est deorsum tende.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ शेपो॑ अ॒पाया॑तै स्त्री॒षु चास॒दना॑वयाः।  
-अ॑व॒स्थस्य॑ क्न॒दीव॑तः शाङ्कु॒रस्य॑ नितो॒दिनः॑।  
-यदात॑त॒मव॒ तत्त॑नु॒ यदुत्त॑तं॒ नि तत्त॑नु ॥
+य᳓था शे᳓पो अपा᳓यातै स्त्रीषु᳓ चा᳓सद् अ᳓नावयाः ।  
+अवस्थ᳓स्य क्नदी᳓वतः शाङ्कुर᳓स्य नितोदि᳓नः ।  
+य᳓द् आ᳓ततम् अ᳓व त᳓त् तनु य᳓द् उ᳓त्ततं नि᳓ त᳓त् तनु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

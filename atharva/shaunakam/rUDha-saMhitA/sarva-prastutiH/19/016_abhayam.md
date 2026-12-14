@@ -46,14 +46,14 @@ A prayer for security from danger
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/016_abhayam/01_asapatnaM_purastAtpashchAnno.md">
-<details open><summary><h3>०१ असपत्नं पुरस्तात्पश्चान्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ असपत्नं पुरस्तात्पश्चान्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Freedom from rivals in front, behind us \[is\] fearlessness made;  
 Savitar \[protect\] me on the south, the lord of śachī me on the north.
 
-##### Notes
+###### Notes
 The comm. takes *kṛtám* in **b** as 2d du. impv., = *kurutam*, in spite  
 of the accent, trying to find a dual subject in the two gods mentioned  
 in **c, d**; and SPP., in obedience to this, even reads *kṛtam*,  
@@ -72,10 +72,10 @@ kṛdhi: abháyaṁ sátatam paścā́d bhadrám uttarató gṛhé*.
 Peace hath been given us from the east, and from the west security. Savitar guard me from the south, and from the north the Lord of Might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सप॒त्नं पु॒रस्ता॑त्प॒श्चान्नो॒ अभ॑यं कृतम्।  
-स॑वि॒ता मा॑ दक्षिण॒त उ॑त्त॒रान्मा॑ शची॒पतिः॑ ॥
+असपत्नं᳓ पुर᳓स्तात् पश्चा᳓न् नो अ᳓भयं कृतम् ।  
+सविता᳓ मा दक्षिणत᳓ उत्तरा᳓न् मा शचीप᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,17 +139,17 @@ Peace hath been given us from the east, and from the west security. Savitar guar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/016_abhayam/02_divo_mAdityA.md">
-<details open><summary><h3>०२ दिवो मादित्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ दिवो मादित्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. From the sky let the Ādityas defend me; from the earth let the fires  
 defend; let Indra-and-Agni defend me in front; let the Aśvins yield  
 (*yam*) refuge round about; crosswise let the inviolable \[cow\], let  
 Jātavedas, defend \[me\]; let the being-makers be my defense (*várman*)  
 on all sides.
 
-##### Notes
+###### Notes
 In **e** the mss. all read *tiraścī́naghnyā́*, which the *pada*-text  
 resolves into *tiraścī́n: aghnyā́*, and this SPP. retains, though  
 *tiraścī́n* is not a possible word. Our emendation to *-cī́nā ’ghnyā́* is a  
@@ -192,11 +192,11 @@ at the beginning.⌋
 May the Adityas from the sky protect me, Agni from the earth. May Indra-Agni guard me from the eastward, on all sides may the Asvins give me shelter. May Jatavedas guard, sidelong, our cattle. Our shield on all sides be the World-Creators!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो मा॑दि॒त्या र॑क्षन्तु॒ भूम्या॑ रक्षन्त्व॒ग्नयः॑।  
-इ॑न्द्रा॒ग्नी र॑क्षतां मा पु॒रस्ता॑द॒श्विना॑व॒भितः॒ शर्म॑ यच्छताम्।  
-ति॑र॒श्चीन॒घ्न्या र॑क्षतु जा॒तवे॑दा भूत॒कृतो॑ मे स॒र्वतः॑ सन्तु॒ वर्म॑ ॥
+दिवो᳓ मादित्या᳓ रक्षतु भू᳓म्या रक्षन्त्व् अग्न᳓यः ।  
+इन्द्राग्नी᳓ रक्षतां मा पुर᳓स्ताद् अश्वि᳓नाव् अभि᳓तः श᳓र्म यछताम् ।  
+तिरश्ची᳓न् अघ्न्या᳓ रक्षतु जात᳓वेदा भूतकृ᳓तो मे सर्व᳓तः सन्तु व᳓र्म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

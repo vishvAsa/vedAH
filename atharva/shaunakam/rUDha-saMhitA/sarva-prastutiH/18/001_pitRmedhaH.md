@@ -51,7 +51,7 @@ An accompaniment to funeral ceremonies and sacrificial offerings to ancestral sp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/01_o_chitsakhAyaM.md">
-<details open><summary><h3>०१ ओ चित्सखायंसख्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ओ चित्सखायंसख्या ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -148,10 +148,10 @@ pratarám ← pratarám (invariable)
 पि॒तुर्नपा॑त॒मा द॑धीत वे॒धा अधि॒ क्षमि॑ प्रत॒रं दीध्या॑नः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओ चि॒त्सखा॑यंस॒ख्या व॑वृत्यां ति॒रः पु॒रु चि॑दर्ण॒वं ज॑ग॒न्वान्।  
-पि॒तुर्नपा॑त॒मा द॑धीतवे॒धा अधि॒ क्षमि॑ प्रत॒रं दीध्या॑नः ॥
+ओ᳓ चित् स᳓खायं सख्या᳓ ववृत्यां तिरः᳓ पुरु᳓ चिद् अर्णवं᳓ जगन्वा᳓न् ।  
+पितु᳓र् न᳓पातम् आ᳓ दधीत वेधा᳓ अ᳓धि क्ष᳓मि प्रतरं᳓ दी᳓ध्यानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -396,12 +396,12 @@ Ich möchte doch den Freund zu einem Freundschaftsdienst bewegen. Auch wenn er n
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Unto a friend would I turn with friendship; having gone through much  
 ocean, may the pious one take a grandson of \[his\] father, considering  
 further onward upon the earth (*kṣám*).
 
-##### Notes
+**Notes**
 That is, 'making thoughtful provision for the future.' The verse is,  
 without variant, RV. x. 10. 1. Our Bs.E. have *purú* in *saṁhitā*. The  
 verse is also SV. i. 340, which has a considerably different text: for  
@@ -483,7 +483,7 @@ verse, see *Gurupūjākaumudī*, p. 19-20.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/02_na_te.md">
-<details open><summary><h3>०२ न ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ न ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमी वैवस्वती
@@ -577,10 +577,10 @@ urviyā́ ← urviyā́ (invariable)
 म॒हस्पु॒त्रासो॒ असु॑रस्य वी॒रा दि॒वो ध॒र्तार॑ उर्वि॒या परि॑ ख्यन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ते॒ सखा॑स॒ख्यं व॑ष्ट्ये॒तत्सल॑क्ष्मा॒ यद्विषु॑रूपा॒ भव॑ति।  
-म॒हस्पु॒त्रासो॒ असु॑रस्यवी॒रा दि॒वो ध॒र्तार॑ उर्वि॒या परि॑ ख्यन् ॥
+न᳓ ते स᳓खा सख्यं᳓ वष्ट्य् एत᳓त् स᳓लक्ष्मा य᳓द् वि᳓षुरूपा भ᳓वति ।  
+मह᳓स् पुत्रा᳓सो अ᳓सुरस्य वीरा᳓ दिवो᳓ धर्ता᳓र उर्विया᳓ प᳓रि ख्यन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -845,12 +845,12 @@ Solche Freundschaft will dein Freund nicht, daß Blutsverwandtes wie Fremdartige
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Thy friend wants (*vaś*) not that friendship of thine, that she of  
 like sign should become of diverse form; the sons of the great Asura,  
 heroes, sustainers of the sky (*dív*), look widely about.
 
-##### Notes
+**Notes**
 That is, Varuna's spies are on the watch against such unpermitted acts.  
 Our Bp.Bs. read in **b** *sálakṣmyā*. The comm. understands *salakṣmā*  
 as *ekodaratvalakṣaṇaṁ yasyāḥ* 'marked as from the same womb,' and  
@@ -897,7 +897,7 @@ Dein Freund verlangt nach solcher Freundschaft nimmer, als wär die gleichentspr
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  हे रात्रे ! (ते) तव (सखा) अहमित्येष दिनरूपः पतिः (एतत् सख्यम्) एतद् गर्भाधानरूप मित्रत्वं (न वष्टि) नैव काङ्क्षति। कुतः ? (यत्) यतो हि पत्नी (सलक्ष्मा) समानलक्षणा-समानगुणा, लक्ष्मेति लक्षणपर्यायो यथा वामनीये लिङ्गानुशासने-“लिङ्गस्य लक्ष्म हि समस्य विशेषयुक्तमुक्तं मया परिमितं त्रिदशा इहार्याः” [श्लोक० ३१](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/विषुरूपा) विशेषेण सुरूपा सुन्दरीत्यर्थः, ‘वि’ अत्र विशेषार्थे यथा “विसुदूरं गतः” अत्यन्तं दूरं गत इत्यर्थः, (भवाति) भवेत्,“लिङर्थे लेट्” [अष्टा० ३।४।७]इति सूत्रेण लेट्, प्रत्युत भवती तु न सुन्दरी किन्तु कृष्णरूपाऽस्ति, तथा च न मादृशी समानगुणा, कथम् ? अहं तु प्राणिनश्चेतयामि भवती तु तान् स्वापयतीति शेषः। एवं सत्यपि यदि चाहं तेऽनुकूलं सख्यमनुतिष्ठेयं तर्हीमे (उर्विया) द्यावापृथिव्योर्मध्ये“उर्वीति द्यावापृथिवीनामसु पठितम्” [निघ० ३।३०] तस्माच्च डियाजादेशः, “इयाडियाजीकाराणामुपसङ्ख्यानम्” [वा० ७।१।३९ अष्टा०]ये (महः-पुत्रासः) महतः प्रजापतेः पुत्राः-पुत्रवद्वर्त्तमानाः प्रजारूपाः“मह इति महन्नाम” [निघ० ३।३](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/असुरस्य) असून् प्राणान् राति ददातीति तस्य सूर्यस्य “प्राणः प्रजानामुदयत्येष सूर्यः” [प्रश्नो० १।८](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/वीराः) वीर्य्यवन्तः सैनिकाः सेनायामिव व्यूहनियमेन गन्तारः (दिवः) प्रकाशस्य (धर्तारः) धारका नक्षत्रादयः (परि ख्यन्) परिभाषेरन्-निन्दयेयुः,“उपसंवादाशङ्कयोश्च” [अष्टा० ३।४।८]ख्या प्रकथनेऽस्मादाशङ्कायां लेट्, तस्माद् हे रात्रे ! क्षम्यतां नैतत् सख्यमिच्छाम्यहम् ॥२॥
+पदार्थान्वयभाषाः -  हे रात्रे ! (ते) तव (सखा) अहमित्येष दिनरूपः पतिः (एतत् सख्यम्) एतद् गर्भाधानरूप मित्रत्वं (न वष्टि) नैव काङ्क्षति। कुतः ? (यत्) यतो हि पत्नी (सलक्ष्मा) समानलक्षणा-समानगुणा, लक्ष्मेति लक्षणपर्यायो यथा वामनीये लिङ्गानुशासने-“लिङ्गस्य लक्ष्म हि समस्य विशेषयुक्तमुक्तं मया परिमितं त्रिदशा इहार्याः” [श्लोक० ३१](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010विषुरूपा) विशेषेण सुरूपा सुन्दरीत्यर्थः, ‘वि’ अत्र विशेषार्थे यथा “विसुदूरं गतः” अत्यन्तं दूरं गत इत्यर्थः, (भवाति) भवेत्,“लिङर्थे लेट्” [अष्टा० ३।४।७]इति सूत्रेण लेट्, प्रत्युत भवती तु न सुन्दरी किन्तु कृष्णरूपाऽस्ति, तथा च न मादृशी समानगुणा, कथम् ? अहं तु प्राणिनश्चेतयामि भवती तु तान् स्वापयतीति शेषः। एवं सत्यपि यदि चाहं तेऽनुकूलं सख्यमनुतिष्ठेयं तर्हीमे (उर्विया) द्यावापृथिव्योर्मध्ये“उर्वीति द्यावापृथिवीनामसु पठितम्” [निघ० ३।३०] तस्माच्च डियाजादेशः, “इयाडियाजीकाराणामुपसङ्ख्यानम्” [वा० ७।१।३९ अष्टा०]ये (महः-पुत्रासः) महतः प्रजापतेः पुत्राः-पुत्रवद्वर्त्तमानाः प्रजारूपाः“मह इति महन्नाम” [निघ० ३।३](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010असुरस्य) असून् प्राणान् राति ददातीति तस्य सूर्यस्य “प्राणः प्रजानामुदयत्येष सूर्यः” [प्रश्नो० १।८](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010वीराः) वीर्य्यवन्तः सैनिकाः सेनायामिव व्यूहनियमेन गन्तारः (दिवः) प्रकाशस्य (धर्तारः) धारका नक्षत्रादयः (परि ख्यन्) परिभाषेरन्-निन्दयेयुः,“उपसंवादाशङ्कयोश्च” [अष्टा० ३।४।८]ख्या प्रकथनेऽस्मादाशङ्कायां लेट्, तस्माद् हे रात्रे ! क्षम्यतां नैतत् सख्यमिच्छाम्यहम् ॥२॥
 </details>
 </details>
 </div>
@@ -911,7 +911,7 @@ Dein Freund verlangt nach solcher Freundschaft nimmer, als wär die gleichentspr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/03_ushanti_ghA.md">
-<details open><summary><h3>०३ उशन्ति घा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उशन्ति घा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -1005,13 +1005,13 @@ viviśyāḥ ← √viś- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 उ॒शन्ति॑ घा॒ ते अ॒मृता॑स ए॒तदेक॑स्य चित्त्य॒जसं॒ मर्त्य॑स्य ।  
-नि ते॒ मनो॒ मन॑सि धाय्य॒स्मे जन्युः॒ पति॑स्त॒न्व१॒॑मा वि॑विश्याः ॥
+नि ते॒ मनो॒ मन॑सि धाय्य॒स्मे जन्युः॒ पति॑स्त॒न्व१॒॑मा वि॑विश्याः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒शन्ति॑ घा॒ तेअ॒मृता॑स ए॒तदेक॑स्य चित्त्य॒जसं॒ मर्त्य॑स्य।  
-नि ते॒ मनो॒ मन॑सि धाय्य॒स्मेजन्युः॒ पति॑स्त॒न्व१॒॑मा वि॑विष्याः ॥
+उश᳓न्ति घा ते᳓ अमृ᳓तास एत᳓द् ए᳓कस्य चित् त्यज᳓सं म᳓र्त्यस्य ।  
+नि᳓ ते म᳓नो म᳓नसि धाय्य् अस्मे᳓ ज᳓न्युः प᳓तिस् तन्व᳙१म् आ᳓ विविष्याः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1260,12 +1260,12 @@ Die Unsterblichen wollen gerade das: einen Leibeserben von dem einzigen Sterblic
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Truly those immortals want that—posterity (? *tyajás*) of the one  
 mortal; may thy mind be set in our mind; mayest thou enter \[as\]  
 husband a wife's body.
 
-##### Notes
+**Notes**
   
   
   
@@ -1324,7 +1324,7 @@ utpattim*. ⌊Cf. Weber, *Sb.*, p. 824.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/04_na_yatpurA.md">
-<details open><summary><h3>०४ न यत्पुराचकृमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ न यत्पुराचकृमा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमी वैवस्वती
@@ -1430,10 +1430,10 @@ tát ← sá- ~ tá- (pronoun)
 ग॒न्ध॒र्वो अ॒प्स्वप्या॑ च॒ योषा॒ सा नो॒ नाभिः॑ पर॒मं जा॒मि तन्नौ॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न य॑त्पु॒राच॑कृ॒मा कद्ध॑ नू॒नमृ॒तं वद॑न्तो॒ अनृ॑तं॒ रपे॑म।  
-ग॑न्ध॒र्वो अ॒प्स्वप्या॑ च॒योषा॒ सा नौ॒ नाभिः॑ पर॒मं जा॒मि तन्नौ॑ ॥
+न᳓ य᳓त् पुरा᳓ चकृमा᳓ क᳓द् ध नून᳓म् ऋतं᳓ व᳓दन्तो अ᳓नृतं रपेम ।  
+गन्धर्वो᳓ अप्स्व् अ᳓प्या च यो᳓षा सा᳓ नौ ना᳓भिः परमं᳓ जामि᳓ त᳓न् नौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1737,13 +1737,13 @@ Was wir früher nicht getan haben, sollen wir das jetzt tun? Das Rechte redend w
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. What we (pl.) did not do formerly, why \[do that\] now? speaking  
 righteousness, should we prate unrighteousness? The Gandharva in the  
 waters and the watery woman (*yóṣā*)—that is our (du.) union (*nā́bhi*),  
 that our ⌊du.⌋ highest relation (*jāmí*).
 
-##### Notes
+**Notes**
 RV. x. 10. 4 reads *ṛtā́* in **b**, and *sā́ no n-* in **d**, but *nāu* at  
 the end. ⌊The inconcinnity of number as between *no* and *nāu* tempts  
 one to think that here at least the text of the AV. has scored a point  
@@ -1800,7 +1800,7 @@ Wie? sollen jetzt wir thun, was nie wir thaten, das Rechte redend doch dem Unrec
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/05_garbhe_nu.md">
-<details open><summary><h3>०५ गर्भे नु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ गर्भे नु ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -1900,10 +1900,10 @@ véda ← √vid- 2 (root)
 नकि॑रस्य॒ प्र मि॑नन्ति व्र॒तानि॒ वेद॑ नाव॒स्य पृ॑थि॒वी उ॒त द्यौः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भे॒ नु नौ॑जनि॒ता दम्प॑ती कर्दे॒वस्त्वष्टा॑ सवि॒ता वि॒श्वरू॑पः।  
-नकि॑रस्य॒ प्र मि॑नन्तिव्र॒तानि॒ वेद॑ नाव॒स्य पृ॑थि॒वी उ॒त द्यौः ॥
+ग᳓र्भे नु᳓ नौ जनिता᳓ द᳓म्पती कर् देव᳓स् त्व᳓ष्टा सविता᳓ विश्व᳓रूपः ।  
+न᳓किर् अस्य प्र᳓ मिनन्ति व्रता᳓नि वे᳓द नाव् अस्य᳓ पृथिवी᳓ उत᳓ द्यौः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2198,12 +2198,12 @@ Schon im Mutterleib hat uns der Schöpfer zu Ehegatten gemacht, der Gott Tvastri
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Verily, the generator made us (du.) in the womb man and spouse—god  
 Tvashṭar, Savitar of all forms; none overthrow (*pra-mī*) his ordinances  
 (*vratá*); earth knows us ⌊two⌋ as such, also heaven.
 
-##### Notes
+**Notes**
 RV. x. 10. 5 has no variants. The treatment oi *pṛthivī́* in **d** as  
 *pragṛhya* is noticed in Prāt. iii. 34 **c**. ⌊Presumably, W's literal  
 version of **d** would be 'earth is cognizant of that \[fact\] of us  
@@ -2244,7 +2244,7 @@ two, also heaven.'⌋
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (विश्वरूपः) विश्वं संसारं रूपयति प्रकटयतीति विश्वरूपः (त्वष्टा) त्वक्षति सर्वेषां पदार्थानां कृत्यानीति त्वष्टा (सविता) विवस्वान् (कः) प्रजापतिः“प्रजापतिर्वै कः” [गोप० १।२२](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/देवः) दिव्यगुणः (गर्भे नु नौ दम्पती जनिता) गर्भे हि-आवां पतिपत्न्यौ जनिता-जनयिता सम्पादयिता, यथा चान्यत्र वेदेऽप्युक्तम्-“त्वष्टा जायामजनयत् त्वष्टास्यै त्वां पतिम्” [अथर्व० ६।७८।३]जनिता मन्त्रे सूत्रेण णिजन्तो निपातितः। हा, दैवनियमान्। पूर्वतोऽपि दाम्पत्ये सिद्धेऽत्राहं गर्भाधानरहिता सन्तानशून्या वा तिष्ठेयम्। हा ! न मर्षये दुःखमेतत् (नकिः-अस्य व्रतानि प्र मिनन्ति) ‘नकिर्’ अव्ययमाकाङ्क्षायाम्, यद्येवमेव दुःखपङ्के प्रजापतिसम्पादितदाम्पत्यस्य फलमन्तरेणावां स्थास्यावः। नकिर्नोचेत्तर्ह्यस्य प्रजापतेर्व्रतानि-सर्वे नियमाः प्रमिनन्ति-प्रहिंसेयुर्विनश्येयुरिति सम्भाव्यमेतत्,“मीङ् हिंसायाम्” [क्र्यादिः]तस्माल्लिङर्थे लेट्“सिब्बहुलं लेटि” [अष्टा० ३।१।३४]अनेन च ह्रस्वः (अस्य पृथिवी उत द्यौः-नौ वेद) न चावामत्रासत्यवादिनौ, कुतः ? अस्य प्रजापतेर्यद् द्यावापृथिव्यौ मिथुनमस्ति तद्-मिथुनं नावावां दम्पतीति वेद जानाति। यत्-आवयोर्दाम्पत्यं विवाहं दृष्टवत् तस्मात्तन्मिथुनमावयोः साक्षि ॥५॥
+पदार्थान्वयभाषाः -  (विश्वरूपः) विश्वं संसारं रूपयति प्रकटयतीति विश्वरूपः (त्वष्टा) त्वक्षति सर्वेषां पदार्थानां कृत्यानीति त्वष्टा (सविता) विवस्वान् (कः) प्रजापतिः“प्रजापतिर्वै कः” [गोप० १।२२](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010देवः) दिव्यगुणः (गर्भे नु नौ दम्पती जनिता) गर्भे हि-आवां पतिपत्न्यौ जनिता-जनयिता सम्पादयिता, यथा चान्यत्र वेदेऽप्युक्तम्-“त्वष्टा जायामजनयत् त्वष्टास्यै त्वां पतिम्” [अथर्व० ६।७८।३]जनिता मन्त्रे सूत्रेण णिजन्तो निपातितः। हा, दैवनियमान्। पूर्वतोऽपि दाम्पत्ये सिद्धेऽत्राहं गर्भाधानरहिता सन्तानशून्या वा तिष्ठेयम्। हा ! न मर्षये दुःखमेतत् (नकिः-अस्य व्रतानि प्र मिनन्ति) ‘नकिर्’ अव्ययमाकाङ्क्षायाम्, यद्येवमेव दुःखपङ्के प्रजापतिसम्पादितदाम्पत्यस्य फलमन्तरेणावां स्थास्यावः। नकिर्नोचेत्तर्ह्यस्य प्रजापतेर्व्रतानि-सर्वे नियमाः प्रमिनन्ति-प्रहिंसेयुर्विनश्येयुरिति सम्भाव्यमेतत्,“मीङ् हिंसायाम्” [क्र्यादिः]तस्माल्लिङर्थे लेट्“सिब्बहुलं लेटि” [अष्टा० ३।१।३४]अनेन च ह्रस्वः (अस्य पृथिवी उत द्यौः-नौ वेद) न चावामत्रासत्यवादिनौ, कुतः ? अस्य प्रजापतेर्यद् द्यावापृथिव्यौ मिथुनमस्ति तद्-मिथुनं नावावां दम्पतीति वेद जानाति। यत्-आवयोर्दाम्पत्यं विवाहं दृष्टवत् तस्मात्तन्मिथुनमावयोः साक्षि ॥५॥
 </details>
 </details>
 </div>
@@ -2261,7 +2261,7 @@ two, also heaven.'⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/084/16_ko_adya.md">
-<details open><summary><h3>०६ को अद्ययुङ्क्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ को अद्ययुङ्क्ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -2366,10 +2366,10 @@ yáḥ ← yá- (pronoun)
 य एषां भृत्याम् ऋणधत् स जीवात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॒द्ययु॑ङ्क्ते धु॒रि गा ऋ॒तस्य॒ शिमी॑वतो भा॒मिनो॑ दुर्हृणा॒यून्।  
-आ॒सन्नि॑षून्हृ॒त्स्वसो॑ मयो॒भून्य ए॑षां भृ॒त्यामृ॒णध॒त्स जी॑वात् ॥
+को᳓ अद्य᳓ युङ्क्ते धुरि᳓ गा᳓ ऋत᳓स्य शि᳓मीवतो भामि᳓नो दुर्हृणायू᳓न् ।  
+आस᳓न्निषून् हृत्स्व᳓सो मयोभू᳓न् य᳓ एषां भृत्या᳓म् ऋण᳓धत् स᳓ जीवात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2408,6 +2408,8 @@ yáḥ ← yá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - शि᳓मीवतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- आस᳓न्न्-इषून् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- हृत्सु-अ᳓सः
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -2654,13 +2656,13 @@ Wer schirrt heute die Rinder an das Joch der Opferordnung, die heftigen grimmige
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Who yokes to the pole today the kine of righteousness, the diligent,  
 the bright, the slow to wrath (? *durhṛṇāyú*), that have arrows in the  
 mouth, that shoot at the heart, amiable ones? whoso shall prosper their  
 burden, he shall live.
 
-##### Notes
+**Notes**
 This strangely intruded verse ⌊cf. Weber, *Sb.* 1895, p. 819 n.⌋ is RV.  
 i. 84. 16 (also found in TS. iv. 2. 11³; MS. iii. 16. 4), without  
 variant ⌊save that TS. accents *dúrhṛṇāyūn*. SV. has it at i. 341 (next  
@@ -2742,7 +2744,7 @@ Wer schirrt ans Joch des Opfers heut die Stiere, die kräftig sind, voll regen E
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/06_ko_asya.md">
-<details open><summary><h3>०७ को अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ को अस्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -2845,10 +2847,10 @@ vī́cyā ← vī́ci- (nominal stem)
 बृ॒हन्मि॒त्रस्य॒ वरु॑णस्य॒ धाम॒ कदु॑ ब्रव आहनो॒ वीच्या॒ नॄन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॒स्य वे॑दप्रथ॒मस्याह्नः॒ क ईं॑ ददर्श॒ क इ॒ह प्र वो॑चत्।  
-बृ॒हन्मि॒त्रस्य॒ वरु॑णस्य॒धाम॒ कदु॑ ब्रव आहनो॒ वीच्या॒ नॄन् ॥
+को᳓ अस्य᳓ वेद प्रथम᳓स्या᳓ह्नः क᳓ ईं ददर्श क᳓ इह᳓ प्र᳓ वोचत् ।  
+बृह᳓न् मित्र᳓स्य व᳓रुणस्य धा᳓म क᳓द् उ ब्रव आहनो वी᳓च्या नॄ᳓न् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2876,7 +2878,7 @@ vī́cyā ← vī́ci- (nominal stem)
 - व᳓रुणस्य (उनर्वन्नन्तानाम् फि॰ २.९)
 - धा᳓म (उणा॰ ४.१४४ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - क᳓त्
-- ऊं᳓
+- ऊं
 - ब्रवः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - आहनः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - वी᳓च्या
@@ -3104,12 +3106,12 @@ Wer weiß von jenem ersten Tage, wer hat ihn gesehen? Wer kann es hier aussagen?
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Who knows of that first day? who saw it? who shall proclaim it here?  
 Great is the ordinance (*dhā́man*) of Mitra, of Varuṇa; why, O lustful  
 one, wilt thou speak to men with deceit (? *vī́ci*)?
 
-##### Notes
+**Notes**
 RV. x. 10. 6 has no variants. The comm. blunderingly attributes the  
 verse to Yamī; he also takes *vī́cyā* ⌊p. *vī́cyā*⌋ as for *vī́cyās*, an  
 adj. meaning *vividham añcanto gacchantaḥ saṁcarantaḥ*, and qualifying  
@@ -3166,7 +3168,7 @@ Wer hat von diesem ersten Tage Kunde? wer sah ihn? und wer mag es hier verkünde
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/07_yamasya_mA.md">
-<details open><summary><h3>०८ यमस्य मायम्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यमस्य मायम्यम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -3259,14 +3261,14 @@ vr̥heva ← √vr̥h- (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-य॒मस्य॑ मा य॒म्यं१॒॑ काम॒ आग॑न्त्समा॒ने योनौ॑ सह॒शेय्या॑य ।  
+य॒मस्य॑ मा य॒म्यं१॒॑ काम॒ आग॑न्त्समा॒ने योनौ॑ सह॒शेय्या॑य ।  
 जा॒येव॒ पत्ये॑ त॒न्वं॑ रिरिच्यां॒ वि चि॑द्वृहेव॒ रथ्ये॑व च॒क्रा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मस्य॑ माय॒म्यं१॒॑ काम॒ आग॑न्त्समा॒ने योनौ॑ सह॒शेय्या॑य।  
-जा॒येव॒ पत्ये॑ त॒न्वं᳡रिरिच्यां॒ वि चि॑द्वृहेव॒ रथ्ये॑व च॒क्रा ॥
+यम᳓स्य मा यम्य᳙१ं का᳓म आ᳓गन्त् समाने᳓ यो᳓नौ सहशे᳓य्याय ।  
+जाये᳓व प᳓त्ये तन्वं᳙ रिरिच्यां वि᳓ चिद् वृहेव र᳓थ्येव चक्रा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3498,12 +3500,12 @@ I, Yami, am possessed by love of Yama, that I may rest on the same couch beside 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. Desire of Yama hath come unto me Yamī, in order to lying together in  
 the same lair (*yóni*); I would fain yield (*ric*) my body, as wife to  
 husband; may we whirl off, like two chariot wheels.
 
-##### Notes
+**Notes**
 That is, probably, like the wheels of two chariots interlocked with each  
 other in battle. RV. x. 10. 7 has no variants from our text. The comm.  
 makes *ví vṛheva* mean *saṁśleṣaṁ karavāva*, adding *itaretarayoḥ  
@@ -3562,7 +3564,7 @@ resolutions.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/08_na_tiShThanti.md">
-<details open><summary><h3>०९ न तिष्ठन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ न तिष्ठन्ति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमी वैवस्वती
@@ -3665,10 +3667,10 @@ vr̥ha ← √vr̥h- (root)
 अ॒न्येन॒ मदा॑हनो याहि॒ तूयं॒ तेन॒ वि वृ॑ह॒ रथ्ये॑व च॒क्रा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ति॑ष्ठन्ति॒ ननि मि॑षन्त्ये॒ते दे॒वानां॒ स्पश॑ इ॒ह ये च॑रन्ति।  
-अ॒न्येन॒ मदा॑हनो याहि॒तूयं॒ तेन॒ वि वृ॑ह॒ रथ्ये॑व च॒क्रा ॥
+न᳓ तिष्ठन्ति न᳓ नि᳓ मिषन्त्य् एते᳓ देवा᳓नां स्प᳓श इह᳓ ये᳓ च᳓रन्ति ।  
+अन्ये᳓न म᳓द् आहनो याहि तू᳓यं ते᳓न वि᳓ वृह र᳓थ्येव चक्रा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3961,12 +3963,12 @@ Jene stehen nie still, noch schließen sie die Augen, die als Späher der Götte
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. They stand not, they wink not, those spies of the gods who go about  
 here; with another than me, O lustful one, go quickly; with him whirl  
 off like two chariot wheels.
 
-##### Notes
+**Notes**
 The verse is RV. x. 10. 8, without variant. The comm. reads *eke* at end  
 of **a**; he explains *tū́yam* in **c** by *tūrṇam*, and supplies  
 *ramasva:* 'hasten to enjoy thyself.'
@@ -4020,7 +4022,7 @@ Nie stehen diese still noch schlummern je sie, die hier umwandern als der Götte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/09_rAtrIbhirasmA_ahabhirdashasyetsUryasya.md">
-<details open><summary><h3>१० रात्रीभिरस्माअहभिर्दशस्येत्सूर्यस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१० रात्रीभिरस्माअहभिर्दशस्येत्सूर्यस्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमी वैवस्वती
@@ -4108,10 +4110,10 @@ yamī́ḥ ← yamī́- (nominal stem)
 दि॒वा पृ॑थि॒व्या मि॑थु॒ना सब॑न्धू य॒मीर्य॒मस्य॑ बिभृया॒दजा॑मि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्री॑भिरस्मा॒अह॑भिर्दशस्ये॒त्सूर्य॑स्य॒ चक्षु॒र्मुहु॒रुन्मि॑मीयात्।  
-दि॒वा पृ॑थि॒व्यामि॑थु॒ना सब॑न्धू य॒मीर्य॒मस्य॑ विवृहा॒दजा॑मि ॥
+रा᳓त्रीभिर् अस्मा अ᳓हभिर् दशस्येत् सू᳓र्यस्य च᳓क्षुर् मु᳓हुर् उ᳓न् मिमीयात् ।  
+दिवा᳓ पृथिव्या᳓ मिथुना᳓ स᳓बन्धू यमी᳓र् यम᳓स्य विवृहाद् अ᳓जामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4359,13 +4361,13 @@ Sie würde ihm Tag und Nacht gefällig sein, sie würde für ein Weilchen das Au
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. By nights, by days one may pay reverence (*daśasy*) to him; the  
 sun's eye may open (? *ún mimīyāt*) for a moment; with heaven, with  
 earth paired, of near connection;—Yamī must bear the unbrotherly  
 (*ájāmi*) \[conduct\] of Yama.
 
-##### Notes
+**Notes**
 RV. x. 10. 9 differs from our text only by reading in **d** *bibhṛyāt;*  
 and this reading the translation implies, *vivṛhāt* seeming  
 unexplainable save as a corruption, suggested by the forms of *vi-vṛh*  
@@ -4429,7 +4431,7 @@ heaven with earth." ⌊Cf. Weber, *Sb.*, p. 823.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/10_A_ghA.md">
-<details open><summary><h3>११ आ घा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ आ घा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमी वैवस्वती
@@ -4523,10 +4525,10 @@ subhage ← subhága- (nominal stem)
 उप॑ बर्बृहि वृष॒भाय॑ बा॒हुम॒न्यमि॑च्छस्व सुभगे॒ पतिं॒ मत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ घा॒ ताग॑च्छा॒नुत्त॑रा यु॒गानि॒ यत्र॑ जा॒मयः॑ कृ॒णव॒न्नजा॑मि।  
-उप॑ बर्बृहि वृष॒भाय॑बा॒हुम॒न्यमि॑च्छस्व सुभगे॒ पतिं॒ मत् ॥
+आ᳓ घा ता᳓ गछान् उ᳓त्तरा युगा᳓नि य᳓त्र जाम᳓यः कृण᳓वन्न् अ᳓जामि ।  
+उ᳓प बर्बृहि वृषभा᳓य बाहु᳓म् अन्य᳓म् इछस्व सुभगे प᳓तिं म᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4779,13 +4781,13 @@ Es werden später solche Geschlechter kommen, wo Geschwister Ungeschwisterliches
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Verily there shall come those later ages (*yugá*) in which next of  
 kin (*jāmí*) shall do what is unkinly ⌊*ájāmi*⌋. Put thine arm  
 underneath a hero (*vṛṣabhá*); seek, O fortunate one, another husband  
 than me.
 
-##### Notes
+**Notes**
 The verse is, without variant, RV. x. 10. 10. *Upa barbṛhi* in **c**  
 means 'make an *upabárhaṇa* (cushion, pillow) of.' Our comm. regards the  
 anomalous *barbṛhi* ⌊*Gram.* § 1011 a⌋ as *barbṛ* + *hi*, *-bṛ-* being  
@@ -4840,7 +4842,7 @@ Wohl mögen kommen spätere Geschlechter, wo Blutsverwandte Blutschuld auf sich 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/11_kiM_bhrAtAsadyadanAthaM.md">
-<details open><summary><h3>१२ किम्भ्रातासद्यदनाथं भवाति ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ किम्भ्रातासद्यदनाथं भवाति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -4937,13 +4939,13 @@ tanvàm ← tanū́- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 किं भ्राता॑स॒द्यद॑ना॒थं भवा॑ति॒ किमु॒ स्वसा॒ यन्निरृ॑तिर्नि॒गच्छा॑त् ।  
-काम॑मूता ब॒ह्वे॒३॒॑तद्र॑पामि त॒न्वा॑ मे त॒न्वं१॒॑ सं पि॑पृग्धि ॥
+काम॑मूता ब॒ह्वे॒३॒॑तद्र॑पामि त॒न्वा॑ मे त॒न्वं१॒॑ सं पि॑पृग्धि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-किंभ्राता॑स॒द्यद॑ना॒थं भवा॑ति॒ किमु॒ स्वसा॒ यन्निरृ॑तिर्नि॒गच्छा॑त्।  
-काम॑मूताब॒ह्वे॒३॒॑तद्र॑पामि त॒न्वा॑ मे त॒न्वं१॒॑ सं पि॑पृग्धि ॥
+किं᳓ भ्रा᳓तासद् य᳓द् अनाथं᳓ भ᳓वाति कि᳓म् उ स्व᳓सा य᳓न् नि᳓रृतिर् निग᳓छात् ।  
+का᳓ममूता बह्व् ए᳙३त᳓द् रपामि तन्वा᳙ मे तन्व᳙१ं सं᳓ पिपृग्धि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4961,7 +4963,7 @@ tanvàm ← tanū́- (nominal stem)
 - अनाथ᳓म्
 - भ᳓वाति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; लेट् पा॰ ३.४.९४)
 - कि᳓म्
-- ऊं᳓
+- ऊं
 - स्व᳓सा (उनर्वन्नन्तानाम् फि॰ २.९)
 - य᳓त्
 - निः᳓-ऋतिः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
@@ -5199,12 +5201,12 @@ Was soll dann der Bruder, wenn man schutzlos sein soll? Was die Schwester, wenn 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 12. What should brother be when there is no protector? or what sister,  
 when destruction impends (*ni-gam*)? Impelled by desire, I prate thus  
 much; mingle thou thy body with my body.
 
-##### Notes
+**Notes**
 The first half-verse apparently means that the matter of near kindred is  
 overborne in importance by the consideration of her loneliness and of  
 the necessity for continuing their race. The verse agrees throughout  
@@ -5245,7 +5247,7 @@ with RV. x. 10. 11. The comm. renders *-mūtā* in **c** by *mūrchitā*.
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  हे दिवस ! ‘दैवकृतापत्त्या’ शरीरसंयोग-सम्बन्धे भवान् (किं भ्राता-असत्) अधुना किं भ्राता-अभवत् ? “अस् भुवि” [अदादिः] लङि रूपम्“बहुलं छन्दसि” [अष्टा० २।४।७३]इत्यनेन शपो लुग्न भवति तथाडागमोऽपि न“बहुलं छन्दस्यमाङ्योगेऽपि” [अष्टा० ६।४।७५](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/यत्-अनाथम्) अविद्यमानो नाथो यस्मिन् तदनाथं नाथराहित्यमपतित्वमिति यावत्-क्रियाविशेषणञ्चैतत्“नञ्सुभ्याम्” [अष्टा० ६।२।१७२]अनेन चान्तोदात्तत्वम्। (भवाति) भवेत्“लिङर्थे लेट्” [अष्टा० ३।४।७](किम् उ) किञ्चाहं ते पत्नी (स्वसा-असत्) अभवत्, असदित्यनेनान्वयः, (यत्) यतः (निर्ऋतिः) निः-रतिः-रतिमन्तरेण सम्भोगेन विना “निर्ऋतिर्निरमणात्” [निरु० २।७] अत्ररम् धातोः क्तिनि“बहुलं छन्दसि” [अष्टा० ६।१।३४]अनेन सम्प्रसारणं (निगच्छात्) पुरुषान्तरं गच्छेत्“लिङर्थे लेट्” [अष्टा० ३।४।७] (काममूता) कामेन बद्धा कामग्रस्ता-कामवशा “मूङ्” [भ्वादिः] ‘मूञ्’ क्र्यादिरुभावपि बन्धनेऽर्थे, (बहु-एतत्-रपामि) बहुप्रकारेण हावभावाभ्यामेतद्रपामि-निवेदयामि यत् (मे तन्वा तन्वम्) मम शरीरेण स्वशरीरं (सं पिपृग्धि) सम्पृक्तं कुरु-संयोजय ॥११॥
+पदार्थान्वयभाषाः -  हे दिवस ! ‘दैवकृतापत्त्या’ शरीरसंयोग-सम्बन्धे भवान् (किं भ्राता-असत्) अधुना किं भ्राता-अभवत् ? “अस् भुवि” [अदादिः] लङि रूपम्“बहुलं छन्दसि” [अष्टा० २।४।७३]इत्यनेन शपो लुग्न भवति तथाडागमोऽपि न“बहुलं छन्दस्यमाङ्योगेऽपि” [अष्टा० ६।४।७५](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010यत्-अनाथम्) अविद्यमानो नाथो यस्मिन् तदनाथं नाथराहित्यमपतित्वमिति यावत्-क्रियाविशेषणञ्चैतत्“नञ्सुभ्याम्” [अष्टा० ६।२।१७२]अनेन चान्तोदात्तत्वम्। (भवाति) भवेत्“लिङर्थे लेट्” [अष्टा० ३।४।७](किम् उ) किञ्चाहं ते पत्नी (स्वसा-असत्) अभवत्, असदित्यनेनान्वयः, (यत्) यतः (निर्ऋतिः) निः-रतिः-रतिमन्तरेण सम्भोगेन विना “निर्ऋतिर्निरमणात्” [निरु० २।७] अत्ररम् धातोः क्तिनि“बहुलं छन्दसि” [अष्टा० ६।१।३४]अनेन सम्प्रसारणं (निगच्छात्) पुरुषान्तरं गच्छेत्“लिङर्थे लेट्” [अष्टा० ३।४।७] (काममूता) कामेन बद्धा कामग्रस्ता-कामवशा “मूङ्” [भ्वादिः] ‘मूञ्’ क्र्यादिरुभावपि बन्धनेऽर्थे, (बहु-एतत्-रपामि) बहुप्रकारेण हावभावाभ्यामेतद्रपामि-निवेदयामि यत् (मे तन्वा तन्वम्) मम शरीरेण स्वशरीरं (सं पिपृग्धि) सम्पृक्तं कुरु-संयोजय ॥११॥
 </details>
 </details>
 </div>
@@ -5259,15 +5261,15 @@ with RV. x. 10. 11. The comm. renders *-mūtā* in **c** by *mūrchitā*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/13_na_te.md">
-<details open><summary><h3>१३ न ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ न ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. I am not thy protector here, O Yamī; I may not mingle my body with  
 thy body; with another than me do thou prepare enjoyments; thy brother  
 wants not that, O fortunate one.
 
-##### Notes
+###### Notes
 All our mss. save Op.K. accent *yámi* in **a**; SPP. reports only one of  
 his as doing so. RV. x. 10. 12 is in our text expanded into two verses,  
 its second half being our **c, d**, without variant. The comm. reads  
@@ -5280,10 +5282,10 @@ its second half being our **c, d**, without variant. The comm. reads
 I am no help for thee, no refuge, Yami, I will not clasp and press thee to my bosom. This is abhorrent to my mind and spirit--a brother on the couch beside a sister.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ते॑ ना॒थंय॒म्यत्रा॒हम॑स्मि॒ न ते॑ त॒नूं त॒न्वा॒३॒॑ सम्प॑पृच्याम्।  
-अ॒न्येन॒ मत्प्र॒मुदः॑कल्पयस्व॒ न ते॒ भ्राता॑ सुभगे वष्ट्ये॒तत् ॥
+न᳓ ते नाथं᳓ यम्य् अ᳓त्राह᳓म् अस्मि न᳓ ते तनूं᳓ तन्वा᳙३ स᳓म् पपृच्याम् ।  
+अन्ये᳓न म᳓त् प्रमु᳓दः कल्पयस्व न᳓ ते भ्रा᳓ता सुभगे वष्ट्य् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5357,16 +5359,16 @@ I am no help for thee, no refuge, Yami, I will not clasp and press thee to my bo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/14_na_vA.md">
-<details open><summary><h3>१४ न वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ न वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Verily, I may not mingle my body with thy body; they call him wicked  
 (*pāpá*) who should approach his sister. That is not consonant (?  
 *asaṁyát*) with my mind \[and\] heart, that I, a brother, should lie in  
 a sister's bed (*śáyana*).
 
-##### Notes
+###### Notes
 The first half-verse ⌊cf. vs. 13⌋ is RV. x. 10. 12 **a, b**, which  
 latter, however, reads in **a** *te tanvā̀ tanvàṁ sám*. All the mss.  
 leave *śayīya* at the end unaccented, and both editions read  
@@ -5382,10 +5384,10 @@ instead *asuṁ yat*, and supplies a verb, *apaharet*, to govern *asum*.
 I will not fold mine arms about thy body: they call it sin when one comes near a sister. Not me--prepare thy pleasure with another. Thy brother seeks not this from thee, O fair one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वा उ॑ ते त॒नूंत॒न्वा॒३॒॑ सं पि॑पृच्यां पा॒पमा॑हु॒र्यः स्वसा॑रं नि॒गच्छा॑त्।  
-असं॑यदे॒तन्मन॑सोहृ॒दो मे॒ भ्राता॒ स्वसुः॒ शय॑ने॒ यच्छयी॑य ॥
+न᳓ वा᳓ उ ते तनूं᳓ तन्वा᳙३ सं᳓ पिपृच्यां पाप᳓म् आहुर् यः᳓ स्व᳓सारं निग᳓छात् ।  
+अ᳓संयद् एत᳓न् म᳓नसो हृदो᳓ मे भ्रा᳓ता स्व᳓सुः श᳓यने य᳓च् छ᳓यीय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5397,7 +5399,7 @@ I will not fold mine arms about thy body: they call it sin when one comes near a
 
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - तनू᳓म्
 - तन्वा᳙
@@ -5459,7 +5461,7 @@ I will not fold mine arms about thy body: they call it sin when one comes near a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/13_bato_batAsi.md">
-<details open><summary><h3>१५ बतो बतासि ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ बतो बतासि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमो वैवस्वतः
@@ -5570,10 +5572,10 @@ vr̥kṣám ← vr̥kṣá- (nominal stem)
 परि ष्वजाते लिबुजेव वृक्षम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒तो ब॑तासि यम॒नैव ते॒ मनो॒ हृद॑यं चाविदा॒म।  
-अ॒न्या किल॒ त्वां क॒क्ष्ये᳡व यु॒क्तं परि॑ष्वजातौ॒ लिबु॑जेव वृ॒क्षम् ॥
+बतो᳓ बतासि यम नै᳓व᳓ ते म᳓नो हृ᳓दयं चाविदाम् आ᳓ ।  
+अन्या᳓ कि᳓ल त्वां᳓ कक्ष्ये᳙व युक्तं᳓ प᳓रि ष्वजातौ लि᳓बुजेव वृक्ष᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5861,12 +5863,12 @@ O Elend, ein Elender bist du, Yama! Mitnichten haben wir Sinn und Herz von dir g
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 15. A weakling (? *batá*), alas, art thou, O Yama; we have not found  
 mind and heart thine; verily, another woman shall embrace thee, as a  
 girth a harnessed \[horse\], as a twining plant (*líbujā*) a tree.
 
-##### Notes
+**Notes**
 RV. x. 10. 13 varies from this only by reading (as also our Bp.) in  
 **d** *ṣvajāte*. The translation given of *kakṣyè ’va yuktám* agrees  
 with the comm. (also the comm. to RV.), which renders *yuktam* by  
@@ -5928,7 +5930,7 @@ to be read as only 40 syllables, which is possible (10 + 9: 10 + 11 =
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/14_anyamU_Shu.md">
-<details open><summary><h3>१६ अन्यमू षुयम्यन्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ अन्यमू षुयम्यन्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमी वैवस्वती
@@ -6040,10 +6042,10 @@ súbhadrām ← súbhadra- (nominal stem)
 तस्य॑ वा॒ त्वं मन॑ इ॒च्छा स वा॒ तवाधा॑ कृणुष्व सं॒विदं॒ सुभ॑द्राम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्यमू॒ षुय॑म्य॒न्य उ॒ त्वां परि॑ ष्वजातै॒ लिबु॑जेव वृ॒क्षम्।  
-तस्य॑ वा॒ त्वं मन॑ इच्छा॒स वा॒ तवाधा॑ कृणुष्व संविदं॒ सुभ॑द्राम् ॥
+अन्य᳓म् ऊ षु᳓ यम्य् अन्य᳓ उ त्वां᳓ प᳓रि ष्वजातौ लि᳓बुजेव वृक्ष᳓म् ।  
+त᳓स्य वा त्वं᳓ म᳓न इछा स᳓ वा त᳓वा᳓धा कृणुष्व संविदं सु᳓भद्राम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6055,12 +6057,12 @@ súbhadrām ← súbhadra- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अन्य᳓म्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - त्व᳓म्
 - यमि (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - अन्यः᳓
-- ऊं᳓
+- ऊं
 - त्वा᳓म्
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - स्वजाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -6324,12 +6326,12 @@ Auch du sollst fein einen anderen, o Yami, und dich ein anderer umschlingen wie 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 16. Another man, truly, O Yamī, another man shall embrace thee, as a  
 twining plant a tree; either do thou seek his mind or he thine; then  
 make for thyself very excellent concord (*samvíd*).
 
-##### Notes
+**Notes**
 RV. x. 10. 14 has for **a** the much better version *anyám ū ṣú tváṁ  
 yamy anyá u tvā́m*, and in **b** again *ṣvajāte*. Our D., and a single  
 ms. of SPP's (with the comm.), also have *anyam* ⌊at the beginning⌋, and  
@@ -6374,7 +6376,7 @@ So sollst auch du umschlingen einen andern, und er auch dich so wie der Baum die
 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (यमि) हे रात्रे ! (सु) सुष्ठु त्वदुक्तमेतद्वचः, तस्मात् (त्वम्-अन्यम्-उ) त्वमपि, अन्यं पुरुषं (लिबुजा इव वृक्षम्) वृक्षं यथा लता (परि स्वजाते) परिष्वजेथाः, तथा (अन्यः-उ) अन्यः पुरुषोऽपि (त्वां) परिष्वजाते-परिष्वजेत (त्वं वा) त्वं च“वा चार्थे पठितः” [निरु० १।४](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010/तस्य) पुरुषस्य (मनः-इच्छ) मनः कामयस्व (सः-वा) स च (तव) तव मनः कामयताम् (अधा) अनन्तरम् [ऋ० १।७२।७ दयानन्दस्तथा च सायणः] एवं जाते सति (संविदम्) नियोगरूपां प्रतिज्ञां (सुभद्राम्) सुसुखां (कृणुष्व) पूरय ‘संवित्-प्रतिज्ञा’“संविदा देयम्” [तैति-उप०] ॥१४॥
+पदार्थान्वयभाषाः -  (यमि) हे रात्रे ! (सु) सुष्ठु त्वदुक्तमेतद्वचः, तस्मात् (त्वम्-अन्यम्-उ) त्वमपि, अन्यं पुरुषं (लिबुजा इव वृक्षम्) वृक्षं यथा लता (परि स्वजाते) परिष्वजेथाः, तथा (अन्यः-उ) अन्यः पुरुषोऽपि (त्वां) परिष्वजाते-परिष्वजेत (त्वं वा) त्वं च“वा चार्थे पठितः” [निरु० १।४](../../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/010तस्य) पुरुषस्य (मनः-इच्छ) मनः कामयस्व (सः-वा) स च (तव) तव मनः कामयताम् (अधा) अनन्तरम् [ऋ० १।७२।७ दयानन्दस्तथा च सायणः] एवं जाते सति (संविदम्) नियोगरूपां प्रतिज्ञां (सुभद्राम्) सुसुखां (कृणुष्व) पूरय ‘संवित्-प्रतिज्ञा’“संविदा देयम्” [तैति-उप०] ॥१४॥
 </details>
 </details>
 </div>
@@ -6388,15 +6390,15 @@ So sollst auch du umschlingen einen andern, und er auch dich so wie der Baum die
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/17_trINiChandAMsi_kavayo.md">
-<details open><summary><h3>१७ त्रीणिछन्दांसि कवयो ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ त्रीणिछन्दांसि कवयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Three meters the poets extended (? *vi-yat*)—the many-formed one,  
 the admirable, the all-beholding; waters, winds, herbs—these are set  
 (*ā́rpita*) in one being (*bhúvana*).
 
-##### Notes
+###### Notes
 The verse is extremely obscure, in meaning and in connection. The mss.  
 vary much as regards the accent of *pururūpam;* two of ours (O.D.) and  
 several of SPP's accent *-rū́p-*, which, as it is found in other texts,  
@@ -6412,10 +6414,10 @@ p. 828.⌋
 Three hymns the Sages have disposed in order, the many-formed, the fair, the all-beholding. These in one single world are placed and settled--the growing plants, the breezes, and the waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॒छन्दां॑सि क॒वयो॒ वि ये॑तिरे पुरु॒रूपं॑ दर्श॒तं वि॒श्वच॑क्षणम्।  
-आपो॒ वाता॒ओष॑धय॒स्तान्येक॑स्मि॒न्भुव॑न॒ आर्पि॑तानि ॥
+त्री᳓णि छ᳓न्दांसि कव᳓यो वि᳓ येतिरे पुरुरू᳓पं दर्शतं᳓ विश्व᳓चक्षणम् ।  
+आ᳓पो वा᳓ता ओ᳓षधयस् ता᳓न्य् ए᳓कस्मिन् भु᳓वन आ᳓र्पितानि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6510,7 +6512,7 @@ Three hymns the Sages have disposed in order, the many-formed, the fair, the all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/01_vRShA_vRShNe.md">
-<details open><summary><h3>१८ वृषा वृष्णेदुदुहे ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ वृषा वृष्णेदुदुहे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -6607,10 +6609,10 @@ yajñíyān ← yajñíya- (nominal stem)
 विश्वं॒ स वे॑द॒ वरु॑णो॒ यथा॑ धि॒या स य॒ज्ञियो॑ यजतु य॒ज्ञियाँ॑ ऋ॒तून् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषा॒ वृष्णे॑दुदुहे॒ दोह॑सा दि॒वः पयां॑सि य॒ह्वो अदि॑ते॒रदा॑भ्यः।  
-विश्वं॒ स वे॑द॒ वरु॑णो॒यथा॑ धि॒या स य॒ज्ञियो॑ यजति य॒ज्ञियाँ॑ ऋ॒तून् ॥
+वृ᳓षा वृ᳓ष्णे दुदुहे दो᳓हसा दिवः᳓ प᳓यांसि यह्वो᳓ अ᳓दितेर् अ᳓दाभ्यः ।  
+वि᳓श्वं स᳓ वेद व᳓रुणो य᳓था धिया᳓ स᳓ यज्ञि᳓यो यजति यज्ञि᳓याँ ऋतू᳓न् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6851,13 +6853,13 @@ Der Bulle hat für den Bullen durch Melkung seine Himmelsmilch melken lassen, de
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 18. The bull yieldeth (*duh*) milks for the bull with the milking of the  
 sky (*dív*), he the unharmable son (? *yahvá*) of Aditi; everything  
 knoweth he, like Varuṇa, by thought (*dhī́*); he, sharing the sacrifice  
 (*yajñíya*), sacrificeth to the seasons that share the sacrifice.
 
-##### Notes
+**Notes**
   
   
   
@@ -6932,7 +6934,7 @@ Dem Stiere strömt der Stier durch Himmels Strömung zu die Milch, der Sohn der 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/02_rapadgandharvIrapyA_cha.md">
-<details open><summary><h3>१९ रपद्गन्धर्वीरप्या च ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ रपद्गन्धर्वीरप्या च ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -7038,10 +7040,10 @@ vocati ← √vac- (root)
 इ॒ष्टस्य॒ मध्ये॒ अदि॑ति॒र्नि धा॑तु नो॒ भ्राता॑ नो ज्ये॒ष्ठः प्र॑थ॒मो वि वो॑चति ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रप॑द्गन्ध॒र्वीरप्या॑ च॒ योष॑णा न॒दस्य॑ ना॒दे परि॑ पातु नो॒ मनः॑।  
-इ॒ष्टस्य॒मध्ये॒ अदि॑ति॒र्नि धा॑तु नो॒ भ्राता॑ नो ज्ये॒ष्ठः प्र॑थ॒मो वि वो॑चति ॥
+र᳓पद् गन्धर्वी᳓र् अ᳓प्या च यो᳓षणा नद᳓स्य नादे᳓ प᳓रि पातु नो म᳓नः ।  
+इष्ट᳓स्य म᳓ध्ये अ᳓दितिर् नि᳓ धातु नो भ्रा᳓ता नो ज्येष्ठः᳓ प्रथमो᳓ वि᳓ वोचति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -7338,12 +7340,12 @@ Wenn die Gandharvin, die Wasserfrau, flüstert, so soll sie bei dem Brüllen des
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 19. Prateth the Gandharvī and watery woman; in the noise of the noisy  
 one (*nadá*) let \[her\] protect our mind; let Aditi set us in the midst  
 of what is desired (? *iṣṭá*); our oldest brother shall first speak out.
 
-##### Notes
+**Notes**
 RV. x. 11. 2 has for sole variant *me* for *nas* in **b**. The comm. to  
 the first half-verse appears to be defective; but it certainly  
 understands the goddesses Bhāratī and Sarasvatī to be intended in **a**;  
@@ -7398,7 +7400,7 @@ Es rauschte laut Gandharva und die Wasserfrau; sie schütze bei des Stieres Tobe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/03_so_chinnu.md">
-<details open><summary><h3>२० सो चिन्नुभद्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० सो चिन्नुभद्रा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -7498,10 +7500,10 @@ vidáthāya ← vidátha- (nominal stem)
 यदी॑मु॒शन्त॑मुश॒तामनु॒ क्रतु॑म॒ग्निं होता॑रं वि॒दथा॑य॒ जीज॑नन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो चि॒न्नुभ॒द्रा क्षु॒मती॒ यश॑स्वत्यु॒षा उ॑वास॒ मन॑वे॒ स्व᳡र्वती।  
-यदी॑मु॒शन्त॑मुश॒तामनु॒ क्रतु॑म॒ग्निं होता॑रं वि॒दथा॑य॒ जीज॑नन् ॥
+सो᳓ चित् नु᳓ भद्रा᳓ क्षुम᳓ती य᳓शस्वत्य् उषा᳓ उवास म᳓नवे स्व᳙र्वती ।  
+य᳓द् ईम् उश᳓न्तम् उशता᳓म् अ᳓नु क्र᳓तुम् अग्निं᳓ हो᳓तारं विद᳓थाय जी᳓जनन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -7779,13 +7781,13 @@ Auch diese glückbringende, Vieh und Ehren einbringende Usas ist aufgeleuchtet, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 20. She now, the excellent, rich in food, full of glory—the dawn hath  
 shone for man (*mánu*), full of light (*svàr-*); since they have  
 generated for the council \[as\] *hótṛ* Agni, the eager one, after the  
 will (*krátu*) of the eager ones.
 
-##### Notes
+**Notes**
 This is RV. x. 11. 3, without variant. The comm. renders *kṣumátī* a by  
 *mantrarūpaśabdavatī*, and *vidáthāya* (of course) by *yajñāya*, and  
 understands *ánu krátum* as "for each several ceremony."
@@ -7838,7 +7840,7 @@ Auch diese schöne, nahrungsreiche, herrliche, die Uschas, ging dem Menschen auf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/04_adha_tyaM.md">
-<details open><summary><h3>२१ अध त्यन्द्रप्सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ अध त्यन्द्रप्सम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -7946,10 +7948,10 @@ hótāram ← hótar- (nominal stem)
 अग्निं होतारम् अध धीर् अजायत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध॒ त्यंद्र॒प्सं वि॒भ्वं᳡ विचक्ष॒णं विराभ॑रदिषि॒रः श्ये॒नो अ॑ध्व॒रे।  
-यदी॒ विशो॑वृ॒णते॑ द॒स्ममार्या॑ अ॒ग्निं होता॑र॒मध॒ धीर॑जायत ॥
+अ᳓ध त्यं᳓ द्रप्सं᳓ विभ्वं᳙ विचक्षनं᳓ वि᳓र् आ᳓भरद् इषिरः᳓ श्येनो᳓ अध्वरे᳓ ।  
+य᳓दी वि᳓शो वृण᳓ते दस्म᳓म् आ᳓र्या अग्निं᳓ हो᳓तारम् अ᳓ध धी᳓र् अजायत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -8217,12 +8219,12 @@ Damals brachte diesen reichlichen, hellsehenden Tropfen der ausgesandte Vogel, d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 21. Then that mighty (*vibhū́*) conspicuous drop did the bird, the lively  
 falcon, bring at the sacrifice; if the Aryan tribes (*víś*) choose the  
 wondrous one, Agni, \[as\] *hótṛ*, then prayer (*dhī́*) was born.
 
-##### Notes
+**Notes**
 RV. x. 11. 4 differs only by reading *iṣitás* in **b**. The comm. makes  
 a couple of references, to TB. iii. 2. 1¹ and TS. vi. 1. 6¹, where the  
 legends of the bringing of soma from heaven by the falcon are given.  
@@ -8276,7 +8278,7 @@ Auch jenen starken Tropfen, welcher weithin blitzt, hat hergebracht der Adler, z
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/05_sadAsi_raNvo.md">
-<details open><summary><h3>२२ सदासि रण्वोयवसेव ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ सदासि रण्वोयवसेव ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -8367,13 +8369,13 @@ vā́jam ← vā́ja- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 सदा॑सि र॒ण्वो यव॑सेव॒ पुष्य॑ते॒ होत्रा॑भिरग्ने॒ मनु॑षः स्वध्व॒रः ।  
-विप्र॑स्य वा॒ यच्छ॑शमा॒न उ॒क्थ्यं१॒॑ वाजं॑ सस॒वाँ उ॑प॒यासि॒ भूरि॑भिः ॥
+विप्र॑स्य वा॒ यच्छ॑शमा॒न उ॒क्थ्यं१॒॑ वाजं॑ सस॒वाँ उ॑प॒यासि॒ भूरि॑भिः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सदा॑सि र॒ण्वोयव॑सेव॒ पुष्य॑ते॒ होत्रा॑भिरग्ने॒ मनु॑षः स्वध्व॒रः।  
-विप्र॑स्य वा॒ यच्छ॑शमा॒नउ॒क्थ्यो॒३॒॑ वाजं॑ सस॒वाँ उ॑प॒यासि॒ भूरि॑भिः ॥
+स᳓दासि रण्वो᳓ य᳓वसेव पु᳓ष्यते हो᳓त्राभिर् अग्ने म᳓नुषः स्वध्वरः᳓ ।  
+वि᳓प्रस्य वा य᳓च् छशमान᳓ उक्थ्यो᳙३ वा᳓जं ससवाँ᳓ उपया᳓सि भू᳓रिभिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -8640,13 +8642,13 @@ Immer bist du erfreulich wie die Weide für den Viehzüchter, der du, Agni, mit 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 22. Ever art thou pleasant (*raṇvá*), as pastures to him that enjoys  
 (*puṣ*) them, being, O Agni, well sacrificed to with the offerings of  
 man (*mánus*); or when, active, praiseworthy, having won the strength  
 (*vā́ja*) of the inspired one (*vípra*), thou approachest with very many.
 
-##### Notes
+**Notes**
 RV. x. 11. 5 differs only by reading *ukthyàm* at end of **c**. The  
 construction and meaning of the second half-verse are difficult and  
 obscure. The comm. explains *śaśamānas* by *śaṅsan yajamānam praśaṅsan*  
@@ -8706,7 +8708,7 @@ Erfreulich stets wie Wiesen für den Weidenden bist Agni du, schönopfernd mit d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/06_udIraya_pitarA.md">
-<details open><summary><h3>२३ उदीरय पितराजार ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ उदीरय पितराजार ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -8797,10 +8799,10 @@ vépate ← √vip- (root)
 विव॑क्ति॒ वह्निः॑ स्वप॒स्यते॑ म॒खस्त॑वि॒ष्यते॒ असु॑रो॒ वेप॑ते म॒ती ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑रय पि॒तरा॑जा॒र आ भग॒मिय॑क्षति हर्य॒तो हृ॒त्त इ॑ष्यति।  
-विव॑क्ति॒ वह्निः॑ स्वप॒स्यते॑म॒खस्त॑वि॒ष्यते॒ असु॑रो॒ वेप॑ते म॒ती ॥
+उ᳓द् ईरय पित᳓रा जार᳓ आ᳓ भ᳓गम् इ᳓यक्षति हर्यतो᳓ हृत्त᳓ इष्यति ।  
+वि᳓वक्ति व᳓ह्निः स्वपस्य᳓ते मख᳓स् तविष्य᳓ते अ᳓सुरो वे᳓पते मती᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -9056,14 +9058,14 @@ Errege die beiden Eltern wie der Buhle die Liebe! Der Erwünschte hat ein Begehr
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 23. Send thou up the (two) fathers, \[as\] a lover, unto enjoyment  
 (*bhága*). The welcome one (*haryatá*) desires to sacrifice; he sends  
 from the heart; the bearer (*váhni*) speaks out; the merry one (?  
 *makhá*) does a good work; the Asura shows might (*taviṣy*); he trembles  
 with purpose (? *matī́*).
 
-##### Notes
+**Notes**
   
   
   
@@ -9129,7 +9131,7 @@ Erreg' die Aeltern und als Buhle Liebesglück, der holde opfert und erquickt von
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/07_yaste_agne.md">
-<details open><summary><h3>२४ यस्ते अग्नेसुमतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यस्ते अग्नेसुमतिम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -9240,10 +9242,10 @@ sá ← sá- ~ tá- (pronoun)
 आ स द्युमाँ अमवान् भूषति द्यून् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ अग्नेसुम॒तिं मर्तो॒ अख्य॒त्सह॑सः सूनो॒ अति॒ स प्र शृ॑ण्वे।  
-इषं॒ दधा॑नो॒ वह॑मानो॒अश्वै॒रा स द्यु॒माँ अम॑वान्भूषति॒ द्यून् ॥
+य᳓स् ते अग्ने सुमतिं᳓ म᳓र्तो अ᳓ख्यत् स᳓हसः सूनो अ᳓ति स᳓ प्र᳓ शृण्वे ।  
+इ᳓षं द᳓धानो व᳓हमानो अ᳓श्वैर् आ᳓ स᳓ द्युमाँ᳓ अ᳓मवान् भूषति द्यू᳓न् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9261,6 +9263,7 @@ sá ← sá- ~ tá- (pronoun)
 - म᳓र्तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अ᳓क्षत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - स᳓हसः (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सूनो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सः᳓
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -9529,12 +9532,12 @@ Der Sterbliche, der deine Gunst erlangen wird, Agni, Sohn der Kraft, der wird ü
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 24. Whatever mortal hath seen thy favor, O Agni, son of power, he is  
 renowned exceedingly; acquiring (*dhā*) food (*íṣ*), borne by horses,  
 he, lightful, vigorous, passes (? *ā-bhūṣ*) the days (*dív*).
 
-##### Notes
+**Notes**
 RV. x. 11. 7 reads in **a** *ákṣat*, of which our *ákhyat* is doubtless  
 only a corruption. Our Bp. and one of SPP's authorities have *akṣat*.  
 The comm. renders *ā bhūṣati* by *ābhavati;* ⌊he adds alternatively:  
@@ -9591,7 +9594,7 @@ Der Mensch, der, Agni, deine Huld erlangt hat, der wird sehr weit berühmt, o So
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/09_shrudhI_no.md">
-<details open><summary><h3>२५ श्रुधी नोअग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ श्रुधी नोअग्ने ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -9696,10 +9699,10 @@ syāḥ ← √as- 1 (root)
 माकिर् देवानाम् अप भूर् इह स्याः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रु॒धी नो॑अग्ने॒ सद॑ने स॒धस्थे॑ यु॒क्ष्वा रथ॑म॒मृत॑स्य द्रवि॒त्नुम्।  
-आ नो॑ वह॒ रोद॑सीदे॒वपु॑त्रे॒ माकि॑र्दे॒वाना॒मप॑ भूरि॒ह स्याः॑ ॥
+श्रुधी᳓ नो अग्ने स᳓दने सध᳓स्थे युक्ष्वा᳓ र᳓थम् अमृ᳓तस्य द्रवित्नु᳓म् ।  
+आ᳓ नो वह रो᳓दसी देव᳓पुत्रे मा᳓किर् देवा᳓नाम् अ᳓प भूर् इह᳓ स्याः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9970,13 +9973,13 @@ Erhöre uns, Agni, an deinem Sitze, deinem Platze; schirr den Wagen des Unsterbl
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 25. Hear us, O Agni, in thy seat, thy station; harness the speedy  
 chariot of the immortal (*amṛ́ta*); bring to us the two firmaments  
 (*ródasī*), parents of the gods; be thou of the gods never (*mā́kis*)  
 away; mayest thou be here.
 
-##### Notes
+**Notes**
 The verse is RV. x. 11. 9 (and 12. 9), without variant. The comm.  
 comfortably supplies *saṁghe* in **d** to govern the genitive *devānām*.  
 Then, as alternative explanation, he understands *bhūs* and *syās* as  
@@ -10032,7 +10035,7 @@ Hör, Agni, uns in deinem Sitz und Hause, den schnellen Wagen schirr des Götter
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/011/08_yadagna_eShA.md">
-<details open><summary><h3>२६ यदग्न एषासमितिर्भवाति ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ यदग्न एषासमितिर्भवाति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -10126,10 +10129,10 @@ vītāt ← √vī- 1 (root)
 रत्ना॑ च॒ यद्वि॒भजा॑सि स्वधावो भा॒गं नो॒ अत्र॒ वसु॑मन्तं वीतात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ग्न ए॒षासमि॑ति॒र्भवा॑ति दे॒वी दे॒वेषु॑ यज॒ता य॑जत्र।  
-रत्ना॑ च॒ यद्वि॒भजा॑सि स्वधावोभा॒गं नो॒ अत्र॒ वसु॑मन्तं वीतात् ॥
+य᳓द् अग्न एषा᳓ स᳓मितिर् भ᳓वाति देवी᳓ देवे᳓षु यजता᳓ यजत्र ।  
+र᳓त्ना च य᳓द् विभ᳓जासि स्वधावो भागं᳓ नो अ᳓त्र व᳓सुमन्तं वीतात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -10369,13 +10372,13 @@ Wenn, o Agni, diese göttliche Versammlung unter den Göttern stattfinden wird, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 26. That, O Agni, this meeting may take place (*bhū*), divine, among the  
 gods, worshipful, thou reverend one, and that thou mayest share out  
 treasures, O self-ruling one, do thou enjoy here our portion filled with  
 good things.
 
-##### Notes
+**Notes**
 The verse is, without variant, RV. x. 11. 8 (also found in MS. iv. 14.  
 15).
 </details>
@@ -10427,15 +10430,15 @@ Wenn sich vollzieht die göttliche Versammlung bei Göttern, Agni, heiliger, die
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/27_anvagniruShasAmagramakhyadanvahAni_prathamo.md">
-<details open><summary><h3>२७ अन्वग्निरुषसामग्रमख्यदन्वहानि प्रथमो ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ अन्वग्निरुषसामग्रमख्यदन्वहानि प्रथमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Agni hath looked after the apex of the dawns, after the days, \[he\]  
 first, Jātavedas; a sun, after the dawns, after the rays; after  
 heaven-and-earth he entered.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -10443,10 +10446,10 @@ heaven-and-earth he entered.
 Agni hath looked upon the van of Mornings, and on the days. the earliest Jatavedas. After the Dawns, after their rays of brightness, Surya hath enter- ed into earth and heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्व॒ग्निरु॒षसा॒मग्र॑मख्य॒दन्वहा॑नि प्रथ॒मो जा॒तवे॑दाः।  
-अनु॒ सूर्य॑ उ॒षसो॒अनु॑ र॒श्मीननु॒ द्यावा॑पृथि॒वी आ वि॑वेश ॥
+अ᳓न्व् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यद् अ᳓न्व् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+अ᳓नु सू᳓र्य उष᳓सो अ᳓नु रश्मी᳓न् द्या᳓वापृथिवी᳓ आ᳓ विवेश ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -10515,15 +10518,15 @@ Agni hath looked upon the van of Mornings, and on the days. the earliest Jataved
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/28_pratyagniruShasAmagramakhyatpratyahAni_prathamo.md">
-<details open><summary><h3>२८ प्रत्यग्निरुषसामग्रमख्यत्प्रत्यहानि प्रथमो ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ प्रत्यग्निरुषसामग्रमख्यत्प्रत्यहानि प्रथमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Agni hath looked forth to meet the apex of the dawns, to meet the  
 days, \[he\] first, Jātavedas, and to meet the rays of the sun in many  
 places; to meet heaven-and-earth he stretched out.
 
-##### Notes
+###### Notes
 These two verses we had above as vii. 82. 4, 5. They are here again  
 written out in full by two of our mss. (O.R.). ⌊Cf. my introduction,  
 above, p. 815.⌋
@@ -10534,10 +10537,10 @@ above, p. 815.⌋
 Agni hath looked against the van of Mornings, against the days- the earliest Jatavedas; In many a place against the beams of Surya, against the heavens and earth hath he extended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रत्य॒ग्निरु॒षसा॒मग्र॑मख्य॒त्प्रत्यहा॑नि प्रथ॒मो जा॒तवे॑दाः।  
-प्रति॒सूर्य॑स्य पुरु॒धा च॑ र॒श्मीन्प्रति॒ द्यावा॑पृथि॒वी आ त॑तान ॥
+प्र᳓त्य् अग्नि᳓र् उष᳓साम् अ᳓ग्रम् अख्यत् प्र᳓त्य् अ᳓हानि प्रथमो᳓ जात᳓वेदाः ।  
+प्र᳓ति सू᳓र्यस्य पुरुधा᳓ च रश्मी᳓न् प्र᳓ति द्या᳓वापृथिवी᳓ आ᳓ ततान ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -10638,7 +10641,7 @@ Agni hath looked against the van of Mornings, against the days- the earliest Jat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/01_dyAvA_ha.md">
-<details open><summary><h3>२९ द्यावा हक्षामा ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ द्यावा हक्षामा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -10732,10 +10735,10 @@ yán ← √i- 1 (root)
 दे॒वो यन्मर्ता॑न्य॒जथा॑य कृ॒ण्वन् सीद॒द्धोता॑ प्र॒त्यङ्स्वमसुं॒ यन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑ ह॒क्षामा॑ प्रथ॒मे ऋ॒तेना॑भिश्रा॒वे भ॑वतः सत्य॒वाचा॑।  
-दे॒वो यन्मर्ता॑न्य॒जथा॑यकृ॒ण्वन्त्सीद॒द्धोता॑ प्र॒त्यङ् स्वमसुं॒ यन् ॥
+द्या᳓वा ह क्षा᳓मा प्रथमे᳓ ऋते᳓नाभिश्रावे᳓ भवतः सत्यवा᳓चा ।  
+देवो᳓ य᳓न् म᳓र्तान् यज᳓थाय कृण्व᳓न्त् सी᳓दद् धो᳓ता प्रत्य᳓ङ् स्व᳓म् अ᳓सुं य᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -11015,12 +11018,12 @@ Himmel und Erde sollen als Erste nach der wahren Ordnung zuhören, sie die ihr W
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 29. Heaven and earth, first by right, truth-speaking, are within  
 hearing, when the god, making mortals to sacrifice, sits as *hótṛ*,  
 going to meet his own being (*ásu*).
 
-##### Notes
+**Notes**
 The verse is RV. x. 12. 1, without variant. Some of our mss. (Bp.Bs.Op.)  
 read *abhisrāvé* in **b**. The comm. explains the word by *stotuḥ  
 śravaṇayogye*.
@@ -11083,7 +11086,7 @@ Die Erd', der Himmel, nach dem Recht die ersten, sind Wahrheit kündend in des H
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/02_devo_devAnparibhUrRtena.md">
-<details open><summary><h3>३० देवोदेवान्परिभूरृतेन वहा ...{Loading}...</h3></summary>
+<details open><summary><h6>३० देवोदेवान्परिभूरृतेन वहा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -11171,10 +11174,10 @@ yájīyān ← yájīyaṁs- (nominal stem)
 धू॒मके॑तुः स॒मिधा॒ भाऋ॑जीको म॒न्द्रो होता॒ नित्यो॑ वा॒चा यजी॑यान् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वोदे॒वान्प॑रि॒भूरृ॒तेन॒ वहा॑ नो ह॒व्यं प्र॑थ॒मश्चि॑कि॒त्वान्।  
-धू॒मके॑तुःस॒मिधा भाऋजीको म॒न्द्रो होता॒ नित्यो॑ वा॒चा यजी॑यान् ॥
+देवो᳓ देवा᳓न् परिभू᳓र् ऋते᳓न व᳓हा नो हव्यं᳓ प्रथम᳓श् चिकित्वा᳓न् ।  
+धूम᳓केतुः समि᳓धा भा᳓ऋजीको मन्द्रो᳓ हो᳓ता नि᳓त्यो वाचा᳓ य᳓जीयान् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -11394,13 +11397,13 @@ Der Gott, der alle Götter durch die Opferordnung zusammenhält, fahre du unser 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 30. A god, encompassing the gods with right, carry thou first our  
 offering, understanding \[it\]; smoke-bannered by the fuel,  
 light-beaming, a pleasant, constant *hótṛ*, skilled sacrificer with  
 speech.
 
-##### Notes
+**Notes**
 The verse is RV. x. 12. 2, without variant. The majority of SPP's mss.,  
 with one of ours (Op.), read *bhā́rcīko* in **c**. Neither our Anukr. nor  
 that of the RV. notes the deficiency of a syllable in **a**.
@@ -11453,7 +11456,7 @@ Durch heil'ges Werk als Gott die Götter hegend, fahr unsre Opfer hin zuerst, du
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/04_archAmi_vAM.md">
-<details open><summary><h3>३१ अर्चामि वांवर्धायापो ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ अर्चामि वांवर्धायापो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -11547,10 +11550,10 @@ pitárā ← pitár- (nominal stem)
 अहा॒ यद्द्यावोऽसु॑नीति॒मय॒न्मध्वा॑ नो॒ अत्र॑ पि॒तरा॑ शिशीताम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अर्चा॑मि वां॒वर्धा॒यापो॑ घृतस्नू॒ द्यावा॑भूमी शृणु॒तं रो॑दसी मे।  
-अहा॒ यद्दे॒वाअसु॑नीति॒माय॒न्मध्वा॑ नो॒ अत्र॑ पि॒तरा॑ शिशीताम् ॥
+अ᳓र्चामि वां व᳓र्धाया᳓पो घृतस्नू द्या᳓वाभूमी शृणुतं᳓ रोदसी मे ।  
+अ᳓हा य᳓द् देवा᳓ अ᳓सुनीतिम् आ᳓यन् म᳓ध्वा नो अ᳓त्र पित᳓रा शिशीताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -11573,8 +11576,10 @@ pitárā ← pitár- (nominal stem)
 - वाम् (अनुदात्तम्, पा॰ ८.१.२०)
 - व᳓र्धाय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अ᳓पः (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- घृत-स्नू (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - द्या᳓वाभूमी (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 - शृणुत᳓म्
+- रोदसी (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - अ᳓हा (उणा॰ १.१५६ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - य᳓त्
@@ -11808,13 +11813,13 @@ Ich preise euer Werk, damit es gedeihe, ihr Schmalztriefenden; Himmel und Erde, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 31. I praise (*arc*) your (du.) work unto increase, ye ghee-surfaced  
 ones; O heaven-and-earth, hear me, ye two firmaments (*ródasī*); when  
 days, O gods, went to the other life (*ásunīti*), let the two parents  
 (*pitárā*) sharpen us here with honey.
 
-##### Notes
+**Notes**
 The rendering is only mechanical, the obscurity of the verse being  
 unresolved. It is RV. x. 12. 4, which, however, reads for **c** *áhā yád  
 dyā́vó ‘sunītim áyan*. Our mss. and the authorities of SPP. vary in **c**  
@@ -11880,7 +11885,7 @@ Eur Werk zu fördern sing' ich, Erd' und Himmel, ihr Welten hört mich, die von 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/03_svAvRgdevasyAmRtaM_yadI.md">
-<details open><summary><h3>३२ स्वावृग्देवस्यामृतं यदी ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ स्वावृग्देवस्यामृतं यदी ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -11983,10 +11988,10 @@ yát ← yá- (pronoun)
 विश्वे॑ दे॒वा अनु॒ तत्ते॒ यजु॑र्गुर्दु॒हे यदेनी॑ दि॒व्यं घृ॒तं वाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वावृ॑ग्दे॒वस्या॒मृतं॒ यदी॒ गोरतो॑ जा॒तासो॑ धारयन्त उ॒र्वी।  
-विश्वे॑ दे॒वाअनु॒ तत्ते॒ यजु॑र्गुर्दु॒हे यदेनी॑ दि॒व्यं घृ॒तं वाः ॥
+स्वा᳓वृग् देव᳓स्यामृ᳓तं य᳓दी गो᳓र् अ᳓तो जाता᳓सो धारयन्त उर्वी᳓ ।  
+वि᳓श्वे देवा᳓ अ᳓नु त᳓त् ते य᳓जुर् गुर् दुहे᳓ य᳓द् ए᳓नी दिव्यं᳓ घृत᳓म् वाः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -12242,13 +12247,13 @@ Wenn der Nektar der Kuh in der eigenen Gewalt des Gottes steht, so erhalten die 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 32. If the god's immortality (*amṛ́ta*) is easy to appropriate for the  
 cow, thence those who are born maintain themselves on the broad  
 \[earth\]; all the gods go after that sacrificial formula of thine, when  
 the hind yields (*duh*) the ghee, heavenly liquor (*vā́r*).
 
-##### Notes
+**Notes**
 The verse is RV. x. 12. 3, without variant. It is all extremely obscure,  
 especially the first pāda, which admits of being rendered in  
 half-a-dozen different ways; the translation given is purely tentative.  
@@ -12312,7 +12317,7 @@ Wenn leicht vom Gott der Trank der Kuh erlangt wird, dann stützen die erquickte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/05_kiM_svinno.md">
-<details open><summary><h3>३३ किं स्विन्नोराजा ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ किं स्विन्नोराजा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -12424,10 +12429,10 @@ yātā́m ← √yā- 1 (root)
 मि॒त्रश्चि॒द्धि ष्मा॑ जुहुरा॒णो दे॒वाञ्छ्लोको॒ न या॒तामपि॒ वाजो॒ अस्ति॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-किं स्वि॑न्नो॒राजा॑ जगृहे॒ कद॒स्याति॑ व्र॒तं च॑कृमा॒ को वि वे॑द।  
-मि॒त्रश्चि॒द्धि ष्मा॑जुहुरा॒णो दे॒वाञ्छ्लोको॒ न या॒तामपि॒ वाजो॒ अस्ति॑ ॥
+किं᳓ स्विन् नो रा᳓जा जगृहे क᳓द् अस्या᳓ति व्रतं᳓ चकृमा को᳓ वि᳓ वेद ।  
+मित्र᳓स् चिद् धि᳓ ष्मा जुहुराणो᳓ देवां᳓ छ्लो᳓को न᳓ याता᳓म् अ᳓पि वा᳓जो अ᳓स्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -12745,13 +12750,13 @@ Hat uns denn der König Varuna gefaßt? Was haben wir wider sein Gebot getan? We
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 33. Why forsooth hath the king seized (*grah*) us? what have we done in  
 transgression of (*áti*) his ordinance (*vratá*)? who discerns \[it\]?  
 for even Mitra, swerving the gods, like a song of praise (*ślóka*), is  
 the might also of them that go.
 
-##### Notes
+**Notes**
 The verse is RV. x. 12. 5, without variant. The second half-verse,  
 especially the last pāda, is bafflingly obscure. The accent of *ásti*,  
 as well as the absence of other construction for *mitrás*, strongly  
@@ -12815,7 +12820,7 @@ Was hat uns König Varuna ergriffen? was thaten gegen sein Gebot wir? sagt es; A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/06_durmantvatrAmRtasya_nAma.md">
-<details open><summary><h3>३४ दुर्मन्त्वत्रामृतस्य नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ दुर्मन्त्वत्रामृतस्य नाम ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -12903,10 +12908,10 @@ tám ← sá- ~ tá- (pronoun)
 य॒मस्य॒ यो म॒नव॑ते सु॒मन्त्वग्ने॒ तमृ॑ष्व पा॒ह्यप्र॑युच्छन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒र्मन्त्वत्रा॒मृत॑स्य॒ नाम॒ सल॑क्ष्मा॒ यद्विषु॑रूपा॒ भवा॑ति।  
-य॒मस्य॒ योम॒नव॑ते सु॒मन्त्व॑ग्ने॒ तमृ॑ष्व पा॒ह्यप्र॑युच्छन् ॥
+दुर्म᳓न्त्व् अ᳓त्रामृ᳓तस्य ना᳓म स᳓लक्ष्मा य᳓द् वि᳓षुरूपा भ᳓वाति ।  
+यम᳓स्य यो᳓ मन᳓वते सुम᳓न्त्व् अग्ने त᳓म् ऋष्व पाह्य् अ᳓प्रयुछन् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -13121,13 +13126,13 @@ Von üblem Angedenken ist darin des Unsterblichen Yama Name, daß Blutsverwandte
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 34. Hard to reverence (? *durmántu*) here is the name of the immortal,  
 that she of like sign should become of diverse form; whoso shall  
 reverence Yama with proper reverence (? *sumántu*), him, O Agni, exalted  
 one, do thou protect, unremitting.
 
-##### Notes
+**Notes**
 This verse is found also as RV. x. 12. 6, without variant, but the RV.  
 comm. passes it without notice, as if recognizing it as not genuine. It  
 is very strange to find repeated here as **b** vs. 2 **b**, above, as  
@@ -13184,7 +13189,7 @@ Schwer zu begreifen ist hier des Unsterblichen Wesen »Als wäre die gleichentsp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/07_yasmindevA_vidathe.md">
-<details open><summary><h3>३५ यस्मिन्देवाविदथे मादयन्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ यस्मिन्देवाविदथे मादयन्ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -13266,13 +13271,13 @@ pári ← pári (invariable)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यस्मि॑न्दे॒वा वि॒दथे॑ मा॒दय॑न्ते वि॒वस्व॑तः॒ सद॑ने धा॒रय॑न्ते ।  
-सूर्ये॒ ज्योति॒रद॑धुर्मा॒स्य१॒॑क्तून्परि॑ द्योत॒निं च॑रतो॒ अज॑स्रा ॥
+सूर्ये॒ ज्योति॒रद॑धुर्मा॒स्य१॒॑क्तून्परि॑ द्योत॒निं च॑रतो॒ अज॑स्रा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्दे॒वावि॒दथे॑ मा॒दय॑न्ते वि॒वस्व॑तः॒ सद॑ने धा॒रय॑न्ते।  
-सूर्ये॒ज्योति॒रद॑धुर्मा॒स्य१॒॑क्तून्परि॑ द्योत॒निं च॑रतो॒ अज॑स्रा ॥
+य᳓स्मिन् देवा᳓ विद᳓थे माद᳓यन्ते विव᳓स्वतः स᳓दने धार᳓यन्ते ।  
+सू᳓र्ये ज्यो᳓तिर् अ᳓दधुर् मास्य् अ᳙१क्तू᳓न् प᳓रि द्योतनिं᳓ चरतो अ᳓जस्रा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -13512,12 +13517,12 @@ Bei welchem Opfer die Götter schwelgen, für welche Stätte des Vivasvat sie si
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 35. In whom the gods revel at the council, maintain themselves in  
 Vivasvant's seat—they placed light in the sun, rays in the moon: the  
 two, unfailing, wait upon (*pari-car*) the brightness (*dyotaní*).
 
-##### Notes
+**Notes**
 The verse is x. 12. 7, without variant. The comm. separates *yásmin*  
 from *vidáthe*, supplying *agnāu* for the former to qualify (the RV.  
 comm. does the same); perhaps rather *manmani* is to be inferred from  
@@ -13575,7 +13580,7 @@ Bei welchem Fest die Götter sich erfreuen und in Vivasvats Heiligthum verweilen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/012/08_yasmindevA_manmani.md">
-<details open><summary><h3>३६ यस्मिन्देवामन्मनि सञ्चरन्त्यपीच्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ यस्मिन्देवामन्मनि सञ्चरन्त्यपीच्ये ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -13662,14 +13667,14 @@ vocat ← √vac- (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-यस्मि॑न्दे॒वा मन्म॑नि सं॒चर॑न्त्यपी॒च्ये॒३॒॑ न व॒यम॑स्य विद्म ।  
+यस्मि॑न्दे॒वा मन्म॑नि सं॒चर॑न्त्यपी॒च्ये॒३॒॑ न व॒यम॑स्य विद्म ।  
 मि॒त्रो नो॒ अत्रादि॑ति॒रना॑गान्त्सवि॒ता दे॒वो वरु॑णाय वोचत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्दे॒वामन्म॑नि सं॒चर॑न्त्यपी॒च्ये३॒॑ न व॒यम॑स्य विद्म।  
-मि॒त्रो नो॒अत्रादि॑ति॒रना॑गान्त्सवि॒ता दे॒वो वरु॑णाय वोचत् ॥
+य᳓स्मिन् देवा᳓ म᳓न्मनि संच᳓रन्त्य् अपीच्ये᳙३ न᳓ वय᳓म् अस्य विद्म ।  
+मित्रो᳓ नो अ᳓त्रा᳓दितिर् अ᳓नागान्त् सविता᳓ देवो᳓ व᳓रुणाय वोचत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -13929,12 +13934,12 @@ In welchem geheimen Gedanken die Götter zusammenkommen, wir wissen es nicht. Mi
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 36. In what secret (*apīcyà*) devotion (*mánman*) the gods go about  
 (*sam-car*)—we know it not; may Mitra, may Aditi, may god Savitar  
 declare us here guiltless to Varuṇa.
 
-##### Notes
+**Notes**
 The verse is RV. x. 12. 8, without variant. Our comm. explains *mánmani*  
 by *mantavye sthāne varuṇākhye*.
 </details>
@@ -13986,7 +13991,7 @@ Der Rath, zu dem die Götter sich versammeln, der tief geheime, er ist uns verbo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/024/01_sakhAya_A.md">
-<details open><summary><h3>३७ सखाय आशिषामहे ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ सखाय आशिषामहे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -14057,10 +14062,10 @@ vaḥ ← tvám (pronoun)
 स्तु॒ष ऊ॒ षु वो॒ नृत॑माय धृ॒ष्णवे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सखा॑य॒ आशि॑षामहे ब्र॒ह्मेन्द्रा॑य व॒ज्रिणे॑।  
-स्तु॒ष ऊ॒ षु नृत॑माय धृ॒ष्णवे॑ ॥
+स᳓खाय आ᳓ शिषामहे ब्रह्मे᳓न्द्राय वज्रि᳓णे ।  
+स्तुष᳓ ऊ षु᳓ नृ᳓तमाय धृष्ण᳓वे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -14078,7 +14083,7 @@ vaḥ ← tvám (pronoun)
 - इ᳓न्द्राय (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - वज्रि᳓णे
 - स्तुषे᳓ (पादादावनिघातः पा॰ ८.१.२८; पा॰ ३.१.३)
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - नृ᳓-तमाय (तमप् पित् अनुदात्तः पा॰ ३.१.४)
@@ -14242,12 +14247,12 @@ Genossen! Wir wünschen fein dem Keulenträger Indra eine Erbauung zu singen fü
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 37. O companions, we would supplicate (*ā-śas*) worship (*bráhman*) for  
 Indra, possessor of the thunderbolt, to praise, indeed, the most manly,  
 the daring.
 
-##### Notes
+**Notes**
 The verse is RV. viii. 24. 1 (also SV. i. 390), which reads in **a**  
 *śiṣāmahi* (SV. *-he*), and inserts in **c** *vas* after *ū ṣú*, as  
 required by the meter. The comm's text (but not his exposition) also has  
@@ -14315,7 +14320,7 @@ O Freunde, lasst uns ein Gebet dem blitzbewehrten Indra weihn; Gern sing' ich eu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/024/02_shavasA_hyasi.md">
-<details open><summary><h3>३८ शवसा ह्यसिश्रुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ शवसा ह्यसिश्रुतो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -14383,10 +14388,10 @@ maghónaḥ ← maghávan- (nominal stem)
 म॒घैर्म॒घोनो॒ अति॑ शूर दाशसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शव॑सा॒ ह्यसि॑श्रु॒तो वृ॑त्र॒हत्ये॑न वृत्र॒हा।  
-म॒घैर्म॒घोनो॒ अति॑ शूर दाशसि ॥
+श᳓वसा ह्य् अ᳓सि श्रुतो᳓ वृत्रह᳓त्येन वृत्रहा᳓ ।  
+मघै᳓र् मघो᳓नो अ᳓ति शूर दाशसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -14588,12 +14593,12 @@ Denn du bist durch deine Übermacht berühmt, durch die Vritratötung als Vritra
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 38. For thou art famed for might (*śávas*), for Vritra-slaying, a  
 Vritra-slayer; thou out-bestowest the bounteous with thy bounties, O  
 hero.
 
-##### Notes
+**Notes**
 The verse is RV. viii. 24. 2, and without variant, if, with SPP., we  
 read *śrutás* at end of **a**. Our text has *śritás*, with a part of the  
 mss.; they vary between *śrutás* (our O.Op.D.R., and half of SPP's;  
@@ -14660,16 +14665,16 @@ Denn du bist ja durch Kraft berühmt, durch Vritrakampf, o Vritrafeind, An Gaben
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/39_stego_naxAmatyeShi.md">
-<details open><summary><h3>३९ स्तेगो नक्षामत्येषि ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ स्तेगो नक्षामत्येषि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. Thou goest over the earth as a *stegá* over the ground; let winds  
 blow here on the great earth (*bhū́mi*) for us; Mitra for us there  
 (*átra*), Varuṇa, being joined, hath let loose heat (*śóka*), as fire  
 does in the forest.
 
-##### Notes
+###### Notes
 RV. x. 31. 9 corresponds, but has very considerable differences of  
 reading: in **a**, *eti pṛthvī́m;* for **b**, *míhaṁ ná vā́to ví ha vāti  
 bhū́ma;* in **c**, *yátra* (for *no átra*) and *ajyámānas* (for *yuj-*);  
@@ -14710,10 +14715,10 @@ below, under xviii. 1. 42.) Whitney's Bp. follows the RV. in giving *ví:
 O'er the broad land thou goest like a Stega: here on vast earth let breezes blow upon us, Here hath our dear Friend Varuna, united, like Agni in the wood, shot forth his splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्ते॒गो नक्षामत्ये॑षि पृथि॒वीं म॒ही नो॒ वाता॑ इ॒ह वा॑न्तु॒ भूमौ॑।  
-मि॒त्रो नो॒ अत्र॒वरु॑णो यु॒ज्यमा॑नो अ॒ग्निर्वने॒ न व्य॑सृष्ट॒ शोक॑म् ॥
+स्तेगो᳓ न᳓ क्षा᳓म् अ᳓त्य् एषि पृथिवीं᳓ मही᳓ नो वा᳓ता इह᳓ वान्तु भू᳓मौ ।  
+मित्रो᳓ नो अ᳓त्र व᳓रुणो युज᳓मानो अग्नि᳓र् व᳓ने न᳓ व्य् अ᳙सृष्ट शो᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -14825,16 +14830,16 @@ O'er the broad land thou goest like a Stega: here on vast earth let breezes blow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/40_stuhi_shrutangartasadam.md">
-<details open><summary><h3>४० स्तुहि श्रुतङ्गर्तसदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४० स्तुहि श्रुतङ्गर्तसदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. Praise thou the famed sitter on the hollow of men (*jána*), the  
 terrible king, formidable assailant (? *upahatnú*); being praised, O  
 Rudra, be gracious to the singer; let thine army (? *sénya*) lay low  
 (*ni-vap*) another than us.
 
-##### Notes
+###### Notes
 The verse corresponds to RV. ii. 33. 11 (also found in TS. iv. 5. 10³,  
 without variant from RV.), which reads in **a-b** *-sádaṁ yúvānam mṛgáṁ  
 ná bh-*, and, for **d**, *‘nyáṁ te asmán ní vapantu sénāḥ*. The  
@@ -14859,10 +14864,10 @@ applicability to the situation there is none.
 Sing praise to him the chariot-borne, the famous, Sovran of men, the dread and strong destroyer. O Rudra, praised be gracious to the singer; let thy darts spare us and smite down another.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒हि श्रु॒तंग॑र्त॒सदं॒ जना॑नां॒ राजा॑नं भी॒ममु॑पह॒त्नुमु॒ग्रम्।  
-मृ॒डा ज॑रि॒त्रे रु॑द्र॒स्तवा॑नो अ॒न्यम॒स्मत्ते॒ नि व॑पन्तु॒ सेन्य॑म् ॥
+स्तुहि᳓ श्रुतं᳓ गर्तस᳓दं ज᳓नानां रा᳓जानं भीम᳓म् उपहत्नु᳓म् उग्र᳓म् ।  
+मृडा᳓ जरित्रे᳓ रुद्र स्त᳓वानो अन्य᳓म् अस्म᳓त् ते नि᳓ वपन्तु से᳓न्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -14963,7 +14968,7 @@ Sing praise to him the chariot-borne, the famous, Sovran of men, the dread and s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/07_sarasvatIM_devayanto.md">
-<details open><summary><h3>४१ सरस्वतीन्देवयन्तो हवन्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ सरस्वतीन्देवयन्तो हवन्ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सरस्वती
@@ -15053,10 +15058,10 @@ vā́ryam ← vā́rya- (nominal stem)
 सरस्वती दाशुषे वार्यं दात् ॥ +++(Bhatt. vāryan)+++
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वतींदेव॒यन्तो॑ हवन्ते॒ सर॑स्वतीमध्व॒रे ता॒यमा॑ने।  
-सर॑स्वतीं सु॒कृतो॑ हवन्ते॒सर॑स्वती दा॒शुषे॒ वार्यं॑ दात् ॥
+स᳓रस्वतीं देवय᳓न्तो हवन्ते स᳓रस्वतीम् अध्वरे᳓ ताय᳓माने ।  
+स᳓रस्वतीं सुकृ᳓तो हवन्ते स᳓रस्वती दाशु᳓षे वा᳓र्यं दात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -15290,12 +15295,12 @@ Sarasvati rufen die Gottverlangenden an, die Sarasvati, während die heilige Han
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 41. On Sarasvatī do the pious call; on Sarasvatī , while the sacrifice  
 is being extended; on Sarasvatī do the well-doers call: may Sarasvatī  
 give what is desirable to the worshiper (*dāśvā́ṅs*).
 
-##### Notes
+**Notes**
 RV. x. 17. 7 is the same verse, but makes better meter by having  
 *ahvayanta* for *havante* in **c**; and the comm. agrees with it. Verses  
 41-43, with others to Sarasvatī (vii. 68. 1-2; also xviii. 3. 25), are  
@@ -15303,12 +15308,12 @@ used by Kāuś. (81. 39) in the *pitṛmedha* ceremony, accompanying
 offerings to Sarasvatī. ⌊And they recur below, as noted under vs. 43.⌋  
 The Anukr. takes no notice of the deficiency of a syllable in 41 **c**,  
 and 42 **a**, nor of the excess of two syllables in 43 **a**.  
-##### Translation
+**Translation**
 45. On Sarasvatī do the pious call; on Sarasvatī, while the sacrifice is  
 being extended; on Sarasvatī do the well-doers call; may Sarasvatī give  
 what is desirable to the worshiper.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -15358,15 +15363,15 @@ Sarasvati, sie rufen an die Frommen, Sarasvati, wenn sie das Opfer weben, Sarasv
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/42_sarasvatImpitaro_havante.md">
-<details open><summary><h3>४२ सरस्वतीम्पितरो हवन्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ सरस्वतीम्पितरो हवन्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. On Sarasvatī do the Fathers call, arriving at the sacrifice on the  
 south; sitting on this *barhís* do ye revel; assign thou to us food  
 (*íṣas*) free from disease.
 
-##### Notes
+###### Notes
 Here again the RV. version (x. 17. 9 **a, b**, 8 **c, d**) makes the  
 meter good by inserting ⌊or rather (cf. vs. 59), by not omitting⌋ *yā́m*  
 in **a** before *pitáras* (and hence accenting *hávante*\*); it also  
@@ -15386,10 +15391,10 @@ xviii. 1. 39; also note to 4. 57.⌋
 Sarasvati is called on by the Fathers who come right forward to our solemn worship. Seated upon this sacred grass rejoice you. Give thou us strengthening food that brings no sickness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वतींपि॒तरो॑ हवन्ते दक्षि॒ना य॒ज्ञम॑भि॒नक्ष॑माणाः।  
-आ॒सद्या॒स्मिन्ब॒र्हिषि॑मादयध्वमनमी॒वा इष॒ आ धे॑ह्य॒स्मे ॥
+स᳓रस्वतीं पित᳓रो हवन्ते दक्षिना᳓ यज्ञ᳓म् अभिन᳓क्षमाणाः ।  
+आस᳓द्यास्मि᳓न् बर्हि᳓षि मादयध्वम् अनमीवा᳓ इ᳓ष आ᳓ धेह्य् अस्मे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -15455,16 +15460,16 @@ Sarasvati is called on by the Fathers who come right forward to our solemn worsh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/43_sarasvati_yAsaratham.md">
-<details open><summary><h3>४३ सरस्वति यासरथम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ सरस्वति यासरथम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. O Sarasvatī, that wentest in company (*sarátham*) with the songs  
 (*ukthá*), with the *svadhā́s*, O goddess, reveling with the Fathers,  
 assign thou to the sacrificer here a portion of refreshment (*íḍ*) of  
 thousandfold value, abundance of wealth.
 
-##### Notes
+###### Notes
 Here, once more, the AV. disturbs the meter by the intrusion into **a**  
 of *ukthāís*, which is wanting in the RV. version (x. 17. 8 **a, b**, 9  
 **c, d**). ⌊RV. reads *yájamāneṣu* in **d**.⌋ The three Sarasvatī verses  
@@ -15477,10 +15482,10 @@ equivalent of *iḍás*.
 Sarasvati, who comest with the Fathers, joying in hymns, O Goddess, and oblations, Give plenteous wealth to this the sacrificer, a portion, worth a thousand, of refreshment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वति॒ यास॒रथं॑ य॒याथो॒क्थैः स्व॒धाभि॑र्देवि पि॒तृभि॒र्मद॑न्ती।  
-स॑हस्रा॒र्घमि॒डोअत्र॑ भा॒गं रा॒यस्पोषं॒ यज॑मानाय धेहि ॥
+स᳓रस्वति या᳓ सर᳓थं यया᳓थोक्थैः᳓ स्वधा᳓भिर् देवि पितृ᳓भिर् म᳓दन्ती ।  
+सहस्रार्घ᳓म् इडो᳓ अ᳓त्र भागं᳓ राय᳓स् पो᳓षं य᳓जमानाय धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -15578,7 +15583,7 @@ Sarasvati, who comest with the Fathers, joying in hymns, O Goddess, and oblation
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/015/01_udIratAmavara_utparAsa.md">
-<details open><summary><h3>४४ उदीरतामवरउत्परास उन्मध्यमाः ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ उदीरतामवरउत्परास उन्मध्यमाः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितरः
@@ -15672,10 +15677,10 @@ té ← sá- ~ tá- (pronoun)
 असुं॒ य ई॒युर॑वृ॒का ऋ॑त॒ज्ञास्ते नो॑ऽवन्तु पि॒तरो॒ हवे॑षु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑रता॒मव॑र॒उत्परा॑स॒ उन्म॑ध्य॒माः पि॒तरः॑ सो॒म्यासः॑।  
-असुं॒ य ई॒युर॑वृ॒का ऋ॑त॒ज्ञास्तेनो॑ऽवन्तु पि॒तरो॒ हवे॑षु ॥
+उ᳓द् ईरथाम् अ᳓वर उ᳓त् प᳓रास उ᳓न् मध्यमाः᳓ पित᳓रः सोम्या᳓सः ।  
+अ᳓सुं य᳓ ईयु᳓र् अवृका᳓ ऋतज्ञा᳓स् ते᳓ नो ऽवन्तु पित᳓रो ह᳓वेषु ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -15736,7 +15741,7 @@ té ← sá- ~ tá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - अवकाः᳓
-- ऋतज्ञा᳓
+- अत-ज्ञाः᳓ (समासस्य पा॰ ६.१.२२३)
 - हवे᳓षु (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 </details>
 
@@ -16220,12 +16225,12 @@ Es sollen sich die näheren, die ferneren und die mittleren somawürdigen Väter
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 44. Let the lower, let the higher, let the midmost Fathers, the  
 soma-drinking (? *somyá*), go up; they who went to life (*ásu*),  
 unharmed (*avṛká*), right-knowing—let those Fathers aid us at our calls.
 
-##### Notes
+**Notes**
 The verse is found, without variant, as RV. x. 15. 1, VS. xix. 49, and  
 in TS. ii. 6. 12³, MS. iv. 10. 6. It is used twice by Kāuś. in the  
 funeral book: once (80. 43) at the piling of the funeral pile, and once  
@@ -16297,7 +16302,7 @@ Erheben mögen sich die ersten Väter, die letzten und die mittelsten, die fromm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/015/03_AhaM_pitRRntsuvidatrA_N.md">
-<details open><summary><h3>४५ आहम्पितॄन्त्सुविदत्राँ अवित्सि ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ आहम्पितॄन्त्सुविदत्राँ अवित्सि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितरः
@@ -16432,10 +16437,10 @@ té ← sá- ~ tá- (pronoun)
 बर्हिष᳓दो ये᳓ स्वध᳓या सुत᳓स्य भ᳓जन्त पित्व᳓स्त᳓ इहा᳓गमिष्ठाः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहंपि॒तॄन्त्सु॑वि॒दत्राँ॑ अवित्सि॒ नपा॑तं च वि॒क्रम॑णं च॒ विष्णोः॑।  
-ब॑र्हि॒षदो॒ये स्व॒धया॑ सु॒तस्य॒ भज॑न्त पि॒त्वस्त॑ इ॒हाग॑मिष्ठाः ॥
+आ᳓हं᳓ पितॄ᳓न्त् सुविद᳓त्राँ अवित्सि न᳓पातं च विक्र᳓मणं च वि᳓ष्णोः ।  
+बर्हिष᳓दो ये᳓ स्वध᳓या सुत᳓स्य भ᳓जन्त पित्व᳓स् त इहा᳓गमिष्ठाः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -16458,6 +16463,7 @@ té ← sá- ~ tá- (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - पितृ᳓न्
+- स्व-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/20 व्यत्यस्त-स्वराः)</summary>
@@ -16499,11 +16505,6 @@ té ← sá- ~ tá- (pronoun)
 <details><summary>पदपाठः - काण्वः</summary>
 
 आ। अ॒हम्। पि॒तॄन्। सु॒वि॒दत्रा॒निति॑ सुऽवि॒दत्रा॑न्। अ॒वि॒त्सि॒। नपा॑तम्। च॒। वि॒क्रम॑ण॒मिति॑ वि॒ऽक्रम॑णम्। च॒। विष्णोः॑। ब॒र्हि॒षद॒ इति॑ बर्हि॒ऽसदः॑। ये। स्व॒धया॑। सु॒तस्य॑। भज॑न्त। पि॒त्वः। ते। इ॒ह। आग॑मिष्ठा॒। इत्याऽग॑मिष्ठाः। ७।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- आ᳓गमिष्ठा
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -16900,13 +16901,13 @@ Ich habe die leicht aufzufindenden Väter aufgefunden, den Enkel und den Schritt
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 45. I have won hither (*ā-vid*) the beneficent Fathers, both the  
 grandson and the wide-striding of Vishṇu; they who, sitting on the  
 *barhís*, partake of the pressed drink with *svadhā́*—they come  
 especially hither.
 
-##### Notes
+**Notes**
 The verse is, without variant, RV. x. 15. 3, VS. xix. 56, and found in  
 TS. ii. 6. 12³ and MS. iv. 10. 6 (MS. puts *yé* after *svadháyā* in  
 **c**). Our comm. is uncertain from which root *vid* to make *avitsi*,  
@@ -16970,7 +16971,7 @@ Ich hab' entdeckt die gabenreichen Väter, die Kinder und den höchsten Schritt 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/015/02_idaM_pitRbhyo.md">
-<details open><summary><h3>४६ इदं पितृभ्योनमो ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ इदं पितृभ्योनमो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितरः
@@ -17067,10 +17068,10 @@ yé ← yá- (pronoun)
 ये पार्थि॑वे॒ रज॒स्या निष॑त्ता॒ ये वा॑ नू॒नं सु॑वृ॒जना॑सु वि॒क्षु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं पि॒तृभ्यो॒नमो॑ अस्त्व॒द्य ये पूर्वा॑सो॒ ये अप॑रास ई॒युः।  
-ये पार्थि॑वे॒ रज॒स्यानिष॑क्ता॒ ये वा॑ नू॒नं सु॑वृ॒जना॑सु दि॒क्षु ॥
+इदं᳓ पितृ᳓भ्यो न᳓मो अस्त्व् अद्य᳓ ये᳓ पू᳓र्वासो ये᳓ अ᳓परास ईयुः᳓ ।  
+ये᳓ पा᳓र्थिवे र᳓जस्य् आ᳓ नि᳓षक्ता ये᳓ वा नूनं᳓ सुवृज᳓नासु दिक्षु᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -17158,6 +17159,7 @@ yé ← yá- (pronoun)
 - पितृ-भ्यः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - अस्तु᳓ (पा॰ ३.१.३)
 - नि᳓षत्ताः
+- नि᳓सत्ता इति नि-संत्ताः
 - सु-वज᳓नासु
 </details>
 
@@ -17492,12 +17494,12 @@ Diese Verbeugung soll heute den Vätern gelten, die früher und die später gega
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 46. Be this homage today to the Fathers, who went first, who went after,  
 who are seated in the space (*rájas*) of earth, or who are now in  
 regions (*díś*) having good abodes (*suvṛjána*).
 
-##### Notes
+**Notes**
 The verse is RV. x. 15. 2, which, however, reads in **b** *úparāsas*,  
 and in **d** *vikṣú;* and with it in both respects read the  
 corresponding verses in TS. ii. 6. 12⁴ and MS. iv. 10. 6; also VS. xix.  
@@ -17565,16 +17567,16 @@ Dies Andachtswerk sei heut geweiht den Vätern, die früher und die später heim
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/47_mAtalIkavyairyamo.md">
-<details open><summary><h3>४७ मातलीकव्यैर्यमो ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ मातलीकव्यैर्यमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. Mātālī with the *kavyás*, Yama with the An̄girases, Brihaspati  
 increasing with the *ṛ́kvans* ('praisers'); both they whom the gods  
 increased and who \[increased\] the gods—let those Fathers aid us at our  
 calls.
 
-##### Notes
+###### Notes
 RV. x. 14. 3 has the first three pādas, but, instead of repeating our 44  
 **d**, reads for the fourth *svā́hā ‘nyé svadháyā ‘nyé madanti;* and TS.  
 (ii. 6. 12⁵) and MS. (iv. 14. 16) agree with it in so doing.
@@ -17585,10 +17587,10 @@ RV. x. 14. 3 has the first three pādas, but, instead of repeating our 44
 Matali prospers there with Kavyas, Yama with Angiras' sons, Brihaspati with singers. Exalters of the Gods, by Gods exalted, aid us those Fathers in our invocations?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मात॑लीक॒व्यैर्य॒मो अङ्गि॑रोभि॒र्बृह॒स्पति॒रृक्व॑भिर्वावृधा॒नः।  
-यांश्च॑ दे॒वावा॑वृ॒धुर्ये च॑ दे॒वांस्ते नो॑ऽवन्तु पि॒तरो॒ हवे॑षु ॥
+मा᳓तली कव्यै᳓र् यमो᳓ अ᳓ङ्गिरोभिर् बृ᳓हस्प᳓तिर् ऋ᳓क्वभिर् वावृधानः᳓ ।  
+यां᳓श् च देवा᳓ वावृधु᳓र् ये᳓ च देवां᳓स् ते᳓ नो ऽवन्तु पित᳓रो ह᳓वेषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -17658,7 +17660,7 @@ Matali prospers there with Kavyas, Yama with Angiras' sons, Brihaspati with sing
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/01_svAduShkilAyaM_madhumA_N.md">
-<details open><summary><h3>४८ स्वादुष्किलायम्मधुमाँ उतायम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ स्वादुष्किलायम्मधुमाँ उतायम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -17761,13 +17763,13 @@ sahate ← √sah- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 स्वा॒दुष्किला॒यं मधु॑माँ उ॒तायं ती॒व्रः किला॒यं रस॑वाँ उ॒तायम् ।  
-उ॒तो न्व१॒॑स्य प॑पि॒वांस॒मिन्द्रं॒ न कश्च॒न स॑हत आह॒वेषु॑ ॥
+उ॒तो न्व१॒॑स्य प॑पि॒वांस॒मिन्द्रं॒ न कश्च॒न स॑हत आह॒वेषु॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वा॒दुष्किला॒यंमधु॑माँ उ॒तायं ती॒व्रः किला॒यं रस॑वाँ उ॒तायम्।  
-उ॒तो न्व१॒॑स्यप॑पि॒वांस॒मिन्द्रं॒ न कश्च॒न स॑हत आह॒वेषु॑ ॥
+स्वादु᳓ष् कि᳓लायं᳓ म᳓धुमाँ उता᳓यं᳓ तीव्रः᳓ कि᳓लायं᳓ र᳓सवाँ उता᳓य᳓म् ।  
+उतो᳓ न्व् अ᳙स्य᳓ पपिवां᳓सम् इ᳓न्द्रं न᳓ क᳓श् चन᳓ सहत आहवे᳓षु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -18021,12 +18023,12 @@ Der ist gewiß schmackhaft und der ist süß; der ist gewiß scharf und der ist 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 48. Sweet verily is this \[*sóma*\], and full of honey is this; strong  
 (*tīvrá*) verily is this, and full of sap is this; and no one soever  
 overpowers in conflicts (*āhavá*) Indra, having now drunk of it.
 
-##### Notes
+**Notes**
 The verse is RV. vi. 47. 1, without real variant; its applicability in  
 the funeral book is not apparent, and neither Kāuś. nor Vāit. uses it.  
 Part of our mss. (O.R.K.), with nearly all SPP's, combine at the  
@@ -18111,7 +18113,7 @@ Recht süss fürwahr und honigreich ist dieser, recht scharf fürwahr, und reich
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/01_pareyivAMsaM_pravato.md">
-<details open><summary><h3>४९ परेयिवांसम्प्रवतो महीरिति ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ परेयिवांसम्प्रवतो महीरिति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमः
@@ -18204,10 +18206,10 @@ yamám ← yamá- (nominal stem)
 यमं राजानं हविषा दुवस्य ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रेयि॒वांसं॑प्र॒वतो॑ म॒हीरिति॑ ब॒हुभ्यः॒ पन्था॑मनुपस्पशा॒नम्।  
-वै॑वस्व॒तं सं॒गम॑नं॒जना॑नां य॒मं राजा॑नं ह॒विषा॑ सपर्यत ॥
+परेयिवां᳓सं प्रव᳓तो मही᳓र् इ᳓ति बहु᳓भ्यः प᳓न्थाम् अनुपस्पशान᳓म् ।  
+वैवस्वतं᳓ संग᳓मनं ज᳓नानां यमं᳓ रा᳓जानं हवि᳓षा सपर्यत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -18448,12 +18450,12 @@ Der den großen Wasserläufen nachgezogen ist und für viele den Weg entdeckt ha
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 49. Him that went away to the advances called great, spying out the road  
 for many, Vivasvant's son, gatherer of people, king Yama, honor  
 (*sapary*) ye with oblation.
 
-##### Notes
+**Notes**
 The verse is RV. x. 14. 1, which, however, reads *ánu* for *íti* at end  
 of **a**, and *duvasya* for *saparyata* in **d**. A verse in MS. iv. 14.  
 16 has the RV. version throughout. TA. (in vi. 1. 1) gives at the end  
@@ -18533,7 +18535,7 @@ Der einst dahinschied zu den sel'gen Höhen, und vielen so den Weg dahin gezeigt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/02_yamo_no.md">
-<details open><summary><h3>५० यमो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>५० यमो नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमः
@@ -18627,7 +18629,7 @@ svā́ḥ ← svá- (pronoun)
 <details><summary>मूलम् - शाकलम्</summary>
 
 य॒मो नो॑ गा॒तुं प्र॑थ॒मो वि॑वेद॒ नैषा गव्यू॑ति॒रप॑भर्त॒वा उ॑ ।  
-यत्रा॑ नः॒ पूर्वे॑ पि॒तरः॑ परे॒युरे॒ना ज॑ज्ञा॒नाः प॒थ्या॒३॒॑ अनु॒ स्वाः ॥
+यत्रा॑ नः॒ पूर्वे॑ पि॒तरः॑ परे॒युरे॒ना ज॑ज्ञा॒नाः प॒थ्या॒३॒॑ अनु॒ स्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -18638,10 +18640,10 @@ svā́ḥ ← svá- (pronoun)
 एना जज्ञानाः पथ्या अनु स्वाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मो नो॑ गा॒तुंप्र॑थ॒मो वि॑वेद॒ नैषा गव्यू॑ति॒रप॑भर्त॒वा उ॑।  
-यत्रा॑ नः॒ पूर्वे॑ पि॒तरः॒परे॑ता ए॒ना ज॑ज्ञा॒नाः प॒थ्या॒३॒॑ अनु॒ स्वाः ॥
+यमो᳓ नो गातुं᳓ प्रथमो᳓ विवेद नै᳓षा᳓ ग᳓व्यूतिर् अ᳓पभर्तवा᳓ उ ।  
+य᳓त्रा नः पू᳓र्वे पित᳓रः प᳓रेता एना᳓ जज्ञानाः᳓ पथ्या᳙३ अ᳓नु स्वाः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -18661,7 +18663,7 @@ svā́ḥ ← svá- (pronoun)
 - एषा᳓
 - ग᳓व्यूतिः
 - अ᳓प-भर्तवै᳓ (अन्तश्च तवै युगपत् पा॰ ६.१.२००)
-- ऊं᳓
+- ऊं
 - य᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - पू᳓र्वे (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -18888,12 +18890,12 @@ Yama hat uns zuerst den Weg aufgefunden; dieser begangene Weg ist uns nicht mehr
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 50. Yama first found for us a track (*gātú*); that is not a pasture to  
 be borne away; where our former Fathers went forth, there (*enā́*) \[go\]  
 those born \[of them\], along their own roads.
 
-##### Notes
+**Notes**
 The corresponding RV. verse (x. 14. 2) reads *pareyús* at end of **c**,  
 and MS. (in iv. 14. 16) agrees with it. The comm. has *yena* instead of  
 *enā* in **d**. The verse (with vs. 51?) is used by Kāuś. (81. 35) next  
@@ -18947,7 +18949,7 @@ Zuerst hat Jama uns die Bahn gefunden zu jener Flur, die niemand uns entziehn ka
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/015/04_barhiShadaH_pitara.md">
-<details open><summary><h3>५१ बर्हिषदः पितरऊत्यर्वागिमा ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ बर्हिषदः पितरऊत्यर्वागिमा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितरः
@@ -19040,7 +19042,7 @@ yós ← yós (invariable)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-बर्हि॑षदः पितर ऊ॒त्य१॒॑र्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म् ।  
+बर्हि॑षदः पितर ऊ॒त्य१॒॑र्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म् ।  
 त आ ग॒ताव॑सा॒ शन्त॑मे॒नाथा॑ नः॒ शं योर॑र॒पो द॑धात ॥
 </details>
 
@@ -19080,10 +19082,10 @@ yós ← yós (invariable)
 त आ ग॒ताव॑सा॒ शन्त॑मे॒नाथा॒स्मभ्य॑म् शय्ँ योर॑र॒पो द॑धात ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बर्हि॑षदः पितरऊ॒त्य१॒॑र्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म्।  
-त आ ग॒ताव॑सा॒ शन्त॑मे॒नाधा॑ नः॒शं योर॑र॒पो द॑धात ॥
+ब᳓र्हिषदः पितर ऊत्य् अ᳙र्वा᳓ग् इमा᳓ वो हव्या᳓ चकृमा जुष᳓ध्वम् ।  
+त᳓ आ᳓ गता᳓वसा शं᳓तमेना᳓धा नः शं᳓ यो᳓र् अरपो᳓ दधात ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -19132,6 +19134,7 @@ yós ← yós (invariable)
 - अ᳓वसा (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - श᳓म्-तमेन (तमप् पित् अनुदात्तः पा॰ ३.१.४)
 - अ᳓थ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अस्म᳓-भ्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - श᳓म्
 - योः᳓
 - अरपः᳓
@@ -19573,12 +19576,12 @@ Ihr Väter, die ihr auf dem Barhis sitzet, kommt mit eurer Gunst näher! Diese S
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 51. Ye *barhís*-seated Fathers, hitherward with aid! these offerings  
 have we made for you; enjoy \[them\]! do ye come with most wealful aid;  
 then assign to us weal \[and\] profit, free from evil.
 
-##### Notes
+**Notes**
 The corresponding RV. verse (x. 15. 4) has *áthā* at beginning of **d**.  
 VS. (xix. 55) agrees throughout with RV.; TS. (in ii. 6. 12²) spoils the  
 meter of **d** by changing *nas* to *asmábhyam;* MS. (in iv. 10. 6) has  
@@ -19649,7 +19652,7 @@ O Väter, auf der Streu, mit Hülfe naht euch; hier haben wir euch Trank gebraut
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/015/06_AchyA_jAnu.md">
-<details open><summary><h3>५२ आच्या जानुदक्षिणतो ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ आच्या जानुदक्षिणतो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पितरः
@@ -19760,10 +19763,10 @@ yát ← yá- (pronoun)
 यद् व आगः पुरुषता कराम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आच्या॒ जानु॑दक्षिण॒तो नि॒षद्ये॒दं नो॑ ह॒विर॒भि गृ॑णन्तु॒ विश्वे॑।  
-मा हिं॑सिष्ट पितरः॒केन॑ चिन्नो॒ यद्व॒ आगः॑ पुरु॒षता॒ करा॑म ॥
+आ᳓च्या जा᳓नु दक्षिणतो᳓ निष᳓द्येदं᳓ नो हवि᳓र् अभि᳓ गृणन्तु वि᳓श्वे ।  
+मा᳓ हिंसिष्ट पितरः के᳓न चिन् नो य᳓द् व आ᳓गः पुरुष᳓ता क᳓राम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -20173,12 +20176,12 @@ Das Knie gebeugt, zur Rechten im Süden, sich hinsetzend heißet alle diese Opfe
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 52. Bending the knee, sitting down on the right, let all assent to  
 (*abhi-gṛ*) this libation of ours; injure us not, O Fathers, by reason  
 of any offense (*ā́gas*) which we may do to you through humanity.
 
-##### Notes
+**Notes**
 That is, through human frailty. The corresponding RV. verse (x. 15. 6)  
 reads for **b** *imáṁ yajñám abhí gṛṇīta víśve;* and VS. (xix. 62)  
 agrees with RV.; the comm., too, so far as to have *gṛṇīta*. In Kāuś.  
@@ -20240,7 +20243,7 @@ Nachdem ihr mit gebeugtem Knie zur Rechten gesetzt euch, nehmet alle gern dies O
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/01_tvaShTA_duhitre.md">
-<details open><summary><h3>५३ त्वष्टादुहित्रे वहतुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ त्वष्टादुहित्रे वहतुम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सरण्यूः
@@ -20328,10 +20331,10 @@ vívasvataḥ ← vívasvant- (nominal stem)
 य॒मस्य॑ मा॒ता प॑र्यु॒ह्यमा॑ना म॒हो जा॒या विव॑स्वतो ननाश ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑दुहि॒त्रे व॑ह॒तुं कृ॑णोति॒ तेने॒दं विश्वं॒ भुव॑नं॒ समे॑ति।  
-य॒मस्य॑ मा॒ताप॑र्यु॒ह्यमा॑ना म॒हो जा॒या विव॑स्वतो ननाश ॥
+त्व᳓ष्टा दुहित्रे᳓ वहतुं᳓ कृणोति ते᳓नेदं᳓ वि᳓श्वं भु᳓वनं स᳓म् एति ।  
+यम᳓स्य माता᳓ पर्युह्य᳓माना महो᳓ जाया᳓ वि᳓वस्वतो ननाश ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -20359,7 +20362,7 @@ vívasvataḥ ← vívasvant- (nominal stem)
 - वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - भु᳓वनम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - यम᳓स्य
 - माता᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
 - परि-उह्य᳓माना (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यक् पा॰ ३.१.६७, पा॰ ३.१.३))
@@ -20587,12 +20590,12 @@ Tvastri richtet seiner Tochter die Hochzeit aus", auf solche Kunde kommt diese g
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 53. Tvashṭar makes a wedding-car for his daughter; by reason of this,  
 all this creation comes together; the mother of Yama, wife of great  
 Vivasvant, being drawn about, disappeared.
 
-##### Notes
+**Notes**
   
   
   
@@ -20665,15 +20668,15 @@ Tvaschtar richtet seiner Tochter die Hochzeit aus, dazu versammelt sich diese ga
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/54_prehi_prehipathibhiH.md">
-<details open><summary><h3>५४ प्रेहि प्रेहिपथिभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>५४ प्रेहि प्रेहिपथिभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 54. Go thou forth, go forth by roads that go to the stronghold  
 (*pūryā́ṇa*), as (*yénā*) thy Fathers of old went forth; both kings,  
 reveling with *svadhā́*, shalt thou see, Yama and god Varuṇa.
 
-##### Notes
+###### Notes
 Or *svadháyā* may be 'at their pleasure' or 'according to their wont.'  
 The corresponding RV. verse (x. 14. 7) has in **a-b** *pathíbhiḥ  
 pūrvyébhir yátrā naḥ pū́rve pitáraḥ pareyúḥ*, and, in **c**, *rā́jānā* and  
@@ -20695,10 +20698,10 @@ body on the cart (for transportation to the funeral pile).
 Go forth, go forth upon the homeward pathways whither our sires of old have gone before us. Then shalt thou look on both the Kings enjoying their sacred food, God Varuna and Yama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेहि॒ प्रेहि॑प॒थिभिः॑ पू॒र्याणै॒र्येना॑ ते॒ पूर्वे॑ पि॒तरः॒ परे॑ताः।  
-उ॒भा राजा॑नौस्व॒धया॒ मद॑न्तौ य॒मं प॑श्यासि॒ वरु॑णं च दे॒वम् ॥
+प्रे᳓हि प्रे᳓हि पथि᳓भिः पूर्या᳓णैर् ये᳓ना ते पू᳓र्वे पित᳓रः प᳓रेताः ।  
+उभा᳓ रा᳓जानौ स्वध᳓या म᳓दन्तौ यमं᳓ पश्यासि व᳓रुणं च देव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -20771,7 +20774,7 @@ Go forth, go forth upon the homeward pathways whither our sires of old have gone
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/09_apeta_vIta.md">
-<details open><summary><h3>५५ अपेत वीत ...{Loading}...</h3></summary>
+<details open><summary><h6>५५ अपेत वीत ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः पितरो वा
@@ -20879,10 +20882,10 @@ yamáḥ ← yamá- (nominal stem)
 यमो ददात्य् अवसानम् अस्मै ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॑त॒ वी᳡त॒ विच॑ सर्प॒तातो॒ऽस्मा ए॒तं पि॒तरो॑ लो॒कम॑क्रन्।  
-अहो॑भिर॒द्भिर॒क्तुभि॒र्व्य᳡क्तं य॒मो द॑दात्यव॒सान॑मस्मै ॥
+अ᳓पेत वी᳓त वि᳓ च सर्पता᳓तो ऽस्मा᳓ एतं᳓ पित᳓रो लोक᳓म् अक्रन् ।  
+अ᳓होभिर् अद्भि᳓र् अक्तु᳓भिर् व्य᳙क्तं यमो᳓ ददात्य् अवसा᳓नम् अस्मै ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -21162,12 +21165,12 @@ Weichet, entweichet, verkriechet euch von da: diesem haben die Väter jene Stät
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 55. Go ye away, go asunder, and creep apart from here; for this man the  
 Fathers have made this world; adorned with days, with waters, with rays  
 (*aktú*), a rest (*avasā́na*) Yama gives to him.
 
-##### Notes
+**Notes**
 The verse is RV. x. 14. 9, without variant; and TA. (in i. 27. 5; vi. 6.  
 1) has the first, third, and fourth pādas; while VS. (xii. 45) and TS.  
 (in iv. 2. 4¹), TB. (i. 2. 1¹⁶), and MS. (ii. 7. 11), have only the  
@@ -21239,7 +21242,7 @@ Geht fort von hier, verlasst ihn und zerstreut euch, schon schufen Väter ihm di
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/016/12_ushantastvA_ni.md">
-<details open><summary><h3>५६ उशन्तस्त्वेधीमह्युशन्तः समिधीमहि ...{Loading}...</h3></summary>
+<details open><summary><h6>५६ उशन्तस्त्वेधीमह्युशन्तः समिधीमहि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -21324,10 +21327,10 @@ pitr̥̄́n ← pitár- (nominal stem)
 उश᳓न्नुशत᳓ आ᳓वह पितॄ᳓न्हवि᳓षे अ᳓त्तवे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒शन्त॑स्त्वेधीमह्यु॒शन्तः॒ समि॑धीमहि।  
-उ॒शन्नु॑श॒त आ व॑ह पि॒तॄन्ह॒विषे॒अत्त॑वे ॥
+उश᳓न्तस् त्वेधीमह्य् उश᳓न्तः स᳓म् इधीमहि ।  
+उश᳓न्न् उशत᳓ आ᳓ वह पितॄ᳓न् हवि᳓षे अ᳓त्तवे ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -21688,11 +21691,11 @@ Willig wollen wir dich einsetzen, willig dich anzünden. Willig fahre die willig
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 56. Eager (*uśánt*) would we light thee, eager would we kindle; do thou,  
 eager, bring the eager Fathers to eat the oblation.
 
-##### Notes
+**Notes**
 The corresponding verse in RV. (x. 16. 12; also VS. xix. 70) has *ní  
 dhīmahi* for *idh-* in **a**; TS. (in ii. 6. 12¹) and MS. (in i. 10. 18)  
 read instead *havāmahe*, and with these our comm. agrees. Used in Kāuś.  
@@ -21758,14 +21761,14 @@ Begehrend setzen wir dich hin, begehrend zünden wir dich an, Die Väter fahr zu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/57_dyumantastvedhImahi_dyumantaH.md">
-<details open><summary><h3>५७ द्युमन्तस्त्वेधीमहि द्युमन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>५७ द्युमन्तस्त्वेधीमहि द्युमन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 57. Lightful (*dyumánt*) would we light thee, lightful would we kindle;  
 do thou, lightful, bring the lightful Fathers to eat the oblation.
 
-##### Notes
+###### Notes
 More than half the mss. (including all ours except O.Op.T.K. ⌊which have  
 *dyumatá*, p. *dyu॰matáḥ*⌋) read *dyumantás* in **c**, which we  
 accordingly adopted in our text, though the form is of course  
@@ -21781,10 +21784,10 @@ the vs. Here again the comm. reads *havāmahe* for *idhimahi*.⌋
 We, splendid men, deposit thee, we, splendid men, enkindle thee. Splendid, bring splendid Fathers nigh to eat the sacrificial food.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यु॒मन्त॑स्त्वेधीमहि द्यु॒मन्तः॒ समि॑धीमहि।  
-द्यु॒मान्द्यु॑म॒त आ व॑हपि॒तॄन्ह॒विषे॒ अत्त॑वे ॥
+द्युम᳓न्तस् त्वेधीमहि द्युम᳓न्तः स᳓म् इधीमहि ।  
+द्युमा᳓न् द्युमत᳓ आ᳓ वह पितॄ᳓न् हवि᳓षे अ᳓त्तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -21876,7 +21879,7 @@ We, splendid men, deposit thee, we, splendid men, enkindle thee. Splendid, bring
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/06_angiraso_naH.md">
-<details open><summary><h3>५८ अङ्गिरसो नःपितरो ...{Loading}...</h3></summary>
+<details open><summary><h6>५८ अङ्गिरसो नःपितरो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः
@@ -21958,10 +21961,10 @@ syāma ← √as- 1 (root)
 तेषां॑ व॒यं सु॑म॒तौ य॒ज्ञिया॑ना॒मपि॑ भ॒द्रे सौ॑मन॒से स्या॑म ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गि॑रसो नःपि॒तरो॒ नव॑ग्वा॒ अथ॑र्वाणो॒ भृग॑वः सो॒म्यासः॑।  
-तेषां॑ व॒यं सु॑म॒तौय॒ज्ञिया॑ना॒मपि॑ भ॒द्रे सौ॑मन॒से स्या॑म ॥
+अ᳓ङ्गिरसो नः पित᳓रो न᳓वग्वा अ᳓थर्वाणो भृ᳓गवः सोम्या᳓सः ।  
+ते᳓षां वयं᳓ सुमतौ᳓ यज्ञि᳓यानाम् अ᳓पि भद्रे᳓ सौमनसे᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -22273,12 +22276,12 @@ Unsere Väter, die Angiras, die Navagva´s, die Atharvan´s, Bhrigu´s, die Soma
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 58. The An̄girases, our *návagva* Fathers, the Atharvans, the Bhṛigus,  
 soma-drinkers (*somyá*)—may we be in the favor of those worshipful ones,  
 likewise in their excellent well-willing.
 
-##### Notes
+**Notes**
 The verse is RV. x. 14. 6, also VS. xix. 50, and in TS. ii. 6. 12⁶ all  
 without variant; the second half is met with further at AV. vi. 55. 3  
 ⌊reading as here⌋; and in other verses of RV. and AV.: ⌊namely, RV. iii.  
@@ -22329,15 +22332,15 @@ Die Angiras, die Neuner, und die Väter, die Feuerpriester und die frommen Bhrig
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/59_angirobhiryajniyairA_gahIha.md">
-<details open><summary><h3>५९ अङ्गिरोभिर्यज्ञियैरा गहीह ...{Loading}...</h3></summary>
+<details open><summary><h6>५९ अङ्गिरोभिर्यज्ञियैरा गहीह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 59. Come thou hither with the worshipful An̄girases; revel here, O Yama,  
 with the Vāirūpas—I call Vivasvant, who is thy father—sitting down upon  
 this *barhís*.
 
-##### Notes
+###### Notes
 The verse is found as RV. x. 14. 5, and in TS. ii. 6. 12⁶ and MS. iv.  
 14. 16. All these rectify the meter by inserting ⌊or rather (cf. vs.  
 42), by not omitting⌋ *yajñé* after *asmín* in **d**, and they have in a  
@@ -22351,10 +22354,10 @@ is *bṛhatī* ⌊possibly because one can count its **d** as 9 syllables:
 Come, Yama, with Angirases, the holy; rejoice thee here with children of Virupa. Seated on sacred grass at this oblation: I call Vivasvan too, thy father, hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गि॑रोभिर्य॒ज्ञियै॒रा ग॑ही॒ह यम॑ वैरू॒पैरि॒ह मा॑दयस्व।  
-विव॑स्वन्तं हुवे॒ यःपि॒ता ते॒ऽस्मिन्ब॒र्हिष्या नि॒षद्य॑ ॥
+अ᳓ङ्गिरोभिर् यज्ञि᳓यैर् आ᳓ गहीह᳓ य᳓म वैरूपै᳓र् इह᳓ मादयस्व ।  
+वि᳓वस्वन्तं हुवे यः᳓ पिता᳓ ते ऽस्मि᳓न् बर्हि᳓ष्य् आ᳓ निष᳓द्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -22456,7 +22459,7 @@ Come, Yama, with Angirases, the holy; rejoice thee here with children of Virupa.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/014/04_imaM_yama.md">
-<details open><summary><h3>६० इमं यमप्रस्तरमा ...{Loading}...</h3></summary>
+<details open><summary><h6>६० इमं यमप्रस्तरमा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यमः
@@ -22581,10 +22584,10 @@ rājan ← rā́jan- (nominal stem)
 आ त्वा॒ मन्त्राः॑ कविश॒स्ता व॑हन्त्वे॒ना रा॑जन्ह॒विषा॑ मादयस्व ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं य॑मप्रस्त॒रमा हि रोहाङ्गि॑रोभिः पि॒तृभिः॑ संविदा॒नः।  
-आ त्वा॒ मन्त्राः॑कविश॒स्ता व॑हन्त्वे॒ना रा॑जन्ह॒विषो॑ मादयस्व ॥
+इमं᳓ यम प्रस्तर᳓म् आ᳓ हि᳓ रो᳓हा᳓ङ्गिरोभिः पितृ᳓भिः संविदानः᳓ ।  
+आ᳓ त्वा म᳓न्त्राः कविशस्ता᳓ वहन्त्व् एना᳓ राजन् हवि᳓षो मादयस्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -22847,12 +22850,12 @@ Setze dich, Yama, darum auf diesen Grasbüschel in Eintracht mit den Angiras´, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 60. Ascend thou, O Yama, this cushion (*prastará*), in concord with the  
 An̄giras Fathers; let the sacred utterances (*mántra*) made in praise by  
 the poets bring thee; then (*enā́*), O king, revel thou in the oblation.
 
-##### Notes
+**Notes**
 This verse also is found as RV. x. 14. 4, and in TS. ii. 6. 12⁶ and MS.  
 iv. 14. 16, all of which have *sī́da* for *róha* in **a**, and *havíṣā*  
 for *-ṣas* in **d**. The comm., too, reads *sīda*. The only one of our  
@@ -22911,15 +22914,15 @@ So setz dich, Jama, hin auf diesen Grassitz, vereint den Angiras und unsern Vät
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/001_pitRmedhaH/61_ita_etaudAruhandivaspRShThAnyAruhan.md">
-<details open><summary><h3>६१ इत एतउदारुहन्दिवस्पृष्ठान्यारुहन् ...{Loading}...</h3></summary>
+<details open><summary><h6>६१ इत एतउदारुहन्दिवस्पृष्ठान्यारुहन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 61. These ascended up from here; they ascended the backs of the sky  
 (*dív*); the An̄girases have gone forth to heaven (*dív*), like  
 *bhūrjís*, by the road.
 
-##### Notes
+###### Notes
 The verse is found in SV. (i. 92), which combines in **b** *diváḥ pṛ-*,  
 accents *bhūrjáyas* in **c** and inserts *úd* before *dyā́m* and leaves  
 *yayus* unaccented in **d**. It also accents *udā́ruhan* in **a**, as  
@@ -22949,10 +22952,10 @@ hymn and 61 verses. The quoted Anukr. says *ekaṣaṣṭiś ca*.⌋
 He hath gone hence and risen on high mounting heaven's ridges by that path Whereon the sons of Angiras, the conquerors of earth, went up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒त ए॒तउ॒दारु॑हन्दि॒वस्पृ॒ष्ठान्यारु॑हन्।  
-प्र भू॒र्जयो॒ यथा॑ प॒था द्यामङ्गि॑रसोय॒युः ॥
+इत᳓ एत᳓ उदा᳓रुहन् दिव᳓स् पृष्ठा᳓न्व् आ᳓रुहन् ।  
+प्र᳓ भूर्ज᳓यो य᳓था पथा᳓ द्या᳓म् अ᳓ङ्गिरसो ययुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

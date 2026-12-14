@@ -40,24 +40,24 @@ A charm consigning an enemy to the serpents for punishment
 
 ## ०१ प्राची दिगग्निरधिपतिरसितो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/027_shatrunivAraNam/01_prAchI_digagniradhipatirasito.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 प्रा᳓ची दि᳓गग्नि᳓र᳓धिपतिरसितो᳓ रक्षिता᳓दित्या᳓ इ᳓षवः।  
 ते᳓भ्यो न᳓मो᳓ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु।  
-योस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
+यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/01_prAchI_digagniradhipatirasito.md">
-<details open><summary><h3>०१ प्राची दिगग्निरधिपतिरसितो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्राची दिगग्निरधिपतिरसितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Eastern quarter; Agni overlord; black serpent defender; the Ādityas  
 arrows: homage to those overlords; homage to the defenders; homage to  
 the arrows; homage be to them; who hates us, whom we hate, him we put in  
 your jaws (*jámbha*).
 
-##### Notes
+###### Notes
 Ppp. has *ṛṣibhyas* instead of *iṣubhyas*, and *vas* instead of  
 *ebhyas;* and it adds further to the imprecation *tam u prāṇo jahātu*,  
 which our text has in a similar connection at vii. 31. 1; x. 5. 25-35;  
@@ -83,11 +83,11 @@ Agni is regent of the East, its warder is Asita, the Adityas are the arrows.
 Worship to these the regents, these the warders, and to the arrows, yea, to these be worship! Within your jaws we lay the man who hateth us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राची॒ दिग॒ग्निरधि॑पतिरसि॒तो र॑क्षि॒तादि॒त्या इष॑वः।  
-तेभ्यो॒ नमोऽधि॑पतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+प्रा᳓ची दि᳓ग् अग्नि᳓र् अ᳓धिपतिर् असितो᳓ रक्षिता᳓दित्या᳓ इ᳓षवः ।  
+ते᳓भ्यो न᳓मो᳓ ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -159,22 +159,22 @@ Worship to these the regents, these the warders, and to the arrows, yea, to thes
 
 ## ०२ दक्षिणा दिगिन्द्रोऽधिपतिस्तिरश्चिराजी
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/027_shatrunivAraNam/02_daxiNA_digindro-dhipatistirashchirAjI.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 द᳓क्षिणा दि᳓गि᳓न्द्रोऽधिपतिस्ति᳓रश्चिराजी रक्षिता᳓ पित᳓र इ᳓षवः।  
 ते᳓भ्यो न᳓मोऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु।  
-योस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
+यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/02_daxiNA_digindro-dhipatistirashchirAjI.md">
-<details open><summary><h3>०२ दक्षिणा दिगिन्द्रोऽधिपतिस्तिरश्चिराजी ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ दक्षिणा दिगिन्द्रोऽधिपतिस्तिरश्चिराजी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Southern quarter; Indra overlord; cross-lined \[serpent\] defender;  
 the Fathers arrows: homage to those etc. etc.
 
-##### Notes
+###### Notes
 Ppp. makes the Vasus arrows. MS. calls the serpent *tiraścī́narāji;* TS.  
 makes the adder (*pṛ́dāku*) defender here.
 </details>
@@ -185,11 +185,11 @@ Indra is regent of the South, its warder Tiraschiraji, and the shafts the Father
 Worship to these the regents, these the warders, and to the arrows, yea, to these be worship! Within your jaws we lay the man who hateth us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दक्षि॑णा॒ दिगिन्द्रो॑ऽधिपति॒स्तिर॑श्चिराजी रक्षि॒ता पि॒तर॒ इष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+द᳓क्षिणा दि᳓ग् इ᳓न्द्रो ऽधिपतिस् ति᳓रश्चिराजी रक्षिता᳓ पित᳓र इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -261,22 +261,22 @@ Worship to these the regents, these the warders, and to the arrows, yea, to thes
 
 ## ०३ प्रतीची दिग्वरुणोऽधिपतिः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/027_shatrunivAraNam/03_pratIchI_digvaruNo-dhipatiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 प्रती᳓ची दि᳓ग्व᳓रुणो᳓ऽधिपतिः पृ᳓दाकू रक्षिता᳓न्नमि᳓षवः।  
 ते᳓भ्यो न᳓मोऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु।  
-योस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
+यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/03_pratIchI_digvaruNo-dhipatiH.md">
-<details open><summary><h3>०३ प्रतीची दिग्वरुणोऽधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रतीची दिग्वरुणोऽधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Western quarter; Varuna overlord; the adder (*pṛ́dāku*) defender; food  
 the arrows: homage to those etc. etc.
 
-##### Notes
+###### Notes
 The comm. explains *pṛdākus* as *kutsitaśabdakārī:* an absurd fancy. TS.  
 and MS. give here Soma as overlord, and the constrictor as defender.
 </details>
@@ -287,11 +287,11 @@ Of the West region Varuna is ruler, Pridaku warder, Nourish ment the arrows.
 Worship, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीची॒ दिग्वरु॒णोऽधि॑पतिः॒ पृदा॑कू रक्षि॒तान्न॒मिष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+प्रती᳓ची दि᳓ग् व᳓रुणो᳓ ऽधिपतिः पृ᳓दाकू रक्षिता᳓न्नम् इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -363,22 +363,22 @@ Worship, etc.
 
 ## ०४ उदीची दिक्सोमोऽधिपतिः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/027_shatrunivAraNam/04_udIchI_diksomo-dhipatiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 उ᳓दीची दि᳓क्सो᳓मो᳓ऽधिपतिः स्वजो᳓ रक्षिता᳓श᳓निरि᳓षवः।  
 ते᳓भ्यो न᳓मोऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु।  
-योस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
+यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/04_udIchI_diksomo-dhipatiH.md">
-<details open><summary><h3>०४ उदीची दिक्सोमोऽधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उदीची दिक्सोमोऽधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Northern quarter; Soma overlord; the constrictor (*svajá*) defender;  
 the thunderbolt (*aśáni*) arrows: homage to those etc. etc.
 
-##### Notes
+###### Notes
 The comm. gives for *svajá* a double explanation, either "self-born"  
 (*sva-ja*) or else "inclined to embrace" (root *svaj*). Both the other  
 texts assign Varuṇa as overlord; for defender, TS. designates the  
@@ -393,11 +393,11 @@ Soma is ruler of the Northern region, Svaja the warder, lightn ing s flash the a
 Worship, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑ची॒ दिक्सोमोऽधि॑पतिः स्व॒जो र॑क्षि॒ताशनि॒रिष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+उ᳓दीची दि᳓क् सो᳓मो᳓ ऽधिपतिः स्वजो᳓ रक्षिता᳓श᳓निर् इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -469,22 +469,22 @@ Worship, etc.
 
 ## ०५ ध्रुवा दिग्विष्णुरधिपतिः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/027_shatrunivAraNam/05_dhruvA_digviShNuradhipatiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ध्रुवा᳓ दि᳓ग्वि᳓ष्णुर᳓धिपतिः कल्मा᳓षग्रीवो रक्षिता᳓ वीरु᳓ध इ᳓षवः।  
 ते᳓भ्यो न᳓मोऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु।  
-योस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
+यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/05_dhruvA_digviShNuradhipatiH.md">
-<details open><summary><h3>०५ ध्रुवा दिग्विष्णुरधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ध्रुवा दिग्विष्णुरधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Fixed quarter; Vishṇu overlord; the serpent with black-spotted  
 (*kalmā́ṣa-*) neck defender; the plants arrows: homage to those etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *kulmāṣa-;* the comm. explains the word by *kṛṣṇavarṇa*. TS.  
 calls the quarter *iyám* 'this'; in MS. it is *ávācī* 'downward'; TS.  
 treats of it after the upward one, and makes Yama the overlord. In our  
@@ -498,11 +498,11 @@ Vishnu is ruler of the firm set region, Kalmashagriva warder, Plants the arrows.
 Worship, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वा दिग्विष्णु॒रधि॑पतिः क॒ल्माष॑ग्रीवो रक्षि॒ता वी॒रुध॒ इष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+ध्रुवा᳓ दि᳓ग् वि᳓ष्णुर् अ᳓धिपतिः कल्मा᳓षग्रीवो रक्षिता᳓ वीरु᳓ध इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वय᳓म् द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -574,22 +574,22 @@ Worship, etc.
 
 ## ०६ ऊर्ध्वा दिग्बृहस्पतिरधिपतिः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/027_shatrunivAraNam/06_UrdhvA_digbRhaspatiradhipatiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ऊर्ध्वा᳓ दि᳓ग्बृ᳓हस्प᳓तिर᳓धिपतिः श्वित्रो᳓ रक्षिता᳓ वर्ष᳓मि᳓षवः।  
 ते᳓भ्यो न᳓मोऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु।  
-योस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
+यो᳓स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स्तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/027_shatrunivAraNam/06_UrdhvA_digbRhaspatiradhipatiH.md">
-<details open><summary><h3>०६ ऊर्ध्वा दिग्बृहस्पतिरधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ऊर्ध्वा दिग्बृहस्पतिरधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Upward quarter; Brihaspati overlord; the white (*śvitrá*) \[serpent\]  
 defender; rain the arrows: homage to those etc. etc.
 
-##### Notes
+###### Notes
 Ppp. has here the thunderbolt (*aśani*) for arrows. Part of the mss.  
 (including our E.O.K.Kp.) give *citrá* instead of *śvitrá* as name of  
 the serpent; TS. reads *śvitrá*, but MS. (probably by a misreading)  
@@ -606,11 +606,11 @@ Brihaspati controls the topmost region, Svitra is warder, and the Rain the arrow
 Worship to these the regents, these the warders, and to the arrows, yea, to these be worship,! Within your jaws we lay the man who hateth us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वा दिग्बृह॒स्पति॒रधि॑पतिः श्वि॒त्रो र॑क्षि॒ता व॒र्षमिष॑वः।  
-तेभ्यो॒ नमो॑ऽधिपतिभ्यो॒ नमो॑ रक्षि॒तृभ्यो॒ नम॒ इषु॑भ्यो॒ नम॑ एभ्यो अस्तु।  
-यो॒३॒॑स्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मस्तं वो॒ जम्भे॑ दध्मः ॥
+ऊर्ध्वा᳓ दि᳓ग् बृ᳓हस्प᳓तिर् अ᳓धिपतिः श्वित्रो᳓ रक्षिता᳓ वर्ष᳓म् इ᳓षवः ।  
+ते᳓भ्यो न᳓मो ऽधिपतिभ्यो न᳓मो रक्षितृ᳓भ्यो न᳓म इ᳓षुभ्यो न᳓म एभ्यो अस्तु ।  
+यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्म᳓स् तं᳓ वो ज᳓म्भे दध्मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

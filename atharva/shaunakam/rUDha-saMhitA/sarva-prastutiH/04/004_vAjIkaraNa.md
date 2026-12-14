@@ -46,14 +46,14 @@ A charm to restore virile power
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/01_ya_tvA.md">
-<details open><summary><h3>०१ य त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ य त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thee that the Gandharva dug for Varuṇa whose virility (? *-bhráj*)  
 was dead, thee here do we dig, a penis-erecting herb.
 
-##### Notes
+###### Notes
 The meaning of *bhráj* ⌊cf. vii. 90. 2⌋ has to be inferred from the  
 connection; the comm. paraphrases by *naṣṭávīrya*. The plant intended he  
 declares to be "that called *kapitthaka*" (*Feronia elephantum*). The  
@@ -72,10 +72,10 @@ treatment of the compound.
 We dig thee from the earth, the Plant which strengthens and exalts the nerves, The Plant which the Gandharva dug for Varuna whose power was lost.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य त्वा॑ गन्ध॒र्वो अख॑न॒द्वरु॑णाय मृ॒तभ्र॑जे।  
-तां त्वा॑ व॒यं ख॑नाम॒स्योष॑धिं शेप॒हर्ष॑णीम् ॥
+यां᳓ त्वा गन्धर्वो᳓ अ᳓खनद् व᳓रुणाय मृत᳓भ्रजे ।  
+तां᳓ त्वा वयं᳓ खनामस्य् ओ᳓षधिं शेपह᳓र्षणीम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -165,15 +165,15 @@ We dig thee from the earth, the Plant which strengthens and exalts the nerves, T
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/02_uduShA_udu.md">
-<details open><summary><h3>०२ उदुषा उदु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उदुषा उदु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Up, the dawn; up, too, the sun; up, these words (*vácas*) of mine;  
 up be Prajāpati stirring, the bull, with vigorous (*vājín*) energy  
 (*śúṣma*).
 
-##### Notes
+###### Notes
 Ppp. has a different **b**, *uc chuṣmā oṣadhīnām* (compare our vs. 4  
 **a**); and it has at the end of **d** *vājinām;* it also inserts  
 between our 1 and 2 this verse: *vṛṇas te khanatāro vṛṣā tvā paśy oṣadhe  
@@ -191,10 +191,10 @@ as it were the reverse of our iv. 6. 8 **a, b**, which see.
 Let Ushas and let Surya rise, let this the speech I utter rise. Let the strong male Prajapati arise with manly energy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॒षा उदु॒ सूर्य॒ उदि॒दं मा॑म॒कं वचः॑।  
-उदे॑जतु प्र॒जाप॑ति॒र्वृषा॒ शुष्मे॑ण वा॒जिना॑ ॥
+उ᳓द् उषा᳓ उ᳓द् उ सू᳓र्य उ᳓द् इदं᳓ मामकं᳓ व᳓चः ।  
+उ᳓द् एजतु प्रजा᳓पतिर् वृ᳓षा शु᳓ष्मेण वाजि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -207,7 +207,7 @@ Let Ushas and let Surya rise, let this the speech I utter rise. Let the strong m
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - उषाः᳓
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - सू᳓र्यः
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इद᳓म्
@@ -260,15 +260,15 @@ Let Ushas and let Surya rise, let this the speech I utter rise. Let the strong m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/03_yathA_sma.md">
-<details open><summary><h3>०३ यथा स्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा स्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As forsooth of thee growing up (? *vi-ruh*) it breathes as if heated  
 (? *abhi-tap*)—more full of energy than that let this herb make for  
 thee.
 
-##### Notes
+###### Notes
 Altogether obscure, and probably corrupt. No variant is reported from  
 Ppp., which, however, inserts *ūrdhvasrāṇim idaṁ kṛdhi* at the  
 beginning, before *yathā*. The comm. is unusually curt, attempting no  
@@ -288,10 +288,10 @@ Bloomfield's note.—With *ánati*, cf. *śvasihí*, vi. l01. 1.⌋
 Sicut tui surgentis (membrum virile) tanquam inflammatum palpitat, hoc illud tui ardentius haec herba faciat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ स्म ते वि॒रोह॑तो॒ऽभित॑प्तमि॒वान॑ति।  
-तत॑स्ते॒ शुष्म॑वत्तरमि॒यं कृ॑णो॒त्वोष॑धिः ॥
+य᳓था स्म ते विरो᳓हतो ऽभि᳓तप्तम् इवा᳓नति ।  
+त᳓तस् ते शु᳓ष्मवत्तरम् इयं᳓ कृणोत्व् ओ᳓षधिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -354,15 +354,15 @@ Sicut tui surgentis (membrum virile) tanquam inflammatum palpitat, hoc illud tui
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/04_uchChuShmauShadhInAM_sAra.md">
-<details open><summary><h3>०४ उच्छुष्मौषधीनां सार ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उच्छुष्मौषधीनां सार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Up, the energies (*śúṣma*) of herbs, the essences (*sā́ra*) of bulls;  
 the virility (*vṛ́ṣṇya*) of men (*púṁs*) do thou put together in him, O  
 Indra, self-controller.
 
-##### Notes
+###### Notes
 The corruption of **a, b** is evidenced by both meter and sense;  
 probably we should read *úc chúṣmā* (i.e. *-mās;* Ppp. has this reading  
 in 2 **b**) *óṣadhīnām út sā́rā ṛṣabhā́nām* (read *-ṇa-ām*); both editions  
@@ -381,10 +381,10 @@ in **b** has slipped out of place to the left. The Anukr. scans 12: 8 +
 Sursum (estote) herbarum vires, taurorum vigor. Tu, Indra, corporis potens, virorum masculum robur in hoc homine depone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उच्छुष्मौष॑धीनां॒ सार॑ ऋष॒भाणा॑म्।  
-सं पुं॒सामि॑न्द्र॒ वृष्ण्य॑म॒स्मिन्धे॑हि तनूवशिन् ॥
+उ᳓च् छु᳓ष्मौ᳓षधीनां सा᳓रा ऋषभा᳓णाम् ।  
+सं᳓ पुंसा᳓म् इन्द्र वृ᳓ष्ण्यम् अस्मि᳓न् धेहि तनूवशिन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -447,14 +447,14 @@ Sursum (estote) herbarum vires, taurorum vigor. Tu, Indra, corporis potens, viro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/05_apAM_rasaH.md">
-<details open><summary><h3>०५ अपां रसः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अपां रसः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of the waters the first-born sap, likewise of the forest-trees; also  
 Soma's brother art thou; also virility art thou of the stag.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *rasāu ’ṣadhīnām*, and in **d** *āriṣyam* for *ārśám:*  
 which should have been emended in both editions to the evidently true  
 reading *ārśyám;* it is another case (as in 7 **c**) of the loss of *y*  
@@ -468,10 +468,10 @@ the seers, Angiras etc."!
 Ros aquarum primigenitus atque arborum, Somae etiam frater es, vatum sacrorum masculus vigor es.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पां रसः॑ प्रथम॒जोऽथो॒ वन॒स्पती॑नाम्।  
-उ॒त सोम॑स्य॒ भ्राता॑स्यु॒तार्शम॑सि॒ वृष्ण्य॑म् ॥
+अपां᳓ र᳓सः प्रथमजो᳓ ऽथो व᳓नस्प᳓तीनाम् ।  
+उत᳓ सो᳓मस्य भ्रा᳓तास्य् उता᳓र्श᳓म् असि वृ᳓ष्ण्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -535,14 +535,14 @@ Ros aquarum primigenitus atque arborum, Somae etiam frater es, vatum sacrorum ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/06_adyAgne_adya.md">
-<details open><summary><h3>०६ अद्याग्ने अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अद्याग्ने अद्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Now, Agni! now, Savitar! now, goddess Sarasvatī! now, Brahmaṇaspati,  
 make his member taut like a bow.
 
-##### Notes
+###### Notes
 Ppp. reads *me* instead of *asya* in **c**. The verse is *bhurij* only  
 if we do not abbreviate *iva* to *’va* in **d**. ⌊Our **c, d** is nearly  
 vi. 101. 2 **c, d**.⌋  
@@ -586,10 +586,10 @@ contraction *-rśye ’va* in **c**.
 Hodie, Agnis! hodie Savitar! hodie dea Sarasvatis! hodie Brahmanaspatis! hujus fascinum velut arcum extende.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒द्याग्ने॑ अ॒द्य स॑वितर॒द्य दे॑वि सरस्वति।  
-अ॒द्यास्य ब्र॑ह्मणस्पते॒ धनु॑रि॒वा ता॑नया॒ पसः॑ ॥
+अद्या᳓ग्ने अद्य᳓ सवितर् अद्य᳓ देवि सरस्वति ।  
+अद्या᳓स्य᳓ ब्रह्मणस् पते ध᳓नुर् इवा᳓ तानया प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -684,7 +684,7 @@ Hodie, Agnis! hodie Savitar! hodie dea Sarasvatis! hodie Brahmanaspatis! hujus f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/07_AhaM_tanomi.md">
-<details open><summary><h3>०७ आहं तनोमि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ आहं तनोमि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 आहं त॑नोमि ते॒ पसो॒ अधि॒ ज्यामि॑व॒ धन्व॑नि ।  
@@ -696,10 +696,10 @@ Hodie, Agnis! hodie Savitar! hodie dea Sarasvatis! hodie Brahmanaspatis! hujus f
 Velut nervum in arcu ego tuum fascinum extendo. Aggredere (mulierem) semper indefessus velut cervus damam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहं त॑नोमि ते॒ पसो॒ अधि॒ ज्यामि॑व॒ धन्व॑नि।  
-क्रम॒स्वर्श॑ इव रो॒हित॒मन॑वग्लायता॒ सदा॑ ॥
+आ᳓हं᳓ तनोमि ते प᳓सो अ᳓धि ज्या᳓म् इव ध᳓न्वनि ।  
+क्र᳓मस्व᳓र्श इव रोहि᳓तम् अ᳓नवग्लायता स᳓दा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -763,14 +763,14 @@ Velut nervum in arcu ego tuum fascinum extendo. Aggredere (mulierem) semper inde
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/004_vAjIkaraNa/08_ashvasyAshvatarasyAjasya_petvasya.md">
-<details open><summary><h3>०८ अश्वस्याश्वतरस्याजस्य पेत्वस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अश्वस्याश्वतरस्याजस्य पेत्वस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Of the horse, of the mule, of the he-goat and of the ram, also of the  
 bull what vigors there are—them do thou put in him, O self-controller.
 
-##### Notes
+###### Notes
 The omission of *tā́n* would rectify the meter of **d**, and also make  
 more suitable the accentuation *asmín*. The great majority of mss. favor  
 in **c** the reading *átha ṛṣ-*, which SPP. has accordingly adopted (our  
@@ -784,10 +784,10 @@ tathā*).
 Quae sunt equi vires, muli, capri, arietis, atque tauri, illas, cor- poris potens! in hoc homine depone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑स्याश्वत॒रस्या॒जस्य॒ पेत्व॑स्य च।  
-अथ॑ ऋष॒भस्य॒ ये वाजा॒स्तान॒स्मिन्धे॑हि तनूवशिन् ॥
+अ᳓श्वस्याश्वतर᳓स्याज᳓स्य पे᳓त्वस्य च ।  
+अ᳓थ ऋषभ᳓स्य ये᳓ वा᳓जास् ता᳓न् अस्मि᳓न् धेहि तनूवशिन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

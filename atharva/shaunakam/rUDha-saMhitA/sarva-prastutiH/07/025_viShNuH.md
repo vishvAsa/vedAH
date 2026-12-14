@@ -46,15 +46,15 @@ Praise of Vishnu and Varuna
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/01_yayorojasA_skabhitA.md">
-<details open><summary><h3>०१ ययोरोजसा स्कभिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ययोरोजसा स्कभिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By whose ⌊du.⌋ force were established the spaces (*rájas*), who by  
 heroisms are most heroic, most mighty, who by their powers lord it  
 unopposed—to Vishṇu, to Varuṇa hath gone the first invocation.
 
-##### Notes
+###### Notes
 The verse is found also in a number of other texts: VS. (viii. 59), TB.  
 (ii. 8. 4⁵), MS. (iv. 14. 6), SB. (i. 5), AśS. (v. 20. 6), śśS. (iii.  
 20. 4); all of them agree nearly in their variations from our text:  
@@ -79,10 +79,10 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 To those most mighty hath it gone, most manly in vigour, by whose strength the worlds were stablished, Who rule as Lords resistless in their grandeur, Vishnu and Varuna, at the prayer of morning.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययो॒रोज॑सा स्कभि॒ता रजां॑सि॒ यौ वी॒र्यै᳡र्वी॒रत॑मा॒ शवि॑ष्ठा।  
-यौ पत्ये॑ते॒ अप्र॑तीतौ॒ सहो॑भि॒र्विष्णु॑मग॒न्वरु॑णं पू॒र्वहू॑तिः ॥
+य᳓योर् ओ᳓जसा स्कभिता᳓ र᳓जांसि यौ᳓ वीर्यै᳓र् वीर᳓तमा श᳓विष्ठा ।  
+यौ᳓ प᳓त्येते अ᳓प्रतीतौ स᳓होभिर् वि᳓ष्णुम् अगन् व᳓रुणं पूर्व᳓हूतिः ॥
 </details>
 
 <details><summary>मूलम् - काण्वम्</summary>
@@ -141,7 +141,9 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 - या᳓
 - अ᳓प्रति-इता
 - स᳓ह-भिः
+- वि᳓ष्णू
 - व᳓रुणा
+- पूर्व᳓-हूतौ
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -178,7 +180,9 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 - या᳓
 - अ᳓प्रति-इता
 - स᳓ह-भिः
+- वि᳓ष्णू
 - व᳓रुणा
+- पूर्व᳓-हूतौ
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -298,16 +302,16 @@ To those most mighty hath it gone, most manly in vigour, by whose strength the w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/025_viShNuH/02_yasyedaM_pradishi.md">
-<details open><summary><h3>०२ यस्येदं प्रदिशि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यस्येदं प्रदिशि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In whose (sing.) direction is whatever shines out here, \[whatever\]  
 both breathes forth and looks abroad mightily (*śácībhis*), of old, by  
 the god's ordinance, with powers (*sáhas*)—to Vishṇu, to Varuṇa hath  
 gone the first invocation.
 
-##### Notes
+###### Notes
 The first pāda is found above as iv. 23. 7 **a**, and nearly as iv. 28.  
 1 **b**; also in TS. iii. 3. 11⁴. Ppp. reads, for **c**, *maho\* ṛtasya  
 dharmaṇā yuvānā*, and begins with *yayos*. The comm., in **b**, seems to  
@@ -320,10 +324,10 @@ collation: his notes give *mahā*.⌋
 The early prayer hath ever come to Vishnu and Varuna by that God's high power and statute. In whose control is all this world that shineth, all that hath powers to see and all that breatheth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ये॒दं प्र॒दिशि॒ यद्वि॒रोच॑ते॒ प्र चान॑ति॒ वि च॒ चष्टे॒ शची॑भिः।  
-पु॒रा दे॒वस्य॒ धर्म॑णा॒ सहो॑भि॒र्विष्णु॑मग॒न्वरु॑णं पू॒र्वहू॑तिः ॥
+य᳓स्येदं᳓ प्रदि᳓शि य᳓द् विरो᳓चते प्र᳓ चा᳓नति वि᳓ च च᳓ष्टे श᳓चीभिः ।  
+पुरा᳓ देव᳓स्य ध᳓र्मणा स᳓होभिर् वि᳓ष्णुम् अगन् व᳓रुणं पूर्व᳓हूतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

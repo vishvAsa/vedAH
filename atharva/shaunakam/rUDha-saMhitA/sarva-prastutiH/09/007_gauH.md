@@ -52,14 +52,14 @@ A glorification of the typically bull and cow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/01_prajApatishcha_parameShThI.md">
-<details open><summary><h3>०१ प्रजापतिश्च परमेष्ठी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रजापतिश्च परमेष्ठी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Prajāpati and the most exalted one are his two horns, Indra his  
 head, Agni his forehead, Yama his neck-joint.
 
-##### Notes
+###### Notes
 The copula and the possessive, wherever read, are supplied in the  
 translation. Ppp. omits *yamaḥ kṛkāṭam*. The verse has only 26 syllables  
 (instead of 27).
@@ -70,9 +70,9 @@ translation. Ppp. omits *yamaḥ kṛkāṭam*. The verse has only 26 syllables
 Prajapati and Parameshthin are the two horns, Indra is the head, Agni the forehead, Yama the joint of the neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिश्च परमे॒ष्ठी च॒ शृङ्गे॒ इन्द्रः॒ शिरो॑ अ॒ग्निर्ल॒लाटं॑ य॒मः कृका॑टम् ॥
+प्रजा᳓पतिश् च परमेष्ठी᳓ च शृ᳓ङ्गे इ᳓न्द्रः शि᳓रो अग्नि᳓र् लला᳓टं यमः᳓ कृ᳓काटम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,13 +133,13 @@ Prajapati and Parameshthin are the two horns, Indra is the head, Agni the forehe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/02_somo_rAjA.md">
-<details open><summary><h3>०२ सोमो राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सोमो राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. King Soma his brain, the sky his upper jaw, the earth his lower jaw.
 
-##### Notes
+###### Notes
 Ppp. inserts, after *mastiṣkas, satyaṁ cakṣur ṛtaṁ śrotre prāṇāpānāu  
 nāmivate*, and reads *adharā* for *-rahanuḥ*, adding after it *agnir  
 āsyaṁ*. We are required to resolve *pṛthivī adh-*.
@@ -150,9 +150,9 @@ nāmivate*, and reads *adharā* for *-rahanuḥ*, adding after it *agnir
 King Soma is the brain, Sky is the upper jaw, Earth is the lower jaw.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॒ राजा॑ म॒स्तिष्को॒ द्यौरु॑त्तरह॒नुः पृ॑थि॒व्य᳡धरह॒नुः ॥
+सो᳓मो रा᳓जा मस्ति᳓ष्को द्यौ᳓र् उत्तरहनुः᳓ पृथिव्य् अ᳙धरहनुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -209,15 +209,15 @@ King Soma is the brain, Sky is the upper jaw, Earth is the lower jaw.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/03_vidyujjihvA_maruto.md">
-<details open><summary><h3>०३ विद्युज्जिह्वा मरुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ विद्युज्जिह्वा मरुतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Lightning his tongue, the Maruts his teeth, the Revatīs his neck, the  
 Kṛittikās his shoulders (*skandhā́s*), the hot drink (*gharmá*) his  
 withers (*váha*).
 
-##### Notes
+###### Notes
 *Váha* is properly the "carrying" part, that on which the yoke rests.  
 The Revatīs and Kṛttikās, two asterisms, in Pisces and Taurus  
 respectively; their connection with the parts to which they are assigned  
@@ -234,9 +234,9 @@ has but 23 syllables (unless we analyze *jihu-ā́*).
 Lightning is the tongue, the Maruts are the teeth, Revati is the neck, the Krittikas are the shoulders, the Gharma s the shoulder-bar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्युज्जि॒ह्वा म॒रुतो॒ दन्ता॑ रे॒वती॑र्ग्री॒वाः कृत्ति॑का स्क॒न्धा घ॒र्मो वहः॑ ॥
+विद्यु᳓ज् जिह्वा᳓ मरु᳓तो द᳓न्ता रेव᳓तिर् ग्रीवाः᳓ कृ᳓त्तिका स्कन्धा᳓ घर्मो᳓ व᳓हः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -296,14 +296,14 @@ Lightning is the tongue, the Maruts are the teeth, Revati is the neck, the Kritt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/04_vishvaM_vAyuH.md">
-<details open><summary><h3>०४ विश्वं वायुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ विश्वं वायुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Vāyu his all (*víśvam*), the heavenly world his *kṛṣṇadrá*, the  
 whirlwind (? *niveṣyà*) his separator (? *vidháraṇī*).
 
-##### Notes
+###### Notes
 The words here in part (and in the last clause the distinction of  
 subject and predicate) are wholly obscure. The *pada*-text divides  
 *kṛṣṇa॰drám* ('black-runner'?). Many of the mss. (E.O.D.R.T.K.) accent  
@@ -317,9 +317,9 @@ except *vahaḥ* at the end.
 His universe is Vayu, Svarga is his world, Krishpadram is the tendons and Vertebrae.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वं॑ वा॒युः स्व॒र्गो लो॒कः कृ॑ष्ण॒द्रं वि॒धर॑णी निवे॒ष्यः ॥
+वि᳓श्वं वायुः᳓ स्वर्गो᳓ लोकः᳓ कृष्णद्रं᳓ विध᳓रणी निवेष्यः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -376,14 +376,14 @@ His universe is Vayu, Svarga is his world, Krishpadram is the tendons and Verteb
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/05_shyenaH_kroDontarixam.md">
-<details open><summary><h3>०५ श्येनः क्रोडोन्तरिक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ श्येनः क्रोडोन्तरिक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The falcon his breast (*kroḍá*), the atmosphere his belly (?  
 *pājasyà*), Brihaspati his hump, the *bṛhatī́s* his vertebrae.
 
-##### Notes
+###### Notes
 The sense of *bṛhatī* here is doubtful. Ppp. reads *pājasyaṁ* and  
 inserts our vs. 7 after it ⌊continuing with *bṛhasp*-⌋. The required  
 number of 24 syllables is made out by reading *kroḍó ant-* and  
@@ -395,9 +395,9 @@ number of 24 syllables is made out by reading *kroḍó ant-* and
 The Syena ceremony is the breast, Air is the region of the belly,. Brihaspati is the hump, Brihati the breast-bone and cartilages of the ribs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नः क्रो॒डो॒३॒॑न्तरि॑क्षं पाज॒स्यं१॒॑ बृह॒स्पतिः॑ क॒कुद्बृ॑ह॒तीः कीक॑साः ॥
+श्येनः᳓ क्रोतो᳓ ऽन्त᳓रिक्षं पाजस्य᳙१ं बृ᳓हस्प᳓तिः ककु᳓द् बृहतीः᳓ की᳓कसाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -455,14 +455,14 @@ The Syena ceremony is the breast, Air is the region of the belly,. Brihaspati is
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/06_devAnAM_patnIH.md">
-<details open><summary><h3>०६ देवानां पत्नीः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ देवानां पत्नीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The spouses of the gods his side-bones (*pṛṣṭí*), the attendants  
 (*upasád*) his ribs (*párśu*).
 
-##### Notes
+###### Notes
 The distinction between *pṛṣṭí* and *párśu* is not clear.
 </details>
 
@@ -471,9 +471,9 @@ The distinction between *pṛṣṭí* and *párśu* is not clear.
 The consorts of the Gods are the ribs, the attendants are ribs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॒ पत्नीः॑ पृ॒ष्टय॑ उप॒सदः॒ पर्श॑वः ॥
+देवा᳓नां प᳓त्नीः पृष्ट᳓य उपस᳓दः प᳓र्शवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -528,14 +528,14 @@ The consorts of the Gods are the ribs, the attendants are ribs.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/07_mitrashcha_varuNashchAMsau.md">
-<details open><summary><h3>०७ मित्रश्च वरुणश्चांसौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ मित्रश्च वरुणश्चांसौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Both Mitra and Varuṇa his (two) shoulders (*áṅsa*), both Tvashṭar and  
 Aryaman his (two) shanks (*doṣán*), the great god his fore-legs.
 
-##### Notes
+###### Notes
 By Ppp. the verse is inserted in our vs. 5, as there noted. The verse  
 has 23 syllables, but is not 'ant-waisted,' as it divides 8 + 9 + 6.
 </details>
@@ -545,9 +545,9 @@ has 23 syllables, but is not 'ant-waisted,' as it divides 8 + 9 + 6.
 Mitra and Varuna are the shoulder-blades. Tvashtar and Arya- man the fore-arms, Mahadeva is the arms.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रश्च॒ वरु॑ण॒श्चांसौ॒ त्वष्टा॑ चार्य॒मा च॑ दो॒षणी॑ महादे॒वो बा॒हू ॥
+मित्र᳓श् च व᳓रुणश् चां᳓सौ त्व᳓ष्टा चार्यमा᳓ च दोष᳓णी महादेवो᳓ बाहू᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -609,14 +609,14 @@ Mitra and Varuna are the shoulder-blades. Tvashtar and Arya- man the fore-arms, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/08_indrANI_bhasadvAyuH.md">
-<details open><summary><h3>०८ इन्द्राणी भसद्वायुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इन्द्राणी भसद्वायुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Indrāṇī his buttock, Vāyu his tail (*púcha*), the purifying \[soma\]  
 his whisk (*vā́lās*).
 
-##### Notes
+###### Notes
 Some of the mss. (Bp.²s.m.E.I.O.D.R.T.Kp.) read *bā́lāḥ*, which is  
 preferable, since all the other passages have it. Ppp. omits, making our  
 vs. 9 follow our 6.
@@ -627,9 +627,9 @@ vs. 9 follow our 6.
 Indrani is the hinder parts, Vayu the tail, Pavamana the hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रा॒णी भ॒सद्वा॒युः पुच्छं॒ पव॑मानो॒ बालाः॑ ॥
+इन्द्राणी᳓ भस᳓द् वायुः᳓ पु᳓छं प᳓वमानो बा᳓लाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -685,14 +685,14 @@ Indrani is the hinder parts, Vayu the tail, Pavamana the hair.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/09_brahma_cha.md">
-<details open><summary><h3>०९ ब्रह्म च ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ब्रह्म च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Both the Brahman-caste (*bráhman*) and the Kshatriya-caste (*kṣatrá*)  
 his (two) hips, force his (two) thighs.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -700,9 +700,9 @@ his (two) hips, force his (two) thighs.
 Priestly rank and princely power are the hips, and strength is. the thigh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ च क्ष॒त्रं च॒ श्रोणी॒ बल॑मू॒रू ॥
+ब्र᳓ह्म च क्षत्रं᳓ च श्रो᳓णी ब᳓लम् ऊरू᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -759,15 +759,15 @@ Priestly rank and princely power are the hips, and strength is. the thigh.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/10_dhAtA_cha.md">
-<details open><summary><h3>१० धाता च ...{Loading}...</h3></summary>
+<details open><summary><h6>१० धाता च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Both Dhātar and Savitar his (two) knee-joints (*aṣṭhīvánt*), the  
 Gandharvas his calves (*ján̄ghā*), the Apsarases his dew-claws  
 (*kúṣṭhikā*), Aditi his hoofs.
 
-##### Notes
+###### Notes
 Ppp. combines *gandharvā ’ps-*. The so-called *purauṣṇih* divides 10 +  
 12 + 5 = 27 syllables.
 </details>
@@ -777,9 +777,9 @@ Ppp. combines *gandharvā ’ps-*. The so-called *purauṣṇih* divides 10 +
 Dhatar and Savitar are the two knee-bones, the Gandharvas are the legs the Apsarases are bits of the feet, Aditi is the hooves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता च॑ सवि॒ता चा॑ष्ठी॒वन्तौ॒ जङ्घा॑ गन्ध॒र्वा अ॑प्स॒रसः॒ कुष्ठि॑का॒ अदि॑तिः श॒फा ॥
+धाता᳓ च सविता᳓ चाष्ठीव᳓न्तौ ज᳓ङ्घा गन्धर्वा᳓ अप्सर᳓सः कु᳓ष्ठिका अ᳓दितिः शफाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -840,14 +840,14 @@ Dhatar and Savitar are the two knee-bones, the Gandharvas are the legs the Apsar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/11_cheto_hRdayam.md">
-<details open><summary><h3>११ चेतो हृदयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ चेतो हृदयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Thought (*cétas*) his heart, wisdom his liver, ceremony (*vratá*)  
 his *purītát*.
 
-##### Notes
+###### Notes
 The *pada*-text divides *puri॰tát*, but one can only wonder why. After  
 *medhā*, Ppp. inserts *harimā cittam*.
 </details>
@@ -857,9 +857,9 @@ The *pada*-text divides *puri॰tát*, but one can only wonder why. After
 Thought is the heart, intelligence is the liver, law the pericar- dium.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चेतो॒ हृद॑यं॒ यकृ॑न्मे॒धा व्र॒तं पु॑री॒तत् ॥
+चे᳓तो हृ᳓दयं य᳓कृन् मेधा᳓ व्रतं᳓ पुरीत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -915,14 +915,14 @@ Thought is the heart, intelligence is the liver, law the pericar- dium.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/12_xutkuxirirA_vaniShThuH.md">
-<details open><summary><h3>१२ क्षुत्कुक्षिरिरा वनिष्ठुः ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ क्षुत्कुक्षिरिरा वनिष्ठुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Hunger his paunch, cheer (*írā*) his rectum (? *vaniṣṭhú*), the  
 mountains his *plāśís*.
 
-##### Notes
+###### Notes
 Ppp. reads at the end *prāśa*, for *plāśayaḥ*, and adds next vss. 16,  
 17.
 </details>
@@ -932,9 +932,9 @@ Ppp. reads at the end *prāśa*, for *plāśayaḥ*, and adds next vss. 16,
 Hunger is the belly, refreshing drink is the rectum, mountains. are the inward parts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षुत्कु॒क्षिरिरा॑ वनि॒ष्ठुः पर्व॑ताः प्ला॒शयः॑ ॥
+क्षु᳓त् कुक्षि᳓र् इ᳓रा वनिष्ठुः᳓ प᳓र्वताः प्लाश᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -990,13 +990,13 @@ Hunger is the belly, refreshing drink is the rectum, mountains. are the inward p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/13_krodho_vRkkau.md">
-<details open><summary><h3>१३ क्रोधो वृक्कौ ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ क्रोधो वृक्कौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Anger his kidneys, fury his testicles, progeny his virile member.
 
-##### Notes
+###### Notes
 The verse follows our vs. 17 in Ppp.
 </details>
 
@@ -1005,9 +1005,9 @@ The verse follows our vs. 17 in Ppp.
 Wrath is the kidneys, anger the testes, offspring the generative organ.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रोधो॑ वृ॒क्कौ म॒न्युरा॒ण्डौ प्र॒जा शेपः॑ ॥
+क्रो᳓धो वृक्कौ᳓ मन्यु᳓र् आण्डौ᳓ प्रजा᳓ शे᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1063,14 +1063,14 @@ Wrath is the kidneys, anger the testes, offspring the generative organ.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/14_nadI_sUtrI.md">
-<details open><summary><h3>१४ नदी सूत्री ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ नदी सूत्री ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. The stream (*nadī́*) his birth-giver (? *sūtrī́*), the lords of rain  
 his teats, thunder his udder.
 
-##### Notes
+###### Notes
 Ppp. prefixes *samudro vastir*, and puts *varṣasya patayas stanās* after  
 *ūdhas*, then adding 15 without interpunction.
 </details>
@@ -1080,9 +1080,9 @@ Ppp. prefixes *samudro vastir*, and puts *varṣasya patayas stanās* after
 The river is the womb, the Lords of the Rain are the breasts,. the thunder is the udder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒दी सू॒त्री व॒र्षस्य॒ पत॑य॒ स्तना॑ स्तनयि॒त्नुरूधः॑ ॥
+नदी᳓ सूत्री᳓ वर्ष᳓स्य प᳓तय स्त᳓ना स्तनयित्नु᳓र् ऊ᳓धः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1139,14 +1139,14 @@ The river is the womb, the Lords of the Rain are the breasts,. the thunder is th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/15_vishvavyachAshcharmauShadhayo_lomAni.md">
-<details open><summary><h3>१५ विश्वव्यचाश्चर्मौषधयो लोमानि ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ विश्वव्यचाश्चर्मौषधयो लोमानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The all-expansive his hide, the herbs his hairs, the asterisms his  
 form.
 
-##### Notes
+###### Notes
 Ppp. reads *carma oṣadhayo romāṇi*, and follows with our vs. 18.
 </details>
 
@@ -1155,9 +1155,9 @@ Ppp. reads *carma oṣadhayo romāṇi*, and follows with our vs. 18.
 The All-embracing (Aditi) is the hide, the herbs are her hair,. and the Lunar Mansions her form.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वव्य॑चा॒श्चर्मौष॑धयो॒ लोमा॑नि॒ नक्ष॑त्राणि रू॒पम् ॥
+विश्व᳓व्यचास् च᳓र्मौ᳓षधयो लो᳓मानि न᳓क्षत्राणि रूप᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1213,14 +1213,14 @@ The All-embracing (Aditi) is the hide, the herbs are her hair,. and the Lunar Ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/16_devajanA_gudA.md">
-<details open><summary><h3>१६ देवजना गुदा ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ देवजना गुदा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The god-folks his intestines, human beings his entrails, eaters (?  
 *atrá*) his belly (*udára*).
 
-##### Notes
+###### Notes
 Ppp. reads *manuṣyā ”ntrāṇy ātrā ud-*, putting the verse after our 12.  
 In order to make out 18 syllables, we have to resolve *-ṣí-a āntrā́ṇi  
 at-*.
@@ -1231,9 +1231,9 @@ at-*.
 The hosts of Gods are her entrails, man are her bowels, and demons her abdomen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वज॒ना गुदा॑ मनु॒ष्या᳡ आ॒न्त्राण्य॒त्रा उ॒दर॑म् ॥
+देवजना᳓ गु᳓दा मनुष्या᳙ आन्त्रा᳓ण्य् अत्रा᳓ उद᳓रम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1289,13 +1289,13 @@ The hosts of Gods are her entrails, man are her bowels, and demons her abdomen.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/17_raxAMsi_lohitamitarajanA.md">
-<details open><summary><h3>१७ रक्षांसि लोहितमितरजना ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ रक्षांसि लोहितमितरजना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The demons his blood, the other-folks the contents of his bowels.
 
-##### Notes
+###### Notes
 Ppp. inverts the order of the two clauses, and reads *ūvadhyam*.
 </details>
 
@@ -1304,9 +1304,9 @@ Ppp. inverts the order of the two clauses, and reads *ūvadhyam*.
 Rakshasas are the blood, the Other Folk are the contents of the Stomach.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रक्षां॑सि॒ लोहि॑तमितरज॒ना ऊब॑ध्यम् ॥
+र᳓क्षांसि लो᳓हितम् इतरजना᳓ ऊ᳓बध्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1360,13 +1360,13 @@ Rakshasas are the blood, the Other Folk are the contents of the Stomach.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/18_abhraM_pIbo.md">
-<details open><summary><h3>१८ अभ्रं पीबो ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ अभ्रं पीबो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. The cloud his fat, the conclusion (? *nidhána*) his marrow.
 
-##### Notes
+###### Notes
 In Ppp. this verse follows our 15, and there is added *bhūtyāṣ prajāyāṣ  
 paśūnāṁ bhavati ya evaṁ veda*.
 </details>
@@ -1376,9 +1376,9 @@ paśūnāṁ bhavati ya evaṁ veda*.
 The rain-cloud is her fat, her resting-place her marrow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्रं पीबो॑ म॒ज्जा नि॒धन॑म् ॥
+अभ्रं᳓ पी᳓बो मज्जा᳓ निध᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1432,13 +1432,13 @@ The rain-cloud is her fat, her resting-place her marrow.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/19_agnirAsIna_utthito-shvinA.md">
-<details open><summary><h3>१९ अग्निरासीन उत्थितोऽश्विना ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ अग्निरासीन उत्थितोऽश्विना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. \[He is\] Agni when sitting, the two Aśvins when arisen;
 
-##### Notes
+###### Notes
 This verse is wanting in Ppp. The metrical definition requires  
 restoration of the *a* of *aśvínā*.
 </details>
@@ -1448,9 +1448,9 @@ restoration of the *a* of *aśvínā*.
 Sitting he is Agni, when he hath stood up he is the Asvins.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निरासी॑न॒ उत्थि॑तो॒ऽश्विना॑ ॥
+अग्नि᳓र् आ᳓सीन उ᳓त्थितो ऽश्वि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1504,13 +1504,13 @@ Sitting he is Agni, when he hath stood up he is the Asvins.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/20_indraH_prA~NtiShThandaxiNA.md">
-<details open><summary><h3>२० इन्द्रः प्राङ्तिष्ठन्दक्षिणा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० इन्द्रः प्राङ्तिष्ठन्दक्षिणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Indra when standing eastward, Yama when standing southward;
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1518,9 +1518,9 @@ Sitting he is Agni, when he hath stood up he is the Asvins.
 Standing east-wards he is Indra, standing southwards, Yama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ प्राङ्तिष्ठ॑न्दक्षि॒णा तिष्ठ॑न्य॒मः ॥
+इ᳓न्द्रः प्रा᳓ङ् ति᳓ष्ठन् दक्षिणा᳓ ति᳓ष्ठन् यमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1576,13 +1576,13 @@ Standing east-wards he is Indra, standing southwards, Yama.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/21_pratya~NtiShThandhAtoda~NtiShThantsavitA.md">
-<details open><summary><h3>२१ प्रत्यङ्तिष्ठन्धातोदङ्तिष्ठन्त्सविता ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ प्रत्यङ्तिष्ठन्धातोदङ्तिष्ठन्त्सविता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Dhātar when standing westward, Savitar when standing northward;
 
-##### Notes
+###### Notes
 The metrical definition requires the resolution *dhātā́ údan̄*. Read  
 *savitā́* (an accent-sign slipped out of place).
 </details>
@@ -1592,9 +1592,9 @@ The metrical definition requires the resolution *dhātā́ údan̄*. Read
 Standing westwards he is Dhatar, standing northwards Savitar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यङ्तिष्ठ॑न्धा॒तोद॒ङ्तिष्ठ॑न्त्सवि॒ता ॥
+प्रत्य᳓ङ् ति᳓ष्ठन् धातो᳓दङ् ति᳓ष्ठन्त् सविता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1650,13 +1650,13 @@ Standing westwards he is Dhatar, standing northwards Savitar.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/22_tRNAni_prAptaH.md">
-<details open><summary><h3>२२ तृणानि प्राप्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ तृणानि प्राप्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. King Soma when having obtained grass;
 
-##### Notes
+###### Notes
 The *pada*-mss. have the false accent *pra॰ā́ptaḥ* (for *prá॰āptaḥ*).  
 ⌊Ppp. reads *tṛṇān prāptas soma rājā*.⌋
 </details>
@@ -1666,9 +1666,9 @@ The *pada*-mss. have the false accent *pra॰ā́ptaḥ* (for *prá॰āptaḥ*)
 When he hath got his grass he is King Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृणा॑नि॒ प्राप्तः॒ सोमो॒ राजा॑ ॥
+तृ᳓णामि प्रा᳓प्तः सो᳓मो रा᳓जा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1722,13 +1722,13 @@ When he hath got his grass he is King Soma.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/23_mitra_IxamANa.md">
-<details open><summary><h3>२३ मित्र ईक्षमाण ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ मित्र ईक्षमाण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Mitra when looking, delight (*ānandá*) when turned this way;
 
-##### Notes
+###### Notes
 Ppp. unites this verse with the preceding, and inverts the order of the  
 two clauses of this verse, reading *rājā ”nṛtā ”nandaḥ īkṣamāṇo  
 mitrāvaruṇo*.
@@ -1739,9 +1739,9 @@ mitrāvaruṇo*.
 He is Mitra when he looks about him, and when he hath turned round he is joy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्र ईक्ष॑माण॒ आवृ॑त्त आन॒न्दः ॥
+मित्र᳓ ई᳓क्षमाण आ᳓वृत्त आनन्दः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1795,14 +1795,14 @@ He is Mitra when he looks about him, and when he hath turned round he is joy.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/24_yujyamAno_vaishvadevo.md">
-<details open><summary><h3>२४ युज्यमानो वैश्वदेवो ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ युज्यमानो वैश्वदेवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Belonging to all the gods when being yoked, Prajāpati when yoked,  
 everything (*sárvam*) when released.
 
-##### Notes
+###### Notes
 Ppp. reads *vāiśvānaras* instead of *vāiśvadevas*.
 </details>
 
@@ -1811,9 +1811,9 @@ Ppp. reads *vāiśvānaras* instead of *vāiśvadevas*.
 When he is yoking he belongs to the All-Gods, when yoked he is Prajapati, when unyoked he is All.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒ज्यमा॑नो वैश्वदे॒वो यु॒क्तः प्र॒जाप॑ति॒र्विमु॑क्तः॒ सर्व॑म् ॥
+युज्य᳓मानो वैश्वदेवो᳓ युक्तः᳓ प्रजा᳓पतिर् वि᳓मुक्तः स᳓र्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1869,13 +1869,13 @@ When he is yoking he belongs to the All-Gods, when yoked he is Prajapati, when u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/25_etadvai_vishvarUpam.md">
-<details open><summary><h3>२५ एतद्वै विश्वरूपम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ एतद्वै विश्वरूपम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. That verily is all-formed, of every form, of kine-form.
 
-##### Notes
+###### Notes
 Ppp. reads *vorūpam* for *viśvárūpam;* ⌊it seems to omit *sarvarūpaṁ  
 gorūpam*.⌋
 </details>
@@ -1885,9 +1885,9 @@ gorūpam*.⌋
 This verily is omniform, wearing all forms, bovine-formed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वै वि॒श्वरू॑पं॒ सर्व॑रूपं गोरू॒पम् ॥
+एत᳓द् वै᳓ विश्व᳓रूपं स᳓र्वरूपं गोरूप᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1942,14 +1942,14 @@ This verily is omniform, wearing all forms, bovine-formed.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/007_gauH/26_upainaM_vishvarUpAH.md">
-<details open><summary><h3>२६ उपैनं विश्वरूपाः ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ उपैनं विश्वरूपाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Cattle all-formed, of every form come unto (*upa-sthā*) him who  
 knoweth thus.
 
-##### Notes
+###### Notes
 Ppp. reads *upāi ’naṁ rūpaṁṇvataṣ paśavaḥ* ⌊intending *rūpavantaṣ*⌋.  
   
 ⌊The quoted Anukr. says *ṣaḍviṅśo brāhmaṇo gavaḥ*. The *avasānarcas* are  
@@ -1961,9 +1961,9 @@ summed up as 26.⌋
 Upon him wait omniform beasts, wearing every shape, each one who hath this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपै॑नं वि॒श्वरू॑पाः॒ सर्व॑रूपाः प॒शव॑स्तिष्ठन्ति॒ य ए॒वं वेद॑ ॥
+उ᳓पैनं विश्व᳓रूपाः स᳓र्वरूपाः पश᳓वस् तिष्ठन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

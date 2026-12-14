@@ -46,14 +46,14 @@ A preliminary sacrificial formula
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/068_vedoktaM_karma/01_avyasashcha_vyachasashcha.md">
-<details open><summary><h3>०१ अव्यसश्च व्यचसश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अव्यसश्च व्यचसश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of non-expansion and of expansion do I untie the aperture with magic;  
 by those two having taken up the Veda, we then perform acts.
 
-##### Notes
+###### Notes
   
   
   
@@ -101,10 +101,10 @@ In Ppp., this hymn is immediately followed by our hymn 72.
 Both of broad and narrow I with magic power unclose the mouth. With these when we have raised the bunch of grass we pay the holy rites.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव्य॑सश्च॒ व्यच॑सश्च॒ बिलं॒ वि ष्या॑मि मा॒यया॑।  
-ताभ्या॑मु॒द्धृत्य॒ वेद॒मथ॒ कर्मा॑णि कृण्महे ॥
+अ᳓व्यसश् च व्य᳓चसश् च बि᳓लं वि᳓ ष्यामि माय᳓या ।  
+ता᳓भ्याम् उद्धृ᳓त्य वे᳓दम् अ᳓थ क᳓र्माणि कृण्महे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

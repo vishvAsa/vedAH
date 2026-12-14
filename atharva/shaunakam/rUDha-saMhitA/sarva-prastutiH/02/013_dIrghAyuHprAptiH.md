@@ -46,16 +46,16 @@ A youth's Investiture ceremony (godanam)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/01_AyurdA_agne.md">
-<details open><summary><h3>०१ आयुर्दा अग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आयुर्दा अग्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Giving life-time, O Agni, choosing old age; ghee-fronted,  
 ghee-backed, O Agni—having drunk the sweet pleasant (*cā́ru*) ghee of the  
 cow, do thou afterward defend (*rakṣ*) this \[boy\] as a father his  
 sons.
 
-##### Notes
+###### Notes
 The verse occurs also in various Yajur-Veda texts, as VS. (xxxv. 17),  
 TS. (i. 3. 14⁴ et al.), TB. (i. 2. 1¹¹), TA. (ii. 5. 1), MS. (iv. 12.4)  
 ⌊MP. ii. 2. 1⌋, and in several Sūtras, as AśS. (ii. 10. 4), śGS. (i.  
@@ -88,10 +88,10 @@ utter lack of sense of rhythm, that attention may well be called to it.⌋
 Strength-giver, winning lengthened life, O Agni, with face and back shining with molten butter, Drink thou the butter and fair milk and honey, and, as a sire his sons, keep this man safely.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑यु॒र्दा अ॑ग्ने ज॒रसं॑ वृणा॒नो घृ॒तप्र॑तीको घृ॒तपृ॑ष्ठो अग्ने।  
-घृ॒तं पी॒त्वा मधु॒ चारु॒ गव्यं॑ पि॒तेव॑ पु॒त्रान॒भि र॑क्षतादि॒मम् ॥
+आयुर्दा᳓ अग्ने जर᳓सं वृणानो᳓ घृत᳓प्रतीको घृत᳓पृष्ठो अग्ने ।  
+घृतं᳓ पीत्वा᳓ म᳓धु चा᳓रु ग᳓व्यं पिते᳓व पुत्रा᳓न् अभि᳓ रक्षताद् इम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -159,15 +159,15 @@ Strength-giver, winning lengthened life, O Agni, with face and back shining with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/02_pari_dhatta.md">
-<details open><summary><h3>०२ परि धत्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परि धत्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Envelop, put ye him for us with splendor; make ye him one to die of  
 old age; \[make\] long life; Brihaspati furnished (*pra-yam*) this  
 garment unto king Soma for enveloping \[himself\].
 
-##### Notes
+###### Notes
 The verse is repeated below, as xix. 24. 4. It is found also in HGS. (i.  
 4. 2) ⌊MP. ii. 2. 6⌋, and **a, b** in MB. (i. 1. 6). HGS. in **a** omits  
 *nas*, and reads *vāsasāi ’nam* for *varcase ’mam*, and in **b** it has  
@@ -185,10 +185,10 @@ wanting.
 For us surround him, cover him with splendour, give him long life, and death when age removes him. The garment hath Brihaspati presented to Soma, to the King, to w rap about him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ धत्त ध॒त्त नो॒ वर्च॑से॒मं ज॒रामृ॑त्युं कृणुत दी॒र्घमायुः॑।  
-बृह॒स्पतिः॒ प्राय॑छ॒द्वास॑ ए॒तत्सोमा॑य॒ राज्ञे॒ परि॑धात॒वा उ॑ ॥
+प᳓रि धत्त धत्त᳓ नो व᳓र्चसेम᳓म् जरा᳓मृत्युं कृणुत दीर्घ᳓म् आ᳓युः ।  
+बृ᳓हस्प᳓तिः प्रा᳓यछद् वा᳓स एत᳓त् सो᳓माय रा᳓ज्ञे प᳓रिधातवा᳓ उ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -224,7 +224,7 @@ For us surround him, cover him with splendour, give him long life, and death whe
 - सो᳓माय (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - रा᳓ज्ञे (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - प᳓रि-धातवै᳓ (अन्तश्च तवै युगपत् पा॰ ६.१.२००)
-- ऊं᳓
+- ऊं
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -293,16 +293,16 @@ For us surround him, cover him with splendour, give him long life, and death whe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/03_parIdaM_vAso.md">
-<details open><summary><h3>०३ परीदं वासो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ परीदं वासो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou hast put about thee this garment in order to well-being; thou  
 hast become protector of the people (?) against imprecation; both do  
 thou live a hundred numerous autumns, and do thou gather about thee  
 abundance of wealth.
 
-##### Notes
+###### Notes
 The translation implies emendation of *gṛṣṭīnā́m* in **b** to *kṛṣṭīnā́m*,  
 as given by Ppp. and by PGS. (i. 4. 12) and HGS. (i. 4. 2) in a  
 corresponding expression to xix. 24.5 below. ⌊MP., ii. 2. 8, reads  
@@ -327,10 +327,10 @@ With **c, d** cf. PGS. ii. 6. 20.⌋ The first pāda is properly *jagatī*
 Thou for our w eal hast clothed thee in the mantle: thou hast become our heifers' guard from witchcraft. Live thou a hundred full and plenteous autumns, and wrap thee in prosperity of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒दं वासो॑ अधिथाः स्व॒स्तयेऽभू॑र्गृष्टी॒नाम॑भिशस्ति॒पा उ॑।  
-श॒तं च॒ जीव॑ श॒रदः॑ पुरू॒ची रा॒यश्च॒ पोष॑मुप॒संव्य॑यस्व ॥
+प᳓रीदं᳓ वा᳓सो अधिथाः स्वस्त᳓ये᳓ ऽभूर् गृष्टीना᳓म् अभिशस्तिपा᳓ उ ।  
+शतं᳓ च जी᳓व शर᳓दः पुरूची᳓ राय᳓श् च पो᳓षम् उपसं᳓व्ययस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -348,7 +348,7 @@ Thou for our w eal hast clothed thee in the mantle: thou hast become our heifers
 - अ᳓भूः
 - गृष्टीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - अभिशस्ति-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
-- ऊं᳓
+- ऊं
 - शत᳓म्
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - जी᳓व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -399,14 +399,14 @@ Thou for our w eal hast clothed thee in the mantle: thou hast become our heifers
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/04_ehyashmAnamA_tiShThAshmA.md">
-<details open><summary><h3>०४ एह्यश्मानमा तिष्ठाश्मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ एह्यश्मानमा तिष्ठाश्मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Come, stand on the stone; let thy body become a stone; let all the  
 gods make thy life-time a hundred autumns.
 
-##### Notes
+###### Notes
 The second pāda is nearly identical with RV. vi. 75. 12 **b**; with **a,  
 b** compare also AGS. i. 7. 7 and MB. i. 2. 1, similar lines used in the  
 nuptial ceremonies. ⌊With **a, c, d** compare MGS. i. 22. 12 and p.  
@@ -421,10 +421,10 @@ little from the AGS. verse. The Anukr. apparently expects us to resolve
 Come hither, stand upon the stone: thy body shall become a stone. The Universal Gods shall make thy life a hundred autumns long.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एह्यश्मा॑न॒मा ति॒ष्ठाश्मा॑ भवतु ते त॒नूः।  
-कृ॒ण्वन्तु॒ विश्वे॑ दे॒वा आयु॑ष्टे श॒रदः॑ श॒तम् ॥
+ए᳓ह्य् अ᳓श्मानम् आ᳓ तिष्ठा᳓श्मा भवतु ते तनूः᳓ ।  
+कृण्व᳓न्तु वि᳓श्वे देवा᳓ आ᳓युष्टे शर᳓दः शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -491,15 +491,15 @@ Come hither, stand upon the stone: thy body shall become a stone. The Universal 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/013_dIrghAyuHprAptiH/05_yasya_te.md">
-<details open><summary><h3>०५ यस्य ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्य ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thee here, of whom we take the garment to be first worn, let all the  
 gods favor; thee here, growing with good growth, let many brothers be  
 born after, ⌊\[after thee,\]⌋ as one well born.
 
-##### Notes
+###### Notes
 This verse makes it pretty evident that in vs. 3 also the garment is the  
 first that is put on the child after birth. But the comm., ignoring the  
 gerundive *-vāsyam*, thinks it a "formerly worn" garment that is "taken  
@@ -518,10 +518,10 @@ dimensions; it has no *jagatī* quality whatever.
 So may the Universal Gods protect thee, whom we divest of raiment worn aforetime. So after thee, well-formed and growing stronger, be born a multitude of thriving brothers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ ते॒ वासः॑ प्रथमवा॒स्यं॑१॒ हरा॑म॒स्तं त्वा॒ विश्वे॑ऽवन्तु दे॒वाः।  
-तं त्वा॒ भ्रात॑रः सु॒वृधा॒ वर्ध॑मान॒मनु॑ जायन्तां ब॒हवः॒ सुजा॑तम् ॥
+य᳓स्य ते वा᳓सः प्रथमवास्य᳙१ं ह᳓रामस् तं᳓ त्वा वि᳓श्वे ऽवन्तु देवाः᳓ ।  
+तं᳓ त्वा भ्रा᳓तरः सुवृ᳓धा व᳓र्धमानम् अ᳓नु जायन्तां बह᳓वः सु᳓जातम् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

@@ -41,16 +41,16 @@ Translated: Ludwig, p. 432; Griffith, i. 319.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/01_ya_imAm.md">
-<details open><summary><h3>०१ य इमाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ य इमाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The god that bound on this girdle, that fastened \[it\] together  
 (*sam-nah*), and that joined (*yuj*) \[it\] for us, the god by whose  
 instruction we move—may he seek the further shore, and may he release  
 us.
 
-##### Notes
+###### Notes
 Ppp. has in **c** the singular *carāmi*. 'Further shore' is a familiar  
 expression for the end of a difficult or dangerous act or process  
 (*prāripsitasya karmaṇaḥ samāptim,* comm.). *Tásya* at beginning of c  
@@ -63,10 +63,10 @@ the contraction *ye ’mām*.⌋
 By the direction of that God we journey, he will seek means to save and he will free us; The God who hath engirt us with this Girdle, he who hath fast- ened it, and made us ready.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॒मां दे॒वो मेख॑लामाब॒बन्ध॒ यः सं॑न॒नाह॒ य उ॑ नो यु॒योज॑।  
-यस्य॑ दे॒वस्य॑ प्र॒शिषा॒ चरा॑मः॒ स पा॒रमि॑च्छा॒त्स उ॑ नो॒ वि मु॑ञ्चात् ॥
+य᳓ इमां᳓ देवो᳓ मे᳓खलाम् आबब᳓न्ध यः᳓ संनना᳓ह य᳓ उ नो युयो᳓ज ।  
+य᳓स्य देव᳓स्य प्रशि᳓षा च᳓रामः स᳓ पार᳓म् इछात् स᳓ उ नो वि᳓ मुञ्चात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -92,7 +92,7 @@ By the direction of that God we journey, he will seek means to save and he will 
 - यः᳓
 - सम्-नना᳓ह (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 - यः᳓
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - युयो᳓ज
 - य᳓स्य
@@ -103,7 +103,7 @@ By the direction of that God we journey, he will seek means to save and he will 
 - पार᳓म्
 - इच्छात्
 - सः᳓
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मुञ्चात्
@@ -178,15 +178,15 @@ By the direction of that God we journey, he will seek means to save and he will 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/02_AhutAsyabhihuta_RShINAmasyAyudham.md">
-<details open><summary><h3>०२ आहुतास्यभिहुत ऋषीणामस्यायुधम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आहुतास्यभिहुत ऋषीणामस्यायुधम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Offered to art thou, offered unto; thou art the weapon of the seers  
 (*ṛṣi*); partaking (*pra-aś*) first of the vow (*vratá*), be thou a  
 hero-slayer, O girdle.
 
-##### Notes
+###### Notes
 For the first pāda Ppp. has only the single word *āhuta* (perhaps by  
 accidental omission); in **d** it reads *avīraghnī*. The comm. explains  
 *vrata* as either 'vow' or, by the usual secondary application, 'milk  
@@ -199,10 +199,10 @@ etc' (*kṣīrādikam*); to *abhihutā* in **a** it prefixes an explanatory
 Thou, weapon of the Rishis, art adored and served with sacrifice. First tasting of the votive milk, Zone, be a hero-slayer thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहु॑तास्य॒भिहु॑त॒ ऋषी॑णाम॒स्यायु॑धम्।  
-पूर्वा॑ व्र॒तस्य॑ प्राश्न॒ती वी॑र॒घ्नी भ॑व मेखले ॥
+आ᳓हुतास्य् अभि᳓हुत ऋ᳓षीणाम् अस्य् आ᳓युधम् ।  
+पू᳓र्वा व्रत᳓स्य प्राश्नती᳓ वीरघ्नी᳓ भव मेखले ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -265,15 +265,15 @@ Thou, weapon of the Rishis, art adored and served with sacrifice. First tasting 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/03_mRtyorahaM_brahmachArI.md">
-<details open><summary><h3>०३ मृत्योरहं ब्रह्मचारी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मृत्योरहं ब्रह्मचारी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Since I am death's student (*brahmacārín*), soliciting from existence  
 (? *bhūtá*) a man (*púruṣa*) for Yama, him do I, by incantation  
 (*bráhman*), by fervor, by toil, tie with this girdle.
 
-##### Notes
+###### Notes
 It is the duty of a Vedic student to beg provision for his teacher. Ppp.  
 begins **b** with *bhūtāu niryācan*. The comm. reads *niryācam*,  
 explaining it as first person sing. (= *yāce*)! The result he takes to  
@@ -286,10 +286,10 @@ Pāda **c** has a redundant syllable.
 As I am now Death's Brahmachari claiming out of the living world a man for Yama, So with Austerity and Prayer and Fervour I bind this Girdle round the man before me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्योर॒हं ब्र॑ह्मचा॒री यदस्मि॑ नि॒र्याच॑न्भू॒तात्पुरु॑षं य॒माय॑।  
-तम॒हं ब्रह्म॑णा॒ तप॑सा॒ श्रमे॑णा॒नयै॑नं॒ मेख॑लया सिनामि ॥
+मृत्यो᳓र् अहं᳓ ब्रह्मचारी᳓ य᳓द् अ᳓स्मि निर्या᳓चन् भूता᳓त् पु᳓रुषं यमा᳓य ।  
+त᳓म् अहं᳓ ब्र᳓ह्मणा त᳓पसा श्र᳓मेणान᳓यैनं मे᳓खलया सिनामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -390,15 +390,15 @@ As I am now Death's Brahmachari claiming out of the living world a man for Yama,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/04_shraddhAyA_duhitA.md">
-<details open><summary><h3>०४ श्रद्धाया दुहिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ श्रद्धाया दुहिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Daughter of faith, born out of fervor, sister of the being-making  
 seers was she; do thou, O girdle, assign to us thought (*matí*), wisdom;  
 also assign to us fervor and Indra's power.
 
-##### Notes
+###### Notes
 All the mss. (and both editions) accent *babhū́va* at end of **b**, as if  
 a relative were expressed or implied in the line somewhere. The verse is  
 really mixed *triṣṭubh* and *jagatī*; ⌊**a** is *jagatī* only by count;  
@@ -411,10 +411,10 @@ really mixed *triṣṭubh* and *jagatī*; ⌊**a** is *jagatī* only by count;
 She hath become, Faith's daughter, sprung from Fervour, the sister of the world-creating Rishis; As such, O Girdle, give us thought and wisdom, give us religious zeal and mental vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्र॒द्धाया॑ दुहि॒ता तप॒सोऽधि॑ जा॒ता स्वसा॒ ऋषी॑णां भूत॒कृतां॑ ब॒भूव॑।  
-सा नो॑ मेखले म॒तिमा धे॑हि मे॒धामथो॑ नो धेहि॒ तप॑ इन्द्रि॒यं च॑ ॥
+श्रद्धा᳓या दुहिता᳓ त᳓पसो᳓ ऽधि जाता᳓ स्व᳓सा ऋ᳓षीणां भूतकृ᳓तां बभू᳓व ।  
+सा᳓ नो मेखले मति᳓म् आ᳓ धेहि मेधा᳓म् अ᳓थो नो धेहि त᳓प इन्द्रियं᳓ च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -523,14 +523,14 @@ She hath become, Faith's daughter, sprung from Fervour, the sister of the world-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/133_mekhalAbandhanam/05_yAM_tvA.md">
-<details open><summary><h3>०५ यां त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यां त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thou whom the ancient being-making seers bound about, do thou embrace  
 me, in order to length of life, O girdle.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -538,10 +538,10 @@ me, in order to length of life, O girdle.
 Thou whom primeval Rishis girt about them, they who made the world, As such do thou encircle me, O Girdle, for long days of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां त्वा॒ पूर्वे॑ भूत॒कृत॒ ऋष॑यः परिबेधि॒रे।  
-सा त्वं परि॑ ष्वजस्व॒ मां दी॑र्घायु॒त्वाय॑ मेखले ॥
+यां᳓ त्वा पू᳓र्वे भूतकृ᳓त ऋ᳓षयः परिबेधिरे᳓ ।  
+सा᳓ त्वं᳓ प᳓रि ष्वजस्व मां᳓ दीर्घायुत्वा᳓य मेखले ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

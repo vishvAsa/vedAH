@@ -46,15 +46,15 @@ A charm to cure dangerous disease
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/01_dashavRxa_munchemam.md">
-<details open><summary><h3>०१ दशवृक्ष मुञ्चेमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दशवृक्ष मुञ्चेमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O thou of ten trees, release this man from the demon, from the  
 seizure (*grā́hi*) that hath seized him in the joints; then, O forest  
 tree, conduct him up to the world of the living.
 
-##### Notes
+###### Notes
 The first half-verse is quite different in Ppp.: *daśavṛkṣo saṁ ce ’mam  
 ahiṅsro grāhyāś ca.* The comm. takes *parvan* in **b** as either the  
 joints of the body or those of the month, new and full moon. The Anukr.  
@@ -68,10 +68,10 @@ regular *pan̄kti*, with the easy resolution *muñca imam* in **a**.
 Free this man, Dasavriksha! from the demon, from Grahi who hath seized his joints and members, And raise him up again, O Tree, into the world of living men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दश॑वृक्ष मु॒ञ्चेमं रक्ष॑सो॒ ग्राह्या॒ अधि॒ यैनं॑ ज॒ग्राह॒ पर्व॑सु।  
-अथो॑ एनं वनस्पते जी॒वानां॑ लो॒कमुन्न॑य ॥
+द᳓शवृक्ष मुञ्चे᳓मं᳓ र᳓क्षसो ग्रा᳓ह्या अ᳓धि यै᳓नं जग्रा᳓ह प᳓र्वसु ।  
+अ᳓थो एनम् वनस्पते जीवा᳓नां लोक᳓म् उ᳓न् नय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ Free this man, Dasavriksha! from the demon, from Grahi who hath seized his joint
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/02_AgAdudagAdayaM_jIvAnAm.md">
-<details open><summary><h3>०२ आगादुदगादयं जीवानाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आगादुदगादयं जीवानाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This man hath come, hath arisen, hath gone unto the troop (*vrā́ta*)  
 of the living; he hath become of sons the father and of men (*nṛ́*) the  
 most fortunate.
 
-##### Notes
+###### Notes
 Ppp. has in **c** *abhūta* (for *abhūd u*), and in **d** *nṛṇām.*  
 ⌊Pronounce *ā́* *agād*.⌋
 </details>
@@ -157,10 +157,10 @@ Ppp. has in **c** *abhūta* (for *abhūd u*), and in **d** *nṛṇām.*
 He hath arisen and come once more, rejoined the band of those who live. May he become the sire of sons, and of all men most fortunate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आगा॒दुद॑गाद॒यं जी॒वानां॒ व्रात॒मप्य॑गात्।  
-अभू॑दु पु॒त्राणां॑ पि॒ता नृ॒णां च॒ भग॑वत्तमः ॥
+आ᳓गाद् उ᳓द् अगाद् अयं᳓ जीवा᳓नां व्रा᳓तम् अ᳓प्य् अगात् ।  
+अ᳓भूद् उ पुत्रा᳓णां पिता᳓ नृणां᳓ च भ᳓गवत्तमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -180,7 +180,7 @@ He hath arisen and come once more, rejoined the band of those who live. May he b
 - अ᳓पि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अगात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अ᳓भूत् (पा॰ ६.४.७१)
-- ऊं᳓
+- ऊं
 - पुत्रा᳓णाम्
 - पिता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - नृणा᳓म्
@@ -227,15 +227,15 @@ He hath arisen and come once more, rejoined the band of those who live. May he b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/03_adhItIradhyagAdayamadhi_jIvapurA.md">
-<details open><summary><h3>०३ अधीतीरध्यगादयमधि जीवपुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अधीतीरध्यगादयमधि जीवपुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He hath attained (*adhi-gā*) attainments; he hath attained  
 (*adhi-gam*) the strongholds (*-purā*) of the living; for a hundred  
 healers are his, also a thousand plants.
 
-##### Notes
+###### Notes
 The 'attainments' (*adhīti*), according to the comm., are the Vedas and  
 objects formerly learned (*adhīta*), and now, by restored health,  
 recovered to memory. Ppp. reads instead *adhītam* in **a**, and *purā  
@@ -251,10 +251,10 @@ rogān.*
 He hath returned to consciousness, rejoined the living's firm abodes, For hundred leeches are in this, yea, and a thousand healing herbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधी॑ती॒रध्य॑गाद॒यमधि॑ जीवपु॒रा अ॑गन्।  
-श॒तं ह्य॑स्य भि॒षजः॑ स॒हस्र॑मु॒त वी॒रुधः॑ ॥
+अ᳓धीतीर् अ᳓ध्य् अगाद् अय᳓म् अ᳓धि जीवपुरा᳓ अगान् ।  
+शतं᳓ ह्य् अ᳙स्य भिष᳓जः सह᳓स्रम् उत᳓ वीरु᳓धः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,7 +264,7 @@ He hath returned to consciousness, rejoined the living's firm abodes, For hundre
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- इः᳓
+- अ᳓धि-इतीः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अगात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अय᳓म्
@@ -319,14 +319,14 @@ He hath returned to consciousness, rejoined the living's firm abodes, For hundre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/04_devAste_chItimavidanbrahmANa.md">
-<details open><summary><h3>०४ देवास्ते चीतिमविदन्ब्रह्माण ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ देवास्ते चीतिमविदन्ब्रह्माण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The gods have found thy gathering (? *cītí*), the priests (*brahmán*)  
 and the plants; all the gods have found thy gathering upon the earth.
 
-##### Notes
+###### Notes
 In **a**, our Bp. has *cītím*, and Op. *cītám* (both *cītím* in **c**);  
 Ppp. reads *cātam* in both **a** and **c**; either word is elsewhere  
 unknown. The comm. derives *cītí* either from the false root *cīv*  
@@ -341,10 +341,10 @@ and, in **c, d**, *cātaṁ tebhyo tu mām avidaṁ bhū-.*
 The Gods, the Brahman-priests, and plants observed the way to gather thee: All deities described the way men gather thee upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वास्ते॑ ची॒तिम॑विदन्ब्र॒ह्माण॑ उ॒त वी॒रुधः॑।  
-ची॒तिं ते॒ विश्वे॑ दे॒वा अवि॑द॒न्भूम्या॒मधि॑ ॥
+देवा᳓स् ते चीति᳓म् अविदन् ब्रह्मा᳓ण उत᳓ वीरु᳓धः ।  
+चीतिं᳓ ते वि᳓श्वे देवा᳓ अ᳓विदन् भू᳓म्याम् अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -409,14 +409,14 @@ The Gods, the Brahman-priests, and plants observed the way to gather thee: All d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/009_dIrghAyuHprAptiH/05_yashchakAra_sa.md">
-<details open><summary><h3>०५ यश्चकार स ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यश्चकार स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Whoso made, he shall unmake; he verily is best of healers; he  
 himself, clean, shall make for thee remedies, with the healer.
 
-##### Notes
+###### Notes
 The application of the pronouns here is more or less questionable. Ppp.  
 reads *su*  for *sa* in **a**, and has a more intelligible second  
 half-verse: *sa eva tubhyaṁ bheṣajaṁ cakāra bhiṣajāti ca;* our bhiṣájā  
@@ -432,10 +432,10 @@ latter "shall put it to rights."
 Let him who made it also heal: he, truly, is the deftest leech. Pure, with a leech he verily shall give thee medicines that heal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॒कार॒ स निष्क॑र॒त्स ए॒व सुभि॑षक्तमः।  
-स ए॒व तुभ्यं॑ भेष॒जानि॑ कृ॒णव॑द्भि॒षजा॒ शुचिः॑ ॥
+य᳓श् चका᳓र स᳓ नि᳓ष् करत् स᳓ एव᳓ सु᳓भिषक्तमः ।  
+स᳓ एव᳓ तु᳓भ्यं भेषजा᳓नि कृण᳓वद् भिष᳓जा शु᳓चिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

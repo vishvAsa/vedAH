@@ -41,16 +41,16 @@ Translated: Ludwig, p. 498; Griffith, i. 314.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/01_divo_nu.md">
-<details open><summary><h3>०१ दिवो नु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दिवो नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. From the sky now, from the great atmosphere, a drop of water hath  
 fallen upon me with essence (*rása*); with Indra's power, with milk, O  
 Agni, \[may\] I \[be joined\], with the meters, with offerings, with the  
 deed of the well-doing.
 
-##### Notes
+###### Notes
 The verse is found also in HGS. i. 16.6, with sundry variants: *mā* for  
 *mām* in **a**; *apatac chivāya* at end of **b**; in **c, d**, *manasā  
 ’ham ā ’gām brahmaṇā guptaḥ sukṛtā kṛtena;* these are in some respects  
@@ -66,10 +66,10 @@ uncanny and must be atoned for (*ākāśodakaplāvanadoṣaśānti*).
 From the high firmament, yea, out of heaven a water-drop with dew on me hath fallen. I, Agni! share the merit of the pious, with vigour, milk, and hymns and sacrifices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो नु मां बृ॑ह॒तो अ॒न्तरि॑क्षाद॒पां स्तो॒को अ॒भ्य᳡पप्त॒द्रसे॑न।  
-समि॑न्द्रि॒येण॒ पय॑सा॒हम॑ग्ने॒ छन्दो॑भिर्य॒ज्ञैः सु॒कृतां॑ कृ॒तेन॑ ॥
+दिवो᳓ नु᳓ मा᳓म् बृहतो᳓ अन्त᳓रिक्षाद् अपां᳓ स्तोको᳓ अभ्य् अ᳙पप्तद् र᳓सेन ।  
+स᳓म् इन्द्रिये᳓न प᳓यसाह᳓म् अग्ने छ᳓न्दोभिर् यज्ञैः᳓ सुकृ᳓तां कृते᳓न ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -172,16 +172,16 @@ From the high firmament, yea, out of heaven a water-drop with dew on me hath fal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/02_yadi_vRxAdabhyapaptatpalam.md">
-<details open><summary><h3>०२ यदि वृक्षादभ्यपप्तत्पलम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यदि वृक्षादभ्यपप्तत्पलम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. If from a tree it hath fallen upon \[me\], that is fruit; if from the  
 atmosphere, that is merely Vāyu; on whatever part of my body, and what  
 part of my garment, it hath touched, let the waters thrust perdition  
 away.
 
-##### Notes
+###### Notes
 This verse also is found with the preceding in HGS.; which in **a**  
 reads *vṛkṣāgrād abhyapatat* and omits *tat;* and in **b** reads *yad  
 vā* for *yadi* and *tat* for *sa;* for **c**, it has *yatrā vṛkṣas  
@@ -195,10 +195,10 @@ doṣāya*. The third pāda is really *jagatī*.
 If from a tree that fruit hath fallen downward if, aught from air that is vayu. Where it hath touched my body or my garment, thence may the Waters drive Destruction backward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ वृ॒क्षाद॒भ्यप॑प्त॒त्पलं॒ तद्यद्य॒न्तरि॑क्षा॒त्स उ॑ वा॒युरे॒व।  
-यत्रास्पृ॑क्षत्त॒न्वो॒३॒॑ यच्च॒ वास॑स॒ आपो॑ नुदन्तु॒ निरृ॑तिं परा॒चैः ॥
+य᳓दि वृक्षा᳓द् अभ्य᳓पप्तत् फ᳓लं त᳓द् य᳓द्य् अन्त᳓रिक्षात् स᳓ उ वायु᳓र् एव᳓ ।  
+य᳓त्रा᳓स्पृक्षत् तन्वो᳙३ य᳓च् च वा᳓सस आ᳓पो नुदन्तु नि᳓रृतिं पराचैः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -216,7 +216,7 @@ If from a tree that fruit hath fallen downward if, aught from air that is vayu. 
 - य᳓दि (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अन्त᳓रिक्षात्
 - सः᳓
-- ऊं᳓
+- ऊं
 - वायुः᳓ (निपातैर्यद्यदिहन्तकुविन्नेच्चेच्चण्कच्चिद्यत्रयुक्तम् पा॰ ८.१.३०; यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - य᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)
@@ -270,15 +270,15 @@ If from a tree that fruit hath fallen downward if, aught from air that is vayu. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/124_nirRtyapastaraNam/03_abhyanjanaM_surabhi.md">
-<details open><summary><h3>०३ अभ्यञ्जनं सुरभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अभ्यञ्जनं सुरभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A fragrant ointment, a success is that; gold, splendor, just  
 purifying is that. All purifiers \[are\] stretched out from us; let not  
 perdition pass that, nor the niggard.
 
-##### Notes
+###### Notes
 That is, the uncanny drop is all these fine things. The comm. renders  
 *pútrimam* in **b** by *śuddhikaram;* and *adhi* in **c** by "above."  
 The second pāda is redundant by a syllable.  
@@ -292,10 +292,10 @@ Anukr. says *aṣṭariṅśo dvādaśaḥ*.
 It is a fragrant ointment, happy fortune, sheen all of gold, yea, purified from blemish. Spread over us are all purifications. Death and Malignity shall not subdue us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भ्यञ्ज॑नं सुर॒भि सा समृ॑द्धि॒र्हिर॑ण्यं॒ वर्च॒स्तदु॑ पू॒त्रिम॑मे॒व।  
-सर्वा॑ प॒वित्रा॒ वित॒ताध्य॒स्मत्तन्मा ता॑री॒न्निरृ॑ति॒र्मो अरा॑तिः ॥
+अभ्य᳓ञ्जनं सुरभि᳓ सा᳓ स᳓मृद्धिर् हि᳓रण्यं व᳓र्चस् त᳓द् उ पूत्रि᳓मम् एव᳓ ।  
+स᳓र्वा पवि᳓त्रा वि᳓तता᳓ध्य् अस्म᳓त् त᳓न् मा᳓ तारीन् नि᳓रृतिर् मो᳓ अ᳓रातिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -312,7 +312,7 @@ It is a fragrant ointment, happy fortune, sheen all of gold, yea, purified from 
 - हि᳓रण्यम् (उशीरादिः आद्युदात्तः फि॰ ३.१८)
 - व᳓र्चः
 - त᳓त्
-- ऊं᳓
+- ऊं
 - पूत्रि᳓मम्
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - स᳓र्वा (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)

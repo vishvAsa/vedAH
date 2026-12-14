@@ -46,15 +46,15 @@ A prayer for prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/01_yasya_vratam.md">
-<details open><summary><h3>०१ यस्य व्रतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यस्य व्रतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. \[He\] whose \[established\] course all the cattle go, in whose  
 course stand the waters, in whose course the lord of prosperity is  
 entered—him, Sarasvant, we call to aid.
 
-##### Notes
+###### Notes
 The verse is found in several other texts: TS. (iii. 1. 11³), MS. (iv.  
 10. 1), AśS. (iii. 8. 1), śśS. (vi. 11. 8); and it is a supplement  
 (Aufrecht,² p. 678) to RV. vii. 96. All these agree in reading *vratám*  
@@ -82,10 +82,10 @@ In whose vow all beasts move, in whose vow the waters stand,
 in whose vow the lord of nourishment is established—that Sarasvant we would invoke for aid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ व्र॒तं प॒शवो॒ यन्ति॒ सर्वे॒ यस्य॑ व्र॒त उ॑पतिष्ठन्त॒ आपः॑।  
-यस्य॑ व्र॒ते पु॑ष्ट॒पति॒र्निवि॑ष्ट॒स्तं सर॑स्वन्त॒मव॑से हवामहे ॥
+य᳓स्य व्रतं᳓ पश᳓वो य᳓न्ति स᳓र्वे य᳓स्य व्रत᳓ उपतिष्ठन्त आ᳓पः ।  
+य᳓स्य व्रते᳓ पुष्टप᳓तिर् नि᳓विष्टस् तं᳓ स᳓रस्वन्तम् अ᳓वसे हवामहे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -133,6 +133,7 @@ in whose vow the lord of nourishment is established—that Sarasvant we would in
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- पुष्टि-प᳓तिः
 - हुवेम
 </details>
 
@@ -197,22 +198,22 @@ in whose vow the lord of nourishment is established—that Sarasvant we would in
 
 ## ०२ आ प्रत्यञ्चम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/040_sarasvAn/02_A_pratyancham.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 आ᳓ प्रत्य᳓ञ्चं दाशु᳓षे दाश्वं᳓सं स᳓रस्वन्तं पुष्टप᳓तिं रयिष्ठा᳓म्।  
-राय᳓स्पो᳓षं श्रवस्युं᳓ व᳓साना इह᳓ हुवे᳓म᳓ स᳓दनं रयीणा᳓म् ॥
+राय᳓स्पो᳓षं श्रवस्युं᳓ व᳓साना इह᳓ हुवेम स᳓दनं रयीणा᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/040_sarasvAn/02_A_pratyancham.md">
-<details open><summary><h3>०२ आ प्रत्यञ्चम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आ प्रत्यञ्चम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We, putting on abundance of wealth \[and\] ambition (?), would ⌊here⌋  
 call hither to \[us\] Sarasvant, a bestower coming to meet his bestower  
 (*dāśvā́ṅs*), lord of prosperity, standing in wealth, seat of wealths.
 
-##### Notes
+###### Notes
 The translation implies substitution of the Ppp. reading, *śravasyam*,  
 for *-syúm* in **c**: the construction is hard enough, even with that  
 change. Ppp. also has *rayīṇām* for *rayiṣṭhām* in **b**, and *vasānam*  
@@ -227,10 +228,10 @@ overlooked. ⌊Bp.¹ has *dāśvàṅsam;* Bp.² *dāśvàṅssam!*⌋
 Abiding here let us invoke Sarasvan, the seat of riches, glorious, wealth-increaser, Him who inclines and gives to him who worships, the rich pos- sessor and the Lord of Fulness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प्र॒त्यञ्चं॑ दा॒शुषे॑ दा॒श्वंसं॒ सर॑स्वन्तं पुष्ट॒पतिं॑ रयि॒ष्ठाम्।  
-रा॒यस्पोषं॑ श्रव॒स्युं वसा॑ना इ॒ह हु॑वेम सद॑नं रयी॒णाम् ॥
+आ᳓ प्रत्य᳓ञ्चं दाशु᳓षे दाश्वं᳓सं स᳓रस्वन्तं पुष्टप᳓तिं रयिष्ठा᳓म् ।  
+राय᳓स् पो᳓षं श्रवस्युं᳓ व᳓साना इह᳓ स᳓दनं रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

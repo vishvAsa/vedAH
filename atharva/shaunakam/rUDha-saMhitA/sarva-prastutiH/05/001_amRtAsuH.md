@@ -49,16 +49,16 @@ A glorification of Trita and Varuna
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/01_Rdha~Nmantro_yonim.md">
-<details open><summary><h3>०१ ऋधङ्मन्त्रो योनिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऋधङ्मन्त्रो योनिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He who came to (*ā-bhū*) the womb (*yóni*) with a special sacred  
 text (? *ṛ́dhan̄mantra*), of immortal spirit (*-ásu*), increasing, of good  
 birth, of unharmed spirit, shining like the days—Trita the maintainer  
 maintained three (*trí*, neuter).
 
-##### Notes
+###### Notes
 The Pet. Lexx. render *ṛ́dhan̄mantra* by "lacking speech"; Ludwig, by "of  
 distinguished meditation." *Ahe ’va* (p. *áhā॰iva*) is perhaps rather to  
 be understood as *áhaḥ॰iva*. Ppp. puts *sujanmā* in **b** before  
@@ -72,10 +72,10 @@ taking no notice of the deficiency.
 He who with special plans and deathless spirit, waxing, well- born, hath come unto his birth-place, As he who shines upholds the days, thus Trita, of pure life, bears the Three as their supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋध॑ङ्मन्त्रो॒ योनिं॒ य आ॑ब॒भूव॒मृता॑सु॒र्वर्ध॑मानः सु॒जन्मा॑।  
-अद॑ब्धासु॒र्भ्राज॑मा॒नोऽहे॑व त्रि॒तो ध॒र्ता दा॑धार॒ त्रीणि॑ ॥
+ऋ᳓धङ्मन्त्रो यो᳓निं य᳓ आबभू᳓वमृ᳓तासुर् व᳓र्धमानः सुज᳓न्मा ।  
+अ᳓दब्धासुर् भ्रा᳓जमानो᳓ ऽहेव त्रितो᳓ धर्ता᳓ दाधार त्री᳓णि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,15 +140,15 @@ He who with special plans and deathless spirit, waxing, well- born, hath come un
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/02_A_yo.md">
-<details open><summary><h3>०२ आ यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आ यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who first attained to (*ā-sad*) the ordinances (*dhárman*) makes  
 thence many wondrous forms; eager (? *dhāsyú*) he first entered the womb  
 (*yóni*), he who understood (*ā-cit*) speech unspoken.
 
-##### Notes
+###### Notes
 In **b** the translation follows Ppp., which reads *kṛṇute* for *-uṣe;*  
 Ppp. also has a different **c**, *yaś ca yoniṁ prathamā ”viveśa;* and it  
 ends **d** with *anucitāṁ jigāya.*
@@ -159,10 +159,10 @@ ends **d** with *anucitāṁ jigāya.*
 He who, the first, approached the holy statutes makes, after, many beauteous forms and figures. Eager to drink, his birth-place first he entered who understands the word when yet unspoken.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ यो धर्मा॑णि प्रथ॒मः स॒साद॒ ततो॒ वपूं॑षि कृणुषे पु॒रूणि॑।  
-धा॒स्युर्योनिं॑ प्रथ॒म आ वि॑वे॒शा यो वाच॒मनु॑दितां चि॒केत॑ ॥
+आ᳓ यो᳓ ध᳓र्माणि प्रथमः᳓ ससा᳓द त᳓तो व᳓पूंषि कृणुषे पुरू᳓णि ।  
+धास्यु᳓र् यो᳓निं प्रथम᳓ आ᳓ विवेशा᳓ यो᳓ वा᳓चम् अ᳓नुदितां चिके᳓त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -265,15 +265,15 @@ He who, the first, approached the holy statutes makes, after, many beauteous for
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/03_yaste_shokAya.md">
-<details open><summary><h3>०३ यस्ते शोकाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्ते शोकाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who left (*ric*) \[his\] body to thy heat (*śóka*), flows the  
 gold; his \[men\] are bright (*śúci*) after; there they (two) assume  
 (*dhā*) immortal names; let the clans (*víś*) send garments for us.
 
-##### Notes
+###### Notes
 The first pāda might equally mean "he who left thy body (self) to the  
 heat." In **b**, *kṣárat* might equally be pres. pple. qualifying  
 *híraṇyam*. In **d** the translation assumes the reading *asmé* instead  
@@ -290,10 +290,10 @@ be derived only from the occurrence of *vástrāṇi* in **d**.
 He who--the fluid gold, with radiant kinsmen--to fervent glow delivered up thy body, On him both set names, that shall live for ever: to him the regions shall send robes to clothe him,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ शोका॑य त॒न्वं॑ रि॒रेच॒ क्षर॒द्धिर॑ण्यं॒ शुच॒योऽनु॒ स्वाः।  
-अत्रा॑ दधेते अ॒मृता॑नि॒ नामा॒स्मे वस्त्रा॑णि॒ विश॒ एर॑यन्ताम् ॥
+य᳓स् ते शो᳓काय तन्वं᳙ रिरे᳓च क्ष᳓रद् धि᳓रण्यं शु᳓चयो᳓ ऽनु स्वाः᳓ ।  
+अ᳓त्रा दधेते अमृ᳓तानि ना᳓मास्मे᳓ व᳓स्त्राणि वि᳓श ए᳓रयन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -314,6 +314,7 @@ He who--the fluid gold, with radiant kinsmen--to fervent glow delivered up thy b
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - स्वाः᳓
 - अ᳓त्र (निपाता आद्युदात्ताः फि॰ ४.१२)
+- दधेते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - अमृ᳓तानि
 - ना᳓म (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अस्मे᳓
@@ -362,15 +363,15 @@ He who--the fluid gold, with radiant kinsmen--to fervent glow delivered up thy b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/04_pra_yadete.md">
-<details open><summary><h3>०४ प्र यदेते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्र यदेते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. When these formerly went further forth, approaching each unfading  
 seat—the poet of the dry (? *śuṣá*), the two licking mothers—do ye (two)  
 send for the sister (*jāmí*) a capable (*dhúrya*) spouse.
 
-##### Notes
+###### Notes
 The translation is, of course, simple nonsense. None of ⌊our⌋ mss.  
 accent *gus* in **a**; P.M. accent *pūrvyàm* before it; one (T.)  
 combines *-nto ‘juryám* in **b**.
@@ -381,10 +382,10 @@ combines *-nto ‘juryám* in **b**.
 As these have gone to their primeval station, each gaining an imperishable dwelling, May kissing mothers of the bards' beloved bring the pole-draw- ing husband to the sister.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र यदे॒ते प्र॑त॒रं पू॒र्व्यं गुः सदः॑सद आ॒तिष्ठ॑न्तो अजु॒र्यम्।  
-क॒विः शु॒षस्य॑ मा॒तरा॑ रिहा॒णे जा॒म्यै धुर्यं॒ पति॑मेरयेथाम् ॥
+प्र᳓ य᳓द् एते᳓ प्रतरं᳓ पूर्व्यं᳓ गुः᳓ स᳓दःसद आति᳓ष्ठन्तो अजुर्य᳓म् ।  
+कविः᳓ शुष᳓स्य मात᳓रा रिहाणे᳓ जाम्यै᳓ धु᳓र्यं प᳓तिम् एरयेथाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -452,16 +453,16 @@ As these have gone to their primeval station, each gaining an imperishable dwell
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/05_tadU_Shu.md">
-<details open><summary><h3>०५ तदू षु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तदू षु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. This great homage, verily, to thee, O broad-going one, do I a poet  
 make with poesy (*kā́vya*); when the two (m.), going united (*samyáñc*)  
 against the earth (*kṣā́*), \[then\] increase here the (two) great  
 bank-wheeled (? *ródhacakra*) ones (f.).
 
-##### Notes
+###### Notes
 "Bank-wheeled," i.e. rolling on between their banks. *Tát* in our text  
 (beginning of **c**) is a misprint for *yát*. Prāt. iii. 4 determines  
 *ū*; ii. 97 determines *ṣú;* *vāvṛdhéte* (p. *vav-*) is by iii. 13. The  
@@ -476,10 +477,10 @@ perhaps we ought to read *puro-bṛhatī* for *parā-*.⌋
 By holy wisdom I a sage, Far-Strider! offer to thee this lofty adoration. This worship both the mighty eddying rivers, coming together to this station, heighten.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तदू॒ षु ते॑ म॒हत्पृ॑थुज्म॒न्नमः॑ क॒विः काव्ये॑ना कृणोमि।  
-यत्स॒म्यञ्चा॑वभि॒यन्ता॑व॒भि क्षामत्रा॑ म॒ही रोध॑चक्रे वावृ॒धेते॑ ॥
+त᳓द् ऊ षु᳓ ते मह᳓त् पृथुज्मन् न᳓मः कविः᳓ का᳓व्येन कृणोमि ।  
+य᳓त् सम्य᳓ञ्चाव् अभिय᳓न्ताव् अभि᳓ क्षा᳓म् अ᳓त्रा मही᳓ रो᳓धचक्रे वावृधे᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -490,7 +491,7 @@ By holy wisdom I a sage, Far-Strider! offer to thee this lofty adoration. This w
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓त्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - मह᳓त्
@@ -549,7 +550,7 @@ By holy wisdom I a sage, Far-Strider! offer to thee this lofty adoration. This w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/005/06_sapta_maryAdAH.md">
-<details open><summary><h3>०६ सप्त मर्यादाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ सप्त मर्यादाः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -643,10 +644,10 @@ visargé ← visargá- (nominal stem)
 आ॒योर्ह॑ स्क॒म्भ उ॑प॒मस्य॑ नी॒ळे प॒थां वि॑स॒र्गे ध॒रुणे॑षु तस्थौ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त म॒र्यादाः॑ क॒वय॑स्ततक्षु॒स्तासा॒मिदेका॑म॒भ्यं॑हु॒रो गा॑त्।  
-आ॒योर्ह॑ स्क॒म्भ उ॑प॒मस्य॑ नी॒डे प॒थां वि॑स॒र्गे ध॒रुणे॑षु तस्थौ ॥
+सप्त᳓ मर्या᳓दाः कव᳓यस् ततक्षुस् ता᳓साम् इ᳓द् ए᳓काम् अभ्य् अं᳙हुरो᳓ गात् ।  
+आयो᳓र् ह स्कम्भ᳓ उपम᳓स्य नीडे᳓ पथां᳓ विसर्गे᳓ धरु᳓णेषु तस्थौ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -881,13 +882,13 @@ Sieben Schranken haben die Seher geschaffen; zu einer von diesen gelangt der Ein
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Seven bourns (*maryā́dā*) did the poets fashion; unto one of these  
 verily went one distressed; in the nest of the nearest (*upamá*)  
 community (? *āyú*) stood the pillar (*skambhá*), at the release  
 (*visargá*) of the roads, in the supports (*dharúṇa*).
 
-##### Notes
+**Notes**
   
   
   
@@ -957,16 +958,16 @@ Die Seher machten sieben feste Zeichen, von denen eins erreicht hat der bedräng
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/07_utAmRtAsurvrata_emi.md">
-<details open><summary><h3>०७ उतामृतासुर्व्रत एमि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उतामृतासुर्व्रत एमि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Also, of immortal spirit, vowed (? *vráta*), I go performing; spirit,  
 soul, of the body then (? *tát*) with kine (? *sumádgu*); and either the  
 mighty one (*śakrá*) assigns treasure, or as the oblation-giver pursues  
 (? *sac*) with refreshment.
 
-##### Notes
+###### Notes
 This verse and vs. 5 ⌊4?⌋ are the most utterly hopeless of the hymn;  
 even the conjectures of the comm. respecting them would be welcome.  
 Ludwig renders *sumádgu* by "erfreut gegangen." For **b**, Ppp. reads  
@@ -982,10 +983,10 @@ up by reading either *śakrás* or *rátnam* as trisyllabic. ⌊A barytone
 Working, I go my way with deathless spirit: life, spirit, bodies have gone gladly thither. Aye, Sakra also gives his gift of treasure as when the sacrificer meets with power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तामृता॑सु॒र्व्रत॑ एमि कृ॒ण्वन्नसु॑रा॒त्मा त॒न्व१॒॑स्तत्सु॒मद्गुः॑।  
-उ॒त वा॑ श॒क्रो रत्नं॒ दधा॑त्यू॒र्जया॑ वा॒ यत्सच॑ते हवि॒र्दाः ॥
+उता᳓मृ᳓तासुर् व्र᳓त एमि कृन्व᳓न्न् अ᳓सुर् आत्मा᳓ तन्व᳙१स् त᳓त् सुम᳓द्गुः ।  
+उत᳓ वा शक्रो᳓ र᳓त्नं द᳓धात्य् ऊर्ज᳓या वा य᳓त् स᳓चते हविर्दाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1056,16 +1057,16 @@ Working, I go my way with deathless spirit: life, spirit, bodies have gone gladl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/08_uta_putraH.md">
-<details open><summary><h3>०८ उत पुत्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उत पुत्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Also son prays (? *īḍ*) father for dominion; they called for  
 well-being him of the chief bourn (?); may they see now, O Varuṇa, those  
 that are thy shapes (*viṣṭhā́*); mayest thou make wondrous forms of the  
 one much rolling hither.
 
-##### Notes
+###### Notes
 The translation implies emendation in **b** to the compound  
 *jyeṣṭhámaryādam*,\* i.e. 'him who has received the best domain.' In  
 **d** our *āvárvṛtatas* is for the *-rvrat-* of all the mss.; it can  
@@ -1082,10 +1083,10 @@ apparently founded on the occurrence in them of "son" and "father" and
 Yea, the son asks dominion of his father: this they declared the noblest path to welfare. Varuna, let them see thy revelations: display the wondrous shapes of times to follow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त पु॒त्रः पि॒तरं॑ क्ष॒त्रमी॑डे ज्ये॒ष्ठं म॒र्याद॑मह्वयन्त्स्व॒स्तये॑।  
-दर्श॒न्नु ता व॑रुण॒ यास्ते॑ वि॒ष्ठा आ॒वर्व्र॑ततः कृणवो॒ वपूं॑षि ॥
+उत᳓ पुत्रः᳓ पित᳓रं क्षत्र᳓म् ईडे ज्येष्ठं᳓ मर्या᳓दम् अह्वयन्त् स्वस्त᳓ये ।  
+द᳓र्शन् नु᳓ ता᳓ वरुण या᳓स् ते विष्ठा᳓ आव᳓र्व्रततः कृणवो व᳓पूंषि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1156,17 +1157,17 @@ Yea, the son asks dominion of his father: this they declared the noblest path to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/001_amRtAsuH/09_ardhamardhena_payasA.md">
-<details open><summary><h3>०९ अर्धमर्धेन पयसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अर्धमर्धेन पयसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Half with half milk thou mixest (? *pṛś*); with half, O Asura (?),  
 thou increasest \[thy\] vehemence (?). We have increased the helpful  
 (*śagmíya*) companion, Varuṇa, lively (*iṣirá*) son of Aditi;  
 poet-praised wondrous forms have we spoken for him—the (two) firmaments  
 (*ródasī*) of true speech.
 
-##### Notes
+###### Notes
 This translation implies several emendations (or, at least,  
 alterations): in **b**, *śúṣmam*, which Ppp. has, instead of the  
 vocative *śuṣma*, and *asura*, again with Ppp. (perhaps better *amūra*\*  
@@ -1188,11 +1189,11 @@ given by some of SPP's authorities.⌋
 Halt with the milk, its other half, thou minglest and with that half, strong! unbeguiled! increasest. Let us exalt the gracious friend, the mighty, Varuna son of- Aditi, strength-giver. We have told him the marvels sung by poets. The utterance of Heaven and Earth is truthful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्धम॒र्धेन॒ पय॑सा पृणक्ष्य॒र्धेन॑ शुष्म वर्धसे अमुर।  
-अविं॑ वृधाम श॒ग्मियं॒ सखा॑यं॒ वरु॑णं पु॒त्रमदि॑त्या इषि॒रम्।  
-क॑विश॒स्तान्य॑स्मै॒ वपूं॑ष्यवोचाम॒ रोद॑सी सत्य॒वाचा॑ ॥
+अर्ध᳓म् अर्धे᳓न प᳓यसा पृणक्ष्य् अर्धे᳓न शुष्म वर्धसे अमुर ।  
+अ᳓विं वृधाम शग्मि᳓यं स᳓खायं व᳓रुणं पुत्र᳓म् अ᳓दित्या इषिर᳓म् ।  
+कविशस्ता᳓न्य् अस्मै व᳓पूंष्य् अवोचाम रो᳓दसी सत्यवा᳓चा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -41,14 +41,14 @@ Translated: Ludwig, p. 510; Zimmer, p. 385; Griffith, i.302; Bloomfield, 8, 513.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/01_yathA_mano.md">
-<details open><summary><h3>०१ यथा मनो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा मनो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the mind with mind-aims flies away swiftly, so do thou, O cough,  
 fly forth, after the forth-driving (?) of the mind.
 
-##### Notes
+###### Notes
 The comm. paraphrases *manasketāis* with *manasā buddhivṛttyā  
 ketyamānāir jñāyamānāir dūrasthāir viṣayāiḥ;* and the obscure  
 *pravāyyam* with *pragantavyam avadhim*.  
@@ -77,10 +77,10 @@ his perplexity.
 Rapidly as the fancy flies forth with conceptions of the mind. So following the fancy's flight, O Cough, flee rapidly away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ मनो॑ मनस्के॒तैः प॑रा॒पत॑त्याशु॒मत्।  
-ए॒वा त्वं का॑से॒ प्र प॑त॒ मन॒सोऽनु॑ प्रवा॒य्य᳡म् ॥
+य᳓था म᳓नो मनस्केतैः᳓ पराप᳓तत्य् आशुम᳓त् ।  
+एवा᳓ त्वं᳓ कासे प्र᳓ पत म᳓नसो᳓ ऽनु प्रवाय्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -144,7 +144,7 @@ Rapidly as the fancy flies forth with conceptions of the mind. So following the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/02_yathA_bANaH.md">
-<details open><summary><h3>०२ यथा बाणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथा बाणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 यथा॒ बाणः॒ सुसं॑शितः परा॒पत॑त्याशु॒मत्।  
@@ -156,10 +156,10 @@ Rapidly as the fancy flies forth with conceptions of the mind. So following the 
 Rapidly as an arrow flies away with keenly-sharpened point, So swiftly flee away, O Cough, over the region of the earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ बाणः॒ सुसं॑शितः परा॒पत॑त्याशु॒मत्।  
-ए॒वा त्वं का॑से॒ प्र प॑त पृथि॒व्या अनु॑ सं॒वत॑म् ॥
+य᳓था बा᳓णः सु᳓संशितः पराप᳓तत्य् आशुम᳓त् ।  
+एवा᳓ त्वं᳓ कासे प्र᳓ पत पृथिव्या᳓ अ᳓नु संव᳓तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -223,14 +223,14 @@ Rapidly as an arrow flies away with keenly-sharpened point, So swiftly flee away
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/105_kAsashamanam/03_yathA_sUryasya.md">
-<details open><summary><h3>०३ यथा सूर्यस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा सूर्यस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As the sun's rays fly away swiftly, so do thou, O cough, fly forth,  
 after the outflow of the ocean.
 
-##### Notes
+###### Notes
 In all these verses, all the authorities anomalously accent the  
 vocative, *kā́se;* our edition makes the called-for emendation to *kāse;*  
 SPP. reads *kā́se*.
@@ -241,10 +241,10 @@ SPP. reads *kā́se*.
 Rapidly as the beams of light, the rays of Surya, fly away, So, Cough! fly rapidly away over the current of the sea!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्य॑स्य र॒श्मयः॑ परा॒पत॑न्त्याशु॒मत्।  
-ए॒वा त्वं का॑से॒ प्र प॑त समु॒द्रस्यानु॑ विक्ष॒रम् ॥
+य᳓था सू᳓र्यस्य रश्म᳓यः पराप᳓तन्त्य् आशुम᳓त् ।  
+एवा᳓ त्वं᳓ कासे प्र᳓ पत समुद्र᳓स्या᳓नु विक्षर᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

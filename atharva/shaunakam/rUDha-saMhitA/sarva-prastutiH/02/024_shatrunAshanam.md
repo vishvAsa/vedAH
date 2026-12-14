@@ -42,15 +42,15 @@ A charm against the magic arts of fiends
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/01_sherabhaka_sherabha.md">
-<details open><summary><h3>०१ शेरभक शेरभ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शेरभक शेरभ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O *śerabhaka, śerabha!* back again let your familiar demons go; back  
 again your missile, ye *kimīdíns!* whose ye are, him eat ye; who hath  
 sent you forth, him eat ye; eat your own flesh.
 
-##### Notes
+###### Notes
 Ppp. reads: *śarabhaka ṣeraśabha punar bho yānti yādavaṣ punar hatiṣ  
 kimīdinaḥ yasya stha dam atta yo va prāhī tam uttam māsāṅsa manyatā.*  
 The comm. in the last phrase gives *sā* instead of *svā* and has much  
@@ -69,10 +69,10 @@ comments on *áhāit* and the like, ZDMG. xlviii. 577.⌋
 O Serabhaka, Serabha, back fall your arts of witchery! Back, Kimidins! let your weapon fall. Eat your possessor; eat ye him who sent you forth;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शेर॑भक॒ शेर॑भ॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+शे᳓रभक शे᳓रभ पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -181,13 +181,13 @@ O Serabhaka, Serabha, back fall your arts of witchery! Back, Kimidins! let your 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/02_shevRdhaka_shevRdha.md">
-<details open><summary><h3>०२ शेवृधक शेवृध ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शेवृधक शेवृध ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O *śevṛdhaka, śévṛdha!* back again let your familiar etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -195,10 +195,10 @@ O Serabhaka, Serabha, back fall your arts of witchery! Back, Kimidins! let your 
 Srvridhaka, O Sevridha, back fall your arts of witchery! Back, Kimidins! let your weapon fall, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शेवृ॑धक॒ शेवृ॑ध॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+शे᳓वृधक शे᳓वृध पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -303,13 +303,13 @@ Srvridhaka, O Sevridha, back fall your arts of witchery! Back, Kimidins! let you
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/03_mrokAnumroka_punarvo.md">
-<details open><summary><h3>०३ म्रोकानुम्रोक पुनर्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ म्रोकानुम्रोक पुनर्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O *mroká, anumroka!* back again let your familiar etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -317,10 +317,10 @@ Srvridhaka, O Sevridha, back fall your arts of witchery! Back, Kimidins! let you
 O Mroka, Anumroka, back return your arts of witchery! Back, Kimidins! let your weapon fall, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म्रोकानु॑म्रोक॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+म्रो᳓का᳓नुम्रोक पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -426,13 +426,13 @@ O Mroka, Anumroka, back return your arts of witchery! Back, Kimidins! let your w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/04_sarpAnusarpa_punarvo.md">
-<details open><summary><h3>०४ सर्पानुसर्प पुनर्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सर्पानुसर्प पुनर्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O *sarpá, anusarpa!* back again let your familiar etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -440,10 +440,10 @@ O Mroka, Anumroka, back return your arts of witchery! Back, Kimidins! let your w
 O Sarpa, Anusarpa, back return your arts of witchery! Back, 'i Kimidins! let your weapon fall, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्पानु॑सर्प॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+स᳓र्पा᳓नुसर्प पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -548,14 +548,14 @@ O Sarpa, Anusarpa, back return your arts of witchery! Back, 'i Kimidins! let you
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/05_jUrNi_punarvo.md">
-<details open><summary><h3>०५ जूर्णि पुनर्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ जूर्णि पुनर्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O *júrṇī!* back again let your familiar demons go; back again your  
 missile, ye she-*kimīdíns;* whose ye are etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -563,10 +563,10 @@ missile, ye she-*kimīdíns;* whose ye are etc. etc.
 Back fall your witcheries, Jurni! back your weapon, ye Kimidinis, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जूर्णि॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनीः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+जू᳓र्णि पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -637,13 +637,13 @@ Back fall your witcheries, Jurni! back your weapon, ye Kimidinis, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/06_upabde_punarvo.md">
-<details open><summary><h3>०६ उपब्दे पुनर्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उपब्दे पुनर्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. O *upabdi!* back again let your familiar etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -651,10 +651,10 @@ Back fall your witcheries, Jurni! back your weapon, ye Kimidinis, etc.
 Back fall your spells, Upabdi! back your weapon, ye Kimidinis, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ब्दे॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनीः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+उ᳓पब्दे पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -725,13 +725,13 @@ Back fall your spells, Upabdi! back your weapon, ye Kimidinis, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/07_arjuni_punarvo.md">
-<details open><summary><h3>०७ अर्जुनि पुनर्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अर्जुनि पुनर्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. O *árjunī!* back again let your familiar etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -739,10 +739,10 @@ Back fall your spells, Upabdi! back your weapon, ye Kimidinis, etc.
 Back fall your witchcrafts, Arjuni! your weapon, ye Kimidinis, etc,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अर्जु॑नि॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनीः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+अ᳓र्जुनि पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -813,13 +813,13 @@ Back fall your witchcrafts, Arjuni! your weapon, ye Kimidinis, etc,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/024_shatrunAshanam/08_bharUji_punarvo.md">
-<details open><summary><h3>०८ भरूजि पुनर्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ भरूजि पुनर्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. O *bharūjī!* back again. let your familiar etc. etc.
 
-##### Notes
+###### Notes
 To represent all these verses, we find in Ppp. *śevṛka śevṛdha sarpān  
 sarpa mrokān mro jyarṇyatro jarjūnvapaprado punar vo yanti yādavaḥ:  
 punar jūtiṣ kimīdinaḥ yasya stha dam atta yo na prāhi tam utvas sā  
@@ -838,10 +838,10 @@ give us the normal five "verses."⌋
 Back, O, Bharuji! fall your charms, your weapon, ye Kimidinis. Eat your possessor; eat ye him who sent you forth; eat your own flesh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भरू॑जि॒ पुन॑र्वो यन्तु या॒तवः॒ पुन॑र्हे॒तिः कि॑मीदिनीः।  
-यस्य॒ स्थ तम॑त्त॒ यो वः॒ प्राहै॒त्तम॑त्त॒ स्वा मां॒सान्य॑त्त ॥
+भ᳓रूजि पु᳓नर् वो यन्तु यात᳓वः पु᳓नर् हेतिः᳓ किमीदिनः ।  
+य᳓स्य स्थ᳓ त᳓म् अत्त यो᳓ वो प्रा᳓हैत् त᳓म् अत्त स्वा᳓ मांसा᳓न्य् अत्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>

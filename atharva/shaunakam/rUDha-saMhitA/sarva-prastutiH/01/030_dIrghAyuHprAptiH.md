@@ -39,22 +39,22 @@ A benediction on a King at his consecration
 
 ## ०१ विश्वे देवा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/030_dIrghAyuHprAptiH/01_vishve_devA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 वि᳓श्वे देवा व᳓सवो र᳓क्षतेम᳓मुता᳓दित्या᳓ जागृत᳓ यूय᳓मस्मि᳓न्।  
-मे᳓मं᳓ स᳓नाभिरुत᳓ वा᳓न्य᳓नाभिर्मे᳓मं᳓ प्रा᳓पत्पौ᳓रुषेयो वधो᳓ यः᳓ ॥
+मे᳓मं᳓ स᳓नाभिरुत᳓ वान्य᳓नाभिर्मे᳓मं᳓ प्रा᳓पत्पौ᳓रुषेयो वधो᳓ यः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/01_vishve_devA.md">
-<details open><summary><h3>०१ विश्वे देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विश्वे देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O all ye gods, ye Vasus, protect this man; likewise ye Ādityas, watch  
 ye over him; him let not one related (*sánābhi*) nor one unrelated—him  
 let not any deadly weapon of men (*pāúruṣeya*) reach.
 
-##### Notes
+###### Notes
 Ppp. has in **b** the false form *jāgrata.* The comm. paraphrases  
 *-nābhi* in **c** by *garbhāśaya.* ⌊For the syntax, cf. Caland, KZ.  
 xxxiv. 456.⌋
@@ -65,10 +65,10 @@ xxxiv. 456.⌋
 Guard and protect this man, all Gods and Vasus. Over him keep- ye watch and ward, Adityas. Let not death reach him from the hands of brothers from hands of aliens, or of human beings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वे॑ देवा॒ वस॑वो॒ रक्ष॑ते॒ममु॒तादि॒त्या जा॑गृ॒त यू॒यम॒स्मिन्।  
-मेमं सना॑भिरु॒त वान्यना॑भि॒र्मेमं प्राप॒त्पौरु॑षेयो व॒धो यः ॥
+वि᳓श्वे देवा व᳓सवो र᳓क्षतेम᳓म् उता᳓दित्या᳓ जागृत᳓ यूय᳓म् अस्मि᳓न् ।  
+मे᳓मं᳓ स᳓नाभिर् उत᳓ वान्य᳓नाभिर् मे᳓मं᳓ प्रा᳓पत् पौ᳓रुषेयो वधो᳓ यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -180,15 +180,15 @@ Guard and protect this man, all Gods and Vasus. Over him keep- ye watch and ward
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/02_ye_vo.md">
-<details open><summary><h3>०२ ये वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ये वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whoso of you, O gods, are fathers and who sons, do ye, accordant  
 (*sácetas*), hear this utterance of mine; to you all I commit this man;  
 happily unto old age shall ye carry him.
 
-##### Notes
+###### Notes
 Ppp. has at the end *nayātha.* The comm. reads in **b** *uttham.*
 </details>
 
@@ -197,10 +197,10 @@ Ppp. has at the end *nayātha.* The comm. reads in **b** *uttham.*
 Listen, one-minded, to the word I, utter, the sons, O Gods, among you, and the fathers! I trust this man to all of you: preserve him happily, and to length of days conduct him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये वो॑ देवाः पि॒तरो॒ ये च॑ पु॒त्राः सचे॑तसो मे शृणुते॒दमु॒क्तम्।  
-सर्वे॑भ्यो वः॒ परि॑ ददाम्ये॒तं स्व॒स्त्ये॑नं ज॒रसे॑ वहाथ ॥
+ये᳓ वो देवाः पित᳓रो ये᳓ च पुत्राः᳓ स᳓चेतसो मे शृणुतेद᳓म् उक्त᳓म् ।  
+स᳓र्वेभ्यो वः प᳓रि ददाम्य् एतं᳓ स्वस्त्य् ए᳙नं जर᳓से वहाथ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -272,16 +272,16 @@ Listen, one-minded, to the word I, utter, the sons, O Gods, among you, and the f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/03_ye_devA.md">
-<details open><summary><h3>०३ ये देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Ye, O gods, that are in the heaven, that are on earth, that are in  
 the atmosphere, in the herbs, in the cattle, within the waters—do ye  
 make old age the length of life for this man; let him avoid the hundred  
 other deaths.
 
-##### Notes
+###### Notes
 The intrusion of *paśúṣu* and *apsú* in **b** spoils the meter ⌊or we  
 may read *yé 'ntárikṣa óṣadīṣv apsú antáḥ*⌋; Ppp., omitting *paśúṣu* and  
 *antár*, makes it good. The Anukr. requires us to scan the pāda as of 14  
@@ -296,10 +296,10 @@ see Zimmer, p. 400.⌋
 All Gods who dwell on earth or in the heavens, in air, within. the plants, the beasts, the waters, Grant this man life to full old age, and let him escape the hundred other ways of dying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा दि॒वि ष्ठ ये पृ॑थि॒व्यां ये अ॒न्तरि॑क्ष॒ ओष॑धीषु प॒शुष्व॒प्स्व१॒॑न्तः।  
-ते कृ॑णुत ज॒रस॒मायु॑र॒स्मै श॒तम॒न्यान्परि॑ वृणक्तु मृ॒त्यून् ॥
+ये᳓ देवा दिवि᳓ ष्ठ᳓ ये᳓ पृथिव्यां᳓ ये᳓ अन्त᳓रिक्ष ओ᳓षधीषु पशु᳓ष्व् अप्स्व् अ᳙१न्तः᳓ ।  
+ते᳓ कृणुत जर᳓सम् आ᳓युर् अस्मै᳓ शत᳓म् अन्या᳓न् प᳓रि वृणक्तु मृत्यू᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -407,16 +407,16 @@ All Gods who dwell on earth or in the heavens, in air, within. the plants, the b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/030_dIrghAyuHprAptiH/04_yeShAM_prayAjA.md">
-<details open><summary><h3>०४ येषां प्रयाजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ येषां प्रयाजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  4. Whose are the fore-offerings and whose the after-offerings; the  
 gods that share the oblation and that eat what is not made oblation of;  
 you among whom the five directions are shared out—you do I make sitters  
 at the session (*sattrá-*) of this man.
 
-##### Notes
+###### Notes
 Ppp. reads in **d** *tān no 'smāi satrasadhaḥ k-*. The comm. explains  
 *ahutā́das* as *baliharaṇādidevās;* in *sattra* he sees nothing more than  
 simple *sadana*. Both editions read *satra-*, in accordance with  
@@ -428,10 +428,10 @@ universal manuscript usage.
 You, claiming Anuyajas or Prayajas, sharers, or not consumers, of oblation, You, to whom heaven's five regions are apportioned, I make companions at his sacred sessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येषां॑ प्रया॒जा उ॒त वा॑नुया॒जा हु॒तभा॑गा अहु॒ताद॑श्च दे॒वाः।  
-येषां॑ वः॒ पञ्च॑ प्र॒दिशो॒ विभ॑क्ता॒स्तान्वो॑ अ॒स्मै स॑त्र॒सदः॑ कृणोमि ॥
+ये᳓षां प्रयाजा᳓ उत᳓ वानुयाजा᳓ हुत᳓भागा अहुता᳓दश् च देवाः᳓ ।  
+ये᳓षां वः प᳓ञ्च प्रदि᳓शो वि᳓भक्तास् ता᳓न् वो अस्मै᳓ सत्रस᳓दः कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

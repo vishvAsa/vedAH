@@ -37,15 +37,15 @@ The first two verses are found also in Pāipp. xx. It is used by Kāuś. (18. 16
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/01_pra_patetaH.md">
-<details open><summary><h3>०१ प्र पतेतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्र पतेतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Fly forth from here, O evil sign (*lakṣmī́*); disappear from here; fly  
 forth from yonder; with a hook of metal (*ayasmáya*) we attach thee to  
 him that hates \[us\].
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *pāpa-* for *pāpi*, and, for **d**, *ya dviṣmas  
 tasmin tvā sajjāmaḥ*. The comm. has at the end *sacāmasi*. He  
 paraphrases *pāpi lakṣmi* by *pāparūpiṇy alakṣmi;* it might be rendered  
@@ -58,10 +58,10 @@ also by 'luck' or 'fortune'; the expression is found also in MB. i. 4.
 Hence. Evil Fortune! fly away, vanish from this place and from that. We fix thee with an iron hook unto the man who hateth us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र प॑ते॒तः पा॑पि लक्ष्मि॒ नश्ये॒तः प्रामुतः॑ पत।  
-अ॑य॒स्मये॑ना॒ङ्केन॑ द्विष॒ते त्वा स॑जामसि ॥
+प्र᳓ पतेतः᳓ पापि लक्ष्मि न᳓श्येतः᳓ प्रा᳓मु᳓तः पत ।  
+अयस्म᳓येनाङ्के᳓न द्विषते᳓ त्वा᳓ सजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,15 +128,15 @@ Hence. Evil Fortune! fly away, vanish from this place and from that. We fix thee
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/02_yA_mA.md">
-<details open><summary><h3>०२ या मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ या मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The unenjoyable flying sign that hath mounted me, as a creeper a  
 tree—that, O Savitar, mayest thou put hence elsewhere than on us, being  
 golden-handed, granting good to us.
 
-##### Notes
+###### Notes
 Ppp. offers no variants. SPP. reports his *pada*-mss. as reading in  
 **a** *pataya: lū́* or *pataya: lū́ḥ*, which is very strange, as ours have  
 the true reading, *patayālū́ḥ*. All the pada-mss. give in **b**  
@@ -153,10 +153,10 @@ refers back to 113. 1 as another instance of the use of the word;
 Granting us riches, Savitar! golden-banded, send thou away from us to other regions That Fortune who, flying, abominable, hath, as a creeper climbs* a tree, assailed me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या मा॑ ल॒क्ष्मीः प॑तया॒लूरजु॑ष्टाभिच॒स्कन्द॒ वन्द॑नेव वृ॒क्षम्।  
-अ॒न्यत्रा॒स्मत्स॑वित॒स्तामि॒तो धा॒ हिर॑ण्यहस्तो॒ वसु॑ नो॒ ररा॑णः ॥
+या᳓ मा लक्ष्मीः᳓ पतयालू᳓र् अ᳓जुष्टाभिचस्क᳓न्द व᳓न्दनेव वृक्ष᳓म् ।  
+अन्य᳓त्रास्म᳓त् सवितस् ता᳓म् इतो᳓ धा हि᳓रण्यहस्तो व᳓सु नो र᳓राणः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -259,15 +259,15 @@ Granting us riches, Savitar! golden-banded, send thou away from us to other regi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/03_ekashataM_laxmyo.md">
-<details open><summary><h3>०३ एकशतं लक्ष्म्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ एकशतं लक्ष्म्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A hundred and one \[are\] the signs of a mortal, born from his birth  
 together with his body; the worst of these we send forth out from here;  
 to us, O Jātavedas, confirm propitious ones.
 
-##### Notes
+###### Notes
 The Anukr. appears to allow the contraction *śivā ’sm-* in **d**. ⌊As to  
 "101," see iii. 11. 5 note.⌋
 </details>
@@ -277,10 +277,10 @@ The Anukr. appears to allow the contraction *śivā ’sm-* in **d**. ⌊As to
 One and a hundred Fortunes all together are at his birth born with a mortal's body. Of these we send away the most unlucky: keep lucky ones for us, O Jatavedas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑शतं ल॒क्ष्म्यो॒३॒॑ मर्त्य॑स्य सा॒कं त॒न्वा᳡ ज॒नुषोऽधि॑ जा॒ताः।  
-तासां॒ पापि॑ष्ठा॒ निरि॒तः प्र हि॑ण्मः शि॒वा अ॒स्मभ्यं॑ जातवेदो॒ नि य॑च्छ ॥
+ए᳓कशतं लक्ष्म्यो᳙३ म᳓र्त्यस्य साकं᳓ तन्वा᳙ जनु᳓षो᳓ ऽधि जाताः᳓ ।  
+ता᳓सां पा᳓पिष्ठा नि᳓र् इतः᳓ प्र᳓ हिण्मः शिवा᳓ अस्म᳓भ्यं जातवेदो नि᳓यछ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -350,15 +350,15 @@ One and a hundred Fortunes all together are at his birth born with a mortal's bo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/115_pApalaxaNanAshanam/04_etA_enA.md">
-<details open><summary><h3>०४ एता एना ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ एता एना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. These same have I separated, like kine scattered on a barren  
 (*khilá*); let the good (*púṇya*) signs stay; those that are evil have I  
 made disappear.
 
-##### Notes
+###### Notes
 The *pada*-mss. read in **a** *enāḥ;* probably it is rather end 'thus.'  
 The comm. reads blunderingly at the end *anīnaśan*, and understands  
 *tās* as its subject, as if the form were not causative.\* He glosses  
@@ -375,10 +375,10 @@ however, he does take it as a causative.⌋
 I have disparted these and those like cows who stray on common land. Here let auspicious Fortunes stay: hence have I banished evil ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ता ए॑ना॒ व्याक॑रं खि॒ले गा विष्ठि॑ता इव।  
-रम॑न्तां॒ पुण्या॑ ल॒क्ष्मीर्याः पा॒पीस्ता अ॑नीनशम् ॥
+एता᳓ एना व्या᳓करं खिले᳓ गा᳓ वि᳓ष्ठिता इव ।  
+र᳓मन्तां पु᳓ण्या लक्ष्मी᳓र् याः᳓ पापी᳓स् ता᳓ अनीनशम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

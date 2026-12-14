@@ -46,16 +46,16 @@ In praise of Brahma, Prayer, or Devotion
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/042_brahmayajnaH/01_brahma_hotA.md">
-<details open><summary><h3>०१ ब्रह्म होता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ब्रह्म होता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *bráhman* is invoker (*hótṛ*) the *bráhman* is the sacrifice; by  
 the *bráhman* the sacrificial posts are set up; the officiating priest  
 (*adhvaryú*) is born from the *bráhman;* within the *bráhman* is put the  
 oblation.
 
-##### Notes
+###### Notes
   
   
   
@@ -86,10 +86,10 @@ why he says that, if we read *bráhmaṇas*, we must also read
 Brahma is Hotar, sacrifice: with Brahma are the stakes set up. From Brahma was the Adhvaryu born, from Brahma hidden offering.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॒ होता॒ ब्रह्म॑ य॒ज्ञा ब्रह्म॑णा॒ स्वर॑वो मि॒ताः।  
-अ॑ध्व॒र्युर्ब्रह्म॑णो जा॒तो ब्रह्म॑णो॒ऽन्तर्हि॑तं ह॒विः ॥
+ब्र᳓ह्म हो᳓ता ब्र᳓ह्म यज्ञा᳓ ब्र᳓ह्मणा स्व᳓रवो मिताः᳓ ।  
+अध्वर्यु᳓र् ब्र᳓ह्मणो जातो᳓ ब्र᳓ह्मणो ऽन्त᳓र्हितं हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -154,16 +154,16 @@ Brahma is Hotar, sacrifice: with Brahma are the stakes set up. From Brahma was t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/042_brahmayajnaH/02_brahma_srucho.md">
-<details open><summary><h3>०२ ब्रह्म स्रुचो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ब्रह्म स्रुचो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The *bráhman* is the sacrificial spoons filled with ghee; by the  
 *bráhman* is the sacrificial hearth set up (*ud-dhā*) and the *bráhman*  
 is the essence (*tattvá*) of the sacrifice—the priests that are  
 oblation-makers: ⌊to the slaughtered \[victim\] hail!⌋
 
-##### Notes
+###### Notes
 To the verse corresponds one in TB. ii. 4. 7¹⁰, which, however, has for  
 **b** our 1 **b** (as noted above), and in **c** *yajñásya tántavaḥ*,  
 and lacks the addition after **d**. In our text is left in **a**  
@@ -191,11 +191,11 @@ verse, the comm. reads *sammitāya*.
 Brahma is fatness-dropping scoops: with Brahma was the altar reared. Brahma is worship, lengthened rite, the Rishis who pay sacrifice, the victim's Immolators. Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॒ स्रुचो॑ घृ॒तव॑ती॒र्ब्रह्म॑णा॒ वेदि॒रुद्धि॑ता।  
-ब्रह्म॑ य॒ज्ञस्य॒ तत्त्वं॑ च ऋ॒त्विजो॒ ये ह॑वि॒ष्कृतः॑।  
-श॑मि॒ताय॒ स्वाहा॑ ॥
+ब्र᳓ह्म स्रु᳓चो घृत᳓वतीर् ब्र᳓ह्मणा वे᳓दिर् उ᳓द्धिता ।  
+ब्र᳓ह्म यज्ञ᳓स्य त᳓त्त्वं च ऋत्वि᳓जो ये᳓ हविष्कृ᳓तः ।  
+शमिता᳓य स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -254,25 +254,25 @@ Brahma is fatness-dropping scoops: with Brahma was the altar reared. Brahma is w
 
 ## ०३ अंहोमुचे प्र
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/042_brahmayajnaH/03_aMhomuche_pra.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अंहोमु᳓चे प्र᳓ **भरे** मनीषा᳓म्  
 आ᳓ सुत्रा᳓व्णे सुमति᳓म् आवृणानः᳓।  
-इम᳓म् इन्द्र प्र᳓ति हव्यं᳓ **गृभा᳓य**  
+इम᳓म् इन्द्र प्र᳓ति हव्यं᳓ **गृभाय**  
 सत्याः᳓ **सन्तु** य᳓जमानस्य का᳓माः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/042_brahmayajnaH/03_aMhomuche_pra.md">
-<details open><summary><h3>०३ अंहोमुचे प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अंहोमुचे प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. To him who frees from distress I bring forward my devotion  
 (*manīṣā́*), unto him who rescues well, choosing to myself his favor;  
 accept, O Indra, this oblation; let the desires of the sacrificer be  
 realized.
 
-##### Notes
+###### Notes
 Or (at the end) 'come true.' A corresponding verse is found in TS. (in  
 i. 6. 12³) and in MS. (in iv. 12. 3). In **a** both read *bharemā* ⌊p.  
 *-ma*⌋ *manīṣā́m*, thus rectifying the meter; and Ppp. does the same; for  
@@ -301,10 +301,10 @@ he makes = *idam* in the sense of *idānīm!*⌋
 To him who frees from woe mine hymn I offer, to the Good Guardian, as I seek his favour. Accept this offering of mine, O Indra. Fulfilled be all the sacri- ficer's wishes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अं॑हो॒मुचे॒ प्र भ॑रे मनी॒षामा सु॒त्राव्णे॑ सुम॒तिमा॑वृणा॒नः।  
-इ॒ममि॑न्द्र॒ प्रति॑ ह॒व्यं गृ॒भाय॑ स॒त्याः स॑न्तु॒ यज॑मानस्य॒ कामाः॑ ॥
+अंहोमु᳓चे प्र᳓ भरे मनीषा᳓म् आ᳓ सुत्रा᳓व्णे सुमति᳓म् आवृणानः᳓ ।  
+इम᳓म् इन्द्र प्र᳓ति हव्यं᳓ गृभाय सत्याः᳓ सन्तु य᳓जमानस्य का᳓माः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -403,16 +403,16 @@ To him who frees from woe mine hymn I offer, to the Good Guardian, as I seek his
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/042_brahmayajnaH/04_aMhomuchaM_vRShabham.md">
-<details open><summary><h3>०४ अंहोमुचं वृषभम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अंहोमुचं वृषभम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Him who frees from distress, the bull of the worshipful, him that  
 shines forth (*vi-rāj*), the first of the sacrifices (*adhvará*), the  
 child of the waters, O Aśvins, I call with prayer (*dhī́*); do ye with  
 Indra give me Indra-like force.
 
-##### Notes
+###### Notes
 A corresponding verse in TS. (in i. 6. 12³) reads thus: *prá samrā́jam  
 prathamám adhvarā́ṇām aṅhomúcaṁ vṛṣabháṁ yajñíyānām: apā́ṁ nápātam aśvinā  
 háyantam asmín nara indriyáṁ dhattam ójaḥ*. It helps us least in the  
@@ -430,10 +430,10 @@ The translation follows our emendation (*aśvinā*, with TS.; *dhiyé
 With prayer I call on him who frees from trouble, Prince of Gods, Splendid, chief of sacrifices, I call the Waters' Child and both the Asvins, Vigour is mine, and strength bestowed by Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अं॒हो॒मुचं॑ वृष॒भं य॒ज्ञिया॑नां वि॒राज॑न्तं प्रथ॒मम॑ध्व॒राण॑म्।  
-अ॒पां नपा॑तम॒श्विना॑ हुवे॒ धिय॑ इन्द्रि॒येण॑ त इन्द्रि॒यं द॑त्त॒मोजः॑ ॥
+अँहोमु᳓चं व्र्षभं᳓ यज्ञि᳓यानां विरा᳓जन्तं प्रथम᳓म् अध्वरा᳓णम् ।  
+अपां᳓ न᳓पातम् अश्वि᳓ना हुवे धि᳓य इन्द्रिये᳓ण त इन्द्रियं᳓ दत्तम् ओ᳓जः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

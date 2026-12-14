@@ -41,14 +41,14 @@ Translated: Florenz, 256 or 8; Griffith, i. 248.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/007_asuraxayaNam/01_yena_somAditiH.md">
-<details open><summary><h3>०१ येन सोमादितिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ येन सोमादितिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By what road, O Soma, Aditi or friends go, not hostile, by that do  
 thou come to us with aid.
 
-##### Notes
+###### Notes
 The comm. understands *mitrās* 'friends' to mean "Aditi's twelve sons,  
 Mitra etc."; i.e. as the equivalent of *ādityā́s*, which is not  
 impossible. ⌊The description as *nicṛt* belongs rather to 8. 1.⌋
@@ -60,10 +60,10 @@ impossible. ⌊The description as *nicṛt* belongs rather to 8. 1.⌋
 तेना॒ नोऽव॒सा ग॑हि ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ सो॒मादि॑तिः प॒था मि॒त्रा वा॒ यन्त्य॒द्रुहः॑।  
-तेना॒ नोऽव॒सा ग॑हि ॥
+ये᳓न सोमा᳓दितिः पथा᳓ मित्रा᳓ वा य᳓न्त्य् अद्रु᳓हः ।  
+ते᳓ना नो᳓ ऽवसा᳓ गहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,14 +127,14 @@ impossible. ⌊The description as *nicṛt* belongs rather to 8. 1.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/007_asuraxayaNam/02_yena_soma.md">
-<details open><summary><h3>०२ येन सोम ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येन सोम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. By what, O Soma, overpowering one, thou shalt make the Asuras subject  
 to us, by that do ye bless us.
 
-##### Notes
+###### Notes
   
   
   
@@ -155,10 +155,10 @@ change of number ⌊in the verb⌋ from **a, b** to **c**; emendation to
 तेना॑ नो॒ अधि॑ वोचत ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ सोम साह॒न्त्यासु॑रान्र॒न्धया॑सि नः।  
-तेना॑ नो॒ अधि॑ वोचत ॥
+ये᳓न सोम साहन्त्या᳓सुरान् रन्ध᳓यासि नः ।  
+ते᳓ना नो अ᳓धि वोचत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,14 +219,14 @@ change of number ⌊in the verb⌋ from **a, b** to **c**; emendation to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/007_asuraxayaNam/03_yena_devA.md">
-<details open><summary><h3>०३ येन देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ येन देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. By what, O gods, ye did repel (*vṛ*) the mights of the Asuras, by  
 that do ye yield refuge unto us.
 
-##### Notes
+###### Notes
 Ppp. begins with *yāni*, and has correspondingly *tebhis* for *tena* in  
 **c**. This facilitates the rendering of *avṛṇīdhvam* by its natural  
 meaning 'did choose'; there is no other known example of a *nā*-form  
@@ -240,10 +240,10 @@ sambhaktavantaḥ*. ⌊Ppp. has for **c** *tebhir na adhi vocata*.⌋
 तेना॑ नः॒ शर्म॑ यच्छत ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ देवा॒ असु॑राणा॒मोजां॒स्यवृ॑णीध्वम्।  
-तेना॑ नः॒ शर्म॑ यच्छत ॥
+ये᳓न देवा अ᳓सुराणाम् ओ᳓जांस्य् अ᳓वृणीध्वम् ।  
+ते᳓ना नः श᳓र्म यछत ॥
 </details>
 
 <details><summary>पदपाठः</summary>

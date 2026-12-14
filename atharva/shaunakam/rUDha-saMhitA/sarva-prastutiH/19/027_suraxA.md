@@ -47,16 +47,16 @@ A benedictory hymn
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/01_gobhiShTvA_pAtvRShabho.md">
-<details open><summary><h3>०१ गोभिष्ट्वा पात्वृषभो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ गोभिष्ट्वा पात्वृषभो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the bull (*ṛṣabhá*) protect thee with the kine; let the virile  
 one (*vṛ́ṣan*) protect thee with the vigorous ones (*vājín*); let Vāyu  
 protect thee with *bráhman;* let Indra protect thee with Indra's powers  
 (? *indriyá*).
 
-##### Notes
+###### Notes
 The comm. reads in **a** *vṛṣabhas*.\* In **b**, he naturally  
 understands horses as intended, and connects *vājin* with the root *vij*  
 (*vājibhir vejanavadbhiḥ śīghragatibhir aśvāiḥ*). Of *bráhman* he gives  
@@ -70,10 +70,10 @@ three different and equally worthless explanations. To *indriya* he says
 Let the Bull guard thee with the kine, the Stallien with the fleet- foot steeds. Let Vayu keep thee safe with prayer, and Indra with his mighty power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभि॑ष्ट्वा पात्वृष॒भो वृषा॑ त्वा पातु वा॒जिभिः॑।  
-वा॒युष्ट्वा॒ ब्रह्म॑णा पा॒त्विन्द्र॑स्त्वा पात्विन्द्रि॒यैः ॥
+गो᳓भिष् ट्वा पात्व् ऋषभो᳓ वृ᳓षा त्वा पातु वाजि᳓भिः ।  
+वायु᳓ष् त्वा ब्र᳓ह्मणा पात्व् इ᳓न्द्रस् त्वा पात्व् इन्द्रियैः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,15 +140,15 @@ Let the Bull guard thee with the kine, the Stallien with the fleet- foot steeds.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/02_somastvA_pAtvoShadhIbhirnaxatraiH.md">
-<details open><summary><h3>०२ सोमस्त्वा पात्वोषधीभिर्नक्षत्रैः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सोमस्त्वा पात्वोषधीभिर्नक्षत्रैः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Soma protect thee with the herbs; let the sun protect with the  
 asterisms; \[let\] the moon, Vṛitra-slayer, \[protect\] ⌊thee⌋ from the  
 months; let the wind defend with breath.
 
-##### Notes
+###### Notes
 All the mss. without exception read in **c** *mādbhyás*, instead of the  
 *mādbhís* which we should have expected, and which the comm. has. It  
 seems like a blundering confusion of the two cases (the reverse of that  
@@ -162,10 +162,10 @@ most unnecessarily; he reads in **d** *rakṣati*, but glosses it with
 Let Soma guard thee with the plants, Surya protect thee with the stars; With breath let Wind protect thee, and the Moon, foe-slayer, with the months.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्त्वा पा॒त्वोष॑धीभि॒र्नक्ष॑त्रैः पातु॒ सूर्यः॑।  
-मा॒द्भ्यस्त्वा॑ च॒न्द्रो वृ॑त्र॒हा वातः॑ प्रा॒णेन॑ रक्षतु ॥
+सो᳓मस् त्वा पात्व् ओ᳓षधीभिर् न᳓क्षत्रैः पातु सू᳓र्यः ।  
+माद्भ्य᳓स् त्वा चन्द्रो᳓ वृत्रहा᳓ वा᳓तः प्राणे᳓न रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -258,16 +258,16 @@ Let Soma guard thee with the plants, Surya protect thee with the stars; With bre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/03_tisro_divastisraH.md">
-<details open><summary><h3>०३ तिस्रो दिवस्तिस्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तिस्रो दिवस्तिस्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They call the heavens (*dív*) three, the earths three, the  
 atmospheres three, the oceans four, the song of praise (*stóma*) triple,  
 the waters triple: let these triple ones defend thee with the triple  
 ones.
 
-##### Notes
+###### Notes
 In Ppp., **b** and **c** have apparently dropped out, and **d** is made  
 to end with *trivṛtās trivṛttibhiḥ*. The mss. vary between *trivṛ́ta*  
 (which both editions read), *trivṛ́tās*, and *trivṛ́tāt;* the translation  
@@ -286,10 +286,10 @@ antárikṣā* in **b**. Thus the verse scans as 8 + 11: 11 + 11.⌋
 Three are the earths, they say, and three the heavens, three are the atmospheres, and four the oceans. Threefold the hymn of praise, threefold the Waters. Let these with triple song and triplets guard thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो दिव॑स्ति॒स्रः पृ॑थि॒वीस्त्रीण्य॒न्तरि॑क्षाणि च॒तुरः॑ समु॒द्रान्।  
-त्रि॒वृतं॒ स्तोमं॑ त्रि॒वृत॒ आप॑ आहु॒स्तास्त्वा॑ रक्षन्तु त्रि॒वृता॑ त्रि॒वृद्भिः॑ ॥
+तिस्रो᳓ दि᳓वस् तिस्रः᳓ पृथिवी᳓स् त्री᳓ण्य् अन्त᳓रिक्षाणि चतु᳓रः समुद्रा᳓न् ।  
+त्रिवृ᳓तं स्तो᳓मं त्रिवृ᳓त आ᳓प आहुस् ता᳓स् त्वा रक्षन्तु त्रिवृ᳓ता त्रिवृ᳓द्भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -358,15 +358,15 @@ Three are the earths, they say, and three the heavens, three are the atmospheres
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/04_trInnAkAMstrInsamudrAMstrInbradhnAMstrInvaiShTa.md">
-<details open><summary><h3>०४ त्रीन्नाकांस्त्रीन्समुद्रांस्त्रीन्ब्रध्नांस्त्रीन्वैष्टपान् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ त्रीन्नाकांस्त्रीन्समुद्रांस्त्रीन्ब्रध्नांस्त्रीन्वैष्टपान् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The three firmaments (*nā́ka*), the three oceans, the three bright  
 ones (*bradhná*), the three at the summit (? *vāiṣṭapá*), the three  
 Mātariśvans, the three suns, do I arrange (*kḷp*) as thy guardians.
 
-##### Notes
+###### Notes
 Nearly ail the mss. read in **a** *nā́kaṅs*, and a part also  
 *bradháṅs*.\* The comm. has *badhnān*, and ⌊some of⌋ our mss. also  
 *badh-*, although SPP. strangely appears to find no *badh-* among his  
@@ -388,10 +388,10 @@ Prakrit-sprachen*, §83.⌋
 Three vaults of heaven, and three seas, three bright, three stationary ones, Three Matarisvans, and three suns, protectors, I arrange for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीन्नाकां॒स्त्रीन्स॑मु॒द्रांस्त्रीन्ब्र॒ध्नांस्त्रीन्वै॑ष्ट॒पान्।  
-त्रीन्मा॑त॒रिश्व॑न॒स्त्रीन्त्सूर्या॑न्गो॒प्तॄन्क॑ल्पयामि ते ॥
+त्री᳓न् ना᳓कांस् त्री᳓न् समुद्रां᳓स् त्री᳓न् ब्रध्नां᳓स् त्री᳓न् वैष्टपा᳓न् ।  
+त्री᳓न् मातरि᳓श्वनस् त्री᳓न्त् सू᳓र्यान् गोप्तॄ᳓न् कल्पयामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -463,15 +463,15 @@ Three vaults of heaven, and three seas, three bright, three stationary ones, Thr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/05_ghRtena_tvA.md">
-<details open><summary><h3>०५ घृतेन त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ घृतेन त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With ghee do I sprinkle thee all over, O Agni, increasing thee with  
 sacrificial butter; of fire, of moon, of sun, let not the wily ones  
 damage the breath.
 
-##### Notes
+###### Notes
 The comm. takes the liberty of filling out **c, d** so as to mean "by  
 the favor of the fire etc....thy breath, O man that wearest the  
 threefold amulet." Some of SPP's mss. read in **a** *ukhyāmi* and  
@@ -483,10 +483,10 @@ threefold amulet." Some of SPP's mss. read in **a** *ukhyāmi* and
 Increasing thee with butter I, Agni! with fatness sprinkle thee. Let not magicians harm the life of Agni or of Moon or Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तेन॑ त्वा॒ समु॑क्षा॒म्यग्न॒ आज्ये॑न व॒र्धय॑न्।  
-अ॒ग्नेश्च॒न्द्रस्य॒ सूर्य॑स्य॒ मा प्रा॒णं मा॒यिनो॑ दभन् ॥
+घृते᳓न त्वा स᳓म् उक्षाम्य् अ᳓ग्ने आ᳓ज्येन वर्ध᳓यन् ।  
+अग्ने᳓श् चन्द्र᳓स्य सू᳓र्यस्य मा᳓ प्राणं᳓ मायि᳓नो दभन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -551,15 +551,15 @@ Increasing thee with butter I, Agni! with fatness sprinkle thee. Let not magicia
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/06_mA_vaH.md">
-<details open><summary><h3>०६ मा वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ मा वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let not the wily ones damage your breath, nor your expiration nor  
 flame (? *háras*); shining, all-possessing, run ye, O gods, with what is  
 of the gods.
 
-##### Notes
+###### Notes
 The translation implies emendation of *devā́s* in **d** to *dévās;* the  
 comm. understands *dévās*, but doubtless only by his customary disregard  
 of the accent. He understands *vas* in **a** ⌊altenatively⌋ as *plur.  
@@ -574,10 +574,10 @@ as *śatrubalāpahārakaṁ tejas*. To *dāivyena* in **d** he supplies
 Let not magicians mar your heat, your vital or diffusive breath. Brilliant and all-possessing Gods, run ye your course with God- like power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा वः॑ प्रा॒णं मा वो॑ऽपा॒नं मा हरो॑ मा॒यिनो॑ दभन्।  
-भ्रा॑जन्तो वि॒श्ववे॑दसो दे॒वा दैव्ये॑न धावत ॥
+मा᳓ वः प्राणं᳓ मा᳓ वो ऽपानं᳓ मा᳓ ह᳓रो मायि᳓नो दभन् ।  
+भ्रा᳓जन्तो विश्व᳓वेदसो देवा᳓ दै᳓व्येन धावत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -673,15 +673,15 @@ Let not magicians mar your heat, your vital or diffusive breath. Brilliant and a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/07_prANenAgniM_sam.md">
-<details open><summary><h3>०७ प्राणेनाग्निं सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ प्राणेनाग्निं सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. One unites Agni with breath; the wind is combined with breath; with  
 breath the gods generated the sun that faces all ways. ⌊See p. xxxvi,  
 n.⌋
 
-##### Notes
+###### Notes
 All the mss. (save one of SPP's, which has *-jāti*) read *sṛjati* in  
 **a**, and, as the meter favors it, it might better stand (our text  
 emended to *-anti*). Ppp. gives for **a** *prāṇenā ’gniṁ saṁ dadhata*,  
@@ -693,10 +693,10 @@ and ⌊reads and⌋ combines at the end ⌊*suryaṁ*⌋ *devā ’janayan*.
 Fire they endow with vital breath, Wind is compact, with vital breath: With vital breath the Gods produced the Sun whose face turn every way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेना॒ग्निं सं सृ॑जति॒ वातः॑ प्रा॒णेन॒ संहि॑तः।  
-प्रा॒णेन॑ वि॒श्वतो॑मुखं॒ सूर्यं॑ दे॒वा अ॑जनयन् ॥
+प्राने᳓नाग्निं᳓ सं᳓ सृजति वा᳓तः प्राणे᳓न सं᳓हितः ।  
+प्राणे᳓न विश्व᳓तोमुखं सु᳓र्यं देवा᳓ अजनयन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -785,15 +785,15 @@ Fire they endow with vital breath, Wind is compact, with vital breath: With vita
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/08_AyuShAyuShkRtAM_jIvAyuShmAnjIva.md">
-<details open><summary><h3>०८ आयुषायुष्कृतां जीवायुष्माञ्जीव ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आयुषायुष्कृतां जीवायुष्माञ्जीव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Live thou with the life-time of the life-time-makers; live as one  
 long-lived; do not die; live with the breath of the soulful  
 (*ātmanvánt*); do not come under the control of death.
 
-##### Notes
+###### Notes
 Nearly all the mss. read in **a** *āyuḥkṛ́tām*, and SPP. follows them,  
 although the comm. gives *-uṣk-*. In **c** both the editions emend to  
 *ātmanvátām*, all the mss. having *ātmatvátām* (p. *ātma॰tvátām!*); the  
@@ -811,10 +811,10 @@ reading *upa gā v-*.
 Live with the Life-Creators' life. Die not, live on to lengthened age. Live with the breath of men with souls. Submit not to the power of Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑षायु॒ष्कृतां॑ जी॒वायु॑ष्माञ्जीव॒ मा मृ॑थाः।  
-प्रा॒णेना॑त्म॒न्वतां॑ जीव मा मृ॒त्योरुद॑गा॒ वश॑म् ॥
+आ᳓युषायुःकृ᳓तां जीवा᳓युष्मान् जीव मा᳓ मृथाः ।  
+प्राणे᳓नात्मन्व᳓ताम् जीव मा मृत्यो᳓र् उ᳓द् अगा व᳓शम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -909,15 +909,15 @@ Live with the Life-Creators' life. Die not, live on to lengthened age. Live with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/09_devAnAM_nihitam.md">
-<details open><summary><h3>०९ देवानां निहितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ देवानां निहितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The treasured (*ni-dhā*) treasure of the gods that Indra discovered  
 by roads that the gods travel—the gold did the waters guard with triple  
 ones; let those triple ones defend thee with the triple ones.
 
-##### Notes
+###### Notes
   
   
   
@@ -936,10 +936,10 @@ so: but *trivṛ́tā* of 3 is here *tṛvátā*.⌋
 The secret treasure of the Gods which Indra, by pathways travelled by the Gods, discovered, That gold the Waters with the triplets guarded. May they keep thee with threebold hymn and triplets.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वानां॒ निहि॑तं नि॒धिं यमिन्द्रो॒ऽन्ववि॑न्दत्प॒थिभि॑र्देव॒यानैः॑।  
-आपो॒ हिर॑ण्यं जुगुपुस्त्रि॒वृद्भि॒स्तास्त्वा॑ रक्षन्तु त्रि॒वृता॑ त्रि॒वृद्भिः॑ ॥
+देवा᳓नां नि᳓हितं निधिं᳓ य᳓म् इ᳓न्द्रो ऽन्व᳓विन्दत् पथि᳓भिर् देवया᳓नैः ।  
+आ᳓पो हि᳓रण्यं जुगुपुस् त्रिवृ᳓द्भिस् ता᳓स् त्वा रक्षन्तु त्रिवृ᳓ता त्रिवृ᳓द्भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1039,15 +1039,15 @@ The secret treasure of the Gods which Indra, by pathways travelled by the Gods, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/10_trayastriMshaddevatAstrINi_cha.md">
-<details open><summary><h3>१० त्रयस्त्रिंशद्देवतास्त्रीणि च ...{Loading}...</h3></summary>
+<details open><summary><h6>१० त्रयस्त्रिंशद्देवतास्त्रीणि च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Thirty-three deities and three heroisms guarded \[it\] within the  
 waters, holding \[it\] dear; what gold there is upon this shining one (?  
 *candrá*), therewith shall this man do heroisms.
 
-##### Notes
+###### Notes
 All the mss. read in **b** *priyā́yamā́ṇā* (p. *priyā́ya: mā́ṇā!*); but here  
 again SPP. has the courage to follow us in emending to *priyāyámāṇās*  
 (p. *priya॰yámāṇāḥ*), since the comm. so understands it; it is only a  
@@ -1069,10 +1069,10 @@ substitute the older grammatical equivalent in **a**, *trī́ ca vīryā̀*
 With friendly thoughts the Deities, three-and thirty, and three great Powers preserved it in the Waters. He made heroic powers with the gold that lies upon this Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रय॑स्त्रिंशद्दे॒वता॒स्त्रीणि॑ च वी॒र्या᳡णि प्रिया॒यमा॑णा जुगुपुर॒प्स्व॑१॒॑न्तः।  
-अ॒स्मिंश्च॒न्द्रे अधि॒ यद्धिर॑ण्यं॒ तेना॒यं कृ॑णवद्वी॒र्या॑णि ॥
+त्र᳓यस्त्रिंशद् देव᳓तास् त्री᳓णि च वीर्या᳙णि प्रियाय᳓माना जुगुपुर् अप्स्व् अ᳙न्तः᳓ ।  
+अस्मिं᳓श् चन्द्रे᳓ अ᳓धि य᳓द् धि᳓रण्यं ते᳓नायं᳓ कृणवद् वीर्या᳙णि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1139,14 +1139,14 @@ With friendly thoughts the Deities, three-and thirty, and three great Powers pre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/11_ye_devA.md">
-<details open><summary><h3>११ ये देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ ये देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Ye, O gods, that are eleven in the sky, do ye, O gods, enjoy this  
 oblation.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1154,9 +1154,9 @@ oblation.
 O ye eleven Gods who are in heaven, accept this sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा दि॒व्येका॑दश॒ स्थ ते॑ देवासो ह॒विरि॒दं जु॑षध्वम् ॥
+ये᳓ देवा दिव्य् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1216,14 +1216,14 @@ O ye eleven Gods who are in heaven, accept this sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/12_ye_devA.md">
-<details open><summary><h3>१२ ये देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ ये देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Ye, O gods, that are eleven in the atmosphere, do ye, O gods, enjoy  
 this oblation.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1231,9 +1231,9 @@ this oblation.
 O ye eleven Gods who are in air, accept this sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा अ॒न्तरि॑क्ष॒ एका॑दश॒ स्थ ते॑ देवासो ह॒विरि॒दं जु॑षध्वम् ॥
+ये᳓ देवा अन्त᳓रिक्ष ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1293,14 +1293,14 @@ O ye eleven Gods who are in air, accept this sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/13_ye_devA.md">
-<details open><summary><h3>१३ ये देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ ये देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Ye, O gods, that are eleven on the earth, do ye, O gods, enjoy this  
 oblation.
 
-##### Notes
+###### Notes
 With these three verses corresponds RV. i. 139. 11: *yé devāso divy  
 ékādaśa sthá pṛthivyā́m ádhy ékādaśa sthá: apsukṣíto mahināí ’kādaśa sthá  
 té devāso yajñám imáṁ juṣadhvam;* VS. vii. 19 precisely agrees with  
@@ -1314,9 +1314,9 @@ text inserts in vs. 11 *divyās* after *devās*.
 O ye eleven Gods who are on earth, accept this sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॑वा पृथि॒व्यामेका॑दश॒ स्थ ते॑ देवासो ह॒विरि॒दं जु॑षध्वम् ॥
+ये᳓ देवा पृथिव्या᳓म् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1383,14 +1383,14 @@ O ye eleven Gods who are on earth, accept this sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/14_asapatnaM_purastAtpashchAnno.md">
-<details open><summary><h3>१४ असपत्नं पुरस्तात्पश्चान्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ असपत्नं पुरस्तात्पश्चान्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Freedom from rivals in front, behind us \[is\] fearlessness made;  
 Savitar \[protect\] me on the south, the lord of śachī me on the north.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1398,10 +1398,10 @@ Savitar \[protect\] me on the south, the lord of śachī me on the north.
 Peace hath been given us from the east, and from the west security. Savitar guard me from the south, and from the north the Lord of Might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सप॒त्नं पु॒रस्ता॑त्प॒श्चान्नो॒ अभ॑यं कृतम्।  
-स॑वि॒ता मा॑ दक्षिण॒त उ॑त्त॒रान्मा॑ शची॒पतिः॑ ॥
+असपत्नं᳓ पुर᳓स्तात् पश्चा᳓न् नो अ᳓भयं कृतम् ।  
+सविता᳓ मा दक्षिणत᳓ उत्तरा᳓न् मा शचीप᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1465,17 +1465,17 @@ Peace hath been given us from the east, and from the west security. Savitar guar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/15_divo_mAdityA.md">
-<details open><summary><h3>१५ दिवो मादित्या ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ दिवो मादित्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. From the sky let the Ādityas defend me, from the earth let the  
 fires defend; let Indra-and-Agni defend me in front; let the Aśvins  
 yield refuge round about; crosswise let the inviolable \[cow\], let  
 Jātavedas, defend \[me\]; let the being-makers be my defense on all  
 sides.
 
-##### Notes
+###### Notes
 These two verses are a repetition of 16. 1, 2 above, and in our mss., as  
 usual, are read simply thus: *asapatnám purástād íti dvé*. The Anukr.  
 does not repeat its definition of their meter; inasmuch as it reckons  
@@ -1496,11 +1496,11 @@ one *mantra*. He reads *agnis* again in our **e** as in 16. 2 **e**.⌋
 May the Adityas from the sky protect me, Agni from the earth. May Indra-Agni guard me from the eastward, on all sides may the Asvins give me shelter. May Jatavedas guard, sidelong, our cattle. Our shield on all sides be the World-Creators!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो मा॑दि॒त्या र॑क्षन्तु॒ भूम्या॑ रक्षन्त्व॒ग्नयः॑।  
-इ॑न्द्रा॒ग्नी र॑क्षतां मा पु॒रस्ता॑द॒श्विना॑व॒भितः॒ शर्म॑ यच्छताम्।  
-ति॑र॒श्चीन॒घ्न्या र॑क्षतु जा॒तवे॑दा भूत॒कृतो॑ मे स॒र्वतः॑ सन्तु॒ वर्म॑ ॥
+दिवो᳓ मादित्या᳓ रक्षन्तु भू᳓म्या रक्षन्त्व् अग्न᳓यः ।  
+इन्द्राग्नी᳓ रक्षतां मा पुर᳓स्ताद् अश्वि᳓नाव् अभि᳓तः श᳓र्म यछताम् ।  
+तिरश्ची᳓न् अघ्न्या᳓ रक्षतु जात᳓वेदा भूतकृ᳓तो मे सर्व᳓तः सन्तु व᳓र्म ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A charm against hereditary disease (kshetriya)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/01_udagAtAM_bhagavatI.md">
-<details open><summary><h3>०१ उदगातां भगवती ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उदगातां भगवती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Arisen are the (two) blessed stars called the Unfasteners (*vicṛ́t*);  
 let them unfasten (*vi-muc*) of the *kṣetriyá* the lowest, the highest  
 fetter.
 
-##### Notes
+###### Notes
 The disease *kṣetriyá* (lit'ly, 'of the field') is treated elsewhere,  
 especially in iii. 7 (mentioned also in ii. 10; 14. 5; iv. 18. 7). The  
 comm. defines it here as *kṣetre parakṣetre putrapāutrādiśarīre  
@@ -81,10 +81,10 @@ l.c., p. 337.⌋
 Twin Stars of happy omen, named Releasers, have gone up. May they Loose, of inherited disease, the uppermost and lowest bond.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑गातां॒ भग॑वती वि॒चृतौ॒ नाम॒ तार॑के।  
-वि क्षे॑त्रि॒यस्य॑ मुञ्चतामध॒मं पाश॑मुत्त॒मम् ॥
+उ᳓द् अगातां भ᳓गवती विचृ᳓तौ ना᳓म ता᳓रके ।  
+वि᳓ क्षेत्रिय᳓स्य मुञ्चताम् अधमं᳓ पा᳓शम् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -147,15 +147,15 @@ Twin Stars of happy omen, named Releasers, have gone up. May they Loose, of inhe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/02_apeyaM_rAtryuchChatvapochChantvabhikRtvarIH.md">
-<details open><summary><h3>०२ अपेयं रात्र्युच्छत्वपोच्छन्त्वभिकृत्वरीः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अपेयं रात्र्युच्छत्वपोच्छन्त्वभिकृत्वरीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let this night fade away (*apa-vas*); let the bewitchers (f.,  
 *abhikṛ́tvan*) fade away; let the *kṣetriyá*-effacing (*-nā́śana) plant  
 fade the* kṣetriyá *away.*
 
-##### Notes
+###### Notes
 The night at time of dawn is meant, says the comm. (doubtless  
 correctly). He gives two renderings of *abhikṛtvarīs:* one, from root  
 *kṛ*, *abhito rogaśāntiṁ kurvāṇāḥ*, the other from *kṛt* 'cut,'  
@@ -169,10 +169,10 @@ verse it is to be done at the end of the night.
 Vanish this Night, extinct in Dawn! Let those who weave their spells depart. So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॒यं रात्र्यु॑च्छ॒त्वपो॑च्छन्त्वभि॒कृत्व॑रीः।  
-वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+अ᳓पेयं᳓ रा᳓त्र्य् उछत्व् अ᳓पोछन्त्व् अभिकृ᳓त्वरीः ।  
+वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -235,15 +235,15 @@ Vanish this Night, extinct in Dawn! Let those who weave their spells depart. So 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/03_babhrorarjunakANDasya_yavasya.md">
-<details open><summary><h3>०३ बभ्रोरर्जुनकाण्डस्य यवस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ बभ्रोरर्जुनकाण्डस्य यवस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With the straw of the brown, whitish-jointed barley for thee, with  
 the sesame-stalk (? *-piñjī*) of sesame, let the *kṣetriyá*-effacing  
 etc. etc.
 
-##### Notes
+###### Notes
 The comm. understands *arjuna-* in **a** as a tree so named: "with a  
 splinter of it"; *tilapiñjī* is to him *tilasahitamañjarī.* With this  
 verse "what is mentioned in the text" is directed by Kāuś. (26. 43) to  
@@ -256,10 +256,10 @@ of earth and stuff from an ant-hill etc.
 With straw of barley tawny-brown in colour with its silvery ears, with stalk and stem of Sesamum- So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒भ्रोरर्जु॑नकाण्डस्य॒ यव॑स्य ते पला॒ल्या तिल॑स्य तिलपि॒ञ्ज्या।  
-वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+बभ्रो᳓र् अ᳓र्जुनकाण्डस्य य᳓वस्य ते पलाल्या᳓ ति᳓लस्य तिलपिञ्ज्या᳓ ।  
+वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -322,14 +322,14 @@ With straw of barley tawny-brown in colour with its silvery ears, with stalk and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/04_namaste_lAngalebhyo.md">
-<details open><summary><h3>०४ नमस्ते लाङ्गलेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नमस्ते लाङ्गलेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Homage to thy ploughs (*lān̄gala*), homage to thy poles-and-yokes: let  
 the *kṣetriyá*-effacing etc. etc.
 
-##### Notes
+###### Notes
 Comm. makes *lān̄gala* = *vṛṣabhayuktasīra:* "homage to the specified  
 parts of the plough or to the divinities of them." With this verse, he  
 says, the sick person is put underneath an ox-harnessed plough for his  
@@ -343,10 +343,10 @@ Anukr. strangely forbids the resolution *-bhi-as* in **a** and **b**.
 Let homage to thy ploughs be paid, our homage to the pole and yokes. So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते॒ लाङ्ग॑लेभ्यो॒ नम॑ ईषायु॒गेभ्यः॑।  
-वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+न᳓मस् ते ला᳓ङ्गलेभ्यो न᳓म ईषायुगे᳓भ्यः ।  
+वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -407,15 +407,15 @@ Let homage to thy ploughs be paid, our homage to the pole and yokes. So let the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/008_xetriyaroganAshanam/05_namaH_sanisrasAxebhyo.md">
-<details open><summary><h3>०५ नमः सनिस्रसाक्षेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ नमः सनिस्रसाक्षेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Homage to them of constantly falling eyes, homage to them of the same  
 region (? *saṁdeśyà*), homage to the lord of the field: let the  
 *kṣetriyá*-effacing etc. etc.
 
-##### Notes
+###### Notes
 With this verse, according to Kāuś. (27. 2-4) the patient is put in an  
 empty house (*śūnyaśālā*), and further in an old hole (*jaratkhāta*)  
 that has housegrass (*śālātṛṇa*) in it, and is there doused and  
@@ -439,10 +439,10 @@ Comm. and all five translators take *sani-* as a possessive compound
 Homage to men with blinking eyes, homage to those who hear and act! To the Field's Lord be homage paid. So let the plague-destroying Plant remove inherited disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमः॑ सनिस्रसा॒क्षेभ्यो॒ नमः॑ संदे॒श्ये॑भ्यः।  
-नमः॒ क्षेत्र॑स्य॒ पत॑ये वी॒रुत्क्षे॑त्रिय॒नाश॒न्यप॑ क्षेत्रि॒यमु॑च्छतु ॥
+न᳓मः सनिस्रसाक्षे᳓भ्यो न᳓मः संदेश्ये᳙भ्यः ।  
+न᳓मः क्षे᳓त्रस्य प᳓तये वीरु᳓त् क्षेत्रियना᳓शन्य् अ᳓प क्षेत्रिय᳓म् उछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

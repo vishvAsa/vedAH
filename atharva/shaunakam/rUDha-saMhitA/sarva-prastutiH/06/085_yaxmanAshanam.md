@@ -46,14 +46,14 @@ A charm against Consumption
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/01_varaNo_vArayAtA.md">
-<details open><summary><h3>०१ वरणो वारयाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वरणो वारयाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *varaṇá*, this divine forest-tree, shall ward off (*vāray-*); the  
 *yákṣma* that has entered into this man—that have the gods warded off.
 
-##### Notes
+###### Notes
 The verse is repeated as x. 3. 5. An amulet made of *varaṇá* is used, as  
 the comm. points out. ⌊Similar word-play at iv. 7. 1—see note.⌋ The  
 deficiency of a syllable in **a** is not noticed by the Anukr.
@@ -64,10 +64,10 @@ deficiency of a syllable in **a** is not noticed by the Anukr.
 Let Varana the heavenly tree here present keep disease away. The Gods have driven off Decline that entered and possessed this man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॑र॒णो वा॑रयाता अ॒यं दे॒वो वन॒स्पतिः॑।  
-यक्ष्मो॒ यो अ॒स्मिन्नावि॑ष्ट॒स्तमु॑ दे॒वा अ॑वीवरन् ॥
+वरणो᳓ वारयाता अयं᳓ देवो᳓ व᳓नस्प᳓तिः ।  
+य᳓क्ष्मो यो᳓ अस्मि᳓न्न् आ᳓विष्टस् त᳓म् उ देवा᳓ अवीवरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -87,7 +87,7 @@ Let Varana the heavenly tree here present keep disease away. The Gods have drive
 - अस्मि᳓न्
 - आ᳓-विष्टः (गतिरनन्तरः पा॰ ६.२.४९)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अवीवरन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -131,14 +131,14 @@ Let Varana the heavenly tree here present keep disease away. The Gods have drive
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/02_indrasya_vachasA.md">
-<details open><summary><h3>०२ इन्द्रस्य वचसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इन्द्रस्य वचसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With the word (*vácas*) of Indra, of Mitra, and of Varuṇa, with the  
 voice (*vā́c*) of all the gods, do we ward off thy *yákṣma*.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -146,10 +146,10 @@ voice (*vā́c*) of all the gods, do we ward off thy *yákṣma*.
 We with the speech of Indra and of Mitra and of Varuna. We with the speech of all the Gods will drive Decline away from thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वच॑सा व॒यं मि॒त्रस्य॒ वरु॑णस्य च।  
-दे॒वानां॒ सर्वे॑षां वा॒चा यक्ष्मं॑ ते वारयामहे ॥
+इ᳓न्द्रस्य व᳓चसा वयं᳓ मित्र᳓स्य व᳓रुणस्य च ।  
+देवा᳓नां स᳓र्वेषां वाचा᳓ य᳓क्ष्मं ते वारयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -212,14 +212,14 @@ We with the speech of Indra and of Mitra and of Varuna. We with the speech of al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/085_yaxmanAshanam/03_yathA_vRtra.md">
-<details open><summary><h3>०३ यथा वृत्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा वृत्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As Vritra stopped (*stambh*) these waters \[when\] going in all  
 directions, so, by means of Agni Vāiśvānara, do I ward off thy *yákṣma*.
 
-##### Notes
+###### Notes
 For *viśvádhā yatī́s*, in **b**, the comm. reads *viśvadhāyanīs*. Ppp.  
 combines, in **a**, *vṛtrāi ’mā ’paḥ*.
 </details>
@@ -229,10 +229,10 @@ combines, in **a**, *vṛtrāi ’mā ’paḥ*.
 Even as Vritra checked and stayed these waters flowing every way, With Agni, God of all mankind. I check and banish thy Decline.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ वृ॒त्र इ॒मा आप॑स्त॒स्तम्भ॑ वि॒श्वधा॑ य॒तीः।  
-ए॒वा ते॑ अ॒ग्निना॒ यक्ष्मं॑ वैश्वान॒रेण॑ वारये ॥
+य᳓था वृत्र᳓ इमा᳓ आ᳓पस् तस्त᳓म्भ विश्व᳓धा यतीः᳓ ।  
+एवा᳓ ते अग्नि᳓ना य᳓क्ष्मं वैश्वानरे᳓ण वारये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

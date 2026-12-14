@@ -46,15 +46,15 @@ On the origin of some Gods and the creation of man
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/01_yanmanyurjAyAmAvahatsankalpasya_gRhAdadhi.md">
-<details open><summary><h3>०१ यन्मन्युर्जायामावहत्सङ्कल्पस्य गृहादधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यन्मन्युर्जायामावहत्सङ्कल्पस्य गृहादधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. When fury (*manyú*) brought his wife away from the house of  
 contrivance (*saṁkalpá*), who were the groomsmen (*jánya*)? who the  
 wooers (*vará*)? who also was chief wooer?
 
-##### Notes
+###### Notes
 Ppp. combines in **c** *kā ”san*. ⌊Its **c, d** = our 6 **c, d**.⌋
 </details>
 
@@ -63,10 +63,10 @@ Ppp. combines in **c** *kā ”san*. ⌊Its **c, d** = our 6 **c, d**.⌋
 When Manyu brought his consort home forth from Sankalpa's dwelling-place, Who were the wooers of the bride, who was the chief who courted her?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्म॒न्युर्जा॒यामाव॑हत्संक॒ल्पस्य॑ गृ॒हादधि॑।  
-क आ॑सं॒ जन्याः॒ के व॒राः क उ॑ ज्येष्ठव॒रो᳡भ॑वत् ॥
+य᳓न् मन्यु᳓र् जाया᳓म् आ᳓वहत् संकल्प᳓स्य गृहा᳓द् अ᳓धि ।  
+क᳓ आसं ज᳓न्याः के᳓ वराः᳓ क᳓ उ ज्येष्ठवरो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -97,7 +97,7 @@ When Manyu brought his consort home forth from Sankalpa's dwelling-place, Who we
 - के᳓
 - वराः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - कः᳓
-- ऊं᳓
+- ऊं
 - ज्येष्ठ-वरः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३))
 - अभवत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -141,14 +141,14 @@ When Manyu brought his consort home forth from Sankalpa's dwelling-place, Who we
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/02_tapashchaivAstAM_karma.md">
-<details open><summary><h3>०२ तपश्चैवास्तां कर्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तपश्चैवास्तां कर्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Penance and also action were within the great sea (*arṇavá*); those  
 were the groomsmen, those the wooers; the *bráhman* was chief wooer.
 
-##### Notes
+###### Notes
 The *pada*-mss. (save one of SPP's) divide *evā́stām* in a into *evá:  
 ā́stām*, and the accent of the verb is perfectly defensible, though SPP.  
 alters to *āstām*. Some of the mss. (including our Bp.P.M.E.) leave  
@@ -160,10 +160,10 @@ alters to *āstām*. Some of the mss. (including our Bp.P.M.E.) leave
 Fervour and Action were the two, in depths of the great billowy sea? These were the wooers of the bride; Brahma the chief who courted her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तप॑श्चै॒वास्तां॒ कर्म॑ चा॒न्तर्म॑ह॒त्य᳡र्ण॒वे।  
-त आ॑सं॒ जन्या॑स्ते व॒रा ब्रह्म॑ ज्येष्ठव॒रो᳡भ॑वत् ॥
+त᳓पश् चैवा᳓स्तां क᳓र्म चान्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
+त᳓ आसं ज᳓न्यास् ते वरा᳓ ब्र᳓ह्म ज्येष्ठवरो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -263,14 +263,14 @@ Fervour and Action were the two, in depths of the great billowy sea? These were 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/03_dasha_sAkamajAyanta.md">
-<details open><summary><h3>०३ दश साकमजायन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दश साकमजायन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Ten gods were born together from gods of old; whoever may know them  
 plainly, he verily may talk big to-day.
 
-##### Notes
+###### Notes
 'May teach the unlimited *brahman*' is the comm's understanding of the  
 last clause.
 </details>
@@ -280,10 +280,10 @@ last clause.
 Ten Gods before the Gods were born together in the ancient time. Whoso may know them face to face may now pronounce the mighty word.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दश॑ सा॒कम॑जायन्त दे॒वा दे॒वेभ्यः॑ पु॒रा।  
-यो वै तान्वि॒द्यात्प्र॒त्यक्षं॒ स वा अ॒द्य म॒हद्व॑देत् ॥
+द᳓श साक᳓म् अजायन्त देवा᳓ देवे᳓भ्यः पुरा᳓ ।  
+यो᳓ वै᳓ ता᳓न् विद्या᳓त् प्रत्य᳓क्षं स᳓ वा᳓ अद्य᳓ मह᳓द् वदेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -350,15 +350,15 @@ Ten Gods before the Gods were born together in the ancient time. Whoso may know 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/04_prANApAnau_chaxuH.md">
-<details open><summary><h3>०४ प्राणापानौ चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्राणापानौ चक्षुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Breath-and-expiration, sight, hearing, indestructibleness and  
 destruction, out-breathing and up-breathing, speech, mind—they verily  
 brought design (*ā́kūti*).
 
-##### Notes
+###### Notes
 The first half-verse occurs also as 7. 25 **a, b** above, and the first  
 three pādas as vs. 26 **a, b, c** below. Ppp. combines *vā ”kūtim* in  
 **d**.
@@ -369,10 +369,10 @@ three pādas as vs. 26 **a, b, c** below. Ppp. combines *vā ”kūtim* in
 Inbreath and outbreath, eye and ear, decay and freedom from. decay, Spiration upward and diffused, voice, mind have brought us wish and plan.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।  
-व्या॑नोदा॒नौ वाङ्मन॒स्ते वा आकू॑ति॒माव॑हन् ॥
+प्राणापानौ᳓ च᳓क्षुः श्रो᳓त्रम् अ᳓क्षितिश् च क्षि᳓तिश् च या᳓ ।  
+व्यानोदानौ᳓ वा᳓ङ् म᳓नस् ते᳓ वा᳓ आ᳓कूतिम् आ᳓वहन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -470,15 +470,15 @@ Inbreath and outbreath, eye and ear, decay and freedom from. decay, Spiration up
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/05_ajAtA_AsannRtavo-tho.md">
-<details open><summary><h3>०५ अजाता आसन्नृतवोऽथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अजाता आसन्नृतवोऽथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Unborn were the seasons, likewise Dhātar, Brihaspati, Indra-andAgni,  
 the two Aśvins, at that time: whom did they worship (*upa-ās*) \[as\]  
 chief?
 
-##### Notes
+###### Notes
 The comm. reads at the end *āsate*.
 </details>
 
@@ -487,10 +487,10 @@ The comm. reads at the end *āsate*.
 As yet the Seasons were unborn, and Dilator and Prajapati, Both Asvins, Indra, Agni. Whom then did they worship as supreme?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजा॑ता आसन्नृ॒तवोऽथो॑ धा॒ता बृह॒स्पतिः॑।  
-इ॑न्द्रा॒ग्नी अ॒श्विना॒ तर्हि॒ कं ते ज्ये॒ष्ठमुपा॑सत ॥
+अ᳓जाता आसन्न् ऋत᳓वो᳓ ऽथो धाता᳓ बृ᳓हस्प᳓तिः ।  
+इन्द्राग्नी᳓ अश्वि᳓ना त᳓र्हि कं᳓ ते᳓ ज्येष्ठ᳓म् उ᳓पासत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -555,14 +555,14 @@ As yet the Seasons were unborn, and Dilator and Prajapati, Both Asvins, Indra, A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/06_tapashchaivAstAM_karma.md">
-<details open><summary><h3>०६ तपश्चैवास्तां कर्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तपश्चैवास्तां कर्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Both penance, namely, and action were within the great sea; penance  
 was born from action; that did they worship as chief.
 
-##### Notes
+###### Notes
 The comm. again has *āsate* at the end. SPP. reads *āstām* in  
 *pada*-text, this time with two of his mss. Some mss. again (cf. vs. 2)  
 read *mahati* (so our Bp.E.; P.M. *mahaty árṇavé*).
@@ -573,10 +573,10 @@ read *mahati* (so our Bp.E.; P.M. *mahaty árṇavé*).
 Fervour and Action were the two, in depths of the great billowy sea; Fervour sprang up from Action: this they served and worship- ped as supreme.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तप॑श्चै॒वास्तां॒ कर्म॑ चा॒न्तर्म॑ह॒त्य᳡र्ण॒वे।  
-तपो॑ ह जज्ञे॒ कर्म॑ण॒स्तत्ते ज्ये॒ष्ठमुपा॑सत ॥
+त᳓पश् चैवा᳓स्तां क᳓र्म चान्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
+त᳓पो ह जज्ञे क᳓र्मणस् त᳓त् ते᳓ ज्येष्ठ᳓म् उ᳓पासत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -670,22 +670,22 @@ Fervour and Action were the two, in depths of the great billowy sea; Fervour spr
 
 ## ०७ येत आसीद्भूमिः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/008_adhyAtmam/07_yeta_AsIdbhUmiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ये᳓त᳓ आ᳓सीद्भू᳓मिः पू᳓र्वा या᳓मद्धात᳓य इ᳓द्विदुः᳓।  
-यो᳓ वै᳓ तां विद्या᳓न्नाम᳓था स᳓ मन्येत पुराणवि᳓त् ॥
+यो᳓ वै᳓ तां᳓ विद्या᳓न्नाम᳓था स᳓ मन्येत पुराणवि᳓त् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/07_yeta_AsIdbhUmiH.md">
-<details open><summary><h3>०७ येत आसीद्भूमिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ येत आसीद्भूमिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The earth that was previous to this one (*itás*), which the sages  
 (*addhātí*) indeed knew—whoever may know that by name, he may think  
 himself knowing in ancient things.
 
-##### Notes
+###### Notes
 The translation implies emendation of *tā́n* in **c** to *tā́ṁ*, which  
 SPP. gives in his text, with about half of his mss. Ppp's version is  
 quite different; it reads for **a** *ye ’to bhūmiṣ pūrvā ”sit;* and, for  
@@ -698,10 +698,10 @@ quite different; it reads for **a** *ye ’to bhūmiṣ pūrvā ”sit;* and, fo
 He may account himself well versed in ancient time who knows by name. The earth that was before this earth, which only wisest Sages know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येत आसी॒द्भूमिः॒ पूर्वा॒ याम॑द्धा॒तय॒ इद्वि॒दुः।  
-यो वै तां॑ वि॒द्यान्ना॒मथा॒ स म॑न्येत पुराण॒वित् ॥
+ये᳓त᳓ आ᳓सीद् भू᳓मिः पू᳓र्वा या᳓म् अद्धात᳓य इ᳓द् विदुः᳓ ।  
+यः᳓ वै᳓ तां᳓ विद्या᳓न् नाम᳓था स᳓ मन्येत पुराणवि᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -769,14 +769,14 @@ He may account himself well versed in ancient time who knows by name. The earth 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/08_kuta_indraH.md">
-<details open><summary><h3>०८ कुत इन्द्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ कुत इन्द्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Whence was Indra, whence Soma, whence Agni born? whence did Tvashṭar  
 come into being? whence was Dhātar born?
 
-##### Notes
+###### Notes
 Ppp. has for **d** *dhātā sam abhavat kutaḥ*.
 </details>
 
@@ -785,10 +785,10 @@ Ppp. has for **d** *dhātā sam abhavat kutaḥ*.
 From whom did Indra spring? from whom sprang Soma? whence was Agni born? From whom did Tvashtar spring to life? and whence is Dilator's origin?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुत॒ इन्द्रः॒ कुतः॒ सोमः॒ कुतो॑ अ॒ग्निर॑जायत।  
-कुत॒स्त्वष्टा॒ सम॑भव॒त्कुतो॑ धा॒ताजा॑यत ॥
+कु᳓त इ᳓न्द्रः कु᳓तः सो᳓मः कु᳓तो अग्नि᳓र् अजायत ।  
+कु᳓तस् त्व᳓ष्टा स᳓म् अभवत् कु᳓तो धाता᳓जायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -853,14 +853,14 @@ From whom did Indra spring? from whom sprang Soma? whence was Agni born? From wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/09_indrAdindraH_somAtsomo.md">
-<details open><summary><h3>०९ इन्द्रादिन्द्रः सोमात्सोमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ इन्द्रादिन्द्रः सोमात्सोमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. From Indra Indra, from Soma Soma, from Agni Agni was born; Tvashṭar  
 was born from Tvashṭar; from Dhātar Dhātar was born.
 
-##### Notes
+###### Notes
 Ppp. arranges in **d** *dhātā dhātur*.
 </details>
 
@@ -869,10 +869,10 @@ Ppp. arranges in **d** *dhātā dhātur*.
 Indra from Indra, Soma from Soma, Agni from Agni sprang Tvashtar from Tvashtar was produced, Dilator was Dhatar's origin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॒दिन्द्रः॒ सोमा॒त्सोमो॑ अ॒ग्नेर॒ग्निर॑जायत।  
-त्वष्टा॑ ह जज्ञे॒ त्वष्टु॑र्धा॒तुर्धा॒ताजा॑यत ॥
+इ᳓न्द्राद् इ᳓न्द्रः सो᳓मात् सो᳓मो अग्ने᳓र् अग्नि᳓र् अजायत ।  
+त्व᳓ष्टा ह जज्ञे त्व᳓ष्टुर् धातु᳓र् धाता᳓जायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -937,14 +937,14 @@ Indra from Indra, Soma from Soma, Agni from Agni sprang Tvashtar from Tvashtar w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/10_ye_ta.md">
-<details open><summary><h3>१० ये त ...{Loading}...</h3></summary>
+<details open><summary><h6>१० ये त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The ten gods that were of old, born from gods—having given the world  
 to \[their\] sons, in what world sit they?
 
-##### Notes
+###### Notes
 Ppp. combines *tā ”san* in **a**, and reads *puraḥ* for *purā* in **b**.  
 ⌊For consistency, the Berlin ed. should have *dattvā́*.⌋
 </details>
@@ -954,10 +954,10 @@ Ppp. combines *tā ”san* in **a**, and reads *puraḥ* for *purā* in **b**.
 Those Gods who were of old, the Ten begotten earlier than the Gods, What world do they inhabit since they gave the world unto their sons?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त आस॒न्दश॑ जा॒ता दे॒वा दे॒वेभ्यः॑ पु॒रा।  
-पु॒त्रेभ्यो॑ लो॒कं द॒त्त्वा कस्मिं॒स्ते लो॒क आ॑सते ॥
+ये᳓ त᳓ आ᳓सन् द᳓श जाता᳓ देवा᳓ देवे᳓भ्यः पुरा᳓ ।  
+पुत्रे᳓भ्यो लोकं᳓ दत्त्वा᳓ क᳓स्मिंस् ते᳓ लोक᳓ आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1052,14 +1052,14 @@ Those Gods who were of old, the Ten begotten earlier than the Gods, What world d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/11_yadA_keshAnasthi.md">
-<details open><summary><h3>११ यदा केशानस्थि ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यदा केशानस्थि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. When he brought hair, bone, sinew, flesh, marrow, having made a body  
 with feet, what world did he afterward enter?
 
-##### Notes
+###### Notes
 The comm. reads *sam abharat* in **b**.
 </details>
 
@@ -1068,10 +1068,10 @@ The comm. reads *sam abharat* in **b**.
 When he had brought together hair, sinew and bone, marrow and flesh. And to the body added feet, then to what world did he depart?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दा केशा॒नस्थि॒ स्नाव॑ मां॒सं म॒ज्जान॒माभ॑रत्।  
-शरी॑रं कृ॒त्वा पाद॑व॒त्कं लो॒कमनु॒ प्रावि॑शत् ॥
+यदा᳓ के᳓शान् अ᳓स्थि स्ना᳓व मांसं᳓ मज्जा᳓नम् आ᳓भरत् ।  
+श᳓रीरं कृत्वा᳓ पा᳓दवत् कं᳓ लोक᳓म् अ᳓नु प्रा᳓विशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1137,14 +1137,14 @@ When he had brought together hair, sinew and bone, marrow and flesh. And to the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/12_kutaH_keshAnkutaH.md">
-<details open><summary><h3>१२ कुतः केशान्कुतः ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ कुतः केशान्कुतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Whence brought he the hair, whence the sinew, whence the bones? the  
 limbs, the joints, the marrow, the flesh who brought from whence?
 
-##### Notes
+###### Notes
 Ppp. combines at the end *kutā ”bharat*. The comm. appears again to read  
 *sam abharat* at end of **b**. A few mss. (including our Bp.R.) read  
 *snā́vaḥ* in **a**.
@@ -1155,10 +1155,10 @@ Ppp. combines at the end *kutā ”bharat*. The comm. appears again to read
 Whence, from what region did he bring the hair, the sinews, and the bones, Marrow and limbs, and joints, and flesh? Who was the bringer, and from whence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुतः॒ केशा॒न्कुतः॒ स्नाव॒ कुतो॒ अस्थी॒न्याभ॑रत्।  
-अङ्गा॒ पर्वा॑णि म॒ज्जानं॒ को मां॒सं कुत॒ आभ॑रत् ॥
+कु᳓तः के᳓शान् कु᳓तः स्ना᳓व कु᳓तो अ᳓स्थीन्य् आ᳓भरत् ।  
+अ᳓ङ्गा प᳓र्वाणि मज्जा᳓नं को᳓ मांसं᳓ कु᳓त आ᳓भरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1225,15 +1225,15 @@ Whence, from what region did he bring the hair, the sinews, and the bones, Marro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/13_saMsicho_nAma.md">
-<details open><summary><h3>१३ संसिचो नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ संसिचो नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Pourers-together namely are those gods who brought together the  
 bringings-together; having poured together the whole mortal, the gods  
 entered man.
 
-##### Notes
+###### Notes
 Ppp. reads *śaṅsatas* for *saṁsicas* in **a**, and *saṁsṛjya* for  
 *saṁsicya* in **c**.
 </details>
@@ -1243,10 +1243,10 @@ Ppp. reads *śaṅsatas* for *saṁsicas* in **a**, and *saṁsṛjya* for
 Casters, those Gods were called who brought together all the elements: When they had fused the mortal man complete, they entered into him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒सिचो॒ नाम॒ ते दे॒वा ये सं॑भा॒रान्त्स॒मभ॑रन्।  
-सर्वं॑ सं॒सिच्य॒ मर्त्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ॥
+संसि᳓चो ना᳓म ते᳓ देवा᳓ ये᳓ संभारा᳓न्त् सम᳓भरन् ।  
+स᳓र्वं संसि᳓च्य म᳓र्त्यं देवाः᳓ पु᳓रुषम् आ᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1340,14 +1340,14 @@ Casters, those Gods were called who brought together all the elements: When they
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/14_UrU_pAdAvaShThIvantau.md">
-<details open><summary><h3>१४ ऊरू पादावष्ठीवन्तौ ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ ऊरू पादावष्ठीवन्तौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Thighs, feet, knee-joints, head, hands, also face, ribs, nipples (?  
 *barjahyà*), sides: what seer put that together?
 
-##### Notes
+###### Notes
 The comm. has nothing to say for *barjahyè* except 'the parts so  
 called.' Ppp. reads instead *majjahye;* and it has *śroṇī* for *śiras*  
 in **b**. It also makes our 14 **c, d** and 15 **c, d** exchange places.
@@ -1358,10 +1358,10 @@ in **b**. It also makes our 14 **c, d** and 15 **c, d** exchange places.
 The thighs, the knee-bones, and the feet, the head, the face, Land both the hands, The ribs, the nipples, and the sides--what I ishi hath constructed that?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒रू पादा॑वष्ठी॒वन्तौ॒ शिरो॒ हस्ता॒वथो॒ मुख॑म्।  
-पृ॒ष्टीर्ब॑र्जह्ये᳡ पा॒र्श्वे कस्तत्सम॑दधा॒दृषिः॑ ॥
+ऊरू᳓ पा᳓दाव् अष्ठीव᳓न्तौ शि᳓रो ह᳓स्ताव् अ᳓थो मु᳓खम् ।  
+पृष्टी᳓र् बर्जह्ये᳙ पार्श्वे᳓ क᳓स् त᳓त् स᳓म् अदधाद् ऋ᳓षिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1427,14 +1427,14 @@ The thighs, the knee-bones, and the feet, the head, the face, Land both the hand
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/15_shiro_hastAvatho.md">
-<details open><summary><h3>१५ शिरो हस्तावथो ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ शिरो हस्तावथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Head, hands, also face, tongue and neck, vertebræ—all that, having  
 enveloped with skin, the great putting-together put together.
 
-##### Notes
+###### Notes
 Ppp. reads ⌊*bāhu* for *mukham* in **a** and has⌋ in **c** *tat sarvam*.  
 The comm. paraphrases *saṁdhā* in **d** with *saṁdhānakartrī devatā*.
 </details>
@@ -1444,10 +1444,10 @@ The comm. paraphrases *saṁdhā* in **d** with *saṁdhānakartrī devatā*.
 Head, both the hands, and face, and tongue, and neck, and inter- coastal parts, All this, investing it with skins, Mahi conjoined with bond and tie.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शिरो॒ हस्ता॒वथो॒ मुखं॑ जि॒ह्वां ग्री॒वाश्च॒ कीक॑साः।  
-त्व॒चा प्रा॒वृत्य॒ सर्वं॒ तत्सं॒धा सम॑दधान्म॒ही ॥
+शि᳓रो ह᳓स्ताव् अ᳓थो मु᳓खं जिह्वां᳓ ग्रीवा᳓श् च की᳓कसाः ।  
+त्वचा᳓ प्रावृ᳓त्य स᳓र्वं त᳓त् संधा᳓ स᳓म् अदधान् मही᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1514,15 +1514,15 @@ Head, both the hands, and face, and tongue, and neck, and inter- coastal parts, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/16_yattachCharIramashayatsandhayA_saMhitam.md">
-<details open><summary><h3>१६ यत्तच्छरीरमशयत्सन्धया संहितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यत्तच्छरीरमशयत्सन्धया संहितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The great body which lay there, put together by the  
 putting-together—who brought into it the color with which it shines  
 (*ruc*) here today?
 
-##### Notes
+###### Notes
 Ppp. reads *adadhat* for *aśayat* in **a**, *mayi* for *mahat* in **b**,  
 and *ko ‘smin* in **d**. SPP. reports all his *pada*-mss. as having at  
 the end *ā॰ábharat*, which he emends to *ā́: abharat;* our *pada*-mss.  
@@ -1534,10 +1534,10 @@ give the latter.
 What time the might body lay firmly compact with tie and bond, Who gave its colour to the form, the hue wherewith it shines to-day?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्तच्छरी॑र॒मश॑यत्सं॒धया॒ संहि॑तं म॒हत्।  
-येने॒दम॒द्य रोच॑ते॒ को अ॑स्मि॒न्वर्ण॒माभ॑रत् ॥
+य᳓त् त᳓च् छ᳓रीरम् अ᳓शयत् संध᳓या सं᳓हितं मह᳓त् ।  
+ये᳓नेद᳓म् अद्य᳓ रो᳓चते को᳓ अस्मिन् व᳓र्णम् आ᳓भरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1635,15 +1635,15 @@ What time the might body lay firmly compact with tie and bond, Who gave its colo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/17_sarve_devA.md">
-<details open><summary><h3>१७ सर्वे देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ सर्वे देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. All the gods assisted (? *upa-śikṣ*); that she who was a woman knew;  
 she who was wife of control (? *váśa*), mistress (*īśā́*), brought color  
 into it.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *upāsikṣan*, and *viṣasya* for *vaśasya* in **c**;  
 the comm. (with two or three of SPP's mss.) has instead of the latter  
 *viśvasya*. There are, failing help from sense, various questionable  
@@ -1655,10 +1655,10 @@ points in the construction.
 All Deities had lent their aid: of this a noble Dame took note, Tsa, the Consort of Command. She gave its colour to the form.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ दे॒वा उपा॑शिक्ष॒न्तद॑जानाद्व॒धूः स॒ती।  
-ई॒शा वश॑स्य॒ या जा॒या सास्मि॒न्वर्ण॒माभ॑रत् ॥
+स᳓र्वे देवा᳓ उ᳓पाशिक्षन् त᳓द् अजानाद् वधूः᳓ सती᳓ ।  
+ईशा᳓ व᳓शस्य या᳓ जाया᳓ सा᳓स्मिन् व᳓र्णम् आ᳓भरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1758,14 +1758,14 @@ All Deities had lent their aid: of this a noble Dame took note, Tsa, the Consort
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/18_yadA_tvaShTA.md">
-<details open><summary><h3>१८ यदा त्वष्टा ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यदा त्वष्टा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. When Tvashṭar bored through \[him?\] who \[was\] the superior father  
 of Tvashṭar, having made the mortal a house, the gods entered into man.
 
-##### Notes
+###### Notes
 Probably **c** is adjunct of *devā́s;* whether **b** is object of the  
 verb in **a** is more doubtful. Ppp. gives no help. The comm. makes  
 **b** define Tvaṣṭar himself, and understands the 'boring' of the  
@@ -1778,10 +1778,10 @@ openings for the senses, the eyes and ears etc. ⌊Ludwig renders **c**:
 When Tvashtar, Tvashtar's loftier Sire, had bored it out and hollowed it. Gods made the mortal their abode, and entered and possessed the man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒दा त्वष्टा॒ व्यतृ॑णत्पि॒ता त्वष्टु॒र्य उत्त॑रः।  
-गृ॒हं कृ॒त्वा मर्त्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ॥
+यदा᳓ त्व᳓ष्टा व्य᳓तृणत् पिता᳓ त्व᳓ष्टुर् य᳓ उ᳓त्तरः ।  
+गृहं᳓ कृत्वा᳓ म᳓र्त्यं देवाः᳓ पु᳓रुषम् आ᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1846,14 +1846,14 @@ When Tvashtar, Tvashtar's loftier Sire, had bored it out and hollowed it. Gods m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/19_svapno_vai.md">
-<details open><summary><h3>१९ स्वप्नो वै ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ स्वप्नो वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Sleep, weariness, misery (*nírṛti*), the deities named evils, old  
 age, baldness, hoariness, entered the body afterward (*ánu*).
 
-##### Notes
+###### Notes
 The comm. reads *tandrī* in **a**, and *khālityam* in **c**. *Anu*  
 perhaps rather 'one after another.'
 </details>
@@ -1863,10 +1863,10 @@ perhaps rather 'one after another.'
 Sleep, specially, Sloth, Nirriti, and deities whose name is Sin, Baldness, old age, and hoary hairs within the body found their way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्नो॒ वै त॒न्द्रीर्निरृ॑तिः पा॒प्मानो॒ नाम॑ दे॒वताः॑।  
-ज॒रा खाल॑त्यं॒ पालि॑त्यं॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+स्व᳓प्नो वै᳓ तन्द्री᳓र् नि᳓रृतिः पाप्मा᳓नो ना᳓म देव᳓ताः ।  
+जरा᳓ खा᳓लत्यं पा᳓लित्यं श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1959,14 +1959,14 @@ Sleep, specially, Sloth, Nirriti, and deities whose name is Sin, Baldness, old a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/20_steyaM_duShkRtam.md">
-<details open><summary><h3>२० स्तेयं दुष्कृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० स्तेयं दुष्कृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Theft, ill-doing, wrong, truth, sacrifice, great glory, both  
 strength, dominion, and force, entered the body afterward.
 
-##### Notes
+###### Notes
 Ppp. has the better reading *sahas* for *bṛhat* in **b**.
 </details>
 
@@ -1975,10 +1975,10 @@ Ppp. has the better reading *sahas* for *bṛhat* in **b**.
 Theft, evil-doing, and deceit, truth, sacrifice, exalted fame, Strength, princely power, and energy entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तेयं॑ दुष्कृ॒तं वृ॑जि॒नं स॒त्यं य॒ज्ञो यशो॑ बृ॒हत्।  
-बलं॑ च क्ष॒त्रमोज॑श्च॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+स्ते᳓यं दुष्कृतं᳓ वृजिनं᳓ सत्यं᳓ यज्ञो᳓ य᳓शो बृह᳓त् ।  
+ब᳓लं च क्षत्र᳓म् ओ᳓जश् च श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2075,15 +2075,15 @@ Theft, evil-doing, and deceit, truth, sacrifice, exalted fame, Strength, princel
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/21_bhUtishcha_vA.md">
-<details open><summary><h3>२१ भूतिश्च वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ भूतिश्च वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Both growth (*bhū́ti*) and diminution, generosities and  
 niggardlinesses, both hungerings and all thirstings, entered the body  
 afterward.
 
-##### Notes
+###### Notes
 Ppp. combines *vā ’bhūtiś* in **a**.
 </details>
 
@@ -2092,10 +2092,10 @@ Ppp. combines *vā ’bhūtiś* in **a**.
 Prosperity and poverty, kindnesses and malignities, Hunger and thirst of every kind entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूति॑श्च॒ वा अभू॑तिश्च रा॒तयोऽरा॑तयश्च॒ याः।  
-क्षुध॑श्च॒ सर्वा॒स्तृष्णा॑श्च॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+भू᳓तिश् च वा᳓ अ᳓भूतिश् च रात᳓यो᳓ ऽरातयश् च याः᳓ ।  
+क्षु᳓धश् च स᳓र्वास् तृ᳓ष्णाश् च श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2164,15 +2164,15 @@ Prosperity and poverty, kindnesses and malignities, Hunger and thirst of every k
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/22_nindAshcha_vA.md">
-<details open><summary><h3>२२ निन्दाश्च वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ निन्दाश्च वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Both revilings and non-revilings, both what \[says\] "come on"  
 (*hánta*) and "no," faith, the sacrificial fee, and non-faith, entered  
 the body afterward.
 
-##### Notes
+###### Notes
 Ppp. combines *vā ’nindāś* in **a**. The majority of mss. (including our  
 Bp.B.P.M.E.T.R.K.) read *dakṣiṇā́* in **c**; ⌊if I understand W's  
 Collation Book, only Bp.T.K. among his mss. are noted as so reading;⌋  
@@ -2185,10 +2185,10 @@ both editions give *dákṣiṇā*. The comm. explains the word as meaning
 Reproaches, freedom from reproach, all blamable, all blameless deeds, Bounty, belief, and unbelief entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒न्दाश्च॒ वा अनि॑न्दाश्च॒ यच्च॒ हन्तेति॒ नेति॑ च।  
-शरी॑रं श्र॒द्धा दक्षि॒णाश्र॑द्धा॒ चानु॒ प्रावि॑शन् ॥
+निन्दा᳓श् च वा᳓ अ᳓निन्दाश् च य᳓च् च ह᳓न्ते᳓ति ने᳓ति च ।  
+श᳓रीरं श्रद्धा᳓ द᳓क्षिणा᳓श्रद्धा चा᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2293,15 +2293,15 @@ Reproaches, freedom from reproach, all blamable, all blameless deeds, Bounty, be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/23_vidyAshcha_vA.md">
-<details open><summary><h3>२३ विद्याश्च वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ विद्याश्च वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Both knowledges and ignorances, and what else is to be taught  
 (*upa-diś*); the *bráhman* entered the body; the verses, the chant, also  
 the formula.
 
-##### Notes
+###### Notes
 Ppp. combines *vā ’vidyāś* in **a**, and reads for **c** *śarīraṁ sarve  
 prā ’viśan* ⌊= our 25 **c**⌋. *Bráhman* perhaps is here the 'charm,'  
 representing the Atharvan hymns.
@@ -2312,10 +2312,10 @@ representing the Atharvan hymns.
 All knowledge and all ignorance, each other thing that one may learn, Entered the body, prayer, and hymns, and songs, and sacrificial texts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्याश्च॒ वा अवि॑द्याश्च॒ यच्चा॒न्यदु॑पदे॒श्य᳡म्।  
-शरी॑रं॒ ब्रह्म॒ प्रावि॑श॒दृचः॒ सामाथो॒ यजुः॑ ॥
+विद्या᳓श् च वा᳓ अ᳓विद्याश् च य᳓च् चान्य᳓द् उपदेश्य᳙म् ।  
+श᳓रीरं ब्र᳓ह्म प्रा᳓विशद् ऋ᳓चः सा᳓मा᳓थो य᳓जुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2376,21 +2376,21 @@ All knowledge and all ignorance, each other thing that one may learn, Entered th
 
 ## २४ आनन्दा मोदाः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/008_adhyAtmam/24_AnandA_modAH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 आनन्दा᳓ मो᳓दाः प्रमु᳓दोऽभिमोदमु᳓दश्च ये᳓।  
-हसो᳓ नरिष्टा नृत्ता᳓नि श᳓रीरम᳓नु प्रा᳓विशन् ॥
+हसो᳓ नरि᳓ष्टा नृत्ता᳓नि श᳓रीरम᳓नु प्रा᳓विशन् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/24_AnandA_modAH.md">
-<details open><summary><h3>२४ आनन्दा मोदाः ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ आनन्दा मोदाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Delights, joys, enjoyments, and they that enjoy enjoyments,  
 laughter, sport, dances, entered the body afterward.
 
-##### Notes
+###### Notes
 Ppp. reads for **a** *ānandā nandāṣ pramado*. The comm. reads *nur  
 iṣṭās* in **c** ⌊see SPP's note, p. 163⌋. The first half-verse is  
 identical with 7. 26 **a, b** above.
@@ -2401,10 +2401,10 @@ identical with 7. 26 **a, b** above.
 Enjoyments, pleasures, and delights, gladness, and rapturous ecstasies. Laughter and merriment and dance entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑न॒न्दा मोदाः॑ प्र॒मुदो॑ऽभिमोद॒मुद॑श्च॒ ये।  
-ह॒सो न॑रिष्टा नृ॒त्तानि॒ शरी॑र॒मनु॒ प्रावि॑शन् ॥
+आनन्दा᳓ मो᳓दाः प्रमु᳓दो ऽभिमोदमु᳓दश् च ये᳓ ।  
+हसो᳓ नरि᳓ष्टा नृत्ता᳓नि श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2495,15 +2495,15 @@ Enjoyments, pleasures, and delights, gladness, and rapturous ecstasies. Laughter
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/25_AlApAshcha_pralApAshchAbhIlApalapashcha.md">
-<details open><summary><h3>२५ आलापाश्च प्रलापाश्चाभीलापलपश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ आलापाश्च प्रलापाश्चाभीलापलपश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Both appeals (*ālāpá*) and pratings (*pralāpá*), and they who utter  
 (*-lap*) addresses (*abhīlāpa-*)—all entered the body, joiners-on  
 (*āyúj*), joiners-forth (*prayúj*), joiners.
 
-##### Notes
+###### Notes
 Ppp. reads *prāyujas* in **d**. The comm. explains the last words as =  
 *āyojanāni*, *prayojanāni*, and *yojanāni*. The first half-verse is as  
 it were a change rung on 24 **a, b**.
@@ -2514,10 +2514,10 @@ it were a change rung on 24 **a, b**.
 Discourse and conversation, and the shrill-resounding cries of woe, All entered in, the motives and the purposes combined there- with.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑ला॒पाश्च॑ प्रला॒पाश्चा॑भीलाप॒लप॑श्च॒ ये।  
-शरी॑रं॒ सर्वे॒ प्रावि॑शन्ना॒युजः॑ प्र॒युजो॒ युजः॑ ॥
+आलापा᳓श् च प्रलापा᳓श् चाभिलापल᳓पश् च ये᳓ ।  
+श᳓रीरं स᳓र्वं प्रा᳓विशन्न् आयु᳓जः प्रयु᳓जो यु᳓जः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2582,15 +2582,15 @@ Discourse and conversation, and the shrill-resounding cries of woe, All entered 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/26_prANApAnau_chaxuH.md">
-<details open><summary><h3>२६ प्राणापानौ चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ प्राणापानौ चक्षुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Breath-and-expiration, sight, hearing, indestructibleness and  
 destruction, out-breathing and up-breathing, speech, mind—they go about  
 (*īja-*) with the body.
 
-##### Notes
+###### Notes
 The first three pādas are the same with 4 **a, b, c**, above.
 </details>
 
@@ -2599,10 +2599,10 @@ The first three pādas are the same with 4 **a, b, c**, above.
 Inbreath and outbreath, ear and eye, decay and freedom from decay. Breath upward and diffused, voice, mind, these quickly with the body move,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑णापा॒नौ चक्षुः॒ श्रोत्र॒मक्षि॑तिश्च॒ क्षिति॑श्च॒ या।  
-व्या॑नोदा॒नौ वाङ्मनः॒ शरी॑रेण॒ त ई॑यन्ते ॥
+प्राणापानौ᳓ च᳓क्षुः श्रो᳓त्रम् अ᳓क्षितिश् च क्षि᳓तिश् च या᳓ ।  
+व्यानोदानौ᳓ वा᳓न् म᳓नः श᳓रीरेण त᳓ ईयन्ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2675,15 +2675,15 @@ Inbreath and outbreath, ear and eye, decay and freedom from decay. Breath upward
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/27_AshiShashcha_prashiShashcha.md">
-<details open><summary><h3>२७ आशिषश्च प्रशिषश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ आशिषश्च प्रशिषश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Both blessings (*āśís*) and precepts (*praśís*), demands (*saṁśís*)  
 and explanations (*viśís*), thoughts, all devisings, entered the body  
 afterward.
 
-##### Notes
+###### Notes
 The comm. explains the difficult compounds of *-śis* as mechanically as  
 those of *-yuj* in vs. 25: *āśāsanāni*, *praśāsanāni*, *saṁśāsanāni*,  
 *vividhāni śāsanāni*.
@@ -2694,10 +2694,10 @@ those of *-yuj* in vs. 25: *āśāsanāni*, *praśāsanāni*, *saṁśāsanāni*
 All earnest wishes, all commands, directions, and admonish- ments. Reflections, all deliberate plans entered the body as a home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒शिष॑श्च प्र॒शिष॑श्च सं॒शिषो॑ वि॒शिष॑श्च॒ याः।  
-चि॒त्तानि॒ सर्वे॑ संक॒ल्पाः शरी॑र॒मनु॒ प्रावि॑शन् ॥
+आशि᳓षश् च प्रशि᳓षश् च संशि᳓षो विशि᳓षश् च याः᳓ ।  
+चित्ता᳓नि स᳓र्वे संकल्पाः᳓ श᳓रीरम् अ᳓नु प्रा᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2763,15 +2763,15 @@ All earnest wishes, all commands, directions, and admonish- ments. Reflections, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/28_AsteyIshcha_vAsteyIshcha.md">
-<details open><summary><h3>२८ आस्तेयीश्च वास्तेयीश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ आस्तेयीश्च वास्तेयीश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Both those of the blood and those of the bladder, the hasting and  
 those that are pitiable, the secret, the clear, the thick waters—those  
 they caused to settle in the repugnant one.
 
-##### Notes
+###### Notes
 That is, apparently, in the body that was loth to receive them. SPP.  
 reads unaccountably at the beginning *ā́steyīs*, against the great  
 majority of his mss., the comm., and the sense. The reading has not been  
@@ -2790,10 +2790,10 @@ have been intended by some among them. The comm. derives the word from
 They laid in the abhorrent frame those waters hidden, bright, and thick, Which in the bowels spring from blood, from mourning or from hasty toil.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आस्ते॑यीश्च॒ वास्ते॑यीश्च त्वर॒णाः कृ॑प॒णाश्च॒ याः।  
-गुह्याः॑ शु॒क्रा स्थू॒ला अ॒पस्ता बी॑भ॒त्साव॑सादयन् ॥
+आ᳓स्तेयीश् च वा᳓स्तेयीश् च त्वरणाः᳓ कृपणा᳓श् च याः᳓ ।  
+गु᳓हाः शुक्रा᳓ स्थूला᳓ अप᳓स् ता᳓ बीभत्सा᳓व् असादयन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2887,15 +2887,15 @@ They laid in the abhorrent frame those waters hidden, bright, and thick, Which i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/29_asthi_kRtvA.md">
-<details open><summary><h3>२९ अस्थि कृत्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ अस्थि कृत्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. Having made bone \[their\] fuel, then they caused eight waters to  
 settle; having made seed \[their\] sacrificial butter, the gods entered  
 man.
 
-##### Notes
+###### Notes
 The first part of the verse is spoiled in Ppp. The comm. has the more  
 regular accus. pl. *apas* in **b** (the *pada*-text *aṣṭá: ā́paḥ*, as  
 required by the accent; the comm. in general pays no heed to accent). He  
@@ -2908,10 +2908,10 @@ fuel, and seed with sacrificial butter.
 Fuel they turned to bone, and then they set light waters in the frame. The molten butter they made seed: then the Gods entered into man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्थि॑ कृ॒त्वा स॒मिधं॒ तद॒ष्टापो॑ असादयन्।  
-रेतः॑ कृत्वाज्यं॑ दे॒वाः पुरु॑ष॒मावि॑शन् ॥
+अ᳓स्थि कृत्वा᳓ षमि᳓धं त᳓द् अष्ट᳓ आ᳓पो असादयन् ।  
+रे᳓तः कृतिवा᳓ज्यं देवाः᳓ पु᳓रुषम् आ᳓विशन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2976,15 +2976,15 @@ Fuel they turned to bone, and then they set light waters in the frame. The molte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/30_yA_Apo.md">
-<details open><summary><h3>३० या आपो ...{Loading}...</h3></summary>
+<details open><summary><h6>३० या आपो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. What waters \[there are\], and what deities, what *virā́j*, with  
 *bráhman;* *bráhman* entered the body; on (*ádhi*) the body \[is\]  
 Prajāpati.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2992,10 +2992,10 @@ Prajāpati.
 All Waters, all the Deities. Viraj with Brahma at her side: Brahma into the body passed: Prajapati is Lord thereof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या आपो॒ याश्च॑ दे॒वता॒ या वि॒राड्ब्रह्म॑णा स॒ह।  
-शरी॑रं॒ ब्रह्म॒ प्रावि॑श॒च्छरी॒रेऽधि॑ प्र॒जाप॑तिः ॥
+या᳓ आ᳓पो या᳓श् च देव᳓ता या᳓ विरा᳓ट् ब्र᳓ह्मणा सह᳓ ।  
+श᳓रीरं ब्र᳓ह्म प्रा᳓विशच् छ᳓रीरे᳓ ऽधि प्रजा᳓पतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3062,14 +3062,14 @@ All Waters, all the Deities. Viraj with Brahma at her side: Brahma into the body
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/31_sUryashchaxurvAtaH_prANam.md">
-<details open><summary><h3>३१ सूर्यश्चक्षुर्वातः प्राणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ सूर्यश्चक्षुर्वातः प्राणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. The sun, the wind, shared \[respectively\] the eye, the breath of  
 man; then his other self the gods bestowed (*pra-yam*) on Agni.
 
-##### Notes
+###### Notes
 'Shared' (*ví bhejire*, pl.) is ungrammatical as taken with the subject  
 (which is only two-fold) given in the text. The comm. understands that  
 the other 'senses' with their deities are viewed as included with these  
@@ -3081,10 +3081,10 @@ two. Ppp. reads *tathā* instead of *atha* in **c**.
 The Sun and Wind formed, separate, the eye and vital breath of man. His other person have the Gods bestowed on Agni as a gift.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒श्चक्षु॒र्वातः॑ प्रा॒णं पुरु॑षस्य॒ वि भे॑जिरे।  
-अथा॒स्येत॑रमा॒त्मानं॑ दे॒वाः प्राय॑च्छन्न॒ग्नये॑ ॥
+सू᳓र्यश् च᳓क्षुर् वा᳓तः प्राणं᳓ पु᳓रुषस्य वि᳓ भेजिरे ।  
+अ᳓थास्ये᳓तरम् आत्मा᳓नं देवाः᳓ प्रा᳓यछन्न् अग्न᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3150,14 +3150,14 @@ The Sun and Wind formed, separate, the eye and vital breath of man. His other pe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/32_tasmAdvai_vidvAnpuruShamidam.md">
-<details open><summary><h3>३२ तस्माद्वै विद्वान्पुरुषमिदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ तस्माद्वै विद्वान्पुरुषमिदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. Therefore, indeed, one who knows man ⌊*púruṣa*⌋ thinks "this is  
 *bráhman*"; for all deities are seated in him, as cows in a cow-stall.
 
-##### Notes
+###### Notes
 Our text should read at the end *ivā́ ”sate* with SPP. and nearly all the  
 mss. (our Bp.B. *ivā ”sate*). Ppp. has a less naive **d**: *śarīre ‘dhi  
 samāhitaḥ*.
@@ -3168,10 +3168,10 @@ samāhitaḥ*.
 Therefore whoever knoweth man regardeth him as Brahman's self: For all the Deities abide in him as cattle in their pen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒द्वै वि॒द्वान्पुरु॑षमि॒दं ब्रह्मेति॑ मन्यते।  
-सर्वा॒ ह्य᳡स्मिन्दे॒वता॒ गावो॑ गो॒ष्ठ इ॒वास॑ते ॥
+त᳓स्माद् वै᳓ विद्वा᳓न् पु᳓रुषम् इदं᳓ ब्र᳓ह्मे᳓ति मन्यते ।  
+स᳓र्वा ह्य् अ᳙स्मिन् देव᳓ता गा᳓वो गोष्ठ᳓ इवा᳓सते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3213,7 +3213,7 @@ Therefore whoever knoweth man regardeth him as Brahman's self: For all the Deiti
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (तस्मात्) उससे [ब्रह्म से उत्पन्न] (वै) निश्चय करके (पुरुषम्) पुरुष [पुरुष शरीर] को (विद्वान्) जाननेवाला [मनुष्य](../../../sarvASh_TIkAH/11/008_adhyAtmam/ब्रह्म) ब्रह्म [परमात्मा] (इदम्) परम ऐश्वर्यवाला है (इति) ऐसा (मन्यते) मानता है। (हि) क्योंकि (अस्मिन्) इस [परमात्मा] में (सर्वाः) सब (देवताः) दिव्यपदार्थ [पृथिवी, सूर्य आदि लोक] (आसते) ठहरते हैं, (इव) जैसे (गावः) गौएँ (गोष्ठे) गोशाला में [सुख से रहती] हैं ॥३२॥
+पदार्थान्वयभाषाः -  (तस्मात्) उससे [ब्रह्म से उत्पन्न] (वै) निश्चय करके (पुरुषम्) पुरुष [पुरुष शरीर] को (विद्वान्) जाननेवाला [मनुष्य](../../../sarvASh_TIkAH/11/008_adhyAtmamब्रह्म) ब्रह्म [परमात्मा] (इदम्) परम ऐश्वर्यवाला है (इति) ऐसा (मन्यते) मानता है। (हि) क्योंकि (अस्मिन्) इस [परमात्मा] में (सर्वाः) सब (देवताः) दिव्यपदार्थ [पृथिवी, सूर्य आदि लोक] (आसते) ठहरते हैं, (इव) जैसे (गावः) गौएँ (गोष्ठे) गोशाला में [सुख से रहती] हैं ॥३२॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -3237,15 +3237,15 @@ Therefore whoever knoweth man regardeth him as Brahman's self: For all the Deiti
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/33_prathamena_pramAreNa.md">
-<details open><summary><h3>३३ प्रथमेन प्रमारेण ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ प्रथमेन प्रमारेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. By the first dying, it goes apart dividing threefold: yonder goes it  
 with one \[part\]; yonder goes it with one; here with one it dwells (?  
 *ni-sev*).
 
-##### Notes
+###### Notes
 This verse and the one following are (as above noted) wanting in Ppp.  
 The comm. reads *ni* for *vi* in **b**. He regards the two 'yonders' as  
 pointing respectively to heaven and hell, and paraphrases *ni ṣevate* by  
@@ -3259,10 +3259,10 @@ read *ní* just after it.⌋
 At his first death he goeth hence, asunder, in three separate parts. He goeth yonder with one part, with one he goeth yonder: here he sinketh downward with a third.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑थ॒मेन॑ प्रमा॒रेण॑ त्रे॒धा विष्व॒ङ्वि ग॑च्छति।  
-अ॒द एके॑न॒ गच्छ॑त्य॒द एके॑न गच्छती॒हैके॑न॒ नि षे॑वते ॥
+प्रथमे᳓न प्रमारे᳓ण त्रेधा᳓ वि᳓ष्वङ् वि᳓ गछति ।  
+अद᳓ ए᳓केन ग᳓छत्य् अद᳓ ए᳓केन गछत्य् इहै᳓केन नि᳓ षेवते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3329,15 +3329,15 @@ At his first death he goeth hence, asunder, in three separate parts. He goeth yo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/34_apsu_stImAsu.md">
-<details open><summary><h3>३४ अप्सु स्तीमासु ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ अप्सु स्तीमासु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. Within waters that are sluggish (? *stīmá*), old, is the body  
 placed; within that is might (? *śáva*, *śávas*?); thence is it called  
 might.
 
-##### Notes
+###### Notes
 There is perhaps in **c, d** a play upon the word *śávas*, which may  
 mean either 'might' (as neut.) or (as masc.) 'corpse.' The comm.  
 paraphrases it both times with balātmakaḥ sūtrātmā ⌊i.e. the  
@@ -3354,10 +3354,10 @@ caturdaśa ca:* that is 14 over 20.⌋
 In the primeval waters cold the body is deposited. In this there is the power of growth: from this is power of growth declared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु स्ती॒मासु॑ वृ॒द्धासु॒ शरी॑रमन्त॒रा हि॒तम्।  
-तस्मि॒ञ्छवोऽध्य॑न्त॒रा तस्मा॒च्छवोऽध्यु॑च्यते ॥
+अप्सु᳓ स्तीमा᳓सु वृद्धा᳓सु श᳓रीरम् अन्तरा᳓ हित᳓म् ।  
+त᳓स्मिं छ᳓वो᳓ ऽधि अन्तरा᳓ त᳓स्माच् छ᳓वो᳓ ऽध्य् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

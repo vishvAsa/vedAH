@@ -46,15 +46,15 @@ A charm for the recovery of one dangerously ill
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/01_vi_devA.md">
-<details open><summary><h3>०१ वि देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वि देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The gods have turned away from old age; thou, O Agni; away from the  
 niggard; I away from all evil \[have turned\], away from *yákṣma*, to  
 union (*sám*) with life-time.
 
-##### Notes
+###### Notes
 The *acṛtan* of our text is an error for *avṛtan*, which all the mss.  
 (and, of course, SPP.) read; *vi-vṛt* is common in the sense 'part  
 from.' The comm. gives instead *avṛtam*, which he takes as 2d dual,  
@@ -69,10 +69,10 @@ scholar⌋ for it to govern.
 May Gods release from failing strength, thou Agni, from malignity! I free from every evil, from decline: I compass round with life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि दे॒वा ज॒रसा॑वृत॒न्वि त्वम॑ग्ने॒ अरा॑त्या।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+वि᳓ देवा᳓ जर᳓सावृतन् वि᳓ त्व᳓म् अग्ने अ᳓रात्या ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,14 +139,14 @@ May Gods release from failing strength, thou Agni, from malignity! I free from e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/02_vyArtyA_pavamAno.md">
-<details open><summary><h3>०२ व्यार्त्या पवमानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ व्यार्त्या पवमानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The cleansing one \[has turned\] away from mishap (*ā́rti*), the  
 mighty one (*śakrá*) away from evil-doing; I away from etc. etc.
 
-##### Notes
+###### Notes
 *Pávamana* in **a** might signify either soma or the wind; the comm  
 understands here the latter.
 </details>
@@ -156,10 +156,10 @@ understands here the latter.
 May Pavamana free from harm, and Sakra from unrighteous deed. I free from every evil, from decline: I compass round with life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्यार्त्या॒ पव॑मानो॒ वि श॒क्रः पा॑पकृ॒त्यया॑।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+व्य् आ᳓र्त्या प᳓वमानो वि᳓ शक्रः᳓ पापकृत्य᳓या ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -224,15 +224,15 @@ May Pavamana free from harm, and Sakra from unrighteous deed. I free from every 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/03_vi_grAmyAH.md">
-<details open><summary><h3>०३ वि ग्राम्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वि ग्राम्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The animals (*paśú*) of the village \[have turned\] away from those  
 of the forest; the waters have gone (*sṛ*) away from thirst; I away  
 from etc. etc.
 
-##### Notes
+###### Notes
 All the mss. leave *āpas* in **b** unaccented, as if vocative; our text  
 makes the necessary correction to *ā́pas*, and so does SPP. in his  
 *pada*-text, while in *saṁhitā* he strangely (perhaps by an oversight?)  
@@ -246,10 +246,10 @@ avṛtan*. The Anukr. takes no notice of the redundant syllable in **a**.
 Tame beasts have parted from wild beasts, water and thirst have gone apart I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ग्रा॒म्याः प॒शव॑ आर॒ण्यैर्व्याप॒स्तृष्ण॑यासरन्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+वि᳓ ग्राम्याः᳓ पश᳓व आरण्यै᳓र् व्य् आ᳓पस् तृ᳓ष्णयासरन् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -316,14 +316,14 @@ Tame beasts have parted from wild beasts, water and thirst have gone apart I fre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/04_vI_me.md">
-<details open><summary><h3>०४ वी मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वी मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Apart \[from one another\] go heaven-and-earth here (*imé*), away the  
 roads, to one and another quarter; I away from etc. etc.
 
-##### Notes
+###### Notes
 *Itás* in **a** is here understood as 3d dual of *i*, with Weber and  
 with the comm. (= *vigacchatas*), since the meaning is thus decidedly  
 more acceptable; its accent is easily enough explained as that of the  
@@ -338,10 +338,10 @@ not sanction this.
 Parted are heaven and earth, and paths turned to each quarter of the sky. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॑३॒॑ मे द्यावा॑पृथि॒वी इ॒तो वि पन्था॑नो॒ दिशं॑दिशम्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+वी᳙३ मे᳓ द्या᳓वापृथिवी᳓ इतो᳓ वि᳓ प᳓न्थानो दि᳓शंदिशम् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -407,15 +407,15 @@ Parted are heaven and earth, and paths turned to each quarter of the sky. I free
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/05_tvaShTA_duhitre.md">
-<details open><summary><h3>०५ त्वष्टा दुहित्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्वष्टा दुहित्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Tvashṭar harnesses (*yuj*) for his daughter a wedding-car (*vahatú*);  
 at the news, all this creation (*bhúvana*) goes away; I away from etc.  
 etc.
 
-##### Notes
+###### Notes
 ⌊Discussed at length by Bloomfield, JAOS. xv. 181 ff.⌋ An odd alteration  
 of RV. X. 17. 1 **a, b** (our xviii. i. 53, which see), which reads  
 *kṛṇoti* for *yunakti*, and *sám eti* for *ví yāti;* and it is very  
@@ -435,10 +435,10 @@ use of *íti*, reckon it here to pāda **a**.
 Tvashtar prepares the bridal of his daughter; then all this world of life departs and leaves him. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ दुहि॒त्रे व॑ह॒तुं यु॑न॒क्तीती॒दं विश्वं॒ भुव॑नं॒ वि या॑ति।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+त्व᳓ष्टा दुहित्रे᳓ वहतुं᳓ युनक्ती᳓तीदं᳓ वि᳓श्वं भु᳓वनं वि᳓ याति ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -507,14 +507,14 @@ Tvashtar prepares the bridal of his daughter; then all this world of life depart
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/06_agniH_prANAntsam.md">
-<details open><summary><h3>०६ अग्निः प्राणान्त्सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अग्निः प्राणान्त्सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Agni puts together the breaths; the moon is put together with breath:  
 I away from etc. etc.
 
-##### Notes
+###### Notes
 In this verse and those that follow, the refrain has hardly an  
 imaginable relation with what precedes it; though here one may  
 conjecture that analogies are sought for its last item, *sám ā́yuṣā*.  
@@ -529,10 +529,10 @@ quotes a passage quite like to śB. xi. 1. 6¹⁹⌋.
 Agni combines the vital airs. The moon is closely joined with breath. I free. etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः प्रा॒णान्त्सं द॑धाति च॒न्द्रः प्रा॒णेन॒ संहि॑तः।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+अग्निः᳓ प्राणा᳓न्त् सं᳓ दधाति चन्द्रः᳓ प्राणे᳓न सं᳓हितः ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -598,14 +598,14 @@ Agni combines the vital airs. The moon is closely joined with breath. I free. et
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/07_prANena_vishvatovIryam.md">
-<details open><summary><h3>०७ प्राणेन विश्वतोवीर्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ प्राणेन विश्वतोवीर्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. By breath did the gods set in motion (*sam-īray*) the sun, of  
 universal heroism: I away from etc. etc.
 
-##### Notes
+###### Notes
 The comm. treats *viśvatas* and *vīryam* in **a** as independent words,  
 and renders *samāirayan* in **b** by *sarvatra prāvartayan*.
 </details>
@@ -615,10 +615,10 @@ and renders *samāirayan* in **b** by *sarvatra prāvartayan*.
 The Gods have lifted up with breath the Sun whose might is everywhere. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेन॑ वि॒श्वतो॑वीर्यं दे॒वाः सूर्यं॒ समै॑रयन्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+प्राणे᳓न विश्व᳓तोवीर्यं देवाः᳓ सू᳓र्यं स᳓म् ऐरयन् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -683,14 +683,14 @@ The Gods have lifted up with breath the Sun whose might is everywhere. I free, e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/08_AyuShmatAmAyuShkRtAM_prANena.md">
-<details open><summary><h3>०८ आयुष्मतामायुष्कृतां प्राणेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आयुष्मतामायुष्कृतां प्राणेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. By the breath of the long-lived, of the life-makers (*āyuṣkṛ́t*), do  
 thou live; do not die: I away from etc. etc.
 
-##### Notes
+###### Notes
 In this and the following verse, the comm. regards the young Vedic  
 scholar (*māṇavaka*) as addressed.
 </details>
@@ -700,10 +700,10 @@ scholar (*māṇavaka*) as addressed.
 Die not. Live with the breath of those who make and who enjoy long life. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑ष्मतामायु॒ष्कृतां॑ प्रा॒णेन॑ जीव॒ मा मृ॑थाः।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+आ᳓युष्मताम् आयुष्कृ᳓तां प्राणे᳓न जीव मा᳓ मृथाः ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -768,14 +768,14 @@ Die not. Live with the breath of those who make and who enjoy long life. I free,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/09_prANena_prANatAm.md">
-<details open><summary><h3>०९ प्राणेन प्राणताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ प्राणेन प्राणताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. With the breath of the breathing do thou breathe; be just here; do  
 not die: I away from etc. etc.
 
-##### Notes
+###### Notes
 Our Bp., with two of SPP's *pada*-mss. ⌊s.m.!⌋, accents *ána* at end of  
 **a**. The comm. allows the first part of **b** to be addressed  
 alternatively to breath.
@@ -786,10 +786,10 @@ alternatively to breath.
 Die not. Stay here. Breathe with the breath of those who draw the vital air. I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒णेन॑ प्राण॒तां प्राणे॒हैव भ॑व॒ मा मृ॑थाः।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+प्राणे᳓न प्राणतां᳓ प्रा᳓णेहै᳓व᳓ भव मा᳓ मृथाः ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -857,14 +857,14 @@ Die not. Stay here. Breathe with the breath of those who draw the vital air. I f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/10_udAyuShA_samAyuShodoShadhInAm.md">
-<details open><summary><h3>१० उदायुषा समायुषोदोषधीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० उदायुषा समायुषोदोषधीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Up with life-time; together with life-time; up with the sap of the  
 herbs: I away from etc. etc.
 
-##### Notes
+###### Notes
 The first half-verse, with the first half of our vs. 11, makes a verse  
 occurring in several texts: TS. (i. 2. 8¹), TA. (iv. 42, vs. 31: agrees  
 precisely with TS.), VS. (Kāṇv. ii. VII. 5), AśS. (i. 3. 23), PGS. (iii.  
@@ -878,10 +878,10 @@ is to be understood from vs. 11.
 Rise up with life, conjoined with life. Up, with the sap of growing plants! I free, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदायु॑षा॒ समायु॒षोदोष॑धीनां॒ रसे॑न।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+उ᳓द् आ᳓युषा स᳓म् आ᳓युषो᳓द् ओ᳓षधीनां र᳓सेन ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -947,14 +947,14 @@ Rise up with life, conjoined with life. Up, with the sap of growing plants! I fr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/031_yaxmanAshanam/11_A_parjanyasya.md">
-<details open><summary><h3>११ आ पर्जन्यस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>११ आ पर्जन्यस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Hither with Parjanya's rain have we stood up immortal: I away from  
 etc. etc.
 
-##### Notes
+###### Notes
 The other texts (see under the preceding verse) all begin with *út*  
 instead of *ā́;* for *vṛṣṭyā́*, TS.TA. have *śúṣmeṇa*, VS.AśS.  
 *dhā́mabhis*, PGS. *dṛṣiyā;* for **b**, PGS. gives *pṛthivyāḥ  
@@ -996,10 +996,10 @@ book.
 We as immortal beings have arisen with Parjanya's rain, I free from every evil, from decline: I compass round with life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प॒र्जन्य॑स्य वृ॒ष्ट्योद॑स्थामा॒मृता॑ व॒यम्।  
-व्य१॒॑हं सर्वे॑ण पा॒प्मना॒ वि यक्ष्मे॑ण॒ समायु॑षा ॥
+आ᳓ पर्ज᳓न्यस्य वृष्ट्यो᳓द् अस्थामामृ᳓ता वय᳓म् ।  
+व्य् अ᳙१हं᳓ स᳓र्वेण पाप्म᳓ना वि᳓ य᳓क्ष्मेण स᳓म् आ᳓युषा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

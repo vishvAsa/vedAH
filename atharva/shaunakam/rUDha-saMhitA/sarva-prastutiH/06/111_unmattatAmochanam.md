@@ -41,15 +41,15 @@ Translated: Ludwig, p. 512; Zimmer, p. 393; Grill, 21, 170; Griffith, i. 306; Bl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/01_imaM_me.md">
-<details open><summary><h3>०१ इमं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इमं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Free thou this man for me, O Agni, who here bound, well-restrained,  
 cries loudly; thenceforth shall he make for thee a portion, when he  
 shall be uncrazed.
 
-##### Notes
+###### Notes
 Nearly all our mss., and the great majority of SPP's, have the false  
 accent *atás* at beginning of **c**; both editions give *átas*. The  
 comm. reads *yathā* for *yadā* in **d**. The comm. paraphrases *suyatas*  
@@ -62,10 +62,10 @@ syllable.
 Unbind and loose for me this man, O Agni, who bound and well restrained is chattering folly. Afterward he will offer thee thy portion when he hath been delivered from his madness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं मे॑ अग्ने॒ पुरु॑षं मुमुग्ध्य॒यं यो ब॒द्धः सुय॑तो॒ लाल॑पीति।  
-अतोऽधि॑ ते कृणवद्भाग॒धेयं॑ य॒दानु॑न्मदि॒तोऽस॑ति ॥
+इम᳓म् मे अग्ने पु᳓रुषम् मुमुग्ध्य् अयं᳓ यो᳓ बद्धः᳓ सु᳓यतो ला᳓लपीति ।  
+अ᳓तो᳓ ऽधि ते कृणवद् भागधे᳓यं यदा᳓नुन्मदितो᳓ ऽसति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,14 +134,14 @@ Unbind and loose for me this man, O Agni, who bound and well restrained is chatt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/02_agniShTe_ni.md">
-<details open><summary><h3>०२ अग्निष्टे नि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्निष्टे नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Agni quiet \[it\] down for thee, if thy mind is excited  
 (*ud-yu*); I, knowing, make a remedy, that thou mayest be uncrazed.
 
-##### Notes
+###### Notes
 The comm. reads *udyatam* (= *grahavikāreṇo ’dbhrāntam*) instead of  
 *udyutam* in **b**.
 </details>
@@ -151,10 +151,10 @@ The comm. reads *udyatam* (= *grahavikāreṇo ’dbhrāntam*) instead of
 Let Agni gently soothe thy mind when fierce excitement troubles it. Well-skilled I make a medicine that thou no larger mayst be mad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निष्टे॒ नि श॑मयतु॒ यदि॑ ते॒ मन॒ उद्यु॑तम्।  
-कृ॑णोमि वि॒द्वान्भे॑ष॒जं यथानु॑न्मदि॒तोऽस॑सि ॥
+अग्नि᳓ष् टे नि᳓ शमयतु य᳓दि ते म᳓न उ᳓द्यतम् ।  
+कृणो᳓मि विद्वा᳓न् भेषजं᳓ य᳓था᳓नुन्मदितो᳓ ऽससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,14 +219,14 @@ Let Agni gently soothe thy mind when fierce excitement troubles it. Well-skilled
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/03_devainasAdunmaditamunmattaM_raxasaspari.md">
-<details open><summary><h3>०३ देवैनसादुन्मदितमुन्मत्तं रक्षसस्परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ देवैनसादुन्मदितमुन्मत्तं रक्षसस्परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Crazed from sin against the gods, crazed from a demon—I, knowing,  
 make a remedy, when he shall be uncrazed.
 
-##### Notes
+###### Notes
 A few of the authorities (including our O.) accent *yádā* in **d**;  
 *yáthā* would be a preferable reading. ⌊Bloomfield, "sin of the gods,"  
 AJP. xvii. 433, JAOS., etc.⌋
@@ -237,10 +237,10 @@ AJP. xvii. 433, JAOS., etc.⌋
 Insane through sin against the Gods, or maddened by a demon's power-- Well-skilled I make a medicine to free thee from insanity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वैन॒सादुन्म॑दित॒मुन्म॑त्तं॒ रक्ष॑स॒स्परि॑।  
-कृ॑णोमि वि॒द्वान्भे॑ष॒जं य॒दानु॑न्मदि॒तोऽस॑ति ॥
+देवैनसा᳓द् उ᳓न्मदितम् उ᳓न्मत्तम् र᳓क्षसस् प᳓रि ।  
+कृणो᳓मि विद्वा᳓न् भेषजं᳓ यदा᳓नुन्मदितो᳓ ऽसति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -302,14 +302,14 @@ Insane through sin against the Gods, or maddened by a demon's power-- Well-skill
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/111_unmattatAmochanam/04_punastvA_durapsarasaH.md">
-<details open><summary><h3>०४ पुनस्त्वा दुरप्सरसः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पुनस्त्वा दुरप्सरसः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. May the Apsarases give thee again, may Indra again, may Bhaga again;  
 may all the gods give thee again, that thou mayest be uncrazed.
 
-##### Notes
+###### Notes
 The *saṁhitā* reading in **a** and **c** would, of course, equally admit  
 of *tvā: aduḥ* 'have given thee,' and this would be an equally  
 acceptable meaning; the comm. so understands and interprets. In our  
@@ -324,10 +324,10 @@ which this hymn has been increased beyond the norm of the book.
 May the Apsarases release, Indra and Bhaga let thee go. May all the Gods deliver thee that thou no longer mayst be mad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॑स्त्वा दुरप्स॒रसः॒ पुन॒रिन्द्रः॒ पुन॒र्भगः॑।  
-पुन॑स्त्वा दु॒र्विश्वे॑ दे॒वा यथा॑नुन्मदि॒तोऽस॑सि ॥
+पु᳓नस् त्वा दुर् अप्सर᳓सः पु᳓नर् इ᳓न्द्रः पु᳓नर् भ᳓गः ।  
+पु᳓नस् त्वा दुर् वि᳓श्वे देवा᳓ य᳓थानुन्मदितो᳓ ऽससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

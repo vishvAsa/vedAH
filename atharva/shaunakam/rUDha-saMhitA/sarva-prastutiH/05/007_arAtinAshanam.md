@@ -46,15 +46,15 @@ A charm to deprecate Arati or Malignity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/01_A_no.md">
-<details open><summary><h3>०१ आ नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Bring to us, stand not about, O niggard; do not prevent (? *rakṣ*)  
 our sacrificial gift as led \[away\]; homage be to baffling (*vīrtsā́*),  
 to ill-success; homage be to the niggard.
 
-##### Notes
+###### Notes
 P.M.W. omit *mā́* in **a**. One sees, without approving, the ground of  
 the metrical definition of the Anukr.
 </details>
@@ -64,10 +64,10 @@ the metrical definition of the Anukr.
 Bring thou to us, bar not the way, Arati! Stay not the guerdon that is being brought us. Homage be paid to Failure, to Misfortune, and Malignity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नो॑ भर॒ मा परि॑ ष्ठा अराते॒ मा नो॑ रक्षी॒र्दक्षि॑णां नी॒यमा॑नाम्।  
-नमो॑ वी॒र्त्साया॒ अस॑मृद्धये॒ नमो॑ अ॒स्त्वरा॑तये ॥
+आ᳓ नो भर मा᳓ प᳓रि ष्ठा अराते मा᳓ नो रक्षीर् द᳓क्षिणां नीय᳓मानाम् ।  
+न᳓मो वीर्त्सा᳓या अ᳓समृद्धये न᳓मो अस्त्व् अ᳓रातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,14 +136,14 @@ Bring thou to us, bar not the way, Arati! Stay not the guerdon that is being bro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/02_yamarAte_purodhatse.md">
-<details open><summary><h3>०२ यमराते पुरोधत्से ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यमराते पुरोधत्से ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What wheedling (? *parirāpín*) man thou puttest forward, O niggard,  
 to him of thine we pay homage: do not thou disturb my winning (*vaní*).
 
-##### Notes
+###### Notes
 The third pāda can be read as full only by violence. ⌊See *Gram.*  
 §1048.⌋
 </details>
@@ -153,10 +153,10 @@ The third pāda can be read as full only by violence. ⌊See *Gram.*
 The man whom thou preferrest, O Arati, he who prates to us-- This man of thine, we reverence. Baffle not thou my heart's desire,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यम॑राते पुरोध॒त्से पुरु॑षं परिरा॒पिण॑म्।  
-नम॑स्ते॒ तस्मै॑ कृण्मो॒ मा व॒निं व्य॑थयी॒र्मम॑ ॥
+य᳓म् अराते पुरोधत्से᳓ पु᳓रुषं परिरापि᳓णम् ।  
+न᳓मस् ते त᳓स्मै कृण्मो मा᳓ वनिं᳓ व्यथयीर् म᳓म ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -220,14 +220,14 @@ The man whom thou preferrest, O Arati, he who prates to us-- This man of thine, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/03_pra_No.md">
-<details open><summary><h3>०३ प्र णो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्र णो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let our god-made winning progress (*pra-kḷp*) by day and by night; we  
 go forth after the niggard; homage be to the niggard.
 
-##### Notes
+###### Notes
 Bp.² reads *vas* for *nas* in **a**; in **c** Bp.²P.M.K. read *arātím*,  
 and H.E.I. *árātim;* our text should doubtless have adopted *árātim.*  
 The third pāda is redundant by a syllable.
@@ -238,10 +238,10 @@ The third pāda is redundant by a syllable.
 May our desire which Gods have roused fulfil itself by day and night. We seek to win Arati: to Arati be our homage paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र णो॑ व॒निर्दे॒वकृ॑ता॒ दिवा॒ नक्तं॑ च कल्पताम्।  
-अरा॑तिमनु॒प्रेमो॑ व॒यं नमो॑ अ॒स्त्वरा॑तये ॥
+प्र᳓ णो वनि᳓र् देव᳓कृता दि᳓वा न᳓क्तं च कल्पताम् ।  
+अ᳓रातिम् अनुप्रे᳓मो वयं᳓ न᳓मो अस्त्व् अ᳓रातये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -327,21 +327,21 @@ May our desire which Gods have roused fulfil itself by day and night. We seek to
 
 ## ०४ सरस्वतीमनुमतिं भगम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/007_arAtinAshanam/04_sarasvatImanumatiM_bhagam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 स᳓रस्वतीम᳓नुमतिं भ᳓गं य᳓न्तो हवामहे।  
-वा᳓चं᳓ जुष्टां᳓ म᳓धुमतीमवादिषं देवा᳓नां देव᳓हूतिषु ॥
+वा᳓चं जुष्टां᳓ म᳓धुमतीमवादिषं देवा᳓नां देव᳓हूतिषु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/04_sarasvatImanumatiM_bhagam.md">
-<details open><summary><h3>०४ सरस्वतीमनुमतिं भगम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सरस्वतीमनुमतिं भगम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  4. Sarasvatī, Anumati, Bhaga, we going call on; pleasant (*juṣṭá*)  
 honeyed speech have I spoken in the god-invocations of the gods.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -349,10 +349,10 @@ honeyed speech have I spoken in the god-invocations of the gods.
 We, suppliant, call on Bhaga, on Sarasvati, Anumati, Pleasant words have I spoken, sweet as honey is, at invocations of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर॑स्वती॒मनु॑मतिं॒ भगं॒ यन्तो॑ हवामहे।  
-वाचं जु॒ष्टां मधु॑मतीमवादिषं दे॒वानां॑ दे॒वहू॑तिषु ॥
+स᳓रस्वतीम् अ᳓नुमतिम् भ᳓गम् य᳓न्तो हवामहे ।  
+वा᳓चम् जुष्टां᳓ म᳓धुमतीम् अवादिषं देवा᳓नां देव᳓हूतिषु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -414,14 +414,14 @@ We, suppliant, call on Bhaga, on Sarasvati, Anumati, Pleasant words have I spoke
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/05_yaM_yAchAmyaham.md">
-<details open><summary><h3>०५ यं याचाम्यहम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यं याचाम्यहम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Whomever I solicit (*yāc*) with speech, with Sarasvatī, mind-yoked,  
 him may faith find today, given by the brown soma.
 
-##### Notes
+###### Notes
 'Faith given,' i.e. 'confidence awakened.' With **b** compare 10.8,  
 below. ⌊See Bloomfield, AJP. xvii. 412; Oldenberg, ZDMG. l. 448.⌋
 </details>
@@ -431,10 +431,10 @@ below. ⌊See Bloomfield, AJP. xvii. 412; Oldenberg, ZDMG. l. 448.⌋
 The portion that I crave with speech intelligent and full of power, May faith, presented with the gift of tawny Soma, find to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं याचा॑म्य॒हं वा॒चा सर॑स्वत्या मनो॒युजा॑।  
-श्र॒द्धा तम॒द्य वि॑न्दतु द॒त्ता सोमे॑न ब॒भ्रुणा॑ ॥
+यं᳓ या᳓चाम्य् अहं᳓ वाचा᳓ स᳓रस्वत्या मनोयु᳓जा ।  
+श्रद्धा᳓ त᳓म् अद्य᳓ विन्दतु दत्ता᳓ सो᳓मेन बभ्रु᳓णा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -498,15 +498,15 @@ The portion that I crave with speech intelligent and full of power, May faith, p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/06_mA_vanim.md">
-<details open><summary><h3>०६ मा वनिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ मा वनिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Do not thou baffle our winning nor speech. Let Indra and Agni both  
 bring good things to us. De ye all, willing today to give to us, welcome  
 the niggard.
 
-##### Notes
+###### Notes
 That is, probably (if the reading is correct), give a pleasant reception  
 that may win favor. The mss. vary between *vī̀rtsīs* and *vī́r-*;  
 theoretically, the former is decidedly to be preferred, for, if *í* +  
@@ -520,10 +520,10 @@ irregular.
 Do not thou make our words or wishes fruitless. Let the twain Indra Agni, bring us treasures. All, fain to-day to give us gifts, welcome Arati with your love.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा व॒निं मा वाचं॑ नो॒ वीर्त्सी॑रु॒भावि॑न्द्रा॒ग्नी आ भ॑रतां नो॒ वसू॑नि।  
-सर्वे॑ नो अ॒द्य दित्स॒न्तोऽरा॑तिं॒ प्रति॑ हर्यत ॥
+मा᳓ वनिं᳓ मा᳓ वा᳓चं नो वी᳓र्त्सीर् उभा᳓व् इन्द्राग्नी᳓ आ᳓ भरतां नो व᳓सूनि ।  
+स᳓र्वे नो अद्य᳓ दि᳓त्सन्तो᳓ ऽरातिं प्र᳓ति हर्यत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -629,14 +629,14 @@ Do not thou make our words or wishes fruitless. Let the twain Indra Agni, bring 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/07_paro-pehyasamRddhe_vi.md">
-<details open><summary><h3>०७ परोऽपेह्यसमृद्धे वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ परोऽपेह्यसमृद्धे वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Go thou far away, O ill-success; we conduct away thy missile; I know  
 thee, O niggard, as one putting (? *mīv*) down, thrusting down.
 
-##### Notes
+###### Notes
 The fourth pāda lacks a syllable.
 </details>
 
@@ -645,10 +645,10 @@ The fourth pāda lacks a syllable.
 Misfortune! go thou far away: we turn thy harmful dart aside. I know thee well, Arati! as oppressor, one who penetrates.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒रोऽपे॑ह्यसमृद्धे॒ वि ते॑ हे॒तिं न॑यामसि।  
-वेद॑ त्वा॒हं नि॒मीव॑न्तीं नितु॒दन्ती॑मराते ॥
+परो᳓ ऽपेह्य् असमृद्धे वि᳓ ते हेति᳓म् नयामसि ।  
+वे᳓द त्वाहं᳓ निमी᳓वन्तीं नितुद᳓न्तीम् अराते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -713,15 +713,15 @@ Misfortune! go thou far away: we turn thy harmful dart aside. I know thee well, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/08_uta_nagnA.md">
-<details open><summary><h3>०८ उत नग्ना ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उत नग्ना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Likewise, greatly making thyself naked, thou fastenest on (*sac*) a  
 person in dreams, O niggard, baffling the plan and design of a man  
 (*púruṣa*).
 
-##### Notes
+###### Notes
 It seems as if *nagnā bobhuvatī* were the equivalent of *mahānagnī  
 bhavantī* 'becoming a wanton,' the intensive element being shifted from  
 the adjective to the verb. The *pada*-text reads *svapna-yā́*, by Prāt.  
@@ -733,10 +733,10 @@ iv. 30.
 Oft, coming as a naked girl thou hauntest people in their sleep, Baffling the thought, Arati! and the firm intention of a man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त न॒ग्ना बोभु॑वती स्वप्न॒या स॑चसे॒ जन॑म्।  
-अरा॑ते चि॒त्तं वीर्त्स॒न्त्याकू॑तिं॒ पुरु॑षस्य च ॥
+उत᳓ नग्ना᳓ बो᳓भुवती स्वप्नया᳓ सचसे ज᳓नम् ।  
+अ᳓राते चित्त᳓म् वी᳓र्त्सन्त्य् आ᳓कूतिम् पु᳓रुषस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -799,14 +799,14 @@ Oft, coming as a naked girl thou hauntest people in their sleep, Baffling the th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/09_yA_mahatI.md">
-<details open><summary><h3>०९ या महती ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ या महती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. She that, being great, of great height (*-unmāna*), permeated all  
 regions—to her, the golden-haired, to perdition have I paid homage.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -814,10 +814,10 @@ regions—to her, the golden-haired, to perdition have I paid homage.
 To her the mighty vast in size, who penetrates all points of space, To her mine homage have I paid, Nirriti with her golden hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या म॑ह॒ती म॒होन्मा॑ना॒ विश्वा॒ आशा॑ व्यान॒शे।  
-तस्यै॑ हिरण्यके॒श्यै निरृ॑त्या अकरं॒ नमः॑ ॥
+या᳓ महती᳓ महो᳓न्माना वि᳓श्वा आ᳓शा व्यानशे᳓ ।  
+त᳓स्यै हिरण्यकेश्यै᳓ नि᳓रृत्या अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -879,14 +879,14 @@ To her the mighty vast in size, who penetrates all points of space, To her mine 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/007_arAtinAshanam/10_hiraNyavarNA_subhagA.md">
-<details open><summary><h3>१० हिरण्यवर्णा सुभगा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० हिरण्यवर्णा सुभगा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Gold-colored, fortunate, gold-cushioned, great—to her, the  
 golden-mantled, to the niggard have I paid homage.
 
-##### Notes
+###### Notes
 The tenth *prapāṭhaka*, the first of the three very unequal ones into  
 which this book is divided, ends here.
 </details>
@@ -896,10 +896,10 @@ which this book is divided, ends here.
 Auspicious, with her golden hue, pillowed on gold, the mighty one To this Arati clad in robes of gold mine homage have I paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णा सु॒भगा॒ हिर॑ण्यकशिपुर्म॒ही।  
-तस्यै॒ हिर॑ण्यद्राप॒येऽरा॑त्या अकरं॒ नमः॑ ॥
+हि᳓रण्यवर्णा सुभ᳓गा हि᳓रण्यकशिपुर् मही᳓ ।  
+त᳓स्यै हि᳓रण्यद्रापये᳓ ऽरात्या अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

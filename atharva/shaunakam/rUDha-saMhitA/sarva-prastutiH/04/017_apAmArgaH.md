@@ -46,15 +46,15 @@ A charm to secure freedom from various evils
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/01_IshANAM_tvA.md">
-<details open><summary><h3>०१ ईशाणां त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ईशाणां त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thee, the mistress of remedies, O conquering one (*ujjeṣá*), we take  
 hold of; I have made thee a thing of thousand-fold energy (*-vīryà*) for  
 every one, O herb.
 
-##### Notes
+###### Notes
 Ppp. reads for **b** *nijeṣā ”gṛṇīmahe*. We should expect in **c**  
 *-vīryām*, and three of SPP's mss. (none of ours) so read; but he has  
 not ventured to admit it into his text; the comm. gives *-yam*, but  
@@ -69,10 +69,10 @@ cordifolia* and *rhombifolia*, OB.) as addressed. He takes *ujjeṣe* in
 We seize and hold thee, Conquering One! the queen of medi- cines that heal. O Plant, I have endowed thee with a hundred powers for every man,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईशा॑णां त्वा भेष॒जाना॒मुज्जे॑ष॒ आ र॑भामहे।  
-च॒क्रे स॒हस्र॑वीर्यं॒ सर्व॑स्मा ओषधे त्वा ॥
+ई᳓शाणां त्वा भेषजा᳓नाम् उ᳓ज्जेष आ᳓ रभामहे ।  
+चक्रे᳓ सह᳓स्रवीर्यम् स᳓र्वस्मा ओषधे त्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,15 +134,15 @@ We seize and hold thee, Conquering One! the queen of medi- cines that heal. O Pl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/02_satyajitaM_shapathayAvanIm.md">
-<details open><summary><h3>०२ सत्यजितं शपथयावनीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सत्यजितं शपथयावनीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The truly-conquering, the curse-repelling, the overcoming, the  
 reverted one (*punaḥsará*)—all the herbs have I called together, saying  
 "may they (?) save us from this."
 
-##### Notes
+###### Notes
 The last pāda is translated in accordance with the better reading of  
 Ppp.: *ato mā pārayān iti*. In **b**, Ppp. gives *punaścarā;* SPP.  
 presents *punaḥs-*, in closer accordance with the mss. than our  
@@ -161,10 +161,10 @@ of the excess of two syllables in **a**.
 Still conquering, banishing the curse, mighty, with thy reverted. bloom. Thee and all Plants have I invoked: Hence let it save us! was my prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑त्य॒जितं॑ शपथ॒याव॑नीं॒ सह॑मानां पुनःस॒राम्।  
-सर्वाः॒ सम॒ह्व्योष॑धीरि॒तो नः॑ पारया॒दिति॑ ॥
+सत्यजि᳓तं शपथया᳓वनीं स᳓हमानां पुनःसरा᳓म् ।  
+स᳓र्वाः स᳓म् अह्व्य् ओ᳓षधीर् इतो᳓ नः पारयाद् इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -253,15 +253,15 @@ Still conquering, banishing the curse, mighty, with thy reverted. bloom. Thee an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/03_yA_shashApa.md">
-<details open><summary><h3>०३ या शशाप ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ या शशाप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. She that hath cursed with cursing, that hath taken malignity as her  
 root, that hath seized on \[our\] young to take \[its\] sap—let her eat  
 \[her own\] offspring.
 
-##### Notes
+###### Notes
 The verse is a repetition of i. 28. 3, and the comm. again, as there,  
 reads *ādade* at end of **b**. He notes that a full explanation has been  
 already given, but yet allows himself to repeat it in brief; this time  
@@ -277,10 +277,10 @@ edition.⌋
 She who hath cursed us with a curse, or hath conceived a murderous sin, Or seized our son to take his blood, may she devour the child she bare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या श॒शाप॒ शप॑नेन॒ याघं मूर॑माद॒धे।  
-या रस॑स्य॒ हर॑णाय जा॒तमा॑रे॒भे तो॒कम॑त्तु॒ सा ॥
+या᳓ शशा᳓प श᳓पनेन या᳓घं᳓ मू᳓रम् आदधे᳓ ।  
+या᳓ र᳓सस्य ह᳓रणाय जात᳓म् आरेभे᳓ तोक᳓म् अत्तु सा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -346,15 +346,15 @@ She who hath cursed us with a curse, or hath conceived a murderous sin, Or seize
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/04_yAM_te.md">
-<details open><summary><h3>०४ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. What \[witchcraft\] they have made for thee in the raw vessel  
 (*pā́tra*), what they have made in the blue-red one, in raw flesh what  
 witchcraft they have made—with that do thou smite the witchcraft-makers.
 
-##### Notes
+###### Notes
   
   
   
@@ -382,10 +382,10 @@ by the Ppp. *sūtre.*⌋
 What magic they have wrought for thee in dish unbaked or burnt dark-red, What they have wrought in flesh undressed,--conquer the sorcerers therewith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुरा॒मे पात्रे॒ यां च॒क्रुर्नी॑ललोहि॒ते।  
-आ॒मे मां॒से कृ॒त्यां यां च॒क्रुस्तया॑ कृत्या॒कृतो॑ जहि ॥
+यां᳓ ते चक्रु᳓र् आमे᳓ पा᳓त्रे यां᳓ चक्रु᳓र् नीललोहिते᳓ ।  
+आमे᳓ मांसे᳓ कृत्यां᳓ यां᳓ चक्रु᳓स् त᳓या कृत्याकृ᳓तो जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -482,14 +482,14 @@ What magic they have wrought for thee in dish unbaked or burnt dark-red, What th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/05_dauShvapnyaM_daurjIvityam.md">
-<details open><summary><h3>०५ दौष्वप्न्यं दौर्जीवित्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ दौष्वप्न्यं दौर्जीवित्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Evil-dreaming, evil-living, demon, monster (*abhvà*), hags, all the  
 ill-named (f.), ill-voiced—them we make disappear from us.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *dussvapnaṁ durjīvataṁ*, and, for **c, d**, *durvācas  
 sarvaṁ durbhūtaṁ tam ito nāś-*. A couple of our mss. (I.H.p.m.) read  
 *abhū́m* in **b**. The comm. gives *-jīvatyam* in **a** (with two of  
@@ -505,10 +505,10 @@ special kind of demon or demoniac (quoting RV. i. 185. 2); and the
 Ill dream and wretchedness of life, Rakshasa, monster, stingy hags, All the she-fiends of evil name and voice, we drive away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दौष्व॑प्न्यं॒ दौर्जी॑वित्यं॒ रक्षो॑ अ॒भ्व॑मरा॒य्यः॑।  
-दु॒र्णाम्नीः॒ सर्वा॑ दु॒र्वाच॒स्ता अ॒स्मन्ना॑शयामसि ॥
+दौ᳓ष्वप्न्यं दौ᳓र्जीवित्यं र᳓क्षो अभ्व᳙म् अराय्यः᳙ ।  
+दुर्णा᳓म्नीः स᳓र्वा दुर्वा᳓चस् ता᳓ अस्म᳓न् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -570,14 +570,14 @@ Ill dream and wretchedness of life, Rakshasa, monster, stingy hags, All the she-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/06_xudhAmAraM_tRShNAmAramagotAmanapatyatAm.md">
-<details open><summary><h3>०६ क्षुधामारं तृष्णामारमगोतामनपत्यताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ क्षुधामारं तृष्णामारमगोतामनपत्यताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Death by hunger, death by thirst, kinelessness, childlessness—through  
 thee, O off-wiper (*apāmārgá*), we wipe off all that.
 
-##### Notes
+###### Notes
 The translation implies the obvious emendation of *anapadyátām* (p.  
 *anapa॰dyátam*) in **b** to *-apatyá-*, which is read by the comm. and  
 by three of SPP's mss. which follow him; SPP. very properly admits  
@@ -597,10 +597,10 @@ synonym or appellation of the other. In his introduction, he speaks of
 Death caused by famine, caused by thirst, failure of children,. loss of kine, With thee, O Apamarga, all this ill we cleanse and wipe away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॑धामा॒रं तृ॑ष्णामा॒रम॒गोता॑मनप॒त्यता॑म्।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+क्षुधामारं᳓ तृष्णामार᳓म् अगो᳓ताम् अनपत्य᳓ताम् ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -662,14 +662,14 @@ Death caused by famine, caused by thirst, failure of children,. loss of kine, Wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/07_tRShNAmAraM_xudhAmAram.md">
-<details open><summary><h3>०७ तृष्णामारं क्षुधामारम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तृष्णामारं क्षुधामारम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Death by thirst, death by hunger, likewise defeat at dice—through  
 thee, O off-wiper, we wipe off all that.
 
-##### Notes
+###### Notes
 Ppp. omits this variation on vs. 6.
 </details>
 
@@ -678,10 +678,10 @@ Ppp. omits this variation on vs. 6.
 Death caused by thirst, death caused by stress of hunger, loss at play with dice, All this, O Apamarga with thine aid we cleanse and wipe away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॑ष्णामा॒रं क्षु॑धामा॒रं अथो॑ अक्षपराज॒यम्।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+तृष्णामारं᳓ क्षुधामारं᳓ अ᳓थो अक्षपराजय᳓म् ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -743,15 +743,15 @@ Death caused by thirst, death caused by stress of hunger, loss at play with dice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/017_apAmArgaH/08_apAmArga_oShadhInAm.md">
-<details open><summary><h3>०८ अपामार्ग ओषधीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अपामार्ग ओषधीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The off-wiper is indeed of all herbs the sole controller (*vaśín*);  
 with it we wipe \[off\] what has befallen (*ā́sthita*) thee; then do thou  
 go about free from disease.
 
-##### Notes
+###### Notes
 Ppp. (in book ii.) has for **b** *viśvāsām eka it patiḥ*, combines in  
 **c** *mṛjmā ”sthitam*, and reads at the end *caraḥ*. *Āsthitam* (also  
 vi. 14. 1 and VS. vi. 15) has perhaps a more special sense than we are  
@@ -764,10 +764,10 @@ rogādikam*.
 The Apamarga is alone the sovran of all Plants that grow. With this we wipe away whate'er hath fallen on thee: go in health!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पामा॒र्ग ओष॑धीनां॒ सर्वा॑सा॒मेक॒ इद्व॒शी।  
-तेन॑ ते मृज्म॒ आस्थि॑त॒मथ॒ त्वम॑ग॒दश्च॑र ॥
+अपामार्ग᳓ ओ᳓षधीनां स᳓र्वासाम् ए᳓क इ᳓द् वशी᳓ ।  
+ते᳓न ते मृज्म आ᳓स्थितम् अ᳓थ त्व᳓म् अगद᳓श् चर ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

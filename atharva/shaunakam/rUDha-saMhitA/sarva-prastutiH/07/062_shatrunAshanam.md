@@ -46,16 +46,16 @@ A prayer for the overthrow of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/062_shatrunAshanam/01_ayamagniH_satpatirvRddhavRShNo.md">
-<details open><summary><h3>०१ अयमग्निः सत्पतिर्वृद्धवृष्णो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयमग्निः सत्पतिर्वृद्धवृष्णो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This Agni, lord of the good, household priest, conquered them of  
 increased virility (?), as a chariot-warrior \[conquers\] footmen; set  
 down on earth in the navel, brightly shining, let him put under foot  
 them who desire to fight \[us\].
 
-##### Notes
+###### Notes
 Our pādas **a, c, d** are **b, c, d** of a verse that is found in VS.  
 xv. 51, TS. iv. 7. 13³, MS. ii. 12. 4 with the following first pāda: *ā́  
 vācó mádhyam aruhad bhuraṇyús;* they also read *cékitānas* for  
@@ -76,10 +76,10 @@ Bp.P.M.W.E.I, have the former). The first pāda is *triṣṭubh*.
 नाभा॑ पृथि॒व्यां निहि॑तो॒ दवि॑द्युतदधस्प॒दं कृ॑णुतां॒ ये पृ॑त॒न्यवः॑ ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यम॒ग्निः सत्प॑तिर्वृ॒द्धवृ॑ष्णो र॒थीव॑ प॒त्तीन॑जयत्पु॒रोहि॑तः।  
-नाभा॑ पृथि॒व्यां निहि॑तो॒ दवि॑द्युतदधस्प॒दं कृ॑णुतां॒ ये पृ॑त॒न्यवः॑ ॥
+अय᳓म् अग्निः᳓ स᳓त्पतिर् वृद्ध᳓वृष्णो रथी᳓व पत्ती᳓न् अजयत् पुरो᳓हितः ।  
+ना᳓भा पृथिव्यां᳓ नि᳓हितो द᳓विद्युतद् अधस्पदं᳓ कृणुतां ये᳓ पृतन्य᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

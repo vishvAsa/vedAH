@@ -39,22 +39,22 @@ A prayer for prosperity
 
 ## ०१ शं नो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/069_sukham/01_shaM_no.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 शं᳓ नो वा᳓तो वातु शं᳓ नस्तपतु सू᳓र्यः।  
-अ᳓हानि शं᳓ भवन्तु नः शं᳓ रा᳓त्री प्र᳓ति धीयतां शमुषा᳓ नो व्यु᳙च्छतु ॥
+अ᳓हानि शं᳓ भवन्तु नः शं᳓ रा᳓त्री प्र᳓ति धीयतां श᳓मुषा᳓ नो व्यु᳙च्छतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/069_sukham/01_shaM_no.md">
-<details open><summary><h3>०१ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Weal for us let the wind blow; weal for us let the sun burn; be the  
 days weal for us; \[as\] weal let the night be applied; weal for us let  
 the dawn shine forth.
 
-##### Notes
+###### Notes
 The whole verse occurs in TA. iv. 42. 1, with *pavatām mātaríśvā* for  
 *vātu* in **a**, and *rā́triḥ* in **d**. MS., in iv. 9. 27, has only four  
 pādas, with *‘bhí* added before *vātu* in **a**. VS. has the same  
@@ -71,10 +71,11 @@ dhīyatām*. The Anukr. ignores the deficiency of two syllables in **a**.
 May the wind kindly breathe on us, may the Sun warm us. pleasantly. May days pass happily for us, may night draw near delightfully, may dawn break joyfully for us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ वातो॑ वातु॒ शं न॑स्तपतु॒ सूर्यः॑।  
-अहा॑नि॒ शं भ॑वन्तु नः॒ शं रात्री॒ प्रति॑ धीयतां शमु॒षा नो॒ व्यु॑च्छतु ॥
+शं᳓ नो वा᳓तो वातु शं᳓ नस् तपतु सू᳓र्यः ।  
+अ᳓हानि शं᳓ भवन्तु नः शं᳓ रा᳓त्री प्र᳓ति धीयतां ।  
+शं᳓ उषा᳓ नो व्य् उ᳙छतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

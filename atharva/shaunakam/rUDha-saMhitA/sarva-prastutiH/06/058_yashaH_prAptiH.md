@@ -46,15 +46,15 @@ A priest's prayer for power and glory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/058_yashaH_prAptiH/01_yashasaM_mendro.md">
-<details open><summary><h3>०१ यशसं मेन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यशसं मेन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Glorious let the bounteous Indra make me; glorious both  
 heaven-and-earth here; glorious let god Savitar make me; may I be dear  
 here to the giver of the sacrificial gift.
 
-##### Notes
+###### Notes
 Ppp. reads *me indro maghavā* in **a**; for **b**, *yaśasaṁ soma varuṇo  
 vāyur agniḥ;* and ends with *-ṇāyā syām aham*. The comm. has *dhātur*  
 instead of *dā-* in **d**. As *jagatī*, the verse is both irregular and  
@@ -66,10 +66,10 @@ deficient.
 May Indra Maghavan give me name and glory. May Heaven and Earth, this couple, make me famous. May Savitar the deity make me honoured. Here may the man who gives the guerdon love me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शसं॒ मेन्द्रो॑ म॒घवा॑न्कृणोतु य॒शसं॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे।  
-य॒शसं॑ मा दे॒वः स॑वि॒ता कृ॑णोतु प्रि॒यो दा॒तुर्दक्षि॑णाया इ॒ह स्या॑म् ॥
+यश᳓सं मे᳓न्द्रो मघ᳓वान् कृणोतु यश᳓सं द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ ।  
+यश᳓सं मा देवः᳓ सविता᳓ कृणोतु प्रियो᳓ दातु᳓र् द᳓क्षिणाया इह᳓ स्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ May Indra Maghavan give me name and glory. May Heaven and Earth, this couple, ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/058_yashaH_prAptiH/02_yathendro_dyAvApRthivyoryashasvAnyathApa.md">
-<details open><summary><h3>०२ यथेन्द्रो द्यावापृथिव्योर्यशस्वान्यथाप ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथेन्द्रो द्यावापृथिव्योर्यशस्वान्यथाप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As Indra is possessed of glory in heaven-and-earth, as the waters are  
 possessed of glory in the herbs, so among all the gods may we, among  
 all, be glorious.
 
-##### Notes
+###### Notes
 Ppp. omits *yaśasvatīs* in **b**, and has, for **c, d**, *yathā viśveṣu  
 deveṣv evā deveṣu yaśasaḥ syāma*. The verse (11 + 12: 8 + 11) is very  
 ill defined by the Anukr.
@@ -158,10 +158,10 @@ ill defined by the Anukr.
 Indra from Heaven and Earth receiveth glory among the plants the Waters have their glory; Even so may we be glorious'mid all the Universal Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथेन्द्रो॒ द्यावा॑पृथि॒व्योर्यश॑स्वा॒न्यथाप॒ ओष॑धीषु॒ यश॑स्वतीः।  
-ए॒वा विश्वे॑षु दे॒वेषु॑ व॒यं सर्वे॑षु य॒शसः॑ स्याम ॥
+य᳓थे᳓न्द्रो द्या᳓वापृथिव्यो᳓र् य᳓शस्वान् य᳓था᳓प ओ᳓षधीषु य᳓शस्वतीः ।  
+एवा᳓ वि᳓श्वेषु देवे᳓षु वयं᳓ स᳓र्वेषु यश᳓सः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,14 +227,14 @@ Indra from Heaven and Earth receiveth glory among the plants the Waters have the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/058_yashaH_prAptiH/03_yashA_indro.md">
-<details open><summary><h3>०३ यशा इन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यशा इन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Glorious was Indra, glorious was Agni, glorious was Soma born;  
 glorious, of all existence am I most glorious.
 
-##### Notes
+###### Notes
 This verse is a repetition of 39. 3 above.
 </details>
 
@@ -243,10 +243,10 @@ This verse is a repetition of 39. 3 above.
 Indra and Agni were renowned, famous was Soma at his birth; So too am I illustrious, most glorious of all that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शा इन्द्रो॑ य॒शा अ॒ग्निर्य॒शाः सोमो॑ अजायत।  
-य॒शा विश्व॑स्य भू॒तस्या॒हम॑स्मि य॒शस्त॑मः ॥
+यशा᳓ इ᳓न्द्रो यशा᳓ अग्नि᳓र् यशाः᳓ सो᳓मो अजायत ।  
+यशा᳓ वि᳓श्वस्य भूत᳓स्याह᳓म् अस्मि यश᳓स्तमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

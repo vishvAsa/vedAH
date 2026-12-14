@@ -46,14 +46,14 @@ A glorification of a newly consecrated King
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/01_vRShendrasya_vRShA.md">
-<details open><summary><h3>०१ वृषेन्द्रस्य वृषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वृषेन्द्रस्य वृषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Chief (*vṛ́ṣan*) of Indra, chief of heaven, chief of earth is this  
 man, chief of all existence; do thou be sole chief.
 
-##### Notes
+###### Notes
 "Chief," lit'ly 'bull': foremost, as the bull is of the herd. *Indrasya*  
 in **a** can hardly stand; rather *āindrasya*, or, we may conjecture,  
 *īdhrasya* (cf. *īdhriya, vīdhra*).
@@ -64,10 +64,10 @@ in **a** can hardly stand; rather *āindrasya*, or, we may conjecture,
 This is the Lord of Indra, this the Lord of Heaven, the Lord of Earth, The Lord of all existing things: the one and only Lord be thou,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषेन्द्र॑स्य॒ वृषा॑ दि॒वो वृषा॑ पृथि॒व्या अ॒यम्।  
-वृषा॒ विश्व॑स्य भू॒तस्य॒ त्वमे॑कवृ॒षो भ॑व ॥
+वृ᳓षे᳓न्द्रस्य वृ᳓षा दिवो᳓ वृ᳓सा पृथिव्या᳓ अय᳓म् ।  
+वृ᳓षा वि᳓श्वस्य भूत᳓स्य त्व᳓म् एकवृषो᳓ भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,14 +131,14 @@ This is the Lord of Indra, this the Lord of Heaven, the Lord of Earth, The Lord 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/02_samudra_Ishe.md">
-<details open><summary><h3>०२ समुद्र ईशे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ समुद्र ईशे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The ocean is master of the streams; Agni is controler of the earth;  
 the moon is master of the asterisms; do thou be sole chief.
 
-##### Notes
+###### Notes
 Ppp. has, in **c**, *sūryas* instead of *candramās;* the latter makes a  
 redundant pāda, unnoticed by the Anukr.
 </details>
@@ -148,10 +148,10 @@ redundant pāda, unnoticed by the Anukr.
 The Sea is regent of the floods, Agni is ruler of the land, The Moon is regent of the stars: the one and only Lord be thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मु॒द्र ई॑शे स्र॒वता॑म॒ग्निः पृ॑थि॒व्या व॒शी।  
-च॒न्द्रमा॒ नक्ष॑त्राणामीशे॒ त्वमे॑कवृ॒षो भ॑व ॥
+समुद्र᳓ ईशे स्रव᳓ताम् अग्निः᳓ पृथिव्या᳓ वशी᳓ ।  
+चन्द्र᳓मा न᳓क्षत्राणाम् ईशे त्व᳓म् एकवृषो᳓ भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -240,14 +240,14 @@ The Sea is regent of the floods, Agni is ruler of the land, The Moon is regent o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/086_vRShakAmanA/03_samrADasyasurANAM_kakunmanuShyANAm.md">
-<details open><summary><h3>०३ सम्राडस्यसुराणां ककुन्मनुष्याणाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सम्राडस्यसुराणां ककुन्मनुष्याणाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Universal ruler art thou of Asuras, summit of human beings;  
 part-sharer of the gods art thou; do thou be sole chief.
 
-##### Notes
+###### Notes
 The comm. understands 'part-sharer' to mean "having a share equal to  
 that of all the other gods together," and applies it to Indra.
 </details>
@@ -257,10 +257,10 @@ that of all the other gods together," and applies it to Indra.
 Thou art the King of Asuras, the crown and summit of man- kind: Thou art the partner of the Gods: the one and only Lord be thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒म्राड॒स्यसु॑राणां क॒कुन्म॑नु॒ष्या᳡णाम्।  
-दे॒वाना॑मर्ध॒भाग॑सि॒ त्वमे॑कवृ॒षो भ॑व ॥
+सम्रा᳓ड् अस्य् अ᳓सुराणां ककु᳓न् मनुष्या᳙नाम् ।  
+देवा᳓नाम् अर्धभा᳓ग् असि त्व᳓म् एकवृषो᳓ भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>

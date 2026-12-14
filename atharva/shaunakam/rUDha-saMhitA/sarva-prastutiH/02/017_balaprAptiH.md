@@ -45,13 +45,13 @@ A prayer to an amulet for health and strength
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/01_ojo-syojo_me.md">
-<details open><summary><h3>०१ ओजोऽस्योजो मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ओजोऽस्योजो मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Force art thou; force mayest thou give me: hail!
 
-##### Notes
+###### Notes
 The Ppp. has no phrase corresponding to this. Some of our mss., as of  
 SPP's, read *dā* instead of *dāḥ* before *svā́hā*, in this hymn and the  
 next, where they do not abbreviate the repetition by omitting both  
@@ -65,9 +65,9 @@ citations.⌋
 Power art thou, give me power. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओजो॒ऽस्योजो॑ मे दाः॒ स्वाहा॑ ॥
+ओ᳓जो ऽस्य् ओ᳓जो मे दाः स्वा᳓हा ।१॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -123,13 +123,13 @@ Power art thou, give me power. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/02_saho-si.md">
-<details open><summary><h3>०२ सहो ऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सहो ऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Power art thou; power mayest thou give me: hail!
 
-##### Notes
+###### Notes
 Ppp. has *sahodā agnes saho me dhā svāhā.*
 </details>
 
@@ -138,9 +138,9 @@ Ppp. has *sahodā agnes saho me dhā svāhā.*
 Might art thou, give me might. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सहो॑ ऽसि॒ सहो॑ मे दाः॒ स्वाहा॑ ॥
+स᳓हो ऽसि स᳓हो मे दाः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -196,13 +196,13 @@ Might art thou, give me might. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/03_balamasi_balam.md">
-<details open><summary><h3>०३ बलमसि बलम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ बलमसि बलम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Strength art thou; strength mayest thou give me: hail!
 
-##### Notes
+###### Notes
 Ppp. gives *baladā agnir balaṁ me svāhā.*
 </details>
 
@@ -211,9 +211,9 @@ Ppp. gives *baladā agnir balaṁ me svāhā.*
 Strength art thou, give me strength. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बल॑मसि॒ बलं॑ दाः॒ स्वाहा॑ ॥
+ब᳓लम् असि ब᳓लं दाः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -269,13 +269,13 @@ Strength art thou, give me strength. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/04_AyurasyAyurme_dAH.md">
-<details open><summary><h3>०४ आयुरस्यायुर्मे दाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ आयुरस्यायुर्मे दाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Life-time art thou; life-time mayest thou give me: hail!
 
-##### Notes
+###### Notes
 The corresponding phrase in Ppp. is: *āyur asyā āyur me dhā svāhā.*
 </details>
 
@@ -284,9 +284,9 @@ The corresponding phrase in Ppp. is: *āyur asyā āyur me dhā svāhā.*
 Life art thou, give me life. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑र॒स्यायु॑र्मे दाः॒ स्वाहा॑ ॥
+आ᳓युर् अस्य् आ᳓युर् मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -342,13 +342,13 @@ Life art thou, give me life. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/05_shrotramasi_shrotram.md">
-<details open><summary><h3>०५ श्रोत्रमसि श्रोत्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ श्रोत्रमसि श्रोत्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Hearing art thou; hearing mayest thou give me: hail!
 
-##### Notes
+###### Notes
 There are no phrases in Ppp. answering to this and the two following  
 verses; but others with *varcas* and *tejas* as the gifts sought.
 </details>
@@ -358,9 +358,9 @@ verses; but others with *varcas* and *tejas* as the gifts sought.
 Ear art thou, give me hearing! Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रोत्र॑मसि॒ श्रोत्रं॑ मे दाः॒ स्वाहा॑ ॥
+श्रो᳓त्रम् असि श्रो᳓त्रं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -416,13 +416,13 @@ Ear art thou, give me hearing! Hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/06_chaxurasi_chaxurme.md">
-<details open><summary><h3>०६ चक्षुरसि चक्षुर्मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ चक्षुरसि चक्षुर्मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Sight art thou; sight mayest thou give me: hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -430,9 +430,9 @@ Ear art thou, give me hearing! Hail!
 Eye art thou, give me eyes. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॑रसि॒ चक्षु॑र्मे दाः॒ स्वाहा॑ ॥
+च᳓क्षुर् असि च᳓क्षुर् मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -488,14 +488,14 @@ Eye art thou, give me eyes. All hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/017_balaprAptiH/07_paripANamasi_paripANam.md">
-<details open><summary><h3>०७ परिपाणमसि परिपाणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ परिपाणमसि परिपाणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Protection (*paripā́ṇa*) art thou; protection mayest thou give me:  
 hail!
 
-##### Notes
+###### Notes
 The anuvāka ⌊3.⌋ has 7 hymns, with 42 verses; the Anukr. says: *aṣṭonaṁ  
 tasmāc chatārdhaṁ tṛtīye.*  
   
@@ -507,9 +507,9 @@ Here ends also the third *prapāṭhaka.*
 Shield art thou, shield me well. All hail
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रि॒पाण॑मसि परि॒पाणं॑ मे दाः॒ स्वाहा॑ ॥
+परिपा᳓णम् असि परिपा᳓णं मे दाः स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>

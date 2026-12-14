@@ -42,15 +42,15 @@ A benediction on a newly built house
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/01_ihaiva_dhruvAm.md">
-<details open><summary><h3>०१ इहैव ध्रुवाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इहैव ध्रुवाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Just here I fix (*ni-mi*) \[my\] dwelling (*śā́lā*) firm; may it stand  
 in security, sprinkling ghee; unto thee here, O dwelling, may we resort  
 (*sam-car*) with all our heroes, with good heroes, with unharmed heroes.
 
-##### Notes
+###### Notes
 Ppp. reads *abhi* instead of *upa* in **d**. Pādas **a, b** are found in  
 PGS. iii. 4. 4, with *tiṣṭhatu* for *-āti;* and **b** in śGS. iii. 3,  
 with *tiṣṭha* for the same; HGS. (i. 27. 2) has the whole verse, with  
@@ -63,10 +63,10 @@ with *tiṣṭha* for the same; HGS. (i. 27. 2) has the whole verse, with
 Here, even here I fix my firm-set dwelling; flowing with fatness may it stand in safety. May we approach thee, House! with all our people, uncharmed and goodly men, and dwell within thee,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव ध्रु॒वां नि मि॑नोमि॒ शालां॒ क्षेमे॑ तिष्ठाति घृ॒तमु॒क्षमा॑णा।  
-तां त्वा॑ शाले॒ सर्व॑वीराः सु॒वीरा॒ अरि॑ष्टवीरा॒ उप॒ सं च॑रेम ॥
+इहै᳓व᳓ ध्रुवां᳓ नि᳓ मिनोमि शा᳓लां क्षे᳓मे तिष्ठाति घृत᳓म् उक्ष᳓माणा ।  
+तां᳓ त्वा शाले स᳓र्ववीराः सुवी᳓रा अ᳓रिष्टवीरा उ᳓प सं᳓ चरेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -169,15 +169,15 @@ Here, even here I fix my firm-set dwelling; flowing with fatness may it stand in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/02_ihaiva_dhruvA.md">
-<details open><summary><h3>०२ इहैव ध्रुवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इहैव ध्रुवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Just here stand thou firm, O dwelling, rich in horses, in kine, in  
 pleasantness, in refreshment, in ghee, in milk; erect thyself (*ut-śri*)  
 in order to great good-fortune.
 
-##### Notes
+###### Notes
 Ppp. leaves the *a* of *aśvāvatī* in **b** unelided. PGS. (ibid.) has  
 pādas **b** and **d**, making one verse of them with 3 **c, d**; pādas  
 **a, b** are also found in śGS. (ibid.), with considerable variants:  
@@ -194,10 +194,10 @@ priyasatvavāgbhir bālādīnāṁ vāṇībhir yuktā.* Pādas **b** and **c** 
 Even here, O House, stand thou on firm foundation, wealthy in horses, rich in kine and gladness. Wealthy in nourishment. in milk and fatness, rise up for great felicity and fortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव ध्रु॒वा प्रति॑ तिष्ठ शा॒ले ऽश्वा॑वती॒ गोम॑ती सू॒नृता॑वती।  
-ऊर्ज॑स्वती घृ॒तव॑ती॒ पय॑स्व॒त्युच्छ्र॑यस्व मह॒ते सौभ॑गाय ॥
+इहै᳓व᳓ ध्रुवा᳓ प्र᳓ति तिष्ठ शाले᳓ ऽश्वावती गो᳓मती सूनृ᳓तावती ।  
+ऊ᳓र्जस्वती घृत᳓वती प᳓यस्वत्य् उ᳓च् छ्रयस्व महते᳓ सौ᳓भगाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,15 +264,15 @@ Even here, O House, stand thou on firm foundation, wealthy in horses, rich in ki
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/03_dharuNyasi_shAle.md">
-<details open><summary><h3>०३ धरुण्यसि शाले ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ धरुण्यसि शाले ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A garner (? *dharunī́*) art thou, O dwelling, of great roof, of  
 cleansed grain; to thee may the calf come, may the boy, may the kine,  
 streaming in at evening.
 
-##### Notes
+###### Notes
 This translation of the difficult and doubtless corrupt first half-verse  
 implies emendation of *-chandas* to *-chadis*, and of *pū́ti-* to  
 *pūtá-*—which latter is, in fact, the Ppp. reading. In **d**, SPP.  
@@ -298,10 +298,10 @@ gave *āspand-*. The blunder is easy for the eye, not for the ear.⌋
 A spacious store, O House, art thou, full of clean corn and lofty-roofed. Let the young calf and little boy approach thee, and milch-kine streaming homeward in the evening.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध॑रु॒ण्य॑सि शाले बृ॒हछ॑न्दाः॒ पूति॑धान्या।  
-आ त्वा॑ व॒त्सो ग॑मे॒दा कु॑मा॒र आ धे॒नवः॑ सा॒यमा॒स्पन्द॑मानाः ॥
+धरुण्य् अ᳙सि शाले बृह᳓छन्दाः पू᳓तिधान्या ।  
+आ᳓ त्वा वत्सो᳓ गमेद् आ᳓ कुमार᳓ आ᳓ धेन᳓वः साय᳓म् आस्प᳓न्दमानाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -397,15 +397,15 @@ A spacious store, O House, art thou, full of clean corn and lofty-roofed. Let th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/04_imAM_shAlAm.md">
-<details open><summary><h3>०४ इमां शालाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इमां शालाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. This dwelling let Savitar, Vayu, Indra, Brihaspati fix, foreknowing;  
 let the Maruts sprinkle it with water, with ghee; let king Bhaga deepen  
 (*ni-tan*) our ploughing.
 
-##### Notes
+###### Notes
 Ppp. reads in **a, b** *vāyur agnis tvaṣṭā hotā ni*, and has *somas*  
 (which suits *rājā* better) for *bhagas* in **d**. In **c** it begins  
 with the true reading *ukṣantu;* this is so naturally suggested as  
@@ -431,10 +431,10 @@ and Ppp. have *unnā́;* I. has *uttā́;* W. has *-tu tvā*.⌋
 This House may Savitar and Vayu stablish, Brihaspati who knows the way, and Indra. May the moist Maruts sprinkle it with fatness, and may King Bhaga make our corn-land fruitful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मां शालां॑ सवि॒ता वा॒युरिन्द्रो॒ बृह॒स्पति॒र्नि मि॑नोतु प्रजा॒नन्।  
-उ॒क्षन्तू॒द्ना म॒रुतो॑ घृ॒तेन॒ भगो॑ नो॒ राजा॒ नि कृ॒षिं त॑नोतु ॥
+इमां᳓ शा᳓लां सविता᳓ वायु᳓र् इ᳓न्द्रो बृ᳓हस्प᳓तिर् नि᳓ मिनोतु प्रजान᳓न् ।  
+उक्ष᳓न्तूद्रा᳓ मरु᳓तो घृते᳓न भ᳓गो नो रा᳓जा नि᳓ कृषिं᳓ तनोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -537,16 +537,16 @@ This House may Savitar and Vayu stablish, Brihaspati who knows the way, and Indr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/05_mAnasya_patni.md">
-<details open><summary><h3>०५ मानस्य पत्नि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मानस्य पत्नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O mistress of the building (? *mā́na*), as sheltering, pleasant, hast  
 thou, a goddess, been fixed by the gods in the beginning; clothing  
 thyself in grass, mayest thou be well-willing; then mayest thou give us  
 wealth together with heroes.
 
-##### Notes
+###### Notes
 Ppp. has, for **c, d**, *ūnnaṁ vasanā sumanā yaśas tvaṁ rayiṁ no dhi  
 subhage suvīram.* "Grass" in **c** refers probably to a thatched roof.  
 *Mā́na* the comm. gives two explanations for: either "of the reverend  
@@ -565,10 +565,10 @@ Clad in thy robe of grass be friendly-minded, and give us wealth
 with goodly men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मान॑स्य पत्नि शर॒णा स्यो॒ना दे॒वी दे॒वेभि॒र्निमि॑ता॒स्यग्रे॑।  
-तृणं॒ वसा॑ना सु॒मना॑ अस॒स्त्वमथा॒स्मभ्यं॑ स॒हवी॑रं र॒यिं दाः॑ ॥
+मा᳓नस्य पत्नि शरणा᳓ स्योना᳓ देवी᳓ देवे᳓भिर् नि᳓मितास्य् अ᳓ग्रे ।  
+तृ᳓णं व᳓साना सुम᳓ना असस् त्व᳓म् अ᳓थास्म᳓भ्यं सह᳓वीरं रयिं᳓ दाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -638,16 +638,16 @@ with goodly men about us.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/06_Rtena_sthUNAmadhi.md">
-<details open><summary><h3>०६ ऋतेन स्थूणामधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ऋतेन स्थूणामधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. With due order, O beam (*vaṅśá*), ascend the post; formidable,  
 bearing rule, force away (*apa-vṛj*) the foes; let not the attendants  
 (*upasattár*) of thy houses be harmed, O dwelling; may we live a hundred  
 autumns with all our heroes.
 
-##### Notes
+###### Notes
 Ppp. reads *sthuṇā ’dhi* in **a**, and in **c, d** has *-tāro ‘tra  
 virājāṁ jīvāṁ śaradaś śatāni.* Both meter and sense indicate that  
 *gṛhā́ṇām* is an intrusion in **c**; and *suvī́rās* at the end would  
@@ -668,10 +668,10 @@ House! let not those who dwell within thee suffer. Live we with
 all our men, a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तेन॒ स्थूणा॒मधि॑ रोह वंशो॒ग्रो वि॒राज॒न्नप॑ वृङ्क्ष्व॒ शत्रू॑न्।  
-मा ते॑ रिषन्नुपस॒त्तारो॑ गृ॒हाणां॑ शाले श॒तं जी॑वेम श॒रदः॒ सर्व॑वीराः ॥
+ऋते᳓न स्थू᳓णाम् अ᳓धि रोह वंशोग्रो᳓ विरा᳓जन्न् अ᳓प वृङ्क्ष्व श᳓त्रून् ।  
+मा᳓ ते रिषन्न् उपसत्ता᳓रो गृहा᳓णां शाले शतं᳓ जीवेम शर᳓दः स᳓र्ववीराः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -742,14 +742,14 @@ all our men, a hundred autumns.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/07_emAM_kumArastaruNa.md">
-<details open><summary><h3>०७ एमां कुमारस्तरुण ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ एमां कुमारस्तरुण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. To it the tender boy, to it the calf, with moving creatures  
 (*jágat*), to it the jar of *parisrút*, with mugs of curd, have come.
 
-##### Notes
+###### Notes
 Ppp. has *tvā* for *imām* in **a** and **c**, and in **c** *pariśṛtaṣ;*  
 and it ends **d** with *kalaśaś ca yā.* The mss. vary between  
 *parisrútas* and *-śrút-* (our Bp.H.O.Op.Kp. have *ś*); the comm. has  
@@ -780,10 +780,10 @@ To this crock of foaming drink, hither with jars of curdled
 milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमां कु॑मा॒रस्तरु॑ण॒ आ व॒त्सो जग॑ता स॒ह।  
-एमां प॑रि॒स्रुतः॑ कु॒म्भ आ द॒ध्नः क॒लशै॑रगुः ॥
+ए᳓मा᳓म् कुमार᳓स् त᳓रुण आ᳓ वत्सो᳓ ज᳓गता सह᳓ ।  
+ए᳓मा᳓म् परिस्रु᳓तः कुम्भ᳓ आ᳓ दध्नः᳓ कल᳓शैर् अगुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -850,16 +850,16 @@ milk.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/08_pUrNaM_nAri.md">
-<details open><summary><h3>०८ पूर्णं नारि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ पूर्णं नारि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Bring forward, O woman, this full jar, a stream of ghee combined  
 (*sam-bhṛ*) with ambrosia (*amṛ́ta*); anoint these drinkers (?) with  
 ambrosia; let what is offered-and-bestowed defend it (f.: the  
 dwelling?).
 
-##### Notes
+###### Notes
 The well-nigh universal reading of the mss. in **c** is *imā́m pātṝ́n*,  
 which SPP. accordingly presents in his text, in spite of its grammatical  
 impossibility (of our mss., E. gives *pātrén*, *-tren* being a  
@@ -883,10 +883,10 @@ entrance into the new dwelling, the wife first, carrying a water-jar.
 Bring hitherward, O dame, the well-filled pitcher, the stream of molten butter blent with nectar. Bedew these drinkers with a draught of Amrit. May all our hopes' fulfilment guard this dwelling.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒र्णं ना॑रि॒ प्र भ॑र कु॒म्भमे॒तं घृ॒तस्य॒ धारा॑म॒मृते॑न॒ संभृ॑ताम्।  
-इ॒मां पा॒तॄन॒मृते॑ना सम॑ङ्ग्धीष्टापू॒र्तम॒भि र॑क्षात्येनाम् ॥
+पूर्णं᳓ नारि प्र᳓ भर कुम्भ᳓म् एतं᳓ घृत᳓स्य धा᳓राम् अमृ᳓तेन सं᳓भृताम् ।  
+इमां᳓ पातॄ᳓न् अमृ᳓तेन स᳓म् अङ्ग्धीष्टापूर्त᳓म् अभि᳓ रक्षात्य् एनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -956,15 +956,15 @@ Bring hitherward, O dame, the well-filled pitcher, the stream of molten butter b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/012_shAlAnirmANam/09_imA_ApaH.md">
-<details open><summary><h3>०९ इमा आपः ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ इमा आपः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. These waters I bring forward, free from *yákṣma, yákṣma*-effacing; I  
 set forth (? *pra-sad*) unto (*úpa*) the houses, along with immortal  
 (*amṛ́ta*) fire.
 
-##### Notes
+###### Notes
 The verse, as already noted, is wanting ⌊in this connection⌋ in Ppp.,  
 and neither Kāuś. nor the comm. specify anything as to its use. It  
 appears again below as ix. 3. 23 ⌊with Ppp. version⌋. The comm. gives no  
@@ -977,10 +977,10 @@ Prāt. iv. 3, note.⌋
 Water that kills Consumption, free from all Consumption, here I bring. With Agni, the immortal one, I enter and possess the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा आपः॒ प्र भ॑राम्यय॒क्ष्मा य॑क्ष्म॒नाश॑नीः।  
-गृ॒हानुप॒ प्र सी॑दाम्य॒मृते॑न स॒हाग्निना॑ ॥
+इमा᳓ आ᳓पः प्र᳓ भराम्य् अयक्ष्मा᳓ यक्ष्मना᳓शनीः ।  
+गृहा᳓न् उ᳓प प्र᳓ सीदाम्य् अमृ᳓तेन सहा᳓ग्नि᳓ना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

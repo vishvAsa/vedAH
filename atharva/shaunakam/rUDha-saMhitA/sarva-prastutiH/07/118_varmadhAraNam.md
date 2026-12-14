@@ -41,7 +41,7 @@ Translated: Henry, 46, 125; Griffith, i. 384.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/075/18_marmANi_te.md">
-<details open><summary><h3>०१ मर्माणि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मर्माणि ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कवच-सोम-वरुणाः
@@ -138,10 +138,10 @@ tvā ← tvám (pronoun)
 उ॒रोर्वरी॑यो॒ वरु॑णस्ते कृणोतु॒ जय॑न्तं॒ त्वानु॑ दे॒वा म॑दन्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मर्मा॑णि ते॒ वर्म॑णा छादयामि॒ सोम॑स्त्वा॒ राजा॒मृते॒नानु॑ वस्ताम्।  
-उ॒रोर्वरी॑यो॒ वरु॑णस्ते कृणोतु॒ जय॑न्तं॒ त्वानु॑ दे॒वा म॑दन्तु ॥
+म᳓र्माणि ते व᳓र्मणा छादयामि सो᳓मस् त्वा रा᳓जामृ᳓तेना᳓नु वस्ताम् ।  
+उरो᳓र् व᳓रीयो व᳓रुणस् ते कृणोतु ज᳓यन्तं त्वा᳓नु देवा᳓ मदन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -484,12 +484,12 @@ Deine edlen Teile bedecke ich mit dem Panzer, König Soma soll dich mit seinem L
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I cover thy vitals with armor; let king Soma dress thee over with the  
 immortal (*amṛ́ta*); let Varuṇa make for thee \[room\] wider than wide;  
 after thee conquering let the gods revel.
 
-##### Notes
+**Notes**
 The verse is also RV. vi. 75. 18, found further as SV. ii. 1220, VS.  
 xvii. 49, all these without variation from our text; but TS. (in iv. 6.  
 4⁵) has *-vármabhis* in **a**, *abhí* (for *ánu*) in **b**, *várivas te  

@@ -46,15 +46,15 @@ A charm against consumption
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/01_asthisraMsaM_parusraMsamAsthitam.md">
-<details open><summary><h3>०१ अस्थिस्रंसं परुस्रंसमास्थितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अस्थिस्रंसं परुस्रंसमास्थितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The bone-dissolving, joint-dissolving, settled (*ā́sthita*) heart  
 disease, all the *balā́sa*, cause thou to disappear, that is seated in  
 the limbs and in the joints.
 
-##### Notes
+###### Notes
 SPP. adopts in **a** the *saṁhitā*-reading *parusraṅsám* (p.  
 *paruḥ॰sraṅsám*), with nearly all his mss., and with the comm. The  
 majority also of our mss. ⌊not E.O.⌋ omit the *ḥ* but the Prāt.  
@@ -76,10 +76,10 @@ them as occasioned by phlegm (*śleṣman*); *balāsa* he defines as
 Remove thou all Decline that lurks within the members and the joints, The firmly-settled heart-disease that racks the bones and rends the limbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्थिस्रं॒सं प॑रुस्रं॒समास्थि॑तं हृदयाम॒यम्।  
-ब॒लासं॒ सर्वं॑ नाशयाङ्गे॒ष्ठा यश्च॒ पर्व॑सु ॥
+अस्थिस्रंसं᳓ परुस्रंस᳓म् आ᳓स्थितम् हृदयामय᳓म् ।  
+बला᳓सं स᳓र्वं नाशयाङ्गेष्ठा᳓ य᳓श् च प᳓र्वसु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -167,14 +167,14 @@ Remove thou all Decline that lurks within the members and the joints, The firmly
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/02_nirbalAsaM_balAsinaH.md">
-<details open><summary><h3>०२ निर्बलासं बलासिनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ निर्बलासं बलासिनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The *balā́sa* of him that has *balā́sa* I destroy like a *muṣkará;* I  
 cut its bond like the root of a gourd.
 
-##### Notes
+###### Notes
 The accent *urvārvā́s* is noted in the commentary to Prāt. iii. 60; Ppp.  
 reads *ulvālvo yathā*. The comm. defines *urvārū* as 'the fruit of the  
 *karkaṭī*' (*Cucumis utilissimus*) and explains the comparison to be  
@@ -191,10 +191,10 @@ and 838.⌋
 From the consumptive man I pluck Decline as 'twere a severed part. I cut the bond that fetters him, even as a root of cucumber.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ब॒लासं॑ बला॒सिनः॑ क्षि॒णोमि॑ मुष्क॒रं य॑था।  
-छि॒नद्म्य॑स्य॒ बन्ध॑नं॒ मूल॑मुर्वा॒र्वा इ॑व ॥
+नि᳓र् बला᳓सं बलासि᳓नः क्षिणो᳓मि मुष्करं᳓ यथा ।  
+छिन᳓द्म्य् अस्य ब᳓न्धनं मू᳓लम् उर्वार्वा᳓ इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -283,14 +283,14 @@ From the consumptive man I pluck Decline as 'twere a severed part. I cut the bon
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/014_balAsanAshanam/03_nirbalAsetaH_pra.md">
-<details open><summary><h3>०३ निर्बलासेतः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ निर्बलासेतः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Fly out forth from here, O *balā́sa*, like a young *āśuṁgá;* then,  
 like the \[last\] year's bulrush, scud away, innocuous to heroes.
 
-##### Notes
+###### Notes
 Ppp. has, for **b**, *suparṇo vasater iva* ⌊cf. RV. i. 25. 4⌋ 'like a  
 bird from its nest': a much easier reading. The comm. explains *āśuṁga*  
 as an ordinary adjective, 'swiftgoing,' and, instead of *śiśuka*, reads  
@@ -305,10 +305,10 @@ contraction *iṭe ’va* in **c**.
 Begone, Consumption, hence away, like a young foal that runs. at speed. Then, not pernicious to our men, flee, yearly visitant like grass!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्बला॑से॒तः प्र प॑ताशु॒ङ्गः शि॑शु॒को य॑था।  
-अथो॒ इट॑ इव हाय॒नोऽप॑ द्रा॒ह्यवी॑रहा ॥
+नि᳓र् ब᳓लासेतः᳓ प्र᳓ पताशुङ्गः᳓ शिशुको᳓ यथा ।  
+अ᳓थो इ᳓त इव हायनो᳓ ऽप द्राह्य् अ᳓वीरहा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

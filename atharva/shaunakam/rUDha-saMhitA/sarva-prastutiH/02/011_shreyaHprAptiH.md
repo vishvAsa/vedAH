@@ -46,15 +46,15 @@ Counter-charm, with an amulet, against an enemy's spell
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/011_shreyaHprAptiH/01_dUShyA_dUShirasi.md">
-<details open><summary><h3>०१ दूष्या दूषिरसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दूष्या दूषिरसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Spoiler's spoiler (*dū́ṣi*) art thou; missile's missile (*hetí*) art  
 thou; weapon's weapon (*mení*) art thou: attain (*āp*) the better one,  
 step beyond the equal (*samá*).
 
-##### Notes
+###### Notes
 The body of the verse is addressed to the amulet; the refrain more  
 probably to its wearer (so, too, Weber); but the comm. assigns the  
 latter also to the amulet, and quotes to show it TS. ii. 4. 1⁴, which  
@@ -69,10 +69,10 @@ discussion of *mení* ('hurt done to another in vengeful anger'),
 Dart against dart, destroyer of destruction, thou art the missile sent to meet the missile. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दूष्या॒ दूषि॑रसि हे॒त्या हे॒तिर॑सि मे॒न्या मे॒निर॑सि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+दू᳓ष्या दू᳓षिर् असि हेत्या᳓ हेति᳓र् असि मेन्या᳓ मेनि᳓र् असि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,14 +137,14 @@ Dart against dart, destroyer of destruction, thou art the missile sent to meet t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/011_shreyaHprAptiH/02_sraktyo-si_pratisaro-si.md">
-<details open><summary><h3>०२ स्रक्त्योऽसि प्रतिसरोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ स्रक्त्योऽसि प्रतिसरोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. *Sraktyà*. art thou; re-entrant (*pratisará*) art thou;  
 counter-conjuring art thou: attain the etc. etc.
 
-##### Notes
+###### Notes
 The comm. says that *srakti* is the *tilaka*-tree, and *sraktya* means  
 made from it; *pratisara* is something by which sorceries are turned  
 back (upon their performer); it seems to mean virtually a circular  
@@ -157,10 +157,10 @@ amulet—⌊such as a bracelet? For *re-entrant*, Whitney has interlined
 Sraktya art thou, an Amulet art thou, a counter-charm of spells, Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्र॒क्त्योऽसि॑ प्रतिस॒रोऽसि॑ प्रत्यभि॒चर॑णोऽसि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+स्रक्त्यो᳓ ऽसि प्रतिषरो᳓ ऽसि प्रत्यभिच᳓रणो ऽसि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,14 +222,14 @@ Sraktya art thou, an Amulet art thou, a counter-charm of spells, Reach thy super
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/011_shreyaHprAptiH/03_prati_tamabhi.md">
-<details open><summary><h3>०३ प्रति तमभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रति तमभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Conjure (*abhi-car*) against him who hates us, whom we hate: attain  
 the etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -237,10 +237,10 @@ the etc. etc.
 Use spells against the man we hate, against the man who hateth us. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॒ तम॒भि च॑र॒ यो ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+प्र᳓ति त᳓म् अभि᳓ चर यो᳓ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -306,14 +306,14 @@ Use spells against the man we hate, against the man who hateth us. Reach thy sup
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/011_shreyaHprAptiH/04_sUrirasi_varchodhA.md">
-<details open><summary><h3>०४ सूरिरसि वर्चोधा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सूरिरसि वर्चोधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Patron (*sūrí*) art thou; splendor-bestowing art thou;  
 body-protecting art thou: attain the etc. etc.
 
-##### Notes
+###### Notes
 The comm., without explaining why, glosses *sūrí* with *abhijña*  
 'knowing.'
 </details>
@@ -323,10 +323,10 @@ The comm., without explaining why, glosses *sūrí* with *abhijña*
 A prince art thou, giver of speech, thou art our bodies' strong defence. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒रिर॑सि वर्चो॒धा अ॑सि तनू॒पानो॑ ऽसि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+सूरि᳓र् असि वर्चोधा᳓ असि तनूपा᳓नो ऽसि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -388,14 +388,14 @@ A prince art thou, giver of speech, thou art our bodies' strong defence. Reach t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/011_shreyaHprAptiH/05_shukro-si_bhrAjo-si.md">
-<details open><summary><h3>०५ शुक्रोऽसि भ्राजोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शुक्रोऽसि भ्राजोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Bright (*śukrá*) art thou; shining (*bhrājá*) art thou; heaven  
 (*svàr*) art thou; light art thou: attain the etc. etc.
 
-##### Notes
+###### Notes
 The comm. thinks *svàr* to be *jvarādirogotpādanena tāpakaḥ*, or else  
 "the common name of sky and sun."  
   
@@ -409,10 +409,10 @@ The Anukr. scans vs. 1 as 6 + 6 + 6: 12 = 30, and the other verses as 8
 Fulgent art thou, and splendid, thou art heavenly lustre, thou art light. Reach thy superior, thou; surpass thine equal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒क्रोऽसि॑ भ्रा॒जोऽसि॒ स्व॑रसि॒ ज्योति॑रसि।  
-आ॑प्नु॒हि श्रेयां॑स॒मति॑ स॒मं क्रा॑म ॥
+शुक्रो᳓ ऽसि भ्राजो᳓ ऽसि स्व᳙र् असि ज्यो᳓तिर् असि ।  
+आप्नुहि᳓ श्रे᳓यांसम् अ᳓ति समं᳓ क्राम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

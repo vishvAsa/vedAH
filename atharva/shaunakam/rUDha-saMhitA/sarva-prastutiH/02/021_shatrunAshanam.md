@@ -20,13 +20,13 @@ title = "०२१ शत्रुनाशनम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/021_shatrunAshanam/01_sUrya_yatte.md">
-<details open><summary><h3>०१ सूर्य यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सूर्य यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Sūrya! with the heat that is thine etc. etc.
 
-##### Notes
+###### Notes
 2-5. O Sūrya! with etc. etc.
 </details>
 
@@ -35,9 +35,9 @@ title = "०२१ शत्रुनाशनम्"
 सूर्य॒ यत् ते॒ तप॒स्तेन॒ तं प्रति॑ तप॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ यत्ते॒ तप॒स्तेन॒ तं प्रति॑ तप॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+सू᳓र्य य᳓त् ते त᳓पस् ते᳓न तं᳓ प्र᳓ति तप यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -101,7 +101,7 @@ title = "०२१ शत्रुनाशनम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/021_shatrunAshanam/02_sUrya_yatte.md">
-<details open><summary><h3>०२ सूर्य यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सूर्य यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सूर्य॒ यत् ते॒ हर॒स्तेन॒ तं प्रति॑ हर॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥२॥
@@ -112,9 +112,9 @@ title = "०२१ शत्रुनाशनम्"
 सूर्य॒ यत् ते॒ हर॒स्तेन॒ तं प्रति॑ हर॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ यत्ते॒ हर॒स्तेन॒ तं प्रति॑ हर॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+सू᳓र्य य᳓त् ते ह᳓रस् ते᳓न तं᳓ प्र᳓ति हर यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -178,7 +178,7 @@ title = "०२१ शत्रुनाशनम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/021_shatrunAshanam/03_sUrya_yatte.md">
-<details open><summary><h3>०३ सूर्य यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सूर्य यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सूर्य॒ यत् ते॒ऽर्चिस्तेन॒ तं प्रत्य॑र्च॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥३॥
@@ -189,9 +189,9 @@ title = "०२१ शत्रुनाशनम्"
 सूर्य॒ यत् ते॒ऽर्चिस्तेन॒ तं प्रत्य॑र्च॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ यत्ते॒ ऽर्चिस्तेन॒ तं प्रत्य॑र्च॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+सू᳓र्य य᳓त् ते ऽर्चि᳓स् ते᳓न तं᳓ प्र᳓त्य् अर्च यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -255,7 +255,7 @@ title = "०२१ शत्रुनाशनम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/021_shatrunAshanam/04_sUrya_yatte.md">
-<details open><summary><h3>०४ सूर्य यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सूर्य यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सूर्य॒ यत् ते॑ शो॒चिस्तेन॒ तं प्रति॑ शोच॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥४॥
@@ -266,9 +266,9 @@ title = "०२१ शत्रुनाशनम्"
 सूर्य॒ यत् ते॑ शो॒चिस्तेन॒ तं प्रति॑ शोच॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ यत्ते॑ शो॒चिस्तेन॒ तं प्रति॑ शोच॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+सू᳓र्य य᳓त् ते शोचि᳓स् ते᳓न तं᳓ प्र᳓ति शोच यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -332,7 +332,7 @@ title = "०२१ शत्रुनाशनम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/021_shatrunAshanam/05_sUrya_yatte.md">
-<details open><summary><h3>०५ सूर्य यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सूर्य यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सूर्य॒ यत् ते॒ तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणु॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥५॥
@@ -343,9 +343,9 @@ title = "०२१ शत्रुनाशनम्"
 सूर्य॒ यत् ते॒ तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणु॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒ यत्ते॒ तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणु॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+सू᳓र्य य᳓त् ते ते᳓जस् ते᳓न त᳓म् अतेज᳓सं कृणु यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

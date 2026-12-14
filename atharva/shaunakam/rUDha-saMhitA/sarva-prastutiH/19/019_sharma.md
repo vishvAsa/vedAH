@@ -46,15 +46,15 @@ A hymn recommending the protection of various Gods
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/01_mitraH_pRthivyodakrAmattAm.md">
-<details open><summary><h3>०१ मित्रः पृथिव्योदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मित्रः पृथिव्योदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Mitra ascended with the earth: to that stronghold I lead you forward;  
 that enter ye into; that enter ye; let that yield (*yam*) you both  
 refuge and defense.
 
-##### Notes
+###### Notes
 The comm. declares that Mitra here means Agni.
 </details>
 
@@ -63,10 +63,10 @@ The comm. declares that Mitra here means Agni.
 Mitra arose with Earth. To that fort I lead you: enter it, occupy it. Let it give you protection and defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रः पृ॑थि॒व्योद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+मित्रः᳓ पृथिव्यो᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,13 +139,13 @@ Mitra arose with Earth. To that fort I lead you: enter it, occupy it. Let it giv
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/02_vAyurantarixeNodakrAmattAM_puram.md">
-<details open><summary><h3>०२ वायुरन्तरिक्षेणोदक्रामत्तां पुरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वायुरन्तरिक्षेणोदक्रामत्तां पुरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Vāyu ascended with the atmosphere: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -153,10 +153,10 @@ Mitra arose with Earth. To that fort I lead you: enter it, occupy it. Let it giv
 Vayu arose with Air. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युर॒न्तरि॑क्षे॒णोद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+वायु᳓र् अन्त᳓रिक्षेणो᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -229,13 +229,13 @@ Vayu arose with Air. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/03_sUryo_divodakrAmattAm.md">
-<details open><summary><h3>०३ सूर्यो दिवोदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सूर्यो दिवोदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The sun ascended with the sky: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -243,10 +243,10 @@ Vayu arose with Air. To that fort, etc.
 Surya arose with Heaven. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यो॑ दि॒वोद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+सू᳓र्यो दिवो᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -319,13 +319,13 @@ Surya arose with Heaven. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/04_chandramA_naxatrairudakrAmattAm.md">
-<details open><summary><h3>०४ चन्द्रमा नक्षत्रैरुदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ चन्द्रमा नक्षत्रैरुदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The moon ascended with the asterisms: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -333,10 +333,10 @@ Surya arose with Heaven. To that fort, etc.
 Chandramas arose with the Constellation. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒न्द्रमा॒ नक्ष॑त्रै॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+चन्द्र᳓मा न᳓क्षत्रैर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -409,13 +409,13 @@ Chandramas arose with the Constellation. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/05_soma_oShadhIbhirudakrAmattAm.md">
-<details open><summary><h3>०५ सोम ओषधीभिरुदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सोम ओषधीभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Soma ascended with the herbs: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -423,10 +423,10 @@ Chandramas arose with the Constellation. To that fort, etc.
 Sacrifice arose with Priestly Fees. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॒ ओष॑धीभि॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+सो᳓म ओ᳓षधीभिर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -499,14 +499,14 @@ Sacrifice arose with Priestly Fees. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/06_yajno_daxiNAbhirudakrAmattAm.md">
-<details open><summary><h3>०६ यज्ञो दक्षिणाभिरुदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यज्ञो दक्षिणाभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The sacrifice ascended with the sacrificial gifts: to that  
 stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -514,10 +514,10 @@ stronghold etc. etc.
 Ocean arose with the Rivers. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञो दक्षि॑णाभि॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+यज्ञो᳓ द᳓क्षिणाभिर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -590,13 +590,13 @@ Ocean arose with the Rivers. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/07_samudro_nadIbhirudakrAmattAm.md">
-<details open><summary><h3>०७ समुद्रो नदीभिरुदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ समुद्रो नदीभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The ocean ascended with the streams: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -604,10 +604,10 @@ Ocean arose with the Rivers. To that fort, etc.
 Brahma arose with the Brahmacharis. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मु॒द्रो न॒दीभि॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+समुद्रो᳓ नदी᳓भिर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -680,14 +680,14 @@ Brahma arose with the Brahmacharis. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/08_brahma_brahmachAribhirudakrAmattAm.md">
-<details open><summary><h3>०८ ब्रह्म ब्रह्मचारिभिरुदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ ब्रह्म ब्रह्मचारिभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The *bráhman* ascended with the Vedic students: to that stronghold  
 etc. etc.
 
-##### Notes
+###### Notes
 The comm. says that *bráhman* here means the Veda with the *an̄gas*.
 </details>
 
@@ -696,10 +696,10 @@ The comm. says that *bráhman* here means the Veda with the *an̄gas*.
 Indra arose with Might. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ ब्रह्मचा॒रिभि॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+ब्र᳓ह्म ब्रह्मचारि᳓भिर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -772,13 +772,13 @@ Indra arose with Might. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/09_indro_vIryeNodakrAmattAm.md">
-<details open><summary><h3>०९ इन्द्रो वीर्येणोदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ इन्द्रो वीर्येणोदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Indra ascended with heroism: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -786,10 +786,10 @@ Indra arose with Might. To that fort, etc.
 The Gods arose with Immortality. To that fort, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ वी॒र्ये॒३॒॑णोद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+इ᳓न्द्रो वीर्ये᳙३णो᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -862,14 +862,14 @@ The Gods arose with Immortality. To that fort, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/10_devA_amRtenodakrAmaMstAm.md">
-<details open><summary><h3>१० देवा अमृतेनोदक्रामंस्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० देवा अमृतेनोदक्रामंस्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The gods ascended with the immortal (*amṛ́ta*): to that stronghold  
 etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -877,10 +877,10 @@ etc. etc.
 Prajapati arose with Creatures. To that fort I lead you: enter it, occupy it give you protection and defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा अ॒मृते॒नोद॑क्रामं॒स्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+देवा᳓ अमृ᳓तेनो᳓द् अक्रामंस् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -986,13 +986,13 @@ Prajapati arose with Creatures. To that fort I lead you: enter it, occupy it giv
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/019_sharma/11_prajApatiH_prajAbhirudakrAmattAm.md">
-<details open><summary><h3>११ प्रजापतिः प्रजाभिरुदक्रामत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ प्रजापतिः प्रजाभिरुदक्रामत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Prajāpati ascended with progeny: to that stronghold etc. etc.
 
-##### Notes
+###### Notes
 The comm. explains *ud akrāmat* by *yām puraṁ rakṣitum utkrāntavān*, as  
 antecedent of *tām puram* etc. The metrical definitions of the Anukr.  
 are not worth comparing in detail.
@@ -1004,10 +1004,10 @@ are not worth comparing in detail.
 तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥११॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिः प्र॒जाभि॒रुद॑क्राम॒त्तां पुरं॒ प्र ण॑यामि वः।  
-तामा वि॑शत॒ तां प्र वि॑शत॒ सा वः॒ शर्म॑ च॒ वर्म॑ च यच्छतु ॥
+प्रजा᳓पतिः प्रजा᳓भिर् उ᳓द् अक्रामत् तां᳓ पु᳓रं प्र᳓ णयामि वः ।  
+ता᳓म् आ᳓ विशत तां᳓ प्र᳓ विशत सा᳓ वः श᳓र्म च व᳓र्म च यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

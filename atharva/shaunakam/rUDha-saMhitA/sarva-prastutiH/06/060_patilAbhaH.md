@@ -46,14 +46,14 @@ The wooing of a bride
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/01_ayamA_yAtyaryamA.md">
-<details open><summary><h3>०१ अयमा यात्यर्यमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयमा यात्यर्यमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Here cometh Aryaman, with locks ⌊-*stupá*⌋ loosened in front, seeking  
 a husband for this spinster, and a wife for a wifeless one.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *viṣatastugaḥ* (i.e. *viṣitastukaḥ*). Our edition  
 has *-srupaḥ*, the manuscript distinction of *sru* and *stu* being  
 always doubtful, and the majority of the authorities here giving as  
@@ -76,10 +76,10 @@ winks at it. Ppp. has the corrupt reading *sa vāi chāyad ag-* ⌊intending
 With forelock loosened o'er his brow here comes the wooer of the bride, Seeking a husband for this maid, a wife for this unmarried man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमा या॑त्यर्य॒मा पु॒रस्ता॒द्विषि॑तस्तुपः।  
-अ॒स्या इ॒च्छन्न॒ग्रुवै॒ पति॑मु॒त जा॒याम॒जान॑ये ॥
+अय᳓म् आ᳓ यात्य् अर्यमा᳓ पुर᳓स्ताद् वि᳓षितस्तुपः ।  
+अस्या᳓ इछ᳓न्न् अग्रु᳓वै प᳓तिम् उत᳓ जाया᳓म् अजा᳓नये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -170,14 +170,14 @@ With forelock loosened o'er his brow here comes the wooer of the bride, Seeking 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/02_ashramadiyamaryamannanyAsAM_samanam.md">
-<details open><summary><h3>०२ अश्रमदियमर्यमन्नन्यासां समनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अश्रमदियमर्यमन्नन्यासां समनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This woman, O Aryaman, hath toiled, going to other women's assembly;  
 now, O Aryaman, shall another woman come to her assembly.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *nv asyā ’ryaman*. The comm. has *śamanam* in **b**  
 and **d**, and *anu* for *nu* in **c**. He makes no difficulty in taking  
 *ā́yati* (p. *ā॰áyati*) as a 3d pl., which it is not; we ought to have  
@@ -192,10 +192,10 @@ Comm. renders *an̄gá* by *he;* Bloomfield, "without fail."⌋
 Wooer! this girl hath toiled in vain, going to others' marriages. Now to her wedding, verily, wooer! another maid shall come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्र॑मदि॒यम॑र्यमन्न॒न्यासां॒ सम॑नं य॒ती।  
-अ॒ङ्गो न्व᳡र्यमन्न॒स्या अ॒न्याः सम॑न॒माय॑ति ॥
+अ᳓श्रमद् इय᳓म् अर्यमन्न् अन्या᳓सां स᳓मनं यती᳓ ।  
+अङ्गो᳓ न्व् अ᳙र्यमन्न् अस्या᳓ अन्याः᳓ स᳓मनम् आ᳓यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -286,15 +286,15 @@ Wooer! this girl hath toiled in vain, going to others' marriages. Now to her wed
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/060_patilAbhaH/03_dhAtA_dAdhAra.md">
-<details open><summary><h3>०३ धाता दाधार ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ धाता दाधार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The creator (*dhātár*) sustains the earth; the creator \[sustains\]  
 the sky and the sun; let the creator assign (*dhā*) to this spinster a  
 husband that is according to her wish.
 
-##### Notes
+###### Notes
 Ppp. combines *asyā ’gruvāi* in **c**, and reads *dadātu* in **d**.
 </details>
 
@@ -303,10 +303,10 @@ Ppp. combines *asyā ’gruvāi* in **c**, and reads *dadātu* in **d**.
 Dhatar upholds the spacious earth, upholds the sky, upholds the Sun. Dhatar bestow upon this maid a husband suited to her wish!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता दा॑धार पृथि॒वीं धा॒ता द्यामु॒त सूर्य॑म्।  
-धा॒तास्या अ॒ग्रुवै॒ पतिं॒ दधा॑तु प्रतिका॒म्य᳡म् ॥
+धाता᳓ दाधार पृथिवी᳓म् धाता᳓ द्या᳓म् उत᳓ सू᳓र्यम् ।  
+धाता᳓स्या᳓ अग्रु᳓वै प᳓तिम् द᳓धातु प्रतिकाम्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

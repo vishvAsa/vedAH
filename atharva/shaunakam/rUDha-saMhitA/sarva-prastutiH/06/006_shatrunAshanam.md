@@ -39,21 +39,21 @@ A prayer to Brahmanaspati for protection from wicked men
 
 ## ०१ योस्मान्ब्रह्मणस्पतेऽदेवो अभिमन्यते
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/006_shatrunAshanam/01_yosmAnbrahmaNaspate-devo_abhimanyate.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-योस्मा᳓न्ब्रह्मणस्पते᳓ऽदेवो अभिम᳓न्यते।  
+यो᳓स्मा᳓न्ब्रह्मणस्पते᳓ऽदेवो अभिम᳓न्यते।  
 स᳓र्वं तं᳓ रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/01_yosmAnbrahmaNaspate-devo_abhimanyate.md">
-<details open><summary><h3>०१ योस्मान्ब्रह्मणस्पतेऽदेवो अभिमन्यते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ योस्मान्ब्रह्मणस्पतेऽदेवो अभिमन्यते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Whatever godless one, O Brahmaṇaspati, plots against us—every such  
 one mayest thou make subject to me the sacrificer, the soma-presser.
 
-##### Notes
+###### Notes
 Ppp. has *abhidāsati* at end of **b**.
 </details>
 
@@ -62,10 +62,10 @@ Ppp. has *abhidāsati* at end of **b**.
 The godless man whoever plots against us, Brahmanaspati, Thou shalt give up as prey to me the worshipper who pour the juice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑स्मान्ब्र॑ह्मणस्प॒तेऽदे॑वो अभि॒मन्य॑ते।  
-सर्वं॒ तं र॑न्धयासि मे॒ यज॑मानाय सुन्व॒ते ॥
+यो᳓ ऽस्मा᳓न् ब्रह्मणस् पते᳓ ऽदेवो अभिम᳓न्यते ।  
+स᳓र्वं त᳓म् रन्धयासि मे य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,14 +128,14 @@ The godless man whoever plots against us, Brahmanaspati, Thou shalt give up as p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/02_yo_naH.md">
-<details open><summary><h3>०२ यो नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whatever ill-famed one, O Soma, shall aim at us of good fame, smite  
 upon his face with the thunderbolt; may he go away crushed (*sam-piṣ*).
 
-##### Notes
+###### Notes
 Notwithstanding the direct antithesis with *duḥśáṅsa*, all the mss. in  
 **a** read *susaṅśínas;* both editions emend to *suśáṅsínas*, which is  
 also read by Ppp., and by the commentary. ⌊Unless I misunderstand R's  
@@ -148,10 +148,10 @@ note, Ppp. again reads *abhidāsati* at end of **b**. In **d**, SPP's
 If, Soma, any spiteful man hath aimed at us whose thoughts are kind, Smite with thy bolt upon his face: he, crushed to pieces, vani- sheth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ सोम सुशं॒सिनो॑ दुः॒शंस॑ आ॒दिदे॑शति।  
-वज्रे॑णास्य॒ मुखे॑ जहि॒ स संपि॑ष्टो॒ अपा॑यति ॥
+यो᳓ नः सोम सुशंसि᳓नो दुःशं᳓स आदि᳓देशति ।  
+व᳓ज्रेणास्य मु᳓खे जहि स᳓ सं᳓पिष्टो अ᳓पायति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -245,15 +245,15 @@ If, Soma, any spiteful man hath aimed at us whose thoughts are kind, Smite with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/006_shatrunAshanam/03_yo_naH.md">
-<details open><summary><h3>०३ यो नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whoever, O Soma, shall assail us, of the same kindred and also a  
 stranger—draw (*tṛ*) away his strength, like the great sky, even now  
 (?).
 
-##### Notes
+###### Notes
 Ppp. reads, in **a**, *ye na somā ’bhidāsataḥ*. The verse is RV. x. 133.  
 5, which reads *indra* for *soma* in **a**, *áva* for *ápa* in **c**,  
 and *ádha tmánā* at the end. For this last, the *vadhatmánā* (not  
@@ -274,10 +274,10 @@ as in RV. iv. i. 3, *ráthyeva* = *ráthiam iva.*⌋
 Soma, whoever troubleth us, be he a stranger or akin, Deprive him of the strength he hath: slay him thy-self like mighty Dyaus!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ सोमाभि॒दास॑ति॒ सना॑भि॒र्यश्च॒ निष्ट्यः॑।  
-अप॒ तस्य॒ बलं॑ तिर म॒हीव॒ द्यौर्व॑ध॒त्मना॑ ॥
+यो᳓ नः सोमाभिदा᳓सति स᳓नाभिर् य᳓श् च नि᳓ष्ट्यः ।  
+अ᳓प त᳓स्य ब᳓लं तिर मही᳓व द्यौ᳓र् वधत्म᳓ना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

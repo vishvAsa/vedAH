@@ -46,14 +46,14 @@ A young man's love-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/01_iyaM_vIrunmadhujAtA.md">
-<details open><summary><h3>०१ इयं वीरुन्मधुजाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इयं वीरुन्मधुजाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This plant is honey-(*mádhu*-)born; with honey we dig thee; forth  
 from honey art thou engendered; ⌊so⌋ do thou make us possessed of honey.
 
-##### Notes
+###### Notes
 The comm. calls the plant *madhuka,* and uses that form of the name also  
 in the quotations from Kāuś. (instead of *madugha, madhugha,* etc.; the  
 mss. vary greatly in their readings).
@@ -64,10 +64,10 @@ mss. vary greatly in their readings).
 From honey sprang this Plant to life; with honey now we dig thee up. Make us as sweet as honey, for from honey hast thou been pro- duced.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं वी॒रुन्मधु॑जाता॒ मधु॑ना त्वा खनामसि।  
-मधो॒रधि॒ प्रजा॑तासि॒ सा नो॒ मधु॑मतस्कृधि ॥
+इयं᳓ वीरु᳓न् म᳓धुजाता म᳓धुना त्वा खनामसि ।  
+म᳓धोर् अ᳓धि प्र᳓जातासि सा᳓ नो म᳓धुमतस् कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -160,15 +160,15 @@ From honey sprang this Plant to life; with honey now we dig thee up. Make us as 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/02_jihvAyA_agre.md">
-<details open><summary><h3>०२ जिह्वाया अग्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ जिह्वाया अग्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. At the tip of my tongue honey, at the root of my tongue honeyedness;  
 mayest thou be altogether in my power (*krátu*), mayest thou come unto  
 my intent (*cittá*).
 
-##### Notes
+###### Notes
 The second half-verse agrees nearly with that of iii. 25. 5 and vi. 9.  
 2, in both of which the *yáthā*, here unexpressed, helps the  
 construction (though the accent of *ásas* does not absolutely need it,  
@@ -184,10 +184,10 @@ plant to be addressed in **c, d**—which is plainly wrong.
 My tongue hath honey at the tip, and sweetest honey at the root: Thou yieldest to my wish and will, and shalt be mine and only mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒ह्वाया॒ अग्रे॒ मधु॑ मे जिह्वामू॒ले म॒धूल॑कम्।  
-ममेदह॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+जिह्वा᳓या अ᳓ग्रे म᳓धु मे जिह्वामूले᳓ मधू᳓लकम् ।  
+म᳓मे᳓द् अ᳓ह क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -252,14 +252,14 @@ My tongue hath honey at the tip, and sweetest honey at the root: Thou yieldest t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/03_madhumanme_nikramaNam.md">
-<details open><summary><h3>०३ मधुमन्मे निक्रमणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मधुमन्मे निक्रमणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Honeyed (*mádhumant*) \[is\] my in-stepping, honeyed my forth-going;  
 with my voice I speak what is honeyed; may I be of honey-aspect.
 
-##### Notes
+###### Notes
 *Vadāni* might be a better reading in **c**. The first half-verse  
 resembles RV. x. 24. 6 **a, b** (*m. m. parā́yaṇam mádhumat púnar  
 ā́yanam*). Ppp. has for second half-verse *vācā madhumad ubhyāma akṣo me  
@@ -272,10 +272,10 @@ independent words.
 My coming in is honey-sweet and honey-sweet, my going forth: My voice and words are sweet: I fain would be like honey in my look.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधु॑मन्मे नि॒क्रम॑णं॒ मधु॑मन्मे प॒राय॑णम्।  
-वा॒चा व॑दामि॒ मधु॑मद्भू॒यासं॒ मधु॑संदृशः ॥
+म᳓धुमन् मे निक्र᳓मणं म᳓धुमन् मे परा᳓यणम् ।  
+वाचा᳓ वदामि म᳓धुमद् भूया᳓सं म᳓धुसंदृशः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -337,14 +337,14 @@ My coming in is honey-sweet and honey-sweet, my going forth: My voice and words 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/04_madhorasmi_madhutaro.md">
-<details open><summary><h3>०४ मधोरस्मि मधुतरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ मधोरस्मि मधुतरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Than honey am I sweeter (*mádhu*), than the honey-plant more honeyed;  
 of me verily shalt thou be fond (? *van*), as of a honeyed branch.
 
-##### Notes
+###### Notes
 The majority of our mss. (not Bp. I. E. D.) read here *madhúghāt* in  
 **b**, as do also the Prāt. mss. in both places (ii. 5 c; iv. 16 c)  
 where the verse is quoted; but at vi. 102. 3 all read *-du-*; SPP. reads  
@@ -361,10 +361,10 @@ has **a** and **b**, with ⌊aham for asmi and⌋ *madhumāṅ* for *madughāt*.
 Sweeter am I than honey, yet more full of sweets than licorice: So mayst thou love me as a branch full of all sweets, and only me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मधो॑रस्मि॒ मधु॑तरो म॒दुघा॒न्मधु॑मत्तरः।  
-मामित्किल॒ त्वं वनाः॒ शाखां॒ मधु॑मतीमिव ॥
+म᳓धोर् अस्मि म᳓धुतरो मदु᳓घान् म᳓धुमत्तरः ।  
+मा᳓म् इ᳓त् कि᳓ल त्वं᳓ व᳓नाः शा᳓खां म᳓धुमतीम् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -427,15 +427,15 @@ Sweeter am I than honey, yet more full of sweets than licorice: So mayst thou lo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/034_madhuvidyA/05_pari_tvA.md">
-<details open><summary><h3>०५ परि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ परि त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. About thee with an encompassing (*paritatnú*) sugar-cane have I gone,  
 in order to absence of mutual hatred; that thou mayest be one loving me,  
 that thou mayest be one not going away from me.
 
-##### Notes
+###### Notes
 The second half-verse is found repeatedly later, as ii. 30. 1 **d, e**  
 and vi. 8. 1-3 **d, e.** The *pada*-reading in **d** is *ápa॰gā*, and  
 the word is quoted under Prāt. iii. 34 as one of the cases of irregular  
@@ -454,10 +454,10 @@ Stenzler's note.⌋
 Around thee have I girt a zone of sugar-cane to banish hate. That thou mayst be in love with me, my darling never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वा परित॒त्नुने॒क्षुणा॑गा॒मवि॑द्विषे।  
-यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+प᳓रि त्वा परितत्नु᳓नेक्षु᳓णागाम् अ᳓विद्विषे ।  
+य᳓था मां᳓ कमि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

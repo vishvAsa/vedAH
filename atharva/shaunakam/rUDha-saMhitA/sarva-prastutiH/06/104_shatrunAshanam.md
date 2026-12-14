@@ -41,14 +41,14 @@ Translated: Ludwig, p. 518; Griffith, i. 302.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/01_AdAnena_sandAnenAmitrAnA.md">
-<details open><summary><h3>०१ आदानेन सन्दानेनामित्राना ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आदानेन सन्दानेनामित्राना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. With tying-up, with tying-together, we tie up the enemies; the  
 expirations and breaths of them, lives with life (*ásu*) have I cut off.
 
-##### Notes
+###### Notes
 The translation implies *acchidam* at the end, instead of *-dan*, which  
 all the authorities (and hence both editions) read, save the comm.,  
 which has *-dam*. Ppp. has in **c, d**, *teṣāṁ prāṇān samāsūn  
@@ -61,10 +61,10 @@ amamasutam* (corrupt). One might conjecture *asinā* for *asunā* in
 We bind our foemen with a bond that binds them close and holds them fast. Their breath and respiration I dissever, and their lives from life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒दाने॑न सं॒दाने॑ना॒मित्रा॒ना द्या॑मसि।  
-अ॑पा॒ना ये चै॑षां प्रा॒णा असु॒नासू॒न्त्सम॑च्छिदन् ॥
+आदा᳓नेन संदा᳓नेनामि᳓त्रान् आ᳓ द्यामसि ।  
+अपाना᳓ ये᳓ चैषां प्राणा᳓ अ᳓सुना᳓सून्त् स᳓म् अछिदन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ We bind our foemen with a bond that binds them close and holds them fast. Their 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/02_idamAdAnamakaraM_tapasendreNa.md">
-<details open><summary><h3>०२ इदमादानमकरं तपसेन्द्रेण ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इदमादानमकरं तपसेन्द्रेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This tying-up have I made, sharpened up with fervor by Indra; our  
 enemies that are here—them, O Agni, do thou tie up.
 
-##### Notes
+###### Notes
 Ppp. reads *indriyeṇa śaṅsitam* in **b**, and, for **d**, *metān ādān  
 dviṣato mama*.
 </details>
@@ -174,10 +174,10 @@ dviṣato mama*.
 This bond, made keen by Indra, I have formed with heat of holy zeal. Securely bind our enemies, O Agni, who are standing here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमा॒दान॑मकरं॒ तप॒सेन्द्रे॑ण॒ संशि॑तम्।  
-अ॒मित्रा॒ येऽत्र॑ नः॒ सन्ति॒ तान॑ग्न॒ आ द्या॒ त्वम् ॥
+इद᳓म् आदा᳓नम् अकरं त᳓पसे᳓न्द्रेण सं᳓शितम् ।  
+अमि᳓त्रा ये᳓ ऽत्र नः स᳓न्ति ता᳓न् अग्न आ᳓ द्या त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -244,14 +244,14 @@ This bond, made keen by Indra, I have formed with heat of holy zeal. Securely bi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/104_shatrunAshanam/03_ainAndyatAmindrAgnI_somo.md">
-<details open><summary><h3>०३ ऐनान्द्यतामिन्द्राग्नी सोमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ऐनान्द्यतामिन्द्राग्नी सोमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let Indra-and-Agni tie them up, and king Soma, allied; let Indra with  
 the Maruts make tying-up for our enemies.
 
-##### Notes
+###### Notes
 Ppp. has for **b** the better version *rājñā somena medinā* (the  
 construction of our *medināu* being anomalous); also *me* for *nas* at  
 the end. Some of the *pada* texts (including our D.Kp.) read *enām* in  
@@ -265,10 +265,10 @@ asmābhir dattena haviṣā mādyantāu vā*.
 Indra and Agni bind them fast, Soma the King, and both the Friends! May Indra, girt by Maruts, make a bond to bind our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐना॑न्द्यतामिन्द्रा॒ग्नी सोमो॒ राजा॑ च मे॒दिनौ॑।  
-इन्द्रो॑ म॒रुत्वा॑ना॒दान॑म॒मित्रे॑भ्यः कृणोतु नः ॥
+ऐ᳓नान् द्यताम् इन्द्राग्नी᳓ सो᳓मो रा᳓जा च मेदि᳓नौ ।  
+इ᳓न्द्रो मरु᳓त्वान् आदा᳓नम् अमि᳓त्रेभ्यः कृणोतु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

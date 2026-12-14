@@ -46,15 +46,15 @@ A charm to facilitate child-birth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/01_yantAsi_yachChase.md">
-<details open><summary><h3>०१ यन्तासि यच्छसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यन्तासि यच्छसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou art a holder, thou boldest (*yam*) the two hands, thou drivest  
 away the demons. Seizing (*grah*) progeny and riches, this hath become a  
 hand-clasp (*parihastá*).
 
-##### Notes
+###### Notes
 In Ppp., the *a* of *abhūt* in **d** is elided. The comm. reads  
 *kṛṇvānas* in **c**; he understands Agni to be addressed in **a, b**.
 </details>
@@ -64,10 +64,10 @@ In Ppp., the *a* of *abhūt* in **d** is elided. The comm. reads
 Thou art a grasper, holding fast both hands: drivest fiends away. A holder both of progeny and riches hath this Ring become.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒न्तासि॒ यच्छ॑से॒ हस्ता॒वप॒ रक्षां॑सि सेधसि।  
-प्र॒जां धनं॑ च गृह्णा॒नः प॑रिह॒स्तो अ॑भूद॒यम् ॥
+यन्ता᳓सि य᳓छसे ह᳓स्ताव् अ᳓प र᳓क्षांसि सेधसि ।  
+प्रजां᳓ ध᳓नं च गृह्णानः᳓ परिहस्तो᳓ अभूद् अय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -159,15 +159,15 @@ Thou art a grasper, holding fast both hands: drivest fiends away. A holder both 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/02_parihasta_vi.md">
-<details open><summary><h3>०२ परिहस्त वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परिहस्त वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O hand-clasp, hold apart the womb, in order to placing of the  
 embryo; O thou sign (? *maryā́dā*), put in a son; him do thou make to  
 come, thou comer (? *ā́gamā*).
 
-##### Notes
+###### Notes
 The obscure words *maryādā* and *āgamā* are apparently epithets of the  
 *parihasta;* the comm. understands the ⌊first⌋ of the woman: *maryādā* =  
 *marya* + *ā-dā* 'taken possession of by men'; ⌊and he takes *āgame* as  
@@ -181,10 +181,10 @@ conjecture *maryadās* 'giver of a male.' Ppp. has at end *-gamaḥ*.
 Prepare accordantly, O Ring, the mother for the infant's birth. On the right way bring forth the boy. Make him come hither. I am here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑हस्त॒ वि धा॑रय॒ योनिं॒ गर्भा॑य॒ धात॑वे।  
-मर्या॑दे पु॒त्रमा धे॑हि॒ तं त्वमा ग॑मयागमे ॥
+प᳓रिहस्त वि᳓ धारय यो᳓निं ग᳓र्भाय धा᳓तवे ।  
+म᳓र्यादे पुत्र᳓म् आ᳓ धेहि तं᳓ त्व᳓म् आ᳓ गमयागमे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -279,14 +279,14 @@ Prepare accordantly, O Ring, the mother for the infant's birth. On the right way
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/081_garbhAdhAnam/03_yaM_parihastamabibharaditiH.md">
-<details open><summary><h3>०३ यं परिहस्तमबिभरदितिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यं परिहस्तमबिभरदितिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The hand-clasp that Aditi wore \[when\] desiring a son—may Tvashṭar  
 bind that on for her, saying "that she may give birth to a son."
 
-##### Notes
+###### Notes
 Ppp. reads *suvāt* in **d**. For Aditi desiring a son, compare xi. 1. 1.
 </details>
 
@@ -295,10 +295,10 @@ Ppp. reads *suvāt* in **d**. For Aditi desiring a son, compare xi. 1. 1.
 The Amulet which Aditi wore when desirous of a son, Tvashtar hath bound upon this dame and said, Be mother of a boy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं प॑रिह॒स्तमबि॑भ॒रदि॑तिः पुत्रका॒म्या।  
-त्वष्टा॒ तम॑स्या॒ आ ब॑ध्ना॒द्यथा॑ पु॒त्रं जना॑दिति॑ ॥
+यं᳓ परिहस्त᳓म् अ᳓बिभर् अ᳓दितिः पुत्रकाम्या᳓ ।  
+त्व᳓ष्टा त᳓म् अस्या आ᳓ बध्नाद् य᳓था पुत्रं᳓ ज᳓नाद् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -46,15 +46,15 @@ A hymn after victory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/014_abhayam/01_idamuchChreyo-vasAnamAgAM_shive.md">
-<details open><summary><h3>०१ इदमुच्छ्रेयोऽवसानमागां शिवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदमुच्छ्रेयोऽवसानमागां शिवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Here have I come up to a better stop (*avasā́na*); heaven-and-earth  
 have been propitious to me; let the directions be for me free from  
 rivals; we verily hate thee not; be there fearlessness for us.
 
-##### Notes
+###### Notes
 The mss. read in **a** *uchréyas* (p. *ut॰śréyaḥ*); very possibly the  
 true reading would be *u śréyas*. The *pada*-text fail to divide  
 *avasā́nam* (it should be *ava॰sā́nam*, and this SPP. reads by  
@@ -70,10 +70,10 @@ santu makyam: gomad...svāhe ’ty avasite juhoti:* cf. also Āp. xiii. 25.
 I have attained this goodliest place to rest in. Both Heaven and, Earth have shown me grace and favour. Without a foe for me be all the regions! We hate thee not. May we have peace and safety.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमु॒च्छ्रेयो॑ऽव॒सान॒मागां॑ शि॒वे मे॒ द्यावा॑पृथि॒वी अ॑भूताम्।  
-अ॑सप॒त्नाः प्र॒दिशो॑ मे भवन्तु॒ न वै त्वा॑ द्विष्मो॒ अभ॑यं नो अस्तु ॥
+इद᳓म् उच्छ्रे᳓यो ऽवसा᳓नम् आ᳓गां शिवे᳓ मे द्या᳓वापृथिवी᳓ अभूताम् ।  
+असपत्नाः᳓ प्रदि᳓शो मे भवन्तु न᳓ वै᳓ त्वा द्विष्मो अ᳓भयं नो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

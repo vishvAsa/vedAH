@@ -46,7 +46,7 @@ I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/01_axIbhyAM_te.md">
-<details open><summary><h3>०१ अक्षीभ्यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अक्षीभ्यां ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यक्ष्मघ्नं
@@ -122,12 +122,13 @@ vr̥hāmi ← √vr̥h- (root)
 यक्ष्मं॑ शीर्ष॒ण्यं॑ म॒स्तिष्का॑ज्जि॒ह्वाया॒ वि वृ॑हामि ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्षीभ्यां॑ ते॒ नासि॑काभ्यां॒ कर्णा॑भ्यां॒ छुबु॑का॒दधि॑।  
-यक्ष्मं॑ शीर्ष॒ण्यं॑ म॒स्तिष्का॑ज्जि॒ह्वाया॒ वि वृ॑हामि ते ॥  
-अ॒क्षीभ्यां॑ ते॒ नासि॑काभ्यां॒ कर्णा॑भ्यां॒ छुबु॑का॒दधि॑।  
-यक्ष्मं॒ शीर्ष॒ण्यं᳡ म॒स्तिष्का॑ज्जि॒ह्वाया॒ वि वृ॑हामि ते ॥
+अक्षी᳓भ्यां ते ना᳓सिकाभ्यां क᳓र्णाभ्यां छु᳓बुकाद् अ᳓धि ।  
+य᳓क्ष्मं शीर्षण्यं᳙ मस्ति᳓ष्काज् जिह्वा᳓या वि᳓ वृहामि ते ॥
+
+अक्षी᳓भ्यां ते ना᳓सिकाभ्यां क᳓र्णाभ्यां छु᳓बुकाद् अ᳓धि ।  
+य᳓क्ष्मं शी᳓र्षण्यं᳙ मस्ति᳓ष्काज् जिह्वा᳓या वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -316,11 +317,11 @@ Von deinen Augen, von der Nase, von den Ohren, vom Kinn zieh ich die Auszehrung,
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Forth from thy (two) eyes, (two) nostrils, (two) ears, chin, brain,  
 tongue, I eject (*vi-vṛh*) for thee the *yákṣma* of the head.
 
-##### Notes
+**Notes**
 The verse is RV. x. 163. i, without variant. Two or three of SPP's mss.,  
 with the comm., read in **b** *cúbukāt;* MP. has *cibukāt* ⌊in the Whish  
 ms.⌋; Ppp. substitutes for it *nāsyāt* (i.e. *āsyāt*), has *uta* for  
@@ -386,7 +387,7 @@ Aus deinem Augen, den Nasenlöchern, den Ohren, aus dem Gehirne und der Zunge tr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/163/02_grIvAbhyasta_uShNihAbhyaH.md">
-<details open><summary><h3>०२ ग्रीवाभ्यस्त उष्णिहाभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ग्रीवाभ्यस्त उष्णिहाभ्यः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - यक्ष्मघ्नं
@@ -456,15 +457,16 @@ vr̥hāmi ← √vr̥h- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 ग्री॒वाभ्य॑स्त उ॒ष्णिहा॑भ्यः॒ कीक॑साभ्यो अनू॒क्या॑त् ।  
-यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
+यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒वाभ्य॑स्त उ॒ष्णिहा॑भ्यः॒ कीक॑साभ्यो अनू॒क्या॑त्।  
-यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥  
-ग्री॒वाभ्य॑स्त उ॒ष्णिहा॑भ्यः॒ कीक॑साभ्यो अनू॒क्या᳡त्।  
-यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
+ग्रीवा᳓भ्यस् त उष्णि᳓हाभ्यः की᳓कसाभ्यो अनूक्या᳙त् ।  
+य᳓क्ष्मं दोषन्य᳙१म् अं᳓साभ्यां बाहु᳓भ्यां वि᳓ वृहामि ते ॥
+
+ग्रीवा᳓भ्यस् त उष्णि᳓हाभ्यः की᳓कसाभ्यो अनूक्या᳙त् ।  
+य᳓क्ष्मं दोषण्य᳙१म् अं᳓साभ्यां बाहु᳓भ्यां वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -644,12 +646,12 @@ Von deinem Nacken, von den Halswirbeln, von den Rippen, vom Rückgrat ziehe ich 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. From thy neck (*grīvás*), nape (*uṣṇíhās*), vertebræ (*kī́kasā*),  
 backbone, (two) shoulders, (two) fore-arms, I eject for thee the  
 *yákṣma* of the arms.
 
-##### Notes
+**Notes**
 This, again, is precisely RV. x. 163. 2. Ppp. reads in **b** *anūkyās*,  
 and in **d** *urastas* (for *bāhubhyām*) and *vṛhāmasi.* The pl.  
 *grīvā́s* for 'neck' designates, according to the comm., the 14 small  
@@ -710,14 +712,14 @@ Aus den Halswirbeln, den Nackenwirbeln, aus den Brustrippen, dem Rückgrat, aus 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/03_hRdayAtte_pari.md">
-<details open><summary><h3>०३ हृदयात्ते परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ हृदयात्ते परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Forth from thy heart, lung (*klomán*), *hálīkṣṇa*, (two) sides, (two)  
 *mátasnas*, spleen, liver, we eject for thee the *yákṣma.*
 
-##### Notes
+###### Notes
 Weber conjectures "gall" for *hálīkṣṇa* (Ppp. *hálīkṣma*), and "kidney"  
 for *matasna.* The comm. defines *klomán* as "a kind of flesh-mass in  
 the neighborhood of the heart," *halīkṣṇa* as *etatsaṁjñakāt  
@@ -734,10 +736,10 @@ rejects all resolution in **b**.
 Forth from thy heart and from thy lungs, from thy gall-bladder and thy sides, From kidneys, spleen and liver thy Consumption we eradicate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हृद॑यात्ते॒ परि॑ क्लो॒म्नो हली॑क्ष्णात्पा॒र्श्वाभ्या॑म्।  
-यक्ष्मं॒ मत॑स्नाभ्यां प्ली॒ह्नो य॒क्नस्ते॒ वि वृ॑हामसि ॥
+हृ᳓दयात् ते प᳓रि क्लोम्नो᳓ ह᳓लीक्ष्णात् पार्श्वा᳓भ्याम् ।  
+य᳓क्ष्मं म᳓तस्नाभ्यां प्लीह्नो᳓ यक्न᳓स् ते वि᳓ वृहामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -803,14 +805,14 @@ Forth from thy heart and from thy lungs, from thy gall-bladder and thy sides, Fr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/04_Antrebhyaste_gudAbhyo.md">
-<details open><summary><h3>०४ आन्त्रेभ्यस्ते गुदाभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ आन्त्रेभ्यस्ते गुदाभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Forth from thine entrails, guts, rectum, belly, (two) paunches,  
 *plāśí*, navel, I eject for thee the *yákṣma.*
 
-##### Notes
+###### Notes
 The comm. explains *gudābhyas* by *āntrasamīpasthebhyo  
 malamūtrapravahaņamārgebhyaḥ*, and *plāśés* by *bahucchidrān  
 malapātrāt;* and he quotes śB. xii. 9. 1. 3, where many of the names in  
@@ -826,10 +828,10 @@ would make the verse a fair *anuṣṭubh*, and counts 7 + 8: 7 + 7 = 29.
 From bowels and intestines, from the rectum and the belly, I Extirpate thy Consumption, from flanks, navel and mesentery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒न्त्रेभ्य॑स्ते॒ गुदा॑भ्यो वनि॒ष्ठोरु॒दरा॒दधि॑।  
-यक्ष्मं॑ कु॒क्षिभ्या॑म्प्ला॒शेर्नाभ्या॒ वि वृ॑हामि ते ॥
+आन्त्रे᳓भ्यस् ते गु᳓दाभ्यो वनिष्ठो᳓र् उद᳓राद् अ᳓धि ।  
+य᳓क्ष्मं कुक्षि᳓भ्याम् प्लाशे᳓र् ना᳓भ्या वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -893,14 +895,14 @@ From bowels and intestines, from the rectum and the belly, I Extirpate thy Consu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/05_UrubhyAM_te.md">
-<details open><summary><h3>०५ ऊरुभ्यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ऊरुभ्यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. From thy (two) thighs, knees, heels, front feet, hips, fundament (?  
 *bháṅsas*), I eject for thee the *yákṣma* of the rump.
 
-##### Notes
+###### Notes
 In the translation here is omitted *bhā́sadam*, the pure equivalent of  
 *bhasadyàm*, and hence as superfluous in sense as redundant in meter.  
 ⌊Is not *prápada* 'toe'?⌋ The verse is nearly RV. x. 163. 4, which,  
@@ -917,10 +919,10 @@ scanned by the Anukr. as 8 + 7: 8 + 11 = 34.
 Forth from thy thighs and from thy knees, heels and the fore- parts of thy feet. Forth from thy loins and hips I draw Consumption setted in thy loins.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒रुभ्यां॑ ते अष्ठी॒वद्भ्यां॒ पार्ष्णि॑भ्यां॒ प्रप॑दाभ्याम्।  
-यक्ष्मं॑ भस॒द्यं१॒॑ श्रोणि॑भ्यां॒ भास॑दं॒ भंस॑सो॒ वि वृ॑हामि ते ॥
+ऊरु᳓भ्यां ते अष्ठीव᳓द्भ्यां पा᳓र्ष्णिभ्यां प्र᳓पदाभ्याम् ।  
+य᳓क्ष्मं भसद्य᳙१ं श्रो᳓णिभ्यां भा᳓सदं भं᳓ससो वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1009,14 +1011,14 @@ Forth from thy thighs and from thy knees, heels and the fore- parts of thy feet.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/06_asthibhyaste_majjabhyaH.md">
-<details open><summary><h3>०६ अस्थिभ्यस्ते मज्जभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अस्थिभ्यस्ते मज्जभ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. From thy bones, marrows, sinews, vessels, (two) hands, fingers,  
 nails, I eject for thee the *yákṣma.*
 
-##### Notes
+###### Notes
 *Pāṇí* is distinctively 'palm,' and might properly be so rendered here.  
 Nearly all our *saṁhitā*-mss., with most of SPP's, omit the *visarga*  
 before *snā́vabhyo.* Ppp. has a different **a, c, d:** *hastebhyas te  
@@ -1029,10 +1031,10 @@ Anukr. scans as 7 + 7: 9 + 8 = 31.
 Forth from thy marrows and thy bones, forth from thy tendons and thy veins I banish thy Consumption, from thy hands, thy fingers, and thy nails.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्थिभ्य॑स्ते म॒ज्जभ्यः॒ स्नाव॑भ्यो ध॒मनि॑भ्यः।  
-यक्ष्म॑म्पा॒णिभ्या॑म॒ङ्गुलि॑भ्यो न॒खेभ्यो॒ वि वृ॑हामि ते ॥
+अस्थि᳓भ्यस् ते मज्ज᳓भ्यः स्ना᳓वभ्यो धम᳓निभ्यः ।  
+य᳓क्ष्मम् पाणि᳓भ्याम् अङ्गु᳓लिभ्यो नखे᳓भ्यो वि᳓ वृहामि ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1088,22 +1090,22 @@ Forth from thy marrows and thy bones, forth from thy tendons and thy veins I ban
 
 ## ०७ अङ्गेअङ्गे लोम्निलोम्नि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/033_yaxmavibarhaNam/07_angeange_lomnilomni.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अ᳓ङ्गे᳓अङ्गे लो᳓म्निलोम्नि य᳓स्ते प᳓र्वणिपर्वणि।  
+अ᳓ङ्गेअङ्गे लो᳓म्निलोम्नि य᳓स्ते प᳓र्वणिपर्वणि।  
 य᳓क्ष्मं त्वचस्यं᳙ ते वयं᳓ कश्य᳓पस्य वीबर्हे᳓ण वि᳓ष्वञ्चं वि᳓ वृहामसि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/033_yaxmavibarhaNam/07_angeange_lomnilomni.md">
-<details open><summary><h3>०७ अङ्गेअङ्गे लोम्निलोम्नि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अङ्गेअङ्गे लोम्निलोम्नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What \[*yákṣma* is\] in thine every limb, every hair, every joint—the  
 *yákṣma* of thy skin do we, with Kaśyapa's ejector (*vībarhá*) eject  
 away (*víṣvañc*).
 
-##### Notes
+###### Notes
 The first half-verse corresponds to RV. x. 163. 6. **a, b**, which (as  
 also MP.) reads thus: *án̄gād-an̄gāl lómno-lomno jātám párvaṇi-parvaṇi;*  
 and Ppp. agrees with it, except in having *baddham* for *jātam;* Ppp.  
@@ -1117,10 +1119,10 @@ accent-mark has fallen out under *-ñcam* in **e**.
 In every member, every hair, in every joint wherein it lies, We with the exorcising spell of Kasyapa drive far away Con- sumption settled in thy skin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गेअ॑ङ्गे॒ लोम्नि॑लोम्नि॒ यस्ते॒ पर्व॑णिपर्वणि।  
-यक्ष्मं॑ त्वच॒स्यं॑ ते व॒यं क॒श्यप॑स्य वीब॒र्हेण॒ विष्व॑ञ्चं॒ वि वृ॑हामसि ॥
+अ᳓ङ्गेअङ्गे लो᳓म्निलोम्नि य᳓स् ते प᳓र्वणिपर्वणि ।  
+य᳓क्ष्मं त्वचस्यं᳙ ते वयं᳓ कश्य᳓पस्य वीबर्हे᳓ण वि᳓ष्वञ्चं वि᳓ वृहामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

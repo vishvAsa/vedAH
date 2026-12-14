@@ -41,14 +41,14 @@ Translated: Griffith, i. 303.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/01_vishvajittrAyamANAyai_mA.md">
-<details open><summary><h3>०१ विश्वजित्त्रायमाणायै मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विश्वजित्त्रायमाणायै मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O all-conqueror (*viśvajít*), commit me to rescuer; O rescuer,  
 protect both all our bipeds, and whatever quadrupeds are ours.
 
-##### Notes
+###### Notes
 Ppp. begins *trāyamāṇe sarvavide mām;* it omits *nas* before *rakṣa* in  
 the refrain. All the beings addressed are doubtless female; the comm.  
 has nothing to say in explanation of them otherwise than that they are  
@@ -60,10 +60,10 @@ divinities so named.
 Entrust me, Visvajit, to Trayamana. Guard, Trayamana, all our men, guard all our wealth of quadrupeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑जित्त्रायमा॒णायै॑ मा॒ परि॑ देहि।  
-त्राय॑माणे द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+वि᳓श्वजित् त्रायमाणा᳓यै मा प᳓रि देहि ।  
+त्रा᳓यमाणे द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,14 +130,14 @@ Entrust me, Visvajit, to Trayamana. Guard, Trayamana, all our men, guard all our
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/02_trAyamANe_vishvajite.md">
-<details open><summary><h3>०२ त्रायमाणे विश्वजिते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्रायमाणे विश्वजिते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O rescuer, commit me to all-conqueror; O all-conqueror, protect both  
 all etc. etc.
 
-##### Notes
+###### Notes
 Ppp. has *sarvavide* instead of *viśvajite*. The comm. prefixes  
 *viśvajit* at the beginning.
 </details>
@@ -147,10 +147,10 @@ Ppp. has *sarvavide* instead of *viśvajite*. The comm. prefixes
 To Visvajit entrust me, Trayamana. O Visvajit, guard all our men, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्राय॑माणे विश्व॒जिते॑ मा॒ परि॑ देहि।  
-विश्व॑जिद्द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+त्रा᳓यमाणे विश्वजि᳓ते मा प᳓रि देहि ।  
+वि᳓श्वजिद् द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -217,14 +217,14 @@ To Visvajit entrust me, Trayamana. O Visvajit, guard all our men, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/03_vishvajitkalyANyai_mA.md">
-<details open><summary><h3>०३ विश्वजित्कल्याण्यै मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ विश्वजित्कल्याण्यै मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O all-conqueror, commit me to beauty; O beauty, protect both all etc.  
 etc.
 
-##### Notes
+###### Notes
 Ppp. has *sarvavid viśvavid* instead of *viśvajit* at the beginning.
 </details>
 
@@ -233,10 +233,10 @@ Ppp. has *sarvavid viśvavid* instead of *viśvajit* at the beginning.
 To Visvajit entrust me, O Kalyani. Guard, O Kalyani, all our men, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑जित्कल्या॒ण्यै᳡ मा॒ परि॑ देहि।  
-कल्या॑णि द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+वि᳓श्वजित् कल्याण्यै᳓ मा प᳓रि देहि ।  
+क᳓ल्याणि द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -331,14 +331,14 @@ To Visvajit entrust me, O Kalyani. Guard, O Kalyani, all our men, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/107_vishvajit/04_kalyANi_sarvavide.md">
-<details open><summary><h3>०४ कल्याणि सर्वविदे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ कल्याणि सर्वविदे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O beauty, commit me to all-possessor; O all-possessor, protect both  
 all etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *trāyamāṇāyāi* instead of *sarvavíde*, and *rakṣata* instead  
 of *no rakṣa*. *Sarvavíd* might, of course, mean 'all-knower.'
 </details>
@@ -348,10 +348,10 @@ of *no rakṣa*. *Sarvavíd* might, of course, mean 'all-knower.'
 To Sarvavid entrust me, O Kalyani. O Sarvavid, guard all our men, guard all our wealth of quadrupeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कल्या॑णि सर्व॒विदे॑ मा॒ परि॑ देहि।  
-सर्व॑विद्द्वि॒पाच्च॒ सर्वं॑ नो॒ रक्ष॒ चतु॑ष्पा॒द्यच्च॑ नः॒ स्वम् ॥
+क᳓ल्याणि सर्ववि᳓दे मा प᳓रि देहि ।  
+स᳓र्वविद् द्विपा᳓च् च स᳓र्वं नो र᳓क्ष च᳓तुष्पाड् य᳓च् च नः स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

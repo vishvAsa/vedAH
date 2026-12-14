@@ -46,15 +46,15 @@ A charm against disease and evil spirits
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/01_shatavAro_anInashadyaxmAnraxAMsi.md">
-<details open><summary><h3>०१ शतवारो अनीनशद्यक्ष्मान्रक्षांसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शतवारो अनीनशद्यक्ष्मान्रक्षांसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *śatávāra* hath by its keenness (*téjas*) made to vanish the  
 *yákṣmas*, the demons, mounting together with splendor, an amulet that  
 expels the ill-named.
 
-##### Notes
+###### Notes
 Our *maṇís* in **d** was an emendation, all the mss. having *maṇím;*  
 SPP. also has *-ís*, on the authority of the comm.; Ppp. reads *-ṇiṁ*  
 and *-śātanam*. What *śatávāra* really means is very questionable; the  
@@ -73,10 +73,10 @@ of the person on whom it is "bound"—so Griffith.⌋
 The Hundred-haired hath banished hence fiends and Consump- tions by its might. With splendour hath the charm that scares demons of ill-name mounted up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तवा॑रो अनीनश॒द्यक्ष्मा॒न्रक्षां॑सि॒ तेज॑सा।  
-आ॒रोह॒न्वर्च॑सा स॒ह म॒णिर्दु॑र्णाम॒चात॑नः ॥
+शत᳓वारो अनीनशद् य᳓क्ष्मान् र᳓क्षांसि ते᳓जसा ।  
+आरो᳓हन् व᳓र्चसा सह᳓ मणि᳓र् दुर्णामचा᳓तनः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,15 +137,15 @@ The Hundred-haired hath banished hence fiends and Consump- tions by its might. W
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/02_shRngAbhyAM_raxo.md">
-<details open><summary><h3>०२ शृङ्गाभ्यां रक्षो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शृङ्गाभ्यां रक्षो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With its two horns it thrusts away the demon, with its root the  
 sorceresses; with its middle it drives off (*bādh*) the *yákṣma;* no  
 evil overpasses it.
 
-##### Notes
+###### Notes
 All the mss., the comm., and Ppp., read at the end *tatrati*, which we  
 emended to *tarati*, as the other seems an inconceivable 3d sing.; the  
 comm. glosses it with *atikrāmati*, and explains the form by *śluḥ śaś  
@@ -160,10 +160,10 @@ intended.
 It drives off demons with its horns and sorceresses with its root, It stays Consumption with its waist: from this no wickedness escapes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृङ्गा॑भ्यां॒ रक्षो॑ नुदते॒ मूले॑न यातुधा॒न्यः᳡।  
-मध्ये॑न॒ यक्ष्मं॑ बाधते॒ नैनं॑ पा॒प्माति॑ तत्रति ॥
+शृ᳓ङ्गाभ्यां र᳓क्षो नुदते मू᳓लेन यातुधान्यः᳙ ।  
+म᳓ध्येन य᳓क्ष्मं बाधते नै᳓नं पाप्मा᳓ति तत्रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,14 +227,14 @@ It drives off demons with its horns and sorceresses with its root, It stays Cons
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/03_ye_yaxmAso.md">
-<details open><summary><h3>०३ ये यक्ष्मासो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये यक्ष्मासो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The *yákṣmas* that are petty, and they that are great, noisy—all of  
 them the *śatávāra* amulet, slayer of the ill-named, hath made vanish.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *śapathinas*. The Anukr. takes no notice of the  
 deficiency of a syllable in **a**.
 </details>
@@ -244,10 +244,10 @@ deficiency of a syllable in **a**.
 Consumptions, light and serious, and those which sounds accompany, All these the Amulet, Hundred-haired, scarer of fiends, hath banished hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये यक्ष्मा॑सो अर्भ॒का म॒हान्तो॒ ये च॑ श॒ब्दिनः॑।  
-सर्वा॑न् दुर्णाम॒हा म॒णिः श॒तवा॑रो अनीनशत् ॥
+ये᳓ य᳓क्ष्मासो अर्भका᳓ महा᳓न्तो ये᳓ च शब्दि᳓नः ।  
+स᳓र्वां दुर्णामहा᳓ मणिः᳓ शत᳓वारो अनीनशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -310,14 +310,14 @@ Consumptions, light and serious, and those which sounds accompany, All these the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/04_shataM_vIrAnajanayachChatam.md">
-<details open><summary><h3>०४ शतं वीरानजनयच्छतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शतं वीरानजनयच्छतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. A hundred heroes it generated; a hundred *yákṣmas* it scattered away;  
 having slain all the ill-named ones, it shakes down the demons.
 
-##### Notes
+###### Notes
 The mss. (both s. and p.) vary in **a** between *vīrā́s* and *vīrā́n*, the  
 decided majority of SPP's giving the latter; of ours, none save one or  
 two of those collated since publication; SPP. reads *vīrān aj-*. Ppp.  
@@ -331,10 +331,10 @@ read *-nayan*, which also makes a possible text (*śatáṁ vīrā́ ajanayan*).
 A hundred men hath it produced, hundred Consumptions chased away, All fiends of evil-name it hath smitten, and shakes the Rakshasas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं वी॒रान॑जनयच्छ॒तं यक्ष्मा॒नपा॑वपत्।  
-दु॒र्णाम्नः॒ सर्वा॑न्ह॒त्वाव॒ रक्षां॑सि धूनुते ॥
+शतं᳓ वीरा᳓न् अजनयच् छतं᳓ य᳓क्ष्मान् अ᳓पावपत् ।  
+दुर्णा᳓म्नः स᳓र्वान् हत्वा᳓व र᳓क्षांसि धूनुते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -425,15 +425,15 @@ A hundred men hath it produced, hundred Consumptions chased away, All fiends of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/05_hiraNyashRnga_RShabhaH.md">
-<details open><summary><h3>०५ हिरण्यशृङ्ग ऋषभः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ हिरण्यशृङ्ग ऋषभः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. A golden-horned bull \[is\] this amulet of *śatávāra;* having  
 shattered (*tṛh*) all the ill-named ones, it hath trodden down the  
 demons.
 
-##### Notes
+###### Notes
 A few of the authorities ⌊some confusing the primary with the  
 *vṛddhi*-derivative⌋ read in **b** *śatávāras* or *śatavārás* or  
 *śātávāras*. In **c**, all the mss. ⌊save perhaps W's B.⌋ read *tṛḍhvā́*,  
@@ -448,10 +448,10 @@ vs. 4 and the first half of vs. 5 are wanting in Ppp.
 The Bull that weareth horns of gold, this Amulet with hundred hairs, Hath cleft the demons of ill-name and overcome the Rakshasas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यशृङ्ग ऋष॒भः शा॑तवा॒रो अ॒यं म॒णिः।  
-दु॒र्णाम्नः॒ सर्वां॑स्तृ॒ड्ढ्वाव॒ रक्षां॑स्यक्रमीत् ॥
+हि᳓रण्यशृङ्ग ऋषभः᳓ शातवारो᳓ अयं᳓ मणिः᳓ ।  
+दुर्णा᳓म्नः स᳓र्वांस् तृध्वा᳓व र᳓क्षांस्य् अक्रमीत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -538,15 +538,15 @@ The Bull that weareth horns of gold, this Amulet with hundred hairs, Hath cleft 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/036_shatavAro_maNiH/06_shatamahaM_durNAmnInAm.md">
-<details open><summary><h3>०६ शतमहं दुर्णाम्नीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शतमहं दुर्णाम्नीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. With the *śatávāra* I ward off (*vāraya-*) a hundred of the ill-named  
 ones (f.), a hundred of the Gandharvas-and-Apsarases, and a hundred of  
 the doglike ones (f.).
 
-##### Notes
+###### Notes
 Some of the mss. accent in **b** *gandharvā́psarásām*. All ⌊save W's B.⌋  
 have in **c** *śataṁ śaśvanvátīnām* (varying to *śaścatv-*: p.  
 *śaśvan॰vátīnām*); our *śatáṁ ca śvánva-* is an emendation, and, as it  
@@ -566,10 +566,10 @@ is masculine. ⌊For the play in **d**, cf. my note to xviii. 3. 29.⌋
 Hundred she-fiends, a hundred of Gandharvas and Apsarasas, A hundred of dog-mated nymphs, I keep away with Hundred- Hair
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तम॒हं दु॒र्णाम्नी॑नां गन्धर्वाप्स॒रसां॑ श॒तम्।  
-श॒तं श॒श्व॒न्वती॑नां श॒तवा॑रेण वारये ॥
+शत᳓म् अहं᳓ दुर्णा᳓म्नीनां गन्धर्वाप्सर᳓सां शत᳓म् ।  
+शत᳓म् शश्वन्व᳓तीनां शत᳓वारेण वारये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

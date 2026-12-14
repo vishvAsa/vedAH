@@ -42,15 +42,15 @@ A prayer for help and protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/01_antarixeNa_patati.md">
-<details open><summary><h3>०१ अन्तरिक्षेण पतति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अन्तरिक्षेण पतति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He flies through the atmosphere, looking down upon all existences;  
 what the greatness is of the heavenly dog, with that oblation would we  
 pay worship to thee.
 
-##### Notes
+###### Notes
 The first half-verse is RV. x. 136. 4 **a, b**, which differs only by  
 reading *rūpā́* instead of *bhūtā́* in **b**; it is part of the hymn that  
 extols the powers of the *muni*. Ppp. has a very different version of  
@@ -63,10 +63,10 @@ etena haviṣā juhomi*.
 He flieth in the firmament observing all the things that be: We with this offering will adore the greatness of the Heavenly Hound.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षेण पतति॒ विश्वा॑ भू॒ताव॒चाक॑शत्।  
-शुनो॑ दि॒व्यस्य॒ यन्मह॒स्तेना॑ ते ह॒विषा॑ विधेम ॥
+अन्त᳓रिक्षेण पतति वि᳓श्वा भूता᳓वचा᳓कशत् ।  
+शु᳓नो दिव्य᳓स्य य᳓न् म᳓हस् ते᳓ना ते हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,14 +130,14 @@ He flieth in the firmament observing all the things that be: We with this offeri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/02_ye_trayaH.md">
-<details open><summary><h3>०२ ये त्रयः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ये त्रयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The three *kālakāñjás* that are set (*śritá*) in the sky like  
 gods—all them I called on for aid, for this man's unharmedness.
 
-##### Notes
+###### Notes
 In explaining this verse, the comm. quotes from TB. (i. 1. 2⁴⁻⁶) the  
 legend of the Asuras named *kālakāñjá*, whose efforts to reach heaven  
 Indra thwarted by a trick, except in the case of two of them, who became  
@@ -154,10 +154,10 @@ the deficiency of a syllable in **a**.
 The three, the Kalakanjas, set aloft in heaven as they were Gods All these I call to be our help and keep this man secure from harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्रयः॑ कालका॒ञ्जा दि॒वि दे॒वा इ॑व श्रि॒ताः।  
-तान्सर्वा॑नह्व ऊ॒तये॒ऽस्मा अ॑रि॒ष्टता॑तये ॥
+ये᳓ त्र᳓यः कालकाञ्जा᳓ दिवि᳓ देवा᳓ इव श्रिताः᳓ ।  
+ता᳓न्त् स᳓र्वान् अह्व ऊत᳓ये ऽस्मा᳓ अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -220,15 +220,15 @@ The three, the Kalakanjas, set aloft in heaven as they were Gods All these I cal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/080_ariShTaxayaNam/03_apsu_te.md">
-<details open><summary><h3>०३ अप्सु ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अप्सु ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In the waters \[is\] thy birth, in heaven thy station, within the  
 ocean thy greatness, on the earth; what the greatness is of the heavenly  
 dog, with that oblation would we pay worship to thee.
 
-##### Notes
+###### Notes
 Ppp. substitutes ⌊for **c, d**⌋ again its own refrain, *sa no divy-*  
 etc., as in vs. 1. The comm. regards the verse as addressed to Agni.
 </details>
@@ -238,10 +238,10 @@ etc., as in vs. 1. The comm. regards the verse as addressed to Agni.
 In waters is thy birth, in heaven thy station, thy majesty on earth and in the ocean. We with this offering will adore the greatness of the Heavenly Hound.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु ते॒ जन्म॑ दि॒वि ते॑ स॒धस्थं॑ समु॒द्रे अ॒न्तर्म॑हि॒मा ते॑ पृथि॒व्याम्।  
-शुनो॑ दि॒व्यस्य॒ यन्मह॒स्तेना॑ ते ह॒विषा॑ विधेम ॥
+अप्सु᳓ ते ज᳓न्म दिवि᳓ ते सध᳓स्थं समुद्रे᳓ अन्त᳓र् महिमा᳓ ते पृथिव्या᳓म् ।  
+शु᳓नो दिव्य᳓स्य य᳓न् म᳓हस् ते᳓ना ते हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

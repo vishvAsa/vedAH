@@ -46,15 +46,15 @@ A man's love-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/01_vAnCha_me.md">
-<details open><summary><h3>०१ वाञ्छ मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वाञ्छ मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Want (*vāñch*) thou the body of me, the feet; want the eyes; want the  
 thighs; let the eyes, the hair of thee, lusting after me, dry up with  
 love.
 
-##### Notes
+###### Notes
 Ppp. puts *tanvām* (not *-am*) after *pādāu* in **a**, reads *vāccha* in  
 **b**, begins **c** with *akṣo*, adds *oṣṭhāu* after *keśās*, and ends  
 with *āṣyatām*. Read *akṣyāù* in **c** in our text (an accent-sign  
@@ -67,10 +67,10 @@ omitted over the *āu*). ⌊Delbrück, *Vergleichende Syntax*, i.386, joins
 Desire my body, love my feet, love thou mine eyes, and love my legs. Let both thine eyes and hair, fond girl! be dried and parched. through love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाञ्छ॑ मे त॒न्वं१॒॑ पादौ॒ वाञ्छा॒क्ष्यौ॒३॒॑ वाञ्छ॑ स॒क्थ्यौ॑।  
-अ॒क्ष्यौ॑ वृष॒ण्यन्त्याः॒ केशा॒ मां ते॒ कामे॑न शुष्यन्तु ॥
+वा᳓ञ्छ मे तन्व᳙१ं पा᳓दौ वा᳓ञ्छाक्ष्यौ᳙३ वा᳓ञ्छ सक्थ्यौ᳙ ।  
+अक्ष्यौ᳙ वृषण्य᳓न्त्याः के᳓शा मां᳓ ते का᳓मेन शुष्यन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -159,21 +159,21 @@ Desire my body, love my feet, love thou mine eyes, and love my legs. Let both th
 
 ## ०२ मम त्वा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/009_kAmAtmA/02_mama_tvA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-म᳓म त्वा᳓ दोषणिश्रि᳓षं कृणो᳓मि हृदयश्रि᳓षम्।  
+म᳓म त्वा दोषणिश्रि᳓षं कृणो᳓मि हृदयश्रि᳓षम्।  
 य᳓था म᳓म क्र᳓ताव᳓सो म᳓म चित्त᳓मुपा᳓यसि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/02_mama_tvA.md">
-<details open><summary><h3>०२ मम त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मम त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  2. I make thee cling to my arm, cling to my heart; that thou mayest be  
 in my power, mayest come unto my intent.
 
-##### Notes
+###### Notes
 The second half-verse is the same with iii. 25. 5 **c, d**, and nearly  
 so with i. 34. 2 **c, d** ⌊cf. vi. 42. 3, note⌋. Ppp. reads, for **a,  
 b**, *māi tvā dūṣaṇimṛgaṁ kṛṇomi hṛdayaspṛgam;* and begins **c** with  
@@ -185,10 +185,10 @@ b**, *māi tvā dūṣaṇimṛgaṁ kṛṇomi hṛdayaspṛgam;* and begins **
 I make thee hang upon mine arm, I make thee lie upon my heart. Thou yieldest to my wish, that thou mayst be submissive to my will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मम॒ त्वा दो॑षणि॒श्रिषं॑ कृ॒णोमि॑ हृदय॒श्रिष॑म्।  
-यथा॒ मम॒ क्रता॒वसो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+म᳓म त्वा दोषणिश्रि᳓षं कृणो᳓मि हृदयश्रि᳓षम् ।  
+य᳓था म᳓म क्र᳓ताव् अ᳓सो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -251,14 +251,14 @@ I make thee hang upon mine arm, I make thee lie upon my heart. Thou yieldest to 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/009_kAmAtmA/03_yAsAM_nAbhirArehaNam.md">
-<details open><summary><h3>०३ यासां नाभिरारेहणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यासां नाभिरारेहणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They whose navel is a licking, in \[whose\] heart is made  
 conciliation—let the kine, mothers of ghee, conciliate her yonder to me.
 
-##### Notes
+###### Notes
 The comm. reads *amū́s* in **d**, and so is able to understand *yā́sām* at  
 the beginning as relating to "women" understood, and not a *gā́vas;* and  
 he explains *āréhaṇam* by *āsvādanīyam* 'something to be enjoyed by  
@@ -270,10 +270,9 @@ tasting.' The obscure and difficult first pāda is perhaps corrupt.
 May they whose kisses are a bond, a love-charm laid within the heart, Mothers of butter, may the cows incline that maid to love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॒ नाभि॑रा॒रेह॑णं हृ॒दि सं॒वन॑नं कृ॒तम्।  
-गावो॑ घृ॒तस्य॑ मा॒तरो॒ऽमूं सं वा॑नयन्तु मे ॥
+या᳓सां ना᳓भिर् आरे᳓हणं हृदि᳓ संव᳓ननं कृत᳓म् गा᳓वो घृत᳓स्य मात᳓रो ऽमूं᳓ सं᳓ वानयन्तु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

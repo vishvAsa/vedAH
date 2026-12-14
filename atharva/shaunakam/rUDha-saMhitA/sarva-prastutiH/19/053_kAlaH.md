@@ -46,15 +46,15 @@ A hymn to Kama or Time
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/01_kAlo_ashvo.md">
-<details open><summary><h3>०१ कालो अश्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कालो अश्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Time (*kālá*) drives (*vah*) \[as\] a horse with seven reins,  
 thousand-eyed, unaging, possessing much seed; him the inspired poets  
 mount; his wheels are all beings (*bhúvana*).
 
-##### Notes
+###### Notes
 The 'wheels' in **d** show that the 'mounting' in **c** is not on the  
 back of the horse, but on the chariot drawn by him. Ppp. combines in  
 **a** *kālo ‘śvo v-*, and reads in **b** *akṣaras*, and in **c**  
@@ -67,10 +67,10 @@ the comm. ⌊In **d**, read *cakrā́ṇi?*⌋
 Prolific, thousand-eyed, and undecaying, a horse with seven reins Time bears us onward. Sages inspired with holy knowledge mount him: his chariot wheels are all the worlds of creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो अश्वो॑ वहति स॒प्तर॑श्मिः सहस्रा॒क्षो अ॒जरो॒ भूरि॑रेताः।  
-तमा रो॑हन्ति क॒वयो॑ विप॒श्चित॒स्तस्य॑ च॒क्रा भुव॑नानि॒ विश्वा॑ ॥
+कालो᳓ अ᳓श्वो वहति सप्त᳓रश्मिः सहस्राक्षो᳓ अज᳓रो भू᳓रिरेताः ।  
+त᳓म् आ᳓ रोहन्ति कव᳓यो विपश्चि᳓तस् त᳓स्य चक्रा᳓ भु᳓वनानि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -167,15 +167,15 @@ Prolific, thousand-eyed, and undecaying, a horse with seven reins Time bears us 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/02_sapta_chakrAnvahati.md">
-<details open><summary><h3>०२ सप्त चक्रान्वहति ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सप्त चक्रान्वहति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Seven wheels doth this time drive; seven \[are\] his naves,  
 immortality (*amṛ́ta*) forsooth \[his\] axle; he, time, including (?) all  
 these beings, goes on as first god.
 
-##### Notes
+###### Notes
 The principal difficulty is here in the third pāda, where our *arvā́n̄*  
 (though accepted by all the translators without any heed to the  
 ms.-readings given at the foot of the page) is a very bold and  
@@ -208,10 +208,10 @@ translation appeared in 1897.⌋
 This Time hath seven rolling wheels and seven naves immorality is the chariot's axle. This Time brings hitherward all worlds about us: as primal Deity is he entreated.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त च॒क्रान्व॑हति का॒ल ए॒ष स॒प्तास्य॒ नाभी॑र॒मृतं॒ न्वक्षः॑।  
-स इ॒मा विश्वा॒ भुव॑नान्यञ्जत्का॒लः स ई॑यते प्रथ॒मो नु दे॒वः ॥
+सप्त᳓ चक्रा᳓न् वहति काल᳓ एष᳓ सप्ता᳓स्य ना᳓भीर् अमृ᳓तं न्व् अ᳓क्षः ।  
+स᳓ इमा᳓ वि᳓श्वा भु᳓वनान्य् अञ्जत् कालः᳓ स᳓ ईयते प्रथमो᳓ नु᳓ देवः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -313,22 +313,22 @@ This Time hath seven rolling wheels and seven naves immorality is the chariot's 
 
 ## ०३ पूर्णः कुम्भोऽधि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/053_kAlaH/03_pUrNaH_kumbho-dhi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 पूर्णः᳓ कुम्भो᳓ऽधि काल᳓ आ᳓हितस्तं᳓ वै᳓ प᳓श्यामो बहुधा᳓ नु᳓ स᳓न्तः।  
-स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ्कालं᳓ त᳓माहुः᳓ परमे᳓ व्यो᳙मन् ॥
+स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ्कालं᳓ त᳓माहुः परमे᳓ व्यो᳙मन् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/03_pUrNaH_kumbho-dhi.md">
-<details open><summary><h3>०३ पूर्णः कुम्भोऽधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पूर्णः कुम्भोऽधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A full vessel is set upon time; we indeed see it, being now  
 manifoldly; it \[is\] in front of all these beings; it call they time in  
 the highest firmament (*vyòman*).
 
-##### Notes
+###### Notes
 ⌊For '\[is\] in front of' W. interlines the alternative 'faces toward.'⌋  
 All the mss. ⌊save W's P.: *santúḥ*⌋ read at end of **b** *santás*, and  
 SPP. retains it, without even changing its false accent; the comm.  
@@ -346,10 +346,10 @@ kumbho ’horātramāsartusaṁvatsarādirūpo ‘vacchinno janyaḥ kālaḥ*.
 On Time is laid an overflowing beaker: this we behold in many a place appearing. He carries from us all these worlds of creatures. They call him Kala in the loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒र्णः कु॒म्भोऽधि॑ का॒ल आहि॑त॒स्तं वै पश्या॑मो बहु॒धा नु सन्तः॑।  
-स इ॒मा विश्वा॒ भुव॑नानि प्र॒त्यङ्का॒लं तमा॒हुः प॑र॒मे व्यो᳡मन् ॥
+पूर्णः᳓ कुम्भो᳓ ऽधि काल᳓ आ᳓हितस् तं᳓ वै᳓ प᳓श्यामो बहुधा᳓ नु᳓ स᳓न्तम् ।  
+स᳓ इमा᳓ वि᳓श्वा भु᳓वनानि प्रत्य᳓ङ् कालं᳓ त᳓म् आहुः परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -456,15 +456,15 @@ On Time is laid an overflowing beaker: this we behold in many a place appearing.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/04_sa_eva.md">
-<details open><summary><h3>०४ स एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स एव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. He indeed together brought beings; he indeed together went about  
 (*pari-i*) beings; being father, he became son of them; than him verily  
 there is no other brilliancy that is higher (*pára*).
 
-##### Notes
+###### Notes
 The position of *sám* in **a** and in **b** is so strange that we are  
 tempted to emend both times to *sán* 'being';\* one *pada*-ms. reads  
 *sán* in **a**, but this can count for nothing. The comm's exposition  
@@ -480,10 +480,10 @@ that case, perhaps we might render *sá evá* by 'the same.'⌋
 He only made the worlds of life, he only gathered the worlds of living things together. Their son did he become who was their Father: no other higher power than he existeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॒व सं भुव॑ना॒न्याभ॑र॒त्स ए॒व सं भुव॑नानि॒ पर्यै॑त्।  
-पि॒ता सन्न॑भवत्पु॒त्र ए॑षां॒ तस्मा॒द्वै नान्यत्पर॑मस्ति॒ तेजः॑ ॥
+स᳓ एव᳓ सं᳓ भु᳓वनान्य् आ᳓भरत् स᳓ एव᳓ सं᳓ भु᳓वनानि प᳓र्य् ऐत् ।  
+पिता᳓ स᳓न्न् अभवत् पुत्र᳓ एषां त᳓स्माद् वै᳓ ना᳓न्य᳓त् प᳓रम् अस्ति ते᳓जः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -566,14 +566,14 @@ He only made the worlds of life, he only gathered the worlds of living things to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/05_kAlo-mUM_divamajanayatkAla.md">
-<details open><summary><h3>०५ कालोऽमूं दिवमजनयत्काल ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ कालोऽमूं दिवमजनयत्काल ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Time generated yonder sky, time also these earths; what is and what  
 is to be stands out sent forth by time.
 
-##### Notes
+###### Notes
 SPP. reads in **a** *amū́m* with a small minority of the authorities, and  
 with the comm.; Ppp. also has it, ⌊combining *‘mūm*⌋. For **b**, Ppp.  
 gives *kālāi ’māṁ pṛthivīm uta*. In **c**, our *kāléna* was an  
@@ -590,10 +590,10 @@ ti-*. The metrical definition of the Anukr. is not to be approved.
 Kala created yonder heaven, and Kala made these realms of earth. By Kala, stirred to motion, both what is and what shall be expand.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लोऽमूं दिव॑मजनयत्का॒ल इ॒माः पृ॑थि॒वीरु॒त।  
-का॒ले ह॑ भू॒तं भव्यं॑ चेषि॒तं ह॒ वि ति॑ष्ठते ॥
+कालो᳓ ऽमूं᳓ दि᳓वम् अजनयत् काल᳓ इमाः᳓ पृथिवी᳓र् उत᳓ ।  
+काले᳓ ह भूतं᳓ भ᳓व्यं चेषितं᳓ ह वि᳓ तिष्ठते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -684,21 +684,21 @@ Kala created yonder heaven, and Kala made these realms of earth. By Kala, stirre
 
 ## ०६ कालो भूतिमसृजत
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/053_kAlaH/06_kAlo_bhUtimasRjata.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-कालो᳓ भूति᳓मसृजत काले᳓ त᳓पति सू᳓र्यः।  
+कालो᳓ भूति᳓मसृजत काले᳓ तपति सू᳓र्यः।  
 काले᳓ ह वि᳓श्वा भूता᳓नि काले᳓ च᳓क्षुर्वि᳓ पश्यति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/06_kAlo_bhUtimasRjata.md">
-<details open><summary><h3>०६ कालो भूतिमसृजत ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ कालो भूतिमसृजत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Time created the earth; in time burns (*tap*) the sun; in time  
 \[are\] all existences; in time the eye looks abroad.
 
-##### Notes
+###### Notes
 Our *bhū́mim* in **a** is an emendation for the *bhūtím* of the mss.:  
 SPP. accepts *bhūtím;* the comm. explains it as = *bhavanavaj jagat*.  
 Ppp. reads bhūtam *asṛjat;* it also omits *ha* in **c**.
@@ -709,10 +709,10 @@ Ppp. reads bhūtam *asṛjat;* it also omits *ha* in **c**.
 Kala created land; the Sun in Kala hath his light and heat. In Kala rest all things that be: in Kala doth the eye discern.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो भू॒तिम॑सृजत का॒ले तप॑ति॒ सूर्यः॑।  
-का॒ले ह॒ विश्वा॑ भू॒तानि॑ का॒ले चक्षु॒र्वि प॑श्यति ॥
+कालो᳓ भूति᳓म् असृजत काले᳓ तपति सू᳓र्यः ।  
+काले᳓ ह वि᳓श्वा भूता᳓नि काले᳓ च᳓क्षुर् वि᳓ पश्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -805,15 +805,15 @@ Kala created land; the Sun in Kala hath his light and heat. In Kala rest all thi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/07_kAle_manaH.md">
-<details open><summary><h3>०७ काले मनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ काले मनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. In time is mind, in time is breath, in time is name collected  
 (*sam-ā-dhā*); by time, when arrived, all these creatures (*prajā́*) are  
 glad (*nand*).
 
-##### Notes
+###### Notes
 This and the remaining three verses of the hymn are found in Ppp. xii.,  
 with the following hymn, without any ⌊real⌋ variants in the four verses.
 </details>
@@ -823,10 +823,10 @@ with the following hymn, without any ⌊real⌋ variants in the four verses.
 In Kala mind, in Kala breath, in Kala name are fixt and joined. These living creatures, one and all, rejoice when Kala hath approached.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒ले मनः॑ का॒ले प्रा॒णः का॒ले नाम॑ स॒माहि॑तम्।  
-का॒लेन॒ सर्वा॑ नन्द॒न्त्याग॑तेन प्र॒जा इ॒माः ॥
+काले᳓ म᳓नः काले᳓ प्राणः᳓ काले᳓ ना᳓म समा᳓हितम् ।  
+काले᳓न स᳓र्वा नन्दन्त्य् आ᳓गतेन प्रजा᳓ इमाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -890,15 +890,15 @@ In Kala mind, in Kala breath, in Kala name are fixt and joined. These living cre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/08_kAle_tapaH.md">
-<details open><summary><h3>०८ काले तपः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ काले तपः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. In time is fervor, in time is what is chief, in time is the *bráhman*  
 collected; time is the lord (*īśvará*) of all, who was father of  
 Prajāpati.
 
-##### Notes
+###### Notes
 All the *pada*-mss. except one, resolve *pitā́sīt* in **d** into *pitā́:  
 āsīt;* SPP. reads *ā́sīt*. In spite of the repetition of *kālé* between,  
 *jyéṣṭam* and *bráhma* may be conjectured to belong together: cf. x. 7.  
@@ -912,10 +912,10 @@ accent only in books xix. and xx. and in a RV. passage, at v. 2. 1.⌋
 Kala embraces Holy Fire, the Highest, Brahma in himself. Yea, Kala, who was father of Prajapati, is Lord of All.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒ले तपः॑ का॒ले ज्येष्ठं॑ का॒ले ब्रह्म॑ स॒माहि॑तम्।  
-का॒लो ह॒ सर्व॑स्येश्व॒रो यः पि॒तासी॑त्प्र॒जाप॑तेः ॥
+काले᳓ त᳓पः काले᳓ ज्ये᳓ष्ठम् काले᳓ ब्र᳓ह्म समा᳓हितम् ।  
+कालो᳓ ह स᳓र्वस्येश्वरो᳓ यः᳓ पिता᳓सीत् प्रजा᳓पतेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -981,14 +981,14 @@ Kala embraces Holy Fire, the Highest, Brahma in himself. Yea, Kala, who was fath
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/09_teneShitaM_tena.md">
-<details open><summary><h3>०९ तेनेषितं तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ तेनेषितं तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Sent by it, born by it, in it is this (*tát*) set firm; time,  
 becoming the *bráhman*, bears the most exalted one.
 
-##### Notes
+###### Notes
 We should expect *janitam* 'generated' in **a**. The comm. understands  
 understands as *iṣitam* or *kāmitam*.
 </details>
@@ -998,10 +998,10 @@ understands as *iṣitam* or *kāmitam*.
 He made, he stirred this universe to motion, and on him it rests. He, Kala, having now become Brahma, holds Parameshthin up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेने॑षि॒तं तेन॑ जा॒तं तदु॒ तस्मि॒न्प्रति॑ष्ठितम्।  
-का॒लो ह॒ ब्रह्म॑ भू॒त्वा बिभ॑र्ति परमे॒ष्ठिन॑म् ॥
+ते᳓नेषितं᳓ ते᳓न जातं᳓ त᳓द् उ त᳓स्मिन् प्र᳓तिष्ठितम् ।  
+कालो᳓ ह ब्र᳓ह्म भूत्वा᳓ बि᳓भर्ति परमेष्ठि᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1016,7 +1016,7 @@ He made, he stirred this universe to motion, and on him it rests. He, Kala, havi
 - ते᳓न
 - जात᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - त᳓स्मिन्
 - प्र᳓ति-स्थितम् (गतिरनन्तरः पा॰ ६.२.४९)
 - कालः᳓
@@ -1066,14 +1066,14 @@ He made, he stirred this universe to motion, and on him it rests. He, Kala, havi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/053_kAlaH/10_kAlaH_prajA.md">
-<details open><summary><h3>१० कालः प्रजा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० कालः प्रजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Time generated progeny, time in the beginning Prajāpati; the  
 self-existent Kaśyapa from time, fervor from time was born.
 
-##### Notes
+###### Notes
 The comm. identifies *Kaśyapa* with the eighth sun as taught in TA. i.  
 7. 1. ⌊Cf. Bloomfield's remarks, at AJP. xvii. 403, on the *kaśyapaḥ  
 paśyako bhavati* of TA. i. 8. 8.⌋ Ppp. combines in **b** *kālo ‘gre*.
@@ -1085,10 +1085,10 @@ paśyako bhavati* of TA. i. 8. 8.⌋ Ppp. combines in **b** *kālo ‘gre*.
 स्व॒यं॒भूः क॒श्यपः॑ का॒लात् तपः॑ का॒लाद॑जायत ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लः प्र॒जा अ॑सृजत का॒लो अग्रे॑ प्र॒जाप॑तिम्।  
-स्व॑यं॒भूः क॒श्यपः॑ का॒लात्तपः॑ का॒लाद॑जायत ॥
+कालः᳓ प्रजा᳓ असृजत कालो᳓ अ᳓ग्रे प्रजा᳓पतिम् ।  
+स्वयंभूः᳓ कश्य᳓पः काला᳓त् त᳓पः काला᳓द् अजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

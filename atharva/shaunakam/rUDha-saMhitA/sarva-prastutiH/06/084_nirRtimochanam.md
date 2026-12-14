@@ -46,15 +46,15 @@ A charm to accompany the symbolical loosing of sacrificial victims
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/01_yasyAsta_Asani.md">
-<details open><summary><h3>०१ यस्यास्त आसनि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यस्यास्त आसनि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou in whose terrible mouth I make oblation, in order to the release  
 of these bound ones; people think of thee as "earth"; I know thee  
 completely as "perdition" (*nírṛti*).
 
-##### Notes
+###### Notes
   
   
   
@@ -79,10 +79,10 @@ metrical definition of the Anukr. is very poor.
 Thou in whose dread mouth I present oblation, that these bound victims may obtain their freedom, The people deem that thou art Earth: I know thee thoroughly, and I say thou art Destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॑स्त आ॒सनि॑ घो॒रे जु॒होम्ये॒षां ब॒द्धाना॑मव॒सर्ज॑नाय॒ कम्।  
-भूमि॒रिति॑ त्वाभि॒प्रम॑न्वते॒ जना॒ निरृ॑ति॒रिति॑ त्वा॒हं परि॑ वेद स॒र्वतः॑ ॥
+य᳓स्यास् त आस᳓नि घोरे᳓ जुहो᳓म्य् एषां᳓ बद्धा᳓नाम् अवस᳓र्जनाय क᳓म् ।  
+भू᳓मिर् इ᳓ति त्वाभिप्र᳓मन्वते ज᳓ना नि᳓रृतिर् इ᳓ति त्वाहं᳓ प᳓रि वेद सर्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -154,14 +154,14 @@ Thou in whose dread mouth I present oblation, that these bound victims may obtai
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/02_bhUte_haviShmatI.md">
-<details open><summary><h3>०२ भूते हविष्मती ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ भूते हविष्मती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O earth (?), be thou rich in oblations; this is thy share which is in  
 us; free these \[and\] those from sin: hail!
 
-##### Notes
+###### Notes
 The translation follows Ludwig's suggested emendation of *bhū́te* at the  
 beginning to *bhū́me*.
 </details>
@@ -171,10 +171,10 @@ beginning to *bhū́me*.
 Be thou enriched, O Welfare, with oblations, here among us is thine allotted portion. Free--Hail to thee!--from sin those here and yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूते॑ ह॒विष्म॑ती भवै॒ष ते॑ भा॒गो यो अ॒स्मासु॑।  
-मु॒ञ्चेमान॒मूनेन॑सः॒ स्वाहा॑ ॥
+भू᳓ते हवि᳓ष्मती भवैष᳓ ते भागो᳓ यो᳓ अस्मा᳓सु ।  
+मुञ्चे᳓मा᳓न् अमू᳓न् ए᳓नसः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -238,15 +238,15 @@ Be thou enriched, O Welfare, with oblations, here among us is thine allotted por
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/03_evo_ShvasmannirRte-nehA.md">
-<details open><summary><h3>०३ एवो ष्वस्मन्निरृतेऽनेहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ एवो ष्वस्मन्निरृतेऽनेहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. So, O perdition, do thou, free from envy, kindly unfasten from us the  
 bond-fetters of iron. Yama verily giveth thee back to me; to that Yama,  
 to death, be homage.
 
-##### Notes
+###### Notes
 All of this verse except the first *pāda* is a repetition of 63. 2 **b,  
 c, d**, above. The comm. explains *anehā* by *anāhantrī*. The fourth is  
 the only *jagatī* pāda.
@@ -257,10 +257,10 @@ the only *jagatī* pāda.
 Do thou, Destruction, thus, without a rival, release us from the iron bonds that hind us. To me doth Yama verily restore thee. To him, to Yama, yea, to Death be worship!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वो ष्व१॒॑स्मन्नि॑रृतेऽने॒हा त्वम॑य॒स्मया॒न्वि चृ॑ता बन्धपा॒शान्।  
-य॒मो मह्यं॒ पुन॒रित्त्वां द॑दाति॒ तस्मै॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॑ ॥
+एवो᳓ ष्व् अ᳙स्म᳓न् निरृते ऽनेहा᳓ त्व᳓म् अयस्म᳓यान् वि᳓ चृता बन्धपाशा᳓न् ।  
+यमो᳓ म᳓ह्यं पु᳓नर् इ᳓त् त्वां᳓ ददाति त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -332,15 +332,15 @@ Do thou, Destruction, thus, without a rival, release us from the iron bonds that
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/084_nirRtimochanam/04_ayasmaye_drupade.md">
-<details open><summary><h3>०४ अयस्मये द्रुपदे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अयस्मये द्रुपदे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou wast bound here to an iron post, bridled with deaths that are a  
 thousand; do thou, in concord with Yama, with the Fathers, make this man  
 ascend to the highest firmament.
 
-##### Notes
+###### Notes
 This verse is a repetition of 63.3, above.
 </details>
 
@@ -349,10 +349,10 @@ This verse is a repetition of 63.3, above.
 Thou hast been fastened to an iron pillar, here compassed with a thousand deaths around thee. In full accord with Yama and the Fathers, send this man up- ward to the loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑य॒स्मये॑ द्रुप॒दे बे॑धिष इ॒हाभिहि॑तो मृ॒त्युभि॒र्ये स॒हस्र॑म्।  
-य॒मेन॒ त्वं पि॒तृभिः॑ संविदा॒न उ॑त्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+अयस्म᳓ये द्रुपदे᳓ बेधिष इहा᳓भि᳓हितो मृत्यु᳓भिर् ये᳓ सह᳓स्रम् ।  
+यमे᳓न त्वं᳓ पितृ᳓भिः संविदान᳓ उत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

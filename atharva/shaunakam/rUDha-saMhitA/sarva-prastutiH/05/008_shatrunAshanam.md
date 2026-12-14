@@ -46,14 +46,14 @@ A charm for the discomfiture and destruction of hostile priests
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/01_vaikankatenedhmena_devebhya.md">
-<details open><summary><h3>०१ वैकङ्कतेनेध्मेन देवेभ्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वैकङ्कतेनेध्मेन देवेभ्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. With fuel of *víkan̄kata* do thou carry the sacrificial butter to the  
 gods; O Agni, make them revel here; let all come to my call.
 
-##### Notes
+###### Notes
 The *víkan̄kata* is identified as *Flacourtia sapida*, a thorny plant.  
 Ppp. reads *sādaya*, which is better, in **c**, and combines *sarvā  
 ”yantu* in **d**.
@@ -64,10 +64,10 @@ Ppp. reads *sādaya*, which is better, in **c**, and combines *sarvā
 With fuel of Vikankata bring molten butter to the Gods. O Agni, make them joyful here: let them all come unto my call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑कङ्क॒तेने॒ध्मेन॑ दे॒वेभ्य॒ आज्यं॑ वह।  
-अग्ने॒ ताँ इ॒ह मा॑दय॒ सर्व॒ आ य॑न्तु मे॒ हव॑म् ॥
+वैकङ्कते᳓नेध्मे᳓न देवे᳓भ्य आ᳓ज्यं वह ।  
+अ᳓ग्ने ता᳓म् इह᳓ मादय स᳓र्व आ᳓ यन्तु मे ह᳓वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -141,16 +141,16 @@ With fuel of Vikankata bring molten butter to the Gods. O Agni, make them joyful
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/02_indrA_yAhi.md">
-<details open><summary><h3>०२ इन्द्रा याहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इन्द्रा याहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Indra, come to my call; this will I do; that hear thou; let these  
 over-runners (? *atisará*) of Indra's bring to pass (*sam-nam*) my  
 design; by them may we be equal to (*śak*) heroism, O Jātavedas,  
 self-controller.
 
-##### Notes
+###### Notes
 The obscure *atisará* is rendered etymologically, being found nowhere  
 else; the Pet. Lex. conjectures "start, effort." For *idáṁ kariṣyāmi* in  
 **b** is probably substituted in practical use a statement of the act  
@@ -163,11 +163,11 @@ pāda.
 O Indra, come unto my call, This will I do. So hear it thou. Let these exertions for the sake of Indra guide my wish aright. Therewith, O Jatavedas, Lord of Bodies! may we win us strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒न्द्रा या॑हि मे॒ हव॑मि॒दं क॑रिष्यामि॒ तच्छृ॑णु।  
-इ॒म ऐ॒न्द्रा अ॑तिस॒रा आकू॑तिं॒ सं न॑मन्तु मे।  
-तेभिः॑ शकेम वी॒र्यं१॒॑ जात॑वेद॒स्तनू॑वशिन् ॥
+इन्द्रा᳓ याहि मे ह᳓वम् इदं᳓ करिष्यामि त᳓च् छृणु ।  
+इम᳓ ऐन्द्रा᳓ अतिसरा᳓ आ᳓कूतिं सं᳓ नमन्तु मे ।  
+ते᳓भिः शकेम वीर्य᳙१ं जा᳓तवेदस् त᳓नूवशिन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -276,15 +276,15 @@ O Indra, come unto my call, This will I do. So hear it thou. Let these exertions
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/03_yadasAvamuto_devA.md">
-<details open><summary><h3>०३ यदसावमुतो देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदसावमुतो देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What he there yonder, O gods, being godless, desires to do—let not  
 Agni carry his oblation; let not the gods go to his call; come ye only  
 (*evá*) unto my call.
 
-##### Notes
+###### Notes
 Some of the mss. (Bp².p.m.Bp.I.D.) read *cíkīriṣati* in **b**. We may  
 make the contraction *devā ’sya* in **d**, though the Anukr. does not  
 sanction it.
@@ -295,10 +295,10 @@ sanction it.
 Whatever plot from yonder, O ye Gods, that godless man would frame, Let not the Gods come to his call, nor Agni bear his offering up. Come, ye, come hither to my call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒साव॒मुतो॑ देवा अदे॒वः संश्चिकी॑र्षति।  
-मा तस्या॒ग्निर्ह॒व्यं वा॑क्षी॒द्धवं॑ दे॒वा अ॑स्य॒ मोप॒ गुर्ममै॒व हव॒मेत॑न ॥
+य᳓द् असा᳓व् अमु᳓तो देवा अदेवः᳓ सं᳓श् चि᳓कीर्षति ।  
+मा᳓ त᳓स्याग्नि᳓र् हव्यं᳓ वाक्षीद् ध᳓वं देवा᳓ अस्य मो᳓प गु᳓र् म᳓मैव᳓ ह᳓वम् ए᳓तन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -409,15 +409,15 @@ Whatever plot from yonder, O ye Gods, that godless man would frame, Let not the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/04_ati_dhAvatAtisarA.md">
-<details open><summary><h3>०४ अति धावतातिसरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अति धावतातिसरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Overrun (*ati-dhāv*), ye over-runners; slay by Indra's spell  
 (*vácas*); shake (*math*) ye as a wolf \[shakes\] a sheep; let him not  
 be released from you alive; shut up his breath.
 
-##### Notes
+###### Notes
 The end of the verse is different, but without sense, in Ppp. An  
 accent-mark has dropped out under the *ta* of *mathnīta* in our text  
 ⌊and under *hata* there is one which should be deleted⌋. The Anukr.  
@@ -431,10 +431,10 @@ Bergaigne, *Rel. véd.* iii. 7-8.⌋
 Run, ye Fxertions, farther on By Indra's order smite and slay. As a wolf worrieth a sheep, so let not him escape from you while life remains. Stop fast his breath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॑ धावतातिसरा॒ इन्द्र॑स्य॒ वच॑सा हत।  
-अविं॒ वृक॑ इव मथ्नीत॒ स वो॒ जीव॒न्मा मो॑चि प्रा॒णम॒स्यापि॑ नह्यत ॥
+अ᳓ति धावतातिसरा इ᳓न्द्रस्य व᳓चसा हत ।  
+अ᳓विं वृ᳓क इव मथ्नीत स᳓ वो जी᳓वन् मा᳓ मोचि प्रान᳓म् अस्या᳓पि नह्यत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -536,14 +536,14 @@ Run, ye Fxertions, farther on By Indra's order smite and slay. As a wolf worriet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/05_yamamI_purodadhire.md">
-<details open><summary><h3>०५ यममी पुरोदधिरे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यममी पुरोदधिरे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. What *brahmán* they yonder have put forward for failure (*åpabhūti*),  
 \[be\] he beneath thy feet, O Indra; him I cast unto death.
 
-##### Notes
+###### Notes
 *Brahmán:* probably performer of an incantation. Ppp. reads  
 *abhibhūtaye* in **b**.
 </details>
@@ -553,10 +553,10 @@ Run, ye Fxertions, farther on By Indra's order smite and slay. As a wolf worriet
 The Brahman whom those yonder have appointed priest, for injury, He, Indra! is beneath thy feet. I cast him to the God of Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यम॒मी पु॑रोदधि॒रे ब्र॒ह्माण॒मप॑भूतये।  
-इन्द्र॒ स ते॑ अधस्प॒दं तं प्रत्य॑स्यामि मृ॒त्यवे॑ ॥
+य᳓म् अमी᳓ पुरोदधिरे᳓ ब्रह्मा᳓णम् अ᳓पभूतये ।  
+इ᳓न्द्र स᳓ ते अधस्पदं᳓ तं᳓ प्र᳓त्य् अस्यामि मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -620,16 +620,16 @@ The Brahman whom those yonder have appointed priest, for injury, He, Indra! is b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/06_yadi_preyurdevapurA.md">
-<details open><summary><h3>०६ यदि प्रेयुर्देवपुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यदि प्रेयुर्देवपुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. If they have gone forward to the gods' strongholds (*-purā*), have  
 made incantation (*bráhman*) their defenses—if (? *yát*) making a  
 body-protection, a complete protection, they have encouraged themselves  
 (*upa-vac*): all that do thou make sapless.
 
-##### Notes
+###### Notes
 The verse is found again below, as xi. 10. 17,\* but without commentary.  
 *Bráhman* may have here one of its higher senses; possibly *upa-vac* is  
 to be understood as = *upa-vad* 'reproach, impute.' For *kṛṇvānā́ yád  
@@ -645,10 +645,10 @@ rarely makes this confusion. \*⌊Vol. iii. p. 195, of SPP's ed.⌋
 If they have issued forth, strongholds of Gods, and made their shield of prayer, Gaining protection for their lives, protection round about, make all their instigation powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ प्रे॒युर्दे॑वपु॒रा ब्रह्म॒ वर्मा॑णि चक्रि॒रे।  
-त॑नू॒पानं॑ परि॒पाणं॑ कृण्वा॒ना यदु॑पोचि॒रे सर्वं॒ तद॑र॒सं कृ॑धि ॥
+य᳓दि प्रेयु᳓र् देवपुरा᳓ ब्र᳓ह्म व᳓र्माणि चक्रिरे᳓ ।  
+तनूपा᳓नं परिपा᳓णं कृण्वाना᳓ य᳓द् उपोचिरे᳓ स᳓र्वं त᳓द् अरसं᳓ कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -742,15 +742,15 @@ If they have issued forth, strongholds of Gods, and made their shield of prayer,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/07_yAnasAvatisarAMshchakAra_kRNavachcha.md">
-<details open><summary><h3>०७ यानसावतिसरांश्चकार कृणवच्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यानसावतिसरांश्चकार कृणवच्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What over-runners he yonder has made, and what he shall make, do  
 thou, O Indra, Vṛtra-slayer, turn (*ā-kṛ*) them back again, that they  
 may shatter (*tṛh*) yon person (*jána*).
 
-##### Notes
+###### Notes
 Wanting (as noted above) in Ppp. ⌊for *tṛṇáhān*, see *Gram.* §687.⌋
 </details>
 
@@ -759,10 +759,10 @@ Wanting (as noted above) in Ppp. ⌊for *tṛṇáhān*, see *Gram.* §687.⌋
 Exertions which that man hath made, Exertions which he yet will make Turn them, O Indra, back again, O Vritra-slayer, back again on him that they may kill that man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यान॒साव॑तिस॒रांश्च॒कार॑ कृ॒णव॑च्च॒ यान्।  
-त्वं तानि॑न्द्र वृत्रहन्प्र॒तीचः॒ पुन॒रा कृ॑धि॒ यथा॒मुं तृ॒णहा॒ञ्जन॑म् ॥
+या᳓न् असा᳓व् अतिसरां᳓श् चका᳓र कृण᳓वच् च या᳓न् ।  
+त्वं᳓ ता᳓न् इन्द्र वृत्रहन् प्रती᳓चः पु᳓नर् आ᳓ कृधि य᳓थामुं᳓ तृण᳓हां ज᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -832,14 +832,14 @@ Exertions which that man hath made, Exertions which he yet will make Turn them, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/08_yathendra_udvAchanam.md">
-<details open><summary><h3>०८ यथेन्द्र उद्वाचनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यथेन्द्र उद्वाचनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. As Indra, taking Udvācana, put \[him\] underneath his feet, so do I  
 put down them yonder, through everlasting (*śáśvat*) years (*sámā*).
 
-##### Notes
+###### Notes
   
   
   
@@ -859,10 +859,10 @@ passed without notice by the Anukr.
 As Indra, having seized him, set his foot upon Udvachana, Even so for all the coming years I cast those men beneath my feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथेन्द्र॑ उ॒द्वाच॑नं ल॒ब्ध्वा च॒क्रे अ॑धस्प॒दम्।  
-कृ॒ण्वे॒३॒॑हमध॑रा॒न्तथा॒मूञ्छ॑श्व॒तीभ्यः॒ समा॑भ्यः ॥
+य᳓थे᳓न्द्र उद्वा᳓चनं लब्ध्वा᳓ चक्रे᳓ अधस्पद᳓म् ।  
+कृण्वे᳓ ऽह᳓म् अ᳓धरान् त᳓था अमू᳓ञ् छश्वती᳓भ्यः स᳓माभ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -953,15 +953,15 @@ As Indra, having seized him, set his foot upon Udvachana, Even so for all the co
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/008_shatrunAshanam/09_atrainAnindra_vRtrahannugro.md">
-<details open><summary><h3>०९ अत्रैनानिन्द्र वृत्रहन्नुग्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अत्रैनानिन्द्र वृत्रहन्नुग्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Here, O Indra, Vṛtra-slayer, do thou, formidable, pierce them in the  
 vitals; just here do thou trample upon them; O Indra, thine ally am I;  
 we take hold on thee, O Indra; may we be in thy favor.
 
-##### Notes
+###### Notes
 Some of the mss. (H.I.O.K.) read *atrāi ’ṇān* in **a**; and some  
 (P.M.W.O.) reckon the last two pādas as a tenth ⌊or separate⌋ verse.  
 *Mármāṇi* in **b** in our text is a misprint for *mármaṇi*. The Anukr.  
@@ -974,11 +974,11 @@ as in **b**.
 Here, Indra Vritra-slayer, in thy strength pierce thou their vital. parts. Here, even here, attack them, O Indra. Thine own dear friend am I. Indra, we closely cling to thee. May we be in thy favouring grace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अत्रै॑नानिन्द्र वृत्रहन्नु॒ग्रो मर्म॑णि विध्य।  
-अत्रै॒वैना॑न॒भि ति॒ष्ठेन्द्र॑ मे॒द्य१॒॑हं तव॑।  
-अनु॑ त्वे॒न्द्रा र॑भामहे॒ स्याम॑ सुम॒तौ तव॑ ॥
+अ᳓त्रैनान् इन्द्र वृत्रहन्न् उग्रो᳓ म᳓र्मणि विध्य ।  
+अ᳓त्रैवै᳓नान् अभि᳓ तिष्ठे᳓न्द्र मेद्य् अ᳙१हं᳓ त᳓व ।  
+अ᳓नु त्वेन्द्रा᳓ रभामहे स्या᳓म सुमतौ᳓ त᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

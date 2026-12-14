@@ -46,14 +46,14 @@ A prayer to Vachaspati for divine illumination and help.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/01_ye_triShaptAH.md">
-<details open><summary><h3>०१ ये त्रिषप्ताः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये त्रिषप्ताः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The thrice seven that go about, bearing all forms—let the lord of  
 speech assign to me today their powers, \[their\] selves (*tanū́*).
 
-##### Notes
+###### Notes
 Ppp. reads *paryanti* in **a**, and *tanvam adhyādadhātu me* for **d.**  
 MS. combines *trisaptā́s* in **a,** and *tanvò 'dyá* in **d.** The *ṣ* of  
 our *triṣapta* is prescribed in Prāt. ii. 98; *vācas p-* is quoted under  
@@ -97,10 +97,10 @@ Those three times seven who go about bearing all forms,
 may the lord of speech place their strength of bodies in me today.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्रि॑ष॒प्ताः प॑रि॒यन्ति॒ विश्वा॑ रू॒पाणि॒ बिभ्र॑तः।  
-वा॒चस्पति॒र्बला॒ तेषां॑ त॒न्वो॑ अ॒द्य द॑धातु मे ॥
+ये᳓ त्रिषप्ताः᳓ परिय᳓न्ति वि᳓श्वा रूपा᳓णि बि᳓भ्रतः ।  
+वाच᳓स् प᳓तिर् ब᳓ला ते᳓षां तन्वो᳙ अद्य᳓ दधातु मे ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -219,14 +219,14 @@ may the lord of speech place their strength of bodies in me today.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/02_punarehi_vAchaspate.md">
-<details open><summary><h3>०२ पुनरेहि वाचस्पते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पुनरेहि वाचस्पते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Come again, lord of speech, together with divine mind; lord of good,  
 make \[it\] stay (*ni-ram*); in me, in myself be what is heard.
 
-##### Notes
+###### Notes
 Two of our mss. (H. O.) have *rāmaya* in **c.** Ppp. begins with *upa  
 neha*, and has *asoṣpate* in **c,** which R. prefers. But MS. rather  
 favors our text, reading, for **c, d,** *vásupate ví ramaya máyy evá  
@@ -240,10 +240,10 @@ tanvàm máma*; and it begins **a** with *upapréhi*. The comm. explains
 Come thou again, Vachaspati, come with divine intelligence. Vasoshpati, repose thou here. In me be Knowledge, yea, in me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॒रेहि॑ वाचस्पते दे॒वेन॒ मन॑सा स॒ह।  
-वसो॑ष्पते॒ नि र॑मय॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ॥
+पु᳓नर् ए᳓हि वचस् पते देवे᳓न म᳓नसा सह᳓ ।  
+व᳓सोष् पते नि᳓ रमय म᳓य्य् एवा᳓स्तु म᳓यि श्रुत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -311,15 +311,15 @@ Come thou again, Vachaspati, come with divine intelligence. Vasoshpati, repose t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/03_ihaivAbhi_vi.md">
-<details open><summary><h3>०३ इहैवाभि वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इहैवाभि वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Just here stretch thou on, as it were the two tips of the bow with  
 the bow-string; let the lord of speech make fast (*ni-yam*); in me, in  
 myself, be what is heard.
 
-##### Notes
+###### Notes
 Ppp. reads, in **a, b,** *tanū ubhey aratnī*. With the verse is to be  
 compared RV. x. 166. 3. Prāt. i. 82 prescribes the *pada*-reading of  
 *ā́rtnī॰iva*, and iv. 3 quotes *abhi vi tanu*. ⌊That is, apparently  
@@ -332,10 +332,10 @@ sacred learning, as also in **c**.⌋
 Here, even here, spread sheltering arms like the two bow-ends strained with cord. This let Vachaspati confirm. In me be Knowledge, yea, in me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैवाभि वि त॑नू॒भे आर्त्नी॑ इव॒ ज्यया॑।  
-वा॒चस्पति॒र्नि य॑च्छतु॒ मय्ये॒वास्तु॒ मयि॑ श्रु॒तम् ॥
+इहै᳓वा᳓भि᳓ वि᳓ तनूभे᳓ आ᳓र्त्नी इव ज्य᳓या ।  
+वाच᳓स् प᳓तिर् नि᳓ यछतु म᳓य्य् एवा᳓स्तु म᳓यि श्रुत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -351,6 +351,7 @@ Here, even here, spread sheltering arms like the two bow-ends strained with cord
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - तनु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उभे᳓
+- आ᳓र्ली-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - ज्य᳓या
 - वाचः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 - प᳓तिः
@@ -402,15 +403,15 @@ Here, even here, spread sheltering arms like the two bow-ends strained with cord
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/001_medhAjananam/04_upahUto_vAchaspatirupAsmAnvAchaspatirhvayatAm.md">
-<details open><summary><h3>०४ उपहूतो वाचस्पतिरुपास्मान्वाचस्पतिर्ह्वयताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उपहूतो वाचस्पतिरुपास्मान्वाचस्पतिर्ह्वयताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Called on is the lord of speech; on us let the lord of speech call;  
 may we be united with (*sam-gam*) what is heard; let me not be parted  
 with what is heard.
 
-##### Notes
+###### Notes
 Ppp. has, for **b** ff., *upahūto 'haṁ vācaspatyu soṁsṛtena rādhasi  
 sāmṛtena vi rādhasi*—badly corrupt. For similar antitheses with *upahū*,  
 see AB. ii. 27; VS. ii. 10 b, 11 a. In AA. (ii. 7. 1) is a somewhat  
@@ -424,10 +425,10 @@ dadhāmi.* The Anukr. notes the metrical irregularity of the second pāda.
 Vachaspati hath been invoked: may he invite us in reply. May we adhere to Sacred Lore. Never may I be reft thereof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑हूतो वा॒चस्पति॒रुपा॒स्मान्वा॒चस्पति॑र्ह्वयताम्।  
-सं श्रु॒तेन॑ गमेमहि॒ मा श्रु॒तेन॒ वि रा॑धिषि ॥
+उ᳓पहूतो वाच᳓स् प᳓तिर् उ᳓पास्मा᳓न् वाच᳓स्प᳓तिर् ह्वयताम् ।  
+सं᳓ श्रुते᳓न गमेमहि मा᳓ श्रुते᳓न वि᳓ राधिषि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

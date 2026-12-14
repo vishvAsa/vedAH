@@ -46,7 +46,7 @@ A prayer to Indra for protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/152/02_svastidA_vishaspatirvRtrahA.md">
-<details open><summary><h3>०१ स्वस्तिदा विशाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ स्वस्तिदा विशाम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -122,10 +122,10 @@ somapā́ḥ ← somapā́- (nominal stem)
 वृषेन्द्रः॑ पु॒र ए॑तु नः सोम॒पा अ॑भयङ्क॒रः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
-वृषेन्द्रः॑ पु॒र ए॑तु॒ नः सो॑म॒पा अ॑भयंक॒रः ॥
+स्वस्तिदा᳓ विशां᳓ प᳓तिर् वृत्रहा᳓ विमृधो᳓ वशी᳓ ।  
+वृ᳓षे᳓न्द्रः पुर᳓ एतु नः सोमपा᳓ अभयंकरः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -349,12 +349,12 @@ Der heilspendende Clanherr, der Vritratöter, der die Verächter vertreibt, der 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Giver of well-being, lord of the people (*víś*), Vṛtra-slayer,  
 remover of scorners, controlling, let the bull Indra go before us,  
 soma-drinker, producing fearlessness.
 
-##### Notes
+**Notes**
 The comm. renders *vimṛdhás* by *viśeṣeṇa mardhayitā śatrūṇām*, although  
 he explains *mṛ́dhas* in vss. 2, 3 by *saṁgrāmān;* the word is plainly a  
 possessive compound ⌊accent! no genitive⌋, expressing in form of epithet  
@@ -415,14 +415,14 @@ Der Segen schenkt als Stammes Herr den Vritra schlägt, den Feind bezwingt, Als 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/021_shatrunivAraNam/02_vi_na.md">
-<details open><summary><h3>०२ वि न ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वि न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Smite away, O Indra, our scorners (*mṛ́dh*); put (*yam*) down them  
 that fight (*pṛtany*) \[us\]; make go to lowest darkness whoso vexes us.
 
-##### Notes
+###### Notes
 RV. reverses the order of **c** and **d**, and reads *ádharam;* and with  
 it agree precisely SV. (ii. 1218) and VS. (viii. 44 **a** et al.); while  
 TS. (i. 6. 12⁴) and MS. (iv. 12. 3) have for **c** *adhaspadáṁ tám īṁ  
@@ -434,10 +434,10 @@ kṛdhi*. ⌊Cf. MGS. ii. 15. 6 h and p. 155.⌋
 Indra, subdue our enemies, lay low the men who fight with us: Down into nether darkness send the man who shows us enmity:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि न॒ इन्द्र॒ मृधो॑ जहि नी॒चा य॑च्छ पृतन्य॒तः।  
-अ॑ध॒मं ग॑मया॒ तमो॒ यो अ॒स्माँ अ॑भि॒दास॑ति ॥
+वि᳓ न इ᳓न्द्र मृ᳓धो जहि नीचा᳓ यछ पृतन्यतः᳓ ।  
+अधमं᳓ गमया त᳓मो यो᳓ अस्माँ᳓ अभिदा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -534,7 +534,7 @@ Indra, subdue our enemies, lay low the men who fight with us: Down into nether d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/152/03_vi_raxo.md">
-<details open><summary><h3>०३ वि रक्षो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वि रक्षो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -616,10 +616,10 @@ amítrasya ← amítra- (nominal stem)
 वि म॒न्युमि॑न्द्र वृत्रहन्न॒मित्र॑स्याभि॒दास॑तः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि रक्षो॒ वि मृधो॑ जहि॒ वि वृ॒त्रस्य॒ हनू॑ रुज।  
-वि म॒न्युमि॑न्द्र वृत्रहन्न॒मित्र॑स्याभि॒दास॑तः ॥
+वि᳓ र᳓क्षो वि᳓ मृ᳓धो जहि वि᳓ वृत्र᳓स्य ह᳓नू रुज ।  
+वि᳓ मन्यु᳓म् इन्द्र वृत्रहन्न् अमि᳓त्रस्याभिदा᳓सतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -812,11 +812,11 @@ Jage den bösen Geist fort, die Verächter fort, zerbrich die Backen des Vritra,
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Smite away the demon, away the scorners; break apart Vṛtra's (two)  
 jaws; away, O Indra, Vṛtra-slayer, the fury of the vexing enemy.
 
-##### Notes
+**Notes**
 RV. and SV. (ii. 1217) have the same text; TS. (i. 6. 12⁵) reads  
 *śátrūn* for *rákṣas*, *nuda* for *jahi*, and *bhāmitó* for *vŗtrahan*.
 </details>
@@ -874,7 +874,7 @@ Erschlag' den Nachtgeist und den Feind, des Vritra Kiefern brich entzwei, Des Ha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/152/05_apendra_dviShato.md">
-<details open><summary><h3>०४ अपेन्द्र द्विषतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अपेन्द्र द्विषतो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -953,10 +953,10 @@ yavaya ← √yu- 2 (root)
 वि म॒न्योः शर्म॑ यच्छ॒ वरी॑यो यवया व॒धम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॑न्द्र द्विष॒तो मनो॑ ऽप॒ जिज्या॑सतो व॒धम्।  
-वि म॒हच्छर्म॑ यच्छ॒ वरी॑यो यावया व॒धम् ॥
+अ᳓पेन्द्र द्विषतो᳓ म᳓नो ऽप जि᳓ज्यासतो वध᳓म् ।  
+वि᳓ मह᳓च् छ᳓र्म यछ व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1148,12 +1148,12 @@ Halt, Indra, des Hassers Absicht ab, die Mordwaffe des, der uns Gewalt antun wil
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Off, O Indra, the mind of the hater, off the deadly weapon of him  
 that would scathe; extend great protection; keep very far off the deadly  
 weapon.
 
-##### Notes
+**Notes**
 RV. reads *manyós* for *mahát* in **c**, *yavayā* for *yāv-* in **d**.  
 TS. (iii. 5. 8, only **a, b**) supplies in the first half-verse the  
 missing verb, *jahi*, putting it in place of *vadhám*. Unless we resolve  

@@ -46,14 +46,14 @@ The same
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/043_manyushamanam/01_ayaM_darbho.md">
-<details open><summary><h3>०१ अयं दर्भो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं दर्भो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This *darbhá* \[is\] fury-removing, both for one's own man and for a  
 stranger; and this is called a fury-removing fury-appeaser of fury.
 
-##### Notes
+###### Notes
 The translation implies the emendation of *vimanyukasya* in **c** to  
 *-kaś ca* (as proposed by Grill, and virtually by Florenz). Ppp.  
 supports the change, reading *vimanyako manyuśamano ‘stu me;* it has  
@@ -65,10 +65,10 @@ supports the change, reading *vimanyako manyuśamano ‘stu me;* it has
 For stranger and for friend alike this Darbha-grass removeth wrath. Soother of Anger is it called because it calms the angry man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं द॒र्भो विम॑न्युकः॒ स्वाय॒ चार॑णाय च।  
-म॒न्योर्वि॑मन्युकस्या॒यं म॑न्यु॒शम॑न उच्यते ॥
+अयं᳓ दर्भो᳓ वि᳓मन्युकः स्वा᳓य चा᳓रणाय च ।  
+मन्यो᳓र् विमन्युकस्यायं᳓ मन्युश᳓मन उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,14 +131,14 @@ For stranger and for friend alike this Darbha-grass removeth wrath. Soother of A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/043_manyushamanam/02_ayaM_yo.md">
-<details open><summary><h3>०२ अयं यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अयं यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This that is many-rooted, \[that\] reaches down (*ava-sthā*) to the  
 sea, the *darbhá*, arisen out of the earth, is called a fury-appeaser.
 
-##### Notes
+###### Notes
 Ppp. reads, in **b**, *pṛthivyām* 'in the earth,' instead of *samudrám*  
 'to the sea'; end of **c**, and **d**, *niṣṭhitas sa ce ‘stu  
 vimanyakaḥ*. The Anukr. takes no notice of the deficiency of a syllable  
@@ -150,10 +150,10 @@ in **a**.
 This Plant that hath abundant roots spreads to the place where waters meet. Soother of anger is the name Darbha-grass that springs from earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं यो भूरि॑मूलः समु॒द्रम॑व॒तिष्ठ॑ति।  
-द॒र्भः पृ॑थि॒व्या उत्थि॑तो मन्यु॒शम॑न उच्यते ॥
+अयं᳓ यो᳓ भू᳓रिमूलः समुद्र᳓म् अवति᳓ष्ठति ।  
+दर्भः᳓ पृथिव्या᳓ उ᳓त्थितो मन्युश᳓मन उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -214,15 +214,15 @@ This Plant that hath abundant roots spreads to the place where waters meet. Soot
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/043_manyushamanam/03_vi_te.md">
-<details open><summary><h3>०३ वि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. We conduct away the offense (? *śaráṇi*) of thy jaws, away that of  
 thy mouth, that thou mayest not speak uncontrolled, mayest come unto my  
 intent.
 
-##### Notes
+###### Notes
 The last half-verse is a repetition of vi. 42. 3 **c, d** ⌊which see⌋;  
 it is wanting in Ppp., perhaps as result of a lacuna. Most of the mss.  
 have the false reading *múkhyān* in **b**, but SPP. also emends to  
@@ -235,10 +235,10 @@ have the false reading *múkhyān* in **b**, but SPP. also emends to
 We draw thine obstinacy forth, set in thy mouth and in thy jaw: So dost thou yield thee to my will. to speak no more rebelli- ously.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॑ हन॒व्यां᳡ श॒रणिं॒ वि ते॒ मुख्यां॑ नयामसि।  
-यथा॑व॒शो न वादि॑षो॒ मम॑ चि॒त्तमु॒पाय॑सि ॥
+वि᳓ ते हनव्यां᳙ शर᳓णिं वि᳓ ते मु᳓ख्यां नयामसि ।  
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -42,15 +42,15 @@ A hymn to Kama or Desire
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/01_kAmastadagre_samavartata.md">
-<details open><summary><h3>०१ कामस्तदग्रे समवर्तत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कामस्तदग्रे समवर्तत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Desire here came into being (*sam-vṛt*) in the beginning, which was  
 the first seed of mind; O desire, being of one origin with great desire,  
 do thou impart abundance of wealth to the sacrificer.
 
-##### Notes
+###### Notes
 The first half-verse is nearly identical with RV. x. 129. 4 **a, b**  
 ⌊TB. ii. 4. 1¹; 8. 9⁴; TA. i. 23. 1⌋, which differ only by adding *ádhi*  
 at end of **a**; the word is missed in our verse both for sense and for  
@@ -66,10 +66,10 @@ is xviii. 1. 43 **d**. \*⌊And so accents *kā́ma*.⌋
 Thereafter rose Desire in the beginning, Desire the primal seed and germ of Spirit. O Kama dwelling with the lofty Kama, give growth of riches to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-काम॒स्तदग्रे॒ सम॑वर्तत॒ मन॑सो॒ रेतः॑ प्रथ॒मं यदासी॑त्।  
-स का॑म॒ कामे॑न बृह॒ता सयो॑नी रा॒यस्पोषं॒ यज॑मानाय धेहि ॥
+का᳓मस् त᳓द् अ᳓ग्रे स᳓म् अवर्तत म᳓नसो रे᳓तः प्रथमं᳓ य᳓द् आ᳓सीत् ।  
+स᳓ काम का᳓मेन बृहता᳓ स᳓योनी राय᳓स् पो᳓षं य᳓जमानाय धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,16 +139,16 @@ Thereafter rose Desire in the beginning, Desire the primal seed and germ of Spir
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/02_tvaM_kAma.md">
-<details open><summary><h3>०२ त्वं काम ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्वं काम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thou, O desire, art set firm with power, mighty, shining  
 (*vibhā́van*), companion for him who seeks a companion; do thou,  
 formidable, overpowering in fights, impart power \[and\] force to the  
 sacrificer.
 
-##### Notes
+###### Notes
 The second pāda nearly corresponds with RV. x. 91. 1 **d**, which,  
 however, reads *suṣákha sakhīyaté*. The authorities give *sakha ā́  
 sakhīyaté* (or *-te*); and the *pada*-mss. make the very blundering  
@@ -170,10 +170,10 @@ presents the RV. reading *suṣakhā*. In **d**, Ppp. has *soho ’jo yaj-*.
 Thou, Kama, art victorious, famous, potent, splendid, a friend. to him who seeks thy friendship. Mighty and overpowering in battle, give strength and vigour to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं का॑म॒ सह॑सासि॒ प्रति॑ष्ठितो वि॒भुर्वि॒भावा॑ सख॒ आ स॑खीय॒ते।  
-त्वमु॒ग्रः पृत॑नासु सास॒हिः सह॒ ओजो॒ यज॑मानाय धेहि ॥
+त्वं᳓ काम स᳓हसासि प्र᳓तिष्ठितो विभु᳓र् विभा᳓वा सख आ᳓ सखीयते᳓ ।  
+त्व᳓म् उग्रः᳓ पृ᳓तनासु ससहिः᳓ स᳓ह ओ᳓जो य᳓जमानाय धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -273,15 +273,15 @@ Thou, Kama, art victorious, famous, potent, splendid, a friend. to him who seeks
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/03_dUrAchchakamAnAya_pratipANAyAxaye.md">
-<details open><summary><h3>०३ दूराच्चकमानाय प्रतिपाणायाक्षये ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दूराच्चकमानाय प्रतिपाणायाक्षये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. To him that desired from afar, that trembled on at the  
 inexhaustible—the places (*ā́śā*) listen to him; by desire they generated  
 heaven.
 
-##### Notes
+###### Notes
 It is of no consequence how this verse, especially the first half, is  
 rendered; it is nothing but corrupt nonsense. The degree of its  
 corruption may be seen by comparing it with the corresponding verse in  
@@ -309,10 +309,10 @@ verse as 7 + 7: 7 + 7 = 28.
 They heard his prayers, and they begot, by Kama, heavenly- light for him. Who from a distance longed for it, a dealer ready to exchange.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दू॒राच्च॑कमा॒नाय॑ प्रतिपा॒णायाक्ष॑ये।  
-आस्मा॑ अशृण्व॒न्नाशाः॒ कामे॑नाजनय॒न्त्स्वः᳡ ॥
+दूरा᳓च् चकमाना᳓य प्रतिपाणा᳓या᳓क्षये ।  
+आ᳓स्मा अशृण्वन्न् आ᳓शाः का᳓मेनाजनयन्त् स्वः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -393,21 +393,21 @@ They heard his prayers, and they begot, by Kama, heavenly- light for him. Who fr
 
 ## ०४ कामेन मा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/052_kAmaH/04_kAmena_mA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 का᳓मेन मा का᳓म आ᳓गन्हृ᳓दयाद्धृ᳓दयं प᳓रि।  
-य᳓दमी᳓षामदो᳓ म᳓नस्त᳓दै᳓तू᳓प मामिह᳓ ॥
+य᳓दमी᳓षामदो᳓ म᳓नस्त᳓दै᳓तू᳓प मा᳓मिह᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/04_kAmena_mA.md">
-<details open><summary><h3>०४ कामेन मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ कामेन मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. By desire hath desire come to me, out of heart to heart; the mind  
 that is theirs yonder, let that come unto me here.
 
-##### Notes
+###### Notes
 In TA. (iii. 15. 2) a corresponding verse follows the one quoted under  
 vs. 3: *kā́mena me kā́ma ā́ ’gād dhṛ́dayād dhṛ́dayam mṛtyóḥ: yád amī́ṣām adáḥ  
 priyáṁ tád āí ’tū́ ’pa mā́m abhí*. SPP. has the same text as we, both  
@@ -421,10 +421,10 @@ mām* as two words⌋. Ppp. combines *kāmā ”gan* in **a**.
 O Kama, with whatever wish we make this offering to thee, May it be all fulfilled to us. Then taste this sacrifice, All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कामे॑न मा॒ काम॒ आग॒न्हृद॑या॒द्धृद॑यं॒ परि॑।  
-यद॒मीषा॑म॒दो मन॒स्तदैतूप॑ मामि॒ह ॥
+का᳓मेन मा का᳓म आ᳓गन् हृ᳓दयाद् धृ᳓दयं प᳓रि ।  
+य᳓द् अमी᳓षाम् अदो᳓ म᳓नस् त᳓द् ऐ᳓तू᳓प मा᳓म् इह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -493,14 +493,14 @@ O Kama, with whatever wish we make this offering to thee, May it be all fulfille
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/052_kAmaH/05_yatkAma_kAmayamAnA.md">
-<details open><summary><h3>०५ यत्काम कामयमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यत्काम कामयमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Desiring what, O desire, we make to thee this oblation, let that all  
 succeed with us; then eat (*vī*) thou of this oblation: hail!
 
-##### Notes
+###### Notes
 The verse is found, ⌊cited by *pratīka* at Kāuś. 92. 30, and⌋ written in  
 full ⌊*sakalapāṭha*⌋ at 92. 31, prescribed for use at the end of the  
 *madhuparka* ceremony.\* SPP. gives the same text as we; the mss. leave  
@@ -517,10 +517,10 @@ Ppp., both ed's read *yát kāma*⌋. \*⌊See p. 897, ¶3.⌋
 तन्नः॒ सर्वं॒ समृ॑ध्यता॒मथै॒तस्य॑ ह॒विषो॑ वीहि॒ स्वाहा॑ ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्का॑म का॒मय॑माना इ॒दं कृ॒ण्मसि॑ ते ह॒विः।  
-तन्नः॒ सर्वं॒ समृ॑ध्यता॒मथै॒तस्य॑ ह॒विषो॑ वीहि॒ स्वाहा॑ ॥
+य᳓त् काम काम᳓यमाना इदं᳓ कृण्म᳓सि ते हविः᳓ ।  
+त᳓न् नः स᳓र्वं स᳓म् ऋध्यताम् अ᳓थैत᳓स्य हवि᳓षो वीहि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

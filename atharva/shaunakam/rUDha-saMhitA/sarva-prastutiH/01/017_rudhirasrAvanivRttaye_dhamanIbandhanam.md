@@ -46,15 +46,15 @@ A charm to be used at venesection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/01_amUryA_yanti.md">
-<details open><summary><h3>०१ अमूर्या यन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अमूर्या यन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Yon women (*yoṣít*) that go, veins with red garments, like  
 brotherless sisters (*jāmí*)—let them stop (*sthā*), with their splendor  
 smitten.
 
-##### Notes
+###### Notes
 Ppp. makes *yoṣitas* and *jāmayas* change places, and has *sarvās*  
 (better) for *hirās* in **b**. The comm. takes *yoṣítas* as gen. sing.,  
 and hence naturally understands *rajovahananāḍyas* to be meant in the  
@@ -68,10 +68,10 @@ refuses to sanction the contraction *-tare 'va* in **c**.
 Those maidens there, the veins, who run their course in robes of ruddy hue, Must now stand quiet, reft of power, like sisters who are brotherless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मूर्या यन्ति॑ यो॒षितो॑ हि॒रा लोहि॑तवाससः।  
-अ॒भ्रात॑र इव जा॒मय॒स्तिष्ठ॑न्तु ह॒तव॑र्चसः ॥
+अमू᳓र् या᳓ य᳓न्ति योषि᳓तो हिरा᳓ लो᳓हितवाससः ।  
+अभ्रा᳓तर इव जाम᳓यस् ति᳓ष्ठन्तु हत᳓वर्चसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -125,21 +125,21 @@ Those maidens there, the veins, who run their course in robes of ruddy hue, Must
 
 ## ०२ तिष्ठावरे तिष्ठ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/02_tiShThAvare_tiShTha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ति᳓ष्ठावरे ति᳓ष्ठ पर उत᳓ त्वं᳓ तिष्ठ मध्यमे।  
-कनिष्ठिका᳓ च ति᳓ष्ठति तिष्ठादि᳓द्धम᳓निर्मही᳓ ॥
+कनिष्ठिका᳓ च ति᳓ष्ठति ति᳓ष्ठादि᳓द्धम᳓निर्मही᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/02_tiShThAvare_tiShTha.md">
-<details open><summary><h3>०२ तिष्ठावरे तिष्ठ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तिष्ठावरे तिष्ठ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Stop, lower one! stop, upper one! do thou too stop, midmost one! if  
 the smallest stops, shall stop forsooth the great tube (*dhamáni*).
 
-##### Notes
+###### Notes
 The accent of *tíṣṭhati* seems to show *ca* to be the equivalent of  
 *cet* here.
 </details>
@@ -149,10 +149,10 @@ The accent of *tíṣṭhati* seems to show *ca* to be the equivalent of
 Stay still, thou upper vein, stay still, thou lower, stay, thou midmost one, The smallest one of all stands still: let the great vessel e'en be still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिष्ठा॑वरे॒ तिष्ठ॑ पर उ॒त त्वं ति॑ष्ठ मध्यमे।  
-क॑निष्ठि॒का च॒ तिष्ठ॑ति तिष्ठा॒दिद्ध॒मनि॑र्म॒ही ॥
+ति᳓ष्ठावरे ति᳓ष्ठ पर उत᳓ त्वं᳓ तिष्ठ मध्यमे ।  
+कनिष्ठिका᳓ च ति᳓ष्ठति ति᳓ष्ठाद् इ᳓द् धम᳓निर् मही᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -247,14 +247,14 @@ Stay still, thou upper vein, stay still, thou lower, stay, thou midmost one, The
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/03_shatasya_dhamanInAm.md">
-<details open><summary><h3>०३ शतस्य धमनीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शतस्य धमनीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Of the hundred tubes, of the thousand veins, have stopped forsooth  
 these midmost ones; the ends have rested (*ram*) together.
 
-##### Notes
+###### Notes
 In **d**, emendation to *ántyās* 'the end ones' would be an improvement;  
 but Ppp. also has *antās: sakam antā 'raṁsata;* its **c** is corrupt  
 (*asthū nibaddhāmāvā*); and it inserts *te* after *śatasya* in **a**.
@@ -265,10 +265,10 @@ but Ppp. also has *antās: sakam antā 'raṁsata;* its **c** is corrupt
 Among a thousand vessels charged with blood, among a thousand veins, Even these the middlemost stand still and their extremities have rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तस्य॑ ध॒मनी॑नां स॒हस्र॑स्य हि॒राणा॑म्।  
-अस्थु॒रिन्म॑ध्य॒मा इ॒माः सा॒कमन्ता॑ अरंसत ॥
+शत᳓स्य धम᳓नीनां सह᳓स्रस्य हिरा᳓णाम् ।  
+अ᳓स्थुर् इ᳓न् मध्यमा᳓ इमाः᳓ साक᳓म् अ᳓न्ता अरंसत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -356,14 +356,14 @@ Among a thousand vessels charged with blood, among a thousand veins, Even these 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/017_rudhirasrAvanivRttaye_dhamanIbandhanam/04_pari_vaH.md">
-<details open><summary><h3>०४ परि वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ परि वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. About you hath gone (*kram*) a great gravelly sandbank (*dhanū́*);  
 stop \[and\] be quiet, I pray (*sú kam*).
 
-##### Notes
+###### Notes
 The comm. sees in *dhanū́* only the meaning "bow," and interprets it  
 "bent like a bow": namely, a vessel containing the urine; in *sikatās*  
 he sees an allusion to the menses, or to gravel in the bladder. Kāuś.  
@@ -381,10 +381,10 @@ were in question.
 A mighty rampart built of sand hath circled and encompassed you: Be still, and quietly take rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ वः॒ सिक॑तावती ध॒नूर्बृ॑ह॒त्य॑क्रमीत्।  
-तिष्ठ॑ते॒लय॑ता॒ सु क॑म् ॥
+प᳓रि वः सि᳓कतावती धनू᳓र् बृहत्य् अ᳙क्रमीत् ।  
+ति᳓ष्ठतेल᳓यता सु᳓ कम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

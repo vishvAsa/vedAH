@@ -46,15 +46,15 @@ A charm against venomous serpents
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/01_pari_dyAmiva.md">
-<details open><summary><h3>०१ परि द्यामिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ परि द्यामिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I have gone about the race of snakes, as the sun about the sky, as  
 night about living creatures other than the swan (*haṅsá*); thereby do I  
 ward off thy poison.
 
-##### Notes
+###### Notes
 It would appear from this that the *haṅsa* is regarded as exempt from  
 the dominion of night, doubtless as remaining awake; cf. Pliny, *Nat.  
 Hist.* x. 23. But Ppp. reads, in **c, d**, *rātrāu jagad ivāṁ ni  
@@ -70,10 +70,10 @@ Anukr. does not heed the redundant syllable in **c**. ⌊Ppp. combines
 I, As the Sun goes round the heaven, have travelled round the Serpents' race. I ward thy poison off, as Night parts all else living from the Sun.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ द्यामि॑व॒ सूर्योऽही॑नां॒ जनि॑मागमम्।  
-रात्री॒ जग॑दिवा॒न्यद्धं॒सात्तेना॑ ते वारये वि॒षम् ॥
+प᳓रि द्या᳓म् इव सू᳓र्यो᳓ ऽहीनां ज᳓निमागमम् ।  
+रा᳓त्री ज᳓गद् इवान्य᳓द् धंसा᳓त् ते᳓ना ते वारये विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,15 +138,15 @@ I, As the Sun goes round the heaven, have travelled round the Serpents' race. I 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/02_yadbrahmabhiryadRShibhiryaddevairviditaM_purA.md">
-<details open><summary><h3>०२ यद्ब्रह्मभिर्यदृषिभिर्यद्देवैर्विदितं पुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यद्ब्रह्मभिर्यदृषिभिर्यद्देवैर्विदितं पुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What was known of old by priests (*brahmán*), what by seers, what by  
 gods; what is (*bhūtá*), is to be, that has a mouth—therewith do I ward  
 off thy poison.
 
-##### Notes
+###### Notes
 Ppp. has *uditam* for *viditam* in **b**, and *āsunvat* at end of **c**.  
 The comm. explains *āsanvat* to mean *āsyayuktaṁ: teno  
 ’ccāryamāṇamantrasahitam*.
@@ -157,10 +157,10 @@ The comm. explains *āsanvat* to mean *āsyayuktaṁ: teno
 With this, discovered in the days of old by Brahmans, Rishis, Gods, With this I ward thy poison off, thou Biter! formed and form- ing now.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ब्र॒ह्मभि॒र्यदृषि॑भि॒र्यद्दे॒वैर्वि॑दि॒तं पु॒रा।  
-यद्भू॒तं भव्य॑मास॒न्वत्तेना॑ ते वारये वि॒षम् ॥
+य᳓द् ब्रह्म᳓भिर् य᳓द् ऋ᳓षिभिर् य᳓द् देवै᳓र् विदितं᳓ पुरा᳓ ।  
+य᳓द् भूतं᳓ भ᳓व्यम् आसन्व᳓त् ते᳓ना ते वारये विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -257,15 +257,15 @@ With this, discovered in the days of old by Brahmans, Rishis, Gods, With this I 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/012_sarpa-viSha-nivAraNam/03_madhvA_pRnche.md">
-<details open><summary><h3>०३ मध्वा पृञ्चे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मध्वा पृञ्चे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With honey I mix (*pṛc*) the streams; the rugged (? *párvata*)  
 mountains \[are\] honey; honey is the *Páruṣṇī*, the *Cī́pālā;* weal be  
 to thy mouth, weal to thy heart.
 
-##### Notes
+###### Notes
 The comm. reads at the beginning *madhv ā pṛñce;* he takes the streams  
 for the Ganges etc., the mountains (*párvata*) for the Himālaya etc.,  
 and the hills (*girí*) for their foot-hills; the *paruṣṇī* for the great  
@@ -285,10 +285,10 @@ ed., correct *nadyò3* to *nadyà1ḥ*.⌋
 With mead I mingle flowing streams: the hills and mountains shall be mead. Parushni and Sipala mead. May it be well with mouth and heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्वा॑ पृञ्चे न॒द्यः१॒॑ पर्व॑ता गि॒रयो॒ मधु॑।  
-मधु॒ परु॑ष्णी॒ शीपा॑ला॒ शमा॒स्ने अ॑स्तु॒ शं हृ॒दे ॥
+म᳓ध्वा पृञ्चे नद्य᳙१ः प᳓र्वता गिर᳓यो म᳓धु ।  
+म᳓धु प᳓रुष्णी शी᳓पाला श᳓म् आस्ने᳓ अस्तु शं᳓ हृदे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

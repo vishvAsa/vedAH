@@ -39,22 +39,22 @@ A charm against fiends and goblins
 
 ## ०१ अन्तर्दावे जुहुता
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/032_yAtudhAnaxayaNam/01_antardAve_juhutA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अन्तर्दावे᳓ जुहुता᳓ स्वे᳙त᳓द्यातुधानक्ष᳓यणं घृते᳓न।  
+अन्तर्दावे᳓ जुहुता स्वे᳙त᳓द्यातुधानक्ष᳓यणं घृते᳓न।  
 आरा᳓द्र᳓क्षांसि प्र᳓ति दह त्व᳓मग्ने न᳓ नो गृहा᳓णामु᳓प तीतपासि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/01_antardAve_juhutA.md">
-<details open><summary><h3>०१ अन्तर्दावे जुहुता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अन्तर्दावे जुहुता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Within the flame, pray, make ye this sorcerer-destroying libation  
 with ghee; from afar, O Agni, do thou burn against the demons; mayest  
 thou not be hot toward our houses.
 
-##### Notes
+###### Notes
 Our mss. (so far as noted) and nearly all SPP's, accent *juhutā́* in  
 **a**; but his text, as well as ours, emends to *juhutā*. The comm.  
 understands at the beginning *antar dāve* as two separate words; and  
@@ -70,10 +70,10 @@ verse (10 + 10: 12 + 11 = 43) is ill-defined as a mere *triṣṭubh*.
 With butter, in his hall v4here fire is burning, perform that sacri- fice which quells the goblins. Burn from afar against the demons Agni! Afflict not in thy fury us who praise thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्तर्दा॒वे जु॑हु॒ता स्वे॒३॒॑तद्या॑तुधान॒क्षय॑णं घृ॒तेन॑।  
-आ॒राद्रक्षां॑सि॒ प्रति॑ दह॒ त्वम॑ग्ने॒ न नो॑ गृ॒हाणा॒मुप॑ तीतपासि ॥
+अन्तर्दावे᳓ जुहुत स्व् ए᳙त᳓द् यातुधानक्ष᳓यणं घृते᳓न ।  
+आरा᳓द् र᳓क्षांसि प्र᳓ति दह त्व᳓म् अग्ने न᳓ नो गृहा᳓णाम् उ᳓प तीतपासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,22 +134,22 @@ With butter, in his hall v4here fire is burning, perform that sacri- fice which 
 
 ## ०२ रुद्रो वो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/032_yAtudhAnaxayaNam/02_rudro_vo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-रुद्रो᳓ वो ग्रीवा᳓ अ᳓शरै᳓त्पि᳓शा᳓चाः᳓ पृष्टी᳓र्वो᳓ऽपि शृणातु यातुधानाः।  
+रुद्रो᳓ वो ग्रीवा᳓ अ᳓शरैत्पिशाचाः पृष्टी᳓र्वो᳓ऽपि शृणातु यातुधानाः।  
 वीरु᳓द्वो विश्व᳓तोवीर्या यमे᳓न स᳓मजीगमत् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/02_rudro_vo.md">
-<details open><summary><h3>०२ रुद्रो वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ रुद्रो वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Rudra hath crushed (*śṛ*) your necks, O *piśācás;* let him crush in  
 (*api-śṛ*) your ribs, O sorcerers; the plant of universal power hath  
 made you go to Yama.
 
-##### Notes
+###### Notes
 A few of SPP's authorities (also the Anukr., in citing the verse) read  
 *aśarīt* in **a**. Some of our mss. accent *piśācā́ḥ* at end of **a**  
 (P.M.I.p.m.), and *yātudhānā́ḥ* (P.M.I.); all the *pada*-mss. absurdly  
@@ -166,10 +166,10 @@ ibidem, liv. 510 ff. Cf. also note to xviii. 3. 40.⌋
 Let Rudra break your necks, O ye Pisachas, and split your ribs asunder, Yatudhanas! Your herb of universal power with Yama hath allied itself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒द्रो वो॑ ग्री॒वा अश॑रैत्पिशाचाः पृ॑ष्टीर्वोऽपि॑ शृणातु यातुधानाः।  
-वी॒रुद्वो॑ वि॒श्वतो॑वीर्या य॒मेन॒ सम॑जीगमत् ॥
+रुद्रो᳓ वो ग्रीवा᳓ अ᳓शरैत् पिशाचाः पृष्टी᳓र् वो᳓ ऽपि शृणातु यातुधानाः ।  
+वीरु᳓द् वो विश्व᳓तोवीर्या यमे᳓न स᳓म् अजीगमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -236,15 +236,15 @@ Let Rudra break your necks, O ye Pisachas, and split your ribs asunder, Yatudhan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/032_yAtudhAnaxayaNam/03_abhayaM_mitrAvaruNAvihAstu.md">
-<details open><summary><h3>०३ अभयं मित्रावरुणाविहास्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अभयं मित्रावरुणाविहास्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Fearlessness, O Mitra-and-Varuṇa, be ours here; drive ye backward the  
 devourers with your gleam; let them not find a knower, nor a foundation  
 (*pratiṣṭhā́*); mutually destroying one another let them go unto death.
 
-##### Notes
+###### Notes
 The verse occurs also in AGS. (iii. 10. 11), which has, in **a, b**,  
 *-ṇā mahyam astv arciṣā śatrūn dahatam pratītya;* in **c**, *vindantu;*  
 in **d**, *bhindānās*. The latter half-verse is found again as viii. 8.  
@@ -256,10 +256,10 @@ in **d**, *bhindānās*. The latter half-verse is found again as viii. 8.
 Here, Mitra-Varuna! may we dwell safely: with splendour drive the greedy demons backward, Let them not find a surety or a refuge, but torn away go down to Death together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं मित्रावरुणावि॒हास्तु॑ नो॒ऽर्चिषा॒त्त्रिणो॑ नुदतं प्र॒तीचः॑।  
-मा ज्ञा॒तारं॒ मा प्र॑ति॒ष्ठां वि॑दन्त मि॒थो वि॑घ्ना॒ना उप॑ यन्तु मृ॒त्युम् ॥
+अ᳓भयं मित्रावरुणाव् इहा᳓स्तु नो ऽर्चि᳓षात्त्रि᳓णो नुदतं प्रती᳓चः ।  
+मा᳓ ज्ञाता᳓रं मा᳓ प्रतिष्ठां᳓ विदन्त मिथो᳓ विघ्नाना᳓ उ᳓प यन्तु मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

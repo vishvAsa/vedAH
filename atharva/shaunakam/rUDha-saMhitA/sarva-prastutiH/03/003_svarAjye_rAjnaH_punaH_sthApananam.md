@@ -46,16 +46,16 @@ A charm for the restoration of an expelled king
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/01_achikradatsvapA_iha.md">
-<details open><summary><h3>०१ अचिक्रदत्स्वपा इह ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अचिक्रदत्स्वपा इह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He hath shouted (? *krand*); may he be protector of his own here; O  
 Agni, bend apart the two widened firmaments (*ródasī*); let the  
 all-possessing Maruts harness (*yuj*) thee; lead thou hither with homage  
 yon man of bestowed oblation.
 
-##### Notes
+###### Notes
 This is a very literal translation of the obscure verse, which is  
 plainly an adaptation or corruption, or both, of a RV. verse in a hymn  
 to Agni (vi. 11. 4: it is repeated, without variant, in MS. iv. 14. 15):  
@@ -85,10 +85,10 @@ quotable, is quite possible.⌋
 Loudly he roared. Here let him labour deftly. Spread, Agni, over spacious earth and heaven. Let Maruts who possesses all treasures yoke thee. Bring him who reverently paid oblations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अचि॑क्रदत्स्व॒पा इ॒ह भु॑व॒दग्ने॒ व्य॑चस्व॒ रोद॑सी उरू॒ची।  
-यु॒ञ्जन्तु॑ त्वा म॒रुतो॑ वि॒श्ववे॑दस॒ आमुं न॑य॒ नम॑सा रा॒तह॑व्यम् ॥
+अ᳓चिक्रदत् स्वपा᳓ इह᳓ भुवद् अ᳓ग्ने व्य् अ᳙चस्व रो᳓दसी उरूची᳓ ।  
+युञ्ज᳓न्तु त्वा मरु᳓तो विश्व᳓वेदस आ᳓मुं᳓ नय न᳓मसा रात᳓हव्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -157,16 +157,16 @@ Loudly he roared. Here let him labour deftly. Spread, Agni, over spacious earth 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/02_dUre_chitsantamaruShAsa.md">
-<details open><summary><h3>०२ दूरे चित्सन्तमरुषास ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ दूरे चित्सन्तमरुषास ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Indra, the inspired one, however far away, let the ruddy ones set in  
 motion hither (*ā-cyāvaya-*) in order to friendship, when the gods  
 venture (?) for him a *gāyatrī́*, a *bṛhatī́*, a song (*arká*), with the  
 *sāutrāmaṇī́* (ceremony).
 
-##### Notes
+###### Notes
 This verse is nearly as obscure as the preceding, and probably as  
 hopelessly corrupt. The "ruddy ones" in **a** are, according to the  
 comm., priests (*ṛtvij*); Weber understands "horses," Ludwig "somas."  
@@ -186,10 +186,10 @@ elsewhere.
 Though he be far away, let the red horses bring Indra, bring the sage to us and friendship, Since with Sautramani Gods for him o'erpower Gayatri, Brihati, and hymn of praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दू॒रे चि॒त्सन्त॑मरु॒षास॒ इन्द्र॒मा च्या॑वयन्तु स॒ख्याय॒ विप्र॑म्।  
-यद्गा॑य॒त्रीं बृ॑ह॒तीम॒र्कम॑स्मै सौत्राम॒ण्या दधृ॑षन्त दे॒वाः ॥
+दूरे᳓ चित् स᳓न्तम् अरुषा᳓स इ᳓न्द्रम् आ᳓ च्यावयन्तु सख्या᳓य वि᳓प्रम् ।  
+य᳓द् गायत्रीं᳓ बृहती᳓म् अर्क᳓म् अस्मै सौत्रामण्या᳓ द᳓धृषन्त देवाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -289,15 +289,15 @@ Though he be far away, let the red horses bring Indra, bring the sage to us and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/03_adbhyastvA_rAja.md">
-<details open><summary><h3>०३ अद्भ्यस्त्वा राज ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अद्भ्यस्त्वा राज ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. For the waters let king Varuṇa call thee; let Soma call thee for the  
 mountains; let Indra call thee for these subjects (*víś*); becoming a  
 falcon, fly unto these subjects.
 
-##### Notes
+###### Notes
 "For" may of course be "from" in **a** and **b**, as preferred by ⌊the  
 four⌋ translators and comm. Ppp. reads, in **a, b** *varuṇo juhāva somas  
 tvā ’yaṁ hvayati;* and again in **c**, *indras ivā ’yaṁ hvayati.* With  
@@ -311,10 +311,10 @@ numbered from this one on.
 King Varuna call thee hither from the waters! From hills and mountains Soma call thee hither! Let Indra call thee hither to these people. Fly hither to these people as a falcon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒द्भ्यस्त्वा॒ राज॒ वरु॑णो ह्वयतु॒ सोम॑स्त्वा ह्वयतु॒ पर्व॑तेभ्यः।  
-इन्द्र॑स्त्वा ह्वयतु वि॒ड्भ्य आ॒भ्यः श्ये॒नो भू॒त्वा विश॒ आ प॑ते॒माः ॥
+अद्भ्य᳓स् त्वा रा᳓ज व᳓रुणो ह्वयतु सो᳓मस् त्वा ह्वयतु प᳓र्वतेभ्यः ।  
+इ᳓न्द्रस् त्वा ह्वयतु विड्भ्य᳓ आभ्यः᳓ श्येनो᳓ भूत्वा᳓ वि᳓श आ᳓ पतेमाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -421,16 +421,16 @@ King Varuna call thee hither from the waters! From hills and mountains Soma call
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/04_shyeno_havyam.md">
-<details open><summary><h3>०४ श्येनो हव्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ श्येनो हव्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the falcon lead hither from far (*pára*) the one to be called,  
 living exiled in others' territory (*kṣétra*); let the (two) Aśvins make  
 the road for thee easy to go; settle together about this man, ye his  
 fellows.
 
-##### Notes
+###### Notes
 The translation follows both previous translators, and the comm. (=  
 *hvātavyam*), in implying *hávyam* in **a** instead of *havyám*  
 'oblation'; yet Ppp. reads *havis*, which supports *havyám.* The comm.,  
@@ -444,10 +444,10 @@ especially PB. xii. 12. 6.
 May the hawk bring the man who must be summoned, from far away, in alien land, an exile. May both the Asvins make thy pathway easy. Come, and unite yourselves with him, ye Kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नो ह॒व्यं न॑य॒त्वा पर॑स्मादन्यक्षे॒त्रे अप॑रुद्धं॒ चर॑न्तम्।  
-अ॒श्विना॒ पन्थां॑ कृणुतां सु॒गं त॑ इ॒मं स॑जाता अभि॒संवि॑शध्वम् ॥
+श्येनो᳓ हव्यं᳓ नयत्व् आ᳓ प᳓रस्माद् अन्यक्षेत्रे᳓ अ᳓परुद्धं च᳓रन्तम् ।  
+अश्वि᳓ना प᳓न्थां कृणुतां सुगं᳓ त इमं᳓ सजाता अभिसं᳓विशध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -546,15 +546,15 @@ May the hawk bring the man who must be summoned, from far away, in alien land, a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/05_hvayantu_tvA.md">
-<details open><summary><h3>०५ ह्वयन्तु त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ह्वयन्तु त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let thine opponents call thee; thy friends have chosen \[thee\]  
 against \[them\] (? *práti*); Indra-and-Agni, all the gods, have  
 maintained for thee security (*kṣéma*) in the people (*víś*).
 
-##### Notes
+###### Notes
 The comm., and a few of SPP's mss. that follow it, have at the beginning  
 *váyantu* (= *sāṁtatyena sevantām*). Several *saṁhitā*-mss. (including  
 our P.M.O.Op.) read *pratijānā́ḥ;* Ppp. has the easier reading *pañca  
@@ -573,10 +573,10 @@ combination of *vṛ* 'choose' with *prati* is strange and obscure.
 Let thine opponents call thee back. Thy friends have chosen, thee again. Indra and Agni, all the Gods have kept thy home amid the tribe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह्वय॑न्तु त्वा प्रतिज॒नाः प्रति॑ मि॒त्रा अ॑वृषत।  
-इ॑न्द्रा॒ग्नी विश्वे॑ दे॒वास्ते॑ वि॒शि क्षेम॑मदीधरन् ॥
+ह्व᳓यन्तु त्वा प्रतिजनाः᳓ प्र᳓ति मित्रा᳓ अवृषत ।  
+इन्द्राग्नी᳓ वि᳓श्वे देवा᳓स् ते विशि᳓ क्षे᳓मम् अदीधरन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -667,15 +667,15 @@ Let thine opponents call thee back. Thy friends have chosen, thee again. Indra a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/003_svarAjye_rAjnaH_punaH_sthApananam/06_yaste_havam.md">
-<details open><summary><h3>०६ यस्ते हवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यस्ते हवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Whatever fellow disputes thy call, and whatever outsider—making  him  
 go away (*ápāñc*), O Indra, then do thou reinstate (*ava-gamaya*) this  
 man here.
 
-##### Notes
+###### Notes
 The comm. explains *sajātá* and *níṣṭya* as *samabala* and *nikṛṣṭabala*  
 (!) ⌊as at i. 19. 3⌋, and *ava gamaya* as *bodhaya*. The Anukr. takes no  
 notice of the metrical deficiency in **a**; emendation to *-vádati*  
@@ -687,10 +687,10 @@ would fairly rectify it. ⌊For *ava-gam*, see note to vs. 4.⌋
 He who disputes our calling thee, be he a stranger or akin. Drive him, O Indra, far away, and do thou bring this man to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ हवं॑ वि॒वद॑त्सजा॒तो यश्च॒ निष्ट्यः॑।  
-अपा॑ञ्चमिन्द्र॒ तं कृ॒त्वाथे॒ममि॒हाव॑ गमय ॥
+य᳓स् ते ह᳓वं विव᳓दत् सजातो᳓ य᳓श् च नि᳓ष्ट्यः ।  
+अ᳓पाञ्चम् इन्द्र तं᳓ कृत्वा᳓थेम᳓म् इहा᳓व गमय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

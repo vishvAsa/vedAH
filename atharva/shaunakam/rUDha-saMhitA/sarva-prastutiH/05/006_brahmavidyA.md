@@ -49,15 +49,15 @@ A prayer for protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/01_brahma_jajnAnam.md">
-<details open><summary><h3>०१ ब्रह्म जज्ञानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ब्रह्म जज्ञानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *bráhman* that was first born of old, Vena hath unclosed from the  
 well-shining edge; he unclosed the fundamental nearest positions of it,  
 the womb of the existent and of the non-existent.
 
-##### Notes
+###### Notes
 The verse occurred above, as iv. 1. 1 ⌊where *viṣṭhā́s* is rendered  
 'shapes'⌋.
 </details>
@@ -67,10 +67,10 @@ The verse occurred above, as iv. 1. 1 ⌊where *viṣṭhā́s* is rendered
 Eastward at first the prayer was generated: Vena disclosed bright flashes from the summit, Disclosed his deepest nearest revelations, womb of the non- existent and existent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ जज्ञा॒नं प्र॑थ॒मं पु॒रस्ता॒द्वि सी॑म॒तः सु॒रुचो॑ वे॒न आ॑वः।  
-स बु॒ध्न्या॑ उप॒मा अ॑स्य वि॒ष्ठाः स॒तश्च॒ योनि॒मस॑तश्च॒ वि वः॑ ॥
+ब्र᳓ह्म जज्ञानं᳓ प्रथमं᳓ पुर᳓स्ताद् वि᳓ सीमतः᳓ सुरु᳓चो वेन᳓ आवः ।  
+स᳓ बुध्न्या᳙ उपमा᳓ अस्य विष्ठाः᳓ सत᳓श् च यो᳓निम् अ᳓सतश् च वि᳓ वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,14 +142,14 @@ Eastward at first the prayer was generated: Vena disclosed bright flashes from t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/02_anAptA_ye.md">
-<details open><summary><h3>०२ अनाप्ता ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अनाप्ता ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Who of you did what first unattained deeds—let them not harm our  
 heroes here; for that purpose I put you forward.
 
-##### Notes
+###### Notes
 This verse too has occurred already, as iv. 7. 7. Ppp. combines *ve  
 ’tat* in **d**.
 </details>
@@ -159,10 +159,10 @@ This verse too has occurred already, as iv. 7. 7. Ppp. combines *ve
 None have attained to those of old, those who wrought holy acts for you, Let them not harm our heroes here. Therefore I set before you this.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अना॑प्ता॒ ये वः॑ प्रथ॒मा यानि॒ कर्मा॑णि चक्रि॒रे।  
-वी॒रान्नो॒ अत्र॒ मा द॑भ॒न्तद्व॑ ए॒तत्पु॒रो द॑धे ॥
+अ᳓नाप्ता ये᳓ वः प्रथमा᳓ या᳓नि क᳓र्माणि चक्रिरे᳓ ।  
+वीरा᳓न् नो अ᳓त्र मा᳓ दभन् त᳓द् व एत᳓त् पुरो᳓ दधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -230,7 +230,7 @@ None have attained to those of old, those who wrought holy acts for you, Let the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/09/073/04_sahasradhAre_ava_te.md">
-<details open><summary><h3>०३ सहस्रधार एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सहस्रधार एव ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पवमानः सोमः
@@ -330,10 +330,10 @@ sétavaḥ ← sétu- (nominal stem)
 त᳓स्य स्य᳓शो न᳓ नि᳓मिषन्ति भू᳓र्णयः पदे᳓ पदे पाशि᳓नस्सन्ति से᳓तवः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑धार ए॒व ते॒ सम॑स्वरन्दि॒वो नाके॒ मधु॑जिह्वा अस॒श्चतः॑।  
-तस्य॒ स्पशो॒ न नि॑ मिषन्ति॒ भूर्ण॑यः प॒देप॑दे पा॒शिनः॑ सन्ति॒ सेत॑वे ॥
+सह᳓स्रधार एव᳓ ते स᳓म् अस्वरन् दिवो᳓ ना᳓के म᳓धुजिह्वा असश्च᳓तः ।  
+त᳓स्य स्प᳓शो न᳓ नि᳓ मिषन्ति भू᳓र्णयः पदे᳓पदे पाशि᳓नः सन्ति से᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -644,8 +644,8 @@ vault of heaven.
 His fervent spies do not blink: at every step there are snares that bind.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/09/073/04-05.md">
-<details><summary><h2>04-05 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/09/073/04-05.md">
+<details><summary><h6>04-05 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -655,8 +655,8 @@ See comm. on IX.41.1-2 on the similarity of phraseology in these two pairs of vs
 </details>
 </div>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/09/073/02-04.md">
-<details><summary><h2>02-04 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/09/073/02-04.md">
+<details><summary><h6>02-04 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -684,13 +684,13 @@ Auf die Seihe mit tausend Abtraufen brausten sie herab, an des Himmels Firmament
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. In the thousand-streamed one they resounded (*svar*) together, in the  
 firmament (*nā́ka*) of the sky, they the honey-tongued, unhindered. His  
 zealous (*bhū́rṇi*) spies wink not; in every place are they with fetters  
 for tying.
 
-##### Notes
+**Notes**
 The verse is RV. ix. 73. 4, and is of mystic and obscure meaning. RV.  
 reads *-dhāré ‘va* ⌊p. *-re áva* (for *-dhārāḥ iva?*) in **a**, *ásya*  
 at beginning of **c**, and *sétavas* at end of **d**. Ppp. begins with  
@@ -744,16 +744,16 @@ In tausendström'ger Seihe rauschten sie zusammt, am Dom des Himmels lieblich mu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/04_paryu_Shu.md">
-<details open><summary><h3>०४ पर्यु षु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पर्यु षु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Round about do thou run forward in order to the winning of booty,  
 round about overpowering adversaries (*vṛtrá*, n.); then thou goest over  
 haters by the sea (*arṇavá*). Weakling (*sanisrasá*) by name art thou,  
 the thirteenth month, Indra's house.
 
-##### Notes
+###### Notes
   
   
   
@@ -776,10 +776,10 @@ the *pada*-mss. put the pāda division strangely after *trayodaśás*.
 Speed forward, conquering all foes, to win the spoil, Thou comest on thy haters with a surging sea. Thy name is Fragile. The thirteenth month is Indra's home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्यु॒ षु प्र ध॑न्वा॒ वाज॑सातये॒ परि॑ वृ॒त्राणि॑ स॒क्षणिः॑।  
-द्वि॒षस्तदध्य॑र्ण॒वेने॑यसे सनिस्र॒सो नामा॑सि त्रयोद॒शो मास॒ इन्द्र॑स्य गृ॒हः ॥
+प᳓र्य् ऊ षु᳓ प्र᳓ धन्वा वा᳓जसातये प᳓रि वृत्रा᳓णि सक्ष᳓णिः ।  
+द्विष᳓स् त᳓द् अ᳓ध्य् अर्णवे᳓नेयसे सनिस्रसो᳓ ना᳓मासि त्रयोदशो᳓ मा᳓स इ᳓न्द्रस्य गृहः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -790,7 +790,7 @@ Speed forward, conquering all foes, to win the spoil, Thou comest on thy haters 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - धन्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -850,15 +850,15 @@ Speed forward, conquering all foes, to win the spoil, Thou comest on thy haters 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/05_nvetenArAtsIrasau_svAhA.md">
-<details open><summary><h3>०५ न्वेतेनारात्सीरसौ स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ न्वेतेनारात्सीरसौ स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Now (not?) hast thou succeeded (*rādh*) by that, thou yonder  
 (*asāú*): hail! having sharp weapons, having sharp missiles, very  
 propitious, O Soma and Rudra, do ye be very gracious to us here.
 
-##### Notes
+###### Notes
 For *asāu* 'thou yonder' is doubtless to be used the name of the person  
 addressed in practice: = O so-and-so. Ppp. reads for the first division  
 of the verse *vītenāvāitenāmāitena rātsthīrar asāu svāhā*, which seems  
@@ -878,10 +878,10 @@ But does not the Ppp. reading suggest rather *ví eténa arātsīs?*⌋
 Through this now hast thou sent thy gifts. All hail! With sharpened arms and missiles, kind and friendly, be gracious unto us, Soma and Rudra!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न्वे॒३॒॑तेना॑रात्सीरसौ॒ स्वाहा॑।  
-ति॒ग्मायु॑धौ ति॒ग्महे॑ती सु॒षेवौ॒ सोमा॑रुद्रावि॒ह सु मृ॑डतं नः ॥
+न्व् ए᳙३ते᳓नारात्सीर् असौ स्वा᳓हा ।  
+तिग्मा᳓युधौ तिग्म᳓हेती सुशे᳓वौ सो᳓मारुद्राव् इह᳓ सु᳓ मृडतं नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -938,21 +938,21 @@ Through this now hast thou sent thy gifts. All hail! With sharpened arms and mis
 
 ## ०६ अवैतेनारात्सीरसौ स्वाहा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/006_brahmavidyA/06_avaitenArAtsIrasau_svAhA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अ᳓वैतेनारात्सीरसौ स्वा᳓हा।  
+अ᳓वैते᳓नारात्सीरसौ स्वा᳓हा।  
 तिग्मा᳓युधौ तिग्म᳓हेती सुषे᳓वौ सो᳓मारुद्राविह᳓ सु᳓ मृडतं नः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/06_avaitenArAtsIrasau_svAhA.md">
-<details open><summary><h3>०६ अवैतेनारात्सीरसौ स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अवैतेनारात्सीरसौ स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thou hast failed (*ava-rādh*) by that, thou yonder: hail! having  
 sharp etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -960,10 +960,10 @@ sharp etc. etc.
 Through this hast thou been left in want. All hail! With sharpened arms and missiles, kind and friendly, be gracious unto us, Soma and Rudra!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अवै॑तेनारात्सीरसौ॒ स्वाहा॑।  
-ति॒ग्मायु॑धौ ति॒ग्महे॑ती सु॒षेवौ॒ सोमा॑रुद्रावि॒ह सु मृ॑डतं नः ॥
+अ᳓वैते᳓नारात्सीर् असौ स्वा᳓हा ।  
+तिग्मा᳓युधौ तिग्म᳓हेती सुशे᳓वौ सो᳓मारुद्राव् इह᳓ सु᳓ मृडतं नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1027,14 +1027,14 @@ Through this hast thou been left in want. All hail! With sharpened arms and miss
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/07_apaitenArAtsIrasau_svAhA.md">
-<details open><summary><h3>०७ अपैतेनारात्सीरसौ स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अपैतेनारात्सीरसौ स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Thou hast offended (*apa-rādh*) by that, thou yonder: hail! having  
 sharp etc. etc.
 
-##### Notes
+###### Notes
 These two variations on vs. 5 are not given by Ppp. save so far as they  
 may be intimated in its beginning of 5.
 </details>
@@ -1044,10 +1044,10 @@ may be intimated in its beginning of 5.
 Through this hast thou committed faults. All hail! With sharpened arms and missiles, kind and friendly, be gracious unto us, Soma and Rudra!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपै॑तेनारात्सीरसौ॒ स्वाहा॑।  
-ति॒ग्मायु॑धौ ति॒ग्महे॑ती सु॒षेवौ॒ सोमा॑रुद्रावि॒ह सु मृ॑डतं नः ॥
+अ᳓पैते᳓नारात्सीर् असौ स्वा᳓हा ।  
+तिग्मा᳓युधौ तिग्म᳓हेती सुशे᳓वौ सो᳓मारुद्राव् इह᳓ सु᳓ मृडतं नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1109,14 +1109,14 @@ Through this hast thou committed faults. All hail! With sharpened arms and missi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/08_mumuktamasmAnduritAdavadyAjjuShethAm.md">
-<details open><summary><h3>०८ मुमुक्तमस्मान्दुरितादवद्याज्जुषेथाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ मुमुक्तमस्मान्दुरितादवद्याज्जुषेथाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Do ye (two) release us from difficulty, from reproach (*avadyá*);  
 enjoy ye the offering; put in us immortality (*amṛ́ta*).
 
-##### Notes
+###### Notes
 Some of the mss. (Bp.²O.) read *asmā́t* instead of *asmā́n*. Ppp. has  
 *asmāt*, and after it *gṛbhīthāt*.
 </details>
@@ -1126,9 +1126,9 @@ Some of the mss. (Bp.²O.) read *asmā́t* instead of *asmā́n*. Ppp. has
 Free us from trouble, free us from dishonour, accept our wor- ship, give us life immortal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॑मु॒क्तम॒स्मान्दु॑रि॒ताद॑व॒द्याज्जु॒षेथां॑ य॒ज्ञम॒मृत॑म॒स्मासु॑ धत्तम् ॥
+मुमुक्त᳓म् अस्मा᳓न् दुरिता᳓द् अवद्या᳓ज् जुषे᳓थाम् यज्ञ᳓म् अमृ᳓तम् अस्मा᳓सु धत्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1188,15 +1188,15 @@ Free us from trouble, free us from dishonour, accept our wor- ship, give us life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/09_chaxuSho_hete.md">
-<details open><summary><h3>०९ चक्षुषो हेते ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ चक्षुषो हेते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. O missile (*hetí*) of sight, missile of mind, missile of incantation  
 (*bráhman*), and missile of penance! weapon's weapon (*mení*) art thou;  
 weaponless be they who show malice against us.
 
-##### Notes
+###### Notes
 With this verse and the next is to be compared TB. ii. 4. 2¹: *c. h. m.  
 h. vā́co hete bráhmaṇo hete: yó ma ’ghāyúr abhidā́sati tám agne menyā́  
 ’meníṁ kṛṇu*, etc. ⌊Cf. Geldner, *Festgruss an Böhtlingk*, p. 32.⌋ The  
@@ -1209,10 +1209,10 @@ regard it as included under the general definition "*trāiṣṭubham.*"⌋
 O missile of the eye, missile of spirit, thou missile of devotion and of fervour! Thou art the weapon shot against the weapon. Let those be weaponless who sin against us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॑षो हेते॒ मन॑सो हेते॒ ब्रह्म॑णो हेते॒ तप॑सश्च हेते।  
-मे॒न्या मे॒निर॑स्यमे॒नय॒स्ते स॑न्तु॒ ये॒३॒॑स्माँ अ॑भ्यघा॒यन्ति॑ ॥
+च᳓क्षुषो हेते म᳓नसो हेते ब्र᳓ह्मणो हेते त᳓पसश् च हेते ।  
+मेन्या᳓ मेनि᳓र् अस्य् अमेन᳓यस् ते᳓ सन्तु ये᳓ ऽस्माँ᳓ अभ्यघाय᳓न्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1274,22 +1274,22 @@ O missile of the eye, missile of spirit, thou missile of devotion and of fervour
 
 ## १० योस्मांश्चक्षुषा मनसा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/006_brahmavidyA/10_yosmAMshchaxuShA_manasA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-योस्मां᳓श्च᳓क्षुषा म᳓नसा चि᳓त्त्या᳓कूत्या च यो᳓ अघायु᳓रभिदा᳓सात्।  
+यो᳓स्मां᳓श्च᳓क्षुषा म᳓नसा चि᳓त्त्या᳓कूत्या च यो᳓ अघायु᳓रभिदा᳓सात्।  
 त्वं᳓ ता᳓नग्ने मेन्या᳓मेनी᳓न्कृणु स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/10_yosmAMshchaxuShA_manasA.md">
-<details open><summary><h3>१० योस्मांश्चक्षुषा मनसा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० योस्मांश्चक्षुषा मनसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Whoever with sight, with mind, with intention, and whoever with  
 design, malicious, shall attack us—do thou, O Agni, with weapon make  
 them weaponless: hail!
 
-##### Notes
+###### Notes
   
   
   
@@ -1306,10 +1306,10 @@ prose "verse" is unaccountably wrong.
 Make with thy weapon weaponless, O Agni, all wicked men who deal with us as foemen with eye, with thought, with spirit, or intention.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑स्मांश्चक्षु॑षा॒ मन॑सा॒ चित्त्याकू॑त्या च॒ यो अ॑घा॒युर॑भि॒दासा॑त्।  
-त्वं तान॑ग्ने मे॒न्यामे॒नीन्कृ॑णु॒ स्वाहा॑ ॥
+यो᳙३ ऽस्मां᳓श् च᳓क्षुषा म᳓नसा चि᳓त्त्या᳓कूत्या च यो᳓ अघायु᳓र् अभिदा᳓सात् ।  
+त्वं᳓ ता᳓न् अग्ने मेन्या᳓मेनी᳓न् कृणु स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1377,15 +1377,15 @@ Make with thy weapon weaponless, O Agni, all wicked men who deal with us as foem
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/11_indrasya_gRho-si.md">
-<details open><summary><h3>११ इन्द्रस्य गृहोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>११ इन्द्रस्य गृहोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Indra's house art thou; to thee there I go forth; thee there I  
 enter, with all my kine, with all my men, with all my soul, with all my  
 body, with that which is mine.
 
-##### Notes
+###### Notes
 Ppp. reads *sarvapāuruṣaḥ*.
 </details>
 
@@ -1394,10 +1394,10 @@ Ppp. reads *sarvapāuruṣaḥ*.
 Thou art the house of Indra. I betake me to thee, I enter thee with all my cattle, With all my people and with all my body, with all my soul, with mine entire possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य गृ॒होऽसि॑।  
-तं त्वा॒ प्र प॑द्ये॒ तं त्वा॒ प्र वि॑शामि॒ सर्व॑गुः॒ सर्व॑पूरुषः॒ सर्वा॑त्मा॒ सर्व॑तनूः स॒ह यन्मेऽस्ति॒ तेन॑ ॥
+इ᳓न्द्रस्य गृहो᳓ ऽसि ।  
+तं᳓ त्वा प्र᳓ पद्ये तं᳓ त्वा प्र᳓ विशामि स᳓र्वगुः स᳓र्वपूरुषः स᳓र्वात्मा स᳓र्वतनूः सह᳓ य᳓न् मे᳓ ऽस्ति ते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1467,13 +1467,13 @@ Thou art the house of Indra. I betake me to thee, I enter thee with all my cattl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/12_indrasya_sharmAsi.md">
-<details open><summary><h3>१२ इन्द्रस्य शर्मासि ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ इन्द्रस्य शर्मासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Indra's refuge art thou; to thee etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1481,10 +1481,10 @@ Thou art the house of Indra. I betake me to thee, I enter thee with all my cattl
 Thou art the guard of Indra. I betake me to thee, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य शर्मासि।  
-तं त्वा॒ प्र प॑द्ये॒ तं त्वा॒ प्र वि॑शामि॒ सर्व॑गुः॒ सर्व॑पूरुषः॒ सर्वा॑त्मा॒ सर्व॑तनूः स॒ह यन्मेऽस्ति॒ तेन॑ ॥
+इ᳓न्द्रस्य श᳓र्मासि ।  
+तं᳓ त्वा प्र᳓ पद्ये तं᳓ त्वा प्र᳓ विशामि स᳓र्वगुः स᳓र्वपूरुषः स᳓र्वात्मा स᳓र्वतनूः सह᳓ य᳓न् मे᳓ ऽस्ति ते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1554,13 +1554,13 @@ Thou art the guard of Indra. I betake me to thee, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/13_indrasya_varmAsi.md">
-<details open><summary><h3>१३ इन्द्रस्य वर्मासि ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ इन्द्रस्य वर्मासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Indra's defense art thou; to thee etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1568,10 +1568,10 @@ Thou art the guard of Indra. I betake me to thee, etc.
 Thou art the shield of Indra. I betake me to thee, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वर्मा॑सि।  
-तं त्वा॒ प्र प॑द्ये॒ तं त्वा॒ प्र वि॑शामि॒ सर्व॑गुः॒ सर्व॑पूरुषः॒ सर्वा॑त्मा॒ सर्व॑तनूः स॒ह यन्मेऽस्ति॒ तेन॑ ॥
+इ᳓न्द्रस्य व᳓र्मासि ।  
+तं᳓ त्वा प्र᳓ पद्ये तं᳓ त्वा प्र᳓ विशामि स᳓र्वगुः स᳓र्वपूरुषः स᳓र्वात्मा स᳓र्वतनूः सह᳓ य᳓न् मे᳓ ऽस्ति ते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1641,13 +1641,13 @@ Thou art the shield of Indra. I betake me to thee, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/006_brahmavidyA/14_indrasya_varUthamasi.md">
-<details open><summary><h3>१४ इन्द्रस्य वरूथमसि ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ इन्द्रस्य वरूथमसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Indra's guard (*várūtha*) art thou; to thee etc. etc.
 
-##### Notes
+###### Notes
 The accent-mark which belongs under *tvā* in 12 and 13 is omitted in our  
 text, and in 14 it has slipped out of place and stands under *taṁ*. The  
 metrical definition is worthless, though each of the four verses  
@@ -1659,10 +1659,10 @@ contains not far from 40 syllables.
 Indra's protection art thou. I betake me to thee, I enter thee with all my cattle. With all my people and with all my body, with all my soul, with mine entire possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ वरू॑थमसि।  
-तं त्वा॒ प्र प॑द्ये॒ तं त्वा॒ प्र वि॑शामि॒ सर्व॑गुः॒ सर्व॑पूरुषः॒ सर्वा॑त्मा॒ सर्व॑तनूः स॒ह यन्मेऽस्ति॒ तेन॑ ॥
+इ᳓न्द्रस्य व᳓रूथम् असि ।  
+तं᳓ त्वा प्र᳓ पद्ये तं᳓ त्वा प्र᳓ विशामि स᳓र्वगुः स᳓र्वपूरुषः स᳓र्वात्मा स᳓र्वतनूः सह᳓ य᳓न् मे᳓ ऽस्ति ते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

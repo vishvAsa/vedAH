@@ -47,7 +47,7 @@ In praise of Agni Vaisvanara
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/01_RtAvAnaM_vaishvAnaramRtasya.md">
-<details open><summary><h3>०१ ऋतावानं वैश्वानरमृतस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऋतावानं वैश्वानरमृतस्य ...{Loading}...</h6></summary>
 <details><summary>भट्टभास्कर-टीका</summary>
 
 ऋतावानं सत्यवन्तं यज्ञवन्तं वा वैश्वानरम् । छन्दसीवनिपौ' इति वनिप्, 'अन्येषामपि दृश्यते' इति दीर्घत्वम् । ऋतस्य सत्यस्य सूर्यादेः ज्योतिषः पतिं पातारमीमहे याचामहे । किं? अजस्रमविच्छिन्नं घर्मं यज्ञं, तेन अविच्छिन्नास्स्यामेति । तेन नास्मिन्मृजाते विद्विषाणौ इति ॥
@@ -79,11 +79,11 @@ In praise of Agni Vaisvanara
 
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To Vāiśvānara, the righteous, lord of right, of light, we pray for  
 unfailing heat (*gharmá*).
 
-##### Notes
+###### Notes
 The Sāman version, as also that in VS. (xxvi. 6), in MS. (iv. 11. 1),  
 and AśS. (viii. 10. 3), is precisely accordant with ours; that in śśS.  
 (iii. 3. 5) has *bhānum* instead of *gharmám* in **c**.
@@ -118,10 +118,10 @@ Vaiśvānara, observant of Ṛta, the lord of the light of Ṛta,
 the ceaseless heat, we seek.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तावा॑नं वैश्वान॒रमृ॒तस्य॒ ज्योति॑ष॒स्पति॑म्।  
-अज॑स्रं घ॒र्ममी॑महे ॥
+ऋता᳓वानं वैश्वानर᳓म् ऋत᳓स्य ज्यो᳓तिषस् प᳓तिम् ।  
+अ᳓जस्रं घर्म᳓म् ईमहे ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -210,14 +210,14 @@ the ceaseless heat, we seek.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/02_sa_vishvA.md">
-<details open><summary><h3>०२ स विश्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ स विश्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He shaped himself unto all things; he, the controlling one, sends out  
 the seasons, drawing out the vigor (*váyas*) of the sacrifice.
 
-##### Notes
+###### Notes
 The verse is corrupt in Ppp., but the second and third pādas in it  
 exchange places, as they do in the SV. version. SV. also reads, for  
 **a**, *yá idám pratipaprathé*, and has *svàr* for *váyas* in **c**; it  
@@ -236,10 +236,10 @@ idám práti paprathe*.
 He hath directed all things; he sends forth the Seasons in his might, furthering sacrifice's power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स विश्वा॒ प्रति॑ चाक्लृप ऋ॒तूंरुत्सृ॑जते व॒शी।  
-य॒ज्ञस्य॒ वय॑ उत्ति॒रन् ॥
+स᳓ वि᳓श्वा प्र᳓ति चाक्ळ्प ऋतूं᳓र् उ᳓त् सृजते वशी᳓ ।  
+यज्ञ᳓स्य व᳓य उत्तिर᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -301,14 +301,14 @@ He hath directed all things; he sends forth the Seasons in his might, furthering
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/036_vaishvAnaraH/03_agniH_pareShu.md">
-<details open><summary><h3>०३ अग्निः परेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अग्निः परेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Agni, in distant domains, the desire of what is and is to be, bears  
 rule as the one universal ruler.
 
-##### Notes
+###### Notes
 Or, it may be (so Florenz), 'Agni, as Kāma, rules over what has been and  
 is to be,' etc.; the comm. explains *kāmas* as *kāmayitā kāmaprado vā*.  
 SV. (also VS. xii. 117) reads *priyéṣu* for *páreṣu* in **a**; AśS.  
@@ -327,10 +327,10 @@ Agni Kama in other homes shines forth the sole imperial Lord of all that is and 
 In dear homes, Agni, the desire of all that is and is to be, Shines forth the One Imperial Lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः परे॑षु॒ धाम॑सु॒ कामो॑ भू॒तस्य॒ भव्य॑स्य।  
-स॒म्राडेको॒ वि रा॑जति ॥
+अग्निः᳓ प᳓रेषु धा᳓मसु का᳓मो भूत᳓स्य भ᳓व्यस्य ।  
+सम्रा᳓द् ए᳓को वि᳓ राजति ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

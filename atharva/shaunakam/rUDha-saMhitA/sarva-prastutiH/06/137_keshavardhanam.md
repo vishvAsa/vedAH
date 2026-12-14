@@ -41,14 +41,14 @@ Translated: Ludwig, p. 512; Zimmer, p. 68; Grill, 50, 176; Griffith, i. 321; Blo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/01_yAM_jamadagnirakhanadduhitre.md">
-<details open><summary><h3>०१ यां जमदग्निरखनद्दुहित्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यां जमदग्निरखनद्दुहित्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. \[The herb\] which Jamadagni dug for his daughter, \[as\]  
 hair-increaser, that one Vītahavya brought from Asita's houses.
 
-##### Notes
+###### Notes
 Or *vītahavya* may be understood (with the Anukr.) as an epithet, 'after  
 the gods had enjoyed his oblations.' The comm. takes it as a proper  
 name, as also *ásitasya* (=*kṛṣṇakeśasyāi ’tatsaṁjñasya muneḥ*).
@@ -59,10 +59,10 @@ name, as also *ásitasya* (=*kṛṣṇakeśasyāi ’tatsaṁjñasya muneḥ*).
 The Plant which Jamadagni dug to make his daughter's locks. grow long, This same hath Vitahavya brought to us from Asita's abode.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ज॒मद॑ग्नि॒रख॑नद्दुहि॒त्रे के॑श॒वर्ध॑नीम्।  
-तां वी॒तह॑व्य॒ आभ॑र॒दसि॑तस्य गृ॒हेभ्यः॑ ॥
+यां᳓ जम᳓दग्निर् अ᳓खनद् दुहित्रे᳓ केशव᳓र्धनीम् ।  
+तां᳓ वीत᳓हव्य आ᳓भरद् अ᳓सितस्य गृहे᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -124,14 +124,14 @@ The Plant which Jamadagni dug to make his daughter's locks. grow long, This same
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/02_abhIshunA_meyA.md">
-<details open><summary><h3>०२ अभीशुना मेया ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अभीशुना मेया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To be measured with a rein were they, to be after-measured with a  
 fathom: let the black hairs grow out of thy head like reeds.
 
-##### Notes
+###### Notes
 The Ppp. version, though corrupt, suggests no different reading. The  
 comm., startled at the exaggeration implied in *abhīśu*, declares it to  
 mean "finger." In **d**, *asitā́s* is read by all the mss., and  
@@ -145,10 +145,10 @@ to admit the contraction *naḍe ’va* in 2 **c**, 3 **c**.
 They might be measured with a rein, meted with both extended arms. Let the black locks spring thick and strong and grow like reeds upon thy head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भीशु॑ना॒ मेया॑ आसन्व्या॒मेना॑नु॒मेयाः॑।  
-केशा॑ न॒डा इ॑व वर्धन्तां शी॒र्ष्णस्ते॑ असि॒ताः परि॑ ॥
+अभी᳓शुना मे᳓या आसन् व्यामे᳓नानुमे᳓याः ।  
+के᳓शा नडा᳓ इव वर्धन्तां शीर्ष्ण᳓स् ते असिताः᳓ प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -211,14 +211,14 @@ They might be measured with a rein, meted with both extended arms. Let the black
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/137_keshavardhanam/03_dRMha_mUlamAgram.md">
-<details open><summary><h3>०३ दृंह मूलमाग्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दृंह मूलमाग्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Fix thou the root, stretch the. end, make the middle stretch out, O  
 herb; let the black hairs grow out of thy head like reeds.
 
-##### Notes
+###### Notes
 *Yāmaya*, in **b**, is *yamaya* in *pada*-text, by Prāt. iv. 93.
 </details>
 
@@ -227,10 +227,10 @@ herb; let the black hairs grow out of thy head like reeds.
 Strengthen the roots, prolong the points, lengthen the middle part, O Plant. Let the black locks spring thick and strong and grow like reeds upon thy head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृंह॒ मूल॒माग्रं॑ यच्छ॒ वि मध्यं॑ यामयौषधे।  
-केशा॑ न॒डा इ॑व वर्धन्तां शी॒र्ष्णस्ते॑ असि॒ताः परि॑ ॥
+दृं᳓ह मू᳓लम् आ᳓ग्रं यछ वि᳓ म᳓ध्यं यामयौषधे ।  
+के᳓शा नडा᳓ इव वर्धन्ताम् शीर्ष्ण᳓स् ते असिताः᳓ प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

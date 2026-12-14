@@ -46,15 +46,15 @@ A prayer for prosperity and greatness
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/01_mahyamApo_madhumaderayantAm.md">
-<details open><summary><h3>०१ मह्यमापो मधुमदेरयन्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मह्यमापो मधुमदेरयन्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To me let the waters send what has sweetness; to me the sun brought  
 \[it\] in order to light; to me the gods, and all those born of  
 penance—to me let god Savitar assign expansion ⌊*vyácas*⌋.
 
-##### Notes
+###### Notes
 Ppp. has, for **b**, *mahyaṁ sūryo bharaj jyotiṣā gam*, and, in **c**,  
 *samotā* for *tapojā*. K. has, in **c**, *mām* for *mahyam*, and *anu*  
 for *uta*, and ends with *bhāt* (?). *Abharat* in **b** cannot well be  
@@ -67,10 +67,10 @@ the deficiency of a syllable in **d**.
 The Waters send me what is sweet and pleasant, Sura bring all I need for light and vision! The deities, and all of pious nature, and Savitar the God afford me freedom!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मह्य॒मापो॒ मधु॑म॒देर॑यन्तां॒ मह्यं॒ सूरो॑ अभर॒ज्ज्योति॑षे॒ कम्।  
-मह्यं॑ दे॒वा उ॒त विश्वे॑ तपो॒जा मह्यं॑ दे॒वः स॑वि॒ता व्यचो॑ धात् ॥
+म᳓ह्यम् आ᳓पो म᳓धुमद् ए᳓रयन्तां म᳓ह्यं सू᳓रो अभरज् ज्यो᳓तिषे क᳓म् ।  
+म᳓ह्यं देवा᳓ उत᳓ वि᳓श्वे तपोजा᳓ म᳓ह्यं देवः᳓ सविता᳓ व्य᳓चो धात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -175,15 +175,15 @@ The Waters send me what is sweet and pleasant, Sura bring all I need for light a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/02_ahaM_vivecha.md">
-<details open><summary><h3>०२ अहं विवेच ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अहं विवेच ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I expanded (?) earth and heaven, I generated the seasons, seven  
 together; I speak true what is untrue; I encompass (*pári*) divine  
 speech and people (*víśas*).
 
-##### Notes
+###### Notes
 For the doubtful *viveca* in **a**, Ppp. has *dadhāra*, and K.  
 *astabhnām*. Some of the mss. read *ajanayan* in **b** (also in 3  
 **b**); K. has *ajanam* (if the reading is correct); Ppp. substitutes  
@@ -202,10 +202,10 @@ kṛtavān asmi*).
 I set the heaven and the earth asunder, I brought all seven sea- sons into being. My word is truth, what I deny is falsehood, above celestial Vak, above the nations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं वि॑वेच पृथि॒वीमु॒त द्याम॒हमृ॒तूंर॑जनयं स॒प्त सा॒कम्।  
-अ॒हं स॒त्यमनृ॑तं॒ यद्वदा॑म्य॒हं दैवीं॒ परि॒ वाचं॒ विश॑श्च ॥
+अहं᳓ विवेच पृथिवी᳓म् उत᳓ द्या᳓म् अह᳓म् ऋतूं᳓र् अजनयं सप्त᳓ साक᳓म् ।  
+अहं᳓ सत्य᳓म् अ᳓नृतं य᳓द् व᳓दाम्य् अहं᳓ दै᳓वीं प᳓रि वा᳓चम् वि᳓शश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -277,15 +277,15 @@ I set the heaven and the earth asunder, I brought all seven sea- sons into being
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/061_vishvasraShTA/03_ahaM_jajAna.md">
-<details open><summary><h3>०३ अहं जजान ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अहं जजान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I generated earth and heaven; I generated the seasons, the seven  
 rivers; I speak true what is untrue (?): \[I\] who enjoyed Agni-and-Soma  
 as companions.
 
-##### Notes
+###### Notes
 Ppp. reads, from **b** on,\* as follows: *ahaṁ vācaspatis sarvā ’bhi  
 ṣiñca: ahaṁ vinejtni pṛthivīm uta dyām aham ṛtūn sṛje sapta sākam: ahaṁ  
 vācam pari sarvām babhūva yo ‘gniṣomā viduṣe sakhāyuḥ*. K. has, for  
@@ -302,10 +302,10 @@ ugras smatahavyo babhūva*. \*⌊Perhaps this is an error of Roth for 2
 I gave existence to the earth and heaven, I made the seasons and the seven rivers. My word is truth; what I deny is falsehood, I who rejoice in Agni's, Soma's friendship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं ज॑जान पृथि॒वीमु॒त द्याम॒हमृ॒तूंर॑जनयं स॒प्त सिन्धू॑न्।  
-अ॒हं स॒त्यमनृ॑तं॒ यद्वदा॑मि॒ यो अ॑ग्नीषो॒मावजु॑षे॒ सखा॑या ॥
+अहं᳓ जजान पृथिवी᳓म् उत᳓ द्या᳓म् अह᳓म् ऋतूं᳓र् अजनयं सप्त᳓ सि᳓न्धून् ।  
+अहं᳓ सत्व᳓म् अ᳓नृतं य᳓द् व᳓दामि यो᳓ अग्नीषोमा᳓व् अ᳓जुषे स᳓खाया ॥
 </details>
 
 <details><summary>पदपाठः</summary>

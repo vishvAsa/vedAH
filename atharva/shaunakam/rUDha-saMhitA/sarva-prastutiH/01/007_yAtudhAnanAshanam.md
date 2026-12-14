@@ -46,15 +46,15 @@ To Indra and Agni, for the detection and destruction of evil spirits
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/01_stuvAnamagna_A.md">
-<details open><summary><h3>०१ स्तुवानमग्न आ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ स्तुवानमग्न आ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Bring hither, O Agni, the sorcerer (*yātudhā́па*), the *kimīdín*,  
 speaking out (*stu*); for thou, O god, being revered, hast become slayer  
 of the barbarian (*dásyu*).
 
-##### Notes
+###### Notes
 *Stu* is shown by its use also in 8. 1, 2 to have here the virtual  
 meaning 'confess' ⌊'naming, í.e. confessing himself'; cf. *laudare*,  
 'praise,' but also 'name,' 'mention'⌋. The comm. does not see this, but  
@@ -71,10 +71,10 @@ stuto hantā tasyo 'ta bahūvyathā*.
 Bring the Kimidin hither, bring the Yatudhana self-declared For Agni, God, thou, lauded, hast become the Dasyu's slaughterer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॑वा॒नम॑ग्न॒ आ व॑ह यातु॒धानं॑ किमी॒दिन॑म्।  
-त्वं हि दे॑व वन्दि॒तो ह॒न्ता दस्यो॑र्ब॒भूवि॑थ ॥
+स्तुवान᳓म् अग्न आ᳓ वह यातुधा᳓नं किमीदि᳓नम् ।  
+त्वं᳓ हि᳓ देव वन्दितो᳓ हन्ता᳓ द᳓स्योर् बभू᳓विथ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -165,15 +165,15 @@ Bring the Kimidin hither, bring the Yatudhana self-declared For Agni, God, thou,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/02_Ajyasya_parameShThinjAtavedastanUvashin.md">
-<details open><summary><h3>०२ आज्यस्य परमेष्ठिञ्जातवेदस्तनूवशिन् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आज्यस्य परमेष्ठिञ्जातवेदस्तनूवशिन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O most exalted one (*parameṣṭhín*), Jātavedas, self-controller, Agni,  
 partake of (*prа-аś*) the sacrificial butter, of the sesame oil (?);  
 make the sorcerers cry out.
 
-##### Notes
+###### Notes
 The translation 'sesame oil' follows our text, *tāilásya;* but the  
 reading of all the mss., which SPP. follows, is *tāulásya*, and Ppp. has  
 *tūlasya*. The comm. explains the word as meaning "situated in the  
@@ -193,10 +193,10 @@ SPP. chooses the former ⌊cf. Prāt. íí. 11⌋. Ppp. has *vaśim* in **b.**
 O Jatavedas, Lord Supreme, controller of our bodies, taste The butter, Agni, taste the oil: make thou the Yatudhanas mourn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आज्य॑स्य परमेष्ठि॒ञ्जात॑वेद॒स्तनू॑वशिन्।  
-अग्ने॑ तौ॒लस्य॒ प्राशा॑न यातु॒धाना॒न्वि ला॑पय ॥
+आ᳓ज्यस्य परमेष्ठिन् जा᳓तवेदस् त᳓नूवशिन् ।  
+अ᳓ग्ने तौल᳓स्य प्रा᳓शान यातुधा᳓नान् वि᳓ लापय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -266,14 +266,14 @@ O Jatavedas, Lord Supreme, controller of our bodies, taste The butter, Agni, tas
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/03_vi_lapantu.md">
-<details open><summary><h3>०३ वि लपन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वि लपन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let the sorcerers cry out (*ví-lap*), let the devouring *kimīdíns;*  
 then do you, O Agni together with Indra, welcome this our oblation.
 
-##### Notes
+###### Notes
 Ppp. combines, as often, *-dhānā 'tri-*, in **a-b**; and it reads  
 *yathā* for *atha* in **c**, and at the end *haryatām*. SPP. reads  
 everywhere *attrín*, the theoretically correct form, but never found in  
@@ -285,10 +285,10 @@ the mss.
 Let Yatudhanas mourn, let all greedy Kimidins weep and wail: And, Agni, Indra, may ye both accept this sacrifice of ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ल॑पन्तु यातु॒धाना॑ अ॒त्त्रिणो॒ ये कि॑मी॒दिनः॑।  
-अथे॒दम॑ग्ने नो ह॒विरिन्द्र॑श्च॒ प्रति॑ हर्यतम् ॥
+वि᳓ लपन्तु यातुधा᳓ना अत्त्रि᳓णो ये᳓ किमीदि᳓नः ।  
+अ᳓थेद᳓म् अग्ने नो हवि᳓र् इ᳓न्द्रश् च प्र᳓ति हर्यतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -362,14 +362,14 @@ Let Yatudhanas mourn, let all greedy Kimidins weep and wail: And, Agni, Indra, m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/04_agniH_pUrva.md">
-<details open><summary><h3>०४ अग्निः पूर्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अग्निः पूर्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let Agni first take hold; let Indra, having arms, push forth; let  
 everyone that has a demon, coming, say "here am I."
 
-##### Notes
+###### Notes
 *Yātumant* 'having a familiar demon (*yātu*) is the equivalent of  
 *yātudhāna* 'sorcerer,' lit'ly 'holding a demon.' Ppp. has for **a, b**  
 *agniṣ purastād ā yachatu pratha indro nudadas vāhumā;* and for **d**,  
@@ -381,10 +381,10 @@ everyone that has a demon, coming, say "here am I."
 May Agni seize upon them first, may strong-armed Indra drive them forth: Let every wicked sorcerer come hither and say, Here am I.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः पूर्व॒ आ र॑भतां॒ प्रेन्द्रो॑ नुदतु बाहु॒मान्।  
-ब्रवी॑तु॒ सर्वो॑ यातु॒मान॒यम॒स्मीत्येत्य॑ ॥
+अग्निः᳓ पू᳓र्व आ᳓ रभतां प्रे᳓न्द्रो नुदतु बाहुमा᳓न् ।  
+ब्र᳓वीतु स᳓र्वो यातुमा᳓न् अय᳓म् अस्मी᳓त्य् ए᳓त्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -449,15 +449,15 @@ May Agni seize upon them first, may strong-armed Indra drive them forth: Let eve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/05_pashyAma_te.md">
-<details open><summary><h3>०५ पश्याम ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पश्याम ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. We would fain see thy heroism (*vīryà*), O Jātavedas; proclaim to   
 us the sorcerers, O men-watcher; let them all, burnt about by thee in  
 front, come to this place, proclaiming themselves.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *vīryā;* in **c**, *-taptaṣ;* in **d**, *yāntu*. The  
 change of meter makes the verse suspicious as original part of the hymn;  
 but the presence of all the verses in Ppp., in the same order, puts the  
@@ -469,10 +469,10 @@ intrusion, if it be one, far back.
 Let us behold thy strength, O Jatavedas. Viewer of men, tell us the Yatudhanas. Burnt by thy heat and making declaration let all approach this sacrifice before thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पश्या॑म ते वी॒र्यं॑ जातवेदः॒ प्र णो॑ ब्रूहि यातु॒धाना॑न्नृचक्षः।  
-त्वया॒ सर्वे॒ परि॑तप्ताः पु॒रस्ता॒त्त आ य॑न्तु प्रब्रुवा॒णा उपे॒दम् ॥
+प᳓श्याम ते वीर्यं᳙ जातवेदः प्र᳓ णो ब्रूहि यातुधा᳓नान् नृचक्षः ।  
+त्व᳓या स᳓र्वे प᳓रितप्ताः पुर᳓स्तात् त᳓ आ᳓ यन्तु प्रब्रुवाणा᳓ उ᳓पेद᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -574,14 +574,14 @@ Let us behold thy strength, O Jatavedas. Viewer of men, tell us the Yatudhanas. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/06_A_rabhasva.md">
-<details open><summary><h3>०६ आ रभस्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ आ रभस्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Take hold, O Jātavedas; thou wast born for our purpose; becoming our  
 messenger, O Agni, make the sorcerers cry out.
 
-##### Notes
+###### Notes
 The comm. this time, utterly regardless of the obvious connection with  
 *vi lapantu* in 2 **d**, and of the general sense of the hymn, glosses  
 *vi lāpaya* only with *vināśaya*. Ppp. has a totally different text: *ā  
@@ -594,10 +594,10 @@ yātudhānān ihā "naya.*
 O Jatavedas, seize, on them: for our advantage art thou born: Agni, be thou our messenger and make the Yatudhanas wail.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ र॑भस्व जातवेदो॒ ऽस्माकार्था॑य जज्ञिषे।  
-दू॒तो नो॑ अग्ने भू॒त्वा या॑तु॒धाना॒न्वि ला॑पय ॥
+आ᳓ रभस्व जातवेदो ऽस्मा᳓का᳓र्थाय जज्ञिषे ।  
+दूतो᳓ नो अग्ने भूत्वा᳓ यातुधा᳓नान् वि᳓ लापय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -661,14 +661,14 @@ O Jatavedas, seize, on them: for our advantage art thou born: Agni, be thou our 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/007_yAtudhAnanAshanam/07_tvamagne_yAtudhAnAnupabaddhA.N.md">
-<details open><summary><h3>०७ त्वमग्ने यातुधानानुपबद्धाँ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ त्वमग्ने यातुधानानुपबद्धाँ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Do thou, O Agni, bring hither the sorcerers bound; then let Indra  
 with his thunderbolt crush in (*api-vraśc*) their heads.
 
-##### Notes
+###### Notes
 *Api vraśc* (used almost always of the head) is perhaps more nearly 'cut  
 open'; Ppp. reads *apa śīrṣā vṛścatu*. In **b**, *úpa baddhā́ṅ* would be  
 a more acceptable reading. The Prāt. (ii. 27) quotes *upabaddhāṅ* as the  
@@ -681,10 +681,10 @@ by an error of the printer, reads *bájreṇa* for *váj-* in **c**.
 O Agni, bring thou hitherward the Yatudhanas bound and chained. And afterward let Indra tear their heads off with his thunder- bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑ग्ने यातु॒धाना॒नुप॑बद्धाँ इ॒हा व॑ह।  
-अथै॑षा॒मिन्द्रो॒ वज्रे॒णापि॑ शी॒र्षाणि॑ वृश्चतु ॥
+त्व᳓म् अग्ने यातुधा᳓नान् उ᳓पबद्धाँ इहा᳓ वह ।  
+अ᳓थैषाम् इ᳓न्द्रो व᳓ज्रेणा᳓पि शीर्षा᳓णि वृश्चतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

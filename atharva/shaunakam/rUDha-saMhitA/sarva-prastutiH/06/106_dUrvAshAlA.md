@@ -41,14 +41,14 @@ Translated: Ludwig, Der Rigveda, iv. 422; Grill, 63, 170; Bloomfield, AJP. xi. 3
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/01_Ayane_te.md">
-<details open><summary><h3>०१ आयने ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आयने ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In thy course hither, \[thy\] course away, let the flowery *dū́rvā*  
 grow; either let a fountain spring up there, or a pond rich in lotuses.
 
-##### Notes
+###### Notes
 The verse corresponds to RV. x. 142. 8; where, however, the words in  
 **b** are all plural, and **c, d** read thus: *hradā́ś ca puṇḍárīkāṇi  
 samudrásya gṛhā́ imé*. SPP., against the majority of his authorities,  
@@ -63,10 +63,10 @@ as having *puṣpíṇīḥ* (O.s.m.). The comm. says: *anenā ’gnikṛtabādh
 Let flowery Durva grass grow up about thine exit and approach. There let a spring of water rise, or lake with blooming lotuses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आय॑ने ते प॒राय॑णे॒ दूर्वा॑ रोहन्तु पु॒ष्पिणीः॑।  
-उत्सो॑ वा॒ तत्र॒ जाय॑तां ह्र॒दो वा॑ पु॒ण्डरी॑कवान् ॥
+आ᳓यने ते परा᳓यने दू᳓र्वा रोहन्तु पुष्पि᳓णीः ।  
+उ᳓त्सो वा त᳓त्र जा᳓यताम् ह्रदो᳓ वा पुण्ड᳓रीकवान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ Let flowery Durva grass grow up about thine exit and approach. There let a sprin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/02_apAmidaM_nyayanam.md">
-<details open><summary><h3>०२ अपामिदं न्ययनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अपामिदं न्ययनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This is the down-course of the waters, the abode (*nivéśana*) of the  
 ocean; in the midst of a pool are our houses: turn thy faces away.
 
-##### Notes
+###### Notes
 The first half-verse is RV. x. 142. 7 **a, b** (also VS. xvii. 7 **a,  
 b**; TS. iv. 6. 1³; MS. ii. 10. 1), without variation. The last pāda is  
 by the comm. regarded as addressed to the fire (one of whose common  
@@ -177,10 +177,10 @@ rather 'the points of thine arrows': cf. VS. xvi. 53.
 This is the place where waters meet, here is the gathering of the flood. Our home is set amid the lake: turn thou thy jaws away from it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामि॒दं न्यय॑नं समु॒द्रस्य॑ नि॒वेश॑नम्।  
-मध्ये॑ ह्र॒दस्य॑ नो गृ॒हाः प॑रा॒चीना॒ मुखा॑ कृधि ॥
+अपा᳓म् इदं᳓ न्य᳓यनं समुद्र᳓स्य निवे᳓शनम् ।  
+म᳓ध्ये ह्रद᳓स्य नो गृहाः᳓ पराची᳓ना मु᳓खा कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -243,14 +243,14 @@ This is the place where waters meet, here is the gathering of the flood. Our hom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/106_dUrvAshAlA/03_himasya_tvA.md">
-<details open><summary><h3>०३ हिमस्य त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ हिमस्य त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With a fetal envelop of snow, O house, do we envelop thee; for mayest  
 thou be for us having a cool pond; let Agni make a remedy.
 
-##### Notes
+###### Notes
 The first two pādas correspond to VS. xvii. 5 **a, b** (also in TS. iv.  
 6. 1¹, MS. ii. 10. 1), which, however, has *ágne* instead of *śā́le;* a  
 RV. *khila* to x. 142 differs only by *dadātu* for *kṛṇotu* in **d**.  
@@ -266,10 +266,10 @@ envelop to be *avakārūpeṇa śāivālena*. ⌊Ppp. combines *bhuvo ‘gnir.*�
 O House, we compass thee about with coolness to envelop thee. Cool as a lake be thou to us. Let Agni bring us healing balm!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॒मस्य॑ त्वा ज॒रायु॑णा॒ शाले॒ परि॑ व्ययामसि।  
-शी॒तह्र॑दा॒ हि नो॒ भुवो॒ऽग्निष्कृ॑णोतु भेष॒जम् ॥
+हिम᳓स्य त्वा जरा᳓युणा शा᳓ले प᳓रि व्ययामसि ।  
+शीत᳓ह्रदा हि᳓ नो भु᳓वो ऽग्नि᳓ष् कृणोतु भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

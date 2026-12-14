@@ -46,14 +46,14 @@ A protective charm addressed to the panacea called A Jangida
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/01_jAngiDo-si_jangiDo.md">
-<details open><summary><h3>०१ जाङ्गिडोऽसि जङ्गिडो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ जाङ्गिडोऽसि जङ्गिडो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. *Jan̄giḍá* art though, *jan̄giḍá;* defender art thou, *jan̄giḍá;* what  
 of ours is two-footed, four-footed—let *jan̄giḍá* defend it all.
 
-##### Notes
+###### Notes
 Our emendation at the beginning to *án̄girā asi* ⌊suggested by vs. 6?⌋ is  
 to be disapproved and withdrawn; it is not even necessary to change to  
 vocative the *jan̄giḍás* at the end of **a** and **b** (though in the  
@@ -75,10 +75,10 @@ with *gir* 'swallow'; or from *jan̄gam*, intensive.
 Jangida, thou art Angiras: thou art a guardian, Jangida. Let Jangida, keep safely all our bipeds and our quadrupeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑ङ्गि॒डो᳡ऽसि॑ जङ्गि॒डो रक्षि॑तासि जङ्गि॒डः।  
-द्वि॒पाच्चतु॑ष्पाद॒स्माकं॒ सर्वं॑ रक्षतु जङ्गि॒डः ॥
+जाङ्गिडो᳓ ऽसि जङ्गिडो᳓ र᳓क्षितासि जङ्गिदः᳓ ।  
+द्विपा᳓च् च᳓तुष्पाद् अस्मा᳓कं स᳓र्वं रक्षतु जङ्गिदः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -166,15 +166,15 @@ Jangida, thou art Angiras: thou art a guardian, Jangida. Let Jangida, keep safel
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/02_yA_gRtsyastripanchAshIH.md">
-<details open><summary><h3>०२ या गृत्स्यस्त्रिपञ्चाशीः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ या गृत्स्यस्त्रिपञ्चाशीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The witchcrafts that are thrice fifty, and the witchcraft-makers that  
 are a hundred—may the *jan̄giḍá* make them all of vanished brilliancy  
 (*-téjas*) \[and\] sapless.
 
-##### Notes
+###### Notes
 The first pāda is corrupt in the mss., and very doubtful; the  
 translation implies *yā́ḥ kṛtyā́ḥ*, which is most naturally suggested by  
 the connection, and takes *tripañcāśís* as an indefinite large number  
@@ -234,10 +234,10 @@ construes *vic* does not seem to me admissible.⌋
 Dice-witcheries, the fifty-threes, the hundred witchcraft-practi- sers, All these may Jangida make weak, bereft of their effectual force.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या गृत्स्य॑स्त्रिपञ्चा॒शीः श॒तं कृ॑त्या॒कृत॑श्च॒ ये।  
-सर्वा॑न्विनक्तु॒ तेज॑सोऽर॒सान् ज॑ङ्गि॒डस्क॑रत् ॥
+या᳓ गृ᳓त्स्यस् त्रिपञ्चाशीः᳓ शतं᳓ कृत्याकृ᳓तश् च ये᳓ ।  
+स᳓र्वान् विनक्तु ते᳓जसो ऽरसां᳓ जङ्गिद᳓स् करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -329,15 +329,15 @@ Dice-witcheries, the fifty-threes, the hundred witchcraft-practi- sers, All thes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/03_arasaM_kRtrimam.md">
-<details open><summary><h3>०३ अरसं कृत्रिमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अरसं कृत्रिमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Sapless the artificial noise, sapless the seven that fall apart; away  
 from here, O *jan̄giḍá*, make fall (*śat*) misery, as an archer (*ástṛ*)  
 an arrow.
 
-##### Notes
+###### Notes
 The first half-verse is perhaps corrupt, as it is certainly  
 unintelligible. The *pada*-text makes in **a** the astonishing division  
 kṛtrím: *anna॰adám;* many of the *saṁhitā*-mss. read *kṛtṛ́m-*. All the  
@@ -359,10 +359,10 @@ hard to see the reason or sense.
 Baffle the loud factitious howl, make impotent the seven decays. As when an archer speeds the shaft, drive away want, O Jangida,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सं कृ॒त्रिमं॑ ना॒दम॑रसाः स॒प्त विस्र॑सः।  
-अपे॒तो ज॑ङ्गि॒डाम॑ति॒मिषु॒मस्ते॑व शातय ॥
+अरसं᳓ कृत्रि᳓मं नाद᳓म् अरसाः सप्त᳓ वि᳓स्रसः ।  
+अ᳓पेतो᳓ जङ्गिडा᳓मतिम् इ᳓षुम् अ᳓स्तेव शातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -454,15 +454,15 @@ Baffle the loud factitious howl, make impotent the seven decays. As when an arch
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/04_kRtyAdUShaNa_evAyamatho.md">
-<details open><summary><h3>०४ कृत्यादूषण एवायमथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ कृत्यादूषण एवायमथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. A spoiler of witchcraft verily is this, likewise a spoiler of  
 niggardry; likewise may the powerful *jan̄giḍá* lengthen out our  
 life-times.
 
-##### Notes
+###### Notes
 The majority of mss. leave *ayám* in **a** unaccented; and they divide  
 pretty evenly between *tāriṣat* and *tārṣat* at the end; ⌊cf. under iv.  
 10. 6⌋. Ppp. reads *kṛtyādūṣaṇa vāyam atho ‘rāt-*. With the verse  
@@ -474,10 +474,10 @@ compare ii. 4. 6, which is nearly the same.
 This counteracts the sorceress, this banishes malignity: Then may victorious Jangida's prolong the days we have to live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒दूष॑ण ए॒वायमथो॑ अराति॒दूष॑णः।  
-अथो॒ सह॑स्वाञ्जङ्गि॒डः प्र ण॒ आयूं॑षि तारिषत् ॥
+कृत्यादू᳓षण एवा᳓य᳓म् अ᳓थो अरातिदू᳓षणः ।  
+अ᳓थो स᳓हस्वाञ् जङ्गिडः᳓ प्र᳓ न आ᳓युम्षि तारिषत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -540,15 +540,15 @@ This counteracts the sorceress, this banishes malignity: Then may victorious Jan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/05_sa_jangiDasya.md">
-<details open><summary><h3>०५ स जङ्गिडस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ स जङ्गिडस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let that greatness of the *jan̄giḍá* protect us all about, wherewith  
 \[it\] overpowered the *víṣkandha* with force, \[being\] a counteracting  
 force (?).
 
-##### Notes
+###### Notes
 *Sáṁskandha* occurs nowhere else, and is in the translation assumed to  
 be a word made as the opposite and contrary of *víṣkandha;* it may, of  
 course, be only a variation of the latter, another evil of the same  
@@ -567,10 +567,10 @@ comm. reads and explains in **c** *viṣkandham ojasā saha* (favoring
 Let Jangida's protecting might encompass us on every side. Wherewith he quells Vishkandha and Sanskandha, might by greater might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ज॑ङ्गि॒डस्य॑ महि॒मा परि॑ णः पातु वि॒श्वतः॑।  
-विष्क॑न्धं॒ येन॑ सा॒सह॒ संस्क॑न्ध॒मोज॒ ओज॑सा ॥
+स᳓ जङ्गिड᳓स्य महिमा᳓ प᳓रि णः पातु विश्व᳓तः ।  
+वि᳓ष्कन्धं ये᳓न सास᳓ह सं᳓स्कन्धम् ओ᳓ज ओ᳓जसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -661,14 +661,14 @@ Let Jangida's protecting might encompass us on every side. Wherewith he quells V
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/06_triShTvA_devA.md">
-<details open><summary><h3>०६ त्रिष्ट्वा देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ त्रिष्ट्वा देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thrice the gods generated thee that art settled (*ni-sthā*) upon the  
 earth; and Brahmans of old know thee thus as An̄giras by name.
 
-##### Notes
+###### Notes
 All the mss. read at the beginning *tṛṣṭvā́* (p. the same); but even SPP.  
 emends to *tríṣ ṭvā*, as we had done; the comm. has the latter. Ppp.  
 gives *niṣ ṭvā*. The comm. reads *tiṣṭhantam* in **b** instead of  
@@ -681,10 +681,10 @@ gives *niṣ ṭvā*. The comm. reads *tiṣṭhantam* in **b** instead of
 Three times the Gods engendered thee fixt on the surface of the earth; The Brahmans of the olden time knew that thy name was Angiras;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिष्ट्वा॑ दे॒वा अ॑जनय॒न्निष्ठि॑तं॒ भूम्या॒मधि॑।  
-तमु॒ त्वाङ्गि॑रा॒ इति॑ ब्राह्म॒णाः पू॒र्व्या वि॑दुः ॥
+त्रि᳓ष् ट्वा देवा᳓ अजनयन् नि᳓ष्ठितं भू᳓म्याम् अ᳓धि ।  
+त᳓म् उ त्वा᳓ङ्गिरा इ᳓ति ब्राह्मणाः᳓ पूर्व्या᳓ विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -710,7 +710,7 @@ Three times the Gods engendered thee fixt on the surface of the earth; The Brahm
 - भू᳓म्याम्
 - अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - अ᳓ङ्गिराः
 - इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -779,14 +779,14 @@ Three times the Gods engendered thee fixt on the surface of the earth; The Brahm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/07_na_tvA.md">
-<details open><summary><h3>०७ न त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ न त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Not the former herbs surpass thee, not thee the recent; a formidable  
 dispeller \[is\] the *jan̄giḍá*, a protector round about, of good omen.
 
-##### Notes
+###### Notes
 Some of SPP's mss. read *návā* at end of **b**. The comm. has *jan̄giḍa*  
 in **c**; ⌊in both text and comment of the comm., the *ḍa*-sound is,  
 naturally enough, spelled with a *la*. Our *pada*-mss. read in **d**  
@@ -798,10 +798,10 @@ naturally enough, spelled with a *la*. Our *pada*-mss. read in **d**
 The ancient plants surpass thee not, nor any herbs of recent days. A potent charm is Jangida, a most felicitous defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न त्वा॒ पूर्वा॒ ओष॑धयो॒ न त्वा॑ तरन्ति॒ या नवाः॑।  
-विबा॑ध उ॒ग्रो ज॑ङ्गि॒डः प॑रि॒पाणः॑ सुम॒ङ्गलः॑ ॥
+न᳓ त्वा पू᳓र्वा ओ᳓षधयो न᳓ त्वा तरन्ति या᳓ न᳓वाः ।  
+वि᳓बाध उग्रो᳓ जङ्गिडः᳓ परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -894,15 +894,15 @@ The ancient plants surpass thee not, nor any herbs of recent days. A potent char
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/08_athopadAna_bhagavo.md">
-<details open><summary><h3>०८ अथोपदान भगवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अथोपदान भगवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. So then when thou didst come into being, O *jan̄giḍá*, ⌊O thou⌋ of  
 unmeasured heroism, Indra of old, O formidable one, ⌊in the beginning  
 (*agratás*)⌋, gave unto thee heroism.
 
-##### Notes
+###### Notes
 The translation follows our text, which, however, is more thoroughly  
 altered from that of the mss. than in any instance thus far; and, of  
 course, in a manner open to question. At the beginning, all the  
@@ -927,10 +927,10 @@ Indra added further heroic quality.'
 Then when thou sprangest into life, Jangida of un-measured strength, Indra, O mighty One, bestowed great power upon thee from the first.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथो॑पदान भगवो॒ जाङ्गि॒डामि॑तवीर्य।  
-पु॒रा त॑ उ॒ग्रा ग्र॑सत॒ उपेन्द्रो॑ वी॒र्यं᳡ ददौ ॥
+अ᳓थोपदान भगवो जा᳓ङ्गिडा᳓मितवीर्य ।  
+पुरा᳓ त उग्रा᳓ ग्रसत उ᳓पे᳓न्द्रो वीर्यं᳙ ददौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1021,15 +1021,15 @@ Then when thou sprangest into life, Jangida of un-measured strength, Indra, O mi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/09_ugra_itte.md">
-<details open><summary><h3>०९ उग्र इत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ उग्र इत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. To thee, O forest tree, the formidable Indra imparted (*ā-dhā*)  
 formidableness; expelling all diseases (*ámīvā*), do thou smite the  
 demons, O herb.
 
-##### Notes
+###### Notes
 With the first half-verse compare iv. 19. 8 **d**. For this verse there  
 are no variants of any consequence, and the two editions agree  
 throughout with one another and with the comm. Ppp. reads in **a-b**  
@@ -1041,10 +1041,10 @@ throughout with one another and with the comm. Ppp. reads in **a-b**
 To thee in truth, O Forest Tree, Indra the mighty One gave strength. Driving away all maladies, strike thou the demons down, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒ग्र इत्ते॑ वनस्पत॒ इन्द्र॑ ओ॒ज्मान॒मा द॑धौ।  
-अमी॑वाः॒ सर्वा॑श्चा॒तयं॑ ज॒हि रक्षां॑स्योषधे ॥
+उग्र᳓ इ᳓त् ते वनस्पत इ᳓न्द्र ओज्मा᳓नम् आ᳓ दधौ ।  
+अ᳓मीवाः स᳓र्वाश् चात᳓यं जहि᳓ र᳓क्षांस्य् ओषधे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1117,14 +1117,14 @@ To thee in truth, O Forest Tree, Indra the mighty One gave strength. Driving awa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/034_jangiDamaNiH/10_AsharIkaM_visharIkam.md">
-<details open><summary><h3>१० आशरीकं विशरीकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० आशरीकं विशरीकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The crusher, the burster, the *balā́sa*, the side-ache, the *takmán*  
 of every autumn, may the *jan̄giḍá* make sapless.
 
-##### Notes
+###### Notes
 The two names in **a** are found nowhere else; the comm. regards them as  
 names of specific diseases, the one meaning 'wholly injurious,' the  
 other 'especially injurious.' The root *śṛ* has not been found with *ā*  
@@ -1140,10 +1140,10 @@ have *pṛṣṭyā̀mayam*. Ppp. reads at the beginning *āśarīraṁ*, and in
 Lumbago and rheumatic pain, consumptive cough, and pleurisy, And fever which each Autumn brings, may Jangida make- powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आश॑रीकं॒ विश॑रीकं ब॒लासं॑ पृष्ट्याम॒यम्।  
-त॒क्मानं॑ वि॒श्वशा॑रदमर॒सान् ज॑ङ्गि॒डस्क॑रत् ॥
+आ᳓शरीकं वि᳓शरीकं बला᳓सं पृष्ट्यामय᳓म् ।  
+तक्मा᳓नं विश्व᳓शारदम् अरसां᳓ जङ्गिड᳓स् करत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

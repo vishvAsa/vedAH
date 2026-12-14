@@ -46,14 +46,14 @@ A prayer for security and peace on all sides
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/01_agniM_te.md">
-<details open><summary><h3>०१ अग्निं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्निं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let those malignants (*aghāyú*) who shall attack (*abhi-dās*) me from  
 the eastern quarter come upon (*ṛch*) Agni with (*-vant*) the Vasus.
 
-##### Notes
+###### Notes
 The comm. has the more regular *vasumantam*. All the mss., and the  
 comm., have at the end of all the verses *‘bhidā́sāt*, which SPP.  
 accordingly retains; our edition makes the absolutely necessary  
@@ -70,10 +70,10 @@ interlines "run against" as alternative for "come upon."⌋
 Let those who vex me from the eastern region, sinners, praise Agni followed by the Vasus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं ते वसु॑वन्तमृच्छन्तु।  
-ये मा॑ऽघा॒यवः॒ प्राच्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+अग्निं᳓ ते᳓ व᳓सुवन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓वः प्रा᳓च्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ Let those who vex me from the eastern region, sinners, praise Agni followed by t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/02_vAyuM_tentarixavantamRchChantu.md">
-<details open><summary><h3>०२ वायुं तेन्तरिक्षवन्तमृच्छन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वायुं तेन्तरिक्षवन्तमृच्छन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let those malignants who shall attack me from that quarter come upon  
 Vāyu with the atmosphere.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -172,10 +172,10 @@ Vāyu with the atmosphere.
 Let those who vex me from this quarter, sinners, praise Vayu compassed by the Air's mid region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युं ते॒३॒॑न्तरि॑क्षवन्तमृच्छन्तु।  
-ये मा॑घा॒यव॑ ए॒तस्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+वायुं᳓ ते᳙३ ऽन्त᳓रिक्षवन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓वः एत᳓स्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -259,14 +259,14 @@ Let those who vex me from this quarter, sinners, praise Vayu compassed by the Ai
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/03_somaM_te.md">
-<details open><summary><h3>०३ सोमं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सोमं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let those malignants who shall attack me from the southern quarter  
 come upon Soma with the Rudras.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -274,10 +274,10 @@ come upon Soma with the Rudras.
 Let those who vex me from the southern quarter, sinners, sing praise to Soma with the Rudras.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमं॒ ते रु॒द्रव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यवो॒ दक्षि॑णाया दि॒शो᳡ऽभि॒दासा॑त् ॥
+सो᳓मं ते᳓ रुद्र᳓वन्तम् ऋछन्तु ।  
+ये᳓ मा ऽघाय᳓वो द᳓क्षिणाया दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -361,14 +361,14 @@ Let those who vex me from the southern quarter, sinners, sing praise to Soma wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/04_varuNaM_ta.md">
-<details open><summary><h3>०४ वरुणं त ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वरुणं त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let those malignants who shall attack me from that quarter come upon  
 Varuṇa with the Ādityas.
 
-##### Notes
+###### Notes
 The Anukr. ought properly to call this verse *bhurij*.
 </details>
 
@@ -377,10 +377,10 @@ The Anukr. ought properly to call this verse *bhurij*.
 Let those who vex me from this quarter, sinners, praise Varuna connected with Adityas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वरु॑णं॒ त आ॑दि॒त्यव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ए॒तस्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+व᳓रुणं त᳓ आदित्य᳓वन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓व एत᳓स्या दिशो᳓ ऽभिदासान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -464,14 +464,14 @@ Let those who vex me from this quarter, sinners, praise Varuna connected with Ad
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/05_sUryaM_te.md">
-<details open><summary><h3>०५ सूर्यं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सूर्यं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let those malignants who shall attack me from the western quarter  
 come upon the sun with heaven-and-earth.
 
-##### Notes
+###### Notes
 ⌊The accent of *dyā́vā-* is noted by W., *Skt. Gram.* §94 b.⌋
 </details>
 
@@ -480,10 +480,10 @@ come upon the sun with heaven-and-earth.
 Let those who vex me from the western quarter, sinners, praise Surya linked with Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यं॒ ते द्यावा॑पृथि॒वीव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ प्र॒तीच्याः॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+सू᳓र्यं ते᳓ द्या᳓वापृथिवी᳓वन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓व प्रती᳓च्याः दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -567,14 +567,14 @@ Let those who vex me from the western quarter, sinners, praise Surya linked with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/06_apasta_oShadhImatIrRchChantu.md">
-<details open><summary><h3>०६ अपस्त ओषधीमतीरृच्छन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अपस्त ओषधीमतीरृच्छन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let those malignants who shall attack me from that quarter come upon  
 the waters with the herbs.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -582,10 +582,10 @@ the waters with the herbs.
 Let those who vex me from this quarter, sinners give praise to plants' associates the Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पस्त ओष॑धीमतीरृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ए॒तस्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+अप᳓स् त᳓ ओ᳓षधीमतीर् ऋछन्तु ।  
+ये᳓ माघाय᳓व एत᳓स्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -669,14 +669,14 @@ Let those who vex me from this quarter, sinners give praise to plants' associate
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/07_vishvakarmANaM_te.md">
-<details open><summary><h3>०७ विश्वकर्माणं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ विश्वकर्माणं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let those malignants who shall attack me from the northern quarter  
 come upon Viśvakarman with the seven seers.
 
-##### Notes
+###### Notes
 In our text there has dropped out an accent-sign under *va* before  
 *údīcyā*.
 </details>
@@ -686,10 +686,10 @@ In our text there has dropped out an accent-sign under *va* before
 Let those who from the north side vex me, sinners, praise Visvakarman with the Seven Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वक॑र्माणं॒ ते स॑प्तऋ॒षिव॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॒ उदी॑च्या दि॒शो᳡ऽभि॒दासा॑त् ॥
+विश्व᳓कर्माणं ते᳓ सप्तऋषि᳓वन्तम् ऋछन्तु ।  
+ये᳓ मा ऽघाय᳓व उ᳓दीच्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -773,14 +773,14 @@ Let those who from the north side vex me, sinners, praise Visvakarman with the S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/08_indraM_te.md">
-<details open><summary><h3>०८ इन्द्रं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इन्द्रं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let those malignants who shall attack me from that quarter come upon  
 Indra with the Maruts.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -788,10 +788,10 @@ Indra with the Maruts.
 Let those who vex me from this quarter, sinners, praise Indra with the Marut host about him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॒ ते म॒रुत्व॑न्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ए॒तस्या॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+इ᳓न्द्रं ते᳓ मरु᳓त्वन्तम् ऋछन्तु ।  
+ये᳓ मा ऽघाय᳓व एत᳓स्या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -875,14 +875,14 @@ Let those who vex me from this quarter, sinners, praise Indra with the Marut hos
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/09_prajApatiM_te.md">
-<details open><summary><h3>०९ प्रजापतिं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ प्रजापतिं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let those malignants who shall attack me from the fixed quarter come  
 upon Prajāpati with generative qualities.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -890,10 +890,10 @@ upon Prajāpati with generative qualities.
 Let those who vex me from the nadir, sinners, extol Prajapati of genial power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिं॒ ते प्र॒जन॑नवन्तमृच्छन्तु।  
-ये मा॑ऽघा॒यवो॑ ध्रु॒वाया॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+प्रजा᳓पतिं ते᳓ प्रज᳓ननवन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓वो ध्रुवा᳓या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -977,14 +977,14 @@ Let those who vex me from the nadir, sinners, extol Prajapati of genial power.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/018_suraxA/10_bRhaspatiM_te.md">
-<details open><summary><h3>१० बृहस्पतिं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१० बृहस्पतिं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Let those malignants who shall attack me from the upward quarter  
 come upon Bṛihaspati with all the gods.
 
-##### Notes
+###### Notes
 Verse 8 is properly *bhurij* (23 syllables). Verses 9 and 10 are each  
 properly of 27 syllables; but by restoring elided initial *a* here and  
 there (with regard to which the Anukr. appears to acknowledge no rule)  
@@ -996,10 +996,10 @@ the meters as defined can be made out.
 Let those who vex me from the zenith, sinners, extol Brihaspati with the Visve Devas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पतिं॒ ते वि॒श्वदे॑ववन्तमृच्छन्तु।  
-ये मा॑ऽघा॒यव॑ ऊ॒र्ध्वाया॑ दि॒शो᳡ऽभि॒दासा॑त् ॥
+बृ᳓हस्प᳓तिं ते᳓ विश्व᳓देववन्तम् ऋछन्तु ।  
+ये᳓ माघाय᳓व ऊर्ध्वा᳓या दिशो᳓ ऽभिदा᳓सान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

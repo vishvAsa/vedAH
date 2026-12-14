@@ -46,15 +46,15 @@ A charm against snakes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/01_mA_no.md">
-<details open><summary><h3>०१ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let not the snake, O gods, slay us with our offspring, with our men  
 (*púruṣa*); what is shut together may it not unclose; what is open may  
 it not shut together: homage to the god-people.
 
-##### Notes
+###### Notes
 Pādas **c** and **d** are found again below as x. 4. 8 **a, b**. ⌊Read  
 *sáṁyataṁ yán ná ví ṣparad, viā́ttam yán ná* etc.?⌋ Ppp. reads in **b**  
 *sahapāuruṣān*, and omits the concluding pāda. The comm. has *vi  
@@ -68,10 +68,10 @@ mouth, doubtless correctly. MB. (ii. 1. 5) has a parallel phrase:
 Let not the serpent slay us, O Gods, with our children and our folk. Let it not close the opened mouth nor open that which now is closed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ देवा॒ अहि॑र्वधी॒त्सतो॑कान्त्स॒हपू॑रुषान्।  
-संय॑तं॒ न वि ष्प॑र॒द्व्यात्तं॒ न सं य॑म॒न्नमो॑ देवज॒नेभ्यः॑।
+मा᳓ नो देवा अ᳓हिर् वधीत् स᳓तोकान्त् सह᳓पुरुषान् ।  
+स᳓म्यतं न᳓ वि᳓ ष्परद् व्या᳓त्तं न᳓ सं᳓ यमन् न᳓मो देवजने᳓भ्यः ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,14 +139,14 @@ Let not the serpent slay us, O Gods, with our children and our folk. Let it not 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/02_namo-stvasitAya_namastirashchirAjaye.md">
-<details open><summary><h3>०२ नमोऽस्त्वसिताय नमस्तिरश्चिराजये ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नमोऽस्त्वसिताय नमस्तिरश्चिराजये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Homage be to the black \[snake\], homage to the cross-lined, homage  
 to the brown constrictor; homage to the god-people.
 
-##### Notes
+###### Notes
 Ppp. reads *haye* for *astu* in **a**. The comm. explains *svaja*  
 'constrictor' as "self-born" ⌊and Aufrecht as the "natural" color, that  
 is, "green "⌋.
@@ -157,10 +157,10 @@ is, "green "⌋.
 Be worship paid unto the black, worship to that with stripes across! To the brown viper reverence, reverence to the demon brood!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ऽस्त्वसि॒ताय॒ नम॒स्तिर॑श्चिराजये।  
-स्व॒जाय॑ ब॒भ्रवे॒ नमो॒ नमो॑ देवज॒नेभ्यः॑ ॥
+न᳓मो ऽस्त्व् असिता᳓य न᳓मस् ति᳓रश्चिराजये ।  
+स्वजा᳓य बभ्र᳓वे न᳓मो न᳓मो देवजने᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -221,15 +221,15 @@ Be worship paid unto the black, worship to that with stripes across! To the brow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/056_sarpebhyo_raxaNam/03_saM_te.md">
-<details open><summary><h3>०३ सं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I smite thy teeth together with tooth, thy (two) jaws together with  
 jaw, thy tongue together with tongue, thy mouth, O snake, together with  
 mouth.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *saṁ te dadāmi dadbhir datas*, omits *u* in  
 **b**, and ends with *āsnāhasyam*. The comm. understands "thy lower  
 teeth with thine upper tooth," and so in the other cases: but this is  
@@ -242,10 +242,10 @@ some object or instrument used in the incantation.
 I close together fangs with fang, I close together jaws with jaw. I close together tongue with tongue, I close together mouth with mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ते॑ हन्मि द॒ता द॒तः समु॑ ते॒ हन्वा॒ हनू॑।  
-सं ते॑ जि॒ह्वया॑ जि॒ह्वां सम्वा॒स्नाह॑ आ॒स्य᳡म् ॥
+सं᳓ ते हन्मि दता᳓ दतः᳓ स᳓म् उ ते ह᳓न्वा ह᳓नू ।  
+सं᳓ ते जिह्व᳓या जिह्वां᳓ स᳓म् व् आस्ना᳓ह आस्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -261,7 +261,7 @@ I close together fangs with fang, I close together jaws with jaw. I close togeth
 - दता᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - दतः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - ह᳓न्वा
 - ह᳓नू
@@ -270,7 +270,7 @@ I close together fangs with fang, I close together jaws with jaw. I close togeth
 - जिह्व᳓या
 - जिह्वा᳓म्
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - आस्ना᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - अहे
 - आस्य᳙म् (ण्यत् तित्स्वरितम् पा॰ ६.१.१८५)

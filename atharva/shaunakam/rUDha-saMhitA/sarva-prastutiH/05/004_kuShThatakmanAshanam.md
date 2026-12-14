@@ -46,15 +46,15 @@ A charm against fever and other ailments
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/01_yo_giriShvajAyathA.md">
-<details open><summary><h3>०१ यो गिरिष्वजायथा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यो गिरिष्वजायथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou that wast born on the mountains, strongest of plants, come, O  
 *kúṣṭha*, effacer (*-nā́śana*) of *takmán*, effacing the fever (*takmán*)  
 from here.
 
-##### Notes
+###### Notes
 The *kuṣṭha* is identified as *Costus speciosus* or *arabicus*. The  
 *pada*-text reads in **c** *kúṣṭha: ā́: ihi;* and the passage is quoted  
 as an example under Prāt. iii. 38, which teaches the combination.
@@ -65,10 +65,10 @@ as an example under Prāt. iii. 38, which teaches the combination.
 Thou who wast born on mountains, thou most mighty of all plants that grow. Thou Banisher of Fever, come, Kushtha! make Fever pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो गि॒रिष्वजा॑यथा वी॒रुधां॒ बल॑वत्तमः।  
-कुष्ठेहि॑ तक्मनाशन त॒क्मानं॑ ना॒शय॑न्नि॒तः ॥
+यो᳓ गिरि᳓ष्व् अ᳓जायथा वीरु᳓धां ब᳓लवत्तमः ।  
+कु᳓ष्ठे᳓हि तक्मनाशन तक्मा᳓नं नाश᳓यन्न् इतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -156,15 +156,15 @@ Thou who wast born on mountains, thou most mighty of all plants that grow. Thou 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/02_suparNasuvane_girau.md">
-<details open><summary><h3>०२ सुपर्णसुवने गिरौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सुपर्णसुवने गिरौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. On an eagle-bearing (*-súvana*) mountain, born from the snowy one  
 (*himávant*); they go to \[it\] with riches, having heard \[of it\], for  
 they know the effacer of fever.
 
-##### Notes
+###### Notes
 'From the snowy one,' i.e. 'from the Himalaya'; we had the pāda above as  
 iv. 9. 9 **b**. Ppp. begins with *suvarṇasavane*, and has for **c, d**  
 *dhanāir abhiśrutaṁ hakti kuṣṭhed u takmanāśanaḥ*.
@@ -175,10 +175,10 @@ iv. 9. 9 **b**. Ppp. begins with *suvarṇasavane*, and has for **c, d**
 Brought from the Snowy Mountain, born on the high hill where eagles breed, Men seek to buy thee when they hear: for Fever's Banisher they know.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑पर्ण॒सुव॑ने गि॒रौ जा॒तं हि॒मव॑त॒स्परि॑।  
-धनै॑र॒भि श्रु॒त्वा य॑न्ति वि॒दुर्हि त॑क्म॒नाश॑नम् ॥
+सुपर्णसु᳓वने गिरौ᳓ जातं᳓ हिम᳓वतस् प᳓रि ।  
+ध᳓नैर् अभि᳓ श्रुत्वा᳓ यन्ति विदु᳓र् हि᳓ तक्मना᳓शनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -267,15 +267,15 @@ Brought from the Snowy Mountain, born on the high hill where eagles breed, Men s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/03_ashvattho_devasadanastRtIyasyAmito.md">
-<details open><summary><h3>०३ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The *aśvatthá*, seat of the gods, in the third heaven from here;  
 there the gods won the *kúṣṭha*, the sight (*cákṣaṇa*) of immortality  
 (*amṛ́ta*).
 
-##### Notes
+###### Notes
 Or, perhaps, an image or likeness of the *amṛ́ta* (drink). This verse and  
 the next are repeated below as vi. 95. 1, 2, and again, with slight  
 variations, as xix. 39. 6, 7. The second pāda occurs elsewhere in sundry  
@@ -288,10 +288,10 @@ places, as ChU. viii. 5. 3, HGS. ii. 7. 2. With **c** compare RV. i. 13.
 In the third heaven above us stands the Asvattha tree, the seat of Gods. There the Gods sought the Kushtha Plant, embodiment of end- less life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो दे॑व॒सद॑नस्तृ॒तीय॑स्यामि॒तो दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं दे॒वाः कुष्ठ॑मवन्वत ॥
+अश्वत्थो᳓ देवस᳓दनस् तृती᳓यस्याम् इतो᳓ दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणं देवाः᳓ कु᳓ष्ठम् अवन्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -353,14 +353,14 @@ In the third heaven above us stands the Asvattha tree, the seat of Gods. There t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/04_hiraNyayI_nauracharaddhiraNyabandhanA.md">
-<details open><summary><h3>०४ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. A golden ship, of golden tackle (*-bándhana*), moved about in the  
 sky; there the gods won the *kúṣṭha*, the flower of immortality.
 
-##### Notes
+###### Notes
   
   
   
@@ -381,10 +381,10 @@ former was adopted in our edition as being favored by the meter.
 There moved through heaven a golden ship, a ship with cordage wrought of Gold. There the Gods won the Kushtha Plant, the blossom of eternal life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययी॒ नौर॑चर॒द्धिर॑ण्यबन्धना दि॒वि।  
-तत्रा॒मृत॑स्य॒ पुष्पं॑ दे॒वाः कुष्ठ॑मवन्वत ॥
+हिरण्य᳓यी नौ᳓र् अचरद् धि᳓रण्यबन्धना दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य पु᳓ष्पं देवाः᳓ कु᳓ष्ठम् अवन्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -446,14 +446,14 @@ There moved through heaven a golden ship, a ship with cordage wrought of Gold. T
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/05_hiraNyayAH_panthAna.md">
-<details open><summary><h3>०५ हिरण्ययाः पन्थान ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ हिरण्ययाः पन्थान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Golden were the roads, the oars golden, the ships were golden by  
 which they brought out the *kúṣṭha*.
 
-##### Notes
+###### Notes
 Ppp. reads *hiraṇmay-*, and omits **c** (doubtless by an oversight). All  
 the mss. agree in accenting *áritrāṇi;* but this should doubtless be  
 emended to *arít-*. In **a** we may emend to *pánthās* or combine  
@@ -465,10 +465,10 @@ emended to *arít-*. In **a** we may emend to *pánthās* or combine
 They sailed on pathways paved with gold, the oars they piled were wrought of gold: All golden were the ships wherein they carried Kushtha down to earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययाः॒ पन्था॑न आस॒न्नरि॑त्राणि हिर॒ण्यया॑।  
-नावो॑ हिर॒ण्ययी॑रास॒न्याभिः॒ कुष्ठं॑ नि॒राव॑हन् ॥
+हिरण्य᳓याः प᳓न्थान आसन्न् अ᳓रित्राणि हिरण्य᳓या ।  
+ना᳓वो हिरण्य᳓यीर् आसन् या᳓भिः कु᳓ष्ठं निरा᳓वहन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -557,14 +557,14 @@ They sailed on pathways paved with gold, the oars they piled were wrought of gol
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/06_imaM_me.md">
-<details open><summary><h3>०६ इमं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इमं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. This man of mine, O *kúṣṭha*—him bring, him relieve (*nis-kṛ*), him  
 also make free from disease for me.
 
-##### Notes
+###### Notes
 With **c** compare the nearly identical vi. 95. 3 **d**. E.H. read *níḥ  
 kuru*.
 </details>
@@ -574,10 +574,10 @@ kuru*.
 O Kushtha, bring thou hitherward this man of mine, restore his health, Yes, free him from disease for me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं मे॑ कुष्ठ॒ पूरु॑षं॒ तमा व॑ह॒ तं निष्कु॑रु।  
-तमु॑ मे अग॒दं कृ॑धि ॥
+इमं᳓ मे कुष्ठ पू᳓रुषं त᳓म् आ᳓ वह तं᳓ नि᳓ष् कुरु ।  
+त᳓म् उ मे अगदं᳓ कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -605,7 +605,7 @@ O Kushtha, bring thou hitherward this man of mine, restore his health, Yes, free
 - निः᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - कुरु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - अगद᳓म्
 - कृधि
@@ -671,14 +671,14 @@ O Kushtha, bring thou hitherward this man of mine, restore his health, Yes, free
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/07_devebhyo_adhi.md">
-<details open><summary><h3>०७ देवेभ्यो अधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ देवेभ्यो अधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. From the gods art thou born; of Soma art thou set as companion; do  
 thou be gracious to my breath, out-breathing, sight here.
 
-##### Notes
+###### Notes
 E.H. accent *jātó ‘si* in **a** (p. *jātáḥ: asi*). Ppp. reads *apānāya*  
 for *vyān-* in **c**, and at the end *‘sya mṛḍa*, which is easier. ⌊Cf.  
 Hillebrandt, *Mythologie*, i. 65.⌋
@@ -689,10 +689,10 @@ Hillebrandt, *Mythologie*, i. 65.⌋
 Thou art descended from thee Gods, Soma's benignant friend art thou, Befriend my breath and vital air be gracious unto this mine eye.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वेभ्यो॒ अधि॑ जा॒तोऽसि॒ सोम॑स्यासि॒ सखा॑ हि॒तः।  
-स प्रा॒णाय॑ व्या॒नाय॒ चक्षु॑षे मे अ॒स्मै मृ॑ड ॥
+देवे᳓भ्यो अ᳓धि जातो᳓ ऽसि सो᳓मस्यासि स᳓खा हितः᳓ ।  
+स᳓ प्राणा᳓य व्याना᳓य च᳓क्षुषे मे अस्मै᳓ मृड ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -758,15 +758,15 @@ Thou art descended from thee Gods, Soma's benignant friend art thou, Befriend my
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/08_uda~NjAto_himavataH.md">
-<details open><summary><h3>०८ उदङ्जातो हिमवतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उदङ्जातो हिमवतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Born in the north from the snowy \[mountain\], thou art conducted to  
 people (*jána*) in the eastern \[quarter\]; there have they shared out  
 the highest names of the *kúṣṭha*.
 
-##### Notes
+###### Notes
 "The highest names": i.e. the chief sorts or kinds ⌊brands, as we  
 moderns say⌋. The reading *údān* in **a** is assured by quotation under  
 Prāt. iii. 27. Ppp. reads *prācyaṁ* in **b**.
@@ -777,10 +777,10 @@ Prāt. iii. 27. Ppp. reads *prācyaṁ* in **b**.
 Sprung, northward, from the Snowy Hill thou art conveyed to eastern men. There they deal out among themselves Kushtha's most noble qualities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑ङ्जा॒तो हि॒मव॑तः॒ स प्रा॒च्यां नी॑यसे॒ जन॑म्।  
-तत्र॒ कुष्ठ॑स्य॒ नामा॑न्युत्त॒मानि॒ वि भे॑जिरे ॥
+उ᳓दङ् जातो᳓ हिम᳓वतः स᳓ प्राच्यां᳓ नीयसे ज᳓नम् ।  
+त᳓त्र कु᳓ष्ठस्य ना᳓मान्य् उत्तमा᳓नि वि᳓ भेजिरे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -844,14 +844,14 @@ Sprung, northward, from the Snowy Hill thou art conveyed to eastern men. There t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/09_uttamo_nAma.md">
-<details open><summary><h3>०९ उत्तमो नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ उत्तमो नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Highest by name, O *kúṣṭha*, art thou; highest by name thy father;  
 both do thou efface all *yákṣma*, and do thou make the fever sapless.
 
-##### Notes
+###### Notes
 Ppp. has a wholly different second half: *yataṣ kuṣṭha prajāyase tad ehy  
 ariṣṭatātaye*.
 </details>
@@ -861,10 +861,10 @@ ariṣṭatātaye*.
 Most excellent, indeed, art thou, Kushtha! most noble is thy sire. Make all Consumption pass away and render Fever powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मो नाम॑ कुष्ठास्युत्त॒मो नाम॑ ते पि॒ता।  
-यक्ष्मं॑ च॒ सर्वं॑ ना॒शय॑ त॒क्मानं॑ चार॒सं कृ॑धि ॥
+उत्तमो᳓ ना᳓म कुष्ठस्य् उत्तमो᳓ ना᳓म ते पिता᳓ ।  
+य᳓क्ष्मं च स᳓र्वं नाश᳓य तक्मा᳓नं चारसं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -931,14 +931,14 @@ Most excellent, indeed, art thou, Kushtha! most noble is thy sire. Make all Cons
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/004_kuShThatakmanAshanam/10_shIrShAmayamupahatyAmaxyostanvorapaH_kuShThasta.md">
-<details open><summary><h3>१० शीर्षामयमुपहत्यामक्ष्योस्तन्वोरपः कुष्ठस्तत्सर्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० शीर्षामयमुपहत्यामक्ष्योस्तन्वोरपः कुष्ठस्तत्सर्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Head-disease, attack (? *upahatyā́*), evil of the eyes, of the  
 body—all that may *kúṣṭha* relieve, verily a divine virility (*vṛ́ṣṇya*).
 
-##### Notes
+###### Notes
 The reading *níṣ karat* in **c** falls under Prāt. ii. 63. All the mss.  
 give *akṣós*, but the proper reading is plainly *akṣyós*, as the meter  
 shows; the same error is found also in other passages. The Anukr.  
@@ -953,10 +953,10 @@ render it 'blinding.' ⌊Ppp. has for a *śīrṣahatyām upahatya*, and for
 Malady that affects the head, eye-weakness, bodily defect-- All this let Kushtha heal and cure: aye, godlike is the vigorous power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शी॑र्षाम॒यमु॑पह॒त्याम॒क्ष्योस्त॒न्वो॒३॒॑रपः॑।  
-कुष्ठ॒स्तत्सर्वं॒ निष्क॑र॒द्दैवं॑ समह॒ वृष्ण्य॑म् ॥
+शीर्षामयं᳓ उपहत्या᳓म् अक्ष्यो᳓स् तन्वो᳙३ र᳓पः ।  
+कु᳓ष्ठस् त᳓त् स᳓र्वं नि᳓ष् करद् दै᳓वं समह वृ᳓ष्ण्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

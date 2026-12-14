@@ -46,16 +46,16 @@ A benediction at the election of a king
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/01_A_tvA.md">
-<details open><summary><h3>०१ आ त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Unto thee hath come the kingdom; with splendor rise forward; \[as\]  
 lord of the people (*víśas*), sole king, bear thou rule (*vi-rāj*); let  
 all the directions call thee, O king; become thou here one for waiting  
 on, for homage.
 
-##### Notes
+###### Notes
 The translation implies in **a** *agan*, which is very probably the true  
 reading, though the *pada*-mss. divide *tvā:gan.* The metrical  
 redundancy in **a, b** is best removed by omitting *prā́n̄* (for which  
@@ -73,10 +73,10 @@ verse has but one real *jagatī* pāda (**a**). ⌊With **d** (= vi. 98. 1
 To thee hath come the kingship with its splendour: On! shine as lord, sole ruler of the people. King! let all regions of the heavens invite thee. Here let men wait on thee and bow before thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ गन्रा॒ष्ट्रं स॒ह वर्च॒सोदि॑हि॒ प्राङ्वि॒शां पति॑रेक॒राट्त्वं वि रा॑ज।  
-सर्वा॑स्त्वा राजन्प्र॒दिशो॑ ह्वयन्तूप॒सद्यो॑ नम॒स्यो॑ भवे॒ह ॥
+आ᳓ त्वा गन् राष्त्रं᳓ सह᳓ व᳓र्चसो᳓द् इहि प्रा᳓ङ् विशां᳓ प᳓तिर् एकरा᳓ट् त्वं᳓ वि᳓ राज ।  
+स᳓र्वास् त्वा राजन् प्रदि᳓शो ह्वयन्तूपस᳓द्यो नमस्यो᳙ भवेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -151,16 +151,16 @@ To thee hath come the kingship with its splendour: On! shine as lord, sole ruler
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/02_tvAM_visho.md">
-<details open><summary><h3>०२ त्वां विशो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्वां विशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thee let the people (*víśas*) choose unto kingship (*rājyà*), thee  
 these five divine directions; rest (*śri*) at the summit of royalty, at  
 the pinnacle (*kakúd*); from thence, formidable, share out good things  
 to us.
 
-##### Notes
+###### Notes
 The verse is found also in TS. (iii. 3. 9²) and MS. (ii. 5. 10), with  
 nearly accordant differences of reading: *gā́vo ‘vŗņata rājyā́ya* in  
 **a**; *tvā́ṁ havanta* (MS. *vardhanti*) *marútaḥ svarkā́ḥ* for **b**;  
@@ -180,10 +180,10 @@ by *śarīre, śrayasva* by *āssva.*
 The tribesmen shall elect thee for the Kingship, these five celestial regions shall elect thee. Rest on the height and top of kingly power: thence as a mighty man award us treasures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वां विशो॑ वृणतां रा॒ज्या॑य॒ त्वामि॒माः प्र॒दिशः॒ पञ्च॑ दे॒वीः।  
-वर्ष्म॑न्रा॒ष्ट्रस्य॑ क॒कुदि॑ श्रयस्व॒ ततो॑ न उ॒ग्रो वि भ॑जा॒ वसू॑नि ॥
+त्वां᳓ वि᳓शो वृणतां राज्या᳙य त्वा᳓म् इमाः᳓ प्रदि᳓शः प᳓ञ्च देवीः᳓ ।  
+व᳓र्ष्मन् राष्ट्र᳓स्य ककु᳓दि श्रयस्व त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -253,15 +253,15 @@ The tribesmen shall elect thee for the Kingship, these five celestial regions sh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/03_achCha_tvA.md">
-<details open><summary><h3>०३ अच्छ त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अच्छ त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unto thee let thy fellows come, calling \[thee\]; Agni shall go along  
 as speedy messenger; let the wives, the sons, be well-willing; thou,  
 formidable, shalt see arrive (*prati-paś*) much tribute.
 
-##### Notes
+###### Notes
 Ppp. has in **a, b** *yantu bhuvanasya jālā ’gnir dūto ‘va jarase  
 dadhāti*, and combines in **c** *jāyāṣ p-*. The comm. finds in **b** an  
 incomplete simile: "thy messenger, unassailable like fire, shall" etc.
@@ -272,10 +272,10 @@ incomplete simile: "thy messenger, unassailable like fire, shall" etc.
 Kinsmen, inviting thee, shall go to meet thee, with thee go Agni as an active herald. Let women and their sons be friendly-minded. Thou mighty one, shalt see abundant tribute.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अच्छ॑ त्वा यन्तु ह॒विनः॑ सजा॒ता अ॒ग्निर्दू॒तो अ॑जि॒रः सं च॑रातै।  
-जा॒याः पु॒त्राः सु॒मन॑सो भवन्तु ब॒हुं ब॒लिं प्रति॑ पश्यासा उ॒ग्रः ॥
+अ᳓छ त्वा यन्तु हवि᳓नः सजाता᳓ अग्नि᳓र् दूतो᳓ अजिरः᳓ सं᳓ चरातै ।  
+जायाः᳓ पुत्राः᳓ सुम᳓नसो भवन्तु बहुं᳓ बलिं᳓ प्र᳓ति पश्यासा उग्रः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -372,23 +372,23 @@ Kinsmen, inviting thee, shall go to meet thee, with thee go Agni as an active he
 
 ## ०४ अश्विना त्वाग्रे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/004_prajAbhI_rAjnaH_saMvaraNam/04_ashvinA_tvAgre.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अश्वि᳓ना त्वा᳓ग्रे मित्रा᳓व᳓रुणोभा᳓ वि᳓श्वे᳓ देवा᳓ मरु᳓तस्त्वा᳓ ह्वयन्तु।  
+अश्वि᳓ना त्वा᳓ग्रे मित्रा᳓व᳓रुणोभा᳓ वि᳓श्वे देवा᳓ मरु᳓तस्त्वा ह्वयन्तु।  
 अ᳓धा म᳓नो वसुदे᳓याय कृणुष्व त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/04_ashvinA_tvAgre.md">
-<details open><summary><h3>०४ अश्विना त्वाग्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अश्विना त्वाग्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the (two) Aśvins thee first,—let Mitra-and-Varuṇa both, let all  
 the gods, the Maruts, call thee; then put (*kṛ*) thy mind unto the  
 giving of good things; from thence, formidable, share out good things to  
 us.
 
-##### Notes
+###### Notes
 With **c** compare RV. i. 54. 9 **d**, which rectifies the meter by  
 reading *kṛṣva.* The second half-verse is quite different in Ppp.:  
 *sajātānāṁ madhyameṣṭhe ’ha masyā* (cf. ii. 6. 4 **c**; iii. 8. 2 **d**)  
@@ -401,10 +401,10 @@ change of *kṛṣva* to *kṛṇuṣva.*
 First shall the Asvins, Varuna and Mitra, the Universal Gods, and Maruts call thee. Then turn thy mind to giving gifts of treasures, thence, mighty one, distribute wealth among us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्विना॒ त्वाग्रे॑ मि॒त्रावरु॑णो॒भा विश्वे दे॒वा म॒रुत॒स्त्वा ह्व॑यन्तु।  
-अधा॒ मनो॑ वसु॒देया॑य कृणुष्व॒ ततो॑ न उ॒ग्रो वि भ॑जा॒ वसू॑नि ॥
+अश्वि᳓ना त्वा᳓ग्रे मित्रा᳓व᳓रुणोभा᳓ वि᳓श्वे देवा᳓ मरु᳓तस् त्वा ह्वयन्तु ।  
+अ᳓धा म᳓नो वसुदे᳓याय कृणुष्व त᳓तो न उग्रो᳓ वि᳓ भजा व᳓सूनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -475,15 +475,15 @@ First shall the Asvins, Varuna and Mitra, the Universal Gods, and Maruts call th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/05_A_pra.md">
-<details open><summary><h3>०५ आ प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आ प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Run forth hither from the furthest distance; propitious to thee be  
 heaven-and-earth both; king Varuṇa here saith this thus; he here hath  
 called thee; ⌊therefore (*sá*)⌋ do thou come to this place.
 
-##### Notes
+###### Notes
 Ppp. has *babhūtām* for *ubhe stām* at end of **b**, and *ahvat svenam  
 ehi* at end of **d**. SPP. reports all his *pada*-mss. as reading *aha*  
 instead of *āha* in **c**; no such blunder has been noted in ours. His  
@@ -500,10 +500,10 @@ known, unless here.
 Speed to us hither from the farthest distance. Propitious unto thee be Earth and Heaven. Even so hath Varuna this King asserted, he who himself hath called thee: come thou hither.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ प्र द्र॑व पर॒मस्याः॑ परा॒वतः॑ शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे स्ता॑म्।  
-तद॒यं राजा॒ वरु॑ण॒स्तथा॑ह॒ स त्वा॒यम॑ह्व॒त्स उ॑पे॒दमेहि॑ ॥
+आ᳓ प्र᳓ द्रव परम᳓स्याः पराव᳓तः शिवे᳓ ते द्या᳓वापृथिवी᳓ उभे᳓ स्ताम् ।  
+त᳓द् अयं᳓ रा᳓जा व᳓रुणस् त᳓थाह स᳓ त्वाय᳓म् अह्वत् स᳓ उपेद᳓म् ए᳓हि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -617,16 +617,16 @@ Speed to us hither from the farthest distance. Propitious unto thee be Earth and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/06_indrendra_manuShyAH.md">
-<details open><summary><h3>०६ इन्द्रेन्द्र मनुष्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इन्द्रेन्द्र मनुष्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Like a human Indra, go thou away; for thou hast concurred (*sam-jñā*)  
 in concord with the castes (?); he here hath called thee in his own  
 station; he shall sacrifice to the gods, and he shall arrange the people  
 (*víśas*).
 
-##### Notes
+###### Notes
 The translation of this obscure and difficult verse implies much and  
 venturesome emendation in the first half: namely, in **a**, *índra iva  
 manuṣyàḥ*, and in **b** *várṇāis*. Weber also takes *manuṣyā̀s* as meant  
@@ -655,10 +655,10 @@ being easy to read the verse into 44 syllables.
 Pass to the tribes of men. O Indra, Indra. Thou the Varunas hast been found accordant. To his own place this one hath called thee, saying, Let him adore the Gods and guide the clansmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॑न्द्र मनु॒ष्याः॒३॒॑ परे॑हि॒ सं ह्यज्ञा॑स्था॒ वरु॑णैः संविदा॒नः।  
-स त्वा॒यम॑ह्व॒त्स्वे स॒धस्थे॒ स दे॒वान्य॑क्ष॒त्स उ॑ कल्पया॒द्विशः॑ ॥
+इ᳓न्द्रेन्द्र मनुष्या᳙३ः प᳓रेहि सं᳓ ह्य् अ᳓ज्ञास्था व᳓रुणैः संविदानः᳓ ।  
+स᳓ त्वाय᳓म् अह्वत् स्वे᳓ सध᳓स्थे स᳓ देवा᳓न् यक्षत् स᳓ उ कल्पयद् वि᳓शः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -695,7 +695,7 @@ Pass to the tribes of men. O Indra, Indra. Thou the Varunas hast been found acco
 - देवा᳓न् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - यक्षत्
 - सः᳓
-- ऊं᳓
+- ऊं
 - कल्पयात् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वि᳓शः
 </details>
@@ -768,15 +768,15 @@ Pass to the tribes of men. O Indra, Indra. Thou the Varunas hast been found acco
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/004_prajAbhI_rAjnaH_saMvaraNam/07_pathyA_revatIrbahudhA.md">
-<details open><summary><h3>०७ पथ्या रेवतीर्बहुधा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ पथ्या रेवतीर्बहुधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The wealthy roads, of manifoldly various form, all, assembling, have  
 made wide room for thee; let them all in concord call thee; to the tenth  
 \[decade of life\] abide here formidable, well-willing.
 
-##### Notes
+###### Notes
 *Pathyā revatīs*, divinities of good roads and welfare, are explained by  
 the comm. as *patho ‘napetā mārgahitahāriṇya etatsaṁjñā devatāḥ;* or  
 else *pathyās* is *pathi sādhavaḥ*, and *revatīs* is *āpas.* Both  
@@ -795,10 +795,10 @@ balihṛtas karat* (cf. RV. x. 173. 6 **c, d**).
 The Bounteous Paths in sundry forms and places, all in accord, have given thee room and comfort. Let all of these in concert call thee hither. Live thy tenth decade here, a strong kind ruler.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒थ्या॑ रे॒वती॑र्बहु॒धा विरू॑पाः॒ सर्वाः॑ सं॒गत्य॒ वरी॑यस्ते अक्रन्।  
-तास्त्वा॒ सर्वाः॑ संविदा॒ना ह्व॑यन्तु दश॒मीमु॒ग्रः सु॒मना॑ वशे॒ह ॥
+पथ्या᳙ रेव᳓तीर् बहुधा᳓ वि᳓रूपाः स᳓र्वाः संग᳓त्य व᳓रीयस् ते अक्रन् ।  
+ता᳓स् त्वा स᳓र्वाः संविदाना᳓ ह्वयन्तु दशमी᳓म् उग्रः᳓ सुम᳓ना वशेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

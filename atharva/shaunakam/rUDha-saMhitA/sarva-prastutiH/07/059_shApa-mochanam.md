@@ -39,22 +39,22 @@ An imprecation
 
 ## ०१ यो नः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/059_shApa-mochanam/01_yo_naH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यो᳓ नः शपाद᳓शपतः श᳓पतो य᳓श्च नः श᳓पात्।  
+यो᳓ नः श᳓पाद᳓शपतः श᳓पतो य᳓श्च नः श᳓पात्।  
 वृक्ष᳓ इव विद्यु᳓ता हत᳓ आ᳓ मू᳓लाद᳓नु शुष्यतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/059_shApa-mochanam/01_yo_naH.md">
-<details open><summary><h3>०१ यो नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यो नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Whoever shall curse us not cursing, and whoever shall curse us  
 cursing, like a tree smitten by a thunderbolt, let him dry up from the  
 root.
 
-##### Notes
+###### Notes
 The first half-verse is vi. 37. 3 **a, b**, and is found in other  
 texts\* as there referred to. Ppp. has the whole verse as our vi. 37. 3,  
 and it combines in **c**, as often, *vṛkṣāi ’va*. The Anukr. seems to  
@@ -72,10 +72,10 @@ Here ends also the sixteenth *prapāṭhaka*.
 Like a tree struck by lightning may the man be withered from the root. Who curseth us who curse not him, or, when we curse him. curseth us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ शपा॒दश॑पतः॒ शप॑तो॒ यश्च॑ नः॒ शपा॑त्।  
-वृ॒क्ष इ॑व वि॒द्युता॑ ह॒त आ मूला॒दनु॑ शुष्यतु ॥
+यो᳓ नः श᳓पाद् अ᳓शपतः श᳓पतो य᳓श् च नः श᳓पात् ।  
+वृक्ष᳓ इव विद्यु᳓ता हत᳓ आ᳓ मू᳓लाद् अ᳓नु शुष्यतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

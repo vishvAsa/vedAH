@@ -46,15 +46,15 @@ A prayer or charm for the defeat and destruction of enemies in battle
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/01_agnirnaH_shatrUnpratyetu.md">
-<details open><summary><h3>०१ अग्निर्नः शत्रून्प्रत्येतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्निर्नः शत्रून्प्रत्येतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Agni, knowing, go against our foes, burning against the  
 imprecator, the niggard; let him confound (*mohaya-*) the army of our  
 adversaries (*pára*); and may Jātavedas make them handless.
 
-##### Notes
+###### Notes
 Ppp. makes *śatrūn* and *vidvān* in **a** change places. SPP. reports  
 that the text used by the comm. reads *ṇaḥ* after *agnir* both here and  
 in 2. 1 **a**. The comm. signalizes the beginning of the book by giving  
@@ -67,10 +67,10 @@ lacks a syllable, unless we allow ourselves to resolve *sé-na-ām.*
 Let the wise Agni go against our foemen, burning against ill-will and imprecation Let him bewilder our opponents' army, Let Jatavedas smite and make them handless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्नः॒ शत्रू॒न्प्रत्ये॑तु वि॒द्वान्प्र॑ति॒दह॑न्न॒भिश॑स्ति॒मरा॑तिम्।  
-स सेनां॑ मोहयतु॒ परे॑षां॒ निर्ह॑स्तांश्च कृणवज्जा॒तवे॑दाः ॥
+अग्नि᳓र् नः श᳓त्रून् प्र᳓त्य् एतु विद्वा᳓न् प्रतिद᳓हन्न् अभि᳓शस्तिम् अ᳓रातिम् ।  
+स᳓ से᳓नां मोहयतु प᳓रेषां नि᳓र्हस्तांश् च कृणवज् जात᳓वेदाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,23 +131,23 @@ Let the wise Agni go against our foemen, burning against ill-will and imprecatio
 
 ## ०२ यूयमुग्रा मरुत
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/001_shatrusenAsaMmohanam/02_yUyamugrA_maruta.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 यूय᳓मुग्रा᳓ मरुत ईदृ᳓शे स्थाभि᳓ प्रे᳓त मृण᳓त स᳓हध्वम्।  
-अ᳓मीमृणन्व᳓सवो नाथिता᳓ इमे᳓ अग्नि᳓र्ह्येषां दूतः᳓ प्रत्ये᳓तु विद्वा᳓न् ॥
+अ᳓मीमृणन्व᳓सवो नाथिता᳓ इमे᳓ अग्नि᳓र्ह्ये᳙षां दूतः᳓ प्रत्ये᳓तु विद्वा᳓न् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/02_yUyamugrA_maruta.md">
-<details open><summary><h3>०२ यूयमुग्रा मरुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यूयमुग्रा मरुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye, O Maruts, are formidable for such a plight; go forward upon  
 \[them\], kill, overcome! The Vasus have killed \[them\]; suppliant  
 \[are\] these; for let Agni, their messenger, go against \[their foes\],  
 knowing.
 
-##### Notes
+###### Notes
 The second half-verse is rendered literally as it stands, but is  
 certainly badly corrupt. Ppp. has *amīmṛcdaṁ vasavo nāthitebhyo agnir hy  
 eṣāṁ vidvān pratyetu śatrūn*, which is much more acceptable: *nāth-*  
@@ -175,10 +175,10 @@ his collation) *yeṣām* for *hy eṣām*, as Ppp. readings.⌋
 Mighty are ye for such a deed, O Maruts. Go forward, overcome them and destroy them. The Vasus slew, and these were left imploring. Wise Agni as our messenger assail them!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यमु॒ग्रा म॑रुत ई॒दृशे॑ स्था॒भि प्रेत॑ मृ॒णत॒ सह॑ध्वम्।  
-अमी॑मृण॒न्वस॑वो नाथि॒ता इ॒मे अ॒ग्निर्ह्ये॑षां दू॒तः प्र॒त्येतु॑ वि॒द्वान् ॥
+यूय᳓म् उग्रा᳓ मरुत ईदृ᳓शे स्थाभि᳓ प्रे᳓त मृण᳓त स᳓हध्वम् ।  
+अ᳓मीमृणन् व᳓सवो नाथिता᳓ इमे᳓ अग्नि᳓र् ह्य् ए᳙षां दूतः᳓ प्रत्ये᳓तु विद्वा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -249,14 +249,14 @@ Mighty are ye for such a deed, O Maruts. Go forward, overcome them and destroy t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/03_amitrasenAM_maghavannasmAnChatrUyatImabhi.md">
-<details open><summary><h3>०३ अमित्रसेनां मघवन्नस्मान्छत्रूयतीमभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अमित्रसेनां मघवन्नस्मान्छत्रूयतीमभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The army of enemies, O bounteous one, playing the foe against us—do  
 ye (two), O Vṛtra-slaying Indra, Agni also, burn against them.
 
-##### Notes
+###### Notes
 The verse is found also as SV. ii. 1215, which reads *chatruyatī́m* in  
 **b**, and begins **c** with *ubhāú tā́m* (*tā́m* is read by the comm.,  
 and is called for as an emendation in our verse); it also has the  
@@ -271,10 +271,10 @@ badly: cf. i. 19. 4, note.⌋
 O Maghavan, O Indra, thou who slayest fiends, and, Agni, thou, Burn, both of you, against these men, the foeman's host that threatens us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑मित्रसे॒नां म॑घवन्न॒स्मान्छ॑त्रूय॒तीम॒भि।  
-यु॒वं तानि॑न्द्र वृत्रहन्न॒ग्निश्च॑ दहतं॒ प्रति॑ ॥
+अमित्रसेनां᳓ मघवन्न् अस्मा᳓न् छत्रूयती᳓म् अभि᳓ ।  
+युवं᳓ ता᳓म् इन्द्र वृत्रहन्न् अग्नि᳓श् च दहतं प्र᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -364,16 +364,16 @@ O Maghavan, O Indra, thou who slayest fiends, and, Agni, thou, Burn, both of you
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/04_prasUta_indra.md">
-<details open><summary><h3>०४ प्रसूत इन्द्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्रसूत इन्द्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Impelled, O Indra, forwards (? *pravátā*) by thy (two) bays—let thy  
 thunderbolt go forth, slaughtering (*pra-mṛ*) the foes; smite the  
 on-coming, the following, the fleeing (*párāñc*); scatter their actual  
 intent.
 
-##### Notes
+###### Notes
 The verse is RV. iii. 30. 6; which, however, reads at the beginning *prá  
 sū́ te* (as does also the comm.), accents in **c** *pratīcó anūcáḥ* (and  
 the comm. claims the same for our text), and has for **d** *víśvaṁ  
@@ -394,10 +394,10 @@ sense "turn their plans against themselves." Ppp. has further *nūaḥ* for
 Shot down the slope, with thy two tawny coursers, forth go thy bolt, destroying foes, O Indra! Slay those who fly, slay those who stand and follow. On every side fulfil these men's intention.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रसू॑त इन्द्र प्र॒वता॒ हरि॑भ्यां॒ प्र ते॒ वज्रः॑ प्रमृ॒णन्ने॑तु॒ शत्रू॑न्।  
-ज॒हि प्र॒तीचो॑ अ॒नूचः॒ परा॑चो॒ विष्व॑क्स॒त्यं कृ॑णुहि चि॒त्तमे॑षाम् ॥
+प्र᳓सूत इन्द्र प्रव᳓ता ह᳓रिभ्यां प्र᳓ ते व᳓ज्रः प्रमृण᳓न्न् एतु श᳓त्रून् ।  
+जहि᳓ प्रती᳓चो अनू᳓चः प᳓राचो वि᳓ष्वक् सत्यं᳓ कृणुहि चित्त᳓म् एषाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -500,14 +500,14 @@ Shot down the slope, with thy two tawny coursers, forth go thy bolt, destroying 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/05_indra_senAm.md">
-<details open><summary><h3>०५ इन्द्र सेनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ इन्द्र सेनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O Indra, confound the army of our enemies; with the blast of fire, of  
 wind, make them disappear, scattering.
 
-##### Notes
+###### Notes
 The defective first half-verse is completed by Ppp. in this form:  
 *manomohanaṁ kṛṇva* (i.e. *kṛṇavas?*) *indrā ’mitrebhyas tvam.* The  
 second half-verse is also 2. 3 **c, d**. The comm. explains *dhrājyā* by  
@@ -520,10 +520,10 @@ gatyā.*
 Indra, bewilder thou the foemen's army. With Agni's, Vata's furious rush drive them away to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ सेनां॑ मोहया॒मित्रा॑णाम्।  
-अ॒ग्नेर्वात॑स्य॒ ध्राज्या॒ तान्विषू॑चो॒ वि ना॑शय ॥
+इ᳓न्द्र से᳓नां मोहयामि᳓त्राणाम् ।  
+अग्ने᳓र् वा᳓तस्य ध्रा᳓ज्या ता᳓न् वि᳓षूचो वि᳓ नाशय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -585,14 +585,14 @@ Indra, bewilder thou the foemen's army. With Agni's, Vata's furious rush drive t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/001_shatrusenAsaMmohanam/06_indraH_senAm.md">
-<details open><summary><h3>०६ इन्द्रः सेनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इन्द्रः सेनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let Indra confound the army; let the Maruts slay with force; let Agni  
 take away its eyes; let it go back conquered.
 
-##### Notes
+###### Notes
 All the mss. read *índra*, vocative, at the beginning of the verse; but  
 SPP's text, as well as ours, emends to *índraḥ s-;* and this the comm.  
 also has. The comm. further in **c** *dhattām* instead of *dattām.*
@@ -603,10 +603,10 @@ also has. The comm. further in **c** *dhattām* instead of *dattām.*
 Let Indra daze their army. Let the Maruts slay it with their might. Let Agni take their eyes away, and let the conquered host retreat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ सेनां॑ मोहयतु म॒रुतो॑ घ्न॒न्त्वोज॑सा।  
-चक्षूं॑ष्य॒ग्निरा द॑त्तां॒ पुन॑रेतु॒ परा॑जिता ॥
+इ᳓न्द्रः से᳓नां मोहयतु मरु᳓तो घ्नन्त्व् ओ᳓जसा ।  
+च᳓क्षूंस्य् अग्नि᳓र् आ᳓ दत्तां पु᳓नर् एतु प᳓राजिता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

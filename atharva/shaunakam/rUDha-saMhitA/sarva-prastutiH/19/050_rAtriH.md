@@ -46,14 +46,14 @@ A hymn to Night for protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/01_adha_rAtri.md">
-<details open><summary><h3>०१ अध रात्रि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अध रात्रि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Do thou, O night, make the snake blind, harsh-smoked, headless; smite  
 out the eyes of the wolf; cast the thief into the snare.
 
-##### Notes
+###### Notes
 This verse is nearly identical with that translated as 47. 8 above (8  
 **c, d** and 9 **a, b** of the printed text). As there, the mss. have at  
 the beginning *ándha*, which SPP., with the comm., changes to *ádha;*  
@@ -79,10 +79,10 @@ téna*.⌋
 Blind him and make him headless, Night! the serpent with the pungent breath. Strike from his head the wolf's two eyes, and dash the thief against a post.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध॑ रात्रि तृ॒ष्टधू॑ममशी॒र्षाण॒महिं॑ कृणु।  
-अ॒क्षौ वृक॑स्य॒ निर्ज॑ह्या॒स्तेन॒ तं द्रु॑प॒दे ज॑हि ॥
+अ᳓ध रात्रि तृष्ट᳓धूमम् अशीर्षा᳓णम् अ᳓हिं कृणु ।  
+अक्षौ᳓ वृ᳓कस्य नि᳓र् जह्यास् ते᳓न तं᳓ द्रुपदे᳓ जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -169,21 +169,21 @@ Blind him and make him headless, Night! the serpent with the pungent breath. Str
 
 ## ०२ ये ते
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/050_rAtriH/02_ye_te.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ये᳓ ते रात्र्यनड्वा᳓हस्तीक्ष्ण᳓शृङ्गाः स्वाश᳓वः।  
+ये᳓ ते रात्र्यनड्वा᳓हस्ती᳓क्ष्णशृङ्गाः स्वाश᳓वः।  
 ते᳓भिर्नो अद्य᳓ पारया᳓ति दुर्गा᳓णि विश्व᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/02_ye_te.md">
-<details open><summary><h3>०२ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What draft-oxen thou hast, O night, sharp-horned, very swift, with  
 them do thou today pass us always (*viśváhā*) over difficulties.
 
-##### Notes
+###### Notes
 SPP. follows the mss. in the false accent *tī́kṣṇa-* in **b**. In **c,  
 d**, he reads *pārayā́ ’ti* with us and with the comm. (also with Ppp.),  
 ⌊but against the mss., most of which⌋ have *pārayaty áti*. In **b**,  
@@ -228,10 +228,10 @@ reads in **c, d** *apravāyuṣaṁ na tarehur ar-*.
 Those oxen that are thine, O Night, with sharpened horns and rapid pace, With those transport us safe to-day o'er difficulties everywhere.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ रात्र्यन॒ड्वाह॑स्ती॒क्ष्णशृ॑ङ्गाः स्वा॒शवः॑।  
-तेभि॑र्नो अ॒द्य पा॑र॒याति॑ दु॒र्गाणि॑ वि॒श्वहा॑ ॥
+ये᳓ ते रात्र्य् अनड्वा᳓हस् ती᳓क्ष्णशृङ्गाः स्वाश᳓वः ।  
+ते᳓भिर् नो अद्य᳓ पारया᳓ति दुर्गा᳓णि विश्व᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -295,7 +295,7 @@ Those oxen that are thine, O Night, with sharpened horns and rapid pace, With th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/03_rAtriMrAtrimariShyantastarema_tanvA.md">
-<details open><summary><h3>०३ रात्रिंरात्रिमरिष्यन्तस्तरेम तन्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ रात्रिंरात्रिमरिष्यन्तस्तरेम तन्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 रात्रिं॑रात्रि॒मरि॑ष्यन्त॒स्तरे॑म त॒न्वा व॒यम्।  
@@ -307,10 +307,10 @@ Those oxen that are thine, O Night, with sharpened horns and rapid pace, With th
 Uninjured in our bodies may we pass through each succeeding night, And let malignities fail to pass, as men without a boat the depth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रिं॑रात्रि॒मरि॑ष्यन्त॒स्तरे॑म त॒न्वा᳡ व॒यम्।  
-ग॑म्भी॒रमप्ल॑वा इव॒ न त॑रेयु॒ररा॑तयः ॥
+रा᳓त्रिंरात्रिम् अ᳓रिष्यन्तस् त᳓रेम तन्वा᳙ वय᳓म् ।  
+गम्भीर᳓म् अ᳓प्लवा इव न᳓ तरेयुर् अ᳓रातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -371,14 +371,14 @@ Uninjured in our bodies may we pass through each succeeding night, And let malig
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/04_yathA_shAmyAkaH.md">
-<details open><summary><h3>०४ यथा शाम्याकः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यथा शाम्याकः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As the millet-seed, flying forth, blowing away, is not found, so, O  
 night, make him fly forth who is malicious against us.
 
-##### Notes
+###### Notes
 The mss. read in **a** mostly *śāmyā́kas* (so the comm. and SPP.), also  
 *śyāmyā́kas* and *śyāmā́kas;* and have *prapátan* or *prápatan*, with  
 other chance variations; and in **b**, *apavā́n* (p. *apa॰vā́n*) or  
@@ -397,10 +397,10 @@ Ppp.) agree with our *evā́*. The majority of mss. have at the end
 As millet hurried through the air before us is beheld no more. So cause the man to vanish, Night, who plans to do us injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ शा॒म्याकः॑ प्र॒पत॑न्नप॒वान्नानु॑वि॒द्यते॑।  
-ए॒वा रा॑त्रि॒ प्र पा॑तय॒ यो अ॒स्माँ अ॑भ्यघा॒यति॑ ॥
+य᳓था शाम्या᳓कः प्रप᳓तन्न् अपवा᳓न् ना᳓नुविद्य᳓ते ।  
+एवा᳓ रात्रि प्र᳓ पातय यो᳓ अस्माँ᳓ अभ्यघाय᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -494,14 +494,14 @@ As millet hurried through the air before us is beheld no more. So cause the man 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/05_apa_stenam.md">
-<details open><summary><h3>०५ अप स्तेनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अप स्तेनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thou didst make the thief stay away, and the kine-driving robber,  
 also him who, haltering the courser's head, tries to lead it \[away\].
 
-##### Notes
+###### Notes
 The *pada*-mss. strangely read at the beginning *apáḥ;* the rest ⌊save  
 one of SPP's, p.m., which has *ápa*⌋ accent *apá;* SPP., as well as our  
 text, emends to *ápa*, which the comm. also understands. All the mss.  
@@ -530,10 +530,10 @@ further to emend *átho* in **c** to *ápa*.
 The thief hast thou kept far away, the robber driver of our kine. Even him who having covered up the horse's head would lead him off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ स्ते॒नं वासो॑ गोअ॒जमु॒त तस्क॑रम्।  
-अथो॒ यो अर्व॑तः॒ शिरो॑ऽभि॒धाय॒ निनी॑षति ॥
+अ᳓प स्तेनं᳓ वा᳓सयो गोअज᳓म् उत᳓ त᳓स्करम् ।  
+अ᳓थो यो᳓ अ᳓र्वतः शि᳓रो ऽभिधा᳓य नि᳓नीषति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -622,14 +622,14 @@ The thief hast thou kept far away, the robber driver of our kine. Even him who h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/06_yadadyA_rAtri.md">
-<details open><summary><h3>०६ यदद्या रात्रि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यदद्या रात्रि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. When, O well-portioned night, thou comest today, sharing out what is  
 good, \[then\] make us to enjoy that, that it go not away.
 
-##### Notes
+###### Notes
 The translation follows our text, which is very different from that of  
 the mss. and SPP. Our *adyā́* in **a** implies *adyá ā́* (*ā́...áyas*),  
 which all the *pada*-mss. have, while SPP., with the comm., treats it as  
@@ -654,10 +654,10 @@ anyān upāyatī;* but the last pāda favors SPP's conjecture.
 If dealing treasure thou hast come to-day, O highly favoured Night. Cause thou us to enjoy it all so that this may not pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒द्या रा॑त्रि सुभगे वि॒भज॒न्त्ययो॒ वसु॑।  
-यदे॒तद॒स्मान्भोज॑य॒ यथेद॒न्यानु॒पाय॑सि ॥
+य᳓द् अद्य᳓ रात्रि सुभगे विभ᳓जन्त्य् अ᳓यो व᳓सु ।  
+य᳓द् एत᳓द् अस्मा᳓न् भो᳓जय य᳓थे᳓द् अन्या᳓न् उपा᳓यसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -755,15 +755,15 @@ If dealing treasure thou hast come to-day, O highly favoured Night. Cause thou u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/050_rAtriH/07_uShase_naH.md">
-<details open><summary><h3>०७ उषसे नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उषसे नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Unto the dawn, O night, do thou commit us all, free from guilt; may  
 the dawn bestow (*ā-bhaj*) us on the day, the day on thee, O shining  
 one.
 
-##### Notes
+###### Notes
 The comm., two of SPP's reciters, and Ppp., read in **c** *bhajat*.  
 Compare the verse 48. 2, above ⌊and MB. i. 5. 15, there cited⌋.
 </details>
@@ -773,10 +773,10 @@ Compare the verse 48. 2, above ⌊and MB. i. 5. 15, there cited⌋.
 Do thou entrust us to the Dawn, all of us free from sin, O Night. May Dawn deliver us to Day, and Day to thee, O glorious One.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षसे॑ नः॒ परि॑ देहि॒ सर्वा॑न्रात्र्यना॒गसः॑।  
-उ॒षा नो॒ अह्ने॒ आ भ॑जा॒दह॒स्तुभ्यं॑ विभावरि ॥
+उष᳓से नः प᳓रि देहि स᳓र्वान् रात्र्य् अनाग᳓सः ।  
+उषा᳓ नो अ᳓ह्ने आ᳓ भजाद् अ᳓हस् तु᳓भ्यं विभावरि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

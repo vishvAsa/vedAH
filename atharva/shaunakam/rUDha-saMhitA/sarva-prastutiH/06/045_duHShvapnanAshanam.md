@@ -46,15 +46,15 @@ A prayer for preservation from mental sin and evil promptings
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/01_paro-pehi_manaspApa.md">
-<details open><summary><h3>०१ परोऽपेहि मनस्पाप ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ परोऽपेहि मनस्पाप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Go far away, O mind-evil! why utterest (*śaṅs*) thou things  
 unuttered? Go away; I desire thee not; do thou frequent (*sam-cara*)  
 trees, woods; in houses, in kine \[is\] my mind.
 
-##### Notes
+###### Notes
 The combination *manaspāpa* is expressly prescribed by Prāt. ii. 79, and  
 the anomalous conversion of the final of *vṛkṣā́n* to *anusvāra* by Prāt.  
 ii. 28. Ppp. has, for **a**, *ape ’hi manasas pate* (which RV. has at  
@@ -68,10 +68,10 @@ and *pāpa* as two independent words in **a**, and reads *śaṅsati* in
 Sin of the Mind, avaunt! begone! Why sayest thou what none should say? Go hence away, I love thee not. Go to the forests and the trees. My heart is in our homes and cows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒रोऽपे॑हि मनस्पाप॒ किमश॑स्तानि शंससि।  
-परे॑हि॒ न त्वा॑ कामये वृ॒क्षां वना॑नि॒ सं च॑र गृ॒हेषु॒ गोषु॑ मे॒ मनः॑ ॥
+परो᳓ ऽपेहि मनस्पाप कि᳓म् अ᳓शस्तानि शंससि ।  
+प᳓रेहि न᳓ त्वा कामये वृक्षां᳓ व᳓नानि सं᳓ चर गृहे᳓षु गो᳓षु मे म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,15 +142,15 @@ Sin of the Mind, avaunt! begone! Why sayest thou what none should say? Go hence 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/02_avashasA_niHshasA.md">
-<details open><summary><h3>०२ अवशसा निःशसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अवशसा निःशसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  2. If (*yát*) by down-utterance, out-utterance, forth-utterance we  
 have offended (*upa-ṛ*), waking or (*yát*) sleeping, let Agni put far  
 away from us all disagreeable ill-deeds.
 
-##### Notes
+###### Notes
 The verse corresponds to RV. x. 164. 3, which reads in **a** *yád āśásā  
 niḥśásā ’bhiśásā;* of these words the first and third have usage  
 elsewhere, and a determinable meaning, 'wish' or 'expectation' and  
@@ -171,10 +171,10 @@ blending RV. and AV. readings.⌋
 Whatever wrong we have committed, sleeping or waking, by ill-wish, dislike, or slander, All these offences, which deserve displeasure, may Agni take from us and keep them distant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑व॒शसा॑ निः॒शसा॒ यत्प॑रा॒शसो॑पारि॒म जाग्र॑तो॒ यत्स्व॒पन्तः॑।  
-अ॒ग्निर्विश्वा॒न्यप॑ दुष्कृ॒तान्यजु॑ष्टान्या॒रे अ॒स्मद्द॑धातु ॥
+अवश᳓सा निःश᳓सा य᳓त् पराश᳓सोपारिम᳓ जा᳓ग्रतो य᳓त् स्वप᳓न्तः ।  
+अग्नि᳓र् वि᳓श्वान्य् अ᳓प दुष्कृता᳓न्य् अ᳓जुष्टान्य् आरे᳓ अस्म᳓द् दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -273,14 +273,14 @@ Whatever wrong we have committed, sleeping or waking, by ill-wish, dislike, or s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/045_duHShvapnanAshanam/03_yadindra_brahmaNaspate-pi.md">
-<details open><summary><h3>०३ यदिन्द्र ब्रह्मणस्पतेऽपि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदिन्द्र ब्रह्मणस्पतेऽपि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If (*yát*), O Indra, O Brahmaṇaspati, we also proceed falsely, let  
 the Ān̄girasa, forethoughtful, protect us from difficulty, from distress.
 
-##### Notes
+###### Notes
 The verse is RV. x. 164. 4, which, however, has the better readings  
 *abhidrohám* for *ápi mṛ́ṣā* in **b**, and *dviṣatā́m* for *duritā́t* in  
 **d**. Ppp. reads, for **d**, *dviṣatas pātu tebhyaḥ*.  
@@ -295,10 +295,10 @@ with the one that follows.
 Indra and Brahmanaspati! whatever foolish deed we plan, May provident Angirasa preserve us from the sin and woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑न्द्र ब्रह्मणस्प॒तेऽपि॒ मृषा॒ चरा॑मसि।  
-प्रचे॑ता न आङ्गिर॒सो दु॑रि॒तात्पा॒त्वंह॑सः ॥
+य᳓द् इन्द्र ब्रह्मणस् पते᳓ ऽपि मृ᳓षा च᳓रामसि ।  
+प्र᳓चेता न आङ्गिरसो᳓ दुरिता᳓त् पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

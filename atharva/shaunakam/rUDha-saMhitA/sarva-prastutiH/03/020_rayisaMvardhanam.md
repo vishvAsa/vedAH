@@ -46,14 +46,14 @@ A prayer for riches and general prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/01_ayaM_te.md">
-<details open><summary><h3>०१ अयं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This is thy seasonable womb (*yóni*), whence born thou didst shine;  
 knowing it, O Agni, ascend thou; then increase our wealth.
 
-##### Notes
+###### Notes
 The verse is found in numerous other texts: besides RV. (iii. 29. 10),  
 in VS. (iii. 14 et al.), TS. (i. 5. 5² et al.), TB. (i. 2. 1¹⁶ et al.),  
 MS. (i. 5. 1 et al.), K. (vi. 9 et al.), Kap. (i. 16 et al.), JB. (i.  
@@ -101,10 +101,10 @@ knowing it, O Agni, mount it; then increase wealth for us!
 Then (he chants), "This is thy seasonal source (womb), born from which you shone forth. Knowing that, Oh! Agni! climb up (grow) and increase our wealth".
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॒ योनि॑रृ॒त्वियो॒ यतो॑ जा॒तो अरो॑चथाः।  
-तं जा॒नन्न॑ग्न॒ आ रो॒हाथा॑ नो वर्धया र॒यिम् ॥
+अयं᳓ ते यो᳓निर् ऋत्वि᳓यो य᳓तो जातो᳓ अ᳓रोचथाः ।  
+तं᳓ जान᳓न्न् अग्न आ᳓ रोहा᳓धा नो वर्धय रयि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -587,7 +587,7 @@ _______
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/01_agne_achChA.md">
-<details open><summary><h3>०२ अग्ने अच्छा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्ने अच्छा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -684,10 +684,10 @@ tvám ← tvám (pronoun)
 प्र नो रास्व विशस्पते धनदा असि नस्त्वम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ अच्छा॑ वदे॒ह नः॑ प्र॒त्यङ्नः॑ सु॒मना॑ भव।  
-प्र णो॑ यच्छ विशां पते धन॒दा अ॑सि न॒स्त्वम् ॥
+अ᳓ग्ने अ᳓छा वदेह᳓ नः प्रत्य᳓ङ् नः सुम᳓ना भव ।  
+प्र᳓ णो यछ विशां पते धनदा᳓ असि नस् त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -980,12 +980,12 @@ Agni, heiß uns hier willkommen, wende dich uns zu, sei wohlgesinnt! Schenke uns
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. O Agni, speak unto us here; be turned toward us with good-will;  
 bestow upon us, O lord of the people (*víś*); giver of riches art thou  
 to us.
 
-##### Notes
+**Notes**
 RV. x. 141 begins with this verse, and it is found also in VS. (ix. 28),  
 TS. (i. 7. 10²), MS. (i. 11. 4), and K. (xiv. 2). RV.VS.MS.K. have *prá  
 no y-* in **c**, and, for *viśām pate*, RV.MS.K. read *viśas pate*, TS.  
@@ -1059,14 +1059,14 @@ Sprich hold, o Agni, hier uns zu, sei freundlich gegen uns gesinnt; Und schenk u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/03_pra_No.md">
-<details open><summary><h3>०३ प्र णो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्र णो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let Aryaman bestow upon us, let Bhaga, let Brihaspati, let the  
 goddesses; let the divine Sūnṛtā also assign wealth to me.
 
-##### Notes
+###### Notes
 Found also in the other texts (RV. x. 141. 2; VS. ix. 29; the rest as  
 above; and Kap. 29. 2). All of these, excepting TS., leave *no* in **a**  
 again unlingualized; VS.K. substitute *pūṣā́* for *bhágas* in **b**, and  
@@ -1081,10 +1081,10 @@ comm. understands Sarasvatī to be intended.
 Let Aryaman vouchsafe us, wealth, and Bhaga, and Brihaspati, The Goddesses grant wealth to us, Sunrita, Goddess, give me wealth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र णो॑ यच्छत्वर्य॒मा प्र भगः॒ प्र बृह॒स्पतिः॑।  
-प्र दे॒वीः प्रोत सू॒नृता॑ र॒यिं दे॒वी द॑धातु मे ॥
+प्र᳓ णो यछत्व् अर्यमा᳓ प्र᳓ भ᳓गः प्र᳓ बृ᳓हस्प᳓तिः ।  
+प्र᳓ देवीः᳓ प्रो᳓त᳓ सूनृ᳓ता रयिं᳓ देवी᳓ दधातु मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1183,7 +1183,7 @@ Let Aryaman vouchsafe us, wealth, and Bhaga, and Brihaspati, The Goddesses grant
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/03_somaM_rAjAnamavase_agniM.md">
-<details open><summary><h3>०४ सोमं राजानमवसेऽग्निम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सोमं राजानमवसेऽग्निम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1256,10 +1256,10 @@ ca ← ca (invariable)
 आ॒दि॒त्यान्विष्णुं॒ सूर्यं॑ ब्र॒ह्माणं॑ च॒ बृह॒स्पति॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमं॒ राजा॑न॒मव॑से॒ऽग्निं गी॒र्भिर्ह॑वामहे।  
-आ॑दि॒त्यं विष्णुं॒ सूर्यं॑ ब्र॒ह्माणं॑ च॒ बृह॒स्पति॑म् ॥
+सो᳓मं रा᳓जानम् अ᳓वसे ऽग्निं᳓ गीर्भि᳓र् हवामहे ।  
+आदित्य᳓म् वि᳓ष्णुम् सू᳓र्यं ब्रह्मा᳓णं च बृ᳓हस्प᳓तिम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1439,11 +1439,11 @@ König Soma rufen wir zum Beistand, Agni mit Lobreden an, die Aditya´s, Vishnu,
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. King Soma \[and\] Agni we call to aid with \[our\] songs (*gír*);  
 \[also\] Āditya, Vishṇu, Sūrya, and the priest (*brahmán*) Brihaspati.
 
-##### Notes
+**Notes**
 Found in RV. (x. 141. 3), SV. (i. 91), VS. (ix. 26), and TS.MS.K. (as  
 above). The only variant in RV. is the preferable *ādityā́n* in **c**; it  
 is read also by the other texts except SV.K.; but SV. TS.MS.K. give  
@@ -1499,7 +1499,7 @@ Den König Soma rufen wir zur Huld den Agni durch Gesang, Aditja's, Vischnu, Sur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/06_tvaM_no.md">
-<details open><summary><h3>०५ त्वं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्वं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1578,10 +1578,10 @@ rāyáḥ ← rayí- ~ rāy- (nominal stem)
 त्वं नो॑ दे॒वता॑तये रा॒यो दाना॑य चोदय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॑ अग्ने अ॒ग्निभि॒र्ब्रह्म॑ य॒ज्ञं व॑र्धय।  
-त्वं नो॑ देव॒ दात॑वे र॒यिं दाना॑य चोदय ॥
+त्वं᳓ नो अग्ने अग्नि᳓भिर् ब्र᳓ह्म यज्ञं᳓ वर्धय ।  
+त्वं᳓ नो देव दा᳓तवे रयिं᳓ दा᳓नाय चोदय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1808,12 +1808,12 @@ Du, Agni, mache mit den anderen Agni´s Segensspruch und Opfer gedeihlich! Schä
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Do thou, O Agni, with the fires (*agní*), increase our worship  
 (*bráhman*) and sacrifice; do thou, O god, stir us up to give, unto  
 giving wealth.
 
-##### Notes
+**Notes**
 The second half-verse is of doubtful meaning—perhaps 'impel to us wealth  
 for giving' etc.—being evidently corrupted from the better text of RV.  
 (x. 141. 6; also SV. ii. 855), which reads in **c** *devátātaye* for  
@@ -1867,22 +1867,22 @@ Gebet und Opfer stärke du mit deinen Flammen, Agni, uns Und treibe du die Gött
 
 ## ०६ इन्द्रवायू उभाविह
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/020_rayisaMvardhanam/06_indravAyU_ubhAviha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 इन्द्रवायू᳓ उभा᳓विह᳓ सुह᳓वेह᳓ हवामहे।  
-य᳓था नः स᳓र्व इ᳓ज्ज᳓नः सं᳓गत्यां सुम᳓ना असद्दा᳓नकामश्च नो भु᳓वत् ॥
+य᳓था नः स᳓र्व इ᳓ज्ज᳓नः सं᳓गत्यां सुम᳓ना अ᳓सद्दा᳓नकामश्च नो भु᳓वत् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/06_indravAyU_ubhAviha.md">
-<details open><summary><h3>०६ इन्द्रवायू उभाविह ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इन्द्रवायू उभाविह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Indra-and-Vāyu, both of them here, we call here with good call, that  
 to us even every man may be well-willing in intercourse, and may become  
 desirous of giving to us.
 
-##### Notes
+###### Notes
 Found also (except the last pāda, which even Ppp. repudiates) in RV. (x.  
 141. 4), VS. (xxxiii. 86), and MS.K. (as above). For *ubhā́v ihá* in  
 **a**, RV. reads *bṛ́haspátim*, and the other texts *susaṁdṛ́śā*. For  
@@ -1899,10 +1899,10 @@ misprinted *susáv-*.
 Both Indra here and Vayu we invoke with an auspicious call, That in assembly all the folk may be benevolent to us, and be inclined to give us gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रवा॒यू उ॒भावि॒ह सु॒हवे॒ह ह॑वामहे।  
-यथा॑ नः॒ सर्व॒ इज्जनः॒ संग॑त्यां सु॒मना॑ अस॒द्दान॑कामश्च नो॒ भुव॑त् ॥
+इन्द्रवायू᳓ उभा᳓व् इह᳓ सुह᳓वेह᳓ हवामहे ।  
+य᳓था नः स᳓र्व इ᳓ज् ज᳓नः सं᳓गत्यां सुम᳓ना अ᳓सद् दा᳓नकामश् च नो भु᳓वत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1973,7 +1973,7 @@ Both Indra here and Vayu we invoke with an auspicious call, That in assembly all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/141/05_aryamaNaM_bRhaspatimindraM.md">
-<details open><summary><h3>०७ अर्यमणं बृहस्पतिमिन्द्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अर्यमणं बृहस्पतिमिन्द्रम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2043,10 +2043,10 @@ vājínam ← vājín- (nominal stem)
 वातं॒ विष्णुं॒ सर॑स्वतीं सवि॒तारं॑ च वा॒जिन॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्य॒मणं॒ बृह॒स्पति॒मिन्द्रं॒ दाना॑य चोदय।  
-वातं॒ विष्णुं॒ सर॑स्वतीं सवि॒तारं॑ च वा॒जिन॑म् ॥
+अर्यम᳓णं बृ᳓हस्प᳓तिम् इ᳓न्द्रं दा᳓नाय चोदय ।  
+वा᳓तं वि᳓ष्णुं स᳓रस्वतीं सविता᳓रं च वाजि᳓नम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2213,11 +2213,11 @@ Eifere Aryaman, Brihaspati, Indra zum Geben an, den Vata, Vishnu, die Sarasvati 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Do thou stir up Aryaman, Brihaspati, Indra, unto giving; \[also\]  
 Vāta (wind), Vishṇu, Sarasvatī, and the vigorous (*vājín*) Savitar.
 
-##### Notes
+**Notes**
 Found also in RV. (x. 141. 5), VS. (ix. 27), and TS.MS.K. (as above).  
 All save RV. read *vā́cam* instead of *vā́tam* in **c**, and so does the  
 comm.; K. puts *vācam* after *viṣṇum* ⌊and for **a** it has our vs. 4  
@@ -2271,16 +2271,16 @@ Den Arjaman, Brihaspati und Indra treib' zum Schenken an; Den Wind, Vischnu, Sar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/08_vAjasya_nu.md">
-<details open><summary><h3>०८ वाजस्य नु ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ वाजस्य नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. In the impulse (*prasavá*) of vigor (? *vā́ja*) now have we come into  
 being, and all these beings within. Both let him, foreknowing, cause him  
  to give who is unwilling to give, and do thou confirm to us wealth  
 having all heroes.
 
-##### Notes
+###### Notes
 The verse seems to have no real connection with what precedes and  
 follows, nor do its two halves belong together. They are in other texts,  
 VS. (ix. 25 and 24) and TS. (in i. 7. 10¹), parts of two different  
@@ -2307,10 +2307,10 @@ this verse and the next; it reads at the end of **c** *prajānāṁ*. Pāda
 Now have we reached the ordering of power, and all these worlds of life are held within it. Let him who knows urge e'en the churl to bounty Give wealth. to us with all good men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाज॑स्य॒ नु प्र॑स॒वे सं ब॑भूविमे॒मा च॒ विश्वा॒ भुव॑नानि अ॒न्तः।  
-उ॒तादि॑त्सन्तं दापयतु प्रजा॒नन्र॒यिं च॑ नः॒ सर्व॑वीरं॒ नि य॑च्छ ॥
+वा᳓जस्य नु᳓ प्रसवे᳓ सं᳓ बभूविमेमा᳓ च वि᳓श्वा भु᳓वनानि अन्तः᳓ ।  
+उता᳓दित्सन्तं दापयतु प्रजान᳓न् रयिं᳓ च नः स᳓र्ववीरं नि᳓ यछ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2416,15 +2416,15 @@ Now have we reached the ordering of power, and all these worlds of life are held
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/09_duhrAM_me.md">
-<details open><summary><h3>०९ दुह्रां मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ दुह्रां मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let the five directions yield (*duh*) to me, let the wide ones yield  
 according to their strength; may I obtain all my designs, with mind and  
 heart.
 
-##### Notes
+###### Notes
 All the *pada*-mss. divide and accent *prá: ápeyam*, but SPP. emends to  
 *prá: āpeyam* ⌊see *Sansk. Gram.* §850⌋; the comm. reads *āpeyam*. The  
 comm. declares *urvī́s* to designate heaven and earth, day and night, and  
@@ -2436,10 +2436,10 @@ waters and herbs.
 May heaven's five spacious regions pour their milk for me with all their might. May I obtain each wish and hope formed by my spirit and my heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒ह्रां मे॒ पञ्च॑ प्र॒दिशो॑ दु॒ह्रामु॒र्वीर्य॑थाब॒लम्।  
-प्रापे॑यं॒ सर्वा॒ आकू॑ती॒र्मन॑सा॒ हृद॑येन च ॥
+दुह्रा᳓म् मे प᳓ञ्च प्रदि᳓षो दुह्रा᳓म् उर्वी᳓र् यथाबल᳓म् ।  
+प्रा᳓पेयं स᳓र्वा आ᳓कूतीर् म᳓नसा हृ᳓दयेन च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2532,15 +2532,15 @@ May heaven's five spacious regions pour their milk for me with all their might. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/020_rayisaMvardhanam/10_gosaniM_vAchamudeyam.md">
-<details open><summary><h3>१० गोसनिं वाचमुदेयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० गोसनिं वाचमुदेयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. A kine-winning voice may I speak; with splendor do thou arise upon  
 me; let Vāyu (wind) enclose (*ā-rudh*) on all sides; let Tvashṭar assign  
 to me abundance.
 
-##### Notes
+###### Notes
 Several of our mss. (P.M.W.O.Kp.) read *rudhām* in **c**. The comm.  
 explains *ā́ rundhām* by *prāṇātmanā ”vṛṇotu*.  
   
@@ -2553,10 +2553,10 @@ quotation from the old Anukr. is simply *daśa*.
 May speech that winneth cows be mine. With splendour mount thou over me. May Vayu hedge me round about May Pushan make me pros- perous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गो॒सनिं॒ वाच॑मुदेयं॒ वर्च॑सा मा॒भ्युदि॑हि।  
-आ रु॑न्धां स॒र्वतो॑ वा॒युस्त्वष्टा॒ पोषं॑ दधातु मे ॥
+गोस᳓निं वा᳓चम् उदेयं व᳓र्चसा माभ्यु᳓दिहि ।  
+आ᳓ रुन्धां सर्व᳓तो वायु᳓स् त्व᳓ष्टा पो᳓षं दधातु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

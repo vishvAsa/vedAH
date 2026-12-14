@@ -19,19 +19,19 @@ It appears that hymns 20-23 were omitted--JBH
 
 ## ०१ आपो यद्वस्तपस्तेन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/023_shatrunAshanam/01_Apo_yadvastapastena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-आ᳓पो य᳓द्वस्त᳓पस्ते᳓न तं᳓ प्रति तपत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+आ᳓पो य᳓द्वस्त᳓पस्ते᳓न तं᳓ प्र᳓ति तपत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/01_Apo_yadvastapastena.md">
-<details open><summary><h3>०१ आपो यद्वस्तपस्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आपो यद्वस्तपस्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O waters! with the heat that is yours etc. etc.
 
-##### Notes
+###### Notes
 2-5. O waters! with etc. etc.  
   
   
@@ -51,9 +51,9 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आपो॒ यद् व॒स्तप॒स्तेन॒ तं प्रति॑ तपत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ यद्व॒स्तप॒स्तेन॒ तं प्र॑ति तपत॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+आ᳓पो य᳓द् वस् त᳓पस् ते᳓न तं᳓ प्र᳓ति तपत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -114,13 +114,13 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 
 ## ०२ आपो यद्वस्हरस्तेन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/023_shatrunAshanam/02_Apo_yadvasharastena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-आ᳓पो य᳓द्वस्ह᳓रस्ते᳓न तं᳓ प्रति हरत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+आ᳓पो य᳓द्वस्ह᳓रस्ते᳓न तं᳓ प्र᳓ति हरत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/02_Apo_yadvasharastena.md">
-<details open><summary><h3>०२ आपो यद्वस्हरस्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आपो यद्वस्हरस्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् वो॒ हर॒स्तेन॒ तं प्रति॑ हरत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥२॥
@@ -131,9 +131,9 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आपो॒ यद् वो॒ हर॒स्तेन॒ तं प्रति॑ हरत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ यद्व॒स्हर॒स्तेन॒ तं प्र॑ति हरत॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+आ᳓पो य᳓द् वस् ह᳓रस् ते᳓न तं᳓ प्र᳓ति हरत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -194,13 +194,13 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 
 ## ०३ आपो यद्वोऽर्चिस्तेन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/023_shatrunAshanam/03_Apo_yadvo-rchistena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-आ᳓पो य᳓द्वोऽर्चि᳓स्ते᳓न तं᳓ प्रत्यर्चत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+आ᳓पो य᳓द्वोऽर्चि᳓स्ते᳓न तं᳓ प्र᳓त्यर्चत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/03_Apo_yadvo-rchistena.md">
-<details open><summary><h3>०३ आपो यद्वोऽर्चिस्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आपो यद्वोऽर्चिस्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् वो॒ऽर्चिस्तेन॒ तं प्रत्य॑र्चत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥३॥
@@ -211,9 +211,9 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आपो॒ यद् वो॒ऽर्चिस्तेन॒ तं प्रत्य॑र्चत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ यद्वो॒ऽर्चिस्तेन॒ तं प्र॑त्यर्चत॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+आ᳓पो य᳓द् वस् ऽर्चि᳓स् ते᳓न तं᳓ प्र᳓ति अर्चत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -274,13 +274,13 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 
 ## ०४ आपो यद्वः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/023_shatrunAshanam/04_Apo_yadvaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-आ᳓पो य᳓द्वः शोचि᳓स्ते᳓न तं᳓ प्रति शोचत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+आ᳓पो य᳓द्वः शोचि᳓स्ते᳓न तं᳓ प्र᳓ति शोचत यो᳙ ऽस्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/04_Apo_yadvaH.md">
-<details open><summary><h3>०४ आपो यद्वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ आपो यद्वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् वः॑ शो॒चिस्तेन॒ तं प्रति॑ शोचत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥४॥
@@ -291,9 +291,9 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आपो॒ यद् वः॑ शो॒चिस्तेन॒ तं प्रति॑ शोचत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ यद्वः॑ शो॒चिस्तेन॒ तं प्र॑ति शोचत॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+आ᳓पो य᳓द् वस् शोचि᳓स् ते᳓न तं᳓ प्र᳓ति शोचत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -360,7 +360,7 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/023_shatrunAshanam/05_Apo_yadvastejastena.md">
-<details open><summary><h3>०५ आपो यद्वस्तेजस्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आपो यद्वस्तेजस्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 आपो॒ यद् व॒स्तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणुत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥५॥
@@ -371,9 +371,9 @@ syllables in excess ⌊*svarāḍ-viṣamā*⌋.
 आपो॒ यद् व॒स्तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणुत॒ यो॒३स्मान् द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ यद्व॒स्तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणुत॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+आ᳓पो य᳓द् वस् ते᳓जस् ते᳓न त᳓म् अतेज᳓सं कृणुत यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

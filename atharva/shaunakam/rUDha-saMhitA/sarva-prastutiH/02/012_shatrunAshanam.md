@@ -43,15 +43,15 @@ A prayer for vengeance on a malicious rival worshipper
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/01_dyAvApRthivI_urva1ntarixam.md">
-<details open><summary><h3>०१ द्यावापृथिवी उर्व१न्तरिक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ द्यावापृथिवी उर्व१न्तरिक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Heaven-and-earth, the wide atmosphere, the mistress of the field, the  
 wonderful wide-going one, and the wide wind-guarded atmosphere—let these  
 be inflamed (*tapya-*) here while I am inflamed.
 
-##### Notes
+###### Notes
 All the *pada*-mss. read at the end *tapyámāne íti*, as if the word were  
 a dual fem. or neut.: a most gratuitous blunder; SPP's *pada*-text  
 emends to *-ne.* Ppp. reads in **d** *teṣu* for *tá ihá* (which is, as  
@@ -71,10 +71,10 @@ the like": which is doubtless the general meaning.
 The spacious Firmament, and Earth and Heaven, the Field's Queen, and the wonderful Wide-Strider, Yea, the broad middle air which Vata guardeth, may these now burn with heat while I am burning.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथि॒वी उ॒र्व॑१न्तरि॑क्षं॒ क्षेत्र॑स्य॒ पत्न्यु॑रुगा॒योऽद्भु॑तः।  
-उ॑ता॒न्तरि॑क्षमु॒रु वात॑गोपं॒ त इ॒ह त॑प्यन्तां॒ मयि॑ त॒प्यमा॑ने ॥
+द्या᳓वापृथिवी᳓ उर्व् अ᳙१न्त᳓रिक्षं क्षे᳓त्रस्य प᳓त्न्य् उरुगायो᳓ ऽद्भुतः ।  
+उतान्त᳓रिक्षम् उरु᳓ वा᳓तगोपं त᳓ इह᳓ तप्यन्तां म᳓यि तप्य᳓माने ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -171,15 +171,15 @@ The spacious Firmament, and Earth and Heaven, the Field's Queen, and the wonderf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/02_idaM_devAH.md">
-<details open><summary><h3>०२ इदं देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इदं देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Hear this, O ye gods that are worshipful (*yajñíya*); Bharadvāja  
 sings (*śaṅs*) hymns (*ukthá*) for me; let him, bound in a fetter, be  
 plunged (*ni-yuj*) in difficulty who injures this our mind.
 
-##### Notes
+###### Notes
 That is, probably, our design or intent; the comm. says  
 (inappropriately) *idam púrvaṁ sanmārgapravṛttam mānasam:* i.e. seduces  
 us to evil courses. All the mss. chance to agree this time in omitting  
@@ -195,10 +195,10 @@ meter is then in order—12 + 12: 12 + 11.⌋
 Listen to this, ye Gods who merit worship. Hymns here are sung for me by Bharadvaja. Bound in the noose may he be doomed to trouble whoever mars this that our mind hath purposed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं दे॑वाः शृणुत॒ ये य॒ज्ञिया॒ स्थ भ॒रद्वा॑जो॒ मह्य॑मु॒क्थानि॑ शंसति।  
-पाशे॒ स ब॒द्धो दु॑रि॒ते नि यु॑ज्यतां॒ यो अ॒स्माकं॒ मन॑ इ॒दं हि॒नस्ति॑ ॥
+इदं᳓ देवाः शृणुत ये᳓ यज्ञि᳓या स्थ᳓ भर᳓द्वाजो म᳓ह्यम् उक्था᳓नि शंसति ।  
+पा᳓शे स᳓ बद्धो᳓ दुरिते᳓ नि᳓ युज्यतां यो᳓ अस्मा᳓कं म᳓न इदं᳓ हिन᳓स्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -305,15 +305,15 @@ Listen to this, ye Gods who merit worship. Hymns here are sung for me by Bharadv
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/03_idamindra_shRNuhi.md">
-<details open><summary><h3>०३ इदमिन्द्र शृणुहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इदमिन्द्र शृणुहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Hear this, O Indra, soma-drinker, as I call loudly to thee with a  
 burning (*śuc*) heart; I hew (*vraśc*) him \[down\], as a tree with an  
 ax, who injures this our mind.
 
-##### Notes
+###### Notes
 Or (in **b**) 'call repeatedly'; the comm. says *punaḥ punaḥ.* Ppp. has  
 in **c** *vṛścāsi.* The comm. paraphrases *kuliśena* with *vajrasadṛśena  
 paraśunā.* ⌊An orderly *triṣṭubh* is got by adding *tvám* after  
@@ -325,10 +325,10 @@ paraśunā.* ⌊An orderly *triṣṭubh* is got by adding *tvám* after
 Hear this my call, O Indra, Soma-drinker, as with a burning heart I oft invoke thee. I smite, as 'twere a tree felled with a hatchet, the man who marreth this my plan and purpose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमि॑न्द्र शृणुहि सोमप॒ यत्त्वा॑ हृ॒दा शोच॑ता॒ जोह॑वीमि।  
-वृ॒श्चामि॒ तं कुलि॑शेनेव वृ॒क्षं यो अ॒स्माकं॒ मन॑ इ॒दं हि॒नस्ति॑ ॥
+इद᳓म् इन्द्र शृणुहि सोमप य᳓त् त्वा हृदा᳓ शो᳓चता जो᳓हवीमि ।  
+वृश्चा᳓मि तं᳓ कु᳓लिशेनेव वृक्षं᳓ यो᳓ अस्मा᳓कं म᳓न इदं᳓ हिन᳓स्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -397,15 +397,15 @@ Hear this my call, O Indra, Soma-drinker, as with a burning heart I oft invoke t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/04_ashItibhistisRbhiH.md">
-<details open><summary><h3>०४ अशीतिभिस्तिसृभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अशीतिभिस्तिसृभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. With thrice eighty *sā́man*-singers, with the Ādityas, the Vasus, the  
 Angirases—let what is sacrificed-and-bestowed of the Fathers aid us—I  
 take yon man with seizure (*háras*) of the gods.
 
-##### Notes
+###### Notes
 *Iṣṭapūrtám* in **c** has probably already the later meaning of merit  
 obtained by such sacred acts; the comm. says *tadubhayajanitaṁ sukṛtam.*  
 *Haras* he calls a *krodhanāman.* He understands the 'three eighties' of  
@@ -420,10 +420,10 @@ probably taken indefinitely, as an imposing one.
 Together with thrice-eighty Sama-singers, Angirases, and Vasus, and Adityas, May the felicity of the Fathers guard us. I seize that man with fire that Gods have kindled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑शी॒तिभि॑स्ति॒सृभिः॑ साम॒गेभि॑रादि॒त्येभि॒र्वसु॑भि॒रङ्गि॑रोभिः।  
-इ॑ष्टापू॒र्तम॑वतु नः पितॄ॒णामामुं द॑दे॒ हर॑सा॒ दैव्ये॑न ॥
+अशीति᳓भिस् तिसृ᳓भिः सामगे᳓भिर् आदित्ये᳓भिर् व᳓सुभिर् अ᳓ङ्गिरोभिः ।  
+इष्टापूर्त᳓म् अवतु नः पितॄणा᳓म् आ᳓मुं᳓ ददे ह᳓रसा दै᳓व्येन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -489,16 +489,16 @@ Together with thrice-eighty Sama-singers, Angirases, and Vasus, and Adityas, May
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/05_dyAvApRthivI_anu.md">
-<details open><summary><h3>०५ द्यावापृथिवी अनु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ द्यावापृथिवी अनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O heaven-and-earth, attend (*ā-dīdhī*) ye after me; O all ye gods,  
 take ye hold (*ā-rabh*) after me; O Angirases, Fathers, soma-feasting  
 (*somyá*), let the doer of abhorrence (*apakāmá*) meet with (*ā-ṛ*)  
 evil.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *dīdhyatām* ⌊cf. Bloomfield, AJP. xvii. 417⌋, and in  
 **d** *pāpasāricchetv ap-*. The comm. does not recognize *dīdhī* as  
 different from *dīdī*, rendering *ādīpte bhavatam.* ⌊In **a**, the  
@@ -510,10 +510,10 @@ accent-mark under *-vī* is missing.⌋
 O Heaven and Earth, regard me with your favour, and, all ye Gods, stand on my side and help me. Angirases, Fathers worthy of the Soma! woe fall on him who, caused the hateful outrage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथिवी॒ अनु॒ मा दी॑धीथां॒ विश्वे॑ देवासो॒ अनु॒ मा र॑भध्वम्।  
-अङ्गि॑रसः॒ पित॑रः॒ सोम्या॑सः पा॒पमार्छ॑त्वपका॒मस्य॑ क॒र्ता ॥
+द्या᳓वापृथिवी अ᳓नु मा᳓ दीधीथां वि᳓श्वे देवासो अ᳓नु मा᳓ रभध्वम् ।  
+अ᳓ङ्गिरसः पि᳓तरः सो᳓म्यासः पाप᳓म् आ᳓ ऋछत्व् अपकाम᳓स्य कर्ता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -583,16 +583,16 @@ O Heaven and Earth, regard me with your favour, and, all ye Gods, stand on my si
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/06_atIva_yo.md">
-<details open><summary><h3>०६ अतीव यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अतीव यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Whoso, O Maruts, thinks himself above us, or whoso shall revile our  
 incantation (*bráhman*) that is being performed—for him let his  
 wrongdoings be burnings (*tápus*); the sky shall concentrate its heat  
 (*sam-tap*) upon the *bráhman*-hater.
 
-##### Notes
+###### Notes
 The verse is RV. vi. 52. 2, with sundry variants. At the beginning, RV.  
 has the better reading *áti vā;* in **b**, *hriyámāṇaṁ nínitsāt;* for  
 **d**, *brahmadvíṣam abhí táṁ śocatu dyāúḥ.* Ppp. follows RV. in **d**  
@@ -605,10 +605,10 @@ renders *vṛjinā́ni* falsely by *varjakāni bādhakāni.*
 Whoever either scorns us, O ye Maruts, or blames devotion which we now are paying. Let his own wicked deeds be fires to burn him. May Heaven consume the man who hates devotion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अती॑व॒ यो म॑रुतो॒ मन्य॑ते नो॒ ब्रह्म॑ वा॒ यो निन्दि॑षत्क्रि॒यमा॑णम्।  
-तपूं॑षि॒ तस्मै॑ वृजि॒नानि॑ सन्तु ब्रह्म॒द्विषं॒ द्यौर॑भि॒संत॑पाति ॥
+अ᳓तीव यो᳓ मरुतो म᳓न्यते नो ब्र᳓ह्म वा यो᳓ नि᳓न्दिषत् क्रिय᳓माणम् ।  
+त᳓पूंषि त᳓स्मै वृजिना᳓नि सन्तु ब्रह्मद्वि᳓षं द्यौ᳓र् अभिसं᳓तपाति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -676,15 +676,15 @@ Whoever either scorns us, O ye Maruts, or blames devotion which we now are payin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/07_sapta_prANAnaShTau.md">
-<details open><summary><h3>०७ सप्त प्राणानष्टौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ सप्त प्राणानष्टौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Seven breaths, eight marrows: them I hew \[off\] for thee with \[my\]  
 incantation; thou shalt go to Yama's seat, messengered by Agni, made  
 satisfactory.
 
-##### Notes
+###### Notes
 The last pāda is xviii. 2. 1 (RV. x. 14. 13) **d**. All our mss. and  
 about half of SPP's have in **a** *majñás* (for *majjñás*); yet SPP.  
 adopts in his text the reading *manyás*, because given by the comm.,  
@@ -707,10 +707,10 @@ reads for **c** *yamasya gacha sādanam.* ⌊In many parts of India today
 Thy sevenfold vital breath, thine eight marrows I rend away with prayer. With Agni as thine envoy, go, prepared, to Yama's dwelling place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त प्रा॒णान॒ष्टौ म॒न्यस्तांस्ते॑ वृश्चामि॒ ब्रह्म॑णा।  
-अया॑ य॒मस्य॒ साद॑नम॒ग्निदू॑तो॒ अरं॑कृतः ॥
+सप्त᳓ प्राणा᳓न् अष्टौ᳓ मन्य᳓स् तां᳓स् ते वृश्चामि ब्र᳓ह्मणा ।  
+अ᳓या यम᳓स्य सा᳓दनम् अग्नि᳓दूतो अ᳓रंकृतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -801,14 +801,14 @@ Thy sevenfold vital breath, thine eight marrows I rend away with prayer. With Ag
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/012_shatrunAshanam/08_A_dadhAmi.md">
-<details open><summary><h3>०८ आ दधामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आ दधामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. I set thy track in kindled Jātavedas; let Agni dispose of (? *viṣ*)  
 the body; let speech go unto breath (? *ásu*).
 
-##### Notes
+###### Notes
 The verse is in part obscure; the comm. sets it in connection with one  
 of the details of the Kāuś. ceremony: "I set or throw in the fire the  
 dust from thy track combined with chopped leaves: i.e. I roast it in the  
@@ -831,10 +831,10 @@ norm of this book.
 In Jatavedas kindled flame I set the place assigned to thee. Let fire consume thy body, and thy voice go to the general breath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ द॑धामि ते प॒दं समि॑द्धे जा॒तवे॑दसि।  
-अ॒ग्निः शरी॑रं वेवे॒ष्ट्वसुं॒ वागपि॑ गच्छतु ॥
+आ᳓ दधामि ते पदं᳓ स᳓मिद्धे जात᳓वेदसि ।  
+अग्निः᳓ श᳓रीरं वेवेष्ट्व् अ᳓सुं वा᳓ग् अ᳓पि गछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

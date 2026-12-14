@@ -39,20 +39,20 @@ The hyperbolical glorification of the Vratya or Aryan Non-conformist
 
 ## ०१ व्रात्यआसीदीयमान एव
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/15/001_adhyAtma-prakaraNam/01_vrAtyaAsIdIyamAna_eva.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 **व्रा᳓त्य** आसीत्।  
-ई᳓यमान एव᳓ स᳓ **प्रजा᳓पतिं स᳓मै᳓र᳓य᳓त्**॥१॥  
+ई᳓यमान एव᳓ स᳓ **प्रजा᳓पतिं स᳓मैरयत्**॥१॥  
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/01_vrAtyaAsIdIyamAna_eva.md">
-<details open><summary><h3>०१ व्रात्यआसीदीयमान एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ व्रात्यआसीदीयमान एव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. A Vrātya there was, just going about; he stirred up Prajāpati.
 
-##### Notes
+###### Notes
 Ppp. reads: *vrātyo vā ida agra āsīt*. The verse lacks one syllable of a  
 full *sāmnī pan̄kti* (20 syll.).
 </details>
@@ -62,9 +62,9 @@ full *sāmnī pan̄kti* (20 syll.).
 There was a roaming Vratya. He roused Prajapati to action.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्रात्य॑आसी॒दीय॑मान ए॒व स प्र॒जाप॑तिं॒ समै॑रयत् ॥
+व्रा᳓त्य आसीद् ई᳓यमान एव᳓ स᳓ प्रजा᳓पतिं स᳓म् ऐरयत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -123,13 +123,13 @@ There was a roaming Vratya. He roused Prajapati to action.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/02_sa_prajApatiHsuvarNamAtmannapashyattatprAjanaya.md">
-<details open><summary><h3>०२ स प्रजापतिःसुवर्णमात्मन्नपश्यत्तत्प्राजनयत् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ स प्रजापतिःसुवर्णमात्मन्नपश्यत्तत्प्राजनयत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He, Prajāpati, saw in himself gold (*suvárṇa*); he generated that.
 
-##### Notes
+###### Notes
 For *suvarṇam ātmann*, Ppp. reads: *ātmanas suparṇam*.
 </details>
 
@@ -138,9 +138,9 @@ For *suvarṇam ātmann*, Ppp. reads: *ātmanas suparṇam*.
 Prajapati beheld gold in himself and engendered it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प्र॒जाप॑तिःसु॒वर्ण॑मा॒त्मन्न॑पश्य॒त्तत्प्राज॑नयत् ॥
+स᳓ प्रजा᳓पतिः सुव᳓र्णम् आत्म᳓न्न् अपश्यत् त᳓त् प्रा᳓जनयत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -198,15 +198,15 @@ Prajapati beheld gold in himself and engendered it.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/03_tadekamabhavattallalAmamabhavattanmahadabhavatt.md">
-<details open><summary><h3>०३ तदेकमभवत्तल्ललाममभवत्तन्महदभवत्तज्ज्येष्ठमभवत्तद्ब्रह्माभवत्तत्तपोऽभवत्तत्सत्यमभवत्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तदेकमभवत्तल्ललाममभवत्तन्महदभवत्तज्ज्येष्ठमभवत्तद्ब्रह्माभवत्तत्तपोऽभवत्तत्सत्यमभवत्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. That became one; that became star-marked (*lalā́ma*); that became  
 great; that became chief; that became *bráhman;* that became fervor;  
 that became truth; therewith he had progeny.
 
-##### Notes
+###### Notes
 Ppp. has the same text with slight differences of order. The verse  
 counts the required 48 syllables if we restore the elided *a* in *tápo  
 abhavat*.
@@ -217,9 +217,10 @@ abhavat*.
 That became unique, that became distinguished, that became great, that became excellent, that became Devotion, that be- came holy Fervour, that became Truth: through that he was born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तदेक॑मभव॒त्तल्ल॒लाम॑मभव॒त्तन्म॒हद॑भव॒त्तज्ज्ये॒ष्ठम॑भव॒त्तद्ब्रह्मा॑भव॒त्तत्तपो॑ऽभव॒त्तत्स॒त्यम॑भव॒त्तेन॒ प्राजा॑यत ॥
+त᳓द् ए᳓कम् अभवत् त᳓ल् लला᳓मम् अभवत् त᳓न् मह᳓द् अभवत् त᳓ज् ज्येष्ठ᳓म् अभवत् त᳓द् ।  
+ब्र᳓ह्माभवत् त᳓त् त᳓पो ऽभवत् त᳓त् सत्य᳓म् अभवत् ते᳓न प्रा᳓जायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -293,13 +294,13 @@ That became unique, that became distinguished, that became great, that became ex
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/04_so-vardhata_samahAnabhavatsa.md">
-<details open><summary><h3>०४ सोऽवर्धत समहानभवत्स ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सोऽवर्धत समहानभवत्स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. He increased; he became great; he became the great god (*mahādevá*).
 
-##### Notes
+###### Notes
 In this verse both elided initial *a*'s have to be restored, making 19  
 syllables.
 </details>
@@ -309,9 +310,9 @@ syllables.
 He grew, he became great, he became Mahadeva.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡ऽव॑र्धत॒ सम॒हान॑भव॒त्स म॑हादे॒वो᳡ऽभ॑वत् ॥
+सो᳓ ऽवर्धत स᳓ महा᳓न् अभवत् स᳓ महादेवो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -369,13 +370,13 @@ He grew, he became great, he became Mahadeva.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/05_sa_devAnAmIshAmparyaitsa.md">
-<details open><summary><h3>०५ स देवानामीशाम्पर्यैत्स ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ स देवानामीशाम्पर्यैत्स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He compassed the lordship of the gods; he became the Lord (*ī́śāna*).
 
-##### Notes
+###### Notes
 We need to read *pári āit* and *-no abhavat* to make 16 syllables. ⌊Of  
 this verse, Ppp. has only the last three words.⌋
 </details>
@@ -385,9 +386,9 @@ this verse, Ppp. has only the last three words.⌋
 He gained the lordship of the Gods. He became Lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स दे॒वाना॑मी॒शांपर्यै॒त्स ईशा॑नोऽभवत् ॥
+स᳓ देवा᳓नाम् ईशां᳓ प᳓र्य् ऐत् स᳓ ई᳓शानो ऽभवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -439,22 +440,22 @@ He gained the lordship of the Gods. He became Lord.
 
 ## ०६ स एकव्रात्योऽभवत्स
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/15/001_adhyAtma-prakaraNam/06_sa_ekavrAtyo-bhavatsa.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-स᳓ एक-व्रात्यो᳓ ऽभ᳓व᳓त्।  
+स᳓ एक-व्रात्यो᳓ ऽभवत्।  
 स᳓ ध᳓नुर् आ᳓दत्त।  
 त᳓द् एवे᳓न्द्र-धनुः᳓ ॥६॥  
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/06_sa_ekavrAtyo-bhavatsa.md">
-<details open><summary><h3>०६ स एकव्रात्योऽभवत्स ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स एकव्रात्योऽभवत्स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. He became the sole Vrātya; he took to himself a bow; that was Indra's  
 bow.
 
-##### Notes
+###### Notes
 Ppp. inserts *devānām* before *ekavr-*, and reads *tad indradhanur  
 abhavat*. To read *abhavat*, again, fills out the 20 syllables.
 </details>
@@ -464,9 +465,9 @@ abhavat*. To read *abhavat*, again, fills out the 20 syllables.
 He became Chief Vratya. He held a bow, even that Bow of Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॑कव्रा॒त्यो᳡ऽभ॑व॒त्स धनु॒राद॑त्त॒ तदे॒वेन्द्र॑ध॒नुः ॥
+स᳓ एकव्रात्यो᳓ भवत् स᳓ ध᳓नुर् आ᳓दत्त त᳓द् एवे᳓न्द्रधनुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -526,13 +527,13 @@ He became Chief Vratya. He held a bow, even that Bow of Indra.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/07_nIlamasyodaraMlohitaM_pRShTham.md">
-<details open><summary><h3>०७ नीलमस्योदरंलोहितं पृष्ठम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ नीलमस्योदरंलोहितं पृष्ठम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Blue its belly, red \[its\] back.
 
-##### Notes
+###### Notes
 That is, apparently, of the bow (the rainbow); though 'its' (*asya*)  
 might equally well be 'his.'
 </details>
@@ -542,9 +543,9 @@ might equally well be 'his.'
 His belly is dark-blue, his back is red.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नील॑मस्यो॒दरं॒लोहि॑तं पृ॒ष्ठम् ॥
+नी᳓लम् अस्योद᳓रं लो᳓हितं पृष्ठ᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -599,15 +600,15 @@ His belly is dark-blue, his back is red.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/001_adhyAtma-prakaraNam/08_nIlenaivApriyaM_bhrAtRvyam.md">
-<details open><summary><h3>०८ नीलेनैवाप्रियं भ्रातृव्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ नीलेनैवाप्रियं भ्रातृव्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. With the blue he envelops (*pra-vṛ*) a hostile cousin, with the red  
 he pierces one hating him \[—he who knows thus\]: so say the theologians  
 (*brahmavādín*) .
 
-##### Notes
+###### Notes
 If we read *-ti íti*, the syllables are 32; but to call the passage an  
 *anuṣṭubh* is absurd. It can hardly be questioned that the addition in  
 brackets is called for by the sense.
@@ -618,9 +619,9 @@ brackets is called for by the sense.
 With dark-blue he envelops a detested rival, with red he pierces the man who hates him: so the theologians say.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नीले॑नै॒वाप्रि॑यं॒ भ्रातृ॑व्यं॒ प्रोर्णो॑ति॒ लोहि॑तेन द्वि॒षन्तं॑ विध्य॒तीति॑ब्रह्मवा॒दिनो॑ वदन्ति ॥
+नी᳓लेनैवा᳓प्रियं भ्रा᳓तृव्यं प्रो᳓र्णोति लो᳓हितेन द्विष᳓न्तं विध्यती᳓ति ब्रह्मवादि᳓नो वदन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

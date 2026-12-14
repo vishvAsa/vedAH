@@ -46,15 +46,15 @@ A charm for the destruction of vermin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/01_hataM_tardam.md">
-<details open><summary><h3>०१ हतं तर्दम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ हतं तर्दम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Smite, O Aśvins, the borer, the *samān̄ká*, the rat; split their head;  
 crush in their ribs; lest they eat the barley, shut up their mouth; then  
 make fearlessness for the grain.
 
-##### Notes
+###### Notes
   
   
   
@@ -74,10 +74,10 @@ and = *samañcanam bilaṁ sampraviśya gacchantam*.
 Destroy the rat, the mole, the boring beetle, cut off their heads and crush their ribs, O Asvins. Bind fast their mouths; let them not eat our barley: so guard, ye twain, our growing corn from danger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तं त॒र्दं स॑म॒ङ्कमा॒खुम॑श्विना छि॒न्तं शिरो॒ अपि॑ पृ॒ष्टीः शृ॑णीतम्।  
-यवा॒न्नेददा॒नपि॑ नह्यतं॒ मुख॒मथाभ॑यं कृणुतं धा॒न्या᳡य ॥
+हतं᳓ तर्दं᳓ समङ्क᳓म् आखु᳓म् अश्विना छिन्तं᳓ शि᳓रो अ᳓पि पृष्टीः᳓ शृणीतम् ।  
+य᳓वान् ने᳓द् अ᳓दान् अ᳓पि नह्यतं मु᳓खम् अ᳓था᳓भयं कृणुतं धान्या᳙य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -149,15 +149,15 @@ Destroy the rat, the mole, the boring beetle, cut off their heads and crush thei
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/02_tarda_hai.md">
-<details open><summary><h3>०२ तर्द है ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तर्द है ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Hey, borer! hey, locust! hey, grinder, *upakvasa!* as a priest  
 (*brahman*) an unfinished oblation, not eating this barley, go up away,  
 doing no harm.
 
-##### Notes
+###### Notes
 Ppp's version is quite corrupt: *tarda heṁ patan̄ga heṁ jabhyā upakvasaḥ  
 anadanta idaṁ dhānya hiṅsanto ’podita*. The comm. reads *apakvasas* in  
 **b** (explaining it by *adagdhāḥ santaḥ*), and *brahma* (instead of  
@@ -171,10 +171,10 @@ twice, not *heṁ*.⌋
 Ho! boring beetle, ho! thou worm, ho! noxious grub and grasshopper! As a priest leaves the unfinished sacrifice, go hence devouring not, injuring not this corn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तर्द॒ है पत॑ङ्ग॒ है जभ्य॒ हा उप॑क्वस।  
-ब्र॒ह्मेवासं॑स्थितं ह॒विरन॑दन्त इ॒मान्यवा॒नहिं॑सन्तो अ॒पोदि॑त ॥
+त᳓र्द है᳓ प᳓तङ्ग है᳓ ज᳓भ्य हा᳓ उ᳓पक्वस ।  
+ब्रह्मे᳓वा᳓संस्थितं हवि᳓र् अ᳓नदन्त इमा᳓न् य᳓वान् अ᳓हिंसन्तो अपो᳓दित ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -240,15 +240,15 @@ Ho! boring beetle, ho! thou worm, ho! noxious grub and grasshopper! As a priest 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/050_abhayayAchanA/03_tardApate_vaghApate.md">
-<details open><summary><h3>०३ तर्दापते वघापते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तर्दापते वघापते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O lord of borers, lord of *vághā's!* with arid jaws do ye (pl.)  
 listen to me: what devourers (*vyadvará*) there are of the forest, and  
 whatever devourers ye are, all them do we grind up.
 
-##### Notes
+###### Notes
 In *vyadvarā́s*, some of our mss. blunder the *dv* into *ddh* or *dhv*,  
 even *ddhv;* but most of them, with all SPP's authorities save one, have  
 *vyadvarā́s*, which is accordingly, doubtless with reason, admitted by  
@@ -267,10 +267,10 @@ by *patan̄gādi*. Pāda **b** is redundant, unless we contract *-bhā́
 Hearken to me, lord of the female borer, lord of the female grub! ye rough-toothed vermin! Whate'er ye be, dwelling in woods, and piercing, we crush and mangle all those piercing insects.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तर्दा॑पते॒ वघा॑पते॒ तृष्ट॑जम्भा॒ आ शृ॑णोत मे।  
-य आ॑र॒ण्या व्य᳡द्व॒रा ये के च॒ स्थ व्य᳡द्व॒रास्तान्त्सर्वा॑ञ्जम्भयामसि ॥
+त᳓र्दापते व᳓घापते तृ᳓ष्टजम्भा आ᳓ शृणोत मे ।  
+य᳓ आरण्या᳓ व्यद्वरा᳓ ये᳓ के᳓ च स्थ᳓ व्यद्वरा᳓स् ता᳓न्त् स᳓र्वान् जम्भयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

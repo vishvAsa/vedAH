@@ -46,15 +46,15 @@ A charm to reconcile estranged friends
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/01_ava_jyAmiva.md">
-<details open><summary><h3>०१ अव ज्यामिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अव ज्यामिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the string from the bow, do I relax (*ava-tan*) fury from thy  
 heart, that, becoming like-minded, we (two) may hold together (*sac*)  
 like friends.
 
-##### Notes
+###### Notes
 The Ppp. version is in many points different: *ava jyām iva dkanvinaś  
 śuṣmaṁ tanomi te hṛdaḥ: adhā sammanasu bhūtvā sakhike ’va sacāvahe*. The  
 first half-verse occurs \[at MP. ii. 22. 3, with *hṛdas* transferred to  
@@ -69,10 +69,10 @@ abbreviation *’va* after *sákhāyāu*.
 I loose the anger from thy heart as 'twere the bowstring from a bow, That we, one-minded now, may walk together as familiar friends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॒ ज्यामि॑व॒ धन्व॑नो म॒न्युं त॑नोमि ते हृ॒दः।  
-यथा॒ संम॑नसौ भू॒त्वा सखा॑याविव॒ सचा॑वहै ॥
+अ᳓व ज्या᳓म् इव ध᳓न्वनो मन्युं᳓ तनोमि ते हृदः᳓ ।  
+य᳓था सं᳓मनसौ भूत्वा᳓ स᳓खायाव् इव स᳓चावहै ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -163,14 +163,14 @@ I loose the anger from thy heart as 'twere the bowstring from a bow, That we, on
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/02_sakhAyAviva_sachAvahA.md">
-<details open><summary><h3>०२ सखायाविव सचावहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सखायाविव सचावहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We (two) will hold together like friends; I relax thy fury; we cast  
 in thy fury under a stone that is heavy.
 
-##### Notes
+###### Notes
 Perhaps better 'thy fury that is heavy'; but the version of Ppp. ⌊with  
 the comm.⌋ decidedly supports the translation as given: *aśmanā manyuṁ  
 guruṇā ’pi ni dadhmasi*. Ppp's version of **a, b** is this: *vi te  
@@ -182,10 +182,10 @@ manyuṁ nayāmasi* ⌊cf. MP. ii. 22. 2⌋ *sakhike ’va sacāvahāi*.
 Together let us walk as friends: thy wrathful feeling I remove. Beneath a heavy stone we cast thy wrath away and bury it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सखा॑याविव सचावहा॒ अव॑ म॒न्युं त॑नोमि ते।  
-अ॒धस्ते॒ अश्म॑नो म॒न्युमुपा॑स्यामसि॒ यो गु॒रुः ॥
+स᳓खायाव् इव सचावहा अ᳓व मन्युं᳓ तनोमि ते ।  
+अध᳓स् ते अ᳓श्मनो मन्यु᳓म् उ᳓पास्यामसि यो᳓ गुरुः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -250,14 +250,14 @@ Together let us walk as friends: thy wrathful feeling I remove. Beneath a heavy 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/03_abhi_tiShThAmi.md">
-<details open><summary><h3>०३ अभि तिष्ठामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अभि तिष्ठामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I trample upon (*abhi-sthā*) thy fury, with heel and with front foot,  
 that thou mayest speak not uncontrolled, mayest come unto my intent.
 
-##### Notes
+###### Notes
 ⌊I do not see why *prápada* may not here be rendered by 'toe.'⌋ Ppp.  
 reads, for **b**, *pārṣṇibhyām prapadābhyām;* and, for **c, d**, *parā  
 te dastyāṁ vadhaṁ parā manyuṁ suvāmi te*. ⌊The second half-verse recurs  
@@ -270,10 +270,10 @@ iii. 25. 5; vi. 9. 2; 43. 3.⌋
 I trample on thine anger thus, I tread it down with heel and toe: So dost thou yield thee to my will, to speak no more rebelliously.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि ति॑ष्ठामि ते म॒न्युं पार्ष्ण्या॒ प्रप॑देन च।  
-यथा॑व॒शो न वादि॑षो॒ मम॑ चित्तमु॒पाय॑सि ॥
+अभि᳓ तिष्ठामि ते मन्युं᳓ पा᳓र्ष्ण्या प्र᳓पदेन च ।  
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्तम् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

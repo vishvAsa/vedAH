@@ -47,15 +47,15 @@ A benediction on cow and calf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/070_aghnyAH/01_yathA_mAMsam.md">
-<details open><summary><h3>०१ यथा मांसम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा मांसम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As flesh, as strong-drink, as dice on the gambling-board; as of a  
 lustful man the mind is fastened (*ni-han*) on a woman—-so let thy mind,  
 O inviolable one (*aghnyā́*), be fastened on thy calf.
 
-##### Notes
+###### Notes
 The verses are six-pāda *jagatī* (6 × 8 = 48). ⌊The stanza is wrongly  
 numbered.⌋
 </details>
@@ -65,11 +65,11 @@ numbered.⌋
 As wine associates with flesh, as dice attend the gaming-board, As an enamoured man's desire is firmly set upon a dame, So let thy heart and soul, O Cow, be firmly set upou thy calf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ मां॒सं यथा॒ सुरा॒ यथा॒क्षा अ॑धि॒देव॑ने।  
-यथा॑ पुं॒सो वृ॑षण्य॒त स्त्रि॒यां नि॑ह॒न्यते॒ मनः॑।  
-ए॒वा ते॑ अघ्न्ये॒ मनोऽधि॑ व॒त्से नि ह॑न्यताम् ॥
+य᳓था मांस᳓म् य᳓था सु᳓रा य᳓थाक्षा᳓ अधिदे᳓वने ।  
+य᳓था पुंसो᳓ वृषण्यत᳓ स्त्रियां᳓ निहन्य᳓ते म᳓नः ।  
+एवा᳓ ते अघ्न्ये म᳓नो᳓ ऽधि वत्से᳓ नि᳓ हन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,14 +142,14 @@ As wine associates with flesh, as dice attend the gaming-board, As an enamoured 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/070_aghnyAH/02_yathA_hastI.md">
-<details open><summary><h3>०२ यथा हस्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथा हस्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As the elephant strains foot with foot of the she-elephant; as of a  
 lustful man etc. etc.
 
-##### Notes
+###### Notes
 The obscure first line is with intention rendered obscurely; the  
 Petersburg Lexicon conjectures 'hastens after, step with step,' which  
 then Grill follows. The comm. takes *udyujé* as = *unnamayati*, "bends  
@@ -161,11 +161,11 @@ up, for love (*premṇā*), her foot with his foot."
 As the male elephant pursues with eager step his female's track, As an enamoured man's desire is firmly set upon a dame, So let thy heart and soul, O Cow, be firmly set upon the calf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ ह॒स्ती ह॑स्ति॒न्याः प॒देन॑ प॒दमु॑द्यु॒जे।  
-यथा॑ पुं॒सो वृ॑षण्य॒त स्त्रि॒यां नि॑ह॒न्यते॒ मनः॑।  
-ए॒वा ते॑ अघ्न्ये॒ मनोऽधि॑ व॒त्से नि ह॑न्यताम् ॥
+य᳓था हस्ती᳓ हस्तिन्याः᳓ पदे᳓न पद᳓म् उद्युजे᳓ ।  
+य᳓था पुंसो᳓ वृषण्यत᳓ स्त्रियां᳓ निहन्य᳓ते म᳓नः ।  
+एवा᳓ ते अघ्न्ये म᳓नो᳓ ऽधि वत्से᳓ नि᳓ हन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -237,16 +237,16 @@ As the male elephant pursues with eager step his female's track, As an enamoured
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/070_aghnyAH/03_yathA_pradhiryathopadhiryathA.md">
-<details open><summary><h3>०३ यथा प्रधिर्यथोपधिर्यथा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा प्रधिर्यथोपधिर्यथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As the felly (*pradhí*), as the rim (*upadhí*), as the nave upon the  
 felly; as of a lustful man etc. etc.  
   
 ⌊See p. xcii.⌋
 
-##### Notes
+###### Notes
 The first line is again obscure, both in its internal relations and in  
 its relation to the refrain (in this resembling 1 **a, b**). BR. define  
 *upadhi* as 'the part of the wheel between the felly and nave,' but this  
@@ -263,11 +263,11 @@ relation of the nave to the felly.
 Close as the felly and the spoke, fixt as the wheel-rim on the nave, As an enamoured man's desire is firmly set upon a dame, So let thy heart and soul, O Cow, be firmly set upon thy calf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ प्र॒धिर्यथो॑प॒धिर्यथा॒ नभ्यं॑ प्र॒धावधि॑।  
-यथा॑ पुं॒सो वृ॑षण्य॒त स्त्रि॒यां नि॑ह॒न्यते॒ मनः॑।  
-ए॒वा ते॑ अघ्न्ये॒ मनोऽधि॑ व॒त्से नि ह॑न्यताम् ॥
+य᳓था प्रधि᳓र् य᳓थोपधि᳓र् य᳓था न᳓भ्यं प्रधा᳓व् अ᳓धि ।  
+य᳓था पुंसो᳓ वृषण्यत᳓ स्त्रियां᳓ निहन्य᳓ते म᳓नः ।  
+एवा᳓ ते अघ्न्ये म᳓नो᳓ ऽधि वत्से᳓ नि᳓ हन्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

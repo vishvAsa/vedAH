@@ -47,15 +47,15 @@ A nuptial benediction
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/01_tena_bhUtena.md">
-<details open><summary><h3>०१ तेन भूतेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तेन भूतेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By this actual (? *bhūtá*) oblation let this man be filled up again;  
 the wife that they have brought to him, let him grow superior  
 (*abhi-vṛdh*) to her by essence (*rása*).
 
-##### Notes
+###### Notes
 Ppp. has *bhūtasya* for *bhūtena* in **a**, and inverts the order of  
 words in **b**. Grill acutely suggests *bhūtyena* in **a**, 'for  
 prosperity (*bhūti*),' and the comm. paraphrases it with  
@@ -72,10 +72,10 @@ verse by the very different reading *jāyāṁ yām asmā ’vidaṁ sā rasenā
 Let this man be again bedewed with this presented sacrifice. And comfort with the sap of life the bride whom they have brought to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेन॑ भू॒तेन॑ ह॒विषा॒यमा प्या॑यतां॒ पुनः॑।  
-जा॒यां याम॑स्मा॒ आवा॑क्षु॒स्तां रसे॑ना॒भि व॑र्धताम् ॥
+ते᳓न भूते᳓न हवि᳓षाय᳓म् आ᳓ प्यायतां पु᳓नः ।  
+जाया᳓म् या᳓म् अस्मा आ᳓वाक्षुस् ता᳓म् र᳓सेनाभि᳓ वर्धताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -146,15 +146,15 @@ Let this man be again bedewed with this presented sacrifice. And comfort with th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/02_abhi_vardhatAm.md">
-<details open><summary><h3>०२ अभि वर्धताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अभि वर्धताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let him grow superior to \[her\] by fatness (*páyas*), let him grow  
 superior to \[her\] by royalty; by wealth of thousand-fold splendor let  
 these two be unexhausted.
 
-##### Notes
+###### Notes
   
   
   
@@ -170,10 +170,10 @@ SPP's.
 With life's sap let him comfort her, and raise her high with princely sway. In wealth that hath a thousand powers, this pair be inexhausti- ble!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि व॑र्धतां॒ पय॑साभि रा॒ष्ट्रेण॑ वर्धताम्।  
-र॒य्या स॒हस्र॑वर्चसे॒मौ स्ता॒मनु॑पक्षितौ ॥
+अभि᳓ वर्धतां प᳓यसाभि राष्ट्रे᳓ण वर्धताम् ।  
+रय्या᳓ सह᳓स्रवर्चसेमौ᳓ स्ताम् अ᳓नुपक्षितौ ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -263,15 +263,15 @@ With life's sap let him comfort her, and raise her high with princely sway. In w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/078_dampatyo_rayiprAptaye_prArthanA/03_tvaShTA_jAyAmajanayattvaShTAsyai.md">
-<details open><summary><h3>०३ त्वष्टा जायामजनयत्त्वष्टास्यै ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्वष्टा जायामजनयत्त्वष्टास्यै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Tvashṭar generated the wife, Tvashṭar \[generated\] thee as husband  
 for her; let Tvashṭar make for you two a thousand life-times (*ā́yus*), a  
 long life-time.
 
-##### Notes
+###### Notes
 ⌊Ppp. adds *dadhāu* after *patim* in **b**, which is better; has, in  
 **c**, *sahasra āy-*; and, in **d**, *mām* for *vām*.⌋
 </details>
@@ -281,10 +281,10 @@ long life-time.
 Tvashtar formed her to be thy dame, Tvashtar made thee to be her lord. Long life let Tvashtar give you both. Let Tvashtar give a thousand lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टा॑ जा॒याम॑जनय॒त्त्वष्टा॑स्यै॒ त्वां पति॑म्।  
-त्वष्टा॑ स॒हस्र॒मायुं॑षि दी॒र्घमायुः॑ कृणोतु वाम् ॥
+त्व᳓ष्टा जाया᳓म् अजनयत् त्व᳓ष्टास्यै त्वां᳓ प᳓तिम् ।  
+त्व᳓ष्टा सह᳓स्रम् आ᳓युंषि दीर्घ᳓म् आ᳓युः कृणोतु वाम् ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>

@@ -41,22 +41,22 @@ A glorification of Kama as God of desire of all that is good
 
 ## ०१ सपत्नहनमृषभं घृतेन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/002_kAmaH/01_sapatnahanamRShabhaM_ghRtena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-स᳓प᳓त्नह᳓नमृषभं᳓ घृते᳓न का᳓मं शिक्षामि हवि᳓षा᳓ज्येन।  
+सपत्नह᳓नमृषभं᳓ घृते᳓न का᳓मं शिक्षामि हवि᳓षा᳓ज्येन।  
 नीचैः᳓ सप᳓त्नान्म᳓म पादय त्व᳓मभि᳓ष्टुतो महता᳓ वीर्ये᳙ण ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/01_sapatnahanamRShabhaM_ghRtena.md">
-<details open><summary><h3>०१ सपत्नहनमृषभं घृतेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सपत्नहनमृषभं घृतेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The rival-slaying bull Kāma do I desire to aid (? *śikṣ*) with ghee,  
 with oblation, with sacrificial butter; do thou, praised with great  
 heroism, make my rivals to fall downward.
 
-##### Notes
+###### Notes
 Kāma, lit. 'desire, love,' is so thoroughly personified throughout the  
 hymn that the word is better transferred than translated.
 </details>
@@ -66,10 +66,10 @@ hymn that the word is better transferred than translated.
 Kama the Bull, slayer of foes, I worship with molten butter, sacrifice, oblation. Beneath my feet cast down mine adversaries with thy great manly power, when I have praised thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सपत्न॒हन॑मृष॒भं घृ॒तेन॒ कामं॑ शिक्षामि ह॒विषाज्ये॑न।  
-नी॒चैः स॒पत्ना॒न्मम॑ पादय॒ त्वम॒भिष्टु॑तो मह॒ता वी॒र्ये᳡ण ॥
+सपत्नह᳓नम् ऋषभं᳓ घृते᳓न का᳓मं शिक्षामि हवि᳓षा᳓ज्येन ।  
+नीचैः᳓ सप᳓त्नान् म᳓म पदय त्व᳓म् अभि᳓ष्टुतो महता᳓ वीर्ये᳙ण ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -135,15 +135,15 @@ Kama the Bull, slayer of foes, I worship with molten butter, sacrifice, oblation
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/02_yanme_manaso.md">
-<details open><summary><h3>०२ यन्मे मनसो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यन्मे मनसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What of my mind or my sight is not agreeable (*priyá*), what of me  
 gnaws, does not enjoy (*abhi-nand*), that evil-dreaming do I fasten on  
 my rival; praising Kāma, may I shoot up.
 
-##### Notes
+###### Notes
 The sense of **a, b** is very doubtful; without **b** added, **a** would  
 naturally mean 'what is not agreeable to my mind or sight'; the Pet.  
 Lex. proposes to help the difficulty rather by emending **b** to *yasmād  
@@ -161,10 +161,10 @@ the vs., *Ved. Stud.* ii. 61. Aufrecht, KZ. xxxiv. 459, sees here a root
 That which is hateful to mine eye and spirit, that harasses and robs me of enjoyment, The evil dream I loose upon my foemen. May I rend him when I have lauded Kama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मे॒ मन॑सो॒ न प्रि॒यं न चक्षु॑षो॒ यन्मे॒ बभ॑स्ति॒ नाभि॒नन्द॑ति।  
-तद्दुः॒ष्वप्न्यं॒ प्रति॑ मुञ्चामि स॒पत्ने॒ कामं॑ स्तु॒त्वोद॒हं भि॑देयम् ॥
+य᳓न् मे म᳓नसो न᳓ प्रियं᳓ च᳓क्षुषो य᳓न् मे ब᳓भस्ति ना᳓भिन᳓न्दति ।  
+त᳓द् दुष्व᳓प्न्यं प्र᳓ति मुञ्चामि सप᳓त्ने का᳓मं स्तुत्वो᳓द् अहं᳓ भिदेयम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -274,15 +274,15 @@ That which is hateful to mine eye and spirit, that harasses and robs me of enjoy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/03_duHShvapnyaM_kAma.md">
-<details open><summary><h3>०३ दुःष्वप्न्यं काम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दुःष्वप्न्यं काम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Evil-dreaming, O Kāma, and difficulty, O Kāma, want of progeny,  
 homelessness, ruin do thou, formidable, masterful, fasten on him who  
 shall seek to devise (*cikits-*) distresses for us.
 
-##### Notes
+###### Notes
 Ppp. combines *yo ‘smabhyam* in **d**.
 </details>
 
@@ -291,10 +291,10 @@ Ppp. combines *yo ‘smabhyam* in **d**.
 Kama, do thou, a mighty Lord and Ruler, let loose ill dream, misfortune, want of children, Homelessness, Kama! utter destitution, upon the sinner who designs my ruin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दुः॒ष्वप्न्यं॑ काम दुरि॒तं च॑ कमाप्र॒जस्ता॑मस्व॒गता॒मव॑र्तिम्।  
-उ॒ग्र ईशा॑नः॒ प्रति॑ मुञ्च॒ तस्मि॒न्यो अ॒स्मभ्य॑मंहूर॒णा चिकि॑त्सात् ॥
+दुष्व᳓प्न्यं काम दुरितं᳓ च कमाप्रज᳓स्ताम् अस्वग᳓ताम् अ᳓वर्तिम् ।  
+उग्र᳓ ई᳓शानः प्र᳓ति मुञ्च त᳓स्मिन् यो᳓ अस्म᳓भ्यम् अंहूरणा᳓ चि᳓कित्सात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -394,15 +394,15 @@ Kama, do thou, a mighty Lord and Ruler, let loose ill dream, misfortune, want of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/04_nudasva_kAma.md">
-<details open><summary><h3>०४ नुदस्व काम ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नुदस्व काम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thrust, O Kāma; thrust forth, O Kāma; let them who are my rivals go  
 to ruin; of them, thrust to lowest darknesses, do thou, O Agni, burn out  
 the abodes (*vā́stu*).
 
-##### Notes
+###### Notes
 The Anukr. takes no notice of the deficiency of two syllables in **d**,  
 which in 9 **d** is made up by the addition of *anu*. In Vāit. 4. 5 the  
 verse is strangely used to accompany the separation of two sacrificial  
@@ -415,10 +415,10 @@ a branch.
 Drive them away, drive them afar, O Kama; indigence fall on those who are my foemen! When they have been cast down to deepest darkness, consume their dwellings with thy fire, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नु॒दस्व॑ काम॒ प्र णु॑दस्व का॒माव॑र्तिं यन्तु॒ मम॒ ये स॒पत्नाः॑।  
-तेषां॑ नु॒त्ताना॑मध॒मा तमां॒स्यग्ने॒ वास्तू॑नि॒ निर्द॑ह॒ त्वम् ॥
+नुद᳓स्व काम प्र᳓ णुदस्व कामा᳓वर्तिं यन्तु म᳓म ये᳓ सप᳓त्नाः ।  
+ते᳓षां नुत्ता᳓नाम् अधमा᳓ त᳓मांस्य् अ᳓ग्ने वा᳓स्तूनि नि᳓र् दह त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -488,15 +488,15 @@ Drive them away, drive them afar, O Kama; indigence fall on those who are my foe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/05_sA_te.md">
-<details open><summary><h3>०५ सा ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सा ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. That daughter of thine, O Kāma, is called a milch-cow, what utterance  
 (*vā́c*) the poets name *virā́j;* with that do thou avoid them that are my  
 rivals; let breath, cattle, life avoid them.
 
-##### Notes
+###### Notes
 Or **a** might be 'that milch-cow is called thy daughter.' O. reads  
 *páry eṇān* in **d**; but the passage is quoted under Prāt. iii. 80 as  
 one in which the lingualization of *n* does not take place.
@@ -507,10 +507,10 @@ one in which the lingualization of *n* does not take place.
 She, Kama! she is called the Cow, thy daughter, she who is named Vak and Viraj by sages. By her drive thou my foemen to a distance. May cattle, vital breath, and life forsake them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा ते॑ काम दुहि॒ता धे॒नुरु॑च्यते॒ यामा॒हुर्वाचं॑ क॒वयो॑ वि॒राज॑म्।  
-तया॑ स॒पत्ना॒न्परि॑ वृङ्ग्धि॒ ये मम॒ पर्ये॑नान्प्रा॒णः प॒शवो॒ जीव॑नं वृणक्तु ॥
+सा᳓ ते काम दुहिता᳓ धेनु᳓र् उच्यते या᳓म् आहु᳓र् वा᳓चं कव᳓यो विरा᳓जम् ।  
+त᳓या सप᳓त्नान् प᳓रि वृङ्ग्धि ये᳓ म᳓म प᳓र्य् एनान् प्राणः᳓ पश᳓वो जी᳓वनं वृणक्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -622,16 +622,16 @@ She, Kama! she is called the Cow, thy daughter, she who is named Vak and Viraj b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/06_kAmasyendrasya_varuNasya.md">
-<details open><summary><h3>०६ कामस्येन्द्रस्य वरुणस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ कामस्येन्द्रस्य वरुणस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. With the strength of Kāma, of Indra, of king Varuṇa, of Vishṇu, with  
 the impulse of Savitar ('the impeller'), with the priestship (*hotrá*)  
 of Agni I thrust forth my rivals, as a skilful pole-man (? *śambín*) a  
 boat on the waters (*udaká*).
 
-##### Notes
+###### Notes
 *śambín* occurs nowhere else, and the meaning of *śámba* is doubtful.  
 Ppp. reads in **c** *piśācān* instead of *sapatnān*.
 </details>
@@ -641,10 +641,10 @@ Ppp. reads in **c** *piśācān* instead of *sapatnān*.
 By Kama's might, King Varuna's and Indra's, by Vishnu's strength, and Savitar's instigation, I chase my foes with sacrifice to Agni, as a deft steersman drives his boat through waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-काम॒स्येन्द्र॑स्य॒ वरु॑णस्य॒ राज्ञो॒ विष्णो॒र्बले॑न सवि॒तुः स॒वेन॑।  
-अ॒ग्नेर्हो॒त्रेण॒ प्र णु॑दे स॒पत्ना॑ञ्छ॒म्बीव॒ नाव॑मुद॒केषु॒ धीरः॑ ॥
+का᳓मस्ये᳓न्द्रस्य व᳓रुणस्य रा᳓ज्ञो वि᳓ष्णोर् ब᳓लेन सवितुः᳓ सवे᳓न ।  
+अग्ने᳓र् होत्रे᳓ण प्र᳓ णुदे सप᳓त्नां छम्बी᳓व ना᳓वम् उदके᳓षु धी᳓रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -744,15 +744,15 @@ By Kama's might, King Varuna's and Indra's, by Vishnu's strength, and Savitar's 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/07_adhyaxo_vAjI.md">
-<details open><summary><h3>०७ अध्यक्षो वाजी ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अध्यक्षो वाजी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let Kāma, my valiant (*vājín*) formidable overseer, make for me  
 freedom from rivals; let the all-gods be my refuge; let all the gods  
 come to this call of mine.
 
-##### Notes
+###### Notes
   
   
   
@@ -770,10 +770,10 @@ at ix. 3. 15⌋.
 May Kama, mighty one, my potent warder, give me full free- dom from mine adversaries. May all the Deities be my protection, all Gods come nigh to this mine invocation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध्य॑क्षो वा॒जी मम॒ काम॑ उ॒ग्रः कृ॒णोतु॒ मह्य॑मसप॒त्नमे॒व।  
-विश्वे॑ दे॒वा मम॑ ना॒थं भ॑वन्तु॒ सर्वे॑ दे॒वा हव॒मा य॑न्तु म इ॒मम् ॥
+अ᳓ध्यक्षो वाजी᳓ म᳓म का᳓म उग्रः᳓ कृणो᳓तु म᳓ह्यम् असपत्न᳓म् एव᳓ ।  
+वि᳓श्वे देवा᳓ म᳓म नाथं᳓ भवन्तु स᳓र्वे देवा᳓ ह᳓वम् आ᳓ यन्तु म इम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -845,14 +845,14 @@ May Kama, mighty one, my potent warder, give me full free- dom from mine adversa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/08_idamAjyaM_ghRtavajjuShANAH.md">
-<details open><summary><h3>०८ इदमाज्यं घृतवज्जुषाणाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इदमाज्यं घृतवज्जुषाणाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Enjoying this sacrificial butter rich in ghee, do ye, with Kāma as  
 chief (*-jyéṣṭha*), revel here, making for me freedom from rivals.
 
-##### Notes
+###### Notes
 Ppp. reads *ghṛtam id* in **a**, and *kṛṇvantu* in **c**. The verse is a  
 perfectly good *virāṇnāmagāyatrī* but the Anukr. calls it an *ārcī  
 pan̄kti*, as if it had 30 syllables.
@@ -863,10 +863,10 @@ pan̄kti*, as if it had 30 syllables.
 Accepting this oblation rich with fatness, be joyful here, ye Gods whose chief is Kama, Giving me freedom from mine adversaries.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमाज्यं॑ घृ॒तव॑ज्जुषा॒णाः काम॑ज्येष्ठा इ॒ह मा॑दयध्वम्।  
-कृ॒ण्वन्तो॒ मह्य॑मसप॒त्नमे॒व ॥
+इद᳓म् आ᳓ज्यं घृत᳓वज् जुषाणाः᳓ का᳓मज्येष्ठा इह᳓ मादयध्वम् ।  
+कृण्व᳓न्तो म᳓ह्यम् असपत्न᳓म् एव᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -952,15 +952,15 @@ Accepting this oblation rich with fatness, be joyful here, ye Gods whose chief i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/09_indrAgnI_kAma.md">
-<details open><summary><h3>०९ इन्द्राग्नी काम ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ इन्द्राग्नी काम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Becoming, O Kāma, in alliance (*sarátham*) with Indra-and-Agni, may  
 ye make my rivals to fall downward; of them, fallen to lowest  
 darknesses, do thou, O Agni, burn along out the abodes.
 
-##### Notes
+###### Notes
 With **c, d** compare 4 **c, d** above. The first half-verse presents  
 various anomalies: *sarátham* demands an instrumental case; we should  
 expect rather a plural verb (but compare vi. 104. 3 **a, b**); and it  
@@ -973,10 +973,10 @@ reading *pādáyāthas*, would make everything right.
 Ye, Indra, Agni, Kama! come together and cast mine adver- saries down beneath me. When they have sunk into the deepest darkness, O Agni, with thy fire consume their dwellings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रा॒ग्नी का॑म स॒रथं॒ हि भू॒त्वा नी॒चैः स॒पत्ना॒न्मम॑ पादयाथः।  
-तेषां॑ प॒न्नाना॑मध॒मा तमां॒स्यग्ने॒ वास्तू॑न्यनु॒निर्द॑ह॒ त्वम् ॥
+इन्द्राग्नी᳓ काम सर᳓थं हि᳓ भूत्वा᳓ नीचैः᳓ सप᳓त्नान् म᳓म पादयाथः ।  
+ते᳓षां पन्ना᳓नाम् अधमा᳓ त᳓मांस्य् अ᳓ग्ने वा᳓स्तून्य् अनुनि᳓र्दह त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1077,15 +1077,15 @@ Ye, Indra, Agni, Kama! come together and cast mine adver- saries down beneath me
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/10_jahi_tvam.md">
-<details open><summary><h3>१० जहि त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० जहि त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Slay thou, O Kāma, those that are my rivals; make them fall down to  
 blind darknesses; be they all senseless (? *nírindriya*), sapless; let  
 them not live any day soever.
 
-##### Notes
+###### Notes
 Ppp. combines *sapatnā ’ndhā* in **a-b**, combines and reads *nirindriyā  
 ’ravāḥ* in **c**, and has for **d** *yathā nu jīvāt katamac* ⌊-*maś*?⌋  
 *cane ’ṣāṁ*.
@@ -1096,10 +1096,10 @@ Ppp. combines *sapatnā ’ndhā* in **a-b**, combines and reads *nirindriyā
 Slay those who are mine enemies, O Kama: headlong to depth of blinding darkness hurl them. Reft be they all of manly strength and vigour! Let them not have a single day's existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒हि त्वं का॑म॒ मम॒ ये स॒पत्ना॑ अ॒न्धा तमां॒स्यव॑ पादयैनान्।  
-निरि॑न्द्रिया अर॒साः स॑न्तु॒ सर्वे॒ मा ते जी॑विषुः कत॒मच्च॒नाहः॑ ॥
+जहि᳓ त्व᳓म् काम म᳓म ये᳓ सप᳓त्ना अन्धा᳓ त᳓मांस्य् अ᳓व पादयैनान् ।  
+नि᳓रिन्द्रिया अरसाः᳓ सन्तु स᳓र्वे मा᳓ ते᳓ जीविषुः कतम᳓च् चना᳓हः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1171,15 +1171,15 @@ Slay those who are mine enemies, O Kama: headlong to depth of blinding darkness 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/11_avadhItkAmo_mama.md">
-<details open><summary><h3>११ अवधीत्कामो मम ...{Loading}...</h3></summary>
+<details open><summary><h6>११ अवधीत्कामो मम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Kāma hath slain (*vadh*) them that are my rivals; he hath made for  
 me wide space, prosperity; let the four directions bow to me; let the  
 six wide ones ⌊fem.⌋ bring ghee to me.
 
-##### Notes
+###### Notes
 The third pāda was found above as v. 3. 1 **c**. It is unusual for the  
 Anukr. to note as *bhurij* a *triṣṭubh* containing a *jagatī-*pāda. ⌊Cf.  
 Bergaigne, *Rel. Véd.* ii. 122.⌋
@@ -1190,10 +1190,10 @@ Bergaigne, *Rel. Véd.* ii. 122.⌋
 Kama hath slain those who were mine opponents, and given me ample room to grow and prosper. Let the four regions bow them down before me, and let the six expanses bring me fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑धी॒त्कामो॒ मम॒ ये स॒पत्ना॑ उ॒रुं लो॒कम॑कर॒न्मह्य॑मेध॒तुम्।  
-मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्रो॒ मह्यं॒ षडु॒र्वीर्घृ॒तमा व॑हन्तु ॥
+अ᳓वधीत् का᳓मो म᳓म ये᳓ सप᳓त्ना उरुं᳓ लोक᳓म् अकरन् म᳓ह्यम् एधतु᳓म् ।  
+म᳓ह्यं नमन्तां प्रदि᳓शश् च᳓तस्रो म᳓ह्यं ष᳓ड् उर्वी᳓र् घृत᳓म् आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1257,21 +1257,21 @@ Kama hath slain those who were mine opponents, and given me ample room to grow a
 
 ## १२ तेधराञ्चः प्र
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/002_kAmaH/12_tedharAnchaH_pra.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-तेधरा᳓ञ्चः प्र᳓ प्लवन्तां छिन्ना᳓ नौ᳓रिव ब᳓न्धनात्।  
+ते᳓धरा᳓ञ्चः प्र᳓ प्लवन्तां छिन्ना᳓ नौ᳓रिव ब᳓न्धनात्।  
 न᳓ सा᳓यकप्रणुत्तानां पु᳓नरस्ति निव᳓र्तनम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/12_tedharAnchaH_pra.md">
-<details open><summary><h3>१२ तेधराञ्चः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ तेधराञ्चः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Let them float away downward, like a boat severed from its mooring;  
 of them, thrust forth by missiles, there is no return again.
 
-##### Notes
+###### Notes
 The verse is nearly identical with iii. 6. 7 above. ⌊Ppp. reads in **c**  
 *sāyakaṣ pra-*.⌋
 </details>
@@ -1281,10 +1281,10 @@ The verse is nearly identical with iii. 6. 7 above. ⌊Ppp. reads in **c**
 Let them drift downward like a boat torn from the rope that held it fast. There is no turning back for those whom our keen arrows have repelled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते᳡ध॒राञ्चः॒ प्र प्ल॑वन्तां छि॒न्ना नौरि॑व॒ बन्ध॑नात्।  
-न साय॑कप्रणुत्तानां॒ पुन॑रस्ति नि॒वर्त॑नम् ॥
+ते᳓ ऽधरा᳓ञ्चः प्र᳓ प्लवन्तां छिन्ना᳓ नौ᳓र् इव ब᳓न्धनात् ।  
+न᳓ सा᳓यकप्रणुत्तानां पु᳓नर् अस्ति निव᳓र्तनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1373,14 +1373,14 @@ Let them drift downward like a boat torn from the rope that held it fast. There 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/13_agniryava_indro.md">
-<details open><summary><h3>१३ अग्निर्यव इन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ अग्निर्यव इन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Agni \[is\] a repeller (? *yava*), Indra a repeller, Soma a  
 repeller; let the repelling (? *yavayā́van*) gods repel (*yu*) him.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ This translation is altogether questionable. Perhaps the verse  
 accompanies a ceremony in which barley (*yáva*) is used, a play on words  
 being intended between *yáva* 'barley' and the root *yu* 'repel';  
@@ -1395,10 +1395,10 @@ being intended between *yáva* 'barley' and the root *yu* 'repel';
 Agni averts, Indra averts, and Soma: may the averting Gods avert this foeman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्यव॒ इन्द्रो॒ यवः॒ सोमो॒ यवः॑।  
-य॑व॒यावा॑नो दे॒वा य॑वयन्त्वेनम् ॥
+अग्नि᳓र् य᳓व इ᳓न्द्रो य᳓वः सो᳓मो य᳓वः ।  
+यवया᳓वानो देवा᳓ यवयन्त्व् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1459,16 +1459,16 @@ Agni averts, Indra averts, and Soma: may the averting Gods avert this foeman.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/14_asarvavIrashcharatu_praNutto.md">
-<details open><summary><h3>१४ असर्ववीरश्चरतु प्रणुत्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ असर्ववीरश्चरतु प्रणुत्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. With his heroes not safe ⌊*á-sarvavīra*⌋ let him go on, thrust  
 forth, to be hated of friends, to be avoided of his own kin; on earth  
 also stay (*ava-sā*) thunderbolts; may the formidable god massacre your  
 rivals.
 
-##### Notes
+###### Notes
 The sense of **c** is obscure; *vidyútas* might also be object of the  
 verb: 'they let loose thunderbolts.' Ppp. puts *dveṣyas* after  
 *mitrāṇām* in **b**. The Anukr. calls the verse a *jagatī*, although it  
@@ -1481,10 +1481,10 @@ is a *triṣṭubh* with one *jagatī*-pāda (like 11). ⌊W. usually renders
 To be avoided by his friends, detested, repelled, with few men round him, let him wander. Yea, on the earth descend the lightning-flashes: may the strong God destroy your adversaries.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॑र्ववीरश्चरतु॒ प्रणु॑त्तो॒ द्वेष्यो॑ मि॒त्राणां॑ परिव॒र्ग्यः१॒॑ स्वाना॑म्।  
-उ॒त पृ॑थि॒व्यामव॑ स्यन्ति वि॒द्युत॑ उ॒ग्रो वो॑ दे॒वः प्र मृ॑णत्स॒पत्ना॑न् ॥
+अ᳓सर्ववीरश् चरतु प्र᳓णुत्तो द्वे᳓ष्यो मित्रा᳓नां परिवर्ग्य᳙१ः स्वा᳓नाम् ।  
+उत᳓ पृथिव्या᳓म् अ᳓व स्यन्ति विद्यु᳓त उग्रो᳓ वो देवः᳓ प्र᳓ मृणत् सप᳓त्नान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1584,15 +1584,15 @@ To be avoided by his friends, detested, repelled, with few men round him, let hi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/15_chyutA_cheyam.md">
-<details open><summary><h3>१५ च्युता चेयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ च्युता चेयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. This great \[earth\], both stirred and unstirred, bears the  
 lightning and all the thunders; let the Āditya, arising with property,  
 with brilliancy, thrust downward my rivals, he the powerful one.
 
-##### Notes
+###### Notes
 The first half-verse is wholly obscure, and the version given commits  
 the grammatical solecism of taking *vidyút* as neut. accus. But for the  
 last *ca*, *vidyut* might be taken as subject of the sentence. The verse  
@@ -1604,10 +1604,10 @@ has a *triṣṭubh*-pāda (**a**), of which the Anukr. makes no account.
 This potent lightning nourishes things shaken, and things un- shaken yet, and all the thunders. May the Sun, rising with his wealth and splendour, drive in victorious might my foemen downward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च्यु॒ता चे॒यं बृ॑ह॒त्यच्यु॑ता च वि॒द्युद्बि॑भर्ति स्तनयि॒त्नूंश्च॒ सर्वा॑न्।  
-उ॒द्यन्ना॑दि॒त्यो द्रवि॑णेन॒ तेज॑सा नी॒चैः स॒पत्ना॑न्नुदतां मे॒ सह॑स्वान् ॥
+च्युता᳓ चेयं᳓ बृहत्य् अ᳓च्युता च विद्यु᳓द् बिभर्ति स्तनयित्नूं᳓श् च स᳓र्वान् ।  
+उद्य᳓न्न् आदित्यो᳓ द्र᳓विणेन ते᳓जसा नीचैः᳓ सप᳓त्नान् नुदतां मे स᳓हस्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1712,16 +1712,16 @@ This potent lightning nourishes things shaken, and things un- shaken yet, and al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/16_yatte_kAma.md">
-<details open><summary><h3>१६ यत्ते काम ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यत्ते काम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. What sufficient (*udbhú*) triply-guarding defense thou hast, O Kāma,  
 worship (*bráhman*) as extended protection (*várman*), made  
 unpierceable, with that do thou avoid them that are my rivals; let  
 breath, cattle, life avoid them.
 
-##### Notes
+###### Notes
 The last half-verse is ⌊nearly⌋ identical with 5 **c, d** above, and O.  
 again reads *eṇān* in **d**. Ppp. puts the verse next before our 12. The  
 description of the meter by the Anukr. is unintelligible, since we have  
@@ -1734,10 +1734,10 @@ is a misreading for this.
 Thy firm and triply-barred protection, Kama! thy spell, made weapon-proof extended armour With that drive thou my foemen to a distance. May cattle, vital breath, and life forsake them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ काम॒ शर्म॑ त्रि॒वरू॑थमु॒द्भु ब्रह्म॒ वर्म॒ वित॑तमनतिव्या॒ध्यं᳡ कृ॒तम्।  
-तेन॑ स॒पत्ना॒न्परि॑ वृङ्ग्धि॒ ये मम॒ पर्ये॑नान्प्रा॒णः प॒शवो॒ जीव॑नं वृणक्तु ॥
+य᳓त् ते काम श᳓र्म त्रिव᳓रूथम् उद्भु᳓ ब्र᳓ह्म व᳓र्म वि᳓ततम् अनतिव्याध्यं᳙ कृत᳓म् ।  
+ते᳓न सप᳓त्नान् प᳓रि वृङ्ग्धि ये᳓ म᳓म प᳓र्य् एनान् प्राणः᳓ पशा᳓वो जी᳓वनं वृणक्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1849,7 +1849,7 @@ Thy firm and triply-barred protection, Kama! thy spell, made weapon-proof extend
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/17_yena_devA.md">
-<details open><summary><h3>१७ येन देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ येन देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 येन॑ दे॒वा असु॑रा॒न् प्राणु॑दन्त॒ येनेन्द्रो॒ दस्यू॑नध॒मं तमो॑ नि॒नाय॑ ।  
@@ -1861,10 +1861,10 @@ Thy firm and triply-barred protection, Kama! thy spell, made weapon-proof extend
 Far from the world wherein we live, O Kama, drive thou my foemen with that selfsame weapon Wherewith the Gods repelled the fiends, and Indra cast down the Dasyus into deepest darkness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वा असु॑रा॒न्प्राणु॑दन्त॒ येनेन्द्रो॒ दस्यू॑नध॒मं तमो॑ नि॒नाय॑।  
-तेन॒ त्वं का॑म॒ मम॒ ये स॒पत्ना॒स्तान॒स्माल्लो॒कात्प्र णु॑दस्व दू॒रम् ॥
+ये᳓न देवा᳓ अ᳓सुरान् प्रा᳓णुदन्त ये᳓ने᳓न्द्रो द᳓स्यून् अधमं᳓ त᳓मो निना᳓य ।  
+ते᳓न त्वं᳓ काम म᳓म ये᳓ सप᳓त्नास् ता᳓न् अस्मा᳓ल् लोका᳓त् प्र᳓ णुदस्व दूर᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1975,15 +1975,15 @@ Far from the world wherein we live, O Kama, drive thou my foemen with that selfs
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/18_yathA_devA.md">
-<details open><summary><h3>१८ यथा देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यथा देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. As the gods thrust forth the Asuras, as Indra drove (*bādh*) the  
 barbarians to lowest darkness, so do thou, O Kāma, thrust forth far from  
 this world those who are my rivals.
 
-##### Notes
+###### Notes
 Ppp. has again *tamo ‘pabādhe*, but this time *dūram*. The "*jagatī*"  
 meter is like that of vs. 17.
 </details>
@@ -1993,10 +1993,10 @@ meter is like that of vs. 17.
 As Gods repelled the Asuras, and Indra down to the lowest darkness drove the demons, So, Kama, from this world, to distant places, drive thou the men who are mine adversaries.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ दे॒वा असु॑रा॒न्प्राणु॑दन्त॒ यथेन्द्रो॒ दस्यू॑नध॒मं तमो॑ बबा॒धे।  
-तथा॒ त्वं का॑म॒ मम॒ ये स॒पत्ना॒स्तान॒स्माल्लो॒कात्प्र णु॑दस्व दू॒रम् ॥
+य᳓था देवा᳓ अ᳓सुरान् प्रा᳓णुदन्त य᳓थे᳓न्द्रो द᳓स्यून् अधमं᳓ त᳓मो बबाधे᳓ ।  
+त᳓था त्वं᳓ काम म᳓म ये᳓ सप᳓त्नास् ता᳓न् अस्मा᳓ल् लोका᳓त् प्र᳓ णुदस्व दूर᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2069,15 +2069,15 @@ As Gods repelled the Asuras, and Indra down to the lowest darkness drove the dem
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/19_kAmo_jajne.md">
-<details open><summary><h3>१९ कामो जज्ञे ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ कामो जज्ञे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Kāma was first born; not the gods, the Fathers, nor mortals attained  
 (*āp*) him; to them art thou superior (*jyā́yāṅs*), always great; to thee  
 as such, O Kāma, do I pay homage.
 
-##### Notes
+###### Notes
 Ppp. reads in **a, b** *prathamo nā ’nyat puro nāi ’naṁ devāsaṣ pitaro  
 no ’ta martyāḥ;* and it combines in **d** *namāi ’t*. The verse (9 ⌊10?⌋  
 + 10: 12 + 11 = 42) is a queer "*triṣṭubh*."
@@ -2088,10 +2088,10 @@ no ’ta martyāḥ;* and it combines in **d** *namāi ’t*. The verse (9 ⌊10
 First before all sprang Kama into being. Gods, Fathers, mortal men have never matched him. Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कामो॑ जज्ञे प्रथ॒मो नैनं॑ दे॒वा आ॑पुः पि॒तरो॒ न मर्त्याः॑।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+का᳓मो जज्ञे प्रथमो᳓ नै᳓नं देवा᳓ आपुः पित᳓रो न᳓ म᳓र्त्याः ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृनोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2204,14 +2204,14 @@ First before all sprang Kama into being. Gods, Fathers, mortal men have never ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/20_yAvatI_dyAvApRthivI.md">
-<details open><summary><h3>२० यावती द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>२० यावती द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. How great in width are heaven-and-earth; how far the waters flowed,  
 how far fire—to them art thou etc. etc.
 
-##### Notes
+###### Notes
 With **a** is identical iv. 6. 2 **a**. Some saṁhitā-mss. read  
 *sisyadúr* in **b** (O.s.m.R.). ⌊I find no note of R.⌋ The meter is  
 described by the Anukr. in accordance with that of vs. 11.
@@ -2222,10 +2222,10 @@ described by the Anukr. in accordance with that of vs. 11.
 Wide as the space which heaven and earth encompass, far as the flow of waters, far as Agni, Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑ती॒ द्यावा॑पृथि॒वी व॑रि॒म्णा याव॒दापः॑ सिष्य॒दुर्याव॑द॒ग्निः।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+या᳓वती द्या᳓वापृथिवी᳓ वरिम्णा᳓ या᳓वद् आ᳓पः सिष्यदु᳓र् या᳓वद् अग्निः᳓ ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2296,15 +2296,15 @@ Wide as the space which heaven and earth encompass, far as the flow of waters, f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/21_yAvatIrdishaH_pradisho.md">
-<details open><summary><h3>२१ यावतीर्दिशः प्रदिशो ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ यावतीर्दिशः प्रदिशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. How great are the divergent (*víṣvañc*) quarters \[and\] directions;  
 how great the regions (*ā́śā*), on-lookers of the sky—to them art thou  
 etc. etc.
 
-##### Notes
+###### Notes
 The verse lacks two syllables of being a real *jagatī*.
 </details>
 
@@ -2313,10 +2313,10 @@ The verse lacks two syllables of being a real *jagatī*.
 Vast as the quarters of the sky and regions that lie between them spread in all directions, vast as celestial tracts and views of heaven, Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑ती॒र्दिशः॑ प्र॒दिशो॒ विषू॑ची॒र्याव॑ती॒राशा॑ अभि॒चक्ष॑णा दि॒वः।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+या᳓वतीर् दि᳓शः प्रदि᳓शो वि᳓षूचीर् या᳓वतीर् आ᳓शा अभिच᳓क्षणा दिवः᳓ ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2387,15 +2387,15 @@ Vast as the quarters of the sky and regions that lie between them spread in all 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/22_yAvatIrbhRngA_jatvaH.md">
-<details open><summary><h3>२२ यावतीर्भृङ्गा जत्वः ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यावतीर्भृङ्गा जत्वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. How many the humble-bees (*bhṛ́n̄ga*), the bats, the *kurū́nus;* how  
 many have been the *vághās*, the tree-creepers—to them art thou etc.  
 etc.
 
-##### Notes
+###### Notes
 The verse is a *jagatī* in number of syllables (12 + 13: 12 + 11 = 48).  
 Bp. accents *jatváḥ* in **a**.
 </details>
@@ -2405,10 +2405,10 @@ Bp. accents *jatváḥ* in **a**.
 Many as are the bees, and bats, and reptiles, and female serpents of the trees, and beetles, Stronger art thou than these, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑ती॒र्भृङ्गा॑ ज॒त्वः᳡ कु॒रूर॑वो॒ याव॑ती॒र्वघा॑ वृक्षस॒र्प्यो᳡ बभू॒वुः।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+या᳓वतीर् भृ᳓ङ्गा जत्वः᳙ कुरू᳓रवो या᳓वतीर् व᳓घा वृक्षसर्प्यो᳙ बभूवुः᳓ ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2512,14 +2512,14 @@ Many as are the bees, and bats, and reptiles, and female serpents of the trees, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/23_jyAyAnnimiShatosi_tiShThato.md">
-<details open><summary><h3>२३ ज्यायान्निमिषतोसि तिष्ठतो ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ ज्यायान्निमिषतोसि तिष्ठतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Superior art thou to him that winks, that stands; superior to the  
 ocean art thou, O Kāma, fury—to them art thou etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2527,10 +2527,10 @@ ocean art thou, O Kāma, fury—to them art thou etc. etc.
 Stronger art thou than aught that stands or twinkles, stronger art thou than ocean, Kama! Manyu! Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्याया॑न्निमि॒षतो᳡सि॒ तिष्ठ॑तो॒ ज्याया॑न्त्समु॒द्राद॑सि काम मन्यो।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+ज्या᳓यान् निमिषतो᳓ ऽसि ति᳓ष्ठतो ज्या᳓यान्त् समुद्रा᳓द् असि काम मन्यो ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृनोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2548,6 +2548,7 @@ Stronger art thou than aught that stands or twinkles, stronger art thou than oce
 - समुद्रा᳓त्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - काम
+- मन्यो
 - त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
 - त्व᳓म्
 - असि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -2601,14 +2602,14 @@ Stronger art thou than aught that stands or twinkles, stronger art thou than oce
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/24_na_vai.md">
-<details open><summary><h3>२४ न वै ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ न वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Verily no wind soever attains (*āp*) Kāma, not fire, sun, also not  
 moon; to them art thou etc. etc.
 
-##### Notes
+###### Notes
 Ppp. puts this verse before our 20, and reads for **c, d** *na vāpaś  
 carta kāmam āpur nā ’horātrāṇi nihatāni yaṅtī na vāi puṇyajāś*  
 ⌊intending *puṇyajanāś?*⌋ *cana kāmam āpur na gandharvāpsaraso na  
@@ -2621,10 +2622,10 @@ counting **b** as 10 and balancing it with the 12 of **c**⌋.
 Not even Vata is the peer of Kama, not Agni, Chandramas the Moon, nor Surya. Stronger than these art thou, and great for ever. Kama, to thee, to thee I offer worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वै वात॑श्च॒न काम॑माप्नोति॒ नाग्निः सूर्यो॒ नोत च॒न्द्रमाः॑।  
-तत॒स्त्वम॑सि॒ ज्याया॑न्वि॒श्वहा॑ म॒हांस्तस्मै॑ ते काम॒ नम॒ इत्कृ॑णोमि ॥
+न᳓ वै᳓ वा᳓तश् चन᳓ का᳓मम् आप्नोति ना᳓ग्निः᳓ सू᳓र्यो नो᳓त᳓ चन्द्र᳓माः ।  
+त᳓तस् त्व᳓म् असि ज्या᳓यान् विश्व᳓हा महां᳓स् त᳓स्मै ते काम न᳓म इ᳓त् कृणोमि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2736,15 +2737,15 @@ Not even Vata is the peer of Kama, not Agni, Chandramas the Moon, nor Surya. Str
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/002_kAmaH/25_yAste_shivAstanvaH.md">
-<details open><summary><h3>२५ यास्ते शिवास्तन्वः ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ यास्ते शिवास्तन्वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. What propitious excellent bodies thou hast, O Kāma, with which what  
 thou choosest becometh real, with them do thou enter wholly into us;  
 make evil devices (*dhī́*) enter away elsewhere.
 
-##### Notes
+###### Notes
 The combination *tā́bhiṣ ṭvám* is an example under Prāt. ii. 84, and is  
 quoted in the commentary there. Ppp. reads *vṛṇīte* at end of **b**,  
 *upa-* for *abhi-* in **c**, and *upa* for *apa* in **d**. The Anukr.  
@@ -2763,10 +2764,10 @@ down (apparently merely on account of the occurrence of -*saṁ-viś* in
 Thy lovely and auspicious forms, O Kama, whereby the thing thou wilt becometh real, With these come thou and make thy home among us, and make malignant thoughts inhabit elsewhere.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॑ शि॒वास्त॒न्वः᳡ काम भ॒द्रा याभिः॑ स॒त्यं भव॑ति॒ यद्वृ॑णी॒षे।  
-ताभि॒ष्ट्वम॒स्माँ अ॑भि॒संवि॑शस्वा॒न्यत्र॑ पा॒पीरप॑ वेशया॒ धियः॑ ॥
+या᳓स् ते शिवा᳓स् तन्वः᳙ काम भद्रा᳓ या᳓भिः सत्यं᳓ भ᳓वति य᳓द् वृणिषे᳓ ।  
+ता᳓भिष् ट्व᳓म् अस्माँ᳓ अभिसं᳓विशस्वान्य᳓त्र पापी᳓र् अ᳓प वेशया धि᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

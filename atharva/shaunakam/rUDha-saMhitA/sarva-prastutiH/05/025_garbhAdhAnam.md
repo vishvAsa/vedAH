@@ -46,15 +46,15 @@ A charm to facilitate conception
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/01_parvatAddivo_yonerangAdangAtsamAbhRtam.md">
-<details open><summary><h3>०१ पर्वताद्दिवो योनेरङ्गादङ्गात्समाभृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पर्वताद्दिवो योनेरङ्गादङ्गात्समाभृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Brought together from the cloud (? *párvata*), from the womb (*yóni*)  
 of the sky, from every member, let the virile organ, seed-placer of the  
 embryo, set (*ā-dhā*) \[it\] like the feather on the shaft.
 
-##### Notes
+###### Notes
 Or 'from the sky \[as\] womb.' That which is 'brought together' is the  
 thing (seed) to be 'deposited.' The translation of **d** implies  
 emendation to *śárāu;* Weber conjectures *tsarāu*. The insertion of the  
@@ -71,10 +71,10 @@ the meter.
 Let the man, sower of the germ, lay, as a feather on a shaft. Limb drawn from limb, whate'er is culled from cloud and from the womb of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पर्व॑ताद्दि॒वो योने॒रङ्गा॑दङ्गात्स॒माभृ॑तम्।  
-शेपो॒ गर्भ॑स्य रेतो॒धाः सरौ॑ प॒र्णमि॒वा द॑धत् ॥
+प᳓र्वताद् दिवो᳓ यो᳓नेर् अ᳓ङ्गादङ्गात् समा᳓भृतम् ।  
+शे᳓पो ग᳓र्भस्य रेतोधाः᳓ स᳓रौ पर्ण᳓म् इवा᳓ दधत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,14 +137,14 @@ Let the man, sower of the germ, lay, as a feather on a shaft. Limb drawn from li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/02_yatheyaM_pRthivI.md">
-<details open><summary><h3>०२ यथेयं पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथेयं पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As this great earth receives the embryo of existences, so do I set  
 thine embryo; I call thee to its aid.
 
-##### Notes
+###### Notes
 The first half-verse occurs again below as vi. 17. 1 **a, b**, and also  
 in the second verse of the addition to RV. x. 184, but with the reading  
 *uttānā́* for *bhūtā́nām* (the RV. verse is also found in an addition to  
@@ -158,10 +158,10 @@ AGS. i. 14. 3: see Stenzler's translation, p. 36), and in MP. (⌊i. 12.
 Even as this broad earth received the germ of all the things that be, Thus within thee I lay the germ. I call thee, Earth, to strengthen it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒यं पृ॑थि॒वी म॒ही भू॒तानां॒ गर्भ॑माद॒धे।  
-ए॒वा द॑धामि ते॒ गर्भं॒ तस्मै॒ त्वामव॑से हुवे ॥
+य᳓थेयं᳓ पृथिवी᳓ मही᳓ भूता᳓नां ग᳓र्भम् आदधे᳓ ।  
+एवा᳓ दधामि ते ग᳓र्भं त᳓स्मै त्वा᳓म् अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -228,7 +228,7 @@ Even as this broad earth received the germ of all the things that be, Thus withi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/02_garbhaM_dhehi.md">
-<details open><summary><h3>०३ गर्भं धेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ गर्भं धेहि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः (विष्णुत्वष्टृप्रजापतिसिनीवालीसरस्वत्यश्विनः) गर्भार्थाशीः
@@ -304,10 +304,10 @@ púṣkarasrajā ← púṣkarasraj- (nominal stem)
 गर्भं॑ ते अ॒श्विनौ॑ दे॒वावा ध॑त्तां॒ पुष्क॑रस्रजा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भं॑ धेहि सिनीवालि॒ गर्भं॑ धेहि सरस्वति।  
-गर्भं॑ ते अ॒श्विनो॒भा ध॑त्तां॒ पुष्क॑रस्रजा ॥
+ग᳓र्भं धेहि सिनीवालि ग᳓र्भं धेहि सरस्वति ।  
+ग᳓र्भं ते अश्वि᳓नोभा᳓ धत्तां पु᳓ष्करस्रजा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -533,11 +533,11 @@ Mache eine Leibesfrucht, Sinivali; mache eine Leibesfrucht, Sarasvati! Die beide
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Place the embryo, O Sinīvālī; place the embryo, O Sarasvatī; let both  
 the Aśvins, garlanded with blue lotus, set thine embryo.
 
-##### Notes
+**Notes**
 The verse is RV. x. 184. 2 and MB. i. 4. 7 and MP. ⌊i. 12. 2⌋, where  
 however is read in **c** *aśvínāu devā́v*. Ppp. reads both times (in  
 **a** and **b**) *dehi*. śB. (xiv. 9. 4¹⁰) follows RV. (but with  
@@ -598,15 +598,15 @@ Gib Frucht ihr, o Sinivali, gib Frucht ihr, o Sarasvati, Das Ritterpaar im Blume
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/04_garbhaM_te.md">
-<details open><summary><h3>०४ गर्भं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ गर्भं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thine embryo let Mitra-and-Varuṇa, \[thine\] embryo let god  
 Brihaspati, thine embryo let both Indra and Agni, thine embryo let  
 Dhātar place.
 
-##### Notes
+###### Notes
 Ppp. reads *rājā varuṇo* for *mitrāvaruṇāu* in **a**.
 </details>
 
@@ -615,10 +615,10 @@ Ppp. reads *rājā varuṇo* for *mitrāvaruṇāu* in **a**.
 Let Mitra-Varuna and God Brihaspati lay the germ in thee. Indra and Agni lay the germ, Dhatar bestow the germ in thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भं॑ ते मि॒त्रावरु॑णौ॒ गर्भं॑ दे॒वो बृह॒स्पतिः॑।  
-गर्भं॑ त॒ इन्द्र॑श्चा॒ग्निश्च॒ गर्भं॑ धा॒ता द॑धातु ते ॥
+ग᳓र्भं ते मित्रा᳓व᳓रुणौ ग᳓र्भम् देवो᳓ बृ᳓हस्प᳓तिः ।  
+ग᳓र्भं त इ᳓न्द्रश् चाग्नि᳓श् च ग᳓र्भं धाता᳓ दधातु ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -718,7 +718,7 @@ Let Mitra-Varuna and God Brihaspati lay the germ in thee. Indra and Agni lay the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/184/01_viShNuryoniM_kalpayatu.md">
-<details open><summary><h3>०५ विष्णुर्योनिं कल्पयतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ विष्णुर्योनिं कल्पयतु ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः (विष्णुत्वष्टृप्रजापतिसिनीवालीसरस्वत्यश्विनः) गर्भार्थाशीः
@@ -807,10 +807,10 @@ te ← tvám (pronoun)
 धाता गर्भं दधातु ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णु॒र्योनिं॑ कल्पयतु॒ त्वष्टा॑ रू॒पाणि॑ पिंशतु।  
-आ सि॑ञ्चतु प्र॒जाप॑तिर्धा॒ता गर्भं॑ दधातु ते ॥
+वि᳓ष्णुर् यो᳓निं कल्पयतु त्व᳓ष्टा रूपा᳓णि पिंशतु ।  
+आ᳓ सिञ्चतु प्रजा᳓पतिर् धाता᳓ ग᳓र्भं दधातु ते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1043,11 +1043,11 @@ Vishnu soll den Mutterschoß bereiten, Tvastri soll die Formen bilden, Prajapati
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Let Vishṇu prepare the womb (*yóni*); let Tvashṭar adorn the forms;  
 let Prajāpati pour on; let Dhātar place thine embryo.
 
-##### Notes
+**Notes**
 The verse is also found, without variant, as RV. x. 184. 1 and in śB.  
 xiv. 9. 4²⁰, HGS. i. 25. 1, MB. 1. 4. 6, and MP. ⌊i. 12. 1⌋. ⌊Cf. MGS.  
 ii. 18. 2. i and p. 156.⌋
@@ -1110,14 +1110,14 @@ Es bilde Vischnu deinen Schooss, Gestalten forme Tvaschtar dir, Es ströme dir P
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/06_yadveda_rAjA.md">
-<details open><summary><h3>०६ यद्वेद राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यद्वेद राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. What king Varuṇa, or what divine Sarasvatī knows, what Indra the  
 Vritra-slayer knows, that embryo-maker do thou drink.
 
-##### Notes
+###### Notes
 One or two of our mss. (P.W.) read *-bhaṁkár-* in **d**. Ppp. has for  
 **b** *veda devo bṛhaspatiḥ*, and in **c** puts *yad* after *indras*.  
 ⌊See von Schroeder, *Tübinger Kaṭha-hss.*, p. 36.⌋
@@ -1128,10 +1128,10 @@ One or two of our mss. (P.W.) read *-bhaṁkár-* in **d**. Ppp. has for
 Drink thou the procreative draught well-known to Varuna the King, Known to divine Sarasvati, and Indra slayer of the foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वेद॒ राजा॒ वरु॑णो॒ यद्वा॑ दे॒वी सर॑स्वती।  
-यदिन्द्रो॑ वृत्र॒हा वेद॒ तद्ग॑र्भ॒कर॑णं पिब ॥
+य᳓द् वे᳓द रा᳓जा व᳓रुणो य᳓द् वा देवी᳓ स᳓रस्वती ।  
+य᳓द् इ᳓न्द्रो वृत्रहा᳓ वे᳓द त᳓द् गर्भक᳓रणं पिब ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1197,14 +1197,14 @@ Drink thou the procreative draught well-known to Varuna the King, Known to divin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/07_garbho_asyoShadhInAm.md">
-<details open><summary><h3>०७ गर्भो अस्योषधीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ गर्भो अस्योषधीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Embryo art thou of herbs, embryo of forest-trees, embryo of every  
 existence; mayest thou, O Agni, set an embryo here.
 
-##### Notes
+###### Notes
 Compare vi. 95. 3, with which the verse is in considerable part  
 identical. It is found also as VS. xii. 37, and in TS. iv. 2. 3³, MS.  
 ii. 7. 10, in all with a different **d**: *ágne gárbho apā́m asi;* MS.  
@@ -1219,10 +1219,10 @@ agrees with it.
 Thou art the germ of plants and herbs, thou art the germ of forest trees, The germ of each existing thing, so here, O Agni, lay the germ.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भो॑ अ॒स्योष॑धीनां॒ गर्भो॒ वन॒स्पती॑नाम्।  
-गर्भो॒ विश्व॑स्य भू॒तस्य॒ सो अ॑ग्ने॒ गर्भ॒मेह धाः॑ ॥
+ग᳓र्भो अस्य् ओ᳓षधीनां ग᳓र्भो व᳓नस्प᳓तीनाम् ।  
+ग᳓र्भो वि᳓श्वस्य भूत᳓स्य सो᳓ अग्ने ग᳓र्भम् ए᳓ह᳓ धाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1287,15 +1287,15 @@ Thou art the germ of plants and herbs, thou art the germ of forest trees, The ge
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/08_adhi_skanda.md">
-<details open><summary><h3>०८ अधि स्कन्द ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अधि स्कन्द ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Mount thou; play the hero; set an embryo in the womb; virile  
 (*vṛ́ṣan*) art thou, that hast virility; for progeny do we conduct thee  
 hither.
 
-##### Notes
+###### Notes
 Ppp. has *kranda* (for *skanda*) in **a**, and, for **c**, *vṛṣāṇaṁ  
 vṛṣṇyāvantaṁ*. The verse occurs also in śGS. (i. 19. 6), which reads  
 *kranda vīlayasva* in **a**, *sādhaya* (for *yonyām*) in **b**, *vṛṣāṇaṁ  
@@ -1309,10 +1309,10 @@ is by Prāt. ii. 104.
 Rise up, put forth thy manly strength, and lay thy germ within the womb. A bull art thou with vigorous strength: for progeny we bring thee near.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधि॑ स्कन्द वी॒रय॑स्व॒ गर्भ॒मा धे॑हि॒ योन्या॑म्।  
-वृषा॑सि वृष्ण्यावन्प्र॒जायै॒ त्वा न॑यामसि ॥
+अ᳓धि स्कन्द वीर᳓यस्व ग᳓र्भम् आ᳓ धेहि यो᳓न्याम् ।  
+वृ᳓षासि वृष्ण्यावन् प्रजा᳓यै त्वा᳓ नयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1403,14 +1403,14 @@ Rise up, put forth thy manly strength, and lay thy germ within the womb. A bull 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/09_vi_jihIShva.md">
-<details open><summary><h3>०९ वि जिहीष्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ वि जिहीष्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Go apart, O Bārhatsāmā; let an embryo lie unto thy womb (*yóni*);  
 the gods, soma-drinkers, have given thee a son partaking of both.
 
-##### Notes
+###### Notes
 Ludwig understands the last epithet as meaning 'belonging to us both,'  
 which is not impossible; Weber, 'der doppelt schafft'; it is literally  
 'possessing what is of both.' Ppp. has for **c** *dadan te putraṁ devā*.  
@@ -1426,10 +1426,10 @@ is impossible without harshness.
 Prepare thee, Barhatsama, let the germ be laid within thy side. The Soma-drinking Gods have given a son to thee, thy son and mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि जि॑हीष्व बार्हत्सामे॒ गर्भ॑स्ते॒ योनि॒मा श॑याम्।  
-अदु॑ष्टे दे॒वाः पु॒त्रं सो॑म॒पा उ॑भया॒विन॑म् ॥
+वि᳓ जिहीष्व बार्हत्सामे ग᳓र्भस् ते यो᳓निम् आ᳓ शयाम् ।  
+अ᳓दुष् टे देवाः᳓ पुत्रं᳓ सोमपा᳓ उभयावि᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1494,14 +1494,14 @@ Prepare thee, Barhatsama, let the germ be laid within thy side. The Soma-drinkin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/10_dhAtaH_shreShThena.md">
-<details open><summary><h3>१० धातः श्रेष्ठेन ...{Loading}...</h3></summary>
+<details open><summary><h6>१० धातः श्रेष्ठेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. O Dhatar, with best form, in the two groins of this woman do thou  
 set a male (*púmāṅs*) son, to be born in the tenth month.
 
-##### Notes
+###### Notes
 This verse also (like 2, above) occurs in the additions to RV. x. 184  
 and to AGS. i. 14. 3 ⌊p. 37, transl.⌋ and in MP. ⌊i. 12.6⌋, with the  
 variants: *víṣṇoḥ*\* for *dhā́taḥ* in **a**, and *asyā́m nā́ryāṁ gavīnyā́m*  
@@ -1520,10 +1520,10 @@ on this vs. and they do not seem to agree. In **b** Ppp. has *nābhā* for
 O Dhatar, thou Disposer, lay within the body of this dame. A male germ with the noblest form, for her, in the tenth month, to bear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धातः॒ श्रेष्ठे॑न रू॒पेणा॒स्या नार्या॑ गवी॒न्योः।  
-पुमां॑सं पु॒त्रमा धे॑हि दश॒मे मा॒सि सूत॑वे ॥
+धा᳓तः श्रे᳓ष्ठेन रूपे᳓णास्या᳓ ना᳓र्या गवीन्योः᳓ ।  
+पु᳓मांसं पुत्र᳓म् आ᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1614,13 +1614,13 @@ O Dhatar, thou Disposer, lay within the body of this dame. A male germ with the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/11_tvaShTaH_shreShThena.md">
-<details open><summary><h3>११ त्वष्टः श्रेष्ठेन ...{Loading}...</h3></summary>
+<details open><summary><h6>११ त्वष्टः श्रेष्ठेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. O Tvashṭar, with best etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1628,10 +1628,10 @@ O Dhatar, thou Disposer, lay within the body of this dame. A male germ with the 
 Tvashtar, celestial artist, lay within the body of this dame. A male germ with the noblest form for her in the tenth month to bear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वष्टः॒ श्रेष्ठे॑न रू॒पेणा॒स्या नार्या॑ गवी॒न्योः।  
-पुमां॑सं पु॒त्रमा धे॑हि दश॒मे मा॒सि सूत॑वे ॥
+त्व᳓ष्टः श्रे᳓ष्ठेन रूपे᳓णास्या᳓ ना᳓र्या गवीन्योः᳓ ।  
+पु᳓मांसं पुत्र᳓म् आ᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1719,13 +1719,13 @@ Tvashtar, celestial artist, lay within the body of this dame. A male germ with t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/12_savitaH_shreShThena.md">
-<details open><summary><h3>१२ सवितः श्रेष्ठेन ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ सवितः श्रेष्ठेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. O Savitar ('impeller'), with best etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1733,10 +1733,10 @@ Tvashtar, celestial artist, lay within the body of this dame. A male germ with t
 Savitar, vivifier, lay within the body of this dame A male germ with the noblest form for her in the tenth month to bear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सवि॑तः॒ श्रेष्ठे॑न रू॒पेणा॒स्या नार्या॑ गवी॒न्योः।  
-पुमां॑सं पु॒त्रमा धे॑हि दश॒मे मा॒सि सूत॑वे ॥
+स᳓वितः श्रे᳓ष्ठेन रूपे᳓णास्या᳓ ना᳓र्या गवीन्योः᳓ ।  
+पु᳓मांसं पुत्र᳓म् आ᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1808,13 +1808,13 @@ Savitar, vivifier, lay within the body of this dame A male germ with the noblest
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/025_garbhAdhAnam/13_prajApate_shreShThena.md">
-<details open><summary><h3>१३ प्रजापते श्रेष्ठेन ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ प्रजापते श्रेष्ठेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. O Prajāpati, with best etc. etc.
 
-##### Notes
+###### Notes
 The Anukr., though taking no notice of the extra syllable in 12 **a**,  
 feels that it cannot pass over the two in 13 **a**, and defines  
 accordingly, with mechanical correctness.
@@ -1825,10 +1825,10 @@ accordingly, with mechanical correctness.
 O Lord of Life, Prajapati, within this woman's body lay A male germ with the noblest form for her in the tenth month to bear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रजा॑पते॒ श्रेष्ठे॑न रू॒पेणा॒स्या नार्या॑ गवी॒न्योः।  
-पुमां॑सं पु॒त्रमा धे॑हि दश॒मे मा॒सि सूत॑वे ॥
+प्र᳓जापते श्रे᳓ष्ठेन रूपे᳓णास्या᳓ ना᳓र्या गवीन्योः᳓ ।  
+पु᳓मांसं पुत्र᳓म् आ᳓ धेहि दशमे᳓ मासि᳓ सू᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A prayer for protection, long life, and various blessings
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/01_manase_chetase.md">
-<details open><summary><h3>०१ मनसे चेतसे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मनसे चेतसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To mind, to thought, to device (*dhī́*), to design, and to intention,  
 to opinion (*matí*), to instruction (*śrutá*), to sight, would we pay  
 worship with oblation.
 
-##### Notes
+###### Notes
 The meter in **b** would be rectified by reading *ā́kūtyāi*. ⌊In his note  
 to i. 1. 1, W. took *śruta* here as 'sense of hearing.'⌋
 </details>
@@ -64,10 +64,10 @@ to i. 1. 1, W. took *śruta* here as 'sense of hearing.'⌋
 For mind, for intellect, for thought, for purpose, for intelligence,. For sense, for hearing, and for sight, let us adore with sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑से॒ चेत॑से धि॒य आकू॑तय उ॒त चित्त॑ये।  
-म॒त्यै श्रु॒ताय॒ चक्ष॑से वि॒धेम॑ ह॒विषा॑ व॒यम् ॥
+म᳓नसे चे᳓तसे धिय᳓ आ᳓कूतय उत᳓ चि᳓त्तये ।  
+मत्यै᳓ श्रुता᳓य च᳓क्षसे विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,15 +130,15 @@ For mind, for intellect, for thought, for purpose, for intelligence,. For sense,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/02_apAnAya_vyAnAya.md">
-<details open><summary><h3>०२ अपानाय व्यानाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अपानाय व्यानाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To expiration, to perspiration (*vyāná*), to breath the much  
 nourishing, to Sarasvatī the wide extending, would we pay worship with  
 oblation.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -146,10 +146,10 @@ oblation.
 For expiration, vital air, and breath that amply nourishes, Let us with sacrifice adore Sarasvati whose reach is wide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पा॒नाय॑ व्या॒नाय॑ प्रा॒णाय॒ भूरि॑धायसे।  
-सर॑स्वत्या उरु॒व्यचे॑ वि॒धेम॑ ह॒विषा॑ व॒यम् ॥
+अपाना᳓य व्याना᳓य प्राणा᳓य भू᳓रिधायसे ।  
+स᳓रस्वत्या उरुव्य᳓चे विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -209,16 +209,16 @@ For expiration, vital air, and breath that amply nourishes, Let us with sacrific
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/041_dIrghAyuHprAptiH/03_mA_no.md">
-<details open><summary><h3>०३ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let not the seers who are of the gods leave us, who are self  
 (*tanū́*) protecting, self-born of our self; O immortal ones, attach  
 yourselves to us mortals; grant life-time (*ā́yus*) in order to our  
 further living.
 
-##### Notes
+###### Notes
 With the first line is to be compared AB. ii. 27. 7: *ṛṣayo dāivyāsas  
 tanūpāvānas tanvas tapojāḥ* (Florenz). *Tanū* (lit. 'body') 'self'  
 apparently refers throughout to ourselves. This verse is translated by  
@@ -235,10 +235,10 @@ trayastriṅśakāu* (*tṛtīya-* given above, not here).
 Let not the Rishis, the divine, forsake us, our own, our very selves, our lives' protectors. Do ye, immortal, still attend us mortals, and give us vital power to live the longer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ हासिषु॒रृष॑यो॒ दैव्या॒ ये त॑नू॒पा ये न॑स्त॒न्व᳡स्तनू॒जाः।  
-अम॑र्त्या॒ मर्त्यां॑ अ॒भि नः॑ सचध्व॒मायु॑र्धत्त प्रत॒रं जी॒वसे॑ नः ॥
+मा᳓ नो हासिषुर् ऋ᳓षयो दै᳓व्या ये᳓ तनूपा᳓ ये᳓ नस् तन्व᳙स् तनूजाः᳓ ।  
+अ᳓मर्त्या म᳓र्त्यां अभि᳓ नः सचध्वम् आ᳓युर् धत्त प्रतरं᳓ जीव᳓से नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

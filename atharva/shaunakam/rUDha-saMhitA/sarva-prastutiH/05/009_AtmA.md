@@ -45,13 +45,13 @@ A prayer to Heaven and Earth for protection and assistance
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/01_dive_svAhA.md">
-<details open><summary><h3>०१ दिवे स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दिवे स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To heaven hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -59,9 +59,9 @@ A prayer to Heaven and Earth for protection and assistance
 All hail to Heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवे॒ स्वाहा॑ ॥१॥
+दिवे᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -104,13 +104,13 @@ All hail to Heaven!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/02_pRthivyai_svAhA.md">
-<details open><summary><h3>०२ पृथिव्यै स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पृथिव्यै स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To earth hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -118,9 +118,9 @@ All hail to Heaven!
 All hail to Earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒थि॒व्यै स्वाहा॑ ॥२॥
+पृथिव्यै᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -163,13 +163,13 @@ All hail to Earth!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/03_antarixAya_svAhA.md">
-<details open><summary><h3>०३ अन्तरिक्षाय स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अन्तरिक्षाय स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. To atmosphere hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -177,9 +177,9 @@ All hail to Earth!
 All hail to Air!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षाय॒ स्वाहा॑ ॥
+अन्त᳓रिक्षाय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,13 +222,13 @@ All hail to Air!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/04_antarixAya_svAhA.md">
-<details open><summary><h3>०४ अन्तरिक्षाय स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अन्तरिक्षाय स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. To atmosphere hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -236,9 +236,9 @@ All hail to Air!
 All hail to Air!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षाय॒ स्वाहा॑ ॥
+अन्त᳓रिक्षाय स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -281,13 +281,13 @@ All hail to Air!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/05_dive_svAhA.md">
-<details open><summary><h3>०५ दिवे स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ दिवे स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. To heaven hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -295,9 +295,9 @@ All hail to Air!
 All hail to Heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वे स्वाहा॑ ॥
+दिवे᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -340,13 +340,13 @@ All hail to Heaven!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/06_pRthivyai_svAhA.md">
-<details open><summary><h3>०६ पृथिव्यै स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ पृथिव्यै स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. To earth hail!
 
-##### Notes
+###### Notes
 ⌊The invocations of vss. 4-6 are those of 1-3 with changed order.⌋
 </details>
 
@@ -355,9 +355,9 @@ All hail to Heaven!
 All hail to Eartht!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒थि॒व्यै स्वाहा॑ ॥
+पृथिव्यै᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -401,15 +401,15 @@ All hail to Eartht!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/07_sUryo_me.md">
-<details open><summary><h3>०७ सूर्यो मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ सूर्यो मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The sun my eye, wind my breath, atmosphere my soul (*ātmán*), earth  
 my body; unquelled (*astṛtá*) by name am I here; \[as\] such I deposit  
 myself for heaven and earth to guard (*gopīthá*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -417,10 +417,10 @@ myself for heaven and earth to guard (*gopīthá*).
 Mine eye is Siirya and my breath is Vata, Air is my soul and Prithivi my body. I verily who never have been conquered give up my life toe Heaven and Earth for keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यो॑ मे॒ चक्षु॒र्वातः॑ प्रा॒णो॒३॒॑न्तरि॑क्षमा॒त्मा पृ॑थि॒वी शरी॑रम्।  
-अ॒स्तृ॒तो नामा॒हम॒यम॑स्मि॒ स आ॒त्मानं॒ नि द॑धे॒ द्यावा॑पृथि॒वीभ्यां॑ गोपी॒थाय॑ ॥
+सू᳓र्यो मे च᳓क्षुर् वा᳓तः प्राणो᳓ ऽन्त᳓रिक्षम् आत्मा᳓ पृथिवी᳓ श᳓रीरम् ।  
+अस्तृतो᳓ ना᳓माह᳓म् अय᳓म् अस्मि स᳓ आत्मा᳓नं नि᳓ दधे द्या᳓वापृथिवी᳓भ्यां गोपीथा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -492,16 +492,16 @@ N/A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/009_AtmA/08_udAyurudbalamutkRtamutkRtyAmunmanIShAmudindriya.md">
-<details open><summary><h3>०८ उदायुरुद्बलमुत्कृतमुत्कृत्यामुन्मनीषामुदिन्द्रियम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उदायुरुद्बलमुत्कृतमुत्कृत्यामुन्मनीषामुदिन्द्रियम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Up life-time, up strength, up act (*kṛtá*), up action (*kṛtyā́*), up  
 skill (*manīṣā́*), up sense (*indriyá*); O life- (*ā́yus-*) maker, O ye  
 (two) mistresses of life, rich in *svadhā́*⌊*m*.⌋, be ye my guardians,  
 guard me; be my soulsitters; do not harm me.
 
-##### Notes
+###### Notes
 The nouns with 'up' are accusatives, but what verb should be supplied  
 for the construction it is not easy to see. Perhaps *ā́yuṣkṛt* (p.  
 *ā́yuḥ-kṛt*) should be *-kṛtā*, as dual; at any rate, all that follows it  
@@ -517,11 +517,11 @@ A passage corresponding to this hymn is found in K. xxxvii. 15.
 Exalt my life, my strength, my deed and action; increase my understanding and my vigour. Be ye my powerful keepers, watch and guard me, ye mistresses of life and life's creators! Dwell ye within me, and forbear to harm me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदायु॒रुद्बल॒मुत्कृ॒तमुत्कृ॒त्यामुन्म॑नी॒षामुदि॑न्द्रि॒यम्।  
-आयु॑ष्कृ॒दायु॑ष्पत्नी॒ स्वधा॑वन्तौ गो॒पा मे॑ स्तं गोपा॒यतं॑ मा।  
-आ॒त्म॒सदौ॑ मे स्तं॒ मा मा॑ हिंसिष्टम् ॥
+उ᳓द् आ᳓युर् उ᳓द् ब᳓लम् उ᳓त् कृत᳓म् उ᳓त् कृत्या᳓म् उ᳓न् मनीषा᳓म् उ᳓द् इन्द्रिय᳓म् ।  
+आ᳓युष्कृद् आ᳓युष्पत्नी स्व᳓धावन्तौ गोपा᳓ मे स्तं गोपाय᳓तं मा ।  
+आत्मस᳓दौ मे स्तं मा᳓ मा हिंसिष्टम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

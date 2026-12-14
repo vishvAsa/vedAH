@@ -3,7 +3,7 @@ title = "००६ अदितिः"
 
 +++
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/_index.md">
-<details open><summary><h2>००६ अदितिः ...{Loading}...</h2></summary>
+<details open><summary><h6>००६ अदितिः ...{Loading}...</h6></summary>
 <details><summary>Whitney subject</summary>
 
 6 (6, 7). Praise of Aditi.
@@ -22,7 +22,7 @@ title = "००६ अदितिः"
 
 <details><summary>Whitney</summary>
 
-#### Comment
+###### Comment
 This verse is, without variation, RV. i. 89. 10 (also VS. xxv. 23; TA. i. 13. 2; MS. iv. 14. 4); only RV. (in F. M. Müller's editions: but probably by an error) divides the last word jáni-tvam in the pada-text, while AV., more correctly, leaves it undivided.
 </details>
 
@@ -35,14 +35,14 @@ A prayer to Aditi for help and protection
 
 ## ०१ अदितिर्द्यौरदितिरन्तरिक्षमदितिर्माता स
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/006_aditiH/01_aditirdyauraditirantarixamaditirmAtA_sa.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓दितिर्द्यौ᳓र᳓दितिरन्त᳓रिक्षम᳓दितिर्माता᳓ स᳓ पिता᳓ स᳓ पुत्रः᳓।  
 वि᳓श्वे देवा᳓ अ᳓दितिर्प᳓ञ्च ज᳓ना अ᳓दितिर्जात᳓म᳓दितिर्ज᳓नित्वम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/089/10_aditirdyauraditirantarixamaditirmAtA_sa.md">
-<details open><summary><h3>०१ अदितिर्द्यौरदितिरन्तरिक्षमदितिर्माता स ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अदितिर्द्यौरदितिरन्तरिक्षमदितिर्माता स ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -164,10 +164,10 @@ jātám ← √janⁱ- (root)
 अदितिर् जातम् अदितिर् जनित्वम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदि॑ति॒र्द्यौरदि॑तिर॒न्तरि॑क्ष॒मदि॑तिर्मा॒ता स पि॒ता स पु॒त्रः।  
-विश्वे॑ दे॒वा अदि॑ति॒र्पञ्च॒ जना॒ अदि॑तिर्जा॒तमदि॑ति॒र्जनि॑त्वम् ॥
+अ᳓दितिर् द्यौ᳓र् अ᳓दितिर् अन्त᳓रिक्षम् अ᳓दितिर् माता᳓ स᳓ पिता᳓ स᳓ पुत्रः᳓ ।  
+वि᳓श्वे देवा᳓ अ᳓दितिर् प᳓ञ्च ज᳓ना अ᳓दितिर् जात᳓म् अ᳓दितिर् ज᳓नित्वम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -501,11 +501,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-#### English translation:
+**English translation:**
 
 “**Aditi** is heaven; Aditi is the firmament; Aditi is mother, father and son; Aditi is all the gods; Aditi is the five classes of people; Aditi is genitive ration and birth.”
 
-#### Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Aditi = lit. independent or indivisible, may signify the earth or the mother of the gods. Aditi is hymned as the same with the universe. aditer vibhutim ācaṣṭe, the hymn declares the might of Aditi (**Nirukta** 4,23); five classes of people: **gandharvas** (including apsarāsas, serpents), **pitṛs** (ancestors), gods, **asuras** and **rākṣasas**;
 
@@ -537,12 +537,12 @@ Aditi ist der Himmel, Aditi das Luftreich, Aditi die Mutter, dieselbe auch Vater
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Aditi \[is\] heaven, Aditi atmosphere, Aditi mother, she father, she  
 son; all the gods \[are\] Aditi, the five races (jána); Aditi \[is\]  
 what is born, Aditi what is to be born.
 
-##### Notes
+**Notes**
 This verse is, without variation, RV. i. 89. 10 (also VS. xxv. 23; TA.  
 i. 13. 2; MS. iv. 14. 4); only RV. (in F. M. Müller's editions: but  
 probably by an error) divides the last word *jáni-tvam* in the  
@@ -627,27 +627,27 @@ Aditi ist der Himmel, Aditi die Luft; Aditi ist Mutter, ist Vater, ist Sohn; Adi
 
 ## ०२ महीमू षु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/006_aditiH/02_mahImU_Shu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 मही᳓म् ऊ षु᳓ मात᳓रँ सुव्रता᳓नाम्  
 ऋत᳓स्य प᳓त्नीम् अ᳓वसे **हवामहे** ।  
 तुवि+++(=प्रवृद्ध)+++-क्षत्त्रा᳓म् अज᳓रन्तीम् उरूचीँ᳓+++(=उरुगमनां)+++  
 सुश᳓र्माणम् अ᳓दितिँ+++(=अखण्डनीयां)+++ सुप्र᳓णीतिम् ॥
 
-<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md" newLevelForH1="4" includeTitle="false"> </div>
+<div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/5_punarAdheyAdi/11_kAmyeShTi-yAjyAH/mahImU_Shu.md" newLevelForH1="6" includeTitle="false"> </div>
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md">
-<details open><summary><h3>०२ महीमू षु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ महीमू षु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We call for aid verily on the great mother of them of good courses,  
 the spouse of righteousness (*ṛtá*), on her of mighty authority, not  
 growing old, wide-spreading, on the well-sheltering, well-conducting  
 Aditi.
 
-##### Notes
+###### Notes
 The verse is also VS. xxi. 5, and is found further in TS. (i. 5. 11⁵),  
 MS. (iv. 10. 1), K. (xxx. 4, 5), (śśS. (ii. 2. 14), their only variant  
 being (in all) *huvema* for *havāmahe* at end of **b**; and Ppp. has the  
@@ -690,10 +690,10 @@ The great mother of those of good vows, the wife of truth, we would invoke for a
 of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हीमू॒ षु मा॒तरं॑ सुव्र॒ताना॑मृ॒तस्य॒ पत्नी॒मव॑से हवामहे।  
-तु॑विक्ष॒त्राम॒जर॑न्तीमुरू॒चीं सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम् ॥
+मही᳓म् ऊ षु᳓ मात᳓रं सुव्रता᳓नाम् ऋत᳓स्य प᳓त्नीम् अ᳓वसे हवामहे ।  
+तुविक्षत्रा᳓म् अज᳓रन्तीम् उरूचीं᳓ सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -731,9 +731,37 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। ऊं॒ इति॑। सु। मा॒तर॑म्। सु॒ऽव्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। ह॒वा॒म॒हे॒। तु॒वि॒ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। ऊ॒रू॒चीम्। सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒ऽप्रनी॑तिम्। ६.२।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मही᳓म्
+- ऊं
+- सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- मात᳓रम्
+- सु-व्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- ऋत᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- प᳓त्नीम्
+- अ᳓वसे (शप् अनुदात्त पा॰ ३.१.४)
+- हवामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- तुवि-क्षत्रा᳓म् (समासस्य पा॰ ६.१.२२३)
+- अज᳓रन्तीम्
+- ऊरूची᳓म्
+- सु-श᳓र्माणम् (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
+- अ᳓दितिम्
+- सु-प्र᳓नीतिम्
+</details>
+
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 म॒हीम्। ऊँ॒ऽइत्यूँ॑। सु। मा॒तर॑म्। सु॒व्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हु॒वे॒म॒। तु॒वि॒क्ष॒त्रामिति॑ तुविऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्मा॑ण॒मिति॑ सु॒ऽशर्मा॑णम्। अदि॑तिम्। सु॒प्रणी॑तिम्। सु॒प्रनी॑ति॒मिति॑ सु॒ऽप्रनी॑तिम्। ५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- ऊँ
+- सुव्रता᳓नाम्
+- हुवेम
+- उरूची᳓म्
+- सुप्र᳓णीतिम्
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -741,9 +769,26 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 म॒हीम्। इत्यै॑। सु। मा॒तर॑म्। सुव्र॒ताना॒मति॑। सु॒ऽत्र॒ताना॑म्। ऋ॒तस्य॑। पत्नी॑म्। अव॑से। हुवेम। ५ तुविक्ष॒त्रामिति॑ि तुवि॑ऽक्ष॒त्राम्। अ॒जर॑न्तीम्। उ॒रू॒चीम्। सु॒शर्म॑ण॒मिति॑ सु॒ऽशर्म॑णम्। अदि॑तिम्। सुप्रणी॑तम्। सु॒ऽप्रनी॑ति॒मति॑ सु॒ऽप्रनी॑तम्। क्षु॒म्। ५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- इ᳓त्यै (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- सु-त्रता᳓नाम् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+- उरूची᳓म्
+- सु-श᳓र्मणम्
+- क्षुम्
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 म॒हीम् । उ॒ । स्विति॑ । मा॒तर॑म् । सु॒व्र॒ताना॒मिति॑ सु-व्र॒ताना॑म् । ऋ॒तस्य॑ । पत्नी॑म् । अव॑से । हु॒वे॒म॒ ॥ तु॒वि॒क्ष॒त्रामिति॑ तुवि-क्ष॒त्राम् । अ॒जर॑न्तीम् । उ॒रू॒चीम् । सु॒शर्मा॑ण॒मिति॑ सु-शर्मा॑णम् । अदि॑तिम् । सु॒प्रणी॑ति॒मिति॑ सु-प्रणी॑तिम् ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- उ (अनुदात्तम्, पा॰ ८.१.१८)
+- हुवेम
+- उरूची᳓म्
+- सु-प्र᳓णीतिम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -778,8 +823,6 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 टिप्पणी:   २−(महीम्) महतीम् (उ) अवधारणे (सु) सुष्ठु। सत्कारेण (मातरम्) मातृसमानहिताम् (सुव्रतानाम्) शोभनकर्मवताम् (ऋतस्य) सत्यधर्मस्य (पत्नीम्) पालयित्रीम् (अवसे) रक्षणाय (हवामहे) आह्वयामः (तुविक्षत्राम्) बहुबलां बहुधनाम् (अजरन्तीम्) अजराम् (उरूचीम्) अ० ३।३।१। बहुविस्तारगताम् (सुशर्म्माणम्) उत्तमगृहयुक्ताम्। बहुसुखवतीम् (अदितिम्) अ० २।२८।४। अदीनां पृथिवीम्-निघ० १।१। (सुप्रणीतिम्) सुष्ठु प्रकृष्टनीतियुक्ताम् ॥
 </details>
-
-<div class="js_include" includetitle="false" newlevelforh1="4" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/02_mahImU_Shu.md"> </div>
 
 <details><summary>उवट-टीका</summary>
 
@@ -920,7 +963,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 
 ## ०३ सुत्रामाणं पृथिवीम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/006_aditiH/03_sutrAmANaM_pRthivIm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 सुत्रा᳓माणम्+++(=सुत्राणं)+++ पृथिवी᳓न् द्या᳓म् अनेह᳓सँ+++(=अपापाम्)+++  
 सुश᳓र्माणम् अ᳓दितिँ सुप्र᳓णीतिम् ।  
@@ -930,7 +973,7 @@ of mighty rule, unaging, broad, giving good shelter, Aditi, guiding well.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/063/10_sutrAmANaM_pRthivIM.md">
-<details open><summary><h3>०३ सुत्रामाणं पृथिवीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सुत्रामाणं पृथिवीम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1012,10 +1055,10 @@ svastáye ← svastí- (nominal stem)
 दैवीं॒ नावं॑ स्वरि॒त्रामना॑गस॒मस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒त्रामा॑णं पृथि॒वीं द्याम॑ने॒हसं॑ सु॒शर्मा॑ण॒मदि॑तिं सु॒प्रणी॑तिम्।  
-दैवीं॒ नावं॑ स्वरि॒त्रामना॑गसो॒ अस्र॑वन्ती॒मा रु॑हेमा स्व॒स्तये॑ ॥
+सुत्रा᳓माणं पृथिवीं᳓ द्या᳓म् अनेह᳓सं सुश᳓र्माणम् अ᳓दितिं सुप्र᳓णीतिम् ।  
+दै᳓वीं ना᳓वं स्वरित्रा᳓म् अ᳓नागसो अ᳓स्रवन्तीम् आ᳓ रुहेमा स्वस्त᳓ये ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1097,6 +1140,7 @@ svastáye ← svastí- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- सु-श᳓माणम्
 - सुप्र᳓णीतिम्
 - अ᳓स्रवन्तम्
 </details>
@@ -1502,14 +1546,14 @@ Den hohen Himmel und die Erde reich an Schutz, die Aditi, die herrlich leitet un
 
 ## ०४ वाजस्य नु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/006_aditiH/04_vAjasya_nu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 वा᳓जस्य नु᳓ प्रसवे᳓ मात᳓रं मही᳓म᳓दितिं ना᳓म व᳓चसा करामहे।  
 य᳓स्या उप᳓स्थ उर्व᳙न्त᳓रिक्षं सा᳓ नः श᳓र्म त्रिव᳓रूथं नि᳓ यच्छात् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/006_aditiH/04_vAjasya_nu.md">
-<details open><summary><h3>०४ वाजस्य नु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वाजस्य नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 4 (7. 2). Now, in the impulse of might (*vā́ja*), will we commemorate (?  
@@ -1540,10 +1584,10 @@ Her in whose lap the spacious air is lying: may she afford us
 triply-guarding shelter!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाज॑स्य॒ नु प्र॑स॒वे मा॒तरं॑ म॒हीमदि॑तिं॒ नाम॒ वच॑सा करामहे।  
-यस्या॑ उ॒पस्थ॑ उ॒र्व१॒॑न्तरि॑क्षं॒ सा नः॒ शर्म॑ त्रि॒वरू॑थं॒ नि य॑च्छात् ॥
+वा᳓जस्य नु᳓ प्रसवे᳓ मात᳓रं मही᳓म् अ᳓दितिं ना᳓म व᳓चसा करामहे ।  
+य᳓स्या उप᳓स्थ उर्व् अ᳙न्त᳓रिक्षं सा᳓ नः श᳓र्म त्रिव᳓रूथं नि᳓ यछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

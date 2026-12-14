@@ -48,7 +48,7 @@ A prayer to Pushan for protection and the recovery of lost property
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/06_prapathe_pathAmajaniShTa.md">
-<details open><summary><h3>०१ प्रपथे पथामजनिष्ट ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रपथे पथामजनिष्ट ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -147,10 +147,10 @@ prajānán ← √jñā- (root)
 आ च॒ परा॑ च चरति प्रजा॒नन् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रप॑थे प॒थाम॑जनिष्ट पू॒षा प्रप॑थे दि॒वः प्रप॑थे पृथि॒व्याः।  
-उ॒भे अ॒भि प्रि॒यत॑मे स॒धस्थे॒ आ च॒ परा॑ च चरति प्रजा॒नन् ॥
+प्र᳓पथे पथा᳓म् अजनिष्ट पूषा᳓ प्र᳓पथे दिवः᳓ प्र᳓पथे पृथिव्याः᳓ ।  
+उभे᳓ अभि᳓ प्रिय᳓तमे सध᳓स्थे आ᳓ च प᳓रा च चरति प्रजान᳓न् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -376,12 +376,12 @@ In der Ferne der Wege ist Pusan geboren, in der Ferne des Himmels, in der Ferne 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. On the forward road of the roads hath Pūshan been born, on the  
 forward road of heaven, on the forward road of the earth; unto both the  
 dearest stations, both hither and yon, goeth he, foreknowing.
 
-##### Notes
+**Notes**
 The verse is, without variation, RV. x. 17. 6 (also TB. ii. 8. 5³, and  
 MS. iv. 14. 16, the latter with *ájaniṣṭa* accented).
 </details>
@@ -440,7 +440,7 @@ Erzeugt ist Puschan auf der Bahn der Pfade auf Himmels Bahn und auf der Bahn der
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/05_pUShemA_AshA.md">
-<details open><summary><h3>०२ पूषेमा आशा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पूषेमा आशा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -528,10 +528,10 @@ purás ← purás (invariable)
 स्व॒स्ति॒दा आघृ॑णिः॒ सर्व॑वी॒रोऽप्र॑युच्छन्पु॒र ए॑तु प्रजा॒नन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒षेमा आशा॒ अनु॑ वेद॒ सर्वाः॒ सो अ॒स्माँ अभ॑यतमेन नेषत्।  
-स्व॑स्ति॒दा आघृ॑णिः॒ सर्व॑वी॒रोऽप्र॑युच्छन्पु॒र ए॑तु प्रजा॒नन् ॥
+पूषे᳓मा᳓ आ᳓शा अ᳓नु वेद स᳓र्वाः सो᳓ अस्माँ᳓ अ᳓भयतमेन नेषत् ।  
+स्वस्तिदा᳓ आ᳓घृणिः स᳓र्ववीरो᳓ ऽप्रयुछन् पुर᳓ एतु प्रजान᳓न् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -799,12 +799,12 @@ Pusan kennt diese Gegenden alle genau; er möge uns auf gefahrlosestem Wege füh
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Pūshan knows throughout all these places; he shall conduct us by that  
 which is most free from fear; giving well-being, glowing, preserving  
 heroes, let him go before unremitting, foreknowing.
 
-##### Notes
+**Notes**
 This verse is again, without variation, RV. x. 17. 5 (also MS. iv. 14.  
 16, with *meṣat* for *neṣat;* TB. ii. 4. 1⁶ and TA. vi. 1. 1⁶, with  
 *ághṛṇi* in **c**; but TA. has further *pravidvā́n* at end).
@@ -862,7 +862,7 @@ Es kennet Puschan alle diese Orte, er führe uns mit sicherstem Geleite Mit ganz
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/054/09_pUShantava_vrate.md">
-<details open><summary><h3>०३ पूषन्तव व्रते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पूषन्तव व्रते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पूषा
@@ -940,10 +940,10 @@ te ← tvám (pronoun)
 स्तो॒तार॑स्त इ॒ह स्म॑सि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूष॒न्तव॑ व्र॒ते व॒यं न रि॑ष्येम क॒दा च॒न।  
-स्तो॒तार॑स्त इ॒ह स्म॑सि ॥
+पू᳓षन् त᳓व व्रते᳓ वयं᳓ न᳓ रिष्येम क᳓दा चन᳓ ।  
+स्तोता᳓रस् त इह᳓ स्मसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1201,11 +1201,11 @@ Pusan, in deinem Dienste möchten wir niemals Schaden erleiden. Wir hier sind de
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. O Pūshan, in thy sphere (*vratá*) may we at no time soever be harmed;  
 thy praisers are we here.
 
-##### Notes
+**Notes**
 RV. vi. 54. 9 differs from this verse only by the accent *kádā* in  
 **b**; VS. (xxxiv. 41) is the same with RV.; TB. (ii. 5. 5⁵) has *kadā́*,  
 and combines at the beginning *pū́ṣaṅs táva*. SPP. reports three of his  
@@ -1300,14 +1300,14 @@ In deiner Obhut werden wir, o Puschan, Schaden leiden nie; Wir bleiben deine Sä
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/009_svastidA_pUShA/04_pari_pUShA.md">
-<details open><summary><h3>०४ परि पूषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ परि पूषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let Pūshan place about his right hand in front; let him drive back to  
 us what is lost; may we be united with what is lost.
 
-##### Notes
+###### Notes
 The first three pādas of the verse are RV. vi. 54. 10, which differs  
 only by reading *parástāt* instead of *pur-*. SPP., having the comm. and  
 three of his (thirteen) authorities to support it, wrongly receives  
@@ -1320,10 +1320,10 @@ unintelligible; its **d** is *punar ṇo naṣṭam ā kṛdhi*.⌋
 From out the distance, far and wide, may Pushan stretch his right hand forth. Let him drive back our lost to us, let us return with what is lost.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ पू॒षा प॒रस्ता॒द्धस्तं॑ दधातु॒ दक्षि॑णम्।  
-पुन॑र्नो न॒ष्टमाज॑तु॒ सं न॒ष्टेन॑ गमेमहि ॥
+प᳓रि पूषा᳓ पर᳓स्ताद् ध᳓स्तं दधातु द᳓क्षिणम् ।  
+पु᳓नर् नो नष्ट᳓म् आ᳓जतु सं᳓ नष्टे᳓न गमेमहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

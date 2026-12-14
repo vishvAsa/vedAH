@@ -41,15 +41,15 @@ Translated: Weber, xvii. 297; Griffith, i. 122; Bloomfield, 145, 359.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/01_ekaikayaiShA_sRShTyA.md">
-<details open><summary><h3>०१ एकैकयैषा सृष्ट्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ एकैकयैषा सृष्ट्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. She herself came into being by a one-by-one creation, where the  
 being-makers created the kine of all forms; where the twinning \[cow\]  
 gives birth, out of season, she destroys the cattle, snarling, angry.
 
-##### Notes
+###### Notes
 The translation implies emendation of *rúśatī* at the end to *rúṣyatī*  
 or *ruṣatī́* ⌊rather *rúṣyatī*, so as to give a *jagatī* cadence⌋—which,  
 considering the not infrequent confusion of the sibilants, especially  
@@ -75,10 +75,10 @@ for *sṛ́ṣṭyā*, not *sṛṣṭvā*.⌋
 यत्र॑ वि॒जाय॑ते य॒मिन्य॑प॒र्तुः सा प॒शून् क्षि॑णाति रिफ॒ती रुश॑ती ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एकै॑कयै॒षा सृष्ट्या॒ सं ब॑भूव॒ यत्र॒ गा असृ॑जन्त भूत॒कृतो॑ वि॒श्वरू॑पाः।  
-यत्र॑ वि॒जाय॑ते य॒मिन्य॑प॒र्तुः सा प॒शून्क्षि॑णाति रिफ॒ती रुश॑ती ॥
+ए᳓कैकयैषा᳓ सृ᳓ष्ट्या सं᳓ बभूव य᳓त्र गा᳓ अ᳓सृजन्त भूतकृ᳓तो विश्व᳓रूपाः ।  
+य᳓त्र विजा᳓यते यमि᳓न्य् अपर्तुः᳓ सा᳓ पशू᳓न् क्षिणाति रिफती᳓ रु᳓शती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -148,15 +148,15 @@ for *sṛ́ṣṭyā*, not *sṛṣṭvā*.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/02_eShA_pashUntsam.md">
-<details open><summary><h3>०२ एषा पशून्त्सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ एषा पशून्त्सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. She quite destroys the cattle, becoming a flesh-eater, devourer (?  
 *vy-ádvarī*); also one should give her to a priest (*brahmán*); so would  
 she be pleasant, propitious.
 
-##### Notes
+###### Notes
   
   
   
@@ -178,10 +178,10 @@ where W. corrects the text to *vyadvará:* accent of masc. and fem.,
 उ॒तैनां॑ ब्र॒ह्मणे॑ दद्या॒त् तथा॑ स्यो॒ना शि॒वा स्या॑त्॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा प॒शून्त्सं क्षि॑णाति क्र॒व्याद्भू॒त्वा व्यद्व॑री।  
-उ॒तैनां॑ ब्र॒ह्मणे॑ दद्या॒त्तथा॑ स्यो॒ना शि॒वा स्या॑त् ॥
+एषा᳓ पशू᳓न्त् सं᳓ क्षिणाति क्रव्या᳓द् भूत्वा᳓ व्य᳓द्वरी ।  
+उतै᳓नां ब्रह्म᳓णे दद्यात् त᳓था स्योना᳓ शिवा᳓ स्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -247,14 +247,14 @@ where W. corrects the text to *vyadvará:* accent of masc. and fem.,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/03_shivA_bhava.md">
-<details open><summary><h3>०३ शिवा भव ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शिवा भव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Be thou propitious to men (*púruṣa*), propitious to kine, to horses,  
 propitious to all this field (*kṣétra*); be propitious to us here.
 
-##### Notes
+###### Notes
 'Field' seems taken here in a general sense, and might be rendered  
 'farm.' The Anukr. takes no notice of the irregularities in **c** and  
 **d**, probably because they balance each other.
@@ -266,10 +266,10 @@ propitious to all this field (*kṣétra*); be propitious to us here.
 शि॒वास्मै सर्व॑स्मै॒ क्षेत्रा॑य शि॒वा न॑ इ॒हैधि॑ ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वा भ॑व॒ पुरु॑षेभ्यो॒ गोभ्यो॒ अश्वे॑भ्यः शि॒वा।  
-शि॒वास्मै सर्व॑स्मै॒ क्षेत्रा॑य शि॒वा न॑ इ॒हैधि॑ ॥
+शिवा᳓ भव पु᳓रुषेभ्यो गो᳓भ्यो अ᳓श्वेभ्यः शिवा᳓ ।  
+शिवा᳓स्मै᳓ स᳓र्वस्मै क्षे᳓त्राय शिवा᳓ न इहै᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -334,14 +334,14 @@ propitious to all this field (*kṣétra*); be propitious to us here.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/04_iha_puShTiriha.md">
-<details open><summary><h3>०४ इह पुष्टिरिह ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इह पुष्टिरिह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Here prosperity, here sap—here be thou best winner of a thousand;  
 make the cattle prosper, O twinning one.
 
-##### Notes
+###### Notes
 The comm. supplies *bhavatu* to the first pāda. All the mss. agree in  
 giving the false accent *sahásrasātamā* in **b**; it should be  
 *sahasrasā́tamā*—or, to rectify the meter, simply *-sā́*. It  
@@ -355,10 +355,10 @@ very seldom used by our Anukr. as name of a whole verse ⌊8 + 12: 8⌋.
 इ॒ह पुष्टि॑रि॒ह रस॑ इ॒ह स॒हस्र॑सातमा भव । प॒शून् य॑मिनि पोषय ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह पुष्टि॑रि॒ह रस॑ इ॒ह स॑हस्र॒सात॑मा भव।  
-प॒शून्य॑मिनि पोषय ॥
+इह᳓ पु᳓ष्टिर् इह᳓ र᳓स इह᳓ सहस्रसा᳓तमा भव ।  
+पशू᳓न् यमिनि पोषय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -419,15 +419,15 @@ very seldom used by our Anukr. as name of a whole verse ⌊8 + 12: 8⌋.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/05_yatrA_suhArdaH.md">
-<details open><summary><h3>०५ यत्रा सुहार्दः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यत्रा सुहार्दः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Where the good-hearted \[and\] well-doing revel, quitting disease of  
 their own body—into that world hath the twinning one come into being;  
 let her not injure our men and cattle.
 
-##### Notes
+###### Notes
 The first half-verse is also that of vi. 120. 3 (which occurs further in  
 TA.). Some of SPP's mss. write in **b** *tanvā̀s*, protracting the  
 *kampa*-syllable.
@@ -439,10 +439,10 @@ TA.). Some of SPP's mss. write in **b** *tanvā̀s*, protracting the
 तं लो॒कं य॒मिन्य॑भि॒संब॑भूव॒ सा नो॒ मा हिं॑सी॒त् पुरु॑षान् प॒शूंश्च॑ ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑ सु॒हार्दः॑ सु॒कृतो॒ मद॑न्ति वि॒हाय॒ रोगं॑ त॒न्वः१॒॑ स्वायाः॑।  
-तं लो॒कं य॒मिन्य॑भि॒संब॑भूव॒ सा नो॒ मा हिं॑सी॒त्पुरु॑षान्प॒शूंश्च॑ ॥
+य᳓त्रा सुहा᳓र्दः सुकृ᳓तो म᳓दन्ति विहा᳓य रो᳓गं तन्व᳙१ः स्वा᳓याः ।  
+तं᳓ लोकं᳓ यमि᳓न्य् अभिसं᳓बभूव सा᳓ नो मा᳓ हिंसीत् पु᳓रुषान् पशूं᳓श् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -512,15 +512,15 @@ TA.). Some of SPP's mss. write in **b** *tanvā̀s*, protracting the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/028_pashupoShaNam/06_yatrA_suhArdAm.md">
-<details open><summary><h3>०६ यत्रा सुहार्दाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यत्रा सुहार्दाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Where is the world of the good-hearted, of the well-doing, where of  
 them that offer the fire-offering (*agnihotrá-*)—into that world hath  
 the twinning one come into being; let her not injure our men and cattle.
 
-##### Notes
+###### Notes
 The omission of the superfluous *yátra* in **b** would rectify the  
 meter. The Anukr. should say *āstārapan̄kti* instead of *prastāra-;* its  
 *virāj* means here a pāda of 10 syllables.
@@ -532,10 +532,10 @@ meter. The Anukr. should say *āstārapan̄kti* instead of *prastāra-;* its
 तं लो॒कं य॒मिन्य॑भि॒संब॑भूव॒ सा नो॒ मा हिं॑सी॒त् पुरु॑षान् प॒शूंश्च॑ ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑ सु॒हार्दां॑ सु॒कृता॑मग्निहोत्र॒हुतां॒ यत्र॑ लो॒कः।  
-तं लो॒कं य॒मिन्य॑भि॒संब॑भूव॒ सा नो॒ मा हिं॑सी॒त्पुरु॑षान्प॒शूंश्च॑ ॥
+य᳓त्रा सुहा᳓र्दां सुकृ᳓ताम् अग्निहोत्रहु᳓ताम् य᳓त्र लोकः᳓ ।  
+तं᳓ लोकं᳓ यमि᳓न्य् अभिसं᳓बभूव सा᳓ नो मा᳓ हिंसीत् पु᳓रुषान् पशूं᳓श् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

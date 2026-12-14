@@ -46,15 +46,15 @@ A counter-charm against the incantations of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/01_samaM_jyotiH.md">
-<details open><summary><h3>०१ समं ज्योतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ समं ज्योतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The same light with the sun—night possesses the same with the day; I  
 make what is effective (*satyá*) for aid; sapless be the makers (f.)  
 \[of witchcraft\].
 
-##### Notes
+###### Notes
 *Kṛ́tvarīs* at the end borrows a special sense from its relationship with  
 *kṛtyā* ⌊a case of "reflected meaning"—see note to iii. 11. 8⌋. The  
 construction in the first half-verse (if here rightly understood) is  
@@ -74,10 +74,10 @@ the *ṛ*-sign has dropped out from under the *k*-sign in this word.
 The moonlight equalleth the sun, night is the rival of the day. I make effectual power my help: let magic arts be impotent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मं ज्योतिः॒ सूर्ये॒णाह्ना॒ रात्री॑ स॒माव॑ती।  
-कृ॑णोमि स॒त्यमू॒तये॑ऽर॒साः स॑न्तु॒ कृत्व॑रीः ॥
+समं᳓ ज्यो᳓तिः सू᳓र्येणा᳓ह्ना रा᳓त्री समा᳓वती ।  
+कृणो᳓मि सत्य᳓म् ऊत᳓ये ऽरसाः᳓ सन्तु कृ᳓त्वरीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,15 +140,15 @@ The moonlight equalleth the sun, night is the rival of the day. I make effectual
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/02_yo_devAH.md">
-<details open><summary><h3>०२ यो देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whoso, O gods, having made witchcraft, shall take it to the house of  
 one unknowing—let it, like a sucking (*dhārú*) calf to its mother, go  
 back unto him.
 
-##### Notes
+###### Notes
 The comm., with one or two of SPP's mss., reads *árāt* instead of  
 *hárāt* in **b**; *dhārús* he defines by *stanapānaṁ kurvan*. There is a  
 redundant syllable in **c** unless we abbreviate *iva* to *’va*.
@@ -159,10 +159,10 @@ redundant syllable in **c** unless we abbreviate *iva* to *’va*.
 Gods! if one make and bring a spell on some man's house who knows it not, Close as the calf that sucks the cow may it revert and cling to him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो दे॑वाः कृ॒त्यां कृ॒त्वा हरा॒दवि॑दुषो गृ॒हम्।  
-व॒त्सो धा॒रुरि॑व मा॒तरं॒ तं प्र॒त्यगुप॑ पद्यताम् ॥
+यो᳓ देवाः कृत्यां᳓ कृत्वा᳓ ह᳓राद् अ᳓विदुषो गृह᳓म् ।  
+वत्सो᳓ धारु᳓र् इव मात᳓रं तं᳓ प्रत्य᳓ग् उ᳓प पद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,14 +227,14 @@ Gods! if one make and bring a spell on some man's house who knows it not, Close 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/03_amA_kRtvA.md">
-<details open><summary><h3>०३ अमा कृत्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अमा कृत्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whoso, having made evil at home, desires to slay another with  
 it—numerous stones make a loud crash when it (f.) is burned.
 
-##### Notes
+###### Notes
 Ppp. is partly defaced in this verse; and it gives us no aid in solving  
 the difficulties of the second half. The discordance between the  
 masculines *yás* and *pāpmā́nam* in **a, b** and the feminine *tā́syām* is  
@@ -260,10 +260,10 @@ resolution *kṛtu-ā́* makes the verse a full *anuṣṭubh*. ⌊Bp. also has
 When one puts poison in a dish of unbaked clay to kill a man, It cracks when set upon the fire with the sharp sound of many stones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मा कृ॒त्वा पा॒प्मानं॒ यस्तेना॒न्यं जिघां॑सति।  
-अश्मा॑न॒स्तस्यां॑ द॒ग्धायां॑ बहु॒लाः फट्क॑रिक्रति ॥
+अमा᳓ कृत्वा᳓ पाप्मा᳓नं य᳓स् ते᳓नान्यं᳓ जि᳓घांसति ।  
+अ᳓श्मानस् त᳓स्यां दग्धा᳓यां बहुलाः᳓ फ᳓ट् करिक्रति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -355,15 +355,15 @@ When one puts poison in a dish of unbaked clay to kill a man, It cracks when set
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/04_sahasradhAmanvishikhAnvigrIvAM_ChAyayA.md">
-<details open><summary><h3>०४ सहस्रधामन्विशिखान्विग्रीवां छायया ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सहस्रधामन्विशिखान्विग्रीवां छायया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O thou of a thousand abodes (? *-dhā́man*), do thou make them lie (?)  
 crestless, neckless; take back the witchcraft to him that made it, like  
 a sweet-heart (*priyā́*) to a lover (*priyā́vant*).
 
-##### Notes
+###### Notes
 For *víśikhān* in **a**, Ppp. reads *viṣākhāṁ* (our P.M.W.E. have  
 *víśīṣān*, our Bp.I.H.  *víśiṣān*). In **b**, SPP. reports all his  
 authorities as reading *śāyayā* (p. *-ya*); no such form has been noted  
@@ -382,10 +382,10 @@ he regards as addressed to the *sahadevī*.
 Endowed with thousand powers! adjure the bald and those with necks awry. Back to its author turn the spell like a dear damsel to her friend!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सह॑स्रधाम॒न्विशि॑खा॒न्विग्री॑वां छायया॒ त्वम्।  
-प्रति॑ स्म च॒क्रुषे॑ कृ॒त्यां प्रि॒यां प्रि॒याव॑ते हर ॥
+स᳓हस्रधामन् वि᳓शिखान् वि᳓ग्रीवां छायया त्व᳓म् ।  
+प्र᳓ति स्म चक्रु᳓षे कृत्यां᳓ प्रियां᳓ प्रिया᳓वते हर ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -456,14 +456,14 @@ Endowed with thousand powers! adjure the bald and those with necks awry. Back to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/05_anayAhamoShadhyA_sarvAH.md">
-<details open><summary><h3>०५ अनयाहमोषध्या सर्वाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अनयाहमोषध्या सर्वाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I, with this herb, have spoiled all witchcrafts—what one they have  
 made in the field, what in the kine, or what in thy men (*púruṣa*).
 
-##### Notes
+###### Notes
 Ppp. reads in **c** and **d** the datives *gobhyas* and *puruṣebhyas;*  
 the comm. explains *puruṣeṣu* as "in a place frequented by them"; for  
 *vā te* he reads *vāte* 'in the wind.' A few of our mss. (P.M.W.) have  
@@ -476,10 +476,10 @@ syllable in **d**.
 I with this Plant have ruined all malignant powers of witchery. The spell which they have laid upon thy field, thy cattle, or thy men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒नया॒हमोष॑ध्या॒ सर्वाः॑ कृ॒त्या अ॑दूदुषम्।  
-यां क्षेत्रे॑ च॒क्रुर्यां गोषु॒ यां वा॑ ते॒ पुरु॑षेषु ॥
+अन᳓याह᳓म् ओ᳓षध्या स᳓र्वाः कृत्या᳓ अदूदुषम् ।  
+यां᳓ क्षे᳓त्रे चक्रु᳓र् यां᳓ गो᳓षु यां᳓ वा ते पु᳓रुषेषु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -574,15 +574,15 @@ I with this Plant have ruined all malignant powers of witchery. The spell which 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/06_yashchakAra_na.md">
-<details open><summary><h3>०६ यश्चकार न ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यश्चकार न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. He who hath made hath not been able to make; he hath crushed (*śṛ*) a  
 foot, a finger; he hath made what is excellent for us, but for himself a  
 burning (*tápana*).
 
-##### Notes
+###### Notes
 The verse is repeated below as v. 31. 11, but with a different last  
 pāda, which reads: *abhagó bhágavadbhyaḥ*. Ppp's version of **a-b** is  
 *yāṁ cakāra na śaśākha śaśire pādam an̄gulim* (omitting *kartum*); *yām*  
@@ -606,10 +606,10 @@ failed of thorough revision at W's hands.⌋
 No power had he who wrought the spell: he hurt his foot, he broke his toe. His act hath brought us happiness and pain and sorrow to him- self.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॒कार॒ न श॒शाक॒ कर्तुं॑ श॒श्रे पाद॑म॒ङ्गुरि॑म्।  
-च॒कार॑ भ॒द्रम॒स्मभ्य॑मा॒त्मने॒ तप॑नं॒ तु सः ॥
+य᳓श् चका᳓र न᳓ शशा᳓क क᳓र्तुं शश्रे᳓ पा᳓दम् अङ्गु᳓रिम् ।  
+चका᳓र भद्र᳓म् अस्म᳓भ्यम् आत्म᳓ने त᳓पनम् तु᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -675,14 +675,14 @@ No power had he who wrought the spell: he hurt his foot, he broke his toe. His a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/07_apAmArgo-pa_mArShTu.md">
-<details open><summary><h3>०७ अपामार्गोऽप मार्ष्टु ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अपामार्गोऽप मार्ष्टु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let the off-wiper wipe off the *kṣetriyá* and whatever curse \[there  
 is\]; \[wipe\] off, forsooth, the sorceresses, off all the hags.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *-dhānyas*, rectifying the meter. The comm. here  
 defines *kṣetriya* as hereditary disease (*kṣetraṁ mātāpitṛśarīraṁ  
 tatsakāśāt*).
@@ -693,10 +693,10 @@ tatsakāśāt*).
 Let Apamarga sweep away chronic disease and every curse, Sweep sorceresses clean away, and all malignant stingy hags.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पामा॒र्गोऽप॑ मार्ष्टु क्षेत्रि॒यं श॒पथ॑श्च॒ यः।  
-अपाह॑ यातुधा॒नीरप॒ सर्वा॑ अरा॒य्यः॑ ॥
+अपामार्गो᳓ ऽप मार्ष्टु क्षेत्रियं᳓ शप᳓थश् च यः᳓ ।  
+अ᳓पा᳓ह यातुधानी᳓र् अ᳓प स᳓र्वा अराय्यः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -787,14 +787,14 @@ Let Apamarga sweep away chronic disease and every curse, Sweep sorceresses clean
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/018_apAmArgaH/08_apamRjya_yAtudhAnAnapa.md">
-<details open><summary><h3>०८ अपमृज्य यातुधानानप ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अपमृज्य यातुधानानप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Having wiped off the sorcerers, off all the hags, O off-wiper, with  
 thee do we wipe off all that.
 
-##### Notes
+###### Notes
 Ppp. is defaced in this verse. The comm. first explains *apamṛ́jya* in  
 **a** into an imperative, *apamṛḍḍhi;* but then, as an alternative, he  
 allows it its own proper sense.
@@ -805,10 +805,10 @@ allows it its own proper sense.
 Sweep thou away the sorcerers, all stingy fiendish hags away. All this, O Apamarga, with thine aid we wipe away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒मृज्य॑ यातु॒धाना॒नप॒ सर्वा॑ अरा॒य्यः॑।  
-अपा॑मार्ग॒ त्वया॑ व॒यं सर्वं॒ तदप॑ मृज्महे ॥
+अपमृ᳓ज्य यातुधा᳓नान् अ᳓प स᳓र्वा अराय्यः᳙ ।  
+अ᳓पामार्ग त्व᳓या वयं᳓ स᳓र्वं त᳓द् अ᳓प मृज्महे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

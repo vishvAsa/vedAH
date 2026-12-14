@@ -46,15 +46,15 @@ Homage to death
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/01_namo_devavadhebhyo.md">
-<details open><summary><h3>०१ नमो देववधेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नमो देववधेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Homage to the weapons (*vadhá*) of the gods; homage to the weapons of  
 kings; likewise the weapons that are of the Vāiśyas—to them of thine, O  
 death, be homage.
 
-##### Notes
+###### Notes
 Ppp. has *viśvānām* in **c**.
 </details>
 
@@ -63,10 +63,10 @@ Ppp. has *viśvānām* in **c**.
 Worship to weapons of the Gods! worship to weapons of the Kings! Then worship to the people's arms! worship, O Death, be paid to thee!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ देवव॒धेभ्यो॒ नमो॑ राजव॒धेभ्यः॑।  
-अथो॒ ये विश्या॑नां व॒धास्तेभ्यो॑ मृत्यो॒ नमो॑ऽस्तु ते ॥
+न᳓मो देववधे᳓भ्यो न᳓मो राजवधे᳓भ्यः ।  
+अ᳓थो ये᳓ वि᳓श्यानां वधा᳓स् ते᳓भ्यो मृत्यो न᳓मो ऽस्तु ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -85,6 +85,7 @@ Worship to weapons of the Gods! worship to weapons of the Kings! Then worship to
 - वि᳓श्यानाम्
 - वधाः᳓ (उञ्छादीनां च पा॰ ६.१.१६०)
 - ते᳓भ्यः
+- मृत्यो
 - न᳓मः
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
@@ -129,14 +130,14 @@ Worship to weapons of the Gods! worship to weapons of the Kings! Then worship to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/02_namaste_adhivAkAya.md">
-<details open><summary><h3>०२ नमस्ते अधिवाकाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नमस्ते अधिवाकाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Homage to thy benediction; homage to thy malediction; homage to thy  
 favor, O death; this homage to thy disfavor.
 
-##### Notes
+###### Notes
 Ppp. omits the first half-verse, doubtless by accident. The comm. takes  
 the datives in **a** and **b** as *nomina agentis*.
 </details>
@@ -146,10 +147,10 @@ the datives in **a** and **b** as *nomina agentis*.
 Let worship be to thy defence and to thine accusation paid. Death! be this worship paid to thy good-will and thy malevo- lence!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अधिवा॒काय॑ परावा॒काय॑ ते॒ नमः॑।  
-सु॑म॒त्यै मृ॑त्यो ते॒ नमो॑ दुर्म॒त्यै त॑ इ॒दं नमः॑ ॥
+न᳓मस् ते अधिवाका᳓य परावाका᳓य ते न᳓मः ।  
+सुमत्यै᳓ मृत्यो ते न᳓मो दुर्मत्यै᳓ ते इदं᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -166,6 +167,7 @@ Let worship be to thy defence and to thine accusation paid. Death! be this worsh
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - न᳓मः
 - सु-मत्यै᳓ (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- मृत्यो
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - न᳓मः
 - दुः-मत्यै᳓ (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
@@ -213,14 +215,14 @@ Let worship be to thy defence and to thine accusation paid. Death! be this worsh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/013_mRtyujayaH/03_namaste_yAtudhAnebhyo.md">
-<details open><summary><h3>०३ नमस्ते यातुधानेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नमस्ते यातुधानेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Homage to thy sorcerers; homage to thy remedies; homage to thy roots,  
 O death; this homage to the Brāhmans.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -228,10 +230,10 @@ O death; this homage to the Brāhmans.
 Worship to thy physicians, to thy sorcerers be worship paid! Death! let this reverence be done unto thy Brahmans and thy roots.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते यातु॒धाने॑भ्यो॒ नम॑स्ते भेष॒जेभ्यः॑।  
-नम॑स्ते मृत्यो॒ मूले॑भ्यो ब्राह्म॒णेभ्य॑ इ॒दं नमः॑ ॥
+न᳓मस् ते यातुधा᳓नेभ्यो न᳓मस् ते भेषजे᳓भ्यः ।  
+न᳓मस् ते मृत्यो मू᳓लेभ्यो ब्राह्मणे᳓भ्य इदं᳓ न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -249,6 +251,7 @@ Worship to thy physicians, to thy sorcerers be worship paid! Death! let this rev
 - भेषजे᳓भ्यः
 - न᳓मः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- मृत्यो
 - मू᳓लेभ्यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - ब्राह्मणे᳓भ्यः
 - इद᳓म्

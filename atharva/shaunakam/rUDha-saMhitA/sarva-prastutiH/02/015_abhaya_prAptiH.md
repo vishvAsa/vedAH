@@ -41,14 +41,14 @@ Translated: Weber, xiii. 179; Griffith, i. 59.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/01_yathA_dyaushcha.md">
-<details open><summary><h3>०१ यथा द्यौश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा द्यौश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As both the heaven and the earth do not fear, are not harmed, so, my  
 breath, fear not.
 
-##### Notes
+###### Notes
 ⌊MGS., at i. 2. 13, has *evam me prāṇa mā bibha evam me prāṇa mā  
 riṣaḥ.*⌋
 </details>
@@ -58,10 +58,10 @@ riṣaḥ.*⌋
 यथा॒ द्यौश्च॑ पृथि॒वी च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ द्यौश्च॑ पृथि॒वी च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था द्यौ᳓श् च पृथिवी᳓ च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -126,13 +126,13 @@ riṣaḥ.*⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/02_yathAhashcha_rAtrI.md">
-<details open><summary><h3>०२ यथाहश्च रात्री ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथाहश्च रात्री ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As both the day and the night do not fear etc. etc.
 
-##### Notes
+###### Notes
 The comm. here applies for the first time the term *paryāya* to these  
 sentences, correspondent but with elements in part different.
 </details>
@@ -142,10 +142,10 @@ sentences, correspondent but with elements in part different.
 यथाह॑श्च॒ रात्री॑ च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाह॑श्च॒ रात्री॑ च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था᳓हश् च रा᳓त्री च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -210,13 +210,13 @@ sentences, correspondent but with elements in part different.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/03_yathA_sUryashcha.md">
-<details open><summary><h3>०३ यथा सूर्यश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा सूर्यश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As both the sun and the moon do not fear etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -224,10 +224,10 @@ sentences, correspondent but with elements in part different.
 यथा॒ सूर्य॑श्च च॒न्द्रश्च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सूर्य॑श्च च॒न्द्रश्च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था सू᳓र्यश् च चन्द्र᳓श् च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -292,14 +292,14 @@ sentences, correspondent but with elements in part different.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/04_yathA_brahma.md">
-<details open><summary><h3>०४ यथा ब्रह्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यथा ब्रह्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As both sacrament (*bráhman*) and dominion (*kṣatrá*) do not fear  
 etc. etc.
 
-##### Notes
+###### Notes
 That is, the Brāhman and Kṣatriya castes (*brāhmaṇajāti* and  
 *kṣatriyajāti*, comm.), as the words might properly enough be  
 translated.
@@ -310,10 +310,10 @@ translated.
 यथा॒ ब्रह्म॑ च क्ष॒त्रं च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ ब्रह्म॑ च क्ष॒त्रं च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था ब्र᳓ह्म च क्षत्रं᳓ च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -378,13 +378,13 @@ translated.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/05_yathA_satyam.md">
-<details open><summary><h3>०५ यथा सत्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यथा सत्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. As both truth and untruth do not fear etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -392,10 +392,10 @@ translated.
 यथा॑ स॒त्यं चानृ॑तं च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ स॒त्यं चानृ॑तं च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था सत्यं᳓ चा᳓नृतं च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -460,14 +460,14 @@ translated.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/015_abhaya_prAptiH/06_yathA_bhUtam.md">
-<details open><summary><h3>०६ यथा भूतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यथा भूतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. As both what is (*bhūtá*) and what is to be (*bhávya*) do not fear  
 etc. etc.
 
-##### Notes
+###### Notes
 The comm. paraphrases *bhūtám* by *sattām prāptaṁ vastujātam;* the past  
 would seem to be a better example of fixity than the future; but neither  
 is "untruth" (vs. 5) to be commended as an example. ⌊Weber would read  
@@ -479,10 +479,10 @@ is "untruth" (vs. 5) to be commended as an example. ⌊Weber would read
 यथा॑ भू॒तं च॒ भव्यं॑ च॒ न बि॑भी॒तो न रिष्य॑तः । ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ भू॒तं च॒ भव्यं॑ च॒ न बि॑भी॒तो न रिष्य॑तः।  
-ए॒वा मे॑ प्राण॒ मा बि॑भेः ॥
+य᳓था भूतं᳓ च भ᳓व्यं च न᳓ बिभीतो᳓ न᳓ रि᳓ष्यतः ।  
+एवा᳓ मे प्राण मा᳓ बिभेः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

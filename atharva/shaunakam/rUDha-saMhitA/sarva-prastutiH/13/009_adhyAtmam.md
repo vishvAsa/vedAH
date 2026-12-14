@@ -30,14 +30,14 @@ title = "००९ अध्यात्मम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/009_adhyAtmam/01_uruH_pRthuH.md">
-<details open><summary><h3>०१ उरुः पृथुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उरुः पृथुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 52. As called wide, broad, happy (*subhū́*), earths (? *bhúvas*), do we  
 worship thee.
 
-##### Notes
+###### Notes
 *Bhúvas* is here rendered literally, in the only sense which the word  
 has elsewhere in AV. If it is a first appearance of the *vyāhṛti* common  
 later, its meaning is wholly obscure in this connection. ⌊Aufrecht, KZ.  
@@ -50,9 +50,9 @@ noun-forms and adjective-forms in vss. 52-53.⌋
 उ॒रुः पृ॒थुः सु॒भूर्भुव॒ इति॒ त्वोपा॑स्महे व॒यम् । नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰ ॥५२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒रुः पृ॒थुः सु॒भूर्भुव॒ इति॒ त्वोपा॑स्महे व॒यम् ॥
+उरुः᳓ पृथुः᳓ सुभू᳓र् भु᳓व इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -111,13 +111,13 @@ noun-forms and adjective-forms in vss. 52-53.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/009_adhyAtmam/02_pratho_varo.md">
-<details open><summary><h3>०२ प्रथो वरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्रथो वरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 53. As called breadth, width, expanse, world, do we worship thee.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -125,9 +125,9 @@ noun-forms and adjective-forms in vss. 52-53.⌋
 प्रथो॒ वरो॒ व्यचो॑ लो॒क इति॒ त्वोपा॑स्महे व॒यम्। नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰ ॥५३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रथो॒ वरो॒ व्यचो॑ लो॒क इति॒ त्वोपा॑स्महे व॒यम् ॥
+प्र᳓थो व᳓रो व्य᳓चो लोक᳓ इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -186,14 +186,14 @@ noun-forms and adjective-forms in vss. 52-53.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/009_adhyAtmam/03_bhavadvasuridadvasuH_saMyadvasurAyadvasuriti.md">
-<details open><summary><h3>०३ भवद्वसुरिदद्वसुः संयद्वसुरायद्वसुरिति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ भवद्वसुरिदद्वसुः संयद्वसुरायद्वसुरिति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 54. As called one of arising good, of increasing (??) good, of  
 gathering good, of coming good, do we worship thee.
 
-##### Notes
+###### Notes
 The translation implies the heroic substitution of *vṛdhádvasu* for the  
 wholly senseless *idádvasu*. The Pet. Lexx., to be sure, conjecture for  
 the latter the meaning 'rich in this and that' (which Henry follows);  
@@ -210,9 +210,9 @@ possessive.
 भव॑द्वसुरि॒दद्व॑सुः सं॒यद्व॑सुरा॒यद्व॑सु॒रिति॒ त्वोपा॑स्महे व॒यम्॥५४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भव॑द्वसुरि॒दद्व॑सुः सं॒यद्व॑सुरा॒यद्व॑सु॒रिति॒ त्वोपा॑स्महे व॒यम् ॥
+भ᳓वद्वसुर् इद᳓द्वसुः संय᳓द्वसुर् आय᳓द्वसुर् इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -271,13 +271,13 @@ possessive.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/009_adhyAtmam/04_namaste_astu.md">
-<details open><summary><h3>०४ नमस्ते अस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नमस्ते अस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 55. Homage be to thee, O conspicuous one; see me, O conspicuous one.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -285,9 +285,9 @@ possessive.
 नम॑स्ते अस्तु पश्यत॒ पश्य॑ मा पश्यत ॥५५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु पश्यत॒ पश्य॑ मा पश्यत ॥
+न᳓मस् ते अस्तु पश्यत प᳓श्य मा पश्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -344,14 +344,14 @@ possessive.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/009_adhyAtmam/05_annAdyena_yashasA.md">
-<details open><summary><h3>०५ अन्नाद्येन यशसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अन्नाद्येन यशसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 56. With food-eating, with glory, with brilliancy, with  
 Brahman-splendor.
 
-##### Notes
+###### Notes
   
   
   
@@ -389,9 +389,9 @@ of our hymns 1-3, plus 6 *paryāyas* of our hymn 4) and the verses as
 अ॒न्नाद्ये॑न॒ यश॑सा॒ तेज॑सा ब्राह्मणवर्च॒सेन॑ ॥५६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्नाद्ये॑न॒ यश॑सा॒ तेज॑सा ब्राह्मणवर्च॒सेन॑ ॥
+अन्ना᳓द्येन य᳓शसा ते᳓जसा ब्राह्मणवर्चसे᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>

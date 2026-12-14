@@ -46,15 +46,15 @@ A prayer to Soma, the Maruts, Mitra, and Varuna, for protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/01_adArasRdbhavatu_deva.md">
-<details open><summary><h3>०१ अदारसृद्भवतु देव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अदारसृद्भवतु देव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let there be the *ádārasṛt*, O god Soma; at this sacrifice, O Maruts,  
 be gracious to us; let not a portent find us, nor an imprecation; let  
 not the wrong that is hateful find us.
 
-##### Notes
+###### Notes
 The first pāda is rendered on the assumption that the sāman of this  
 name, as described in PB. xv. 3. 7, is intended; it might be used of the  
 person intended to be benefited: 'let him be one not getting into a  
@@ -85,10 +85,10 @@ may hatred and treacherous plots not overtake us.
 We sacrifice to the vigorous bull,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदा॑रसृद्भवतु देव सोमा॒स्मिन्य॒ज्ञे म॑रुतो मृ॒डता॑ नः।  
-मा नो॑ विददभि॒भा मो अश॑स्ति॒र्मा नो॑ विदद्वृजि॒ना द्वेष्या॒ या ॥
+अ᳓दारसृद् भवतु देव सोमास्मि᳓न् यज्ञे᳓ मरुतो मृड᳓ता नः ।  
+मा᳓ नो विदद् अभिभा᳓ मो᳓ अ᳓शस्तिर् मा᳓ नो विदद् वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -229,14 +229,14 @@ We sacrifice to the vigorous bull,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/02_yo_adya.md">
-<details open><summary><h3>०२ यो अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो अद्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What missile (*sénya*) weapon of the malignant (*aghāyú*) shall go up  
 today, do ye, Mitra-and-Varuṇa, keep that off from us.
 
-##### Notes
+###### Notes
 The first half-verse in Ppp. is *yo 'dya sāinyo vadho jighāsaṁ nam  
 upāyatī*, which is nearly our vi. 99. 2 **a, b**. The half-verse occurs  
 also in PB. (i. 3. 3 **a, b**) and AśS. (v. 3. 22 **a, b**), both of  
@@ -250,10 +250,10 @@ has), unless the word were understood as feminine.
 Mitra and Varuna, ye twain, turn carefully away from us The deadly dart that flies to-day, the missile of the wicked ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य सेन्यो॑ व॒धो ऽघा॒यूना॑मु॒दीर॑ते।  
-यु॒वं तं मि॑त्रावरुणाव॒स्मद्या॑वयतं॒ परि॑ ॥
+यो᳓ अद्य᳓ से᳓न्यो वधो᳓ ऽघायू᳓नाम् उदी᳓रते ।  
+युवं᳓ तं᳓ मित्रावरुणाव् अस्म᳓द् यावयतं प᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -316,15 +316,15 @@ Mitra and Varuna, ye twain, turn carefully away from us The deadly dart that fli
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/03_itashcha_yadamutashcha.md">
-<details open><summary><h3>०३ इतश्च यदमुतश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इतश्च यदमुतश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Both what \[is\] from here and what from yonder—keep off, O Varuṇa,  
 the deadly weapon; extend great protection (*śárman*); keep very far off  
 the deadly weapon.
 
-##### Notes
+###### Notes
 The *pada* text marks the pāda-division in the first half-verse before  
 instead of after the second *yát*. Ppp. reads in **b** *yāvayaḥ*. The  
 second half-verse is found again at the end of the next hymn—which is  
@@ -338,10 +338,10 @@ Anukr. ignores the metrical irregularity of the verse (9 + 8: 7 + 8 =
 Ward off from this side and from that, O Varuna, the deadly dart: Give us thy great protection, turn the lethal weapon far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒तश्च॒ यद॒मुत॑श्च॒ यद्व॒धं व॑रुण यावय।  
-वि म॒हच्छर्म॑ यच्छ॒ वरी॑यो यावया व॒धम् ॥
+इत᳓श् च य᳓द् अमु᳓तश् च य᳓द् वधं᳓ वरुण यावय ।  
+वि᳓ मह᳓च् छ᳓र्म यछ व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -436,15 +436,15 @@ Ward off from this side and from that, O Varuna, the deadly dart: Give us thy gr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/020_shatrunivAraNam/04_shAsa_itthA.md">
-<details open><summary><h3>०४ शास इत्था ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शास इत्था ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Verily a great ruler (*śāsá*) art thou, overpowerer of enemies,  
 unsubdued, whose companion (*sákhi*) is not slain, is not scathed  
 (*jyā*) at any time.
 
-##### Notes
+###### Notes
 This verse is the first in RV. x. 152, of which the remaining verses  
 constitute the next hymn here; in Ppp. it occurs with them in ii., far  
 separated from the matter which in our text precedes it. RV. and Ppp.  
@@ -458,10 +458,10 @@ takes *jīyáte* as from root *ji*, which is of course equally possible.
 A mighty Ruler thus art thou, unconquered, vanquisher of foes, Even thou whose friend is never slain, whose friend is never over- come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒स इ॒त्था म॒हाँ अ॑स्यमित्रसा॒हो अ॑स्तृ॒तः।  
-न यस्य॑ ह॒न्यते॒ सखा॒ न जी॒यते॑ क॒दा च॒न ॥
+शास᳓ इत्था᳓ महाँ᳓ अस्य् अमित्रसाहो᳓ अस्तृतः᳓ ।  
+न᳓ य᳓स्य हन्य᳓ते स᳓खा न᳓ जीय᳓ते कदा᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

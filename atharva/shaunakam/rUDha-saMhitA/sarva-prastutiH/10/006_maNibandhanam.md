@@ -46,14 +46,14 @@ The glorification of an all-powerful amulet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/01_arAtIyorbhrAtRvyasya_durhArdo.md">
-<details open><summary><h3>०१ अरातीयोर्भ्रातृव्यस्य दुर्हार्दो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अरातीयोर्भ्रातृव्यस्य दुर्हार्दो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The head of the niggardly (*arātīyú*) cousin, of the evil-hearted  
 hater, I cut off with force.
 
-##### Notes
+###### Notes
 The hymn (vs. 1) is quoted in Kāuś. 19. 22, with 3 and a couple of yet  
 earlier hymns. At 8. 12, also, the verse is used in connection with the  
 preparation of the *darbha*-sickle. Further, it is reckoned (note to  
@@ -66,10 +66,10 @@ cutting of a sacrificial post.
 With power I cut away the head of my malignant rival, of mine evil-hearted enemy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अराती॒योर्भ्रातृ॑व्यस्य दु॒र्हार्दो॑ द्विष॒तः शिरः॑।  
-अपि॑ वृश्चा॒म्योज॑सा ॥
+अरातीयो᳓र् भ्रा᳓तृव्यस्य दुर्हा᳓र्दो द्विषतः᳓ शि᳓रः ।  
+अ᳓पि वृश्चाम्य् ओ᳓जसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -150,15 +150,15 @@ With power I cut away the head of my malignant rival, of mine evil-hearted enemy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/02_varma_mahyamayam.md">
-<details open><summary><h3>०२ वर्म मह्यमयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वर्म मह्यमयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This amulet, born of the plow-share, shall make defense (*várman*)  
 for me; it hath come to me filled with stir-about, with sap, together  
 with splendor.
 
-##### Notes
+###### Notes
 Ppp. reads *tṛptas* instead of *púrṇas* in **c**. ⌊Pada **b** is cited  
 with vss. 1, 4 **c**, 6 **b** in the schol. to Kāuś. 19. 23.⌋
 </details>
@@ -168,10 +168,10 @@ with vss. 1, 4 **c**, 6 **b** in the schol. to Kāuś. 19. 23.⌋
 This Amulet of citron-wood shall make for me a trusty shield Filled with the mingled beverage, with sap and vigour hath it come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्म॒ मह्य॑म॒यं म॒णिः फाला॑ज्जा॒तः क॑रिष्यति।  
-पू॒र्णो म॒न्थेन॒ माग॑म॒द्रसे॑न स॒ह वर्च॑सा ॥
+व᳓र्म म᳓ह्यम् अयं᳓ मणिः᳓ फा᳓लाज् जातः᳓ करिष्यति ।  
+पूर्णो᳓ मन्थे᳓न मा᳓गमद् र᳓सेन सह᳓ व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -265,15 +265,15 @@ This Amulet of citron-wood shall make for me a trusty shield Filled with the min
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/03_yattvA_shikvaH.md">
-<details open><summary><h3>०३ यत्त्वा शिक्वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्त्वा शिक्वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In that the skilful smith (*tákṣan*) hath smitten thee away with the  
 hand by a knife, from that let the lively, bright (*śúci*) waters purify  
 thee, that art bright.
 
-##### Notes
+###### Notes
 Ppp. has in **b** *vāśyā*, which is the more proper form of the word.  
 But *vāsyā* is read also in the Āp. (vii. 9. 9) version of the verse,  
 which further has *te* for *tvā* in **a**, and, for **c, d**, *āpas tat  
@@ -286,10 +286,10 @@ the verse is used to accompany the washing off of an instrument or post.
 What though the strong-armed carpenter have cleft thee with his hand and axe. Pure animating waters shall cleanse thee and make thee bright again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त्वा॑ शि॒क्वः प॒राव॑धी॒त्तक्षा॒ हस्ते॑न॒ वास्या॑।  
-आप॑स्त्वा॒ तस्मा॑ज्जीव॒लाः पु॒नन्तु॒ शुच॑यः॒ शुचि॑म् ॥
+य᳓त् त्वा शिक्वः᳓ परा᳓वधीत् त᳓क्षा ह᳓स्तेन वा᳓स्या ।  
+आ᳓पस् त्वा त᳓स्मज् जीवलाः᳓ पुन᳓न्तु शु᳓चयः शु᳓चिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -354,14 +354,14 @@ What though the strong-armed carpenter have cleft thee with his hand and axe. Pu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/04_hiraNyasragayaM_maNiH.md">
-<details open><summary><h3>०४ हिरण्यस्रगयं मणिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ हिरण्यस्रगयं मणिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let this golden-garlanded amulet, bestowing (*dhā*) faith, sacrifice,  
 greatness, dwell a guest in our house.
 
-##### Notes
+###### Notes
 ⌊For Dārila's citation of **c**, see under vs. 2.⌋
 </details>
 
@@ -370,10 +370,10 @@ greatness, dwell a guest in our house.
 This Amulet, decked with chain of gold, shall give faith, sacrifice, and might, and dwell as guest within our house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यस्रग॒यं म॒णिः श्र॒द्धां य॒ज्ञं महो॒ दध॑त्।  
-गृ॒हे व॑सतु॒ नोऽति॑थिः ॥
+हि᳓रण्यस्रग् अयं᳓ मणिः᳓ श्रद्धां᳓ यज्ञं᳓ म᳓हो द᳓धत् ।  
+गृहे᳓ वसतु नो᳓ ऽतिथिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -435,16 +435,16 @@ This Amulet, decked with chain of gold, shall give faith, sacrifice, and might, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/05_tasmai_ghRtam.md">
-<details open><summary><h3>०५ तस्मै घृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तस्मै घृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. To it we distribute (*kṣad*) ghee, strong drink, honey, food after  
 food; for us, as a father for his sons, let it provide (*cikits-*) what  
 is better and better, more and more, morrow after morrow—the amulet,  
 coming from the gods.
 
-##### Notes
+###### Notes
 Ppp. omits the fifth pāda. By a curious blunder, most of our mss. (all  
 save I.O.D.) leave *surām* in **a** unaccented; ⌊and so do four of  
 SPP's⌋.
@@ -455,10 +455,10 @@ SPP's⌋.
 To this we give apportioned food, clarified butter, wine, and meath. May it provide each boon for us as doth a father for his sons. Again, again, from morn to morn, having approached the deities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मै॑ घृ॒तं सुरां॒ मध्वन्न॑मन्नं क्षदामहे।  
-स नः॑ पि॒तेव॑ पु॒त्रेभ्यः॒ श्रेयः॑ श्रेयश्चिकित्सतु॒ भूयो॑भूयः॒ श्वःश्वो॑ दे॒वेभ्यो॑ म॒णिरेत्य॑ ॥
+त᳓स्मै घृतं᳓ सु᳓रं म᳓ध्व् अ᳓न्नमन्नम् क्षदामहे ।  
+स᳓ नः पिते᳓व पुत्रे᳓भ्यः श्रे᳓यःश्रेयश् चिकित्सतु भू᳓योभूयः श्वः᳓श्वो देवे᳓भ्यो मणि᳓र् ए᳓त्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -559,16 +559,16 @@ To this we give apportioned food, clarified butter, wine, and meath. May it prov
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/06_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h3>०६ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. What amulet, plow-share, ghee-dripping, the formidable *khadirá*,  
 Brihaspati bound on, in order to force—that Agni fastened on; it yields  
 (*duh*) to him sacrificial butter, more and more, morrow after morrow;  
 with that do thou slay thy haters.
 
-##### Notes
+###### Notes
 The series of epithets in **b, c** is an obscure one; perhaps 'made of  
 *khadira*-wood and shaped like a plow-share,' is meant; the comm. to  
 Kāuś. 19. 23 says *khādiryāś cibukāyāḥ kartavyaḥ*. Ppp. reads after  
@@ -581,10 +581,10 @@ the Anukr. should call the verse *virāj*.
 The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent Khadira for strength, This Agni hath put on: it yields clarified butter for this man. Again, again, from morn to morn. With this subdue thine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तम॒ग्निः प्रत्य॑मुञ्चत॒ सो अ॑स्मै दुह॒ आज्यं॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्रं᳓ कधिर᳓म् ओ᳓जसे ।  
+त᳓म् अग्निः᳓ प्र᳓त्य् अमुञ्चत सो᳓ अस्मै दुह आ᳓ज्यं भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -659,14 +659,14 @@ The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent K
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/07_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h3>०७ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What amulet etc. etc.—that Indra fastened on, in order to force, to  
 heroism; it yields to him strength, more and more etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -674,11 +674,11 @@ heroism; it yields to him strength, more and more etc. etc.
 The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent Khadira, for strength, This Charm hath Indra put on him for power and manly puissance. It yieldeth strength to strengthen him, again, again, from morn to morn, having approached the deities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तमिन्द्रः॒ प्रत्य॑मुञ्च॒तौज॑से वी॒र्या᳡य॒ कम्।  
-सो अ॑स्मै॒ बल॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्रं᳓ कधिर᳓म् ओ᳓जसे ।  
+त᳓म् इ᳓न्द्रः प्र᳓त्य् अमुञ्चतौ᳓जसे वीर्या᳙य क᳓म् ।  
+सो᳓ अस्मै ब᳓लम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -757,15 +757,15 @@ The Charm Brihaspati hath bound, the fatness-dropping citron- wood, the potent K
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/08_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h3>०८ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. What amulet etc. etc.—that Soma fastened on, in order to great  
 hearing (*śrótra*) \[and\] sight (*cákṣas*); it yields to him splendor,  
 more and more etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -773,11 +773,11 @@ more and more etc. etc.
 The Charin Brihaspati, etc. This Charm hath Soma put on him for might, for hearing, and for sight. This yields him energy indeed, again, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तं सोमः॒ प्रत्य॑मुञ्चत म॒हे श्रोत्रा॑य॒ चक्ष॑से।  
-सो अ॑स्मै॒ वर्च॒ इद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्र᳓म् कधिर᳓म् ओ᳓जसे ।  
+तं᳓ सो᳓मः प्र᳓त्य् अमुञ्चत महे᳓ श्रो᳓त्राय च᳓क्षसे ।  
+सो᳓ अस्मै व᳓र्च इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्व᳓म् द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -856,15 +856,15 @@ The Charin Brihaspati, etc. This Charm hath Soma put on him for might, for heari
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/09_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h3>०९ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. What amulet etc. etc.—that the sun fastened on; therewith he  
 conquered these quarters; it yields to him growth (*bhū́ti*), more and  
 more etc. etc.
 
-##### Notes
+###### Notes
 Ppp. has Soma in this verse, and the sun in the preceding one; and here  
 it reads *varcas* for *bhūtim;* for 8 **e** it has *draviṇāya rasāya  
 kam;* and, for *varcas*, *mahit* (?).
@@ -875,11 +875,11 @@ kam;* and, for *varcas*, *mahit* (?).
 The Charm Brihaspati, etc. This Surya put on him, with this conquered the regions of the sky. This yieldeth him ability, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-तं सूर्यः॒ प्रत्य॑मुञ्चत॒ तेने॒मा अ॑जय॒द्दिशः॑।  
-सो अ॑स्मै॒ भूति॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्रं᳓ खदिर᳓म् ओ᳓जसे ।  
+तं᳓ सू᳓र्यः प्र᳓त्य् अमुञ्चत ते᳓नेमा᳓ अजयद् दि᳓शः ।  
+सो᳓ अस्मै भू᳓तिम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -959,15 +959,15 @@ The Charm Brihaspati, etc. This Surya put on him, with this conquered the region
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/10_yamabadhnAdbRhaspatirmaNiM_phAlam.md">
-<details open><summary><h3>१० यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यमबध्नाद्बृहस्पतिर्मणिं फालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. What amulet etc. etc.—bearing that amulet, the moon conquered the  
 strongholds of the Asuras, the golden \[strongholds\] of the Dānavas; it  
 yields to him fortune, more and more etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads *tejas* for *śriyam*.
 </details>
 
@@ -976,11 +976,11 @@ Ppp. reads *tejas* for *śriyam*.
 The Charm Brihaspati, etc. This Charm did Chandra wear, with this conquered the forts of Asuras, the golden forts of Danavas. This yields him glory and renown, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्म॒णिं फालं॑ घृत॒श्चुत॑मु॒ग्रं ख॑दि॒रमोज॑से।  
-त बिभ्र॑च्च॒न्द्रमा॑ म॒णिमसु॑राणां॒ पुरो॑ऽजयद्दान॒वानां॑ हिर॒ण्ययीः॑।  
-सो अ॑स्मै॒ श्रिय॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् मणिं᳓ फा᳓लं घृतश्चु᳓तम् उग्र᳓म् खदिर᳓म् ओ᳓जसे ।  
+त᳓म् बि᳓भ्रच् चन्द्र᳓मा मणि᳓म् अ᳓सुराणां पु᳓रो ऽजयद् दानवा᳓नां हिरण्य᳓यीः ।  
+सो᳓ अस्मै श्रि᳓यम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1060,14 +1060,14 @@ The Charm Brihaspati, etc. This Charm did Chandra wear, with this conquered the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/11_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>११ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. What amulet Brihaspati bound on for the swift wind, that yields him  
 vigor (*vā́jina*), more and more etc. etc.
 
-##### Notes
+###### Notes
   
   
   
@@ -1084,10 +1084,10 @@ unimportant exchanges and variants; the details are not given.
 The Amulet Brihaspati bound on the swiftly-moving Wind. This yieldeth him a vigorous steed, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-सो अ॑स्मै वा॒जिन॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+सो᳓ अस्मै वाजि᳓नम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1192,15 +1192,15 @@ The Amulet Brihaspati bound on the swiftly-moving Wind. This yieldeth him a vigo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/12_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>१२ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. What amulet Brihaspati bound on for the swift wind, with that amulet  
 the Aśvins defend this plowing (*kṛṣí*); it yields for the two  
 physicians greatness, more and more etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1208,11 +1208,11 @@ physicians greatness, more and more etc. etc.
 The Asvins with this Amulet protect this culture of our fields. This yields the two Physicians might, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तेने॒मां म॒णिना॑ कृ॒षिम॒श्विना॑व॒भि र॑क्षतः।  
-स भि॒षग्भ्यां॒ महो॑ दुहे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+ते᳓नेमां᳓ मणि᳓ना कृषि᳓म् अश्वि᳓नाव् अभि᳓ रक्षतः ।  
+स᳓ भिष᳓ग्भ्यां म᳓हो दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1287,15 +1287,15 @@ The Asvins with this Amulet protect this culture of our fields. This yields the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/13_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>१३ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. What amulet Brihaspati bound on for the swift wind, Savitar,  
 bearing that amulet, conquered with it this heaven (*svàr*); it yields  
 to him pleasantness (*sūnṛ́tā*), more and more etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1303,11 +1303,11 @@ to him pleasantness (*sūnṛ́tā*), more and more etc. etc.
 Savitar wore this Amulet: herewith he won this lucid heaven. This yields him glory and delight, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तं बिभ्र॑त्सवि॒ता म॒णिं तेने॒दम॑जय॒त्स्वः᳡।  
-सो अ॑स्मै सू॒नृतां॑ दुहे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् बि᳓भ्रत् सविता᳓ मणिं᳓ ते᳓नेद᳓म् अजयत् स्वः᳙ ।  
+सो᳓ अस्मै सूनृ᳓तां दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1383,15 +1383,15 @@ Savitar wore this Amulet: herewith he won this lucid heaven. This yields him glo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/14_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>१४ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. What amulet Brihaspati bound on for the swift wind, bearing that  
 amulet the waters run always unexhausted; it yields to them immortality  
 (*amṛ́ta*), more and more etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1399,11 +1399,11 @@ amulet the waters run always unexhausted; it yields to them immortality
 Wearing this Charm the Waters flow eternally inviolate. This yieldeth them ambrosia, again etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तमापो॒ बिभ्र॑तीर्म॒णिं सदा॑ धाव॒न्त्यक्षि॑ताः।  
-स आ॑भ्यो॒ऽमृत॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् आ᳓पो बि᳓भ्रतीर् मणिं᳓ स᳓दा धावन्त्य् अ᳓क्षिताः ।  
+स᳓ आभ्यो ऽमृ᳓तम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1479,15 +1479,15 @@ Wearing this Charm the Waters flow eternally inviolate. This yieldeth them ambro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/15_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>१५ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. What amulet Brihaspati bound on for the swift wind, that healthful  
 amulet king Varuṇa fastened on; it yields to him truth, more and more  
 etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1495,11 +1495,11 @@ etc. etc.
 King Varuna assumed and wore this salutary Amulet. This yieldeth him his truthfulness, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तं राजा॒ वरु॑णो म॒णिं प्रत्य॑मुञ्चत शं॒भुव॑म्।  
-सो अ॑स्मै स॒त्यमिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् रा᳓जा व᳓रुणो मणिं᳓ प्र᳓त्य् अमुञ्चत शंभु᳓वम् ।  
+सो᳓ अस्मै सत्य᳓म् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1575,15 +1575,15 @@ King Varuna assumed and wore this salutary Amulet. This yieldeth him his truthfu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/16_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>१६ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. What amulet Brihaspati bound on for the swift wind, bearing that  
 amulet, the gods conquered by fight all worlds; it yields to them  
 conquest, more and more etc. etc.
 
-##### Notes
+###### Notes
 The *pada*-text resolves *yudhā́jayan* erroneously into *yudhā́ ájayan*  
 (instead of *aj-*).
 </details>
@@ -1593,11 +1593,11 @@ The *pada*-text resolves *yudhā́jayan* erroneously into *yudhā́ ájayan*
 Wearing this Amulet the Gods conquered in battle all the worlds. This yieldeth victory for them, again, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तं दे॒वा बिभ्र॑तो म॒णिं सर्वां॑ल्लो॒कान्यु॒धाज॑यन्।  
-स ए॑भ्यो॒ जिति॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+तं᳓ देवा᳓ बि᳓भ्रतो मणिं᳓ स᳓र्वांल् लोका᳓न् युधा᳓जयन् ।  
+स᳓ एभ्यो जि᳓तिम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1673,15 +1673,15 @@ Wearing this Amulet the Gods conquered in battle all the worlds. This yieldeth v
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/17_yamabadhnAdbRhaspatirvAtAya_maNimAshave.md">
-<details open><summary><h3>१७ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ यमबध्नाद्बृहस्पतिर्वाताय मणिमाशवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. What amulet Brihaspati bound on for the swift wind, that healthful  
 amulet here the deities fastened on; it yields to them everything, more  
 and more etc. etc.
 
-##### Notes
+###### Notes
 Part of our mss. (Bp.P.W.I.D.K.) ⌊and a great majority of SPP's⌋ read  
 *amuñcata* in **d**. ⌊The error has doubtless crept in by confusion with  
 the oft repeated *abadhnata* below and perhaps with the *amuñcata* of  
@@ -1693,11 +1693,11 @@ vs. 15. Cf. my note to vi. 74. 2.⌋
 The Amulet Brihaspati formed for the swiftly-moving Wind, This salutary Amulet the Deities assumed and wore. This yieldeth them the universe, again, again, from morn to morn. With this subdue thine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॒र्वाता॑य म॒णिमा॒शवे॑।  
-तमि॒मं दे॒वता॑ म॒णिं प्रत्य॑मुञ्चन्त श॒म्भुव॑म्।  
-स आ॑भ्यो॒ विश्व॒मिद्दु॑हे॒ भूयो॑भूयः॒ श्वःश्व॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् वा᳓ताय मणि᳓म् आश᳓वे ।  
+त᳓म् इमं᳓ देव᳓ता मणिं᳓ प्र᳓त्य् अमुञ्चन्त शम्भु᳓वम् ।  
+स᳓ आभ्यो वि᳓श्वम् इ᳓द् दुहे भू᳓योभूयः श्वः᳓श्वस् ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1772,14 +1772,14 @@ The Amulet Brihaspati formed for the swiftly-moving Wind, This salutary Amulet t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/18_RtavastamabadhnatArtavAstamabadhnata_saMvatsara.md">
-<details open><summary><h3>१८ ऋतवस्तमबध्नतार्तवास्तमबध्नत संवत्सरस्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ ऋतवस्तमबध्नतार्तवास्तमबध्नत संवत्सरस्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. The seasons bound it on; they of the seasons bound it on; the year,  
 having bound it on, defends all existence.
 
-##### Notes
+###### Notes
 As noted above, this verse and the one following are wanting in Ppp.
 </details>
 
@@ -1788,10 +1788,10 @@ As noted above, this verse and the one following are wanting in Ppp.
 The seasons formed that Amulet, the Groups of Seasons fashion- ed it. The Year having constructed it preserveth everything that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तव॒स्तम॑बध्नतार्त॒वास्तम॑बध्नत।  
-सं॑वत्स॒रस्तं ब॒द्ध्वा सर्वं॑ भू॒तं वि र॑क्षति ॥
+ऋत᳓वस् त᳓म् अबध्नतार्तवा᳓स् त᳓म् अबध्नत ।  
+संवत्सर᳓स् तं᳓ बद्ध्वा᳓ स᳓र्वं भूतं᳓ वि᳓ रक्षति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1882,14 +1882,14 @@ The seasons formed that Amulet, the Groups of Seasons fashion- ed it. The Year h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/19_antardeshA_abadhnata.md">
-<details open><summary><h3>१९ अन्तर्देशा अबध्नत ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ अन्तर्देशा अबध्नत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. The intermediate quarters bound on; the directions bound it on; the  
 amulet created by Prajāpati hath made my haters beneath me (*ádhard*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1897,10 +1897,10 @@ amulet created by Prajāpati hath made my haters beneath me (*ádhard*).
 The regions of the heaven, the points that lie between them fashioned it. Created by Prajapati, may the Charm cast my foemen down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्तर्दे॒शा अ॑बध्नत प्र॒दिश॒स्तम॑बध्नत।  
-प्र॒जाप॑तिसृष्टो म॒णिर्द्वि॑ष॒तो मेऽध॑राँ अकः ॥
+अन्तर्देशा᳓ अबध्नत प्रदि᳓शस् त᳓म् अबध्नत ।  
+प्रजा᳓पतिसृष्टो मणि᳓र् द्विषतो᳓ मे᳓ ऽधराँ अकः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1962,15 +1962,15 @@ The regions of the heaven, the points that lie between them fashioned it. Create
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/20_atharvANo_abadhnatAtharvaNA.md">
-<details open><summary><h3>२० अथर्वाणो अबध्नताथर्वणा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अथर्वाणो अबध्नताथर्वणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The Atharvans bound on; the descendants of Atharvan bound on;  
 allied (*medín*) with them, the An̄girases split the strongholds of the  
 barbarians; with it do thou slay thy haters.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1978,10 +1978,10 @@ barbarians; with it do thou slay thy haters.
 Atharvan made the Amulet, Atharvan's children fashioned it. With them the sage Angirases broke through the Dasyus' fortresses. With this subdue thine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथ॑र्वाणो अबध्नताथर्व॒णा अ॑बध्नत।  
-तैर्मे॒दिनो॒ अङ्गि॑रसो॒ दस्यू॑नां बिभिदुः॒ पुर॒स्तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+अ᳓थर्वाणो अबध्नताथर्वणा᳓ अबध्नत ।  
+तै᳓र् मेदि᳓नो अ᳓ङ्गिरसो द᳓स्यूनां बिभिदुः पु᳓रस् ते᳓न त्व᳓म् द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2046,14 +2046,14 @@ Atharvan made the Amulet, Atharvan's children fashioned it. With them the sage A
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/21_taM_dhAtA.md">
-<details open><summary><h3>२१ तं धाता ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ तं धाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Dhātar fastened it on; he disposed (*vi-kḷp*) \[all\] existence;  
 with it do thou slay thy haters.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *subhūtāny akalpayat*.
 </details>
 
@@ -2062,10 +2062,10 @@ Ppp. reads in **b** *subhūtāny akalpayat*.
 Dhatar bound on this Amulet: he ranged and ordered all that is. With this do thou subdue thy foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं धा॒ता प्रत्य॑मुञ्चत॒ स भू॒तं व्य᳡कल्पयत्।  
-तेन॒ त्वं द्वि॑ष॒तो ज॑हि ॥
+तं᳓ धाता᳓ प्र᳓त्य् अमुञ्चत स᳓ भूतं᳓ व्य् अ᳙कल्पयत् ।  
+ते᳓न त्वं᳓ द्विषतो᳓ जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2152,15 +2152,15 @@ Dhatar bound on this Amulet: he ranged and ordered all that is. With this do tho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/22_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२२ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. What \[amulet\] Brihaspati bound on for the gods, a destruction of  
 Asuras—that amulet hath come here to me, together with sap, with  
 splendor.
 
-##### Notes
+###### Notes
   
   
   
@@ -2175,10 +2175,10 @@ d** (23, 24, 26, 27, 29, 30, 33, 35 being wanting in Ppp.).
 The Amulet Brihaspati formed for the Gods, that slew the fiends. That Amulet here hath come to me combined with sap and energy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒द्रसे॑न स॒ह वर्च॑सा ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमद् र᳓सेन सह᳓ व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2243,14 +2243,14 @@ The Amulet Brihaspati formed for the Gods, that slew the fiends. That Amulet her
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/23_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२३ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. What \[amulet\] etc. etc., together with kine, with goats and sheep,  
 together with food, with progeny.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2258,10 +2258,10 @@ together with food, with progeny.
 The Amulet, etc. That Amulet here hath come to me, hath come with cows, and goats, and sheep, hath come with food and progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑मत्स॒ह गोभि॑रजा॒विभि॒रन्ने॑न प्र॒जया॑ स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् सह᳓ गो᳓भिर् अजावि᳓भिर् अ᳓न्नेन प्रज᳓या सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2361,14 +2361,14 @@ The Amulet, etc. That Amulet here hath come to me, hath come with cows, and goat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/24_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२४ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. What \[amulet\] etc. etc., together with rice and barley, together  
 with greatness, growth.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2376,10 +2376,10 @@ with greatness, growth.
 The Amulet, etc. That Amulet here hath come to me with store of barley and of rice, with greatness and prosperity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑मत्स॒ह व्री॑हिय॒वाभ्यां॒ मह॑सा॒ भूत्या॑ स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् सह᳓ व्रीहियवा᳓भ्यां म᳓हसा भू᳓त्या सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2446,14 +2446,14 @@ The Amulet, etc. That Amulet here hath come to me with store of barley and of ri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/25_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२५ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. What \[amulet\] etc. etc., with a stream of honey, of ghee,  
 together with sweet drink—the amulet.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2461,10 +2461,10 @@ together with sweet drink—the amulet.
 The Amulet, etc. That Amulet here hath come to me with streams of butter and of mead, with sweet delicious beverage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒न्मधो॑र्घृ॒तस्य॒ धार॑या की॒लाले॑न म॒णिः स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमन् म᳓धोर् घृत᳓स्य धा᳓रया कीला᳓लेन मणिः᳓ सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2532,14 +2532,14 @@ The Amulet, etc. That Amulet here hath come to me with streams of butter and of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/26_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२६ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. What \[amulet\] etc. etc., together with refreshment, with milk,  
 together with property, with fortune.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2547,10 +2547,10 @@ together with property, with fortune.
 The Amulet, etc. That Amulet here hath come to me with power and abundant strength, hath come with glory and with wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑मदू॒र्जया॒ पय॑सा स॒ह द्रवि॑णेन श्रि॒या स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमद् ऊर्ज᳓या प᳓यसा सह᳓ द्र᳓विणेन श्रिया᳓ सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2618,14 +2618,14 @@ The Amulet, etc. That Amulet here hath come to me with power and abundant streng
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/27_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२७ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. What \[amulet\] etc. etc., together with brightness, with  
 brilliance, together with glory, with fame.
 
-##### Notes
+###### Notes
 The mss. vary greatly as to the accent of *kīrtyā*, only D. having the  
 correct *kīrtyā́;* P.M.T. have *kī́rtyā*, the rest *kīrtyā̀*. ⌊C.f. JAOS.  
 x. 381. Correct the Berlin edition, and also that of SPP., who has  
@@ -2637,10 +2637,10 @@ x. 381. Correct the Berlin edition, and also that of SPP., who has
 The Amulet, etc.. That Amulet here hath come to me with splendour and a blaze of light, with honour and illustrious fame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒त्तेज॑सा॒ त्विष्या॑ स॒ह यश॑सा की॒र्त्या᳡ स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् ते᳓जसा त्वि᳓ष्या सह᳓ य᳓शसा कीर्त्या᳙ सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2708,13 +2708,13 @@ The Amulet, etc.. That Amulet here hath come to me with splendour and a blaze of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/28_yamabadhnAdbRhaspatirdevebhyo_asuraxitim.md">
-<details open><summary><h3>२८ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ यमबध्नाद्बृहस्पतिर्देवेभ्यो असुरक्षितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. What \[amulet\] etc. etc., together with all growths.
 
-##### Notes
+###### Notes
 Ppp. reads *ojasā tejasā saha*.
 </details>
 
@@ -2723,10 +2723,10 @@ Ppp. reads *ojasā tejasā saha*.
 The Amulet Brihaspati made for the Gods, that slew the fiends, That Amulet here hath come to me combined with all prosperities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यमब॑ध्ना॒द्बृह॒स्पति॑र्दे॒वेभ्यो॒ असु॑रक्षितिम्।  
-स मा॒यं म॒णिराग॑म॒त्सर्वा॑भि॒र्भूति॑भिः स॒ह ॥
+य᳓म् अ᳓बध्नाद् बृ᳓हस्प᳓तिर् देवे᳓भ्यो अ᳓सुरक्षितिम् ।  
+स᳓ मायं᳓ मणि᳓र् आ᳓गमत् स᳓र्वाभिर् भू᳓तिभिः सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2791,14 +2791,14 @@ The Amulet Brihaspati made for the Gods, that slew the fiends, That Amulet here 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/29_tamimaM_devatA.md">
-<details open><summary><h3>२९ तमिमं देवता ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ तमिमं देवता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. This amulet here let the deities give to me in order to  
 prosperity—the overpowering, dominion-increasing, rival-damaging amulet.
 
-##### Notes
+###### Notes
 This verse and the one following are quoted in Kāuś. 19. 25, in  
 connection with earlier quotations from this same hymn; ⌊the second pāda  
 of this verse further in the schol. to 19. 22⌋.
@@ -2809,10 +2809,10 @@ of this verse further in the schol. to 19. 22⌋.
 That Amulet may the Deities bestow on me to win success, The conquering, strength-increasing Charm, the damager of enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमि॒मं दे॒वता॑ म॒णिं मह्यं॑ ददतु॒ पुष्ट॑ये।  
-अ॑भि॒भुं क्ष॑त्र॒वर्ध॑नं सपत्न॒दम्भ॑नं म॒णिम् ॥
+त᳓म् इमं᳓ देव᳓ता मणिं᳓ म᳓ह्यं ददतु पु᳓ष्टये ।  
+अभिभुं᳓ क्षत्रव᳓र्धनं सपत्नद᳓म्भनं मणि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2874,15 +2874,15 @@ That Amulet may the Deities bestow on me to win success, The conquering, strengt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/30_brahmaNA_tejasA.md">
-<details open><summary><h3>३० ब्रह्मणा तेजसा ...{Loading}...</h3></summary>
+<details open><summary><h6>३० ब्रह्मणा तेजसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Together with *bráhman*, with brightness, I fasten on myself the  
 propitious one; free from rivals, rival-slaying, it hath made my rivals  
 beneath me.
 
-##### Notes
+###### Notes
 Besides the quotation in Kāuś. 19. 25 (see just above), this verse is  
 used in the comm. to Kāuś. 26. 40. *Muñcāsi* in **b** is a misprint for  
 *muñcāmi*.
@@ -2893,10 +2893,10 @@ used in the comm. to Kāuś. 26. 40. *Muñcāsi* in **b** is a misprint for
 I bind on me my happy fate with holy prayer and energy. Foeless destroyer of the foe, it hath subdued mine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ तेज॑सा स॒ह प्रति॑ मुञ्चामि मे शि॒वम्।  
-अ॑सप॒त्नः स॑पत्न॒हा स॒पत्ना॒न्मेऽध॑राँ अकः ॥
+ब्र᳓ह्मणा ते᳓जसा सह᳓ प्र᳓ति मुञ्चामि मे शिव᳓म् ।  
+असपत्नः᳓ सपत्नहा᳓ सप᳓त्नान् मे᳓ ऽधराँ अकः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2961,15 +2961,15 @@ I bind on me my happy fate with holy prayer and energy. Foeless destroyer of the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/31_uttaraM_dviShato.md">
-<details open><summary><h3>३१ उत्तरं द्विषतो ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ उत्तरं द्विषतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Let this god-born amulet make me superior to my hater; whose  
 milked-out milk these three worlds worship, let that amulet mount here  
 upon me, in order to supremacy, at the head.
 
-##### Notes
+###### Notes
 That is, probably, 'mount upon my head.' According to Prāt. ii. 65, we  
 ought to read *maṇíṣ kṛ-;* ⌊this is the reading of three of SPP's mss.,  
 but of none of W's so far as noted: both texts give *maṇíḥ*⌋. The pāda  
@@ -2983,11 +2983,11 @@ Kāuś. 19. 25. The Anukr. takes no notice of the redundant syllable in
 May this Chaim, offspring of the Gods, make me superior to my foe. So may this charm whose milk expressed these three worlds longingly await, Be fastened on me here, that it may crown me with surpassing power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑रं द्विष॒तो माम॒यं म॒णिः कृ॑णोतु देव॒जाः।  
-यस्य॑ लो॒का इ॒मे त्रयः॒ पयो॑ दु॒ग्धमु॒पास॑ते।  
-स मा॒यमधि॑ रोहतु म॒णिः श्रैष्ठ्या॑य मूर्ध॒तः ॥
+उ᳓त्तरं द्विषतो᳓ मा᳓म् अयं᳓ मणिः᳓ कृणोतु देवजाः᳓ ।  
+य᳓स्य लोका᳓ इमे᳓ त्र᳓यः प᳓यो दुग्ध᳓म् उपा᳓सते ।  
+स᳓ माय᳓म् अ᳓धि रोहतु मणिः᳓ श्रै᳓ष्ठ्याय मूर्धतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3060,14 +3060,14 @@ May this Chaim, offspring of the Gods, make me superior to my foe. So may this c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/32_yaM_devAH.md">
-<details open><summary><h3>३२ यं देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ यं देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. What gods. Fathers, men, always subsist upon, let that amulet mount  
 here upon me, in order to supremacy, at the head.
 
-##### Notes
+###### Notes
 The Anukr. passes without notice the redundant syllable in **a**.
 </details>
 
@@ -3076,10 +3076,10 @@ The Anukr. passes without notice the redundant syllable in **a**.
 The Charm to which men, Fathers, Gods look ever for their maintenance, May this be fastened on me here, to crown me with surpassing power
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं दे॒वाः पि॒तरो॑ मनु॒ष्या᳡ उप॒जीव॑न्ति सर्व॒दा।  
-स मा॒यमधि॑ रोहतु म॒णिः श्रैष्ठ्या॑य मूर्ध॒तः ॥
+यं᳓ देवाः᳓ पित᳓रो मनुष्या᳙ उपजी᳓वन्ति सर्वदा᳓ ।  
+स᳓ माय᳓म् अ᳓धि रोहतु मणिः᳓ श्रै᳓ष्ठ्याय मूर्धतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3144,15 +3144,15 @@ The Charm to which men, Fathers, Gods look ever for their maintenance, May this 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/33_yathA_bIjamurvarAyAm.md">
-<details open><summary><h3>३३ यथा बीजमुर्वरायाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ यथा बीजमुर्वरायाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. As seed in a cultivated field (*urvárā*) grows up in what is dragged  
 with the plow-share, so in me let progeny, cattle, food upon food, grow  
 up.
 
-##### Notes
+###### Notes
 The Anukr. seems to read **c, d** as 9 + 7 syllables.
 </details>
 
@@ -3161,10 +3161,10 @@ The Anukr. seems to read **c, d** as 9 + 7 syllables.
 As, when the plough hath tilled the soil, the seed springs up in. fertile land, Let cattle, progeny, and food of every kind spring up with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ बीज॑मु॒र्वरा॑यां कृ॒ष्टे फाले॑न॒ रोह॑ति।  
-ए॒वा मयि॑ प्र॒जा प॒शवोऽन्न॑मन्नं॒ वि रो॑हतु ॥
+य᳓था बी᳓जम् उर्व᳓रायां कृष्टे᳓ फा᳓लेन रो᳓हति ।  
+एवा᳓ म᳓यि प्रजा᳓ पश᳓वो᳓ ऽन्नमन्नं वि᳓ रोहतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3248,22 +3248,22 @@ As, when the plough hath tilled the soil, the seed springs up in. fertile land, 
 
 ## ३४ यस्मै त्वा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/006_maNibandhanam/34_yasmai_tvA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 य᳓स्मै त्वा यज्ञवर्धन म᳓णे प्रत्य᳓मुचं शिव᳓म्।  
-तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रैष्ठ्याय जिन्वतात् ॥
+तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रै᳓ष्ठ्याय जिन्वतात् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/34_yasmai_tvA.md">
-<details open><summary><h3>३४ यस्मै त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ यस्मै त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. On whom, O sacrifice-increasing amulet, I have fastened thee,  
 propitious, him do thou quicken unto supremacy, O amulet of a hundred  
 sacrificial gifts.
 
-##### Notes
+###### Notes
 ⌊Cf. Bloomfield, AJP. xvii. 409.⌋
 </details>
 
@@ -3272,10 +3272,10 @@ sacrificial gifts.
 Charm, forwarder of sacrifice, who hast a hundred priestly fees. Speed to preeminence him to whom I have attached thy happy fate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मै॑ त्वा यज्ञवर्धन॒ मणे॑ प्र॒त्यमु॑चं शि॒वम्।  
-तं त्वं श॑तदक्षिण॒ मणे॑ श्रैष्ठ्याय जिन्वतात् ॥
+य᳓स्मै त्वा यज्ञवर्धन म᳓णे प्रत्य᳓मुचं शिव᳓म् ।  
+तं᳓ त्वं᳓ शतदक्षिण म᳓णे श्रै᳓ष्ठ्याय जिन्वतात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3338,15 +3338,15 @@ Charm, forwarder of sacrifice, who hast a hundred priestly fees. Speed to preemi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/006_maNibandhanam/35_etamidhmaM_samAhitam.md">
-<details open><summary><h3>३५ एतमिध्मं समाहितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ एतमिध्मं समाहितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. This fuel, laid on together, do thou, O Agni, enjoying, welcome with  
 oblations; in him may we find favor, welfare, progeny, sight, cattle—in  
 Jātavedas kindled with worship (*bráhman*).
 
-##### Notes
+###### Notes
 Some of our mss. (R.T.p.m.D.) read *agne* without accent, and this is  
 decidedly preferable, since a pāda-division before *juṣāṇás* gives an  
 *anuṣṭubh* pāda followed by a *triṣṭubh*, while one after the same word  
@@ -3368,10 +3368,10 @@ Anukr. intends us to divide 8 + 11 (or 11 + 8): 8 + 8 + 11 = 46, a
 Love thou, O Agni, pleased with burnt oblations, this sacred fuel that is ranged in order. In him may we find grace and loving-kindness, happiness, progeny, and sight and cattle, in Jatavedas kindled with devotion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तमि॒ध्मं स॒माहि॑तं जुष॒णो अग्ने॒ प्रति॑ हर्य॒ होमैः॑।  
-तस्मि॑न्विधेम सुम॒तिं स्व॒स्ति प्र॒जां चक्षुः॑ प॒शून्त्समि॑द्धे जा॒तवे॑दसि॒ ब्रह्म॑णा ॥
+एत᳓म् इध्मं᳓ समा᳓हितं जुषणो᳓ अ᳓ग्ने प्र᳓ति हर्य हो᳓मैः ।  
+त᳓स्मिन् विधेम सुमतिं᳓ स्वस्ति᳓ प्रजा᳓म् च᳓क्षुः पशू᳓न्त् स᳓मिद्धे जात᳓वेदसि ब्र᳓ह्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

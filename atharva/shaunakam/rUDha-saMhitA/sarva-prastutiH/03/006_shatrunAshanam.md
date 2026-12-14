@@ -42,15 +42,15 @@ Address to an amulet which is to secure the defeat of the wearer's enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/01_pumAnpuMsaH_parijAto-shvatthaH.md">
-<details open><summary><h3>०१ पुमान्पुंसः परिजातोऽश्वत्थः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पुमान्पुंसः परिजातोऽश्वत्थः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The male (*púmāṅs*) \[is\] born out of the male—the *aśvatthá* forth  
 from the *khadirá;* let it smite my foes, whom I hate and who \[hate\]  
 me.
 
-##### Notes
+###### Notes
 A very acceptable emendation would be *pári jātás*, since *pári* is  
 plainly accessory to the ablative *puṁsás*, as *ádhi* to *khadirā́t* in  
 **b** (cf. *ásatas pári jajñiré*, x. 7. 25). Ppp. retains the initial  
@@ -64,10 +64,10 @@ hard *khadira* (masc).
 Masculine springs from masculine, Asvattha grows from Kha- dira, May it destroy mine enemies, who hate me and whom I detest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमा॑न्पुं॒सः परि॑जातोऽश्व॒त्थः ख॑दि॒रादधि॑।  
-स ह॑न्तु॒ शत्रू॑न्माम॒कान्यान॒हं द्वेष्मि॒ ये च॒ माम् ॥
+पु᳓मान् पुंसः᳓ प᳓रिजातो ऽश्वत्थः᳓ खदिरा᳓द् अ᳓धि ।  
+स᳓ हन्तु श᳓त्रून् मामका᳓न् या᳓न् अहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -165,14 +165,14 @@ Masculine springs from masculine, Asvattha grows from Kha- dira, May it destroy 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/02_tAnashvattha_niH.md">
-<details open><summary><h3>०२ तानश्वत्थ निः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तानश्वत्थ निः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Crush them out, O *aśvatthá*, our violent foes, O expelling one,  
 allied with Vṛtra-slaying Indra, with Mitra, and with Varuṇa.
 
-##### Notes
+###### Notes
 The translation implies the reading of *vāibādha* in **b** as an  
 independent word; it is so regarded by BR., Weber, the later  
 translators, and the comm.; all the *pada*-mss. make it into a compound  
@@ -190,10 +190,10 @@ Ppp. adds a verse of its own: *yathā ’śvattha niṣṇāmi pūrvāṅ jātā
 Crush down my foes, Asvattha! Rend, O Burster, those who storm and rage, With Indra, slayer of the fiends, with Mitra and with Varuna.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तान॑श्वत्थ॒ निः शृ॑णीहि॒ शत्रू॑न्वैबाध॒दोध॑तः।  
-इन्द्रे॑ण वृत्र॒घ्ना मे॒दी मि॒त्रेण॒ वरु॑णेन च ॥
+ता᳓न् अश्वत्थ निः᳓ शृणीहि श᳓त्रून् वैबाधदो᳓धतः ।  
+इ᳓न्द्रेण वृत्रघ्ना᳓ मेदी᳓ मित्रे᳓ण व᳓रुणेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -256,15 +256,15 @@ Crush down my foes, Asvattha! Rend, O Burster, those who storm and rage, With In
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/03_yathAshvattha_nirabhano-ntarmahatyarNave.md">
-<details open><summary><h3>०३ यथाश्वत्थ निरभनोऽन्तर्महत्यर्णवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथाश्वत्थ निरभनोऽन्तर्महत्यर्णवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As thou, O *aśvatthá*, didst break out \[the *khadirá*\] within the  
 great sea, so do thou break out all these, whom I hate and who \[hate\]  
 me.
 
-##### Notes
+###### Notes
 "The sea," doubtless the atmosphere, as explained by the comm. (and  
 Weber). The comm. reads *ábhinas* in **a**, and two or three of SPP's  
 mss. so far agree with him as to give the (blundering) *nirábhinnas;*  
@@ -283,10 +283,10 @@ sahasvatā* (cf. our vs. 6 **c, d**).
 As thou hast rent and torn apart, Asvattha! in the mighty sea, So rend asundar all those men who hate me and whom I detest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑श्वत्थ नि॒रभ॑नो॒ऽन्तर्म॑ह॒त्य॑र्ण॒वे।  
-ए॒वा तान्त्सर्वा॒न्निर्भ॑ङ्ग्धि॒ यान॒हं द्वेष्मि॒ ये च॒ माम् ॥
+य᳓थाश्वत्थ निर᳓भनो ऽन्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
+एवा᳓ ता᳓न्त् स᳓र्वान् नि᳓र् भङ्ग्धि या᳓न् अहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -354,14 +354,14 @@ As thou hast rent and torn apart, Asvattha! in the mighty sea, So rend asundar a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/04_yaH_sahamAnashcharasi.md">
-<details open><summary><h3>०४ यः सहमानश्चरसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यः सहमानश्चरसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou that goest about overpowering, like a bull that has  
 overpowered—with thee here, O *aśvatthá*, may we overpower our rivals.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *carati*, as does also the comm., followed by two or  
 three of SPP's mss. Ppp. further combines in **b** *sāsahānāi ’va ṛṣ-*,  
 and ends **d** with *saṁviṣīvahi.* ⌊The *saṁhitā*-mss. all combine *iva  
@@ -373,10 +373,10 @@ and ends **d** with *saṁviṣīvahi.* ⌊The *saṁhitā*-mss. all combine *iv
 Thou who like some victorious bull displayest thy surpassing might, With thee, with thee, Asvattha! we would overcome our enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सह॑मान॒श्चर॑सि सासहा॒न इ॑व ऋष॒भः।  
-तेना॑श्वत्थ॒ त्वया॑ व॒यं स॒पत्ना॑न्त्सहिषीमहि ॥
+यः᳓ स᳓हमानश् च᳓रसि सासहान᳓ इव ऋषभः᳓ ।  
+ते᳓नाश्वत्थ त्व᳓या वयं᳓ सप᳓त्नान्त् सहिषीमहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -464,14 +464,14 @@ Thou who like some victorious bull displayest thy surpassing might, With thee, w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/05_sinAtvenAnnirRtirmRtyoH_pAshairamokyaiH.md">
-<details open><summary><h3>०५ सिनात्वेनान्निरृतिर्मृत्योः पाशैरमोक्यैः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सिनात्वेनान्निरृतिर्मृत्योः पाशैरमोक्यैः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let perdition bind them, with unreleasable fetters of death—my foes,  
 O *aśvatthá*, whom I hate and who \[hate\] me.
 
-##### Notes
+###### Notes
 Ppp. has *avimokyāis* in **b**, and (as in vs. I ) begins **d** with  
 *yāṅś cā ’ham.* Several of our mss, (P.M.W.E.) have at the beginning the  
 senseless reading *simātu.*
@@ -482,10 +482,10 @@ senseless reading *simātu.*
 Nirriti bind them with the bonds of Death which never may be loosed. Mine enemies, Asvattha! those who hate me and whom I detest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सि॒नात्वे॑ना॒न्निरृ॑तिर्मृ॒त्योः पाशै॑रमो॒क्यैः।  
-अश्व॑त्थ॒ शत्रू॑न्माम॒कान्यान॒हं द्वेष्मि॒ ये च॒ माम् ॥
+सिना᳓त्व् एनान् नि᳓रृतिर् मृत्योः᳓ पा᳓शैर् अमोक्यैः᳓ ।  
+अ᳓श्वत्थ श᳓त्रून् मामका᳓न् या᳓न् अहं᳓ द्वे᳓ष्मि ये᳓ च मा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -581,15 +581,15 @@ Nirriti bind them with the bonds of Death which never may be loosed. Mine enemie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/06_yathAshvattha_vAnaspatyAnArohankRNuShe-dharAn.md">
-<details open><summary><h3>०६ यथाश्वत्थ वानस्पत्यानारोहन्कृणुषेऽधरान् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यथाश्वत्थ वानस्पत्यानारोहन्कृणुषेऽधरान् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. As, O *aśvatthá*, ascending them of the forest-trees, thou dost put  
 them beneath thee (*ádhara*), so the head of my foe do thou split apart  
 and overcome.
 
-##### Notes
+###### Notes
   
   
   
@@ -610,10 +610,10 @@ his kind.
 As thou, Asvastha!, mountest on the trees and overthrowest them, So do thou break my foeman's head asunder and o'erpower him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑श्वत्थ वानस्प॒त्याना॒रोह॑न्कृणु॒षेऽध॑रान्।  
-ए॒वा मे॒ शत्रो॑र्मू॒र्धानं॒ विष्व॑ग्भिन्द्धि॒ सह॑स्व च ॥
+य᳓थाश्वत्थ वानस्पत्या᳓न् आरो᳓हन् कृणुषे᳓ ऽधरान् ।  
+एवा᳓ मे श᳓त्रोर् मूर्धा᳓नं वि᳓ष्वग् भिन्द्धि स᳓हस्व च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -678,15 +678,15 @@ As thou, Asvastha!, mountest on the trees and overthrowest them, So do thou brea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/07_te-dharAnchaH_pra.md">
-<details open><summary><h3>०७ तेऽधराञ्चः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तेऽधराञ्चः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let them float forth downward, like a boat severed from its mooring  
 (*bándhana*); of them, thrust forth by the expelling one, there is no  
 returning again.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *nurbādha;* our Op. has *vāibādhá:* *pra॰nuttānām.*  
 *Astu* in **d**, for *asti*, would be an improvement. The comm. gives a  
 double explanation of *bandhana*, as either place or instrument of  
@@ -699,10 +699,10 @@ fastening. ⌊The vs. recurs at ix. 2. 12, with *sā́yaka-* for
 Let them drift downward like a boat torn from the rope that fastened it. There is no turning back for those whom He who Cleaves hath driven away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेऽध॒राञ्चः॒ प्र प्ल॑वन्तां छि॒न्ना नौरि॑व॒ बन्ध॑नात्।  
-न वै॑बा॒धप्र॑णुत्तानां॒ पुन॑रस्ति नि॒वर्त॑नम् ॥
+ते᳓ ऽधरा᳓ञ्चः प्र᳓ प्लवन्तां छिन्ना᳓ नौ᳓र् इव ब᳓न्धनात् ।  
+न᳓ वैबाध᳓प्रणुत्तानां पु᳓नर् अस्ति निव᳓र्तनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -793,14 +793,14 @@ Let them drift downward like a boat torn from the rope that fastened it. There i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/006_shatrunAshanam/08_praiNAnnude_manasA.md">
-<details open><summary><h3>०८ प्रैणान्नुदे मनसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ प्रैणान्नुदे मनसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. I thrust them forth with mind, forth with intent and incantation;  
 forth with branch of tree, of *aśvatthá*, we thrust them.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *prāi ’nān nudāmi* (which makes the meter easier), and  
 at the end correspondingly the active *nudāmasi;* for **b** it gives  
 *pra śṛtyena brāhmaṇā.* The lingualization of the first *n* of *enān* is  
@@ -817,10 +817,10 @@ branch, and with vs. 7 made to float away.
 With mental power I drive them forth, drive them with intellect and charm. We banish and expel them with the branch of an Asvattha tree.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रैणा॑न्नुदे॒ मन॑सा॒ प्र चि॒त्तेनो॒त ब्रह्म॑णा।  
-प्रैणा॑न्वृ॒क्षस्य॒ शाख॑याश्व॒त्थस्य॑ नुदामहे ॥
+प्रै᳓णान् नुदे म᳓नसा प्र᳓ चित्ते᳓नोत᳓ ब्र᳓ह्मणा ।  
+प्रै᳓णान् वृक्ष᳓स्य शा᳓खयाश्वत्थ᳓स्य नुदामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

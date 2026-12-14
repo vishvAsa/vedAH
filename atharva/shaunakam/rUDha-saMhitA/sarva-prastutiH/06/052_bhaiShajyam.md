@@ -46,14 +46,14 @@ A charm against noxious reptiles and insects
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/052_bhaiShajyam/01_utsUryo_diva.md">
-<details open><summary><h3>०१ उत्सूर्यो दिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत्सूर्यो दिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The sun goes up from the sky, burning down in front the demons; he,  
 the Āditya, from the mountains, seen of all, slayer of the unseen.
 
-##### Notes
+###### Notes
 All the mss. read *-jū́rvat* at end of **b**, but both editions make the  
 nearly unavoidable emendation to *-van*, which the comm. also reads. The  
 first half-verse in RV. is very different: *úd apaptad asāú sū́ryaḥ purú  
@@ -68,10 +68,10 @@ demons and *piśācas* and the like. ⌊Whitney's M. reads *-jū́rvan.*⌋
 Slaying the Rakshasas, the Sun mounts upward in the front of heaven, Aditya, from the mountains, seen of all, destroying things unseen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्सूर्यो॑ दि॒व ए॑ति पु॒रो रक्षां॑सि नि॒जूर्व॑न्।  
-आ॑दि॒त्यः पर्व॑तेभ्यो वि॒श्वदृ॑ष्टो अदृष्ट॒हा ॥
+उ᳓त् सू᳓र्यो दिव᳓ एति पुरो᳓ र᳓क्षांसि निजू᳓र्वन् ।  
+आदित्यः᳓ प᳓र्वतेभ्यो विश्व᳓दृष्टो अदृष्टहा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -84,7 +84,7 @@ Slaying the Rakshasas, the Sun mounts upward in the front of heaven, Aditya, fro
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सू᳓र्यः
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - पुरः᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 - र᳓क्षांसि
 - नि-जू᳓र्वन् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
@@ -133,15 +133,15 @@ Slaying the Rakshasas, the Sun mounts upward in the front of heaven, Aditya, fro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/052_bhaiShajyam/02_ni_gAvo.md">
-<details open><summary><h3>०२ नि गावो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नि गावो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The kine have sat down in the stall; the wild beasts have gone to  
 rest (*ni-viś*); the waves of the streams, the unseen ones, have  
 disappeared (*ni-lip*).
 
-##### Notes
+###### Notes
 For **c**, RV. has *ní ketávo jánānām*, and again Ppp. agrees with it.  
 The comm. takes *alipsata* as impf. of the desiderative of root *labh*  
 (*nitarāṁ labdhum āicchati*)!
@@ -152,10 +152,10 @@ The comm. takes *alipsata* as impf. of the desiderative of root *labh*
 The kine had settled in their pen, wild animals sought their lairs The wavelets of the brooks had passed away, and were beheld no more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि गावो॑ गो॒ष्ठे अ॑सद॒न्नि मृ॒गासो॑ अविक्षत।  
-न्यू॒३॒॑र्मयो॑ न॒दीनं॒ न्य१॒॑दृष्टा॑ अलिप्सत ॥
+नि᳓ गा᳓वो गोष्ठे᳓ असदन् नि᳓ मृगा᳓सो अविक्षत ।  
+न्य् ऊ᳙३र्म᳓यो नदी᳓नं न्य् अ᳙दृ᳓ष्टा अलिप्सत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,15 +219,15 @@ The kine had settled in their pen, wild animals sought their lairs The wavelets 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/052_bhaiShajyam/03_AyurdadaM_vipashchitam.md">
-<details open><summary><h3>०३ आयुर्ददं विपश्चितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आयुर्ददं विपश्चितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The life (*ā́yus*)-giving, inspired (*vipaścít*), famous plant of  
 Kaṇva, the all-healing one, have I brought; may it quench this man's  
 unseen ones.
 
-##### Notes
+###### Notes
 Ppp. begins **a** with *āyurvidam*, and **c** with *aharṣam*. SPP. has,  
 in **c**, *ā́ ’bhāriṣam*, although it is both ungrammatical and  
 unmetrical, because nearly all his authorities read so (the comm. gives  
@@ -240,10 +240,10 @@ unmetrical, because nearly all his authorities read so (the comm. gives
 I have brought Kanva's famous Plant, life-giving, and itself inspired, The medicine that healeth all: may it suppress my hidden foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑यु॒र्ददं॑ विप॒श्चितं॑ श्रु॒तां कण्व॑स्य वी॒रुध॑म्।  
-आभा॑रिषं वि॒श्वभे॑षजीम॒स्यादृष्टा॒न्नि श॑मयत् ॥
+आयुर्द᳓दं विपश्चि᳓तं श्रुतां᳓ क᳓ण्वस्य वीरु᳓धम् ।  
+आ᳓भारिषं विश्व᳓भेषजीम् अस्या᳓दृ᳓ष्टान् नि᳓ शमयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

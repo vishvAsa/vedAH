@@ -42,13 +42,13 @@ A prose hymn of homage to various portions of the Atharva-vada classed according
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/01_AtharvaNAnA_chaturRchebhyaH.md">
-<details open><summary><h3>०१ आथर्वणाना चतुरृचेभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आथर्वणाना चतुरृचेभ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To them of four verses of the Ātharvaṇas, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -56,9 +56,9 @@ A prose hymn of homage to various portions of the Atharva-vada classed according
 Hail to the four-verse strophes of the Atharvanas!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑थर्व॒णाना॑ चतुरृ॒चेभ्यः॒ स्वाहा॑ ॥
+आथर्वणा᳓नां चतुरृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -111,13 +111,13 @@ Hail to the four-verse strophes of the Atharvanas!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/02_pancharchebhyaH_svAhA.md">
-<details open><summary><h3>०२ पञ्चर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पञ्चर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To them of five verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -125,9 +125,9 @@ Hail to the four-verse strophes of the Atharvanas!
 Hail to the five-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑ञ्च॒र्चेभ्यः॒ स्वाहा॑ ॥
+पञ्चर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -179,13 +179,13 @@ Hail to the five-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/03_ShaLRchebhyaH_svAhA.md">
-<details open><summary><h3>०३ षळृचेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ षळृचेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. To them of six verses, hail!
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. read *ṣaḍarc-*, and two of SW's *pada*-mss.  
 *ṣaḍá॰ṛc-*; both editions *ṣaḍṛc-*, with the comm. and three *pada*-mss.  
 The Gop.Br. has *ṣaḍarc-* in i. 1. 5.
@@ -196,9 +196,9 @@ The Gop.Br. has *ṣaḍarc-* in i. 1. 5.
 Hail to the six-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ष॑डृ॒चेभ्यः॒ स्वाहा॑ ॥
+षळृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - शौनकम् (VH)</summary>
@@ -255,13 +255,13 @@ Hail to the six-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/04_saptarchebhyaH_svAhA.md">
-<details open><summary><h3>०४ सप्तर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सप्तर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. To them of seven verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -269,9 +269,9 @@ Hail to the six-versed!
 Hail to the seven-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑प्त॒र्चेभ्यः॒ स्वाहा॑ ॥
+सप्तर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -317,13 +317,13 @@ Hail to the seven-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/05_aShTarchebhyaH_svAhA.md">
-<details open><summary><h3>०५ अष्टर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अष्टर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. To them of eight verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -331,9 +331,9 @@ Hail to the seven-versed!
 Hail to the eight-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्ट॒र्चेभ्यः॒ स्वाहा॑ ॥
+अष्टर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -385,13 +385,13 @@ Hail to the eight-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/06_navarchebhyaH_svAhA.md">
-<details open><summary><h3>०६ नवर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ नवर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. To them of nine verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -399,9 +399,9 @@ Hail to the eight-versed!
 Hail to the nine-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॑व॒र्चेभ्यः॒ स्वाहा॑ ॥
+नवर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -453,13 +453,13 @@ Hail to the nine-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/07_dasharchebhyaH_svAhA.md">
-<details open><summary><h3>०७ दशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ दशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. To them of ten verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -467,9 +467,9 @@ Hail to the nine-versed!
 Hail to the ten-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॑श॒र्चेभ्यः॒ स्वाहा॑ ॥
+दशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -521,13 +521,13 @@ Hail to the ten-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/08_ekAdasharchebhyaH_svAhA.md">
-<details open><summary><h3>०८ एकादशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ एकादशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. To them of eleven verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -535,9 +535,9 @@ Hail to the ten-versed!
 Hail to the eleven-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑कादश॒र्चेभ्यः॒ स्वाहा॑ ॥
+एकादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -589,13 +589,13 @@ Hail to the eleven-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/09_dvAdasharchebhyaH_svAhA.md">
-<details open><summary><h3>०९ द्वादशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ द्वादशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. To them of twelve verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -603,9 +603,9 @@ Hail to the eleven-versed!
 Hail to the twelve-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वा॑दश॒र्चेभ्यः॒ स्वाहा॑ ॥
+द्वादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -657,13 +657,13 @@ Hail to the twelve-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/10_trayodasharchebhyaH_svAhA.md">
-<details open><summary><h3>१० त्रयोदशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० त्रयोदशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. To them of thirteen verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -671,9 +671,9 @@ Hail to the twelve-versed!
 Hail to the thirteen-versed
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्र॑योदश॒र्चेभ्यः॒ स्वाहा॑ ॥
+त्रयोदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -725,13 +725,13 @@ Hail to the thirteen-versed
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/11_chaturdasharchebhyaH_svAhA.md">
-<details open><summary><h3>११ चतुर्दशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ चतुर्दशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. To them of fourteen verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -739,9 +739,9 @@ Hail to the thirteen-versed
 Hail to the fourteen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॑तुर्दश॒र्चेभ्यः॒ स्वाहा॑ ॥
+चतुर्दशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -793,13 +793,13 @@ Hail to the fourteen-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/12_panchadasharchebhyaH_svAhA.md">
-<details open><summary><h3>१२ पञ्चदशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ पञ्चदशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. To them of fifteen verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -807,9 +807,9 @@ Hail to the fourteen-versed!
 Hail to the fifteen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑ञ्चदश॒र्चेभ्यः॒ स्वाहा॑ ॥
+पञ्चदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -861,13 +861,13 @@ Hail to the fifteen-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/13_ShoDasharchebhyaH_svAhA.md">
-<details open><summary><h3>१३ षोडशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ षोडशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. To them of sixteen verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -875,9 +875,9 @@ Hail to the fifteen-versed!
 Hail to the sixteen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षो॑डश॒र्चेभ्यः॒ स्वाहा॑ ॥
+षोडशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -929,13 +929,13 @@ Hail to the sixteen-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/14_saptadasharchebhyaH_svAhA.md">
-<details open><summary><h3>१४ सप्तदशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ सप्तदशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. To them of seventeen verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -943,9 +943,9 @@ Hail to the sixteen-versed!
 Hail to the seventeen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑प्तदश॒र्चेभ्यः॒ स्वाहा॑ ॥
+सप्तदशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -997,13 +997,13 @@ Hail to the seventeen-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/15_aShTAdasharchebhyaH_svAhA.md">
-<details open><summary><h3>१५ अष्टादशर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ अष्टादशर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. To them of eighteen verses, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1011,9 +1011,9 @@ Hail to the seventeen-versed!
 Hail to the eighteen-versed!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्टादश॒र्चेभ्यः॒ स्वाहा॑ ॥
+अष्टादशर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1065,13 +1065,13 @@ Hail to the eighteen-versed!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/16_ekonaviMshatiH_svAhA.md">
-<details open><summary><h3>१६ एकोनविंशतिः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ एकोनविंशतिः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Nineteen: hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1079,9 +1079,9 @@ Hail to the eighteen-versed!
 Hail, nineteen!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑कोनविंश॒तिः स्वाहा॑ ॥
+एकोनविंशतिः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1133,13 +1133,13 @@ Hail, nineteen!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/17_viMshatiH_svAhA.md">
-<details open><summary><h3>१७ विंशतिः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ विंशतिः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Twenty: hail!
 
-##### Notes
+###### Notes
 In these two verses, some of the mss. read *-śatí sv-*; the text of the  
 comm. has *-śatyāí*, which would be an improvement; and two of SPP's  
 reciters give the same. ⌊But cf. p. 931, ¶6, end.⌋
@@ -1150,9 +1150,9 @@ reciters give the same. ⌊But cf. p. 931, ¶6, end.⌋
 Hail, twenty!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विं॑श॒तिः स्वाहा॑ ॥
+विंशतिः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1204,13 +1204,13 @@ Hail, twenty!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/18_mahatkANDAya_svAhA.md">
-<details open><summary><h3>१८ महत्काण्डाय स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ महत्काण्डाय स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. To the great book (*mahat-kāṇḍá*), hail!
 
-##### Notes
+###### Notes
 ⌊All of W's and of SPP's mss., and the reciters as well, give *mahat-*,  
 not *mahā-*; but the comm. appears to read *mahā-*, and to say that it  
 means the 'entire Veda of twenty books': *mahākāṇḍāye ’ti śabdena  
@@ -1226,9 +1226,9 @@ that book v. might be intended.⌋ ⌊See pages clvii-viii.⌋
 Hail to the Great Section!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑हत्का॒ण्डाय॒ स्वाहा॑ ॥
+महत्काण्डा᳓य स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1280,13 +1280,13 @@ Hail to the Great Section!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/19_tRchebhyaH_svAhA.md">
-<details open><summary><h3>१९ तृचेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ तृचेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. To them of three verses, hail!
 
-##### Notes
+###### Notes
 Between this verse and the next, the commentator's text inserts  
 *dvyṛcebhyaḥ svāhā*.
 </details>
@@ -1296,9 +1296,9 @@ Between this verse and the next, the commentator's text inserts
 Hail to the triplets!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॒चेभ्यः॒ स्वाहा॑ ॥
+तृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1350,13 +1350,13 @@ Hail to the triplets!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/20_ekarchebhyaH_svAhA.md">
-<details open><summary><h3>२० एकर्चेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० एकर्चेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. To them of one verse, hail!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1364,9 +1364,9 @@ Hail to the triplets!
 Hail to the single-versed hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑क॒र्चेभ्यः॒ स्वाहा॑ ॥
+एकर्चे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1418,13 +1418,13 @@ Hail to the single-versed hymns!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/21_xudrebhyaH_svAhA.md">
-<details open><summary><h3>२१ क्षुद्रेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ क्षुद्रेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. To the petty ones, hail! ⌊See page clviii top.⌋
 
-##### Notes
+###### Notes
 This is a repetition of 22. 6 above, and after it the commentator's text  
 adds 22. 7.
 </details>
@@ -1434,9 +1434,9 @@ adds 22. 7.
 Hail to the little ones!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॒द्रेभ्यः॒ स्वाहा॑ ॥
+क्षुद्रे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1488,13 +1488,13 @@ Hail to the little ones!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/22_ekAnRchebhyaH_svAhA.md">
-<details open><summary><h3>२२ एकानृचेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ एकानृचेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. To them of a half-verse, hail!
 
-##### Notes
+###### Notes
 All the mss., and the comm., have here *ekānṛcébhyas* (p. *eka॰anṛc-*),  
 and SPP. follows them. Our *ekadvyṛcébhyas* (misprinted *ekadvṛc-*) was  
 meant as an emendation, but is hardly successful. What *ekānṛc-* should  
@@ -1507,9 +1507,9 @@ of anything better.
 Hail to the single non-Rich-versed ones!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑कानृ॒चेभ्यः॒ स्वाहा॑ ॥
+एकानृचे᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1561,13 +1561,13 @@ Hail to the single non-Rich-versed ones!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/23_rohitebhyaH_svAhA.md">
-<details open><summary><h3>२३ रोहितेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ रोहितेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. To the ruddy ones (*rohita*), hail!
 
-##### Notes
+###### Notes
 The mss. ⌊except W's O.D., which have *róh-*⌋, and hence also SPP.,  
 accent here *rohitébhyas*. The comm. remarks that in this and the  
 following verses the books intended are clear. This, of course, means  
@@ -1579,9 +1579,9 @@ book xiii. ⌊which is designated by *rohitāis* at Kāuś. 99. 4⌋.
 Hail to the Rohitas!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रो॑हि॒तेभ्यः॒ स्वाहा॑ ॥
+रोहिते᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1633,13 +1633,13 @@ Hail to the Rohitas!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/24_sUryAbhyAM_svAhA.md">
-<details open><summary><h3>२४ सूर्याभ्यां स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ सूर्याभ्यां स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. To the two Sūryās, hail!
 
-##### Notes
+###### Notes
 That is, to the two parts (*anuvākas*) of the book beginning with the  
 Sūryā-hymn (xiv.).
 </details>
@@ -1649,9 +1649,9 @@ Sūryā-hymn (xiv.).
 Hail to the two Surya hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॒र्याभ्यां॒ स्वाहा॑ ॥
+सूर्या᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1703,13 +1703,13 @@ Hail to the two Surya hymns!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/25_vrAtyAbhyAM_svAhA.md">
-<details open><summary><h3>२५ व्रात्याभ्यां स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ व्रात्याभ्यां स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. To the two Vrātyas, hail!
 
-##### Notes
+###### Notes
 Again the two *anuvākas* of the Vrātya-book (xv.). ⌊Both ed's read  
 *vrātyā́bhyām*, with all the authorities, save W's D.L., which have  
 *vrā́tyā-*. The minor Pet. Lex., vi. 189, notes *vrātyá* as an adj. to  
@@ -1722,9 +1722,9 @@ hail!' See my note, p. 770, ¶3.⌋
 Hail to the two Vratya hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्रा॒त्याभ्यां॒ स्वाहा॑ ॥
+व्रात्या᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1776,13 +1776,13 @@ Hail to the two Vratya hymns!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/26_prAjApatyAbhyAM_svAhA.md">
-<details open><summary><h3>२६ प्राजापत्याभ्यां स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ प्राजापत्याभ्यां स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. To the two of Prajāpati, hail!
 
-##### Notes
+###### Notes
 The two *anuvākas* of book xvi. are evidently intended, though why they  
 are called *prajāpatya* is difficult to say. ⌊The Major Anukr. calls the  
 whole book *prājāpatya*, as noted p. 792, ¶4.⌋ The Old Anukr. quoted in  
@@ -1798,9 +1798,9 @@ significance of these extracts, see p. 792 (¶5)-793.⌋
 Hail to the two Prajapati hymns!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑जाप॒त्याभ्यां॒ स्वाहा॑ ॥
+प्राजापत्या᳓भ्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1852,13 +1852,13 @@ Hail to the two Prajapati hymns!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/27_viShAsahyai_svAhA.md">
-<details open><summary><h3>२७ विषासह्यै स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ विषासह्यै स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. To the *viṣāsahí*, hail!
 
-##### Notes
+###### Notes
 The seventeenth book begins with the word *viṣāsahím;* and this time the  
 comm. takes the trouble to specify that "the seventeenth *kāṇḍa*" is  
 intended. ⌊Cf. p. 805, ¶1.⌋
@@ -1869,9 +1869,9 @@ intended. ⌊Cf. p. 805, ¶1.⌋
 Hail to the hymn of victory!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑षास॒ह्यै स्वाहा॑ ॥
+विषासह्यै᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1923,13 +1923,13 @@ Hail to the hymn of victory!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/28_mangalikebhyaH_svAhA.md">
-<details open><summary><h3>२८ मङ्गलिकेभ्यः स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ मङ्गलिकेभ्यः स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. To them of good omen (*man̄galiká*), hail!
 
-##### Notes
+###### Notes
 This, from its position, ought to signify book xviii.; the comm. says  
 nothing about it; his text reads *mān̄g-*. ⌊That the funeral book is held  
 to be most inauspicious appears from SPP's preface to his ed., vol. i.,  
@@ -1950,9 +1950,9 @@ correction, I suppose, to *ān̄girasa-* and *saṁhitā-*.⌋
 Hail to the hymns for happiness!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑ङ्गलि॒केभ्यः॒ स्वाहा॑ ॥
+मङ्गलिके᳓भ्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2004,13 +2004,13 @@ Hail to the hymns for happiness!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/29_brahmaNe_svAhA.md">
-<details open><summary><h3>२९ ब्रह्मणे स्वाहा ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ ब्रह्मणे स्वाहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. To the *bráhman*, hail!
 
-##### Notes
+###### Notes
 See above, 22. 20, with which this is identical. This time, two of our  
 mss. ⌊and three of SPP's⌋ have *bráhmaṇe;* the others, and SPP's text,  
 read *brahmáṇe*. ⌊As to the meaning, see introduction, p. 932, ¶2.⌋
@@ -2021,9 +2021,9 @@ read *brahmáṇe*. ⌊As to the meaning, see introduction, p. 932, ¶2.⌋
 Hail to Brahma!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ह्मणे॒ स्वाहा॑ ॥
+ब्रह्म᳓णे स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2076,15 +2076,15 @@ Hail to Brahma!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/023_atharvANaH/30_brahmajyeShThA_sambhRtA.md">
-<details open><summary><h3>३० ब्रह्मज्येष्ठा सम्भृता ...{Loading}...</h3></summary>
+<details open><summary><h6>३० ब्रह्मज्येष्ठा सम्भृता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Heroisms were gathered with the *bráhman* as chief; the *bráhman* as  
 chief in the beginning stretched the sky; the Brahmán was born as first  
 of creatures; therefore who is fit to contend with the Brahmán?
 
-##### Notes
+###### Notes
 This is a repetition of 22. 21 above; the commentator's text apparently  
 gives it in full, as SPP. notes that (doubtless only by an accident) it  
 reads this time in **c** *prathamo ‘tha*.
@@ -2095,10 +2095,10 @@ reads this time in **c** *prathamo ‘tha*.
 Collected manly powers are topped by Brahma. Brahma at first spread out the loftiest heaven. Brahma was born first of all things existing. Who then is fit to be this Brahma's rival?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ज्येष्ठा॒ संभृ॑ता वी॒र्या᳡णि॒ ब्रह्माग्रे॒ ज्येष्ठं॒ दिव॒मा त॑तान।  
-भू॒तानां॑ ब्र॒ह्मा प्र॑थ॒मोत ज॑ज्ञे॒ तेना॑र्हति॒ ब्रह्म॑णा॒ स्पर्धि॑तुं॒ कः ॥
+ब्र᳓ह्मज्येष्ठा सं᳓भृता वीर्या᳙णि ब्र᳓ह्मा᳓ग्रे ज्ये᳓ष्ठं दि᳓वम् आ᳓ ततान ।  
+भूता᳓नां ब्रह्मा᳓ प्रथमो᳓त᳓ जज्ञे ते᳓नार्हति ब्र᳓ह्मणा स्प᳓र्धितुं कः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

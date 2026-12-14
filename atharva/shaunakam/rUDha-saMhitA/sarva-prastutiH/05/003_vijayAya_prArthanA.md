@@ -42,7 +42,7 @@ A prayer to Agni, Indra, and other deities for victory and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/01_mamAgne_varcho.md">
-<details open><summary><h3>०१ ममाग्ने वर्चो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ममाग्ने वर्चो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -133,10 +133,10 @@ tváyā ← tvám (pronoun)
 मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्र॒स्त्वयाध्य॑क्षेण॒ पृत॑ना जयेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ममा॑ग्ने॒ वर्चो॑ विह॒वेष्व॑स्तु व॒यं त्वेन्धा॑नास्त॒न्वं॑ पुषेम।  
-मह्यं॑ नमन्तां प्र॒दिश॒श्चत॑स्र॒स्त्वयाध्य॑क्षेण॒ पृत॑ना जयेम ॥
+म᳓माग्ने व᳓र्चो विहवे᳓ष्व् अस्तु वयं᳓ त्वे᳓न्धानास् तन्व᳙म् पुषेम ।  
+म᳓ह्यं नमन्तां प्रदि᳓शश् च᳓तस्रस् त्व᳓या᳓ध्यक्षेण पृ᳓तना जयेम ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -400,12 +400,12 @@ Mein soll in den Wettanrufungen der Götter der Glanz sein, o Agni; wir wollen d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Be splendor mine, O Agni, in rival invocations (*vihavá*); may we,  
 kindling thee, adorn ourselves; let the four directions bow to me; with  
 thee as overseer may we conquer the fighters.
 
-##### Notes
+**Notes**
 The other texts (with MS. i. 4. 1) have no variants in this verse. Ppp.  
 appears to read *prathema* for *puṣema* in **b**.
 </details>
@@ -479,16 +479,16 @@ Glück werde mir, wenn ich dich, Agni, rufe, Heil sei den Leibern, wenn wir dich
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/02_agne_manyum.md">
-<details open><summary><h3>०२ अग्ने मन्युम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्ने मन्युम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Agni, pushing back the fury of our adversaries, do thou, our keeper  
 (*gopā́*), protect us about on all sides; let our abusers (*durasyú*) go  
 away downwards; among themselves (*amā́*) let the intent of them awaking  
 be lost.
 
-##### Notes
+###### Notes
 RV's version of **b, c** reads thus: *ádabdho gopā́ḥ pári pāhi nas tvám:  
 pratyáñco yantu nigútaḥ púnas té;* and TS. has the same. But TS. also  
 reads *agnís* at the beginning, *purástāt* for *páreṣām* in **a**, and  
@@ -503,10 +503,10 @@ reads *agnís* at the beginning, *purástāt* for *páreṣām* in **a**, and
 Baffling the range of our opponents, Agni! guard us as our protector round about us. Down the steep slope go they who hate us, backward, and let their thought who watch at home be ruined.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ म॒न्युं प्र॑तिनु॒दन्परे॑षां॒ त्वं नो॑ गो॒पाः परि॑ पाहि वि॒श्वतः॑।  
-अपा॑ञ्चो यन्तु नि॒वता॑ दुर॒स्यवो॒ऽमैषां॑ चि॒त्तं प्र॒बुधां॒ वि ने॑शत् ॥
+अ᳓ग्ने मन्युं᳓ प्रतिनुद᳓न् प᳓रेषां त्वं᳓ नो गोपाः᳓ प᳓रि पाहि विश्व᳓तः ।  
+अ᳓पाञ्चो यन्तु निव᳓ता दुरस्य᳓वो ऽमै᳓षां चित्तं᳓ प्रबु᳓धां वि᳓ नेशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -577,15 +577,15 @@ Baffling the range of our opponents, Agni! guard us as our protector round about
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/03_mama_devA.md">
-<details open><summary><h3>०३ मम देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मम देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let all the gods be at my separate call—the Maruts with Indra,  
 Vishṇu, Agni; let the broad-spaced atmosphere be mine; let the wind blow  
 (*pū*) for me unto this desire.
 
-##### Notes
+###### Notes
 RV. reads at the end *kā́me asmín*, and Ppp. agrees with it, also TS. TS.  
 has further *índrāvantas* in **b**, and in **c**, strangely enough, *urú  
 gopám*, as two separate words.
@@ -596,10 +596,10 @@ gopám*, as two separate words.
 May all the Gods be on my side in battle, the Maruts led by Indra, Vishnu, Agni. Mine be the middle air's extended region, and may the Wind blow favouring these my wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मम॑ दे॒वा वि॑ह॒वे स॑न्तु॒ सर्व॒ इन्द्र॑वन्तो म॒रुतो॒ विष्णु॑र॒ग्निः।  
-ममा॒न्तरि॑क्षमु॒रुलो॑कमस्तु॒ मह्यं॒ वातः॑ पवतां॒ कामा॑या॒स्मै ॥
+म᳓म देवा᳓ विहवे᳓ सन्तु स᳓र्व इ᳓न्द्रवन्तो मरु᳓तो वि᳓ष्णुर् अग्निः᳓ ।  
+म᳓मान्त᳓रिक्षम् उरु᳓लोकम् अस्तु म᳓ह्यं वा᳓तः पवतां का᳓मायास्मै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -668,15 +668,15 @@ May all the Gods be on my side in battle, the Maruts led by Indra, Vishnu, Agni.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/04_mahyaM_yajantAm.md">
-<details open><summary><h3>०४ मह्यं यजन्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ मह्यं यजन्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let what sacrifices I make make sacrifice for me; let my mind's  
 design be realized (*satyā́*); let me not fall into (*ni-gā*) any sin  
 soever; let all the gods defend me here.
 
-##### Notes
+###### Notes
 RV. and TS. read *yajantu* and *havyā́* (for *iṣṭā́*) in **a**, and, for  
 **d**, *víśve devāso ádhi vocatā naḥ* (but TS. *me*). Ppp. agrees with  
 our text except for ending with *mām iha*.
@@ -687,10 +687,10 @@ our text except for ending with *mām iha*.
 For me let them present all mine oblations, and let my mind's intention be accomplished. May I be guiltless of the least transgression: may all the Gods come hither and protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मह्यं॑ यजन्तां॒ मम॒ यानी॒ष्टाकू॑तिः स॒त्या मन॑सो मे अस्तु।  
-एनो॒ मा नि गां॑ कत॒मच्च॑ना॒हं विश्वे॑ दे॒वा अ॒भि र॑क्षन्तु मे॒ह ॥
+म᳓ह्यं यजन्तां म᳓म या᳓नीष्टा᳓कूतिः सत्या᳓ म᳓नसो मे अस्तु ।  
+ए᳓नो मा᳓ नि᳓ गां कतम᳓च् चनाहं᳓ वि᳓श्वे देवा᳓ अभि᳓ रक्षन्तु मेह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -772,7 +772,7 @@ For me let them present all mine oblations, and let my mind's intention be accom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/03_mayi_devA.md">
-<details open><summary><h3>०५ मयि देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मयि देवा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -869,10 +869,10 @@ tanvā̀ ← tanū́- (nominal stem)
 दैव्या॒ होता॑रा वनिषन्त [29]  पूर्वेऽरि॑ष्टास्स्याम त॒नुवा॑ सु॒वीराः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मयि॑ दे॒वा द्रवि॑ण॒मा य॑जन्तां॒ मय्या॒शीर॑स्तु॒ मयि॑ दे॒वहू॑तिः।  
-दै॒वा होता॑रः सनिषन्न ए॒तदरि॑ष्टाः स्याम त॒न्वा॑ सु॒वीराः॑ ॥
+म᳓यि देवा᳓ द्र᳓विणम् आ᳓ यजन्तां म᳓यि आशी᳓र् अस्तु म᳓यि देव᳓हूतिः ।  
+दैवा᳓ हो᳓तारः सनिषन् न एत᳓द् अ᳓रिष्टाः स्याम तन्वा᳙ सुवी᳓राः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -1210,13 +1210,13 @@ Für mich sollen sich die Götter um Reichtum bitten lassen, bei mir soll das Ge
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. On me let the gods bestow (*ā-yaj*) property; with me be blessing  
 (*āśís*), with me divine invocation; may the divine invokers (*hótar*)  
 win that for us; may we be unharmed with our self (*tanū́*), rich in  
 heroes.
 
-##### Notes
+**Notes**
 RV. has for **c** *dāivyā́ hótāro vanuṣanta pū́rve;* and TS. the same,  
 except *hótārā* and *vaniṣanta*. One or two of our mss. (Bp.H.) read  
 *saniṣam* in **c**. Ppp. begins **a** with *mahyam*, and has *mama* for  
@@ -1276,15 +1276,15 @@ Die Götter mögen Reichthum mir gewähren, bei mir sei Bitte und der Götter An
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/06_daivIH_ShaDurvIruru.md">
-<details open><summary><h3>०६ दैवीः षडुर्वीरुरु ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ दैवीः षडुर्वीरुरु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Ye six divine wide ones, make wide \[space\] for us; all ye gods,  
 revel here; let not a portent find us, nor an imprecation; let not the  
 wrong that is hateful find us.
 
-##### Notes
+###### Notes
   
   
   
@@ -1307,10 +1307,10 @@ mss. accent *urvī́s* in **a** (Bp.P.M.K.), and some accent *devā́sas* in
 Ye six divine Expanses, give us freedom. Here, all ye Gods, acquit yourselves like heroes. Let not calamity or curse o'ertake us, nor deeds of wickedness that merit hatred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दैवीः॑ षडुर्वीरु॒रु नः॑ कृणोत॒ विश्वे॑ देवास इ॒ह मा॑दयध्वम्।  
-मा नो॑ विददभि॒भा मो अश॑स्ति॒र्मा नो॑ विदद्वृजि॒ना द्वेष्या॒ या ॥
+दै᳓वीः षड् उर्वीर् उरु᳓ नः कृणोत वि᳓श्वे देवास इह᳓ मादयध्वम् ।  
+मा᳓ नो विदद् अभिभा᳓ मो᳓ अ᳓शस्तिर् मा᳓ नो विदद् वृजिना᳓ द्वे᳓ष्या या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1382,16 +1382,16 @@ Ye six divine Expanses, give us freedom. Here, all ye Gods, acquit yourselves li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/07_tisro_devIrmahi.md">
-<details open><summary><h3>०७ तिस्रो देवीर्महि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तिस्रो देवीर्महि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Ye three goddesses, grant (*yam*) us great protection, what is  
 prosperous (*puṣṭá*) for our progeny and for ourselves (*tanū́*); let us  
 not be deserted (*hā*) by progeny nor selves; let us not be made subject  
 to the hater, O king Soma.
 
-##### Notes
+###### Notes
 All the mss. accent at the beginning *tisrás;* our text emends to  
 *tísras*. The second half-verse, as above noted, goes with our 6 **a,  
 b** to make one verse in RV. and TS.; and also in Ppp., which has the  
@@ -1406,10 +1406,10 @@ jānātv asmāt*. The Anukr. ignores the extra syllable in **a**.
 Do ye three Goddesses give ample shelter and all success to us ourselves and children. Let us not lose our children or our bodies: let us not benefit the foe, King Soma!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिस्रो॑ देवी॒र्महि॑ नः॒ शर्म॑ यच्छत प्र॒जायै॑ नस्त॒न्वे॒३॒॑ यच्च॑ पु॒ष्टम्।  
-मा हा॑स्महि प्र॒जया॒ मा त॒नूभि॒र्मा र॑धाम द्विष॒ते सो॑म राजन् ॥
+ति᳓स्रो देवीर् म᳓हि नः श᳓र्म यछत प्रजा᳓यै नस् तन्वे᳙३ य᳓च् च पुष्ट᳓म् ।  
+मा᳓ हास्महि प्रज᳓या मा᳓ तनू᳓भिर् मा᳓ रधाम द्विषते᳓ सोम राजन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1482,7 +1482,7 @@ Do ye three Goddesses give ample shelter and all success to us ourselves and chi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/128/08_uruvyachA_no.md">
-<details open><summary><h3>०८ उरुव्यचा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ उरुव्यचा नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1596,10 +1596,10 @@ rīriṣaḥ ← √riṣ- (root)
 -इन्द्र मा नो रीरिषो मा परा दाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑रु॒व्यचा॑ नो महि॒षः शर्म॑ यच्छत्व॒स्मिन्हवे॑ पुरुहू॒तः पु॑रु॒क्षु।  
-स नः॑ प्र॒जायै॑ हर्यश्व मृ॒डेन्द्र॒ मा नो॑ रीरिषो॒ मा परा॑ दाः ॥
+उरुव्य᳓चा नो महिषः᳓ श᳓र्म यछत्व् अस्मि᳓न् ह᳓वे पुरुहूतः᳓ पुरुक्षु᳓ ।  
+स᳓ नः प्रजा᳓यै हर्यश्व मृडे᳓न्द्र मा᳓ नो रीरिषो मा᳓ प᳓रा दाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1937,13 +1937,13 @@ Der umfängliche Büffel soll uns Zuflucht gewähren bei diesem Anruf, der Vielg
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. Let the bull (*mahiṣá*) of wide expanse grant us protection, having  
 much food (*-kṣú*), \[he\] the much-invoked in this invocation; do thou  
 be gracious unto our progeny, O thou of the bay horses; O Indra, harm us  
 not, do not abandon us.
 
-##### Notes
+**Notes**
 RV. and TS. read *yaṁsad* at end of **a**, and *mṛḍaya* at end of **c**  
 (also our O.); at end of **b**, RV. and Ppp. have *-kṣúḥ*, while TS.  
 agrees with our text. In **d** the *pada*-text has *ririṣaḥ*, by Prāt.  
@@ -1998,16 +1998,16 @@ Der umfangsreiche Stier verleihe Schutz uns, bei diesem Ruf der vielgerufne Näh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/09_dhAtA_vidhAtA.md">
-<details open><summary><h3>०९ धाता विधाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ धाता विधाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The Creator (*dhātár*), the disposer (*vidhātár*), he who is lord of  
 being, god Savitar, overpowerer of hostile plotters, the Ādityas, the  
 Rudras, both the Aśvins—let the gods protect the sacrificer from  
 perdition (*nirṛthá*).
 
-##### Notes
+###### Notes
 RV. and TS. read *dhātṝṇā́m* for *vidhātā́* in **a**, and *nyarthā́t* at  
 the end, and have for **c** *imáṁ yajñám aśvíno ’bhā́ bṛ́haspátir;* in  
 **b**, RV. has *deváṁ trātā́ram*, and TS. *d. savitā́ram*, followed by  
@@ -2023,10 +2023,10 @@ much too irregular to be passed simply as a *triṣṭubh*.
 Lord of the world, Creator and Disposer, may the God Savitar who quells assailants, May the Adityas, Rudras, both the Asvins, Gods, guard the sacrificer from destruction.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता वि॑धा॒ता भुव॑नस्य॒ यस्पति॑र्दे॒वः स॑वि॒ताभि॑मातिषा॒हः।  
-आ॑दि॒त्या रु॒द्रा अ॒श्विनो॒भा दे॒वाः पा॑न्तु॒ यज॑मानं निरृ॒थात् ॥
+धाता᳓ विधाता᳓ भु᳓वनस्य य᳓स् प᳓तिर् देवः᳓ सविता᳓भिमातिषाहः᳓ ।  
+आदित्या᳓ रुद्रा᳓ अश्वि᳓नोभा᳓ देवाः᳓ पान्तु य᳓जमानं निरृथा᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2093,15 +2093,15 @@ Lord of the world, Creator and Disposer, may the God Savitar who quells assailan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/10_ye_naH.md">
-<details open><summary><h3>१० ये नः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० ये नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. They that are our rivals—away be they; with Indra and Agni do we  
 beat (*bādh*) them down; the Ādityas, the Rudras, sky-reaching (?  
 *uparispṛ́ś*), have made our over-king a stern corrector.
 
-##### Notes
+###### Notes
 The other texts have *tā́n* for *enān* at end of **b**, and *akran* at  
 end of **d**, and, for **c**, *vásavo rudrā́ ādityā́ uparispṛ́śam mā*,  
 which makes better sense; they also accent *céttāram* in **d**. And VS.,  
@@ -2126,10 +2126,10 @@ Those who are our rivals, let them be driven away; with Indra and Agni we beat t
 The Ādityas and the Rudras have made me touch what is above, formidable, mindful, an overlord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये नः॑ स॒पत्ना॒ अप॒ ते भ॑वन्त्विन्द्रा॒ग्निभ्या॒मव॑ बाधामह एनान्।  
-आ॑दि॒त्या रु॒द्रा उ॑परि॒स्पृशो॑ नो उ॒ग्रं चे॒त्तार॑मधिरा॒जम॑क्रत ॥
+ये᳓ नः सप᳓त्ना अ᳓प ते᳓ भवन्त्व् इन्द्राग्नि᳓भ्याम् अ᳓व बाधामह एनान् ।  
+आदित्या᳓ रुद्रा᳓ उपरिस्पृ᳓शो न उग्रं᳓ चेत्ता᳓रम् अधिराज᳓म् अक्रत ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -2233,16 +2233,16 @@ The Ādityas and the Rudras have made me touch what is above, formidable, mindfu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/003_vijayAya_prArthanA/11_arvAnchamindramamuto_havAmahe.md">
-<details open><summary><h3>११ अर्वाञ्चमिन्द्रममुतो हवामहे ...{Loading}...</h3></summary>
+<details open><summary><h6>११ अर्वाञ्चमिन्द्रममुतो हवामहे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Hitherward do we call Indra from yonder, who is kine-conquering,  
 riches-conquering, who is horse-conquering; let him hear this sacrifice  
 of ours at our separate call; of us, O thou of the bay horses, hast thou  
 been the ally (*medín*).
 
-##### Notes
+###### Notes
 The verse is found in TS., and in TB. (as above), and is the first of a  
 long addition to RV. x. 128. All these read alike in **c, d**: *vihavé  
 juṣasvā ’syá kurmo* (RV. *kulmo*) *harivo medínaṁ tvā;* Ppp. nearly  
@@ -2256,10 +2256,10 @@ apparently balances the redundancy of **a** against the deficiency of
 Yea, we call Indra hitherward, the winner of wealth in battle and of kine and horses. May he mark this our worship when we call him, Lord of bay steeds, thou art our friend and comrade.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाञ्च॒मिन्द्र॑म॒मुतो॑ हवामहे॒ यो गो॒जिद्ध॑न॒जिद॑श्व॒जिद्यः।  
-इ॒मं नो॑ य॒ज्ञं वि॑ह॒वे शृ॑णोत्व॒स्माक॑मभूर्हर्यश्व मे॒दी ॥
+अर्वा᳓ञ्चम् इ᳓न्द्रम् अमु᳓तो हवामहे यो᳓ गोजि᳓द् धनजि᳓द् अश्वजि᳓द् यः᳓ ।  
+इमं᳓ नो यज्ञं᳓ विहवे᳓ शृणोत्व् अस्मा᳓कम् अभूर् हर्यश्व मेदी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

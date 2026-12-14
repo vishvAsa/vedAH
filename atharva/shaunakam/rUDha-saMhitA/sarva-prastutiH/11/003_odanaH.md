@@ -62,14 +62,14 @@ A glorification of the Odana or oblation of boiled rice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/01_tasyaudanasya_bRhaspatiH.md">
-<details open><summary><h3>०१ तस्यौदनस्य बृहस्पतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तस्यौदनस्य बृहस्पतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of this rice-dish Brihaspati is the head, Brahman the mouth  
 (*múkha*).
 
-##### Notes
+###### Notes
 The comm. combines in part two or three verses of the first *paryāya*  
 together in giving his explanations.
 </details>
@@ -79,9 +79,9 @@ together in giving his explanations.
 Of that Odana Brihaspati is the head, Brahma the mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्यौ॑द॒नस्य॒ बृह॒स्पतिः॒ शिरो॒ ब्रह्म॒ मुख॑म् ॥
+त᳓स्यौदन᳓स्य बृ᳓हस्प᳓तिः शि᳓रो ब्र᳓ह्म मु᳓खम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,14 +137,14 @@ Of that Odana Brihaspati is the head, Brahma the mouth.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/02_dyAvApRthivI_shrotre.md">
-<details open><summary><h3>०२ द्यावापृथिवी श्रोत्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ द्यावापृथिवी श्रोत्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Heaven-and-earth are the ears, sun-and-moon the eyes, the seven  
 seers the breaths-and-expirations.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -152,9 +152,9 @@ seers the breaths-and-expirations.
 Heaven and Earth are the ears, the Sun and Moon are the eyes, the seven Rishis are the vital airs inhaled and exhaled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथि॒वी श्रो॒त्रे सू॑र्याचन्द्र॒मसा॒वक्षि॑णी सप्तऋ॒षयः॑ प्राणापा॒नाः ॥
+द्या᳓वापृथिवी᳓ श्रोत्रे᳓ सूर्याचन्द्रम᳓साव् अ᳓क्षिणी सप्तऋष᳓यः प्राणापानाः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -210,13 +210,13 @@ Heaven and Earth are the ears, the Sun and Moon are the eyes, the seven Rishis a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/03_chaxurmusalaM_kAma.md">
-<details open><summary><h3>०३ चक्षुर्मुसलं काम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ चक्षुर्मुसलं काम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Sight (*cákṣus*) the pestle, desire (*kā́ma*) the mortar.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -224,9 +224,9 @@ Heaven and Earth are the ears, the Sun and Moon are the eyes, the seven Rishis a
 Vision is the pestle, Desire the mortar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षु॒र्मुस॑लं॒ काम॑ उ॒लूख॑लम् ॥
+च᳓क्षुर् मु᳓सलं का᳓म उलू᳓खलम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -280,14 +280,14 @@ Vision is the pestle, Desire the mortar.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/04_ditiH_shUrpamaditiH.md">
-<details open><summary><h3>०४ दितिः शूर्पमदितिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ दितिः शूर्पमदितिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Diti the winnowing basket, Aditi the basket-holder; the wind  
 winnowed (*apa-vic*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -295,9 +295,9 @@ winnowed (*apa-vic*).
 Diti is the winnowing basket, Aditi is she who holds it, Vata is the sifter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दितिः॒ शूर्प॒मदि॑तिः शूर्पग्रा॒ही वातोऽपा॑विनक् ॥
+दि᳓तिः शू᳓र्पम् अ᳓दितिः शूर्पग्राही᳓ वा᳓तो᳓ ऽपाविनक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -354,14 +354,14 @@ Diti is the winnowing basket, Aditi is she who holds it, Vata is the sifter.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/05_ashvAH_kaNA.md">
-<details open><summary><h3>०५ अश्वाः कणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अश्वाः कणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Horses the corns (*káṇa*), kine the grains (*taṇḍulá*), flies the  
 husks.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -369,9 +369,9 @@ husks.
 Horses are the grains, oxen the winnowed ricegrains, gnats the husks.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वाः॒ कणा॒ गाव॑स्तण्डु॒ला म॒शका॒स्तुषाः॑ ॥
+अ᳓श्वाः क᳓णा गा᳓वस् तण्डुला᳓ मश᳓कास् तु᳓षाः ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -427,13 +427,13 @@ Horses are the grains, oxen the winnowed ricegrains, gnats the husks.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/06_kabru_phalIkaraNAH.md">
-<details open><summary><h3>०६ कब्रु फलीकरणाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ कब्रु फलीकरणाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. *Kábru* the hulls, the cloud the stalk (*śára*).
 
-##### Notes
+###### Notes
 The comm. reads *kabhru*, and gives a forced etymology, from *ka* 'head'  
 and *bhrū* 'brow'; he also has *śíras* for *śáras*, and this reading is  
 found in some of the mss. (including our B.p.m., E.s.m., O.p.m. ⌊and  
@@ -445,9 +445,9 @@ some of SPP's⌋).
 Kabru is the husked grain, the rain cloud is the reed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कब्रु॑ फली॒कर॑णाः॒ शरो॒ऽभ्रम् ॥
+क᳓ब्रु फलीक᳓रणाः श᳓रो ऽभ्र᳓म् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -501,13 +501,13 @@ Kabru is the husked grain, the rain cloud is the reed.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/07_shyAmamayo-sya_mAMsAni.md">
-<details open><summary><h3>०७ श्याममयोऽस्य मांसानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ श्याममयोऽस्य मांसानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Dark metal its flesh, red its blood (*lóhita*).
 
-##### Notes
+###### Notes
 That is, doubtless, iron and copper respectively.
 </details>
 
@@ -516,9 +516,9 @@ That is, doubtless, iron and copper respectively.
 Grey iron is its flesh, copper its blood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्या॒ममयो॑ऽस्य मां॒सानि॒ लोहि॑तमस्य॒ लोहि॑तम् ॥
+श्याम᳓म् अ᳓यो ऽस्य मांसा᳓नि लो᳓हितम् अस्य लो᳓हितम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -575,14 +575,14 @@ Grey iron is its flesh, copper its blood.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/08_trapu_bhasma.md">
-<details open><summary><h3>०८ त्रपु भस्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ त्रपु भस्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Tin \[its\] ash, greens (? *háritam*) \[its\] color, blue lotus  
 (*púṣkara*) its smell.
 
-##### Notes
+###### Notes
 The comm. glosses *hárita* with *heman* 'gold.' ⌊Over "greens" W. has  
 interlined "gold? (so BR.)." He rendered *hárita* by "the yellow one" at  
 v. 28. 5, 9.⌋
@@ -593,9 +593,9 @@ v. 28. 5, 9.⌋
 Tin is its ashes, gold its colour, the blue lotus flower its scent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रपु॒ भस्म॒ हरि॑तं॒ वर्णः॒ पुष्क॑रमस्य ग॒न्धः ॥
+त्र᳓पु भ᳓स्म ह᳓रितं व᳓र्णः पु᳓ष्करम् अस्य गन्धः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -652,14 +652,14 @@ Tin is its ashes, gold its colour, the blue lotus flower its scent.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/09_khalaH_pAtram.md">
-<details open><summary><h3>०९ खलः पात्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ खलः पात्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The threshing-floor \[its\] receptacle, the two splints (*sphyá*)  
 \[its\] shoulders, the two poles (*īṣā́*) \[its\] spines (*anūkyā̀*).
 
-##### Notes
+###### Notes
 The comm. reads *sphāu*, and defines as *pravṛddhāu dhānyādhārasya  
 śakaṭasyā ’vayavāu;* and he defines *anūkyè* as *aṅsayor madhyadehasya  
 ca saṁdhī*. Bp. reads *īśé* for *īṣé*.
@@ -670,9 +670,9 @@ ca saṁdhī*. Bp. reads *īśé* for *īṣé*.
 The threshing-floor is its dish, the wooden swords its shoulders, the car-shafts its backbones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-खलः॒ पात्रं॒ स्फ्यावंसा॑वी॒षे अ॑नू॒क्ये᳡ ॥
+ख᳓लः पा᳓त्रं स्फ्या᳓व् अं᳓साव् ईषे᳓ अनूक्ये᳙ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -728,7 +728,7 @@ The threshing-floor is its dish, the wooden swords its shoulders, the car-shafts
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/10_AntrANi_jatravo.md">
-<details open><summary><h3>१० आन्त्राणि जत्रवो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० आन्त्राणि जत्रवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 आ॒न्त्राणि॑ ज॒त्रवो॒ गुदा॑ वर॒त्राः ॥१०॥
@@ -739,9 +739,9 @@ The threshing-floor is its dish, the wooden swords its shoulders, the car-shafts
 Collar-bones are its entrails, straps its intestines.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒न्त्राणि॑ ज॒त्रवो॒ गुदा॑ वर॒त्राः ॥
+आन्त्रा᳓णि जत्र᳓वो गु᳓दा वरत्राः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -795,7 +795,7 @@ Collar-bones are its entrails, straps its intestines.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/11_iyameva_pRthivI.md">
-<details open><summary><h3>११ इयमेव पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>११ इयमेव पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 इ॒यमे॒व पृ॑थि॒वी कु॒म्भी भ॑वति॒ राध्य॑मानस्यौद॒नस्य॒ द्यौर॑पि॒धान॑म् ॥११॥
@@ -806,9 +806,9 @@ Collar-bones are its entrails, straps its intestines.
 This earth, verily becomes the jar, and heaven the cover of the Odana as it is cooking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यमे॒व पृ॑थि॒वी कु॒म्भी भ॑वति॒ राध्य॑मानस्यौद॒नस्य॒ द्यौर॑पि॒धान॑म् ॥
+इय᳓म् एव᳓ पृथिवी᳓ कुम्भी᳓ भवति रा᳓ध्यमानस्यौदन᳓स्य द्यौ᳓र् अपिधा᳓नम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -867,7 +867,7 @@ This earth, verily becomes the jar, and heaven the cover of the Odana as it is c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/12_sItAH_parshavaH.md">
-<details open><summary><h3>१२ सीताः पर्शवः ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ सीताः पर्शवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सीताः॒ पर्श॑वः॒ सिक॑ता॒ ऊब॑ध्यम् ॥१२॥
@@ -878,9 +878,9 @@ This earth, verily becomes the jar, and heaven the cover of the Odana as it is c
 Furrows are its ribs, sandy soils the undigested contents of its stomach.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीताः॒ पर्श॑वः॒ सिक॑ता॒ ऊब॑ध्यम् ॥
+सी᳓ताः प᳓र्शवः सि᳓कता ऊ᳓बध्यम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -934,7 +934,7 @@ Furrows are its ribs, sandy soils the undigested contents of its stomach.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/13_RtaM_hastAvanejanam.md">
-<details open><summary><h3>१३ ऋतं हस्तावनेजनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ ऋतं हस्तावनेजनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 ऋ॒तं ह॑स्ताव॒नेज॑नं कु॒ल्योऽप॒सेच॑नम् ॥१३॥
@@ -945,9 +945,9 @@ Furrows are its ribs, sandy soils the undigested contents of its stomach.
 Law is its water for the hands and family custom its aspersion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तं ह॑स्ताव॒नेज॑नं कु॒ल्यो᳡प॒सेच॑नम् ॥
+ऋतं᳓ हस्तावने᳓जनं कुल्यो᳙पसे᳓चनम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1001,7 +1001,7 @@ Law is its water for the hands and family custom its aspersion.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/14_RchA_kumbhyadhihitArtvijyena.md">
-<details open><summary><h3>१४ ऋचा कुम्भ्यधिहितार्त्विज्येन ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ ऋचा कुम्भ्यधिहितार्त्विज्येन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 ऋ॒चा कु॒म्भ्यधि॑हि॒तार्त्विज्येन॒ प्रेषि॑ता ॥१४॥
@@ -1012,9 +1012,9 @@ Law is its water for the hands and family custom its aspersion.
 The jar covered with the Rich has been solemnly directed by the priestly office.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒चा कु॒म्भ्यधि॑हि॒तार्त्वि॑ज्येन॒ प्रेषि॑ता ॥
+ऋचा᳓ कुम्भ्य् अ᳓धिहिता᳓र्त्विज्येन प्रे᳓षिता ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1069,7 +1069,7 @@ The jar covered with the Rich has been solemnly directed by the priestly office.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/15_brahmaNA_parigRhItA.md">
-<details open><summary><h3>१५ ब्रह्मणा परिगृहीता ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ ब्रह्मणा परिगृहीता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 ब्रह्म॑णा॒ परि॑गृहीता॒ साम्ना॒ पर्यू॑ढा ॥१५॥
@@ -1080,9 +1080,9 @@ The jar covered with the Rich has been solemnly directed by the priestly office.
 Received by the Brahman, it has been carried round.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ परि॑गृहीता॒ साम्ना॒ पर्यू॑ढा ॥
+ब्र᳓ह्मणा प᳓रिगृहीता सा᳓म्ना प᳓र्यूढा ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1136,7 +1136,7 @@ Received by the Brahman, it has been carried round.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/16_bRhadAyavanaM_rathantaram.md">
-<details open><summary><h3>१६ बृहदायवनं रथन्तरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ बृहदायवनं रथन्तरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 बृ॒हदा॒यव॑नं रथन्त॒रं दर्विः॑ ॥१६॥
@@ -1147,9 +1147,9 @@ Received by the Brahman, it has been carried round.
 The Brihat is, the stirring-spoon, the Rathantara the ladle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हदा॒यव॑नं रथन्त॒रं दर्विः॑ ॥
+बृह᳓द् आय᳓वनं रथन्तरं᳓ द᳓र्विः ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1203,13 +1203,13 @@ The Brihat is, the stirring-spoon, the Rathantara the ladle.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/17_RtavaH_paktAra.md">
-<details open><summary><h3>१७ ऋतवः पक्तार ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ऋतवः पक्तार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The seasons the cooks; they of the seasons kindle fire.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1217,9 +1217,9 @@ The Brihat is, the stirring-spoon, the Rathantara the ladle.
 The Seasons are the dressers, the Groups of Seasons kindle the fire.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तवः॑ प॒क्तार॑ आर्त॒वाः समि॑न्धते ॥
+ऋत᳓वः पक्ता᳓र आर्तवाः᳓ स᳓म् इन्धते ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1274,14 +1274,14 @@ The Seasons are the dressers, the Groups of Seasons kindle the fire.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/18_charuM_panchabilamukham.md">
-<details open><summary><h3>१८ चरुं पञ्चबिलमुखम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ चरुं पञ्चबिलमुखम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Heat (*gharmá*) burns upon the pot of five openings, the boiler  
 (*ukhá*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1289,9 +1289,9 @@ The Seasons are the dressers, the Groups of Seasons kindle the fire.
 The caldron flames round the oblation (charu) whose mouth consists of five openings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒रुं पञ्च॑बिलमु॒खं घ॒र्मो॒३॒॑भीन्धे॑ ॥
+चरुं᳓ प᳓ञ्चबिलम् उखं᳓ घर्मो᳙ ऽभी᳓न्धे ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1347,14 +1347,14 @@ The caldron flames round the oblation (charu) whose mouth consists of five openi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/19_odanena_yajnavachaH.md">
-<details open><summary><h3>१९ ओदनेन यज्ञवचः ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ओदनेन यज्ञवचः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. By the rice-dish of him who hath an offering (?) all worlds are to  
 be obtained together.
 
-##### Notes
+###### Notes
 The translation implies emendation of the unintelligible *yajñavacás* to  
 *yajñavatas*, the Ppp. reading, as reported in the minor Pet. Lex. ⌊and  
 Roth's notes⌋. The comm. explains the word as = *yajñāir agniṣṭomādibhiḥ  
@@ -1366,9 +1366,9 @@ prāptavyatveno ’cyamānaḥ*.
 The sacrificial word, all worlds are to be won with Odana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओ॑द॒नेन॑ यज्ञव॒चः सर्वे॑ लो॒काः स॑मा॒प्याः᳡ ॥
+ओदने᳓न यज्ञवचः᳓ स᳓र्वे लोकाः᳓ समाप्याः᳙ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1423,14 +1423,14 @@ The sacrificial word, all worlds are to be won with Odana.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/20_yasmintsamudro_dyaurbhUmistrayo-varaparam.md">
-<details open><summary><h3>२० यस्मिन्त्समुद्रो द्यौर्भूमिस्त्रयोऽवरपरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० यस्मिन्त्समुद्रो द्यौर्भूमिस्त्रयोऽवरपरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. In which ⌊rice-dish⌋ are set (*śritá*), one below the other, the  
 three, sea, sky, earth.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1438,9 +1438,9 @@ three, sea, sky, earth.
 Whereon in order rest the three, the ocean, and the heaven, and earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्त्समु॒द्रो द्यौर्भूमि॒स्त्रयो॑ऽवरप॒रं श्रि॒ताः ॥
+य᳓स्मिन्त् समुद्रो᳓ द्यौ᳓र् भू᳓मिस् त्र᳓यो ऽवरपरं᳓ श्रिताः᳓ ।
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1503,14 +1503,14 @@ Whereon in order rest the three, the ocean, and the heaven, and earth.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/21_yasya_devA.md">
-<details open><summary><h3>२१ यस्य देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ यस्य देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. In the remnant (*úchiṣṭa*) of which took shape six times eighty  
 gods.
 
-##### Notes
+###### Notes
 The comm. paraphrases *akalpanta* by *samarthā vīryavanto ‘bhavan*.
 </details>
 
@@ -1519,9 +1519,9 @@ The comm. paraphrases *akalpanta* by *samarthā vīryavanto ‘bhavan*.
 Within the residue whereof the Gods arranged six eightieth parts--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ दे॒वा अक॑ल्प॒न्तोच्छि॑ष्टे॒ षड॑शी॒तयः॑ ॥
+य᳓स्य देवा᳓ अ᳓कल्पन्तो᳓च्छिष्टे ष᳓ड् अशीत᳓यः ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1577,13 +1577,13 @@ Within the residue whereof the Gods arranged six eightieth parts--
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/22_taM_tvaudanasya.md">
-<details open><summary><h3>२२ तं त्वौदनस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ तं त्वौदनस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Thee here I ask of the rice-dish, what is its great greatness.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1591,9 +1591,9 @@ Within the residue whereof the Gods arranged six eightieth parts--
 I ask thee, of this Odana what is the mighty magnitude.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं त्वौ॑द॒नस्य॑ पृच्छामि॒ यो अ॑स्य महि॒मा म॒हान् ॥
+तं᳓ त्वौदन᳓स्य पृछामि यो᳓ अस्य महिमा᳓ महा᳓न् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1651,13 +1651,13 @@ I ask thee, of this Odana what is the mighty magnitude.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/23_sa_ya.md">
-<details open><summary><h3>२३ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. He who may know the greatness of the rice-dish—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1665,9 +1665,9 @@ I ask thee, of this Odana what is the mighty magnitude.
 He who may know the magnitude of the Odana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ओ॑द॒नस्य॑ महि॒मानं॑ वि॒द्यात् ॥
+तं᳓ त्वौदन᳓स्य महिमा᳓नं विद्या᳓त् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1722,14 +1722,14 @@ He who may know the magnitude of the Odana.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/24_nAlpa_iti.md">
-<details open><summary><h3>२४ नाल्प इति ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ नाल्प इति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. May not say "\[it is\] little," not "\[it is\] without onpouring,"  
 nor "\[it is\] this thing soever."
 
-##### Notes
+###### Notes
 *Upasecana* is explained by the comm. as 'milk, butter, curd, or the  
 like, that is poured on'—we might render by 'sauce.'
 </details>
@@ -1739,9 +1739,9 @@ like, that is poured on'—we might render by 'sauce.'
 Would say, Not small, nor devoid of moistening sauce; not this, nor any- thing whatever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाल्प॒ इति॑ ब्रूया॒न्नानु॑पसेच॒न इति॒ नेदं च॒ किं चेति॑ ॥
+ना᳓ल्प इ᳓ति ब्रूयान् ना᳓नुपसेचन᳓ इ᳓ति ने᳓दं᳓ च किं᳓ चे᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1804,14 +1804,14 @@ Would say, Not small, nor devoid of moistening sauce; not this, nor any- thing w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/25_yAvaddAtAbhimanasyeta_tannAti.md">
-<details open><summary><h3>२५ यावद्दाताभिमनस्येत तन्नाति ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ यावद्दाताभिमनस्येत तन्नाति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. As much as the giver may set his mind upon, that one should not  
 overbid (*ati-vad*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1819,9 +1819,9 @@ overbid (*ati-vad*).
 He would not declare it to be greater than the giver imagines it to be.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑द्दा॒ताभि॑मन॒स्येत॒ तन्नाति॑ वदेत् ॥
+या᳓वद् दाता᳓भिमनस्ये᳓त त᳓न् ना᳓ति वदेत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1878,15 +1878,15 @@ He would not declare it to be greater than the giver imagines it to be.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/26_brahmavAdino_vadanti.md">
-<details open><summary><h3>२६ ब्रह्मवादिनो वदन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ ब्रह्मवादिनो वदन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. The theologues (*brahmavādín*) say: hast thou eaten (*pra-aś*) the  
 rice-dish as it was retiring (*párāñc*), or as it was coming on  
 (*pratyáñc*)?
 
-##### Notes
+###### Notes
 The *pluta-* or protracted syllables in this and the next verse are  
 quoted in Prāt. i. 105, but nothing is said as to their accentuation,  
 from which it seems most plausible to infer that the protraction made no  
@@ -1911,9 +1911,9 @@ should be accented.⌋
 The theologians say, Thou hast eaten the averted Odana and the Odana turned hither- ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मवा॒दिनो॑ वदन्ति॒ परा॑ञ्चमोद॒नं प्राशीः३ प्र॒त्यञ्चा३मिति॑ ॥
+ब्रह्मवादि᳓नो वदन्ति प᳓राञ्चम् ओदनं᳓ प्रा᳓शी᳓३ः प्रत्य᳓ञ्चा३म् इ᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1971,13 +1971,13 @@ The theologians say, Thou hast eaten the averted Odana and the Odana turned hith
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/27_tvamodanaM_prAshI3stvAmodanA3.md">
-<details open><summary><h3>२७ त्वमोदनं प्राशी३स्त्वामोदना३ ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ त्वमोदनं प्राशी३स्त्वामोदना३ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Hast thou eaten the rice-dish, or the rice-dish thee?
 
-##### Notes
+###### Notes
 The mss. again disagree as to the accent of *prāśī3s*, the majority  
 (including our Bp.P.M.) having *prā́śī3s* as *odaná* happens to have its  
 natural accent on the final, there is no discordance as to *odanā́3ḥ*.
@@ -1988,9 +1988,9 @@ natural accent on the final, there is no discordance as to *odanā́3ḥ*.
 Thou hast eaten the Odana and the Odana will eat thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमो॑द॒नं प्राशी३स्त्वामो॑द॒ना३ इति॑ ॥
+त्व᳓म् ओदनं᳓ प्रा᳓शी᳓३स् त्वा᳓म् ओदना᳓३ इ᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2047,14 +2047,14 @@ Thou hast eaten the Odana and the Odana will eat thee.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/28_parAnchaM_chainam.md">
-<details open><summary><h3>२८ पराञ्चं चैनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ पराञ्चं चैनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. If thou hast eaten it retiring, thy breaths (*prāṇá*) will quit  
 thee: so one says to him.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2062,9 +2062,9 @@ thee: so one says to him.
 Thou hast eaten this averted; thy inward breath will leave thee; so he said to this one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ञ्चं चैनं॒ प्राशीः॑ प्रा॒णास्त्वा॑ हास्य॒न्तीत्ये॑नमाह ॥
+प᳓राञ्चं चैनम् प्रा᳓शीः प्राणा᳓स् त्वा हास्यन्ती᳓त्य् एनम् आह ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2124,14 +2124,14 @@ Thou hast eaten this averted; thy inward breath will leave thee; so he said to t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/29_pratyanchaM_chainam.md">
-<details open><summary><h3>२९ प्रत्यञ्चं चैनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ प्रत्यञ्चं चैनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. If thou hast eaten it coming on, thine expirations (*apāná*) will  
 quit thee: so one says to him.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2139,9 +2139,9 @@ quit thee: so one says to him.
 Thou hast eaten this turned hitherward; thy downward breath will leave thee; so he said to this one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यञ्चं॑ चैनं॒ प्राशी॑रपा॒नास्त्वा॑ हास्य॒न्तीत्ये॑नमाह ॥
+प्रत्य᳓ञ्चं चैनं प्रा᳓शीर् अपाना᳓स् त्वा हास्यन्ती᳓त्य् एनम् आह ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2201,13 +2201,13 @@ Thou hast eaten this turned hitherward; thy downward breath will leave thee; so 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/30_naivAhamodanaM_na.md">
-<details open><summary><h3>३० नैवाहमोदनं न ...{Loading}...</h3></summary>
+<details open><summary><h6>३० नैवाहमोदनं न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Not I, indeed, \[have eaten\] the rice-dish, nor the rice-dish me.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2215,9 +2215,9 @@ Thou hast eaten this turned hitherward; thy downward breath will leave thee; so 
 I indeed have not eaten the Odana, nor has the Odana eaten me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैवाहमो॑द॒नं न मामो॑द॒नः ॥
+नै᳓वा᳓ह᳓म् ओदनं᳓ न᳓ मा᳓म् ओदनः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2274,13 +2274,13 @@ I indeed have not eaten the Odana, nor has the Odana eaten me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/31_odana_evaudanam.md">
-<details open><summary><h3>३१ ओदन एवौदनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ ओदन एवौदनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. The rice-dish itself hath eaten the rice-dish.
 
-##### Notes
+###### Notes
 \[**Paryāya II.**—*dvāsaptati. mantroktadevatyam.* **a**, *of 32, 38,  
 41,* **g** *of 32-49. sāmnī triṣṭubh;* **b** *of 32, 35, 42,* **c**  
 *32-49,* **e** *of 33, 34, 44-48, 1-p. āsurī gāyatrī;* **d** *of 32, 41,  
@@ -2362,9 +2362,9 @@ but of the Old Anukr. or *Pañcapaṭalikā*. as well.⌋
 The Odana has just eaten the Odana. 2
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओ॑द॒न ए॒वौद॒नं प्राशी॑त् ॥
+ओदन᳓ एवौ᳓दनं᳓ प्रा᳓शीत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2413,11 +2413,11 @@ The Odana has just eaten the Odana. 2
 
 ## ३२ ततश्चैनमन्येन शीर्ष्णा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/32_tatashchainamanyena_shIrShNA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓न शीर्ष्णा᳓ प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 ज्येष्ठत᳓स्ते प्रजा᳓ मरिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 बृहस्प᳓तिना शीर्ष्णा᳓।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -2425,10 +2425,10 @@ The Odana has just eaten the Odana. 2
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/32_tatashchainamanyena_shIrShNA.md">
-<details open><summary><h3>३२ ततश्चैनमन्येन शीर्ष्णा ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ ततश्चैनमन्येन शीर्ष्णा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. If ⌊*ca*⌋ thou hast eaten it with another head than that (*tátas*)  
 with which the ancient seers ate this, thy progeny, from the oldest  
 down, will die: so one says to him; it verily I \[have\] not \[eaten\]  
@@ -2437,7 +2437,7 @@ coming hither (*arvā́ñc*), nor retiring, nor coming on; with Brihaspati
 this rice-dish, verily, is whole-limbed, whole-jointed, whole-bodied;  
 whole-limbed, whole-jointed, whole-bodied becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 The *pada*-reading of *prā́śīs* in **a** is *pra॰ā́śīḥ*.
 </details>
 
@@ -2446,15 +2446,15 @@ The *pada*-reading of *prā́śīs* in **a** is *pra॰ā́śīḥ*.
 And thence he said to this one, Thou hast eaten this with a different head from that with which the ancient Rishis ate: thy offspring, reckoning from the eldest, will die. I have eaten it neither turned downward, nor turned away, nor turned hitherward. With Brihaspati as head: with him I have eaten, with him have I come to it. Now this Odana is complete with all members, joints, and body. Complete, verily, with all his members, joints, and body is he who possess this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येन॑ शी॒र्ष्णा प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ज्ये॑ष्ठ॒तस्ते॑ प्र॒जा म॑रिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-बृ॑ह॒स्पति॑ना शी॒र्ष्णा।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तस् चैनम् अन्ये᳓न शीर्ष्णा᳓ प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+ज्येष्ठत᳓स् ते प्रजा᳓ मरिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+बृहस्प᳓तिना शीर्ष्णा᳓ ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनम् अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2548,11 +2548,11 @@ And thence he said to this one, Thou hast eaten this with a different head from 
 
 ## ३३ ततश्चैनमन्याभ्यां श्रोत्राभ्याम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/33_tatashchainamanyAbhyAM_shrotrAbhyAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्या᳓भ्यां श्रो᳓त्राभ्यां प्रा᳓शीर्या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 बधिरो᳓ भविष्यसी᳓त्येनमाह।  
-तं᳓ वा अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 द्या᳓वापृथिवी᳓भ्यां श्रो᳓त्राभ्याम्।  
 ता᳓भ्यामेनं प्रा᳓शिषं ता᳓भ्यामेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -2560,17 +2560,17 @@ And thence he said to this one, Thou hast eaten this with a different head from 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/33_tatashchainamanyAbhyAM_shrotrAbhyAm.md">
-<details open><summary><h3>३३ ततश्चैनमन्याभ्यां श्रोत्राभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ ततश्चैनमन्याभ्यां श्रोत्राभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. If thou hast eaten it with other ears than those ⌊*tátas*⌋ with  
 which the ancient seers ate this, thou wilt become deaf: thus one says  
 to him; it verily \[have\] I not \[eaten\] coming hither, nor retiring,  
 nor coming on; with heaven-and-earth as ears, with them have I eaten it,  
 with them have I made it go etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2578,15 +2578,15 @@ with them have I made it go etc. etc.
 And thence he said to him, Thou hast eaten this with other ears than those with which the ancient Rishis ate it. Thou wilt be deaf. I have eaten it neither, etc. (as in verse 32). With Heaven and Earth as ears, with these I have eaten it, with these I have come to it. Now this Odana, etc. (as in 32).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्यां॒ श्रोत्रा॑भ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ब॑धि॒रो भ॑विष्य॒सीत्ये॑नमाह।  
-तं वा॑ अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-द्यावा॑पृथि॒वीभ्यां॒ श्रोत्रा॑भ्याम्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्यां श्रो᳓त्राभ्यं प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+बधिरो᳓ भविष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+द्या᳓वापृथिवी᳓भ्यां श्रो᳓त्राभ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनम् अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2690,17 +2690,17 @@ And thence he said to him, Thou hast eaten this with other ears than those with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/34_tatashchainamanyAbhyAmaxIbhyAM_prAshIryAbhyAm.md">
-<details open><summary><h3>३४ ततश्चैनमन्याभ्यामक्षीभ्यां प्राशीर्याभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ ततश्चैनमन्याभ्यामक्षीभ्यां प्राशीर्याभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. If thou hast eaten it with other eyes than those with which the  
 ancient seers ate this, thou wilt become blind: thus one says to him; it  
 verily \[have\] I not \[eaten\] coming hither, nor retiring, nor coming  
 on; with sun-and-moon as eyes, with them have I eaten it, with them etc.  
 etc.
 
-##### Notes
+###### Notes
 All the mss. read *sūryācandramasā́bhyām*, which SPP. has very properly  
 retained in his text; ours was altered to agree with vi. 128. 3, but the  
 alteration should have been the other way.
@@ -2711,15 +2711,15 @@ alteration should have been the other way.
 And thence he said to him. Thou hast eaten this with other eyes . . . thou wilt be blind. With Sun and Moon, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्या॑म॒क्षीभ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-अ॒न्धो भ॑विष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-सू॑र्याचन्द्रम॒साभ्या॑म॒क्षीभ्या॑म्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्याम् अक्षी᳓भ्यां प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+अन्धो᳓ भविष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सूर्याचन्द्रमसा᳓भ्यां अक्षी᳓भ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनम् अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2811,11 +2811,11 @@ And thence he said to him. Thou hast eaten this with other eyes . . . thou wilt 
 
 ## ३५ ततश्चैनमन्येन मुखेन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/35_tatashchainamanyena_mukhena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓न मु᳓खेन प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 मुखत᳓स्ते प्रजा᳓ मरिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 ब्र᳓ह्मणा मु᳓खेन।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -2823,17 +2823,17 @@ And thence he said to him. Thou hast eaten this with other eyes . . . thou wilt 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/35_tatashchainamanyena_mukhena.md">
-<details open><summary><h3>३५ ततश्चैनमन्येन मुखेन ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ ततश्चैनमन्येन मुखेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. If thou hast eaten it with another mouth (*múkha*) than that with  
 which the ancient seers ate this, thy progeny will die from in front  
 (*mukhatás*): thus one says to him; it verily \[have\] I not \[eaten\]  
 coming hither, nor retiring, nor coming on; with *bráhman* as mouth,  
 therewith have I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2841,15 +2841,15 @@ therewith have I etc. etc.
 And thence, etc. . . with other month. Thy offspring will die, reckoning from the head . . . With Brahma as mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येन॒ मुखे॑न॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-मु॑ख॒तस्ते॑ प्र॒जा म॑रिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-ब्रह्म॑णा॒ मुखे॑न।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्ये᳓न मु᳓खेन प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+मुखत᳓स् ते प्रजा᳓ मरिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+ब्र᳓ह्मणा मु᳓खेन ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2944,11 +2944,11 @@ And thence, etc. . . with other month. Thy offspring will die, reckoning from th
 
 ## ३६ ततश्चैनमन्यया जिह्वया
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/36_tatashchainamanyayA_jihvayA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्य᳓या जिह्व᳓या प्रा᳓शीर्य᳓या चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 जिह्वा᳓ ते मरिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 अग्ने᳓र्जिह्व᳓या।  
 त᳓यैनं प्रा᳓शिषं त᳓यैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -2956,16 +2956,16 @@ And thence, etc. . . with other month. Thy offspring will die, reckoning from th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/36_tatashchainamanyayA_jihvayA.md">
-<details open><summary><h3>३६ ततश्चैनमन्यया जिह्वया ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ ततश्चैनमन्यया जिह्वया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. If thou hast eaten it with another tongue than that with which the  
 ancient seers ate this, thy tongue will die: thus one says to him; it  
 verily \[have\] I not \[eaten\] coming hither, nor retiring, nor coming  
 on; with Agni's tongue, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2973,15 +2973,15 @@ on; with Agni's tongue, therewith have I etc. etc.
 And thence, etc. . . . with other tongue . . . Thy tongue will die . . . With the tongue of Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्यया॑ जि॒ह्वया॒ प्राशी॒र्यया॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-जि॒ह्वा ते॑ मरिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-अ॒ग्नेर्जि॒ह्वया॑।  
-तयै॑नं॒ प्राशि॑षं॒ तयै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्य᳓या जिह्व᳓या प्रा᳓शीर् य᳓या चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+जिह्वा᳓ ते मरिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+अग्ने᳓र् जिह्व᳓या ।  
+त᳓यैनं प्रा᳓शिषं त᳓यैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3075,28 +3075,28 @@ And thence, etc. . . . with other tongue . . . Thy tongue will die . . . With th
 
 ## ३७ ततश्चैनमन्यैर्दन्तैः प्राशीर्यैश्चैतम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/37_tatashchainamanyairdantaiH_prAshIryaishchaitam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्यै᳓र्द᳓न्तैः प्रा᳓शीर्यै᳓श्चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 द᳓न्तास्ते शत्स्यन्ती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 ऋतु᳓भिर्द᳓न्तैः।  
-तैरेनं प्रा᳓शिषं तैरेनमजीगमम्।  
+तै᳓रेनं प्रा᳓शिषं तै᳓रेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
 स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/37_tatashchainamanyairdantaiH_prAshIryaishchaitam.md">
-<details open><summary><h3>३७ ततश्चैनमन्यैर्दन्तैः प्राशीर्यैश्चैतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ ततश्चैनमन्यैर्दन्तैः प्राशीर्यैश्चैतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. If thou hast eaten it with other teeth than those with which the  
 ancient seers ate this, thy teeth will fall out (*śad*): thus one says  
 to him; it verily \[have\] I not \[eaten\] coming hither, nor retiring,  
 nor coming on; with the seasons as teeth, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 The comm. reads *satsyanti* for *śatsyanti*.
 </details>
 
@@ -3105,15 +3105,15 @@ The comm. reads *satsyanti* for *śatsyanti*.
 And thence, etc. . . With other teeth . . . Thy teeth will fall out . . . With the Seasons as teeth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्यैर्दन्तैः॒ प्राशी॒र्यैश्चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-दन्ता॑स्ते शत्स्य॒न्तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-ऋ॒तुभि॒र्दन्तैः॑।  
-तै॑रेनं॒ प्राशि॑षं तैरेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्यै᳓र् द᳓न्तैः प्रा᳓शीर् यै᳓श् चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+द᳓न्तास् ते शत्स्यन्ती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+ऋतु᳓भिर् द᳓न्तैः ।  
+तै᳓र् एनं प्रा᳓शिषं तै᳓र् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3207,29 +3207,29 @@ And thence, etc. . . With other teeth . . . Thy teeth will fall out . . . With t
 
 ## ३८ ततश्चैनमन्यैः प्राणापानैः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/38_tatashchainamanyaiH_prANApAnaiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्यैः᳓ प्राणापानैः᳓ प्रा᳓शीर्यै᳓श्चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 प्राणापाना᳓स्त्वा हास्यन्ती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 सप्तऋषि᳓भिः प्राणापानैः᳓।  
-तैरेनं प्रा᳓शिषं तैरेनमजीगमम्।  
+तै᳓रेनं प्रा᳓शिषं तै᳓रेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
 स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/38_tatashchainamanyaiH_prANApAnaiH.md">
-<details open><summary><h3>३८ ततश्चैनमन्यैः प्राणापानैः ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ ततश्चैनमन्यैः प्राणापानैः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. If thou hast eaten it with other breaths-and-expirations than those  
 with which the ancient seers ate this, breaths-and-expirations will quit  
 thee: thus one says to him; it verily \[have\] I not \[eaten\] coming  
 hither, nor retiring, nor coming on; with the seven seers as  
 breaths-and-expirations, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 The mss., as usual, are divided between *saptarṣibhis* and *saptaṛṣi-*  
 in this verse; SPP. adopts the former.
 </details>
@@ -3239,15 +3239,15 @@ in this verse; SPP. adopts the former.
 And thence, etc. . . . with other vital airs. . . . Thy vital airs will leave thee . . . With the Seven Rishis as the vital airs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्यैः प्रा॑णापा॒नैः प्राशी॒र्यैश्चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-प्रा॑णापा॒नास्त्वा॑ हास्य॒न्तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-स॑प्तऋ॒षिभिः॑ प्राणापा॒नैः।  
-तै॑रेनं॒ प्राशि॑षं तैरेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्यैः᳓ प्राणापानैः᳓ प्रा᳓शीर् यै᳓श् चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+प्राणापाना᳓स् त्वा हास्यन्ती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सप्तऋषि᳓भिः प्राणापानैः᳓ ।  
+तै᳓र् एनं प्रा᳓शिषं तै᳓र् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3341,11 +3341,11 @@ And thence, etc. . . . with other vital airs. . . . Thy vital airs will leave th
 
 ## ३९ ततश्चैनमन्येन व्यचसा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/39_tatashchainamanyena_vyachasA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓न व्य᳓चसा प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 राजयक्ष्म᳓स्त्वा हनिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 अन्त᳓रिक्षेण व्य᳓चसा।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -3353,17 +3353,17 @@ And thence, etc. . . . with other vital airs. . . . Thy vital airs will leave th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/39_tatashchainamanyena_vyachasA.md">
-<details open><summary><h3>३९ ततश्चैनमन्येन व्यचसा ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ ततश्चैनमन्येन व्यचसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. If thou hast eaten it with another bulk (*vyácas*) than that with  
 which the ancient seers ate this, the king-*yákshma* will slay thee:  
 thus one says to him; it verily \[have\] I not \[eaten\] coming hither,  
 nor retiring, nor coming on; with the atmosphere as bulk, therewith have  
 I etc. etc.
 
-##### Notes
+###### Notes
 The comm. explains *vyacasā* by *vyāptimatā rūpeṇa*.
 </details>
 
@@ -3372,15 +3372,15 @@ The comm. explains *vyacasā* by *vyāptimatā rūpeṇa*.
 And thence, etc. . . . with other expanse . . . Consumption will destroy thee . . . With the firmament as expanse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येन॒ व्यच॑सा॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-रा॑जय॒क्ष्मस्त्वा॑ हनिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-अ॒न्तरि॑क्षेण॒ व्यच॑सा।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्ये᳓न व्य᳓चसा प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+राजयक्ष्म᳓स् त्वा हनिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+अन्त᳓रिक्षेण व्य᳓चसा ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3474,11 +3474,11 @@ And thence, etc. . . . with other expanse . . . Consumption will destroy thee . 
 
 ## ४० ततश्चैनमन्येन पृष्ठेन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/40_tatashchainamanyena_pRShThena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓न पृष्ठे᳓न प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 विद्यु᳓त्त्वा हनिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 दिवा᳓ पृष्ठे᳓न।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -3486,16 +3486,16 @@ And thence, etc. . . . with other expanse . . . Consumption will destroy thee . 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/40_tatashchainamanyena_pRShThena.md">
-<details open><summary><h3>४० ततश्चैनमन्येन पृष्ठेन ...{Loading}...</h3></summary>
+<details open><summary><h6>४० ततश्चैनमन्येन पृष्ठेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. If thou hast eaten it with another back than that with which the  
 ancient seers ate this, the lightning will slay thee: thus one says to  
 him; it verily \[have\] I not \[eaten\] coming hither, nor retiring, nor  
 coming on; with the sky as back, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3503,15 +3503,15 @@ coming on; with the sky as back, therewith have I etc. etc.
 And thence, etc. . . . with other back. . . . Lightning will slay thee. . . With the heaven as back.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येन॑ पृ॒ष्ठेन॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-वि॒द्युत्त्वा॑ हनिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-दि॒वा पृ॒ष्ठेन॑।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्ये᳓न पृष्ठे᳓न प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+विद्यु᳓त् त्वा हनिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+दिवा᳓ पृष्ठे᳓न ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3605,11 +3605,11 @@ And thence, etc. . . . with other back. . . . Lightning will slay thee. . . With
 
 ## ४१ ततश्चैनमन्येनोरसा प्राशीर्येन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/41_tatashchainamanyenorasA_prAshIryena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓नो᳓रसा प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 कृष्या᳓ न᳓ रात्स्यसी᳓त्येनमाह।  
-तं᳓ वा अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 पृथिव्यो᳓रसा।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -3617,17 +3617,17 @@ And thence, etc. . . . with other back. . . . Lightning will slay thee. . . With
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/41_tatashchainamanyenorasA_prAshIryena.md">
-<details open><summary><h3>४१ ततश्चैनमन्येनोरसा प्राशीर्येन ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ ततश्चैनमन्येनोरसा प्राशीर्येन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. If thou hast eaten it with another breast than that with which the  
 ancient seers ate this, thou wilt not prosper with plowing: thus one  
 says to him; it verily \[have\] I not \[eaten\] coming hither, nor  
 retiring, nor coming on; with the earth as breast, therewith have I etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3635,15 +3635,15 @@ etc.
 And thence, etc. . . . with other breast . . . Thou wilt fail in agriculture. . . . With the earth as breast.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येनोर॑सा॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-कृ॒ष्या न रा॑त्स्य॒सीत्ये॑नमाह।  
-तं वा॑ अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-पृ॑थि॒व्योर॑सा।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्ये᳓नो᳓रसा प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+कृष्या᳓ न᳓ रात्स्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+पृथिव्यो᳓रसा ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3736,11 +3736,11 @@ And thence, etc. . . . with other breast . . . Thou wilt fail in agriculture. . 
 
 ## ४२ ततश्चैनमन्येनोदरेण प्राशीर्येन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/42_tatashchainamanyenodareNa_prAshIryena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓नोद᳓रेण प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 उदरदार᳓स्त्वा हनिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 सत्ये᳓नोद᳓रेण।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -3748,16 +3748,16 @@ And thence, etc. . . . with other breast . . . Thou wilt fail in agriculture. . 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/42_tatashchainamanyenodareNa_prAshIryena.md">
-<details open><summary><h3>४२ ततश्चैनमन्येनोदरेण प्राशीर्येन ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ ततश्चैनमन्येनोदरेण प्राशीर्येन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. If thou hast eaten it with another belly than that with which the  
 ancient seers ate this, the colic (? *udaradārá*) will slay thee: thus  
 one says to him; it verily \[have\] I not \[eaten\] coming hither, nor  
 retiring, nor coming on; with truth as belly, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 The comm. explains *udaradāra* as *udarasya daraṇātmako ’tīsārākhyo  
 rogaḥ*, or diarrhœa.
 </details>
@@ -3767,15 +3767,15 @@ rogaḥ*, or diarrhœa.
 And thence, etc. . . . with other belly . . . colic will destroy thee . . . With truth as belly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येनो॒दरे॑ण॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-उ॑दरदा॒रस्त्वा॑ हनिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-स॒त्येनो॒दरे॑ण।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्ये᳓नोद᳓रेण प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+उदरदार᳓स् त्वा हनिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सत्ये᳓नोद᳓रेण ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3869,11 +3869,11 @@ And thence, etc. . . . with other belly . . . colic will destroy thee . . . With
 
 ## ४३ ततश्चैनमन्येन वस्तिना
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/43_tatashchainamanyena_vastinA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्ये᳓न वस्ति᳓ना प्रा᳓शीर्ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 अप्सु᳓ मरिष्यसी᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 समुद्रे᳓ण वस्ति᳓ना।  
 ते᳓नैनं प्रा᳓शिषं ते᳓नैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -3881,16 +3881,16 @@ And thence, etc. . . . with other belly . . . colic will destroy thee . . . With
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/43_tatashchainamanyena_vastinA.md">
-<details open><summary><h3>४३ ततश्चैनमन्येन वस्तिना ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ ततश्चैनमन्येन वस्तिना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. If thou hast eaten it with another bladder than that with which the  
 ancient seers ate this, thou wilt die in the waters: thus one says to  
 him; it verily \[have\] I not \[eaten\] coming hither, nor retiring, nor  
 coming on; with the ocean as bladder, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3898,15 +3898,15 @@ coming on; with the ocean as bladder, therewith have I etc. etc.
 And thence, etc. . . . with other abdomen . . . Thou wilt die in the water . . . With the sea as abdomen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्येन॑ व॒स्तिना॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-अ॒प्सु म॑रिष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-स॑मु॒द्रेण॑ व॒स्तिना॑।  
-तेनै॑नं॒ प्राशि॑षं॒ तेनै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्ये᳓न वस्ति᳓ना प्रा᳓शीर् ये᳓न चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+अप्सु᳓ मरिष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+समुद्रे᳓ण वस्ति᳓ना ।  
+ते᳓नैनं प्रा᳓शिषं ते᳓नैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4011,16 +4011,16 @@ And thence, etc. . . . with other abdomen . . . Thou wilt die in the water . . .
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/44_tatashchainamanyAbhyAmUrubhyAM_prAshIryAbhyAm.md">
-<details open><summary><h3>४४ ततश्चैनमन्याभ्यामूरुभ्यां प्राशीर्याभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ ततश्चैनमन्याभ्यामूरुभ्यां प्राशीर्याभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. If thou hast eaten it with other thighs than those with which the  
 ancient seers ate this, thy thighs will die: thus one says to him; it  
 verily \[have\] I not \[eaten\] coming hither, nor retiring, nor coming  
 on; with the thighs of Mitra-and-Varuṇa, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4028,15 +4028,15 @@ on; with the thighs of Mitra-and-Varuṇa, therewith have I etc. etc.
 And thence, etc. . . . with other thighs . . . Thy thigh will perish . . . With Mitra-Varuna as thighs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्या॑मू॒रुभ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ऊ॒रू ते॑ मरिष्यत॒ इत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-मि॒त्राव॑रुणयोरू॒रुभ्या॑म्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑।
+त᳓तश् चैनम् अन्या᳓भ्याम् ऊरु᳓भ्यां प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+ऊरू᳓ ते मरिष्यत इ᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+मित्रा᳓वरुणयोर् उरु᳓भ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4061,6 +4061,7 @@ And thence, etc. . . . with other thighs . . . Thy thigh will perish . . . With 
 - ऊरू᳙
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - मरिष्यतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इ᳓ति (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓म्
@@ -4129,11 +4130,11 @@ And thence, etc. . . . with other thighs . . . Thy thigh will perish . . . With 
 
 ## ४५ ततश्चैनमन्याभ्यामष्ठीवद्भ्यां प्राशीर्याभ्याम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/45_tatashchainamanyAbhyAmaShThIvadbhyAM_prAshIryAb.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्या᳓भ्यामष्ठीव᳓द्भ्यां प्रा᳓शीर्या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 स्रामो᳓ भविष्यसी᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 त्व᳓ष्टुरष्ठीव᳓द्भ्याम्।  
 ता᳓भ्यामेनं प्रा᳓शिषं ता᳓भ्यामेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -4141,17 +4142,17 @@ And thence, etc. . . . with other thighs . . . Thy thigh will perish . . . With 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/45_tatashchainamanyAbhyAmaShThIvadbhyAM_prAshIryAb.md">
-<details open><summary><h3>४५ ततश्चैनमन्याभ्यामष्ठीवद्भ्यां प्राशीर्याभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ ततश्चैनमन्याभ्यामष्ठीवद्भ्यां प्राशीर्याभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 45. If thou hast eaten it with other knees (*aṣṭhīvánt*) than those  
 with which the ancient seers ate this, thou wilt become lame: thus one  
 says to him; it verily \[have\] I not \[eaten\] coming hither, nor  
 retiring, nor coming on; with Tvashṭar's knees, therewith have I etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4159,15 +4160,15 @@ etc.
 And thence, etc. . . . with other knees . . . Thou wilt become a sick man . . . With the knees of Tvashtar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्या॑मष्ठी॒वद्भ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-स्रा॒मो भ॑विष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-त्वष्टु॑रष्ठी॒वद्भ्या॑म्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्याम् अष्ठीव᳓द्भ्यां प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+स्रामो᳓ भविष्यसी᳓ति एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+त्व᳓ष्टुर् अष्ठीव᳓द्भ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4260,11 +4261,11 @@ And thence, etc. . . . with other knees . . . Thou wilt become a sick man . . . 
 
 ## ४६ ततश्चैनमन्याभ्यां पादाभ्याम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/46_tatashchainamanyAbhyAM_pAdAbhyAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्या᳓भ्यां पा᳓दाभ्यां प्रा᳓शीर्या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 बहुचारी᳓ भविष्यसी᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 अश्वि᳓नोः पा᳓दाभ्याम्।  
 ता᳓भ्यामेनं प्रा᳓शिषं ता᳓भ्यामेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -4272,17 +4273,17 @@ And thence, etc. . . . with other knees . . . Thou wilt become a sick man . . . 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/46_tatashchainamanyAbhyAM_pAdAbhyAm.md">
-<details open><summary><h3>४६ ततश्चैनमन्याभ्यां पादाभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ ततश्चैनमन्याभ्यां पादाभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 46. If thou hast eaten it with other feet than those with which the  
 ancient seers ate this, thou wilt be much-wandering: thus one says to  
 him; it verily \[have\] I not \[eaten\] coming hither, nor retiring,  
 nor coming on; with the feet of the two Aśvins, therewith have I etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4290,15 +4291,15 @@ etc.
 And thence, etc. . . . with other feet . . . Thou wilt become a wanderer . . . With the feet of the Asvins.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्यां॒ पादा॑भ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ब॑हुचा॒री भ॑विष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-अ॒श्विनोः॒ पादा॑भ्याम्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्यां पा᳓दाभ्यां प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+बहुचारी᳓ भविष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+अश्वि᳓नोः पा᳓दाभ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4391,11 +4392,11 @@ And thence, etc. . . . with other feet . . . Thou wilt become a wanderer . . . W
 
 ## ४७ ततश्चैनमन्याभ्यां प्रपदाभ्याम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/47_tatashchainamanyAbhyAM_prapadAbhyAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्या᳓भ्यां प्र᳓पदाभ्यां प्रा᳓शीर्या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 सर्प᳓स्त्वा हनिष्यती᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 सवितुः᳓ प्र᳓पदाभ्याम्।  
 ता᳓भ्यामेनं प्रा᳓शिषं ता᳓भ्यामेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -4403,16 +4404,16 @@ And thence, etc. . . . with other feet . . . Thou wilt become a wanderer . . . W
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/47_tatashchainamanyAbhyAM_prapadAbhyAm.md">
-<details open><summary><h3>४७ ततश्चैनमन्याभ्यां प्रपदाभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ ततश्चैनमन्याभ्यां प्रपदाभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. If thou hast eaten it with other front-feet than those with which  
 the ancient seers ate this, a serpent will slay thee: thus one says to  
 him; it verily \[have\] I not \[eaten\] coming hither, nor retiring, nor  
 coming on; with Savitar's front-feet, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 Read in our text *savitúḥ* in **d** (an accent-mark slipped out of  
 place).
 </details>
@@ -4422,15 +4423,15 @@ place).
 And thence, etc. . . with other fore-parts of the feet . . . A serpent will kill thee . . . With the fore-parts of Savitar's feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्यां॒ प्रप॑दाभ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-स॒र्पस्त्वा॑ हनिष्य॒तीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-स॑वि॒तुः प्रप॑दाभ्याम्।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्यां प्र᳓पदाभ्यां प्रा᳓शीर् या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+सर्प᳓स् त्वा हनिष्यती᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सवितुः᳓ प्र᳓पदाभ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4524,11 +4525,11 @@ And thence, etc. . . with other fore-parts of the feet . . . A serpent will kill
 
 ## ४८ ततश्चैनमन्याभ्यां हस्ताभ्याम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/48_tatashchainamanyAbhyAM_hastAbhyAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्या᳓भ्यां ह᳓स्ताभ्यां प्रा᳓शीर्या᳓भ्यां चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 ब्राह्मणं᳓ हनिष्यसी᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 ऋत᳓स्य ह᳓स्ताभ्याम् ।  
 ता᳓भ्यामेनं प्रा᳓शिषं ता᳓भ्यामेनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -4536,17 +4537,17 @@ And thence, etc. . . with other fore-parts of the feet . . . A serpent will kill
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/48_tatashchainamanyAbhyAM_hastAbhyAm.md">
-<details open><summary><h3>४८ ततश्चैनमन्याभ्यां हस्ताभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ ततश्चैनमन्याभ्यां हस्ताभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 48. If thou hast eaten it with other hands than those with which the  
 ancient seers ate this, thou wilt slay a Brahman: thus one says to him;  
 it verily \[have\] I not \[eaten\] coming hither, nor retiring, nor  
 coming on; with the hands of righteousness (*ṛtá*), therewith have I  
 etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4554,15 +4555,15 @@ etc. etc.
 And thence, etc. . . . with other hands . . . The Brahmana (divine power) will kill thee . . . With the hands of Right.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्याभ्यां॒ हस्ता॑भ्यां॒ प्राशी॒र्याभ्यां॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-ब्रा॑ह्म॒णं ह॑निष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-ऋ॒तस्य॒ हस्ता॑भ्याम् ।  
-ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्या᳓भ्याम् ह᳓स्ताभ्यां प्रा᳓शीर् या᳓भ्यां चैत᳓म् पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+ब्राह्मणं᳓ हनिष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सवितुः᳓ प्र᳓पदाभ्याम् ।  
+ता᳓भ्याम् एनं प्रा᳓शिषं ता᳓भ्याम् एनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4654,11 +4655,11 @@ And thence, etc. . . . with other hands . . . The Brahmana (divine power) will k
 
 ## ४९ ततश्चैनमन्यया प्रतिष्ठया
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/003_odanaH/49_tatashchainamanyayA_pratiShThayA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓तश्चैनमन्य᳓या प्रतिष्ठ᳓या प्रा᳓शीर्य᳓या चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन्।  
 अप्रतिष्ठानो᳙नायतनो᳓ मरिष्यसी᳓त्येनमाह।  
-तं᳓ वा᳓ अहं᳓ नार्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम्।  
 सत्ये᳓ प्रतिष्ठा᳓य।  
 त᳓यैनं प्रा᳓शिषं त᳓यैनमजीगमम्।  
 एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः।  
@@ -4666,17 +4667,17 @@ And thence, etc. . . . with other hands . . . The Brahmana (divine power) will k
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/49_tatashchainamanyayA_pratiShThayA.md">
-<details open><summary><h3>४९ ततश्चैनमन्यया प्रतिष्ठया ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ ततश्चैनमन्यया प्रतिष्ठया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 49. If thou hast eaten it with another firm standing (*pratiṣṭhā́*) than  
 that with which the ancient seers ate this, without firm standing,  
 without support (*āyátana*) wilt thou die: thus one says to him; it  
 verily \[have\] I not \[eaten\] coming hither, nor retiring, nor coming  
 on; standing firm in truth, therewith have I etc. etc.
 
-##### Notes
+###### Notes
 All our *saṁhitā*-mss., and the majority of SPP's, have the false accent  
 *apratiṣṭhānó ‘nāy-* in **b**; both editions emend to *-ṣṭhānò*. Some of  
 our mss. (B.P.M.) read *pratiṣṭhā́yā* in **d**, as if aiming at  
@@ -4694,15 +4695,15 @@ bhurik sāmnī bṛhatī; 55. sāmny uṣṇih; 56. prājāpatyā bṛhatī.*\]
 And thence, etc. . . . with other basis . . . Without standing-ground and resting-place thou wilt die . . . Having taken my stand on truth. With this I ate it, with this I came to it. Now this Odana is complete with all members, joints, and body. Complete, verily, with all his members, joints, and body is he who possesses this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तत॑श्चैनम॒न्यया॑ प्रति॒ष्ठया॒ प्राशी॒र्यया॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न्।  
-अ॑प्रतिष्ठा॒नो᳡नायत॒नो म॑रिष्य॒सीत्ये॑नमाह।  
-तं वा अ॒हं ना॒र्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म्।  
-स॒त्ये प्र॑ति॒ष्ठाय॑।  
-तयै॑नं॒ प्राशि॑षं॒ तयै॑नमजीगमम्।  
-ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्व॑परुः॒ सर्व॑तनूः।  
-सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥
+त᳓तश् चैनम् अन्य᳓या प्रतिष्ठ᳓या प्रा᳓शीर् य᳓या चैतं᳓ पू᳓र्व ऋ᳓षयः प्रा᳓श्नन् ।  
+अप्रतिष्ठानो᳓ ऽनायतनो᳓ मरिष्यसी᳓त्य् एनम् आह ।  
+तं᳓ वा᳓ अहं᳓ ना᳓र्वा᳓ञ्चं न᳓ प᳓राञ्चं न᳓ प्रत्य᳓ञ्चम् ।  
+सत्ये᳓ प्रतिष्ठा᳓य ।  
+त᳓यैनं प्रा᳓शिषं त᳓यैनं अजीगमम् ।  
+एष᳓ वा᳓ ओदनः᳓ स᳓र्वाङ्गः स᳓र्वपरुः स᳓र्वतनूः ।  
+स᳓र्वाङ्ग एव᳓ स᳓र्वपरुः स᳓र्वतनूः सं᳓ भवति य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4801,14 +4802,14 @@ And thence, etc. . . . with other basis . . . Without standing-ground and restin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/50_etadvai_bradhnasya.md">
-<details open><summary><h3>५० एतद्वै ब्रध्नस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>५० एतद्वै ब्रध्नस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 50. This—namely, the rice-dish—is indeed the summit (*viṣṭápa*) of the  
 ruddy one (*bradhná*).
 
-##### Notes
+###### Notes
 The comm. explains *bradhna* as *sūryamaṇḍalamadhyavartī ”śvaraḥ*, and  
 *viṣṭapa* as *viyati viṣṭabdham maṇḍalam*.
 </details>
@@ -4818,9 +4819,9 @@ The comm. explains *bradhna* as *sūryamaṇḍalamadhyavartī ”śvaraḥ*, an
 ताभ्या॑मेनं॒ प्राशि॑षं॒ ताभ्या॑मेनमजीगमम् ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वै ब्र॒ध्नस्य॑ वि॒ष्टपं॒ यदो॑द॒नः ॥
+एत᳓द् वै᳓ ब्रध्न᳓स्य विष्ट᳓पं य᳓द् ओदनः᳓ ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4876,14 +4877,14 @@ The comm. explains *bradhna* as *sūryamaṇḍalamadhyavartī ”śvaraḥ*, an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/51_bradhnaloko_bhavati.md">
-<details open><summary><h3>५१ ब्रध्नलोको भवति ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ ब्रध्नलोको भवति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 51. He cometh to have the ruddy one for his world, he resorteth (*śri*)  
 to the summit of the ruddy one, who knoweth thus.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4891,9 +4892,9 @@ to the summit of the ruddy one, who knoweth thus.
 ए॒ष वा ओ॑द॒नः सर्वा॑ङ्गः॒ सर्वपरुः॒ सर्व॑तनूः ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ध्नलो॑को भवति ब्र॒ध्नस्य॑ वि॒ष्टपि॑ श्रयते॒ य ए॒वं वेद॑ ॥
+ब्रध्न᳓लोको भवति ब्रध्न᳓स्य विष्ट᳓पि श्रयते य᳓ एवं᳓ वे᳓द ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4951,14 +4952,14 @@ to the summit of the ruddy one, who knoweth thus.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/52_etasmAdvA_odanAttrayastriMshatam.md">
-<details open><summary><h3>५२ एतस्माद्वा ओदनात्त्रयस्त्रिंशतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ एतस्माद्वा ओदनात्त्रयस्त्रिंशतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 52. Out of this rice-dish Prajāpati verily fashioned thirty-three  
 worlds.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4966,9 +4967,9 @@ worlds.
 सर्वा॑ङ्ग ए॒व सर्व॑परुः॒ सर्व॑तनूः॒ सं भ॑वति॒ य ए॒वं वेद॑ ॥७॥ ३४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तस्मा॒द्वा ओ॑द॒नात्त्रय॑स्त्रिंशतं लो॒कान्निर॑मिमीत प्र॒जाप॑तिः ॥
+एत᳓स्माद् वा᳓ ओदना᳓त् त्र᳓यस्त्रिंशतं लोका᳓न् नि᳓र् अमिमीत प्रजा᳓पतिः ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5026,14 +5027,14 @@ worlds.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/53_teShAM_prajnAnAya.md">
-<details open><summary><h3>५३ तेषां प्रज्ञानाय ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ तेषां प्रज्ञानाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 53. In order to the knowledge (*prajñā́na*) of them he created the  
 sacrifice.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5041,9 +5042,9 @@ sacrifice.
 तत॑श्चैनम॒न्येन॒ मुखे॑न॒ प्राशी॒र्येन॑ चै॒तं पूर्व॒ ऋष॑यः॒ प्राश्न॑न् ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेषां॑ प्र॒ज्ञाना॑य य॒ज्ञम॑सृजत ॥
+ते᳓षां प्रज्ञा᳓नाय यज्ञ᳓म् असृजत ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5097,14 +5098,14 @@ sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/54_sa_ya.md">
-<details open><summary><h3>५४ स य ...{Loading}...</h3></summary>
+<details open><summary><h6>५४ स य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 54. He who becomes the on-looker (*upadraṣṭṛ́*) of one knowing thus  
 stops \[his own\] breath.
 
-##### Notes
+###### Notes
 *Upadraṣṭṛ́* ought to have here some special and offensive sense; but  
 what? All the mss. leave *bhavati* unaccented, and SPP's text follows  
 them; ours makes the necessary emendation to *bhávati*. We might expect  
@@ -5116,9 +5117,9 @@ them; ours makes the necessary emendation to *bhávati*. We might expect
 मु॒ख॒तस्ते॑ प्र॒जा म॑रिष्य॒तीत्ये॑नमाह ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य ए॒वं वि॒दुष॑ उपद्र॒ष्टा भव॑ति प्रा॒णं रु॑णद्धि ॥
+स᳓ य᳓ एवं᳓ विदु᳓ष उपद्रष्टा᳓ भ᳓वति प्राणं᳓ रुणद्धि ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5176,14 +5177,14 @@ them; ours makes the necessary emendation to *bhávati*. We might expect
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/55_na_cha.md">
-<details open><summary><h3>५५ न च ...{Loading}...</h3></summary>
+<details open><summary><h6>५५ न च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 55. If he does not stop \[his own\] breath, he is scathed a complete  
 scathing.
 
-##### Notes
+###### Notes
 The comm. explains *sarvajyāním* by *prajāpśvādirūpasya sarvasyā  
 ’bhimatasya vastunaḥ...hānir yathā bhavati tathā*. ⌊Cf. GB. i. 3. 13, p.  
 52¹⁸; LśS. x. 17. 7.⌋
@@ -5194,9 +5195,9 @@ The comm. explains *sarvajyāním* by *prajāpśvādirūpasya sarvasyā
 तं वा अ॒हं नार्वाञ्चं॒ न परा॑ञ्चं॒ न प्र॒त्यञ्च॑म् ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न च॑ प्रा॒णं रु॒णद्धि॑ सर्वज्या॒निं जी॑यते ॥
+न᳓ च प्रानं᳓ रुण᳓द्धि सर्वज्यानिं᳓ जीयते ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5252,14 +5253,14 @@ The comm. explains *sarvajyāním* by *prajāpśvādirūpasya sarvasyā
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/003_odanaH/56_na_cha.md">
-<details open><summary><h3>५६ न च ...{Loading}...</h3></summary>
+<details open><summary><h6>५६ न च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 56. If he is not scathed a complete scathing, before old age breath  
 quits him.
 
-##### Notes
+###### Notes
 ⌊The quotations from the Old Anukr. for the *paryāya-sūkta* are given  
 piecemeal at the end of each *paryāya*. They may here be given together  
 in their metrical form:  
@@ -5278,9 +5279,9 @@ tṛtīyaḥ saptako dṛṣṭo "bṛhaspatiḥ śirasy" api:
 ब्रह्म॑णा॒ मुखे॑न ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न च॑ सर्वज्या॒निं जी॒यते॑ पु॒रैनं॑ ज॒रसः॑ प्रा॒णो ज॑हाति ॥
+न᳓ च सर्वज्यानिं᳓ जीय᳓ते पुरै᳓नं जर᳓सः प्राणो᳓ जहाति ।
 </details>
 
 <details><summary>पदपाठः</summary>

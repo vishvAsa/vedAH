@@ -48,15 +48,15 @@ A charm to destroy venomous serpents
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/01_indrasya_prathamo.md">
-<details open><summary><h3>०१ इन्द्रस्य प्रथमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रस्य प्रथमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Indra's \[was\] the first chariot, the gods' the after chariot,  
 Varuna's the third one; the snakes' chariot, the furthest one (?), hath  
 run against the pillar: then may it come to harm (?).
 
-##### Notes
+###### Notes
 There are very questionable points here; the translation of **d**  
 implies emendation of *apamā́* (p. *apa॰mā́*) to *apamás;* yet *apa-mā́*  
 might perhaps be understood adverbially (like *upamā́*, p. *upa॰mā́:*  
@@ -75,10 +75,10 @@ not an aorist can be coördinated with *ārat*.
 अही॑नामप॒मा रथ॑ स्था॒णुमा॑र॒दथा॑र्षत्॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य प्रथ॒मो रथो॑ दे॒वाना॒मप॑रो॒ रथो॒ वरु॑णस्य तृ॒तीय॒ इत्।  
-अही॑नामप॒मा रथः॑ स्था॒णुमा॑र॒दथा॑र्षत् ॥
+इ᳓न्द्रस्य प्रथमो᳓ र᳓थो देवा᳓नाम् अ᳓परो र᳓थो व᳓रुणस्य तृती᳓य इ᳓त् ।  
+अ᳓हीनाम् अपमा᳓ र᳓थ स्थानु᳓म् आरद् अ᳓थार्षत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -176,14 +176,14 @@ not an aorist can be coördinated with *ārat*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/02_darbhaH_shochistarUNakamashvasya.md">
-<details open><summary><h3>०२ दर्भः शोचिस्तरूणकमश्वस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ दर्भः शोचिस्तरूणकमश्वस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. *Darbhá*-grass, brightness, young shoot (? *tarū́ṇaka*); horse's  
 tail-tuft, rough-one's tail-tuft; chariot's seat (? *bándhura*).
 
-##### Notes
+###### Notes
 The translation, of course, is only mechanical. ⌊Henry, *Mém. de la Soc.  
 de Ling.*, ix. 238, corrects an error of his version.⌋ We should have  
 expected the Anukr. at least to add *bhurij* to its definition of the  
@@ -197,10 +197,10 @@ Their lustre is the Darbha-grass, its young shoots are their
 horse's tail: the reed's plume is their chariot seat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॒र्भः शो॒चिस्त॒रूण॑क॒मश्व॑स्य॒ वारः॑ परु॒षस्य॒ वारः॑।  
-रथ॑स्य॒ बन्धु॑रम् ॥
+दर्भः᳓ शोचि᳓स् तरू᳓णकम् अ᳓श्वस्य वा᳓रः परुष᳓स्य वा᳓रः ।  
+र᳓थस्य ब᳓न्धुरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -260,15 +260,15 @@ horse's tail: the reed's plume is their chariot seat.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/03_ava_shveta.md">
-<details open><summary><h3>०३ अव श्वेत ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अव श्वेत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Smite down, O white one, with the foot, both the fore and the hind;  
 like water-floated wood, sapless \[is\] the snakes' poison, fierce water  
 (*vā́r*).
 
-##### Notes
+###### Notes
 Ppp. puts the verse after our 4, and reads at the end *vār id ugram*.  
 Part of our mss. (T.D.K.) read *vā́r*, accented, in both verses, and that  
 seems most likely to be the true reading; the translation adopts it.  
@@ -287,10 +287,10 @@ called *upariṣṭād bṛhatī*.
 Strike out, white courser! with thy foot, strike both with fore and hinder foot, Stay the dire poison of the Snakes, and make it weak as soaking wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ श्वेत प॒दा ज॑हि॒ पूर्वे॑ण॒ चाप॑रेण च।  
-उ॑दप्लु॒तमि॑व॒ दार्वही॑नामर॒सं वि॒षं वारु॒ग्रम् ॥
+अ᳓व श्वेत पदा᳓ जहि पू᳓र्वेण चा᳓परेण च ।  
+उदप्लुत᳓म् इव दा᳓र्व् अ᳓हीनाम् अरसं᳓ विषं᳓ वा᳓र् उग्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -386,14 +386,14 @@ Strike out, white courser! with thy foot, strike both with fore and hinder foot,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/04_aranghuSho_nimajyonmaja.md">
-<details open><summary><h3>०४ अरङ्घुषो निमज्योन्मज ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अरङ्घुषो निमज्योन्मज ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The *araṁghuṣá*, having immerged, having emerged, said again: like  
 water-floated wood, sapless is the snake's poison, fierce water.
 
-##### Notes
+###### Notes
 The *pada*-text divides *aram॰ghuṣáḥ* in **a**, and the Pet. Lexx.  
 conjecture the meaning accordingly to be 'loud-sounding.' ⌊Pischel  
 discusses the vs., *Ved. Stud.*, ii. 74.⌋ Ppp. is corrupt at the  
@@ -406,10 +406,10 @@ ends with *vār id ugram*⌋.
 Loud neighing he hath dived below, and rising up again replied, Stayed the dire poison of the Snakes, and made it weak as soaking wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रंघु॒षो नि॒मज्यो॒न्मज॒ पुन॑रब्रवीत्।  
-उ॑दप्लु॒तमि॑व॒ दार्वही॑नामर॒सं वि॒षं वारु॒ग्रम् ॥
+अरंघुषो᳓ निम᳓ज्योन्म᳓ज पु᳓नर् अब्रवीत् ।  
+उदप्लुत᳓म् इव दा᳓र्व् अ᳓हीनाम् अरसं᳓ विषं᳓ वा᳓र् उग्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -501,15 +501,15 @@ Loud neighing he hath dived below, and rising up again replied, Stayed the dire 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/05_paidvo_hanti.md">
-<details open><summary><h3>०५ पैद्वो हन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पैद्वो हन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Pāidva slays the *kasarṇī́la* (snake), Pāidva the whitish and the  
 black; Pāidva hath split altogether the head of the *ratharvī́*, of the  
 *pṛdākū́*.
 
-##### Notes
+###### Notes
 Pāidva 'of Pedu' is the white snake-destroying horse given by the Aśvins  
 to Pedu (RV. i. 117-119). ⌊Cf. Bergaigne, *Rel. Véd.* ii. 451.⌋ For  
 *kasarṇīlam* Ppp. reads *kvaṣarṣṇīlam*, and, for *ratharvyās*,  
@@ -523,10 +523,10 @@ to Prāt. iii. 60. The *pada*-text divides neither *kasarṇī́la* nor
 Paidva kills Kasarnila, kills both the white Serpent and the black, Paidva hath struck and cleft in twain Ratharvi's and the Viper's head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पै॒द्वो ह॑न्ति कस॒र्णीलं॑ पै॒द्वः श्वि॒त्रमु॒तासि॒तम्।  
-पै॒द्वो र॑थ॒र्व्याः शिरः॒ सं बि॑भेद पृदा॒क्वाः ॥
+पैद्वो᳓ हन्ति कसर्णी᳓लं पैद्वः᳓ श्वित्र᳓म् उता᳓सित᳓म् ।  
+पैद्वो᳓ रथर्व्याः᳓ शि᳓रः सं᳓ बिभेद पृदाक्वाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -598,14 +598,14 @@ Paidva kills Kasarnila, kills both the white Serpent and the black, Paidva hath 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/06_paidva_prehi.md">
-<details open><summary><h3>०६ पैद्व प्रेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ पैद्व प्रेहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Go forth first, O Pāidva; we come after thee; cast thou out the  
 snakes from the road by which we come.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -613,10 +613,10 @@ snakes from the road by which we come.
 Go onward, horse of Pedu! go thou first: we follow after thee. Cast thou aside the Serpents from the pathway whereupon we tread.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पैद्व॒ प्रेहि॑ प्रथ॒मोऽनु॑ त्वा व॒यमेम॑सि।  
-अही॒न्व्य᳡स्यतात्प॒थो येन॑ स्मा व॒यमे॒मसि॑ ॥
+पै᳓द्व प्रे᳓हि प्रथमो᳓ ऽनु त्वा वय᳓म् ए᳓मसि ।  
+अ᳓हीन् व्य् अ᳙स्यतात् पथो᳓ ये᳓न स्मा वय᳓म् एम᳓सि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -684,14 +684,14 @@ Go onward, horse of Pedu! go thou first: we follow after thee. Cast thou aside t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/07_idaM_paidvo.md">
-<details open><summary><h3>०७ इदं पैद्वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इदं पैद्वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Here was Pāidva born; this \[is\] his going-away; these \[are\] the  
 tracks of the snake-slaying vigorous steed.
 
-##### Notes
+###### Notes
 ⌊For the difficult and debatable form *ahighnyo*, BR. and W. assume a  
 stem *ahighnī́*. This is probably to be considered, not as a feminine  
 formation (cf. my *Noun-Inflection*, JAOS. x., p. 384), but rather as a  
@@ -715,10 +715,10 @@ ms., either of W's or of SPP's, gives that reading.—Cf. *atighnyàs*, xi.
 Here was the horse of Pedu born: this is the way that takes him hence. These are the tracks the courser left, the mighty slayer of the Snakes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं पै॒द्वो अ॑जायते॒दम॑स्य प॒राय॑णम्।  
-इ॒मान्यर्व॑तः प॒दाहि॒घ्न्यो वा॒जिनी॑वतः ॥
+इदं᳓ पैद्वो᳓ अजायतेद᳓म् अस्य परा᳓यणम् ।  
+इमा᳓न्य् अ᳓र्वतः पदा᳓हिघ्न्यो᳓ वाजि᳓नीवतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -780,15 +780,15 @@ Here was the horse of Pedu born: this is the way that takes him hence. These are
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/08_saMyataM_na.md">
-<details open><summary><h3>०८ संयतं न ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ संयतं न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. What is shut together may it not open; what is opened may it not shut  
 together; in this field \[are\] two snakes, both a female and a male;  
 those \[are\] both sapless.
 
-##### Notes
+###### Notes
 The first half-verse we had above as vi. 56. 1 **c, d** ⌊see note for  
 suggested emendation⌋, also applied to a snake. The curiously irregular  
 verse (7 + 7: 8 \[7?\] + 11 = 33) is strangely defined by the Anukr.
@@ -799,10 +799,10 @@ verse (7 + 7: 8 \[7?\] + 11 = 33) is strangely defined by the Anukr.
 Let him not close the opened mouth, nor open that which now is closed. Two snakes are in this field, and both, female and male, are powerless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संय॑तं॒ न वि ष्प॑र॒द्व्यात्तं॒ न सं य॑मत्।  
-अ॒स्मिन्क्षेत्रे॒ द्वावही॒ स्त्री च॒ पुमां॑श्च॒ तावु॒भाव॑र॒सा ॥
+सं᳓यतं न᳓ वि᳓ ष्परद् व्या᳓त्तं न᳓ सं᳓ यमत् ।  
+अस्मि᳓न् क्षे᳓त्रे द्वा᳓व् अ᳓ही स्त्री᳓ च पु᳓मांश् च ता᳓व् उभा᳓व् अरसा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -905,15 +905,15 @@ Let him not close the opened mouth, nor open that which now is closed. Two snake
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/09_arasAsa_ihAhayo.md">
-<details open><summary><h3>०९ अरसास इहाहयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अरसास इहाहयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Sapless here \[are\] the snakes, they that are near and they that are  
 far; with a club (*ghaná*) I slay the stinger (*vṛ́ścika*), with a staff  
 the snake that has come.
 
-##### Notes
+###### Notes
   
   
   
@@ -934,10 +934,10 @@ address to śalya, MBh. viii. 40. 33 = 1848.⌋
 Powerless are the serpents here, those that are near and those afar. I kill the scorpion with a club, and with a staff the new-come snake.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सास॑ इ॒हाह॑यो॒ ये अन्ति॒ ये च॑ दूर॒के।  
-घ॒नेन॑ हन्मि॒ वृश्चि॑क॒महिं॑ द॒ण्डेनाग॑तम् ॥
+अरसा᳓स इहा᳓हयो ये᳓ अ᳓न्ति ये᳓ च दूरके᳓ ।  
+घने᳓न हन्मि वृ᳓श्चिकम् अ᳓हिं दण्डे᳓ना᳓गतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1002,15 +1002,15 @@ Powerless are the serpents here, those that are near and those afar. I kill the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/10_aghAshvasyedaM_bheShajamubhayo.md">
-<details open><summary><h3>१० अघाश्वस्येदं भेषजमुभयो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अघाश्वस्येदं भेषजमुभयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. This is the remedy of both, of the ill-horse (*aghāśvá*) and of the  
 constrictor; the mischievous (*aghāy-*) snake hath Indra, the snake hath  
 Pāidva put in my power (*randhay-*).
 
-##### Notes
+###### Notes
 The Anukr. takes no notice of any deficiency in **b**; it can only be  
 supplied by the violent resolution *su-dj-*. Ppp. rectifies the meter by  
 the better reading *vṛścikasya ca* ⌊cf. our 15 **c, d**, below⌋.
@@ -1021,10 +1021,10 @@ the better reading *vṛścikasya ca* ⌊cf. our 15 **c, d**, below⌋.
 This is the remedy against Aghasva and the adder, both: Indra and Paidva have subdued and tamed the vicious snake for me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑घा॒श्वस्ये॒दं भे॑ष॒जमु॒भयो॑ स्व॒जस्य॑ च।  
-इन्द्रो॒ मेऽहि॑मघा॒यन्त॒महिं॑ पै॒द्वो अ॑रन्धयत् ॥
+अघाश्व᳓स्येदं᳓ भेषज᳓म् उभ᳓यो स्वज᳓स्य च ।  
+इ᳓न्द्रो मे᳓ ऽहिम् अघाय᳓न्तम् अ᳓हिं पैद्वो᳓ अरन्धयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1116,14 +1116,14 @@ This is the remedy against Aghasva and the adder, both: Indra and Paidva have su
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/11_paidvasya_manmahe.md">
-<details open><summary><h3>११ पैद्वस्य मन्महे ...{Loading}...</h3></summary>
+<details open><summary><h6>११ पैद्वस्य मन्महे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. We reverence Pāidva, the staunch one, of staunch abode (-*dhā́man*);  
 here behind sit *pṛ́dākus*, plotting forth.
 
-##### Notes
+###### Notes
 Ppp. combines at the end *-dhyatā ”sate*. The Anukr. treats **b** as  
 regular, thus sanctioning the resolution *-dhā-ma-naḥ*.
 </details>
@@ -1133,10 +1133,10 @@ regular, thus sanctioning the resolution *-dhā-ma-naḥ*.
 We fix our thoughts on Pedu's horse, strong, off-spring of a stedfast line. Behind our backs the vipers here crouch down and lie in wait for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पै॒द्वस्य॑ मन्महे व॒यं स्थि॒रस्य॑ स्थि॒रधा॑म्नः।  
-इ॒मे प॒श्चा पृदा॑कवः प्र॒दीध्य॑त आसते ॥
+पैद्व᳓स्य मन्महे वयं᳓ स्थिर᳓स्य स्थिर᳓धाम्नः ।  
+इमे᳓ पश्चा᳓ पृ᳓दाकवः प्रदी᳓ध्यत आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1214,21 +1214,21 @@ We fix our thoughts on Pedu's horse, strong, off-spring of a stedfast line. Behi
 
 ## १२ नष्टासवो नष्टविषा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/004_sarpaviShadUrIkaraNam/12_naShTAsavo_naShTaviShA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-नष्टा᳓सवो नष्ट᳓विषा हता᳓ इन्द्रेण वज्रि᳓णा।  
+नष्टा᳓सवो नष्ट᳓विषा हता᳓ इ᳓न्द्रेण वज्रि᳓णा।  
 जघा᳓ने᳓न्द्रो जघ्निमा᳓ वय᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/12_naShTAsavo_naShTaviShA.md">
-<details open><summary><h3>१२ नष्टासवो नष्टविषा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ नष्टासवो नष्टविषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Of lost lives, of lost poison \[are they\], slain by the  
 thunderbolt-bearing Indra; Indra hath slain, we have slain.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1236,10 +1236,10 @@ thunderbolt-bearing Indra; Indra hath slain, we have slain.
 Bereft of life and poison they lie slain by bolt-armed Indra's hand. Indra and we have slaughtered them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒ष्टास॑वो न॒ष्टवि॑षा ह॒ता इ॑न्द्रेण व॒ज्रिणा॑।  
-ज॒घानेन्द्रो॑ जघ्नि॒मा व॒यम् ॥
+नष्टा᳓सवो नष्ट᳓विषा हता᳓ इ᳓न्द्रेण वज्रि᳓णा ।  
+जघा᳓ने᳓न्द्रो जघ्निमा᳓ वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1299,15 +1299,15 @@ Bereft of life and poison they lie slain by bolt-armed Indra's hand. Indra and w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/13_hatAstirashchirAjayo_nipiShTAsaH.md">
-<details open><summary><h3>१३ हतास्तिरश्चिराजयो निपिष्टासः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ हतास्तिरश्चिराजयो निपिष्टासः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Slain \[are\] the cross-lined ones, crushed down the *pṛ́dākus;*  
 slay thou the whitish \[snake\] that makes a great hood, the black  
 snake, in the *darbhá*-grasses.
 
-##### Notes
+###### Notes
 'Hood,' *dárvi*, lit. 'spoon.' Ppp. reads in **c** *kanikradam*. ⌊The  
 first half recurs as the second of vs. 20.⌋
 </details>
@@ -1317,10 +1317,10 @@ first half recurs as the second of vs. 20.⌋
 Tiraschirajis have been slain, and vipers crushed and brayed to bits. Slay Darvi in the Darbha-grass, Karikrata, and White and Black.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒तास्तिर॑श्चिराजयो॒ निपि॑ष्टासः॒ पृदा॑कवः।  
-दर्विं॒ करि॑क्रतं श्वि॒त्रं द॒र्भेष्व॑सि॒तं ज॑हि ॥
+हता᳓स् ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ।  
+द᳓र्विं क᳓रिक्रतं श्वित्रं᳓ दर्भे᳓ष्व् असितं᳓ जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1374,21 +1374,21 @@ Tiraschirajis have been slain, and vipers crushed and brayed to bits. Slay Darvi
 
 ## १४ कैरातिका कुमारिका
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/004_sarpaviShadUrIkaraNam/14_kairAtikA_kumArikA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-कैरातिका᳓ कुमारिका᳓ सका᳓ ख᳓नति भेषज᳓म्।  
+कैरातिका᳓ कुमारिका᳓ सका᳓ खनति भेषज᳓म्।  
 हिरण्य᳓यीभिर᳓भ्रिभिर्गिरीणा᳓मु᳓प सा᳓नुषु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/14_kairAtikA_kumArikA.md">
-<details open><summary><h3>१४ कैरातिका कुमारिका ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ कैरातिका कुमारिका ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. The little girl of the Kirātas, she the little one, digs a remedy,  
 with golden shovels, upon the ridges (*sā́nu*) of the mountains.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1396,10 +1396,10 @@ with golden shovels, upon the ridges (*sā́nu*) of the mountains.
 The young maid of Kirata race, a little damsel, digs the drug, Digs it with shovels wrought of gold on the high ridges of the hills.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कै॑राति॒का कु॑मारि॒का स॒का खन॑ति भेष॒जम्।  
-हि॑र॒ण्ययी॑भि॒रभ्रि॑भिर्गिरी॒णामुप॒ सानु॑षु ॥
+कैरातिका᳓ कुमारिका᳓ सका᳓ खनति भेषज᳓म् ।  
+हिरण्य᳓यीभिर् अ᳓भ्रिभिर् गिरीना᳓म् उ᳓प सा᳓नुषु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1484,15 +1484,15 @@ The young maid of Kirata race, a little damsel, digs the drug, Digs it with shov
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/15_AyamaganyuvA_bhiShakpRshnihAparAjitaH.md">
-<details open><summary><h3>१५ आयमगन्युवा भिषक्पृश्निहापराजितः ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ आयमगन्युवा भिषक्पृश्निहापराजितः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Hither hath come the young physician, slayer of the spotted ones,  
 unconquered; he verily is a grinder-up of both, the constrictor and the  
 stinger.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1500,10 +1500,10 @@ stinger.
 Hither the young uuconquered leech who slays the speckled snake hath come. He verily demolishes adder and scorpion; both of them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑ग॒न्युवा॑ भि॒षक्पृ॑श्नि॒हाप॑राजितः।  
-स वै स्व॒जस्य॒ जम्भ॑न उ॒भयो॒र्वृश्चि॑कस्य च ॥
+आ᳓य᳓म् अगन् यु᳓वा भिष᳓क् पृश्निहा᳓पराजितः ।  
+स᳓ वै᳓ स्वज᳓स्य ज᳓म्भन उभ᳓योर् वृ᳓श्चिकस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1568,14 +1568,14 @@ Hither the young uuconquered leech who slays the speckled snake hath come. He ve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/16_indro_me-himarandhayanmitrashcha.md">
-<details open><summary><h3>१६ इन्द्रो मेऽहिमरन्धयन्मित्रश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ इन्द्रो मेऽहिमरन्धयन्मित्रश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Indra hath put the snake in my power, \[also\] both Mitra and  
 Varuṇa, and Vāta ('wind') and Parjanya, both of them.
 
-##### Notes
+###### Notes
 The name given by the Anukr. to the verse is of uncertain value; it is  
 possible to read the last pāda either as 8 or as 6 syllables. Ppp. reads  
 in **a** *me ‘hīn ajambhayat*. Many of our mss. (P.I.O.R.T.K.) ⌊and the  
@@ -1589,10 +1589,10 @@ ubhā́*⌋.
 Indra, Mitra and Varuna, and Vata and Parjanya both have given the serpent up to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ मेऽहि॑मरन्धयन्मि॒त्रश्च॒ वरु॑णश्च।  
-वा॑तापर्ज॒न्यो॒३॒॑भा ॥
+इ᳓न्द्रो मे᳓ ऽहिम् अरन्धयन् मित्र᳓श् च व᳓रुणश् च ।  
+वातापर्जन्यो᳓भा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1676,15 +1676,15 @@ Indra, Mitra and Varuna, and Vata and Parjanya both have given the serpent up to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/17_indro_me-himarandhayatpRdAkum.md">
-<details open><summary><h3>१७ इन्द्रो मेऽहिमरन्धयत्पृदाकुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ इन्द्रो मेऽहिमरन्धयत्पृदाकुम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Indra hath put the snake in my power, the *pṛ́dāku* and the  
 she-*pṛ́dāku*, the constrictor, the cross-lined one, the *kasarṇī́la*, the  
 *dáśonasi*.
 
-##### Notes
+###### Notes
 The accent *pṛdākvám* (instead of *-kvàm*) is read by all the mss., and  
 hence by our text; but it is incontestably wrong. The Anukr. takes no  
 notice of the lacking syllable in **c**. Ppp. reads ⌊for **a**⌋ *pāidvo  
@@ -1696,10 +1696,10 @@ me ‘hīn ajambhayat*, and ⌊for **d**⌋ *kuśirṇīlaṁ naśonaśīṁ*.
 Indra hath given him up to me, the female viper and the male, The adder, him with stripes athwart. Kasarnila, Dasonasi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒ मेऽहि॑मरन्धय॒त्पृदा॑कुं च पृदा॒क्व᳡म्।  
-स्व॒जं तिर॑श्चिराजिं कस॒र्णीलं॒ दशो॑नसिम् ॥
+इ᳓न्द्रो मे᳓ ऽहिम् अरन्धयत् पृ᳓दाकुं च पृदाक्व᳓म् ।  
+स्वजं᳓ ति᳓रश्चिराजिं कसर्णी᳓लं द᳓शोनसिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1761,14 +1761,14 @@ Indra hath given him up to me, the female viper and the male, The adder, him wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/18_indro_jaghAna.md">
-<details open><summary><h3>१८ इन्द्रो जघान ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ इन्द्रो जघान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Indra hath slain first thy progenitor, O snake; of them, being  
 shattered, what forsooth can be their sap?
 
-##### Notes
+###### Notes
 Ppp. reads *vas* instead of *u* in **c**.
 </details>
 
@@ -1777,10 +1777,10 @@ Ppp. reads *vas* instead of *u* in **c**.
 O Serpent, Indra hath destroyed the sire who first engendered thee: And when these snakes are pierced and bored what sap and vigour will be theirs?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ जघान प्रथ॒मं ज॑नि॒तार॑महे॒ तव॑।  
-तेषा॑मु तृ॒ह्यमा॑णानां॒ कः स्वि॒त्तेषा॑मस॒द्रसः॑ ॥
+इ᳓न्द्रो जघान प्रथमं᳓ जनिता᳓रम् अहे त᳓व ।  
+ते᳓षाम् उ तृह्य᳓माणानां कः᳓ स्वित् ते᳓षाम् असद् र᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1805,7 +1805,7 @@ O Serpent, Indra hath destroyed the sire who first engendered thee: And when the
 - अहे
 - त᳓व (युष्मदस्मदोर्ङसि पा॰ ६.१.२११)
 - ते᳓षाम्
-- ऊं᳓
+- ऊं
 - तृह्य᳓माणानाम् (यक् पा॰ ३.१.६७, पा॰ ३.१.३)
 - कः᳓
 - स्वित् (अनुदात्तम्, पा॰ ८.१.१८)
@@ -1873,15 +1873,15 @@ O Serpent, Indra hath destroyed the sire who first engendered thee: And when the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/19_saM_hi.md">
-<details open><summary><h3>१९ सं हि ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ सं हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Since I have grasped together their heads, as a fisherman the  
 *kárvara;* having gone away to the middle of the river, I have washed  
 out the snake's poison.
 
-##### Notes
+###### Notes
 The mss. do not in general distinguish *ṣṭ* and *ṣṭh*, and *pāuñjiṣṭa*  
 would be equally correct here. Ppp. reads *pāuñjiṣṭhī ’va*.
 </details>
@@ -1891,10 +1891,10 @@ would be equally correct here. Ppp. reads *pāuñjiṣṭhī ’va*.
 Their heads have I seized firmly as a fisher grasps the spotted prey, Waded half through the stream and washed the poison of the serpents off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि शी॒र्षाण्यग्र॑भं पौञ्जि॒ष्ठ इ॑व॒ कर्व॑रम्।  
-सिन्धो॒र्मध्यं॑ प॒रेत्य॒ व्य᳡निज॒महे॑र्वि॒षम् ॥
+सं᳓ हि᳓ शीर्षा᳓ण्य् अ᳓ग्रभं पौञ्जिष्ठ᳓ इव क᳓र्वरम् ।  
+सि᳓न्धोर् म᳓ध्यं परे᳓त्य व्य् अ᳙निजम् अ᳓हेर् विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1979,21 +1979,21 @@ Their heads have I seized firmly as a fisher grasps the spotted prey, Waded half
 
 ## २० अहीनां सर्वेषाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/004_sarpaviShadUrIkaraNam/20_ahInAM_sarveShAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अ᳓हीनां स᳓र्वेषां विषं᳓ प᳓रा वहन्तु सिन्धवः।  
+अ᳓हीनां स᳓र्वेषां विषं᳓ प᳓रा वहन्तु सि᳓न्धवः।  
 हता᳓स्ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/20_ahInAM_sarveShAm.md">
-<details open><summary><h3>२० अहीनां सर्वेषाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अहीनां सर्वेषाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The poison of all snakes let the rivers carry away; slain \[are\]  
 the cross-lined ones, crushed down the *pṛ́dākus*.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2001,10 +2001,10 @@ the cross-lined ones, crushed down the *pṛ́dākus*.
 Let the floods hurry on and bear the poison of all snakes afar. Tiraschirajis have been slain and vipers crushed and brayed to bits.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अही॑नां॒ सर्वे॑षां वि॒षं परा॑ वहन्तु सिन्धवः।  
-ह॒तास्तिर॑श्चिराजयो॒ निपि॑ष्टासः॒ पृदा॑कवः ॥
+अ᳓हीनां स᳓र्वेषां विषं᳓ प᳓रा वहन्तु सि᳓न्धवः ।  
+हता᳓स् ति᳓रश्चिराजयो नि᳓पिष्टासः पृ᳓दाकवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2065,14 +2065,14 @@ Let the floods hurry on and bear the poison of all snakes afar. Tiraschirajis ha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/21_oShadhInAmahaM_vRNa.md">
-<details open><summary><h3>२१ ओषधीनामहं वृण ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ ओषधीनामहं वृण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. I choose as it were the filaments of herbs successfully; I conduct  
 as it were mares; O snake, let thy poison come out.
 
-##### Notes
+###### Notes
 Apparently processes analogous to that of extracting the poison are  
 referred to. The *pada*-division *sādhu॰yā́* is prescribed by Prāt. iv.  
 30. There seems to be no reason why the Anukr. should call the verse  
@@ -2084,10 +2084,10 @@ referred to. The *pada*-division *sādhu॰yā́* is prescribed by Prāt. iv.
 As from the salutary plants I deftly pick the fibres out, And guide them skilfully like mares, so let thy venom, Snake! depart,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीनाम॒हं वृ॑ण उ॒र्वरी॑रिव साधु॒या।  
-नया॒म्यर्व॑तीरि॒वाहे॑ नि॒रैतु॑ ते वि॒षम् ॥
+ओ᳓षधीनाम् अहं᳓ वृण उर्व᳓रीर् इव साधुया᳓ ।  
+न᳓याम्य् अ᳓र्वतीर् इवा᳓हे निरै᳓तु विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2149,14 +2149,14 @@ As from the salutary plants I deftly pick the fibres out, And guide them skilful
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/22_yadagnau_sUrye.md">
-<details open><summary><h3>२२ यदग्नौ सूर्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यदग्नौ सूर्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. What poison is in fire, in the sun, what in the earth, in herbs,  
 *kāndā*-poison, *kanáknaka*—let thy poison come out; let it come.
 
-##### Notes
+###### Notes
 Ppp. has *karikradam* ⌊cf. vs. 13⌋ instead of *kanaknakam*, and at the  
 end *vahī* ⌊intending *ahe?*⌋ instead of *viṣam;* and it puts next our  
 vs. 25.
@@ -2167,10 +2167,10 @@ vs. 25.
 All poison that the sun and fire, all that the earth and plants contain, Poison of most effectual power--let all thy venom pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒ग्नौ सूर्ये॑ वि॒षं पृ॑थि॒व्यामोष॑धीषु॒ यत्।  
-का॑न्दावि॒षं क॒नक्न॑कं नि॒रैत्वैतु॑ ते वि॒षम् ॥
+य᳓द् अग्नौ᳓ सू᳓र्ये विषं᳓ पृथिव्या᳓म् ओ᳓षधीषु य᳓त् ।  
+कान्दाविषं᳓ कन᳓क्नकं निरै᳓त्व् ऐ᳓तु ते विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2265,16 +2265,16 @@ All poison that the sun and fire, all that the earth and plants contain, Poison 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/23_ye_agnijA.md">
-<details open><summary><h3>२३ ये अग्निजा ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ ये अग्निजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Whichever of the snakes \[are\] fire-born, herb-born, whichever came  
 hither (*ā-bhū*) \[as\] water-born lightnings; those of which the kinds  
 are variously great—to those serpents would we pay worship with  
 reverence.
 
-##### Notes
+###### Notes
 Ppp. reads, for **b** etc., *ye abhrajā vidyutā ”babhūvuḥ: tāsāṁ jātāni  
 bahudhā bahūni tebhyaḥ sarvebhyo* etc.
 </details>
@@ -2284,10 +2284,10 @@ bahudhā bahūni tebhyaḥ sarvebhyo* etc.
 Serpents which fire or plants have generated, those which have sprung from waters or the lightning, Whose mighty broods are found in many places, these serpents we will reverently worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॑ग्नि॒जा ओ॑षधि॒जा अही॑नां॒ ये अ॑प्सु॒जा वि॒द्युत॑ आबभू॒वुः।  
-येषां॑ जा॒तानि॑ बहु॒धा म॒हान्ति॒ तेभ्यः॑ स॒र्पेभ्यो॒ नम॑सा विधेम ॥
+ये᳓ अग्निजा᳓ ओषधिजा᳓ अ᳓हीनां ये᳓ अप्सुजा᳓ विद्यु᳓त आबभूवुः᳓ ।  
+ये᳓षां जाता᳓नि बहुधा᳓ महा᳓न्ति ते᳓भ्यः सर्पे᳓भ्यो न᳓मसा विधेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2385,14 +2385,14 @@ Serpents which fire or plants have generated, those which have sprung from water
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/24_taudI_nAmAsi.md">
-<details open><summary><h3>२४ तौदी नामासि ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ तौदी नामासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Thou art a girl, *tāúdī* by name; verily thou art by name ghee-like  
 (*ghṛtā́cī*); I take beneath thy poison-spoiling track.
 
-##### Notes
+###### Notes
 That is, possibly, 'I put it beneath me, walk in it.' The obscure  
 *tāudī* (ultimately from *tud* 'thrust'?) is read also by Ppp., which  
 combines *vā ’si* in **b**, and has the easier reading *pados* for  
@@ -2404,10 +2404,10 @@ combines *vā ’si* in **b**, and has the easier reading *pados* for
 Thou art a maid called Taudi, or Ghritachi is thy name. Thy place; Is underneath my foot. I take the poison-killing remedy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तौदी॒ नामा॑सि क॒न्या᳡ घृ॒ताची॒ नाम॒ वा अ॑सि।  
-अ॑धस्प॒देन॑ ते प॒दमा द॑दे विष॒दूष॑णम् ॥
+तौ᳓दी ना᳓मासि कन्या᳙ घृता᳓ची ना᳓म वा᳓ असि ।  
+अधस्पदे᳓न ते पद᳓म् आ᳓ ददे विषदू᳓षणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2500,15 +2500,15 @@ Thou art a maid called Taudi, or Ghritachi is thy name. Thy place; Is underneath
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/25_angAdangAtpra_chyAvaya.md">
-<details open><summary><h3>२५ अङ्गादङ्गात्प्र च्यावय ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ अङ्गादङ्गात्प्र च्यावय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Remove thou \[it\] from every limb; make \[it\] avoid the heart;  
 then, what keenness (*téjas*) the poison has, let that go downward for  
 thee.
 
-##### Notes
+###### Notes
 Ppp. reads *hṛdayo* in **b**, and combines *tejo av-* in **c, d**. The  
 verse is quoted in Kāuś. 32. 23.
 </details>
@@ -2518,10 +2518,10 @@ verse is quoted in Kāuś. 32. 23.
 From every member drive away the venom, and avoid the heart. Then let the poison's burning heat pass downward and away- from thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अङ्गा॑दङ्गा॒त्प्र च्या॑वय॒ हृद॑यं॒ परि॑ वर्जय।  
-अधा॑ वि॒षस्य॒ यत्तेजो॑ऽवा॒चीनं॒ तदे॑तु ते ॥
+अ᳓ङ्गादङ्गात् प्र᳓ च्यावय हृ᳓दयम् प᳓रि वर्जय ।  
+अ᳓धा विष᳓स्य य᳓त् ते᳓जो ऽवाची᳓नं त᳓द् एतु ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2587,16 +2587,16 @@ From every member drive away the venom, and avoid the heart. Then let the poison
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/004_sarpaviShadUrIkaraNam/26_Are_abhUdviShamaraudviShe.md">
-<details open><summary><h3>२६ आरे अभूद्विषमरौद्विषे ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ आरे अभूद्विषमरौद्विषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. He (it?) hath come to be afar; he hath obstructed the poison; he  
 hath mixed poison in poison; Agni hath put out the snake's poison; Soma  
 hath conducted \[it\] out; the poison hath gone after the biter; the  
 snake hath died.
 
-##### Notes
+###### Notes
 Ppp. reads (corruptly) *āre ‘bhūd viṣam aro viṣe viṣam aprayāg api:  
 agnir aher nir adhād viṣam somo anṛnāiḥ dviṣam ahīr amṛtaḥ*. Kāuś.  
 prescribes the use of the verse in 32. 24. ⌊With the ideas of **b** and  
@@ -2611,11 +2611,11 @@ prathamaḥ*" (see vs. i).⌋
 The bane hath fled afar. It wept, and asked the poison how it fared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रे अ॑भूद्वि॒षम॑रौद्वि॒षे वि॒षम॑प्रा॒गपि॑।  
-अ॒ग्निर्वि॒षमहे॒र्निर॑धा॒त्सोमो॒ निर॑णयीत्।  
-दं॒ष्टार॒मन्व॑गाद्वि॒षमहि॑रमृत ॥
+आरे᳓ अभूद् विष᳓म् अरौद् विषे᳓ विष᳓म् अप्राग् अ᳓पि ।  
+अग्नि᳓र् विष᳓म् अ᳓हेर् नि᳓र् अधात् सो᳓मो नि᳓र् अणयीत् ।  
+दंष्टा᳓रम् अ᳓न्व् अगाद् विष᳓म् अ᳓हिर् अमृत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

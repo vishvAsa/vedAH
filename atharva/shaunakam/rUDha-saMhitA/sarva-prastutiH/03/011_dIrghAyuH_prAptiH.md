@@ -46,7 +46,7 @@ A charm for the recovery of a dangerously sick man
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/01_munchAmi_tvA.md">
-<details open><summary><h3>०१ मुञ्चामि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मुञ्चामि त्वा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राजयक्ष्मघ्नं
@@ -140,10 +140,10 @@ tásyāḥ ← sá- ~ tá- (pronoun)
 ग्राहि॑र्ज॒ग्राह॒ यदि॑ वै॒तदे॑नं॒ तस्या॑ इन्द्राग्नी॒ प्र मु॑मुक्तमेनम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्चामि॑ त्वा ह॒विषा॒ जीव॑नाय॒ कम॑ज्ञातय॒क्ष्मादु॒त रा॑जय॒क्ष्मात्।  
-ग्राहि॑र्ज॒ग्राह॒ यद्ये॒तदे॑नं॒ तस्या॑ इन्द्राग्नी॒ प्र मु॑मुक्तमेनम् ॥
+मुञ्चा᳓मि त्वा हवि᳓षा जी᳓वनाय क᳓म् अज्ञातयक्ष्मा᳓द् उत᳓ राजयक्ष्मा᳓त् ।  
+ग्रा᳓हिर् जग्रा᳓ह य᳓द्य् एत᳓द् एनं त᳓स्या इन्द्राग्नी प्र᳓ मुमुक्तम् एनम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -169,6 +169,7 @@ tásyāḥ ← sá- ~ tá- (pronoun)
 - एत᳓त्
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 - त᳓स्याः
+- इन्द्राग्नी (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मुमुक्तम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - एनम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
@@ -403,12 +404,12 @@ Ich befreie dich durch Opferspende, auf daß du lebest, von heimlicher Auszehrun
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I release thee by oblation, in order to living, from unknown *yákṣma*  
 and from royal *yákṣma;* if now seizure (*gráhi*) hath seized him, from  
 it, O Indra-and-Agni, do ye release him.
 
-##### Notes
+**Notes**
 RV. inserts *vā* after *yádi* in **c**. Ppp. has, in the second  
 half-verse, *grāhyā gṛhīto yady eṣa yatas tata ind-*. The comm. explains  
 *rājayakṣma* as either "king of *yakṣmas*" or else "the *y.* that seized  
@@ -473,7 +474,7 @@ Damit du lebest, lös' ich dich durch Opfer von unerkannter und von schwerer Kra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/161/02_yadi_xitAyuryadi.md">
-<details open><summary><h3>०२ यदि क्षितायुर्यदि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यदि क्षितायुर्यदि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राजयक्ष्मघ्नं
@@ -564,12 +565,13 @@ enam ← ena- (pronoun)
 तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्षमेनं श॒तशा॑रदाय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ क्षि॒तायु॒र्यदि॑ वा॒ परे॑तो॒ यदि॑ मृ॒त्योर॑न्ति॒कं नी॑त ए॒व।  
-तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्षमेनं श॒तशा॑रदाय ॥  
-यदि॑ क्षि॒तायु॒र्यदि॑ वा॒ परे॑तो॒ यदि॑ मृ॒त्योर॑न्ति॒कं नी᳡त ए॒व।  
-तमा ह॑रामि॒ निरृ॑तेरु॒पस्था॒दस्पा॑र्शमेनं श॒तशा॑रदाय ॥
+य᳓दि क्षिता᳓युर् य᳓दि वा प᳓रेतो य᳓दि मृत्यो᳓र् अन्तिकं᳓ एव᳓ ।  
+त᳓म् आ᳓ हरामि नि᳓रृतेर् उप᳓स्थाद् अ᳓स्पार्शम् एनं शत᳓शारदाय ॥
+
+य᳓दि क्षिता᳓युर् य᳓दि वा प᳓रेतो य᳓दि मृत्यो᳓र् अन्तिकं᳓ नी᳓त एव᳓ ।  
+त᳓म् आ᳓ हरामि नि᳓रृतेर् उप᳓स्थाद् अ᳓स्पार्शम् एनं शत᳓शारदाय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -804,12 +806,12 @@ Ob sein Leben zur Neige ging, ob er schon hinüber ist, ob er schon in die Nähe
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. If of exhausted life-time, or if deceased, if gone down even to the  
 presence (*antiká*) of death, him I take from the lap of perdition; I  
 have won (*spṛ*) him for \[life\] of a hundred autumns.
 
-##### Notes
+**Notes**
 The translation implies in **d** *áspārṣam*, which is the reading of our  
 edition, supported by RV., and also by the comm. (= *prabalaṁ karomi!*),  
 and two of SPP's mss. that follow the latter; the *áspārśām* of nearly  
@@ -867,15 +869,15 @@ Wenn er halb todt ist oder heimgegangen, wenn er genaht ist schon dem Todesantli
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/03_sahasrAxeNa_shatavIryeNa.md">
-<details open><summary><h3>०३ सहस्राक्षेण शतवीर्येण ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सहस्राक्षेण शतवीर्येण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With an oblation having a thousand eyes, a hundred heroisms, a  
 hundred life-times, have I taken him, in order that Indra may lead him  
 unto autumns, across to the further shore of all difficulty (*duritá*).
 
-##### Notes
+###### Notes
 RV. has in **a** *śatáśāradena* for *śatávīryeṇa*, and makes much better  
 sense of **c, d** by reading *śatám* for *índras*, and *índras* for  
 *áti* (it also has *imám* for *enam*).
@@ -886,10 +888,10 @@ sense of **c, d** by reading *śatám* for *índras*, and *índras* for
 With sacrifice thousand-eyed and hundred-powered, bringing a hundred lives, have I restored him, That Indra through the autumns may conduct him safe to the farther shore of all misfortune.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒क्षेण॑ श॒तवी॑र्येण श॒तायु॑षा ह॒विषाहा॑र्षमेनम्।  
-इन्द्रो॒ यथै॑नं श॒रदो॒ नया॒त्यति॒ विश्व॑स्य दुरि॒तस्य॑ पा॒रम् ॥
+सहस्राक्षे᳓ण शत᳓वीर्येण शता᳓युषा हवि᳓षा᳓हार्षम् एनम् ।  
+इ᳓न्द्रो य᳓थैनं शर᳓दो न᳓यात्य् अ᳓ति वि᳓श्वस्य दुरित᳓स्य पार᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -986,16 +988,16 @@ With sacrifice thousand-eyed and hundred-powered, bringing a hundred lives, have
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/04_shataM_jIva.md">
-<details open><summary><h3>०४ शतं जीव ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शतं जीव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Live thou increasing a hundred autumns, a hundred winters, and a  
 hundred springs; a hundred to thee \[may\] Indra, Agni, Savitar,  
 Brihaspati \[give\]; with an oblation of a hundred life-times have I  
 taken him.
 
-##### Notes
+###### Notes
 Our text, in the second half-verse, ingeniously defaces the better meter  
 and sense given by RV., which reads *indrāgnī́* for *ta índro agníḥ* in  
 **c**, and ends with *havíṣe ’mám púnar duḥ.* The verse is fairly  
@@ -1008,10 +1010,10 @@ correctly defined by the Anukr., its **c** having 14 syllables
 Live, waxing in thy strength a hundred autumns, live through a hundred springs, a hundred winters! Indra, Agni, Savitar, Brihaspati give thee a hundred! With hundred-lived oblation have I saved him,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं जी॑व श॒रदो॒ वर्ध॑मानः श॒तं हे॑म॒न्तान्छ॒तमु॑ वस॒न्तान्।  
-श॒तं त॒ इन्द्रो॑ अ॒ग्निः स॑वि॒ता बृह॒स्पतिः॑ श॒तायु॑षा ह॒विषाहा॑र्षमेनम् ॥
+शतं᳓ जीव शर᳓दो व᳓र्धमानः शतं᳓ हेमन्ता᳓न् छत᳓म् उ वसन्ता᳓न् ।  
+शतं᳓ ते इ᳓न्द्रो अग्निः᳓ सविता᳓ बृ᳓हस्प᳓तिः शता᳓युषा हवि᳓षा᳓हार्षम् एनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1036,7 +1038,7 @@ Live, waxing in thy strength a hundred autumns, live through a hundred springs, 
 - शत᳓म्
 - हेमन्ता᳓न्
 - शत᳓म्
-- ऊं᳓
+- ऊं
 - वसन्ता᳓न्
 - शत᳓म्
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
@@ -1107,22 +1109,22 @@ Live, waxing in thy strength a hundred autumns, live through a hundred springs, 
 
 ## ०५ प्र विशतम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/011_dIrghAyuH_prAptiH/05_pra_vishatam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 प्र᳓ विशतं प्राणापानावनड्वा᳓हाविव व्रज᳓म्।  
-व्यन्ये᳓ यन्तु मृत्य᳓वो या᳓नाहु᳓रि᳓तरान्छत᳓म् ॥
+व्य᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓नाहु᳓रि᳓तरान्छत᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/05_pra_vishatam.md">
-<details open><summary><h3>०५ प्र विशतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ प्र विशतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Enter in, O breath-and-expiration, as two draft-oxen a pen (*vrajá*);  
 let the other deaths go away (*ví*), which they call the remaining  
 hundred.
 
-##### Notes
+###### Notes
 In this verse, as in the preceding and in vs. 7 and elsewhere, SPP.  
 makes the indefensible combination *n ch*, instead of *ñ ch*, as the  
 result of mutual assimilation of *n* and *ś* ⌊cf. note to i. 19. 4⌋.  
@@ -1142,10 +1144,10 @@ claim within a year and a day ."⌋
 Breath, Respiration, come to him, as two car-oxen to their stall! Let all the other deaths, whereof men count a hundred, pass away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र वि॑शतं प्राणापानावन॒ड्वाहा॑विव व्र॒जम्।  
-व्य॒न्ये य॑न्तु मृ॒त्यवो॒ याना॒हुरित॑रान्छ॒तम् ॥
+प्र᳓ विशतं प्राणापानाव् अनड्वा᳓हाव् इव व्रज᳓म् ।  
+व्य् अ᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓न् आहु᳓र् इ᳓तरान् छत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1209,14 +1211,14 @@ Breath, Respiration, come to him, as two car-oxen to their stall! Let all the ot
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/06_ihaiva_stam.md">
-<details open><summary><h3>०६ इहैव स्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इहैव स्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Be ye just here, O breath-and-expiration; go ye not away from here;  
 carry his body, his limbs, unto old age again.
 
-##### Notes
+###### Notes
 At the end of **b**, the comm. reads *javam* (= *śīghram, akāle*)  
 instead of *yuvám*, and two or three of SPP's mss., as often, follow  
 him.
@@ -1227,10 +1229,10 @@ him.
 Breath, Respiration, stay ye here. Go ye not hence away from him, Bring, so that he may reach old age, body and members back again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव स्तं॑ प्राणापानौ॒ माप॑ गातमि॒तो यु॒वम्।  
-शरी॑रम॒स्याङ्गा॑नि ज॒रसे॑ वहतं॒ पुनः॑ ॥
+इहै᳓व᳓ स्तं प्राणापानौ मा᳓प गातम् इतो᳓ युव᳓म् ।  
+श᳓रीरम् अस्या᳓ङ्गानि जर᳓से वहतं पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1289,22 +1291,22 @@ Breath, Respiration, stay ye here. Go ye not hence away from him, Bring, so that
 
 ## ०७ जरायै त्वा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/011_dIrghAyuH_prAptiH/07_jarAyai_tvA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 जरा᳓यै त्वा प᳓रि ददामि जरा᳓यै नि᳓ धुवामि त्वा।  
-जरा᳓ त्वा भद्रा᳓ नेष्ट व्यन्ये᳓ यन्तु मृत्य᳓वो या᳓नाहु᳓रि᳓तरान्छत᳓म् ॥
+जरा᳓ त्वा भद्रा᳓ नेष्ट व्य᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓नाहु᳓रि᳓तरान्छत᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/07_jarAyai_tvA.md">
-<details open><summary><h3>०७ जरायै त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ जरायै त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Unto old age do I commit thee; unto old age do I shake thee down  
 (*ni-dhū*); may old age, excellent, conduct thee; let the other deaths  
 go away, which they call the remaining hundred.
 
-##### Notes
+###### Notes
 The Anukr. scans the verse as 9 + 8: 7 + 8 + 8 = 40, not admitting any  
 resolution in **c**.
 </details>
@@ -1314,10 +1316,10 @@ resolution in **c**.
 I give thee over to old age, make thee the subject of old age. Let kindly old age lead thee on. Let all the other deaths, whereof men count a hundred, pass away!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज॒रायै॑ त्वा॒ परि॑ ददामि ज॒रायै॒ नि धु॑वामि त्वा।  
-ज॒रा त्वा॑ भ॒द्रा ने॑ष्ट॒ व्य॒न्ये य॑न्तु मृ॒त्यवो॒ याना॒हुरित॑रान्छ॒तम् ॥
+जरा᳓यै त्वा प᳓रि ददामि जरा᳓यै नि᳓ धुवामि त्वा ।  
+जरा᳓ त्वा भद्रा᳓ नेष्ट व्य् अ᳙न्ये᳓ यन्तु मृत्य᳓वो या᳓न् आहु᳓र् इ᳓तरान् छत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1389,15 +1391,15 @@ I give thee over to old age, make thee the subject of old age. Let kindly old ag
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/011_dIrghAyuH_prAptiH/08_abhi_tvA.md">
-<details open><summary><h3>०८ अभि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अभि त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Old age hath curbed (*abhi-dhā*) thee, as it were a cow, an ox, with  
 a rope; the death that curbed thee, when born, with easy fetter—that  
 Brihaspati released for thee, with the (two) hands of truth.
 
-##### Notes
+###### Notes
 The verb-forms represent the noun *abhidhā́nī* 'halter, or bridle, or  
 rope for confining and guiding.' ⌊A case of "reflected meaning":  
 discussed, Lanman, *Transactions of the Am. Philol. Association*, vol.  
@@ -1416,11 +1418,11 @@ lost under *a-*). There is no *bṛhatī* element in the verse.
 Old age hath girt thee with its bonds even as they bind a bull with rope. The death held thee at thy birth bound with a firmly-knotted noose, Therefrom, with both the hands of Truth, Brihaspati hath loose- ned thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॑ जरि॒माहि॑त॒ गामु॒क्षण॑मिव॒ रज्ज्वा॑।  
-यस्त्वा॑ मृ॒त्युर॒भ्यध॑त्त॒ जाय॑मानं सुपा॒शया॑।  
-तं ते॑ स॒त्यस्य॒ हस्ता॑भ्या॒मुद॑मुञ्च॒द्बृह॒स्पतिः॑ ॥
+अभि᳓ त्वा जरिमा᳓हित गा᳓म् उक्ष᳓णम् इव र᳓ज्ज्वा ।  
+य᳓स् त्वा मृत्यु᳓र् अभ्य᳓धत्त जा᳓यमानं सुपाश᳓या ।  
+तं᳓ ते सत्य᳓स्य ह᳓स्ताभ्याम् उ᳓द् अमुञ्चद् बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

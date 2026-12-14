@@ -46,15 +46,15 @@ A King's charm to conciliate his discontented kinsmen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/073_sAMmanasyam/01_eha_yAtu.md">
-<details open><summary><h3>०१ एह यातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ एह यातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Varuṇa come here, Soma, Agni; let Brihaspati with the Vasus come  
 here; come ye together, \[his\] fellows, all of you, like-minded, unto  
 the fortune of this stern corrector (*ugrá cettṛ́*).
 
-##### Notes
+###### Notes
 Ppp. reads *abhi-* instead of *upa-* in **c**, and has at the end  
 *sujātās*. The comm. explains *cettṛ* as "one who properly understands  
 the distinction of what is to be done and what is not to be done"; in  
@@ -67,10 +67,10 @@ and visits or requites.'
 Let Varuna come hither, Soma, Agni, Brihaspati come hither with the Vasus! Unanimous, ye kinsmen, come united, come to the glory of this mighty guardian.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एह या॑तु॒ वरु॑णः॒ सोमो॑ अ॒ग्निर्बृह॒स्पति॒र्वसु॑भि॒रेह या॑तु।  
-अ॒स्य श्रिय॑मुप॒संया॑त॒ सर्व॑ उ॒ग्रस्य॑ चे॒त्तुः संम॑नसः सजाताः ॥
+ए᳓ह᳓ यातु व᳓रुणः सो᳓मो अग्नि᳓र् बृ᳓हस्प᳓तिर् व᳓सुभिर् ए᳓ह᳓ यातु ।  
+अस्य᳓ श्रि᳓यम् उपसं᳓यात स᳓र्व उग्र᳓स्य चेत्तुः᳓ सं᳓मनसः सजाताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -173,15 +173,15 @@ Let Varuna come hither, Soma, Agni, Brihaspati come hither with the Vasus! Unani
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/073_sAMmanasyam/02_yo_vaH.md">
-<details open><summary><h3>०२ यो वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The vehemence (*śúṣma*) that is within your hearts, the design that  
 has entered into your mind—that I frustrate with the oblation, the ghee;  
 in me, O \[my\] fellows, be your satisfaction (*ramáti*).
 
-##### Notes
+###### Notes
 Intended to restrain intending emigrants, apparently; as also vs. 3. All  
 the mss., and both editions with them, read *tā́n* at the beginning of  
 **c**, although it is unquestionably an error for *tā́m*, referring to  
@@ -200,10 +200,10 @@ before the Lalita-Vistara) adopts *sīvayāmi* from the comm. (=
 The inclination which your hearts have harboured, the purpose which hath occupied your spirits, This I annul with sacrifice and butter. In me be your sweet resting-place, O kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वः॒ शुष्मो॒ हृद॑येष्व॒न्तराकू॑ति॒र्या वो॒ मन॑सि॒ प्रवि॑ष्टा।  
-तान्त्सी॑वयामि ह॒विषा॑ घृ॒तेन॒ मयि॑ सजाता र॒मति॑र्वो अस्तु ॥
+यो᳓ वः शु᳓ष्मो हृ᳓दयेष्व् अन्त᳓र् आ᳓कूतिर् या᳓ वो म᳓नसि प्र᳓विष्टा ।  
+ता᳓न्त् सीवयामि हवि᳓षा घृते᳓न म᳓यि सजाता रम᳓तिर् वो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -305,15 +305,15 @@ The inclination which your hearts have harboured, the purpose which hath occupie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/073_sAMmanasyam/03_ihaiva_sta.md">
-<details open><summary><h3>०३ इहैव स्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इहैव स्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Be ye just here; go not away from us; let Pūshan make \[it\] pathless  
 for you in the distance; let the lord of the dwelling (*vā́stu*) call  
 aloud after you; in me, O \[my\] fellows, be your satisfaction.
 
-##### Notes
+###### Notes
 Ppp. has, in **a**, *e ’ha yāta mā ’pa*, at the beginning; it rectifies  
 the meter of **b** by omitting *vas;* in **c**, it reads *‘yam ahvan*  
 for *johavītu;* in **d**, it again has *sujātās*.
@@ -324,10 +324,10 @@ for *johavītu;* in **d**, it again has *sujātās*.
 Stand even here; forsake me not. Before us may Pushan make your path unfit to travel. Vastoshpati incessantly recall you! In me be your sweet resting- place, O kinsmen!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव स्त॒ माप॑ या॒ताध्य॒स्मत्पू॒षा प॒रस्ता॒दप॑थं वः कृणोतु।  
-वास्तो॒ष्पति॒रनु॑ वो जोहवीतु॒ मयि॑ सजाता र॒मति॑र्वो अस्तु ॥
+इहै᳓व᳓ स्त मा᳓प याता᳓ध्य् अस्म᳓त् पूषा᳓ पर᳓स्ताद् अ᳓पथम् वः कृणोतु ।  
+वा᳓स्तोष् प᳓तिर् अ᳓नु वो जोहवीतु म᳓यि सजाता रम᳓तिः वो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

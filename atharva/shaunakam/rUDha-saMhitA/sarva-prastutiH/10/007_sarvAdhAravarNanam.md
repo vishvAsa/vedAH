@@ -47,15 +47,15 @@ Skambha, the Pillar or Fulcrum of all existence
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/01_kasminnange_tapo.md">
-<details open><summary><h3>०१ कस्मिन्नङ्गे तपो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कस्मिन्नङ्गे तपो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In what member of him is penance situated? in what member of him is  
 right (*ṛtá*) deposited? where is situated \[his\] vow (*vratá*), where  
 his faith? in what member of him is truth established?
 
-##### Notes
+###### Notes
 Ppp. combines in **a** *tapo ‘sya*. In **b**, the *pada*-text reads  
 *asya: ádhi: ā́॰hitam*. There is no reason for calling the verse *virāj*.  
   
@@ -89,10 +89,10 @@ frame of the universe or half-personified as its soul. Ppp. reads in
 Which of his members is the seat of Fervour: Which is the base of Ceremonial Order? Where in him standeth Faith? Where Holy Duty? Where, in what part of him is truth implanted?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मि॒न्नङ्गे॒ तपो॑ अ॒स्याधि॑ तिष्ठति॒ कस्मि॒न्नङ्ग॑ ऋ॒तम॒स्याध्याहि॑तम्।  
-क्व᳡ व्र॒तं क्व᳡ श्र॒द्धास्य॑ तिष्ठति॒ कस्मि॒न्नङ्गे॑ स॒त्यम॑स्य॒ प्रति॑ष्ठितम् ॥
+क᳓स्मिन्न् अ᳓ङ्गे त᳓पो अस्या᳓धि तिष्ठति क᳓स्मिन्न् अ᳓ङ्ग ऋत᳓म् अस्या᳓ध्य् आ᳓हितम् ।  
+क्व᳙ व्रतं᳓ क्व᳙ श्रद्धा᳓स्य तिष्ठति क᳓स्मिन्न् अ᳓ङ्गे सत्य᳓म् अस्य प्र᳓तिष्ठितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -166,7 +166,7 @@ Which of his members is the seat of Fervour: Which is the base of Ceremonial Ord
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/02_kasmAdangAddIpyate_agnirasya.md">
-<details open><summary><h3>०२ कस्मादङ्गाद्दीप्यते अग्निरस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ कस्मादङ्गाद्दीप्यते अग्निरस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 कस्मा॒दङ्गाद् दीप्यते अ॒ग्निर॑स्य॒ कस्मा॒दङ्गा॑त् पवते मात॒रिश्वा॑ ।  
@@ -178,10 +178,10 @@ Which of his members is the seat of Fervour: Which is the base of Ceremonial Ord
 Out of which member glows the light of Agni? Form which proceeds the breath of Matarisvan? From which doth Chandra measure out his journey, travelling over Skambha's mighty body?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मा॒दङ्गा॑द्दीप्यते अ॒ग्निर॑स्य॒ कस्मा॒दङ्गा॑त्पवते मात॒रिश्वा॑।  
-कस्मा॒दङ्गा॒द्वि मि॑मी॒तेऽधि॑ च॒न्द्रमा॑ म॒ह स्क॒म्भस्य॒ मिमा॑नो॒ अङ्ग॑म् ॥
+क᳓स्माद् अ᳓ङ्गाद् दीप्यते अग्नि᳓र् अस्य क᳓स्माद् अ᳓ङ्गात् पवते मातरि᳓श्व ।  
+क᳓स्माद् अ᳓ङ्गाद् वि᳓ मिमीते᳓ ऽधि चन्द्र᳓मा मह᳓ स्कम्भ᳓स्य मि᳓मानो अ᳓ङ्गम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -284,15 +284,15 @@ Out of which member glows the light of Agni? Form which proceeds the breath of M
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/03_kasminnange_tiShThati.md">
-<details open><summary><h3>०३ कस्मिन्नङ्गे तिष्ठति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ कस्मिन्नङ्गे तिष्ठति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In what member of him is situated the earth? in what member is  
 situated the atmosphere? in what member is the sky set? in what member  
 is situated what is beyond the sky?
 
-##### Notes
+###### Notes
 This is one of the five verses (3-6, 9) which are left by the Anukr. to  
 fall under the general description of the hymn as *trāiṣṭubham*. All of  
 them are more or less redundant; this, for example, is as much *bhurij*  
@@ -304,10 +304,10 @@ as vs. 2, which was so described. Ppp. puts the verse before our 2.
 Which of his members is the earth's upholder? Which gives the middle air a base to rest on? Where, in which member is the sky established? Where hath the space above the sky its dwelling?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मि॒न्नङ्गे॑ तिष्ठति॒ भूमि॑रस्य॒ कस्मि॒न्नङ्गे॑ तिष्ठत्य॒न्तरि॑क्षम्।  
-कस्मि॒न्नङ्गे॑ तिष्ठ॒त्याहि॑ता॒ द्यौः कस्मि॒न्नङ्गे॑ तिष्ठ॒त्युत्त॑रं दि॒वः ॥
+क᳓स्मिन्न् अ᳓ङ्गे तिष्ठति भू᳓मिर् अस्य क᳓स्मिन्न् अ᳓ङ्गे तिष्ठत्य् अन्त᳓रिक्षम् ।  
+क᳓स्मिन्न् अ᳓ङ्गे तिष्ठत्य् आ᳓हिता द्यौः᳓ क᳓स्मिन्न् अ᳓ङ्गे तिष्ठत्य् उ᳓त्तरं दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -377,15 +377,15 @@ Which of his members is the earth's upholder? Which gives the middle air a base 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/04_kva_prepsandIpyata.md">
-<details open><summary><h3>०४ क्व प्रेप्सन्दीप्यत ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ क्व प्रेप्सन्दीप्यत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whither desiring to attain does Agni flame aloft? whither desiring to  
 attain blows Mātariśvan? whither desiring to attain, the turns (*āvṛ́t*)  
 go, that Skambha tell \[me\]: which forsooth is he?
 
-##### Notes
+###### Notes
 Here we have two syllables in excess, unnoticed by the Anukr. Many of  
 the mss. accent *svít* in **d**.
 </details>
@@ -395,10 +395,10 @@ the mss. accent *svít* in **d**.
 Whitherward yearning blazeth Agni upward? Whitherward yearning bloweth Matarisvan? Who out of many, tell me, is that Skambha to whom with long- ing go the turning pathways?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्व१॒॑ प्रेप्स॑न्दीप्यत ऊ॒र्ध्वो अ॒ग्निः क्व१॒॑ प्रेप्स॑न्पवते मात॒रिश्वा॑।  
-यत्र॒ प्रेप्स॑न्तीरभि॒यन्त्या॒वृतः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+क्व᳙१ प्रे᳓प्सन् दीप्यत ऊर्ध्वो᳓ अग्निः᳓ क्व᳙१ प्रे᳓प्सन् पवते मातरि᳓श्वा ।  
+य᳓त्र प्रे᳓प्सन्तीर् अभिय᳓न्त्य् आवृ᳓तः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -469,15 +469,15 @@ Whitherward yearning blazeth Agni upward? Whitherward yearning bloweth Matarisva
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/05_kvArdhamAsAH_kva.md">
-<details open><summary><h3>०५ क्वार्धमासाः क्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ क्वार्धमासाः क्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Whither go the half-months, whither the months, in concord with the  
 year? whither the seasons go, whither they of the seasons, that Skambha  
 tell \[me\]: which forsooth is he?
 
-##### Notes
+###### Notes
 Again two unnoticed redundant syllables.
 </details>
 
@@ -486,10 +486,10 @@ Again two unnoticed redundant syllables.
 Whitheward go the half-months, and, accordant with the full year, the months in their procession? Who out of many, tell me, is that Skambha to whom go seasons and the groups of seasons?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्वा᳡र्धमा॒साः क्व᳡ यन्ति॒ मासाः॑ संवत्स॒रेण॑ स॒ह सं॑विदा॒नाः।  
-यत्र॒ यन्त्यृ॒तवो॒ यत्रा॑र्त॒वाः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+क्वा᳙र्धमासाः᳓ क्व᳙ यन्ति मा᳓साः संवत्सरे᳓ण सह᳓ संविदानाः᳓ ।  
+य᳓त्र य᳓न्त्य् ऋत᳓वो य᳓त्रार्तवाः᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -560,15 +560,15 @@ Whitheward go the half-months, and, accordant with the full year, the months in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/06_kva_prepsantI.md">
-<details open><summary><h3>०६ क्व प्रेप्सन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ क्व प्रेप्सन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Whither desiring to attain run in concord the two maidens (*yuvatí*)  
 of diverse form, day-and-night? whither desiring to attain, the waters  
 go, that Skambha tell \[me\]: which forsooth is he?
 
-##### Notes
+###### Notes
 Here it is only the last pāda that is one syllable in excess. Ppp. puts  
 the verse before our 5.
 </details>
@@ -578,10 +578,10 @@ the verse before our 5.
 Whitherward yearning speed the two young Damsels, accordant, Day and Night, of different colour? Who out of many, tell me, is that Skambha to whom the Waters take their way with longing?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्व१॒॑ प्रेप्स॑न्ती युव॒ती विरू॑पे अहोरा॒त्रे द्र॑वतः संविदा॒ने।  
-यत्र॒ प्रेप्स॑न्तीरभि॒यन्त्यापः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+क्व᳙१ प्रे᳓प्सन्ती युवती᳓ वि᳓रूपे अहोरात्रे᳓ द्रवतः संविदाने᳓ ।  
+य᳓त्र प्रे᳓प्सन्तीर् अभिय᳓न्त्य् आ᳓पः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -649,14 +649,14 @@ Whitherward yearning speed the two young Damsels, accordant, Day and Night, of d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/07_yasmintstabdhvA_prajApatirlokAntsarvA.N.md">
-<details open><summary><h3>०७ यस्मिन्त्स्तब्ध्वा प्रजापतिर्लोकान्त्सर्वाँ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यस्मिन्त्स्तब्ध्वा प्रजापतिर्लोकान्त्सर्वाँ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. In what, having established \[them\], Prajāpati maintained all the  
 worlds, that Skambha tell \[me\]: which forsooth is he?
 
-##### Notes
+###### Notes
 Many of our mss. appear to read *stabdhā́* in **a**, but it is doubtless  
 only carelessness in writing. Here again, as above and in the verses  
 below where the refrain is written out, part of the mss. accent *svít*.
@@ -667,10 +667,10 @@ below where the refrain is written out, part of the mss. accent *svít*.
 Who out of many, tell me, is that Skambha, On whom Prajapati set up and firmly stablished all the worlds?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्त्स्त॒ब्ध्वा प्र॒जाप॑तिर्लो॒कान्त्सर्वाँ॒ अधा॑रयत्।  
-स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्मिन्त् स्तब्ध्वा᳓ प्रजा᳓पतिर् लोका᳓न्त् स᳓र्वाँ अ᳓धारयत् ।  
+स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -760,15 +760,15 @@ Who out of many, tell me, is that Skambha, On whom Prajapati set up and firmly s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/08_yatparamamavamaM_yachcha.md">
-<details open><summary><h3>०८ यत्परममवमं यच्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यत्परममवमं यच्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. What that was highest, lowest, and what that was midmost Prajāpati  
 created, of all forms—by how much did Skambha enter there? what did not  
 enter, how much was that?
 
-##### Notes
+###### Notes
 Or (in **d**) 'what he did not enter.' The Anukr. this time notices the  
 redundant syllable (in **a**).
 </details>
@@ -778,10 +778,10 @@ redundant syllable (in **a**).
 That universe which Prajapati created, wearing all forms,, the highest, midmost, lowest, How far did Skambha penetrate within it? What portion did he leave unpenetrated?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प॑र॒मम॑व॒मं यच्च॑ मध्य॒मं प्र॒जाप॑तिः ससृ॒जे वि॒श्वरू॑पम्।  
-किय॑ता स्क॒म्भः प्र वि॑वेश॒ तत्र॒ यन्न प्रावि॑श॒त्किय॒त्तद्ब॑भूव ॥
+य᳓त् परम᳓म् अवम᳓म् य᳓च् च मध्यमं᳓ प्रजा᳓पतिः ससृजे᳓ विश्व᳓रूपम् ।  
+कि᳓यता स्कम्भः᳓ प्र᳓ विवेश त᳓त्र य᳓न् न᳓ प्रा᳓विशत् कि᳓यत् त᳓द् बभूव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -887,15 +887,15 @@ That universe which Prajapati created, wearing all forms,, the highest, midmost,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/09_kiyatA_skambhaH.md">
-<details open><summary><h3>०९ कियता स्कम्भः ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ कियता स्कम्भः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. By how much did Skambha enter the existent? how much of him lies  
 along that which will exist? what one member he made thousand-fold, by  
 how much did Skambha enter there?
 
-##### Notes
+###### Notes
 The Anukr. again passes without notice the redundant syllable in **c**.
 </details>
 
@@ -904,10 +904,10 @@ The Anukr. again passes without notice the redundant syllable in **c**.
 How far within the past hath Skambha entered? How much of him hath reached into the future? That one part which he set in thousand places,--how far did Skambha penetrate within it?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-किय॑ता स्क॒म्भः प्र वि॑वेश भू॒तं किय॑द्भवि॒ष्यद॒न्वाश॑येऽस्य।  
-एकं॒ यदङ्ग॒मकृ॑णोत्सहस्र॒धा किय॑ता स्क॒म्भः प्र वि॑वेश॒ तत्र॑ ॥
+कि᳓यता स्कम्भः᳓ प्र᳓ विवेश भूत᳓म् कि᳓यद् भविष्य᳓द् अन्वा᳓शये ऽस्य ।  
+ए᳓कं य᳓द् अ᳓ङ्गम् अ᳓कृणोत् सहस्रधा᳓ कि᳓यता स्कम्भः᳓ प्र᳓ विवेश त᳓त्र ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -977,15 +977,15 @@ How far within the past hath Skambha entered? How much of him hath reached into 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/10_yatra_lokAMshcha.md">
-<details open><summary><h3>१० यत्र लोकांश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यत्र लोकांश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Where men know both worlds and receptacles (*kóśa*), waters,  
 *bráhman*, within which \[are\] both the non-existent and the  
 existent—that Skambha tell \[me\]: which forsooth is he?
 
-##### Notes
+###### Notes
 A part of this verse has disappeared in Ppp. ⌊The *pada* reads *ā́paḥ*  
 and *antáḥ*.\]
 </details>
@@ -995,10 +995,10 @@ and *antáḥ*.\]
 Who out of many, tell me, is that Skambha in whom men recognize the Waters, Brahma, In whom they know the worlds and their enclosures, in whom are non-existence and existence?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ लो॒कांश्च॒ कोशां॒श्चापो॒ ब्रह्म॒ जना॑ वि॒दुः।  
-अस॑च्च॒ यत्र॒ सच्चा॒न्त स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्र लोका᳓म्श् च को᳓शांश् चा᳓पो ब्र᳓ह्म ज᳓ना विदुः᳓ ।  
+अ᳓सच् च य᳓त्र स᳓च् चान्त᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1107,15 +1107,15 @@ Who out of many, tell me, is that Skambha in whom men recognize the Waters, Brah
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/11_yatra_tapaH.md">
-<details open><summary><h3>११ यत्र तपः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यत्र तपः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Where penance, striding forth, maintains the higher vow (*vratá*),  
 where both right and faith, waters, *bráhman*, are set together, that  
 Skambha etc. etc.
 
-##### Notes
+###### Notes
 The verse (8 + 8: 8 + 8 + 12 = 44) is, with those that agree with it,  
 strangely named by the Anukr. ⌊Ppp. exchanges the places of *vratam* and  
 *ṛtam* in **b, c**, and of *āpas* and *brahma* in **d**.⌋
@@ -1126,10 +1126,10 @@ strangely named by the Anukr. ⌊Ppp. exchanges the places of *vratam* and
 Declare that. Skambha, who is he of many, In whom, exerting every power, Fervour maintains her loftiest vow; In whom are comprehended Law, Waters, Devotion and Belief
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॒ तपः॑ परा॒क्रम्य॑ व्र॒तं धा॒रय॒त्युत्त॑रम्।  
-ऋ॒तं च॒ यत्र॑ श्र॒द्धा चापो॒ ब्रह्म॑ स॒माहि॑ताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्र त᳓पः पराक्र᳓म्य व्रतं᳓ धार᳓यत्य् उ᳓त्तरम् ।  
+ऋतं᳓ च य᳓त्र श्रद्धा᳓ चा᳓पो ब्र᳓ह्म समा᳓हिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1237,14 +1237,14 @@ Declare that. Skambha, who is he of many, In whom, exerting every power, Fervour
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/12_yasminbhUmirantarixaM_dyauryasminnadhyAhitA.md">
-<details open><summary><h3>१२ यस्मिन्भूमिरन्तरिक्षं द्यौर्यस्मिन्नध्याहिता ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ यस्मिन्भूमिरन्तरिक्षं द्यौर्यस्मिन्नध्याहिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. In whom earth, atmosphere, in whom sky is set, where fire, moon,  
 sun, wind stand fixed (*ā́rpita*), that Skambha etc. etc.
 
-##### Notes
+###### Notes
 ⌊The *pada*-text has *ā́rpitāḥ*, which SPP., with many of his  
 *saṁhita*-mss., adopts as *saṁhitā*-reading also; Ppp. has -tā.⌋
 </details>
@@ -1254,10 +1254,10 @@ sun, wind stand fixed (*ā́rpita*), that Skambha etc. etc.
 Who out of many, tell me, is that Skambha On whom as their foundation earth and firmament and sky are set; In whom as their appointed place rest Fire and Moon and Sun and Wind?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॒न्भूमि॑र॒न्तरि॑क्षं॒ द्यौर्यस्मि॒न्नध्याहि॑ता।  
-यत्रा॒ग्निश्च॒न्द्रमाः॒ सूर्यो॒ वात॑स्तिष्ठ॒न्त्यार्पि॑ताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्मिन् भू᳓मिर् अन्त᳓रिक्षं द्यौ᳓र् य᳓स्मिन्न् अ᳓ध्य् आ᳓हिता ।  
+य᳓त्राग्नि᳓श् चन्द्र᳓माः सू᳓र्यो वा᳓तस् तिष्ठन्त्य् आ᳓र्पिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1364,14 +1364,14 @@ Who out of many, tell me, is that Skambha On whom as their foundation earth and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/13_yasya_trayastriMshaddevA.md">
-<details open><summary><h3>१३ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. In whose member all the thirty-three gods are set together, that  
 Skambha etc. etc.
 
-##### Notes
+###### Notes
 Wanting in Ppp., as noted above.
 </details>
 
@@ -1380,10 +1380,10 @@ Wanting in Ppp., as noted above.
 Who out of many, tell me, is that Skambha He in whose body are contained all three-and-thirty Deities?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ त्रय॑स्त्रिंशद्दे॒वा अङ्गे॒ सर्वे॑ स॒माहि॑ताः।  
-स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य त्र᳓यस्त्रिंशद् देवा᳓ अ᳓ङ्गे स᳓र्वे समा᳓हिताः ।  
+स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1447,15 +1447,15 @@ Who out of many, tell me, is that Skambha He in whose body are contained all thr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/14_yatra_RShayaH.md">
-<details open><summary><h3>१४ यत्र ऋषयः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यत्र ऋषयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Where the first-born seers, the verses, the chant, the sacrificial  
 formula, the great one (*mahī́*); in whom the sole seer is fixed—that  
 Skambha etc. etc.
 
-##### Notes
+###### Notes
 *Mahī́* usually designates the earth; what in this connection it should  
 be meant to apply to is doubtful. All the *saṁhitā*-mss. combine  
 *ekarṣír* (Ppp. *eka ṛṣir*), but most of them, with the Anukr., *yátra  
@@ -1467,10 +1467,10 @@ be meant to apply to is doubtful. All the *saṁhitā*-mss. combine
 Who out of many, tell me, is that Skambha. In whom the Sages earliest born, the Richas, Saman, Yajus, Earth, and the one highest Sage abide?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॒ ऋष॑यः प्रथम॒जा ऋचः॒ साम॒ यजु॑र्म॒ही।  
-ए॑क॒र्षिर्यस्मि॒न्नार्पि॑तः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्र ऋ᳓षयः प्रथमजा᳓ ऋ᳓चः सा᳓म य᳓जुर् मही᳓ ।  
+एकर्षि᳓र् य᳓स्मिन्न् आ᳓र्पितः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1538,15 +1538,15 @@ Who out of many, tell me, is that Skambha. In whom the Sages earliest born, the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/15_yatrAmRtaM_cha.md">
-<details open><summary><h3>१५ यत्रामृतं च ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यत्रामृतं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Where both immortality (*amṛ́ta*) and death are set together in man  
 (*púruṣa*), of whom the ocean, the veins (*nāḍī́*) are set together in  
 man, that Skambha etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads, for **b**, *puruṣaś ca samāhitāḥ*, and puts the verse after  
 our 16. Read in **a** *mṛtyúś ca* (an accent-sign slipped out of place).
 </details>
@@ -1556,10 +1556,10 @@ our 16. Read in **a** *mṛtyúś ca* (an accent-sign slipped out of place).
 Who out of many, tell me, is the Skambha. Who comprehendeth, for mankind, both immortality and death, He who containeth for mankind the gathered waters as his veins?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॒मृतं॑ च मृ॒त्युश्च॒ पुरु॒षेऽधि॑ स॒माहि॑ते।  
-स॑मु॒द्रो यस्य॑ ना॒ड्यः१॒॑ पुरु॒षेऽधि॑ स॒माहि॑ताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्रामृ᳓तं च मृत्यु᳓श् च पु᳓रुषे᳓ ऽधि समा᳓हिते ।  
+समुद्रो᳓ य᳓स्य नाड्य᳙१ः पु᳓रुषे᳓ ऽधि समा᳓हिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1631,14 +1631,14 @@ Who out of many, tell me, is the Skambha. Who comprehendeth, for mankind, both i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/16_yasya_chatasraH.md">
-<details open><summary><h3>१६ यस्य चतस्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यस्य चतस्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Of whom the four directions are (*sthā*) the teeming (? *prapyasá*)  
 veins, where the sacrifice hath strode forth, that Skambha etc. etc.
 
-##### Notes
+###### Notes
 *Prathamā́s* at end of **b** in our edition seems to be a misprint for  
 *prathasā́s*, intended as a correction of *prapyasā́s*, which last,  
 however, is distinctly read by all our mss.\* (p. *pra॰pyasā́ḥ*); for the  
@@ -1652,10 +1652,10 @@ text against his fifteen authorities, which give *prapyasā́s*.
 Who out of many, tell me, is that Skambha, He whose chief arteries stand there, the sky's four regions, he irk whom Sacrifice putteth forth its might?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ चत॑स्रः प्र॒दिशो॑ ना॒ड्य१॒॑स्तिष्ठ॑न्ति प्रथ॒माः।  
-य॒ज्ञो यत्र॒ परा॑क्रान्तः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य च᳓तस्रः प्रदि᳓शो नाड्य᳙१स् ति᳓ष्ठन्ति प्रथमाः᳓ ।  
+यज्ञो᳓ य᳓त्र प᳓राक्रान्तः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1753,16 +1753,16 @@ Who out of many, tell me, is that Skambha, He whose chief arteries stand there, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/17_ye_puruShe.md">
-<details open><summary><h3>१७ ये पुरुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ये पुरुषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Whoever know the *bráhman* in man, they know the most exalted one;  
 whoever knows the most exalted one, and whoever knows Prajāpati, whoever  
 know the chief *bráhmaṇa*, they know also accordingly (*anu-sam-vid*)  
 the Skambha.
 
-##### Notes
+###### Notes
 For both **b** and **f**, Ppp. reads *te skambham arasaṁ viduḥ*  
 (intending *anusaṁviduḥ?*).
 </details>
@@ -1772,11 +1772,11 @@ For both **b** and **f**, Ppp. reads *te skambham arasaṁ viduḥ*
 They who in Purusha understand Brahma know Him who is. Supreme. He who knows Him who is Supreme, and he who knows the Lord of Life, These know the loftiest Power Divine, and thence know Skam- bha thoroughly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पुरु॑षे॒ ब्रह्म॑ वि॒दुस्ते वि॑दुः परमे॒ष्ठिन॑म्।  
-यो वेद॑ परमे॒ष्ठिनं॒ यश्च॒ वेद॑ प्र॒जाप॑तिम्।  
-ज्ये॒ष्ठं ये ब्राह्म॑णं वि॒दुस्ते॑ स्क॒म्भम॑नु॒संवि॑दुः ॥
+ये᳓ पु᳓रुषे ब्र᳓ह्म विदु᳓स् ते᳓ विदुः परमेष्ठि᳓नम् ।  
+यो᳓ वे᳓द परमेष्ठि᳓नं य᳓श् च वे᳓द प्रजा᳓पतिम् ।  
+ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स् ते स्कम्भ᳓म् अनुसं᳓विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1889,15 +1889,15 @@ They who in Purusha understand Brahma know Him who is. Supreme. He who knows Him
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/18_yasya_shiro.md">
-<details open><summary><h3>१८ यस्य शिरो ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यस्य शिरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Whose head \[was\] Vāiśvānara, \[whose\] eye the An̄girases were,  
 whose members the familiar demons (*yatú*)—that Skambha tell \[me\]:  
 which forsooth is he?
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1905,10 +1905,10 @@ which forsooth is he?
 Who out of many, tell me, is that Skambha Of whom Vaisvanara became the head, the Angirases his eye, and Yatus his corporeal parts?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ शिरो॑ वैश्वान॒रश्चक्षु॒रङ्गि॑र॒सोऽभ॑वन्।  
-अङ्गा॑नि॒ यस्य॑ या॒तवः॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य शि᳓रो वैश्वानर᳓श् च᳓क्षुर् अ᳓ङ्गिरसो᳓ ऽभवन् ।  
+अ᳓ङ्गानि य᳓स्य यात᳓वः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1975,14 +1975,14 @@ Who out of many, tell me, is that Skambha Of whom Vaisvanara became the head, th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/19_yasya_brahma.md">
-<details open><summary><h3>१९ यस्य ब्रह्म ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ यस्य ब्रह्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Of whom they call *bráhman* the mouth, the honey-whip the tongue  
 also, of whom they call *virā́j* the udder—that Skambha etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads for **c** *virājaṁ yasyo ”dhā ”hus*.
 </details>
 
@@ -1991,10 +1991,10 @@ Ppp. reads for **c** *virājaṁ yasyo ”dhā ”hus*.
 Who out of many, tell me, is that Skambha Whose mouth they say is Holy Lore, his tongue the Honey- sweetened Whip, his udder is Viraj, they say?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ ब्रह्म॒ मुख॑मा॒हुर्जि॒ह्वां म॑धुक॒शामु॒त।  
-वि॒राज॒मूधो॒ यस्या॒हुः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्य ब्र᳓ह्म मु᳓खम् आहु᳓र् जिह्वां᳓ मधुकशा᳓म् उत᳓ ।  
+विरा᳓जम् ऊ᳓धो य᳓स्याहुः᳓ स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2095,15 +2095,15 @@ Who out of many, tell me, is that Skambha Whose mouth they say is Holy Lore, his
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/20_yasmAdRcho_apAtaxanyajuryasmAdapAkaShan.md">
-<details open><summary><h3>२० यस्मादृचो अपातक्षन्यजुर्यस्मादपाकषन् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० यस्मादृचो अपातक्षन्यजुर्यस्मादपाकषन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. From whom they fashioned off the verses, from whom they scraped off  
 the sacrificial formula, of whom the chants \[are\] the hairs (*lóman*),  
 the Atharvans-and-An̄girases the mouth—that Skambha etc. etc.
 
-##### Notes
+###### Notes
 ⌊Ppp. combines *ṛco ‘pāt-* in **a**, and has *charidāṅsy asya* for  
 *sāmāni yasya* in **c**.⌋
 </details>
@@ -2113,10 +2113,10 @@ the Atharvans-and-An̄girases the mouth—that Skambha etc. etc.
 Who out of many, tell me, is that Skambha From whom they hewed the lichas off, from whom they chipped the Yajus, he Whose hairs are Sama-verses and his mouth the Atharvangi- rases?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒दृचो॑ अ॒पात॑क्ष॒न्यजु॒र्यस्मा॑द॒पाक॑षन्।  
-सामा॑नि॒ यस्य॒ लोमा॑न्यथर्वाङ्गि॒रसो॒ मुखं॑ स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्माद् ऋ᳓चो अपा᳓तक्षन् य᳓जुर् य᳓स्माद् अपा᳓कषन् ।  
+सा᳓मानि य᳓स्य लो᳓मान्य् अथर्वाङ्गिर᳓सो मु᳓खं स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2185,15 +2185,15 @@ Who out of many, tell me, is that Skambha From whom they hewed the lichas off, f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/21_asachChAkhAM_pratiShThantIm.md">
-<details open><summary><h3>२१ असच्छाखां प्रतिष्ठन्तीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ असच्छाखां प्रतिष्ठन्तीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. The branch of the non-existent, standing forth, people know as in a  
 manner the highest thing; also the lower ones who worship (upa-ās) thy  
 branch think \[it?\] the existent thing.
 
-##### Notes
+###### Notes
 The translation of .this highly obscure verse is only mechanical, and as  
 literal as possible. Ppp. has only the first half. The definition of the  
 Anukr. is a strange one; the verse is only a *bhurig anuṣṭubh* (in  
@@ -2206,10 +2206,10 @@ regular *anuṣṭubh*).
 Men count as 'twere a thing supreme nonentity's conspicuous branch; And lower man who serve thy branch regard it as an entity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असच्छा॒खां प्र॒तिष्ठ॑न्तीं पर॒ममि॑व॒ जना॑ विदुः।  
-उ॒तो सन्म॑न्य॒न्तेऽव॑रे॒ ये ते॒ शाखा॑मु॒पास॑ते ॥
+असच्चाखां᳓ प्रति᳓ष्ठन्तीं परम᳓म् इव ज᳓ना विदुः ।  
+उतो᳓ स᳓न् मन्यन्ते᳓ ऽवरे ये᳓ ते शा᳓खाम् उपा᳓सते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2301,15 +2301,15 @@ Men count as 'twere a thing supreme nonentity's conspicuous branch; And lower ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/22_yatrAdityAshcha_rudrAshcha.md">
-<details open><summary><h3>२२ यत्रादित्याश्च रुद्राश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यत्रादित्याश्च रुद्राश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Where both the Ādityas and the Rudras and the Vasus are set  
 together; where both what is and what is to be, \[and\] all the worlds  
 are established—that Skambha tell \[me\]: which forsooth is he?
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2317,10 +2317,10 @@ are established—that Skambha tell \[me\]: which forsooth is he?
 Who out of many, tell me, is that Skambha In whom Adityas dwell, in whom Rudras and Vasus are contained, In whom the future and the past and all the worlds are firmly set;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑दि॒त्याश्च॑ रु॒द्राश्च॒ वस॑वश्च स॒माहिताः॑।  
-भू॒तं च॒ यत्र॒ भव्यं॑ च॒ सर्वे॑ लो॒काः प्रति॑ष्ठिताः स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓त्रादित्या᳓श् च रुद्रा᳓श् च व᳓सवश् च समा᳓हि᳓ताः ।  
+भूतं᳓ च य᳓त्र भ᳓व्यं च स᳓र्वे लोकाः᳓ प्र᳓तिष्ठिताः स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2394,14 +2394,14 @@ Who out of many, tell me, is that Skambha In whom Adityas dwell, in whom Rudras 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/23_yasya_trayastriMshaddevA.md">
-<details open><summary><h3>२३ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Of whom the thirty-three gods always defend the treasure (*nidhí*):  
 that treasure, which, O gods, ye defend, who at present knoweth?
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2409,10 +2409,10 @@ that treasure, which, O gods, ye defend, who at present knoweth?
 Whose secret treasure evermore the three-and thirty Gods protect? Who knoweth now the treasure which, O Deities ye watch and guard?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ त्रय॑स्त्रिंशद्दे॒वा नि॒धिं रक्ष॑न्ति सर्व॒दा।  
-नि॒धिं तम॒द्य को वे॑द॒ यं दे॑वा अभि॒रक्ष॑थ ॥
+य᳓स्य त्र᳓यस्त्रिंशद् देवा᳓ निधिं᳓ र᳓क्षन्ति सर्वदा᳓ ।  
+निधिं᳓ त᳓म् अद्य᳓ को᳓ वेद यं᳓ देवा अभिर᳓क्षथ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2506,15 +2506,15 @@ Whose secret treasure evermore the three-and thirty Gods protect? Who knoweth no
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/24_yatra_devA.md">
-<details open><summary><h3>२४ यत्र देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यत्र देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Where the *bráhman*-knowing gods worship the chief *bráhman*—whoso  
 verily knoweth them eye to eye (*pratyákṣam*), he may be a Brahman  
 (*brahmán*), a knower.
 
-##### Notes
+###### Notes
 Perhaps an acceptable emendation in **d** would be *bráhma:* i.e. 'he  
 may be (may be regarded as) one knowing the *bráhman*': cf. śB. xiv. 6.  
 9¹¹. Ppp. reads, for **c, d**, *yo vāi tad brahmaṇo veda taṁ vāi  
@@ -2526,10 +2526,10 @@ brahmavido viduḥ*. Read in **a** *devā́* (an accent-sign dropped out).
 Where the Gods, versed in Sacred Lore, worship the loftiest Power Divine The priest who knows them face to face may be a sage who knows the truth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ दे॒वा ब्र॑ह्म॒विदो॒ ब्रह्म॑ ज्ये॒ष्ठमु॒पास॑ते।  
-यो वै तान्वि॒द्यात्प्र॒त्यक्षं॒ स ब्र॒ह्मा वेदि॑ता स्यात् ॥
+य᳓त्र देवा᳓ ब्रह्मवि᳓दो ब्र᳓ह्म ज्येष्ठ᳓म् उपा᳓सते ।  
+यो᳓ वै᳓ ता᳓न् विद्या᳓त् प्रत्य᳓क्षं स᳓ ब्रह्मा᳓ वे᳓दिता स्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2595,15 +2595,15 @@ Where the Gods, versed in Sacred Lore, worship the loftiest Power Divine The pri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/25_bRhanto_nAma.md">
-<details open><summary><h3>२५ बृहन्तो नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ बृहन्तो नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Great (*bṛhánt*) by name \[are\] those gods who were born out of the  
 non-existent; that one member of Skambha people call non-existent  
 beyond.
 
-##### Notes
+###### Notes
 The second half-verse is capable of other interpretations; Ludwig emends  
 *parás* to *purā́;* Muir, tacitly, to *páram;* Scherman translates it  
 'afterwards' (*nachher*); Ppp. reads instead *puras*. One of our mss.  
@@ -2616,10 +2616,10 @@ variant⌋.
 Great, verily, are those Gods who sprang from non-existence into life. Further, men say that that one part of Skambha is nonentity.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हन्तो॒ नाम॒ ते दे॒वा येऽस॑तः॒ परि॑ जज्ञि॒रे।  
-एकं॒ तदङ्गं॑ स्क॒म्भस्यास॑दाहुः प॒रो जनाः॑ ॥
+बृह᳓न्तो ना᳓म ते᳓ देवा᳓ ये᳓ ऽसतः प᳓रि जज्ञिरे᳓ ।  
+ए᳓कं त᳓द् अ᳓ङ्गं स्कम्भ᳓स्या᳓सद् आहुः परो᳓ ज᳓नाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2715,15 +2715,15 @@ Great, verily, are those Gods who sprang from non-existence into life. Further, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/26_yatra_skambhaH.md">
-<details open><summary><h3>२६ यत्र स्कम्भः ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ यत्र स्कम्भः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Where the *skambhá*, generating forth, rolled out the ancient one,  
 that one member of the *skambhá* they know also accordingly \[as\] the  
 ancient one.
 
-##### Notes
+###### Notes
 Or, 'know etc. that ancient one as one member of the *skambha*.' Ppp.  
 again (as in 17 **b, f**) *arasaṁ viduḥ* in **d**. Read in our edition  
 *prajanáyan* in **a**.
@@ -2734,10 +2734,10 @@ again (as in 17 **b, f**) *arasaṁ viduḥ* in **d**. Read in our edition
 Where Skambha generating gave the Ancient World its shape and form, They recognized that single part of Skambha as the Ancient World,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्र॑ स्क॒म्भः प्र॑ज॒नय॑न्पुरा॒णं व्यव॑र्तयत्।  
-एकं॒ तदङ्गं॑ स्क॒म्भस्य॑ पुरा॒णम॑नु॒संवि॑दुः ॥
+य᳓त्र स्कम्भः᳓ प्रजन᳓यन् पुराणं᳓ व्य᳓वर्तयत् ।  
+ए᳓कं त᳓द् अ᳓ङ्गं स्कम्भ᳓स्य पुराण᳓म् अनुसं᳓विदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2799,15 +2799,15 @@ Where Skambha generating gave the Ancient World its shape and form, They recogni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/27_yasya_trayastriMshaddevA.md">
-<details open><summary><h3>२७ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ यस्य त्रयस्त्रिंशद्देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. In whose member the thirty-three gods shared severally the limbs  
 (*gā́tra*)—those thirty-three gods verily only (*éka*) the  
 *bráhman*-knowers know.
 
-##### Notes
+###### Notes
 Or (so Muir), 'some *bráhman*-knowers.' Ppp. reads in **b** *gātrāṇi  
 bhejire*.
 </details>
@@ -2817,10 +2817,10 @@ bhejire*.
 The three-and-thirty Gods within his body were disposed as limbs: Some, deeply versed in Holy Lore, some know those three-and- thirty Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ त्रय॑स्त्रिंशद्दे॒वा अङ्गे॒ गात्रा॑ विभेजि॒रे।  
-तान्वै त्रय॑स्त्रिंशद्दे॒वानेके॑ ब्रह्म॒विदो॑ विदुः ॥
+य᳓स्य त्र᳓यस्त्रिंशद् देवा᳓ अ᳓ङ्गे गा᳓त्रा विभेजिरे᳓ ।  
+ता᳓न् वै᳓ त्र᳓यस्त्रिंशद् देवा᳓न् ए᳓के ब्रहम्वि᳓दो विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2911,15 +2911,15 @@ The three-and-thirty Gods within his body were disposed as limbs: Some, deeply v
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/28_hiraNyagarbhaM_paramamanatyudyam.md">
-<details open><summary><h3>२८ हिरण्यगर्भं परममनत्युद्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ हिरण्यगर्भं परममनत्युद्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. People know the golden-embryo \[as\] highest, not to be overcrowed  
 (*anatyudyá*); the *skambhá* in the beginning poured forth that gold  
 within the world.
 
-##### Notes
+###### Notes
 Ppp. puts this verse after our 30.
 </details>
 
@@ -2928,10 +2928,10 @@ Ppp. puts this verse after our 30.
 Men know Hiranyagarbha as supreme and inexpressible: In the beginning, in the midst of the world, Skambha poured that gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑रण्यग॒र्भं प॑र॒मम॑नत्यु॒द्यं जना॑ विदुः।  
-स्क॒म्भस्तदग्रे॒ प्रासि॑ञ्च॒द्धिर॑ण्यं लो॒के अ॑न्त॒रा ॥
+हिरण्यगर्भ᳓म् परम᳓म् अनत्युद्यं᳓ ज᳓ना विदुः ।  
+स्कम्भ᳓स् त᳓द् अ᳓ग्रे प्रा᳓सिञ्चद् धि᳓रण्यं लोके᳓ अन्तरा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2988,22 +2988,22 @@ Men know Hiranyagarbha as supreme and inexpressible: In the beginning, in the mi
 
 ## २९ स्कम्भे लोकाः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/007_sarvAdhAravarNanam/29_skambhe_lokAH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 स्कम्भे᳓ लोकाः᳓ स्कम्भे᳓ त᳓पः स्कम्भे᳓ऽध्यृत᳓मा᳓हितम्।  
-स्क᳓म्भं त्वा᳓ वेद प्रत्य᳓क्षमि᳓न्द्रे स᳓र्वं समा᳓हितम् ॥
+स्क᳓म्भं त्वा वेद प्रत्य᳓क्षमि᳓न्द्रे स᳓र्वं समा᳓हितम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/29_skambhe_lokAH.md">
-<details open><summary><h3>२९ स्कम्भे लोकाः ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ स्कम्भे लोकाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. In the *skambhá* the worlds, in the *skambhá* penance, in the  
 *skambhá* right is set; thee, O *skambhá*, I know plainly \[as\] set all  
 together in Indra.
 
-##### Notes
+###### Notes
 The mss. are much at variance in regard to *skámbha* in **c**; all save  
 W. (the poorest and least trustworthy of all) end the word with *m*, and  
 O.s.m.D. accent *skambhám*. That *skámbha* is really intended can hardly  
@@ -3015,10 +3015,10 @@ admit of question; Ppp. appears to read it.
 On Skambha Fervour rests, the worlds and Holy Law repose on him. Skambha, I clearly know that all of thee on Indra is imposed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्क॒म्भे लो॒काः स्क॒म्भे तपः॑ स्क॒म्भेऽध्यृ॒तमाहि॑तम्।  
-स्कम्भं॒ त्वा वे॑द प्र॒त्यक्ष॒मिन्द्रे॒ सर्वं॑ स॒माहि॑तम् ॥
+स्कम्भे᳓ लोकाः᳓ स्कम्भे᳓ त᳓पः स्कम्भे᳓ ऽध्य् ऋत᳓म् आ᳓हितम् ।  
+स्क᳓म्भ त्वा वेद प्रत्य᳓क्षम् इ᳓न्द्रे स᳓र्वं समा᳓हितम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3106,21 +3106,21 @@ On Skambha Fervour rests, the worlds and Holy Law repose on him. Skambha, I clea
 
 ## ३० इन्द्रे लोका
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/007_sarvAdhAravarNanam/30_indre_lokA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 इ᳓न्द्रे लोका᳓ इ᳓न्द्रे त᳓प इ᳓न्द्रेऽध्यृत᳓मा᳓हितम्।  
-इ᳓न्द्रं त्वा᳓ वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
+इ᳓न्द्रं त्वा वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/30_indre_lokA.md">
-<details open><summary><h3>३० इन्द्रे लोका ...{Loading}...</h3></summary>
+<details open><summary><h6>३० इन्द्रे लोका ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. In Indra the worlds, in Indra penance, in Indra right is set; thee,  
 O Indra, I know plainly \[as\] all established in the *skambhá*.
 
-##### Notes
+###### Notes
 The translation implies emendation in **c** of *índram* to *índra*. Of  
 course, it is possible to render *índram* here, and *skambhám* in 29  
 **c**, but where the whole sense is so mystically obscure alterations  
@@ -3132,10 +3132,10 @@ help little.
 On Indra Fervour rests, on him the worlds and Holy Law recline. Indra, I clearly know that all of thee on Skambha findeth rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॑ लो॒का इन्द्रे॒ तप॒ इन्द्रे॑ऽध्यृ॒तमाहि॑तम्।  
-इन्द्रं॒ त्वा वे॑द प्र॒त्यक्षं॑ स्क॒म्भे सर्वं॒ प्रति॑ष्ठितम् ॥
+इ᳓न्द्रे लोका᳓ इ᳓न्द्रे त᳓प इ᳓न्द्रे ऽध्य् ऋत᳓म् आ᳓हितम् ।  
+इ᳓न्द्रं त्वा वेद प्रत्य᳓क्षं स्कम्भे᳓ स᳓र्वं प्र᳓तिष्ठितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3201,15 +3201,15 @@ On Indra Fervour rests, on him the worlds and Holy Law recline. Indra, I clearly
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/31_nAma_nAmnA.md">
-<details open><summary><h3>३१ नाम नाम्ना ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ नाम नाम्ना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Name with name he calls aloud, before the sun, before the dawn; as  
 first the goat (? *ajá*) came into being, he went unto that autocracy  
 beyond which there is nothing else existent.
 
-##### Notes
+###### Notes
 Ppp. reads *johavīmi* in **a**, and *jagāma* (for *iyāya*) in **d**. The  
 translators all understand *ajás* here as 'the unborn one,' and with  
 more reason than in most places elsewhere. The description given by the  
@@ -3222,10 +3222,10 @@ altogether ill-fitting.
 Ere sun and dawn man calls and calls one Deity by the other's name. When the Unborn first sprang into existence he reached that independent sovran lordship; than which aught higher never hath arisen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाम॒ नाम्ना॑ जोहवीति पु॒रा सूर्या॑त्पु॒रोषसः॑।  
-यद॒जः प्र॑थ॒मं सं॑ब॒भूव॒ स ह॒ तत्स्व॒राज्य॑मियाय॒ यस्मा॒न्नान्यत्पर॒मस्ति॑ भू॒तम् ॥
+ना᳓म ना᳓म्ना जोहवीति पुरा᳓ सू᳓र्यात् पुरो᳓ष᳓सः ।  
+य᳓द् अजः᳓ प्रथमं᳓ संबभू᳓व स᳓ ह त᳓त् स्वरा᳓ज्यम् इयाय य᳓स्मान् ना᳓न्य᳓त् प᳓रम् अ᳓स्ति भूत᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3334,14 +3334,14 @@ Ere sun and dawn man calls and calls one Deity by the other's name. When the Unb
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/32_yasya_bhUmiH.md">
-<details open><summary><h3>३२ यस्य भूमिः ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ यस्य भूमिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. Of whom earth is model (*pramā́*) and atmosphere belly; who made the  
 sky his head—to that chief *bráhman* be homage.
 
-##### Notes
+###### Notes
 In this and the two following verses and vs. 36 we have the anomaly that  
 *bráhman*, neuter, is apparently referred to by the masculine relative  
 *yás* (in accordance with which the genitive *yásya* is also doubtless  
@@ -3357,10 +3357,10 @@ which the Anukr. gives a different name.
 Be reverence paid to him, that highest Brahma, whose base is Earth, his belly Air, who made the sky to be his head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ भूमिः॑ प्र॒मान्तरि॑क्षमु॒तोदर॑म्।  
-दिवं॒ यश्च॒क्रे मू॒र्धानं॒ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+य᳓स्य भू᳓मिः प्रमा᳓न्त᳓रिक्षम् उतो᳓द᳓रम् ।  
+दि᳓वं य᳓श् चक्रे᳓ मूर्धा᳓नं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3425,14 +3425,14 @@ Be reverence paid to him, that highest Brahma, whose base is Earth, his belly Ai
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/33_yasya_sUryashchaxushchandramAshcha.md">
-<details open><summary><h3>३३ यस्य सूर्यश्चक्षुश्चन्द्रमाश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ यस्य सूर्यश्चक्षुश्चन्द्रमाश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. Of whom the sun is eye, and the moon that grows new again; who made  
 Agni his mouth—to that chief *bráhman* be homage.
 
-##### Notes
+###### Notes
 Ppp. combines *cakrā ”syaṁ* in **c**. As to the meter, see the note to  
 vs. 32. ⌊The Anukr. seems to mean that this is an *anuṣṭubh* of which  
 the last pāda is one of 10 syllables (*virāj*).⌋
@@ -3443,10 +3443,10 @@ the last pāda is one of 10 syllables (*virāj*).⌋
 Homage to highest Brahma, him whose eye is Surya and the Moon who groweth young and new again, him who made Agni for his mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ सूर्य॒श्चक्षु॑श्च॒न्द्रमा॑श्च॒ पुन॑र्णवः।  
-अ॒ग्निं यश्च॒क्र आ॒स्यं१॒॑ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+य᳓स्य सू᳓र्यश् च᳓क्षुश् चन्द्र᳓माश् च पु᳓नर्णवः ।  
+अग्निं᳓ य᳓श् चक्र᳓ आस्य᳙१ं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3519,15 +3519,15 @@ Homage to highest Brahma, him whose eye is Surya and the Moon who groweth young 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/34_yasya_vAtaH.md">
-<details open><summary><h3>३४ यस्य वातः ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ यस्य वातः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. Of whom the wind \[was\] breath-and-expiration, \[of whom\] the  
 An̄girases were the eye; who made the quarters fore-knowing (?  
 *prajñā́na*)—to that chief *bráhman* be homage.
 
-##### Notes
+###### Notes
 Ppp. gets rid of the obscure *prajñānīs* by reading for **c** *divaṁ yaś  
 cakre mūrdhānaṁ*. The Anukr. describes correctly vss. 34 and 36.
 </details>
@@ -3537,10 +3537,10 @@ cakre mūrdhānaṁ*. The Anukr. describes correctly vss. 34 and 36.
 Homage to highest Brahma, him whose two life-breathings were the Wind, The Angirases his sight: who made the regions be his means of sense.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ वातः॑ प्राणापा॒नौ चक्षु॒रङ्गि॑र॒सोऽभ॑वन्।  
-दिशो॒ यश्च॒क्रे प्र॒ज्ञानी॒स्तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+य᳓स्य वा᳓तः प्राणापानौ᳓ च᳓क्षुर् अ᳓ङ्गिरसो᳓ ऽभवन् ।  
+दि᳓शो य᳓श् चक्रे᳓ प्रज्ञा᳓नीस् त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3633,16 +3633,16 @@ Homage to highest Brahma, him whose two life-breathings were the Wind, The Angir
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/35_skambho_dAdhAra.md">
-<details open><summary><h3>३५ स्कम्भो दाधार ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ स्कम्भो दाधार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. The *skambhá* sustains both heaven-and-earth here; the *skambhá*  
 sustains the wide atmosphere; the *skambhá* sustains the six wide  
 directions; into the *skambhá* hath entered this whole existence  
 (*bhúvana*).
 
-##### Notes
+###### Notes
 The *pada*-text has (as translated) *skambhé* in **d**. Ppp. puts the  
 verse after our 36, and reads in **a** *pṛthivīṁ dyām utā ’mūṁ*, and in  
 **d** combines *skambhāi ’daṁ*. The Anukr. takes no notice of the  
@@ -3655,10 +3655,10 @@ Véd.*, ii. 122, would separate *pradiśas* from *urvīs*.⌋
 Skambha set fast these two, the earth and heaven, Skambha maintained the ample air between them. Skambha established the six spacious regions: this whole world Skambha entered and pervaded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्क॒म्भो दा॑धार॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे स्क॒म्भो दा॑धारो॒र्व१॒॑न्तरि॑क्षम्।  
-स्क॒म्भो दा॑धार प्र॒दिशः॒ षडु॒र्वीः स्क॒म्भ इ॒दं विश्वं॒ भुव॑न॒मा वि॑वेश ॥
+स्कम्भो᳓ दाधार द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ स्कम्भो᳓ दाधारोर्व् अ᳙न्त᳓रिक्षम् ।  
+स्कम्भो᳓ दाधार प्रदि᳓शः ष᳓ड् उर्वीः᳓ स्कम्भ᳓ इदं᳓ वि᳓श्वं भु᳓वनम् आ᳓ विवेश ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3764,14 +3764,14 @@ Skambha set fast these two, the earth and heaven, Skambha maintained the ample a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/36_yaH_shramAttapaso.md">
-<details open><summary><h3>३६ यः श्रमात्तपसो ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ यः श्रमात्तपसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. Who, born from toil, from penance, completely attained all worlds;  
 who made soma all his own—to that chief *bráhman* be homage.
 
-##### Notes
+###### Notes
 The sense of 'own' in **c** is given by the middle verb-form.
 </details>
 
@@ -3780,10 +3780,10 @@ The sense of 'own' in **c** is given by the middle verb-form.
 Homage to highest Brahma, him who, sprung from Fervour and from toil, Filled all the worlds completely, who made Soma for himself alone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः श्रमा॒त्तप॑सो जा॒तो लो॒कान्त्सर्वा॑न्त्समान॒शे।  
-सोमं॒ यश्च॒क्रे केव॑लं॒ तस्मै॑ ज्ये॒ष्ठाय॒ ब्रह्म॑णे॒ नमः॑ ॥
+यः᳓ श्र᳓मात् त᳓पसो जातो᳓ लोका᳓न्त् स᳓र्वान्त् समानशे᳓ ।  
+सो᳓मं य᳓श् चक्रे᳓ के᳓वलं त᳓स्मै ज्येष्ठा᳓य ब्र᳓ह्मणे न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3879,15 +3879,15 @@ Homage to highest Brahma, him who, sprung from Fervour and from toil, Filled all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/37_kathaM_vAto.md">
-<details open><summary><h3>३७ कथं वातो ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ कथं वातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. How does the wind not cease (*il*)? how does the mind not rest  
 (*ram*)? why (*kím*) do the waters, seeking to attain truth, at no time  
 soever cease?
 
-##### Notes
+###### Notes
 Ppp. reads for **d** *pra cakramati sarvadā*. ⌊Scherman, p. 54: 'warum  
 kommen fúrwahr die strebenden Wasser niemals zur Ruhe?'⌋
 </details>
@@ -3897,10 +3897,10 @@ kommen fúrwahr die strebenden Wasser niemals zur Ruhe?'⌋
 Why doth the Wind move ceaselessly? Why doth the spirit take no rest? Why do the Waters, seeking truth, never at any time repose?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒थं वातो॒ नेल॑यति क॒थं न र॑मते॒ मनः॑।  
-किमापः॑ स॒त्यं प्रेप्स॑न्ती॒र्नेल॑यन्ति क॒दा च॒न ॥
+कथं᳓ वा᳓तो ने᳓लयति कथं᳓ न᳓ रमते म᳓नः ।  
+कि᳓म् आ᳓पः सत्यं᳓ प्रे᳓प्सन्तीर् ने᳓लयन्ति कदा᳓ चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3967,16 +3967,16 @@ Why doth the Wind move ceaselessly? Why doth the spirit take no rest? Why do the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/38_mahadyaxaM_bhuvanasya.md">
-<details open><summary><h3>३८ महद्यक्षं भुवनस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ महद्यक्षं भुवनस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. A great monster (*yakṣá*) in the midst of the creation (*bhúvana*),  
 strode (? *krāntá*) in penance on the back of the sea—in it are set  
 (*śri*) whatever gods there are, like the branches of a tree roundabout  
 the trunk.
 
-##### Notes
+###### Notes
 The first pāda is repeated below, as 8. 15 **c**. Ppp. combines in **d**  
 to *paritāi ’va*. Notwithstanding the lack of a syllable in **a**, the  
 Anukr. ⌊balancing **a** with redundant **d**?⌋ calls the verse simply a  
@@ -3994,10 +3994,10 @@ see introduction.⌋
 Absorbed in Fervour, is the mighty Being, in the world's centre, on the waters' surface. To him the Deities, one and all betake them. So stand the tree- trunk with the branches round it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हद्य॒क्षं भुव॑नस्य॒ मध्ये॒ तप॑सि क्रा॒न्तं स॑लि॒लस्य॑ पृ॒ष्ठे।  
-तस्मि॑न्छ्रयन्ते॒ य उ॒ के च॑ दे॒वा वृ॒क्षस्य॒ स्कन्धः॑ प॒रित॑ इव॒ शाखाः॑ ॥
+मह᳓द् यक्षं᳓ भु᳓वनस्य म᳓ध्ये त᳓पसि क्रान्तं᳓ सलिल᳓स्य पृष्ठे᳓ ।  
+त᳓स्मिन् छ्रयन्ते य᳓ उ के᳓ च देवा᳓ वृक्ष᳓स्य स्क᳓न्धः परि᳓त इव शा᳓खाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4026,7 +4026,7 @@ Absorbed in Fervour, is the mighty Being, in the world's centre, on the waters' 
 - त᳓स्मिन्
 - श्रयन्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - ये᳓
-- ऊं᳓
+- ऊं
 - के᳓
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
@@ -4101,16 +4101,16 @@ Absorbed in Fervour, is the mighty Being, in the world's centre, on the waters' 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/39_yasmai_hastAbhyAm.md">
-<details open><summary><h3>३९ यस्मै हस्ताभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ यस्मै हस्ताभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. Unto which with the two hands, with the two feet, with speech, with  
 hearing, with sight; unto which the gods continually render (*pra-yam*)  
 tribute, unmeasured in the measured out—that *skambhá* tell \[me\]:  
 which forsooth is he?
 
-##### Notes
+###### Notes
 Notwithstanding the discordance of case, *vímite* is perhaps coordinate  
 with *yásmāi*. Ppp. omits the first two pādas. The dual and the  
 repetition of *yásmāi* make it probable that we have to supply in them  
@@ -4123,10 +4123,10 @@ redundant syllable in **d**.
 Who out of many, tell me, is that Skambha. To whom the Deities with hands, with feet, and voice, and ear, and eye. Present unmeasured tribute in the measured hall of sacrifice?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मै॒ हस्ता॑भ्यां॒ पादा॑भ्यां वा॒चा श्रोत्रे॑ण॒ चक्षु॑षा।  
-यस्मै॑ दे॒वाः सदा॑ ब॒लिं प्र॒यच्छ॑न्ति॒ विमि॒तेऽमि॑तं स्क॒म्भं तं ब्रू॑हि कत॒मः स्वि॑दे॒व सः ॥
+य᳓स्मै ह᳓स्ताभ्यां पा᳓दाभ्यां वाचा᳓ श्रो᳓त्रेण च᳓क्षुषा ।  
+य᳓स्मै देवाः᳓ स᳓दा बलिं᳓ प्रय᳓छन्ति वि᳓मिते᳓ ऽमितं स्कम्भं᳓ तं᳓ ब्रूहि कतमः᳓ स्विद् एव᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4206,14 +4206,14 @@ Who out of many, tell me, is that Skambha. To whom the Deities with hands, with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/40_apa_tasya.md">
-<details open><summary><h3>४० अप तस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>४० अप तस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. Smitten away is his darkness; he is separated from evil; in him. are  
 all the three lights that are in Prājapati.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4221,10 +4221,10 @@ all the three lights that are in Prājapati.
 Darkness is chased away from him: he is exempt from all dist- ress. In him are all the lights, the three abiding in Prajapati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॒ तस्य॑ ह॒तं तमो॒ व्यावृ॑त्तः॒ स पा॒प्मना॑।  
-सर्वा॑णि॒ तस्मि॒ञ्ज्योतीं॑षि॒ यानि॒ त्रीणि॑ प्र॒जाप॑तौ ॥
+अ᳓प त᳓स्य हतं᳓ त᳓मो व्या᳓वृत्तः स᳓ पाप्म᳓ना ।  
+स᳓र्वाणि त᳓स्मिन् ज्यो᳓तींषि या᳓नि त्री᳓णि प्रजा᳓पतौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4308,21 +4308,21 @@ Darkness is chased away from him: he is exempt from all dist- ress. In him are a
 
 ## ४१ यो वेतसम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/007_sarvAdhAravarNanam/41_yo_vetasam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यो᳓ वेतसं᳓ हिरण्य᳓यं तिष्ठन्तं सलिले᳓ वे᳓द।  
+यो᳓ वेतसं᳓ हिरण्य᳓यं ति᳓ष्ठन्तं सलिले᳓ वे᳓द।  
 स᳓ वै᳓ गु᳓ह्यः प्रजा᳓पतिः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/41_yo_vetasam.md">
-<details open><summary><h3>४१ यो वेतसम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ यो वेतसम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. He who knows the golden reed (*vetasá*) standing in the sea—he  
 verily is in secret Prajāpati.
 
-##### Notes
+###### Notes
 All the mss. have in **c** *gúhya pr-;* perhaps *gúhā* was the original  
 reading; our text has emended to *gúhyaḥ*.  
   
@@ -4343,10 +4343,10 @@ Scherman.
 He verily who knows the Reed of Gold that stands amid the flood, is the mysterious Lord of Life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वे॑त॒सं हि॑र॒ण्ययं॑ तिष्ठन्तं सलि॒ले वेद॑।  
-स वै गुह्यः॑ प्र॒जाप॑तिः ॥
+यो᳓ वेतसं᳓ हिरण्य᳓यं ति᳓ष्ठन्तं सलिले᳓ वे᳓द ।  
+स᳓ वै᳓ गु᳓ह्यः प्रजा᳓पतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4407,16 +4407,16 @@ He verily who knows the Reed of Gold that stands amid the flood, is the mysterio
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/42_tantrameke_yuvatI.md">
-<details open><summary><h3>४२ तन्त्रमेके युवती ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ तन्त्रमेके युवती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. A certain pair of maidens, of diverse form, weave, betaking  
 themselves to it, the six-pegged web; the one draws forth the threads  
 (*tántu*), the other sets \[them\]; they wrest not off (*apa-vṛj*), they  
 go not to an end.
 
-##### Notes
+###### Notes
 *Ápa vṛñjāte* perhaps means only 'break off, finish.' ⌊*Ná gamāto*,  
 'they shall not go' etc.⌋ A nearly related verse is found in TB. (ii. 5.  
 5³); *dvé svásārāu vayatas tántram etát sanātánaṁ vítataṁ ṣáṇmayūkham:  
@@ -4433,10 +4433,10 @@ cf. RV. i. 113. 3.⌋
 Singly the two young Maids of different colours approach the six-pegged warp in turns and weave it. The one draws out the threads, the other lays them: they break them not, they reach no end of labour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒न्त्रमेके॑ युव॒ती विरू॑पे अभ्या॒क्रामं॑ वयतः॒ षण्म॑यूखम्।  
-प्रान्या तन्तूं॑स्ति॒रते॑ ध॒त्ते अ॒न्या नाप॑ वृञ्जाते॒ न ग॑मातो॒ अन्त॑म् ॥
+तन्त्र᳓म् ए᳓के युवती᳓ वि᳓रूपे अभ्याक्रा᳓मं वयतः ष᳓ण्मयूखम् ।  
+प्रा᳓न्या᳓ त᳓न्तूंस् तिर᳓ते धत्ते᳓ अन्या᳓ ना᳓प वृञ्जाते न᳓ गमातो अ᳓न्तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4461,6 +4461,7 @@ Singly the two young Maids of different colours approach the six-pegged warp in 
 - अन्या᳓
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- वृञ्जाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - गमातः
 - अ᳓न्तम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -4505,15 +4506,15 @@ Singly the two young Maids of different colours approach the six-pegged warp in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/43_tayorahaM_parinRtyantyoriva.md">
-<details open><summary><h3>४३ तयोरहं परिनृत्यन्त्योरिव ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ तयोरहं परिनृत्यन्त्योरिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. Of them, as of two women dancing about, I do not distinguish  
 (*vi-jñā*) which is beyond; a man (*púmāṅs*), weaves it, ties \[it\] up;  
 a man hath borne it about upon the firmament (*nā́ka*).
 
-##### Notes
+###### Notes
 The last two pādas, with 44, correspond to RV. x. 130. 2, which reads:  
 *púmāṅ enaṁ tanuta út kṛṇatti púmān ví tatne ádhi nā́ke asmín: imé  
 mayū́khā úpa sedur ū sádaḥ sā́māni cakrus tásarāṇy ótave*. Our *úd  
@@ -4529,10 +4530,10 @@ cadence?⌋.
 Of these two, dancing round as 'twere, I cannot distinguish whether ranks before the other. A Male in weaves this web, a Male divides it: a Male hath stretched it to the cope of heaven
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तयो॑र॒हं प॑रि॒नृत्य॑न्त्योरिव॒ न वि जा॑नामि यत॒रा प॒रस्ता॑त्।  
-पुमा॑नेनद्वय॒त्युद्गृ॑णत्ति॒ पुमा॑नेन॒द्वि ज॑भा॒राधि॒ नाके॑ ॥
+त᳓योर् अहं᳓ परिनृ᳓त्यन्त्योर् इव न᳓ वि᳓ जानामि यतरा᳓ पर᳓स्तात् ।  
+पु᳓मान् एनद् वयत्य् उ᳓द् गृणन्ति पु᳓मान् एनद् वि᳓ जभारा᳓धि ना᳓के ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4601,14 +4602,14 @@ Of these two, dancing round as 'twere, I cannot distinguish whether ranks before
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/44_ime_mayUkhA.md">
-<details open><summary><h3>४४ इमे मयूखा ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ इमे मयूखा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. These pegs propped up the sky; the chants they made shuttles for  
 weaving.
 
-##### Notes
+###### Notes
 See the note to the preceding verse. Both here and in 42 **b** some of  
 the mss. read *mayūṣa*. Bp. reads at the end *yā́tave*. The Anukr. says  
 of the verse *ime mayūkhā ity ekāvasānā pañcapadā nicṛt padapan̄ktir*  
@@ -4624,9 +4625,9 @@ seem to be mere repetition.⌋
 These pegs have buttressed up the sky. The Samans have turned them into shuttles for the weaving.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मे म॒यूखा॒ उप॑ तस्तभु॒र्दिवं॒ सामा॑नि चक्रु॒स्तस॑राणि॒ वात॑वे ॥
+इमे᳓ मयू᳓खा उ᳓प तस्तभुर् दि᳓वं सा᳓मानि चक्रुस् त᳓सराणि वा᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

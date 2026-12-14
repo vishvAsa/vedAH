@@ -46,15 +46,15 @@ A hymn to Night for protection from fiends, robbers, snakes and wolves
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/01_A_rAtri.md">
-<details open><summary><h3>०१ आ रात्रि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ रात्रि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O night, the earthly space (*rájas*) hath been filled with the  
 father's orderings (*dhā́man*); great, thou spreadest thyself (*vi-sthā*)  
 to the seats of the sky; bright darkness comes on (*ā-vṛt*).
 
-##### Notes
+###### Notes
 The verse is VS. xxxiv. 32, and is also found as first verse of a  
 *khila* (Aufr., p. 682) to RV. x. 127, in both places without variant.  
 ⌊It is quoted in Nirukta, Dāivatakāṇḍa iii. 29.⌋ Ppp. reads in **b**  
@@ -71,10 +71,10 @@ orderings'; but Griffith understands it as 'wondrous works.'⌋
 Night! the terrestrial realm hath been filled with the Father's power and might. Thou spreadest forth on high unto the seats of Heaven: dark- ness that strikes with awe comes near.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ रा॑त्रि॒ पार्थि॑वं॒ रजः॑ पि॒तुर॑प्रायि॒ धाम॑भिः।  
-दि॒वः सदां॑सि बृह॒ती वि ति॑ष्ठस॒ आ त्वे॒षं व॑र्तते॒ तमः॑ ॥
+आ᳓ रात्रि पा᳓र्थिवं र᳓जः पितु᳓र् अप्रायि धा᳓मभिः ।  
+दिवः᳓ स᳓दांसि बृहती᳓ वि᳓ तिष्ठस आ᳓ त्वेषं᳓ वर्तते त᳓मः ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -268,16 +268,16 @@ Night! the terrestrial realm hath been filled with the Father's power and might.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/02_na_yasyAH.md">
-<details open><summary><h3>०२ न यस्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ न यस्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. She of whom the further limit is not seen, nor what separates; in her  
 everything that stirs goes to rest (*ni-viś*); uninjured may we, O wide  
 darksome night, attain thy further limit—may we, O excellent one, attain  
 thy further limit.
 
-##### Notes
+###### Notes
 In **a**, SPP. accents *dádṛśe*, without adding any note as to  
 ms.-readings; it is perhaps merely an oversight, as all our mss. save  
 one have plainly *dadṛśé*, and this is the Atharvan accent (cf. x. 8.  
@@ -293,10 +293,10 @@ it thus: *na vibhajamānaṁ vibhaktaṁ nā ”sīt kiṁ tu viśvam ekākāram
 Each moving thing finds rest in her whose yonder boundary is not seen, nor that which keeps her separate. O spacious, darksome Night, may we uninjured reach the end of thee, reach, O thou blessed One, thine end.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न यस्याः॑ पा॒रं ददृ॑शे॒ न योयु॑व॒द्विश्व॑म॒स्यां नि वि॑शते॒ यदेज॑ति।  
-अरि॑ष्टासस्त उर्वि तमस्वति॒ रात्रि॑ पा॒रम॑शीमहि॒ भद्रे॑ पा॒रम॑शीमहि ॥
+न᳓ य᳓स्याः पारं᳓ द᳓दृशे न᳓ यो᳓युवद् वि᳓श्वम् अस्यां᳓ नि᳓ विशते य᳓द् ए᳓जाति ।  
+अ᳓रिष्टासस् त उर्वि तमस्वति रा᳓त्रि पार᳓म् अशीमहि भ᳓द्रे पार᳓म् अशीमहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -369,15 +369,15 @@ Each moving thing finds rest in her whose yonder boundary is not seen, nor that 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/03_ye_te.md">
-<details open><summary><h3>०३ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The men-watching lookers that are thine, O night, ninety \[and\]  
 nine—eighty are they \[and\] eight, also seven \[and\] seventy of  
 thine;—
 
-##### Notes
+###### Notes
 In **b**, SPP's *pada*-mss. have *navatī́ḥ*. In **c**, the decided  
 majority accent *aśī́tis*, and all *santi*, which SPP. emends to *sánti*,  
 thus changing "the ancient accent," and without sufficient reason, since  
@@ -400,10 +400,10 @@ in **c** would be a welcome addition to both meter and sense.
 Thy ninety-nine examiners, O Night, who look upon mankind, Eighty-and-eight in number, or seven-and-seventy are they.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ रात्रि नृ॒चक्ष॑सो द्र॒ष्टारो॑ नव॒तिर्नव॑।  
-अ॑शी॒तिः सन्त्य॒ष्टा उ॒तो ते॑ स॒प्त स॑प्त॒तिः ॥
+ये᳓ ते रात्रि नृच᳓क्षसो द्रष्टा᳓रो नवती᳓र् न᳓व ।  
+अशीतिः᳓ स᳓न्त्य् अष्टा᳓ उतो᳓ ते सप्त᳓ सप्ततिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -468,14 +468,14 @@ Thy ninety-nine examiners, O Night, who look upon mankind, Eighty-and-eight in n
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/04_ShaShTishcha_ShaTcha.md">
-<details open><summary><h3>०४ षष्टिश्च षट्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ षष्टिश्च षट्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. And sixty and six, O wealthy one; fifty \[and\] five, O pleasant one;  
 four and forty, three and thirty, O mighty (*vājín*) one;—
 
-##### Notes
+###### Notes
 Ppp. has in **b** *naśaṁnihi*, in **d** *vādini*.
 </details>
 
@@ -484,10 +484,10 @@ Ppp. has in **b** *naśaṁnihi*, in **d** *vādini*.
 Sixty-and-six, O opulent, fifty-and-five, O happy One, Forty-and-four and thirty-three are they, O thou enriched with spoil.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ष॒ष्टिश्च॒ षट्च॑ रेवति पञ्चा॒शत्पञ्च॑ सुम्नयि।  
-च॒त्वार॑श्चत्वारिं॒शच्च॒ त्रय॑स्त्रिं॒शच्च॑ वाजिनि ॥
+षष्टि᳓श् च ष᳓ट् च रेवति पञ्चाश᳓त् प᳓ञ्च सुम्नयि ।  
+चत्वा᳓रश् चत्वारिंश᳓च् च त्र᳓यस् त्रिंश᳓च् च वाजिनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -552,15 +552,15 @@ Sixty-and-six, O opulent, fifty-and-five, O happy One, Forty-and-four and thirty
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/05_dvau_cha.md">
-<details open><summary><h3>०५ द्वौ च ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ द्वौ च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. And two of thine and twenty of thine, O night; eleven the least  
 (*avamá*)—with those protectors today do thou protect us, O daughter of  
 the sky.
 
-##### Notes
+###### Notes
 At beginning of **d** all the authorities ⌊with one unimportant variant⌋  
 read *ná*, which seems impossible. We emended it to *ní* (cf. *ní pāti*  
 in ix. 10. 23); SPP., following that blind guide the comm., reads *nú;*  
@@ -575,10 +575,10 @@ majority having *duhitár divás*. Ppp. reads in **b** *rātrī ek-*.
 Twenty-and-two hast thou, O Night, eleven, yea, and fewer still. With these protectors guard us well. O Daughter of the Sky, to- day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वौ च॑ ते विंश॒तिश्च॑ ते॒ रात्र्येका॑दशाव॒माः।  
-तेभि॑र्नो अ॒द्य पा॒युभि॒र्नु पा॑हि दुहितर्दिवः ॥
+द्वौ᳓ च ते विंशति᳓श् च ते रा᳓त्र्य् ए᳓कादशावमाः᳓ ।  
+ते᳓भिर् नो अद्य᳓ पायु᳓भिर् नु᳓ पाहि दुहितर् दिवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -676,14 +676,14 @@ Twenty-and-two hast thou, O Night, eleven, yea, and fewer still. With these prot
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/06_raxA_mAkirno.md">
-<details open><summary><h3>०६ रक्षा माकिर्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ रक्षा माकिर्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let no demon, \[no\] mischief-plotter master us; let no evil-plotter  
 master us; let no thief today master our kine, nor a wolf our sheep;—
 
-##### Notes
+###### Notes
 The mss. have at the beginning *rákṣā* (p. *rákṣa*), as 2d sing,  
 imperative, and pāda **d** of RV. vi. 71. 3 (the verse is found also in  
 VS. ⌊xxxiii. 69⌋ TS. ⌊i. 4. 24¹⌋ TB. ⌊ii.4. 4⁷⌋ MS. ⌊i. 3. 27⌋) gives  
@@ -742,10 +742,10 @@ comm. reads the masculine, *-nās*.⌋
 Let not a fiends or spiteful man, let no ill-wisher master us. Let not the robber seize our cows, nor the wolf take our sheep today.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रक्षा॒ माकि॑र्नो अ॒घशं॑स ईशत॒ मा नो॑ दुः॒शंस॑ ईशत।  
-मा नो॑ अ॒द्य गवां॑ स्ते॒नो मावी॑नां॒ वृक॑ ईशत ॥
+र᳓क्षा मा᳓किर् नो अध᳓शंस ईशत मा᳓ नो दुःशं᳓स ईशत ।  
+मा᳓ नो अद्य᳓ ग᳓वां स्तेनो᳓ मा᳓वीनां वृ᳓क ईशत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -815,7 +815,7 @@ Let not a fiends or spiteful man, let no ill-wisher master us. Let not the robbe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/07_mAshvAnAM_bhadre.md">
-<details open><summary><h3>०७ माश्वानां भद्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ माश्वानां भद्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 माश्वा॑नां भद्रे॒ तस्क॑रो॒ मा नृ॒णां या॑तुधा॒न्यः ।  
@@ -828,11 +828,11 @@ Let not a fiends or spiteful man, let no ill-wisher master us. Let not the robbe
 Let not the thief, O Blessed, seize our horses, nor she-fiends our men. Let thief and robber run away on pathways most remote from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-माश्वा॑नां भद्रे॒ तस्क॑रो॒ मा नृ॒णां या॑तुधा॒न्यः᳡।  
-प॑र॒मेभिः॑ प॒थिभिः॑ स्ते॒नो धा॑वतु॒ तस्क॑रः।  
-परे॑ण द॒त्वती॒ रज्जुः॒ परे॑णाघा॒युर॑र्षतु ॥
+मा᳓श्वानां भद्रे त᳓स्करो मा᳓ नृणां᳓ यातुधान्यः᳙ ।  
+परमे᳓भिः पथि᳓भिः स्तेनो᳓ धावतु त᳓स्करः ।  
+प᳓रेण दत्व᳓ती र᳓ज्जुः प᳓रेणाघयु᳓र् अर्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -901,15 +901,15 @@ Let not the thief, O Blessed, seize our horses, nor she-fiends our men. Let thie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/08_adha_rAtri.md">
-<details open><summary><h3>०८ अध रात्रि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अध रात्रि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8 **c, d**, 9 **a, b.** (8.) Do thou, O night, make the snake blind,  
 harsh-smoked (?), headless; grind up the two jaws of the wolf; cast  
 (*ā-han*) the thief into the snare.
 
-##### Notes
+###### Notes
 ⌊Apart from the variation in **c**, the verse is identical with 50. 1,  
 below: see note thereon.⌋ All the mss. (except, by accident, one of  
 SPP's) at the beginning have *ándha;* SPP. reads *ádha*, with one ms.  
@@ -954,10 +954,10 @@ be noted.⌋
 Far from us let Rope with Fangs, far from us let the wicked flee. Do thou make blind and headless. Night, the serpent with his pungent breath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध॑ रात्रि तृ॒ष्टधू॑ममशी॒र्षाण॒महिं॑ कृणु।  
-हनू॒ वृक॑स्य ज॒म्भया॑स्ते॒नं द्रु॑प॒दे ज॑हि ॥
+अ᳓ध रात्रि तृष्ट᳓धूमम् अशीर्षा᳓णम् अ᳓हिं कृणु ।  
+ह᳓नू वृ᳓कस्य जम्भ᳓या स्तेनं᳓ द्रुपदे᳓ जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1048,14 +1048,14 @@ Far from us let Rope with Fangs, far from us let the wicked flee. Do thou make b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/047_rAtriH/09_tvayi_rAtri.md">
-<details open><summary><h3>०९ त्वयि रात्रि ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ त्वयि रात्रि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9 **c, d**, 10. (9.) With thee, O night, we stay; we shall sleep, do  
 thou watch; yield refuge to our kine, horses, men (*púruṣa*).
 
-##### Notes
+###### Notes
 'Stay' (*vas*) means specifically 'spend the night.' In **b** the  
 *pada*-mss. commit the incredible blunder of dividing *svapiṣyā́m: ási*  
 (or *asi*); some of the *saṁhitā*-mss. accent *svápiṣyā́-* and all either  
@@ -1068,10 +1068,10 @@ and emending a *jāgṛhí*. In **c**, Ppp. has *yachād aś-*.
 Crush the wolf's jaws in pieces, strike the robber dead against a post. In thee, O Night, do we abide: we here will sleep. Be watchful thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वयि॑ रात्रि वसामसि स्वपि॒ष्याम॑सि जागृ॒हि।  
-गोभ्यो॑ नः॒ शर्म॑ य॒च्छाश्वे॑भ्यः॒ पुरु॑षेभ्यः ॥
+त्व᳓यि रात्रि वसामसि स्वपिष्या᳓मसि जागृहि᳓ ।  
+गो᳓भ्यो नः श᳓र्म यछा᳓श्वेभ्यः पु᳓रुषेभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -42,15 +42,15 @@ Translated: Muir, iv2. 333; Ludwig, p. 322; Griffith, i. 296.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/01_yamo_mRtyuraghamAro.md">
-<details open><summary><h3>०१ यमो मृत्युरघमारो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यमो मृत्युरघमारो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Yama, death, the evil-killer, the destroyer, the brown śarva, the  
 blue-locked archer, the god-folk that have arisen with their army—let  
 them avoid our heroes.
 
-##### Notes
+###### Notes
 All the authorities read *ástrā* in **b**; both editions make the  
 necessary emendation to *ástā*, which is also read by the comm. and by  
 Ppp. Ppp. further, in **b**, has *bhava* instead of *babhrus*, and ends  
@@ -63,10 +63,10 @@ with *-khaṇḍī*; in **c** it has *vṛn̄janti* (its exchange of *-ti* and
 Yama, Death direly fatal, the Destroyer, with his black crest, Sarva the tawny archer, And all the Gods uprisen with their army, may these on every side avoid our heroes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मो मृ॒त्युर॑घमा॒रो नि॑रृ॒थो ब॒भ्रुः श॒र्वोऽस्ता॒ नील॑शिखण्डः।  
-दे॑वज॒नाः सेन॑योत्तस्थि॒वांस॒स्ते अ॒स्माकं॒ परि॑ वृञ्जन्तु वी॒रान् ॥
+यमो᳓ मृत्यु᳓र् अघमारो᳓ निरृथो᳓ बभ्रुः᳓ शर्वो᳓ ऽस्ता नी᳓लशिखण्डः ।  
+देवजनाः᳓ से᳓नयोत्तस्थिवां᳓सस् ते᳓ अस्मा᳓कं प᳓रि वृञ्जन्तु वीरा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -164,16 +164,16 @@ Yama, Death direly fatal, the Destroyer, with his black crest, Sarva the tawny a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/02_manasA_homairharasA.md">
-<details open><summary><h3>०२ मनसा होमैर्हरसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मनसा होमैर्हरसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With mind, with libations, with flame (? *háras*), with ghee, unto  
 the archer śarva and unto king Bhava—to them (pl.), who are deserving of  
 homage, I pay homage; let them conduct those of evil poison away from  
 us.
 
-##### Notes
+###### Notes
 The *pada*-text, in **d**, reads *aghá-viṣāḥ*, doubtless accus. pl.  
 fem., and belonging to has 'arrows' understood; but the comm. supplies  
 instead *kṛtyās*. ⌊For **c**, 'to the homage-deserving ones,—homage to  
@@ -185,10 +185,10 @@ th'm I pay.'⌋
 With mind, burnt offerings, butter, and libation, to royal Bhava and the archer Sarva, To these the worshipful I pay my worship: may they turn else- where things with deadly venom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सा॒ होमै॒र्हर॑सा घृ॒तेन॑ श॒र्वायास्त्र॑ उ॒त राज्ञे॑ भ॒वाय॑।  
-न॑म॒स्ये᳡भ्यो॒ नम॑ एभ्यः कृणोम्य॒न्यत्रा॒स्मद॒घवि॑षा नयन्तु ॥
+म᳓नसा हो᳓मैर् ह᳓रसा घृते᳓न शर्वा᳓या᳓स्त्र उत᳓ रा᳓ज्ञे भवा᳓य ।  
+नमस्ये᳙भ्यो न᳓म एभ्यः कृणोम्य् अन्य᳓त्रास्म᳓द् अघ᳓विषा नयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -256,15 +256,15 @@ With mind, burnt offerings, butter, and libation, to royal Bhava and the archer 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/093_svastyayanam/03_trAyadhvaM_no.md">
-<details open><summary><h3>०३ त्रायध्वं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्रायध्वं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Save ye us from them of evil poison, from the deadly weapon, O all ye  
 gods, ye all-possessing Maruts; Agni-and-Soma, Varuṇa of purified skill;  
 may we be in the favor of Vāta-and-Parjanya.
 
-##### Notes
+###### Notes
 The third pāda in our text is made up of nominatives, coordinated  
 neither with the vocatives of **b** nor with the genitive of **d**. Ppp.  
 has, for **b, c**, *agniṣomā marutaḥ pūtadakṣāḥ: viśve devā maruto  
@@ -277,10 +277,10 @@ the metrical irregularities of the verse.
 Save us, All-Gods and all-possessing Maruts, from murderous stroke and things that slay with poison. Pure is the might of Varuna, Agni, Soma. May Vata's and Parjanya's favour bless us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्राय॑ध्वं नो अ॒घवि॑षाभ्यो व॒धाद्विश्वे॑ देवा मरुतो विश्ववेदसः।  
-अ॒ग्नीषोमा॒ वरु॑णः पू॒तद॑क्षा वातापर्ज॒न्ययोः॑ सुम॒तौ स्या॑म ॥
+त्रा᳓यध्वं नो अघ᳓विषाभ्यो वधा᳓द् वि᳓श्वे देवा मरुतो विश्ववेदसः ।  
+अग्नी᳓षो᳓मा व᳓रुणः पूत᳓दक्षा वातापर्जन्य᳓योः सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

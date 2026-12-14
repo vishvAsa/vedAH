@@ -41,15 +41,15 @@ Translated: Ludwig, p. 518; Griffith, i. 301.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/103_shatrunAshanam/01_sandAnaM_vo.md">
-<details open><summary><h3>०१ सन्दानं वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सन्दानं वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Tying-together may Brihaspati, tying-together may Savitar make for  
 you; tying-together may Mitra, Aryaman, tying-together may Bhaga, the  
 Aśvins \[make\].
 
-##### Notes
+###### Notes
 Instead of *mitro aryamā*, Ppp. has, in **c**, *indraś cā ’gniś ca*.
 </details>
 
@@ -58,10 +58,10 @@ Instead of *mitro aryamā*, Ppp. has, in **c**, *indraś cā ’gniś ca*.
 Brihaspati and Savitar prepare a rope to bind you fast! Let Bhaga, Mitra, Aryaman, and both the Asvins make the bond.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒दानं॑ वो॒ बृह॒स्पतिः॑ सं॒दानं॑ सवि॒ता क॑रत्।  
-सं॒दानं॑ मि॒त्रो अ॑र्य॒मा सं॒दानं॒ भगो॑ अ॒श्विना॑ ॥
+संदा᳓नं वो बृ᳓हस्प᳓तिः संदा᳓नं सविता᳓ करत् ।  
+संदा᳓नं मित्रो᳓ अर्यमा᳓ संदा᳓नं भ᳓गो अश्वि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -124,15 +124,15 @@ Brihaspati and Savitar prepare a rope to bind you fast! Let Bhaga, Mitra, Aryama
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/103_shatrunAshanam/02_saM_paramAntsamavamAnatho.md">
-<details open><summary><h3>०२ सं परमान्त्समवमानथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं परमान्त्समवमानथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I tie together the highest, together the lowest, also together the  
 middle ones; Indra hath encompassed them with a tie; do thou, Agni, tie  
 them together.
 
-##### Notes
+###### Notes
 The comm. reads *paramām, avamām*, and *madhyamām* in **a, b**,  
 supplying *śatrusenām* in each case. ⌊The *r* of *ahār* is prescribed by  
 Prāt. ii. 46.J⌋
@@ -143,10 +143,10 @@ Prāt. ii. 46.J⌋
 I bind together all of them, the first, the last, the middlemost. Indra hath girded these with cord: bind them together, Agni, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं प॑र॒मान्त्सम॑व॒मानथो॒ सं द्या॑मि मध्य॒मान्।  
-इन्द्र॒स्तान्पर्य॑हा॒र्दाम्ना॒ तान॑ग्ने॒ सं द्या॒ त्वम् ॥
+स᳓म् परमा᳓न्त् स᳓म् अवमा᳓न् अ᳓थो सं᳓ द्यामि मध्यमा᳓न् ।  
+इ᳓न्द्रस् ता᳓न् प᳓र्य् अहार् दा᳓म्ना ता᳓न् अग्ने सं᳓ द्या त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -246,15 +246,15 @@ I bind together all of them, the first, the last, the middlemost. Indra hath gir
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/103_shatrunAshanam/03_amI_ye.md">
-<details open><summary><h3>०३ अमी ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अमी ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They yonder who come to fight, having made their ensigns, in  
 troops—Indra hath encompassed them with a tie; do thou, Agni, tie them  
 together.
 
-##### Notes
+###### Notes
 The comm. glosses *anīkaśas* with *saṁghaśas*.
 </details>
 
@@ -263,10 +263,10 @@ The comm. glosses *anīkaśas* with *saṁghaśas*.
 Those yonder who approach to fight, with banners raised along their ranks, Indra hath girded these with cord: bind them together, Agni, thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मी ये युध॑मा॒यन्ति॑ के॒तून्कृ॒त्वानी॑क॒शः।  
-इन्द्र॒स्तान्पर्य॑हा॒र्दाम्ना॒ तान॑ग्ने॒ सं द्या॒ त्वम् ॥
+अमी᳓ ये᳓ यु᳓धम् आय᳓न्ति केतू᳓न् कृत्वा᳓नीकशः᳓ ।  
+इ᳓न्द्रस् ता᳓न् प᳓र्य् अहार् दा᳓म्न ता᳓न् अग्ने सं᳓ द्या त्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

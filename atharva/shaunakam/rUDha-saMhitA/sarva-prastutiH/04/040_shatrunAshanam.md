@@ -47,15 +47,15 @@ A charm against rival worshippers
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/01_ye_purastAjjuhvati.md">
-<details open><summary><h3>०१ ये पुरस्ताज्जुह्वति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये पुरस्ताज्जुह्वति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They who make offering from in front, O Jātavedas, \[who\] from the  
 eastern quarter vex us—having come upon (*ṛ*) Agni, let them stagger  
 (*vyath*) away; I smite them back with the reverter (*pratisará*).
 
-##### Notes
+###### Notes
 *Pratisara*, the comm. says, means *pratimukhaṁ nivartata ābhicārikaṁ  
 karmā ’nena;* and *juhvati* means *homenā ’smān abhicaranti*. The  
 analogous formula in the other texts reads thus: *prā́cī díg agnír  
@@ -71,10 +71,10 @@ Anukr.
 O Jatavedas, eastward sacrificers, as foes assail us from the eastern quarter. May they, turned back, be pained for harming Agni. I drive them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पु॒रस्ता॒ज्जुह्व॑ति जातवेदः॒ प्राच्या॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-अ॒ग्निमृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ पुर᳓स्ताज् जु᳓ह्वति जातवेदः प्रा᳓च्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+अग्नि᳓म् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,14 +142,14 @@ O Jatavedas, eastward sacrificers, as foes assail us from the eastern quarter. M
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/02_ye_daxiNato.md">
-<details open><summary><h3>०२ ये दक्षिणतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ये दक्षिणतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. They who make offering from the right, O Jātavedas, \[who\] from the  
 southern quarter vex us—having come upon Yama, let them etc. etc.
 
-##### Notes
+###### Notes
 The other texts make Indra the god of the southern quarter. ⌊See Weber's  
 note, p. 1 53.⌋
 </details>
@@ -159,10 +159,10 @@ note, p. 1 53.⌋
 O Jatavedas, southward sacrificers as foes assail us from the southern quarter. May they, turned back, be pained for harming Yama. I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये द॑क्षिण॒तो जुह्व॑ति जातवेदो॒ दक्षि॑णाया दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-य॒ममृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान् प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ दक्षिणतो᳓ जु᳓ह्वति जातवेदो द᳓क्षिणाया दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+यमं᳓ ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एना प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -236,14 +236,14 @@ O Jatavedas, southward sacrificers as foes assail us from the southern quarter. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/03_ye_pashchAjjuhvati.md">
-<details open><summary><h3>०३ ये पश्चाज्जुह्वति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये पश्चाज्जुह्वति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They who make offering from behind, O Jātavedas, \[who\] from the  
 western quarter vex us—having come upon Varuṇa, let them etc. etc.
 
-##### Notes
+###### Notes
 The other texts say Soma instead of Varuṇa.
 </details>
 
@@ -252,10 +252,10 @@ The other texts say Soma instead of Varuṇa.
 O Jatavedas, westward sacrificers as foes assail us from the western quarter. For harming Varuna be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये प॒श्चाज्जुह्व॑ति जातवेदः प्र॒तीच्या॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-वरु॑णमृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ पश्चा᳓ज् जु᳓ह्वति जातवेदः प्रती᳓च्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+व᳓रुणम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -329,7 +329,7 @@ O Jatavedas, westward sacrificers as foes assail us from the western quarter. Fo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/04_ya_uttarato.md">
-<details open><summary><h3>०४ य उत्तरतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ य उत्तरतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 य उ॑त्तर॒तो जुह्व॑ति जातवेद॒ उदी॑च्या दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
@@ -341,10 +341,10 @@ O Jatavedas, westward sacrificers as foes assail us from the western quarter. Fo
 Jatavedas, northward sacrificers as foes assail us from the northern quarter. For harming Soma be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॑त्तर॒तो जुह्व॑ति जातवेद॒ उदी॑च्या दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-सोम॑मृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+य᳓ उत्तरतो᳓ जु᳓ह्वति जातवेद उ᳓दीच्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+सो᳓मम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -411,21 +411,21 @@ Jatavedas, northward sacrificers as foes assail us from the northern quarter. Fo
 
 ## ०५ येधस्ताज्जुह्वति जातवेदो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/040_shatrunAshanam/05_yedhastAjjuhvati_jAtavedo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-येध᳓स्ताज्जु᳓ह्वति जातवेदो ध्रुवा᳓या दिशो᳓ऽभिदा᳓सन्त्यस्मा᳓न्।  
+ये᳓ध᳓स्ताज्जु᳓ह्वति जातवेदो ध्रुवा᳓या दिशो᳓ऽभिदा᳓सन्त्यस्मा᳓न्।  
 भू᳓मिमृत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓गेनान्प्रतिसरे᳓ण हन्मि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/05_yedhastAjjuhvati_jAtavedo.md">
-<details open><summary><h3>०५ येधस्ताज्जुह्वति जातवेदो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ येधस्ताज्जुह्वति जातवेदो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. They who make offering from below, O Jātavedas, \[who\] from the  
 fixed quarter vex us—having come upon Earth, let them etc. etc.
 
-##### Notes
+###### Notes
 Here, again, part of our mss. (E.I.H.), and nearly all SPP's, give the  
 false accent *bhūmím;* both editions read *bhū́mim*. The other texts  
 associate Aditi with "this quarter," or "the quarter here," as they  
@@ -437,10 +437,10 @@ style it.
 O Jatavedas, nether sacrificers, as foes assail us from the stead- fast quarter. For harming Earth let them be turned and troubled. I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॒३॒॑धस्ता॒ज्जुह्व॑ति जातवेदो ध्रु॒वाया॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-भूमि॑मृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ ऽध᳓स्ताज् जु᳓ह्वति जातवेद उ᳓दीच्या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+भू᳓मिम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -514,15 +514,15 @@ O Jatavedas, nether sacrificers, as foes assail us from the stead- fast quarter.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/06_ye-ntarixAjjuhvati_jAtavedo.md">
-<details open><summary><h3>०६ येऽन्तरिक्षाज्जुह्वति जातवेदो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ येऽन्तरिक्षाज्जुह्वति जातवेदो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. They who make offering from the atmosphere, O Jātavedas, \[who\] from  
 the midway (*vyadhvá*) quarter vex us—having come upon Vāyu, let them  
 etc. etc.
 
-##### Notes
+###### Notes
 The comm. understands *vyadhva* as "trackless" (*vigatā adhvāno  
 yasyām*). The other texts take no notice of such a quarter.
 </details>
@@ -532,10 +532,10 @@ yasyām*). The other texts take no notice of such a quarter.
 Those who pay sacrifice, O Jatavedas, from air assail us from the midway quarter. For harming Vayu be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये॑३॒॑ऽन्तरि॑क्षा॒ज्जुह्व॑ति जातवेदो व्य॒ध्वाया॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-वा॒युमृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳙३ ऽन्त᳓रिक्षाज् जु᳓ह्वति जातवेदो व्यध्वा᳓या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+वायु᳓म् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -609,14 +609,14 @@ Those who pay sacrifice, O Jatavedas, from air assail us from the midway quarter
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/07_ya_upariShTAjjuhvati.md">
-<details open><summary><h3>०७ य उपरिष्टाज्जुह्वति ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ य उपरिष्टाज्जुह्वति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. They who make offering from aloft, O Jātavedas, \[who\] from the  
 upward quarter vex us—having come upon Sūrya, let them etc. etc.
 
-##### Notes
+###### Notes
 The other texts associate Bṛhaspati with this quarter.
 </details>
 
@@ -625,10 +625,10 @@ The other texts associate Bṛhaspati with this quarter.
 The sacrificers from above assail us, O Jatavedas, from the lofty quarter. For wronging Surya be they turned and troubled! I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒परि॑ष्टा॒ज्जुह्व॑ति जातवेद ऊ॒र्ध्वाया॑ दि॒शोऽभि॒दास॑न्त्य॒स्मान्।  
-सूर्य॑मृ॒त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+य᳓ उप᳓रिष्टाज् जु᳓ह्वति जातवेद ऊर्ध्वा᳓या दिशो᳓ ऽभिदा᳓सन्त्य् अस्मा᳓न् ।  
+सू᳓र्यम् ऋत्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -702,15 +702,15 @@ The sacrificers from above assail us, O Jatavedas, from the lofty quarter. For w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/040_shatrunAshanam/08_ye_dishAmantardeshebhyo.md">
-<details open><summary><h3>०८ ये दिशामन्तर्देशेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ ये दिशामन्तर्देशेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. They who make offering from the intermediate directions of the  
 quarters, O Jātavedas, \[who\] from all the quarters vex us—having come  
 upon the *bráhman*, let them etc. etc.
 
-##### Notes
+###### Notes
 Several of our mss. accent *digbhyó ‘bhidā́s-*. The other texts have  
 nothing that corresponds to this verse.  
   
@@ -730,10 +730,10 @@ when it should be 9.⌋
 Those from all points assail us, Jatavedas, who sacrifice from intermediate regions. For wronging Prayer let them be turned and troubled, I smite them backward with mine incantation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दि॒शाम॑न्तर्दे॒शेभ्यो॒ जुह्व॑ति जातवेदः॒ सर्वा॑भ्यो दि॒ग्भ्योऽभि॒दास॑न्त्य॒स्मान्।  
-ब्रह्म॒र्त्वा ते परा॑ञ्चो व्यथन्तां प्र॒त्यगे॑नान्प्रतिस॒रेण॑ हन्मि ॥
+ये᳓ दिशा᳓म् अन्तर्देशे᳓भ्यो जु᳓ह्वति जातवेदः स᳓र्वाभ्यो दिग्भ्यो᳓ ऽभिदा᳓सन्ति अस्मा᳓न् ।  
+ब्र᳓ह्म र्त्वा᳓ ते᳓ प᳓राञ्चो व्यथन्तां प्रत्य᳓ग् एनान् प्रतिसरे᳓ण हन्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

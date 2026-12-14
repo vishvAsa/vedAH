@@ -39,23 +39,23 @@ Praise of the sacrificial utensils
 
 ## ०१ वेदः स्वस्तिर्द्रुघणः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/028_svasti/01_vedaH_svastirdrughaNaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 वेदः᳓ स्वस्ति᳓र्द्रुघणः᳓ स्वस्तिः᳓ परशु᳓र्वे᳓दिः परशु᳓र्नः स्वस्ति᳓।  
-हविष्कृ᳓तो यज्ञिया यज्ञ᳓कामास्ते देवा᳓सो यज्ञ᳓मिमं᳓ जुषन्ताम् ॥
+हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास्ते देवा᳓सो यज्ञ᳓मिमं᳓ जुषन्ताम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/028_svasti/01_vedaH_svastirdrughaNaH.md">
-<details open><summary><h3>०१ वेदः स्वस्तिर्द्रुघणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वेदः स्वस्तिर्द्रुघणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *vedá* \[is\] well-being, the tree-smiter well-being; the rib  
 \[is\] sacrificial hearth (*védi*), the ax our well-being;  
 oblation-making, worshipful, lovers of the offering, let those gods  
 enjoy this offering.
 
-##### Notes
+###### Notes
 The first half-verse corresponds to the initial clauses of TS. iii. 2.  
 4¹: *sphyáḥ svastír vighanáḥ svastíḥ párśur védiḥ paraśúr naḥ svastíḥ*.  
 By the *vedá* is doubtless here meant the bunch of sacred grass so  
@@ -84,10 +84,10 @@ reads *paraśur vediṣ paraśu nas svasti*, and, in **d**, *havir idaṁ* for
 Blest be the Broom, may the Mace bring a blessing, and may the Altar and the Hatchet bless us. Worshipful Gods, may they accept this worship, lovers of sacri- fice, and sacrificers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वे॒दः स्व॒स्तिर्द्रु॑घ॒णः स्व॒स्तिः प॑र॒शुर्वेदिः॑ पर॒शुर्नः॑ स्व॒स्ति।  
-ह॑वि॒ष्कृतो॑ यज्ञिया य॒ज्ञका॑मास्ते दे॒वासो॑ य॒ज्ञमि॒मं जु॑षन्ताम् ॥
+वेदः᳓ स्वस्ति᳓र् द्रुघणः᳓ स्वस्तिः᳓ परशु᳓र् वे᳓दिः परशु᳓र् नः स्वस्ति᳓ ।  
+हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास् ते देवा᳓सो यज्ञ᳓म् इमं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

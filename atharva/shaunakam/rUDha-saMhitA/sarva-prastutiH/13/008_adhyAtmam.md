@@ -30,14 +30,14 @@ title = "००८ अध्यात्मम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/01_bhUyAnindro_namurAdbhUyAnindrAsi.md">
-<details open><summary><h3>०१ भूयानिन्द्रो नमुराद्भूयानिन्द्रासि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भूयानिन्द्रो नमुराद्भूयानिन्द्रासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 46. More is Indra than non-dying (??); more art thou, O Indra, than the  
 deaths.
 
-##### Notes
+###### Notes
 'Non-dying' is the conjecture of the Pet. Lexx. for *namurá*, which  
 occurs nowhere else; it is adopted here, simply for lack of anything  
 better, although in itself of a high degree of implausibility. ⌊Henry  
@@ -54,9 +54,9 @@ here a similar identification.⌋
 भूया॒निन्द्रो॑ नमु॒राद् भूया॑निन्द्रासि मृ॒त्युभ्यः॑ ॥४६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूया॒निन्द्रो॑ नमु॒राद्भूया॑निन्द्रासि मृ॒त्युभ्यः॑ ॥
+भू᳓यान् इ᳓न्द्रो नमुरा᳓द् भू᳓यान् इन्द्रासि मृत्यु᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -113,14 +113,14 @@ here a similar identification.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/02_bhUyAnarAtyAH_shachyAH.md">
-<details open><summary><h3>०२ भूयानरात्याः शच्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ भूयानरात्याः शच्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. More than the niggard, lord of strength (*śácī*) art thou, O Indra;  
 as called mighty, prevailing, do we worship (*upa-ās*) thee.
 
-##### Notes
+###### Notes
 Prāt. ii. 71 expressly forbids the combination *śácyās p-*, which we  
 should have expected here. The verse (9 + 8: 8 = 25) is strangely  
 defined by the Anukr.
@@ -131,9 +131,9 @@ defined by the Anukr.
 भूया॒नरा॑त्याः॒ शच्याः॒ पति॒स्त्वमि॑न्द्रासि वि॒भूः प्र॒भूरिति॒ त्वोपा॑स्महे व॒यम्॥४७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूया॒नरा॑त्याः॒ शच्याः॒ पति॒स्त्वमि॑न्द्रासि वि॒भूः प्र॒भूरिति॒ त्वोपा॑स्महे व॒यम् ॥
+भू᳓यान् अ᳓रात्याः श᳓च्याः प᳓तिस् त्व᳓म् इन्द्रासि विभूः᳓ प्रभू᳓र् इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -197,14 +197,14 @@ defined by the Anukr.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/03_namaste_astu.md">
-<details open><summary><h3>०३ नमस्ते अस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नमस्ते अस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 48. Homage be to thee, O conspicuous one (*paśyata*); see ⌊*páśya*⌋ me,  
 O conspicuous one.
 
-##### Notes
+###### Notes
 *Paśyata* is an anomalous and forced substitute for *darśata*, made in  
 this passage only, for assonance with *paśya*. The Anukr. ratifies the  
 combination *te astu*.
@@ -215,9 +215,9 @@ combination *te astu*.
 नम॑स्ते अस्तु पश्यत॒ पश्य॑ मा पश्यत ॥४८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु पश्यत॒ पश्य॑ मा पश्यत ॥
+न᳓मस् ते अस्तु पश्यत प᳓श्य मा पश्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -274,14 +274,14 @@ combination *te astu*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/04_annAdyena_yashasA.md">
-<details open><summary><h3>०४ अन्नाद्येन यशसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अन्नाद्येन यशसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 49. With food-eating, with glory, with brilliancy (*téjas*), with  
 Brahman-splendor;
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -289,9 +289,9 @@ Brahman-splendor;
 अ॒न्नाद्ये॑न॒ यश॑सा॒ तेज॑सा ब्राह्मणवर्च॒सेन॑ ॥४९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्नाद्ये॑न॒ यश॑सा॒ तेज॑सा ब्राह्मणवर्च॒सेन॑ ॥
+अन्ना᳓द्येन य᳓शसा ते᳓जसा ब्राह्मणवर्चसे᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -345,14 +345,14 @@ Brahman-splendor;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/05_ambho_amo.md">
-<details open><summary><h3>०५ अम्भो अमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अम्भो अमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 50. As called water (? *ámbhas*), force (*áma*), greatness, power, do  
 we worship thee.
 
-##### Notes
+###### Notes
 The Anukr. ratifies the combination *ámbho ámo*. By a usage that is  
 rare, all the mss. omit in this verse ⌊what follows⌋ after *íti*,  
 although the repetition is not of the end of the next preceding verse,  
@@ -365,9 +365,9 @@ same curtailed way until vs. 54, which is filled out to the end.
 अम्भो॒ अमो॒ महः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम्। नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰ ॥५०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अम्भो॒ अमो॒ महः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम् ॥
+अ᳓म्भो अ᳓मो म᳓हः स᳓ह इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -426,14 +426,14 @@ same curtailed way until vs. 54, which is filled out to the end.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/008_adhyAtmam/06_ambho_aruNam.md">
-<details open><summary><h3>०६ अम्भो अरुणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अम्भो अरुणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 51. As called water (*ámbhas*), red, silvery (*rajatá*), welkin  
 (*rájas*), power, do we worship thee.
 
-##### Notes
+###### Notes
 Again ⌊as at vs. 31⌋ we have a verse called *virāḍ gāyatrī* which lacks  
 four syllables of being 24.  
   
@@ -448,9 +448,9 @@ gāyatrī.*\]
 अम्भो॑ अरु॒णं र॑ज॒तं रजः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम्। नम॑स्ते॰ । अ॒न्नाद्ये॑न॒॰॥५१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अम्भो॑ अरु॒णं र॑ज॒तं रजः॒ सह॒ इति॒ त्वोपा॑स्महे व॒यम् ॥
+अ᳓म्भो अरुणं᳓ रजतं᳓ र᳓जः स᳓ह इ᳓ति त्वो᳓पास्महे वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

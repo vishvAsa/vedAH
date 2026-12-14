@@ -46,17 +46,17 @@ Purusha, Primeval Man or humanity personified
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/01_kena_pArShNI.md">
-<details open><summary><h3>०१ केन पार्ष्णी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ केन पार्ष्णी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By whom were brought the two heels of a man (*púruṣa*)? by whom was  
 his flesh put together? by whom his two ankle-joints (*gulphá*)? by whom  
 his cunning (*péśana*) fingers? by whom his apertures? by whom his (two)  
 *uchlakhás* in the midst? who \[put together\] his footing  
 (*pratiṣṭhā́*)?
 
-##### Notes
+###### Notes
 The *pada*-text divides *ut॰ślakhāú*, as if there were such a word as  
 *ślakha*. Ppp. reads, instead of *keno ’chlakhāu*, *keno ’cchinaṁ ko;*  
 also, in **a**, *pārṣṇīy ābhṛte pāuruṣasya;* and, in **c**, *peśinīṣ*.  
@@ -68,10 +68,10 @@ also, in **a**, *pārṣṇīy ābhṛte pāuruṣasya;* and, in **c**, *peśin�
 Who framed the heels of Purusha? Who fashioned the flesh of him? Who formed and fixed his ankles? Who made the openings and well-moulded fingers? Who gave him foot-soles and a central station?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॒ पार्ष्णी॒ आभृ॑ते॒ पूरु॑षस्य॒ केन॑ मां॒सं संभृ॑तं॒ केन॑ गु॒ल्फौ।  
-केना॒ङ्गुलीः॒ पेश॑नीः॒ केन॒ खानि॒ केनो॑च्छ्ल॒ङ्खौ म॑ध्य॒तः कः प्र॑ति॒ष्ठाम् ॥
+के᳓न पा᳓र्ष्णी आ᳓भृते पू᳓रुषस्य के᳓न मांसं᳓ सं᳓भृतं के᳓न गुल्फौ᳓ ।  
+के᳓नाङ्गु᳓लीः पे᳓शनीः के᳓न खा᳓नि के᳓नोच्छ्लङ्खौ᳓ मध्यतः᳓ कः᳓ प्रतिष्ठा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -91,6 +91,7 @@ Who framed the heels of Purusha? Who fashioned the flesh of him? Who formed and 
 
 - के᳓न
 - पा᳓र्ष्णी
+- आ᳓-भृते (गतिरनन्तरः पा॰ ६.२.४९)
 - पु᳓रुषस्य
 - के᳓न
 - मांस᳓म्
@@ -172,16 +173,16 @@ Who framed the heels of Purusha? Who fashioned the flesh of him? Who formed and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/02_kasmAnnu_gulphAvadharAvakRNvannaShThIvantAvutta.md">
-<details open><summary><h3>०२ कस्मान्नु गुल्फावधरावकृण्वन्नष्ठीवन्तावुत्तरौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ कस्मान्नु गुल्फावधरावकृण्वन्नष्ठीवन्तावुत्तरौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. From what, now, did they make a man's two ankle-joints below, his two  
 knee-joints above? separating (? *nir-ṛ*) his two back-thighs  
 (*ján̄ghā*), where, forsooth, did they set them in? the two joints of his  
 knees—who indeed understands (*cit*) that?
 
-##### Notes
+###### Notes
   
   
   
@@ -197,10 +198,10 @@ it has again *pāuruṣasya*.
 Whence did they make the ankles that are under, and the knee- bones of Purusha above them? What led them onward to the legs' construction? Who planned and formed the knees' articulations?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्मा॒न्नु गु॒ल्फावध॑रावकृण्वन्नष्ठी॒वन्ता॒वुत्त॑रौ॒ पूरु॑षस्य।  
-जङ्घे॑ नि॒रृत्य॒ न्य᳡दधुः॒ क्व᳡ स्वि॒ज्जानु॑नोः स॒न्धी क उ॒ तच्चि॑केत ॥
+क᳓स्मान् नु᳓ गुल्फा᳓व् अ᳓धराव् अकृण्वन्न् अष्ठीव᳓न्ताव् उ᳓त्तरौ पु᳓रुषस्य ।  
+ज᳓ङ्घे निरृ᳓त्य न्य् अ᳙दधुः क्व᳙ स्विज् जा᳓नुनोः संधी᳓ क᳓ उ त᳓च् चिकेत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,7 +228,7 @@ Whence did they make the ankles that are under, and the knee- bones of Purusha a
 - जा᳓नुनोः
 - सम्-धी᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - चिकेत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -271,16 +272,16 @@ Whence did they make the ankles that are under, and the knee- bones of Purusha a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/03_chatuShTayaM_yujyate.md">
-<details open><summary><h3>०३ चतुष्टयं युज्यते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ चतुष्टयं युज्यते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. There is joined, fourfold (*cátuṣṭaya*), with closed (*sáṁhita-*)  
 ends, above the two knees, the pliant (*śithirá*) trunk; what the hips  
 are, the thighs—who indeed produced (*jan*) that, by which the body  
 (*kúsindha*) became very firm?
 
-##### Notes
+###### Notes
 Ppp. reads *saṁhatantaṁ* in **a**, and *sudhṛtam* in **d**.
 </details>
 
@@ -289,10 +290,10 @@ Ppp. reads *saṁhatantaṁ* in **a**, and *sudhṛtam* in **d**.
 A fourfold frame is fixt with ends connected, and up above the knees a yielding belly. The hips and thighs, who was their generator, those props where- by the trunk grew firmly stablished?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतु॑ष्टयं युज्यते॒ संहि॑तान्तं॒ जानु॑भ्यामू॒र्ध्वं शि॑थि॒रं कब॑न्धम्।  
-श्रोणी॒ यदू॒रू क उ॒ तज्ज॑जान॒ याभ्यां॒ कुसि॑न्धं॒ सुदृ॑ढं ब॒भूव॑ ॥
+च᳓तुष्टयं युजते सं᳓हितान्तं जा᳓नुभ्याम् ऊर्ध्वं᳓ शिथिरं᳓ क᳓बन्धम् ।  
+श्रो᳓णी य᳓द् ऊरू᳓ क᳓ उ त᳓ज् जजान या᳓भ्यां कु᳓सिन्धं सु᳓दृढं बभू᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -321,7 +322,7 @@ A fourfold frame is fixt with ends connected, and up above the knees a yielding 
 - य᳓त्
 - ऊरू᳓
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - जजान (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - या᳓भ्याम्
@@ -393,16 +394,16 @@ A fourfold frame is fixt with ends connected, and up above the knees a yielding 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/04_kati_devAH.md">
-<details open><summary><h3>०४ कति देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ कति देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. How many gods \[and\] which were they, who gathered (*ci*) the  
 breast, the neck-bones of man? how many disposed the two teats? who the  
 two collar-bones (? *kaphoḍá*)? how many gathered the shoulder-bones  
 (pl.)? how many the ribs?
 
-##### Notes
+###### Notes
 Ppp. has again *pāuruṣasya* in **b**. In **c** it reads *ni dadhuṣ kaṣ  
 kapolāu*. The mss. are extremely discordant as to the form of the word  
 which our edition gives as *kaphāuḍāú;* that is the reading of Bp.W.D.;  
@@ -421,10 +422,10 @@ the Pet. Lexx. The Anukr. takes no notice of the lacking syllable in
 Who and how many were those Gods who fastened the chest of Purusha and neck together? How many fixed his breasts? Who formed his elbows? How many joined together ribs and shoulders?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कति॑ दे॒वाः क॑त॒मे त आ॑स॒न्य उरो॑ ग्री॒वाश्चि॒क्युः पूरु॑षस्य।  
-कति॒ स्तनौ॒ व्य᳡दधुः॒ कः क॑फो॒डौ कति॑ स्क॒न्धान्कति॑ पृ॒ष्टीर॑चिन्वन् ॥
+क᳓ति देवाः᳓ कतमे᳓ त᳓ आसन् य᳓ उ᳓रो ग्रीवा᳓श् चिक्युः᳓ पु᳓रुषस्य ।  
+क᳓ति स्त᳓नौ व्य् अ᳙दधुः कः᳓ कफोदौ᳓ क᳓ति स्कन्धा᳓न् क᳓ति पृष्टी᳓र् अचिन्वन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -531,14 +532,14 @@ Who and how many were those Gods who fastened the chest of Purusha and neck toge
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/05_ko_asya.md">
-<details open><summary><h3>०५ को अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ को अस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Who brought together his two arms, saying "he must perform heroism"?  
 what god then set on his two shoulders upon the body (*kúsindha*)?
 
-##### Notes
+###### Notes
 ⌊Ppp. has *kṛṇavān* for *karavāt* in *b*, and, for **d**, *kvasindhād  
 adhādadhi*.⌋
 </details>
@@ -548,10 +549,10 @@ adhādadhi*.⌋
 Who put together both his arms and said, Let him show manly strength? Who and what God was he who set the shoulderblades upon the trunk?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्य बा॒हू सम॑भरद्वी॒र्यं᳡ करवा॒दिति॑।  
-अंसौ॒ को अ॑स्य॒ तद्दे॒वः कुसि॑न्धे॒ अध्या द॑धौ ॥
+को᳓ अस्य बाहू᳓ स᳓म् अभरद् वीर्यां᳙ करवाद् इ᳓ति ।  
+अं᳓सौ को᳓ अस्य त᳓द् देवः᳓ कु᳓सिन्धे अ᳓ध्य् आ᳓ दधौ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -612,22 +613,22 @@ Who put together both his arms and said, Let him show manly strength? Who and wh
 
 ## ०६ कः सप्त
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/002_brahmaprakAshanam/06_kaH_sapta.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 कः᳓ सप्त᳓ खा᳓नि वि᳓ ततर्द शीर्ष᳓णि क᳓र्णाविमौ᳓ ना᳓सिके च᳓क्षणी मु᳓खम्।  
-ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्म᳓नि च᳓तुष्पादो द्विप᳓दो यन्ति या᳓मम् ॥
+ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्म᳓नि च᳓तुष्पादो द्विप᳓दो य᳓न्ति या᳓मम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/06_kaH_sapta.md">
-<details open><summary><h3>०६ कः सप्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ कः सप्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Who bored out the seven apertures in his head—these ears, the  
 nostrils, the eyes, the mouth? in the might of whose conquest (*vijayá*)  
 in many places quadrupeds \[and\] bipeds go their way.
 
-##### Notes
+###### Notes
 Bp. reads at the end *yā́man*. Ppp. puts *nāsike* after *cakṣaṇī*, and  
 reads in **c** *vijāyasya mahamani*, and at the end *yomūn*. The Anukr.  
 does not heed that **d** is a *triṣṭubh* pāda.
@@ -638,10 +639,10 @@ does not heed that **d** is a *triṣṭubh* pāda.
 Who pierced the seven openings in the head? Who made these ears, these nostrils, eyes, and mouth, Through whose surpassing might in all directions bipeds and quadrupeds have power of motion?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कः स॒प्त खानि॒ वि त॑तर्द शी॒र्षणि॒ कर्णा॑वि॒मौ नासि॑के॒ चक्ष॑णी॒ मुख॑म्।  
-येषां॑ पुरु॒त्रा वि॑ज॒यस्य॑ म॒ह्मनि॒ चतु॑ष्पादो द्वि॒पदो॑ यन्ति॒ याम॑म् ॥
+कः᳓ सप्त᳓ खा᳓नि वि᳓ ततर्द शीर्ष᳓णि क᳓र्णाव् इमौ᳓ ना᳓सिके च᳓क्षणी मु᳓खम् ।  
+ये᳓षां पुरुत्रा᳓ विजय᳓स्य मह्न᳓नि च᳓तुष्पादो द्विप᳓दो य᳓न्ति या᳓मम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -744,15 +745,15 @@ Who pierced the seven openings in the head? Who made these ears, these nostrils,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/07_hanvorhi_jihvAmadadhAtpurUchImadhA.md">
-<details open><summary><h3>०७ हन्वोर्हि जिह्वामदधात्पुरूचीमधा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ हन्वोर्हि जिह्वामदधात्पुरूचीमधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Since in his jaws he put his ample (*purūcī́*) tongue, then attached  
 (*adhi-śri*) \[to it\] great voice; he rolls greatly on among  
 existences, clothing himself in the waters: who indeed understands that?
 
-##### Notes
+###### Notes
 With **c** is to be compared ix. 10. 11 **d**; the irregularity of the  
 pāda is not noticed by the Anukr. Ppp. reads instead of **c**: *sa ā  
 varīvarti mahinā vyomaṁ: avasānaṣ kata cit pra veda*. Our text ought to  
@@ -764,10 +765,10 @@ read *varīvartti*.
 He set within the jaws the tongue that reaches far, and thereon placed Speech the mighty Goddess. He wanders to and fro mid living creatures, robed in the waters. Who hath understood it?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हन्वो॒र्हि जि॒ह्वामद॑धात्पुरू॒चीमधा॑ म॒हीमधि॑ शिश्राय॒ वाच॑म्।  
-स आ व॑रीवर्ति॒ भुव॑नेष्व॒न्तर॒पो वसा॑नः॒ क उ॒ तच्चि॑केत ॥
+ह᳓न्वोर् हि᳓ जिह्वा᳓म् अ᳓दधात् पुरूची᳓म् अ᳓धा मही᳓म् अ᳓धि शिश्राय वा᳓चम् ।  
+स᳓ आ᳓ वरीवर्ति भु᳓वनेष्व् अन्त᳓र् अपो᳓ व᳓सानः क᳓ उ त᳓च् चिकेत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -795,7 +796,7 @@ He set within the jaws the tongue that reaches far, and thereon placed Speech th
 - अपः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - व᳓सानः
 - कः᳓
-- ऊं᳓
+- ऊं
 - त᳓त्
 - चिकेत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -839,15 +840,15 @@ He set within the jaws the tongue that reaches far, and thereon placed Speech th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/08_mastiShkamasya_yatamo.md">
-<details open><summary><h3>०८ मस्तिष्कमस्य यतमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ मस्तिष्कमस्य यतमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Which was that god who \[produced\] his brain, his forehead, his  
 hindhead (? *kakā́ṭikā*), who first his skull, who, having gathered a  
 gathering in man's jaws, ascended to heaven?
 
-##### Notes
+###### Notes
 D. reads *cityám* in **c**; all the mss. agree in *ruroha*, although  
 *ruróha* is obviously required. ⌊Otherwise Henry.⌋ The verse, as noted  
 above, is wanting in Ppp.
@@ -858,10 +859,10 @@ above, is wanting in Ppp.
 Who was he, first, of all the Gods who fashioned his skull and brain and occiput and forehead, The pile that Purusha's two jaws supported? Who was that God who mounted up to heaven?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒स्तिष्क॑मस्य यत॒मो ल॒लाटं॑ क॒काटि॑कां प्रथ॒मो यः क॒पाल॑म्।  
-चि॒त्वा चित्यं॒ हन्वोः॒ पूरु॑षस्य॒ दिवं॑ रुरोह कत॒मः स दे॒वः ॥
+मस्ति᳓ष्कम् अस्य यतमो᳓ लला᳓तं कका᳓टिकां प्रथमो᳓ यः᳓ कपा᳓लम् ।  
+चित्वा᳓ चि᳓त्यं ह᳓न्वोः पू᳓रुषस्य दि᳓वं रुरोह कतमः᳓ स᳓ देवः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -960,15 +961,15 @@ Who was he, first, of all the Gods who fashioned his skull and brain and occiput
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/09_priyApriyANi_bahulA.md">
-<details open><summary><h3>०९ प्रियाप्रियाणि बहुला ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ प्रियाप्रियाणि बहुला ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Numerous things dear and not dear, sleep, oppressions and  
 wearinesses, delights and pleasures—from where does formidable man bring  
 (*vah*) them?
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *-tandriyaḥ*, and in **d** again *pāur-*.
 </details>
 
@@ -977,10 +978,10 @@ Ppp. reads in **b** *-tandriyaḥ*, and in **d** again *pāur-*.
 Whence bringeth mighty Purusha both pleasant and unpleasant things, Of varied sort, sleep, and alarm, fatigue, enjoyments and de- lights?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॑याप्रि॒याणि॑ बहु॒ला स्वप्नं॑ संबाधत॒न्द्र्यः᳡।  
-आ॑न॒न्दानु॒ग्रो नन्दां॑श्च॒ कस्मा॑द्वहति॒ पूरु॑षः ॥
+प्रियाप्रिया᳓णि बहुला᳓ स्व᳓प्नं संबाधतन्द्यः᳙ ।  
+आनन्दा᳓न् उग्रो᳓ न᳓न्दांश् च क᳓स्माद् वहति पू᳓रुषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1067,15 +1068,15 @@ Whence bringeth mighty Purusha both pleasant and unpleasant things, Of varied so
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/10_ArtiravartirnirRtiH_kuto.md">
-<details open><summary><h3>१० आर्तिरवर्तिर्निरृतिः कुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० आर्तिरवर्तिर्निरृतिः कुतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Whence now in man \[come\] mishap, ruin, perdition, misery,  
 accomplishment, success, non-failure? whence thought (*matí*), uprisings  
 (*úditi*)?
 
-##### Notes
+###### Notes
 The minor Pet. Lex. suggests for *úditi* 'end, disappearance.' Ppp.  
 reads in **b** *kuto ‘dhi pur-*. *Vyṛddhis* instead of *ávy-* would  
 improve both sense and meter.
@@ -1086,10 +1087,10 @@ improve both sense and meter.
 Whence is there found in Purusha want, evil, suffering, dis- tress? Whence come success, prosperity opulence, thought, and utte- rance?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आर्ति॒रव॑र्ति॒र्निरृ॑तिः॒ कुतो॒ नु पुरु॒षेऽम॑तिः।  
-राद्धिः॒ समृ॑द्धि॒रव्यृ॑द्धिर्म॒तिरुदि॑तयः॒ कुतः॑ ॥
+आ᳓र्तिर् अ᳓वर्तिर् नि᳓रृतिः कु᳓तो नु᳓ पु᳓रुषे᳓ ऽमतिः ।  
+रा᳓द्धिः स᳓मृद्धिर् अ᳓व्यृद्धिर् मति᳓र् उ᳓दितयः कु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1153,15 +1154,15 @@ Whence is there found in Purusha want, evil, suffering, dis- tress? Whence come 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/11_ko_asminnApo.md">
-<details open><summary><h3>११ को अस्मिन्नापो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ को अस्मिन्नापो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Who disposed in him waters, moving apart, much moving, produced for  
 river-running, strong (*tīvrá*), ruddy, red, dark and turbid, upward,  
 downward, crosswise in man?
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *āpo dadhāt*, and in **c** combines (as the meter  
 requires us to read) *tīvrā ’ruṇā*. The verse (8 + 8 + 7: 11 + 11 = 45)  
 is very stupidly defined as *jagatī* by the Anukr.
@@ -1172,10 +1173,10 @@ is very stupidly defined as *jagatī* by the Anukr.
 Who stored in him floods turned in all directions, moving diverse and formed to flow in rivers, Hasty, red, copper-hued, and purple, running all ways in Purusha, upward and downward?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मि॒न्नापो॒ व्य᳡दधात्विषू॒वृतः॑ पुरू॒वृतः॑ सिन्धु॒सृत्या॑य जा॒ताः।  
-ती॒व्रा अ॑रु॒णा लोहि॑नीस्ताम्रधू॒म्रा ऊ॒र्ध्वा अवा॑चीः॒ पुरु॑षे ति॒रश्चीः॑ ॥
+को᳓ अस्मिन्न् आ᳓पो व्य् अ᳙दधात् विषूवृ᳓तः पुरूवृ᳓तः सिन्धुसृ᳓त्याय जाताः᳓ ।  
+तीव्रा᳓ अरुणा᳓ लो᳓हिनीस् ताम्रधूम्रा᳓ ऊर्ध्वा᳓ अ᳓वाचीः पु᳓रुषे तिर᳓श्चीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1274,15 +1275,15 @@ Who stored in him floods turned in all directions, moving diverse and formed to 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/12_ko_asminrUpamadadhAtko.md">
-<details open><summary><h3>१२ को अस्मिन्रूपमदधात्को ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ को अस्मिन्रूपमदधात्को ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Who set form in him? who both bulk (*mahmán*) and name? who \[set\]  
 in him progress (*gātú*)? who display (*ketú*)? who \[set\] behaviors  
 (*carítra*) in man?
 
-##### Notes
+###### Notes
 Ppp. again *pāuruṣe* at the end.
 </details>
 
@@ -1291,10 +1292,10 @@ Ppp. again *pāuruṣe* at the end.
 Who gave him visible form and shape? Who gave him magni- tude and name? Who gave him motion, consciousness? Who furnished Purusha with feet?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मिन्रू॒पम॑दधा॒त्को म॒ह्मानं॑ च॒ नाम॑ च।  
-गा॒तुं को अ॑स्मि॒न्कः के॒तुं कश्च॒रित्रा॑णि॒ पूरु॑षे ॥
+को᳓ अस्मिन् रूप᳓म् अदधात् को᳓ मह्मा᳓नं च ना᳓म च ।  
+गातुं᳓ को᳓ अस्मिन् कः᳓ केतुं᳓ क᳓श् चरि᳓त्रानि पु᳓रुषे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1362,14 +1363,14 @@ Who gave him visible form and shape? Who gave him magni- tude and name? Who gave
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/13_ko_asminprANamavayatko.md">
-<details open><summary><h3>१३ को अस्मिन्प्राणमवयत्को ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ को अस्मिन्प्राणमवयत्को ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Who wove in him breath? who expiration and respiration (*vyāná*)?  
 what god attached (*adhi-śri*) conspiration (*samāná*) to man here?
 
-##### Notes
+###### Notes
 Ppp. reads *adadhāt* for *avayat* in **a**, and again *pāuruṣe*.
 </details>
 
@@ -1378,10 +1379,10 @@ Ppp. reads *adadhāt* for *avayat* in **a**, and again *pāuruṣe*.
 Who wove the vital air in him, who filled him with the down- ward breath? What God bestowed on Purusha the general pervading air?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मिन्प्रा॒णम॑वय॒त्को अ॑पा॒नं व्या॒नमु॑।  
-स॑मा॒नम॑स्मि॒न्को दे॒वोऽधि॑ शिश्राय॒ पूरु॑षे ॥
+को᳓ अस्मिन् प्राणं᳓ अवयत् को᳓ अपानं᳓ व्यान᳓म् उ ।  
+समान᳓म् अस्मिन् को᳓ देवो᳓ ऽधि शिश्राय पु᳓रुषे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1406,7 +1407,7 @@ Who wove the vital air in him, who filled him with the down- ward breath? What G
 - कः᳓
 - अपान᳓म्
 - वि-आन᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
-- ऊं᳓
+- ऊं
 - सम्-आन᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - अस्मिन् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - कः᳓
@@ -1476,14 +1477,14 @@ Who wove the vital air in him, who filled him with the down- ward breath? What G
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/14_ko_asminyajnamadadhAdeko.md">
-<details open><summary><h3>१४ को अस्मिन्यज्ञमदधादेको ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ को अस्मिन्यज्ञमदधादेको ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. What one god set sacrifice in man here? who \[set\] in him truth?  
 who untruth? whence \[comes\] death? whence the immortal?
 
-##### Notes
+###### Notes
 Ppp. reads, for **b** etc., *eko ‘gre adhi pāuruṣe: ko anṛtaṁ ko mṛtyuṁ  
 ko amrtaṁ dadhāu*.
 </details>
@@ -1493,10 +1494,10 @@ ko amrtaṁ dadhāu*.
 What God, what only Deity placed sacrifice in Purusha? Who gave him truth and falsehood? Whence came Death and immortality?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मिन्य॒ज्ञम॑दधा॒देको॑ दे॒वोऽधि॒ पूरु॑षे।  
-को अ॑स्मिन्त्स॒त्यं कोऽनृ॑तं॒ कुतो॑ मृ॒त्युः कुतो॒ऽमृत॑म् ॥
+को᳓ अस्मिन् यज्ञ᳓म् अदधाद् ए᳓को देवो᳓ ऽधि पु᳓रुषे ।  
+को᳓ अस्मिन्त् सत्यं᳓ को᳓ ऽनृतं कु᳓तो मृत्युः᳓ कु᳓तो ऽमृ᳓तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1564,14 +1565,14 @@ What God, what only Deity placed sacrifice in Purusha? Who gave him truth and fa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/15_ko_asmai.md">
-<details open><summary><h3>१५ को अस्मै ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ को अस्मै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Who put about him clothing (*vā́sas*)? who prepared (*kalpay-*) his  
 life-time? who extended to him strength? who prepared his swiftness?
 
-##### Notes
+###### Notes
 Ppp. reads for **a** *ko vāsasā pari dadhāt*, and elides *ko ‘syā-* in  
 **d**.
 </details>
@@ -1581,10 +1582,10 @@ Ppp. reads for **a** *ko vāsasā pari dadhāt*, and elides *ko ‘syā-* in
 Who wrapped a garment round him? Who arranged the life he hath to live? Who granted him the boon of speech? Who gave this fleetness to his feet?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मै॒ वासः॒ पर्य॑दधा॒त्को अ॒स्यायु॑रकल्पयत्।  
-बलं॒ को अ॑स्मै॒ प्राय॑च्छ॒त्को अ॑स्याकल्पयज्ज॒वम् ॥
+को᳓ अस्मै वा᳓सः प᳓र्य् अदधात् को᳓ अस्या᳓युर् अकल्पयत् ।  
+ब᳓लं को᳓ अस्मै प्रा᳓यछत् को᳓ अस्याकल्पयज् जव᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1646,22 +1647,22 @@ Who wrapped a garment round him? Who arranged the life he hath to live? Who gran
 
 ## १६ केनापो अन्वतनुत
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/002_brahmaprakAshanam/16_kenApo_anvatanuta.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-के᳓ना᳓पो अ᳓न्वतनुत के᳓नाहरकरोद्रुचे᳓।  
+के᳓ना᳓पो अ᳓न्वतनुत के᳓ना᳓हरकरोद्रुचे᳓।  
 उष᳓सं के᳓ना᳓न्वैन्द्ध के᳓न सायंभवं᳓ ददे ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/16_kenApo_anvatanuta.md">
-<details open><summary><h3>१६ केनापो अन्वतनुत ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ केनापो अन्वतनुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. With what did he stretch the waters along? with what did he make the  
 day to shine? with what did he kindle (*anu-idh*) the dawn? with what  
 did he give the coming-on of evening?
 
-##### Notes
+###### Notes
 The *pada*-text reads *ā́paḥ* (as in 11 **a**) in **a**. Ppp. elides  
 *‘nv* after it. ⌊For *āindha*, cf. *Gram.* §684 c.⌋
 </details>
@@ -1671,10 +1672,10 @@ The *pada*-text reads *ā́paḥ* (as in 11 **a**) in **a**. Ppp. elides
 Through whom did he spread waters out, through whom did he make Day to shine? Through whom did he enkindle Dawn and give the gift of even- tide?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केनापो॒ अन्व॑तनुत॒ केना॑हरकरोद्रु॒चे।  
-उ॒षसं॒ केनान्वै॑न्द्ध॒ केन॑ सायंभ॒वं द॑दे ॥
+के᳓ना᳓पो अ᳓न्व् अतनुत के᳓ना᳓हर् अकरोद् रुचे᳓ ।  
+उष᳓सं के᳓ना᳓न्व् ऐन्द्ध के᳓न सायंभवं᳓ ददे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1769,14 +1770,14 @@ Through whom did he spread waters out, through whom did he make Day to shine? Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/17_ko_asminreto.md">
-<details open><summary><h3>१७ को अस्मिन्रेतो ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ को अस्मिन्रेतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Who put in him seed, saying "let his line be extended"? who conveyed  
 into him wisdom? who gave (*dhā*) \[him\] music? who dances?
 
-##### Notes
+###### Notes
 Ppp. has, for **a**, *ko ‘smin reto ‘dadhāt;* at end of **b**, *itaḥ;*  
 for **d**, *ko vāśām ko anṛtaṁ dadhāu*.
 </details>
@@ -1786,10 +1787,10 @@ for **d**, *ko vāśām ko anṛtaṁ dadhāu*.
 Who set the seed in him and said, Still be the thread of life spun out? Who gave him intellect besides? Who gave him voice and gestic power?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को अ॑स्मि॒न्रेतो॒ न्य᳡दधा॒त्तन्तु॒रा ता॑यता॒मिति॑।  
-मे॒धां को अ॑स्मि॒न्नध्यौ॑ह॒त्को बा॒णं को नृतो॑ दधौ ॥
+को᳓ अस्मिन् रे᳓तो न्य् अ᳙दधात् त᳓न्तुर् आ᳓ तायताम् इ᳓ति ।  
+मेधां᳓ को᳓ अस्मिन्न् अ᳓ध्य् औहत् को᳓ बाणं᳓ को᳓ नृ᳓तो दधौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1891,15 +1892,15 @@ Who set the seed in him and said, Still be the thread of life spun out? Who gave
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/18_kenemAM_bhUmimaurNotkena.md">
-<details open><summary><h3>१८ केनेमां भूमिमौर्णोत्केन ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ केनेमां भूमिमौर्णोत्केन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. With what did he cover this earth? with what did he surround the  
 sky? by what is man a match for (*abhí*) mountains in greatness? by  
 what, for deeds?
 
-##### Notes
+###### Notes
 This verse, as noted above, is wanting in Ppp.
 </details>
 
@@ -1908,10 +1909,10 @@ This verse, as noted above, is wanting in Ppp.
 Through whom did he bedeck the earth, through whom did he encompass heaven? Whose might made Purusha surpass the mountains and created things?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केने॒मां भूमि॑मौर्णो॒त्केन॒ पर्य॑भव॒द्दिव॑म्।  
-केना॒भि म॒ह्ना पर्व॑ता॒न्केन॒ कर्मा॑णि॒ पुरु॑षः ॥
+के᳓नेमां᳓ भू᳓मिम् और्णोत् के᳓न प᳓र्य् अभवद् दि᳓वम् ।  
+के᳓नाभि᳓ मह्ना᳓ प᳓र्वतान् के᳓न क᳓र्माणि पु᳓रुषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2006,15 +2007,15 @@ Through whom did he bedeck the earth, through whom did he encompass heaven? Whos
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/19_kena_parjanyamanveti.md">
-<details open><summary><h3>१९ केन पर्जन्यमन्वेति ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ केन पर्जन्यमन्वेति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. With what does he go after Parjanya? with what \[after\] the  
 out-looking Soma? with what \[after\] both sacrifice and faith? by whom  
 was mind put in him?
 
-##### Notes
+###### Notes
 Ppp. reads *āpnoti* for *anv eti*, and has for **c, d** our 20 **c, d**  
 (but *puruṣaḥ* in **c**).
 </details>
@@ -2024,10 +2025,10 @@ Ppp. reads *āpnoti* for *anv eti*, and has for **c, d** our 20 **c, d**
 Through whom seeks he Parjanya out, and Soma of the piercing sight? Through whom belief and sacrifice? Through whom was spirit laid in him?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॑ प॒र्जन्य॒मन्वे॑ति॒ केन॒ सोमं॑ विचक्ष॒णम्।  
-केन॑ य॒ज्ञं च॑ श्र॒द्धां च॒ केना॑स्मि॒न्निहि॑तं॒ मनः॑ ॥
+के᳓न पर्ज᳓न्यम् अ᳓न्व् एति के᳓न सो᳓मं विचक्षण᳓म् ।  
+के᳓न यज्ञ᳓म् च श्रद्धां᳓ च के᳓नास्मिन् नि᳓हितं म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2040,7 +2041,7 @@ Through whom seeks he Parjanya out, and Soma of the piercing sight? Through whom
 - के᳓न
 - पर्ज᳓न्यम्
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - के᳓न
 - सो᳓मम् (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - वि-चक्षण᳓म् (समासस्य पा॰ ६.१.२२३)
@@ -2094,15 +2095,15 @@ Through whom seeks he Parjanya out, and Soma of the piercing sight? Through whom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/20_kena_shrotriyamApnoti.md">
-<details open><summary><h3>२० केन श्रोत्रियमाप्नोति ...{Loading}...</h3></summary>
+<details open><summary><h6>२० केन श्रोत्रियमाप्नोति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Wherewith does he obtain one learned in revelation (*śrótriya*)?  
 wherewith this most exalted one? wherewith does man \[obtain\] this  
 Agni? wherewith did he measure (make?) the year?
 
-##### Notes
+###### Notes
 Ppp. has for **b** our 19 **b** again; also *puruṣaḥ* in **c**.
 </details>
 
@@ -2111,10 +2112,10 @@ Ppp. has for **b** our 19 **b** again; also *puruṣaḥ* in **c**.
 What leads him to the learned priest? What leads him to this Lord Supreme? How doth he gain this Agni? By whom hath he measured out the year?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॒ श्रोत्रि॑यमाप्नोति॒ केने॒मं प॑रमे॒ष्ठिन॑म्।  
-केने॒मम॒ग्निं पूरु॑षः॒ केन॑ संवत्स॒रं म॑मे ॥
+के᳓न श्रो᳓त्रियम् आप्नोति के᳓नेमं᳓ परमेष्ठि᳓नम् ।  
+के᳓नेम᳓म् अग्निं᳓ पू᳓रुषः के᳓न संवत्सरं᳓ ममे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2178,15 +2179,15 @@ What leads him to the learned priest? What leads him to this Lord Supreme? How d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/21_brahma_shrotriyamApnoti.md">
-<details open><summary><h3>२१ ब्रह्म श्रोत्रियमाप्नोति ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ ब्रह्म श्रोत्रियमाप्नोति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. The *bráhman* obtains one learned in revelation, the *bráhman* this  
 most exalted one; the *bráhman* \[as\] man this Agni; the *bráhman*  
 measured the year.
 
-##### Notes
+###### Notes
 Here and in vss. 23 and 25 an instrumental is distinctly and strongly  
 called for, instead of the nominative *bráhma;* yet to call *bráhma* an  
 instr., and translate it as such, does not seem possible. ⌊Cf. Caland,  
@@ -2199,10 +2200,10 @@ brahmā ’smi ca hataṁ manaḥ*.
 He, Brahma gains the learned priest, he Brahma, gains this Lord Supreme. As Brahma, Man wins Agni here Brahma hath measured out the year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॒ श्रोत्रि॑यमाप्नोति॒ ब्रह्मे॒मं प॑रमेष्ठिनम्।  
-ब्रह्मे॒मम॒ग्निं पूरु॑षो॒ ब्रह्म॑ संवत्स॒रं म॑मे ॥
+ब्र᳓ह्म श्रो᳓त्रियम् आप्नोति ब्र᳓ह्मेमं᳓ परमेष्ठिनम् ।  
+ब्र᳓ह्मेम᳓म् अग्निं᳓ पू᳓रुषो ब्र᳓ह्म संवत्सरं᳓ ममे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2259,22 +2260,22 @@ He, Brahma gains the learned priest, he Brahma, gains this Lord Supreme. As Brah
 
 ## २२ केन देवाँ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/002_brahmaprakAshanam/22_kena_devA.N.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-के᳓न देवाँ᳓ अ᳓नु क्षियति के᳓न दै᳓वजनीर्विशः।  
+के᳓न देवाँ᳓ अ᳓नु क्षियति के᳓न दै᳓वजनीर्वि᳓शः।  
 के᳓नेद᳓मन्य᳓न्न᳓क्षत्रं के᳓न स᳓त्क्षत्र᳓मुच्यते ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/22_kena_devA.N.md">
-<details open><summary><h3>२२ केन देवाँ ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ केन देवाँ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Wherewith does he dwell upon (? *anu-kṣi*) the gods? wherewith  
 \[upon\] the people of the god-folk? wherewith this other asterism?  
 whereby is authority (*kṣatrá*) called real (*sát*)?
 
-##### Notes
+###### Notes
 The sense here is very obscure, and the rendering mechanical. ⌊Griffith  
 suggests that the point may lie in using *nakṣatram* as if it were *na  
 kṣatram*, 'non-power,' in opposition to *kṣatram* in **d**.⌋ Ppp. has,  
@@ -2288,10 +2289,10 @@ notice of the irregularity.
 Through whom doth he abide with Gods? Through whom with the Celestial Tribes? Why is this other called a star? Why is this called the Real Power?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केन॑ दे॒वाँ अनु॑ क्षियति॒ केन॒ दैव॑जनीर्विशः।  
-केने॒दम॒न्यन्नक्ष॑त्रं॒ केन॒ सत्क्ष॒त्रमु॑च्यते ॥
+के᳓न देवाँ᳓ अ᳓नु क्षियति के᳓न दै᳓वजनीर् वि᳓शः ।  
+के᳓नेद᳓म् अन्य᳓न् न᳓क्षत्रं के᳓न स᳓त् क्षत्र᳓म् उच्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2387,15 +2388,15 @@ Through whom doth he abide with Gods? Through whom with the Celestial Tribes? Wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/23_brahma_devA.N.md">
-<details open><summary><h3>२३ ब्रह्म देवाँ ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ ब्रह्म देवाँ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. The *bráhman* dwells upon the gods, the *bráhman* \[upon\] the  
 people of the god-folk; the *bráhman* this other asterism; the *bráhman*  
 is called real authority.
 
-##### Notes
+###### Notes
 This verse is wanting in Ppp.
 </details>
 
@@ -2404,10 +2405,10 @@ This verse is wanting in Ppp.
 Brahma inhabits with the Gods, Brahma among the Heavenly Tribes. Brahma this other star is called. Brahma is called the Real Power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ दे॒वाँ अनु॑ क्षियति॒ ब्रह्म॒ दैव॑जनी॒र्विशः॑।  
-ब्रह्मे॒दम॒न्यन्नक्ष॑त्रं॒ ब्रह्म॒ सत्क्ष॒त्रमु॑च्यते ॥
+ब्र᳓ह्म देवाँ᳓ अ᳓नु क्षियति ब्र᳓ह्म दै᳓वजनीर् वि᳓शः ।  
+ब्र᳓ह्मेद᳓म् अन्य᳓न् न᳓क्षत्रं ब्र᳓ह्म स᳓त् क्षत्र᳓म् उच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2473,14 +2474,14 @@ Brahma inhabits with the Gods, Brahma among the Heavenly Tribes. Brahma this oth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/24_keneyaM_bhUmirvihitA.md">
-<details open><summary><h3>२४ केनेयं भूमिर्विहिता ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ केनेयं भूमिर्विहिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. By whom is this earth disposed? by whom the sky set above? by whom  
 this atmosphere, the expanse, set aloft and across?
 
-##### Notes
+###### Notes
 Ppp. reads, for **a**, *kene ’daṁ bhūmir nihataḥ*.
 </details>
 
@@ -2489,10 +2490,10 @@ Ppp. reads, for **a**, *kene ’daṁ bhūmir nihataḥ*.
 By whom was this our earth disposed? By whom was heaven placed over it? By whom was this expanse of air raised up on high and stre- tched across?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केने॒यं भूमि॒र्विहि॑ता॒ केन॒ द्यौरुत्त॑रा हि॒ता।  
-केने॒दमू॒र्ध्वं ति॒र्यक्चा॒न्तरि॑क्षं॒ व्यचो॑ हि॒तम् ॥
+के᳓नेयं᳓ भू᳓मिर् वि᳓हिता के᳓न द्यौ᳓र् उ᳓त्तरा हिता᳓ ।  
+के᳓नेद᳓म् ऊर्ध्वं᳓ तिर्य᳓क् चान्त᳓रिक्षम् व्य᳓चो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2589,15 +2590,15 @@ By whom was this our earth disposed? By whom was heaven placed over it? By whom 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/25_brahmaNA_bhUmirvihitA.md">
-<details open><summary><h3>२५ ब्रह्मणा भूमिर्विहिता ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ ब्रह्मणा भूमिर्विहिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. By the *bráhman* is the earth disposed; the *bráhman* \[is\] the sky  
 set above, the *bráhman* this atmosphere, the expanse, set aloft and  
 across.
 
-##### Notes
+###### Notes
 Ppp. reads, for **a, b**, *brahmaṇā bhūmir niyatā brahma dyām uttarāṁ  
 dadhāu*, thus relieving in **b** the difficulty as to the construction  
 of *brahma*. ⌊Ci. note to vs. 21.⌋
@@ -2608,10 +2609,10 @@ of *brahma*. ⌊Ci. note to vs. 21.⌋
 By Brahma was this earth disposed: Brahma is sky arranged above. Brahma is this expanse of air lifted on high and stretched across.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ भूमि॒र्विहि॑ता॒ ब्रह्म॒ द्यौरुत्त॑रा हि॒ता।  
-ब्रह्मे॒दमू॒र्ध्वं ति॒र्यक्चा॒न्तरि॑क्षं॒ व्यचो॑ हि॒तम् ॥
+ब्र᳓ह्मणा भू᳓मिर् वि᳓हिता ब्र᳓ह्म द्यौ᳓र् उ᳓त्तरा हिता᳓ ।  
+ब्र᳓ह्मेद᳓म् ऊर्ध्वं᳓ तिर्य᳓क् चान्त᳓रिक्षं व्य᳓चो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2706,15 +2707,15 @@ By Brahma was this earth disposed: Brahma is sky arranged above. Brahma is this 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/26_mUrdhAnamasya_saMsIvyAtharvA.md">
-<details open><summary><h3>२६ मूर्धानमस्य संसीव्याथर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ मूर्धानमस्य संसीव्याथर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Atharvan, having sewed together his head, and also (*yát*) his  
 heart—aloft from the brain the purifying one sent \[them\] forth, out of  
 the head.
 
-##### Notes
+###### Notes
 'The purifying one' (*pávamāna*) is soma; it is perhaps identified here  
 with Atharvan; but the whole sense is extremely obscure. Ppp. reads at  
 the end *śīrṣṇaḥ*.
@@ -2725,10 +2726,10 @@ the end *śīrṣṇaḥ*.
 Together, with his needle hath Atharvan sewn his head and heart. And Pavamana hovered from his head on high above his brain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्धान॑मस्य सं॒सीव्याथ॑र्वा॒ हृद॑यं च॒ यत्।  
-म॒स्तिष्का॑दू॒र्ध्वः प्रैर॑य॒त्पव॑मा॒नोऽधि॑ शीर्ष॒तः ॥
+मूर्धा᳓नम् अस्य संसी᳓व्या᳓थर्वा हृ᳓दयं च य᳓त् ।  
+मस्ति᳓ष्काद् ऊर्ध्वः᳓ प्रै᳓रयत् प᳓वमानो᳓ ऽधि शीर्षतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2821,14 +2822,14 @@ Together, with his needle hath Atharvan sewn his head and heart. And Pavamana ho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/27_tadvA_atharvaNaH.md">
-<details open><summary><h3>२७ तद्वा अथर्वणः ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ तद्वा अथर्वणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Verily that head of Atharvan \[is\] a god-vessel, pressed together;  
 breath defends that, the head, food, also mind.
 
-##### Notes
+###### Notes
 For *samubjīta*, as said of a *kośa*, compare ix. 3. 20 above. Ppp.  
 reads *prāṇo ‘bhi* in **c**, and *śrīm* for *śiras* in **d**. The three  
 nouns in **d** might be nom. instead of accus.
@@ -2839,10 +2840,10 @@ nouns in **d** might be nom. instead of accus.
 That is indeed Atharvan's head, the well-closed casket of the Gods. Spirit and Food and Vital Air protect that head from injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वा अथ॑र्वणः॒ शिरो॑ देवको॒शः समु॑ब्जितः।  
-तत्प्रा॒णो अ॒भि र॑क्षति॒ शिरो॒ अन्न॒मथो॒ मनः॑ ॥
+त᳓द् वा᳓ अ᳓थर्वणः शि᳓रो देवकोशः᳓ स᳓मुब्जितः ।  
+त᳓त् प्राणो᳓ अभि᳓ रक्षति शि᳓रो अ᳓न्नम् अ᳓थो म᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2935,15 +2936,15 @@ That is indeed Atharvan's head, the well-closed casket of the Gods. Spirit and F
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/28_Urdhvo_nu.md">
-<details open><summary><h3>२८ ऊर्ध्वो नु ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ ऊर्ध्वो नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Was he now created upward (*ūrdhvá*)? \[or\] was he now created  
 crosswise? did man grow unto (*ā-bhū*) all the quarters?—he who knoweth  
 the *bráhman's* stronghold, from which man is \[so\] called.
 
-##### Notes
+###### Notes
 The meaning of the protracted final syllables here is unquestionable,  
 although it has been overlooked by both Muir and Ludwig. The cases of  
 protraction call out much treatment from the Prāt.: see the rules i. 70,  
@@ -2963,10 +2964,10 @@ purely mechanical (10 + 11: 8 + 8 = 37).
 Stationed on high, Purusha hath pervaded all regions spread aloft and stretched transversely. He who knows Brahma's cattle, yea, the fort whence Purusha is named,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वो नु सृ॒ष्टा३॒॑स्ति॒र्यङ्नु सृ॒ष्टा३स्सर्वा॒ दिशः॒ पुरु॑ष॒ आ ब॑भू॒वाँ३।  
-पुरं॒ यो ब्रह्म॑णो॒ वेद॒ यस्याः॒ पुरु॑ष उ॒च्यते॑ ॥
+ऊर्ध्वो᳓ नु᳓ सृष्टा᳓३स् तिर्य᳓ङ् नु᳓ सृष्टा᳓३स् स᳓र्वा दि᳓शः पु᳓रुष आ᳓ बभूवा᳓३ँ ।  
+पु᳓रं यो᳓ ब्र᳓ह्मणो वे᳓द य᳓स्याः पु᳓रुष उच्य᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3035,15 +3036,15 @@ Stationed on high, Purusha hath pervaded all regions spread aloft and stretched 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/29_yo_vai.md">
-<details open><summary><h3>२९ यो वै ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ यो वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. Whoever indeed knoweth that *bráhman's* stronghold, covered with  
 *amṛ́ta*—unto him both the *bráhman* and the Brahmans have given sight,  
 breath, progeny.
 
-##### Notes
+###### Notes
 The verse is found also in TA. (i. 27. 3), which reads *purīm* at end of  
 **b**, *brahmā* for *brāhmāś* in **b**, and *āyuḥ kīrtim* for *cakṣuḥ  
 prāṇam* in **d** (the accentuation is corrupt and worthless through the  
@@ -3056,10 +3057,10 @@ whole verse). Ppp. has also in **d** *āyuṣ* for *cakṣuḥ*, and at the end
 Yea, knows that fort of Brahma girt about with immortality, Brahma and Brahmas have bestowed sight, progeny, and life on him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वै तां ब्रह्म॑णो॒ वेदा॒मृते॒नावृ॑तां॒ पुर॑म्।  
-तस्मै॒ ब्रह्म॑ च ब्रा॒ह्माश्च॒ चक्षुः॑ प्रा॒णं प्र॒जां द॑दुः ॥
+यो᳓ वै᳓ तां᳓ ब्र᳓ह्मणो वे᳓दामृ᳓तेना᳓वृतां पु᳓रम् ।  
+त᳓स्मै ब्र᳓ह्म च ब्राह्मा᳓श् च च᳓क्षुः प्राणं᳓ प्रजां᳓ ददुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3127,15 +3128,15 @@ Yea, knows that fort of Brahma girt about with immortality, Brahma and Brahmas h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/30_na_vai.md">
-<details open><summary><h3>३० न वै ...{Loading}...</h3></summary>
+<details open><summary><h6>३० न वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Him verily sight doth not desert, nor breath, before old age, who  
 knoweth the *bráhman's* stronghold (*púr*), from which man (*púruṣa*) is  
 \[so\] called.
 
-##### Notes
+###### Notes
 The latter half-verse is identical with 28 **c, d**. Ppp. reads *puraḥ*  
 at end of **b**, and *yasmāt* in **d**.
 </details>
@@ -3145,10 +3146,10 @@ at end of **b**, and *yasmāt* in **d**.
 Sight leaves him not, breath quits not him before life's natural decay, Who knows the fort of Brahma, yea, the fort whence Purusha is named.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वै तं चक्षु॑र्जहाति॒ न प्रा॒णो ज॒रसः॑ पु॒रा।  
-पुरं॒ यो ब्रह्म॑णो॒ वेद॒ यस्याः॒ पुरु॑ष उ॒च्यते॑ ॥
+न᳓ वै᳓ त᳓म् च᳓क्षुर् जहाति न᳓ प्राणो᳓ जर᳓सः पुरा᳓ ।  
+पु᳓रं यो᳓ ब्र᳓ह्मणो वे᳓द य᳓स्याः पु᳓रुष उच्य᳓ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3244,15 +3245,15 @@ Sight leaves him not, breath quits not him before life's natural decay, Who know
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/31_aShTAchakrA_navadvArA.md">
-<details open><summary><h3>३१ अष्टाचक्रा नवद्वारा ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ अष्टाचक्रा नवद्वारा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Eight-wheeled, nine-doored, is the impregnable stronghold of the  
 gods; in that is a golden vessel, heaven-going (*svargá*), covered with  
 light.
 
-##### Notes
+###### Notes
 The verse is found also in TA. (i. 27. 2-3), which reads *hiraṇmayas* in  
 **c**, and inserts *lokás* after *svargás* in **d**. ⌊Reminiscences of  
 this verse are seen in x. 8. 43 **a, b**.⌋
@@ -3263,10 +3264,10 @@ this verse are seen in x. 8. 43 **a, b**.⌋
 The fort of Gods, impregnable, with circles eight and portals nine, Contains a golden treasure-chest, celestial, begirt with light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टाच॑क्रा॒ नव॑द्वारा दे॒वानां॒ पूर॑यो॒ध्या।  
-तस्यां॑ हिर॒ण्ययः॒ कोशः॑ स्व॒र्गो ज्योति॒षावृ॑तः ॥
+अष्टा᳓चक्रा न᳓वद्वारा देवा᳓नां पू᳓र् अयोध्या᳓ ।  
+त᳓स्यां हिरण्य᳓यः को᳓शः स्वर्गो᳓ ज्यो᳓तिषा᳓वृतः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -3379,15 +3380,15 @@ The fort of Gods, impregnable, with circles eight and portals nine, Contains a g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/32_tasminhiraNyaye_koshe.md">
-<details open><summary><h3>३२ तस्मिन्हिरण्यये कोशे ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ तस्मिन्हिरण्यये कोशे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. In that golden vessel, three-spoked, having three supports—what  
 soul-possessing monster (*yakṣá*) there is in it, that verily the  
 knowers of the *bráhman* know.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *tridive* for *tryare*, and, in **c**, *antar* for  
 *yakṣam*. ⌊Pādas **c, d** recur at x. 8. 43 **c, d**.⌋
 </details>
@@ -3397,10 +3398,10 @@ Ppp. reads in **b** *tridive* for *tryare*, and, in **c**, *antar* for
 Men deep in lore of Brahma know that Animated Being which Dwells in the golden treasure-chest that hath three spokes and three supports.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मि॑न्हिर॒ण्यये॒ कोशे॒ त्र्य॑रे॒ त्रिप्र॑तिष्ठिते।  
-तस्मि॒न्यद्य॒क्षमा॑त्म॒न्वत्तद्वै ब्र॑ह्म॒विदो॑ विदुः ॥
+त᳓स्मिन् हिरण्य᳓ये को᳓शे त्र्य᳙रे त्रि᳓प्रतिष्ठिते ।  
+त᳓स्मिन् य᳓द् यक्ष᳓म् आत्मन्व᳓त् त᳓द् वै᳓ ब्रह्मवि᳓दो विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3491,14 +3492,14 @@ Men deep in lore of Brahma know that Animated Being which Dwells in the golden t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/002_brahmaprakAshanam/33_prabhrAjamAnAM_hariNIm.md">
-<details open><summary><h3>३३ प्रभ्राजमानां हरिणीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ प्रभ्राजमानां हरिणीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. The *bráhman* entered into the resplendent, yellow, golden,  
 unconquered stronghold, that was all surrounded with glory.
 
-##### Notes
+###### Notes
 The verse is found also in TA. (i. 27. 3-4), which again reads  
 *hiraṇmayīm*, and *brahmā́ vivéśa* ⌊so both ed's⌋ (the accent has no  
 authority, as it is full of faults in this vicinity; but the comm.  
@@ -3516,10 +3517,10 @@ norm of 30).—Here ends the first *anuvaka*, with 2 hymns and 65 verses.⌋
 Brahma hath passed within the fort, the golden castle; ne'er subdued, Bright with excessive brilliancy, compassed with glory round about.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒भ्राज॑मानां॒ हरि॑णीं॒ यश॑सा सं॒परी॑वृताम्।  
-पुरं॑ हिर॒ण्ययीं॒ ब्रह्मा वि॑वे॒शाप॑राजिताम् ॥
+प्रभ्रा᳓जमानां ह᳓रिणीं य᳓शसा संप᳓रीवृताम् ।  
+पु᳓रं हिरण्य᳓यीं ब्र᳓ह्मा᳓ विवेशा᳓पराजिताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

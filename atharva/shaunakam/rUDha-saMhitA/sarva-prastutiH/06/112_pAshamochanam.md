@@ -41,15 +41,15 @@ Translated: Ludwig, p. 469; Grill, 15, 171; Griffith, i. 306; Bloomfield, AJP. x
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/01_mA_jyeShTham.md">
-<details open><summary><h3>०१ मा ज्येष्ठम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मा ज्येष्ठम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let not this one, O Agni, slay the oldest of them; protect him from  
 uprooting; do thou, foreknowing, unfasten the bonds of the seizure  
 (*grā́hi*); let all the gods assent to thee.
 
-##### Notes
+###### Notes
 The allusions in this verse to the same trio of asterisms that were  
 mentioned in 110. 2 are very evident. According to the comm., "this one"  
 in **a** is the *parivitta* ⌊which he takes quite wrongly as the  
@@ -63,10 +63,10 @@ overslaugher—see comm. to vs. 3 **a**⌋. Ppp. reads *prajā nas* at end of
 Let not this one, O Agni, wound the highest of these: preserve thou him from utter ruin. Knowing the way do thou untie the nooses of the she-fiend: let all the Gods approve thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा ज्ये॒ष्ठं व॑धीद॒यम॑ग्न ए॒षां मू॑ल॒बर्ह॑णा॒त्परि॑ पाह्येनम्।  
-स ग्राह्याः॒ पाशा॒न्वि चृ॑त प्रजा॒नन्तुभ्यं॑ दे॒वा अनु॑ जानन्तु॒ विश्वे॑ ॥
+मा᳓ ज्येष्ठं᳓ वधीद् अय᳓म् अग्न एषा᳓म् मूलब᳓र्हणात् प᳓रि पाह्य् एनम् ।  
+स᳓ ग्रा᳓ह्याः पा᳓शान् वि᳓ चृत प्रजान᳓न् तु᳓भ्यं देवा᳓ अ᳓नु जानन्तु वि᳓श्वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,15 +138,15 @@ Let not this one, O Agni, wound the highest of these: preserve thou him from utt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/02_unmuncha_pAshAMstvamagna.md">
-<details open><summary><h3>०२ उन्मुञ्च पाशांस्त्वमग्न ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उन्मुञ्च पाशांस्त्वमग्न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Do thou, O Agni, loosen up the bonds of them, the three with which  
 they three were tied up; do thou, foreknowing, unfasten the bonds of the  
 seizure; free all—father, son, mother.
 
-##### Notes
+###### Notes
 The comm. reads *utthitās* for *utsitās* in **b**; the word is,  
 strangely, not divided into *út॰sitāḥ* in the *pada*-text, which  
 ⌊non-division⌋ would be proper treatment for *útthtās*, and part of the  
@@ -159,10 +159,10 @@ wanting in Ppp. (save as **d** is found in it as 1 **d**: see above).
 Rend thou the; bonds of these asunder, Agni! the, threefold noose whereby the three were fastened. Knowing the way untie the she-fiend's nooses: free all, the son, the father, and the mother.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उन्मु॑ञ्च॒ पाशां॒स्त्वम॑ग्न ए॒षां त्रय॑स्त्रि॒भिरुत्सि॑ता॒ येभि॒रास॑न्।  
-स ग्राह्याः॒ पाशा॒न्वि चृ॑त प्रजा॒नन्पि॑तापु॒त्रौ मा॒तरं॑ मुञ्च॒ सर्वा॑न् ॥
+उ᳓न् मुञ्च पा᳓शांस् त्व᳓म् अग्न एषां᳓ त्र᳓यस् त्रिभि᳓र् उ᳓त्सिता ये᳓भिर् आ᳓सन् ।  
+स᳓ ग्रा᳓ह्याः पा᳓शान् वि᳓ चृत प्रजान᳓न् पितापुत्रौ᳓ मात᳓रं मुञ्च स᳓र्वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,22 +227,22 @@ Rend thou the; bonds of these asunder, Agni! the, threefold noose whereby the th
 
 ## ०३ येभिः पाशैः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/112_pAshamochanam/03_yebhiH_pAshaiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ये᳓भिः पा᳓शैः प᳓रिवित्तो वि᳓बद्धो᳓ऽङ्गे᳓अङ्ग आ᳓र्पित उ᳓त्सितश्च।  
+ये᳓भिः पा᳓शैः प᳓रिवित्तो वि᳓बद्धो᳓ऽङ्गेअङ्ग आ᳓र्पित उ᳓त्सितश्च।  
 वि᳓ ते᳓ मुच्यन्तं विमु᳓चो हि᳓ स᳓न्ति भ्रूणघ्नि᳓ पूषन्दुरिता᳓नि मृक्ष्व ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/112_pAshamochanam/03_yebhiH_pAshaiH.md">
-<details open><summary><h3>०३ येभिः पाशैः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ येभिः पाशैः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With what bonds the overslaughed one is bound apart, applied and tied  
 up on each limb—let them be released, for they are releasers; wipe off  
 difficulties, O Pūshan, on the embryo-slayer.
 
-##### Notes
+###### Notes
 The comm. again commits the violence of understanding *párivittas* in  
 **a** as if it were *parivettā* 'the overslaugher.' The participles in  
 **b** are nom. sing, masc., applying to the bound person. The comm.  
@@ -263,10 +263,10 @@ te cṛtyantāṁ vicṛtām hi santi* etc. (**d** as in our text).
 The elder brother's bonds, still left unwedded, fettered in every limb and bound securely, Loose these, for they are bonds for loosing: Pushan, turn woes away upon the babe-destroyer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येभिः॒ पाशैः॒ परि॑वित्तो॒ विब॒द्धोऽङ्गेअ॑ङ्ग॒ आर्पि॑त॒ उत्सि॑तश्च।  
-वि ते मु॑च्यन्तं वि॒मुचो॒ हि सन्ति॑ भ्रूण॒घ्नि पू॑षन्दुरि॒तानि॑ मृक्ष्व ॥
+ये᳓भिः पा᳓शैः प᳓रिवित्तो वि᳓बद्धो᳓ ऽङ्गेअङ्ग आ᳓र्पित उ᳓त्सितश् च ।  
+वि᳓ ते᳓ मुच्यन्तं विमु᳓चो हि᳓ स᳓न्ति भ्रूणघ्नि᳓ पूषन् दुरिता᳓नि मृक्ष्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>

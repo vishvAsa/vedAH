@@ -46,7 +46,7 @@ A hymn to Manyu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/083/01_yaste_manyo_avidhadvajra.md">
-<details open><summary><h3>०१ यस्ते मन्योऽविधद्वज्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यस्ते मन्योऽविधद्वज्र ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -140,10 +140,10 @@ sáhasvatā ← sáhasvant- (nominal stem)
 सा॒ह्याम॒ दास॒मार्यं॒ त्वया॑ यु॒जा सह॑स्कृतेन॒ सह॑सा॒ सह॑स्वता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ म॒न्योऽवि॑धद्वज्र सायक॒ सह॒ ओजः॑ पुष्यति॒ विश्व॑मानु॒षक्।  
-सा॒ह्याम॒ दास॒मार्यं॒ त्वया॑ यु॒जा व॒यं सह॑स्कृतेन॒ सह॑सा॒ सह॑स्वता ॥
+य᳓स् ते मन्यो᳓ ऽविधद् वज्र सायक स᳓ह ओ᳓जः पुष्यति वि᳓श्वम् आनुष᳓क् ।  
+साह्या᳓म दा᳓सम् आ᳓र्यं त्व᳓या युजा᳓ वयं᳓ स᳓हस्कृतेन स᳓हसा स᳓हस्वता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -164,6 +164,7 @@ sáhasvatā ← sáhasvant- (nominal stem)
 
 - यः᳓
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
+- मन्यो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - अ᳓विधत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - वज्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - सायक (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
@@ -189,7 +190,7 @@ sáhasvatā ← sáhasvant- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
 
-- सह्या᳓म्
+- सह्या᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - वय᳓म्
 </details>
 
@@ -408,13 +409,13 @@ Wer es dir, Manyu, recht gemacht hat, du Indrakeule, du Geschoß, der entfaltet 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. He who hath worshiped thee, O fury, missile thunderbolt, gains  
 (*puṣ*) power, force, everything, in succession; may we, with thee as  
 ally, that art made of power, overpower the barbarian, the Aryan, with  
 powerful power.
 
-##### Notes
+**Notes**
 Ppp. has *sadyo* for *manyo* in **a**, and *sahīyasā* at the end. All  
 the mss. accent *púṣyati* in **b**, and SPP. very properly so reads; our  
 text was altered to conform with RV., which in general is distinctly  
@@ -476,7 +477,7 @@ Wer dir, o Manju, huldigt, o entsandter, Blitz, in dem erblüht in steter Fülle
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/083/02_manyurindro_manyurevAsa.md">
-<details open><summary><h3>०२ मन्युरिन्द्रो मन्युरेवास ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मन्युरिन्द्रो मन्युरेवास ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -573,10 +574,10 @@ tápasā ← tápas- (nominal stem)
 म॒न्युं विश॑ ईळते॒ मानु॑षी॒र्याः पा॒हि नो॑ मन्यो॒ तप॑सा स॒जोषाः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒न्युरिन्द्रो॑ म॒न्युरे॒वास॑ दे॒वो म॒न्युर्होता॒ वरु॑णो जा॒तवे॑दाः।  
-म॒न्युर्विश॑ ईडते॒ मानु॑षी॒र्याः पा॒हि नो॑ मन्यो॒ तप॑सा स॒जोषाः॑ ॥
+मन्यु᳓र् इ᳓न्द्रो मन्यु᳓र् एवा᳓स देवो᳓ मन्यु᳓र् हो᳓ता व᳓रुणो जात᳓वेदाः ।  
+मन्युं᳓ वि᳓श ईडते मा᳓नुषीर् याः᳓ पहि᳓ नो मन्यो त᳓पसा सजो᳓षाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -604,6 +605,7 @@ tápasā ← tápas- (nominal stem)
 - याः᳓
 - पाहि᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
+- मन्यो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त᳓पसा (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - स-जो᳓षाः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
@@ -807,13 +809,13 @@ Manyu ward Indra, Manyu selbst ward jeder Gott, Manyu der Hotri, Varuna, Jataved
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Fury \[was\] Indra, fury indeed was a god; fury \[was\] priest  
 (*hótar*), Varuṇa, Jātavedas; the clans (*víś*) which are descended from  
 Manu (*mā́nuṣa*) praise fury; protect us, O fury, in accord with fervor  
 (*tápas*).
 
-##### Notes
+**Notes**
 The translation assumes in **c** the reading *manyúm* (instead of  
 *-yús*), which is given by RV., the comm. (with one of SPP's mss.), and  
 TB. (ii. 4. 1¹¹) and MS. (iv. 12. 3); the nomin. here appears to be a  
@@ -863,7 +865,7 @@ Von je ist Manju Indra, Manju Gott auch, er Varuna, er Priester, Wesenkenner; De
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/083/03_abhIhi_manyo.md">
-<details open><summary><h3>०३ अभीहि मन्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अभीहि मन्यो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -960,10 +962,10 @@ víśvā ← víśva- (nominal stem)
 अ॒मि॒त्र॒हा वृ॑त्र॒हा द॑स्यु॒हा च॒ विश्वा॒ वसू॒न्या भ॑रा॒ त्वं नः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भीहि॑ मन्यो त॒वस॒स्तवी॑या॒न्तप॑सा यु॒जा वि ज॑हि॒ शत्रू॑न्।  
-अ॑मित्र॒हा वृ॑त्र॒हा द॑स्यु॒हा च॒ विश्वा॒ वसू॒न्या भ॑रा॒ त्वं नः॑ ॥
+अभी᳓हि मन्यो तव᳓सस् त᳓वीयान् त᳓पसा युजा᳓ वि᳓ जहि श᳓त्रून् ।  
+अमित्रहा᳓ वृत्रहा᳓ दस्युहा᳓ च वि᳓श्वा व᳓सून्य् आ᳓ भरा त्वं᳓ नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -976,6 +978,7 @@ víśvā ← víśva- (nominal stem)
 
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - इहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- मन्यो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - तव᳓सः
 - त᳓वीयान् (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - त᳓पसा (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -1206,12 +1209,12 @@ Geh an, Manyu, stärker als der Starke! Mit Tapas im Bunde zerstreue die Feinde!
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Attack, O fury, being mightier than a mighty one; with fervor as ally  
 smite apart the foes; slayer of enemies, slayer of Vṛtra, and slayer of  
 barbarians, do thou bring to us all \[their\] good things.
 
-##### Notes
+**Notes**
 Ppp. rectifies the meter of **b** (the Anukr. does not notice its  
 deficiency) by inserting *iha* before *śátrūn*.  
   
@@ -1257,7 +1260,7 @@ Greif an, o Manju, stärker du als Stärke, mit Glut im Bunde schlage fort die F
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/083/04_tvaM_hi.md">
-<details open><summary><h3>०४ त्वं हि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ त्वं हि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -1336,10 +1339,10 @@ pŕ̥tanāsu ← pŕ̥tanā- (nominal stem)
 वि॒श्वच॑र्षणिः॒ सहु॑रिः॒ सहा॑वान॒स्मास्वोजः॒ पृत॑नासु धेहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं हि म॑न्यो अ॒भिभू॑त्योजाः स्वयं॒भूर्भामो॑ अभिमातिषा॒हः।  
-वि॒श्वच॑र्षणिः॒ सहु॑रिः॒ सही॑यान॒स्मास्वोजः॒ पृत॑नासु धेहि ॥
+त्वं᳓ हि᳓ मन्यो अभि᳓भूत्योजाः स्वयंभू᳓र् भा᳓मो अभिमातिषाहः᳓ ।  
+विश्व᳓चर्षणिः स᳓हुरिः स᳓हीयान् अस्मा᳓स्व् ओ᳓जः पृ᳓तनासु धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1360,6 +1363,7 @@ pŕ̥tanāsu ← pŕ̥tanā- (nominal stem)
 
 - त्व᳓म्
 - हि᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- मन्यो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - अभि᳓भूति-ओजाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - स्वयम्-भूः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - भा᳓मः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -1561,12 +1565,12 @@ Denn du, Manyu, von überlegener Stärke, bist der selbstgewordene, feindebezwin
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Since thou, O fury, art of overcoming force, self-existent, terrible,  
 overpowering hostile plotters, belonging to all men (*-carṣaṇí*),  
 powerful, very powerful—do thou put in us force in fights.
 
-##### Notes
+**Notes**
 RV. has *sáhāvān* for *sáhīyān* in **c**. MS. (iv. 12. 3) gives  
 *svayaṁjás* in **b**, and *sáhāvān* in **c**; and for **d** it has *sá  
 hūyámāno amṛ́tāya gachat.*
@@ -1611,16 +1615,16 @@ Denn deine Kraft ist unbezwinglich, Manju, selbsteigner Grimm bist du, den Feind
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/032_senAsaMyojanam/05_abhAgaH_sannapa.md">
-<details open><summary><h3>०५ अभागः सन्नप ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अभागः सन्नप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Being portionless, I am gone far away, by the action (? *krátu*) of  
 thee that art mighty, O forethoughtful one; so at thee, O fury, I,  
 actionless, was wrathful; come to us, thine own self (*tanū́*), giving  
 strength.
 
-##### Notes
+###### Notes
 RV. has at the end *baladéyāya mé ’hi* (p. *mā: ā́: ihi*). In **c** it  
 reads *jihīḍā ’hám*, and both the editions follow it (Ppp. and the comm.  
 have the same), although the AV. *saṁhitā* reading is unquestionably  
@@ -1637,10 +1641,10 @@ he paraphrases by *tvattoṣakarakarmavarjita.*
 I have departed still without a portion, wise God! according to thy will, the mighty. I, feeble man, was wroth with thee, O Manyu. Come in thy proper form and give us vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भा॒गः सन्नप॒ परे॑तो अस्मि॒ तव॒ क्रत्वा॑ तवि॒षस्य॑ प्रचेतः।  
-तं त्वा॑ मन्यो अक्र॒तुर्जि॑हीडा॒हं स्वा त॒नूर्ब॑ल॒दावा॑ न॒ एहि॑ ॥
+अभागः᳓ स᳓न्न् अ᳓प प᳓रेतो अस्मि त᳓व क्र᳓त्वा तविष᳓स्य प्रचेतः ।  
+तं᳓ त्वा मन्यो अक्रतु᳓र् जिहीडाहं᳓ स्वा᳓ तनू᳓र् बलदा᳓वा न ए᳓हि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1661,6 +1665,7 @@ I have departed still without a portion, wise God! according to thy will, the mi
 - प्र-चेतः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - त᳓म्
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- मन्यो
 - अक्रतुः᳓
 - जिहीड
 - अह᳓म्
@@ -1711,16 +1716,16 @@ I have departed still without a portion, wise God! according to thy will, the mi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/032_senAsaMyojanam/06_ayaM_te.md">
-<details open><summary><h3>०६ अयं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अयं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Here I am for thee; come hitherward unto us, meeting (*pratīcīná*)  
 \[us\], O powerful, all-giving one; O thunderbolt-bearing fury, turn  
 hither to us; let us (two) slay the barbarians; and do thou know thy  
 partner (*āpí*).
 
-##### Notes
+###### Notes
 RV. keeps better consistency by reading *mā* for *nas* in **a**, and  
 *mā́m* for *nas* in **c**; at the end of **b** it has *viśvadhāyas*. In  
 **a** Ppp. has *mā*, like RV.; in **c** it reads *upa nas*, combining to  
@@ -1734,10 +1739,10 @@ budhyasva.*
 Come hither, I am all thine own: advancing, turn thou to me, victorious, all-bestowing. Come to me, Manyu, wielder of the thunder: bethink thee of thy friend, and slay the Dasyus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं ते॑ अ॒स्म्युप॑ न॒ एह्य॒र्वाङ्प्र॑तीची॒नः स॑हुरे विश्वदावन्।  
-मन्यो॑ वज्रिन्न॒भि न॒ आ व॑वृत्स्व॒ हना॑व॒ दस्यूं॑रु॒त बो॑ध्या॒पेः ॥
+अयं᳓ ते अस्म्य् उ᳓प न ए᳓ह्य् अर्वा᳓ङ् प्रतीचीनः᳓ सहुरे विश्वदावन् ।  
+म᳓न्यो वज्रिन्न् अभि᳓ न आ᳓ ववृत्स्व ह᳓नाव द᳓स्यूंर् उत᳓ बोध्य् आपेः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1846,7 +1851,7 @@ Come hither, I am all thine own: advancing, turn thou to me, victorious, all-bes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/083/07_abhi_prehi.md">
-<details open><summary><h3>०७ अभि प्रेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अभि प्रेहि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मन्युः
@@ -1940,10 +1945,10 @@ upāṁśú ← upāṁśú- (nominal stem)
 जु॒होमि॑ ते ध॒रुणं॒ मध्वो॒ अग्र॑मु॒भा उ॑पां॒शु प्र॑थ॒मा पि॑बाव ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि प्रेहि॑ दक्षिण॒तो भ॑वा॒ नोऽधा॑ वृ॒त्राणि॑ जङ्घनाव॒ भूरि॑।  
-जु॒होमि॑ ते ध॒रुणं॒ मध्वो॒ अग्र॑मु॒भावु॑पां॒शु प्र॑थ॒मा पि॑बाव ॥
+अभि᳓ प्रे᳓हि दक्षिणतो᳓ भवा नो᳓ ऽधा वृत्रा᳓णि जङ्घनाव भू᳓रि ।  
+जुहो᳓मि ते धरु᳓णं म᳓ध्वो अ᳓ग्रम् उभा᳓व् उपांशु᳓ प्रथमा᳓ पिबाव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2202,13 +2207,13 @@ Geh drauf los, bleib zu meiner Rechten, dann wollen wir beide viele Feinde ersch
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Go thou forth against \[them\]; be on our right hand; then will we  
 (two) smite and slay many Vṛtras; I offer to thee the sustaining top of  
 the sweet (*mádhu*); let us both drink first the initial draught (?  
 *upāṅśú*).
 
-##### Notes
+**Notes**
 Ppp. has at the end *pibeva*. RV. has *me* instead of *nas* at end of  
 **a**, and combines *ubhā́ up-* in **d**. The comm. begins **b** with  
 *atha*. Compare also RV. viii. 100 (89). 2, of which the present verse  

@@ -41,15 +41,15 @@ Translated: Henry, 44, 122; Griffith, i. 382.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/111_AtmA/01_indrasya_kuxirasi.md">
-<details open><summary><h3>०१ इन्द्रस्य कुक्षिरसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रस्य कुक्षिरसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Indra's paunch art thou, soma-holding, soul of gods and of human  
 beings; here do thou generate offspring that \[are\] thine in them (f.);  
 let those that \[are\] elsewhere rest here for thee.
 
-##### Notes
+###### Notes
 Ppp. combines *-dhānā ”tmā*, and reads in **b** (after *devānām*) *asya  
 viśvarūpaḥ*, and at the end *tās te svadhito gṛṇantu*. The comm. regards  
 the verse as addressed either to a bull let loose (as quoted in Kāuś.  
@@ -67,10 +67,10 @@ RV. iii. 36. 8 **a**.⌋
 Belly of Indra art thou, Soma-holder! the very soul of Gods and human beings. Here be the sire of offspring, thine here present! Here be they glad in thee who now are elsewhere.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य कु॒क्षिर॑सि सोम॒धान॑ आ॒त्मा दे॒वाना॑मु॒त मानु॑षाणाम्।  
-इ॒ह प्र॒जा ज॑नय॒ यास्त॑ आ॒सु या अ॒न्यत्रे॒ह तास्ते॑ रमन्ताम् ॥
+इ᳓न्द्रस्य कुक्षि᳓र् असि सोमधा᳓न आत्मा᳓ देवा᳓नाम् उत᳓ मा᳓नुषाणाम् ।  
+इह᳓ प्रजा᳓ जनय या᳓स् त आसु᳓ या᳓ अन्य᳓त्रेह᳓ ता᳓स् ते रमन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A merchant's prayer for success in his business
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/01_indramahaM_vaNijam.md">
-<details open><summary><h3>०१ इन्द्रमहं वणिजम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रमहं वणिजम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I stir up (*cud*) the trader Indra; let him come to us, be our  
 forerunner; thrusting \[away\] the niggard, the waylaying wild animal,  
 let him, having the power (*īś*), be giver of riches to me.
 
-##### Notes
+###### Notes
 Or *paripanthínam* and *mṛgám* in **c** may be independent of one  
 another (so comm., and translators except Weber and Zimmer). Ppp. has,  
 for **a, b**, *indraṁ vayaṁ vaṇijaṁ havāmahe sa nas trātā pura etu  
@@ -68,10 +68,10 @@ no's 1, 2) give vivid pictures of the life of the trading caravans.⌋
 I stir and animate the merchant Indra; may he approach and be our guide and leader. Chasing ill-will, wild beast, and highway robber, may he who hath the power give me riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑म॒हं व॒णिजं॑ चोदयामि॒ स न॒ ऐतु॑ पुरए॒ता नो॑ अस्तु।  
-नु॒दन्नरा॑तिं परिप॒न्थिनं॑ मृ॒गं स ईशा॑नो धन॒दा अ॑स्तु॒ मह्य॑म् ॥
+इ᳓न्द्रम् अहं᳓ वणि᳓जं चोदयामि स᳓ न ऐ᳓तु पुरएता᳓ नो अस्तु ।  
+नुद᳓न्न् अ᳓रातिं परिपन्थि᳓नं मृगं᳓ स᳓ ई᳓शानो धनदा᳓ अस्तु म᳓ह्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,15 +142,15 @@ I stir and animate the merchant Indra; may he approach and be our guide and lead
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/02_ye_panthAno.md">
-<details open><summary><h3>०२ ये पन्थानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ये पन्थानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The many roads, travelled by the gods, that go about (*sam-car*)  
 between heaven-and-earth—let them enjoy me with milk, with ghee, that  
 dealing (*krī*) I may get (*ā-hṛ*) riches.
 
-##### Notes
+###### Notes
 Ppp's version is very different: *ihāi ’vaṣ panthā bahavo devayānām anu  
 dyāvāpṛthivī supraṇītiḥ: teṣām ahnāṁ varcasy ā dadhāmi yathā klītvā  
 dhanatn āvahāni.* The comm. allows us alternatively to understand  
@@ -168,10 +168,10 @@ perhaps regards the two irregularities as balancing one another.
 The many paths which Gods are wont to travel, the paths which go between the earth and heaven, May they rejoice with me in milk and fatness that I may make rich profit by my purchase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पन्था॑नो ब॒हवो॑ देव॒याना॑ अन्त॒रा द्यावा॑पृथि॒वी सं॒चर॑न्ति।  
-ते मा॑ जुषन्तां॒ पय॑सा घृ॒तेन॒ यथा॑ क्री॒त्वा धन॑मा॒हरा॑णि ॥
+ये᳓ प᳓न्थानो बह᳓वो देवया᳓ना अन्तरा᳓ द्या᳓वापृथिवी᳓ संच᳓रन्ति ।  
+ते᳓ मा जुषन्तां प᳓यसा घृते᳓न य᳓था क्रीत्वा᳓ ध᳓नम् आह᳓राणि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -240,7 +240,7 @@ The many paths which Gods are wont to travel, the paths which go between the ear
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/018/03_idhmenAgna_ichChamAno.md">
-<details open><summary><h3>०३ इध्मेनाग्न इच्छमानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इध्मेनाग्न इच्छमानो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -325,10 +325,10 @@ imā́m ← ayám (pronoun)
 याव॒दीशे॒ ब्रह्म॑णा॒ वन्द॑मान इ॒मां धियं॑ शत॒सेया॑य दे॒वीम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ध्मेना॑ग्न इ॒च्छमा॑नो घृ॒तेन॑ जु॒होमि॑ ह॒व्यं तर॑से॒ बला॑य।  
-याव॒दीशे॒ ब्रह्म॑णा॒ वन्द॑मान इ॒मां धियं॑ शत॒सेया॑य दे॒वीम् ॥
+इध्मे᳓नाग्न इछ᳓मानो घृते᳓न जुहो᳓मि हव्यं᳓ त᳓रसे ब᳓लाय ।  
+या᳓वद् ई᳓शे ब्र᳓ह्मणा व᳓न्दमान इमां᳓ धि᳓यं शतसे᳓याय देवी᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -543,13 +543,13 @@ Einen Wunsch hegend, o Agni, bring ich mit Brennholz, mit Schmalz eine Opferspen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. With fuel, O Agni, with ghee, I, desiring, offer the oblation, in  
 order to energy (*táras*), to strength;—revering with worship  
 (*bráhman*), so far as I am able—this divine prayer (*dhī́*), in order to  
 hundred-fold winning.
 
-##### Notes
+**Notes**
 The verse is RV. iii. 18. 3, without variant—save that RV. accents of  
 course *juhómi*, as does our edition by necessary emendation, while SPP.  
 follows all the mss. in giving *juhomi* (the *pada*-text puts a sign of  
@@ -633,17 +633,17 @@ Mit Brennholz nahend, Agni, und mit Butter, ergiess ich Trank zur Rüstigkeit un
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/04_imAmagne_sharaNim.md">
-<details open><summary><h3>०४ इमामग्ने शरणिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इमामग्ने शरणिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. This offense (? *śaráṇi*) of ours mayest thou, O Agni, bear with  
 (*mṛṣ*), what distant road we have gone. Successful (*śuná*) for us be  
 bargain and sale; let return-dealing make me fruitful; do ye two enjoy  
 this oblation in concord; successful for us be our going about and  
 rising.
 
-##### Notes
+###### Notes
 The first two pādas are wanting in the Pāipp. version of the hymn  
 (though they occur, in another connection, in Ppp. i.), and they are  
 plainly an intrusion here, due to the mention of distant travel in  
@@ -677,11 +677,11 @@ in fruit,' i.e. 'may barter bring me its reward.'⌋
 Pardon this stubbornness of ours. O Agni, the distant pathway which our feet have trodden. Propitious unto us be sale and barter, may interchange of mer- chandise enrich me. Accept, ye twain, accordant, this libation! Prosperous be our ventures and incomings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒माम॑ग्ने श॒रणिं॑ मीमृषो नो॒ यमध्वा॑न॒मगा॑म दू॒रम्।  
-शु॒नं नो॑ अस्तु प्रप॒णो वि॒क्रय॑श्च प्रतिप॒णः फ॒लिनं॑ मा कृणोतु।  
-इ॒दं ह॒व्यं सं॑विदा॒नौ जु॑षेथां शु॒नं नो॑ अस्तु चरि॒तमुत्थि॑तं च ॥
+इमा᳓म् अग्ने शर᳓णिं मीमृषो नो य᳓म् अ᳓ध्वानम् अ᳓गाम दूर᳓म् ।  
+शुनं᳓ नो अस्तु प्रपणो᳓ विक्र᳓यश् च प्रतिपणः᳓ फलि᳓नं मा कृणोतु ।  
+इदं᳓ हव्यं᳓ संविदानौ᳓ जुषेथां शुनं᳓ नो अस्तु चरित᳓म् उ᳓त्थितं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -760,15 +760,15 @@ Pardon this stubbornness of ours. O Agni, the distant pathway which our feet hav
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/05_yena_dhanena.md">
-<details open><summary><h3>०५ येन धनेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ येन धनेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With what riches I practise (*car*) bargaining, seeking riches with  
 riches, ye gods—let that become more for me, not less; O Agni, put down  
 (*ni-sidh*) with the oblation the gain-slaying gods.
 
-##### Notes
+###### Notes
 Or, possibly, 'the gods of the gain-slayer' (*sātaghnás* as gen. sing.;  
 the comm. takes it as accus. pl., and Zimmer and Ludwig so translate).  
 The omission of *devā́n* would rectify the meter and better the sense,  
@@ -781,10 +781,10 @@ mechanically correct definition of the verse as it stands.
 The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the wealth I offer, May this grow more for me, not less: O Agni, through sacrifice chase those who hinder profit!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ धने॑न प्रप॒णं चरा॑मि॒ धने॑न देवा॒ धन॑मि॒च्छमा॑नः।  
-तन्मे॒ भूयो॑ भवतु॒ मा कनी॒योऽग्ने॑ सात॒घ्नो दे॒वान्ह॒विषा॒ नि षे॑ध ॥
+ये᳓न ध᳓नेन प्रपणं᳓ च᳓रामि ध᳓नेन देवा ध᳓नम् इछ᳓मानः ।  
+त᳓न् मे भू᳓यो भवतु मा᳓ क᳓नीयो᳓ ऽग्ने सातघ्नो᳓ देवा᳓न् हवि᳓षा नि᳓ षेध ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -855,15 +855,15 @@ The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the we
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/06_yena_dhanena.md">
-<details open><summary><h3>०६ येन धनेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ येन धनेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. With what riches I practise bargaining, seeking riches with riches,  
 ye gods—therein let Indra assign me pleasure (? *rúci*), let Prajāpati,  
 Savitar, Soma, Agni.
 
-##### Notes
+###### Notes
 Ppp. has a better version of **a**: *yat paṇena pratipaṇaṁ carāmi;* and  
 it arranges **c** differently: *indro me tasmin ṛcam ā;* and reads  
 *bṛhaspatis* for *prajāp-* in **d**. HGS. (i. 15. 1) has a kindred  
@@ -880,10 +880,10 @@ to omit *dhanena* in **b**.⌋
 The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the wealth I offer, Herein may Indra, Savitar, and Soma, Prajapati, and Agni give me splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ धने॑न प्रप॒णं चरा॑मि॒ धने॑न देवा॒ धन॑मि॒च्छमा॑नः।  
-तस्मि॑न्म॒ इन्द्रो॒ रुचि॒मा द॑धातु प्र॒जाप॑तिः सवि॒ता सोमो॑ अ॒ग्निः ॥
+ये᳓न ध᳓नेन प्रपणं᳓ च᳓रामि ध᳓नेन देवा ध᳓नम् इछ᳓मानः ।  
+त᳓स्मिन् म इ᳓न्द्रो रु᳓चिम् आ᳓ दधातु प्रजा᳓पतिः सविता᳓ सो᳓मो अग्निः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -952,15 +952,15 @@ The wealth wherewith I carry on my traffic, seeking, ye Gods! wealth with the we
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/07_upa_tvA.md">
-<details open><summary><h3>०७ उप त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उप त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  7. Unto thee with homage do we, O priest Vāiśvānara ('for all men'),  
 give praise; do thou watch over our progeny, our selves, our kine, our  
 breaths.
 
-##### Notes
+###### Notes
 Two of our *pada*-mss. (Bp.Kp.; also D.p.m.?) divide *vāiśvānaraḥ:*  
 *tumaḥ* in **b**; P.M.W. give *sám* for *sá* at beginning of **c**. This  
 verse and the next seem to be additions to the original hymn. ⌊Under  
@@ -973,10 +973,10 @@ under *úpa* accordingly.⌋
 With reverence we sign thy praise, O Hotar-priest Vaisvanara. Over our children keep thou watch, over our bodies, kine, and lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ त्वा॒ नम॑सा व॒यं होत॑र्वैश्वानर स्तु॒मः।  
-स नः॑ प्र॒जास्वा॒त्मसु॒ गोषु॑ प्रा॒णेषु॑ जागृहि ॥
+उ᳓प त्वा न᳓मसा वयं᳓ हो᳓तर् वैश्वानर स्तुमः᳓ ।  
+स᳓ नः प्रजा᳓स्व् आत्म᳓सु गो᳓षु प्राणे᳓षु जागृहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1041,15 +1041,15 @@ With reverence we sign thy praise, O Hotar-priest Vaisvanara. Over our children 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/015_vANijyam/08_vishvAhA_te.md">
-<details open><summary><h3>०८ विश्वाहा ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ विश्वाहा ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Every day may we bring constantly for thee as for a standing horse, O  
 Jātavedas; rejoicing together with abundance of wealth, with food, may  
 we thy neighbors, O Agni, take no harm.
 
-##### Notes
+###### Notes
 The verse nearly accords with xix. 55. i, below; the second half is the  
 same as there; the first half here is more unlike the parallel verse in  
 other texts (VS. xi. 75; śB. vi. 6. 4. 1; TS. iv. i. 10¹; K. xvi. 7; MS.  
@@ -1070,10 +1070,10 @@ The fifth *prapāṭhaka* also ends with this hymn.
 Still to thee ever will we bring oblation, as to a stabled horse, O Jatavedas. Joying in food and in the growth of riches may we thy servants, Agni, never suffer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वाहा॑ ते॒ सद॒मिद्भ॑रे॒माश्वा॑येव॒ तिष्ठ॑ते जातवेदः।  
-रा॒यस्पोषे॑ण॒ समि॒षा मद॑न्तो॒ मा ते॑ अग्ने॒ प्रति॑वेशा रिषाम ॥
+विश्वा᳓हा ते स᳓दम् इ᳓द् भरेमा᳓श्वायेव ति᳓ष्ठते जातवेदः ।  
+राय᳓स् पो᳓षेण स᳓म् इषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

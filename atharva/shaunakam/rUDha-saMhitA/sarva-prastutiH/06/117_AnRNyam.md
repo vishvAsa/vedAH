@@ -41,15 +41,15 @@ Translated: Ludwig, p. 444; Griffith, i. 309.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/117_AnRNyam/01_apamityamapratIttaM_yadasmi.md">
-<details open><summary><h3>०१ अपमित्यमप्रतीत्तं यदस्मि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपमित्यमप्रतीत्तं यदस्मि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What I eat (?) that is borrowed, that is not given back; with what  
 tribute of Yama I go about—now, O Agni, I become guiltless (*anṛṇá*) as  
 to that; thou knowest how to unfasten all fetters.
 
-##### Notes
+###### Notes
 The translation implies emendation of *ásmi* to *ádmi* in **a**; this is  
 suggested by *jaghasa* in vs. 2, and is adopted by Ludwig also; but  
 possibly *apratīttam asmi* might be borne as a sort of careless vulgar  
@@ -82,10 +82,10 @@ above). The comm. takes *balinā* as = *balavatā*.
 That which I eat, a debt which still is owing, the tribute due to Yama, which supports me, Thereby may I be free from debt, O Agni. Thou knowest how to rend all bonds asunder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒मित्य॒मप्र॑तीत्तं॒ यदस्मि॑ य॒मस्य॒ येन॑ ब॒लिना॒ चरा॑मि।  
-इ॒दं तद॑ग्ने अनृ॒णो भ॑वामि॒ त्वं पाशा॑न्वि॒चृतं॑ वेत्थ॒ सर्वा॑न् ॥
+अपमि᳓त्यम् अ᳓प्रतीत्तं य᳓द् अ᳓स्मि यम᳓स्य ये᳓न बलि᳓ना च᳓रामि ।  
+इदं᳓ त᳓द् अग्ने अनृणो᳓ भवामि त्वं᳓ पा᳓शान् विचृ᳓तं वेत्थ स᳓र्वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -154,15 +154,15 @@ That which I eat, a debt which still is owing, the tribute due to Yama, which su
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/117_AnRNyam/02_ihaiva_santaH.md">
-<details open><summary><h3>०२ इहैव सन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इहैव सन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Being just here we give it back; living, we pay it in (*ni-hṛ*) for  
 the living; what grain I have devoured having borrowed \[it\], now, O  
 Agni, I become guiltless as to that.
 
-##### Notes
+###### Notes
 With the first half-verse nearly agrees TB. (as above; also ĀpśS., as  
 above), which reads, however, *tád yātayāmas* for *dadma enat*. The  
 comm. has *dadhmas* for *dadmas* in **a**; he explains *ni harāmas* by  
@@ -178,10 +178,10 @@ repayment. *Jaghā́sa* in our text is a misprint for *-ghás-*.
 Still dwelling here we give again this present; we send it forth, the living from the living. Throwing away the grain whence I have eaten, thereby shall I be free from debt, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव सन्तः॒ प्रति॑ दद्म एनज्जी॒वा जी॒वेभ्यो॒ नि ह॑राम एनत्।  
-अ॑प॒मित्य॑ धा॒न्य१॒॑ यज्ज॒घसा॒हमि॒दं तद॑ग्ने अनृ॒णो भ॑वामि ॥
+इहै᳓व᳓ स᳓न्तः प्र᳓ति दद्म एनज् जीवा᳓ जीवे᳓भ्यो नि᳓ हराम एनत् ।  
+अपमि᳓त्य धान्य᳙१ं य᳓ज् जघ᳓साह᳓म् इदं᳓ त᳓द् अग्ने अनृणो᳓ भवामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -253,15 +253,15 @@ Still dwelling here we give again this present; we send it forth, the living fro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/117_AnRNyam/03_anRNA_asminnanRNAH.md">
-<details open><summary><h3>०३ अनृणा अस्मिन्ननृणाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अनृणा अस्मिन्ननृणाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Guiltless in this \[world\], guiltless in the higher, guiltless in  
 the third world may we be; the worlds traversed by the gods and  
 traversed by the Fathers—all the roads may we abide in guiltless.
 
-##### Notes
+###### Notes
 The verse is found in TB. (iii. 7. 9⁸⁻⁹), TA. (ii. 15⁴), and ĀpśS.  
 (xiii. 22. 5), with *-miṅs tṛ-* at junction of **a** and **b** (except  
 in TB. as printed), with *utá* inserted before *pitṛyā́ṇās* and *ca  
@@ -289,10 +289,10 @@ debt-free may we dwell along all the paths!
 We have just now come to this better homestead;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नृ॒णा अ॒स्मिन्न॑नृ॒णाः पर॑स्मिन्तृ॒तीये॑ लो॒के अ॑नृ॒णाः स्या॑म।  
-ये दे॑व॒यानाः॑ पितृ॒याणा॑श्च लो॒काः सर्वा॑न्प॒थो अ॑नृ॒णा आ क्षि॑येम ॥
+अनृणा᳓ अस्मि᳓न्न् अनृणाः᳓ प᳓रस्मिन् तृती᳓ये लोके᳓ अनृणाः᳓ स्याम ।  
+ये᳓ देवया᳓नाः पितृया᳓णश् च लोकाः᳓ स᳓र्वान् पथो᳓ अनृणा᳓ आ᳓ क्षियेम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

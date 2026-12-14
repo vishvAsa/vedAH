@@ -46,16 +46,16 @@ A prayer for recovery and preservation of health and security
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/01_dyaushcha_ma.md">
-<details open><summary><h3>०१ द्यौश्च म ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ द्यौश्च म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let both the sky now and the earth, forethoughtful—let the bright  
 (*śukrá*) great one, by the sacrificial gift, rescue (*pṛ*) me; let the  
 *svadhā́* favor (*anu-ci*) \[me, let\] Soma, Agni; let Vāyu protect us,  
 \[let\] Savitar and Bhaga.
 
-##### Notes
+###### Notes
 For the embarrassing *ma idám* in **a**, Ppp. reads simply *mā*, which  
 is better. TB., in its version of the verse (namely of **a, b, c**, ii.  
 7. 8², 16²: each has a different **d**) has *tvā* instead, and inserts  
@@ -73,10 +73,10 @@ but **a** has 13 syllables unless we contract *me ’dam*.
 May Heaven and Earth, wise pair, may lofty Sukra grant me this thing by reason of the guerdon. May Agni, Soma mark through this libation: may Vayu, Savitar, and Bhaga guard us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौश्च॑ म इ॒दं पृ॑थि॒वी च॒ प्रचे॑तसौ शु॒क्रो बृ॒हन्दक्षि॑णया पिपर्तु।  
-अनु॑ स्व॒धा चि॑कितां॒ सोमो॑ अ॒ग्निर्वा॒युर्नः॑ पातु सवि॒ता भग॑श्च ॥
+द्यौ᳓श् च म इदं᳓ पृथिवी᳓ च प्र᳓चेतसौ शुक्रो᳓ बृह᳓न् द᳓क्षिणया पिपर्तु ।  
+अ᳓नु स्वधा᳓ चिकितां सो᳓मो अग्नि᳓र् वायु᳓र् नः पातु सविता᳓ भ᳓गश् च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -185,15 +185,15 @@ May Heaven and Earth, wise pair, may lofty Sukra grant me this thing by reason o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/02_punaH_prANaH.md">
-<details open><summary><h3>०२ पुनः प्राणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पुनः प्राणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Again let breath, again let soul (*ātmán*) come unto us; again let  
 sight, again let spirit (*ásu*) come unto us; let Vāiśvānara, our  
 unharmed body-protector, stand between \[us and\] all difficulties.
 
-##### Notes
+###### Notes
 Compare TA. ii. 5¹⁷, MS. i. 2. 3, Āp. x. 18. 3, all of which have a  
 different (and TA. a much longer) enumeration in **a, b**, with the verb  
 *ā́ ’gāt* 'hath come.' In **c**, MS. and Āp. omit *nas*, TA. reads  
@@ -210,10 +210,10 @@ me;* and MB. i. 6. 34.⌋
 Again return to us our breath and spirit, again come back to us our life and vision! Vaisvanara, unscathed, our bodies' guardian, stand between us and every woe and danger!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुनः॑ प्रा॒णः पुन॑रा॒त्मा न॒ ऐतु॒ पुन॒श्चक्षुः॒ पुन॒रसु॑र्न॒ ऐतु॑।  
-वै॑श्वान॒रो नो॒ अद॑ब्धस्तनू॒पा अ॒न्तस्ति॑ष्ठाति दुरि॒तानि॒ विश्वा॑ ॥
+पु᳓नः प्राणः᳓ पु᳓नर् आत्मा᳓ न ऐ᳓तु पु᳓नश् च᳓क्षुः पु᳓नर् अ᳓सुर् न ऐ᳓तु ।  
+वैश्वानरो᳓ नो अ᳓दब्धस् तनूपा᳓ अन्त᳓स् तिष्ठाति दुरिता᳓नि वि᳓श्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -286,15 +286,15 @@ Again return to us our breath and spirit, again come back to us our life and vis
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/053_sarvato_raxaNam/03_saM_varchasA.md">
-<details open><summary><h3>०३ सं वर्चसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सं वर्चसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. We have become united with splendor, with fatness (*páyas*), with  
 bodies (*tanū́*), with propitious mind; let Tvashṭar make for us here  
 wider room; let him smooth down what of our body is torn apart.
 
-##### Notes
+###### Notes
 This verse is found also in many other texts, its first half generally  
 without variation; only PB. (i. 3. 9: this half-verse alone) has  
 *tapobhis* for *tanūbhis* at end of **a**. VS. (ii. 24 et al.) has for  
@@ -321,10 +321,10 @@ May Tvastr make fortune for us [1];
 May he set right whatever is amiss in our bodies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वर्च॑सा॒ पय॑सा॒ सं त॒नूभि॒रग॑न्महि॒ मन॑सा॒ सं शि॒वेन॑।  
-त्वष्टा॑ नो॒ अत्र॒ वरी॑यः कृणो॒त्वनु॑ नो मार्ष्टु त॒न्वो॒३॒॑ यद्विरि॑ष्टम् ॥
+सं᳓ व᳓र्चसा प᳓यसा सं᳓ तनू᳓भिर् अ᳓गन्महि म᳓नसा सं᳓ शिवे᳓न ।  
+त्व᳓ष्टा नो अ᳓त्र व᳓रीयः कृणोत्व् अ᳓नु नो मार्ष्टु तन्वो᳙३ य᳓द् वि᳓रिष्टम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -371,6 +371,7 @@ May he set right whatever is amiss in our bodies.
 
 - व᳓रिवः
 - तनु᳓वः (स्वादिभ्यः श्नुः पा॰ ३.१.७३, पा॰ ३.१.३)
+- वि᳓-लिष्टम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>

@@ -41,14 +41,14 @@ Translated: Weber, Ind. Stud. v. 246; Ludwig, p. 470; Geldner, Ved. Stud. i. 131
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/01_tvaM_vIrudhAm.md">
-<details open><summary><h3>०१ त्वं वीरुधाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ त्वं वीरुधाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou art listened to, O herb, as the most best of plants; make thou  
 now this man for me impotent (*klībá*), *opaśá*-wearing.
 
-##### Notes
+###### Notes
 The *opaśá* is some head-ornament worn distinctively by women (comm.  
 *strīvyañjanam*). Geldner holds that *opaśa*, *kurīra* (vs. 2), and  
 *kumba* (vs. 3) all mean alike 'horn.' Ppp. reads *pāuruṣam* in **c**.  
@@ -60,10 +60,10 @@ The comm. does not attempt to identify the plant addressed.
 O Plant, thy fame is spread abroad as best of all the herbs that grow. Unman for me to-day this man that he may wear the horn of hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं वी॒रुधां॒ श्रेष्ठ॑तमाभिश्रु॒तास्यो॑षधे।  
-इ॒मं मे॑ अ॒द्य पुरु॑षं क्ली॒बमो॑प॒शिनं॑ कृधि ॥
+त्वं᳓ वीरु᳓धां श्रे᳓ष्ठतमाभिश्रुता᳓स्य् ओषधे ।  
+इमं᳓ मे अद्य᳓ पु᳓रुषं क्लीब᳓म् ओपशि᳓नं कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -154,15 +154,15 @@ O Plant, thy fame is spread abroad as best of all the herbs that grow. Unman for
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/02_klIbaM_kRdhyopashinamatho.md">
-<details open><summary><h3>०२ क्लीबं कृध्योपशिनमथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ क्लीबं कृध्योपशिनमथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Do thou make him impotent, *opaśá*-wearing, likewise make him  
 *kurī́ra*-wearing; then let Indra with the (two) pressing-stones split  
 both his testicles.
 
-##### Notes
+###### Notes
 Ppp. gives *kṛtvā* for *kṛdhi* in **a** (combining *kṛtvo ’p-*), and  
 reads throughout *klīva* and *opaśu;* in **c, d** it has *ubhābhyām asya  
 gr. indro bhinaitv ā*. The comm. explains *kurīra* as = *keśa*, and  
@@ -176,10 +176,10 @@ lomaśaḥ puruṣaḥ smṛtaḥ*.
 Make him a eunuch with a horn, set thou the crest upon his- head. Let Indra with two pressing-stones deprive him of his manly strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्ली॒बं कृ॑ध्योप॒शिन॒मथो॑ कुरी॒रिणं॑ कृधि।  
-अथा॒स्येन्द्रो॒ ग्राव॑भ्यामु॒भे भि॑नत्त्वा॒ण्ड्यौ᳡ ॥
+क्लीबं᳓ कृध्य् ओपशि᳓नम् अ᳓थो कुरीरि᳓णं कृधि ।  
+अ᳓थास्ये᳓न्द्रो ग्रा᳓वभ्याम् उभे᳓ भिनत्त्व् आण्ड्यौ᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -243,15 +243,15 @@ Make him a eunuch with a horn, set thou the crest upon his- head. Let Indra with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/03_klIba_klIbam.md">
-<details open><summary><h3>०३ क्लीब क्लीबम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ क्लीब क्लीबम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Impotent one, I have made thee impotent; eunuch (*vádhri*), I have  
 made thee eunuch; sapless one, I have made thee sapless; the *kurī́ra*  
 and the *kúmba* we set down upon his head.
 
-##### Notes
+###### Notes
 The comm. explains *kurīra* here as 'a net of hair' (*keśajāla*) and  
 *kumba* as 'its ornament' (*tadābharaṇam*), and he quotes from ĀpśS. x.  
 9. 5 the sentence *atra patnīśirasi kumbakurīram adhy ūhate*. Both words  
@@ -265,10 +265,10 @@ tvā ’karam arasā ’raso ’si*.
 I have unmanned thee, eunuch! yea, impotent! made thee- impotent, and robbed thee, weakling! of thy strength. Upon his head we set the horn, we set the branching ornament.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्लीब॑ क्ली॒बं त्वा॑करं॒ वध्रे॒ वध्रिं॑ त्वाकर॒मर॑सार॒सं त्वा॑करम्।  
-कु॒रीर॑मस्य शी॒र्षणि॒ कुम्बं॑ चाधि॒निद॑ध्मसि ॥
+क्ली᳓ब क्लीबं᳓ त्वाकरं व᳓ध्रे व᳓ध्रिं त्वाकरम् अ᳓रसारसं᳓ त्वाकरम् ।  
+कुरी᳓रम् अस्य शीर्ष᳓णि कु᳓म्बं चाधिनि᳓दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -374,15 +374,15 @@ I have unmanned thee, eunuch! yea, impotent! made thee- impotent, and robbed the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/04_ye_te.md">
-<details open><summary><h3>०४ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The two god-made tubes that \[are\] thine, in which stands thy  
 virility, those I split for thee with a peg, on yon woman's loins  
 (*muṣká*).
 
-##### Notes
+###### Notes
 Ppp. combines *amuṣyā ’dhi* in **d** (but perhaps the true  
 *saṁhitā*-reading?). ⌊Ppp. has a gap in the place where our *śamyayā*  
 stands.⌋
@@ -393,10 +393,10 @@ stands.⌋
 Duas tuas venas, a Diis factas, in quibus stat vigor virilis, paxillo ligneo in testiculis ob istam mulierem tibi findo.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॑ ना॒ड्यौ᳡ दे॒वकृ॑ते॒ ययो॒स्तिष्ठ॑ति॒ वृष्ण्य॑म्।  
-ते ते॑ भिनद्मि॒ शम्य॑या॒मुष्या॒ अधि॑ मु॒ष्कयोः॑ ॥
+ये᳓ ते नाद्यौ᳙ देव᳓कृते य᳓योस् ति᳓ष्ठति वृ᳓ष्ण्यम् ।  
+ते᳓ ते भिनद्मि श᳓म्ययामु᳓ष्या अ᳓धि मुष्क᳓योः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -461,14 +461,14 @@ Duas tuas venas, a Diis factas, in quibus stat vigor virilis, paxillo ligneo in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/138_klabatvam/05_yathA_naDam.md">
-<details open><summary><h3>०५ यथा नडम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यथा नडम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. As women split reeds with a stone for a cushion, so do I split thy  
 member, on yon woman's loins.
 
-##### Notes
+###### Notes
 In this and the preceding verse, the comm. strangely connects *muṣkáyos*  
 with the preceding noun (*nāḍyāù*, *śépas*) and supplies *śilāyās* with  
 *amúṣyās*.
@@ -479,10 +479,10 @@ with the preceding noun (*nāḍyāù*, *śépas*) and supplies *śilāyās* wit
 Ut mulieres mattam (tegetem) facturae arundinem lapide findunt, sic fascinum tuum cum testiculis ob istam mulierem findo.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ न॒डं क॒शिपु॑ने॒ स्त्रियो॑ भि॒न्दन्त्यश्म॑ना।  
-ए॒वा भि॑नद्मि ते॒ शेपो॒ऽमुष्या॒ अधि॑ मु॒ष्कयोः॑ ॥
+य᳓था नड᳓म् कशि᳓पुने स्त्रि᳓यो भिन्द᳓न्त्य् अ᳓श्मना ।  
+एवा᳓ भिनद्मि ते शे᳓पो ऽमु᳓ष्या अ᳓धि मुष्क᳓योः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

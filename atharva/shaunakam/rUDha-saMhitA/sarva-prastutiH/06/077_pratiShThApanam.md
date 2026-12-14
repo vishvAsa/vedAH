@@ -46,15 +46,15 @@ A charm to bring the cattle home
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/077_pratiShThApanam/01_asthAd_dyaurasthAtpRthivyasthAdvishvamidam.md">
-<details open><summary><h3>०१ अस्थाद् द्यौरस्थात्पृथिव्यस्थाद्विश्वमिदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अस्थाद् द्यौरस्थात्पृथिव्यस्थाद्विश्वमिदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The heaven hath stood; the earth hath stood; all this living world  
 hath stood; on their base (*āsthána*) the mountains have stood; I have  
 made the horses stand in their station.
 
-##### Notes
+###### Notes
 The first half-verse is 44. 1 **a, b**, above; the second is nearly vii.  
 96. 1 **c, d**, below. But Ppp. is different in **c, d**, and partly  
 illegible; *tiṣṭha...ime sthāmann aśvā ’raṅsata* can be read. The comm.  
@@ -69,10 +69,10 @@ authorities have *asthuḥ* in *saṁhitā*.⌋
 Firm stands the heaven, firm stands the earth, firm stands this universal world, Firm stand the rooted mountains. I have put the horses in the stall.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्था॒द् द्यौरस्था॑त्पृथि॒व्यस्था॒द्विश्व॑मि॒दं जग॑त्।  
-आ॒स्थाने॒ पर्व॑ता अस्थु॒ स्थाम्न्यश्वाँ॑ अतिष्ठिपम् ॥
+अ᳓स्थाद् द्यौ᳓र् अ᳓स्थात् पृथिव्य् अ᳓स्थाद् वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+आस्था᳓ने प᳓र्वता अस्थु स्था᳓म्न्य् अ᳓श्वाँ अतिष्ठिपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,15 +137,15 @@ Firm stands the heaven, firm stands the earth, firm stands this universal world,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/077_pratiShThApanam/02_ya_udAnaT.md">
-<details open><summary><h3>०२ य उदानट् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ य उदानट् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who hath attained the going away, he who hath attained the coming  
 in, the turning hither, the turning in—he who is herdsman, on him I  
 call.
 
-##### Notes
+###### Notes
 The first half-verse is nearly RV. x. 19. 5 **a, b**, and the second  
 exactly ib. 4 **c, d**. RV. reads *vyáyanam* for *parā́yaṇam* in **a**,  
 and *parā́yaṇam* for *nyā́yanam* in **b**. The comm. appears to read  
@@ -157,10 +157,10 @@ and *parā́yaṇam* for *nyā́yanam* in **b**. The comm. appears to read
 I call the Herdsman, him who knows the way to drive the cattle forth, Who knows the way to drive them home, to drive them back and drive them in.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य उ॒दान॑ट् प॒राय॑णं॒ य उ॒दान॒ण्न्याय॑नम्।  
-आ॒वर्त॑नं नि॒वर्त॑नं॒ यो गो॒पा अपि॒ तं हु॑वे ॥
+य᳓ उदा᳓नत् परा᳓यणं य᳓ उदा᳓नण् न्या᳓यनम् ।  
+आव᳓र्तनम् निव᳓र्तनं यो᳓ गोपा᳓ अ᳓पि तं᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -224,14 +224,14 @@ I call the Herdsman, him who knows the way to drive the cattle forth, Who knows 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/077_pratiShThApanam/03_jAtavedo_ni.md">
-<details open><summary><h3>०३ जातवेदो नि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ जातवेदो नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O Jātavedas, cause to turn in; be thy turners hither a hundred, thy  
 turners this way a thousand; with them get for us again.
 
-##### Notes
+###### Notes
 Ppp. has, for **d**, *tābhir enaṁ ni vartaya*, thus defining the object  
 of all this recovering action to be some male person or thing. The comm.  
 interprets it all through as a woman who has escaped or wants to escape.  
@@ -245,10 +245,10 @@ kṛdhi*. *Santi* would be a better reading in **b**.
 O Jatavedas turn them back: a hundred homeward ways be thine! Thou hast a thousand avenues: by these restore our kine to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जात॑वेदो॒ नि व॑र्तय श॒तं ते॑ सन्त्वा॒वृतः॑।  
-स॒हस्रं॑ त उपा॒वृत॒स्ताभि॑र्नः॒ पुन॒रा कृ॑धि ॥
+जा᳓तवेदो नि᳓ वर्तय शतं᳓ ते सन्त्व् आवृ᳓तः ।  
+सह᳓स्रं त उपावृ᳓तस् त᳓भिर् नः पु᳓नर् आ᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -42,14 +42,14 @@ A charm to cure pustules, sores, or scrofulous swellings (apachitas)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/01_apachitAM_lohinInAm.md">
-<details open><summary><h3>०१ अपचितां लोहिनीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपचितां लोहिनीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of the red *apacít's* black is the mother, so have we heard; by the  
 root of the divine anchoret I pierce them all.
 
-##### Notes
+###### Notes
 The comm. makes at great length several discordant attempts to explain  
 who the divine anchoret (*múni*) is. His explanation of *apacit*, fuller  
 than elsewhere given, may be reported: *doṣavaśād apāk cīyamānā galād  
@@ -63,10 +63,10 @@ is "daughter of the black one."⌋
 Black is the mother, we have heard, from whom the red-hued Pustules sprang. With the divine ascetic's root I pierce and penetrate them all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प॒चितां॒ लोहि॑नीनां कृ॒ष्णा मा॒तेति॑ शुश्रुम।  
-मुने॑र्दे॒वस्य॒ मूले॑न॒ सर्वा॑ विध्यामि॒ ता अ॒हम् ॥
+अपचि᳓तां लो᳓हिनीनां कृष्णा᳓ माते᳓ति शुश्रुम ।  
+मु᳓नेर् देव᳓स्य मू᳓लेन स᳓र्वा विध्यामि ता᳓ अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -123,21 +123,21 @@ Black is the mother, we have heard, from whom the red-hued Pustules sprang. With
 
 ## ०२ विध्याम्यासां प्रथमाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/074_gaNDamAlAchikitsA/02_vidhyAmyAsAM_prathamAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-वि᳓ध्याम्यासां प्रथमां᳓ विध्याम्युत᳓ मध्यमा᳓म्।  
+वि᳓ध्याम्यासां प्रथमां᳓ वि᳓ध्याम्युत᳓ मध्यमा᳓म्।  
 इदं᳓ जघन्या᳙मासामा᳓ छिनद्मि स्तु᳓कामिव ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/02_vidhyAmyAsAM_prathamAm.md">
-<details open><summary><h3>०२ विध्याम्यासां प्रथमाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विध्याम्यासां प्रथमाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I pierce the first of them; I pierce also the midmost; now the hinder  
 one of them I cut into like a tuft (*stúkā*).
 
-##### Notes
+###### Notes
 The comm. says, at the end, *yatho ”rṇāstukā ’nāyāsena chidyate tathā*.  
   
 It is strange that the two following verses, which concern different  
@@ -150,10 +150,10 @@ is not divided by any one of the authorities.
 I pierce the foremost one of these, I perforate the middlemost, And here I cut the hindermost asunder like a lock of hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विध्या॑म्यासां प्रथ॒मां वि॑ध्याम्यु॒त म॑ध्य॒माम्।  
-इ॒दं ज॑घ॒न्या᳡मासा॒मा छि॑नद्मि॒ स्तुका॑मिव ॥
+वि᳓ध्याम्य् आसां प्रथमां᳓ वि᳓ध्यामि उत᳓ मध्यमा᳓म् ।  
+इदं᳓ जघन्या᳙म् आसाम् आ᳓ छिनद्मि स्तु᳓काम् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -216,15 +216,15 @@ I pierce the foremost one of these, I perforate the middlemost, And here I cut t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/03_tvAShTreNAhaM_vachasA.md">
-<details open><summary><h3>०३ त्वाष्ट्रेणाहं वचसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्वाष्ट्रेणाहं वचसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With the spell (*vácas*) of Tvashṭar have I confounded thy jealousy;  
 also the fury that is thine, O master (*páti*), that do we appease for  
 thee.
 
-##### Notes
+###### Notes
 Some of the mss. (including our W.) combine *manyús te* in **c**.
 </details>
 
@@ -233,10 +233,10 @@ Some of the mss. (including our W.) combine *manyús te* in **c**.
 With spell that Tvashtar sent to us I have dispelled thy jealousy. We mitigate and pacify the anger that thou feltest, Lord!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वा॒ष्ट्रेणा॒हं वच॑सा॒ वि त॑ ई॒र्ष्याम॑मीमदम्।  
-अथो॒ यो म॒न्युष्टे॑ पते॒ तमु॑ ते शमयामसि ॥
+त्वाष्ट्रे᳓णाहं᳓ व᳓चसा वि᳓ त ईर्ष्या᳓म् अमीमदम् ।  
+अ᳓थो यो᳓ मन्यु᳓ष् टे पते त᳓म् उ ते शमयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -259,7 +259,7 @@ With spell that Tvashtar sent to us I have dispelled thy jealousy. We mitigate a
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - पते
 - त᳓म्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - शमयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -303,15 +303,15 @@ With spell that Tvashtar sent to us I have dispelled thy jealousy. We mitigate a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/074_gaNDamAlAchikitsA/04_vratena_tvam.md">
-<details open><summary><h3>०४ व्रतेन त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ व्रतेन त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Do thou, O lord of vows, adorned by the vow, shine here always,  
 well-willing; thee being so kindled, O Jātavedas, may we all, rich in  
 progeny, wait upon (*upa-sad*).
 
-##### Notes
+###### Notes
 Nearly all the mss. (our Bp.E.p.m. are exceptions, with four of SPP's  
 authorities) read *tvā́m* in **a**, and so do the mss. of the *Kāuśika*  
 ⌊save Ch.Bū.⌋ and Vāitāna Sūtras in the *pratīka;* both printed texts  
@@ -326,10 +326,10 @@ of the verse as *triṣṭubh* is lacking in the Anukr.
 Lord of religious rites, by law, anointed, shine thou forth here for ever friendly-minded. So may we all with children, Jatavedas! worship and humbly wait on thee enkindled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्र॒तेन॒ त्वं व्र॑तपते॒ सम॑क्तो वि॒श्वाहा॑ सु॒मना॑ दीदिही॒ह।  
-तं त्वा॑ व॒यं जा॑तवेदः॒ समि॑द्धं प्र॒जाव॑न्त॒ उप॑ सदेम॒ सर्वे॑ ॥
+व्रते᳓न त्वं᳓ व्रतपते स᳓मक्तो विश्वा᳓हा सुम᳓ना दीदिहीह᳓ ।  
+तं᳓ त्वा वयं᳓ जातवेदः स᳓मिद्धं प्रजा᳓वन्त उ᳓प सदेम स᳓र्वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

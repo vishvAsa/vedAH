@@ -42,15 +42,15 @@ A charm against jaundice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/01_anu_sUryamudayatAm.md">
-<details open><summary><h3>०१ अनु सूर्यमुदयताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अनु सूर्यमुदयताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let them (both) go up toward the sun, thy heart-burn (*-dyota*) and  
 yellowness; with the color of the red bull, with that we enclose  
 (*pari-dhā*) thee.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *udetām;* its **c** is *yo rohitasya gor varṇas*,  
 which construes better with **d**. The abbreviated writing *hṛdyot-* for  
 *hṛddyot*- (see my Skt. Gr. §232 **a** ⌊and Roth, ZDMG. xlviii. 102⌋)  
@@ -69,10 +69,10 @@ skin etc., in the healing rite.
 As the Sun rises, let thy sore disease and yellowness depart. We compass and surround thee with the colour of a ruddy ox.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॒ सूर्य॒मुद॑यतां हृद्द्यो॒तो ह॑रि॒मा च॑ ते।  
-गो रोहि॑तस्य॒ वर्णे॑न॒ तेन॑ त्वा॒ परि॑ दध्मसि ॥
+अ᳓नु सू᳓र्यम् उ᳓द् अयतां हृद्द्योतो᳓ हरिमा᳓ च ते ।  
+गो᳓ रो᳓हितस्य व᳓र्णेन ते᳓न त्वा प᳓रि दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -168,15 +168,15 @@ As the Sun rises, let thy sore disease and yellowness depart. We compass and sur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/02_pari_tvA.md">
-<details open><summary><h3>०२ परि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परि त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With red colors we enclose thee, in order to length of life; that  
 this man may be free from complaints (*-rápas*), also may become not  
 yellow.
 
-##### Notes
+###### Notes
 Ppp. has a different second half-verse: *yathā tvam arapā 'so atho  
 'hārito bhava*. The third pāda is iv. 13. 4 **d** (or RV. x. 137. 5  
 **d**). The comm. explains *rapas* as = *pāpa*.
@@ -188,10 +188,10 @@ Ppp. has a different second half-verse: *yathā tvam arapā 'so atho
 यथा॒यम॑र॒पा अस॒दथो॒ अह॑रितो॒ भुव॑त्॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वा॒ रोहि॑तै॒र्वर्णै॑र्दीर्घायु॒त्वाय॑ दध्मसि।  
-यथा॒यम॑र॒पा अस॒दथो॒ अह॑रितो॒ भुव॑त् ॥
+प᳓रि त्वा रो᳓हितैर् व᳓र्णैर् दीर्घायुत्वा᳓य दध्मसि ।  
+य᳓थाय᳓म् अरपा᳓ अ᳓सद् अ᳓थो अ᳓हरितो भु᳓वत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -282,15 +282,15 @@ Ppp. has a different second half-verse: *yathā tvam arapā 'so atho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/022_hRdroga-kAmilA-nAshanam/03_yA_rohiNIrdevatyA3.md">
-<details open><summary><h3>०३ या रोहिणीर्देवत्या३ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ या रोहिणीर्देवत्या३ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They that have the red one for divinity, and the kine that are  
 red—form after form, vigor (*váyas*) after vigor, with them we enclose  
 thee.
 
-##### Notes
+###### Notes
 The translation implies the easy emendation in **a** to  
 *róhiṇīdevatyās*, in accordance with the universal use of *devatya*  
 elsewhere. The 'red one' is perhaps the red star (or lunar asterism)  
@@ -304,10 +304,10 @@ Rohiṇī, our Aldebaran. Ppp. reads *rohiṇīr devatyā*, and in **b**
 रू॒पंरू॑पं वयो॑वय॒स्ताभि॑ष्ट्वा॒ परि॑ दध्मसि ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या रोहि॑णीर्देव॒त्या॑३ गावो॒ या उ॒त रोहि॑णीः।  
-रू॒पंरू॑पं॒ वयो॑वय॒स्ताभि॑ष्ट्वा॒ परि॑ दध्मसि ॥
+या᳓ रो᳓हिणीर् देवत्या᳙३ गा᳓वो या᳓ उत᳓ रो᳓हिणीः ।  
+रूपं᳓रूपं व᳓योवयस् ता᳓भिष् ट्वा प᳓रि दध्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -371,7 +371,7 @@ Rohiṇī, our Aldebaran. Ppp. reads *rohiṇīr devatyā*, and in **b**
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/050/12_shukeShu_me.md">
-<details open><summary><h3>०४ सुकेषु ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सुकेषु ते ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सूर्यः
@@ -452,10 +452,10 @@ ní ← ní (invariable)
 ह॒रि॒माण॒न्निद॑ध्मसि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुके॑षु ते हरि॒माणं॑ रोप॒णाका॑सु दध्मसि।  
-अथो॒ हारि॑द्रवेषु ते हरि॒माणं॒ नि द॑ध्मसि ॥
+शु᳓केषु ते हरिमा᳓णं रोपणा᳓कासु दध्मसि ।  
+अ᳓थो हारिद्रवे᳓षु ते हरिमा᳓णं नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -676,11 +676,11 @@ Auf die Papageien, auf die Ropanaka´s legen wir meine Gelbsucht und auf die Har
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. In the parrots, in the *ropaṇā́kās*, we put thy yellowness; likewise  
 in the *hā́ridravas* we deposit thy yellowness.
 
-##### Notes
+**Notes**
 Not one of our mss. gives at the beginning the true reading *śúkesu*, as  
 found in RV. i. 50. 12 ⌊and Ppp.⌋ (and TB. iii. 7. 6²²), but it is  
 presented by the comm., and by three of SPP's authorities. RV. and TB.  

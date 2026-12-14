@@ -46,15 +46,15 @@ A glorification of the sacrificial gharma or milk caldron
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/01_anaDvAndAdhAra_pRthivImuta.md">
-<details open><summary><h3>०१ अनड्वान्दाधार पृथिवीमुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अनड्वान्दाधार पृथिवीमुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The draft-ox sustains earth and sky; the draft-ox sustains the wide  
 atmosphere; the draft-ox sustains the six wide directions; the draft-ox  
 hath entered into all existence.
 
-##### Notes
+###### Notes
 That is, the ox in his capacity of draft-animal: the comm. says,  
 *śakaṭavahanasamartho vṛṣabhaḥ;* later in the hymn he is treated as  
 female, without change of the name to a feminine form (the fem. *-ḍuhī*  
@@ -77,10 +77,10 @@ becomes a regular *triṣṭubh*.⌋
 The Bull supports the wide-spread earth and heaven, the Bull supports the spacious air between them. The Bull supports the sky's six spacious regions: the universal world hath he pervaded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वान्दा॑धार पृथि॒वीमु॒त द्याम॑न॒ड्वान्दा॑धारो॒र्व१॒॑न्तरि॑क्षम्।  
-अ॑न॒ड्वान्दा॑धार प्र॒दिशः॒ षडु॒र्वीर॑न॒ड्वान्विश्वं॒ भुव॑न॒मा वि॑वेश ॥
+अनड्वा᳓न् दाधार पृथिवी᳓म् उत᳓ द्या᳓म् अनड्वा᳓न् दाधारोर्व् अ᳙१न्त᳓रिक्षम् ।  
+अनड्वा᳓न् दाधार प्रदि᳓शः ष᳓ड् उर्वी᳓र् अनड्वा᳓न् वि᳓श्वं भु᳓वनम् आ᳓ विवेश ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -184,16 +184,16 @@ The Bull supports the wide-spread earth and heaven, the Bull supports the spacio
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/02_anaDvAnindraH_sa.md">
-<details open><summary><h3>०२ अनड्वानिन्द्रः स ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अनड्वानिन्द्रः स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The draft-ox \[is\] Indra; he looks out from (for?) the cattle;  
 triple ways the mighty one (*śakrá*) measures out (traverses?); yielding  
 (*duh*) the past (? *bhūtá*), the future, existing things (*bhúvana*),  
 he goes upon (*car*) all the courses (*vratá*) of the gods.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *indrasya* for *indraḥ sa*, and in **c** it adds  
 *sam* before *bhūtam*, and has *bhuvanaṁ* instead of *-nā*. The comm.  
 has in **b** the curious reading *stiyān* for *trayā́n*, and hence we  
@@ -211,10 +211,10 @@ vs. loses its *bhurij* quality. The cadence of **b** is bad.⌋
 The Bull is Indra o'er the beasts he watches. He, Sakra measures out three several pathways. He, milking out the worlds, the past, the future, discharges all the Gods' eternal duties.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वानिन्द्रः॒ स प॒शुभ्यो॒ वि च॑ष्टे त्र॒यां छ॒क्रो वि मि॑मीते॒ अध्व॑नः।  
-भू॒तं भ॑वि॒ष्यद्भुव॑ना॒ दुहा॑नः॒ सर्वा॑ दे॒वानां॑ चरति व्र॒तानि॑ ॥
+अनड्वा᳓न् इ᳓न्द्रः स᳓ पशु᳓भ्यो वि᳓ चष्टे त्रयां᳓ छक्रो᳓ वि᳓ मिमीते अ᳓ध्वनः ।  
+भूतं᳓ भविष्य᳓द् भु᳓वना दु᳓हानः स᳓र्वा देवा᳓नाम् चरति व्रता᳓नि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -319,16 +319,16 @@ The Bull is Indra o'er the beasts he watches. He, Sakra measures out three sever
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/03_indro_jAto.md">
-<details open><summary><h3>०३ इन्द्रो जातो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्रो जातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Born an Indra among human beings (*manuṣyà*), he goes about (*car*)  
 shining brightly, a heated hot-drink (*gharmá*); he, being one of good  
 offspring, shall not go in mist (? *udārá*) who, understanding \[it\],  
 shall not partake of (*aś*) the draft-ox.
 
-##### Notes
+###### Notes
 The verse is obscure, and the translation in various points very  
 doubtful. The second pāda is apparently a beginning of the  
 identification of the ox with the *gharma*, a sacrificial draught of  
@@ -355,10 +355,10 @@ coördinate⌋; so that the reading is very suspicious. A few of our mss.
 Being produced among mankind as Indra, the Caldron works heated and brightly glowing. Let him not, with good sons, pass off in vapour who hath not eaten of the Ox with knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ जा॒तो म॑नु॒ष्ये॑ष्व॒न्तर्घ॒र्मस्त॒प्तश्च॑रति॒ शोशु॑चानः।  
-सु॑प्र॒जाः सन्त्स उ॑दा॒रे न स॑र्ष॒द्यो नाश्नी॒याद॑न॒डुहो॑ विजा॒नन् ॥
+इ᳓न्द्रो जातो᳓ मनुष्ये᳙ष्व् अन्त᳓र् घर्म᳓स् तप्त᳓श् चरति शो᳓शुचानः ।  
+सुप्रजाः᳓ स᳓न्त् स᳓ उदारे᳓ न᳓ सर्षद् यो᳓ ना᳓श्नीया᳓द् अनडु᳓हो विजान᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -428,16 +428,16 @@ Being produced among mankind as Indra, the Caldron works heated and brightly glo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/04_anaDvAnduhe_sukRtasya.md">
-<details open><summary><h3>०४ अनड्वान्दुहे सुकृतस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अनड्वान्दुहे सुकृतस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The draft-ox yields milk (*duh*) in the world of the well-done; the  
 purifying one fills him up from in front; Parjanya \[is\] his streams,  
 the Maruts his udder, the sacrifice his milk, the sacrificial gift the  
 milking of him.
 
-##### Notes
+###### Notes
 Ppp. appears to have read in **b** *pyāyet*, which would rectify the  
 meter; in **c** it combines *maruto ”dho*. *Pávamāna* in **b** might  
 signify the wind (then *purástāt* 'from the east'?) or soma; the comm.  
@@ -452,10 +452,10 @@ verse is rhythmically a *triṣṭubh* with redundant syllables (11 + 13: 12
 The Ox pours milk out in the world of virtue: in earliest time, he, Pavam5na, swells it. Parjanya is the stream, Maruts his udder, sacrifice is the milk, the meed his milking.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒ड्वान्दु॑हे सुकृ॒तस्य॑ लो॒क एनं॑ प्याययति॒ पव॑मानः पु॒रस्ता॑त्।  
-प॒र्जन्यो॒ धारा॑ म॒रुत॒ ऊधो॑ अस्य य॒ज्ञः पयो॒ दक्षि॑णा॒ दोहो॑ अस्य ॥
+अनड्वा᳓न् दुहे सुकृत᳓स्य लोक᳓ ऐ᳓नं प्याययति प᳓वमानः पुर᳓स्तात् ।  
+पर्ज᳓न्यो धा᳓रा मरु᳓त ऊ᳓धो अस्य यज्ञः᳓ प᳓यो द᳓क्षिणा दो᳓हो अस्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -550,23 +550,23 @@ The Ox pours milk out in the world of virtue: in earliest time, he, Pavam5na, sw
 
 ## ०५ यस्य नेशे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/011_anaDvAn/05_yasya_neshe.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓स्य नेशे यज्ञ᳓पतिर्न᳓ यज्ञो᳓ ना᳓स्य दातेशे न᳓ प्रतिग्रहीता᳓।  
+य᳓स्य ने᳓शे यज्ञ᳓पतिर्न᳓ यज्ञो᳓ ना᳓स्य दातेशे न᳓ प्रतिग्रहीता᳓।  
 यो᳓ विश्वजि᳓द्विश्वभृ᳓द्विश्व᳓कर्मा घर्मं᳓ नो ब्रूत यतम᳓श्च᳓तुष्पात् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/05_yasya_neshe.md">
-<details open><summary><h3>०५ यस्य नेशे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्य नेशे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of whom the lord of the sacrifice is not master (*īś*), nor the  
 sacrifice; not the giver is master of him, nor the acceptor; who is  
 all-conquering, all-bearing, all-working—tell ye us the hot-drink which  
 \[is\] four-footed.
 
-##### Notes
+###### Notes
 "Which" in **d** is *yatamá*, lit. 'which among the many.' The intended  
 answer, of course, is that this wondrous sacrificial drink is the ox.  
 Ppp. begins **c** with *yo viśvadṛg viśvakṛd v-*. The comm. declares the  
@@ -581,10 +581,10 @@ read, but declared equivalent to *brūte!*).
 That which not sacrifice nor sacrificer, not giver nor receiver rules and governs, All-winning, all-supporting, all-effecting,--which of all quadru- peds, tell us! is the Caldron?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ नेशे य॒ज्ञप॑ति॒र्न य॒ज्ञो नास्य॑ दातेशे॒ न प्र॑तिग्रही॒ता।  
-यो वि॑श्व॒जिद्वि॑श्व॒भृद्वि॒श्वक॑र्मा घ॒र्मं नो॑ ब्रूत यत॒मश्चतु॑ष्पात् ॥
+य᳓स्य ने᳓शे यज्ञ᳓पतिर् न᳓ यज्ञो᳓ ना᳓स्य दातेशे न᳓ प्रतिग्रहीता᳓ ।  
+यो᳓ विश्वजि᳓द् विश्वभृ᳓द् विश्व᳓कर्मा घर्मं᳓ नो ब्रूत यतम᳓श् च᳓तुष्पात् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -682,23 +682,23 @@ That which not sacrifice nor sacrificer, not giver nor receiver rules and govern
 
 ## ०६ येन देवाः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/011_anaDvAn/06_yena_devAH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ये᳓न देवाः᳓ स्वरारुरुहु᳓र्हित्वा᳓ श᳓रीरममृ᳓तस्य ना᳓भिम्।  
+ये᳓न देवाः᳓ स्व᳙रारुरुहु᳓र्हित्वा᳓ श᳓रीरममृ᳓तस्य ना᳓भिम्।  
 ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ घर्म᳓स्य व्रते᳓न त᳓पसा यशस्य᳓वः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/06_yena_devAH.md">
-<details open><summary><h3>०६ येन देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ येन देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. By whom the gods ascended to heaven (*svàr*), quitting the body, to  
 the navel of the immortal, by him may we go to the world of the  
 well-done, desiring glory, by the vow (*vratá*) of the hot-drink, by  
 penance.
 
-##### Notes
+###### Notes
   
   
   
@@ -717,10 +717,10 @@ the stock-phrase in **c**, cf. Bloomfield, AJP. xvii. 419.⌋ The verse
 May we, fame-seekers, reach the world of virtue by service of the Gharma and through fervour, Whereby the Gods went up to heaven, the centre of life eternal, having left the body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वाः स्व॑रारुरु॒हुर्हि॒त्वा शरी॑रम॒मृत॑स्य॒ नाभि॑म्।  
-तेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं घ॒र्मस्य॑ व्र॒तेन॒ तप॑सा यश॒स्यवः॑ ॥
+ये᳓न देवाः᳓ स्व᳙र् आरुरुहु᳓र् हित्वा᳓ श᳓रीरम् अमृ᳓तस्य ना᳓भिम् ।  
+ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ घर्म᳓स्य व्रते᳓न त᳓पसा यशस्य᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -788,15 +788,15 @@ May we, fame-seekers, reach the world of virtue by service of the Gharma and thr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/07_indro_rUpeNAgnirvahena.md">
-<details open><summary><h3>०७ इन्द्रो रूपेणाग्निर्वहेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इन्द्रो रूपेणाग्निर्वहेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Indra by form, Agni by carrying (*váha*), Prajāpati, Parameshṭhin,  
 Virāj; in Viśvānara he strode, in Vāiśvānara he strode, in the draft-ox  
 he strode; he made firm, he sustained.
 
-##### Notes
+###### Notes
 This is the obscurest verse of this obscure hymn, and no attempt will be  
 made to solve its riddles. Ppp. has a quite different text: *indro  
 balenā ’sya parameṣṭhī vratenāi ’na gāus tena vāiśvadevāḥ: yo ‘smān  
@@ -826,11 +826,11 @@ Agni seems to rest on Agni's chief function of "carrying"; cf. RV. x.
 Prajapati, supreme and sovran ruler, Indra by form and by his shoulder Agni, Came to Visvanara, came to all men's Bullock: he firmly forti- fied and held securely.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ रू॒पेणा॒ग्निर्वहे॑न प्र॒जाप॑तिः परमे॒ष्ठी वि॒राट्।  
-वि॒श्वान॑रे अक्रमत वैश्वान॒रे अ॑क्रमतान॒डुह्य॑क्रमत।  
-सोऽदृं॑हयत॒ सोऽधा॑रयत ॥
+इ᳓न्द्रो रूपे᳓णाग्नि᳓र् व᳓हेन प्रजा᳓पतिः परमेष्ठी᳓ विरा᳓ट् ।  
+विश्वा᳓नरे अक्रमत वैश्वानरे᳓ अक्रमतानदु᳓ह्य् अक्रमत ।  
+सो᳓ ऽदृंहयत सो᳓ ऽधारयत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -898,15 +898,15 @@ Prajapati, supreme and sovran ruler, Indra by form and by his shoulder Agni, Cam
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/08_madhyametadanaDuho_yatraiSha.md">
-<details open><summary><h3>०८ मध्यमेतदनडुहो यत्रैष ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ मध्यमेतदनडुहो यत्रैष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. That is the middle of the draft-ox, where this carrying (*váha*) is  
 set; so much of him is in front (*prācī́na*) as he is put all together on  
 the opposite side.
 
-##### Notes
+###### Notes
 The virtual meaning of the second half-verse appears plainly to be that  
 the two parts of the ox, before and behind the point where the pull  
 comes (i.e. where the yoke rests) are equal; but it is strangely  
@@ -923,10 +923,10 @@ rather 'where the burden is put,' i.e. the back; cf. Deussen, l.c., p.
 The middle of the Bullock's neck, there where the shoulder-bar is placed, Extends as far to east of him as that is settled to the west.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मध्य॑मे॒तद॑न॒डुहो॒ यत्रै॒ष वह॒ आहि॑तः।  
-ए॒ताव॑दस्य प्रा॒चीनं॒ यावा॑न्प्र॒त्यङ्स॒माहि॑तः ॥
+म᳓ध्यम् एत᳓द् अनडु᳓हो य᳓त्रैष᳓ व᳓ह आ᳓हितः ।  
+एता᳓वद् अस्य प्राची᳓नं या᳓वान् प्रत्य᳓ङ् समा᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -990,14 +990,14 @@ The middle of the Bullock's neck, there where the shoulder-bar is placed, Extend
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/09_yo_vedAnaDuho.md">
-<details open><summary><h3>०९ यो वेदानडुहो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यो वेदानडुहो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Whoso knows the milkings of the draft-ox, seven, unfailing, both  
 progeny and world he obtains: so the seven seers know.
 
-##### Notes
+###### Notes
 Ppp. reads *anapadasyatas* both here (**b**) and at 12 **d**; it also  
 combines *saptarṣ-* in **d**, as does the comm., and a couple of SPP's  
 authorities. For consistency, our text ought to combine in **a-b**  
@@ -1014,10 +1014,10 @@ vs. is misprinted.⌋
 He whosoever knows the seven exhaustless pourings of the Ox, Wins himself offspring and the world: the great Seven Rishis know this well.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वेदा॑न॒डुहो॒ दोहा॑न्स॒प्तानु॑पदस्वतः।  
-प्र॒जां च॑ लो॒कं चा॑प्नोति॒ तथा॑ सप्तऋ॒षयो॑ विदुः ॥
+यो᳓ वे᳓दानदु᳓हो दो᳓हान् सप्ता᳓नुपदस्वतः ।  
+प्रजां᳓ च लोकं᳓ चाप्नोति त᳓था सप्तऋष᳓यो विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1111,15 +1111,15 @@ He whosoever knows the seven exhaustless pourings of the Ox, Wins himself offspr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/10_padbhiH_sedimavakrAmannirAm.md">
-<details open><summary><h3>१० पद्भिः सेदिमवक्रामन्निराम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० पद्भिः सेदिमवक्रामन्निराम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. With his feet treading down debility (*sedí*), with his thighs  
 (*ján̄ghā*) extracting (*ut-khid*) refreshing drink—with weariness go the  
 draft-ox and the plowman unto sweet drink (*kīlála*).
 
-##### Notes
+###### Notes
 The verse seems rather out of place here. As both *n* and *m* final are  
 assimilated to an initial palatal, the *pada*-text commits the blunder  
 in **b** of understanding *írāṁ* to be for *írān;* and, as is usual in  
@@ -1137,10 +1137,10 @@ added, he glosses with *bhūmim!*
 With feet subduing weariness, with legs extracting freshening draughts, Through toil the plougher and the Ox approach the honeyed beverage.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒द्भिः से॒दिम॑व॒क्राम॒न्निरां॒ जङ्घा॑भिरुत्खि॒दन्।  
-श्रमे॑णान॒ड्वान्की॒लालं॑ की॒नाश॑श्चा॒भि ग॑छतः ॥
+पद्भिः᳓ सेदि᳓म् अवक्रा᳓मन्न् इ᳓रां ज᳓ङ्घाभिर् उत्खिद᳓न् ।  
+स्र᳓मेणानड्वा᳓न् कीला᳓लं कीना᳓शश् चाभि᳓ गछतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1204,15 +1204,15 @@ With feet subduing weariness, with legs extracting freshening draughts, Through 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/11_dvAdasha_vA.md">
-<details open><summary><h3>११ द्वादश वा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ द्वादश वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Twelve, indeed, they declare those nights of the vow (*vrátya*) of  
 Prajāpati; whoso knows the *bráhman* within them (*tátro ’pa*)—that  
 verily is the vow of the draft-ox.
 
-##### Notes
+###### Notes
 Or, "those twelve nights they declare to be for the vow" etc.: it is  
 uncertain what is object and what objective predicate in the sentence.  
 Ppp. reads and combines *vrātyā ”huṣ pr-* in **b**; for the unusual  
@@ -1229,10 +1229,10 @@ quotes TS. v. 6. 7¹ as to the twelve nights of consecration.
 Assigned are these twelve nights, they say, as holy to Prajapati: Whoever knows their proper prayer performs the service of the Ox.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वाद॑श॒ वा ए॒ता रात्री॒र्व्रत्या॑ आहुः प्र॒जाप॑तेः।  
-तत्रोप॒ ब्रह्म॒ यो वेद॒ तद्वा अ॑न॒डुहो॑ व्र॒तम् ॥
+द्वा᳓दश वा᳓ एता᳓ रा᳓त्रीर् व्र᳓त्या आहुः प्रजा᳓पतेः ।  
+त᳓त्रो᳓प ब्र᳓ह्म यो᳓ वे᳓द त᳓द् वा᳓ अनडु᳓हो व्रत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1299,15 +1299,15 @@ Assigned are these twelve nights, they say, as holy to Prajapati: Whoever knows 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/011_anaDvAn/12_duhe_sAyam.md">
-<details open><summary><h3>१२ दुहे सायम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ दुहे सायम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. He milks (*duh*) at evening, he milks in the morning, he milks about  
 midday; the milkings of him that come together, those unfailing ones we  
 know.
 
-##### Notes
+###### Notes
 Ppp. has for **a, b** *duhe vā ’naḍvān sāyaṁ duhe prātar duke divā*, and  
 at the end (as above noted) *anapadasyatas*. The comm. supplies to  
 *duhe* either *anaḍvāham* as object (with the worshiper as subject), or  
@@ -1320,10 +1320,10 @@ beneficiary); *saṁ yanti* he explains by *phalena saṁgacchante*.
 At evening he is milked, is milked at early morn, is milked at noon. We know that streams of milk that flow from him are in- exhaustible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॒हे सा॒यं दु॒हे प्रा॒तर्दु॒हे म॒ध्यंदि॑नं॒ परि॑।  
-दोहा॒ ये अ॑स्य सं॒यन्ति॒ तान्वि॒द्मानु॑पदस्वतः ॥
+दुहे᳓ सायं᳓ दुहे᳓ प्रात᳓र् दुहे᳓ मध्यं᳓दिनं प᳓रि ।  
+दो᳓हा ये᳓ अस्य संय᳓न्ति ता᳓न् विद्मा᳓नुपदस्वतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

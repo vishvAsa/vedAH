@@ -72,15 +72,15 @@ A glorification of the mystical abstraction Viraj
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/01_virADvA_idamagra.md">
-<details open><summary><h3>०१ विराड्वा इदमग्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विराड्वा इदमग्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. *Virā́j* verily was this \[universe\] in the beginning; of her when  
 born everything was afraid, \[thinking\] "this one indeed will become  
 this \[universe\]."
 
-##### Notes
+###### Notes
 Ppp. reads *‘jāyata* for *āsīt*, and, after *tasyās, jātāyā ’bibhed eka  
 sarvam: yam eve ’dam bhaviṣyati na vayam iti.*
 </details>
@@ -90,10 +90,9 @@ sarvam: yam eve ’dam bhaviṣyati na vayam iti.*
 Viraj at first was This. At birth all feared her; the thought, She will become this All, struck terror.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒राड्वा इ॒दमग्र॑ आसी॒त्तस्या॑ जा॒तायाः॒।  
-सर्व॑मबिभेदि॒यमे॒वेदं भ॑वि॒ष्यतीति॑ ॥
+विरा᳓ड् वा᳓ इद᳓म् अ᳓ग्र आसीत् त᳓स्या जाता᳓याः स᳓र्वम् अबिभेद् इय᳓म् एवे᳓दं᳓ भविष्य᳓ती᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -157,15 +156,15 @@ Viraj at first was This. At birth all feared her; the thought, She will become t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/02_sodakrAmatsA_gArhapatye.md">
-<details open><summary><h3>०२ सोदक्रामत्सा गार्हपत्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सोदक्रामत्सा गार्हपत्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. She ascended (*ut-kram*); she descended (*ni-kram*) in the  
 householder's fire (*gā́rhapatya*); house-sacrificing (*gṛhamedhín*)  
 house-holder ⌊*gṛhápati*⌋ becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 This paragraph and the one following are wanting in Ppp.
 </details>
 
@@ -174,9 +173,9 @@ This paragraph and the one following are wanting in Ppp.
 She rose, the Garhapatya fire she entered. He who knows this becomes lord of a household, performer of domestic sacri- fices.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा गार्ह॑पत्ये॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ गा᳓र्हपत्ये न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -233,15 +232,15 @@ She rose, the Garhapatya fire she entered. He who knows this becomes lord of a h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/03_gRhamedhI_gRhapatirbhavati.md">
-<details open><summary><h3>०३ गृहमेधी गृहपतिर्भवति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ गृहमेधी गृहपतिर्भवति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. She ascended; she descended in the fire of offering (*āhavanī́ya*): to  
 his god-invocation the gods go, dear to the gods becometh he who knoweth  
 thus.
 
-##### Notes
+###### Notes
   
   
   
@@ -260,9 +259,9 @@ paragraph.
 She mounted up, the Eastward fire she entered. He who knows this becomes the Gods' beloved, and to his call they come when she invokes them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गृ॑हमे॒धी गृ॒हप॑तिर्भवति॒ य ए॒वं वेद॑ ॥
+गृहमेधी᳓ गृह᳓पतिर् भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -318,15 +317,15 @@ She mounted up, the Eastward fire she entered. He who knows this becomes the God
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/04_sodakrAmatsAhavanIye_nyakrAmat.md">
-<details open><summary><h3>०४ सोदक्रामत्साहवनीये न्यक्रामत् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सोदक्रामत्साहवनीये न्यक्रामत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. She ascended; she descended in the southern ⌊*dákṣiṇa*⌋ fire:  
 justified (? *-ṛtá*) by the offering, fit for sacrificial gifts  
 ⌊*dakṣiṇī́ya*⌋, fit for refuge (*vā́sateya*) becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 Our *pada*-mss. divide *yajñártas* into *yajña॰ṛ́taḥ*, which is evidently  
 wrong, for *yajñá॰ṛtaḥ* ⌊as indeed two of SPP's read⌋; and the quotation  
 of the word under Prāt. iii. 64 also indicates that the latter is the  
@@ -339,9 +338,9 @@ true accent. Ppp. reads instead *yajñāntas*, and omits after it
 She mounted up, the Southward fire she entered. He who knows this becomes a fit performer of sacrifice, meet for honour, shelter-giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्साह॑व॒नीये॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓हवनी᳓ये न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -398,14 +397,14 @@ She mounted up, the Southward fire she entered. He who knows this becomes a fit 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/05_yantyasya_devA.md">
-<details open><summary><h3>०५ यन्त्यस्य देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यन्त्यस्य देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. She ascended; she descended in the assembly (*sabhā́*): \[men\] go to  
 his assembly, fit for the assembly becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -413,9 +412,9 @@ his assembly, fit for the assembly becometh he who knoweth thus.
 She mounted up, she entered the Assembly. He who knows this becomes polite and courtly, and people come as guests to his assembly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्य दे॒वा दे॒वहू॑तिं प्रि॒यो दे॒वानां॑ भवति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्य देवा᳓ देव᳓हूतिं प्रियो᳓ देवा᳓नां भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -475,14 +474,14 @@ She mounted up, she entered the Assembly. He who knows this becomes polite and c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/06_sodakrAmatsA_daxiNAgnau.md">
-<details open><summary><h3>०६ सोदक्रामत्सा दक्षिणाग्नौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ सोदक्रामत्सा दक्षिणाग्नौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. She ascended; she descended in the gathering (*sámiti*): \[men\] go  
 to his gathering, fit for gatherings becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 This superfluous equivalent of §5 is wanting in Ppp.
 </details>
 
@@ -491,9 +490,9 @@ This superfluous equivalent of §5 is wanting in Ppp.
 She mounted up, she passed within the meeting. He who knows this becomes fit for the meeting, and to his hall of meeting come the people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा द॑क्षिणा॒ग्नौ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ दक्षिणाग्नौ᳓ न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -550,14 +549,14 @@ She mounted up, she passed within the meeting. He who knows this becomes fit for
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/07_yajnarto_daxiNIyo.md">
-<details open><summary><h3>०७ यज्ञर्तो दक्षिणीयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यज्ञर्तो दक्षिणीयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. She ascended; she descended in address (? *āmántraṇa*); \[men\] go to  
 his address, fit for address becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 By the connection, āmántraṇa ought to involve the idea of a locality.  
 Instead of ⌊line 2?⌋, Ppp. repeats *yajñānto vāsateyo bhavati* etc. from  
 §4.  
@@ -575,9 +574,9 @@ anuṣṭubh; 15. āsurī gāyatrī; 17. sāmnī bṛhatī.*\]
 She mounted up, she entered Consultation. Whoso knows this is fit to be consulted, and to his consultation come the people.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञर्तो॑ दक्षि॒णीयो॒ वास॑तेयो भवति॒ य ए॒वं वेद॑ ॥
+यज्ञ᳓र्तो दक्षिणी᳓यो वा᳓सतेयो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -634,14 +633,14 @@ She mounted up, she entered Consultation. Whoso knows this is fit to be consulte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/08_sodakrAmatsA_sabhAyAm.md">
-<details open><summary><h3>०८ सोदक्रामत्सा सभायाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ सोदक्रामत्सा सभायाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. She ascended; she stood striding (? *víkrāntā*) fourfold in the  
 atmosphere.
 
-##### Notes
+###### Notes
 The phrase 'she ascended' is prefixed by only one or two of the mss.  
 (P.s.m.R.), but is implied in the metrical description of the Anukr.
 </details>
@@ -651,9 +650,9 @@ The phrase 'she ascended' is prefixed by only one or two of the mss.
 She mounted up, and, into four divided, she took her station in the air's mid-region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा स॒भायां॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ सभा᳓यां न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -710,14 +709,14 @@ She mounted up, and, into four divided, she took her station in the air's mid-re
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/09_yantyasya_sabhAm.md">
-<details open><summary><h3>०९ यन्त्यस्य सभाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यन्त्यस्य सभाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Of her gods and men said: "she verily knoweth that upon which we of  
 both classes may subsist; let us call to her."
 
-##### Notes
+###### Notes
 Ppp. reads at the end *hvayāmahi* (without *iti*).
 </details>
 
@@ -726,9 +725,9 @@ Ppp. reads at the end *hvayāmahi* (without *iti*).
 Of her the Gods and men said, This she knoweth. That we may both have life let us invoke her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्य स॒भां सभ्यो॑ भवति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्य सभां᳓ स᳓भ्यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -786,13 +785,13 @@ Of her the Gods and men said, This she knoweth. That we may both have life let u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/10_sodakrAmatsA_samitau.md">
-<details open><summary><h3>१० सोदक्रामत्सा समितौ ...{Loading}...</h3></summary>
+<details open><summary><h6>१० सोदक्रामत्सा समितौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. They called to her:
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -800,9 +799,9 @@ Of her the Gods and men said, This she knoweth. That we may both have life let u
 Thus did they cry to her:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा समि॑तौ॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓ स᳓मितौ न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -859,14 +858,14 @@ Thus did they cry to her:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/11_yantyasya_samitim.md">
-<details open><summary><h3>११ यन्त्यस्य समितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यन्त्यस्य समितिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. "O refreshment, come! O *svadhā́*, come! O pleasantness, come! O  
 thou rich in cheer (*írā*), come!"
 
-##### Notes
+###### Notes
 Ppp. combines *svadhe ’hi* and *sūnṛte ’hi*, and omits *iti* at the end  
 (as in §9).
 </details>
@@ -876,9 +875,9 @@ Ppp. combines *svadhe ’hi* and *sūnṛte ’hi*, and omits *iti* at the end
 Come, Strength! come, Food! come, Charmer! come, Free- giver!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्य॒ समि॑तिं सामि॒त्यो भ॑वति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्य स᳓मितिं सामित्यो᳓ भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -936,14 +935,14 @@ Come, Strength! come, Food! come, Charmer! come, Free- giver!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/12_sodakrAmatsAmantraNe_nyakrAmat.md">
-<details open><summary><h3>१२ सोदक्रामत्सामन्त्रणे न्यक्रामत् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ सोदक्रामत्सामन्त्रणे न्यक्रामत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Of her Indra was the young (*vatsá*), *gāyatrī́* the halter, cloud  
 the udder;
 
-##### Notes
+###### Notes
 Ppp. begins *tasyā ’gnir vat-*. Accent in our text, with all the mss.,  
 *āsīt*.
 </details>
@@ -953,9 +952,9 @@ Ppp. begins *tasyā ’gnir vat-*. Accent in our text, with all the mss.,
 Her calf, her well-beloved calf, was Indra: Gayatri was her rope, the cloud her udder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सामन्त्र॑णे॒ न्य᳡क्रामत्।
+सो᳓द् अक्रामत् सा᳓म᳓न्त्रणे न्य् अ᳙क्रामत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1012,14 +1011,14 @@ Her calf, her well-beloved calf, was Indra: Gayatri was her rope, the cloud her 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/13_yantyasyAmantraNamAmantraNIyo_bhavati.md">
-<details open><summary><h3>१३ यन्त्यस्यामन्त्रणमामन्त्रणीयो भवति ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यन्त्यस्यामन्त्रणमामन्त्रणीयो भवति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Both *bṛhát* and *rathantará* were two teats; both *yajñāyajñíya*  
 and *vāmadevyá* \[were\] two.
 
-##### Notes
+###### Notes
 Ppp. prefixes a *tasyās* at the beginning. Accent again in our text  
 *ā́stam*, with all the mss.
 </details>
@@ -1029,9 +1028,9 @@ Ppp. prefixes a *tasyās* at the beginning. Accent again in our text
 Two teats she had, Rathantara and Brihat, two, Yajnayajniya and Vamadevya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्त्य॑स्या॒मन्त्र॑णमामन्त्र॒णीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+य᳓न्त्य् अस्याम᳓न्त्रणम् आमन्त्रणी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1089,14 +1088,14 @@ Two teats she had, Rathantara and Brihat, two, Yajnayajniya and Vamadevya.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/14_sodakrAmatsAntarixe_chaturdhA.md">
-<details open><summary><h3>१४ सोदक्रामत्सान्तरिक्षे चतुर्धा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ सोदक्रामत्सान्तरिक्षे चतुर्धा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Herbs did the gods milk \[from her\] by *rathantará*, expansion  
 (*vyácas*) by *bṛhát;*
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1104,9 +1103,9 @@ Two teats she had, Rathantara and Brihat, two, Yajnayajniya and Vamadevya.
 With the Rathantara the Gods milked from her the Plants, and all the wide expanse with Brihat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सान्तरि॑क्षे चतु॒र्धा विक्रा॑न्तातिष्ठत् ॥
+सो᳓द् अक्रामत् सा᳓न्त᳓रिक्षे चतुर्धा᳓ वि᳓क्रान्तातिष्ठत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1164,13 +1163,13 @@ With the Rathantara the Gods milked from her the Plants, and all the wide expans
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/15_tAM_devamanuShyA.md">
-<details open><summary><h3>१५ तां देवमनुष्या ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ तां देवमनुष्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Waters by *vāmadevyá*, the sacrifice by *yajñāyajñíya*.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1178,9 +1177,9 @@ With the Rathantara the Gods milked from her the Plants, and all the wide expans
 They drew the Waters forth with Vamadevya, with Yajnayaj- niya they milked out worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां दे॑वमनु॒ष्या᳡ अब्रुवन्नि॒यमे॒व तद्वे॑द॒ यदु॒भय॑ उप॒जीवे॑मे॒मामुप॑ ह्वयामहा॒ इति॑ ॥
+तां᳓ देवमनुष्या᳙ अब्रुवन्न् इय᳓म् एव᳓ त᳓द् वेद य᳓द् उभ᳓य उपजी᳓वेमेमा᳓म् उ᳓प ह्वयामहा इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1244,13 +1243,13 @@ They drew the Waters forth with Vamadevya, with Yajnayaj- niya they milked out w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/16_tAmupAhvayanta.md">
-<details open><summary><h3>१६ तामुपाह्वयन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ तामुपाह्वयन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Herbs doth *rathantará* milk, expansion doth *bṛhát*,
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1258,9 +1257,9 @@ They drew the Waters forth with Vamadevya, with Yajnayaj- niya they milked out w
 For him who knoweth this, Rathantara poureth out Plants, and Brihat yieldeth wide expansion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामुपा॑ह्वयन्त ॥
+ता᳓म् उ᳓पाह्वयन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1307,20 +1306,20 @@ For him who knoweth this, Rathantara poureth out Plants, and Brihat yieldeth wid
 
 ## १७ ऊर्ज एहि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/010_virAT/17_Urja_ehi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ऊ᳓र्ज ए᳓हि स्व᳓ध एहि सू᳓नृत ए᳓ही᳓रावत्ये᳓ही᳓ति ॥
+ऊ᳓र्ज ए᳓हि स्व᳓ध ए᳓हि सू᳓नृत ए᳓ही᳓रावत्ये᳓ही᳓ति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/17_Urja_ehi.md">
-<details open><summary><h3>१७ ऊर्ज एहि ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ऊर्ज एहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Waters doth *vāmadevyá*, the sacrifice doth *yajñāyajñíya*, for him  
 who knoweth thus.
 
-##### Notes
+###### Notes
 For the last two paragraphs, Ppp. reads: *te vāi virājāḥ kāmadhuga stanā  
 kāmaṁkāmaṁ yajamānan maha yaḥ*.  
   
@@ -1336,9 +1335,9 @@ kāmaṁkāmaṁ yajamānan maha yaḥ*.
 Waters from Vamdevya come, from Yajnayajniya sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ज॒ एहि॒ स्वध॑ एहि॒ सूनृ॑त॒ एहीरा॑व॒त्येहीति॑ ॥
+ऊ᳓र्ज ए᳓हि स्व᳓ध ए᳓हि सू᳓नृत ए᳓ही᳓रावत्य् ए᳓ही᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1401,16 +1400,16 @@ Waters from Vamdevya come, from Yajnayajniya sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/18_tasyA_indro.md">
-<details open><summary><h3>१८ तस्या इन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ तस्या इन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. She ascended; she came to the forest trees; the forest trees slew  
 her; she in a year came into being; therefore what is cut of the forest  
 trees grows over in a year; cut off (*vraśc*) is his unfriendly foe  
 (*bhrā́tṛvya*) who knoweth thus.
 
-##### Notes
+###### Notes
 Only P.s.m. and R. give here the first phrase, and only R. in the three  
 following paragraphs. Ppp. puts *vanaspatīnām* after *saṁvatsare*. ⌊For  
 *vṛścáte*, see note to vi. 136. 3.⌋
@@ -1421,9 +1420,9 @@ following paragraphs. Ppp. puts *vanaspatīnām* after *saṁvatsare*. ⌊For
 She rose, she came unto the tress: they killed her. A year went by and she again existed. Hence in a year the wounds of trees heal over. He who knows this sees his loathed rival wounded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒ इन्द्रो॑ व॒त्स आसी॑द्गाय॒त्र्य᳡भि॒धान्य॒भ्रमूधः॑ ॥
+त᳓स्या इ᳓न्द्रो वत्स᳓ आ᳓सीद् गायत्र्य् अ᳙भिधा᳓न्य् अभ्र᳓म् ऊ᳓धः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1481,16 +1480,16 @@ She rose, she came unto the tress: they killed her. A year went by and she again
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/19_bRhachcha_rathantaram.md">
-<details open><summary><h3>१९ बृहच्च रथन्तरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ बृहच्च रथन्तरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. She ascended; she came to the Fathers; the Fathers slew her; she in  
 a month came into being; therefore to the Fathers they give in a month  
 the monthly \[oblation\]; he understandeth the road that goes to the  
 Fathers who knoweth thus.
 
-##### Notes
+###### Notes
 Again Ppp. puts *pitṛbhyas* after *māsi* ⌊R's collation, *masi*⌋, and  
 then reads *dadhatas svadhāvān pitṛṣu bhavati pitṛyāṇaṁ* etc. O.R.  
 accent *jānā́ti*.
@@ -1501,9 +1500,9 @@ accent *jānā́ti*.
 She mounted up, she came unto the Fathers: they killed her: in a month she re-existed. Hence men give monthly offerings to the Fathers: who knows this, knows the path which they have trodden.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हच्च॑ रथन्त॒रं च॒ द्वौ स्तना॒वास्तां॑ यज्ञाय॒ज्ञियं॑ च वामदे॒व्यं च॒ द्वौ ॥
+बृह᳓च् च रथंतरं᳓ च द्वौ᳓ स्त᳓नाव् आ᳓स्तां यज्ञायज्ञि᳓यं च वामदेव्यं᳓ च द्वौ᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1565,16 +1564,16 @@ She mounted up, she came unto the Fathers: they killed her: in a month she re-ex
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/20_oShadhIreva_rathantareNa.md">
-<details open><summary><h3>२० ओषधीरेव रथन्तरेण ...{Loading}...</h3></summary>
+<details open><summary><h6>२० ओषधीरेव रथन्तरेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. She ascended; she came to the gods; the gods slew her; she in a  
 half-month came into being; therefore for the gods they make *váṣaṭ* in  
 a half-month: he understandeth the road that goes to the gods who  
 knoweth thus.
 
-##### Notes
+###### Notes
 Ppp. reads *tasmād ardhamāse devebhyo juhoti: juhoty agnihotraṁ pra  
 devay-*. O.K. again accent *jānā́ti*.
 </details>
@@ -1584,9 +1583,9 @@ devay-*. O.K. again accent *jānā́ti*.
 She rose, she came unto the Gods: they killed her: but in a fortnight she again was living. Fortnightly, hence, men serve the Gods with Vasat! Who knows this knows the way which Gods pass over.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीरे॒व र॑थन्त॒रेण॑ दे॒वा अ॑दुह्र॒न्व्यचो॑ बृ॒हता ॥
+ओ᳓षधीर् एव᳓ रथंतरे᳓ण देवा᳓ अदुह्रन् व्य᳓चो बृह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1643,15 +1642,15 @@ She rose, she came unto the Gods: they killed her: but in a fortnight she again 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/21_apo_vAmadevyena.md">
-<details open><summary><h3>२१ अपो वामदेव्येन ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ अपो वामदेव्येन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. She ascended; she came to men (*manuṣyà*); men slew her; she at once  
 (*sadyás*) came into being; therefore on both days they present  
 (*upa-hṛ*) to men; in his house do they present who knoweth thus.
 
-##### Notes
+###### Notes
 'Present,' i.e. 'food'; 'on both days' is a queer expression for 'every  
 day.' Ppp. is corrupt, but perhaps means *ahar-ahar manuṣyāṇām upa h-.*  
   
@@ -1693,9 +1692,9 @@ gāyatrī; **c** of 29. sāmny anuṣṭubh.*\]
 She mounted up, she came to men: they killed her Presently she regained her life and being. Hence on both days to men they bring and offer--who knows this--near-seated in the dwelling.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो वा॑मदे॒व्येन॑ य॒ज्ञं य॑ज्ञाय॒ज्ञिये॑न ॥
+अपो᳓ वामदेव्ये᳓न यज्ञं᳓ यज्ञायज्ञि᳓येन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1749,17 +1748,17 @@ She mounted up, she came to men: they killed her Presently she regained her life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/22_oShadhIrevAsmai_rathantaram.md">
-<details open><summary><h3>२२ ओषधीरेवास्मै रथन्तरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ ओषधीरेवास्मै रथन्तरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. She ascended; she came to the Asuras; the Asuras called to her: O  
 illusion (*māyā́*), come! of her Virochana son of Prahrāda was young  
 (*vatsá*), the metal-(*áyas-*)vessel \[was\] vessel; her Dvimūrdhan son  
 of Ṛitu milked; from her he milked illusion; that illusion the Asuras  
 subsist upon; one to be subsisted on becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 R. alone gives the first phrase in §§22-28. In this and the following  
 paragraphs to 29 inclusive, the text should accent *ā́sīt*, with all the  
 mss. Ppp. reads *vāirocanas* instead of *vir-*. Single points in these  
@@ -1772,9 +1771,9 @@ paragraphs find correspondences in MS. iv. (p. 21, l. 14 ff.; p. 36, l.
 She rose, approached the Asuras: they called her: their cry was, Come, O Maya, come thou hither. Her dear calf was Virochana Prahradi: her milking vessel was a. pan of iron. Dvimurdha Artvya milked her, yea, this Maya, The Asuras depend for life on Maya. He who knows this becomes a fit supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धीरे॒वास्मै॑ रथन्त॒रं दु॑हे॒ व्यचो॑ बृ॒हत् ॥
+ओ᳓षधीर् एवा᳓स्मै रथंतरं᳓ दुहे व्य᳓चो बृह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1830,17 +1829,17 @@ She rose, approached the Asuras: they called her: their cry was, Come, O Maya, c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/23_apo_vAmadevyam.md">
-<details open><summary><h3>२३ अपो वामदेव्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ अपो वामदेव्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. She ascended; she came to the Fathers; the Fathers called to her: O  
 *svadhā́*, come! of her king Yama was young, the silver-vessel \[was\]  
 vessel; her Antaka son of Mṛityu milked; from her he milked *svadhā́;*  
 that *svadhā́* the Fathers subsist upon: one to be subsisted upon  
 becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 The *saṁhitā*-mss. vary a good deal over *mārtyavò ‘dhok:* P.M. read  
 *mārtvyò*, R. *mārtvyó*, E.O.K. *mārtyavó*, T. *mārtyávo;* ⌊cf.  
 introd.⌋. Ppp. has instead *ādityo;* and it omits *rājā* after *yamas;*  
@@ -1852,9 +1851,9 @@ it puts the paragraph after our 24.
 She mounted up, she came unto the Fathers. The Fathers called. to her, O Food, come hither. King Yama was her calf, her pail was silvern. Antaka, Mrityu's. son, milked her, this Svadha. This Food the Fathers make their lives' sustainer. He who* knows this becomes a meet supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो वा॑मदे॒व्यं य॒ज्ञं य॑ज्ञाय॒ज्ञियं॒ य वेद॑ ॥
+अपो᳓ वामदेव्यं᳓ यज्ञं᳓ यज्ञायज्ञि᳓यं य᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1911,10 +1910,10 @@ She mounted up, she came unto the Fathers. The Fathers called. to her, O Food, c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/24_sodakrAmatsA_vanaspatInAgachChattAm.md">
-<details open><summary><h3>२४ सोदक्रामत्सा वनस्पतीनागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ सोदक्रामत्सा वनस्पतीनागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. She ascended; she came to men (*manuṣyà*); men called to her: O rich  
 in cheer, come! of her Manu son of Vivasvant was young, earth \[was\]  
 vessel; her Pṛithī son of Vena milked; from her he milked both  
@@ -1922,7 +1921,7 @@ cultivation (*kṛṣí*) and grain; upon those two, both cultivation and
 grain, men subsist; successful by what is cultivated (*kṛṣṭá-*), one to  
 be subsisted upon, becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 *Té* at beginning of **d** is rendered in accordance with the paragraphs  
 that precede and follow; but the *pada*-text reads *té* simply (not *té  
 íti*), as if it qualified *manuṣyā̀s*. Ppp. reads *pṛthus* for *pṛthī*.  
@@ -1935,9 +1934,9 @@ An accent-mark has dropped out in our edition under the *va* of
 She mounted up, she came to men. They called her, Come unto- us, come hither thou Free-giver! Earth was her milking-pail, the calf beside her Manu Vaivasvata, Vivasvan's offspring. Prithi the son of Vena was her milker: he milked forth hus- bandry and grain for sowing. These men depend for life on corn and tillage. He who knows this becomes a meet supporter, successful in the culture of his_ corn-land.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा वन॒स्पती॒नाग॑च्छ॒त्तां वन॒स्पत॑योऽघ्नत॒ सा सं॑वत्स॒रे सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ व᳓नस्प᳓तीन् आ᳓गछत् तां᳓ व᳓नस्प᳓तयो ऽघ्नत सा᳓ संवत्सरे᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2001,10 +2000,10 @@ She mounted up, she came to men. They called her, Come unto- us, come hither tho
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/25_tasmAdvanaspatInAM_saMvatsare.md">
-<details open><summary><h3>२५ तस्माद्वनस्पतीनां संवत्सरे ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ तस्माद्वनस्पतीनां संवत्सरे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. She ascended; she came to the seven seers; the seven seers called to  
 her: O rich in *bráhman*, come! of her king Soma was young, meter  
 \[was\] vessel; her Brihaspati son of An̄giras milked; from her he milked  
@@ -2012,7 +2011,7 @@ both *bráhman* and penance; upon that, both *bráhman* and penance, the
 seven seers subsist; possessed of *bráhman*-splendor, one to be  
 subsisted upon, becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 Ppp. puts this paragraph after our 26, and omits *rājā* after *somas* in  
 **b**.
 </details>
@@ -2022,9 +2021,9 @@ Ppp. puts this paragraph after our 26, and omits *rājā* after *somas* in
 She rose, she came unto the Seven Rishis. They called her,. Come, Rich in Devotion! hither. King Soma was her calf. the Moon her milk-pail. Brihaspati. Angirasa, her milker, Drew from her udder Prayer and Holy Fervour. Fervour and Prayer maintain the Seven Rishis. He who knows this becomes a meet supporter, a priest illustri- ous for his sacred knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒द्वन॒स्पती॑नां संवत्स॒रे वृ॒क्णमपि॑ रोहति वृ॒श्चते॒ऽस्याप्रि॑यो॒ भ्रातृ॑व्यो॒ य ए॒वं वेद॑ ॥
+त᳓स्माद् व᳓नस्प᳓तीनां संवत्सरे᳓ वृक्ण᳓म् अ᳓पि रोहति वृश्च᳓ते ऽस्या᳓प्रियो भ्रा᳓तृव्यो य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2087,17 +2086,17 @@ She rose, she came unto the Seven Rishis. They called her,. Come, Rich in Devoti
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/26_sodakrAmatsA_pitRRnAgachChattAm.md">
-<details open><summary><h3>२६ सोदक्रामत्सा पितॄनागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ सोदक्रामत्सा पितॄनागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. She ascended; she came to the gods; the gods called to her: O  
 refreshment, come! of her Indra was young, the bowl \[was\] vessel; her  
 god Savitar milked; from her he milked refreshment; upon that  
 refreshment the gods subsist; one to be subsisted upon becometh he who  
 knoweth thus.
 
-##### Notes
+###### Notes
 Ppp. reads *dārupātram* instead of *camasas* in **b**, and omits *devas*  
 in **c**.
 </details>
@@ -2107,9 +2106,9 @@ in **c**.
 She rose, she came unto the Gods. They called her, crying, O Vigour, come to us, come hither! God Savitar milked her, he milked forth Vigour. The Gods depend for life upon that Vigour. He who knows this becomes a meet supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा पि॒तॄनाग॑च्छ॒त्तां पि॒तरो॑ऽघ्नत॒ सा मा॒सि सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ पितॄ᳓न् आ᳓गछत् तां᳓ पित᳓रो ऽघ्नत सा᳓ मासि᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2173,10 +2172,10 @@ She rose, she came unto the Gods. They called her, crying, O Vigour, come to us,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/27_tasmAtpitRbhyo_mAsyupamAsyam.md">
-<details open><summary><h3>२७ तस्मात्पितृभ्यो मास्युपमास्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ तस्मात्पितृभ्यो मास्युपमास्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. She ascended; she came to the Gandharvas and Apsarases; the  
 Gandharvas and Apsarases called to her: O thou of sweet (*púṇya*) odor,  
 come! of her Chitraratha son of Sūryavarchas was young, the blue-lotus  
@@ -2185,7 +2184,7 @@ he milked sweet odor; upon that sweet odor the Gandharvas and Apsarases
 subsist; of sweet odor, one to be subsisted upon, becometh he who  
 knoweth thus.
 
-##### Notes
+###### Notes
 Ppp. has *kāuvero vāiśravano* ⌊cf. our 28 **b**⌋ and *dārupātraṁ* in  
 **b**, and *rājatanābhiḥ kāuverako* ⌊cf. our 28 **c**⌋ in **c**. Restore  
 in our text the lost accent-mark under the *ti* of *jīvanti* in **d**.
@@ -2196,9 +2195,9 @@ in our text the lost accent-mark under the *ti* of *jīvanti* in **d**.
 She rose approached the Apsarases and Gandharvas. They called her, Come to us, O Fragrant-scented! The son of Suryavarchas, Chitraratha, was her dear calf, her pail. a lotus-petal. The son of Suryavarchas, Vasuruchi, milked and drew from her most delightful fragrance. That scent supports Apsarases and Gandharvas. He who knows this becomes a meet supporter, and round him ever breathes delicious odour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑त्पि॒तृभ्यो॑ मा॒स्युप॑मास्यं ददति॒ प्र पि॑तृ॒याणं॒ पन्थां॑ जानाति॒ य ए॒वं वेद॑ ॥
+त᳓स्मात् पितृ᳓भ्यो मास्य् उ᳓पमास्यं ददति प्र᳓ पितृया᳓णं प᳓न्थां जानाति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2260,10 +2259,10 @@ She rose approached the Apsarases and Gandharvas. They called her, Come to us, O
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/28_sodakrAmatsA_devAnAgachChattAm.md">
-<details open><summary><h3>२८ सोदक्रामत्सा देवानागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ सोदक्रामत्सा देवानागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. She ascended; she came to the other-folks; the other-folks called to  
 her: O concealment (*tirodhā́*), come! of her Kubera son of Viśravaṇa was  
 young, the raw vessel \[was\] vessel; her Rajatanābhi son of Kubera  
@@ -2271,7 +2270,7 @@ milked; from her he milked concealment; upon that concealment the
 other-folks subsist: he concealeth all evil, becometh one to be  
 subsisted upon, who knoweth thus.
 
-##### Notes
+###### Notes
 Ppp. gives everywhere *puṇyajana* instead of *itarajana* ⌊twice: third  
 occurrence not noted⌋, and reads in **b** *vasuruciḥ sūryavarcaso* and  
 *puṣkaraparṇaṁ* ⌊cf. our 27 **b**⌋. P.p.m. and K. read *kúveras* in  
@@ -2283,9 +2282,9 @@ occurrence not noted⌋, and reads in **b** *vasuruciḥ sūryavarcaso* and
 She mounted up, she came to Other People. They called her, crying, Come, Concealment! hither. Her dear calf was Vaisravana Kubera, a vessel never tempered was her milk-pail. Rajatanabhi, offspring of Kubera, milked her, and from her udder drew concealment. By that concealment live the Other People. He who knows this becomes a meet supporter, and makes all evil disappear and vanish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा दे॒वानाग॑च्छ॒त्तां दे॒वा अ॑घ्नत॒ सार्ध॑मा॒से सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ देवा᳓न् आ᳓गछत् तां᳓ देवा᳓ अघ्नत सा᳓र्धमासे᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2349,17 +2348,17 @@ She mounted up, she came to Other People. They called her, crying, Come, Conceal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/29_tasmAddevebhyo-rdhamAse_vaShaTkurvanti.md">
-<details open><summary><h3>२९ तस्माद्देवेभ्योऽर्धमासे वषट्कुर्वन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ तस्माद्देवेभ्योऽर्धमासे वषट्कुर्वन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. She ascended; she came to the serpents; the serpents called to her:  
 O poisonous one, come! of her Takshaka descendant of Viśāla was young,  
 the gourd-vessel \[was\] vessel; her Dhṛitarāshṭra son of Irāvant  
 milked; from her he milked poison; upon that poison the serpents  
 subsist; one to be subsisted upon becometh he who knoweth thus.
 
-##### Notes
+###### Notes
 All the mss. give the first phrase in this verse, where it is for the  
 last time repeated. *Āirā॰vatáḥ* is quoted under Prāt. iv. 55 as an  
 example of a word divided in the *pada*-text notwithstanding its  
@@ -2378,9 +2377,9 @@ triṣṭubh; 32. 2-p. prājāpatyā ’nuṣṭubh; 33. 2-p. ārcy uṣṇih.*\
 She mounted up, she came unto the Serpents. The Serpents called her, Venomous! come hither. Her calf was Takshaka, Visala's offspring: a bottlegourd suppli- ed a milking-vessel. Iravan's offspring, Dhritarashtra milked her, and from her udder drew forth only poison. That poison quickens and supports the Serpents: He who knows this becomes a meet supporter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द्दे॒वेभ्यो॑ऽर्धमा॒से वष॑ट्कुर्वन्ति॒ प्र दे॑व॒यानं॒ पन्थां॑ जानाति॒ य ए॒वं वेद॑ ॥
+त᳓स्माद् देवे᳓भ्यो ऽर्धमासे᳓ व᳓षट् कुर्वन्ति प्र᳓ देवया᳓नं प᳓न्थां जानाति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2442,14 +2441,14 @@ She mounted up, she came unto the Serpents. The Serpents called her, Venomous! c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/30_sodakrAmatsA_manuShyAshanAgachChattAm.md">
-<details open><summary><h3>३० सोदक्रामत्सा मनुष्याशनागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३० सोदक्रामत्सा मनुष्याशनागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Then for whomsoever that knoweth thus one shall pour out with a  
 gourd, he should reject \[it\].
 
-##### Notes
+###### Notes
 A gourd, apparently, being a too simple vessel to be respectful. ⌊The  
 connection of the gourd with serpents (vss. 29, 32, 33), would seem to  
 be the reason for rejection, as Dr. Ryder suggests.⌋ The readings of  
@@ -2463,9 +2462,9 @@ the beginning in our text.
 One would ward off, for him who hath this knowledge, if with a bottle-gourd he sprinkled water.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा म॑नु॒ष्याश॒३॒॑नाग॑च्छ॒त्तां म॑नु॒ष्या᳡ अघ्नत॒ सा स॒द्यः सम॑भवत्।
+सो᳓द् अक्रामत् सा᳓ मनुष्या᳙३न् आ᳓गछत् तां᳓ मनुष्या᳙ अघ्नत सा᳓ सद्यः᳓ स᳓म् अभवत् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2529,14 +2528,14 @@ One would ward off, for him who hath this knowledge, if with a bottle-gourd he s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/31_tasmAnmanuShyebhya_ubhayadyurupa.md">
-<details open><summary><h3>३१ तस्मान्मनुष्येभ्य उभयद्युरुप ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ तस्मान्मनुष्येभ्य उभयद्युरुप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Should he not reject \[it\], he should reject \[it\] by  
 \[thinking\]: with the mind I reject thee.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2544,9 +2543,9 @@ One would ward off, for him who hath this knowledge, if with a bottle-gourd he s
 And did he not repel, if in his spirit he said, I drive thee back, he would repel it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑न्मनु॒ष्ये᳡भ्य उभय॒द्युरुप॑ हर॒न्त्युपा॑स्य गृ॒हे ह॑रन्ति॒ य ए॒वं वेद॑ ॥
+त᳓स्मान् मनुष्ये᳙भ्य उभयद्यु᳓र् उ᳓प हरन्त्य् उ᳓पास्य गृहे᳓ हरन्ति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2608,13 +2607,13 @@ And did he not repel, if in his spirit he said, I drive thee back, he would repe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/32_sodakrAmatsAsurAnAgachChattAmasurA_upAhvayanta.md">
-<details open><summary><h3>३२ सोदक्रामत्सासुरानागच्छत्तामसुरा उपाह्वयन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ सोदक्रामत्सासुरानागच्छत्तामसुरा उपाह्वयन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. In that he rejects \[it\], he thus rejects poison.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2622,9 +2621,9 @@ And did he not repel, if in his spirit he said, I drive thee back, he would repe
 The poison that it drives away, that poison verily repels.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सासु॑रा॒नाग॑च्छ॒त्तामसु॑रा॒ उपा॑ह्वयन्त॒ माय॒ एहीति॑।
+सो᳓द् अक्रामत् सा᳓सुरान् आ᳓गछत् ता᳓म् अ᳓सुरा उ᳓पाह्वयन्त मा᳓य ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2689,14 +2688,14 @@ The poison that it drives away, that poison verily repels.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/33_tasyA_virochanaH.md">
-<details open><summary><h3>३३ तस्या विरोचनः ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ तस्या विरोचनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. Poison is poured out after the unfriendly foe of him who knoweth  
 thus.
 
-##### Notes
+###### Notes
 ⌊The quotations from the Old Anukr. for the *paryāya-sūkta* are given  
 piecemeal at the end of each *paryāya*. For brevity they may here be  
 given together: I. *trayodaśa;* II. *daśa;* III. *aṣṭāu ca;* IV. *tataḥ  
@@ -2736,9 +2735,9 @@ plus 67 *avasāna-rcas*. Similarly ms. l. makes 30 hymns; but 259 verses
 The man who hath this knowledge pours its venom on his hated foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑ वि॒रोच॑नः॒ प्राह्रा॑दिर्व॒त्स आसी॑दयस्पा॒त्रं पात्र॑म्।
+त᳓स्या विरो᳓चनः प्रा᳓ह्रादिर् वत्स᳓ आ᳓सीद् अयस्पात्रं᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2795,7 +2794,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/34_tAM_dvimUrdhArtvyodhoktAm.md">
-<details open><summary><h3>३४ तां द्विमूर्धार्त्व्योधोक्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ तां द्विमूर्धार्त्व्योधोक्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां द्विमू॑र्धा॒र्त्व्योऽधो॒क् तां मा॒यामे॒वाधो॑क्॥३॥
@@ -2806,9 +2805,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां द्विमू॑र्धा॒र्त्व्योऽधो॒क् तां मा॒यामे॒वाधो॑क्॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां द्विमू॑र्धा॒र्त्व्यो᳡धो॒क्तां मा॒यामे॒वाधो॑क्।
+तां᳓ द्वि᳓मूर्धार्त्व्यो᳙ ऽधोक् तां᳓ माया᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2866,7 +2865,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/35_tAM_mAyAmasurA.md">
-<details open><summary><h3>३५ तां मायामसुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ तां मायामसुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां मा॒यामसु॑रा॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥४॥(२२)
@@ -2877,9 +2876,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां मा॒यामसु॑रा॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥४॥(२२)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां मा॒यामसु॑रा॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+तां᳓ माया᳓म् अ᳓सुरा उ᳓प जीवन्त्य् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2939,7 +2938,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/36_sodakrAmatsA_pitRRnAgachChattAm.md">
-<details open><summary><h3>३६ सोदक्रामत्सा पितॄनागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ सोदक्रामत्सा पितॄनागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा पि॒तॄ॒नाग॑च्छत् तां पि॒तर॒ उपा॑ह्वयन्त॒ स्वध॒ एहीति॑ ॥५॥
@@ -2950,9 +2949,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सा पि॒तॄ॒नाग॑च्छत् तां पि॒तर॒ उपा॑ह्वयन्त॒ स्वध॒ एहीति॑ ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा पि॒तॄनाग॑च्छ॒त्तां पि॒तर॒ उपा॑ह्वयन्त॒ स्वध॒ एहीति॑।
+सो᳓द् अक्रामत् सा᳓ पितॄ᳓न् आ᳓गछत् तां᳓ पित᳓र उ᳓पाह्वयन्त स्व᳓ध ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3017,7 +3016,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/37_tasyA_yamo.md">
-<details open><summary><h3>३७ तस्या यमो ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ तस्या यमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॑ य॒मो राजा॑ व॒त्स आसी॑द् रजतपा॒त्रं पात्र॑म्॥६॥
@@ -3028,9 +3027,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्या॑ य॒मो राजा॑ व॒त्स आसी॑द् रजतपा॒त्रं पात्र॑म्॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑ य॒मो राजा॑ व॒त्स आसी॑द्रजतपा॒त्रं पात्र॑म्।
+त᳓स्या यमो᳓ रा᳓जा वत्स᳓ आ᳓सीद् रजतपात्रं᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3087,7 +3086,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/38_tAmantako_mArtyavo-dhoktAm.md">
-<details open><summary><h3>३८ तामन्तको मार्त्यवोऽधोक्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ तामन्तको मार्त्यवोऽधोक्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तामन्त॑को मार्त्य॒वोऽधो॒क् तां स्व॒धामे॒वाधो॑क्॥७॥
@@ -3098,9 +3097,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तामन्त॑को मार्त्य॒वोऽधो॒क् तां स्व॒धामे॒वाधो॑क्॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामन्त॑को मार्त्य॒वोऽधो॒क्तां स्व॒धामे॒वाधो॑क्।
+ता᳓म् अ᳓न्तको मार्त्यवो᳓ ऽधोक् तां᳓ स्वधा᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3158,7 +3157,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/39_tAM_svadhAm.md">
-<details open><summary><h3>३९ तां स्वधाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ तां स्वधाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां स्व॒धां पि॒तर॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑॥८॥(२३)
@@ -3169,9 +3168,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां स्व॒धां पि॒तर॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑॥८॥(२३)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां स्व॒धां पि॒तर॒ उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+तां᳓ स्वधां᳓ पित᳓र उ᳓प जीवन्त्य् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3231,7 +3230,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/40_sodakrAmatsA_manuShyAnAgachChattAm.md">
-<details open><summary><h3>४० सोदक्रामत्सा मनुष्यानागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४० सोदक्रामत्सा मनुष्यानागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा म॑नु॒ष्या॒३नाग॑च्छ॒त् तां म॑नु॒ष्या॒३ उपा॑ह्वय॒न्तेरा॑व॒त्येहीति॑ ॥९॥
@@ -3242,9 +3241,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सा म॑नु॒ष्या॒३नाग॑च्छ॒त् तां म॑नु॒ष्या॒३ उपा॑ह्वय॒न्तेरा॑व॒त्येहीति॑ ॥९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा म॑नु॒ष्या॒३॒॑नाग॑च्छ॒त्तां म॑नु॒ष्या॒३॒॑ उपा॑ह्वय॒न्तेरा॑व॒त्येहीति॑।
+सो᳓द् अक्रामत् सा᳓ मनुष्या᳙३न् आ᳓गछत् तां᳓ मनुष्या᳙३ उ᳓पाह्वयन्ते᳓रावत्य् ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3308,7 +3307,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/41_tasyA_manurvaivasvato.md">
-<details open><summary><h3>४१ तस्या मनुर्वैवस्वतो ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ तस्या मनुर्वैवस्वतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॒ मनु॑र्वैवस्व॒तो व॒त्स आसी॑त् पृथि॒वी पात्र॑म् ॥१०॥
@@ -3319,9 +3318,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्या॒ मनु॑र्वैवस्व॒तो व॒त्स आसी॑त् पृथि॒वी पात्र॑म् ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒ मनु॑र्वैवस्व॒तो व॒त्स आसी॑त्पृथि॒वी पात्र॑म्।
+त᳓स्या म᳓नुर् वैवस्वतो᳓ वत्स᳓ आ᳓सीत् पृथिवी᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3378,7 +3377,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/42_tAM_pRthI.md">
-<details open><summary><h3>४२ तां पृथी ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ तां पृथी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां पृथी॑ वै॒न्योऽधो॒क् तां कृ॒षिं च॑ स॒स्यं चा॑धोक् ॥११॥
@@ -3389,9 +3388,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां पृथी॑ वै॒न्योऽधो॒क् तां कृ॒षिं च॑ स॒स्यं चा॑धोक् ॥११॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां पृथी॑ वै॒न्यो᳡धो॒क्तां कृ॒षिं च॑ स॒स्यं चा॑धोक्।
+तां᳓ पृ᳓थी वैन्यो᳙ ऽधोक् तां᳓ कृषिं᳓ च सस्यं᳓ चाधोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3451,7 +3450,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/43_te_kRShim.md">
-<details open><summary><h3>४३ ते कृषिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ ते कृषिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 ते कृ॒षिं च॑ स॒स्यं च॑ मनु॒ष्या॒३उप॑ जीवन्ति कृ॒ष्टरा॑धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१२॥(२४)
@@ -3462,9 +3461,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 ते कृ॒षिं च॑ स॒स्यं च॑ मनु॒ष्या॒३उप॑ जीवन्ति कृ॒ष्टरा॑धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१२॥(२४)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ते कृ॒षिं च॑ स॒स्यं च॑ मनु॒ष्या॒३॒॑ उप॑ जीवन्ति कृ॒ष्टरा॑धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+ते᳓ कृषिं᳓ च सस्यं᳓ च मनुष्या᳙३ उ᳓प जीवन्ति कृष्ट᳓राधिर् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3528,7 +3527,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/44_sodakrAmatsA_saptaRShInAgachChattAm.md">
-<details open><summary><h3>४४ सोदक्रामत्सा सप्तऋषीनागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ सोदक्रामत्सा सप्तऋषीनागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा स॑प्तऋ॒षीनाग॑च्छ॒त् तां स॑प्तऋ॒षय॒ उपा॑ह्वयन्त॒ ब्रह्म॑ण्व॒त्येहीति॑ ॥१३॥
@@ -3539,9 +3538,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सा स॑प्तऋ॒षीनाग॑च्छ॒त् तां स॑प्तऋ॒षय॒ उपा॑ह्वयन्त॒ ब्रह्म॑ण्व॒त्येहीति॑ ॥१३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा स॑प्तऋ॒षीनाग॑च्छ॒त्तां स॑प्तऋ॒षय॒ उपा॑ह्वयन्त॒ ब्रह्म॑ण्व॒त्येहीति॑।
+सो᳓द् अक्रामत् सा᳓ सप्तऋषी᳓न् आ᳓गछत् तां᳓ सप्तऋष᳓य उ᳓पाह्वयन्त ब्र᳓ह्मण्वत्य् ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3606,7 +3605,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/45_tasyAH_somo.md">
-<details open><summary><h3>४५ तस्याः सोमो ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ तस्याः सोमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्याः॒ सोमो॒ राजा॑ व॒त्स आसी॒च्छन्दः॒ पात्र॑म् ॥१४॥
@@ -3617,9 +3616,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्याः॒ सोमो॒ राजा॑ व॒त्स आसी॒च्छन्दः॒ पात्र॑म् ॥१४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्याः॒ सोमो॒ राजा॑ व॒त्स आसी॒च्छन्दः॒ पात्र॑म्।
+त᳓स्याः सो᳓मो रा᳓जा वत्स᳓ आ᳓सीच् छ᳓न्दः पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3676,7 +3675,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/46_tAM_bRhaspatirAngirasodhoktAm.md">
-<details open><summary><h3>४६ तां बृहस्पतिराङ्गिरसोधोक्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ तां बृहस्पतिराङ्गिरसोधोक्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां बृह॒स्पति॑राङ्गिर॒सोऽधो॒क् तां ब्रह्म॑ च॒ तप॑श्चाधोक् ॥१५॥
@@ -3687,9 +3686,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां बृह॒स्पति॑राङ्गिर॒सोऽधो॒क् तां ब्रह्म॑ च॒ तप॑श्चाधोक् ॥१५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां बृह॒स्पति॑राङ्गिर॒सो᳡धो॒क्तां ब्रह्म॑ च॒ तप॑श्चाधोक्।
+तां᳓ बृ᳓हस्प᳓तिर् आङ्गिरसो᳓ ऽधोक् तां᳓ ब्र᳓ह्म च त᳓पश् चाधोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3749,7 +3748,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/47_tadbrahma_cha.md">
-<details open><summary><h3>४७ तद्ब्रह्म च ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ तद्ब्रह्म च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तद् ब्रह्म॑ च॒ तप॑श्च सप्तऋ॒षय॒ उप॑ जीवन्ति ब्रह्मवर्च॒स्युऽपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ।१६॥(२५)
@@ -3760,9 +3759,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तद् ब्रह्म॑ च॒ तप॑श्च सप्तऋ॒षय॒ उप॑ जीवन्ति ब्रह्मवर्च॒स्युऽपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ।१६॥(२५)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्ब्रह्म॑ च॒ तप॑श्च सप्तऋ॒षय॒ उप॑ जीवन्ति ब्रह्मवर्च॒स्यु᳡पजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+त᳓द् ब्र᳓ह्म च त᳓पश् च सप्तऋष᳓य उ᳓प जीवन्ति ब्रह्मवर्चस्य् उ᳙पजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3826,7 +3825,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/48_sodakrAmatsA_devAnAgachChattAm.md">
-<details open><summary><h3>४८ सोदक्रामत्सा देवानागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ सोदक्रामत्सा देवानागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 (5)  
@@ -3839,9 +3838,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सा दे॒वानाग॑च्छ॒त् तां दे॒वा उपा॑ह्वय॒न्तोर्ज॒ एहीति॑ ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा दे॒वानाग॑च्छ॒त्तां दे॒वा उपा॑ह्वय॒न्तोर्ज॒ एहीति॑।
+सो᳓द् अक्रामत् सा᳓ देवा᳓न् आ᳓गछत् तां᳓ देवा᳓ उ᳓पाह्वयन्तो᳓र्ज ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3906,7 +3905,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/49_tasyA_indro.md">
-<details open><summary><h3>४९ तस्या इन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ तस्या इन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॒ इन्द्रो॑ व॒त्स आसी॑च्चम॒सः पात्र॑म् ॥२॥
@@ -3917,9 +3916,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्या॒ इन्द्रो॑ व॒त्स आसी॑च्चम॒सः पात्र॑म् ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॒ इन्द्रो॑ व॒त्स आसी॑च्चम॒सः पात्र॑म्।
+त᳓स्या इ᳓न्द्रो वत्स᳓ आ᳓सीच् चमसः᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3975,7 +3974,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/50_tAM_devaH.md">
-<details open><summary><h3>५० तां देवः ...{Loading}...</h3></summary>
+<details open><summary><h6>५० तां देवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां दे॒वः स॑वि॒ताधो॒क् तामू॒र्जामे॒वाधो॑क् ॥३॥
@@ -3986,9 +3985,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां दे॒वः स॑वि॒ताधो॒क् तामू॒र्जामे॒वाधो॑क् ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां दे॒वः स॑वि॒ताधो॒क्तामू॒र्जामे॒वाधो॑क्।
+तां᳓ देवः᳓ सविता᳓धोक् ता᳓म् ऊर्जा᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4046,7 +4045,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/51_tAmUrjAM_devA.md">
-<details open><summary><h3>५१ तामूर्जां देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ तामूर्जां देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तामू॒र्जां दे॒वा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥४॥(२६)
@@ -4057,9 +4056,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तामू॒र्जां दे॒वा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥४॥(२६)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामू॒र्जां दे॒वा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+ता᳓म् ऊर्जां᳓ देवा᳓ उ᳓प जीवन्त्य् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4119,7 +4118,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/52_sodakrAmatsA_gandharvApsarasa.md">
-<details open><summary><h3>५२ सोदक्रामत्सा गन्धर्वाप्सरस ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ सोदक्रामत्सा गन्धर्वाप्सरस ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा ग॑न्धर्वाप्स॒रस॒ आग॑च्छत् तां ग॑न्धर्वाप्स॒रस॒ उपा॑ह्वयन्त॒ पुण्य॑गन्ध॒ एहीति॑ ॥५॥
@@ -4130,9 +4129,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सा ग॑न्धर्वाप्स॒रस॒ आग॑च्छत् तां ग॑न्धर्वाप्स॒रस॒ उपा॑ह्वयन्त॒ पुण्य॑गन्ध॒ एहीति॑ ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा ग॑न्धर्वाप्स॒रस॒ आग॑च्छ॒त्तां ग॑न्धर्वाप्स॒रस॒ उपा॑ह्वयन्त॒ पुण्य॑गन्ध॒ एहीति॑।
+सो᳓द् अक्रामत् सा᳓ गन्धर्वाप्सर᳓स आ᳓गछत् तां᳓ गन्धर्वाप्सर᳓स उ᳓पाह्वयन्त पु᳓ण्यगन्ध ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4197,7 +4196,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/53_tasyAshchitrarathaH_sauryavarchaso.md">
-<details open><summary><h3>५३ तस्याश्चित्ररथः सौर्यवर्चसो ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ तस्याश्चित्ररथः सौर्यवर्चसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॑श्चि॒त्रर॑थः सौर्यवर्च॒सो व॒त्स आसी॑त् पुष्करप॒र्णं पात्र॑म् ॥६॥
@@ -4208,9 +4207,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्या॑श्चि॒त्रर॑थः सौर्यवर्च॒सो व॒त्स आसी॑त् पुष्करप॒र्णं पात्र॑म् ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑श्चि॒त्रर॑थः सौर्यवर्च॒सो व॒त्स आसी॑त्पुष्करप॒र्णं पात्र॑म्।
+त᳓स्याश् चित्र᳓रथः सौर्यवर्चसो᳓ वत्स᳓ आ᳓सीत् पुष्करपर्णं᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4267,7 +4266,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/54_tAM_vasuruchiH.md">
-<details open><summary><h3>५४ तां वसुरुचिः ...{Loading}...</h3></summary>
+<details open><summary><h6>५४ तां वसुरुचिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां वसु॑रुचिः सौर्यवर्च॒सोऽधो॒क् तां पुण्य॑मे॒व ग॒न्धम॑धोक् ॥७॥
@@ -4278,9 +4277,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां वसु॑रुचिः सौर्यवर्च॒सोऽधो॒क् तां पुण्य॑मे॒व ग॒न्धम॑धोक् ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां वसु॑रुचिः सौर्यवर्च॒सो᳡धो॒क्तां पुण्य॑मे॒व ग॒न्धम॑धोक्।
+तां᳓ व᳓सुरुचिः सौर्यवर्चसो᳓ ऽधोक् तां᳓ पु᳓ण्यम् एव᳓ गन्ध᳓म् अधोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4339,7 +4338,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/55_taM_puNyam.md">
-<details open><summary><h3>५५ तं पुण्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५५ तं पुण्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तं पुण्यं॑ ग॒न्धं ग॑न्धर्वाप्स॒रस॒ उप॑ जीवन्ति॒ पुण्य॑गन्धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥८॥(२७)
@@ -4350,9 +4349,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तं पुण्यं॑ ग॒न्धं ग॑न्धर्वाप्स॒रस॒ उप॑ जीवन्ति॒ पुण्य॑गन्धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥८॥(२७)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं पुण्यं॑ गन्धं ग॑न्धर्वाप्स॒रस॒ उप॑ जीवन्ति॒ पुण्य॑गन्धिरुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+तां᳓ पु᳓ण्यम् गन्धं᳓ गन्धर्वाप्सर᳓स उ᳓प जीवन्ति पु᳓ण्यगन्धिर् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4413,7 +4412,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/56_sodakrAmatsetarajanAnAgachChattAmitarajanA_upAh.md">
-<details open><summary><h3>५६ सोदक्रामत्सेतरजनानागच्छत्तामितरजना उपाह्वयन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>५६ सोदक्रामत्सेतरजनानागच्छत्तामितरजना उपाह्वयन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सेत॑रज॒नानाग॑च्छत् तामि॑तरज॒ना उपा॑ह्वयन्त॒ तिरो॑ध॒ एहीति॑॥९॥
@@ -4424,9 +4423,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सेत॑रज॒नानाग॑च्छत् तामि॑तरज॒ना उपा॑ह्वयन्त॒ तिरो॑ध॒ एहीति॑॥९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सेत॑रज॒नानाग॑च्छ॒त्तामि॑तरज॒ना उपा॑ह्वयन्त॒ तिरो॑ध॒ एहीति॑।
+सो᳓द् अक्रामत् से᳓तरजना᳓न् आ᳓गछत् ता᳓म् इतरजना᳓ उ᳓पाह्वयन्त ति᳓रोध ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4491,7 +4490,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/57_tasyAH_kubero.md">
-<details open><summary><h3>५७ तस्याः कुबेरो ...{Loading}...</h3></summary>
+<details open><summary><h6>५७ तस्याः कुबेरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्याः॒ कुबे॑रो वैश्रव॒णो व॒त्स आसी॑दामपा॒त्रं पात्र॑म् ॥१०॥
@@ -4502,9 +4501,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्याः॒ कुबे॑रो वैश्रव॒णो व॒त्स आसी॑दामपा॒त्रं पात्र॑म् ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्याः॒ कुबे॑रो वैश्रव॒णो व॒त्स आसी॑दामपा॒त्रं पात्र॑म्।
+त᳓स्याः कु᳓बेरो वैश्रवणो᳓ वत्स᳓ आ᳓सीद् आमपात्रं᳓ पा᳓त्रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4560,7 +4559,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/58_tAM_rajatanAbhiH.md">
-<details open><summary><h3>५८ तां रजतनाभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>५८ तां रजतनाभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां र॑ज॒तना॑भिः काबेर॒कोऽधो॒क् तां ति॑रो॒धामे॒वाधो॑क् ॥११।
@@ -4571,9 +4570,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां र॑ज॒तना॑भिः काबेर॒कोऽधो॒क् तां ति॑रो॒धामे॒वाधो॑क् ॥११।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां र॑ज॒तना॑भिः काबेर॒को᳡धो॒क्तां ति॑रो॒धामे॒वाधो॑क्।
+तां᳓ रजत᳓नाभिः कबेरको᳓ ऽधोक् तां᳓ तिरोधा᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4631,7 +4630,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/59_tAM_tirodhAmitarajanA.md">
-<details open><summary><h3>५९ तां तिरोधामितरजना ...{Loading}...</h3></summary>
+<details open><summary><h6>५९ तां तिरोधामितरजना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां ति॑रो॒धामि॑तरज॒ना उप॑ जीवन्ति॒ ति॒रो ध॑त्ते॒ सर्वं॑ पा॒प्मान॑मुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑॥१२॥(२८)
@@ -4642,9 +4641,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां ति॑रो॒धामि॑तरज॒ना उप॑ जीवन्ति॒ ति॒रो ध॑त्ते॒ सर्वं॑ पा॒प्मान॑मुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑॥१२॥(२८)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां ति॑रो॒धामि॑तरज॒ना उप॑ जीवन्ति ति॒रो ध॑त्ते॒ सर्वं॑ पा॒प्मान॑मुपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+तां᳓ तिरोधा᳓म् इतरजना᳓ उ᳓प जीवन्ति तिरो᳓ धत्ते स᳓र्वं पाप्मा᳓नम् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4708,7 +4707,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/60_sodakrAmatsA_sarpAnAgachChattAm.md">
-<details open><summary><h3>६० सोदक्रामत्सा सर्पानागच्छत्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>६० सोदक्रामत्सा सर्पानागच्छत्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 सोद॑क्राम॒त् सा स॒र्पानाग॑च्छ॒त् तां स॒र्पा उपा॑ह्वयन्त॒ विष॑व॒त्येहीति॑ ॥१३॥
@@ -4719,9 +4718,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 सोद॑क्राम॒त् सा स॒र्पानाग॑च्छ॒त् तां स॒र्पा उपा॑ह्वयन्त॒ विष॑व॒त्येहीति॑ ॥१३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोद॑क्राम॒त्सा स॒र्पानाग॑च्छ॒त्तां स॒र्पा उपा॑ह्वयन्त॒ विष॑व॒त्येहीति॑।
+सो᳓द् अक्रामत् सा᳓ सर्पा᳓न् आ᳓गछत् तां᳓ सर्पा᳓ उ᳓पाह्वयन्त वि᳓षवत्य् ए᳓ही᳓ति ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4786,7 +4785,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/61_tasyAstaxako_vaishAleyo.md">
-<details open><summary><h3>६१ तस्यास्तक्षको वैशालेयो ...{Loading}...</h3></summary>
+<details open><summary><h6>६१ तस्यास्तक्षको वैशालेयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तस्या॑स्तक्ष॒को वै॑शले॒यो व॒त्स आसी॑दलाबुपा॒त्रं पात्र॑म् ॥१४।
@@ -4797,9 +4796,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तस्या॑स्तक्ष॒को वै॑शले॒यो व॒त्स आसी॑दलाबुपा॒त्रं पात्र॑म् ॥१४।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑स्तक्ष॒को वै॑शाले॒यो व॒त्स आसी॑दलाबुपा॒त्रं पात्र॑म्।
+त᳓स्यास् तक्षको᳓ वैशलेयो᳓ वत्स᳓ आ᳓सीद् अलाबुपात्रं᳓ पा᳓त्रं ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4856,7 +4855,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/62_tAM_dhRtarAShTra.md">
-<details open><summary><h3>६२ तां धृतराष्ट्र ...{Loading}...</h3></summary>
+<details open><summary><h6>६२ तां धृतराष्ट्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तां धृ॒तरा॑ष्ट्र ऐराव॒तोऽधो॒क् तां वि॒षमे॒वाधो॑क् ॥१५॥
@@ -4867,9 +4866,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तां धृ॒तरा॑ष्ट्र ऐराव॒तोऽधो॒क् तां वि॒षमे॒वाधो॑क् ॥१५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां धृ॒तरा॑ष्ट्र ऐराव॒तो᳡धो॒क्तां वि॒षमे॒वाधो॑क्।
+तां᳓ धृत᳓राष्ट्र ऐरावतो᳓ ऽधोक् तां᳓ विष᳓म् एवा᳓धोक् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4927,7 +4926,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/63_tadviShaM_sarpA.md">
-<details open><summary><h3>६३ तद्विषं सर्पा ...{Loading}...</h3></summary>
+<details open><summary><h6>६३ तद्विषं सर्पा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 तद् वि॒षं स॒र्पा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१६ (२९)
@@ -4938,9 +4937,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तद् वि॒षं स॒र्पा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥१६ (२९)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वि॒षं स॒र्पा उप॑ जीवन्त्युपजीव॒नीयो॑ भवति॒ य ए॒वं वेद॑ ॥
+त᳓द् विषं᳓ सर्पा᳓ उ᳓प जीवन्त्य् उपजीवनी᳓यो भवति य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5000,7 +4999,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/64_tadyasmA_evam.md">
-<details open><summary><h3>६४ तद्यस्मा एवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>६४ तद्यस्मा एवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 (6)  
@@ -5017,9 +5016,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 तद् यस्मा॑ ए॒वं वि॒दुषे॒ऽलाबु॑नाभिषि॒ञ्चेत् प्र॒त्याह॑न्यात्॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्यस्मा॑ ए॒वं वि॒दुषे॒ऽलाबु॑नाभिषि॒ञ्चेत्प्र॒त्याह॑न्यात् ॥
+त᳓द् य᳓स्मा एवं᳓ विदु᳓षे ऽला᳓बुनाभिषिञ्चे᳓त् प्रत्या᳓हन्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5070,13 +5069,13 @@ The man who hath this knowledge pours its venom on his hated foe.
 
 ## ६५ न च
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/010_virAT/65_na_cha.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-न᳓ च प्रत्याहन्या᳓न्म᳓नसा त्वा᳓ प्रत्या᳓हन्मी᳓ति प्रत्या᳓हन्यात् ॥
+न᳓ च प्रत्याहन्या᳓न्म᳓नसा त्वा प्रत्या᳓हन्मी᳓ति प्रत्या᳓हन्यात् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/65_na_cha.md">
-<details open><summary><h3>६५ न च ...{Loading}...</h3></summary>
+<details open><summary><h6>६५ न च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 न च॑ प्रत्याह॒न्यान्मन॑सा त्वा प्र॒त्याह॒न्मीति॑ प्र॒त्याह॑न्यात्॥२॥
@@ -5087,9 +5086,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 न च॑ प्रत्याह॒न्यान्मन॑सा त्वा प्र॒त्याह॒न्मीति॑ प्र॒त्याह॑न्यात्॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न च॑ प्रत्याह॒न्यान्मन॑सा॒ त्वा प्र॒त्याह॒न्मीति॑ प्र॒त्याह॑न्यात् ॥
+न᳓ च प्रत्याहन्या᳓न् म᳓नसा त्वा प्रत्या᳓हन्मी᳓ति प्रत्या᳓हन्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5147,7 +5146,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/66_yatpratyAhanti_viShameva.md">
-<details open><summary><h3>६६ यत्प्रत्याहन्ति विषमेव ...{Loading}...</h3></summary>
+<details open><summary><h6>६६ यत्प्रत्याहन्ति विषमेव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 यत् प्र॑त्या॒हन्ति॑ वि॒षमे॒व तत् प्र॒त्याह॑न्ति ॥३॥
@@ -5158,9 +5157,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 यत् प्र॑त्या॒हन्ति॑ वि॒षमे॒व तत् प्र॒त्याह॑न्ति ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्र॑त्या॒हन्ति॑ वि॒षमे॒व तत्प्र॒त्याह॑न्ति ॥
+य᳓त् प्रत्याह᳓न्ति विष᳓म् एव᳓ त᳓त् प्रत्या᳓हन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5216,7 +5215,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/010_virAT/67_viShamevAsyApriyaM_bhrAtRvyamanuviShichyate.md">
-<details open><summary><h3>६७ विषमेवास्याप्रियं भ्रातृव्यमनुविषिच्यते ...{Loading}...</h3></summary>
+<details open><summary><h6>६७ विषमेवास्याप्रियं भ्रातृव्यमनुविषिच्यते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 वि॒षमे॒वास्याप्रि॑यं॒ भ्रातृ॑व्यमनु॒विषि॑च्यते॒ य ए॒वं वेद॑ ॥४॥(३०)
@@ -5227,9 +5226,9 @@ The man who hath this knowledge pours its venom on his hated foe.
 वि॒षमे॒वास्याप्रि॑यं॒ भ्रातृ॑व्यमनु॒विषि॑च्यते॒ य ए॒वं वेद॑ ॥४॥(३०)
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षमे॒वास्याप्रि॑यं॒ भ्रातृ॑व्यमनु॒विषि॑च्यते॒ य ए॒वं वेद॑ ॥
+विष᳓म् एवा᳓स्या᳓प्रियं भ्रा᳓तृव्यम् अनुवि᳓षिच्यते य᳓ एवं᳓ वे᳓द ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -42,15 +42,15 @@ A charm to banish vermin and noxious creatures
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/01_niHsAlAM_dhRShNum.md">
-<details open><summary><h3>०१ निःसालां धृष्णुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ निःसालां धृष्णुम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The expeller, the bold, the container, the one-toned, the  
 voracious—all the daughters (*naptī́*) of the wrathful one, the  
 *sadā́nvās*, we make to disappear.
 
-##### Notes
+###### Notes
 By the connection, the obscure words in the first half-verse should be  
 names of individual *sadānvās*, but *dhiṣā́ṇam* (the translation implies  
 emendation to *-ṇām*) is masculine (or neuter), and *dhṛṣṇúm* (for which  
@@ -72,10 +72,10 @@ compound; SPP. lets the division stand in his *pada*-text. Ppp. reads in
 Forth from the hall the bold, the sharp, the greedy one, the single-voiced, Sadanvas, and all progeny of Chanda we exterminate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निः॑सा॒लां धृ॒ष्णुं धि॒षण॑मेकवा॒द्यां जि॑घ॒त्स्व॑म्।  
-सर्वा॒श्चण्ड॑स्य न॒प्त्यो॑ ना॒शया॑मः स॒दान्वाः॑ ॥
+निःसालां᳓ धृष्णुं᳓ धिष᳓णम् एकवाद्या᳓म् जिघत्स्व᳙म् ।  
+स᳓र्वाश् च᳓ण्डस्य नप्त्यो᳙ नाश᳓यामः सदा᳓न्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -161,15 +161,15 @@ Forth from the hall the bold, the sharp, the greedy one, the single-voiced, Sada
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/02_nirvo_goShThAdajAmasi.md">
-<details open><summary><h3>०२ निर्वो गोष्ठादजामसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ निर्वो गोष्ठादजामसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Out of the cow-stall we drive you, out of the axle, out of the  
 wagon-body (?); out of the houses we expel you, ye daughters (*duhitṛ́*)  
 of *magundī*.
 
-##### Notes
+###### Notes
 The comm. understands *upānasā́t* (for which two of our mss., P.M., read  
 *upamānasā́t*) to mean "a granary"—or else "a wagon full of grain"; and  
 *ákṣa* "a gambling house." He does not venture to etymologize *magundī*,  
@@ -185,10 +185,10 @@ of **c**.
 We drive you forth from cattle-shed, from axle, from within the wain, Ye daughters of Magundi, we frighten and chase you from out homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्वो॑ गो॒ष्ठाद॑जामसि॒ निरक्षा॒न्निरु॑पान॒शात्।  
-निर्वो॑ मगुन्द्या दुहितरो गृ॒हेभ्य॑श्चातयामहे ॥
+नि᳓र् वो गोष्ठा᳓द् अजामसि नि᳓र् अ᳓क्षान् नि᳓र् उपानशा᳓त् ।  
+नि᳓र् वो मगुन्द्या दुहितरो गृहे᳓भ्यश् चातयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -281,14 +281,14 @@ We drive you forth from cattle-shed, from axle, from within the wain, Ye daughte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/03_asau_yo.md">
-<details open><summary><h3>०३ असौ यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ असौ यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Yon house that is below—there let the hags be; there let debility  
 (*sedí*) make its home (*ni-uc*), and all the sorceresses.
 
-##### Notes
+###### Notes
 Ppp. has a different version of the first three pādas: *amuṣminn adhare  
 gṛhe sarvā svaṅta rāyaḥ: tatra pāpmā ni yacchatu.* The comm. renders  
 *sedi* by *nirṛti.*  
@@ -305,10 +305,10 @@ of integration, which does distinguish them.⌋
 Yonder let the Arayis dwell, there where that house is down below. Let utter indigence and all the Yatudhanis settle there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सौ यो अ॑ध॒राद्गृ॒हस्तत्र॑ सन्त्वरा॒य्यः॑।  
-तत्र॒ सेदि॒र्न्यु॑च्यतु॒ सर्वा॑श्च यातुधा॒न्यः॑ ॥
+असौ᳓ यो᳓ अधरा᳓द् गृह᳓स् त᳓त्र सन्त्व् अराय्यः᳙ ।  
+त᳓त्र से᳓दिर् न्य् उ᳙च्यतु स᳓र्वाश् च यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -366,22 +366,22 @@ Yonder let the Arayis dwell, there where that house is down below. Let utter ind
 
 ## ०४ भूतपतिर्निरजत्विन्द्रश्चेतः सदान्वाः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/014_vasyunAshanam/04_bhUtapatirnirajatvindrashchetaH_sadAnvAH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 भूतप᳓तिर्नि᳓रजत्वि᳓न्द्रश्चेतः᳓ सदा᳓न्वाः।  
-गृह᳓स्य बुध्न᳓ आ᳓सीनास्ता इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
+गृह᳓स्य बुध्न᳓ आ᳓सीनास्ता᳓ इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/04_bhUtapatirnirajatvindrashchetaH_sadAnvAH.md">
-<details open><summary><h3>०४ भूतपतिर्निरजत्विन्द्रश्चेतः सदान्वाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ भूतपतिर्निरजत्विन्द्रश्चेतः सदान्वाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the lord of beings drive out, also Indra, from here the  
 *sadā́nvās*, sitting on the bottom of the house; let Indra subdue them  
 with the thunderbolt.
 
-##### Notes
+###### Notes
   
   
   
@@ -402,10 +402,10 @@ definition of the Anukr. is mechanically correct. The comm. understands
 May Bhutapati drive away, and Indra, the Sadanvas hence. Let Indra with his bolt quell those who sit upon our dwelling's floor.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॑त॒पति॒र्निर॑ज॒त्विन्द्र॑श्चे॒तः स॒दान्वाः॑।  
-गृ॒हस्य॑ बु॒ध्न आसी॑नास्ता॒ इन्द्रो॒ वज्रे॒णाधि॑ तिष्ठतु ॥
+भूतप᳓तिर् नि᳓र् अजत्व् इ᳓न्द्रश् चेतः᳓ सदा᳓न्वाः ।  
+गृह᳓स्य बुध्न᳓ आ᳓सीनास् ता᳓ इ᳓न्द्रो व᳓ज्रेणा᳓धि तिष्ठतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -498,15 +498,15 @@ May Bhutapati drive away, and Indra, the Sadanvas hence. Let Indra with his bolt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/05_yadi_stha.md">
-<details open><summary><h3>०५ यदि स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यदि स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. If ye are of the endemic (? *kṣetriyá*) ones, or if sent by men; if  
 ye are born from the barbarians (*dásyu*)—disappear from here, O  
 *sadā́nvās.*
 
-##### Notes
+###### Notes
 All the mss., both here and in the next verse, accent at the end  
 *sadā́nvās*, though the word is plainly a vocative, and is so understood  
 by the comm. (who says nothing of the accent, and indeed in general pays  
@@ -519,10 +519,10 @@ no heed to it); SPP. retains the manuscript reading. Ppp. has for **a**
 Whether ye be of farm and field, or whether ye be sent by men, Or be ye sprung from Dasyu race, vanish, Sadanvas, and begone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ स्थ क्षे॑त्रि॒याणां॒ यदि॑ वा॒ पुरु॑षेषिताः।  
-यदि॒ स्थ दस्यु॑भ्यो जा॒ता नश्य॑ते॒तः स॒दान्वाः॑ ॥
+य᳓दि स्थ᳓ क्षेत्रिया᳓णां य᳓दि वा पु᳓रुषेषिताः ।  
+य᳓दि स्थ᳓ द᳓स्युभ्यो जाता᳓ न᳓श्यतेतः᳓ सदा᳓न्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -612,15 +612,15 @@ Whether ye be of farm and field, or whether ye be sent by men, Or be ye sprung f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/014_vasyunAshanam/06_pari_dhAmAnyAsAmAshurgAShThAmivAsaran.md">
-<details open><summary><h3>०६ परि धामान्यासामाशुर्गाष्ठामिवासरन् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ परि धामान्यासामाशुर्गाष्ठामिवासरन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. I have gone around the abodes (*dhāman*) of them as a swift \[steed  
 about\] a race-course; I have won (*ji*) all your races (*ājí*);  
 disappear from here, O *sadā́nvās.*
 
-##### Notes
+###### Notes
 The translation implies the evidently necessary emendation *asaram* at  
 end of **b**; Ppp. has it, and also the comm.; both editions give  
 *asaran*, with all the mss. But Ppp. agrees with the mss. in giving just  
@@ -635,10 +635,10 @@ further goal, where one stops (*sthā*) wearied (*glāna*)."
 I have gone round their homes as runs a fleet-foot racer round the post, And in all races conquered you. Vanish, Sadanvas, and begone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ धामा॑न्यासामा॒शुर्गाष्ठा॑मिवासरन्।  
-अजै॑षं॒ सर्वा॑ना॒जीन्वो॒ नश्य॑ते॒तः स॒दान्वाः॑ ॥
+प᳓रि धा᳓मान्य् आसाम् आशु᳓र् गा᳓ष्ठाम् इवासरम् ।  
+अ᳓जैषं स᳓र्वान् आजी᳓न् वो न᳓श्यतेतः᳓ सदा᳓न्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

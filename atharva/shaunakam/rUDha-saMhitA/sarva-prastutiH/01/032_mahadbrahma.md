@@ -39,22 +39,22 @@ In praise of Heaven and Earth
 
 ## ०१ इदं जनासो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/032_mahadbrahma/01_idaM_janAso.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-इदं᳓ जना᳓सो विद᳓थ मह᳓द्ब्र᳓ह्म वदिष्यति।  
+इदं᳓ जनासो विद᳓थ मह᳓द्ब्र᳓ह्म वदिष्यति।  
 न᳓ त᳓त्पृथिव्यां᳓ नो दिवि᳓ ये᳓न प्राण᳓न्ति वीरु᳓धः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/01_idaM_janAso.md">
-<details open><summary><h3>०१ इदं जनासो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं जनासो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Now, ye people, take knowledge; he will speak a great mystery (?  
 *bráhman*); that is not on earth nor in the sky whereby the plants  
 breathe.
 
-##### Notes
+###### Notes
 With **a, b** is to be compared the very similar line xx. 127. 1 **a,  
 b**; *idáṁ janā úpa śruta nārāśaṅsá staviṣyate;* which makes it probable  
 that the ungrammatical *vidátha* means *vidata* or *vedatha* (accent is  
@@ -70,10 +70,10 @@ prandnti, see Prāt. iv. 57.⌋
 Ye people, hear and mark this well: he will pronounce a mighty prayer: That which gives breathing to the Plants is not on earth nor in, the heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ज॒नासो॑ वि॒दथ॑ म॒हद्ब्रह्म॑ वदिष्यति।  
-न तत्पृ॑थि॒व्यां नो॑ दि॒वि येन॑ प्रा॒णन्ति॑ वी॒रुधः॑ ॥
+इदं᳓ जनासो विद᳓थ मह᳓द् ब्र᳓ह्म वदिष्यति ।  
+न᳓ त᳓त् पृथिव्यां᳓ नो दिवि᳓ ये᳓न प्राण᳓न्ति वीरु᳓धः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -167,15 +167,15 @@ Ye people, hear and mark this well: he will pronounce a mighty prayer: That whic
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/02_antarixa_AsAm.md">
-<details open><summary><h3>०२ अन्तरिक्ष आसाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अन्तरिक्ष आसाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In the atmosphere is the station of them, as of those sitting  
 wearied; the station of this that exists (*bhūtá*): that the pious  
 know—or they do not.
 
-##### Notes
+###### Notes
 'Of them' (*āsām*, fem.) in **a** the comm. explains to mean "of the  
 plants," and then, alternatively, "of the waters"; doubtless the latter  
 is correct, the waters being that "whereby the plants live" (1 **d**).  
@@ -194,10 +194,10 @@ kṛd bheṣatodanaḥ*.
 Their station, as of those who rest when weary, is in midmost air: The base whereon this world is built, the sages know or know it not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्ष आसां॒ स्थाम॑ श्रान्त॒सदा॑मिव।  
-आ॒स्थान॑म॒स्य भू॒तस्य॑ वि॒दुष्टद्वे॒धसो॒ न वा॑ ॥
+अन्त᳓रिक्ष आसां स्था᳓म श्रान्तस᳓दाम् इव ।  
+आस्था᳓नम् अस्य᳓ भूत᳓स्य विदु᳓ष् ट᳓द् वेध᳓सो न᳓ वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -287,14 +287,14 @@ Their station, as of those who rest when weary, is in midmost air: The base wher
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/03_yadrodasI_rejamAne.md">
-<details open><summary><h3>०३ यद्रोदसी रेजमाने ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यद्रोदसी रेजमाने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What the (two) quaking firmaments (*ródasī*)—and the earth—fashioned  
 out, that at present is always wet, like the streams of the ocean.
 
-##### Notes
+###### Notes
 In **b** the translation implies emendation to *átakṣatām*, as favored  
 by the Ppp. reading *nara-cakṣatām;* there remains the anomaly of  
 letting the verb agree with *ródasī*  (Ppp. has *rodhasī*); perhaps we  
@@ -310,10 +310,10 @@ as vocatives, and then supplies *dyāus*, vocative ⌊JAOS. xi. 66⌋‎, in
 What the two trembling hemispheres and ground produced and fashioned forth. This All, is ever fresh to-day, even as the currents of the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्रोद॑सी॒ रेज॑माने॒ भूमि॑श्च नि॒रत॑क्षतम्।  
-आ॒र्द्रं तद॒द्य स॑र्व॒दा स॑मु॒द्रस्ये॑व स्रो॒त्याः ॥
+य᳓द् रो᳓दसी रे᳓जमाने भू᳓मिश् च निर᳓तक्षतम् ।  
+आर्द्रं᳓ त᳓द् अद्य᳓ सर्वदा᳓ समुद्र᳓स्येव श्रोत्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -376,14 +376,14 @@ What the two trembling hemispheres and ground produced and fashioned forth. This
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/032_mahadbrahma/04_vishvamanyAmabhIvAra_tadanyasyAmadhi.md">
-<details open><summary><h3>०४ विश्वमन्यामभीवार तदन्यस्यामधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ विश्वमन्यामभीवार तदन्यस्यामधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The one hath covered all; this rests upon the other; both to the  
 heaven and to the all-possessing earth have I paid homage.
 
-##### Notes
+###### Notes
 The first pāda is translated according to the Ppp. version: *viśvam anyā  
 'bhi vavāra;* which is quite satisfactory; Weber had suggested *abhī̀ 'vā́  
 "ra.* The *pada*-reading is *abhi॰vā́ra*, and the word is quoted under  
@@ -402,10 +402,10 @@ interpretations, from *vid* 'acquire' and from *vid* 'know.'
 This All hath compassed round the one, and on the other lies at rest. To Earth and all-possessing Heaven mine adoration have I paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्व॑म॒न्याम॑भी॒वार॒ तद॒न्यस्या॒मधि॑ श्रि॒तम्।  
-दि॒वे च॑ वि॒श्ववे॑दसे पृथि॒व्यै चा॑करं॒ नमः॑ ॥
+वि᳓श्वम् अन्या᳓म् अभीवा᳓र त᳓द् अन्य᳓स्याम् अ᳓धि श्रित᳓म् ।  
+दिवे᳓ च विश्व᳓वेदसे पृथिव्यै᳓ चाकरं न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

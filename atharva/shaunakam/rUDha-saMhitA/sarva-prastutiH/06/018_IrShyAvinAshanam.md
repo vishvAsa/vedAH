@@ -46,14 +46,14 @@ A charm to banish jealousy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/01_IrShyAyA_dhrAjim.md">
-<details open><summary><h3>०१ ईर्ष्याया ध्राजिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ईर्ष्याया ध्राजिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The first blast of jealousy, and the one after the first, the fire,  
 the heat of the heart—this we extinguish for thee.
 
-##### Notes
+###### Notes
 Ppp. has readings in part better: for **b**, *madhyamām adhamām uta;*  
 for *agnim* in **c**, *satyaṁ;* at end, *nir mantrayāmahe*. The comm.  
 explains *dhrājim* by *vegayuktāṁ gatim*.
@@ -64,10 +64,10 @@ explains *dhrājim* by *vegayuktāṁ gatim*.
 The first approach of Jealousy, and that which followeth the first, The pain, the fire that burns within thy heart we quench and drive away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒र्ष्याया॒ ध्राजिं॑ प्रथ॒मां प्र॑थ॒मस्या॑ उ॒ताप॑राम्।  
-अ॒ग्निं हृ॑द॒य्यं१॒॑ शोकं॒ तं ते॒ निर्वा॑पयामसि ॥
+ईर्ष्या᳓या ध्रा᳓जिं प्रथमां᳓ प्रथम᳓स्या उता᳓पराम् ।  
+अग्निं᳓ हृदय्य᳙१ं शो᳓कं तं᳓ ते नि᳓र् वापयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,15 +131,15 @@ The first approach of Jealousy, and that which followeth the first, The pain, th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/02_yathA_bhUmirmRtamanA.md">
-<details open><summary><h3>०२ यथा भूमिर्मृतमना ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथा भूमिर्मृतमना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As the earth \[is\] dead-minded, more dead-minded than a dead man,  
 and as \[is\] the mind of one who has died, so of the jealous man the  
 mind \[be\] dead.
 
-##### Notes
+###### Notes
 "Feeling" would be in this verse an acceptable equivalent for *manas*  
 'mind.'
 </details>
@@ -149,10 +149,10 @@ mind \[be\] dead.
 Even as the earth is dead to sense, yea, more unconscious than the dead, Even as a corpse's spirit is the spirit of the jealous man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ भूमि॑र्मृ॒तम॑ना मृ॒तान्मृ॒तम॑नस्तरा।  
-यथो॒त म॒म्रुषो॒ मन॑ ए॒वेर्ष्योर्मृ॒तं मनः॑ ॥
+य᳓था भू᳓मिर् मृत᳓मना मृता᳓न् मृत᳓मनस्तरा ।  
+य᳓थोत᳓ मम्रु᳓षो म᳓न एवे᳓र्ष्यो᳓र् मृतं᳓ म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -215,15 +215,15 @@ Even as the earth is dead to sense, yea, more unconscious than the dead, Even as
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/018_IrShyAvinAshanam/03_ado_yatte.md">
-<details open><summary><h3>०३ अदो यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अदो यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  3. That fluttering mind (*manaská*) that has found place in (*śritá*)  
 thy heart—from it I set free thy jealousy, like the hot vapor from a bag  
 of skin.
 
-##### Notes
+###### Notes
 The translation implies at the end the emendation (first proposed in  
 BR.) of the apparently senseless *nṛ́tes* into *dṛ́tes*, which the comm.  
 reads, and which SPP. has accordingly admitted into his text; the result  
@@ -239,10 +239,10 @@ comm. divides **b** into *manas kam patayiṣṇu kam*.
 The thought that harbours in thy heart, the fluttering doubt that dwells therein. Yea, all thy jealousy, like heat born of the dance, I banish thence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यत्ते॑ हृ॒दि श्रि॒तं म॑न॒स्कं प॑तयिष्णु॒कम्।  
-तत॑स्त ई॒र्ष्यां मु॑ञ्चामि॒ निरू॒ष्माणं॒ दृते॑रिव ॥
+अदो᳓ य᳓त् ते हृदि᳓ श्रितं᳓ मनस्कं᳓ पतयिष्णुक᳓म् ।  
+त᳓तस् त ईर्ष्यां᳓ मुञ्चामि नि᳓र् ऊष्मा᳓णं दृ᳓तेर् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

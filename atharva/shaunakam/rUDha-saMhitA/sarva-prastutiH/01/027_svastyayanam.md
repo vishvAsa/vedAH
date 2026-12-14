@@ -46,15 +46,15 @@ A charm to obtain invisibility
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/01_amUH_pAre.md">
-<details open><summary><h3>०१ अमूः पारे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अमूः पारे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Yonder on the further shore are she-adders, thrice seven, out of  
 their sloughs (*-jarā́yu*); with the sloughs of them do we wrap up (*ápi  
 vyā*) the (two) eyes of the malignant waylayer.
 
-##### Notes
+###### Notes
 *Jarā́yu* in the sense 'cast-off skin of a snake' appears to be quotable  
 only here; the comm. regards the word as so applied by a figure:  
 *jarāyuvat śarīrasya veṣṭakās tvacaḥ.* Ppp. reads *imāṣ pāre* in **a**,  
@@ -67,10 +67,10 @@ explaining as *jarārahita devā iva.*
 There on the bank those Vipers lie, thrice-seven, having cast their skins: Now we with their discarded sloughs bind close and cover up the eyes of the malicious highway thief.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मूः पा॒रे पृ॑दा॒क्व॑स्त्रिष॒प्ता निर्ज॑रायवः।  
-तासा॑म्ज॒रायु॑भिर्व॒यम॒क्ष्या॒३॒॑वपि॑ व्ययामस्यघा॒योः प॑रिप॒न्थिनः॑ ॥
+अमूः᳓ पारे᳓ पृदाक्व᳙स् त्रिषप्ता᳓ नि᳓र्जरायवः ।  
+ता᳓साम् जरा᳓युभिर् वय᳓म् अक्ष्या᳙व् अ᳓पि व्ययामस्य् अघायोः᳓ परिपन्थि᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -163,15 +163,15 @@ There on the bank those Vipers lie, thrice-seven, having cast their skins: Now w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/02_viShUchyetu_kRntatI.md">
-<details open><summary><h3>०२ विषूच्येतु कृन्तती ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विषूच्येतु कृन्तती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let the cutting one (*kṛt*) go asunder, she who bears as it were a  
 club (*pínăka*); asunder \[go\] the mind of her that returns to life  
 (*punarbhú*); unsuccessful \[are\] the malignant ones.
 
-##### Notes
+###### Notes
 Ppp. has no variants to cast light on this very obscure verse; it adds  
 at the end *ape 'taṣ paripanthino 'po 'ghāyur arṣatu*. The comm. reads  
 *punarbhavā* in **c**; he supplies "the array (*senā*) of our enemies"  
@@ -187,10 +187,10 @@ which should be corrected by p. 411 of Lanman's *Noun-Inflection.*⌋
 Far let her go, cutting her way, brandishing, as it were, a club: Diverted be the new-born's mind: ne'er are the wicked prosperous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विषू॑च्येतु कृन्त॒ती पिना॑कमिव॒ बिभ्र॑ती।  
-विष्व॑क्पुन॒र्भुवा॒ मनो ऽस॑मृद्धा अघा॒यवः॑ ॥
+वि᳓षूच्य् एतु कृन्तती᳓ पि᳓नाकम् इव बि᳓भ्रती ।  
+वि᳓ष्वक् पुनर्भु᳓वा म᳓नो᳓ ऽसमृद्धा अघाय᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -251,15 +251,15 @@ Far let her go, cutting her way, brandishing, as it were, a club: Diverted be th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/03_na_bahavaH.md">
-<details open><summary><h3>०३ न बहवः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ न बहवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The many have not been able together; the few have not ventured on  
 \[it\]; like the sprouts (? *ádga)* of a bamboo (*veṇú*) round about,  
 unsuccessful \[are\] the malignant ones.
 
-##### Notes
+###### Notes
 The first half-verse in Ppp. is defaced, but apparently its text agreed  
 with ours, except that at the end stands *abhi dhṛṣṇuvam.* As the second  
 half is wanting, these two pādas probably form one verse with the two  
@@ -275,10 +275,10 @@ appears to be quotable from elsewhere.
 Not many have had power enough; the feeble ones have not prevailed, Like scattered fragments of a reed: ne'er are the wicked pros- perous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ब॒हवः॒ सम॑शक॒न्नार्भ॒का अ॒भि दा॑धृषुः।  
-वे॒णोरद्गा॑ इवा॒भितो ऽस॑मृद्धा अघा॒यवः॑ ॥
+न᳓ बह᳓वः स᳓म् अशकन् ना᳓र्भका᳓ अभि᳓ दाधृषुः ।  
+वेणो᳓र् अ᳓द्गा इवाभि᳓तो᳓ ऽसमृद्धा अघाय᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -342,15 +342,15 @@ Not many have had power enough; the feeble ones have not prevailed, Like scatter
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/027_svastyayanam/04_pretaM_pAdau.md">
-<details open><summary><h3>०४ प्रेतं पादौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्रेतं पादौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Go forward, ye (two) feet; kick (*sphur*) forward; carry to the  
 houses of the bestower (*pṛ*); let Indrāṇī go first, unscathed,  
 unrobbed, in front.
 
-##### Notes
+###### Notes
 Ppp. has *gṛham* and *vahantu* (yet *pādāu*) in **b**, and, for **d**,  
 *jihitvā muktvā pathā.* The comm. reads *ajitā* in **d**; he ingeniously  
 quotes from TS. (ii. 2. 8¹) "Indrāṇī is deity of the army" in  
@@ -363,10 +363,10 @@ Védique*, iii. 155 n.⌋
 Go forward, feet, press quickly on, bring to the house of him who pays. Unconquered and unplundered, let Indranf, foremost, lead the way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेतं॑ पादौ॒ प्र स्फु॑रतं॒ वह॑तं पृण॒तो गृ॒हान्।  
-इ॑न्द्रा॒ण्ये॑तु प्रथ॒माजी॒तामु॑षिता पु॒रः ॥
+प्रे᳓तं पादौ प्र᳓ स्फुरतं व᳓हतं पृणतो᳓ गृहा᳓न् ।  
+इन्द्रान्य् ए᳙तु प्रथमा᳓जीता᳓मुषिता पुरः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

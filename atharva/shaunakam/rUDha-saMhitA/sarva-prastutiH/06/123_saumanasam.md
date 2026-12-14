@@ -42,15 +42,15 @@ Translated: Muir, v. 293 (vss. 2,4,5); Ludwig, p. 302; Griffith, i. 313.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/01_etaM_sadhasthAH.md">
-<details open><summary><h3>०१ एतं सधस्थाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ एतं सधस्थाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This one, O ye associates (? *sadhástha*), I deliver to you, whom  
 Jātavedas shall carry \[as\] a treasure; the sacrificer follows after  
 well-being; him do ye recognize in the highest firmament.
 
-##### Notes
+###### Notes
 The verse is found also in VS. (xviii. 59) and K. (xl. 13). VS. reads,  
 in **a**, *sadhastha* and *te* (for *vas*); in **b**, it puts *śevadhím*  
 after *āváhāt;* in **c**, it reads *a. yajñápatir vo átra*. The comm.  
@@ -69,10 +69,10 @@ O companions of the assembly, I deliver this one over to you, a treasure whom J�
 The sacrificer will follow after safely; recognise him in the highest firmament!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तं स॑धस्थाः॒ परि॑ वो ददामि॒ यं शे॑व॒धिमा॒वहा॑ज्जा॒तवे॑दाः।  
-अ॑न्वाग॒न्ता यज॑मानः स्व॒स्ति तं स्म॑ जानीत पर॒मे व्यो᳡मन् ॥
+एतं᳓ सधस्थाः प᳓रि वो ददामि यं᳓ शेवधि᳓म् आव᳓हाज् जात᳓वेदः ।  
+अन्वागन्ता᳓ य᳓जमानः स्वस्ति᳓ तं᳓ स्म जानीत परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -208,15 +208,15 @@ The sacrificer will follow after safely; recognise him in the highest firmament!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/02_jAnIta_smainam.md">
-<details open><summary><h3>०२ जानीत स्मैनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ जानीत स्मैनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Recognize ye him in the highest firmament; ye divine associates, ye  
 know \[his\] world there; the sacrificer follows after well-being; make  
 ye what he has offered and bestowed plain for him.
 
-##### Notes
+###### Notes
 This verse is found with the preceding in VS. (xviii. 60) and K. (xl.  
 13), and also in TB. (iii. 7. 13³⁻⁴), but with considerable variants: at  
 the beginning, *etám jānātha* (TB. *jānītāt*) *par-*; in **b**, TB.  
@@ -232,10 +232,10 @@ but TB. *kṛṇutāt*, both without *sma*.
 Do ye acknowledge him in highest heaven: ye know the world here present in assembly. In peace will he who sacrifices follow: show him the joy which comes from pious actions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑नी॒त स्मै॑नं पर॒मे व्यो᳡म॒न्देवाः॒ सध॑स्था वि॒द लो॒कमत्र॑।  
-अ॑न्वाग॒न्ता यज॑मानः स्व॒स्ती᳡ष्टा॑पू॒र्तं स्म॑ कृणुता॒विर॑स्मै ॥
+जानीत᳓ स्मैनं परमे᳓ व्यो᳙मन् दे᳓वाः स᳓धस्था विद᳓ लोक᳓म् अ᳓त्र ।  
+अन्वागन्ता᳓ य᳓जमानः स्वस्ती᳓ष्टापूर्तं᳓ स्म कृणुतावि᳓र् अस्मै ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -304,13 +304,13 @@ Do ye acknowledge him in highest heaven: ye know the world here present in assem
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/03_devAH_pitaraH.md">
-<details open><summary><h3>०३ देवाः पितरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ देवाः पितरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O gods! O Fathers! O Fathers! O gods! who I am, he am I.
 
-##### Notes
+###### Notes
 The comm., with his usual carelessness of accent, takes the vocatives  
 here for nominatives. Some of SPP's authorities (also our O.s.m.) omit  
 the accent of the first *asmi*.
@@ -321,10 +321,10 @@ the accent of the first *asmi*.
 Gods are the Fathers, and the Fathers Gods. I am the very man I am.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवाः॒ पित॑रः॒ पित॑रो॒ देवाः॑।  
-यो अस्मि॒ सो अ॑स्मि ॥
+दे᳓वाः पि᳓तरः पि᳓तरो दे᳓वाः ।  
+यो᳓ अ᳓स्मि सो᳓ अस्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -383,14 +383,14 @@ Gods are the Fathers, and the Fathers Gods. I am the very man I am.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/04_sa_pachAmi.md">
-<details open><summary><h3>०४ स पचामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स पचामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. He do I cook, he do I give, he do I offer; \[as\] he, let me not be  
 parted from what is given.
 
-##### Notes
+###### Notes
 That is, from my gifts, or their reward. The comm. counts and explains  
 these two quasi-verses, 3 and 4, as one. But the Anukr. reckons this  
 hymn (as it reckoned the preceding one) as one of five verses  
@@ -404,10 +404,10 @@ English of it is not so harsh.⌋
 I cook, I give, I offer up oblation. From what I gave let me not be disparted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प॑चामि॒ स द॑दामि।  
-स य॑जे॒ स द॒त्तान्मा यू॑षम् ॥
+स᳓ पचामि स᳓ ददामि ।  
+स᳓ यजे स᳓ दत्ता᳓न् मा᳓ यूषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -468,14 +468,14 @@ I cook, I give, I offer up oblation. From what I gave let me not be disparted.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/123_saumanasam/05_nAke_rAjanprati.md">
-<details open><summary><h3>०५ नाके राजन्प्रति ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ नाके राजन्प्रति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. In the firmament, O king, stand firm; there let this stand firm; know  
 of what we have bestowed, O king; do thou, O god, be well-willing.
 
-##### Notes
+###### Notes
 The comm. understands the addresses of this verse as made to Soma, which  
 is very questionable; and the "this" of **b** to be the *iṣṭāpūrtám*,  
 which (or *dattám*, vs. 4) is right. It must be by a corruption of the  
@@ -487,10 +487,10 @@ text that the Anukr. does not define the verse as an *anuṣṭubh*.
 O King, take thou thy stand in heaven, there also let that gift be placed. Recognize, King, the gift which we have given, and be gracious, God!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाके॑ राज॒न्प्रति॑ तिष्ठ॒ तत्रै॒तत्प्रति॑ तिष्ठतु।  
-वि॒द्धि पू॒र्तस्य॑ नो राज॒न्त्स दे॑व सु॒मना॑ भव ॥
+ना᳓के राजन् प्र᳓ति तिष्ठ त᳓त्रैत᳓त् प्र᳓ति तिष्ठतु ।  
+विद्धि᳓ पूर्त᳓स्य नो राजन्त् स᳓ देव सुम᳓ना भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -41,14 +41,14 @@ Translated: Zimmer, p. 68; Grill, 50, 176; Griffith, i. 321; Bloomfield, 31, 536
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/01_devI_devyAmadhi.md">
-<details open><summary><h3>०१ देवी देव्यामधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ देवी देव्यामधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou art born divine on the divine one, \[namely\] the earth, O herb;  
 thee here, O down-stretcher, we dig in order to fix the hair.
 
-##### Notes
+###### Notes
 The comm. explains the plant addressed to be the *kācamācī* etc.;  
 *nitatnī* apparently not the name, but an epithet, "sending its roots  
 far down" (*nyakprasaraṇaśīlā*, comm.).
@@ -59,10 +59,10 @@ far down" (*nyakprasaraṇaśīlā*, comm.).
 Born from the bosom of wide Earth the Goddess, godlike Plant, art thou: So we, Nitatni! dig thee up to strengthen and fix fast the hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वी दे॒व्यामधि॑ जा॒ता पृ॑थि॒व्याम॑स्योषधे।  
-तां त्वा॑ नितत्नि॒ केशे॑भ्यो॒ दृंह॑णाय खनामसि ॥
+देवी᳓ देव्या᳓म् अ᳓धि जाता᳓ पृथिव्या᳓म् अस्य् ओषधे ।  
+तां᳓ त्वा नितत्नि के᳓शेभ्यो दृं᳓हणाय खनामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -152,14 +152,14 @@ Born from the bosom of wide Earth the Goddess, godlike Plant, art thou: So we, N
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/02_dRMha_pratnAn.md">
-<details open><summary><h3>०२ दृंह प्रत्नान् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ दृंह प्रत्नान् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Fix thou the old ones, generate those unborn, and make longer those  
 born.
 
-##### Notes
+###### Notes
 The comm. strangely divides vss. 2 and 3 differently, adding 3 **a, b**  
 to 2, and leaving 3 **c, d** to form by themselves a verse. ⌊The Anukr.  
 scans as 9 + 9. The "verse" seems to be prose.⌋
@@ -170,9 +170,9 @@ scans as 9 + 9. The "verse" seems to be prose.⌋
 Make the old firm, make new hair spring, lengthen what has already grown.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृंह॑ प्र॒त्नान् ज॒नयाजा॑तान् जा॒तानु॒ वर्षी॑यसस्कृधि ॥
+दृं᳓ह प्रत्ना᳓न् जन᳓या᳓जातान् जाता᳓न् उ व᳓र्षीयसस् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -187,7 +187,7 @@ Make the old firm, make new hair spring, lengthen what has already grown.
 - जन᳓य
 - अ᳓जातान्
 - जाता᳓न् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
-- ऊं᳓
+- ऊं
 - व᳓र्षीयसः (ईयसुन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - कृधि
 </details>
@@ -231,14 +231,14 @@ Make the old firm, make new hair spring, lengthen what has already grown.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/136_keshadRMhaNam/03_yaste_kesho-vapadyate.md">
-<details open><summary><h3>०३ यस्ते केशोऽवपद्यते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्ते केशोऽवपद्यते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What hair of thine falls down, and what one is hewn off with its  
 root, upon it I now pour with the all-healing plant.
 
-##### Notes
+###### Notes
 The comm., as well as all the mss. (and both editions), has the false  
 form *vṛścáte* (for *vṛścyáte*).
 </details>
@@ -248,10 +248,10 @@ form *vṛścáte* (for *vṛścyáte*).
 Thy hair where it is falling off, and with the roots is torn away, I wet and sprinkle with the Plant, the remedy for all disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ केशो॑ऽव॒पद्य॑ते॒ समू॑लो॒ यश्च॑ वृ॒श्चते॑।  
-इ॒दं तं वि॒श्वभे॑षज्या॒भि षि॑ञ्चामि वी॒रुधा॑ ॥
+य᳓स् ते के᳓शो ऽवप᳓द्यते स᳓मूलो य᳓श् च वृश्च᳓ते ।  
+इदं᳓ तं᳓ विश्व᳓भेषज्याभि᳓ षिञ्चामि वीरु᳓धा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

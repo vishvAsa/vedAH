@@ -47,7 +47,7 @@ To Surya the Sun-God
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/189/01_AyaM_gauH.md">
-<details open><summary><h3>०१ आयं गौः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आयं गौः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सार्पराज्ञी सूर्यो वा
@@ -143,12 +143,13 @@ svàr ← svàr- (nominal stem)
 पितरं च प्रयंत्स्वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः।  
-पि॒तरं॑ च प्र॒यन्त्स्वः॑ ॥  
-आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः।  
-पि॒तरं॑ च प्र॒यन्त्स्वः᳡ ॥
+आ᳓यं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सदन् मात᳓रम् पुरः᳓ ।  
+पित᳓रम् च प्रय᳓न्त् स्वः᳙ ॥
+
+आ᳓यं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सदन् मात᳓रं पुरः᳓ ।  
+पित᳓रं च प्रय᳓न्त् स्वः᳙ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -523,11 +524,11 @@ Dieser bunte Stier ist hergeschritten und hat sich vor Mutter Erde und Vater Him
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Hither hath stridden this spotted steer, hath sat upon his mother in  
 the east, and going forward to his father, the heaven (*svàr*).
 
-##### Notes
+**Notes**
 All the texts agree in this verse, except that TS. has *ásanat* and  
 *púnaḥ* in **b**, while Ppp. has *prayat* in **c**. It seems to be a  
 description of the rising of a heavenly body,—the comm. and the  
@@ -597,15 +598,15 @@ Den Wesenkenner spornet nun gleich einem schnellen Rosse an, Zu setzen sich auf 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/031_gauH/02_antashcharati_rochanA.md">
-<details open><summary><h3>०२ अन्तश्चरति रोचना ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अन्तश्चरति रोचना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He moves between the shining spaces, from the breath of this  
 outbreathing \[universe\]; the bull (*mahiṣá*) hath looked forth unto  
 the heaven (*svàr*).
 
-##### Notes
+###### Notes
 RV. (with which, through the whole hymn, SV. and VS. entirely agree)  
 reads (as does TS.) *apānatī́* (p. *apa॰anatī́*) at end of **b**; in  
 **c**, it reads *dívam* for *svàḥ*. TS. inverts the order of **a** and  
@@ -628,10 +629,10 @@ Prāt. iii. 34. ⌊Ppp. also has *vyākhyan*.⌋
 As expiration from his breath his radiance penetrates within. The Bull shines out through all the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तश्च॑रति रोच॒ना अ॒स्य प्रा॒णाद॑पान॒तः।  
-व्य᳡ख्यन्महि॒षः स्वः᳡ ॥
+अन्त᳓श् चरति रोचना᳓ अस्य᳓ प्राणा᳓द् अपानतः᳓ ।  
+व्य् अ᳙ख्यन् महिषः᳓ स्वः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -685,21 +686,21 @@ As expiration from his breath his radiance penetrates within. The Bull shines ou
 
 ## ०३ त्रिंशद्धामा वि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/031_gauH/03_triMshaddhAmA_vi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-त्रिंश᳓द्धा᳓मा वि᳓ राजति वा᳓क्पतङ्गो᳓ अशिश्रि᳓यत्।  
+त्रिंश᳓द्धा᳓मा वि᳓ राजति वा᳓क्पतङ्गो᳓ अशिश्रियत्।  
 प्र᳓ति व᳓स्तोर᳓हर्द्यु᳓भिः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/031_gauH/03_triMshaddhAmA_vi.md">
-<details open><summary><h3>०३ त्रिंशद्धामा वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्रिंशद्धामा वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thirty domains (*dhā́man*) he rules over; voice, the bird, hath set  
 up, to meet the day with the lights of morning.
 
-##### Notes
+###### Notes
 This translation is one of despair, and of no value, like the others  
 that are given of the verse. Taken by itself, the first pāda is well  
 enough, and seems most naturally (as noted above) to refer to the thirty  
@@ -740,10 +741,10 @@ Thirty realms shine wide; speech, the winged birds have settled,
 at the break of day, along with the lights.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिं॒शद्धामा॒ वि रा॑जति॒ वाक्प॑त॒ङ्गो अ॑शि॒श्रिय॑त्।  
-प्रति॒ वस्तो॒रह॒र्द्युभिः॑ ॥
+त्रिंश᳓द् धा᳓मा वि᳓ राजति वा᳓क् पतङ्गो᳓ अशिश्रियत् ।  
+प्र᳓ति व᳓स्तोर् अ᳓हर् द्यु᳓भिः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

@@ -46,14 +46,14 @@ A prayer to Agni for long life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/032_dIrghAyuH/01_upa_priyam.md">
-<details open><summary><h3>०१ उप प्रियम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उप प्रियम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Unto the dear, wonder-working, young, oblation-increasing one have  
 we gone, bearing homage; long life-time let him make for me.
 
-##### Notes
+###### Notes
 The verse is in RV. addressed to Soma. The comm. understands it here of  
 Agni. He explains *pánipnatam* as *śabdāyamānaṁ stūyamānaṁ vā*.
 </details>
@@ -63,10 +63,10 @@ Agni. He explains *pánipnatam* as *śabdāyamānaṁ stūyamānaṁ vā*.
 We bringing homage have approached the friend who seeks our wondering praise, Young, strengthener of the sacrifice. May he bestow long life on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ प्रि॒यं पनि॑प्नतं॒ युवा॑नमाहुती॒वृध॑म्।  
-अग॑न्म॒ बिभ्र॑तो॒ नमो॑ दी॒र्घमायुः॑ कृणोतु मे ॥
+उ᳓प प्रियं᳓ प᳓निप्नतम् यु᳓वानम् आहुतीवृ᳓धम् ।  
+अ᳓गन्म बि᳓भ्रतो न᳓मो दीर्घ᳓म् आ᳓युः कृणोतु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

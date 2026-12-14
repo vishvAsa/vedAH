@@ -46,14 +46,14 @@ A song of harvest
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/01_payasvatIroShadhayaH_payasvanmAmakam.md">
-<details open><summary><h3>०१ पयस्वतीरोषधयः पयस्वन्मामकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पयस्वतीरोषधयः पयस्वन्मामकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Rich in milk \[are\] the herbs, rich in milk my utterance (*vácas*);  
 accordingly, of them that are rich in milk I bring by thousands.
 
-##### Notes
+###### Notes
 The first half-verse occurs again, a little changed, as xviii. 3. 56  
 **a, b**; it is also RV. X. 17. 14 **a, b**, etc.: see under xviii. 3.  
 56. The comm. reads in **d** *bhareyam* for *bhare ’ham;* he understands  
@@ -66,10 +66,10 @@ payasvatāṁ paya ā harāmi sahasraśaḥ*.
 The plants of earth are rich in milk, and rich in milk is this my word, So from the rich in milk I bring thousandfold profit hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑स्वती॒रोष॑धयः॒ पय॑स्वन्माम॒कं वचः॑।  
-अथो॒ पय॑स्वतीना॒मा भ॑रे॒ऽहं स॑हस्र॒शः ॥
+प᳓यस्वतीर् ओ᳓षधयः प᳓यस्वन् मामकं᳓ व᳓चः ।  
+अ᳓थो प᳓यस्वतीनाम् आ᳓ भरे ऽहं᳓ सहस्रशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,15 +130,15 @@ The plants of earth are rich in milk, and rich in milk is this my word, So from 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/02_vedAhaM_payasvantam.md">
-<details open><summary><h3>०२ वेदाहं पयस्वन्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वेदाहं पयस्वन्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I know him that is rich in milk; he hath made the grain much; the god  
 that is "collector" by name, him do we call, whichever is in the house  
 of one who sacrifices not.
 
-##### Notes
+###### Notes
 That is, away from the service of the impious to that of us, the pious.  
 A god "collector" (*sambhṛ́tvan*) is not known elsewhere. Ppp. reads for  
 **a** *ahaṁ veda yathā payaś*, and, in **c-e**, *yo vedas tavaṁ yajāmahe  
@@ -152,10 +152,10 @@ that is *nicṛt* ⌊read *táṁ-taṁ?⌋.*
 Him who is rich in milk I know. Abundant hath he made our corn. The God whose name is Gatherer, him we invoke who dwelleth in his house who sacrifices not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदा॒हं पय॑स्वन्तं च॒कार॑ धा॒न्यं॑ ब॒हु।  
-सं॒भृत्वा॒ नाम॒ यो दे॒वस्तं व॒यं ह॑वामहे॒ योयो॒ अय॑ज्वनो गृ॒हे ॥
+वे᳓दाहं᳓ प᳓यस्वन्तं चका᳓र धान्य᳙म् बहु᳓ ।  
+संभृ᳓त्वा ना᳓म यो᳓ देव᳓स् तं᳓ वयं᳓ हवामहे यो᳓यो अ᳓यज्वनो गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,15 +222,15 @@ Him who is rich in milk I know. Abundant hath he made our corn. The God whose na
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/03_imA_yAH.md">
-<details open><summary><h3>०३ इमा याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इमा याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. These five directions that there are, the five races (*kṛṣṭí*)  
 descended from Manu (*mānavī́*)—may they bring fatness (*sphātí*)  
 together here, as streams \[bring\] drift when it has rained.
 
-##### Notes
+###### Notes
 Or *nadī́s* might be nom. sing.; the comm. of course takes it as plural;  
 *śāpam* he understands as "a kind of animals" (*prāṇijātam*). Our O.Op.  
 have at the end *-vahāṁ*. Ppp. reads for **b** *mānavāiḥ pañca gṛṣṭayaḥ*  
@@ -243,10 +243,10 @@ have at the end *-vahāṁ*. Ppp. reads for **b** *mānavāiḥ pañca gṛṣ�
 All the five regions of the heavens, all the five races of man- kind, As after rain the stream brings drift, let them bring increase hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा याः पञ्च॑ प्र॒दिशो॑ मान॒वीः पञ्च॑ कृ॒ष्टयः॑।  
-वृ॒ष्टे शापं॑ न॒दीरि॑वे॒ह स्फा॒तिं स॒माव॑हान् ॥
+इमा᳓ याः᳓ प᳓ञ्च प्रदि᳓शो मानवीः᳓ प᳓ञ्च कृष्ट᳓यः ।  
+वृष्टे᳓ शा᳓पं नदी᳓र् इवेह᳓ स्फातिं᳓ समा᳓वहान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -256,16 +256,16 @@ All the five regions of the heavens, all the five races of man- kind, As after r
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
-- इमा᳓
-- या᳓
+- इमाः᳓
+- याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - प᳓ञ्च
-- प्र-दि᳓श (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
-- मानवी᳓
+- प्र-दि᳓शः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३))
+- मानवीः᳓
 - प᳓ञ्च
-- कृष्ट᳓य
+- कृष्ट᳓यः
 - वृष्टे᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - शा᳓पम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
-- नदी᳓-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- नदीः᳓-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - इह᳓
 - स्फाति᳓म् (क्तिच् चितः पा॰ ६.१.१६३)
 - सम्-आ᳓वहान्
@@ -310,14 +310,14 @@ All the five regions of the heavens, all the five races of man- kind, As after r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/04_udutsaM_shatadhAram.md">
-<details open><summary><h3>०४ उदुत्सं शतधारम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उदुत्सं शतधारम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As a fountain of a hundred streams, of a thousand streams,  
 unexhausted, so this grain of ours, in a thousand streams, unexhausted.
 
-##### Notes
+###### Notes
 The metrical deficiency in **a** calls for a change of reading, and the  
 usual correlation of *evá* in **c** suggests *yáthā*; and, as Ppp. reads  
 *yathā*, the translation ventures to adopt it, as *út* instead is hardly  
@@ -335,10 +335,10 @@ akṣatam*.
 Open the well with hundred streams, exhaustless, with a thousand streams. So cause this corn of ours to be exhaustless, with a thousand streams.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदुत्सं॑ श॒तधा॑रं स॒हस्र॑धार॒मक्षि॑तम्।  
-ए॒वास्माके॒दं धा॒न्यं॑ स॒हस्र॑धार॒मक्षि॑तम् ॥
+उ᳓द् उ᳓त्सं शत᳓धारं सह᳓स्रधारम् अ᳓क्षितम् ।  
+एवा᳓स्मा᳓केदं᳓ धान्यं᳙ सह᳓स्रधारम् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -400,15 +400,15 @@ Open the well with hundred streams, exhaustless, with a thousand streams. So cau
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/05_shatahasta_samAhara.md">
-<details open><summary><h3>०५ शतहस्त समाहर ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शतहस्त समाहर ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O hundred-handed one, bring together; O thousand-handed one, pile  
 together; of what is made and of what is to be made do thou convey  
 together the fatness here.
 
-##### Notes
+###### Notes
 Ppp. has for **b** *sahasrāi ’va saṁgiraḥ*, for **c** *yathe ’ya sphātir  
 āyasi*, and for **d** our **c**.  The comm. reads *samāvaham* at the  
 end, rendering it *samprāpto ’smi;* to the adjectives in **c** he  
@@ -421,10 +421,10 @@ abundantly.'⌋
 O Hundred-handed, gather up. O Thousand-handed, pour thou forth. Bring hither increase of the corn prepared and yet to be pre- pared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शत॑हस्त स॒माह॑र॒ सह॑स्रहस्त॒ सं कि॑र।  
-कृ॒तस्य॑ का॒र्य॑स्य चे॒ह स्फा॒तिं स॒माव॑ह ॥
+श᳓तहस्त समा᳓हर स᳓हस्रहस्त सं᳓ किर ।  
+कृत᳓स्य कार्य᳙स्य चेह᳓ स्फातिं᳓ समा᳓वह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -486,14 +486,14 @@ O Hundred-handed, gather up. O Thousand-handed, pour thou forth. Bring hither in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/06_tisro_mAtrA.md">
-<details open><summary><h3>०६ तिस्रो मात्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तिस्रो मात्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Three measures of the Gandharvas, four of the house-mistress; of them  
 whichever is richest in fatness, with that one we touch thee.
 
-##### Notes
+###### Notes
 Ppp. reads at the end *marṣāmasi;* the comm. regards the grain as the  
 object of address in **d**, and the intent to be "increase thou by the  
 act of touching"; Weber understands rather the master of the house, or  
@@ -508,10 +508,10 @@ the Gandharvas!
 Three sheaves are the Gandharvas' claim, the lady of the house hath four. We touch thee with the sheaf that is the most abundant of them all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो मात्रा॑ गन्ध॒र्वाणां॒ चत॑स्रो गृ॒हप॑त्न्याः।  
-तासां॒ या स्फा॒ति॒मत्त॑मा॒ तया॑ त्वा॒भि मृ॑शामसि ॥
+तिस्रो᳓ मा᳓त्रा गन्धर्वा᳓णां च᳓तस्रो गृह᳓पत्न्याः ।  
+ता᳓सां या᳓ स्फातिम᳓त्तमा त᳓या त्वाभि᳓ मृशामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -601,15 +601,15 @@ Three sheaves are the Gandharvas' claim, the lady of the house hath four. We tou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/024_samRdghi-prAptiH/07_upohashcha_samUhashcha.md">
-<details open><summary><h3>०७ उपोहश्च समूहश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उपोहश्च समूहश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Bringer (*upohá*) and gatherer (*samūhá*) \[are\] thy (two)  
 distributors, O Prajāpati; let them convey hither fatness, much  
 unexhausted plenty.
 
-##### Notes
+###### Notes
 Two or three of our mss. (P.s.m.M.W.) read in **c** *vahatam*, as does  
 the comm., with one of SPP's mss. The comm. explains *kṣattā́rāu* by  
 *sārathī abhimatakāryasampādakāu*.
@@ -620,10 +620,10 @@ the comm., with one of SPP's mss. The comm. explains *kṣattā́rāu* by
 Adding and Gathering are thy two attendants, O Prajapati. May they bring hither increase, wealth abundant, inexhaustible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑पो॒हश्च॑ समू॒हश्च॑ क्ष॒त्तारौ॑ ते प्रजापते।  
-तावि॒हा व॑हतां स्फा॒तिं ब॒हुं भू॒मान॒मक्षि॑तम् ॥
+उपोह᳓श् च समूह᳓श् च क्षत्ता᳓रौ ते प्रजापते ।  
+ता᳓व् इहा᳓ वहतां स्फातिं᳓ बहुं᳓ भूमा᳓नम् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

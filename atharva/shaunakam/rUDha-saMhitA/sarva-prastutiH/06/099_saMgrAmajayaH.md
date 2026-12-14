@@ -41,15 +41,15 @@ Translated: Grill, 18, 168; Griffith, i. 299; Bloomfield, 123, 510.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/01_abhi_tvendra.md">
-<details open><summary><h3>०१ अभि त्वेन्द्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अभि त्वेन्द्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Unto thee, O Indra, on account of width, thee against (*purā́*)  
 distress I call; I call on the stern corrector, the many-named,  
 sole-born.
 
-##### Notes
+###### Notes
 In spite of its wrong accent (cf. *aṇimatás, sthavimatás*\*) *várimatas*  
 is probably an adverb in *tas*. The comm. interprets it, doubtless  
 correctly, "for the sake of width" (*urutvād dhetoḥ*): i.e., of free  
@@ -64,10 +64,10 @@ iii. 10. 4, p. 135, 1. 4.⌋
 Indra, before affliction comes, I call thee from the wide expanse. The mighty guardian, born alone, wearer of many names, I call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वे॑न्द्र॒ वरि॑मतः पु॒रा त्वां॑हूर॒णाद्धु॑वे।  
-ह्वया॑म्यु॒ग्रं चे॒त्तारं॑ पु॒रुणा॑मानमेक॒जम् ॥
+अभि᳓ त्वेन्द्र व᳓रिमतः पुरा᳓ त्वांहूरणा᳓द् धुवे ।  
+ह्व᳓याम्य् उग्रं᳓ चेत्ता᳓रं पुरु᳓णामानम् एकज᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ Indra, before affliction comes, I call thee from the wide expanse. The mighty gu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/02_yo_adya.md">
-<details open><summary><h3>०२ यो अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो अद्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The hostile (? *sénya*) weapon that goes up today, desiring to slay  
 us—in that case we put completely about us Indra's two arms.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *yo ‘dya*, and at the end *pari dadmahe*,  
 which rectifies the meter of **d**. The *pada* mss. strangely read  
 *jighāṅsam* in **b**; both editions make the necessary emendation to  
@@ -181,10 +181,10 @@ of the verse should not have been overlooked by the Anukr. ⌊Cf. i. 20. 2
 Whatever deadly missile launched to-day flies forth to slaughter us. We take both arms of Indra to encompass us on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य सेन्यो॑ व॒धो जिघां॑सन्न उ॒दीर॑ते।  
-इन्द्र॑स्य॒ तत्र॑ बा॒हू स॑म॒न्तं परि॑ दद्मः ॥
+यो᳓ अद्य᳓ से᳓न्यो वधो᳓ जि᳓घांसन् न उदी᳓रते ।  
+इ᳓न्द्रस्य त᳓त्र बाहू᳓ समन्तं᳓ प᳓रि दद्मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -276,15 +276,15 @@ Whatever deadly missile launched to-day flies forth to slaughter us. We take bot
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/099_saMgrAmajayaH/03_pari_dadma.md">
-<details open><summary><h3>०३ परि दद्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ परि दद्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. We put completely about the two arms of Indra the savior; let him  
 save us. God Savitar! king Soma! make thou me well-willing, in order to  
 well-being.
 
-##### Notes
+###### Notes
 In this verse, only our Bp.M. read *dadhmas*, but it is adopted in our  
 text. The comm. again gives it. Ppp. has *dadmān;* and in **d** it  
 reads, for *kṛṇu, kṛṇutam*, which is preferable for sense, though it  
@@ -297,10 +297,10 @@ count.
 We draw about us both the arms of Indra, our deliverer. May they protect us thoroughly. O Savitar, thou God, O royal Soma, make thou me pious- minded for my welfare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ दद्म॒ इन्द्र॑स्य बा॒हू स॑म॒न्तं त्रा॒तुस्त्राय॑तां नः।  
-देव॑ सवितः॒ सोम॑ राजन्सु॒मन॑सं मा कृणु स्व॒स्तये॑ ॥
+प᳓रि दद्म इ᳓न्द्रस्य बाहू᳓ समन्तं᳓ त्रातु᳓स् त्रा᳓यतां नः ।  
+दे᳓व सवितः सो᳓म राजन्त् सुम᳓नसं मा कृणु स्वस्त᳓ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

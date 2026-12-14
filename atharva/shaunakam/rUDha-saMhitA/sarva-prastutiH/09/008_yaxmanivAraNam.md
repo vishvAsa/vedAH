@@ -47,15 +47,15 @@ A charm for the cure of various diseases connected with Consumption
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/01_shIrShaktiM_shIrShAmayam.md">
-<details open><summary><h3>०१ शीर्षक्तिं शीर्षामयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शीर्षक्तिं शीर्षामयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Headache, head-ailment, earache, anæmia (? *vilohitá*), every  
 head-disease of thine, do we expel out \[of thee\] by incantation  
 (*nir-mantray-*).
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *śīrṣaktyaṁ*, and in **b** *tṛtīyakam* for  
 *vilohitam*. ⌊For *śīrṣaktí*, see references under i. 12. 3.⌋
 </details>
@@ -65,10 +65,10 @@ Ppp. reads in **a** *śīrṣaktyaṁ*, and in **b** *tṛtīyakam* for
 Each pain and ache that racks the head, earache, and erysipelas,. All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शीर्ष॒क्तिं शी॑र्षाम॒यं क॑र्णशू॒लं वि॑लोहि॒तम्।  
-सर्वं॑ शीर्ष॒ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+शीर्षक्तिं᳓ शीर्षामयं᳓ कर्णशूलं᳓ विलोहित᳓म् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -155,14 +155,14 @@ Each pain and ache that racks the head, earache, and erysipelas,. All malady tha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/02_karNAbhyAM_te.md">
-<details open><summary><h3>०२ कर्णाभ्यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ कर्णाभ्यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. From thy (two) ears, from thy *kán̄kūṣas*, the earache, the  
 *visálpaka*, every head-disease etc. etc.
 
-##### Notes
+###### Notes
 As to *visalpakam*, instead of the *visalyakam* of the edition, see  
 under vi. 127. 1. For the obscure *kan̄kūṣa* Ppp. has *kaṅkukha*, and for  
 **b** it reads *śuktivalśaṁ vilohitam*.
@@ -173,10 +173,10 @@ under vi. 127. 1. For the obscure *kan̄kūṣa* Ppp. has *kaṅkukha*, and for
 From both thine ears, from parts thereof, thine earache, and the throbbing pain, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कर्णा॑भ्यां ते॒ कङ्कू॑षेभ्यः कर्णशू॒लं वि॒सल्प॑कम्।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+क᳓र्णाभ्यां ते क᳓ङ्कूषेभ्यः कर्णशूलं᳓ विस᳓ल्पकम् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -239,14 +239,14 @@ From both thine ears, from parts thereof, thine earache, and the throbbing pain,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/03_yasya_hetoH.md">
-<details open><summary><h3>०३ यस्य हेतोः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्य हेतोः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. For reason of which the *yákṣma* removes from ears, from mouth—every  
 head-disease etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *nāsata ”syata* ⌊intending *-tas -tas*⌋.
 </details>
 
@@ -255,10 +255,10 @@ Ppp. reads in **b** *nāsata ”syata* ⌊intending *-tas -tas*⌋.
 So that Consumption may depart forth from thine ears and from. thy mouth, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ हे॒तोः प्र॒च्यव॑ते॒ यक्ष्मः॑ कर्ण॒त आ॑स्य॒तः।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓स्य हेतोः᳓ प्रच्य᳓वते य᳓क्ष्मः कर्णतो᳓ आस्यतः᳓ ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -350,14 +350,14 @@ So that Consumption may depart forth from thine ears and from. thy mouth, All ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/04_yaH_kRNoti.md">
-<details open><summary><h3>०४ यः कृणोति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यः कृणोति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whatever one makes a man dumb (? *pramóta*), makes \[him\]  
 blind—every head-disease etc. etc.
 
-##### Notes
+###### Notes
 'Dumb' for pramóta is Zimmer's conjecture; the word is wholly obscure,  
 and form, accent, and meter make it suspicious; one is tempted to  
 conjecture *prámohitam;* but *muh* with prefix *pra* is not a Vedic  
@@ -369,10 +369,10 @@ combination. The Anukr. takes no notice of the defective pāda.
 The malady that makes one deaf, the malady that makes one blind, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॒णोति॑ प्र॒मोत॑म॒न्धं कृ॒णोति॒ पूरु॑षम्।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+यः᳓ कृणो᳓ति प्रमो᳓तम् अन्धं᳓ कृणो᳓ति पू᳓रुषम् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -462,14 +462,14 @@ The malady that makes one deaf, the malady that makes one blind, All malady that
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/05_angabhedamangajvaraM_vishvAngyam.md">
-<details open><summary><h3>०५ अङ्गभेदमङ्गज्वरं विश्वाङ्ग्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अङ्गभेदमङ्गज्वरं विश्वाङ्ग्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Limb-splitting, limb-wasting, and *visálpaka* of all the limbs—every  
 head-disease etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads instead, for **a, b**, *śīrṣarogam an̄garogaṁ viśvān̄gīnaṁ  
 viśalyakam*. ⌊As to *visálp-*, see under vi. 127. 1.⌋ With **a** is to  
 be compared v. 30. 9 **a**.
@@ -480,10 +480,10 @@ be compared v. 30. 9 **a**.
 The throbbing pain in all thy limbs that rends thy frame with fever-throes, All malady that wrings thy brow we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ङ्गभे॒दम॑ङ्गज्व॒रं वि॑श्वा॒ङ्ग्यं᳡ वि॒सल्प॑कम्।  
-सर्वं॑ शीर्ष॒र्ण्यं᳡ ते॒ रोगं॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+अङ्गभेद᳓म् अङ्गज्वर᳓म् विश्वाङ्ग्यं᳙ विस᳓ल्पकम् ।  
+स᳓र्वं शीर्षन्यं᳙ ते रो᳓गं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -545,14 +545,14 @@ The throbbing pain in all thy limbs that rends thy frame with fever-throes, All 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/06_yasya_bhImaH.md">
-<details open><summary><h3>०६ यस्य भीमः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यस्य भीमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Of whom the fearful aspect makes a man tremble—the *takmán* of every  
 autumn we expel out \[of thee\] by incantation.
 
-##### Notes
+###### Notes
 Ppp. reads *pāuruṣam* in **b**, and, for **c, d**, *takmānaṁ śītaṁ rūraṁ  
 ca taṁ tve nir man-*: cf. v. 22. 10, 13.
 </details>
@@ -562,10 +562,10 @@ ca taṁ tve nir man-*: cf. v. 22. 10, 13.
 The malady whose awful look makes a man quiver with alarm, Fever whom every Autumn brings we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ भी॒मः प्र॑तीका॒श उ॑द्वे॒पय॑ति॒ पूरु॑षम्।  
-त॒क्मानं॑ वि॒श्वशा॑रदं ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓स्य भीमः᳓ प्रतीकाश᳓ उद्वेप᳓यति पू᳓रुषम् ।  
+तक्मा᳓नं विश्व᳓शारदं बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -626,14 +626,14 @@ The malady whose awful look makes a man quiver with alarm, Fever whom every Autu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/07_ya_UrU.md">
-<details open><summary><h3>०७ य ऊरू ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ य ऊरू ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The *yákṣma* that creeps along the thighs, that goes also to the  
 groins, from thy limbs within we expel etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *balāsam* for *yakṣmaṁ te* \[cf. our 8 c and under  
 9⌋.
 </details>
@@ -643,10 +643,10 @@ Ppp. reads in **c** *balāsam* for *yakṣmaṁ te* \[cf. our 8 c and under
 Disease that creeps about the thighs and, after, reaches both the groins, Consumption from thine inward parts we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ऊ॒रू अ॑नु॒सर्प॒त्यथो॒ एति॑ ग॒वीनि॑के।  
-यक्ष्मं॑ ते अ॒न्तरङ्गे॑भ्यो ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓ ऊरू᳓ अनुस᳓र्पत्य् अ᳓थो ए᳓ति गवी᳓निके ।  
+य᳓क्ष्मं ते अन्त᳓र् अ᳓ङ्गेभ्यो बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -710,14 +710,14 @@ Disease that creeps about the thighs and, after, reaches both the groins, Consum
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/08_yadi_kAmAdapakAmAddhRdayAjjAyate.md">
-<details open><summary><h3>०८ यदि कामादपकामाद्धृदयाज्जायते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यदि कामादपकामाद्धृदयाज्जायते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. If it is born out of desire, of aversion, of the heart—the *balā́sa*  
 from thy heart, thy limbs we expel etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -725,10 +725,10 @@ from thy heart, thy limbs we expel etc. etc.
 If the disease originates from love, from hatred, from the heart, Forth from the heart and from the limbs we charm the wasting malady.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ कामा॑दपका॒माद्धृद॑या॒ज्जाय॑ते॒ परि॑।  
-हृ॒दो ब॒लास॒मङ्गे॑भ्यो ब॒हिर्निर्म॑न्त्रयामहे ॥
+य᳓दि का᳓माद् अपकामा᳓द् धृ᳓दयाज् जा᳓यते प᳓रि ।  
+हृदो᳓ बला᳓सम् अ᳓ङ्गेभ्यो बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -791,14 +791,14 @@ If the disease originates from love, from hatred, from the heart, Forth from the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/09_harimANaM_te.md">
-<details open><summary><h3>०९ हरिमाणं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ हरिमाणं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Yellowness from thy limbs, *apvā́* from thy belly within, the  
 *yákṣma*-maker from thy self within we expel etc. etc.
 
-##### Notes
+###### Notes
 The *pada*-text reads in **c** *yakṣmaḥ॰dhā́m*. The Prāt. takes no notice  
 of the irregular form of the first member of the compound, as it does,  
 superfluously (ii. 56), of the contrary treatment of *śepas* in  
@@ -811,10 +811,10 @@ third we have nearly our 7 **c**: *yakṣmaṁ te sarvam an̄gebhyo*.
 The yellow Jaundice from thy limbs, and Colic from the parts within, And Phthisis from thine inward soul we charm away with this our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑रि॒माणं॑ ते॒ अङ्गे॑भ्यो॒ऽप्वाम॑न्त॒रोदरा॑त्।  
-य॑क्ष्मो॒धाम॒न्तरा॒त्मनो॑ ब॒हिर्निर्म॑न्त्रयामहे ॥
+हरिमा᳓णं ते अ᳓ङ्गेभ्यो ऽप्वा᳓म् अन्तरो᳓द᳓रात् ।  
+यक्ष्मोधा᳓म् अन्त᳓र् आत्म᳓नो बहि᳓र् नि᳓र् मन्त्रयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -877,14 +877,14 @@ The yellow Jaundice from thy limbs, and Colic from the parts within, And Phthisi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/10_Aso_balAso.md">
-<details open><summary><h3>१० आसो बलासो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० आसो बलासो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Let the *balā́sa* become ash, let it become sickening urine; the  
 poison of all *yákṣmas* have I exorcised from thee.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -892,10 +892,10 @@ poison of all *yákṣmas* have I exorcised from thee.
 Let wasting malady turn to dust, become the water of disease. I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आसो॑ ब॒लासो॒ भव॑तु॒ मूत्रं॑ भवत्वा॒मय॑त्।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+आ᳓सो बला᳓सो भ᳓वतु मू᳓त्रं भवत्व् आम᳓यत् ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -959,14 +959,14 @@ Let wasting malady turn to dust, become the water of disease. I have evoked the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/11_bahirbilaM_nirdravatu.md">
-<details open><summary><h3>११ बहिर्बिलं निर्द्रवतु ...{Loading}...</h3></summary>
+<details open><summary><h6>११ बहिर्बिलं निर्द्रवतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Forth at the orifice let it run out, the *kā́hābāha*, from thy  
 belly; the poison of all etc. etc.
 
-##### Notes
+###### Notes
 ⌊Literally 'to the orifice'; Henry "vers le trou," i.e. "par l'anus."⌋  
 The Pet. Lexx. plausibly conjecture *kāhābāha* to be an imitative term  
 for rumbling in the bowels; it may also possibly be understood as used  
@@ -979,10 +979,10 @@ adverbially, like *bāl* in i. 3. Ppp. has a quite different reading for
 Forth from the hollow let it run, and rumbling sounds from thine inside. I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒हिर्बिलं॒ निर्द्र॑वतु॒ काहा॑बाहं॒ तवो॒दरा॑त्।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+बहि᳓र् बि᳓लं नि᳓र् द्रवतु का᳓हाबाहं त᳓वोद᳓रात् ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1075,13 +1075,13 @@ Forth from the hollow let it run, and rumbling sounds from thine inside. I have 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/12_udarAtte_klomno.md">
-<details open><summary><h3>१२ उदरात्ते क्लोम्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ उदरात्ते क्लोम्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Out of thy belly, lung, navel, heart, the poison of all etc. etc.
 
-##### Notes
+###### Notes
 Ppp. rectifies the meter of **a** by inserting *pari* before *klomnas*,  
 and makes **c, d** agree with our 9 **c, d**. The Anukr. brings out an  
 *uṣṇih* (28 syll.) by unnaturally refusing to make the resolutions  
@@ -1093,10 +1093,10 @@ and makes **c, d** agree with our 9 **c, d**. The Anukr. brings out an
 Forth from thy belly and thy lungs, forth from thy navel and thy heart. I have evoked the poison taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒दरा॑त्ते क्लो॒म्नो नाभ्या॒ हृद॑या॒दधि॑।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+उद᳓रात् ते क्लोम्नो᳓ ना᳓भ्या हृ᳓दयाद् अ᳓धि ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1160,15 +1160,15 @@ Forth from thy belly and thy lungs, forth from thy navel and thy heart. I have e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/13_yAH_sImAnam.md">
-<details open><summary><h3>१३ याः सीमानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ याः सीमानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. They that break apart the crown, rushers against the head  
 (*mūrdhán*)—not injuring, free from disease, let them run out, out at  
 the orifice.
 
-##### Notes
+###### Notes
 The 'they' in this and the following verses (13-18) is fem. The Pet.  
 Lexx. take *arṣaṇī́* in **b** as an independent noun (it is found only  
 here), and conjecture it to mean 'pricking pains.'
@@ -1179,10 +1179,10 @@ here), and conjecture it to mean 'pricking pains.'
 The penetrating stabs of pain which rend asunder crown and head, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः सी॒मानं॑ विरु॒जन्ति॑ मू॒र्धानं॒ प्रत्य॑र्ष॒णीः।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+याः᳓ सीमा᳓नं विरुज᳓न्ति मूर्धा᳓नं प्र᳓त्य् अर्षनीः᳓ ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1272,14 +1272,14 @@ The penetrating stabs of pain which rend asunder crown and head, Let them depart
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/14_yA_hRdayamuparShantyanutanvanti.md">
-<details open><summary><h3>१४ या हृदयमुपर्षन्त्यनुतन्वन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ या हृदयमुपर्षन्त्यनुतन्वन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. They that rush unto the heart, that stretch along the vertebrae—not  
 injuring etc. etc.
 
-##### Notes
+###### Notes
 Prāt. iii. 47 prescribes the form *uparṣánti* (instead of *upārṣánti:*  
 p. *upa॰ṛṣánti*) in this and the two following verses. Ppp. reads every  
 time *upadiśanti*.
@@ -1290,10 +1290,10 @@ time *upadiśanti*.
 The pangs that stab the heart and reach the breast-bone and connected parts, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या हृद॑यमुप॒र्षन्त्य॑नुत॒न्वन्ति॒ कीक॑साः।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓ हृ᳓दयम् उपर्ष᳓न्त्य् अनुतन्व᳓न्ति की᳓कसाः ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1379,14 +1379,14 @@ The pangs that stab the heart and reach the breast-bone and connected parts, Let
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/15_yAH_pArshve.md">
-<details open><summary><h3>१५ याः पार्श्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ याः पार्श्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. They that rush unto the two sides, that stab (*nikṣ*) along the  
 ribs—not injuring etc. etc.
 
-##### Notes
+###### Notes
 The Anukr. intends *pārśvé* to be read unresolved.
 </details>
 
@@ -1395,10 +1395,10 @@ The Anukr. intends *pārśvé* to be read unresolved.
 The stabs that penetrate the sides and pierce their way along the ribs, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः पा॒र्श्वे उ॑प॒र्षन्त्य॑नु॒निक्ष॑न्ति पृ॒ष्टीः।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+याः᳓ पार्श्वे᳓ उपर्ष᳓न्त्य् अनुनि᳓क्षन्ति पृष्टीः᳓ ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1484,14 +1484,14 @@ The stabs that penetrate the sides and pierce their way along the ribs, Let them
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/16_yAstirashchIH_uparShantyarShaNIrvaxaNAsu.md">
-<details open><summary><h3>१६ यास्तिरश्चीः उपर्षन्त्यर्षणीर्वक्षणासु ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यास्तिरश्चीः उपर्षन्त्यर्षणीर्वक्षणासु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. They that rush on crosswise, rushers in thy belly (*vakṣáṇā*)—not  
 injuring etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *vakṣaṇābhyaḥ*, and omits the following *te*.
 </details>
 
@@ -1500,10 +1500,10 @@ Ppp. reads in **b** *vakṣaṇābhyaḥ*, and omits the following *te*.
 The penetrating pangs that pierce thy stomach as they shoot across, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ति॒रश्चीः॑ उप॒र्षन्त्य॑र्ष॒णीर्व॒क्षणा॑सु ते।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓स् तिर᳓श्चीः उपर्ष᳓न्त्य् अर्षणी᳓र् वक्ष᳓णासु ते ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1591,14 +1591,14 @@ The penetrating pangs that pierce thy stomach as they shoot across, Let them dep
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/17_yA_gudA.md">
-<details open><summary><h3>१७ या गुदा ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ या गुदा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. They that creep along the intestines, and confound the entrails—not  
 injuring etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *yāpayanti* for *mohayanti*. ⌊Roth most ingeniously  
 suggests that the Ppp. reading may mean *āntrā, ni-y-āmayanti*. Or is  
 *yāpayanti* to be taken in a sense quite like our English 'cause (the  
@@ -1610,10 +1610,10 @@ bowels) to move,' i.e. 'produce diarrhœa'?⌋
 The pains that through the bowels creep, disordering the inward parts, Let them depart and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या गुदा॑ अनु॒सर्प॑न्त्या॒न्त्राणि॑ मो॒हय॑न्ति च।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓ गु᳓दा अनुस᳓र्पन्त्य् आन्त्रा᳓णि मोह᳓यन्ति च ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1702,14 +1702,14 @@ The pains that through the bowels creep, disordering the inward parts, Let them 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/18_yA_majjno.md">
-<details open><summary><h3>१८ या मज्ज्ञो ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ या मज्ज्ञो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. They that suck out the marrow, and break apart the joints—not  
 injuring etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *anusarpanti* for *nirdhayanti*. We are to resolve  
 *maj-jñ-o* to fill out the measure.
 </details>
@@ -1719,10 +1719,10 @@ Ppp. reads in **a** *anusarpanti* for *nirdhayanti*. We are to resolve
 The pains that suck the marrow out, and rend and tear the bones apart, May they speed forth and pass away, free from disease and harming not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या म॒ज्ज्ञो नि॒र्धय॑न्ति॒ परूं॑षि विरु॒जन्ति॑ च।  
-अहिं॑सन्तीरनाम॒या निर्द्र॑वन्तु ब॒हिर्बिल॑म् ॥
+या᳓ मज्ज्ञो᳓ निर्ध᳓यन्ति प᳓रूंषि विरुज᳓न्ति च ।  
+अ᳓हिंसन्तीर् अनामया᳓ नि᳓र् द्रवन्तु बहि᳓र् बि᳓लम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1813,14 +1813,14 @@ The pains that suck the marrow out, and rend and tear the bones apart, May they 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/19_ye_angAni.md">
-<details open><summary><h3>१९ ये अङ्गानि ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ये अङ्गानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. They that intoxicate (*maday-*) the limbs, the *yákṣmas*, thy  
 gripers—the poison of all *yákṣmas* have I exorcised from thee.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *ropaṇā saha*. Some of our mss. (P.M.O.p.m.) read  
 *yé ’n̄gāni*.
 </details>
@@ -1830,10 +1830,10 @@ Ppp. reads in **b** *ropaṇā saha*. Some of our mss. (P.M.O.p.m.) read
 Consumptions with their Colic pains which make thy limbs insensible I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अङ्गा॑नि म॒दय॑न्ति॒ यक्ष्मा॑सो रोप॒णास्तव॑।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+ये᳓ अ᳓ङ्गानि मद᳓यन्ति य᳓क्ष्मासो रोपणा᳓स् त᳓व ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1924,14 +1924,14 @@ Consumptions with their Colic pains which make thy limbs insensible I have evoke
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/20_visalpasya_vidradhasya.md">
-<details open><summary><h3>२० विसल्पस्य विद्रधस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>२० विसल्पस्य विद्रधस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Of the *visalpá*, of the *vidradhá*, or of the *vātīkārá*, of the  
 *alaji*—the poison etc. etc.
 
-##### Notes
+###### Notes
 Ppp. again reads *viśalyasya* ⌊cf. under vi. 127. 1⌋; also, in **b**,  
 vātīkālasya.
 </details>
@@ -1941,10 +1941,10 @@ vātīkālasya.
 Of piercing pain, of abscesses, rheumatic ache, ophthalmia-- I have evoked the poison-taint of all Consumptions out of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑स॒ल्पस्य॑ विद्र॒धस्य॑ वातीका॒रस्य॑ वाल॒जेः।  
-यक्ष्मा॑णां॒ सर्वे॑षां वि॒षं निर॑वोचम॒हं त्वत् ॥
+विसल्प᳓स्य विद्रध᳓स्य वातीकार᳓स्य वालजेः᳓ ।  
+य᳓क्ष्माणां स᳓र्वेषां विषं᳓ नि᳓र् अवोचम् अहं᳓ त्व᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2033,14 +2033,14 @@ Of piercing pain, of abscesses, rheumatic ache, ophthalmia-- I have evoked the p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/21_pAdAbhyAM_te.md">
-<details open><summary><h3>२१ पादाभ्यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ पादाभ्यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Forth from thy feet, knees, hips, buttock, spine, nape the pangs,  
 from thy head the disease have I made disappear.
 
-##### Notes
+###### Notes
 Ppp. reads, after *te, gulphābhyāṁ jan̄ghābhyāṁ jānubhyām ūrubhyāṁ śro.  
 p. bh.;* it reads *ānūkyāt* in **c**, and inserts before *śīrṣṇas,  
 grīvābhyas skandhebhyas*. It is apparently the intrusion of *arṣaṇī́s*  
@@ -2052,10 +2052,10 @@ that spoils the meter in our **c**.
 I have dispelled the piercing pains from feet, knees, hips, and hinder parts, And spine, and from the neck and nape the malady that racked the head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पादा॑भ्यां ते॒ जानु॑भ्यां॒ श्रोणि॑भ्यां॒ परि॒ भंस॑सः।  
-अनू॑कादर्ष॒णीरु॒ष्णिहा॑भ्यः शी॒र्ष्णो रोग॑मनीनशम् ॥
+पा᳓दाभ्यां ते जा᳓नुभ्यां श्रो᳓णिभ्यां प᳓रि भं᳓ससः ।  
+अ᳓नूकाद् अर्षणी᳓र् उष्णि᳓हाभ्यः शीर्ष्णो᳓ रो᳓गम् अनीनशम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2118,15 +2118,15 @@ I have dispelled the piercing pains from feet, knees, hips, and hinder parts, An
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/008_yaxmanivAraNam/22_saM_te.md">
-<details open><summary><h3>२२ सं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ सं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Together the bones (*kapā́la*) of thy head, and the discusser  
 (*vidhú*) of thy heart—arising, O Āditya, thou with thy rays hast made  
 disappear the disease of the head, hast pacified the limb-splitter.
 
-##### Notes
+###### Notes
 The first two pādas seem independent; an unfinished construction. The  
 *pada*-text reads *vi॰dhúḥ* in **b**, as if it recognized in the word  
 the root *dhū* + *vi;* this is not implausible, and the translation  
@@ -2147,10 +2147,10 @@ Anukr. says *navadaśā ’pare ca*.⌋
 Sound are the skull-bones of thy head and thy heart's beat is regular. Thou, Sun, arising with thy beams hast chased away the head's disease, hast stilled the pain that racked the limbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ते॑ शी॒र्ष्णः क॒पाला॑नि॒ हृद॑यस्य च॒ यो वि॒धुः।  
-उ॒द्यन्ना॑दित्य र॒श्मिभिः॑ शी॒र्ष्णो रोग॑मनीनशोऽङ्गभे॒दम॑शीशमः ॥
+सं᳓ ते शीर्ष्णः᳓ कपा᳓लानि हृ᳓दयस्य च यो᳓ विधुः᳓ ।  
+उद्य᳓न्न् आदित्य रश्मि᳓भिः शीर्ष्णो᳓ रो᳓गम् अनीनशो ऽङ्गभेद᳓म् अशीशमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

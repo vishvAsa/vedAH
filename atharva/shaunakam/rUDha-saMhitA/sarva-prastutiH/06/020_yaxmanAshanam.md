@@ -46,15 +46,15 @@ A charm against fever
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/01_agnerivAsya_dahata.md">
-<details open><summary><h3>०१ अग्नेरिवास्य दहत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्नेरिवास्य दहत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of him as of burning fire goeth the vehemence (?); likewise, as it  
 were, shall he crying out go away from me; some other one than us let  
 the ill-behaved one seek; homage be to the heat-weaponed fever.
 
-##### Notes
+###### Notes
 The translation given implies the easy emendation of *śuṣmíṇas* to  
 *śúṣmas*, which eases the meter,\* and helps the sense out of a notable  
 difficulty. The comm. and the translators understand (perhaps  
@@ -72,10 +72,10 @@ syllable in **a**. \*⌊The metrical difficulty is in the prior part of
 He goes away as 'twere from this fierce burning fire, inebriated and lamenting he departs. Let him, the lawless, seek another and not us. Worship be paid to Fever armed with fiery heat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेरि॒वास्य॒ दह॑त एति शु॒ष्मिण॑ उ॒तेव॑ म॒त्तो वि॒लप॒न्नपा॑यति।  
-अ॒न्यम॒स्मदि॑च्छतु॒ कं चि॑दव्र॒तस्तपु॑र्वधाय॒ नमो॑ अस्तु त॒क्मने॑ ॥
+अग्ने᳓र् इवा᳓स्य द᳓हत एति शुष्मि᳓ण उते᳓व मत्तो᳓ विल᳓पन्न् अ᳓पायति ।  
+अन्य᳓म् अस्म᳓द् इछतु कं᳓ चिद् अव्रत᳓स् त᳓पुर्वधाय न᳓मो अस्तु तक्म᳓ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -88,7 +88,7 @@ He goes away as 'twere from this fierce burning fire, inebriated and lamenting h
 - अग्नेः᳓-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - अस्य (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - द᳓हतः (शतृ पा॰ ३.१.४ / ६.१.१९७)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - शुष्मि᳓णः
 - उत᳓-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - मत्तः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
@@ -146,15 +146,15 @@ He goes away as 'twere from this fierce burning fire, inebriated and lamenting h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/02_namo_rudrAya.md">
-<details open><summary><h3>०२ नमो रुद्राय ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नमो रुद्राय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Homage to Rudra, homage be to the fever, homage to king Varuṇa, the  
 brilliant (*tvíṣīmant*), homage to the sky, homage to the earth, homage  
 to the herbs.
 
-##### Notes
+###### Notes
 The Anukr. scans the verse as 12 + 12: 9 + 6 = 39 syllables.
 </details>
 
@@ -163,10 +163,10 @@ The Anukr. scans the verse as 12 + 12: 9 + 6 = 39 syllables.
 To Rudra and to Fever be our worship paid: worship be paid to Varuna the splendid King! Worship to Dyaus, to Earth, worship be paid to Plants!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ रु॒द्राय॒ नमो॑ अस्तु त॒क्मने॒ नमो॒ राज्ञे॒ वरु॑णाय॒ त्विषी॑मते।  
-नमो॑ दि॒वे नमः॑ पृथि॒व्यै नम॒ ओष॑धीभ्यः ॥
+न᳓मो रुद्रा᳓य न᳓मो अस्तु तक्म᳓ने न᳓मो रा᳓ज्ञे व᳓रुणाय त्वि᳓षीमते ।  
+न᳓मो दिवे᳓ न᳓मः पृथिव्यै᳓ न᳓म ओ᳓षधीभ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,14 +232,14 @@ To Rudra and to Fever be our worship paid: worship be paid to Varuna the splendi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/020_yaxmanAshanam/03_ayaM_yo.md">
-<details open><summary><h3>०३ अयं यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अयं यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou here who, scorching greatly, dost make all forms yellow—to thee  
 here, the ruddy, the brown, the woody *takmán*, do I pay homage.
 
-##### Notes
+###### Notes
 Ppp. reads, in **a**, *rūras* for *yas;* its **c, d** are *aruṇāya  
 babhrave tapurmaghavāya namo ‘stu takmane*. The comm. understands  
 *ványāya* in **d** as gerundive of root *van* = *saṁsevyāya:* perhaps  
@@ -265,10 +265,10 @@ how, as the two are not equal in number of verses.
 Thou who, aglow with heat, makest all bodies green, to thee, red, brown, I bow, the Fever of the wood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं यो अ॑भिशोचयि॒ष्णुर्विश्वा॑ रू॒पाणि॒ हरि॑ता कृ॒णोषि॑।  
-तस्मै॑ तेऽरु॒णाय॑ ब॒भ्रवे॒ नमः॑ कृणोमि॒ वन्या॑य त॒क्मने॑ ॥
+अयं᳓ यो᳓ अभिशोचयिष्णु᳓र् वि᳓श्वा रूपा᳓णि ह᳓रिता कृणो᳓षि ।  
+त᳓स्मै ते ऽरुणा᳓य बभ्र᳓वे न᳓मः कृणोमि व᳓न्याय तक्म᳓ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

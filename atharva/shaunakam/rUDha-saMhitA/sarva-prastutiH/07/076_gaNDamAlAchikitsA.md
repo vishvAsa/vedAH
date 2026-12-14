@@ -46,15 +46,15 @@ A charm to cure scrofulous pustules and scrofula
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/076_gaNDamAlAchikitsA/01_A_susrasaH.md">
-<details open><summary><h3>०१ आ सुस्रसः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ सुस्रसः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. More deciduous (pl.) than the deciduous one, more non-existent than  
 the non-existent ones, more sapless than the *séhu*, more dissolving  
 than salt.
 
-##### Notes
+###### Notes
 Said, of course, of the *apacits*, which are distinctly mentioned in the  
 next verse. The translation implies the emendation of the second  
 *susrásas* to *susrástarās*, suggested by Bloomfield, as helping both  
@@ -76,10 +76,10 @@ vasattarā*.
 Rapidly dropping, quick to drop, more evil than the evil ones, More sapless than a dried-up bone, swifter than salt to melt away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ सु॒स्रसः॑ सु॒स्रसो॒ अस॑तीभ्यो॒ अस॑त्तराः।  
-सेहो॑रर॒सत॑रा लव॒णाद्विक्ले॑दीयसीः ॥
+आ᳓ सुस्र᳓सः सुस्र᳓सो अ᳓सतीभ्यो अ᳓सत्तराः ।  
+से᳓होर् अरस᳓तरा हवणा᳓द् वि᳓क्लेदीयसीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ Rapidly dropping, quick to drop, more evil than the evil ones, More sapless than
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/076_gaNDamAlAchikitsA/02_yA_graivyA.md">
-<details open><summary><h3>०२ या ग्रैव्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ या ग्रैव्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The *apacíts* that are on the neck, likewise those that are along  
 the sides, the *apacíts* that are on the perineum (? *vijā́man*),  
 self-deciduous.
 
-##### Notes
+###### Notes
 In translating the obscure *vijā́man*, the comm. is followed; he says  
 *viśeṣeṇa jāyate ‘patyam atre ’ti vijāmā guhyapradeśaḥ;* Ludwig renders  
 it "knöchel." *Upapakṣyās* he paraphrases with *upapakṣe pakṣasamīpa  
@@ -159,10 +159,10 @@ upakakṣe bhavāḥ*.
 Pustules that rise upon the neck, Pustules upon the shoulder- joints, Pustules that, falling of themselves, spring up on every twofold limb:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ग्रैव्या॑ अप॒चितोऽथो॒ या उ॑पप॒क्ष्याः᳡।  
-वि॒जाम्नि॒ या अ॑प॒चितः॑ स्वयं॒स्रसः॑ ॥
+या᳓ ग्रै᳓व्या अपचि᳓तो᳓ ऽथो या᳓ उपपक्ष्याः᳙ ।  
+विजा᳓म्नि या᳓ अपचि᳓तः स्वयंस्र᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -216,22 +216,22 @@ Pustules that rise upon the neck, Pustules upon the shoulder- joints, Pustules t
 
 ## ०३ यः कीकसाः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/076_gaNDamAlAchikitsA/03_yaH_kIkasAH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 यः᳓ की᳓कसाः प्रशृणा᳓ति तलीद्य᳙मवति᳓ष्ठति।  
-नि᳓र्हास्तं᳓ स᳓र्वं जाया᳓न्यं᳓ यः᳓ क᳓श्च ककु᳓दि श्रितः᳓ ॥
+नि᳓र्हास्तं᳓ स᳓र्वं जाया᳓न्यं यः᳓ क᳓श्च ककु᳓दि श्रितः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/076_gaNDamAlAchikitsA/03_yaH_kIkasAH.md">
-<details open><summary><h3>०३ यः कीकसाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यः कीकसाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He that crushes up the breast-bone (? *kī́kasās*), \[that\] descends  
 to the sole (?)—the whole *jāyánya* have I cast out, also whatever one  
 is set in the top.
 
-##### Notes
+###### Notes
 That is, apparently, has become seated in the head (or the prominence at  
 the base of the neck behind?); Ppp. reads *kaścit kakudhi*. The obscure  
 *talīdyàm* is here translated according to Bloomfield's suggestion in  
@@ -263,10 +263,10 @@ Collation gives *talābhyam:* W. seems to take it as a slip for
 I have expelled and banished all Scrofula harboured in the head, And that which bores the breast-bone through, and that which settles in the sole.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कीक॑साः प्रशृ॒णाति॑ तली॒द्य᳡मव॒तिष्ठ॑ति।  
-निर्हा॒स्तं सर्वं॑ जा॒यान्यं यः कश्च॑ क॒कुदि॑ श्रि॒तः ॥
+यः᳓ की᳓कसाः प्रशृणा᳓ति तलीद्य᳙म् अवति᳓ष्ठति ।  
+नि᳓र् हास् तं᳓ स᳓र्वं जाया᳓न्यम् यः᳓ क᳓श् च ककु᳓दि श्रितः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -362,14 +362,14 @@ I have expelled and banished all Scrofula harboured in the head, And that which 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/076_gaNDamAlAchikitsA/04_paxI_jAyAnyaH.md">
-<details open><summary><h3>०४ पक्षी जायान्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पक्षी जायान्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Having wings, the *jāyánya* flies; it enters into a man; this is the  
 remedy of both, of the *ákṣita* and of the *súkṣata*.
 
-##### Notes
+###### Notes
 Ppp. has in **b** *yā viśati* (i.e. *ya ā v-*) *pāu-*, and lacks **c,  
 d**. The meaning of the words *ákṣita* and *súkṣata* is very doubtful  
 and much disputed. They seem most likely to be two kinds of *jāyānya*,  
@@ -397,10 +397,10 @@ thus dissimilated.
 Scrofula flies borne on by wings: it penerates and holds the man. Here is the cure of either kind, the chronic and the transient.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒क्षी जा॒यान्यः॑ पतति॒ स आ वि॑शति॒ पूरु॑षम्।  
-तदक्षि॑तस्य भेष॒जमु॒भयोः॒ सुक्ष॑तस्य च ॥
+पक्षी᳓ जाया᳓न्यः पतति स᳓ आ᳓ विशति पू᳓रुषम् ।  
+त᳓द् अ᳓क्षितस्य भेषज᳓म् उभ᳓योः सु᳓क्षतस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -464,15 +464,15 @@ Scrofula flies borne on by wings: it penerates and holds the man. Here is the cu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/076_gaNDamAlAchikitsA/05_vidma_vai.md">
-<details open><summary><h3>०५ विद्म वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ विद्म वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5 (81. 1). We know, indeed, O *jāyā́nya*, thine origin (*jā́na*), whence,  
 O *jāyā́nya*, thou art born ⌊*jā́yase*⌋; how shouldst thou smite there, in  
 whose house we perform oblation?
 
-##### Notes
+###### Notes
   
   
   
@@ -488,10 +488,10 @@ reads *tvaṁ hanyād yatra kuryān mahaṁ haviḥ*. ⌊We had our **d** at vi.
 We know thine origin, Scrofula! know whence thou, Scrofula, art born. How hast thou then struck this man here, him in whose house we sacrifice?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म वै ते॑ जायान्य॒ जानं॒ यतो॑ जायान्य॒ जाय॑से।  
-क॒थं ह॒ तत्र॒ त्वं ह॑नो॒ यस्य॑ कृ॒ण्मो ह॒विर्गृ॒हे ॥
+विद्म᳓ वै᳓ ते जायान्य जा᳓नं य᳓तो जायान्य जा᳓यसे ।  
+कथं᳓ ह त᳓त्र त्व᳓म् हनो य᳓स्य कृण्मो᳓ हवि᳓र् गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -559,7 +559,7 @@ We know thine origin, Scrofula! know whence thou, Scrofula, art born. How hast t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/06_dhRShatpiba_kalashe.md">
-<details open><summary><h3>०६ धृषत्पिब कलशे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ धृषत्पिब कलशे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -647,10 +647,10 @@ rayisthā́naḥ ← rayisthā́na- (nominal stem)
 माध्यं॑दिने॒ सव॑न॒ आ वृ॑षस्व रयि॒स्थानो॑ र॒यिम॒स्मासु॑ धेहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धृ॒षत्पि॑ब क॒लशे॒ सोम॑मिन्द्र वृत्र॒हा शू॑र सम॒रे वसू॑नाम्।  
-माध्य॑न्दिने॒ सव॑न॒ आ वृ॑षस्व रयि॒ष्ठानो॑ र॒यिम॒स्मासु॑ धेहि ॥
+धृष᳓त् पिब कल᳓शे सो᳓मम् इन्द्र वृत्रहा᳓ शूर समरे᳓ व᳓सूनाम् ।  
+मा᳓ध्यन्दिने स᳓वन आ᳓ वृषस्व रयिष्ठा᳓नो रयि᳓म् अस्मा᳓सु धेहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -908,12 +908,12 @@ Trink herzhaft den Soma aus der Schale, Indra, du der Feindetöter in der Anhäu
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6 (81. 2). Daringly drink the soma in the mug, O Indra, being a  
 Vritra-slayer, O hero, in the contest for good things; at the midday  
 libation pour \[it\] down; a *dépôt* of wealth, assign wealth to us.
 
-##### Notes
+**Notes**
 The verse is RV. vi. 47. 6; RV. has *rayisthā́nas* in **d**. Ppp. offers  
 no variant.
 </details>

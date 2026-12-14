@@ -48,14 +48,14 @@ A glorification of the sacred Cow as representing the radiant heavens
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/01_namaste_jAyamAnAyai.md">
-<details open><summary><h3>०१ नमस्ते जायमानायै ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नमस्ते जायमानायै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Homage to thee while being born, homage also to thee when born; to  
 thy tail-tuft, hoofs, form, O inviolable one, be homage.
 
-##### Notes
+###### Notes
 The Anukr. chooses to reject the common resolution *-bhi-as* (twice) in  
 **c**.
 </details>
@@ -65,10 +65,10 @@ The Anukr. chooses to reject the common resolution *-bhi-as* (twice) in
 Worship to thee springing to life, and worship unto thee when born! Worship, O Cow, to thy tail-hair, and to thy hooves, and to thy form!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते॒ जाय॑मानायै जा॒ताया॑ उ॒त ते॒ नमः॑।  
-बाले॑भ्यः श॒फेभ्यो॑ रू॒पाया॑घ्न्ये ते॒ नमः॑ ॥
+न᳓मस् ते जा᳓यमानायै जाता᳓या उत᳓ ते न᳓मः ।  
+बा᳓लेभ्यः शफे᳓भ्यो रूपा᳓याघ्न्ये ते न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -132,15 +132,15 @@ Worship to thee springing to life, and worship unto thee when born! Worship, O C
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/02_yo_vidyAtsapta.md">
-<details open><summary><h3>०२ यो विद्यात्सप्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो विद्यात्सप्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whoso may know the seven advances (? *pravát*), \[and\] may know the  
 seven distances, whoso may know the head of the sacrifice—he may accept  
 the cow (*vaśā́*).
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *veda* instead of *vidyāt*. The verse is quoted by  
 *pratīka* in GB. i. 2. 16.
 </details>
@@ -150,10 +150,10 @@ Ppp. reads in **b** *veda* instead of *vidyāt*. The verse is quoted by
 The man who knows the Seven Floods, who knows the seven distances, Who knows the head of sacrifice, he may receive the holy Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वि॒द्यात्स॒प्त प्र॒वतः॑ स॒प्त वि॒द्यात्प॑रा॒वतः॑।  
-शिरो॑ य॒ज्ञस्य॒ यो वि॒द्यात्स व॒शां प्रति॑ गृह्णीयात् ॥
+यो᳓ विद्या᳓त् सप्त᳓ प्रव᳓तः सप्त᳓ विद्या᳓त् पराव᳓तः ।  
+शि᳓रो यज्ञ᳓स्य यो᳓ विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,14 +219,14 @@ The man who knows the Seven Floods, who knows the seven distances, Who knows the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/03_vedAhaM_sapta.md">
-<details open><summary><h3>०३ वेदाहं सप्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वेदाहं सप्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I know the seven advances, I know the seven distances; I know the  
 head of the sacrifice, and the outlooking soma in her.
 
-##### Notes
+###### Notes
 This verse, with a part of the preceding one, is wanting in Ppp.  
 ⌊*Asyām*, sc. *vaśā́yām*.⌋
 </details>
@@ -236,10 +236,10 @@ This verse, with a part of the preceding one, is wanting in Ppp.
 I know the Seven Water-floods, I know the seven distances, I know the head of sacrifice, and Soma shining bright in her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेदा॒हं स॒प्त प्र॒वतः॑ स॒प्त वे॑द परा॒वतः॑।  
-शिरो॑ य॒ज्ञस्या॒हं वे॑द॒ सोमं॑ चास्यां विचक्ष॒णम् ॥
+वे᳓दाहं᳓ सप्त᳓ प्रव᳓तः सप्त᳓ वेद पराव᳓तः ।  
+शि᳓रो यज्ञ᳓स्याहं᳓ वेद सो᳓मं चास्यां विचक्षण᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -305,15 +305,15 @@ I know the Seven Water-floods, I know the seven distances, I know the head of sa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/04_yayA_dyauryayA.md">
-<details open><summary><h3>०४ यया द्यौर्यया ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यया द्यौर्यया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. By whom the sky, by whom the earth, by whom these waters are  
 guarded—the cow, of a thousand streams (*-dhā́rā*), we address with  
 worship (*bráhman*).
 
-##### Notes
+###### Notes
 We need to resolve *-dhāra-ām* in **c** in order to make out the full  
 pāda which the Anukr. assumes.
 </details>
@@ -323,10 +323,10 @@ pāda which the Anukr. assumes.
 Hitherward we invite with prayer the Cow who pours a thou- sand streams, By whom the heaven, by whom the earth, by whom these waters are preserved.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यया॒ द्यौर्यया॑ पृथि॒वी ययापो॑ गुपि॒ता इ॒माः।  
-व॒शां स॒हस्र॑धारां॒ ब्रह्म॑णा॒च्छाव॑दामसि ॥
+य᳓या द्यौ᳓र् य᳓या पृथिवी᳓ य᳓या᳓पो गुपिता᳓ इमाः᳓ ।  
+वशां᳓ सह᳓स्रधारां ब्र᳓ह्मणाछा᳓वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -389,15 +389,15 @@ Hitherward we invite with prayer the Cow who pours a thou- sand streams, By whom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/05_shataM_kaMsAH.md">
-<details open><summary><h3>०५ शतं कंसाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शतं कंसाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. A hundred metal dishes (*kaṅsá*), a hundred milkers, a hundred  
 guardians, upon the back of her; the gods that breathe in her, they know  
 the cow singly.
 
-##### Notes
+###### Notes
 The verse (9 + 11: 8 + 8 = 36) is a *bṛhatī* in number of syllables  
 only.
 </details>
@@ -407,10 +407,10 @@ only.
 Upon her back there are a hundred keepers, a hundred metal bowls, a hundred milkers. The Deities who breathe in her all separately know the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं कं॒साः श॒तं दो॒ग्धारः॑ श॒तं गो॒प्तारो॒ अधि॑ पृ॒ष्ठे अ॑स्याः।  
-ये दे॒वास्तस्यां॑ प्रा॒णन्ति॑ ते व॒शां वि॑दुरेक॒धा ॥
+शतं᳓ कंसाः᳓ शतं᳓ दोग्धा᳓रः शतं᳓ गोप्ता᳓रो अ᳓धि पृष्ठे᳓ अस्याः ।  
+ये᳓ देवा᳓स् त᳓स्यां प्राण᳓न्ति ते वशां᳓ विदुर् एकधा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -510,15 +510,15 @@ Upon her back there are a hundred keepers, a hundred metal bowls, a hundred milk
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/06_yajnapadIrAxIrA_svadhAprANA.md">
-<details open><summary><h3>०६ यज्ञपदीराक्षीरा स्वधाप्राणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यज्ञपदीराक्षीरा स्वधाप्राणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Having the sacrifice for feet, cheer (*írā-*) for milk, *svadhā́* for  
 breath, being *mahī́lukā*, the cow, having Parjanya for spouse, goes unto  
 the gods with worship (*bráhman*).
 
-##### Notes
+###### Notes
 Ppp. reads for **a, b** *yajñapatir ākṣīrāt svadhāprāṇā mahilokāḥ*,  
 which does not solve the problem of the obscure word *mahī́lukā* (found  
 nowhere else). There is no need of calling the verse *virāj*.
@@ -529,10 +529,10 @@ nowhere else). There is no need of calling the verse *virāj*.
 Her foot is sacrifice, her milk libation, Svadha her breath, Mahi- luka the mighty: To the God goes with prayer the Cow who hath Parjanya for her lord.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॑ज्ञप॒दीरा॑क्षीरा स्व॒धाप्रा॑णा म॒हीलु॑का।  
-व॒शा प॒र्जन्य॑पत्नी दे॒वाँ अप्ये॑ति॒ ब्रह्म॑णा ॥
+यज्ञपदी᳓राक्षीरा स्वधा᳓प्राणा मही᳓लुका ।  
+वशा᳓ पर्ज᳓न्यपत्नी देवाँ᳓ अ᳓प्य् एति ब्र᳓ह्मणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -550,7 +550,7 @@ Her foot is sacrifice, her milk libation, Svadha her breath, Mahi- luka the migh
 - पर्ज᳓न्य-पत्नी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - देवा᳓न् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - अ᳓पि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - ब्र᳓ह्मणा (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
@@ -593,14 +593,14 @@ Her foot is sacrifice, her milk libation, Svadha her breath, Mahi- luka the migh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/07_anu_tvAgniH.md">
-<details open><summary><h3>०७ अनु त्वाग्निः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अनु त्वाग्निः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. After thee entered Agni, after thee Soma, O cow; thine udder, O  
 excellent one, is Parjanya; the lightnings are thy teats, O cow.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -608,10 +608,10 @@ excellent one, is Parjanya; the lightnings are thy teats, O cow.
 Agni hath entered into thee; Soma, O Cow, hath entered thee. Thine udder is Parjanya, O blest Cow; the lightnings are thy teats.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ त्वा॒ग्निः प्रावि॑श॒दनु॒ सोमो॑ वशे त्वा।  
-ऊध॑स्ते भद्रे प॒र्जन्यो॑ वि॒द्युत॑स्ते॒ स्तना॑ वशे ॥
+अ᳓नु त्वाग्निः᳓ प्रा᳓विशद् अ᳓नु सो᳓मो वशे त्वा ।  
+ऊ᳓धस् ते भद्रे पर्ज᳓न्यो विद्यु᳓तस् ते स्त᳓ना वशे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -679,14 +679,14 @@ Agni hath entered into thee; Soma, O Cow, hath entered thee. Thine udder is Parj
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/08_apastvaM_dhuxe.md">
-<details open><summary><h3>०८ अपस्त्वं धुक्षे ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अपस्त्वं धुक्षे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The waters thou yieldest (*duh*) first, the cultivated fields after,  
 O cow; thou yieldest kingdom third, food, milk, O cow.
 
-##### Notes
+###### Notes
 The permissible resolution *rāṣ-ṭṛ-ám* in **c** would obviate the  
 necessity of reckoning the verse as *virāj*. Ppp. combines in **b**  
 *urvarā ’parā*.
@@ -697,10 +697,10 @@ necessity of reckoning the verse as *virāj*. Ppp. combines in **b**
 Thou pourest out the Waters first, and corn-lands afterward, O Cow. Thirdly thou pourest princely sway. O Cow, thou pourest food and milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पस्त्वं धु॑क्षे प्रथ॒मा उ॒र्वरा॒ अप॑रा वशे।  
-तृ॒तीयं॑ रा॒ष्ट्रं धु॒क्षेऽन्नं॑ क्षी॒रं व॑शे॒ त्वम् ॥
+अप᳓स् त्वं᳓ धुक्षे प्रथमा᳓ उर्व᳓रा अ᳓परा वशे ।  
+तृती᳓यं राष्ट्रं᳓ धुक्षे᳓ ऽन्नं क्षीरं᳓ वशे त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -765,14 +765,14 @@ Thou pourest out the Waters first, and corn-lands afterward, O Cow. Thirdly thou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/09_yadAdityairhUyamAnopAtiShTha_RtAvari.md">
-<details open><summary><h3>०९ यदादित्यैर्हूयमानोपातिष्ठ ऋतावरि ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यदादित्यैर्हूयमानोपातिष्ठ ऋतावरि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. When, called by the Ādityas, thou didst approach, O righteous one,  
 Indra made thee drink a thousand vessels (*pā́tra*) of soma, O cow.
 
-##### Notes
+###### Notes
 By a notable inconsistency, the Anukr. reckons this verse as a complete  
 *anuṣṭubh*, although it requires, to make it such, precisely the same  
 resolution (*pā́-tṛ-ān*) as vs. 8.
@@ -783,10 +783,10 @@ resolution (*pā́-tṛ-ān*) as vs. 8.
 When, Holy One, thou camest nigh invited by the Adityas' call, Indra gave thee to drink, O cow, a thousand bowls of Soma juice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑दि॒त्यैर्हू॒यमा॑नो॒पाति॑ष्ठ ऋतावरि।  
-इन्द्रः॑ स॒हस्रं॒ पात्रा॒न्त्सोमं॑ त्वापाययद्वशे ॥
+य᳓द् आदित्यै᳓र् हूय᳓मानोपा᳓तिष्ठ ऋतवरि ।  
+इ᳓न्द्रः सह᳓स्रं पा᳓त्रान्त् सो᳓मं त्वापाययद् वशे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -876,15 +876,15 @@ When, Holy One, thou camest nigh invited by the Adityas' call, Indra gave thee t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/10_yadanUchIndramairAttvA_RShabhohvayat.md">
-<details open><summary><h3>१० यदनूचीन्द्रमैरात्त्वा ऋषभोह्वयत् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यदनूचीन्द्रमैरात्त्वा ऋषभोह्वयत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. When thou didst go following (*anváñc*) Indra, then the bull called  
 thee; therefore the Vṛitra-slayer, angry, took thy milk (*páyas*), milk  
 (*kṣīrá*), O cow.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. accent in **b** *-bhó ‘hvayat*, and one.  
 *pada*-ms. (D.) has accordingly *áhvayat*. In like manner, all save  
 R.p.m. have *kruddhó ‘har-* in **d**. In both cases our edition emends  
@@ -897,10 +897,10 @@ uncalled-for. Ppp. reads *uvūcī* in **a**, and *ād vṛṣabho* in **b**.
 The Bull, what time thou followedst the way of Indra, summon- ed thee: Thence the Fiend-slayer, angered, took thy water and thy milk away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒नूचीन्द्र॒मैरात्त्वा॑ ऋष॒भो᳡ह्व॑यत्।  
-तस्मा॑त्ते वृत्र॒हा पयः॑ क्षी॒रं क्रु॒द्धो᳡ह॑रद्वशे ॥
+य᳓द् अनू᳓ची᳓न्द्रम् ऐ᳓र् आ᳓त् त्वा ऋषभो᳓ ऽह्वयत् ।  
+त᳓स्मात् ते वृत्रहा᳓ प᳓यः क्षीरं᳓ क्रुद्धो᳓ ऽहरद् वशे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -997,14 +997,14 @@ The Bull, what time thou followedst the way of Indra, summon- ed thee: Thence th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/11_yatte_kruddho.md">
-<details open><summary><h3>११ यत्ते क्रुद्धो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यत्ते क्रुद्धो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. When the lord of riches, angry, took thy milk, O cow, then this the  
 firmament (*nā́ka*) now keeps (*rakṣ*) in three vessels.
 
-##### Notes
+###### Notes
 Ppp. reads, in **a-b**, *-patiḥ kṣīraṁ dehi bharad vaśe*.
 </details>
 
@@ -1013,10 +1013,10 @@ Ppp. reads, in **a-b**, *-patiḥ kṣīraṁ dehi bharad vaśe*.
 O Cow, the milk which in his wrath the Lord of Riches took from thee, That same the vault of heaven now preserveth in three reser- voirs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ क्रु॒द्धो धन॑पति॒रा क्षी॒रमह॑रद्वशे।  
-इ॒दं तद॒द्य नाक॑स्त्रि॒षु पात्रे॑षु रक्षति ॥
+य᳓त् ते क्रुद्धो᳓ ध᳓नपतिर् आ᳓ क्षीर᳓म् अ᳓हरद् वशे ।  
+इदं᳓ त᳓द् अद्य᳓ ना᳓कस् त्रिषु᳓ पा᳓त्रेषु रक्षति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1111,14 +1111,14 @@ O Cow, the milk which in his wrath the Lord of Riches took from thee, That same 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/12_triShu_pAtreShu.md">
-<details open><summary><h3>१२ त्रिषु पात्रेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ त्रिषु पात्रेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. In three vessels the heavenly cow took that soma, where Atharvan,  
 consecrated, sat on a golden *barhís*.
 
-##### Notes
+###### Notes
 Ppp. reads *hitaṁ* for *tam* in **a**, and *ādyevy abharad* in **b**.
 </details>
 
@@ -1127,10 +1127,10 @@ Ppp. reads *hitaṁ* for *tam* in **a**, and *ādyevy abharad* in **b**.
 The Cow Celestial received that Soma in three vessels, where. Atharvan, consecrated, sate upon the Sacred Grass of gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रि॒षु पात्रे॑षु॒ तं सोम॒मा दे॒व्य᳡हरद्व॒शा।  
-अथ॑र्वा॒ यत्र॑ दीक्षि॒तो ब॒र्हिष्यास्त॑ हिर॒ण्यये॑ ॥
+त्रिषु᳓ पा᳓त्रेषु तं᳓ सो᳓मम् आ᳓ देव्य् अ᳙हरद् वशा᳓ ।  
+अ᳓थर्वा य᳓त्र दीक्षितो᳓ बर्हि᳓ष्य् आ᳓स्त हिरण्य᳓ये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1223,15 +1223,15 @@ The Cow Celestial received that Soma in three vessels, where. Atharvan, consecra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/13_saM_hi.md">
-<details open><summary><h3>१३ सं हि ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ सं हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Since she has united (*sam-gam*) with soma, and with all that has  
 feet, the cow has stood upon the ocean, together with the Gandharvas,  
 the *kalís*.
 
-##### Notes
+###### Notes
 Before this verse, Ppp. sets one made up of our 15 **a, b** and 14 **c,  
 d**. *Pada*-text in **c** *ádhi: asthāt*. ⌊As to *kali*, cf. Bergaigne,  
 *Rel. Véd.* ii. 482.⌋ ⌊For *ágata*, see *Gram.* §834 **b**.⌋
@@ -1242,10 +1242,10 @@ d**. *Pada*-text in **c** *ádhi: asthāt*. ⌊As to *kali*, cf. Bergaigne,
 Come hither with the Soma, come with every footed thing; the Cow With Kalis and Gandharvas by her side hath stepped upon the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि सोमे॒नाग॑त॒ समु॒ सर्वे॑ण प॒द्वता॑।  
-व॒शा स॑मु॒द्रमध्य॑ष्ठाद्गन्ध॒र्वैः क॒लिभिः॑ स॒ह ॥
+सं᳓ हि᳓ सो᳓मेना᳓गत स᳓म् उ स᳓र्वेण पद्व᳓ता ।  
+वशा᳓ समुद्र᳓म् अ᳓ध्य् अष्ठद् गन्धर्वैः᳓ कलि᳓भिः सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1260,7 +1260,7 @@ Come hither with the Soma, come with every footed thing; the Cow With Kalis and 
 - सो᳓मेन (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अ᳓गत (हि च पा॰ ८.१.३४; शप् अनुदात्त पा॰ ३.१.४)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - स᳓र्वेण (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - पत्-व᳓ता (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - वशा᳓
@@ -1311,14 +1311,14 @@ Come hither with the Soma, come with every footed thing; the Cow With Kalis and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/14_saM_hi.md">
-<details open><summary><h3>१४ सं हि ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ सं हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Since she has united with the wind, and with all winged ones, the  
 cow danced forth in the ocean, bearing the verses, the chants.
 
-##### Notes
+###### Notes
 Ppp. combines (as above noted) our 15 **a, b** and 14 **c, d**, and then  
 again our 14 **a, b** and 15 **c, d**, without other variant.
 </details>
@@ -1328,10 +1328,10 @@ again our 14 **a, b** and 15 **c, d**, without other variant.
 Come hither with the Wind, yea, come with every creature borne on wings. Laden with holy verse and song the Cow hath leapt into the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि वाते॒नाग॑त॒ समु॒ सर्वैः॑ पत॒त्रिभिः॑।  
-व॒शा स॑मु॒द्रे प्रानृ॑त्य॒दृचः॒ सामा॑नि॒ बिभ्र॑ती ॥
+सं᳓ हि᳓ वा᳓तेना᳓गत स᳓म् उ स᳓र्वैः पतत्रि᳓भिः ।  
+वशा᳓ समुद्रे᳓ प्रा᳓नृत्यद् ऋ᳓चः सा᳓मानि बि᳓भ्रती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1346,7 +1346,7 @@ Come hither with the Wind, yea, come with every creature borne on wings. Laden w
 - वा᳓तेन (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अ᳓गत (हि च पा॰ ८.१.३४; शप् अनुदात्त पा॰ ३.१.४)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - स᳓र्वैः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - पतत्रि᳓-भिः
 - वशा᳓
@@ -1397,14 +1397,14 @@ Come hither with the Wind, yea, come with every creature borne on wings. Laden w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/15_saM_hi.md">
-<details open><summary><h3>१५ सं हि ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ सं हि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Since she has united with the sun, and with all sight, the cow has  
 overlooked the ocean, bearing excellent lights.
 
-##### Notes
+###### Notes
 Some of the mss. (P.M.E.) read in **c** *aty akṣad* (K. *akṣyad*).
 </details>
 
@@ -1413,10 +1413,10 @@ Some of the mss. (P.M.E.) read in **c** *aty akṣad* (K. *akṣyad*).
 Come with the Sun, come hitherward with every creature that hath eyes, Bearing auspicious lights with her the Cow hath looked across the sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं हि सूर्ये॑णागत॒ समु॒ सर्वे॑ण॒ चक्षु॑षा।  
-व॒शा स॑मु॒द्रमत्य॑ख्यद्भ॒द्रा ज्योतीं॑षि॒ बिभ्र॑ती ॥
+सं᳓ हि᳓ सू᳓र्येणागत स᳓म् उ स᳓र्वेण च᳓क्षुषा ।  
+वशा᳓ समुद्र᳓म् अ᳓त्य् अख्यद् भद्रा᳓ ज्यो᳓तींषि बि᳓भ्रती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1431,7 +1431,7 @@ Come with the Sun, come hitherward with every creature that hath eyes, Bearing a
 - सू᳓र्येण
 - अ᳓गत (हि च पा॰ ८.१.३४; शप् अनुदात्त पा॰ ३.१.४)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - स᳓र्वेण (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - च᳓क्षुषा
 - वशा᳓
@@ -1475,21 +1475,21 @@ Come with the Sun, come hitherward with every creature that hath eyes, Bearing a
 
 ## १६ अभीवृता हिरण्येन
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/16_abhIvRtA_hiraNyena.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अभी᳓वृता हि᳓रण्येन य᳓दतिष्ठ ऋतावरि।  
+अभी᳓वृता हि᳓रण्येन य᳓द᳓तिष्ठ ऋतावरि।  
 अ᳓श्वः समुद्रो᳓ भूत्वा᳓ध्यस्कन्दद्वशे त्वा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/16_abhIvRtA_hiraNyena.md">
-<details open><summary><h3>१६ अभीवृता हिरण्येन ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ अभीवृता हिरण्येन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. As, O righteous one, thou didst stand decked (*abhi-vṛ*) with gold,  
 the ocean, having become a horse, mounted (*adhi-skand*) thee, O cow.
 
-##### Notes
+###### Notes
 Ppp. puts this verse after our 17.
 </details>
 
@@ -1498,10 +1498,10 @@ Ppp. puts this verse after our 17.
 When, covered round about with gold, thou stoodest there, O Holy One, The ocean turned into a horse and mounted on thy back, O Cow,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भीवृ॑ता॒ हिर॑ण्येन॒ यद॑तिष्ठ ऋतावरि।  
-अश्वः॑ समु॒द्रो भू॒त्वाध्य॑स्कन्दद्वशे त्वा ॥
+अभी᳓वृता हि᳓रण्येन य᳓द् अ᳓तिष्ठ ऋतावरि ।  
+अ᳓श्वः समुद्रो᳓ भूत्वा᳓ध्य् अस्कन्दद् वशे त्वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1564,14 +1564,14 @@ When, covered round about with gold, thou stoodest there, O Holy One, The ocean 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/17_tadbhadrAH_samagachChanta.md">
-<details open><summary><h3>१७ तद्भद्राः समगच्छन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ तद्भद्राः समगच्छन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. There the excellent ones united, the cow, the directress, also the  
 *svadhā́*, where Atharvan, consecrated, sat on a golden *barhís*.
 
-##### Notes
+###### Notes
 The second half-verse is identical with 12 **c, d** above. Ppp. reads in  
 **a** *gachanti*.
 </details>
@@ -1581,10 +1581,10 @@ The second half-verse is identical with 12 **c, d** above. Ppp. reads in
 Then came and met the Blessed Ones, Deshtri, the Cow, and Svadha, where Atharvan, consecrated. sate upon the Sacred Grass of gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्भ॒द्राः सम॑गच्छन्त व॒शा देष्ट्र्यथो॑ स्व॒धा।  
-अथ॑र्वा॒ यत्र॑ दीक्षि॒तो ब॒र्हिष्यास्त॑ हिर॒ण्यये॑ ॥
+त᳓द् भद्राः᳓ स᳓म् अगछन्त वशा᳓ दे᳓ष्ट्र्य् अ᳓थो स्वधा᳓ ।  
+अ᳓थर्वा य᳓त्र दीक्षितो᳓ बर्हि᳓ष्य् आ᳓स्त हिरण्य᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1649,15 +1649,15 @@ Then came and met the Blessed Ones, Deshtri, the Cow, and Svadha, where Atharvan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/18_vashA_mAtA.md">
-<details open><summary><h3>१८ वशा माता ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ वशा माता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. The cow is mother of the noble (*rājanyà*), the cow thy mother, O  
 *svadhā́;* from the cow was born the weapon; from it was born intent  
 (*cittá*).
 
-##### Notes
+###### Notes
 The translation implies the obvious emendation of *yajñé* in **c** to  
 *jajñé*, as at iv. 24. 6 ⌊see note thereto⌋.
 </details>
@@ -1667,10 +1667,10 @@ The translation implies the obvious emendation of *yajñé* in **c** to
 The Kshatriya's mother is the Cow, thy mother, Svadha! is the Cow. Sacrifice is the weapon of the Cow: the thought arose from, her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा मा॒ता रा॑ज॒न्य᳡स्य व॒शा मा॒ता स्व॑धे॒ तव॑।  
-व॒शाया॑ य॒ज्ञ आयु॑धं॒ तत॑श्चि॒त्तम॑जायत ॥
+वशा᳓ माता᳓ राजन्य᳙स्य वशा᳓ माता᳓ स्वधे त᳓व ।  
+वशा᳓या यज्ञ᳓ आ᳓युधं त᳓तश् चित्त᳓म् अजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1761,15 +1761,15 @@ The Kshatriya's mother is the Cow, thy mother, Svadha! is the Cow. Sacrifice is 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/19_Urdhvo_bindurudacharadbrahmaNaH.md">
-<details open><summary><h3>१९ ऊर्ध्वो बिन्दुरुदचरद्ब्रह्मणः ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ऊर्ध्वो बिन्दुरुदचरद्ब्रह्मणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. The globule (*bindú*) went (*car*) up aloft, out of the summit  
 (*kákuda*) of the *bráhman;* thence wast thou born, O cow; thence was  
 the invoker born.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1777,10 +1777,10 @@ the invoker born.
 From Brahma's summit there went forth a drop that mounted up on high: From that wast thou produced, O Cow, from that the Hotar sprang to life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वो बि॒न्दुरुद॑चर॒द्ब्रह्म॑णः॒ ककु॑दा॒दधि॑।  
-तत॒स्त्वं ज॑ज्ञिषे वशे॒ ततो॒ होता॑जायत ॥
+ऊर्ध्वो᳓ बिन्दु᳓र् उ᳓द् अचरद् ब्र᳓ह्मणः क᳓कुदाद् अ᳓धि ।  
+त᳓तस् त्वं᳓ जज्ञिषे वशे त᳓तो हो᳓ताजायत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1846,22 +1846,22 @@ From Brahma's summit there went forth a drop that mounted up on high: From that 
 
 ## २० आस्नस्ते गाथा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/20_Asnaste_gAthA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 आस्न᳓स्ते गा᳓था अभवन्नुष्णि᳓हाभ्यो ब᳓लं वशे।  
-पा᳙जस्या᳙ज्जज्ञे यज्ञ᳓ स्त᳓नेभ्यो रश्म᳓यस्त᳓व ॥
+पाजस्या᳙ज्जज्ञे यज्ञ᳓ स्त᳓नेभ्यो रश्म᳓यस्त᳓व ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/20_Asnaste_gAthA.md">
-<details open><summary><h3>२० आस्नस्ते गाथा ...{Loading}...</h3></summary>
+<details open><summary><h6>२० आस्नस्ते गाथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. From thy mouth came (*bhū*) the songs (*gā́thā*), from thy  
 nape-bones, O cow, \[came\] force; from thy belly (? *pājasyà*) was born  
 the sacrifice, from thy teats the rays.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *bhavanti* for *abhavan*.
 </details>
 
@@ -1870,10 +1870,10 @@ Ppp. reads in **a** *bhavanti* for *abhavan*.
 Forth from thy mouth the Gathas came, from thy neck's nape sprang strength, O Cow. Sacrifice from thy flanks was born, and rays of sunlight from. thy teats,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒स्नस्ते॒ गाथा॑ अभवन्नु॒ष्णिहा॑भ्यो॒ बलं॑ वशे।  
-पा॑ज॒स्या᳡ज्जज्ञे य॒ज्ञ स्तने॑भ्यो र॒श्मय॒स्तव॑ ॥
+आस्न᳓स् ते गा᳓था अभवन्न् उष्णि᳓हाभ्यो ब᳓लं वशे ।  
+पाजस्या᳙ज् जज्ञे यज्ञ᳓ स्त᳓नेभ्यो रश्म᳓यस् त᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1965,15 +1965,15 @@ Forth from thy mouth the Gathas came, from thy neck's nape sprang strength, O Co
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/21_IrmAbhyAmayanaM_jAtam.md">
-<details open><summary><h3>२१ ईर्माभ्यामयनं जातम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ ईर्माभ्यामयनं जातम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. From thy (two) fore-legs (*īrmá*) motion (*áyana*) was born, and  
 from thy thighs (*sákthi*), O cow; from thine entrails were born eaters  
 (*attrá*), out from thy belly (*udára*) the plants.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *ayurmābhyām*, and in **c** *yatrā jajñire*.  
 ⌊For *atrā́s*, cf. note to i. 7. 3.⌋
 </details>
@@ -1983,10 +1983,10 @@ Ppp. reads at the beginning *ayurmābhyām*, and in **c** *yatrā jajñire*.
 From thy fore-quarters and thy thighs motion was generated, Cow! Food from thine entrails was produced, and from thy belly came the plants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒र्माभ्या॒मय॑नं जा॒तं सक्थि॑भ्यां च वशे॒ तव॑।  
-आ॒न्त्रेभ्यो॑ जज्ञिरे अ॒त्रा उ॒दरा॒दधि॑ वी॒रुधः॑ ॥
+ईर्मा᳓भ्याम् अ᳓यनं जातं᳓ स᳓क्थिभ्यां च वशे त᳓व ।  
+आन्त्रे᳓भ्यो जज्ञिरे अत्रा᳓ उद᳓राद् अ᳓धि वीरु᳓धः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2077,15 +2077,15 @@ From thy fore-quarters and thy thighs motion was generated, Cow! Food from thine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/22_yadudaraM_varuNasyAnuprAvishathA.md">
-<details open><summary><h3>२२ यदुदरं वरुणस्यानुप्राविशथा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यदुदरं वरुणस्यानुप्राविशथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. When (*yát*), O cow, thou didst enter along the belly of Varuṇa,  
 thence the priest (*brahmán*) called thee up; for he knew thy guidance  
 (*netrá*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2093,10 +2093,10 @@ thence the priest (*brahmán*) called thee up; for he knew thy guidance
 When into Varuna's belly thou hadst found a passage for thy- self, The Brahman called thee thence, for he knew how to guide and lead thee forth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॒दरं॒ वरु॑ण॒स्यानु॒प्रावि॑शथा वशे।  
-तत॑स्त्वा ब्र॒ह्मोद॑ह्वय॒त्स हि ने॒त्रमवे॒त्तव॑ ॥
+य᳓द् उद᳓रं व᳓रुणस्या᳓नुप्रा᳓विशथा वशे ।  
+त᳓तस् त्वा ब्रह्मो᳓द् अह्वयत् स᳓ हि᳓ नेत्र᳓म् अ᳓वेत् त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2162,15 +2162,15 @@ When into Varuna's belly thou hadst found a passage for thy- self, The Brahman c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/23_sarve_garbhAdavepanta.md">
-<details open><summary><h3>२३ सर्वे गर्भादवेपन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ सर्वे गर्भादवेपन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. All trembled at the embryo, while being born, of her who gives not  
 birth (? *asūsū́*); for "the cow hath given birth," they say of her;  
 shaped (m.) by charms (*bráhman*); for it is her connection.
 
-##### Notes
+###### Notes
 Much here is obscure and doubtful. *Asūsū́* (not divided in p.) ought, by  
 its accent, to be *asū-sū* 'giving birth to one who does not herself  
 give birth' ⌊*Gram.* § 1147 c⌋. The connection of *kḷptás* with *vaśā́*  
@@ -2189,10 +2189,10 @@ of this verse. Griffith and the other translators may be consulted.⌋
 All trembled at the babe that came from him who brings not to the birth. He hath produced her--thus they cried--He is a cow, and formed by spells, he hath become skin to her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॒ गर्भा॑दवेपन्त॒ जाय॑मानादसू॒स्वः᳡।  
-स॒सूव॒ हि तामा॒हुर्व॒शेति॒ ब्रह्म॑भिः॒ क्लृप्तः स ह्य᳡स्या॒ बन्धुः॑ ॥
+स᳓र्वे ग᳓र्भाद् अवेपन्त जा᳓यमानाद् असूस्वः᳙ ।  
+ससू᳓व हि᳓ ता᳓म् आहु᳓ वशे᳓ति ब्र᳓ह्मभिः क्ळ्प्तः᳓ स᳓ ह्य् अ᳙स्या ब᳓न्धुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2260,15 +2260,15 @@ All trembled at the babe that came from him who brings not to the birth. He hath
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/24_yudha_ekaH.md">
-<details open><summary><h3>२४ युध एकः ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ युध एकः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. One combines (*sam-sṛj*) the fighters who alone is in control  
 (*vaśín*) of her; the sacrifices became energies (? *táras*); the cow  
 became the eye of energies.
 
-##### Notes
+###### Notes
 The Anukr. should have qualified the name of this *bṛhatī* by adding  
 *virāj*. Ppp. combines at the beginning *yudhe ’kas s-*.
 </details>
@@ -2278,10 +2278,10 @@ The Anukr. should have qualified the name of this *bṛhatī* by adding
 He only joineth battle, yea, he who alone controlleth her. Now sacrifices have become victories, and the Cow their eye.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-युध॒ एकः॒ सं सृ॑जति॒ यो अ॑स्या॒ एक॒ इद्व॒शी।  
-तरां॑सि य॒ज्ञा अ॑भव॒न्तर॑सां॒ चक्षु॑रभवद्व॒शा ॥
+यु᳓ध ए᳓कः सं᳓ सृजति यो᳓ अस्या ए᳓क इ᳓द् वशी᳓ ।  
+त᳓रांसि यज्ञा᳓ अभवन् त᳓रसां च᳓क्षुर् अभवद् वशा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2348,14 +2348,14 @@ He only joineth battle, yea, he who alone controlleth her. Now sacrifices have b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/25_vashA_yajnam.md">
-<details open><summary><h3>२५ वशा यज्ञम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ वशा यज्ञम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. The cow accepted the sacrifice; the cow sustained the sun; within  
 the cow entered the rice-dish together with the priest (*brahmán*).
 
-##### Notes
+###### Notes
 Ppp. reads *yajñam* instead of *sūryam* in **b**. All the mss. have  
 *brahmáṇā*.
 </details>
@@ -2365,10 +2365,10 @@ Ppp. reads *yajñam* instead of *sūryam* in **b**. All the mss. have
 The Cow hath welcomed sacrifice: the Cow hath held the Sun in place. Together with the prayer the mess of rice hath passed into the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा य॒ज्ञं प्रत्य॑गृह्णाद्व॒शा सूर्य॑मधारयत्।  
-व॒शाया॑म॒न्तर॑विशदोद॒नो ब्र॒ह्मणा॑ स॒ह ॥
+वशा᳓ यज्ञं᳓ प्र᳓त्य् अगृह्णाद् वशा᳓ सू᳓र्यम् अधारयत् ।  
+वशा᳓याम् अन्त᳓र् अविशद् ओदनो᳓ ब्रह्म᳓णा सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2460,15 +2460,15 @@ The Cow hath welcomed sacrifice: the Cow hath held the Sun in place. Together wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/26_vashAmevAmRtamAhurvashAM_mRtyumupAsate.md">
-<details open><summary><h3>२६ वशामेवामृतमाहुर्वशां मृत्युमुपासते ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ वशामेवामृतमाहुर्वशां मृत्युमुपासते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. The cow they call immortality (*amṛ́ta*); the cow they worship  
 (*upa-ās*) as death; the cow became this all—gods, men, Asuras, Fathers,  
 seers.
 
-##### Notes
+###### Notes
 Ppp. reads *āhur amṛtaṁ* in **a**. The definition of the meter by the  
 Anukr. is bad; it ⌊seems to be 8 + 8: 8 + 14⌋.
 </details>
@@ -2478,10 +2478,10 @@ Anukr. is bad; it ⌊seems to be 8 + 8: 8 + 14⌋.
 They call the Cow immortal life, pay homage to the Cow as Death. She hath become this universe, Fathers, and Rishis, hath become the Gods, and men, and Asuras.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शामे॒वामृत॑माहुर्व॒शां मृ॒त्युमुपा॑सते।  
-व॒शेदं सर्व॑मभवद्दे॒वा म॑नु॒ष्या॒३॒॑ असु॑राः पि॒तर॒ ऋष॑यः ॥
+वशा᳓म् एवा᳓मृ᳓तम् आहुर् वशां᳓ मृत्यु᳓म् उ᳓पासते ।  
+वशे᳓दं᳓ स᳓र्वम् अभवद् देवा᳓ मनुष्या᳙३ अ᳓सुराः पित᳓र ऋ᳓षयः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2573,21 +2573,21 @@ They call the Cow immortal life, pay homage to the Cow as Death. She hath become
 
 ## २७ य एवम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/27_ya_evam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓ ए᳓वं विद्या᳓त्स᳓ वशां᳓ प्र᳓ति गृह्णीया᳓त्।  
+य᳓ ए᳓वं विद्या᳓त्स᳓ वशां᳓ प्र᳓ति गृह्णीयात्।  
 त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद्दुहे᳓ दात्रे᳓ऽनपस्फुरन् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/27_ya_evam.md">
-<details open><summary><h3>२७ य एवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ य एवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Whoso knoweth thus, he may accept the cow; for so doth the  
 all-footed sacrifice yield milk (*duh*) to the giver, unresisting.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2595,10 +2595,10 @@ all-footed sacrifice yield milk (*duh*) to the giver, unresisting.
 The man who hath this knowledge may receive the Cow with. welcoming. So for the giver willingly doth perfect sacrifice pour milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य एवं॑ वि॒द्यात्स व॒शां प्रति॑ गृह्णी॒यात्।  
-तथा॒ हि य॒ज्ञः सर्व॑पाद्दु॒हे दा॒त्रेऽन॑पस्फुरन् ॥
+य᳓ ए᳓वं विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ।  
+त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद् दुहे᳓ दात्रे᳓ ऽनपस्फुरन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2663,15 +2663,15 @@ The man who hath this knowledge may receive the Cow with. welcoming. So for the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/28_tisro_jihvA.md">
-<details open><summary><h3>२८ तिस्रो जिह्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ तिस्रो जिह्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Three tongues glisten (*dīdī*) within the mouth of Varuṇa; of  
 these, the one that shines (*rāj*) in the middle is the cow, hard of  
 acceptance.
 
-##### Notes
+###### Notes
 The mss., as is usual in such cases, are divided between *duḥpr-* and  
 *duṛpr-* in **d**.
 </details>
@@ -2681,10 +2681,10 @@ The mss., as is usual in such cases, are divided between *duḥpr-* and
 Within the mouth of Varuna three tongues are glittering with light. That which shines midmost of them is this Cow most difficult to hold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒स्रो जि॒ह्वा वरु॑णस्या॒न्तर्दी॑द्यत्या॒सनि॑।  
-तासां॒ या मध्ये॒ राज॑ति॒ सा व॒शा दु॑ष्प्रति॒ग्रहा॑ ॥
+तिस्रो᳓ जिह्वा᳓ व᳓रुणस्यान्त᳓र् दीद्यत्य् आस᳓नि ।  
+ता᳓सां या᳓ म᳓ध्ये रा᳓जति सा᳓ वशा᳓ दुष्प्रतिग्र᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2775,14 +2775,14 @@ Within the mouth of Varuna three tongues are glittering with light. That which s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/29_chaturdhA_reto.md">
-<details open><summary><h3>२९ चतुर्धा रेतो ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ चतुर्धा रेतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. The seed of the cow was quartered: the waters a quarter, the *amṛ́ta*  
 a quarter, the sacrifice a quarter, the domestic animals a quarter.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2790,10 +2790,10 @@ a quarter, the sacrifice a quarter, the domestic animals a quarter.
 Four-parted was the Cow's prolific humour. One-fourth is Water, one-fourth life eternal, one-fourth is sacri- fice, one-fourth are cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॑तु॒र्धा रेतो॑ अभवद्व॒शायाः॑।  
-आप॒स्तुरी॑यम॒मृतं॒ तुरी॑यं य॒ज्ञस्तुरी॑यं प॒शव॒स्तुरी॑यम् ॥
+चतुर्धा᳓ रे᳓तो अभवद् वशा᳓याः ।  
+आ᳓पस् तु᳓रीयम् अमृ᳓तं तु᳓रीयं यज्ञ᳓स् तु᳓रीयं पश᳓वस् तु᳓रीयम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2849,22 +2849,22 @@ Four-parted was the Cow's prolific humour. One-fourth is Water, one-fourth life 
 
 ## ३० वशा द्यौर्वशा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/30_vashA_dyaurvashA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 वशा᳓ द्यौ᳓र्वशा᳓ पृथिवी᳓ वशा᳓ वि᳓ष्णुः प्रजा᳓पतिः।  
-वशा᳓या दुग्ध᳓मपिबन्त्साध्या᳓ व᳓सवश्च ये ॥
+वशा᳓या दुग्ध᳓मपिबन्त्साध्या᳓ व᳓सवश्च ये᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/30_vashA_dyaurvashA.md">
-<details open><summary><h3>३० वशा द्यौर्वशा ...{Loading}...</h3></summary>
+<details open><summary><h6>३० वशा द्यौर्वशा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. The cow \[is\] the sky, the cow the earth, the cow Vishṇu,  
 Prajāpati; the yield (*dugdhá*) of the cow did the Perfectibles  
 (*sādhyá*) and they who are Vasus drink.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2872,10 +2872,10 @@ Prajāpati; the yield (*dugdhá*) of the cow did the Perfectibles
 The Cow is Heaven, the Cow is Earth, the Cow is Vishnu, Lord of Life. e The Sadhyas and the Vasus have drunk the out-pourings of the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा द्यौर्व॒शा पृ॑थि॒वी व॒शा विष्णुः॑ प्र॒जाप॑तिः।  
-व॒शाया॑ दु॒ग्धम॑पिबन्त्सा॒ध्या वस॑वश्च ये ॥
+वशा᳓ द्यौ᳓र् वशा᳓ पृथिवी᳓ वशा᳓ वि᳓ष्णुः प्रजा᳓पतिः ।  
+वशा᳓या दुग्ध᳓म् अपिबन्त् साध्या᳓ व᳓सवश् च ये᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2941,22 +2941,22 @@ The Cow is Heaven, the Cow is Earth, the Cow is Vishnu, Lord of Life. e The Sadh
 
 ## ३१ वशाया दुग्धम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/31_vashAyA_dugdham.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-वशा᳓या दुग्धं᳓ पीत्वा᳓ साध्या᳓ व᳓सवश्च ये।  
+वशा᳓या दुग्धं᳓ पीत्वा᳓ साध्या᳓ व᳓सवश्च ये᳓।  
 ते᳓ वै᳓ ब्रध्न᳓स्य विष्ट᳓पि प᳓यो अस्या उ᳓पासते ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/31_vashAyA_dugdham.md">
-<details open><summary><h3>३१ वशाया दुग्धम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ वशाया दुग्धम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Having drunk the yield of the cow, the Perfectibles and they who  
 are Vasus—they verily worship the milk (*páyas*) of her at the summit of  
 the ruddy one.
 
-##### Notes
+###### Notes
 Ppp. reads *ime* instead of *te vāi* at beginning of **c**. The  
 definition of the meter by the Anukr. is bad, the verse being, by usual  
 and easy resolutions, a regular *anuṣṭubh*.
@@ -2967,10 +2967,10 @@ and easy resolutions, a regular *anuṣṭubh*.
 When these, Sadhyas and Vasus, have drunk the out-pourings of the Cow, They in the Bright One's dwelling-place pay adoration to her milk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शाया॑ दु॒ग्धं पी॒त्वा सा॒ध्या वस॑वश्च ये।  
-ते वै ब्र॒ध्नस्य॑ वि॒ष्टपि॒ पयो॑ अस्या॒ उपा॑सते ॥
+वशा᳓या दुग्धं᳓ पीत्वा᳓ साध्या᳓ व᳓सवश् च ये᳓ ।  
+ते᳓ वै᳓ ब्रध्न᳓स्य विष्ट᳓पि प᳓यो अस्या उ᳓पासते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3064,14 +3064,14 @@ When these, Sadhyas and Vasus, have drunk the out-pourings of the Cow, They in t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/32_somamenAmeke_duhre.md">
-<details open><summary><h3>३२ सोममेनामेके दुह्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ सोममेनामेके दुह्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. Some milk her for soma; some worship ghee; they who gave the cow to  
 the one knowing thus are gone to the triple heaven of the heaven.
 
-##### Notes
+###### Notes
 The *pada*-mss., by an absurd blunder, read *yā́* before *evám* into  
 *yáḥ* instead of *yé*. It is apparently the intrusion of *vaśā́m* into  
 **c** that makes the meter irregular. ⌊Pādas **a, b** are a reminiscence  
@@ -3083,10 +3083,10 @@ of RV. x. 154. 1 (= AV. xviii. 2. 14).⌋
 For Soma some have milked her: some worship the fatness she hath poured. They who have given a cow to him who hath this knowledge have gone up to the third region of the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑मेना॒मेके॑ दुह्रे घृ॒तमेक॒ उपा॑सते।  
-य ए॒वं वि॒दुषे॑ व॒शां द॒दुस्ते॑ ग॒तास्त्रि॑दि॒वं दि॒वः ॥
+सो᳓मम् एनाम् ए᳓के दुह्रे घृत᳓म् ए᳓क उ᳓पासते ।  
+य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स् ते गता᳓स् त्रिदिवं᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3155,14 +3155,14 @@ For Soma some have milked her: some worship the fatness she hath poured. They wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/33_brAhmaNebhyo_vashAm.md">
-<details open><summary><h3>३३ ब्राह्मणेभ्यो वशाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ ब्राह्मणेभ्यो वशाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. Having given the cow to the Brahmans, one attains all worlds; for  
 righteousness is set in her, also *bráhman*, likewise penance.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *vaśā dattvā brāh-*, and in **c** *āhitam* instead  
 of *ārpitam*.
 </details>
@@ -3172,11 +3172,10 @@ of *ārpitam*.
 He who hath given a Cow unto the Brahmans winneth all the worlds. For Right is firmly set in her devotion, and religious zeal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रा॑ह्म॒णेभ्यो॑ व॒शां द॒त्त्वा सर्वां॑ल्लो॒कान्त्सम॑श्नुते।  
-ऋ॒तं ह्य।  
-᳡स्या॒मार्पि॑त॒मपि॒ ब्रह्मा॑थो॒ तपः॑ ॥
+ब्राह्मणे᳓भ्यो वशां᳓ दत्त्वा᳓ स᳓र्वांल् लोका᳓न्त् स᳓म् अश्नुते ।  
+ऋतं᳓ ह्य् अ᳙स्याम् आ᳓र्पितम् अ᳓पि ब्र᳓ह्माथो त᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3242,14 +3241,14 @@ He who hath given a Cow unto the Brahmans winneth all the worlds. For Right is f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/34_vashAM_devA.md">
-<details open><summary><h3>३४ वशां देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ वशां देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. On the cow the gods subsist; on the cow, men also; the cow became  
 this all, so far as the sun looks abroad.
 
-##### Notes
+###### Notes
 The Anukr. takes no notice of the redundant syllable in **a** (read, by  
 irregular combination, *devó ’pa*).  
   
@@ -3266,10 +3265,10 @@ Anukr. says, referring to this last hymn, *catasraḥ* (i.e. 4 over 30).⌋
 Both Gods and mortal men depend for life and being on the Cow. She hath become this universe: all that the Sun surveys is she.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शां दे॒वा उप॑ जीवन्ति व॒शां म॑नु॒ष्या᳡ उ॒त।  
-व॒शेदं सर्व॑मभव॒द्याव॒त्सूर्यो॑ वि॒पश्य॑ति ॥
+वशां᳓ देवा᳓ उ᳓प जीवन्ति वशां᳓ मनुष्या᳙ उत᳓ ।  
+वशे᳓दं᳓ स᳓र्वम् अभवद् या᳓वत् सू᳓र्यो विप᳓श्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

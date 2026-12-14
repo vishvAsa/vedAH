@@ -46,15 +46,15 @@ A hymn to the Maruts
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/01_marutAM_manve.md">
-<details open><summary><h3>०१ मरुतां मन्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मरुतां मन्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The Maruts I reverence; let them bless me; let them favor this steed  
 (? *vā́ja*) in the race (? *vā́jasāta*); I have called on them for aid,  
 like easily-controlled swift \[horses\]: let them free us from distress.
 
-##### Notes
+###### Notes
 Ppp. combines *-sāta ’vantu* at end of **b**. Some of our mss.  
 (P.M.W.E.O.) read *sūyámān* in **c**. The comm. has *aṅśūn* instead of  
 *āśūn* in **c**, and explains it as either "reins" or "horses." *Vā́ja*  
@@ -70,10 +70,10 @@ end *énasas*.
 I think upon the Maruts: may they bless me, may they assist me to this wealth in battle. I call them like swift well-trained steeds to help us. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒रुतां॑ मन्वे॒ अधि॑ मे ब्रुवन्तु॒ प्रेमं वाजं॒ वाज॑साते अवन्तु।  
-आ॒शूनि॑व सु॒यमा॑नह्व ऊ॒तये॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+मरु᳓तां मन्वे अ᳓धि मे ब्रुवन्तु प्रे᳓मं᳓ वा᳓जं वा᳓जसाते अवन्तु ।  
+आशू᳓न् इव सुय᳓मान् अह्व ऊत᳓ये ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -173,15 +173,15 @@ I think upon the Maruts: may they bless me, may they assist me to this wealth in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/02_utsamaxitaM_vyachanti.md">
-<details open><summary><h3>०२ उत्समक्षितं व्यचन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उत्समक्षितं व्यचन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Who always open (*vi-ac*) an unexhausted fountain; who pour in sap  
 into the herbs—I put forward the Maruts, sons of the spotted one: let  
 them free us from distress.
 
-##### Notes
+###### Notes
 With **a** compare xviii. 4. 36. Some of our mss. (P.M.W.I.O.) read in  
 **c** *-mātṝs*. The comm. explains *útsam* by *megham*, *vyacanti* by  
 *antarikṣe vistārayanti*, and *pṛśni* as the *mādhyamikā vāk*.
@@ -192,10 +192,10 @@ With **a** compare xviii. 4. 36. Some of our mss. (P.M.W.I.O.) read in
 Those who surround the never-failing fountain for ever, and bedew the plants with moisture, The Maruts, Prini's sons, I chiefly honour. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्स॒मक्षि॑तं॒ व्यच॑न्ति॒ ये सदा॒ य आ॑सि॒ञ्चन्ति॒ रस॒मोष॑धीषु।  
-पु॒रो द॑धे म॒रुतः॒ पृश्नि॑मातॄं॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+उ᳓त्सम् अ᳓क्षितं व्य᳓चन्ति ये᳓ स᳓दा य᳓ आसिञ्च᳓न्ति र᳓सम् ओ᳓षधीषु ।  
+पुरो᳓ दधे मरु᳓तः पृ᳓श्निमातॄंस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -296,15 +296,15 @@ Those who surround the never-failing fountain for ever, and bedew the plants wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/03_payo_dhenUnAm.md">
-<details open><summary><h3>०३ पयो धेनूनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पयो धेनूनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Ye, O poets, that send the milk of the kine, the sap of the herbs,  
 the speed of the coursers—let the helpful (? *śagmá*) Maruts be pleasant  
 to us; let them free us from distress.
 
-##### Notes
+###### Notes
 Ppp. reads *invan* at end of **b**; the comm. renders *invatha* by  
 *vyāpayatha;* he also takes *kavayas* as nominative, and (with one of  
 SPP's mss.) reads at beginning of **c** *śakmās*, explaining it as =  
@@ -317,10 +317,10 @@ noted⌋ combine *na syon-* in **c**.
 Bards, who invigorate the milk of milch-kine, the sap of growing plants, the speed of coursers To us may the strong Maruts be auspicious. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पयो॑ धेनू॒नां रस॒मोष॑धीनां ज॒वमर्व॑तां कवयो॒ य इन्व॑थ।  
-श॒ग्मा भ॑वन्तु म॒रुतो॑ नः स्यो॒नास्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+प᳓यो धेनूनां᳓ र᳓सम् ओ᳓षधीनां जव᳓म् अ᳓र्वतां कवयो य᳓ इ᳓न्वथ ।  
+शग्मा᳓ भवन्तु मरु᳓तो नः स्योना᳓स् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -413,22 +413,22 @@ Bards, who invigorate the milk of milch-kine, the sap of growing plants, the spe
 
 ## ०४ अपः समुद्राद्दिवमुद्वहन्ति
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/027_pApamochanam/04_apaH_samudrAddivamudvahanti.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अपः᳓ समुद्रा᳓द्दि᳓वमु᳓द्वहन्ति दिव᳓स्पृथिवी᳓मभि᳓ ये᳓ सृज᳓न्ति।  
-ये᳓ अद्भि᳓री᳓शाना मरु᳓तश्चरन्ति ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
+ये᳓ अद्भि᳓री᳓शाना मरु᳓तश्च᳓रन्ति ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/04_apaH_samudrAddivamudvahanti.md">
-<details open><summary><h3>०४ अपः समुद्राद्दिवमुद्वहन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अपः समुद्राद्दिवमुद्वहन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Waters from the ocean to the sky they carry up, they who pour  
 \[them\] from the sky upon the earth—the Maruts who go about lording it  
 with the waters: let them free us from distress.
 
-##### Notes
+###### Notes
 The absence of accent of *vahanti* forbids us to make the better  
 construction of it with *yé*—which, however, the comm. does not scruple  
 to adopt.
@@ -439,10 +439,10 @@ to adopt.
 They who raised water from the sea to heaven and send it from the sky to earth in showers, The Maruts who move mighty with their waters, may they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पः स॑मु॒द्राद्दिव॒मुद्व॑हन्ति दि॒वस्पृ॑थि॒वीम॒भि ये सृ॒जन्ति॑।  
-ये अ॒द्भिरीशा॑ना म॒रुत॑श्चरन्ति॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अपः᳓ समुद्रा᳓द् दि᳓वम् उ᳓द् वहन्ति दिव᳓स् पृथिवी᳓म् अभि᳓ ये᳓ सृज᳓न्ति ।  
+ये᳓ अद्भि᳓र् ई᳓शाना मरु᳓तश् च᳓रन्ति ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -512,15 +512,15 @@ They who raised water from the sea to heaven and send it from the sky to earth i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/05_ye_kIlAlena.md">
-<details open><summary><h3>०५ ये कीलालेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ये कीलालेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. They who gratify with sweet drink, who with ghee; or who combine  
 (*sam-sṛj*) vigor (*váyas*) with fatness; the Maruts who, lording it  
 with the waters, cause to rain: let them free us from distress.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** (as in 26. 6 a) *kīlālāis;* and it rectifies the  
 meter of **c** by omitting  *adbhis*. The comm. takes *váyas* first as  
 "bird" (*pakṣijātam*), then as *śarīrapariṇāmaviśeṣas*.
@@ -531,10 +531,10 @@ meter of **c** by omitting  *adbhis*. The comm. takes *váyas* first as
 They who delight in nectar and in fatness, they who bestow upon us health and vigour. The Maruts who rain mighty with their waters, may they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये की॒लाले॑न त॒र्पय॑न्ति॒ ये घृ॒तेन॒ ये वा॒ वयो॒ मेद॑सा संसृ॒जन्ति॑।  
-ये अ॒द्भिरीशा॑ना म॒रुतो॑ व॒र्षय॑न्ति॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ये᳓ कीला᳓लेन तर्प᳓यन्ति ये᳓ घृते᳓न ये᳓ वा व᳓यो मे᳓दसा संसृज᳓न्ति ।  
+ये᳓ अद्भि᳓र् ई᳓शाना मरु᳓तो वर्ष᳓यन्ति ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -637,16 +637,16 @@ They who delight in nectar and in fatness, they who bestow upon us health and vi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/06_yadIdidaM_maruto.md">
-<details open><summary><h3>०६ यदीदिदं मरुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यदीदिदं मरुतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. If now indeed, O Maruts, by what relates to the Maruts—if, O gods, by  
 what relates to the gods, I have fallen into such a plight: ye, O Vasus,  
 are masters (*īś*) of the removal of that: let them free us from  
 distress.
 
-##### Notes
+###### Notes
 That is (**a, b**), apparently, "by reason of what offense"  
 (*aparādhena*, comm.); perhaps "if such a \[mishap\] hath befallen  
 \[us\]" (so the comm.); but MS. iii. 8. 4, *īdṛ́g u sá ā́riṣyati*,  
@@ -664,10 +664,10 @@ citation from PB. xiii. 3. 12.⌋ Several mss. (including our Op.) have
 Whether with stormy might the Maruts established this All, or Gods with their celestial power, Ye, kindly Gods, are able to restore it. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदीदि॒दं म॑रुतो॒ मारु॑तेन॒ यदि॑ देवा॒ दैव्ये॑ने॒दृगार॑।  
-यू॒यमी॑शिध्वे वसव॒स्तस्य॒ निष्कृ॑ते॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+य᳓दी᳓द् इदं᳓ मरुतो मा᳓रुतेन य᳓दि देवा दै᳓व्येनेदृ᳓ग् आ᳓र ।  
+यूय᳓म् ईशिध्वे वसवस् त᳓स्य नि᳓ष्कृतेस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -737,15 +737,15 @@ Whether with stormy might the Maruts established this All, or Gods with their ce
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/027_pApamochanam/07_tigmamanIkaM_viditam.md">
-<details open><summary><h3>०७ तिग्ममनीकं विदितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तिग्ममनीकं विदितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. A sharp front, known \[as\] powerful, \[is\] the troop (*śárdhas*) of  
 Maruts, formidable in fights; I praise the Maruts, \[as\] a suppliant I  
 call loudly on \[them\]: let them free us from distress.
 
-##### Notes
+###### Notes
 The other texts have in **a** *vīḍitám*, for which our *viditám* is a  
 pretty evident corruption; they also have *ā́yudham* for *ánīkam*, in  
 **b** *divyám* for *mā́rutam* and *jiṣṇú* for *ugrám;* and in **c** they  
@@ -758,10 +758,10 @@ insert *devā́n* before *marútas*, also ending the verse (as well as vs.
 Potent in battles is the Maruts' army, impetuous train, well- known, exceeding mighty. I, suppliant, praise and oft invoke the Maruts. May they deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ति॒ग्ममनी॑कं विदि॒तं सह॑स्व॒न्मारु॑तं॒ शर्धः॒ पृत॑नासू॒ग्रम्।  
-स्तौमि॑ म॒रुतो॑ नाथि॒तो जो॑हवीमि॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+तिग्म᳓म् अ᳓नीकम् विदितं᳓ स᳓हस्वन् मा᳓रुतं श᳓र्धः पृ᳓तनासूग्र᳓म् ।  
+स्तौ᳓मि मरु᳓तो नाथितो᳓ जोहवीमि ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

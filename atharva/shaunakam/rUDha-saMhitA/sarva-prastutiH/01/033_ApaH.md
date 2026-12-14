@@ -48,15 +48,15 @@ To the Waters, for health and happiness
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/01_hiraNyavarNAH_shuchayaH.md">
-<details open><summary><h3>०१ हिरण्यवर्णाः शुचयः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ हिरण्यवर्णाः शुचयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of golden color, clean (*śúci*), purifying, in whom \[was\] born  
 Savitar, in whom Agni; who, of beauteous color, assumed Agni as  
 embryo—let those waters be weal, pleasant to us.
 
-##### Notes
+###### Notes
 ⌊in c, for *dadhiré,* better, 'conceived'?⌋ TS. and MS. read in **b**  
 *jātáḥ kaśyápo yā́sv índraḥ;* and Ppp. agrees with them; MP. has *agníḥ*  
 instead of *índraḥ*. In **c** TS. MS. give *vírūpās* for *suvarṇās;* and  
@@ -76,10 +76,10 @@ Golden-hued, clean, purifying, the waters have flowed, leaving behind defilement
 a hundred strainers are spread out in them; with these may god Savitṛ purify me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यवर्णाः॒ शुच॑यः पाव॒का यासु॑ जा॒तः स॑वि॒ता यास्व॒ग्निः।  
-या अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+हि᳓रण्यवर्णाः शु᳓चयः पावका᳓ या᳓सु जातः᳓ सविता᳓ या᳓स्व् अग्निः᳓ ।  
+या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास् ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -188,14 +188,14 @@ a hundred strainers are spread out in them; with these may god Savitṛ purify m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/02_yAsAM_rAjA.md">
-<details open><summary><h3>०२ यासां राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यासां राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In the midst of whom goes king Varuṇa, looking down at the  
 truth-and-falsehood of men; who, of beauteous color, etc. etc.
 
-##### Notes
+###### Notes
 The first half-verse is found also in RV. (vii. 49. 3 **a, b**), without  
 difference of reading; MP. agrees through the whole verse ⌊except in  
 **d**, *te* for *nas*⌋; TS. MS. have a wholly different *c*. The comment  
@@ -210,10 +210,10 @@ gives *-an j-* ⌊cf. note to i. 19.4⌋.
 They in the midst whereof King Varuna moveth, viewing men's righteous and unrighteous dealing. They who took Agni as a germ, fair-coloured,--those Waters bring felicity and bless us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॒ राजा॒ वरु॑णो॒ याति॒ मध्ये॑ सत्यानृ॒ते अ॑व॒पश्य॒ञ्जना॑नाम्।  
-या अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+या᳓सां रा᳓जा व᳓रुणो या᳓ति म᳓ध्ये सत्यानृते᳓ अवप᳓श्यन् ज᳓नानाम् ।  
+या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास् ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -313,22 +313,22 @@ They in the midst whereof King Varuna moveth, viewing men's righteous and unrigh
 
 ## ०३ यासां देवा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/033_ApaH/03_yAsAM_devA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-या᳓सां देवा᳓ दिवि᳓ कृण्व᳓न्ति भक्षं᳓ या᳓ अन्त᳓रिक्षे बहुधा᳓ भवन्ति।  
+या᳓सां देवा᳓ दिवि᳓ कृण्व᳓न्ति भक्षं᳓ या᳓ अन्त᳓रिक्षे बहुधा᳓ भ᳓वन्ति।  
 या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास्ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/03_yAsAM_devA.md">
-<details open><summary><h3>०३ यासां देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यासां देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  3. They of whom the gods in heaven make \[their\] draught (*bhakṣá*);  
 they that come to be abundantly in the atmosphere; who, of beauteous  
 color, etc. etc.
 
-##### Notes
+###### Notes
 Again TS. MS. have a different **c** (*yā́ḥ pṛthivī́m páyaso 'ndáanti  
 śukrā́ḥ*). Our O. has at end of **c** *vírupāḥ* (as TS. MS. in 1 **c**).  
 MP. substitutes *níviṣṭās* for *bhavantī* in **b**. The comm. renders  
@@ -340,10 +340,10 @@ MP. substitutes *níviṣṭās* for *bhavantī* in **b**. The comm. renders
 Whom the Gods make their beverage in heaven, they who wax manifold in air's mid-region, They who took Agni as a germ, fair-coloured,--those Waters bring felicity and bless us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॑ दे॒वा दि॒वि कृ॒ण्वन्ति॑ भ॒क्षं या अ॒न्तरि॑क्षे बहु॒धा भ॑वन्ति।  
-या अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+या᳓सां देवा᳓ दिवि᳓ कृण्व᳓न्ति भक्षं᳓ या᳓ अन्त᳓रिक्षे बहुधा᳓ भ᳓वन्ति ।  
+या᳓ अग्निं᳓ ग᳓र्भं दधिरे᳓ सुव᳓र्णास् ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -459,15 +459,15 @@ Whom the Gods make their beverage in heaven, they who wax manifold in air's mid-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/033_ApaH/04_shivena_mA.md">
-<details open><summary><h3>०४ शिवेन मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शिवेन मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. With propitious eye behold me, O waters; with propitious body touch  
 my skin; they that are ghee-dripping, clean, purifying—let those waters  
 be weal, pleasant to us.
 
-##### Notes
+###### Notes
 The first half-verse appears again below as xvi. 1. 12. It alone is  
 found in TS. and MS.; but our **c** is RV. vii. 49. 3 **c**, and the two  
 other texts have it after our 2 **a, b** ⌊all reading *madhu-* for  
@@ -483,10 +483,10 @@ in **b**.
 Ye Waters, with auspicious eye behold me: touch ye my skin with your auspicious body. May they, the bright and pure, distilling fatness, those Waters, bring felicity and bless us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वेन॑ मा॒ चक्षु॑षा पश्यतापः शि॒वया॑ त॒न्वोप॑ स्पृशत॒ त्वचं॑ मे।  
-घृ॑त॒श्चुतः॒ शुच॑यो॒ याः पा॑व॒कास्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+शिवे᳓न मा च᳓क्षुषा पश्यतापः शिव᳓या तन्वो᳓प स्पृशत त्व᳓चं मे ।  
+घृतश्चु᳓तः शु᳓चयो याः᳓ पावका᳓स् ता᳓ न आ᳓पः शं᳓ स्योना᳓ भवन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

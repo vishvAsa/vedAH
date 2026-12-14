@@ -46,7 +46,7 @@ An incantation against an enemy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/059/09_sAntapanA_idaM.md">
-<details open><summary><h3>०१ सान्तपना इदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सान्तपना इदम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मरुतः
@@ -120,10 +120,10 @@ yuṣmā́ka ← tvám (pronoun)
 युष्माकोती रिशादसः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सांत॑पना इ॒दं ह॒विर्मरु॑त॒स्तज्जु॑जुष्टन।  
-अ॒स्माको॒ती रि॑शादसः ॥
+सां᳓तपना इदं᳓ हवि᳓र् म᳓रुतस् त᳓ज् जुजुष्टन ।  
+अस्मा᳓कोती᳓ रिशादसः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -153,6 +153,7 @@ yuṣmā́ka ← tvám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - सा᳓म्-तपनाः
+- रिश-अदसः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -290,8 +291,8 @@ _________
 You descendants of the scorcher, Maruts, enjoy this oblation here. (Come here) with your help, you who care for the stranger.
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/059/09-12.md">
-<details><summary><h2>09-12 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/059/09-12.md">
+<details><summary><h6>09-12 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -301,8 +302,8 @@ For the Sākamedha rites reflected in these vss., see published introduction. an
 </details>
 </div>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/059/08-09.md">
-<details><summary><h2>08-09 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/059/08-09.md">
+<details><summary><h6>08-09 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -344,11 +345,11 @@ Ihr Söhne der Glut, ihr Marut, diese Opferspende, die laßt euch munden; kommt 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Ye much-heating (*sāṁtapaná*) ones, here \[is\] oblation; enjoy that,  
 ye Maruts; with favor to us, O foe-destroyers (? *riśā́das*).
 
-##### Notes
+**Notes**
 This verse and the next following are two successive RV. verses (in  
 inverted order, vii. 59. 9, 8), and are also found together (in the AV.  
 order) in MS. (iv. 10. 5), and, with our verse 3 added, in TS. (iv. 3.  
@@ -433,15 +434,15 @@ O Maruts, diesen Opferguss geniesset, die ihr Warmes liebt, Feindtilger ihr, nac
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/077_shatrunAshanam/02_yo_no.md">
-<details open><summary><h3>०२ यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whatever very inimical mortal, O Maruts, desires to smite us, O good  
 ones, across \[our\] intents, let that man put on the fetters of hate;  
 smite ye him with the hottest heat.
 
-##### Notes
+###### Notes
 *Tirāś cittā́ni*, in **b**, is an obscure and doubtful expression; Henry  
 renders "without our suspecting it." The RV. text (with which MS. agrees  
 throughout) omits *mártas* in **a**, inserting *abhí* after *marutas;*  
@@ -467,10 +468,10 @@ Maruts, the man who filled with rage against us beyond our thoughts would harm u
 may he fasten upon himself the bond of deceit;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॒ मर्तो॑ मरुतो दुर्हृणा॒युस्ति॒रश्चि॒त्तानि॑ वसवो॒ जिघां॑सति।  
-द्रु॒हः पाशा॒न्प्रति॑ मुञ्चतां॒ स तपि॑ष्ठेन॒ तप॑सा हन्तना॒ तम् ॥
+यो᳓ नो म᳓र्तो मरुतो दुर्हृणायु᳓स् तिर᳓श् चित्ता᳓नि वसवो जि᳓घांसति ।  
+द्रुहः᳓ पा᳓शान् प्र᳓ति मुञ्चतां स᳓स् त᳓पिष्ठेन त᳓पसा हन्तना त᳓म् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -612,15 +613,15 @@ may he fasten upon himself the bond of deceit;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/077_shatrunAshanam/03_saMvatsarINA_marutaH.md">
-<details open><summary><h3>०३ संवत्सरीणा मरुतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ संवत्सरीणा मरुतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The Maruts, of the year, well-singing, wide-dwelling, troop-attended,  
 humane (*mā́nuṣa*)—let them release from us the fetters of sin, they the  
 much-heating, jovial, reveling.
 
-##### Notes
+###### Notes
 T.S., in **b**, accents *urukṣáyās* and reads *mā́nuṣeṣu* (which is  
 better); in **c** it combines *tè ‘smát* and reads *āṅhasas* (for  
 *énasas*); in **d** it has *madirā́s* (for *matsarā́s*). Ppp. gives, in  
@@ -642,10 +643,10 @@ May they from us unloosen the bonds of tribulation,
 Those that burn, delighting, granting delight,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒व॒त्स॒रीणा॑ म॒रुतः॑ स्व॒र्का उ॒रुक्ष॑याः॒ सग॑णा॒ मानु॑षासः।  
-ते अ॒स्मत्पाशा॒न्प्र मु॑ञ्च॒न्त्वेन॑सः सांतप॒ना म॑त्स॒रा मा॑दयि॒ष्णवः॑ ॥
+सम्वत्सरी᳓णा मरु᳓तः स्वर्का᳓ उरु᳓क्षयाः स᳓गणा मा᳓नुषासः ।  
+ते᳓ अस्म᳓त् पा᳓शान् प्र᳓ मुञ्चन्त्व् ए᳓नसस् सांतपना᳓ मत्सरा᳓ मादयिष्ण᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -714,6 +715,7 @@ Those that burn, delighting, granting delight,
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- उरु-क्ष᳓याः
 - मा᳓नुषेषु
 - अँ᳓हसः
 - मदिराः᳓

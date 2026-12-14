@@ -39,22 +39,22 @@ A prayer for protection from death and misfortune
 
 ## ०१ अप न्यधुः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/020_suraxA/01_apa_nyadhuH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓प न्य᳓धुः पौ᳓रुषेयं वधं᳓ य᳓मिन्द्राग्नी᳓ धाता᳓ सविता᳓ बृ᳓हस्प᳓तिः।  
-सो᳓मो राजा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न्प᳓रि पातु मृत्योः᳓ ॥
+सो᳓मो रा᳓जा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न्प᳓रि पातु मृत्योः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/01_apa_nyadhuH.md">
-<details open><summary><h3>०१ अप न्यधुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अप न्यधुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Have set down apart the human deadly weapon Indra-and-Agni, Dhātar,  
 Savitar, Bṛihaspati, king Soma, Varuṇa, the Aśvins, Yama; let Pūshan  
 protect us round about from death.
 
-##### Notes
+###### Notes
 It is quite as likely that 'Soma' etc. in the second half-verse should  
 be viewed as coördinate with Pūshan. The translation omits *yám* in  
 **a**; it seems probable that **a** is deeply corrupt ⌊Caland, KZ.  
@@ -78,10 +78,10 @@ is far too irregular (11 + 12: 12 + 9 = 44) to be called simply a
 May Soma, Varuna the King, both Asvins, Yama and Pushan guard us well from Mrityu-- Death caused by men, which Indra-Agni, Dhatar, Brihaspati and Savitar appointed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॒ न्यधुः॒ पौरु॑षेयं व॒धं यमि॑न्द्रा॒ग्नी धा॒ता स॑वि॒ता बृह॒स्पतिः॑।  
-सोमो॑ राजा॒ वरु॑णो अ॒श्विना॑ य॒मः पू॒षास्मान्परि॑ पातु मृ॒त्योः ॥
+अ᳓प न्य᳓धुः पौ᳓रुषेयं वधं᳓ य᳓म् इन्द्राग्नी᳓ धाता᳓ सविता᳓ बृ᳓हस्प᳓तिः ।  
+सो᳓मो रा᳓जा व᳓रुणो अश्वि᳓ना यमः᳓ पूषा᳓स्मा᳓न् प᳓रि पातु मृत्योः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -185,16 +185,16 @@ May Soma, Varuna the King, both Asvins, Yama and Pushan guard us well from Mrity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/02_yAni_chakAra.md">
-<details open><summary><h3>०२ यानि चकार ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यानि चकार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What \[defenses\] he who is lord of creation, Prajāpati, Mātariśvan,  
 made for his creatures (*prajā́*), what ones the directions and the  
 quarters put on (*vas*)—let those defenses (*várman*) be abundant  
 (*bahulá*) for me.
 
-##### Notes
+###### Notes
 The mss. accent *vasaté* ⌊except several that have *vasate*⌋; our  
 emendation to *vasáte* is unquestionably called for, even though there  
 are a few cases in RV. of such accent as *vasaté* ⌊*Gram.* § 613⌋. The  
@@ -209,10 +209,10 @@ half.⌋
 All that the World's Lord made, all that for creatures Prajapati and Matarisvan fashioned, All things within the quarters and their spaces, let all these be my manifold defences.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॑ च॒कार॒ भुव॑नस्य॒ यस्पतिः॑ प्र॒जाप॑तिर्मात॒रिश्वा॑ प्र॒जाभ्यः॑।  
-प्र॒दिशो॒ यानि॑ वस॒ते दिश॑श्च॒ तानि॑ मे॒ वर्मा॑णि बहु॒लानि॑ सन्तु ॥
+या᳓नि चका᳓र भु᳓वनस्य य᳓स् प᳓तिः प्रजा᳓पतिर् मातरि᳓श्वा प्रजा᳓भ्यः ।  
+प्रदि᳓शो या᳓नि वसते᳓ दि᳓शश् च ता᳓नि मे व᳓र्माणि बहुला᳓नि सन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -280,15 +280,15 @@ All that the World's Lord made, all that for creatures Prajapati and Matarisvan 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/03_yatte_tanUShvanahyanta.md">
-<details open><summary><h3>०३ यत्ते तनूष्वनह्यन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्ते तनूष्वनह्यन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What \[defense\] those gods fastened on themselves, when fighting for  
 overlordship, what defense Indra made for himself, let that protect us  
 on all sides.
 
-##### Notes
+###### Notes
 Pāda **b** is altogether corrupt; the translation implies the reading  
 *ā́dhirājyāya yodhínaḥ*, which differs a little from the emendation in  
 our text, but which the Pet. Lex. assumes under *ādhirājya*. The mss.  
@@ -314,10 +314,10 @@ connection.⌋
 That which the Gods bound on them when they battled for their royal sway. What Indra made his shield, may that protect us well on every side,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते त॒नूष्वन॑ह्यन्त दे॒वा द्युरा॑जयो दे॒हिनः॑।  
-इन्द्रो॒ यच्च॒क्रे वर्म॒ तद॒स्मान्पा॑तु वि॒श्वतः॑ ॥
+य᳓त् ते᳓ तनू᳓ष्व् अ᳓नह्यन्त देवा᳓ द्यु᳓राजयो देहि᳓नः ।  
+इ᳓न्द्रो य᳓च् चक्रे᳓ व᳓र्म त᳓द् अस्मा᳓न् पातु विश्व᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -411,15 +411,15 @@ That which the Gods bound on them when they battled for their royal sway. What I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/020_suraxA/04_varma_me.md">
-<details open><summary><h3>०४ वर्म मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वर्म मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Defense for me may heaven-and-earth, defense may day, defense may the  
 sun, defense for me may all the gods make; let not the affrontress (?  
 *pratīcikā́*) reach me.
 
-##### Notes
+###### Notes
 Some of the mss. leave *pratīcikā* accentless, and nearly all accent  
 *krán;* both editions have *kran* and *-kā́*. The comm. seems to read  
 *agnis* instead of *áhas* in **b**, and *mo* for *mā́* in **d**. The  
@@ -443,10 +443,10 @@ both editions (see p. 923).⌋
 My shield is Heaven and Earth, my shield is the bright Day, my shield the Sun. The Visva Devas made my shield. Let not misfortune fall on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्म॑ मे॒ द्यावा॑पृथि॒वी वर्माह॒र्वर्म॒ सूर्यः॑।  
-वर्म॑ मे॒ विश्वे॑ दे॒वाः क्र॒न्मा मा॒ प्राप॑त्प्रतीचि॒का ॥
+व᳓र्म मे द्या᳓वापृथिवी᳓ व᳓र्मा᳓हर् व᳓र्म सू᳓र्यः ।  
+व᳓र्म मे वि᳓श्वे देवाः᳓ क्रन् मा᳓ मा प्रा᳓पत् प्रतीचिका᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

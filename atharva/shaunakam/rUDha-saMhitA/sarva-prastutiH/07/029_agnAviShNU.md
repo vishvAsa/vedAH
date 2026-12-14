@@ -46,15 +46,15 @@ To Agni and Vishnu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/029_agnAviShNU/01_agnAviShNU_mahi.md">
-<details open><summary><h3>०१ अग्नाविष्णू महि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्नाविष्णू महि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Agni-and-Vishnu, great \[is\] that greatness of yours; ye drink of  
 the ghee that is called secret, assuming seven treasures in each house;  
 may your tongue move on to meet the ghee.
 
-##### Notes
+###### Notes
 TS. has, in **b**, the imperative *vītám*, and śśS. *pātam*, and both  
 *gúhyāni*, which makes of *nā́ma* an accus. pl.; at the end, TS. has  
 *caraṇyet*, and śśS. *-ṇyat;* and both *dádhānā* at end of **c**: śśS.  
@@ -91,10 +91,10 @@ Placing in every house seven treasures,
 May your tongue move forth to the ghee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ना॑विष्णू॒ महि॒ तद्वां॑ महि॒त्वं पा॒थो घृ॒तस्य॒ गुह्य॑स्य॒ नाम॑।  
-दमे॑दमे स॒प्त रत्ना॒ दधा॑नौ॒ प्रति॑ वां जि॒ह्वा घृ॒तमा च॑रण्यात् ॥
+अ᳓ग्नाविष्णू म᳓हि त᳓द् वां महित्व᳓म् पाथो᳓ घृत᳓स्य गु᳓ह्यस्य ना᳓म ।  
+द᳓मेदमे सप्त᳓ र᳓त्ना द᳓धानौ प्र᳓ति वां जिह्वा᳓ घृत᳓म् आ᳓ चरण्यात् ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -172,7 +172,7 @@ May your tongue move forth to the ghee.
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
 - वीत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - गु᳓ह्यानि
 - द᳓धाना
@@ -225,15 +225,15 @@ May your tongue move forth to the ghee.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/029_agnAviShNU/02_agnAviShNU_mahi.md">
-<details open><summary><h3>०२ अग्नाविष्णू महि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्नाविष्णू महि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Agni-and-Vishṇu, great \[is\] your dear domain (*dhā́man*); ye  
 partake of (*vī*) the ghee, enjoying secret things, increasing by good  
 praise in each house; may your tongue move up to meet the ghee.
 
-##### Notes
+###### Notes
 For the exchanges of pādas in the other texts, see under the preceding  
 verse; for this verse we have here further AśS. (ii. 8. 3), without such  
 exchange. In the material corresponding to our 2, all the other texts  
@@ -271,10 +271,10 @@ O Agni and Viṣṇu, great is your dear domain; enjoying the secret [portions] 
 Growing strong in house after house with good praise, toward you the tongue of ghee shall move.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ना॑विष्णू॒ महि॒ धाम॑ प्रि॒यं वां॑ वी॒थो घृ॒तस्य॒ गुह्या॑ जुषा॒णौ।  
-दमे॑दमे सुष्टु॒त्या वा॑वृधा॒नौ प्रति॑ वां जि॒ह्वा घृ॒तमुच्च॑रण्यात् ॥
+अ᳓ग्नाविष्णू म᳓हि धा᳓म प्रिय᳓म् वां वीथो᳓ घृत᳓स्य गु᳓ह्या जुषाणौ᳓ ।  
+द᳓मेदमे सुष्टुत्या᳓ वावृधानौ᳓ प्र᳓ति वां जिह्वा᳓ घृत᳓म् उ᳓च् चरण्यात् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -323,8 +323,9 @@ Growing strong in house after house with good praise, toward you the tongue of g
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अ᳓ग्नाविष्णू इ᳓त्य᳓ग्ना-विष्णू
+- अ᳓ग्ना-विष्णू
 - जुषाणा᳓
+- सु-स्तुतीः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - वावृधाना᳓
 - चरण्येत्
 </details>

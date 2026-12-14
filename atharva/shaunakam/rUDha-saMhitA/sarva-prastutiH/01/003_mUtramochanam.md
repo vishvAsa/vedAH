@@ -46,15 +46,15 @@ A charm against constipation and suppression of urine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/01_vidmA_sharasya.md">
-<details open><summary><h3>०१ विद्मा शरस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विद्मा शरस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  1. We know the reed's father, Parjanya of hundredfold virility; with  
 that will I make weal (*śám*) for thy body; on the earth \[be\] thine  
 outpouring, out of thee, with a splash!
 
-##### Notes
+###### Notes
 The last pāda is found also at TS. iii. 3. 10²; *bā́l iti*, again at  
 xviii. 2. 22.
 </details>
@@ -64,10 +64,10 @@ xviii. 2. 22.
 We know the father of the shaft, Parjanya strong with hundred powers: By this may I bring health unto thy body: let the channels pour their burthen freely as of old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॑ प॒र्जन्यं॑ श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं पर्ज᳓न्यं शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,14 +136,14 @@ We know the father of the shaft, Parjanya strong with hundred powers: By this ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/02_vidmA_sharasya.md">
-<details open><summary><h3>०२ विद्मा शरस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विद्मा शरस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We know the reed's father, Mitra of hundredfold virility; with that  
 will etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -151,10 +151,10 @@ will etc. etc.
 We know the father of the shaft, Mitra, the Lord of hundred powers: By this, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॑ मि॒त्रं श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं मित्रं᳓ शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -223,13 +223,13 @@ We know the father of the shaft, Mitra, the Lord of hundred powers: By this, etc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/03_vidmA_sharasya.md">
-<details open><summary><h3>०३ विद्मा शरस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ विद्मा शरस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. We know the reed's father, Varuṇa of etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -237,10 +237,10 @@ We know the father of the shaft, Mitra, the Lord of hundred powers: By this, etc
 We know the father of the shaft, Varuna, strong with hundred powers: By this, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॒ वरु॑णं श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं व᳓रुणं शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -309,13 +309,13 @@ We know the father of the shaft, Varuna, strong with hundred powers: By this, et
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/04_vidmA_sharasya.md">
-<details open><summary><h3>०४ विद्मा शरस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ विद्मा शरस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. We know the reed's father, the moon of etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -323,10 +323,10 @@ We know the father of the shaft, Varuna, strong with hundred powers: By this, et
 We know the father of the shaft, the Moon endowed with hundred powers: By this, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॑ च॒न्द्रं श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं चन्द्रं᳓ शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -394,13 +394,13 @@ We know the father of the shaft, the Moon endowed with hundred powers: By this, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/05_vidmA_sharasya.md">
-<details open><summary><h3>०५ विद्मा शरस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ विद्मा शरस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. We know the reed's father, the sun of etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -408,10 +408,10 @@ We know the father of the shaft, the Moon endowed with hundred powers: By this, 
 We know the father of the shaft, the Sun endowed with hundred powers: By this may I bring health unto thy body: let the channels pour their burthen freely as of old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्मा श॒रस्य॑ पि॒तरं॒ सूर्यं॑ श॒तवृ॑ष्ण्यम्।  
-तेना॑ ते त॒न्वे॑३ शं क॑रं पृथि॒व्यां ते॑ नि॒षेच॑नं ब॒हिष्टे॑ अस्तु॒ बालिति॑ ॥
+विद्मा᳓ शर᳓स्य पित᳓रं सू᳓र्यं शत᳓वृष्ण्यं ।  
+ते᳓ना ते तन्वे᳙३ शं᳓ करं पृथिव्यां᳓ ते निषे᳓चनं बहि᳓ष् टे अस्तु बा᳓ल् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -479,15 +479,15 @@ We know the father of the shaft, the Sun endowed with hundred powers: By this ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/06_yadAntreShu_gavInyoryadvastAvadhi.md">
-<details open><summary><h3>०६ यदान्त्रेषु गवीन्योर्यद्वस्तावधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यदान्त्रेषु गवीन्योर्यद्वस्तावधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. What in thine entrails, thy (two) groins (? gavīnī́), what in thy  
 bladder has flowed together—so be thy urine released, out of thee, with  
 a splash! all of it.
 
-##### Notes
+###### Notes
 The comm. reads in **b** (with two or three of SPP's mss., which follow  
 him) *saṁśritam.* He explains the *gavīnyāu* as " two vessels (*nāḍī*)  
 located in the two sides, affording access to the receptacles of urine."
@@ -498,10 +498,10 @@ located in the two sides, affording access to the receptacles of urine."
 Whate'er hath gathered, as it flowed, in bowels, bladder, or in groins, Thus let the conduit, free from check, pour all its burthen as of old.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॒न्त्रेषु॑ गवी॒न्योर्यद्व॒स्तावधि॒ संश्रु॑तम्।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ॥
+य᳓द् आन्त्रे᳓षु गवीन्यो᳓र् य᳓द् वस्ता᳓व् अ᳓धि सं᳓श्रितम् ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -567,13 +567,13 @@ Whate'er hath gathered, as it flowed, in bowels, bladder, or in groins, Thus let
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/07_pra_te.md">
-<details open><summary><h3>०७ प्र ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ प्र ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. I split up thy urinator, like the weir of a tank—so be thy etc. etc.
 
-##### Notes
+###### Notes
 The comm. (with the same mss. as above) has in **b** *vartam*. Ppp.  
 reads *vṛtraṁ veśantyā: yantyaḥ.* ⌊'I pierce or open up thy  
 urethra'—with a metallic catheter, says the comm.⌋
@@ -584,10 +584,10 @@ urethra'—with a metallic catheter, says the comm.⌋
 I lay the passage open as one cleaves the dam that bars the lake: Thus let, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र ते॑ भिनद्मि॒ मेह॑नं॒ वर्त्रं॑ वेश॒न्त्या इ॑व।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ॥
+प्र᳓ ते भिनद्मि मे᳓हनं व᳓र्त्रं वेशन्त्या᳓ इव ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -652,14 +652,14 @@ I lay the passage open as one cleaves the dam that bars the lake: Thus let, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/08_viShitaM_te.md">
-<details open><summary><h3>०८ विषितं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ विषितं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Unfastened \[be\] thy bladder-orifice, like \[that\] of a  
 water-holding sea—so be thy etc. etc.
 
-##### Notes
+###### Notes
 Ppp. gives, for **b**, *samudrasyo 'tadhir eva.*
 </details>
 
@@ -668,10 +668,10 @@ Ppp. gives, for **b**, *samudrasyo 'tadhir eva.*
 Now hath the portal been unclosed as, of the sea that holds the flood: Thus let, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विषि॑तं ते वस्तिबि॒लं स॑मु॒द्रस्यो॑द॒धेरि॑व।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां ब॒हिर्बालिति॑ सर्व॒कम् ॥
+वि᳓षितं ते वस्तिबिलं᳓ समुद्र᳓स्योदधे᳓र् इव ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहि᳓र् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -734,13 +734,13 @@ Now hath the portal been unclosed as, of the sea that holds the flood: Thus let,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/003_mUtramochanam/09_yatheShukA_parApatadavasRShTAdhi.md">
-<details open><summary><h3>०९ यथेषुका परापतदवसृष्टाधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यथेषुका परापतदवसृष्टाधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. As the arrow flew forth, let loose from the bow—so be thy etc. etc.
 
-##### Notes
+###### Notes
 Instead of *parā॰ápatat* in **a**, we should expect *parā॰pátat*, the  
 equivalent of a present.  
   
@@ -755,10 +755,10 @@ omission of the sense-disturbing refrain.
 Even as the arrow flies away when loosened from the archer's bow, Thus let the burthen be discharged from channels that are checked no more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॑षु॒का प॒राप॑त॒दव॑सृ॒ष्टाधि॒ धन्व॑नः।  
-ए॒वा ते॒ मूत्रं॑ मुच्यतां बहि॒र्बालिति॑ सर्व॒कम् ॥
+य᳓थेषुका᳓ परा᳓पतद् अ᳓वसृष्टा᳓धि ध᳓न्वनः ।  
+एवा᳓ ते मू᳓त्रं मुच्यतां बहिर् बा᳓ल् इ᳓ति सर्वक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

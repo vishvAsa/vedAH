@@ -46,15 +46,15 @@ A man's love-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/01_yathedaM_bhUmyA.md">
-<details open><summary><h3>०१ यथेदं भूम्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथेदं भूम्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the wind here shakes the grass off the earth, so do I shake thy  
 mind, that thou mayest be one loving me, that thou mayest be one not  
 going away from me.
 
-##### Notes
+###### Notes
 The last half-verse is the same with the concluding pādas of i. 34. 5  
 and vi. 8. 1-3; SPP. again alters the *pada*-text to *ápa॰gāḥ* (see  
 under i. 34. 5); Ppp. has here for **e** *evā mama tvāyasī.* Ppp. reads  
@@ -69,10 +69,10 @@ variant in his edition.
 As the wind shake this Tuft of Grass hither and thither on the ground. So do I stir and shake thy mind, that thou mayst be in love with me, my darling, never to depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथे॒दं भूम्या॒ अधि॒ तृणं॒ वातो॑ मथा॒यति॑।  
-ए॒वा म॑थ्नामि ते॒ मनो॒ यथा॒ मां का॒मिन्यसो॒ यथा॒ मन्नाप॑गा॒ असः॑ ॥
+य᳓थेदं᳓ भू᳓म्या अ᳓धि तृ᳓णं वा᳓तो मथाय᳓ति ।  
+एवा᳓ मथ्नामि ते म᳓नो य᳓था मां᳓ कामि᳓न्य् अ᳓सो य᳓था म᳓न् ना᳓पगा अ᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -143,16 +143,16 @@ As the wind shake this Tuft of Grass hither and thither on the ground. So do I s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/02_saM_chennayAtho.md">
-<details open><summary><h3>०२ सं चेन्नयाथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं चेन्नयाथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. May ye, O Aśvins, both lead together and bring \[her\] together with  
 him who loves her. The fortunes (*bhága*) of you (two) have come  
 together, together \[your\] intents, together \[your\] courses  
 (*vratá*).
 
-##### Notes
+###### Notes
 Notwithstanding the accent of *vákṣathas*, it does not seem possible to  
 understand *céd* in **a** as 'if' (Grill, however, so takes it; Weber as  
 above), since the second halfverse has no application to the Aśvins (we  
@@ -176,10 +176,10 @@ would be no need to join it with *céd.*⌋
 Ye, Asvins, lead together, ye unite and bring the loving pair. Now have the fortunes of you twain, now have your vows and spirits met.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं चेन्नया॑थो अश्विना का॒मिना॒ सं च॒ वक्ष॑थः।  
-सं वां॒ भगा॑सो अग्मत॒ सं चि॒त्तानि॒ समु॑ व्र॒ता ॥
+सं᳓ चे᳓न् न᳓याथो अश्विना कामि᳓ना सं᳓ च व᳓क्षथः ।  
+सं᳓ वां भ᳓गासो अग्मत सं᳓ चित्ता᳓नि स᳓म् उ व्रता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -205,7 +205,7 @@ Ye, Asvins, lead together, ye unite and bring the loving pair. Now have the fort
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - चित्ता᳓नि (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - व्रता᳓
 </details>
 
@@ -248,15 +248,15 @@ Ye, Asvins, lead together, ye unite and bring the loving pair. Now have the fort
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/03_yatsuparNA_vivaxavo.md">
-<details open><summary><h3>०३ यत्सुपर्णा विवक्षवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्सुपर्णा विवक्षवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What the eagles \[are\] wanting to say, the free from disease \[are\]  
 wanting to say—there let her come to my call, as the tip to the neck of  
 the arrow (*kúlmala*).
 
-##### Notes
+###### Notes
 The first half-verse is very obscure, and very differently understood by  
 the translators; the rendering above is strictly literal, avoiding the  
 violences which they allow themselves; the comm. gives no aid; he  
@@ -272,10 +272,10 @@ declines to sanction the contraction *śalyé ’va* in **d**.
 When eagles, calling out aloud, are screaming in the joy of health, Then to my calling let her come, as to the arrow's neck the shaft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्सु॑प॒र्णा वि॑व॒क्षवो॑ अनमी॒वा वि॑व॒क्षवः॑।  
-तत्र॑ मे गछता॒द्धवं॑ श॒ल्य इ॑व॒ कुल्म॑लं॒ यथा॑ ॥
+य᳓त् सुपर्णा᳓ विवक्ष᳓वो अनमीवा᳓ विवक्ष᳓वः ।  
+त᳓त्र मे गछताद् ध᳓वं शल्य᳓ इव कु᳓ल्मलं य᳓था ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -338,15 +338,15 @@ When eagles, calling out aloud, are screaming in the joy of health, Then to my c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/04_yadantaraM_tadbAhyam.md">
-<details open><summary><h3>०४ यदन्तरं तद्बाह्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यदन्तरं तद्बाह्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  4. What \[was\] within, \[be\] that without; what \[was\] without,  
 \[be\] that within; of the maidens of many forms seize thou the mind, O  
 herb.
 
-##### Notes
+###### Notes
 In the obscure formalism of **a, b** the comm. thinks mind and speech to  
 be intended. ⌊Why not *rétas* and *śépas?*⌋ 'Of all forms,' i.e., as  
 often elsewhere, 'of every sort and kind.' ⌊Ppp. reads *abāhyaṁ* for  
@@ -358,10 +358,10 @@ often elsewhere, 'of every sort and kind.' ⌊Ppp. reads *abāhyaṁ* for
 Let what is inward turn outside, let what is outward be within: Seize and possess, O Plant, the mind of maidens rich in every charm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदन्त॑रं॒ तद्बाह्यं॒ यद्बाह्यं॒ तदन्त॑रम्।  
-क॒न्या॑नां वि॒श्वरू॑पाणां॒ मनो॑ गृभायौषधे ॥
+य᳓द् अ᳓न्तरं त᳓द् बा᳓ह्यं य᳓द् बा᳓ह्यं त᳓द् अ᳓न्तरम् ।  
+कन्या᳙नां विश्व᳓रूपाणां म᳓नो गृभायौषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -425,15 +425,15 @@ Let what is inward turn outside, let what is outward be within: Seize and posses
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/030_kAminImano_abhimukhIkaraNam/05_eyamaganpatikAmA_janikAmo-hamAgamam.md">
-<details open><summary><h3>०५ एयमगन्पतिकामा जनिकामोऽहमागमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ एयमगन्पतिकामा जनिकामोऽहमागमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Hither hath this woman come, desiring a husband; desiring a wife have  
 I come; like a loud-neighing (*krand*) horse, together with fortune have  
 I come.
 
-##### Notes
+###### Notes
 That is, perhaps, 'I have enjoyed her favors.' None of the mss. fail to  
 accent *yáthā* in **c.**
 </details>
@@ -443,10 +443,10 @@ accent *yáthā* in **c.**
 Seeking a husband she hath come! and I came longing for a wife: Even as a loudly-neighing steed may fate and fortune have I met.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एयम॑ग॒न्पति॑कामा॒ जनि॑कामो॒ऽहमाग॑मम्।  
-अश्वः॒ कनि॑क्रद॒द्यथा॒ भगे॑ना॒हं स॒हाग॑मम् ॥
+ए᳓य᳓म् अगन् प᳓तिकामा ज᳓निकामो ऽह᳓म् आ᳓गमम् ।  
+अ᳓श्वः क᳓निक्रदद् य᳓था भ᳓गेनाहं᳓ सहा᳓गमम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

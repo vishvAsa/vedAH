@@ -41,22 +41,22 @@ On the consecration of a newly built house
 
 ## ०१ उपमितां प्रतिमितामथो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/09/003_shAlA/01_upamitAM_pratimitAmatho.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-उ᳓पमि᳓तां प्रतिमि᳓ताम᳓थो परिमि᳓तामुत᳓।  
+उपमि᳓तां प्रतिमि᳓ताम᳓थो परिमि᳓तामुत᳓।  
 शा᳓लाया विश्व᳓वाराया नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/01_upamitAM_pratimitAmatho.md">
-<details open><summary><h3>०१ उपमितां प्रतिमितामथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उपमितां प्रतिमितामथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of the props (*upamít*), of the supports (*pratimít*), and also of  
 the connectors (? *parimít*) of the dwelling (*śā́lā*) that possesses all  
 choice things, we unfasten the tied (*naddhá*) \[parts\].
 
-##### Notes
+###### Notes
 Ppp. reads *upamitaṣ pratimito ‘tho parimitaś ca yaś śālāyā viśvavārāyā  
 te naddhān vi cṛtāmasi*.
 </details>
@@ -66,10 +66,10 @@ te naddhān vi cṛtāmasi*.
 We loose the ties and fastenings of the house that holds all precious things, The bands of pillars and of stays, the ties of beams that form the roof.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒मितां॑ प्रति॒मिता॒मथो॑ परि॒मिता॑मु॒त।  
-शाला॑या वि॒श्ववा॑राया न॒द्धानि॒ वि चृ॑तामसि ॥
+उपमि᳓तां प्रतिमि᳓ताम् अ᳓थो परिमि᳓ताम् उत᳓ ।  
+शा᳓लाया विश्व᳓वाराया नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -153,15 +153,15 @@ We loose the ties and fastenings of the house that holds all precious things, Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/02_yatte_naddham.md">
-<details open><summary><h3>०२ यत्ते नद्धम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यत्ते नद्धम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What of thee is tied, O thou that possessest all choice things, what  
 fetter and knot is made, that with a spell (*vā́c*) I make fall apart, as  
 Brihaspati \[did\] Bala.
 
-##### Notes
+###### Notes
   
   
   
@@ -177,10 +177,10 @@ Anukr. seems to imply the abbreviation of *iva* to *’va* in **c**.
 All-wealthy House! each knot and band, each cord that is attached to thee I with my spell untie, as erst Brihaspati disclosed the cave.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ न॒द्धं वि॑श्ववारे॒ पाशो॑ ग्र॒न्थिश्च॒ यः कृ॒तः।  
-बृह॒स्पति॑रिवा॒हं ब॒लं वा॒चा वि स्रं॑सयामि॒ तत् ॥
+य᳓त् ते नद्धं᳓ विश्ववारे पा᳓शो ग्रन्थि᳓श् च यः᳓ कृतः᳓ ।  
+बृ᳓हस्प᳓तिर् इवाहं᳓ बलं᳓ वाचा᳓ वि᳓ स्रंसयामि त᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -247,15 +247,15 @@ All-wealthy House! each knot and band, each cord that is attached to thee I with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/03_A_yayAma.md">
-<details open><summary><h3>०३ आ ययाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आ ययाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He stretched (*ā-yam*), he combined (*sam-bṛh*), he made thy knots  
 firm (*dṛḍhá*); with Indra we unfasten \[them\], as a knowing  
 slaughterer the joints.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -263,10 +263,10 @@ slaughterer the joints.
 He drew them close, he pressed them fast, he made thy knotted. bands secure: With Indra's help we loose them as a skilful Slaughterer severs joints.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ य॑याम॒ सं ब॑बर्ह ग्र॒न्थींश्च॑कार ते दृ॒ढान्।  
-परूं॑षि वि॒द्वाञ्छस्ते॒वेन्द्रे॑ण॒ वि चृ॑तामसि ॥
+आ᳓ ययाम सं᳓ बबर्ह ग्रन्थीं᳓श् चकार ते दृढा᳓न् ।  
+प᳓रूंषि विद्वां᳓ छ᳓स्तेवे᳓न्द्रेण वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -360,15 +360,15 @@ He drew them close, he pressed them fast, he made thy knotted. bands secure: Wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/04_vaMshAnAM_te.md">
-<details open><summary><h3>०४ वंशानां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वंशानां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Of thy beams (*vaṅśá*), ties (*náhana*), and binding (*prāṇāhá*)  
 grass, of thy sides (*pakṣá*), O thou that possessest all choice things,  
 we unfasten the tied \[parts\].
 
-##### Notes
+###### Notes
 *Vaṅśá* is properly a bamboo beam. *Prāṇāhá* (unchanged in *pada*-text)  
 seems to occur only here, nor is root *nah* elsewhere combined with  
 *pra;* I have ventured to render it as an adj., as *tṛ́ṇa* appears to  
@@ -380,10 +380,10 @@ call for a descriptive epithet. Ppp. reads *naddhān vi* in **d**.
 We loose the bands of thy bamboos, of bolts, of fastening, of thatch, We loose the ties of thy side-posts, O House that holdest all we prize.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वं॒शानां॑ ते॒ नह॑नानां प्राणा॒हस्य॒ तृण॑स्य च।  
-प॒क्षाणां॑ विश्ववारे ते न॒द्धानि॒ वि चृ॑तामसि ॥
+वंशा᳓नां ते न᳓हनानां प्राणाह᳓स्य तृ᳓णस्य च ।  
+पक्षा᳓णां विश्ववारे ते नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -472,15 +472,15 @@ We loose the bands of thy bamboos, of bolts, of fastening, of thatch, We loose t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/05_sandaMshAnAM_paladAnAm.md">
-<details open><summary><h3>०५ सन्दंशानां पलदानाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सन्दंशानां पलदानाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of the clamps (*saṁdaṅśá*), of the *paladás*, and of the embracer  
 (*páriṣvañjalya*)—now of the mistress of the building do we unfasten the  
 tied \[parts\].
 
-##### Notes
+###### Notes
 Ppp. reads, in **a, b**, *palidānāṁ pariṣvañcanadasya ca;* and, for  
 **c**, *sarvā mānasya patni te;* it also puts the verse before our 4.
 </details>
@@ -490,10 +490,10 @@ Ppp. reads, in **a, b**, *palidānāṁ pariṣvañcanadasya ca;* and, for
 We loosen here the ties and bands of straw in bundles, and of clamps, Of all that compasses and binds the Lady Genius of the Home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑दं॒शानां॑ पल॒दानां॒ परि॑ष्वञ्जल्यस्य च।  
-इ॒दं मान॑स्य॒ पत्न्या॑ न॒द्धानि॒ वि चृ॑तामसि ॥
+संदंशा᳓नां पलदा᳓नां प᳓रिष्वञ्जल्यस्य च ।  
+इदं᳓ मा᳓नस्य प᳓त्न्या नद्धा᳓नि वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -579,15 +579,15 @@ We loosen here the ties and bands of straw in bundles, and of clamps, Of all tha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/06_yAni_te-ntaH.md">
-<details open><summary><h3>०६ यानि तेऽन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यानि तेऽन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. What hanging vessels (? *śikyà*) they bound on to thee within for  
 enjoyment, those we unfasten for thee; be thou, \[when\] set up, O  
 mistress of the building, propitious to our self (*tanū́*).
 
-##### Notes
+###### Notes
 *śikyà* may be an ornamental hanging appendage of some kind.\* All the  
 mss. read *mā́nasya patni* in **d**; our edition emends to *mān-*. The  
 *pada*-text has *úddhitā*, undivided, in **e** (as at xviii. 2. 34, and  
@@ -608,10 +608,10 @@ p. 289. W. has interlined "slings" as an alternative rendering of
 We loose the loops which men have bound within thee, loops to tie and hold. Be gracious, when erected, to our bodies, Lady of the Home.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॑ ते॒ऽन्तः शि॒क्या᳡न्याबे॒धू र॒ण्या॑य॒ कम्।  
-प्र ते॒ तानि॑ चृतामसि शि॒वा मा॑नस्य पत्नी न॒ उद्धि॑ता त॒न्वे᳡ भव ॥
+या᳓नि ते ऽन्तः᳓ शिक्या᳙न्य् आबेधू᳓ रण्या᳙य क᳓म् ।  
+प्र᳓ ते ता᳓नि चृतामसि शिवा᳓ मानस्य पत्नि न उ᳓द्धिता तन्वे᳙ भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -714,14 +714,14 @@ We loose the loops which men have bound within thee, loops to tie and hold. Be g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/07_havirdhAnamagnishAlaM_patnInAm.md">
-<details open><summary><h3>०७ हविर्धानमग्निशालं पत्नीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ हविर्धानमग्निशालं पत्नीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Oblation-holder (*havirdhā́na*), fire-place (*agniśā́la*), wives' site  
 \[and\] seat; seat of the gods art thou, O heavenly dwelling.
 
-##### Notes
+###### Notes
 The *paroṣṇih* is regular, save for the common variant of a *triṣṭubh*  
 instead of a *jagatī*-pāda at the end.
 </details>
@@ -731,10 +731,10 @@ instead of a *jagatī*-pāda at the end.
 Store-house of Soma, Agni's hall, the ladies' bower, the resi- dence, The seat of Gods art thou, O Goddess House.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑वि॒र्धान॑मग्नि॒शालं॒ पत्नी॑नां॒ सद॑नं॒ सदः॑।  
-सदो॑ दे॒वाना॑मसि देवि शाले ॥
+हविर्धा᳓नम् अग्निशा᳓लं प᳓त्नीनां स᳓दनं स᳓दः ।  
+स᳓दो देवा᳓नाम् असि देवि शाले ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -795,15 +795,15 @@ Store-house of Soma, Agni's hall, the ladies' bower, the resi- dence, The seat o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/08_axumopashaM_vitatam.md">
-<details open><summary><h3>०८ अक्षुमोपशं विततम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अक्षुमोपशं विततम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The thousand-eyed net (*ákṣu*), stretched out as *opaśá* on the  
 division-line (*viṣūvánt*), tied down, put on, do we with worship  
 (*bráhman*) unfasten.
 
-##### Notes
+###### Notes
 *Abhihita* in **c** doubtless contains the suggestion of *abhidhāni* 'a  
 halter.' Geldner (*Ved. Stud.* i. 136) wants to make of *akṣu* a 'stake'  
 or 'pillar.' *Viṣūvant* probably means the 'parting of the hair, crown'  
@@ -816,10 +816,10 @@ and has in **c** the easier reading *apinaddham apihitam*.
 We with our incantation loose the net that hath a thousand. eyes. The diadem, securely tied and laid upon the central beam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षु॒मोप॒शं वित॑तं सहस्रा॒क्षं वि॑षू॒वति॑।  
-अव॑नद्धम॒भिहि॑तं॒ ब्रह्म॑णा॒ वि चृ॑तामसि ॥
+अ᳓क्षुम् ओ᳓पशं᳓ वि᳓ततं सहस्राक्षं᳓ विषूव᳓ति ।  
+अ᳓वनद्धम् अभि᳓हितं ब्र᳓ह्मणा वि᳓ चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -904,14 +904,14 @@ We with our incantation loose the net that hath a thousand. eyes. The diadem, se
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/09_yastvA_shAle.md">
-<details open><summary><h3>०९ यस्त्वा शाले ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यस्त्वा शाले ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. He who, O dwelling, accepts thee, and he by whom thou art built—let  
 both those, O mistress of the building, live to attain old age.
 
-##### Notes
+###### Notes
 The *mā́nasya* of the mss. in **c** is again emended in our edition to  
 *mān-*. Ppp. rectifies the meter of **a** by reading *yaś citrā (ca  
 tvā?) pr-*. The Anukr. pays no heed to the irregularity of the verse (9  
@@ -923,10 +923,10 @@ tvā?) pr-*. The Anukr. pays no heed to the irregularity of the verse (9
 The man who takes thee as his own, and he who was thy builder,. House! Both these, O Lady of the Home, shall live to long-extended' years.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ शाले प्रतिगृ॒ह्णाति॒ येन॒ चासि॑ मि॒ता त्वम्।  
-उ॒भौ मा॑नस्य पत्नि॒ तौ जीव॑तां ज॒रद॑ष्टी ॥
+य᳓स् त्वा शाले प्रतिगृह्णा᳓ति ये᳓न चा᳓सि मिता᳓ त्व᳓म् ।  
+उभौ᳓ मानस्य पत्नि तौ᳓ जी᳓वतां जर᳓दष्टी ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -992,14 +992,14 @@ The man who takes thee as his own, and he who was thy builder,. House! Both thes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/10_amutrainamA_gachChatAddRDhA.md">
-<details open><summary><h3>१० अमुत्रैनमा गच्छताद्दृढा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अमुत्रैनमा गच्छताद्दृढा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Do thou, made firm, tied, adorned (*pari-kṛ*), go to him yonder—thou  
 whose every limb, whose every joint we unfasten.
 
-##### Notes
+###### Notes
 O. reads in **a** *amútrāi ’ṇam*. *Páriṣkṛtā* is unaltered in the  
 *pada*-text, as prescribed by Prāt. iv. 58. *Enam* probably indicates  
 the "acceptor" (9 **a**, 15). Ppp. reads in **b** *tridhā* for *dṛḍhā*,  
@@ -1012,10 +1012,10 @@ and begins **c** with *tasyas*. ⌊As to *amútra*, cf. Oldenberg, IFA. vi.
 There let her come to meet this man. Firm, strongly fastened,. and prepared Art thou whose several limbs and joints we part and loosen one by one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मुत्रै॑न॒मा ग॑च्छताद्दृ॒ढा न॒द्धा परि॑ष्कृता।  
-यस्या॑स्ते विचृ॒ताम॒स्यङ्ग॑मङ्गं॒ परु॑ष्परुः ॥
+अमु᳓त्रैनम् आ᳓ गछताद् दृढा᳓ नद्धा᳓ प᳓रिष्कृता ।  
+य᳓स्यास् ते विचृता᳓मस्य् अ᳓ङ्गमङ्गं प᳓रुष्परुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1105,15 +1105,15 @@ There let her come to meet this man. Firm, strongly fastened,. and prepared Art 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/11_yastvA_shAle.md">
-<details open><summary><h3>११ यस्त्वा शाले ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यस्त्वा शाले ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. He who fixed (*ni-mi*) thee, O dwelling, \[who\] brought together  
 the forest trees—unto progeny, O dwelling, he, \[as a\] most exalted  
 Prajāpati, made thee.
 
-##### Notes
+###### Notes
 Ppp. reads *pūrvas* for *śāle* in **a**.
 </details>
 
@@ -1122,10 +1122,10 @@ Ppp. reads *pūrvas* for *śāle* in **a**.
 He who collected timber for the work and built thee up, O House, Made thee for coming progeny, Prajapati, the Lord Supreme.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ शाले निमि॒माय॑ संज॒भार॒ वन॒स्पती॑न्।  
-प्र॒जायै॑ चक्रे त्वा शाले परमे॒ष्ठी प्र॒जाप॑तिः ॥
+य᳓स् त्वा शाले निमिमा᳓य संजभा᳓र व᳓नस्प᳓तीन् ।  
+प्रजा᳓यै चक्रे त्वा शाले परमेष्ठी᳓ प्रजा᳓पतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1188,15 +1188,15 @@ He who collected timber for the work and built thee up, O House, Made thee for c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/12_namastasmai_namo.md">
-<details open><summary><h3>१२ नमस्तस्मै नमो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ नमस्तस्मै नमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Homage to him, homage to the giver, and to the lord of the dwelling  
 we pay; homage to the forth-moving (*pra-car*) fire, and to thy spirit  
 (? *púruṣa*) \[be\] homage.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *kṛṇmasi*.
 </details>
 
@@ -1205,10 +1205,10 @@ Ppp. reads in **b** *kṛṇmasi*.
 Homage to him! We worship too the giver and the Mansion's lord: Homage to Agni! to the man who serves at holy rites for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॒स्तस्मै॒ नमो॑ दा॒त्रे शाला॑पतये च कृण्मः।  
-नमो॒ऽग्नये॑ प्र॒चर॑ते॒ पुरु॑षाय च ते॒ नमः॑ ॥
+न᳓मस् त᳓स्मै न᳓मो दात्रे᳓ शा᳓लापतये च कृण्मः ।  
+न᳓मो ऽग्न᳓ये प्रच᳓रते पु᳓रुषाय च ते न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1301,15 +1301,15 @@ Homage to him! We worship too the giver and the Mansion's lord: Homage to Agni! 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/13_gobhyo_ashvebhyo.md">
-<details open><summary><h3>१३ गोभ्यो अश्वेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ गोभ्यो अश्वेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Homage to kine, to horses, whatever is born (*vi-jā*) in the  
 dwelling; thou rich in births (*vijā-*), rich in progeny, we unfasten  
 thy fetters.
 
-##### Notes
+###### Notes
 Ppp. lacks, probably by an oversight, the second half-verse.
 </details>
 
@@ -1318,10 +1318,10 @@ Ppp. lacks, probably by an oversight, the second half-verse.
 Homage to kine and steeds! to all that shall be born within the house We loose the bonds that fasten thee, mother of multitudes to come!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभ्यो॒ अश्वे॑भ्यो॒ नमो॒ यच्छाला॑यां वि॒जाय॑ते।  
-विजा॑वति॒ प्रजा॑वति॒ वि ते॒ पाशां॑श्चृतामसि ॥
+गो᳓भ्यो अ᳓श्वेभ्यो न᳓मो य᳓च् छा᳓लायां विजा᳓यते ।  
+वि᳓जावति प्र᳓जावति वि᳓ ते पा᳓शांश् चृतामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1384,14 +1384,14 @@ Homage to kine and steeds! to all that shall be born within the house We loose t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/14_agnimantashChAdayasi_puruShAnpashubhiH.md">
-<details open><summary><h3>१४ अग्निमन्तश्छादयसि पुरुषान्पशुभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ अग्निमन्तश्छादयसि पुरुषान्पशुभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Thou coverest within the fire, the men together with the cattle  
 (*paśú*); thou rich in births, rich in progeny, we unfasten thy fetters.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1399,10 +1399,10 @@ Homage to kine and steeds! to all that shall be born within the house We loose t
 Agni thou shelterest within, and people with domestic beasts. We loose the bonds that fasten thee, mother of multitudes to come!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निम॒न्तश्छा॑दयसि॒ पुरु॑षान्प॒शुभिः॑ स॒ह।  
-विजा॑वति॒ प्रजा॑वति॒ वि ते॒ पाशां॑श्चृतामसि ॥
+अग्नि᳓म् अन्त᳓श् छादयसि पु᳓रुषान् पशु᳓भिः सह᳓ ।  
+वि᳓जावति प्र᳓जावति वि᳓ ते पा᳓शांश् चृतामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1466,16 +1466,16 @@ Agni thou shelterest within, and people with domestic beasts. We loose the bonds
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/15_antarA_dyAm.md">
-<details open><summary><h3>१५ अन्तरा द्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ अन्तरा द्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Between both heaven and earth what expanse \[there is\], therewith  
 do I accept this dwelling of thine; the atmosphere that pervades  
 (*vimā́na*) space (*rájas*), that do I make a paunch (*udára*) for  
 treasures; therewith I accept the house for this man.
 
-##### Notes
+###### Notes
 This verse in Kāuś. 66. 28 accompanies the "acceptance" of the house in  
 question. The Anukr. calls it an *atiśakvarī*, though it contains only  
 57 syllables (12 + 12: 11 + 11: 11) instead of 60. Ppp. reads at end of  
@@ -1489,11 +1489,11 @@ good *triṣṭubh*—pāda ⌊such was the case at ix. 2. 7 also⌋), and in **
 All space that lies between the earth and heaven, therewith I take this house for thy possession, And all that measures out the air's mid-region I make a hollow to contain thy treasures. Therewith I take the house for his possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न्त॒रा द्यां च॑ पृथि॒वीं च॒ यद्व्यच॒स्तेन॒ शालां॒ प्रति॑ गृह्णामि त इ॒माम्।  
-यद॒न्तरि॑क्षं॒ रज॑सो वि॒मानं॒ तत्कृ॑ण्वे॒ऽहमु॒दरं॑ शेव॒धिभ्यः॑।  
-तेन॒ शालां॒ प्रति॑ गृह्णामि॒ तस्मै॑ ॥
+अन्तरा᳓ द्यां᳓ च पृथिवीं᳓ च य᳓द् व्य᳓चस् ते᳓न शा᳓लां प्र᳓ति गृह्णामि त इमा᳓म् ।  
+य᳓द् अन्त᳓रिक्षं र᳓जसो विमा᳓नं त᳓त् कृण्वे ऽह᳓म् उद᳓रं शेवधि᳓भ्यः ।  
+ते᳓न शा᳓लां प्र᳓ति गृह्णामि त᳓स्मै ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1571,15 +1571,15 @@ All space that lies between the earth and heaven, therewith I take this house fo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/16_UrjasvatI_payasvatI.md">
-<details open><summary><h3>१६ ऊर्जस्वती पयस्वती ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ ऊर्जस्वती पयस्वती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Rich in refreshment, rich in milk, fixed (*ni-mi*), built upon the  
 earth, bearing all food, O dwelling, do not thou injure those accepting  
 \[thee\].
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1587,10 +1587,10 @@ earth, bearing all food, O dwelling, do not thou injure those accepting
 Rich in prosperity, rich in milk, founded and built upon the earth, Injure not thy receivers, House who holdest food of every sort!'
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊर्ज॑स्वती॒ पय॑स्वती पृथि॒व्यां निमि॑ता मि॒ता।  
-वि॑श्वा॒न्नं बिभ्र॑ती शाले॒ मा हिं॑सीः प्रतिगृह्ण॒तः ॥
+ऊ᳓र्जस्वती प᳓यस्वती पृथिव्यां᳓ नि᳓मिता मिता᳓ ।  
+विश्वान्नं᳓ बि᳓भ्रती शाले मा᳓ हिंसीः प्रतिगृह्णतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1677,16 +1677,16 @@ Rich in prosperity, rich in milk, founded and built upon the earth, Injure not t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/17_tRNairAvRtA_paladAnvasAnA.md">
-<details open><summary><h3>१७ तृणैरावृता पलदान्वसाना ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ तृणैरावृता पलदान्वसाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Wrapped (*ā-vṛ*) with grass, clothing itself in *paladás*, the  
 dwelling, place of rest (*nivéśanī*) of living creatures, like the  
 night—built on the earth thou standest, like a she-elephant, having  
 feet.
 
-##### Notes
+###### Notes
 That is, apparently, heavy and big on the four corner posts, like an  
 elephant (female because 'dwelling' is feminine) on its feet. With **b**  
 compare xii. i. 6 **b**. The verse as a *prastārapan̄kti* (11 + 12: 8 +  
@@ -1698,10 +1698,10 @@ compare xii. i. 6 **b**. The verse as a *prastārapan̄kti* (11 + 12: 8 +
 Grass-covered, clad with straw, the house, like Night, gives rest to man and beast. Thou standest, built upon the earth, like a she-elephant, borne on feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृणै॒रावृ॑ता पल॒दान्वसा॑ना॒ रात्री॑व॒ शाला॒ जग॑तो नि॒वेश॑नी।  
-मि॒ता पृ॑थि॒व्यां ति॑ष्ठसि ह॒स्तिनी॑व प॒द्वती॑ ॥
+तृ᳓णैर् आ᳓वृता पलदा᳓न् व᳓साना रा᳓त्रीव शा᳓ला ज᳓गतो निवे᳓शनी ।  
+मिता᳓ पृथिव्यां᳓ तिष्ठसि हस्ति᳓नीव पद्व᳓ती ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1794,14 +1794,14 @@ Grass-covered, clad with straw, the house, like Night, gives rest to man and bea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/18_iTasya_te.md">
-<details open><summary><h3>१८ इटस्य ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ इटस्य ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Of thy rush-work (*íṭa*) I unfasten what was tied on, uncovering;  
 \[thee\] pressed together by Varuṇa let Mitra in the morning open out.
 
-##### Notes
+###### Notes
 The verse in Kāuś. 66. 24 accompanies the letting down (*ava-sṛ*) of the  
 door. ⌊Bergaigne has a note on the vs., *Rel. Véd.* iii. 122.⌋
 </details>
@@ -1811,10 +1811,10 @@ door. ⌊Bergaigne has a note on the vs., *Rel. Véd.* iii. 122.⌋
 I loosen and remove from thee thy covering formed by mats of reed. What Varuna hath firmly closed Mitra shall ope at early morn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इट॑स्य ते॒ वि चृ॑ता॒म्यपि॑नद्धमपोर्णु॒वन्।  
-वरु॑णेन॒ समु॑ब्जितां मि॒त्रः प्रा॒तर्व्यु᳡ब्जतु ॥
+इ᳓तस्य ते वि᳓ चृताम्य् अ᳓पिनद्धम् अपोर्णुव᳓न् ।  
+व᳓रुणेन स᳓मुब्जितां मित्रः᳓ प्रात᳓र् व्य् उ᳙ब्जतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1877,15 +1877,15 @@ I loosen and remove from thee thy covering formed by mats of reed. What Varuna h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/19_brahmaNA_shAlAm.md">
-<details open><summary><h3>१९ ब्रह्मणा शालाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ब्रह्मणा शालाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. The dwelling fixed with worship (*bráhman*), fixed, built by the  
 poets—let Indra-and-Agni, immortal, defend the dwelling, the seat for  
 soma (*somyá*).
 
-##### Notes
+###### Notes
 P. reads *nírmitām* in **b**, and *sāumyám* in **d**. Ppp. has a quite  
 different version: *catussraktiṁ paricakrāṁ* for **a**; *viśvāna  
 bibhratī śālām* (cf. our 16 **c**) *amṛto sāumyaṁ sadaḥ* for **c, d**.
@@ -1896,10 +1896,10 @@ bibhratī śālām* (cf. our 16 **c**) *amṛto sāumyaṁ sadaḥ* for **c, d**
 May Indra, Agni, deathless Gods, protect the house where Soma dwells, House that was founded with the prayer, built and erected by the wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑णा॒ शालां॒ निमि॑तां क॒विभि॒र्निमि॑तां मि॒ताम्।  
-इ॑न्द्रा॒ग्नी र॑क्षतां॒ शाला॑म॒मृतौ॑ सो॒म्यं सदः॑ ॥
+ब्र᳓ह्मणा शा᳓लां नि᳓मितां कवि᳓भिर् नि᳓मितां मिता᳓म् ।  
+इन्द्राग्नी᳓ रक्षतां शा᳓लाम् अमृ᳓तौ सोम्यं᳓ स᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1962,15 +1962,15 @@ May Indra, Agni, deathless Gods, protect the house where Soma dwells, House that
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/20_kulAye-dhi_kulAyam.md">
-<details open><summary><h3>२० कुलायेऽधि कुलायम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० कुलायेऽधि कुलायम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. A nest (*kulā́ya*) upon a nest, a vessel (*kóśa*) pressed together in  
 a vessel—there a mortal is born (*vi-jā*), from whom all is generated  
 (*pra-jā*).
 
-##### Notes
+###### Notes
 Ppp. has *martyas* in **c**.
 </details>
 
@@ -1979,10 +1979,10 @@ Ppp. has *martyas* in **c**.
 Nest upon nest hath been imposed, compartment on compart- ment laid: There man shall propagate his kind, and there shall everything born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒लायेऽधि॑ कु॒लायं॒ कोशे॒ कोशः॒ समु॑ब्जितः।  
-तत्र॒ मर्तो॒ वि जा॑यते॒ यस्मा॒द्विश्वं॑ प्र॒जाय॑ते ॥
+कुला᳓ये᳓ ऽधि कुला᳓यं को᳓शे को᳓शः स᳓मुब्जितः ।  
+त᳓त्र म᳓र्तो वि᳓ जायते य᳓स्माद् वि᳓श्वं प्रजा᳓यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2074,15 +2074,15 @@ Nest upon nest hath been imposed, compartment on compart- ment laid: There man s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/21_yA_dvipaxA.md">
-<details open><summary><h3>२१ या द्विपक्षा ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ या द्विपक्षा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. \[The dwelling\] which is fixed with two sides, with four sides,  
 which with six sides—the eight-sided, the ten-sided dwelling, the  
 mistress of the building, Agni lies in like an embryo.
 
-##### Notes
+###### Notes
 The *pada*-text reads *aṣṭā॰pakṣām* in **c**, by Prāt. iii. 2; iv. 94.  
 ⌊As to *pakṣa*, cf. iii. 7. 3.⌋ The verse is a good *pan̄kti*, involving  
 only the resolution *mā́nasi-a* in **d**, but the Anukr. absurdly treats  
@@ -2095,10 +2095,10 @@ a pāda division after *śā́lām*.
 Within the house constructed with two side-posts, or with four, or six. Built with eight side-posts, or with ten, lies Agni like a babe unborn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या द्विप॑क्षा॒ चतु॑ष्पक्षा॒ षट्प॑क्षा॒ या नि॑मी॒यते॑।  
-अ॒ष्टाप॑क्षां॒ दश॑पक्षां॒ शालां॒ मान॑स्य॒ पत्नी॑म॒ग्निर्गर्भ॑ इ॒वा श॑ये ॥
+या᳓ द्वि᳓पक्षा च᳓तुष्पक्षा ष᳓ट्पक्षा या᳓ निमीय᳓ते ।  
+अष्टा᳓पक्षां द᳓शपक्षां शा᳓लां मा᳓नस्य प᳓त्नीम् अग्नि᳓र् ग᳓र्भ इवा᳓ शये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2164,15 +2164,15 @@ Within the house constructed with two side-posts, or with four, or six. Built wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/22_pratIchIM_tvA.md">
-<details open><summary><h3>२२ प्रतीचीं त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ प्रतीचीं त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. I go forward, O dwelling, turned toward thee, uninjuring, that art  
 turned toward me; for within \[are\] fire and waters, the first door of  
 right (*ṛtá*).
 
-##### Notes
+###### Notes
 Ppp. reads at the end *prathamobhā*. The mss. all have *ca rtásya* in  
 **c-d**. The verse is quoted in Kāuś. 66. 25, accompanying the action of  
 'going forward with (*ādāya*) water-pot \[and\] fire.'
@@ -2183,10 +2183,10 @@ Ppp. reads at the end *prathamobhā*. The mss. all have *ca rtásya* in
 Turned to thee, House! I come to thee, innocent, turned to welcome me: For Fire and Water are within, the first chief door of sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीचीं॑ त्वा प्रती॒चीनः॒ शाले॒ प्रैम्यहिं॑सतीम्।  
-अ॒ग्निर्ह्य१॒॑न्तराप॑श्च॒र्तस्य॑ प्रथ॒मा द्वाः ॥
+प्रती᳓चीं त्वा प्रतीची᳓नः शा᳓ले प्रै᳓म्य् अ᳓हिंसतीम् ।  
+अग्नि᳓र् ह्य् अ᳙न्त᳓र् आ᳓पश् च ऋत᳓स्य प्रथमा᳓ द्वाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2252,14 +2252,14 @@ Turned to thee, House! I come to thee, innocent, turned to welcome me: For Fire 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/23_imA_ApaH.md">
-<details open><summary><h3>२३ इमा आपः ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ इमा आपः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. I bring forward these waters, free from *yákṣma*, dispellers of  
 *yákṣma*; I set forth unto the houses, together with immortal fire.
 
-##### Notes
+###### Notes
 We had this verse above, as iii. 12. 9. Ppp. (which omitted it as part  
 of that hymn) reads in **a** *harāmi*, and in **c** *abhi* (for *upa*).
 </details>
@@ -2269,10 +2269,10 @@ of that hymn) reads in **a** *harāmi*, and in **c** *abhi* (for *upa*).
 Water that kills Consumption, free from all Consumption, here I bring. With Agni, the immortal one, I enter and possess the house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा आपः॒ प्र भ॑राम्यय॒क्ष्मा य॑क्ष्म॒नाश॑नीः।  
-गृ॒हानुप॒ प्र सी॑दाम्य॒मृते॑न स॒हाग्निना॑ ॥
+इमा᳓ आ᳓पः प्र᳓ भराम्य् अयक्ष्मा᳓ यक्ष्मना᳓शनीः ।  
+गृहा᳓न् उ᳓प प्र᳓ सीदाम्य् अमृ᳓तेन सहा᳓ग्नि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2336,14 +2336,14 @@ Water that kills Consumption, free from all Consumption, here I bring. With Agni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/24_mA_naH.md">
-<details open><summary><h3>२४ मा नः ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ मा नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Fasten thou not on us the fetter; a heavy burden, become thou light;  
 like a woman (*vadhū́*), O dwelling, we carry thee where we will.
 
-##### Notes
+###### Notes
 Quoted in Kāuś. 66. 30. ⌊Cf. again Oldenberg, IFA. vi. 179.—Over "woman"  
 W. interlines "bride?"⌋
 </details>
@@ -2353,10 +2353,10 @@ W. interlines "bride?"⌋
 Lay thou no cord or noose on us: a weighty burthen, still be light! Withersoever be our will, O House, we bear thee like a bride.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नः॒ पाशं॒ प्रति॑ मुचो गु॒रुर्भा॒रो ल॒घुर्भ॑व।  
-व॒धूमि॑व त्वा शाले यत्र॒कामं॑ भरामसि ॥
+मा᳓ नः पा᳓शं प्र᳓ति मुचो गुरु᳓र् भारो᳓ लघु᳓र् भव ।  
+वधू᳓म् इव त्वा शाले यत्रका᳓मं भरामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2449,14 +2449,14 @@ Lay thou no cord or noose on us: a weighty burthen, still be light! Withersoever
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/25_prAchyA_dishaH.md">
-<details open><summary><h3>२५ प्राच्या दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ प्राच्या दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. From the eastern quarter, homage to the greatness of the dwelling!  
 hail to the gods that are to be hailed!
 
-##### Notes
+###### Notes
 ⌊Ppp. puts *svāhā devebhyaḥ svāhyebhyaḥ* before *prācyaḥ:* and has a  
 similar order in the following vss.⌋
 </details>
@@ -2466,9 +2466,9 @@ similar order in the following vss.⌋
 Now from the east side of the house to the Great Power be homage paid! Hail to the Gods whose due is Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राच्या॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+प्रा᳓च्या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2526,13 +2526,13 @@ Now from the east side of the house to the Great Power be homage paid! Hail to t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/26_daxiNAyA_dishaH.md">
-<details open><summary><h3>२६ दक्षिणाया दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ दक्षिणाया दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. From the southern quarter, homage etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2540,9 +2540,9 @@ Now from the east side of the house to the Great Power be homage paid! Hail to t
 Now from the south side of the house, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दक्षि॑णाया दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+द᳓क्षिणाया दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2600,13 +2600,13 @@ Now from the south side of the house, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/27_pratIchyA_dishaH.md">
-<details open><summary><h3>२७ प्रतीच्या दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ प्रतीच्या दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. From the western quarter, homage etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2614,9 +2614,9 @@ Now from the south side of the house, etc.
 Now from the west side of the house, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीच्या॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+प्रती᳓च्या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2674,13 +2674,13 @@ Now from the west side of the house, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/28_udIchyA_dishaH.md">
-<details open><summary><h3>२८ उदीच्या दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ उदीच्या दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. From the northern quarter, homage etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2688,9 +2688,9 @@ Now from the west side of the house, etc.
 Now from the north side of the house, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदी॑च्या दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+उ᳓दीच्या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2748,13 +2748,13 @@ Now from the north side of the house, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/29_dhruvAyA_dishaH.md">
-<details open><summary><h3>२९ ध्रुवाया दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ ध्रुवाया दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. From the firm quarter, homage etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2762,9 +2762,9 @@ Now from the north side of the house, etc.
 So from the mansion's every side to the Great Power be homage paid! Hail to the Gods whose due is Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वाया॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+ध्रुवा᳓या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2820,13 +2820,13 @@ So from the mansion's every side to the Great Power be homage paid! Hail to the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/30_UrdhvAyA_dishaH.md">
-<details open><summary><h3>३० ऊर्ध्वाया दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>३० ऊर्ध्वाया दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. From the upward quarter, homage etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2834,9 +2834,9 @@ So from the mansion's every side to the Great Power be homage paid! Hail to the 
 ऊ॒र्ध्वाया॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्येऽभ्यः ॥३०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वाया॑ दि॒शः शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+ऊर्ध्वा᳓या दिशः᳓ शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2892,13 +2892,13 @@ So from the mansion's every side to the Great Power be homage paid! Hail to the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/09/003_shAlA/31_dishodishaH_shAlAyA.md">
-<details open><summary><h3>३१ दिशोदिशः शालाया ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ दिशोदिशः शालाया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31 . From every quarter, homage etc. etc.
 
-##### Notes
+###### Notes
 In the last verse *diśódiśaḥ* should have been printed without space  
 before the repetition, as is our usage elsewhere.  
   
@@ -2911,9 +2911,9 @@ from the Old Anukr. is *ekādaśāi ’vo "’pamitām" iti syuḥ*.⌋
 दि॒शोदि॑शः॒ शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्येऽभ्यः ॥३१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒शोदि॑शः॒ शाला॑या॒ नमो॑ महि॒म्ने स्वाहा॑ दे॒वेभ्यः॑ स्वा॒ह्ये᳡भ्यः ॥
+दिशो᳓दिशः शा᳓लाया न᳓मो महिम्ने᳓ स्वा᳓हा देवे᳓भ्यः स्वाह्ये᳙भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

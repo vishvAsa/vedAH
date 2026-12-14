@@ -46,15 +46,15 @@ A charm for a wound or bruise
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/057_jalachikitsA/01_idamidvA_u.md">
-<details open><summary><h3>०१ इदमिद्वा उ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदमिद्वा उ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This verily is a remedy; this is Rudra's remedy; wherewith one may  
 spell away (*apa-brū*) the one-shafted (*-téjana*), hundred-tipped  
 arrow.
 
-##### Notes
+###### Notes
 The comm. has at the end *upabruvat*. He regards the remedy as used  
 against the *vraṇaroga*, and the arrow of **c, d** as that of Mahadeva,  
 used *tripurasaṁhṛtisamaye*.
@@ -65,10 +65,10 @@ used *tripurasaṁhṛtisamaye*.
 This is a medicine indeed, Rudra's own medicine is this, Wherewith he warns the arrow off one-shafted, with a hundred tips.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमिद्वा उ॑ भेष॒जमि॒दं रु॒द्रस्य॑ भेष॒जम्।  
-येनेषु॒मेक॑तेजनां श॒तश॑ल्यामप॒ब्रव॑त् ॥
+इद᳓म् इ᳓द् वा᳓ उ भेषज᳓म् इदं᳓ रुद्र᳓स्य भेषज᳓म् ।  
+ये᳓ने᳓षुम् ए᳓कतेजनां शत᳓शल्याम् अपब्र᳓वत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -89,7 +89,7 @@ This is a medicine indeed, Rudra's own medicine is this, Wherewith he warns the 
 - इद᳓म्
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - भेषज᳓म्
 - इद᳓म्
 - रुद्र᳓स्य
@@ -160,15 +160,15 @@ This is a medicine indeed, Rudra's own medicine is this, Wherewith he warns the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/057_jalachikitsA/02_jAlASheNAbhi_Shinchata.md">
-<details open><summary><h3>०२ जालाषेणाभि षिञ्चत ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ जालाषेणाभि षिञ्चत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Pour ye on with the *jālāṣá;* pour in with the *jālāṣá;* the  
 *jālāṣá* is a formidable remedy; with it do thou be gracious to us, unto  
 life (*jīvás*).
 
-##### Notes
+###### Notes
 Ppp. has, for second half-verse, *jālāṣe bhadraṁ bheṣajaṁ tasyo no dehi  
 jīvase*, which is better. The comm. reads *jal-* in all three cases; and  
 it has the RV. form *mṛḻa* in **d**; it understands the foam of cows'  
@@ -180,10 +180,10 @@ urine to be intended by *jalāṣa* ⌊See Bloomfield, AJP. xii. 425⌋.
 Besprinkle it with anodyne, bedew it with relieving balm: Strong, soothing is the medicine: bless us therewith that we may live.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जा॑ला॒षेणा॒भि षि॑ञ्चत जाला॒षेणोप॑ सिञ्चत।  
-जा॑ला॒षमु॒ग्रं भे॑ष॒जं तेन॑ नो मृड जी॒वसे॑ ॥
+जालाषे᳓णाभि᳓ षिञ्चत जालाषे᳓णो᳓प सिञ्चत ।  
+जालाष᳓म् उग्रं᳓ भेषजं᳓ ते᳓न नो मृड जीव᳓से ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -247,15 +247,15 @@ Besprinkle it with anodyne, bedew it with relieving balm: Strong, soothing is th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/057_jalachikitsA/03_shaM_cha.md">
-<details open><summary><h3>०३ शं च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शं च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. \[Be there\] both weal for us and kindness (*máyas*) for us, and let  
 nothing whatever ail (*am*) us; down with \[our\] complaint (*rápas*)!  
 be every remedy ours; be all remedy ours.
 
-##### Notes
+###### Notes
 Pāda **b** and the first two words of our **c** occur at RV. x. 59. 8  
 **e, d**, 9 **f, e**, 10 **f, e**, where, however, we have *mó ṣú te*  
 instead of *mā́ ca nas*, and *dyāúḥ pṛthivi* before *kṣamā́ rápas*, making  
@@ -273,10 +273,10 @@ two (8 + 8).⌋ ⌊Ppp. omits our last pāda, *sárvam* etc.⌋
 Let it be health and joy to us. Let nothing vex or injure us. Down with the wound! Let all to us be balm, the whole be medicine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं च॑ नो॒ मय॑श्च नो॒ मा च॑ नः॒ किं च॒नाम॑मत्।  
-क्ष॒मा रपो॒ विश्वं॑ नो अस्तु भेष॒जं सर्वं॑ नो अस्तु भेष॒जम् ॥
+शं᳓ च नो म᳓यश् च नो मा᳓ च नः किं᳓ चना᳓ममत् ।  
+क्षमा᳓ र᳓पो वि᳓श्वं नो अस्तु भेषजं᳓ स᳓र्वं नो अस्तु भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

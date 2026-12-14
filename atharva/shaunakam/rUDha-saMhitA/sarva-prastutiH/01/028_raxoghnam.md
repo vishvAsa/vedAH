@@ -46,14 +46,14 @@ A prayer to Agni for the destruction of evil spirits
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/01_upa_prAgAddevo.md">
-<details open><summary><h3>०१ उप प्रागाद्देवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उप प्रागाद्देवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hither hath come forth god Agni, demon-slayer, disease-expeller,  
 burning away deceivers, sorcerers, *kimīdíns*.
 
-##### Notes
+###### Notes
 In our text, *upá* is a misprint for *úpa* (an accent-sign slipped out  
 of place to the left). The comment on Prāt. iv. 3 quotes the first three  
 words as exemplifying the disconnection of prefixes from a verb.
@@ -64,10 +64,10 @@ words as exemplifying the disconnection of prefixes from a verb.
 God Agni hath come forth to us, fiend-slayer, chaser of disease, Burning the Yatudhanas up, Kimidins, and deceitful ones.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॒ प्रागा॑द्दे॒वो अ॒ग्नी र॑क्षो॒हामी॑व॒चात॑नः।  
-दह॒न्नप॑ द्वया॒विनो॑ यातु॒धाना॑न्किमी॒दिनः॑ ॥
+उ᳓प प्रा᳓गाद् देवो᳓ अग्नी᳓ रक्षोहा᳓मीवचा᳓तनः ।  
+द᳓हन्न् अ᳓प द्वयावि᳓नो यातुधा᳓नान् किमीदि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,14 +130,14 @@ God Agni hath come forth to us, fiend-slayer, chaser of disease, Burning the Yat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/02_prati_daha.md">
-<details open><summary><h3>०२ प्रति दह ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्रति दह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Burn against the sorcerers, against the *kimīdíns*, O god; burn up  
 the sorceresses that meet thee, O black-tracked one.
 
-##### Notes
+###### Notes
 In **c** the comm., with two or three of SPP's authorities that follow  
 him, reads *kṛṣṇavartmane* (treating it as a vocative).
 </details>
@@ -147,10 +147,10 @@ him, reads *kṛṣṇavartmane* (treating it as a vocative).
 Consume the Yatudhanas, God! meet the Kimidins with thy flame: Burn up the Yatudhanis as they face thee, thou whose path is black!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॑ दह यातु॒धाना॒न्प्रति॑ देव किमी॒दिनः॑।  
-प्र॒तीचीः॑ कृष्णवर्तने॒ सं द॑ह यातुधा॒न्यः॑ ॥
+प्र᳓ति दह यातुधा᳓नान् प्र᳓ति देव किमीदि᳓नः ।  
+प्रती᳓चीः कृष्णवर्तने सं᳓ दह यातुधान्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -212,15 +212,15 @@ Consume the Yatudhanas, God! meet the Kimidins with thy flame: Burn up the Yatud
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/03_yA_shashApa.md">
-<details open><summary><h3>०३ या शशाप ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ या शशाप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. She that hath cursed with cursing, that hath taken malignity as her  
 root (? *mū́ra*), that hath seized on \[our\] young to take its sap—let  
 her eat \[her own\] offspring.
 
-##### Notes
+###### Notes
   
   
   
@@ -238,10 +238,10 @@ intrusion, but completes the sense.
 She who hath cursed us with a curse, or hath conceived a murderous sin; Or seized our son to take his blood, let her devour the child she bare.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या श॒शाप॒ शप॑नेन॒ याघं मूर॑माद॒धे।  
-या रस॑स्य॒ हर॑णाय जा॒तमा॑रे॒भे तो॒कम॑त्तु॒ सा ॥
+या᳓ शशा᳓प श᳓पनेन या᳓घं᳓ मू᳓रम् आदधे᳓ ।  
+या᳓ र᳓सस्य ह᳓रणाय जात᳓म् आरेभे᳓ तोक᳓म् अत्तु सा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -307,15 +307,15 @@ She who hath cursed us with a curse, or hath conceived a murderous sin; Or seize
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/028_raxoghnam/04_putramattu_yAtudhAnIH.md">
-<details open><summary><h3>०४ पुत्रमत्तु यातुधानीः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पुत्रमत्तु यातुधानीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the sorceress eat \[her own\] son, sister, and daughter (?  
 *naptī́*); then let the horrid-haired sorceresses mutually destroy  
 (*vi-han*) one another; let the hags (*arāyī́*) be shattered asunder.
 
-##### Notes
+###### Notes
 The comm, explains *naptī* as *naptrī* or *pāutrasya* (*putrasya?*)  
 *apatyarūpā saṁtati*. He reads *yātudhānī* (for *-nīs*) in **a**, and  
 *atha* in **c**.  
@@ -330,10 +330,10 @@ quoted Anukr.: *pañcame 'ṣṭāu*.
 Let her, the Yatudhani eat son, sister, and her daughter's. child. Now let the twain by turns destroy the wild-haired Yatudhanis- and crush down Arayis to the earth!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒त्रम॑त्तु यातुधा॒नीः स्वसा॑रमु॒त न॒प्त्य॑म्।  
-अधा॑ मि॒थो वि॑के॒श्यो॑३ वि घ्न॑तां यातुधा॒न्यो॑३ वि तृ॑ह्यन्तामरा॒य्यः॑ ॥
+पुत्र᳓म् अत्तु यातुधानीः᳓ स्व᳓सारम् उत᳓ नप्त्य᳙म् ।  
+अ᳓धा मिथो᳓ विकेश्यो᳙३ वि᳓ घ्नतां यातुधान्यो᳙३ वि᳓ तृह्यन्ताम् अराय्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

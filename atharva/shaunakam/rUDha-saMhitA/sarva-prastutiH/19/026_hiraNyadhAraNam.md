@@ -46,15 +46,15 @@ A hymn accompanying investiture with an amulet of gold
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/01_agneH_prajAtam.md">
-<details open><summary><h3>०१ अग्नेः प्रजातम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्नेः प्रजातम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The gold that, born out of the fire, immortal, maintains itself over  
 mortals—whoso knows it, he verily merits (*arh*) it; one that dies of  
 old age becomes he who wears (*bhṛ*) it.
 
-##### Notes
+###### Notes
 SPP. accents at the end *bibhárti*, with the great majority of the mss.  
 (the same also in 2 **d**); our preference for *bíbharti* was because  
 only this accent is found elsewhere in AV. Most of the mss. accent  
@@ -72,10 +72,10 @@ the redundant syllable in **c**.
 Gold that was born from Fire is immortal hath been deposited with mortal creatures. He who knows this deserves to own this jewel, and in extreme old age dies he who wears it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेः प्रजा॑तं॒ परि॒ यद्धिर॑ण्यम॒मृतं॑ द॒ध्रे अधि॒ मर्त्ये॑षु।  
-य ए॑न॒द्वेद॒ स इदे॑नमर्हति ज॒रामृ॑त्युर्भवति॒ यो बि॒भर्ति॑ ॥
+अग्नेः᳓ प्र᳓जातं प᳓रि य᳓द् धि᳓रण्यम् अमृ᳓तं दध्रे᳓ अ᳓धि म᳓र्त्येषु ।  
+य᳓ एनद् वे᳓द स᳓ इ᳓द् एनम् अर्हति जरा᳓मृत्युर् भवति यो᳓ बिभ᳓र्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -181,15 +181,15 @@ Gold that was born from Fire is immortal hath been deposited with mortal creatur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/02_yaddhiraNyaM_sUryeNa.md">
-<details open><summary><h3>०२ यद्धिरण्यं सूर्येण ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यद्धिरण्यं सूर्येण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The gold, of beauteous color by the sun, that men (*mánu*) of old  
 with their progeny sought—that, shining (*candrá*), shall unite thee  
 with splendor; of long life becomes he who wears it.
 
-##### Notes
+###### Notes
 Very nearly all the mss. read *iṣiré* at end of **b**; but both  
 editions, and the comm., give *īṣiré*. The majority of mss. also accent  
 *pūrvé*. SPP. reads at end of **c** *sṛjati*, with all the authorities  
@@ -204,10 +204,10 @@ comm. reads *sṛjatu*. As to *bibharti* at the end, see note to vs. i.
 The men of ancient time with children round them longed for this Gold, bright with the Sun's own colour, This shall endow thee, as it shines, with splendour, and long shall be the life of him who wears it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्धिर॑ण्यं॒ सूर्ये॑ण सु॒वर्णं॑ प्र॒जाव॑न्तो॒ मन॑वः॒ पूर्व॑ ईषि॒रे।  
-तत्त्वा॑ च॒न्द्रं वर्च॑सा॒ सं सृ॑ज॒त्यायु॑ष्मान्भवति॒ यो बि॒भर्ति॑ ॥
+य᳓द् धि᳓रण्यं सू᳓र्येण सुव᳓र्णम् प्रजा᳓वन्तो म᳓नवः पू᳓र्व ईषिरे᳓ ।  
+त᳓त् त्वा चन्द्रं᳓ व᳓र्चसा सं᳓ सृजत्य् आ᳓युष्मान् भवति यो᳓ बिभ᳓र्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -309,15 +309,15 @@ The men of ancient time with children round them longed for this Gold, bright wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/03_AyuShe_tvA.md">
-<details open><summary><h3>०३ आयुषे त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आयुषे त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. For life-time thee, for splendor thee, and for force and for  
 strength—that with brilliancy of gold thou mayest shine out among the  
 people.
 
-##### Notes
+###### Notes
 The comm. reads in **c** *hiraṇyaṁ tej-*. The comm. supplies in **a, b**  
 *saṁ sṛjatu* to each noun, as if they were in the instrumental case,  
 which is plainly wrong. Probably the 'thee' of the first line is  
@@ -345,10 +345,10 @@ amulet.⌋
 Long life and splendour let it bring energy and strength to thee. That thou mayst shine among the folk with all the brightness of the Gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑षे त्वा॒ वर्च॑से॒ त्वौज॑से च॒ बला॑य च।  
-यथा॑ हिरण्य॒तेज॑सा वि॒भासा॑सि॒ जनाँ॒ अनु॑ ॥
+आ᳓युषे त्वा व᳓र्चसे त्वौ᳓जसे च ब᳓लाय च ।  
+य᳓था हिरण्यते᳓जसा विभा᳓सासि ज᳓नाँ अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -412,15 +412,15 @@ Long life and splendour let it bring energy and strength to thee. That thou mays
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/026_hiraNyadhAraNam/04_yadveda_rAjA.md">
-<details open><summary><h3>०४ यद्वेद राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यद्वेद राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. What king Varuṇa knows, \[what\] divine Bṛihaspati knows, what Indra  
 the Vṛitra-slayer knows,—may that be for thee life-giving, may that be  
 for thee splendor-giving.
 
-##### Notes
+###### Notes
 Next after the verse already quoted (under vs. 1) from the RV. *khila*,  
 occurs another corresponding to this, but having for **b** *yad u devī  
 sarasvatī*, and for **d** *tan me varcasa āyuṣe*, and lacking a fifth  
@@ -436,10 +436,10 @@ arhaṇam*.
 What Varuna the King knows well, and what the God Brihaspati, And Indra, Slayer of the Foe, may that bestow long life on thee, may that increase thy splendid strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वेद॒ राजा॒ वरु॑णो॒ वेद॑ दे॒वो बृह॒स्पतिः॑।  
-इन्द्रो॒ यद्वृ॑त्र॒हा वेद॒ तत्त॑ आयु॒ष्यं॑ भुव॒त्तत्ते॑ वर्च॒स्यं॑ भुवत् ॥
+य᳓द् वे᳓द रा᳓जा व᳓रुणो वे᳓द देवो᳓ बृ᳓हस्प᳓तिः ।  
+इ᳓न्द्रो य᳓द् वृत्रहा᳓ वे᳓द त᳓त् त आयुष्यं᳙ भुवत् त᳓त् ते वर्चस्यं᳙ भुवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

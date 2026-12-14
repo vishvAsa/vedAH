@@ -81,14 +81,14 @@ On the duty of giving cows to Brahmans, and the sin and danger of withholding th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/01_shrameNa_tapasA.md">
-<details open><summary><h3>०१ श्रमेण तपसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ श्रमेण तपसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By toil, by penance \[is she\] created, acquired by *bráhman*,  
 supported (*śritá*) on righteousness.
 
-##### Notes
+###### Notes
   
   
   
@@ -104,9 +104,9 @@ structure elsewhere in the section.
 Created by toil and holy fervour, found by devotion, resting in right;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रमे॑ण॒ तप॑सा सृ॒ष्टा ब्रह्म॑णा वि॒त्तर्ते श्रि॒ता ॥
+श्र᳓मेण त᳓पसा सृष्टा᳓ ब्र᳓ह्मणा वित्ता᳓ र्ते᳓ श्रिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -165,13 +165,13 @@ Created by toil and holy fervour, found by devotion, resting in right;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/02_satyenAvRtA_shriyA.md">
-<details open><summary><h3>०२ सत्येनावृता श्रिया ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सत्येनावृता श्रिया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Covered with truth, enclosed with fortune, enveloped with glory.
 
-##### Notes
+###### Notes
 Why the verse is called *sāmnī* rather than *prājāpatyā*, like its  
 predecessor, cannot be told. The *pada*-text does not divide *prā́vṛtā*,  
 although, in the apparently parallel case, it divides *pári॰vṛtā*.
@@ -182,9 +182,9 @@ although, in the apparently parallel case, it divides *pári॰vṛtā*.
 Invested with truth, surrounded with honour, compassed about with glory;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्येनावृ॑ता श्रि॒या प्रावृ॑ता॒ यश॑सा॒ परी॑वृता ॥
+सत्ये᳓ना᳓वृता श्रिया᳓ प्रा᳓वृता य᳓शसा प᳓रीवृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -240,15 +240,15 @@ Invested with truth, surrounded with honour, compassed about with glory;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/03_svadhayA_parihitA.md">
-<details open><summary><h3>०३ स्वधया परिहिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स्वधया परिहिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Set about with *svadhā́*, surrounded with faith, guarded by  
 consecration, standing firm in the offering, the world her post  
 (*nidhána*).
 
-##### Notes
+###### Notes
 The *pada*-mss. absurdly write *práti॰stitāḥ* (instead of *-tā*). The  
 metrical description of the Anukr. is not less absurd; to make the  
 required 30 syllables, we have to resolve *pári-ūḍhā*.
@@ -259,9 +259,9 @@ required 30 syllables, we have to resolve *pári-ūḍhā*.
 Girt round with inherent power, fortified with faith, protected, by consecration, installed at sacrifice, the world her resting- place;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒धया॒ परि॑हिता श्र॒द्धया॒ पर्यू॑ढा दी॒क्षया॑ गु॒प्ता य॒ज्ञे प्रति॑ष्ठिता लो॒को नि॒धन॑म् ॥
+स्वध᳓या प᳓रिहिता श्रद्ध᳓या प᳓र्यूढा दीक्ष᳓या गुप्ता᳓ यज्ञे᳓ प्र᳓तिष्ठिता लोको᳓ निध᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -321,13 +321,13 @@ Girt round with inherent power, fortified with faith, protected, by consecration
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/04_brahma_padavAyam.md">
-<details open><summary><h3>०४ ब्रह्म पदवायम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ब्रह्म पदवायम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. *Bráhman* her guide, the Brahman her over-lord.
 
-##### Notes
+###### Notes
 Ppp. combines *brāhmaṇo adh-*. The *á-* needs to be restored in order to  
 make the 13 syllables required by the definition of the Anukr.
 </details>
@@ -337,9 +337,9 @@ make the 13 syllables required by the definition of the Anukr.
 Brahma her guide, the Brahman her lord and ruler;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ पदवा॒यं ब्रा॑ह्म॒णोऽधि॑पतिः ॥
+ब्र᳓ह्म पदवायं᳓ ब्राह्मणो᳓ ऽधिपतिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -393,14 +393,14 @@ Brahma her guide, the Brahman her lord and ruler;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/05_tAmAdadAnasya_brahmagavIm.md">
-<details open><summary><h3>०५ तामाददानस्य ब्रह्मगवीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तामाददानस्य ब्रह्मगवीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of the Kshatriya who takes to himself that Brahman-cow, who scathes  
 the Brahman,—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -408,9 +408,9 @@ the Brahman,—
 Of the Kshatriya who taketh to himself this Brahman's cow and oppresseth the Brahman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तामा॒ददा॑नस्य ब्रह्मग॒वीं जि॑न॒तो ब्रा॑ह्म॒णं क्ष॒त्रिय॑स्य ॥
+ता᳓म् आद᳓दानस्य ब्रह्मगवीं᳓ जिनतो᳓ ब्राह्मणं᳓ क्षत्रि᳓यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -466,13 +466,13 @@ Of the Kshatriya who taketh to himself this Brahman's cow and oppresseth the Bra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/06_apa_krAmati.md">
-<details open><summary><h3>०६ अप क्रामति ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अप क्रामति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. There departs the happiness (*sunṛ́tā*), the heroism, the good luck.
 
-##### Notes
+###### Notes
 ⌊The London Anukr. text reads *prathamā bhāu prājāpatyānuṣṭu  
 pakrāmatīti* (vs. 6) *satyena* (etc., vs. 2): may be the *pratīka* of  
 vs. 6 is misplaced and should be put before \[*u*\]*bhāu* (vs. 6 can be  
@@ -491,9 +491,9 @@ pan̄kti.*\]
 The glory, the heroism, and the favouring fortune depart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑ क्रामति सू॒नृता॑ वी॒र्यं१॒॑ पुण्या॑ ल॒क्ष्मीः ॥
+अ᳓प क्रामति सूनृ᳓ता वीर्य᳙१ं पु᳓न्या लक्ष्मीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -549,14 +549,14 @@ The glory, the heroism, and the favouring fortune depart.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/07_ojashcha_tejashcha.md">
-<details open><summary><h3>०७ ओजश्च तेजश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ओजश्च तेजश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Both force, and brilliancy, and power, and strength, and speech, and  
 sense (*indriyá*), and fortune, and virtue (*dhárma*),—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -564,9 +564,9 @@ sense (*indriyá*), and fortune, and virtue (*dhárma*),—
 The energy and vigour, the power and might the speech and mental strength, the glory and duty;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओज॑श्च॒ तेज॑श्च॒ सह॑श्च॒ बलं॑ च॒ वाक्चे॑न्द्रि॒यं च॒ श्रीश्च॒ धर्म॑श्च ॥
+ओ᳓जश् च ते᳓जश् च स᳓हश् च ब᳓लं च वा᳓क् चेन्द्रियं᳓ च श्री᳓श् च ध᳓र्मश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -632,15 +632,15 @@ The energy and vigour, the power and might the speech and mental strength, the g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/08_brahma_cha.md">
-<details open><summary><h3>०८ ब्रह्म च ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ ब्रह्म च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. And holiness (*bráhman*), and dominion ⌊*kṣatrám*⌋, and kingdom, and  
 subjects (*víśas*), and brightness (*tvíṣi*), and glory, and honor, and  
 property,—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -648,9 +648,9 @@ property,—
 Devotion and princely sway, kingship and people, brilliance and honour, and splendour and wealth;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ च क्ष॒त्रं च॑ रा॒ष्ट्रं च॒ विश॑श्च॒ त्विषि॑श्च॒ यश॑श्च॒ वर्च॑श्च॒ द्रवि॑णं च ॥
+ब्र᳓ह्म च क्षत्रं᳓ च राष्ट्रं᳓ च वि᳓शश् च त्वि᳓षिश् च य᳓शश् च व᳓र्चश् च द्र᳓विणं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -715,14 +715,14 @@ Devotion and princely sway, kingship and people, brilliance and honour, and sple
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/09_Ayushcha_rUpam.md">
-<details open><summary><h3>०९ आयुश्च रूपम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ आयुश्च रूपम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. And life-time, and form, and name, and fame, and breath, and  
 expiration, and sight, and hearing,—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -730,9 +730,9 @@ expiration, and sight, and hearing,—
 Long life and goodly form, and name and fame, inbreathing and expiration, and sight, and hearing;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑श्च रू॒पं च॒ नाम॑ च की॒र्तिश्च॑ प्रा॒णश्चा॑पा॒नश्च॒ चक्षु॑श्च॒ श्रोत्रं॑ च ॥
+आ᳓युश् च रूपं᳓ च ना᳓म च कीर्ति᳓श् च प्राण᳓श् चापान᳓श् च च᳓क्षुश् च श्रो᳓त्रं च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -798,15 +798,15 @@ Long life and goodly form, and name and fame, inbreathing and expiration, and si
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/10_payashcha_rasashchAnnam.md">
-<details open><summary><h3>१० पयश्च रसश्चान्नम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० पयश्च रसश्चान्नम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. And milk, and sap, and food, and food-eating, and righteousness,  
 and truth, and sacrifice (*iṣṭá*), and bestowal (*pūrtá*), and progeny,  
 and cattle:—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -814,9 +814,9 @@ and cattle:—
 Milk and flavour, and food and nourishment, and right and truth, and action and fulfilment, and children and cattle;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पय॑श्च॒ रस॒श्चान्नं॑ चा॒न्नाद्यं॑ च॒र्तं च॑ स॒त्यं चे॒ष्टं च॑ पू॒र्तं च॑ प्र॒जा च॑ प॒शव॑श्च ॥
+प᳓यश् च र᳓सश् चा᳓न्नं चान्ना᳓द्यं च र्तं᳓ च सत्यं᳓ चेष्टं᳓ च पूर्तं᳓ च प्रजा᳓ च पश᳓वश् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -886,14 +886,14 @@ Milk and flavour, and food and nourishment, and right and truth, and action and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/11_tAni_sarvANyapa.md">
-<details open><summary><h3>११ तानि सर्वाण्यप ...{Loading}...</h3></summary>
+<details open><summary><h6>११ तानि सर्वाण्यप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. All these depart from the Kshatriya who takes to himself the  
 Brahman-cow, who scathes the Brahman.
 
-##### Notes
+###### Notes
 Lit. 'all these of the K.,' 'that belong to him.' Ppp. omits vs. 10, and  
 abbreviates vs. 9 to *āyuś ca śrotraṁ ca*, and vs. 11 to *tāni sarvāṇy  
 apa krāmanti kṣatriyasya*. All our *saṁhitā*-mss. read in vs. 10 *ca  
@@ -937,9 +937,9 @@ anuṣṭubh; 14, 26. sāmny uṣṇih; 15. gāyatrī; 16, 17, 19, 20. prājāpa
 All these blessings of a Kshatriya depart from him when he oppresseth the Brahman and taketh to himself the hhman's cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तानि॒ सर्वा॒ण्यप॑ क्रामन्ति ब्रह्मग॒वीमा॒ददा॑नस्य जिन॒तो ब्रा॑ह्म॒णं क्ष॒त्रिय॑स्य ॥
+ता᳓नि स᳓र्वाण्य् अ᳓प क्रामन्ति ब्रह्मगवी᳓म् आद᳓दानस्य जिनतो᳓ ब्राह्मणं᳓ क्षत्रि᳓यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -998,14 +998,14 @@ All these blessings of a Kshatriya depart from him when he oppresseth the Brahma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/12_saiShA_bhImA.md">
-<details open><summary><h3>१२ सैषा भीमा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ सैषा भीमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. This same Brahman-cow \[is\] fearful, having deadly poison,  
 witchcraft incarnate (*sākṣā́t*), *kū́lbaja* when covered.
 
-##### Notes
+###### Notes
 *Kū́lbaja* occurs only here and in vs. 53 below; in the latter verse,  
 Ppp. reads instead *pūlyājām*.
 </details>
@@ -1015,9 +1015,9 @@ Ppp. reads instead *pūlyājām*.
 Terrible is she this Brahman's cow, and fearfully venomous, visibly witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सैषा भी॒मा ब्र॑ह्मग॒व्य१॒॑घवि॑षा सा॒क्षात्कृ॒त्या कूल्ब॑ज॒मावृ॑ता ॥
+सै᳓षा᳓ भीमा᳓ ब्रह्मगव्य् अ᳙१घ᳓विषा साक्षा᳓त् कृत्या᳓ कू᳓ल्बजम् आ᳓वृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1076,13 +1076,13 @@ Terrible is she this Brahman's cow, and fearfully venomous, visibly witchcraft.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/13_sarvANyasyAM_ghorANi.md">
-<details open><summary><h3>१३ सर्वाण्यस्यां घोराणि ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ सर्वाण्यस्यां घोराणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. In her are all terrible things and all deaths.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1090,9 +1090,9 @@ Terrible is she this Brahman's cow, and fearfully venomous, visibly witchcraft.
 In her are all horrors and all death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑ण्यस्यां घो॒राणि॒ सर्वे॑ च मृ॒त्यवः॑ ॥
+स᳓र्वाण्य् अस्यां घोरा᳓णि स᳓र्वे च मृत्य᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1148,13 +1148,13 @@ In her are all horrors and all death.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/14_sarvANyasyAM_krUrANi.md">
-<details open><summary><h3>१४ सर्वाण्यस्यां क्रूराणि ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ सर्वाण्यस्यां क्रूराणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. In her are all cruel things, all men-killers (*puruṣavadhá*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1162,9 +1162,9 @@ In her are all horrors and all death.
 In her are all dreadful, deeds, all slaughters of mankind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑ण्यस्यां क्रू॒राणि॒ सर्वे॑ पुरुषव॒धाः ॥
+स᳓र्वाण्य् अस्यां क्रूरा᳓णि स᳓र्वे पुरुषवधाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1219,14 +1219,14 @@ In her are all dreadful, deeds, all slaughters of mankind.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/15_sA_brahmajyam.md">
-<details open><summary><h3>१५ सा ब्रह्मज्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ सा ब्रह्मज्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. This Brahman-cow, when taken to oneself, binds the Brahman-scather,  
 the god-reviler, in the shackle of death.
 
-##### Notes
+###### Notes
 Several of the *saṁhitā*-mss. (Bs.P.M.W.E.) read *-gavy ā̀3dīyá-*,  
 curiously enough. All our mss. have *páḍv-*, and one or two *-vīṅś-* or  
 *-viṅś-*. The verse admits of being read as a *gāyatrī*, probably not by  
@@ -1238,9 +1238,9 @@ accident, and might better have been printed as such.
 This, the Brahman's cow, being appropriated, holdeth bound in the fetter of Death the oppressor of the Brahman, the blas- phemer of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा ब्र॑ह्म॒ज्यं दे॑वपी॒युं ब्र॑ह्मग॒व्या᳡दी॒यमा॑ना मृ॒त्योः पड्वी॑ष॒ आ द्य॑ति ॥
+सा᳓ ब्रह्मज्यं᳓ देवपीयुं᳓ ब्रह्मगव्य् आ᳙दीय᳓माना मृत्योः᳓ प᳓द्वीष आ᳓ द्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1299,14 +1299,14 @@ This, the Brahman's cow, being appropriated, holdeth bound in the fetter of Deat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/16_meniH_shatavadhA.md">
-<details open><summary><h3>१६ मेनिः शतवधा ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ मेनिः शतवधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Verily (*hí*) a hundred-killing weapon (*mení*) is she; verily the  
 destruction of the Brahman-scather is she.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1314,9 +1314,9 @@ destruction of the Brahman-scather is she.
 A hundred-killing bolt is she: she slays the Brahman's injurer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒निः श॒तव॑धा॒ हि सा ब्र॑ह्म॒ज्यस्य॒ क्षिति॒र्हि सा ॥
+मेनिः᳓ शत᳓वधा हि᳓ सा᳓ ब्रह्मज्य᳓स्य क्षि᳓तिर् हि᳓ सा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1374,14 +1374,14 @@ A hundred-killing bolt is she: she slays the Brahman's injurer.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/17_tasmAdvai_brAhmaNAnAm.md">
-<details open><summary><h3>१७ तस्माद्वै ब्राह्मणानाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ तस्माद्वै ब्राह्मणानाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Therefore indeed is the cow of the Brahmans hard to be dared  
 against by one who understands (*vi-jñā*).\*
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1389,9 +1389,9 @@ against by one who understands (*vi-jñā*).\*
 Therefore the Brahmans' cow is held inviolable by the wise.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒द्वै ब्रा॑ह्म॒णानां॒ गौर्दु॑रा॒धर्षा॑ विजान॒ता ॥
+त᳓स्माद् वै᳓ ब्राह्मणा᳓नां गौ᳓र् दुराध᳓र्षा विजानता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1447,14 +1447,14 @@ Therefore the Brahmans' cow is held inviolable by the wise.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/18_vajro_dhAvantI.md">
-<details open><summary><h3>१८ वज्रो धावन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ वज्रो धावन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. \[She is\] a thunderbolt when running, Vāiśvānara when driven up  
 (*údvīta*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1462,9 +1462,9 @@ Therefore the Brahmans' cow is held inviolable by the wise.
 Running she is a thunderbolt, when driven away she is Vaisva- nara;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वज्रो॒ धाव॑न्ती वैश्वान॒र उद्वी॑ता ॥
+व᳓ज्रो धा᳓वन्ती वैश्वानर᳓ उ᳓द्वीता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1518,14 +1518,14 @@ Running she is a thunderbolt, when driven away she is Vaisva- nara;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/19_hetiH_shaphAnutkhidantI.md">
-<details open><summary><h3>१९ हेतिः शफानुत्खिदन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ हेतिः शफानुत्खिदन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. A missile when extracting (*ut-khid*) her hoofs, the great god when  
 looking away.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1533,9 +1533,9 @@ looking away.
 An arrow when she draweth up her hooves, and Mahadeva when she looketh around;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हे॒तिः श॒फानु॑त्खि॒दन्ती॑ महादे॒वो॒३॒॑पेक्ष॑माणा ॥
+हेतिः᳓ शफा᳓न् उत्खिद᳓न्ती महादेवो᳙३ ऽपे᳓क्षमाणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1584,20 +1584,20 @@ An arrow when she draweth up her hooves, and Mahadeva when she looketh around;
 
 ## २० क्षुरपविरीक्षमाणा वाश्यमानाभि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/005_brahmagavI/20_xurapavirIxamANA_vAshyamAnAbhi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-क्षुर᳓पविरी᳓क्षमाणा वा᳓श्यमानाभि᳓ स्फूर्ज᳓ति᳓ ॥
+क्षुर᳓पविरी᳓क्षमाणा वा᳓श्यमानाभि᳓ स्फूर्जति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/20_xurapavirIxamANA_vAshyamAnAbhi.md">
-<details open><summary><h3>२० क्षुरपविरीक्षमाणा वाश्यमानाभि ...{Loading}...</h3></summary>
+<details open><summary><h6>२० क्षुरपविरीक्षमाणा वाश्यमानाभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Keen-edged (*kṣurápavi*) when looking; when bellowing, she thunders  
 at one.
 
-##### Notes
+###### Notes
 Bp. reads *vā́sya-*. Vss. 19 and 20 were perhaps intended as metrical (8  
 + 8). ⌊As to *mení*, vs. 16, cf. Geldner, *Festgruss an Böhtlingk*, p.  
 32.⌋
@@ -1608,9 +1608,9 @@ Bp. reads *vā́sya-*. Vss. 19 and 20 were perhaps intended as metrical (8
 Sharp as a razor when she beholdeth, she thundereth when she belloweth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॒रप॑वि॒रीक्ष॑माणा॒ वाश्य॑माना॒भि स्फू॒र्जति ॥
+क्षुर᳓पविर् ई᳓क्षमाणा वा᳓श्यमानाभि᳓ स्फूर्जति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1665,14 +1665,14 @@ Sharp as a razor when she beholdeth, she thundereth when she belloweth.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/21_mRtyurhinkRNvatyugro_devaH.md">
-<details open><summary><h3>२१ मृत्युर्हिङ्कृण्वत्युग्रो देवः ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ मृत्युर्हिङ्कृण्वत्युग्रो देवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Death when uttering *hing;* the formidable god when slinging about  
 her tail.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. read *-tyù3gró* ⌊K. *ū̀g-*⌋. This verse also has  
 16 syllables, divisible into 8 + 8, but evidently only by accident.
 </details>
@@ -1682,9 +1682,9 @@ All the *saṁhitā*-mss. read *-tyù3gró* ⌊K. *ū̀g-*⌋. This verse also h
 Death is she when she loweth, and a fierce God when she whis- keth her tail;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्युर्हि॑ङ्कृण्व॒त्यु१॒॑ग्रो दे॒वः पुच्छं॑ प॒र्यस्य॑न्ती ॥
+मृत्यु᳓र् हिङ्कृण्वत्य् उ᳙१ग्रो᳓ देवः᳓ पु᳓छं पर्य᳓स्यन्ती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1740,14 +1740,14 @@ Death is she when she loweth, and a fierce God when she whis- keth her tail;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/22_sarvajyAniH_karNau.md">
-<details open><summary><h3>२२ सर्वज्यानिः कर्णौ ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ सर्वज्यानिः कर्णौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Total scathing when twisting about her ears; king-*yákṣma* when  
 urinating.
 
-##### Notes
+###### Notes
 The Anukr. does not heed that the verse has one syllable too many for a  
 regular *sāmnī bṛhatī*.
 </details>
@@ -1757,9 +1757,9 @@ regular *sāmnī bṛhatī*.
 Utter destruction when she moveth her ears this way and that, Consumption when she droppeth water;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑र्वज्या॒निः कर्णौ॑ वरीव॒र्जय॑न्ती राजय॒क्ष्मो मेह॑न्ती ॥
+सर्वज्यानिः᳓ क᳓र्णौ वरीवर्ज᳓यन्ती राजयक्ष्मो᳓ मे᳓हन्ती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1814,13 +1814,13 @@ Utter destruction when she moveth her ears this way and that, Consumption when s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/23_menirduhyamAnA_shIrShaktirdugdhA.md">
-<details open><summary><h3>२३ मेनिर्दुह्यमाना शीर्षक्तिर्दुग्धा ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ मेनिर्दुह्यमाना शीर्षक्तिर्दुग्धा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. A weapon (*mení*) when being milked; headache when milked.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1828,9 +1828,9 @@ Utter destruction when she moveth her ears this way and that, Consumption when s
 A missile when milking, pain in the head when milked;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒निर्दु॒ह्यमा॑ना शीर्ष॒क्तिर्दु॒ग्धा ॥
+मेनि᳓र् दुह्य᳓माना शीर्षक्ति᳓र् दुग्धा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1884,13 +1884,13 @@ A missile when milking, pain in the head when milked;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/24_sedirupatiShThantI_mithoyodhaH.md">
-<details open><summary><h3>२४ सेदिरुपतिष्ठन्ती मिथोयोधः ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ सेदिरुपतिष्ठन्ती मिथोयोधः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Debility when approaching (*upa-sthā*); mutual strife when felt of.
 
-##### Notes
+###### Notes
 *Párāmṛṣṭā* might also come from root *mṛj* and mean 'rubbed off.'
 </details>
 
@@ -1899,9 +1899,9 @@ A missile when milking, pain in the head when milked;
 The taking away of strength when she approacheth, a hand-to- hand fighter when roughly touched;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-से॒दिरु॑प॒तिष्ठ॑न्ती मिथोयो॒धः परा॑मृष्टा ॥
+सेदि᳓र् उपति᳓ष्ठन्ती मिथोयोधः᳓ प᳓रामृष्टा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1955,14 +1955,14 @@ The taking away of strength when she approacheth, a hand-to- hand fighter when r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/25_sharavyA_mukhe-pinahyamAna.md">
-<details open><summary><h3>२५ शरव्या मुखेऽपिनह्यमान ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ शरव्या मुखेऽपिनह्यमान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. A shaft when her mouth is being fastened up; mishap (*ṛ́ti*) when  
 being slain.
 
-##### Notes
+###### Notes
   
   
   
@@ -1977,9 +1977,9 @@ The *pada*-text has *api॰nahyámāne*, and two or three of our
 Wounding like an arrow when she is fastened by her mouth, contention when she is beaten;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑र॒व्या॒३॒॑ मुखे॑ऽपिन॒ह्यमा॑न॒ ऋति॑र्ह॒न्यमा॑ना ॥
+शरव्या᳙३ मु᳓खे ऽपिनह्य᳓मान ऋ᳓तिर् हन्य᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2034,13 +2034,13 @@ Wounding like an arrow when she is fastened by her mouth, contention when she is
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/26_aghaviShA_nipatantI.md">
-<details open><summary><h3>२६ अघविषा निपतन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ अघविषा निपतन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Deadly poisonous when falling down; darkness when fallen down.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2048,9 +2048,9 @@ Wounding like an arrow when she is fastened by her mouth, contention when she is
 Fearfully venomous when falling, darkness when she hath fallen down.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घवि॑षा नि॒पत॑न्ती॒ तमो॒ निप॑तिता ॥
+अघ᳓विषा निप᳓तन्ती त᳓मो नि᳓पतिता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2104,14 +2104,14 @@ Fearfully venomous when falling, darkness when she hath fallen down.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/27_anugachChantI_prANAnupa.md">
-<details open><summary><h3>२७ अनुगच्छन्ती प्राणानुप ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ अनुगच्छन्ती प्राणानुप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. Going after him, the Brahman-cow exhausts the breaths of the  
 Brahman-scather.
 
-##### Notes
+###### Notes
 \[**Paryāya IV.**—*ekādaśa. 28. āsurī gāyatrī; 29, 37. āsury anuṣṭubh;  
 30. sāmny anuṣṭubh; 31. yājuṣī triṣṭubh; 32. sāmnī gāyatrī; 33, 34.  
 sāmnī bṛhatī; 35. bhurik sāmny anuṣṭubh; 36. sāmny uṣṇih; 38. pratiṣṭhā  
@@ -2123,9 +2123,9 @@ gāyatrī.*\]
 Following him, the Brahman's cow extinguisheth the vital breath of the injurer of the Brahman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नु॒गच्छ॑न्ती प्रा॒णानुप॑ दासयति ब्रह्मग॒वी ब्र॑ह्म॒ज्यस्य॑ ॥
+अनुग᳓छन्ती प्राणा᳓न् उ᳓प दासयति ब्रह्मगवी᳓ ब्रह्मज्य᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2181,14 +2181,14 @@ Following him, the Brahman's cow extinguisheth the vital breath of the injurer o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/28_vairaM_vikRtyamAnA.md">
-<details open><summary><h3>२८ वैरं विकृत्यमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ वैरं विकृत्यमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. \[She is\] hostility when being cut up, the eating of one's  
 children when being shared out.
 
-##### Notes
+###### Notes
 Two of the *pada*-texts (D.Kp.) read *pāútra॰ādyam*. It is so difficult  
 in most mss. to distinguish *dy* and *gh*, that the reading *pāútrāgham*  
 (cf. *pāútram aghám*, xii. 3. 14), which Pet. Lex. conjectures as an  
@@ -2200,9 +2200,9 @@ emendation, might possibly be intended here.
 Hostility when being cut to pieces, woe to children when the portions are distributed,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वैरं॑ विकृ॒त्यमा॑ना॒ पौत्रा॑द्यं विभा॒ज्यमा॑ना ॥
+वै᳓रं विकृत्य᳓माना पौ᳓त्राद्यं विभाज्य᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2256,13 +2256,13 @@ Hostility when being cut to pieces, woe to children when the portions are distri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/29_devahetirhriyamANA_vyRddhirhRtA.md">
-<details open><summary><h3>२९ देवहेतिर्ह्रियमाणा व्यृद्धिर्हृता ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ देवहेतिर्ह्रियमाणा व्यृद्धिर्हृता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. A gods' missile when being taken, failure when taken.
 
-##### Notes
+###### Notes
 The participles, especially the present passive ones, in these verses,  
 are very much bungled over by the mss. For *hriyámāṇā*. here are read  
 *hriy-*, *hrīy-*, *hṛy-*, *hiy-;* and Bp. has *ṛtā́* for *hṛtā́*. It is  
@@ -2276,9 +2276,9 @@ resolution *ví-ṛd-*.
 A destructive missile of Gods when she is being seized, misfortune when carried away;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वहे॒तिर्ह्रि॒यमा॑णा॒ व्यृ᳡द्धिर्हृ॒ता ॥
+देवहेति᳓र् ह्रिय᳓माणा व्यृ᳙द्धि᳓र् हृता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2332,13 +2332,13 @@ A destructive missile of Gods when she is being seized, misfortune when carried 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/30_pApmAdhidhIyamAnA_pAruShyamavadhIyamAnA.md">
-<details open><summary><h3>३० पाप्माधिधीयमाना पारुष्यमवधीयमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>३० पाप्माधिधीयमाना पारुष्यमवधीयमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Evil when being set on, harshness when being set down.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2346,9 +2346,9 @@ A destructive missile of Gods when she is being seized, misfortune when carried 
 Misery while being additionally acquired, contumely and abuse while being put in the stall;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒प्माधि॑धी॒यमा॑ना॒ पारु॑ष्यमवधी॒यमा॑ना ॥
+पाप्मा᳓धिधीय᳓माना पा᳓रुष्यम् अवधीय᳓माना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2401,13 +2401,13 @@ Misery while being additionally acquired, contumely and abuse while being put in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/31_viShaM_prayasyantI.md">
-<details open><summary><h3>३१ विषं प्रयस्यन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ विषं प्रयस्यन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. Poison when heating (? *pra-yas*), *takmán* when heated.
 
-##### Notes
+###### Notes
 All the mss. read *práyastā*, but Bp. has *pra॰yáṅchaṅtī*, Bs.  
 *-yachantī*, emended to *-yasy-*, P.M.W. *-yásyaṅchaṅtī* (M. emended to  
 *-yasy-* ⌊?⌋).
@@ -2418,9 +2418,9 @@ All the mss. read *práyastā*, but Bp. has *pra॰yáṅchaṅtī*, Bs.
 Poison when in agitation, fever when seasoned with condi- ments;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षं प्र॒यस्य॑न्ती त॒क्मा प्रय॑स्ता ॥
+विषं᳓ प्रय᳓स्यन्ती तक्मा᳓ प्र᳓यस्ता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2474,13 +2474,13 @@ Poison when in agitation, fever when seasoned with condi- ments;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/32_aghaM_pachyamAnA.md">
-<details open><summary><h3>३२ अघं पच्यमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ अघं पच्यमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. Evil (*aghá*) when being cooked, bad dreaming when cooked.
 
-##### Notes
+###### Notes
 The description of the Anukr. implies the resolution *-pni-am*.
 </details>
 
@@ -2489,9 +2489,9 @@ The description of the Anukr. implies the resolution *-pni-am*.
 Sin while she is cooking, evil dream when she is cooked;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घं प॒च्यमा॑ना दुः॒ष्वप्न्यं॑ प॒क्वा ॥
+अघं᳓ प्रच्य᳓माना दुष्व᳓प्न्यं पक्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2545,14 +2545,14 @@ Sin while she is cooking, evil dream when she is cooked;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/33_mUlabarhaNI_paryAkriyamANA.md">
-<details open><summary><h3>३३ मूलबर्हणी पर्याक्रियमाणा ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ मूलबर्हणी पर्याक्रियमाणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. Uprooting when being turned about (? *pari-ā-kṛ*), destruction when  
 turned about.
 
-##### Notes
+###### Notes
 The participles are rendered according to the Pet. Lexx. The Anukr.  
 expects us to resolve *pari-ā-* once, but not both times. Bp. reads  
 *-ākrīyá-*.
@@ -2563,9 +2563,9 @@ expects us to resolve *pari-ā-* once, but not both times. Bp. reads
 Uprooting when she is being turned round, destruction when she hath been turned round;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॑ल॒बर्ह॑णी पर्याक्रि॒यमा॑णा॒ क्षितिः॑ प॒र्याकृ॑ता ॥
+मूलब᳓र्हणी पर्याक्रिय᳓माणा क्षि᳓तिः पर्या᳓कृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2619,14 +2619,14 @@ Uprooting when she is being turned round, destruction when she hath been turned 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/34_asanjnA_gandhena.md">
-<details open><summary><h3>३४ असञ्ज्ञा गन्धेन ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ असञ्ज्ञा गन्धेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. Discord by smell; pain (*śúc*) when being taken up, a poison-snake  
 when taken up.
 
-##### Notes
+###### Notes
 The *pada*-text leaves both participles undivided, as prescribed by  
 Prāt. iv. 62. 'Taken up,' doubtless in preparation for being served up  
 as food. Bp. reads *udhrīyá-*.
@@ -2637,9 +2637,9 @@ as food. Bp. reads *udhrīyá-*.
 Discord by her smell, grief when she is being eviscerated: ser- pent with poison in its fang when drawn;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असं॑ज्ञा ग॒न्धेन॒ शुगु॑द्ध्रि॒यमा॑णाशीवि॒ष उद्धृ॑ता ॥
+अ᳓संज्ञा गन्धे᳓न शु᳓ग् उद्ध्रिय᳓माणाशीविष᳓ उ᳓द्धृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2695,13 +2695,13 @@ Discord by her smell, grief when she is being eviscerated: ser- pent with poison
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/35_abhUtirupahriyamANA_parAbhUtirupahRtA.md">
-<details open><summary><h3>३५ अभूतिरुपह्रियमाणा पराभूतिरुपहृता ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ अभूतिरुपह्रियमाणा पराभूतिरुपहृता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. Non-prosperity when being served up, disaster when served up.
 
-##### Notes
+###### Notes
 The mss. again fluctuate between *-hriyá-*, *-hrīyá-*, *-hiyá-*, and, at  
 the end, between *-hṛtā*, *-hatā* (P.M.p.m.W.), and *-hūtā*. (D.). The  
 Anukr. notices this time that the verse is *bhurij*.
@@ -2712,9 +2712,9 @@ Anukr. notices this time that the verse is *bhurij*.
 Loss of power while sacrificially presented, humiliation when she hath been offered;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभू॑तिरुपह्रि॒यमा॑णा॒ परा॑भूति॒रुप॑हृता ॥
+अ᳓भूतिर् उपह्रिय᳓माणा प᳓राभूतिर् उ᳓पहृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2768,13 +2768,13 @@ Loss of power while sacrificially presented, humiliation when she hath been offe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/36_sharvaH_kruddhaH.md">
-<details open><summary><h3>३६ शर्वः क्रुद्धः ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ शर्वः क्रुद्धः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. śarva angered when being dressed (*piś*), śimidā when dressed.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2782,9 +2782,9 @@ Loss of power while sacrificially presented, humiliation when she hath been offe
 Wrathful Sarva while being carved. Simida when cut up:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒र्वः क्रु॒द्धः पि॒श्यमा॑ना॒ शिमि॑दा पिशि॒ता ॥
+शर्वः᳓ क्रुद्धः᳓ पिश्य᳓माना शि᳓मिदा पिशिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2839,13 +2839,13 @@ Wrathful Sarva while being carved. Simida when cut up:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/37_avartirashyamAnA_nirRtirashitA.md">
-<details open><summary><h3>३७ अवर्तिरश्यमाना निरृतिरशिता ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ अवर्तिरश्यमाना निरृतिरशिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. Ruin when being partaken of, perdition when partaken of.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2853,9 +2853,9 @@ Wrathful Sarva while being carved. Simida when cut up:
 Poverty while she is being eaten. Destruction when eaten.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑र्तिर॒श्यमा॑ना॒ निरृ॑तिरशि॒ता ॥
+अ᳓वर्तिर् अश्य᳓माना नि᳓रृतिर् अशिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2909,14 +2909,14 @@ Poverty while she is being eaten. Destruction when eaten.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/38_ashitA_lokAchChinatti.md">
-<details open><summary><h3>३८ अशिता लोकाच्छिनत्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ अशिता लोकाच्छिनत्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. When partaken of, the Brahman-cow cuts off the Brahman-scather from  
 the world, from both this one and the one yonder.
 
-##### Notes
+###### Notes
 Bp. appears to read *lokā́n*, and M.R.T. correspondingly *-ā́ṅ ch-;* O.  
 ⌊D.Kp.⌋ have *-ā́t ch-;* the rest *-ā́ ch-*, which means *-ā́c ch-*, since  
 *ch* and *cch* are equivalent and exchangeable. The metrical definition  
@@ -2934,9 +2934,9 @@ bhurih sāmny anuṣṭubh; 42. āsurī bṛhatī; 43. sāmnī bṛhatī; 44.
 The Brahman's cow when eaten cuts off the injurer of Brahmans both from this world and from the world yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑शि॒ता लो॒काच्छि॑नत्ति ब्रह्मग॒वी ब्र॑ह्म॒ज्यम॒स्माच्चा॒मुष्मा॑च्च ॥
+अशिता᳓ लोका᳓च् छिनत्ति ब्रह्मगवी᳓ ब्रह्मज्य᳓म् अस्मा᳓च् चामु᳓ष्माच् च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2995,14 +2995,14 @@ The Brahman's cow when eaten cuts off the injurer of Brahmans both from this wor
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/39_tasyA_Ahananam.md">
-<details open><summary><h3>३९ तस्या आहननम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ तस्या आहननम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. The slaying of her is witchcraft, her cutting up (*āśásana*) is a  
 weapon (*mení*), the contents of her bowels a secret charm.
 
-##### Notes
+###### Notes
 All of these, of course, understood as directed against the offender.  
 Ppp. combines *tasyā ”han-*.
 </details>
@@ -3012,9 +3012,9 @@ Ppp. combines *tasyā ”han-*.
 Her slaughter is the sin of witchcraft, her cutting-up is a thunder- bolt, her undigested grass is a secret spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्या॑ आ॒हन॑नं कृ॒त्या मे॒निरा॒शस॑नं वल॒ग ऊब॑ध्यम् ॥
+त᳓स्या आह᳓ननं कृत्या᳓ मेनि᳓र् आश᳓सनं वलग᳓ ऊ᳓बध्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3071,13 +3071,13 @@ Her slaughter is the sin of witchcraft, her cutting-up is a thunder- bolt, her u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/40_asvagatA_parihNutA.md">
-<details open><summary><h3>४० अस्वगता परिह्णुता ...{Loading}...</h3></summary>
+<details open><summary><h6>४० अस्वगता परिह्णुता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. \[She is\] homelessness when hidden (? *pari-hnu*).
 
-##### Notes
+###### Notes
 The Pet. Lexx. conjecture *pari-hnu* (not found elsewhere) to mean  
 'disavow, disown.'
 </details>
@@ -3087,9 +3087,9 @@ The Pet. Lexx. conjecture *pari-hnu* (not found elsewhere) to mean
 Homelessness is she when denied her rights.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑स्व॒गता॒ परि॑ह्णुता ॥
+अस्वग᳓ता प᳓रिह्णुता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3141,14 +3141,14 @@ Homelessness is she when denied her rights.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/41_agniH_kravyAdbhUtvA.md">
-<details open><summary><h3>४१ अग्निः क्रव्याद्भूत्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ अग्निः क्रव्याद्भूत्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. The Brahman-cow, having become the flesh-eating Agni, entering into  
 the Brahman-scather, eats him.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3156,9 +3156,9 @@ the Brahman-scather, eats him.
 Having become Flesh-eating Agni the Brahman's cow entereth into and devoureth the oppressor of Brahmans.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः क्र॒व्याद्भू॒त्वा ब्र॑ह्मग॒वी ब्र॑ह्म॒ज्यं प्र॒विश्या॑त्ति ॥
+अग्निः᳓ क्रव्या᳓द् भूत्वा᳓ ब्रह्मगवी᳓ ब्रह्मज्यं᳓ प्रवि᳓श्यात्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3215,13 +3215,13 @@ Having become Flesh-eating Agni the Brahman's cow entereth into and devoureth th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/42_sarvAsyAngA_parvA.md">
-<details open><summary><h3>४२ सर्वास्याङ्गा पर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ सर्वास्याङ्गा पर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. All his limbs, joints, roots, she cuts off (*vraśc*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3229,9 +3229,9 @@ Having become Flesh-eating Agni the Brahman's cow entereth into and devoureth th
 She sunders all his members, joints, and roots.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒स्याङ्गा॒ पर्वा॒ मूला॑नि वृश्चति ॥
+स᳓र्वास्या᳓ङ्गा प᳓र्वा मू᳓लानि वृश्चति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3287,14 +3287,14 @@ She sunders all his members, joints, and roots.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/43_Chinattyasya_pitRbandhu.md">
-<details open><summary><h3>४३ छिनत्त्यस्य पितृबन्धु ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ छिनत्त्यस्य पितृबन्धु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. She severs (*chid*) his paternal connection, makes perish his  
 maternal connection.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3302,9 +3302,9 @@ maternal connection.
 She cuts off relationship on the father's side and destroys mater- nal kinship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छि॒नत्त्य॑स्य पितृब॒न्धु परा॑ भावयति मातृब॒न्धु ॥
+छिन᳓त्त्य् अस्य पितृबन्धु᳓ प᳓रा भावयति मातृबन्धु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3360,14 +3360,14 @@ She cuts off relationship on the father's side and destroys mater- nal kinship.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/44_vivAhAM_jnAtIntsarvAnapi.md">
-<details open><summary><h3>४४ विवाहां ज्ञातीन्त्सर्वानपि ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ विवाहां ज्ञातीन्त्सर्वानपि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. All the marriages, acquaintances of the Brahman-scather does the  
 Brahman-cow scorch (? *api-kṣā*), when not given back by a Kshatriya.
 
-##### Notes
+###### Notes
 Some of our mss. (O.D.T.R.) accent *-dīyámānā*, although part of them  
 (O.T.R.) have accented *-tríyeṇā́ ’pun-*. The description of the passage  
 (7 + 6: 8 + 10 = 31) by the Anukr. is very strange, and valueless.
@@ -3378,9 +3378,9 @@ Some of our mss. (O.D.T.R.) accent *-dīyámānā*, although part of them
 The Brahman's cow, not restored by a Kshatriya, ruins the marriages and all the kinsmen of the Brahman's oppressor.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑वा॒हां ज्ञा॒तीन्त्सर्वा॒नपि॑ क्षापयति ब्रह्मग॒वी ब्र॑ह्म॒ज्यस्य॑ क्ष॒त्रिये॒णापु॑नर्दीयमाना ॥
+विवाहां᳓ ज्ञाती᳓न्त् स᳓र्वान् अ᳓पि क्षापयति ब्रह्मगवी᳓ ब्रह्मज्य᳓स्य क्षत्रि᳓येणा᳓पुनर्दीयमाना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3439,14 +3439,14 @@ The Brahman's cow, not restored by a Kshatriya, ruins the marriages and all the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/45_avAstumenamasvagamaprajasaM_karotyaparAparaNo.md">
-<details open><summary><h3>४५ अवास्तुमेनमस्वगमप्रजसं करोत्यपरापरणो ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ अवास्तुमेनमस्वगमप्रजसं करोत्यपरापरणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 45. Without abode, without home, without progeny, she makes him; he  
 becomes without succession (?); he is destroyed:—
 
-##### Notes
+###### Notes
 The translation of *aparā॰paraṇá* (so the *pada*-text) is according to  
 the conjecture of the Pet. Lexx. The metrical definition of the Anukr.  
 implies reading *karoti ap-*.
@@ -3457,9 +3457,9 @@ implies reading *karoti ap-*.
 She makes him houseless, homeless, childless: he is extinguished without posterity to succeed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑वा॒स्तुमे॑न॒मस्व॑ग॒मप्र॑जसं करोत्यपरापर॒णो भ॑वति क्षी॒यते॑ ॥
+अवास्तु᳓म् एनम् अ᳓स्वगम् अ᳓प्रजसं करोत्य् अपरापरणो᳓ भवति क्षीय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3517,14 +3517,14 @@ She makes him houseless, homeless, childless: he is extinguished without posteri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/46_ya_evam.md">
-<details open><summary><h3>४६ य एवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ य एवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 46. Whatever Kshatriya takes to himself the cow of a Brahman who knoweth  
 thus.
 
-##### Notes
+###### Notes
 \[**Paryāya VI.**—*pañcadaśa. 47, 49, 51-53, 57-59, 61 (?). prājāpatyā  
 ’nuṣṭubh; 48. ārṣy anuṣṭubh; 50. sāmnī bṛhatī; 54, 55. prājāpatyo ‘ṣṇih;  
 56. āsurī gāyatrī; 60. gāyatrī.*\]
@@ -3535,9 +3535,9 @@ thus.
 So shall it be with the Kshatriya who takes to himself the cow of the Braman who hath this knowledge.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒वं वि॒दुषो॑ ब्राह्म॒णस्य॑ क्ष॒त्रियो॒ गामा॑द॒त्ते ॥
+य᳓ एवं᳓ विदु᳓षो ब्राह्मण᳓स्य क्षत्रि᳓यो गा᳓म् आदत्ते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3594,13 +3594,13 @@ So shall it be with the Kshatriya who takes to himself the cow of the Braman who
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/47_xipraM_vai.md">
-<details open><summary><h3>४७ क्षिप्रं वै ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ क्षिप्रं वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. Quickly, indeed, at his killing the vultures make a din (*āilabá*).
 
-##### Notes
+###### Notes
 Ppp. reads at the end *kurvatāi ’lavaṁ*. The text of the Anukr. seems  
 defective here. All that is said about the nine verses of 16 syllables  
 is as follows: *ādyā skandhogrīvīs tvayā pramūrṇam* ⌊vs. 61⌋  
@@ -3613,9 +3613,9 @@ described. Ludwig translates this whole section ⌊and the next⌋, p. 529.
 Quickly, when he is smitten down by death, the clamorous vul- tures cry:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्या॒हन॑ने॒ गृध्राः॑ कुर्वत ऐल॒बम् ॥
+क्षिप्रं᳓ वै᳓ त᳓स्याह᳓नने गृ᳓ध्राः कुर्वत ऐलब᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3672,14 +3672,14 @@ Quickly, when he is smitten down by death, the clamorous vul- tures cry:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/48_xipraM_vai.md">
-<details open><summary><h3>४८ क्षिप्रं वै ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ क्षिप्रं वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 48. Quickly, indeed, about his place of burning dance the long-haired  
 women, beating on the breast with the hand, making an evil din.
 
-##### Notes
+###### Notes
   
   
   
@@ -3696,9 +3696,9 @@ JAOS. xv., p. xlv.⌋
 Quickly around his funeral fire dance women with dishevelled locks, Striking the hand upon the breast and uttering their evil shriek.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्या॒दह॑नं॒ परि॑ नृत्यन्ति के॒शिनी॑राघ्ना॒नाः पा॒णिनोर॑सि कुर्वा॒णाः पा॒पमै॑ल॒बम् ॥
+क्षिप्रं᳓ वै᳓ त᳓स्याद᳓हनं प᳓रि नृत्यन्ति केशि᳓नीर् आघ्नानाः᳓ पाणि᳓नो᳓रसि कुर्वाणाः᳓ पाप᳓म् ऐलब᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3759,13 +3759,13 @@ Quickly around his funeral fire dance women with dishevelled locks, Striking the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/49_xipraM_vai.md">
-<details open><summary><h3>४९ क्षिप्रं वै ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ क्षिप्रं वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 49. Quickly, indeed, in his abodes do the wolves make a din.
 
-##### Notes
+###### Notes
 Ppp. reads, after *vāstuṣu*, *gan̄gānaṁ kurvate ‘pa vṛṣāt*.
 </details>
 
@@ -3774,9 +3774,9 @@ Ppp. reads, after *vāstuṣu*, *gan̄gānaṁ kurvate ‘pa vṛṣāt*.
 Quickly the wolves are howling in the habitation where he lived:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्य॒ वास्तु॑षु॒ वृकाः॑ कुर्वत ऐल॒बम् ॥
+क्षिप्रं᳓ वै᳓ त᳓स्य वा᳓स्तुषु वृ᳓काः कुर्वत ऐलब᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3831,14 +3831,14 @@ Quickly the wolves are howling in the habitation where he lived:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/50_xipraM_vai.md">
-<details open><summary><h3>५० क्षिप्रं वै ...{Loading}...</h3></summary>
+<details open><summary><h6>५० क्षिप्रं वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 50. Quickly, indeed, they ask about him: what that was, is this now  
 that?
 
-##### Notes
+###### Notes
 We should expect rather *kíṁ tád āsī́3t* ⌊instead of *yát tád* etc.⌋,  
 since without a question there is no good reason for the protracted *ī*.  
 Ludwig translates as if that were the reading. O.D.R. accent *ā́sī́3d*, as  
@@ -3851,9 +3851,9 @@ ataṁ nu dā*.
 Quickly they ask about him, What is this? What thing hath happened here?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षि॒प्रं वै तस्य॑ पृच्छन्ति॒ यत्तदासी॑३दि॒दं नु ता३दिति॑ ॥
+क्षिप्रं᳓ वै᳓ त᳓स्य पृछन्ति य᳓त् त᳓द् आ᳓सी३द् इदं᳓ नु᳓ ता᳓३द् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3914,13 +3914,13 @@ Quickly they ask about him, What is this? What thing hath happened here?
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/51_ChindhyA_chChindhi.md">
-<details open><summary><h3>५१ छिन्ध्या च्छिन्धि ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ छिन्ध्या च्छिन्धि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 51. Cut thou, cut on, cut forth, scorch, burn (*kṣā*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3928,9 +3928,9 @@ Quickly they ask about him, What is this? What thing hath happened here?
 Rend, rend to pieces, rend away, destroy, destroy him utterly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छि॒न्ध्या च्छि॑न्धि॒ प्र च्छि॒न्ध्यपि॑ क्षापय क्षा॒पय॑ ॥
+छिन्ध्य् आ᳓ छिन्धि प्र᳓ छिन्ध्य् अ᳓पि क्षापय क्षाप᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3988,14 +3988,14 @@ Rend, rend to pieces, rend away, destroy, destroy him utterly.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/52_AdadAnamAngirasi_brahmajyamupa.md">
-<details open><summary><h3>५२ आददानमाङ्गिरसि ब्रह्मज्यमुप ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ आददानमाङ्गिरसि ब्रह्मज्यमुप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 52. O daughter of An̄giras, exhaust thou the Brahman-scather, that takes  
 to himself \[the cow\].
 
-##### Notes
+###### Notes
 Ppp. reads *ādadhānam*.
 </details>
 
@@ -4004,9 +4004,9 @@ Ppp. reads *ādadhānam*.
 Destroy Angirasi! the wretch who robs and wrongs the Brah- mans, born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒ददा॑नमाङ्गिरसि ब्रह्म॒ज्यमुप॑ दासय ॥
+आद᳓दानम् आङ्गिरसि ब्रह्मज्य᳓म् उ᳓प दासय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4061,14 +4061,14 @@ Destroy Angirasi! the wretch who robs and wrongs the Brah- mans, born.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/53_vaishvadevI_hyuchyase.md">
-<details open><summary><h3>५३ वैश्वदेवी ह्युच्यसे ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ वैश्वदेवी ह्युच्यसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 53. For thou art called belonging to all the gods, witchcraft, *kū́lbaja*  
 when covered.
 
-##### Notes
+###### Notes
 Cf. vs. 12 above. Ppp. reads (as there noted) *pūlyājām*.
 </details>
 
@@ -4077,9 +4077,9 @@ Cf. vs. 12 above. Ppp. reads (as there noted) *pūlyājām*.
 Of evil womb, thou witchcraft hid, for Vaisvadevi is thy name,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वदे॒वी ह्यु१॒॑च्यसे॑ कृ॒त्या कूल्ब॑ज॒मावृ॑ता ॥
+वैश्वदेवी᳓ ह्य् उ᳙१च्य᳓से कृत्या᳓ कू᳓ल्बजम् आ᳓वृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4135,13 +4135,13 @@ Of evil womb, thou witchcraft hid, for Vaisvadevi is thy name,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/54_oShantI_samoShantI.md">
-<details open><summary><h3>५४ ओषन्ती समोषन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>५४ ओषन्ती समोषन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 54. Burning (*uṣ*), consuming, thunderbolt of the brahman.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4149,9 +4149,9 @@ Of evil womb, thou witchcraft hid, for Vaisvadevi is thy name,
 Consuming, burning all things up, the thunderbolt of spell and charm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑न्ती स॒मोष॑न्ती॒ ब्रह्म॑णो॒ वज्रः॑ ॥
+ओ᳓षन्ती समो᳓षन्ती ब्र᳓ह्मणो व᳓ज्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4205,13 +4205,13 @@ Consuming, burning all things up, the thunderbolt of spell and charm.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/55_xurapavirmRtyurbhUtvA_vi.md">
-<details open><summary><h3>५५ क्षुरपविर्मृत्युर्भूत्वा वि ...{Loading}...</h3></summary>
+<details open><summary><h6>५५ क्षुरपविर्मृत्युर्भूत्वा वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 55. Having become a keen-edged death, run thou out.
 
-##### Notes
+###### Notes
 Ppp. reads *vibhāvasuḥ* instead of *vi dhāva tvam;* the latter reading  
 probably carries on the figure implied in *kṣurapavi*, which applies  
 especially to the armed wheels of a battle-chariot.
@@ -4222,9 +4222,9 @@ especially to the armed wheels of a battle-chariot.
 Go thou, becoming Mrityu sharp as razor's edge pursue thy course:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्षु॒रप॑विर्मृ॒त्युर्भू॒त्वा वि धा॑व॒ त्वम् ॥
+क्षुर᳓पविर् मृत्यु᳓र् भूत्वा᳓ वि᳓ धाव त्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4280,14 +4280,14 @@ Go thou, becoming Mrityu sharp as razor's edge pursue thy course:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/56_A_datse.md">
-<details open><summary><h3>५६ आ दत्से ...{Loading}...</h3></summary>
+<details open><summary><h6>५६ आ दत्से ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 56. Thou takest to thyself the honor of the scathers, their sacrifice  
 and bestowal, their expectations.
 
-##### Notes
+###### Notes
 *Iṣṭám pūrtáṁ ca:* i.e., as later, the fruits of these good works. The  
 Anukr. would have done much better to accept the resolution *ca āś-*,  
 and reckon the verse as 16 syllables.
@@ -4298,9 +4298,9 @@ and reckon the verse as 16 syllables.
 Thou bearest off the tyrants' strength, their store of merit, and their prayers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ द॑त्से जिन॒तां वर्च॑ इ॒ष्टं पू॒र्तं चा॒शिषः॑ ॥
+आ᳓ दत्से जिनतां᳓ व᳓र्च इष्टं᳓ पूर्तं᳓ चाशि᳓षः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4358,14 +4358,14 @@ Thou bearest off the tyrants' strength, their store of merit, and their prayers.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/57_AdAya_jItam.md">
-<details open><summary><h3>५७ आदाय जीतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५७ आदाय जीतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 57. Taking to thyself what is scathed for him who is scathed, thou  
 presentest \[it to him\] in yonder world.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4373,9 +4373,9 @@ presentest \[it to him\] in yonder world.
 Bearing off wrong, thou givest in that world to him who hath been wronged.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒दाय॑ जी॒तं जी॒ताय॑ लो॒के३॒॑मुष्मि॒न्प्र य॑च्छसि ॥
+आदा᳓य जीतं᳓ जीता᳓य लोके᳙३ ऽमु᳓ष्मिन् प्र᳓ यछसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4432,14 +4432,14 @@ Bearing off wrong, thou givest in that world to him who hath been wronged.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/58_aghnye_padavIrbhava.md">
-<details open><summary><h3>५८ अघ्न्ये पदवीर्भव ...{Loading}...</h3></summary>
+<details open><summary><h6>५८ अघ्न्ये पदवीर्भव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 58. O inviolable one, become thou the guide of the Brahman out of  
 imprecation.
 
-##### Notes
+###### Notes
 The translation implies emendation of *abhíśastyā* to *-tyāḥ*. The verse  
 is wanting in Ppp.
 </details>
@@ -4449,9 +4449,9 @@ is wanting in Ppp.
 O Cow, become a tracker through the curse the Brahman hath pronounced,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघ्न्ये॑ पद॒वीर्भ॑व ब्राह्म॒णस्या॒भिश॑स्त्या ॥
+अ᳓घ्न्ये पदवी᳓र् भव ब्राह्मण᳓स्याभि᳓शस्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4506,14 +4506,14 @@ O Cow, become a tracker through the curse the Brahman hath pronounced,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/59_meniH_sharavyA.md">
-<details open><summary><h3>५९ मेनिः शरव्या ...{Loading}...</h3></summary>
+<details open><summary><h6>५९ मेनिः शरव्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 59. Become thou a weapon (*mení*), a shaft; become thou deadly poisonous  
 from evil (*aghá*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4521,9 +4521,9 @@ from evil (*aghá*).
 Become a bolt, an arrow through his sin, be terribly venomous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒निः श॑र॒व्या᳡ भवा॒घाद॒घवि॑षा भव ॥
+मेनिः᳓ शरव्या᳙ भवाघा᳓द् अघ᳓विषा भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4579,14 +4579,14 @@ Become a bolt, an arrow through his sin, be terribly venomous.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/60_aghnye_pra.md">
-<details open><summary><h3>६० अघ्न्ये प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>६० अघ्न्ये प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 60. O inviolable one, smite forth the head of the Brahman-scather that  
 has committed offense, of the god-reviler, the ungenerous.
 
-##### Notes
+###### Notes
 This verse also is wanting in Ppp. ⌊Pādas **b, c** recur below, vs. 65.⌋
 </details>
 
@@ -4595,9 +4595,9 @@ This verse also is wanting in Ppp. ⌊Pādas **b, c** recur below, vs. 65.⌋
 O Cow, break thou the head of him who wrongs the Brahmans, criminal, niggard, blasphemer of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अघ्न्ये॒ प्र शिरो॑ जहि ब्रह्म॒ज्यस्य॑ कृ॒ताग॑सो देवपी॒योर॑रा॒धसः॑ ॥
+अ᳓घ्न्ये प्र᳓ शि᳓रो जहि ब्रह्मज्य᳓स्य कृता᳓गसो देवपीयो᳓र् अराध᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4655,14 +4655,14 @@ O Cow, break thou the head of him who wrongs the Brahmans, criminal, niggard, bl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/61_tvayA_pramUrNam.md">
-<details open><summary><h3>६१ त्वया प्रमूर्णम् ...{Loading}...</h3></summary>
+<details open><summary><h6>६१ त्वया प्रमूर्णम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 61. Let Agni burn the malevolent one, slaughtered, crushed (*mṛd*) by  
 thee.
 
-##### Notes
+###### Notes
 Ppp. reads *tayā pravṛkṇo rucitam agnir dahatu duṣkṛtam*.  
   
     
@@ -4677,9 +4677,9 @@ triṣṭubh; 73. āsury uṣṇih.*\]
 Let Agni burn the spiteful wretch when crushed to death and slain by thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॒ प्रमू॑र्णं मृदि॒तम॒ग्निर्द॑हतु दु॒श्चित॑म् ॥
+त्व᳓या प्र᳓मूर्णं मृदित᳓म् अग्नि᳓र् दहतु दुश्चि᳓तम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4735,13 +4735,13 @@ Let Agni burn the spiteful wretch when crushed to death and slain by thee.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/62_vRshcha_pra.md">
-<details open><summary><h3>६२ वृश्च प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>६२ वृश्च प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 62. Cut (*vraśc*) thou, cut off, cut up; burn thou, burn off, burn up.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4749,9 +4749,9 @@ Let Agni burn the spiteful wretch when crushed to death and slain by thee.
 Rend, rend to bits, rend through and through, scorch and con- sume and burn to dust,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॒श्च प्र वृ॑श्च॒ सं वृ॑श्च॒ दह॒ प्र द॑ह॒ सं द॑ह ॥
+वृश्च᳓ प्र᳓ वृश्च सं᳓ वृश्च द᳓ह प्र᳓ दह सं᳓ दह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4811,14 +4811,14 @@ Rend, rend to bits, rend through and through, scorch and con- sume and burn to d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/63_brahmajyaM_devyaghnya.md">
-<details open><summary><h3>६३ ब्रह्मज्यं देव्यघ्न्य ...{Loading}...</h3></summary>
+<details open><summary><h6>६३ ब्रह्मज्यं देव्यघ्न्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 63. The Brahman-scather, O divine inviolable one, do thou burn up all  
 the way from the root.
 
-##### Notes
+###### Notes
 Or 'to the root.' Bs.P.M. read *mū́lān*. In Ppp., ⌊vss. 62-63 are  
 somewhat altered and⌋ the remaining vss. are wanting.
 </details>
@@ -4828,9 +4828,9 @@ somewhat altered and⌋ the remaining vss. are wanting.
 Consume thou, even from the root, the Brahmans' tyrant, god- like Cow!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒ज्यं दे॑व्यघ्न्य॒ आ मूला॑दनु॒संद॑ह ॥
+ब्रह्मज्यं᳓ देव्य् अघ्न्य आ᳓ मू᳓लाद् अनुसं᳓दह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4886,13 +4886,13 @@ Consume thou, even from the root, the Brahmans' tyrant, god- like Cow!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/64_yathAyAdyamasAdanAtpApalokAnparAvataH.md">
-<details open><summary><h3>६४ यथायाद्यमसादनात्पापलोकान्परावतः ...{Loading}...</h3></summary>
+<details open><summary><h6>६४ यथायाद्यमसादनात्पापलोकान्परावतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 64. That he may go from Yama's seat to evil worlds, to the distances.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4900,9 +4900,9 @@ Consume thou, even from the root, the Brahmans' tyrant, god- like Cow!
 That he may go from Yama's home afar into the worlds of sin. its
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाया॑द्यमसाद॒नात्पा॑पलो॒कान्प॑रा॒वतः॑ ॥
+य᳓था᳓याद् यमसादना᳓त् पापलोका᳓न् पराव᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4957,14 +4957,14 @@ That he may go from Yama's home afar into the worlds of sin. its
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/65_evA_tvam.md">
-<details open><summary><h3>६५ एवा त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>६५ एवा त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 65. So do thou, O divine inviolable one, of the Brahman-scather that  
 has committed offense, of the god-reviler, the ungenerous,—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4972,9 +4972,9 @@ has committed offense, of the god-reviler, the ungenerous,—
 So, Goddess Cow, do thou from him, the Brahmans' tyrant, criminal, niggard, blasphemer of the Gods,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा त्वं दे॑व्यघ्न्ये ब्रह्म॒ज्यस्य॑ कृ॒ताग॑सो देवपी॒योर॑रा॒धसः॑ ॥
+एवा᳓ त्वं᳓ देव्य् अघ्न्ये ब्रह्मज्य᳓स्य कृता᳓गसो देवपीयो᳓र् अराध᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5032,13 +5032,13 @@ So, Goddess Cow, do thou from him, the Brahmans' tyrant, criminal, niggard, blas
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/66_vajreNa_shataparvaNA.md">
-<details open><summary><h3>६६ वज्रेण शतपर्वणा ...{Loading}...</h3></summary>
+<details open><summary><h6>६६ वज्रेण शतपर्वणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 66. With a thunderbolt hundred-jointed, sharp, razor-pronged,—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5046,9 +5046,9 @@ So, Goddess Cow, do thou from him, the Brahmans' tyrant, criminal, niggard, blas
 With hundred-knotted thunderbolt, sharpened and edged with razor-blades,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वज्रे॑ण श॒तप॑र्वणा ती॒क्ष्णेन॑ क्षु॒रभृ॑ष्टिना ॥
+व᳓ज्रेण शत᳓पर्वणा तीक्ष्णे᳓न क्षुर᳓भृष्टिना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5102,13 +5102,13 @@ With hundred-knotted thunderbolt, sharpened and edged with razor-blades,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/67_pra_skandhAnpra.md">
-<details open><summary><h3>६७ प्र स्कन्धान्प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>६७ प्र स्कन्धान्प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 67. Smite forth the shoulder-bones, forth the head.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5116,9 +5116,9 @@ With hundred-knotted thunderbolt, sharpened and edged with razor-blades,
 Strike off the shoulders and the head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र स्क॒न्धान्प्र शिरो॑ जहि ॥
+प्र᳓ स्कन्धा᳓न् प्र᳓ शि᳓रो जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5173,14 +5173,14 @@ Strike off the shoulders and the head.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/68_lomAnyasya_sam.md">
-<details open><summary><h3>६८ लोमान्यस्य सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>६८ लोमान्यस्य सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 68. His hairs (*lóman*) do thou cut up (*sam-chid*); his skin strip  
 off;—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5188,9 +5188,9 @@ off;—
 Snatch thou the hair from off his head, and from his body strip the skin:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लोमा॑न्यस्य॒ सं छि॑न्धि॒ त्वच॑मस्य॒ वि वे॑ष्टय ॥
+लो᳓मान्य् अस्य सं᳓ छिन्धि त्व᳓चम् अस्य वि᳓ वेष्टय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5248,13 +5248,13 @@ Snatch thou the hair from off his head, and from his body strip the skin:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/69_mAMsAnyasya_shAtaya.md">
-<details open><summary><h3>६९ मांसान्यस्य शातय ...{Loading}...</h3></summary>
+<details open><summary><h6>६९ मांसान्यस्य शातय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 69. His flesh cut in pieces; his sinews wrench off;—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5262,9 +5262,9 @@ Snatch thou the hair from off his head, and from his body strip the skin:
 Tear out his sinews, cause his flesh to fall in pieces from his frame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मां॒सान्य॑स्य शातय॒ स्नावा॑न्यस्य॒ सं वृ॑ह ॥
+मांसा᳓न्य् अस्य शातय स्ना᳓वान्य् अस्य सं᳓ वृह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5321,13 +5321,13 @@ Tear out his sinews, cause his flesh to fall in pieces from his frame.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/70_asthInyasya_pIDaya.md">
-<details open><summary><h3>७० अस्थीन्यस्य पीडय ...{Loading}...</h3></summary>
+<details open><summary><h6>७० अस्थीन्यस्य पीडय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 70. His bones distress (*pīḍ*); his marrow smite out;—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5335,9 +5335,9 @@ Tear out his sinews, cause his flesh to fall in pieces from his frame.
 Crush thou his bones together, strike and beat the marrow out of him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्थी॑न्यस्य पीडय म॒ज्जान॑मस्य॒ निर्ज॑हि ॥
+अ᳓स्थीन्य् अस्य पीडय मज्जा᳓नम् अस्य नि᳓र् जहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5394,13 +5394,13 @@ Crush thou his bones together, strike and beat the marrow out of him.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/71_sarvAsyAngA_parvANi.md">
-<details open><summary><h3>७१ सर्वास्याङ्गा पर्वाणि ...{Loading}...</h3></summary>
+<details open><summary><h6>७१ सर्वास्याङ्गा पर्वाणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 71. All his limbs, \[his\] joints unloosen.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5408,9 +5408,9 @@ Crush thou his bones together, strike and beat the marrow out of him.
 Dislocate all his limbs and joints.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒स्याङ्गा॒ पर्वा॑णि॒ वि श्र॑थय ॥
+स᳓र्वास्या᳓ङ्गा प᳓र्वाणि वि᳓ श्रथय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5466,15 +5466,15 @@ Dislocate all his limbs and joints.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/72_agnirenaM_kravyAtpRthivyA.md">
-<details open><summary><h3>७२ अग्निरेनं क्रव्यात्पृथिव्या ...{Loading}...</h3></summary>
+<details open><summary><h6>७२ अग्निरेनं क्रव्यात्पृथिव्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 72. Let the flesh-eating Agni thrust him from the earth, burn (*uṣ*)  
 up; let Vāyu \[do so\] from the atmosphere, the great expanse  
 (*varimán*);—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -5482,9 +5482,9 @@ up; let Vāyu \[do so\] from the atmosphere, the great expanse
 From earth let the Carnivorous Agni drive him, let Vayu burn. him from mid-air's broad region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निरे॑नं क्र॒व्यात्पृ॑थि॒व्या नु॑दता॒मुदो॑षतु वा॒युर॒न्तरि॑क्षान्मह॒तो व॑रि॒म्णः ॥
+अग्नि᳓र् एनं क्रव्या᳓त् पृथिव्या᳓ नुदताम् उ᳓द् ओषतु वायु᳓र् अन्त᳓रिक्षान् महतो᳓ वरिम्णः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5545,13 +5545,13 @@ From earth let the Carnivorous Agni drive him, let Vayu burn. him from mid-air's
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/005_brahmagavI/73_sUrya_enam.md">
-<details open><summary><h3>७३ सूर्य एनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>७३ सूर्य एनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 73. Let the sun thrust him forth from the sky, burn him down.
 
-##### Notes
+###### Notes
 The Anukr. accepts the resolution *ní oṣatu*.  
   
 ⌊The quotations from the Old Anukr. for the seven *paryāyas* may here be  
@@ -5577,9 +5577,9 @@ number 231\] and 7 *paryāya-sūktas* \[73 "verses"\], or as of "11
 From heaven let Surya drive him and consume him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॑ एनं दि॒वः प्र णु॑दतां॒ न्यो᳡षतु ॥
+सू᳓र्य एनं दिवः᳓ प्र᳓ णुदतां न्य् ओ᳙षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

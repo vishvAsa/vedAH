@@ -39,22 +39,22 @@ The taming and training of an elephant for a king to ride on
 
 ## ०१ हस्तिवर्चसं प्रथताम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/022_varchaH_prAptiH/01_hastivarchasaM_prathatAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 हस्तिवर्चसं᳓ प्रथतां बृह᳓द्य᳓शो अ᳓दित्या य᳓त्तन्वः᳙ संबभू᳓व।  
-त᳓त्सर्वे स᳓मदुर्म᳓ह्यमेत᳓द्वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
+त᳓त्स᳓र्वे स᳓मदुर्म᳓ह्यमेत᳓द्वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/01_hastivarchasaM_prathatAm.md">
-<details open><summary><h3>०१ हस्तिवर्चसं प्रथताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ हस्तिवर्चसं प्रथताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let elephant-splendor, great glory, spread itself, which came into  
 being from Aditi's body; that same have all together given to me—all the  
 gods, Aditi, in unison.
 
-##### Notes
+###### Notes
 ⌊Cf. vii. 17. 3 n.⌋  
   
 A number of the mss. (including our Bp.Op.) read *ā́dityās* ⌊accent!⌋ in  
@@ -77,10 +77,10 @@ order (12 + 11:? + 11), except in **c** (*tád ít sárve?*).⌋
 Famed be the Elephant's strength, the lofty glory, which out of Aditi's body took existence! They all have given me this for my possession, even all the Gods and Aditi accordant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॑स्तिवर्च॒सं प्र॑थतां बृ॒हद्यशो॒ अदि॑त्या॒ यत्त॒न्वः॑ संब॒भूव॑।  
-तत्स॑र्वे॒ सम॑दु॒र्मह्य॑मे॒तद्विश्वे॑ दे॒वा अदि॑तिः स॒जोषाः॑ ॥
+हस्तिवर्चसं᳓ प्रथतां बृह᳓द् य᳓शो अ᳓दित्या य᳓त् तन्वः᳙ संबभू᳓व ।  
+त᳓त् स᳓र्वे स᳓म् अदुर् म᳓ह्यम् एत᳓द् वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -181,14 +181,14 @@ Famed be the Elephant's strength, the lofty glory, which out of Aditi's body too
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/02_mitrashcha_varuNashchendro.md">
-<details open><summary><h3>०२ मित्रश्च वरुणश्चेन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मित्रश्च वरुणश्चेन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let both Mitra and Varuṇa, Indra and Rudra, \[each\] take notice; the  
 all-nourishing gods—let them anoint me with splendor.
 
-##### Notes
+###### Notes
 All the mss.\* read *cetatus* at end of **b**, and so does Ppp., and our  
 edition has it; but SPP. follows the comm. and substitutes *cetatu;* SV.  
 i. 154 has *sómaḥ pūṣā́ ca cetatuḥ;* the translation implies *cetatu*,  
@@ -205,10 +205,10 @@ reading *cetutaḥ* (!) and Op. as reading *cetatú*.⌋
 On this have Mitra, Varuna, Indra, and Rudra fixed their thought. May those all-fostering deities anoint and balm me with his strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रश्च॒ वरु॑ण॒श्चेन्द्रो॑ रु॒द्रश्च॑ चेततुः।  
-दे॒वासो॑ वि॒श्वधा॑यस॒स्ते मा॑ञ्जन्तु॒ वर्च॑सा ॥
+मित्र᳓श् च व᳓रुणश् चे᳓न्द्रो रुद्र᳓श् च चेततु ।  
+देवा᳓सो विश्व᳓धायसस् ते᳓ माञ्जन्तु व᳓र्चसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -302,16 +302,16 @@ On this have Mitra, Varuna, Indra, and Rudra fixed their thought. May those all-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/03_yena_hastI.md">
-<details open><summary><h3>०३ येन हस्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ येन हस्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With what splendor the elephant came into being, with what the king  
 among men (*manuṣyà*), among waters, with what the gods in the beginning  
 went to godhood—with that splendor do thou, O Agni, now make me  
 splendid.
 
-##### Notes
+###### Notes
 *Apsú*, in **b**, is an impertinent intrusion as regards both sense and  
 meter; it is wanting in Ppp. In **c** all the mss. give *āyam* (*saṁh.,  
 āyaṁ*); our edition makes the necessary emendation to *ā́yan*, and so  
@@ -331,10 +331,10 @@ Anukr. is mechanically correct ⌊52-2 = 50⌋ if we count 13 syllables in
 The strength wherewith the Elephant was dowered, that decks a King among the men, in waters, O Agni, even with that strength make thou me vigorous to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ ह॒स्ती वर्च॑सा संब॒भूव॒ येन॒ राजा॑ मनु॒ष्ये॑ष्व॒प्स्व१॒॑न्तः।  
-येन॑ दे॒वा दे॒वता॒मग्र॒ आय॒न्तेन॒ माम॒द्य वर्च॒साग्ने॑ वर्च॒स्विनं॑ कृणु ॥
+ये᳓न हस्ती᳓ व᳓र्चसा संबभू᳓व ये᳓न रा᳓जा मनुष्ये᳙स्व् अप्स्व् अ᳙१न्तः᳓ ।  
+ये᳓न देवा᳓ देव᳓ताम् अ᳓ग्र आ᳓यन् ते᳓न मा᳓म् अद्य᳓ व᳓र्चसा᳓ग्ने वर्चस्वि᳓नं कृणु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -407,16 +407,16 @@ The strength wherewith the Elephant was dowered, that decks a King among the men
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/04_yatte_varcho.md">
-<details open><summary><h3>०४ यत्ते वर्चो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यत्ते वर्चो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. What great splendor becomes thine, O Jātavedas, from the offering;  
 how great splendor there is of the sun, and of the *ásura*-like  
 elephant—so great splendor let the (two) Aśvins, lotus-wreathed, assign  
 unto me.
 
-##### Notes
+###### Notes
 All the mss. read in **b** *bhavati*, and SPP. accordingly adopts it in  
 his edition; ours makes the necessary correction to *bhávati*. The comm.  
 reads *āhute*, vocative, at end of **b**; Ppp. has instead *āhutam;* and  
@@ -432,11 +432,11 @@ b** + 3 **d, e**⌋ before our vs. 3; and then it gives the remainder
 The lofty strength which sacrifice brings, Jatavedas! unto thee, What strength the Sun possesses, all strength of the royal Ele- phant--such strength vouchsafe to me the pair of Asvins lotus-garlanded!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ वर्चो॑ जातवेदो बृ॒हद्भव॒त्याहु॑तेः।  
-याव॒त्सूर्य॑स्य॒ वर्च॑ आसु॒रस्य॑ च ह॒स्तिनः॑।  
-ताव॑न्मे अ॒श्विना॒ वर्च॒ आ ध॑त्तां॒ पुष्क॑रस्रजा ॥
+य᳓त् ते व᳓र्चो जातवेदो बृह᳓द् भ᳓वत्य् आ᳓हुतेः ।  
+या᳓वत् सू᳓र्यस्य व᳓र्च आसुर᳓स्य च हस्ति᳓नः ।  
+ता᳓वन् मे अश्वि᳓ना व᳓र्च आ᳓ धत्तां पु᳓ष्करस्रजा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -506,15 +506,15 @@ The lofty strength which sacrifice brings, Jatavedas! unto thee, What strength t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/05_yAvachchatasraH_pradishashchaxuryAvatsamashnute.md">
-<details open><summary><h3>०५ यावच्चतस्रः प्रदिशश्चक्षुर्यावत्समश्नुते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यावच्चतस्रः प्रदिशश्चक्षुर्यावत्समश्नुते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. As far as the four directions, as far as the eye reaches (*sam-aś*),  
 let so great force (*indriyá*) come together, that elephant-splendor, in  
 me.
 
-##### Notes
+###### Notes
 The comm. reads *sam etu* in **c**.
 </details>
 
@@ -523,10 +523,10 @@ The comm. reads *sam etu* in **c**.
 Far as the heaven's four regions spread, far as the eye's most distant ken. So wide, so vast let power be mine, this vigour of the Elephant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॒च्चत॑स्रः प्र॒दिश॒श्चक्षु॒र्याव॑त्समश्नु॒ते।  
-ताव॑त्स॒मैत्वि॑न्द्रि॒यं मयि॒ तद्ध॑स्तिवर्च॒सम् ॥
+या᳓वच् च᳓तस्रः प्रदि᳓शश् च᳓क्षुर् या᳓वत् समश्नुते᳓ ।  
+ता᳓वत् समै᳓त्व् इन्द्रियं᳓ म᳓यि त᳓द् धस्तिवर्चस᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -589,15 +589,15 @@ Far as the heaven's four regions spread, far as the eye's most distant ken. So w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/022_varchaH_prAptiH/06_hastI_mRgANAm.md">
-<details open><summary><h3>०६ हस्ती मृगाणाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ हस्ती मृगाणाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Since the elephant has become the superior (*atiṣṭhā́vant*) of the  
 comfortable (? *suṣád*) wild beasts, with his fortune \[and\] splendor  
 do I pour (*sic*) upon myself.
 
-##### Notes
+###### Notes
 That is, 'I shed it upon me, cover myself with it.' The comm.  
 understands the somewhat questionable *suṣád* nearly as here translated,  
 "living at their pleasure in the forest"; and *atiṣṭhāvant* as  
@@ -612,10 +612,10 @@ elephant."
 Now hath the Elephant become chief of all pleasant beasts to ride. With his high fortune and his strength I grace and conscorate myself.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ह॒स्ती मृ॒गाणां॑ सु॒षदा॑मति॒ष्ठावा॑न्ब॒भूव॒ हि।  
-तस्य॒ भगे॑न॒ वर्च॑सा॒भि षि॑ञ्चामि॒ माम॒हम् ॥
+हस्ती᳓ मृगा᳓णां सुष᳓दाम् अतिष्ठा᳓वान् बभू᳓व हि᳓ ।  
+त᳓स्य भ᳓गेन व᳓र्चसाभि᳓ षिञ्चामि मा᳓म् अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

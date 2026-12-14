@@ -46,15 +46,15 @@ A prayer for perfect bodily and mental health and vigour
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/01_vA~Nma_AsannasoH.md">
-<details open><summary><h3>०१ वाङ्म आसन्नसोः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वाङ्म आसन्नसोः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Speech in my mouth, breath in my nostrils, sight in my eyes, hearing  
 in my ears, my hair not gray, my teeth not broken, much strength in my  
 arms.
 
-##### Notes
+###### Notes
 A similar enumeration is found in TS. (in v. 5. 9²), TA. (x. 72, in  
 supplement: ⌊p. 887 of Poona ed.⌋), and PGS. (in i. 3. 25): *vā́n̄ ma  
 āsán* (PGS. *āsye*) *nasóḥ prāṇò ‘kṣyóś cákṣuḥ kárṇayoḥ śrótram bāhuvór  
@@ -78,10 +78,10 @@ the translation.
 May I have voice in my mouth, breath in my nostrils, sight in mine eyes, hearing in mine ears, hair that hath not turned gray, teeth free from yellowness, and much strength in mine arms.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाङ्म॑ आ॒सन्न॒सोः प्रा॒णश्चक्षु॑र॒क्ष्णोः श्रोत्रं॒ कर्ण॑योः।  
-अप॑लिताः॒ केशा॒ अशो॑णा॒ दन्ता॑ ब॒हु बा॒ह्वोर्बल॑म् ॥
+वा᳓ङ् म आस᳓न् नसोः᳓ प्राण᳓श् च᳓क्षुर् अक्ष्णोः᳓ श्रो᳓त्रं क᳓र्णयोः ।  
+अ᳓पलिताः के᳓शा अ᳓शोणा द᳓न्ता बहु᳓ बाह्वो᳓र् ब᳓लम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -148,14 +148,14 @@ May I have voice in my mouth, breath in my nostrils, sight in mine eyes, hearing
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/060_angAni/02_Urvorojo_janghayorjavaH.md">
-<details open><summary><h3>०२ ऊर्वोरोजो जङ्घयोर्जवः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ऊर्वोरोजो जङ्घयोर्जवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Force in my thighs, speed in my calves, firm standing in my feet, all  
 things of mine uninjured, myself not down-fallen.
 
-##### Notes
+###### Notes
 ⌊Passing in silence some minor details of variation,⌋ the mss. read  
 *ója* instead of *ójas* ⌊but *ójaḥ* is found in two or three  
 *pada*-mss.⌋; ⌊about ten authorities⌋ leave *jan̄ghayos* unaccented; they  
@@ -184,10 +184,10 @@ iii. 50. 2 and iv. 27. 1 we have the adjective stem *javás:* cf. *Gram.*
 May I have power in my thighs, swiftness in my legs, stedfast- ness in my feet. May all my members be uninjured and my soul unimpaired.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्वोरोजो॒ जङ्घ॑योर्ज॒वः पाद॑योः।  
-प्र॑ति॒ष्ठा अरि॑ष्टानि मे॒ सर्वा॒त्मानि॑भृष्टः ॥
+ऊर्वो᳓र् ओ᳓जो ज᳓ङ्घयोर् जवः᳓ पा᳓दयोः ।  
+प्रतिष्ठा᳓ अ᳓रिष्टानि मे स᳓र्वात्मा᳓निभृष्टः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

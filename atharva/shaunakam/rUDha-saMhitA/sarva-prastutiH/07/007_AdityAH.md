@@ -46,15 +46,15 @@ Praise of the Adityas
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/007_AdityAH/01_diteH_putrANAmaditerakAriShamava.md">
-<details open><summary><h3>०१ दितेः पुत्राणामदितेरकारिषमव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दितेः पुत्राणामदितेरकारिषमव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of Diti's sons, of Aditi's, I have commemorated the aid, of the great  
 inviolable gods; for their domain (*dhā́man*) is deep in the sea; no one  
 soever is beyond them by homage.
 
-##### Notes
+###### Notes
 This translation is in part mechanical, understanding also *ávas* at  
 beginning of **b** (which = RV. x. 36. 11 **b**: cf. also 65. 3 **a**),  
 regarding *anarmáṇām* as = *anarváṇām* (so RV.), and giving *gabhiṣák*  
@@ -77,10 +77,10 @@ The testimony of the Anukr. as to *akārṣam* or *-riṣam* is of no value.
 I have sung praise to Diti's sons and Aditi's, those very lofty and invulnerable Gods. For far within the depths of ocean is their home and in the wor- ship paid them none excelleth these.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दितेः॑ पु॒त्राणा॒मदि॑तेरकारिष॒मव॑ दे॒वानां॑ बृह॒ताम॑न॒र्मणा॑म्।  
-तेषां॒ हि धाम॑ गभि॒षक्स॑मु॒द्रियं॒ नैना॒न्नम॑सा प॒रो अ॑स्ति॒ कश्च॒न ॥
+दि᳓तेः पुत्रा᳓णाम् अ᳓दितेर् अकारिषम् अ᳓व देवा᳓नां बृहता᳓म् अनर्म᳓णाम् ।  
+ते᳓षां हि᳓ धा᳓म गभिष᳓क् समुद्रि᳓यं नै᳓नान् न᳓मसा परो᳓ अस्ति क᳓श्चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -39,22 +39,22 @@ A prayer for delivery from sin and sickness
 
 ## ०१ सोमारुद्रा वि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/042_pApamochanam/01_somArudrA_vi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-सो᳓मारुद्रा वि᳓ वृहतं विषूचीम᳓मीवा या᳓ नो ग᳓यमाविवे᳓श।  
+सो᳓मारुद्रा वि᳓ वृहतं वि᳓षूचीम᳓मीवा या᳓ नो ग᳓यमाविवे᳓श।  
 बा᳓धेथां दूरं᳓ नि᳓रृतिं पराचैः᳓ कृतं᳓ चिदे᳓नः प्र᳓ मुमुक्तमस्म᳓त् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/042_pApamochanam/01_somArudrA_vi.md">
-<details open><summary><h3>०१ सोमारुद्रा वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सोमारुद्रा वि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Soma-and-Rudra, eject asunder the disease that has entered our  
 household; drive far to a distance perdition; any committed sin put away  
 from us.
 
-##### Notes
+###### Notes
 The first three pādas occur in RV. vi. 74. 2 (**a, b, c**) and MS. iv.  
 11. 2, and the last two (repeating **c**) in RV. i. 24. 9 and MS. i. 3.  
 39; TS. i. 8. 22⁵ has the whole verse. At beginning of **c**, all  
@@ -79,10 +79,10 @@ Far away from us smite misfortune;
 Whatever sin we have done remove from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमा॑रुद्रा॒ वि वृ॑हतं विषूची॒ममी॑वा॒ या नो॒ गय॑मावि॒वेश॑।  
-बाधे॑थां दू॒रं निरृ॑तिं परा॒चैः कृ॒तं चि॒देनः॒ प्र मु॑मुक्तम॒स्मत् ॥
+सो᳓मारुद्रा वि᳓ वृहतं वि᳓षूचीम् अ᳓मीवा या᳓ नो ग᳓यम् आविवे᳓श ।  
+बा᳓धेथां दूरं᳓ नि᳓रृतिम् पराचैः᳓ कृतं᳓ चिद् ए᳓नः प्र᳓ मुमुक्तम् अस्म᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -211,7 +211,7 @@ Whatever sin we have done remove from us.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/074/03_somArudrA_yuvametAnyasme.md">
-<details open><summary><h3>०२ सोमारुद्रा युवमेतान्यस्मद्विश्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सोमारुद्रा युवमेतान्यस्मद्विश्वा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमारुद्रौ
@@ -305,10 +305,10 @@ tanū́ṣu ← tanū́- (nominal stem)
 अव॑ स्यतं मु॒ञ्चतं॒ यन्नो॒ अस्ति॑ त॒नूषु॑ ब॒द्धं कृ॒तमेनो॑ अ॒स्मत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमा॑रुद्रा यु॒वमे॒तान्य॒स्मद्विश्वा॑ त॒नूषु॑ भेष॒जानि॑ धत्तम्।  
-अव॑ स्यतं मु॒ञ्चतं॒ यन्नो॒ अस॑त्त॒नूषु॑ ब॒द्धं कृ॒तमेनो॑ अ॒स्मत् ॥
+सो᳓मारुद्रा युव᳓म् एता᳓न्य् अस्म᳓द् वि᳓श्वा तनू᳓षु भेषजा᳓नि धत्तम् ।  
+अ᳓व स्यतं मुञ्च᳓तं य᳓न् नो अ᳓सत् तनू᳓षु बद्धं᳓ कृत᳓म् ए᳓नो अस्म᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -581,11 +581,11 @@ Soma und Rudra! Bringet ihr unseren Leibern all diese Arzneien! Bindet ab, löse
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. O Soma-and-Rudra, do ye put all these remedies in our bodies; untie,  
 loosen from us what committed sin may be bound in our bodies.
 
-##### Notes
+**Notes**
 Found also in RV. (vi. 74. 3), TS.MS. (as above) ⌊TS. *yúvam*, by  
 misprint⌋; all read *asmé* for the ungrammatical *asmát* in **a**, and  
 the translation follows them; and they have *ásti* for *ásat* in **c**.

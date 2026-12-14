@@ -45,14 +45,14 @@ To Savitar, or Yama invested with Savitar's attributes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/01_ayaM_sahasramA.md">
-<details open><summary><h3>०१ अयं सहस्रमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं सहस्रमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This one \[is\] a thousand for our seeing, thought of the poets,  
 light in extent.
 
-##### Notes
+###### Notes
 The translation is only mechanical, the real sense being wholly obscure.  
 SV. reads *ā́navo dṛśáḥ* (for *ā́ no dṛśé*); Ppp., *ā na ṛṣiṣ;* and  
 *aditir* for *matir*. SV. ends with *vídharma*. The comm. divides the  
@@ -67,9 +67,9 @@ is 12 + 8, the second having an added pāda of 11 syllables.
 Unto a thousand sages he hath given sight: thought, light is he in ranging all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स॒हस्र॒मा नो॑ दृ॒शे क॑वी॒नां म॒तिर्ज्योति॒र्विध॑र्मणि ॥
+अयं᳓ सह᳓स्रम् आ᳓ नो दृशे᳓ कवीनां᳓ मति᳓र् ज्यो᳓तिर् वि᳓धर्मणि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -129,14 +129,14 @@ Unto a thousand sages he hath given sight: thought, light is he in ranging all.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/022_jyotiH/02_bradhnaH_samIchIruShasaH.md">
-<details open><summary><h3>०२ ब्रध्नः समीचीरुषसः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ब्रध्नः समीचीरुषसः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The ruddy one sent together the collected dawns, faultless,  
 like-minded, most-furious, in the gathered stall of the cow.
 
-##### Notes
+###### Notes
 Even to make a mechanical version it has been necessary to read  
 *āirayat*, with SV., which has further, at the end, *manyumántaś citā́  
 góḥ;* Ppp. gives *īraya*, and *citayo goḥ*.  
@@ -153,10 +153,10 @@ misprinted *kāṇḍa*-number 6 to 7.⌋
 The Bright One hath sent forth the Dawns, a closely gathered band, Immaculate, unanimous, brightly refulgent in their homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ध्नः स॒मीची॑रु॒षसः॒ समै॑रयन्।  
-अ॑रे॒पसः॒ सचे॑तसः॒ स्वस॑रे मन्यु॒मत्त॑माश्चि॒ते गोः ॥
+ब्रध्नः᳓ समी᳓चीर् उष᳓सः स᳓म् ऐरयन् ।  
+अरेप᳓सः स᳓चेतसः स्व᳓सरे मन्युम᳓त्तमाश् चिते᳓ गोः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

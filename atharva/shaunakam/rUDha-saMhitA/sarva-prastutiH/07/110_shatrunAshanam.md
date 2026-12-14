@@ -41,14 +41,14 @@ Translated: Henry, 43, 121; Griffith, i. 381.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/01_agna_indrashcha.md">
-<details open><summary><h3>०१ अग्न इन्द्रश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्न इन्द्रश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Agni, together with Indra, ye slay the Vritras irresistibly for  
 your worshiper (*dāśvā́ns*); for ye are both best Vritra-slayers.
 
-##### Notes
+###### Notes
 The translation implies emendation of *hatás* in **b** to *hathás*,  
 which the construction clearly demands, and which is read by the comm.,  
 as also, in a corresponding verse, by TB. (ii. 4. 5⁷: this has also  
@@ -65,10 +65,10 @@ vs. 2.⌋
 Resistless, Agni, Indra, smite his foemen for the worshipper, For best foe-slayers are ye both.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्न॒ इन्द्र॑श्च दा॒शुषे॑ ह॒तो वृ॒त्राण्य॑प्र॒ति।  
-उ॒भा हि वृ॑त्र॒हन्त॑मा ॥
+अ᳓ग्न इ᳓न्द्रश् च दाशु᳓षे हतो᳓ वृत्रा᳓ण्य् अप्रति᳓ ।  
+उभा᳓ हि᳓ वृत्रह᳓न्तमा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -129,15 +129,15 @@ Resistless, Agni, Indra, smite his foemen for the worshipper, For best foe-slaye
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/02_yAbhyAmajayantsvaragra_eva.md">
-<details open><summary><h3>०२ याभ्यामजयन्त्स्वरग्र एव ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ याभ्यामजयन्त्स्वरग्र एव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. By whom in the very beginning they won the heaven (*svàr*), who stood  
 unto all existences, the two men-helpers (?), bulls,  
 thunderbolt-armed—Agni, Indra, Vritra-slayers, do I invoke.
 
-##### Notes
+###### Notes
 Found also in TB. (ii. 4. 5⁷) and MS. (iv. 12. 6); TB. puts in **a**  
 *súvar* before *ájayan*, much improving the meter; MS. does the same,  
 but corrupts to *ájanan;* in **b**, TB. has *bhúvanasya mádhye;* in  
@@ -158,10 +158,10 @@ i. 109. 5⌋; the comm. gives it an alternative explanation: either
 Agni I call, and Indra, foe-destroyers, swift moving, heroes, Gods who wield the thunder, Through whom they won the light in the beginning, these who have made all worlds their habitation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याभ्या॒मज॑य॒न्त्स्व१॒॑रग्र॑ ए॒व यावा॑त॒स्थतु॒र्भुव॑नानि॒ विश्वा॑।  
-प्र च॑र्ष॒णी वृष॑णा॒ वज्र॑बाहू अ॒ग्निमिन्द्रं॑ वृत्र॒हणा॑ हुवे॒ऽहम् ॥
+या᳓भ्याम् अ᳓जयन्त् स्व᳙१र् अ᳓ग्र एव᳓ या᳓व् आतस्थ᳓तुर् भु᳓वनानि वि᳓श्वा ।  
+प्र᳓ चर्षणी᳓वृ᳓षणा व᳓ज्रबाहू अग्नि᳓म् इ᳓न्द्रम् वृत्रह᳓णा हुवे ऽह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -229,14 +229,14 @@ Agni I call, and Indra, foe-destroyers, swift moving, heroes, Gods who wield the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/110_shatrunAshanam/03_upa_tvA.md">
-<details open><summary><h3>०३ उप त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उप त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Divine Brihaspati hath served (? *upa-grah*) thee with a bowl; O  
 Indra, enter into us with songs—for the sacrificer, the soma-presser.
 
-##### Notes
+###### Notes
 In **a**, *upa-grah* is rendered as if equivalent to *upa-hṛ;* the comm.  
 takes it thus: *anyatra yathā na gacchasi tathā svādhīnaṁ kṛtavān*. The  
 comm. regards Indra as addressed in **a, b**, but it is rather the drink  
@@ -253,10 +253,10 @@ fifth pāda: *sarvaṁ taṁ rīradhāsi naḥ:* compare the Ppp. version of vi.
 The God Brihaspati hath won thy friendly favour with the cup. With hymns, O Indra, enter us for the juice-pouring worshipper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ त्वा दे॒वो अ॑ग्रभीच्चम॒सेन॒ बृह॒स्पतिः॑।  
-इन्द्र॑ गी॒र्भिर्न॒ आ वि॑श॒ यज॑मानाय सुन्व॒ते ॥
+उ᳓प त्वा देवो᳓ अग्रमीच् चमसे᳓न बृ᳓हस्प᳓तिः ।  
+इ᳓न्द्र गीर्भि᳓र् न आ᳓ विश य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

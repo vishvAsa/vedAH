@@ -48,7 +48,7 @@ A charm to restore a sick man to health
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/01_uta_devA.md">
-<details open><summary><h3>०१ उत देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत देवा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -127,10 +127,10 @@ púnar ← púnar (invariable)
 उ॒ताग॑श्च॒क्रुषं॑ देवा॒ देवा॑ जी॒वय॑था॒ पुनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त दे॑वा॒ अव॑हितं॒ देवा॒ उन्न॑यथा॒ पुनः॑।  
-उ॒ताग॑श्च॒क्रुषं॑ देवा॒ देवा॑ जी॒वय॑था॒ पुनः॑ ॥
+उत᳓ देवा अ᳓वहितं दे᳓वा उ᳓न् नयथा पु᳓नः ।  
+उता᳓गश् चक्रु᳓षं देवा दे᳓वा जीव᳓यथा पु᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -332,12 +332,12 @@ Auch den Untergetauchten, ihr Götter, holet ihr Götter wieder herauf; auch dem
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Both, O ye gods, him that is put down, O ye gods, ye lead up again,  
 and him that hath done evil (*ā́gas*), O ye gods, O ye gods, ye make to  
 live again.
 
-##### Notes
+**Notes**
 Found without variant as RV. x. 137. 1, and also in MS. (iv. 14. 2.) But  
 Ppp. reads *uddharatā* for *ún nayathā* in **b**, and its second  
 half-verse is *tato manuṣyaṁ taṁ devā devăṣ kṛṇuta jīvase*. The comm.  
@@ -404,7 +404,7 @@ Ihr Götter, den gesunkenen hebt ihr, o Götter, wieder auf, Und den, der Sünde
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/02_dvAvimau_vAtau.md">
-<details open><summary><h3>०२ द्वाविमौ वातौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ द्वाविमौ वातौ ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -511,10 +511,10 @@ yát ← yá- (pronoun)
 परान्यो वातु यद् रपः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्वावि॒मौ वातौ॑ वात॒ आ सिन्धो॒रा प॑रा॒वतः॑।  
-दक्षं॑ ते अ॒न्य आ॒वातु॒ व्य॒न्यो वा॑तु॒ यद्रपः॑ ॥
+द्वा᳓व् इमौ᳓ वा᳓तौ वात आ᳓ सि᳓न्धोर् आ᳓ पराव᳓तः ।  
+द᳓क्षं ते अन्य᳓ आवा᳓तु व्य् अ᳙न्यो᳓ वातु य᳓द् र᳓पः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -741,12 +741,12 @@ Diese beiden Winde wehen von der Sindhu her in die Ferne. Der eine soll dir Kraf
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. These two winds blow from the river as far as the distance; let the  
 one blow hither dexterity for thee; let the other blow away what  
 complaint (*rápas*) \[thou hast\].
 
-##### Notes
+**Notes**
 Besides RV. (vs. 2), TB. (ii. 4. 1⁷) and TA. (iv. 42. 1, vs. 6) have  
 this verse. Both accent in **c** *āvā́tu*, as does SPP's text, and as  
 ours ought to do, since all the mss. so read, and the accent is fully  
@@ -815,7 +815,7 @@ Zwei Winde sind es hier, die wehn, vom Meere und vom fernen Land; Der eine wehe 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/03_A_vAta.md">
-<details open><summary><h3>०३ आ वात ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आ वात ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -897,10 +897,10 @@ dūtáḥ ← dūtá- (nominal stem)
 त्वं हि वि॒श्वभे॑षजो दे॒वानां॑ दू॒त ईय॑से ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ वा॑त वाहि भेष॒जं वि वा॑त वाहि॒ यद्रपः॑।  
-त्वं हि वि॑श्वभेषज दे॒वानां॑ दू॒त ईय॑से ॥
+आ᳓ वात वाहि भेषजं᳓ वि᳓ वात वाहि य᳓द् र᳓पः ।  
+त्वं᳓ हि᳓ विश्व᳓भेषज देवा᳓नां दूत᳓ ई᳓यसे ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -1127,12 +1127,12 @@ Wind, wehe das Heilmittel her! Wind, wehe das Gebreste fort, denn du, der Allhei
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Hither, O wind, blow healing; away, O wind, blow what complaint  
 \[there is\]; for thou, all-healing one, goest \[as\] messenger of the  
 gods.
 
-##### Notes
+**Notes**
 TB.TA. (as above) put this verse before the one that precedes it here  
 and in RV. All the three read in **c** *viśvábheṣajas*, and Ppp. intends  
 to agree with them (*-bhejajo de-*). The comm. offers an alternative  
@@ -1197,7 +1197,7 @@ Wind, wehe Arzenei herbei, Wind, wehe das Gebrechen fort; Denn du hast alle Arze
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/05_trAyantAmiha_devAstrAyatAM.md">
-<details open><summary><h3>०४ त्रायन्तामिमं देवास्त्रायन्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ त्रायन्तामिमं देवास्त्रायन्ताम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1273,10 +1273,10 @@ yáthā ← yáthā (invariable)
 त्राय॑न्तां॒ विश्वा॑ भू॒तानि॒ यथा॒यम॑र॒पा अस॑त् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्राय॑न्तामि॒मं दे॒वास्त्राय॑न्तां म॒रुतां॑ ग॒णाः।  
-त्राय॑न्तां॒ विश्वा॑ भू॒तानि॒ यथा॒यम॑र॒पा अस॑त् ॥
+त्रा᳓यन्ताम् इमं᳓ देवा᳓स् त्रा᳓यन्तां मरु᳓तां गणाः᳓ ।  
+त्रा᳓यन्तां वि᳓श्वा भूता᳓नि य᳓थाय᳓म् अरपा᳓ अ᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1491,11 +1491,11 @@ Rettung sollen hier die Götter bringen, Rettung der Marut Schar, Rettung alle W
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Let the gods rescue this man, let the troops of Maruts rescue, let  
 all beings rescue, that this man may be free from complaints.
 
-##### Notes
+**Notes**
 In RV., this verse and the following one change places. In **a**, RV.  
 reads *ihá* for *imám*, and in **b** the sing. *trā́yatām...gaṇáḥ*. Ppp.  
 ends **b** with *maruto gaṇāiḥ*, and **d** with *agado ‘sati*. The first  
@@ -1550,7 +1550,7 @@ Die Götter mögen helfen hier, es helfe auch der Maruts Schar, Und alle Wesen i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/137/04_A_tvAgamaM.md">
-<details open><summary><h3>०५ आ त्वागमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आ त्वागमम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1635,10 +1635,10 @@ yákṣmam ← yákṣma- (nominal stem)
 दक्षं॑ ते भ॒द्रमाभा॑र्षं॒ परा॒ यक्ष्मं॑ सुवामि ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑गमं॒ शंता॑तिभि॒रथो॑ अरि॒ष्टता॑तिभिः।  
-दक्षं॑ त उ॒ग्रमाभा॑रिषं॒ परा॒ यक्ष्मं॑ सुवामि ते ॥
+आ᳓ त्वागमं शं᳓तातिभिर् अ᳓थो अरिष्ट᳓तातिभिः ।  
+द᳓क्षं त उग्र᳓म् आ᳓भारिषं प᳓रा य᳓क्ष्मं सुवामि ते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1833,12 +1833,12 @@ Ich bin zu dir mit Gesundheitsmitteln und mit Heilmitteln gekommen. Heilsame Kra
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. I have come unto thee with wealfulnesses, likewise with  
 uninjurednesses; I have brought for thee formidable dexterity; I drive  
 (*sū*) away for thee the *yákṣma*.
 
-##### Notes
+**Notes**
 The RV. text has in **c** *te bhadrám ā́ ’bhārṣam;* both editions give  
 the false form *ā́ ’bhāriṣam*, because this time all the mss. (except our  
 E.p.m.) chance to read it; in such cases they are usually divided  
@@ -1896,7 +1896,7 @@ comm. has *-rṣam*. Ppp. reads in **c** *te bhadram āriṣaṁ*, and, for
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/060/12_ayaM_me.md">
-<details open><summary><h3>०६ अयं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अयं मे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - हस्तः
@@ -1969,10 +1969,10 @@ ayám ← ayám (pronoun)
 अ॒यं मे॑ वि॒श्वभे॑षजो॒ऽयं शि॒वाभि॑मर्शनः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं मे॒ हस्तो॒ भग॑वान॒यं मे॒ भग॑वत्तरः।  
-अ॒यं मे॑ वि॒श्वभे॑षजो॒ऽयं शि॒वाभि॑मर्शनः ॥
+अयं᳓ मे ह᳓स्तो भ᳓गवान् अयं᳓ मे भ᳓गवत्तरः ।  
+अयं᳓ मे विश्व᳓भेषजो ऽयं᳓ शिवा᳓भिमर्शनः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2155,11 +2155,11 @@ Diese meine Hand ist glücklich, diese ist noch glücklicher; diese meine Hand i
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. This is my fortunate hand, this my more fortunate one, this my  
 all-healing one; this is of propitious touch.
 
-##### Notes
+**Notes**
 This is, without variant, RV. x. 60. 12; it takes in our hymn the place  
 of RV. x. 137. 6.
 </details>
@@ -2211,14 +2211,14 @@ Heilvoll ist diese meine Hand, heilvoller noch die andre hier; Sie führt dir al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/013_roganivAraNam/07_hastAbhyAM_dashashAkhAbhyAm.md">
-<details open><summary><h3>०७ हस्ताभ्यां दशशाखाभ्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ हस्ताभ्यां दशशाखाभ्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. With (two) ten-branched hands—the tongue \[is\] forerunner of  
 voice—with (two) disease-removing hands: with them do we touch thee.
 
-##### Notes
+###### Notes
 RV. (vs. 7) has for **c, d** *anāmayitnúbhyāṁ tvā tā́bhyāṁ tvó ’pa  
 spṛśāmasi*. The Anukr. takes no notice of the redundancy in our **c**.
 </details>
@@ -2228,10 +2228,10 @@ spṛśāmasi*. The Anukr. takes no notice of the redundancy in our **c**.
 The tongue that leads the voice precedes. Then with our tenfold- branching hands. With these two healers of disease, we stroke thee with a soft caress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हस्ता॑भ्यां॒ दश॑शाखाभ्यां जि॒ह्वा वा॒चः पु॑रोग॒वी।  
-अ॑नामयि॒त्नुभ्यां॒ हस्ता॑भ्यां॒ ताभ्यां॑ त्वा॒भि मृ॑शामसि ॥
+ह᳓स्ताभ्यां द᳓शशाखाभ्यां जिह्वा᳓ वाचः᳓ पुरोगवी᳓ ।  
+अनामयित्नु᳓भ्यां ह᳓स्ताभ्यां ता᳓भ्यां त्वाभि᳓ मृशामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

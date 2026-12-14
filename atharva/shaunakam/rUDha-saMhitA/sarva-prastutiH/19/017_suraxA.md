@@ -46,15 +46,15 @@ A prayer for protection from dangers in all directions
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/01_agnirmA_pAtu.md">
-<details open><summary><h3>०१ अग्निर्मा पातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्निर्मा पातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Agni with the Vasus protect me on the east: in him I step, in him  
 I take refuge (*śri*), to that stronghold I go forward; let him defend  
 me, let him guard me; to him I commit myself: hail!
 
-##### Notes
+###### Notes
 The comm. first understands and explains *krame* and *śraye* as nouns in  
 the locative, qualified by *tasmin!* then he again makes them verbs,  
 quoting from vs. 6 *tāsu krame tāsu śraye*, to support this  
@@ -68,10 +68,10 @@ sense.
 Agni from eastward guard me with the Vasus! To him I go, in him I rest: this fort I seek for refuge. May he protect me, may he be my guardian. I give my soul--All hail! into his keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्मा॑ पातु॒ वसु॑भिः पु॒रस्ता॒त्तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाह॑ ॥
+अग्नि᳓र् मा पातु व᳓सुभिः पुर᳓स्तात् त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -155,14 +155,14 @@ Agni from eastward guard me with the Vasus! To him I go, in him I rest: this for
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/02_vAyurmAntarixeNaitasyA_dishaH.md">
-<details open><summary><h3>०२ वायुर्मान्तरिक्षेणैतस्या दिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वायुर्मान्तरिक्षेणैतस्या दिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Vāyu with the atmosphere protect me from that quarter: in him I  
 etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -170,10 +170,10 @@ etc. etc.
 Vayu with Air protect me from this region. To him I go, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युर्मा॒न्तरि॑क्षेणै॒तस्या॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+वायु᳓र् मान्त᳓रिक्षेनैत᳓स्या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -255,14 +255,14 @@ Vayu with Air protect me from this region. To him I go, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/03_somo_mA.md">
-<details open><summary><h3>०३ सोमो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सोमो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let Soma with the Rudras protect me from the southern quarter: in  
 him I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -270,10 +270,10 @@ him I etc. etc.
 May Soma from the south, with Rudras, guard me. To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॑ मा रु॒द्रैर्दक्षि॑णाया दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+सो᳓मो मा रुद्रै᳓र् द᳓क्षिणाया दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -354,14 +354,14 @@ May Soma from the south, with Rudras, guard me. To him, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/04_varuNo_mAdityairetasyA.md">
-<details open><summary><h3>०४ वरुणो मादित्यैरेतस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वरुणो मादित्यैरेतस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let Varuṇa with the Ādityas protect me from that quarter: in him I  
 etc. etc.
 
-##### Notes
+###### Notes
 The comm. quotes AśS. ii. 11. 12 to show that elsewhere also Soma is  
 associated with the Rudras and Varuṇa with the Ādityas.
 </details>
@@ -371,10 +371,10 @@ associated with the Rudras and Varuṇa with the Ādityas.
 Varuna with Adityas guard me from this region! To him etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वरु॑णो मादि॒त्यैरे॒तस्या॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+व᳓रुणो मादित्यै᳓र् एत᳓स्या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नम् प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -455,14 +455,14 @@ Varuna with Adityas guard me from this region! To him etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/05_sUryo_mA.md">
-<details open><summary><h3>०५ सूर्यो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सूर्यो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let the sun with heaven-and-earth protect me from the western  
 quarter: in him I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -470,10 +470,10 @@ quarter: in him I etc. etc.
 Surya with Earth and Heaven from the western region guard me well. To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्यो॑ मा॒ द्यावा॑पृथि॒वीभ्यां॑ प्र॒तीच्या॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+सू᳓र्यो मा द्या᳓वापृथिवी᳓भ्यां प्रती᳓च्या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -558,14 +558,14 @@ Surya with Earth and Heaven from the western region guard me well. To him, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/06_Apo_mauShadhImatIretasyA.md">
-<details open><summary><h3>०६ आपो मौषधीमतीरेतस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ आपो मौषधीमतीरेतस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let the waters with (*-mant*) the herbs protect me from that  
 quarter: in them I...; let them defend...; to them I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -573,10 +573,10 @@ quarter: in them I...; let them defend...; to them I etc. etc.
 May Waters joined with Plants protect me from this region. To them I go, in them I rest: this fort I seek for refuge. May they protect me, may they be my guardians. I give my soul--All hail! --into their keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ मौष॑धीमतीरे॒तस्या॑ दि॒शः पा॑न्तु॒ तासु॑ क्रमे॒ तासु॑ श्रये॒ तां पुरं॒ प्रैमि॑।  
-ता मा॑ रक्षन्तु॒ ता मा॑ गोपायन्तु॒ ताभ्य॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+आ᳓पो मौ᳓षधीमतीर् एत᳓स्या दिशः᳓ पान्तु ता᳓सु क्रमे ता᳓सु श्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+ता᳓ मा रक्षन्तु ता᳓ मा गोपायन्तु ता᳓भ्य आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -692,14 +692,14 @@ May Waters joined with Plants protect me from this region. To them I go, in them
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/07_vishvakarmA_mA.md">
-<details open><summary><h3>०७ विश्वकर्मा मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ विश्वकर्मा मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let Viśvakarman with the seven seers protect me from the northern  
 quarter: in him I etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -707,10 +707,10 @@ quarter: in him I etc. etc.
 May Visvakarman with the Seven Rishis be my protector from the northern region. To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒श्वक॑र्मा मा सप्तऋ॒षिभि॒रुदी॑च्या दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+विश्व᳓कर्मा मा सप्तऋषि᳓भिर् उ᳓दीच्या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -779,21 +779,21 @@ May Visvakarman with the Seven Rishis be my protector from the northern region. 
 
 ## ०८ इन्द्रो मा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/017_suraxA/08_indro_mA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-इ᳓न्द्रो मा मरु᳓त्वानेत᳓स्या दिशः᳓ पातु त᳓स्मिन्क्रमे त᳓स्मिञ्छ्रये तां᳓ पु᳓रं प्रैमि।  
+इ᳓न्द्रो मा मरु᳓त्वानेत᳓स्या दिशः᳓ पातु त᳓स्मिन्क्रमे त᳓स्मिञ्छ्रये तां᳓ पु᳓रं प्रै᳓मि।  
 स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/08_indro_mA.md">
-<details open><summary><h3>०८ इन्द्रो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इन्द्रो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let Indra with (*-vant*) the Maruts protect me from that quarter: in  
 him I etc. etc.
 
-##### Notes
+###### Notes
 The comm. quotes Bhagavad-Gītā x. 6 (rather futilely) to support the  
 association of the seven seers with Viśvakarman as highest self  
 (*paramātman*), and (most superfluously) RV. viii. 85 (96). 7 and AB.  
@@ -805,10 +805,10 @@ iii. 20. 1 (part) to show that Indra and the Maruts go together.
 May Indra, Marut-girt, protect me from this region. To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ मा म॒रुत्वा॑ने॒तस्या॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॑ प्रैमि।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+इ᳓न्द्रो मा मरु᳓त्वान् एत᳓स्या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -884,15 +884,15 @@ May Indra, Marut-girt, protect me from this region. To him, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/09_prajApatirmA_prajananavAntsaha.md">
-<details open><summary><h3>०९ प्रजापतिर्मा प्रजननवान्त्सह ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ प्रजापतिर्मा प्रजननवान्त्सह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let Prajāpati, possessing generative powers (*prajánanavant*),  
 together with firm support (*pratiṣṭhā́*), protect me from the fixed  
 quarter: in him I etc. etc.
 
-##### Notes
+###### Notes
 Many of the mss. give various other accents to *prajánanavān;* all read  
 *pratiṣṭhā́yā* (p. *॰sthā́yāḥ*), which SPP. accordingly retains,\*  
 although it is a palpable corruption; the comm. makes no difficulty of  
@@ -910,10 +910,10 @@ is to be made of it.⌋
 Prajapati, of generative power, with the Pratishlha save me from the nadir! To him, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जाप॑तिर्मा प्र॒जन॑नवान्त्स॒ह प्र॑ति॒ष्ठाया॑ ध्रु॒वाया॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+प्रजा᳓पतिर् मा प्रज᳓ननवान्त् सह᳓ प्रतिष्ठ᳓या ध्रुवा᳓या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -991,14 +991,14 @@ Prajapati, of generative power, with the Pratishlha save me from the nadir! To h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/017_suraxA/10_bRhaspatirmA_vishvairdevairUrdhvAyA.md">
-<details open><summary><h3>१० बृहस्पतिर्मा विश्वैर्देवैरूर्ध्वाया ...{Loading}...</h3></summary>
+<details open><summary><h6>१० बृहस्पतिर्मा विश्वैर्देवैरूर्ध्वाया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Let Bṛihaspati with all the gods protect me from the upward quarter:  
 in him I etc. etc.
 
-##### Notes
+###### Notes
 The comm. calls these prose "verses" and those of the next hymn  
 *paryāyas;* and the metrical definitions of the Anukr. are of course  
 worthless, although it is possible to read out something like the  
@@ -1010,10 +1010,10 @@ numbers of syllables required by that treatise.
 Brihaspati, joined by the Visvedevas, protect me from the region of the zenith! To him, I go, in him I rest; this fort I seek for refuge. May he protect me, may he be my guardian. I give my soul-- All hail!--into his keeping.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑र्मा॒ विश्वै॑र्दे॒वैरू॒र्ध्वाया॑ दि॒शः पा॑तु॒ तस्मि॑न्क्रमे॒ तस्मि॑ञ्छ्रये॒ तां पुरं॒ प्रैमि॑।  
-स मा॑ रक्षतु॒ स मा॑ गोपायतु॒ तस्मा॑ आ॒त्मानं॒ परि॑ ददे॒ स्वाहा॑ ॥
+बृ᳓हस्प᳓तिर् मा वि᳓श्वैर् देवै᳓र् ऊर्ध्वा᳓या दिशः᳓ पातु त᳓स्मिन् क्रमे त᳓स्मिं छ्रये तां᳓ पु᳓रं प्रै᳓मि ।  
+स᳓ मा रक्षतु स᳓ मा गोपायतु त᳓स्मा आत्मा᳓नं प᳓रि ददे स्वा᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

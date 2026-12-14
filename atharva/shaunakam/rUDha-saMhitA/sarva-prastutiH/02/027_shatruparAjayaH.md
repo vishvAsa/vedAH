@@ -46,15 +46,15 @@ A charm against an opponent in debate
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/01_nechChatruH_prAsham.md">
-<details open><summary><h3>०१ नेच्छत्रुः प्राशम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नेच्छत्रुः प्राशम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. May \[my\] foe by no means win (*ji*) the dispute; overpowering,  
 overcoming art thou; smite the dispute of \[my\] counter-disputant; make  
 them sapless, O herb.
 
-##### Notes
+###### Notes
 "Dispute" (*prā́ś*) is literally 'questioning.' The comm. renders the  
 word in **a** by *praṣṭar* 'questioner,' but in **c** gives us our  
 choice between that and *praśna* 'question,' and in 7 **a** acknowledges  
@@ -73,10 +73,10 @@ things much easier. For **a** Ppp. has *yaś catrūn saṁjayāt.* *Néd* in
 Let not the enemy win the cause! Strong and predominant art thou. Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नेच्छत्रुः॒ प्राशं॑ जयाति॒ सह॑मानाभि॒भूर॑सि।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+ने᳓च् छ᳓त्रुः प्रा᳓शं जयाति स᳓हमानाभिभू᳓र् असि ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृन्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,14 +141,14 @@ Let not the enemy win the cause! Strong and predominant art thou. Refute mine ad
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/02_suparNastvAnvavindatsUkarastvAkhanannasA_prAsha.md">
-<details open><summary><h3>०२ सुपर्णस्त्वान्वविन्दत्सूकरस्त्वाखनन्नसा प्राशम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सुपर्णस्त्वान्वविन्दत्सूकरस्त्वाखनन्नसा प्राशम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The eagle discovered (*anu-vid*) thee; the swine dug thee with his  
 snout: smite the dispute etc. etc.
 
-##### Notes
+###### Notes
 Pāda **b** shows that the root is the part of the plant employed. If we  
 struck off the impertinent refrain from vss. 2-5, and combined the lines  
 into two verses, the hymn would conform to the norm of the second book  
@@ -160,10 +160,10 @@ into two verses, the hymn would conform to the norm of the second book
 The strong-winged bird discovered thee, the boar unearthed thee with his snout. Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑प॒र्णस्त्वान्व॑विन्दत्सूक॒रस्त्वा॑खनन्न॒सा।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+सुपर्ण᳓स् त्वा᳓न्व् अविन्दत् सूकर᳓स् त्वाखनन् नसा᳓ ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -228,14 +228,14 @@ The strong-winged bird discovered thee, the boar unearthed thee with his snout. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/03_indro_ha.md">
-<details open><summary><h3>०३ इन्द्रो ह ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्रो ह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Indra put (*kŗ*) thee on his arm, in order to lay low (*stŗ*) the  
 Asuras: smite the dispute etc. etc.
 
-##### Notes
+###### Notes
 The comm., both here and in the next verse, understands *-bhya*(*ḥ*)  
 *stárītave* as *-bhyas tárī-*, though he then explains *tarītave* by  
 *starītum.* Pāda **a** is rendered in accordance with the comm. and with  
@@ -247,10 +247,10 @@ Weber; Grill, 'took thee into his arm.'
 Yea, Indra laid thee on his arm, to cast the Asuras to the ground. Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ ह चक्रे त्वा बा॒हावसु॑रेभ्य॒ स्तरी॑तवे।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+इ᳓न्द्रो ह चक्रे त्वा बाहा᳓व् अ᳓सुरेभ्य स्त᳓रीतवे ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -314,14 +314,14 @@ Yea, Indra laid thee on his arm, to cast the Asuras to the ground. Refute mine a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/04_pATAmindro_vyAshnAdasurebhya.md">
-<details open><summary><h3>०४ पाटामिन्द्रो व्याश्नादसुरेभ्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पाटामिन्द्रो व्याश्नादसुरेभ्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Indra consumed (*vi-aś*) the *pāṭá*, in order to lay low the Asuras:  
 smite the dispute etc. etc.
 
-##### Notes
+###### Notes
   
   
   
@@ -344,10 +344,10 @@ to resolve *vi-ā-śn-āt* in **a.**
 Indra devoured the Pata plant that he might lay the Asuras low. Refute mine adversary's speech! Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒टामिन्द्रो॒ व्या॑श्ना॒दसु॑रेभ्य॒ स्तरी॑तवे।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+पाटा᳓म् इ᳓न्द्रो व्य् आ᳙श्नाद् अ᳓सुरेभ्य स्त᳓रीतवे ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -410,14 +410,14 @@ Indra devoured the Pata plant that he might lay the Asuras low. Refute mine adve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/05_tayAhaM_shatrUntsAxa.md">
-<details open><summary><h3>०५ तयाहं शत्रून्त्साक्ष ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तयाहं शत्रून्त्साक्ष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With it will I overpower the foes, as Indra did the *sālāvṛkás:*  
 smite the dispute etc. etc.
 
-##### Notes
+###### Notes
 The translation implies emendation of the inadmissible *sākṣe* to  
 *sākṣye*, than which nothing is easier (considering the frequent loss of  
 *y* after a lingual or palatal sibilant) or more satisfactory, for both  
@@ -437,10 +437,10 @@ suggestion about the Yatis, note to ii. 5. 3.⌋
 With this I overcome my foes as Indra overcame the wolves. Refute mine adversary's speech! Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तया॒हं शत्रू॑न्त्साक्ष॒ इन्द्रः॑ सालावृ॒काँ इ॑व।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+त᳓याहं᳓ श᳓त्रून्त् साक्षे इ᳓न्द्रः सालावृकाँ᳓ इव ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -503,14 +503,14 @@ With this I overcome my foes as Indra overcame the wolves. Refute mine adversary
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/06_rudra_jalAShabheShaja.md">
-<details open><summary><h3>०६ रुद्र जलाषभेषज ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ रुद्र जलाषभेषज ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. O Rudra, thou of healing (?) remedies, of dark (*nī́la*) crests,  
 deed-doer! smite the dispute etc. etc.
 
-##### Notes
+###### Notes
 Ppp. has for **c, d** *pṛṣṭam durasyato jahi yo smāṅ abhidāsati*, which  
 is plainly much better than the repetition of the refrain, and for which  
 the latter has perhaps been substituted in our text. The comm. draws out  
@@ -524,10 +524,10 @@ discusses *jal-* etc. at length, AJP. xii. 425 ff.⌋
 O Rudra, Lord of Healing Balms, dark-crested, skilful in thy work!-- Refute mine adversary's speech. Render them dull and flat, O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रुद्र॒ जला॑षभेषज॒ नील॑शिखण्ड॒ कर्म॑कृत्।  
-प्राशं॒ प्रति॑प्राशो जह्यर॒सान्कृ॑ण्वोषधे ॥
+रु᳓द्र ज᳓लाषभेषज नी᳓लशिखण्ड क᳓र्मकृत् ।  
+प्रा᳓शं प्र᳓तिप्राशो जह्य् अरसा᳓न् कृण्व् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -588,14 +588,14 @@ O Rudra, Lord of Healing Balms, dark-crested, skilful in thy work!-- Refute mine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/027_shatruparAjayaH/07_tasya_prAsham.md">
-<details open><summary><h3>०७ तस्य प्राशम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तस्य प्राशम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Do thou smite the dispute of him, O Indra, who vexes us; bless us  
 with abilities (*śákti*); make me superior in the dispute.
 
-##### Notes
+###### Notes
 Ppp. reads *pṛṣṭam* for *prāśaṁ tvam* in **a**, and ends **b** with  
 *-dāsate.* The comm. has *prāśam* instead of *prāśi* in **d** and is  
 supported in it by two of SPP's authorities. The *prāśam* in **a** he  
@@ -607,10 +607,10 @@ explains by *vākyam*, and that in his **d** by *praṣṭāram.*
 Indra, defeat the speech of him who meets us with hostility. Comfort us with thy power and might. Make me superior in debate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒ प्राशं॒ त्वं ज॑हि॒ यो न॑ इन्द्राभि॒दास॑ति।  
-अधि॑ नो ब्रूहि॒ शक्ति॑भिः प्रा॒शि मामुत्त॑रं कृधि ॥
+त᳓स्य प्रा᳓शं त्वं᳓ जहि यो᳓ न इन्द्राभिदा᳓सति ।  
+अ᳓धि नो ब्रूहि श᳓क्तिभिः प्राशि᳓ मा᳓म् उ᳓त्तरं कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

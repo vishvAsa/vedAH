@@ -46,15 +46,15 @@ A prayer, accompanying sacrifice, for the attainment of a wish
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/01_yAmAhutiM_prathamAmatharvA.md">
-<details open><summary><h3>०१ यामाहुतिं प्रथमामथर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यामाहुतिं प्रथमामथर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What oblation (*ā́huti*) Atharvan sacrificed first, with what one  
 Jātavedas made an offering, that same do I first call loudly for thee;  
 gratified with that, let Agni carry the offering: hail to Agni.
 
-##### Notes
+###### Notes
 This version represents neither of the edited texts, nor the mss., nor  
 the comm., but is a pure make-shift. SPP. reads in **a-b** *átharvā yā́  
 jātā́ yā́ h-*, and at beginning of **d** *tā́bhi ṣṭuptó v-* (p. *tā́bhiḥ:  
@@ -81,10 +81,10 @@ match that emendation.
 The first oblation that Atharvan oared, earliest sacrifice paid by Jatavedas, Even this I, foremost, with repeated worship, now offer unto thee. May Agni carry the sacrificer's present. Hail to Agni!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामाहु॑तिं प्रथ॒मामथ॑र्वा॒ या जा॒ता या ह॒व्यमकृ॑णोज्जा॒तवे॑दाः।  
-तां त॑ ए॒तां प्र॑थ॒मो जो॑हवीमि॒ ताभि॑ष्टु॒प्तो व॑हतु ह॒व्यम॒ग्निर॒ग्नये॒ स्वाहा॑ ॥
+या᳓म् आ᳓हुतिं प्रथमा᳓म् अ᳓थर्वा या᳓ जाता᳓ या᳓ हव्य᳓म् अ᳓कृणोज् जात᳓वेदाः ।  
+तां᳓ त एतां᳓ प्रथमो᳓ जोहवीमि ता᳓भिष् टुप्तो᳓ वहतु हव्य᳓म् अग्नि᳓र् अग्न᳓ये स्वा᳓ह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -157,16 +157,16 @@ The first oblation that Atharvan oared, earliest sacrifice paid by Jatavedas, Ev
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/02_AkUtiM_devIm.md">
-<details open><summary><h3>०२ आकूतिं देवीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आकूतिं देवीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Heavenly fortunate design (*ā́kūti*) do I put forward (*puro-dhā*);  
 let the mother of intent (*cittá*) be easy of invocation for us; to what  
 expectation I go, be it entirely mine; may I find it entered into \[my\]  
 mind.
 
-##### Notes
+###### Notes
 Half the mss. accent in **b** *cíttasya;* in **c** and **d**, all have  
 *emi* and ⌊nearly all⌋ *vídeyam*, which SPP. accordingly admits into his  
 text; our *émi* and *vidéyam* are necessary emendations: in such a  
@@ -184,10 +184,10 @@ dhṛ́daye níviṣṭam*. Ppp. reads *devyām* in **a**, and *me ‘stu* in **
 In front I set Intention, blessed Goddess. Mother of thought, may she be prompt to hear us. Mine, and mine only, be the hope I fashion! May I gain this that hath possessed my spirit.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आकू॑तिं दे॒वीं सु॒भगां॑ पु॒रो द॑धे चि॒त्तस्य॑ मा॒ता सु॒हवा॑ नो अस्तु।  
-यामा॒शामेमि॒ केव॑ली॒ सा मे॑ अस्तु वि॒देय॑मेनां॒ मन॑सि॒ प्रवि॑ष्टाम् ॥
+आ᳓कूतिं देवीं᳓ सुभ᳓गां पुरो᳓ दधे चित्त᳓स्य माता᳓ सुह᳓वा नो अस्तु ।  
+या᳓म् आशा᳓म् ए᳓मि के᳓वली सा᳓ मे अस्तु विदे᳓यम् एनां म᳓नसि प्र᳓विष्टाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -259,14 +259,14 @@ In front I set Intention, blessed Goddess. Mother of thought, may she be prompt 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/03_AkUtyA_no.md">
-<details open><summary><h3>०३ आकूत्या नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आकूत्या नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With design to us, O Brihaspati, with design come thou unto us; then  
 assign to us of fortune (*bhága*); then be easy of invocation for us.
 
-##### Notes
+###### Notes
 The comm. has in **c** *dehi*. The definition of the verse as an  
 *anuṣṭubh* has apparently dropped out of the Anukr. Ppp. reads in **d**  
 *subhagas*.
@@ -277,10 +277,10 @@ The comm. has in **c** *dehi*. The definition of the verse as an
 With Purpose, O Prajapati, with Purpose come thou near to us. Bestow on us a share of luck, and so be swift to hear our call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आकू॑त्या नो बृहस्पत॒ आकू॑त्या न॒ उपा ग॑हि।  
-अथो॒ भग॑स्य नो धे॒ह्यथो॑ नः सु॒हवो॑ भव ॥
+आ᳓कूत्या नो बृहस्पत आ᳓कूत्या न उ᳓पा᳓ गहि ।  
+अ᳓थो भ᳓गस्य नो धेह्य् अ᳓थो नः सुह᳓वो भव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -347,15 +347,15 @@ With Purpose, O Prajapati, with Purpose come thou near to us. Bestow on us a sha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/004_AkUtiH/04_bRhaspatirma_AkUtimAngirasaH.md">
-<details open><summary><h3>०४ बृहस्पतिर्म आकूतिमाङ्गिरसः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ बृहस्पतिर्म आकूतिमाङ्गिरसः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let Brihaspati acknowledge my design, the son of An̄giras this \[my\]  
 speech; of whom the gods, the deities, came into being, let that desire  
 (*kā́ma*), well-conducting, go after us.
 
-##### Notes
+###### Notes
 *Kā́mas* in **d** is shown both by meter and by sense to be intrusive;  
 also the omission of *vā́cam* in **b** would improve the verse in both  
 respects, making it easier to understand *ān̄girasás* as simply epithet  
@@ -374,10 +374,10 @@ are justified, the vs. would scan smoothly as 8 + 11: 11 + 11.⌋
 Prajapati Angirasa with favour regard this word and this my settled purpose! May he, whence Gods and Deities had being Kama attend us with his gentle guidance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑र्म॒ आकू॑तिमाङ्गिर॒सः प्रति॑ जानातु॒ वाच॑मे॒ताम्।  
-यस्य॑ दे॒वा दे॒वताः॑ संबभू॒वुः स सु॒प्रणी॑ताः॒ कामो॒ अन्वे॑त्व॒स्मान् ॥
+बृ᳓हस्प᳓तिर् म आ᳓कूतिम् आङ्गिरसः᳓ प्र᳓ति जानातु वा᳓चम् एता᳓म् ।  
+य᳓स्य देवा᳓ देव᳓ताः संबभूवुः᳓ स᳓ सुप्र᳓णीताः का᳓मो अ᳓न्व् एत्व् अस्मा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

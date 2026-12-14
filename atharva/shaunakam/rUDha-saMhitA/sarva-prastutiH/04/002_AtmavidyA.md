@@ -41,15 +41,15 @@ Translated: as a RV. hymn, by Max Müller, Ancient Sanskrit Literature (1859), p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/01_ya_AtmadA.md">
-<details open><summary><h3>०१ य आत्मदा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ य आत्मदा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He who is soul-giving, strength-giving; of whom all, of whom \[even\]  
 the gods, wait upon the instruction; who is lord (*īś*) of these bipeds,  
 who of quadrupeds—to what god may we pay worship (*vidh*) with oblation?
 
-##### Notes
+###### Notes
   
   
   
@@ -77,10 +77,10 @@ oblation?'⌋
 यो॒३स्येशे॑ द्वि॒पदो॒ यश्चतु॑ष्पदः॒ कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑त्म॒दा ब॑ल॒दा यस्य॒ विश्व॑ उ॒पास॑ते प्र॒शिषं॒ यस्य॑ दे॒वाः।  
-यो३॒॑ऽस्येशे॑ द्वि॒पदो॒ यश्चतु॑ष्पदः॒ कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+य᳓ आत्मदा᳓ बलदा᳓ य᳓स्य वि᳓श्व उपा᳓सते प्रशि᳓षं य᳓स्य देवाः᳓ ।  
+यो᳙३ ऽस्ये᳓शे द्विप᳓दो य᳓श् च᳓तुष्पदः क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -148,15 +148,15 @@ oblation?'⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/02_yaH_prANato.md">
-<details open><summary><h3>०२ यः प्राणतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यः प्राणतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who by his greatness became sole king of the breathing, winking  
 animal creation (*jágat*); of whom immortality (*amṛ́tam*), of whom death  
 \[is\] the shadow—to what god may we pay worship with oblation?
 
-##### Notes
+###### Notes
 RV.VS. (xxiii. 3) TS. rectify the meter of **b** by adding *íd* after  
 *ékas;* VS. has the bad reading *nimeṣatás*. MS. gives a different  
 version: *nimiṣatáś ca rā́jā pátir víśvasya jágato b-;* and Ppp. agrees  
@@ -171,10 +171,10 @@ control. The Anukr. passes without notice the deficiency in **b**.
 यस्य॑ छा॒यामृतं॒ यस्य॑ मृ॒त्युः कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्रा॑ण॒तो नि॑मिष॒तो म॑हि॒त्वैको॒ राजा॒ जग॑तो ब॒भूव॑।  
-यस्य॑ छा॒यामृतं॒ यस्य॑ मृ॒त्युः कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+यः᳓ प्राणतो᳓ निमिषतो᳓ महित्वै᳓को रा᳓जा ज᳓गतो बभू᳓व ।  
+य᳓स्य छाया᳓मृ᳓तं य᳓स्य मृत्युः᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -242,16 +242,16 @@ control. The Anukr. passes without notice the deficiency in **b**.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/03_yaM_krandasI.md">
-<details open><summary><h3>०३ यं क्रन्दसी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यं क्रन्दसी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He whom the (two) spheres (*krándasī*) favor when fixed; whom the  
 terrified firmaments (*rodasī*) called upon; whose is yon road,  
 traverser of the welkin (*rájas*)—to what god may we pay worship with  
 oblation?
 
-##### Notes
+###### Notes
 The translation implies in **b** *áhvayetām*, as read by the comm., and  
 by one of SPP's mss. that follows him; all the other mss., and both  
 editions, have *-ethām*. The first half-verse is a damaged reflex of RV.  
@@ -273,10 +273,10 @@ but calls it simply *dyulokasthaḥ*.
 यस्या॒सौ पन्था॒ रज॑सो वि॒मानः॒ कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं क्रन्द॑सी॒ अव॑तश्चस्कभा॒ने भि॒यसा॑ने॒ रोद॑सी॒ अह्व॑येथाम्।  
-यस्या॒सौ पन्था॒ रज॑सो वि॒मानः॒ कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+यं᳓ क्र᳓न्दसी अ᳓वतश् चस्कभाने᳓ भिय᳓साने रो᳓दसी अ᳓ह्वयेथाम् ।  
+य᳓स्यासौ᳓ प᳓न्था र᳓जसो विमा᳓नः क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -343,16 +343,16 @@ but calls it simply *dyulokasthaḥ*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/04_yasya_dyaururvI.md">
-<details open><summary><h3>०४ यस्य द्यौरुर्वी ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यस्य द्यौरुर्वी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. \[By the greatness\] of whom the wide heaven and the great earth,  
 \[by the greatness\] of whom yon wide atmosphere, by the greatness of  
 whom yon sun \[is\] extended—to what god may we pay worship with  
 oblation?
 
-##### Notes
+###### Notes
 The translation follows the construction as understood by the comm.; it  
 might be also "whose \[is\] the wide heaven etc. etc., extended by his  
 greatness." "Extended" applies better to earth etc. (**a** and **b**)  
@@ -373,10 +373,10 @@ irregularity of **b**.
 यस्या॒सौ सूरो॒ वित॑तो महि॒त्वा कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ द्यौरु॒र्वी पृ॑थि॒वी च॑ म॒ही यस्या॒द उ॒र्व॒न्तरि॑क्षम्।  
-यस्या॒सौ सूरो॒ वित॑तो महि॒त्वा कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+य᳓स्य द्यौ᳓र् उर्वी᳓ पृथिवी᳓ च मही᳓ य᳓स्याद᳓ उर्व् अ᳙न्त᳓रिक्षम् ।  
+य᳓स्यासौ᳓ सू᳓रो वि᳓ततो महित्वा᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -446,15 +446,15 @@ irregularity of **b**.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/05_yasya_vishve.md">
-<details open><summary><h3>०५ यस्य विश्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्य विश्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Whose \[are\] all the snowy mountains by \[his\] greatness; whose,  
 verily, they call Rasā in the ocean; and of whom these directions are  
 the (two) arms—to what god may we pay worship with oblation?
 
-##### Notes
+###### Notes
 The comm. extends his construction of vs. 4 through **a, b** here, and  
 is perhaps right in so doing; the translation assimilates them to **c**.  
 The verse corresponds to RV. 4 (with which VS. xxv. 12 precisely  
@@ -476,10 +476,10 @@ make harsh and difficult resolutions.
 इ॒माश्च॑ प्र॒दिशो॒ यस्य॒ बा॒हू कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॒ विश्वे॑ हि॒मव॑न्तो महि॒त्वा स॑मु॒द्रे यस्य॑ र॒सामिदा॒हुः।  
-इ॒माश्च॑ प्र॒दिशो॒ यस्य॑ बा॒हू कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+य᳓स्य वि᳓श्वे हिम᳓वन्तो महित्वा᳓ समुद्रे᳓ य᳓स्य रसा᳓म् इ᳓द् आहुः᳓ ।  
+इमा᳓श् च प्रदि᳓शो य᳓स्य बाहू᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -548,15 +548,15 @@ make harsh and difficult resolutions.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/06_Apo_agre.md">
-<details open><summary><h3>०६ आपो अग्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ आपो अग्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The waters in the beginning favored (*av*) the all, assuming an  
 embryo, they the immortal, order-knowing ones, over whom, divine ones,  
 the god was—to what god may we pay worship with oblation?
 
-##### Notes
+###### Notes
 Here **a, b** correspond to RV. 7 **a, b**, and **c** to RV. 8 **c**,  
 all with important variants, which are in part unintelligent  
 corruptions: RV. reads *ā́po ha yád bṛhatī́r viśvam ā́yan g- d- janáyantīr  
@@ -582,10 +582,10 @@ of RV.⌋
 यासु॑ दे॒वीष्वधि॑ दे॒व आ॑सी॒त् कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ अग्रे॒ विश्व॑माव॒न्गर्भं॒ दधा॑ना अ॒मृता॑ ऋत॒ज्ञाः।  
-यासु॑ दे॒वीष्वधि॑ दे॒व आसी॒त्कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+आ᳓पो अ᳓ग्रे वि᳓श्वम् आवन् ग᳓र्भं द᳓धाना अमृ᳓ता ऋतज्ञाः᳓ ।  
+या᳓सु देवी᳓ष्व् अ᳓धि देव᳓ आ᳓सीत् क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -653,7 +653,7 @@ of RV.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/01_hiraNyagarbhaH_samavartatAgre.md">
-<details open><summary><h3>०७ हिरण्यगर्भः समवर्तताग्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ हिरण्यगर्भः समवर्तताग्रे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कः
@@ -773,10 +773,10 @@ vidhema ← √vidh- (root)
 तस्मै देवाय हविषा विधेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑रण्यग॒र्भः सम॑वर्त॒ताग्रे॑ भू॒तस्य॑ जा॒तः पति॒रेक॑ आसीत्।  
-स दा॑धार पृथि॒वीमु॒त द्यां कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+हिरण्यगर्भः᳓ स᳓म् अवर्तता᳓ग्रे भूत᳓स्य जातः᳓ प᳓तिर् ए᳓क आसीत् ।  
+स᳓ दाधार पृथिवी᳓म् उत᳓ द्यां᳓ क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1405,12 +1405,12 @@ Im Anfang wurde er zum goldnen Keim. Geboren ward er der alleinige Herr der Sch�
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. The golden embryo was evolved (*sam-vṛt*) in the beginning; it was,  
 when born, the sole lord of existence (*bhūtá*); it maintained earth and  
 heaven—to what god may we pay worship with oblation?
 
-##### Notes
+**Notes**
 As noted above, this is the first verse in the other continuous versions  
 of the hymn (it is VS. xiii. 4). The others agree in reading at the end  
 of **c** *pṛthivī́m dyā́m ute ’mam;* and, in addition, PB. (ix. 9. 12)  
@@ -1503,15 +1503,15 @@ Der Gold-entsprossne kam zuerst ins Dasein, geboren als der einz'ge Herr des Wel
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/002_AtmavidyA/08_Apo_vatsam.md">
-<details open><summary><h3>०८ आपो वत्सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आपो वत्सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The waters, generating a young (*vatsá*), set in motion (*sam-īray*)  
 in the beginning an embryo; and of that, when born, the fœtal envelop  
 (*úlba*) was of gold—to what god may we pay worship with oblation?
 
-##### Notes
+###### Notes
   
   
   
@@ -1532,10 +1532,10 @@ Anukr.
 तस्यो॒त जाय॑मान॒स्योल्ब॑ आसीद्धिर॒ण्ययः॒ कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ व॒त्सं ज॒नय॑न्ती॒र्गर्भ॒मग्रे॒ समै॑रयन्।  
-तस्यो॒त जाय॑मान॒स्योल्ब॑ आसीद्धिर॒ण्ययः॒ कस्मै॑ दे॒वाय॑ ह॒विषा॑ विधेम ॥
+आ᳓पो वत्सं᳓ जन᳓यन्तीर् ग᳓र्भम् अ᳓ग्रे स᳓म् ऐरयन् ।  
+त᳓स्योत᳓ जा᳓यमानस्यो᳓ल्ब आसीद् धिरण्य᳓यः क᳓स्मै देवा᳓य हवि᳓षा विधेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -41,7 +41,7 @@ Translated: by the RV. translators; and Griffith, 1.315—See also Bergaigne-Hen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/29_upa_shvAsaya.md">
-<details open><summary><h3>०१ उप श्वासय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उप श्वासय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दुन्दुभिः
@@ -164,10 +164,10 @@ sedha ← √sidh- (root)
 दूराद् दवीयो अप सेध शत्रून् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ श्वासय पृथि॒वीमु॒त द्यां पु॑रु॒त्रा ते॑ वन्वतां॒ विष्ठि॑तं॒ जग॑त्।  
-स दु॑न्दुभे स॒जूरिन्द्रे॑ण दे॒वैर्दू॒राद्दवी॑यो॒ अप॑ सेध॒ शत्रू॑न् ॥
+उ᳓प श्वासय पृथिवी᳓म् उत᳓ द्यं᳓ पुरुत्रा᳓ ते वन्वतां वि᳓ष्ठितम् ज᳓गत् ।  
+स᳓ दुन्दुभे सजू᳓र् इ᳓न्द्रेण देवै᳓र् दूरा᳓द् द᳓वीयो अ᳓प सेध श᳓त्रून् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -527,8 +527,8 @@ O Drum, along with Indra, with the gods, drive away the rivals farther  than far
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -569,12 +569,12 @@ Mach die Erde und den Himmel erdröhnen! Die vielerorts verbreitete Kreatur soll
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Blast thou unto heaven and earth; in many places let them win for  
 thee the scattered living creatures (*jágat*); do thou, O drum, allied  
 with Indra \[and\] the gods, drive away our foes further than far.
 
-##### Notes
+**Notes**
 The second pāda is translated according to the reading of our text,  
 whose *vanvatām*, however, can hardly be otherwise than a corruption of  
 the *manutām* of the other texts; Ppp. has instead *sunutām*, which is  
@@ -659,7 +659,7 @@ Auf, schnaube an die Erde und den Himmel, dein nehme wahr ringsum die ausgedehnt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/06/047/30_A_krandaya.md">
-<details open><summary><h3>०२ आ क्रन्दय ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आ क्रन्दय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - दुन्दुभिः
@@ -780,10 +780,10 @@ vīḷáyasva ← √vīḍ- ~ √vīḷ- (root)
 अपप्रोथ दुन्दुभे दुच्छुना इत इन्द्रस्य मुष्टिरसि वीडयस्व
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ क्र॑न्दय॒ बल॒मोजो॑ न॒ आ धा॑ अ॒भि ष्टन दुरि॒ता बाध॑मानः।  
-अप॑ सेध दुन्दुभे दु॒च्छुना॑मि॒त इन्द्र॑स्य मु॒ष्टिर॑सि वी॒डय॑स्व ॥
+आ᳓ क्रन्दय ब᳓लम् ओ᳓जो न आ᳓ धा अभि᳓ ष्टन दुरिता᳓ बा᳓धमानः ।  
+अ᳓प सेध दुन्दुभे दुछु᳓नाम् इत᳓ इ᳓न्द्रस्य मुष्टि᳓र् असि वीड᳓यस्व ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1125,8 +1125,8 @@ Indra: be firm!
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
-<details><summary><h2>26-31 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/047/26-31.md">
+<details><summary><h6>26-31 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1163,12 +1163,12 @@ Brülle uns Stärke zu, verleih uns Kraft, donnere los, die Gefahren bannend! Sc
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Resound thou at \[them\]; mayest thou assign strength \[and\] force  
 to us; thunder against \[them\], forcing off difficulties; drive, O  
 drum, misfortune away from here; Indra's fist art thou; be stout.
 
-##### Notes
+**Notes**
 The other texts have, in **b**, *níḥ ṣṭanihi* for *abhi ṣṭana*, and, in  
 **c**, *protha* for *sedha*, and the plural *duchúnās* (save TS., which  
 gives -*nāṅ*, in *pada*-text *-nān*).
@@ -1251,15 +1251,15 @@ O dröhne Kraft uns zu, verleihe Stärke, Gefahren donnre fort, zurück sie stos
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/126_dundubhiH/03_prAmUM_jayAbhIme.md">
-<details open><summary><h3>०३ प्रामूं जयाभीमे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रामूं जयाभीमे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Conquer thou those yonder; let these here conquer; let the drum  
 speak loud ⌊vāvad-⌋ \[and\] clear; let our horse-winged heroes fly  
 together; let our chariot-men, O Indra, conquer.
 
-##### Notes
+###### Notes
 All the other texts have, for **a**, *ā́ ’mū́r aja pratyā́vartaye ’mā́ḥ*,  
 and *vāvaditi* at end of **b**; in **c**, for *patantu, cáranti* (but  
 MS. *cárantu*); while Ppp. reads *patayanti*. *Amū́ṁ* before *jaya*  
@@ -1273,10 +1273,10 @@ Anukr. contracts the first pāda into 9 syllables.
 Conquer those yonder and let these be victors. Let the Drum speak aloud as battle's signal. Let our men, winged with horses, fly together. Let our car- warriors, Indra! be triumphant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रामूं ज॑या॒भी॒३॒॑मे ज॑यन्तु केतु॒मद्दु॑न्दु॒भिर्वा॑वदीतु।  
-समश्व॑पर्णाः पतन्तु नो॒ नरो॒ऽस्माक॑मिन्द्र र॒थिनो॑ जयन्तु ॥
+प्रा᳓मूं᳓ जयाभी᳓मे᳓ जयन्तु केतुम᳓द् दुन्दुभि᳓र् वावदीतु ।  
+स᳓म् अ᳓श्वपर्णाः पतन्तु नो न᳓रो ऽस्मा᳓कम् इन्द्र रथि᳓नो जयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

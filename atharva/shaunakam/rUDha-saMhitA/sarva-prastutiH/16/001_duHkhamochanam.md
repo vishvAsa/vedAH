@@ -44,14 +44,14 @@ On the preparation and use of holy water, with, a prayer for purification and fr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/01_atisRShTo_apAMvRShabho-tisRShTA.md">
-<details open><summary><h3>०१ अतिसृष्टो अपांवृषभोऽतिसृष्टा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अतिसृष्टो अपांवृषभोऽतिसृष्टा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let go \[is\] the bull of the waters; let go \[are\] the heavenly  
 fires.
 
-##### Notes
+###### Notes
 The verse, or the hymn (*paryāya*), is quoted in Kāuś. 9. 9, in the  
 process of preparing holy water (*śāntyudaka*); with it one "lets go the  
 waters," and then follow question and answer respecting the preparation.  
@@ -63,9 +63,9 @@ In Ppp. the initial *a* of *atisṛṣṭās* is not elided.
 The Bull of the Waters hath been let go; the heavenly fires have been let go.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॑सृष्टो अ॒पांवृ॑ष॒भोऽति॑सृष्टा अ॒ग्नयो॑ दि॒व्याः ॥
+अ᳓तिसृष्टो अपां᳓ वृषभो᳓ ऽतिसृष्टा अग्न᳓यो दिव्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -121,13 +121,13 @@ The Bull of the Waters hath been let go; the heavenly fires have been let go.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/02_rujanparirujanmRNanpramRNan.md">
-<details open><summary><h3>०२ रुजन्परिरुजन्मृणन्प्रमृणन् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ रुजन्परिरुजन्मृणन्प्रमृणन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Breaking, breaking about, killing, slaughtering;—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -135,9 +135,9 @@ The Bull of the Waters hath been let go; the heavenly fires have been let go.
 Breaking, breaking down, crushing, crushing to pieces,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒जन्प॑रिरु॒जन्मृ॒णन्प्र॑मृ॒णन् ॥
+रुज᳓न् परिरुज᳓न् मृण᳓न् प्रमृण᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -191,14 +191,14 @@ Breaking, breaking down, crushing, crushing to pieces,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/03_mroko_manohAkhano.md">
-<details open><summary><h3>०३ म्रोको मनोहाखनो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ म्रोको मनोहाखनो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Dimming ⌊*mroká*⌋, mind-slaying, digging, out-burning,  
 self-spoiling, body-spoiling.
 
-##### Notes
+###### Notes
 All these epithets are nom. sing. masc.; as *mroká* and *nirdāhá* are  
 found together in v. 31. 9 as epithets of the flesh-eating fire, they  
 are probably names of the fires mentioned in vs. 1: cf. also vs. 7,  
@@ -213,9 +213,9 @@ and notes the names of the ten Agnis here rehearsed in vss. 2, 3.⌋
 Mroka, mind-destroying, rooting up, consuming, ruiner of the soul, ruiner of the body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म्रो॒को म॑नो॒हाख॒नो नि॑र्दा॒ह आ॑त्म॒दूषि॑स्तनू॒दूषिः॑ ॥
+म्रोको᳓ मनोहा᳓ खनो᳓ निर्दाह᳓ आत्मदू᳓षिस् तनूदू᳓षिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -271,13 +271,13 @@ Mroka, mind-destroying, rooting up, consuming, ruiner of the soul, ruiner of the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/04_idaM_tamatisRjAmi.md">
-<details open><summary><h3>०४ इदं तमतिसृजामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इदं तमतिसृजामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. That one now I let go; that one let me not wash down against myself;—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -285,9 +285,9 @@ Mroka, mind-destroying, rooting up, consuming, ruiner of the soul, ruiner of the
 Here I let him go: thou washest me clean of him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं तमति॑सृजामि॒ तं माभ्यव॑निक्षि ॥
+इदं᳓ त᳓म् अ᳓ति सृजामि तं᳓ मा᳓भ्य᳓वनिक्षि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -338,19 +338,19 @@ Here I let him go: thou washest me clean of him.
 
 ## ०५ तेनतमभ्यतिसृजामो योस्मान्द्वेष्टि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/16/001_duHkhamochanam/05_tenatamabhyatisRjAmo_yosmAndveShTi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ते᳓नत᳓मभ्य᳓तिसृजामो यो᳙स्मा᳓न्द्वेष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
+ते᳓नत᳓मभ्य᳓तिसृजामो यो᳙स्मा᳓न्द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/05_tenatamabhyatisRjAmo_yosmAndveShTi.md">
-<details open><summary><h3>०५ तेनतमभ्यतिसृजामो योस्मान्द्वेष्टि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तेनतमभ्यतिसृजामो योस्मान्द्वेष्टि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. That one do we let go against him who hates us, whom we hate.
 
-##### Notes
+###### Notes
   
   
   
@@ -368,9 +368,9 @@ such connection only for xvi. 2. 1.
 With this we let him loose who hates us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तेन॒तम॒भ्यति॑सृजामो॒ यो॒३॒॑स्मान्द्वे॑ष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+ते᳓न त᳓म् अभ्य᳓तिसृजामो यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -428,14 +428,14 @@ With this we let him loose who hates us and whom we hate.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/06_apAmagramasisamudraM_vo-bhyavasRjAmi.md">
-<details open><summary><h3>०६ अपामग्रमसिसमुद्रं वोऽभ्यवसृजामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अपामग्रमसिसमुद्रं वोऽभ्यवसृजामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thou art tip (*ágra*) of the waters; I let you go down unto the  
 ocean.
 
-##### Notes
+###### Notes
 With the second part compare the opening words of x. 5. 23.
 </details>
 
@@ -444,9 +444,9 @@ With the second part compare the opening words of x. 5. 23.
 Thou art in front of the waters. I let loose your sea.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामग्र॑मसिसमु॒द्रं वो॒ऽभ्यव॑सृजामि ॥
+अपा᳓म् अ᳓ग्रम् असि समुद्रं᳓ वो ऽभ्य᳓वसृजामि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -496,20 +496,20 @@ Thou art in front of the waters. I let loose your sea.
 
 ## ०७ योप्स्वग्निरति तम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/16/001_duHkhamochanam/07_yopsvagnirati_tam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-योप्स्व᳙ग्नि᳓र᳓ति तं᳓ सृजामि म्रोकं᳓ खनिं᳓ तनूदू᳓षिम् ॥
+यो᳓प्स्व᳙ग्नि᳓र᳓ति तं᳓ सृजामि म्रोकं᳓ खनिं᳓ तनूदू᳓षिम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/07_yopsvagnirati_tam.md">
-<details open><summary><h3>०७ योप्स्वग्निरति तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ योप्स्वग्निरति तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The fire that is in the waters, it do I let go, the dimming, digging,  
 body-spoiling one.
 
-##### Notes
+###### Notes
 With this verse compare PGS. ii. 6. 10, used in the ceremonies  
 commemorating the end of Vedic study. ⌊The definition of the Anukr.  
 seems to be wide of the mark.⌋
@@ -520,9 +520,9 @@ seems to be wide of the mark.⌋
 I let loose the Agni who is within the waters, Mroka the up- rooter, the destroyer of the body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो॒३॒॑प्स्व१॒॑ग्निरति॒ तं सृ॑जामि म्रो॒कं ख॒निं त॑नू॒दूषि॑म् ॥
+यो᳙३ ऽप्स्व् अ᳙१ग्नि᳓र् अ᳓ति तं᳓ सृजामि म्रोकं᳓ खनिं᳓ तनूदू᳓षिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -581,14 +581,14 @@ I let loose the Agni who is within the waters, Mroka the up- rooter, the destroy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/08_yo_va.md">
-<details open><summary><h3>०८ यो व ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यो व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The fire that entered into you, O waters, this is that; what of you  
 is terrible, this is that.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -596,9 +596,9 @@ is terrible, this is that.
 Your Agni who entered into the waters, even he here is that very dread of yours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो व॑ आपो॒ऽग्निरा॑वि॒वेश॒ स ए॒ष यद्वो॑ घो॒रं तदे॒तत् ॥
+यो᳓ व आपो ऽग्नि᳓र् आविवे᳓श स᳓ एष᳓ य᳓द् वो घोरं᳓ त᳓द् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -660,13 +660,13 @@ Your Agni who entered into the waters, even he here is that very dread of yours.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/09_indrasya_vaindriyeNAbhi.md">
-<details open><summary><h3>०९ इन्द्रस्य वइन्द्रियेणाभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ इन्द्रस्य वइन्द्रियेणाभि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. May \[it\] pour upon you with Indra's Indra-power (*indriyá*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -674,9 +674,9 @@ Your Agni who entered into the waters, even he here is that very dread of yours.
 May he anoint you with Indra's own mighty power!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य वइन्द्रि॒येणा॒भि षि॑ञ्चेत् ॥
+इ᳓न्द्रस्य व इन्द्रिये᳓णाभि᳓ षिञ्चेत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -731,14 +731,14 @@ May he anoint you with Indra's own mighty power!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/10_ariprA_Apoapa.md">
-<details open><summary><h3>१० अरिप्रा आपोअप ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अरिप्रा आपोअप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Free from defilement (*-riprá*) \[are\] the waters; let them  
 \[carry\] away from us defilement;—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -746,9 +746,9 @@ May he anoint you with Indra's own mighty power!
 May stainless waters cleanse us from defilement.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रि॒प्रा आपो॒अप॑ रि॒प्रम॒स्मत् ॥
+अरिप्रा᳓ आ᳓पो अ᳓प रिप्र᳓म् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -803,14 +803,14 @@ May stainless waters cleanse us from defilement.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/11_prAsmadenovahantu_pra.md">
-<details open><summary><h3>११ प्रास्मदेनोवहन्तु प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>११ प्रास्मदेनोवहन्तु प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Let them carry forth from us sin; let them carry forth  
 evil-dreaming.
 
-##### Notes
+###### Notes
 With the last two verses compare parts of x. 5. 24.
 </details>
 
@@ -819,9 +819,9 @@ With the last two verses compare parts of x. 5. 24.
 May they carry sin away from us, may they carry away from us the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रास्मदेनो॑वहन्तु॒ प्र दुः॒ष्वप्न्यं॑ वहन्तु ॥
+प्रा᳓स्म᳓द् ए᳓नो वहन्तु प्र᳓ दुष्व᳓प्न्यं वहन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -878,14 +878,14 @@ May they carry sin away from us, may they carry away from us the evil dream.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/12_shivena_mAchaxuShA.md">
-<details open><summary><h3>१२ शिवेन माचक्षुषा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ शिवेन माचक्षुषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. With propitious eye look at me, O waters; with propitious body touch  
 my skin.
 
-##### Notes
+###### Notes
 We had this verse above as i. 33. 4 **a, b**.
 </details>
 
@@ -894,9 +894,9 @@ We had this verse above as i. 33. 4 **a, b**.
 Look on me with a friendly eye, O, Waters, and touch my skin with your auspicious body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वेन॑ मा॒चक्षु॑षा पश्यतापः शि॒वया॑ त॒न्वोप॑ स्पृशत॒ त्वचं॑ मे ॥
+शिवे᳓न मा च᳓क्षुषा पश्यतापः शिव᳓या तन्वो᳓प स्पृशत त्व᳓चं मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -951,20 +951,20 @@ Look on me with a friendly eye, O, Waters, and touch my skin with your auspiciou
 
 ## १३ शिवानग्नीनप्सुषदो हवामहे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/16/001_duHkhamochanam/13_shivAnagnInapsuShado_havAmahe.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-शिवा᳓नग्नी᳓नप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः᳓ ॥
+शिवा᳓नग्नी᳓नप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/16/001_duHkhamochanam/13_shivAnagnInapsuShado_havAmahe.md">
-<details open><summary><h3>१३ शिवानग्नीनप्सुषदो हवामहे ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ शिवानग्नीनप्सुषदो हवामहे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. We call the propitious fires that sit in the waters. Put in me  
 dominion \[and\] splendor, O divine \[waters\].
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -972,9 +972,9 @@ dominion \[and\] splendor, O divine \[waters\].
 We call the gracious Fires that dwell in waters. Goddesses, grant me princely power and splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वान॒ग्नीन॑प्सु॒षदो॑ हवामहे॒ मयि॑ क्ष॒त्रं वर्च॒ आ ध॑त्त दे॒वीः ॥
+शिवा᳓न् अग्नी᳓न् अप्सुष᳓दो हवामहे म᳓यि क्षत्रं᳓ व᳓र्च आ᳓ धत्त देवीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

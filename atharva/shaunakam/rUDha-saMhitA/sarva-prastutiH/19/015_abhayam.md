@@ -46,7 +46,7 @@ A prayer for peace and security
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/061/13_yata_indra.md">
-<details open><summary><h3>०१ यत इन्द्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यत इन्द्र ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -145,10 +145,10 @@ ví ← ví (invariable)
 वि द्विषो वि मृधो जहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत॑ इन्द्र॒ भया॑महे॒ ततो॑ नो॒ अभ॑यं कृधि।  
-मघ॑वञ्छ॒ग्धि तव॒ त्वं न॑ ऊ॒तिभि॒र्वि द्विषो॒ वि मृधो॑ जहि ॥
+य᳓त इन्द्र भ᳓यामहे त᳓तो नो अ᳓भयं कृधि ।  
+म᳓घवं छग्धि᳓ त᳓व त्वं᳓ न ऊति᳓भिर् वि᳓ द्वि᳓षो वि᳓ मृ᳓धो जहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -400,12 +400,12 @@ Wovor wir uns fürchten, Indra, davor nimm uns die Furcht! Mache, du Gabenreiche
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. What we fear, O Indra, make thou fearlessness for us of it; O  
 bounteous one, help (*śak*) that for us by thy aids; smite away haters,  
 away scorners.
 
-##### Notes
+**Notes**
   
   
   
@@ -476,15 +476,15 @@ Was uns, o Indra, Furcht erregt, davor verschaff uns Sicherheit; Gewähr, o star
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/02_indraM_vayamanUrAdham.md">
-<details open><summary><h3>०२ इन्द्रं वयमनूराधम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इन्द्रं वयमनूराधम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Indra the success-giver do we invoke; may we be successful with  
 biped, with quadruped; let not the niggardly armies come upon us; make  
 the haters (*drúh*) disperse and disappear.
 
-##### Notes
+###### Notes
 The translation is defective in making no account of the prefix *anu*  
 (twice), which ought to have an appreciable value, although it is very  
 difficult to see what; the comm. paraphrases *anurādham* by *anukrameṇa  
@@ -499,10 +499,10 @@ good reason for its alteration in our text to *drúhas.*
 We call on Indra, on the liberal giver: we will be prosperous in men and cattle. Let not the hosts of cruel fiends approach us. Drive of the Druhs to every side, O Indra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ व॒यम॑नूरा॒धं ह॑वाम॒हेऽनु॑ राध्यास्म द्वि॒पदा॒ चतु॑ष्पदा।  
-मा नः॒ सेना॒ अर॑रुषी॒रुप॑ गु॒र्विषू॑चीरिन्द्र द्रु॒हो वि ना॑शय ॥
+इ᳓न्द्रं वय᳓म् अनूराधं᳓ हवामहे᳓ ऽनु राध्यास्म द्विप᳓दा च᳓तुष्पदा ।  
+मा᳓ नः से᳓ना अ᳓ररुषीर् उ᳓प गुर् वि᳓षूचिर् इन्द्र द्रुहो᳓ वि᳓ नाशय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -572,15 +572,15 @@ We call on Indra, on the liberal giver: we will be prosperous in men and cattle.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/03_indrastrAtota_vRtrahA.md">
-<details open><summary><h3>०३ इन्द्रस्त्रातोत वृत्रहा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्रस्त्रातोत वृत्रहा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Indra \[is\] rescuer and Vṛitra-slayer, our desirable far-and-wide  
 protector (?); be he our defender at the extremities, he in the middle,  
 he behind, he in front.
 
-##### Notes
+###### Notes
 In **b** the translation follows the comm., who explains *paraspā*  
 (*-pāḥ*) *no v-*; all the mss. (save one or two s.m.)\* have *parasphā́no  
 v-* (p. *parasphā́naḥ*, without division), and this is doubtless the true  
@@ -598,10 +598,10 @@ verse (8 + 8: 12 + 10 = 38) is poorly described by the Anukr.
 Best, making household wealth increase. Indra our saviour, kills the foe. May he from outmost point be our potector, and from the centre and from west and eastward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्त्रा॒तोत वृ॑त्र॒हा प॑र॒स्फानो॒ वरे॑ण्यः।  
-स र॑क्षि॒ता च॑रम॒तः स म॑ध्य॒तः स प॒श्चात्स पु॒रस्ता॑न्नो अस्तु ॥
+इ᳓न्द्रस् त्रातो᳓त᳓ वृत्रहा᳓ परस्फा᳓नो व᳓रेण्यः ।  
+स᳓ रक्षिता᳓ चरमतः᳓ स᳓ मध्यतः᳓ स᳓ पश्चा᳓त् स᳓ पुर᳓स्तान् नो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -702,16 +702,16 @@ Best, making household wealth increase. Indra our saviour, kills the foe. May he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/04_uruM_no.md">
-<details open><summary><h3>०४ उरुं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उरुं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Do thou, knowing, lead us toward broad space (*loká*), light that is  
 heavenly (*svàr*), fearlessness, well-being; may we dwell under the  
 formidable arms of thee the stout one, O Indra, \[those two\] great  
 refuges.
 
-##### Notes
+###### Notes
 The verse is RV. vi. 47. 8, found also in TB. (in ii. 7. 133); both  
 these texts read in **b** *svàrvaj jy-*, at beginning of **c** *ṛṣvā́*,  
 and in **d** *stheyāma*. The comm. gives *svaryat*, but explains the  
@@ -726,10 +726,10 @@ comm. has the better reading *kṣiyema*.
 Lead us to ample room. O thou who knowest, to happiness security, and sunlight. Strong, Indra, are the arms of thee the mighty: may we betake us to their lofty shelter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒रुं नो॑ लो॒कमनु॑ नेषि वि॒द्वान्त्स्व१॒॑र्यज्ज्योति॒रभ॑यं स्व॒स्ति।  
-उ॒ग्रा त॑ इन्द्र॒ स्थवि॑रस्य बा॒हू उप॑ क्षयेम शर॒णा बृ॒हन्ता॑ ॥
+उरुं᳓ नो लोक᳓म् अ᳓नु नेषि विद्वा᳓न्त् स्व᳙१र् य᳓ज् ज्यो᳓तिर् अ᳓भयं स्वस्ति᳓ ।  
+उग्रा᳓ त इन्द्र स्थ᳓विरस्य बाहू᳓ उ᳓प क्षयेम शरणा᳓ बृह᳓न्ता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -834,15 +834,15 @@ Lead us to ample room. O thou who knowest, to happiness security, and sunlight. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/05_abhayaM_naH.md">
-<details open><summary><h3>०५ अभयं नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अभयं नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. May the atmosphere make for us fearlessness; fearlessness both  
 heaven-and-earth here; fearlessness from behind, fearlessness from in  
 front; from above, from below be there fearlessness for us.
 
-##### Notes
+###### Notes
 The comm. prefers to take the words of direction in **c, d** in their  
 other admissible sense of points of compass, pointing out that *adhara*  
 gets the value 'south' by antithesis to *uttara* 'north.' The verse (11  
@@ -854,10 +854,10 @@ gets the value 'south' by antithesis to *uttara* 'north.' The verse (11
 May air's mid-region give us peace and safety, safety may both these, Heaven and Earth, afford us. Security be ours from west, from eastward, from north and south may we be free from danger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं नः करत्य॒न्तरि॑क्ष॒मभ॑यं॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे।  
-अभ॑यं प॒श्चादभ॑यं पु॒रस्ता॑दुत्त॒राद॑ध॒रादभ॑यं नो अस्तु ॥
+अ᳓भयं नः करत्य् अन्त᳓रिक्षम् अ᳓भयं द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ ।  
+अ᳓भयं पश्चा᳓द् अ᳓भयं पुर᳓स्ताद् उत्तरा᳓द् अधरा᳓द् अ᳓भयं नो अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -949,22 +949,22 @@ May air's mid-region give us peace and safety, safety may both these, Heaven and
 
 ## ०६ अभयं मित्रादभयममित्रादभयम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/015_abhayam/06_abhayaM_mitrAdabhayamamitrAdabhayam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓भयं मित्रा᳓द᳓भयममि᳓त्राद᳓भयं ज्ञाता᳓द᳓भयं पुरो᳓ यः᳓।  
-अ᳓भयं न᳓क्तम᳓भयं दिवा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
+अ᳓भयं न᳓क्तम᳓भयं दि᳓वा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/015_abhayam/06_abhayaM_mitrAdabhayamamitrAdabhayam.md">
-<details open><summary><h3>०६ अभयं मित्रादभयममित्रादभयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अभयं मित्रादभयममित्रादभयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Fearlessness from friend, fearlessness from enemy, fearlessness from  
 one known, fearlessness \[from one\] that is away; fearlessness for us  
 by night, fearlessness by day; be all places my friend.
 
-##### Notes
+###### Notes
   
   
   
@@ -987,10 +987,10 @@ is most instructive.⌋
 Safety be ours from friend and from the unfriendly, safety from what we know and what we know not. Safety be ours by night and in the day-time! friendly to me be all my hopes and wishes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं मि॒त्रादभ॑यम॒मित्रा॒दभ॑यं ज्ञा॒तादभ॑यं पु॒रो यः।  
-अभ॑यं॒ नक्त॒मभ॑यं दिवा नः॒ सर्वा॒ आशा॒ मम॑ मि॒त्रं भ॑वन्तु ॥
+अ᳓भयं मित्रा᳓द् अ᳓भयम् अमि᳓त्राद् अ᳓भयं ज्ञाता᳓द् अ᳓भयं पुरो᳓ यः᳓ ।  
+अ᳓भयं न᳓क्तम् अ᳓भयं दि᳓वा नः स᳓र्वा आ᳓शा म᳓म मित्रं᳓ भवन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

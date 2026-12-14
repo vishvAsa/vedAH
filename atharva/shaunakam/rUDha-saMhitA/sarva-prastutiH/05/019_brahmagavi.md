@@ -46,14 +46,14 @@ The wickedness of robbing or insulting Brahmans
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/01_atimAtramavardhanta_nodiva.md">
-<details open><summary><h3>०१ अतिमात्रमवर्धन्त नोदिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अतिमात्रमवर्धन्त नोदिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They grew excessively; they did not quite (*iva*) touch up to the  
 sky; having injured Bhrigu, the Sriñjayas, Vāitahavyas, perished.
 
-##### Notes
+###### Notes
 Ppp. reads, in **c, d**, *mṛga hīṅsitvā brahmīm asaṁbhavyaṁ par-*: cf.  
 18. 12 **c, d**. The verse is found also in JB. i. 152, with *vad* for  
 *ud* in **b**, and *māhenā asaṁheyam* (for *sṛñ- vāit-*) in **c, d**: a  
@@ -68,10 +68,10 @@ Weber's notes.⌋
 The sons of Vitahavya, the Srinjayas, waxed exceeding strong. They well-nigh touched the heavens, but they wronged Bhrigu and were overthrown.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑तिमा॒त्रम॑वर्धन्त॒ नोदि॑व॒ दिव॑मस्पृशन्।  
-भृगुं॑ हिंसि॒त्वा सृञ्ज॑या वैतह॒व्याः परा॑भवन् ॥
+अतिमात्र᳓म् अवर्धन्त नो᳓द् इव दि᳓वम् अस्पृशन् ।  
+भृ᳓गुं हिंसित्वा᳓ सृ᳓ञ्जया वैतहव्याः᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,15 +134,15 @@ The sons of Vitahavya, the Srinjayas, waxed exceeding strong. They well-nigh tou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/02_ye_bRhatsAmAnamAngirasamArpayanbrAhmaNam.md">
-<details open><summary><h3>०२ ये बृहत्सामानमाङ्गिरसमार्पयन्ब्राह्मणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ये बृहत्सामानमाङ्गिरसमार्पयन्ब्राह्मणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The people who delivered up (? *arpay-*) the Brahman Brihatsāman,  
 descendant of An̄giras—a he-goat with two rows of teeth, a sheep,  
 consumed (*av*) their offspring (*toká*).
 
-##### Notes
+###### Notes
 The translation implies emendation in **c** to *ubhayā́dann* (nom. of  
 *-dant*), as suggested in the *Index Verborum*, and, indeed, assumed  
 also by Zimmer and Muir. Ppp. is so mutilated that nothing is to be  
@@ -155,10 +155,10 @@ corresponds with its present form; but **a** invites emendation.
 When men pierced Brihatsaman through, the Brahman, son of Angiras, The ram with teeth in both his jaws, the sheep, devoured their progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये बृ॒हत्सा॑मानमाङ्गिर॒समार्प॑यन्ब्राह्म॒णं जनाः॑।  
-पेत्व॒स्तेषा॑मुभ॒याद॒मवि॑स्तो॒कान्या॑वयत् ॥
+ये᳓ बृह᳓त्सामानम् आङ्गिरस᳓म् आ᳓र्पयन् ब्राह्मणं᳓ ज᳓नाः ।  
+पे᳓त्वस् ते᳓षाम् उभया᳓दम् अ᳓विस् तोका᳓न्य् आवयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -248,14 +248,14 @@ When men pierced Brihatsaman through, the Brahman, son of Angiras, The ram with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/03_ye_brAhmaNam.md">
-<details open><summary><h3>०३ ये ब्राह्मणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये ब्राह्मणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They who spat upon a Brahman, or who sent \[their\] mucus at him—they  
 sit in the midst of a stream of blood, devouring hair.
 
-##### Notes
+###### Notes
 Ppp. reads *asmāi* in **b**, and combines *-ntā ”sate* in **d**. Read in  
 our text *īṣiré* at the end (an accent-sign, lost under *ṣi*).
 </details>
@@ -265,10 +265,10 @@ our text *īṣiré* at the end (an accent-sign, lost under *ṣi*).
 If men have spat upon, or shot their rheum upon a Brahman, they. Sit in the middle of a stream running with blood, devouring hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ब्रा॑ह्म॒णं प्र॒त्यष्ठी॑व॒न्ये वा॑स्मिञ्छु॒ल्कमी॑षि॒रे।  
-अ॒स्नस्ते॒ मध्ये॑ कु॒ल्यायाः॒ केशा॒न्खाद॑न्त आसते ॥
+ये᳓ ब्राह्मणं᳓ प्रत्य᳓ष्ठीवन् ये᳓ वास्मिञ् छुल्क᳓म् ईषिरे᳓ ।  
+अस्न᳓स् ते म᳓ध्ये कुल्या᳓याः के᳓शान् खा᳓दन्त आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -364,15 +364,15 @@ If men have spat upon, or shot their rheum upon a Brahman, they. Sit in the midd
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/04_brahmagavI_pachyamAnA.md">
-<details open><summary><h3>०४ ब्रह्मगवी पच्यमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ब्रह्मगवी पच्यमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The Brahman's cow, being cooked, as far as she penetrates (?), smites  
 out the brightness (*téjas*) of a kingdom; no virile (*vṛ́ṣan*) hero is  
 born \[there\].
 
-##### Notes
+###### Notes
 *Ján̄gahe* is doubtful in meaning, although it cannot well be referred to  
 any root but *gāh;* derivation from a root *jaṅh*, proposed in the major  
 Pet. Lex., is apparently withdrawn in the minor. Ppp. reads *pumān* in  
@@ -385,10 +385,10 @@ Prāt. iv. 4, and the passage is quoted in the commentary to that rule.
 While yet the Brahman's cow which men are dressing quivers in her throe: She mars the kingdom's splendour: there no vigorous hero springs to life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मग॒वी प॒च्यमा॑ना॒ याव॒त्साभि वि॒जङ्ग॑हे।  
-तेजो॑ रा॒ष्ट्रस्य॒ निर्ह॑न्ति॒ न वी॒रो जा॑यते॒ वृषा॑ ॥
+ब्रह्मगवी᳓ पच्य᳓माना या᳓वत् सा᳓भि᳓ विज᳓ङ्गहे ।  
+ते᳓जो राष्ट्र᳓स्य नि᳓र् हन्ति न᳓ वीरो᳓ जायते वृ᳓षा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -453,15 +453,15 @@ While yet the Brahman's cow which men are dressing quivers in her throe: She mar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/05_krUramasyA_Ashasanam.md">
-<details open><summary><h3>०५ क्रूरमस्या आशसनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ क्रूरमस्या आशसनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Cruel is the cutting up of her; harsh to eat (?) is her prepared  
 flesh (*piśitám*); in that the milk (*kṣīrá*) of her is drunk, that  
 verily is an offense against the Fathers.
 
-##### Notes
+###### Notes
 The translation implies emendation of *asyate* in **b** to *asyate*, as  
 suggested by Zimmer; Ppp. unfortunately lacks the verse.
 </details>
@@ -471,10 +471,10 @@ suggested by Zimmer; Ppp. unfortunately lacks the verse.
 Terrible is her cutting-up: her bitter flesh is cast away, And it is counted sin among the Fathers if her milk is drunk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रू॒रम॑स्या आ॒शस॑नं तृ॒ष्टं पि॑शि॒तम॑स्यते।  
-क्षी॒रं यद॑स्याः पी॒यते॒ तद्वै पि॒तृषु॒ किल्बि॑षम् ॥
+क्रूर᳓म् अस्या आश᳓सनं तृष्टं᳓ पिशित᳓म् अस्यते ।  
+क्षीरं᳓ य᳓द् अस्याः पीय᳓ते त᳓द् वै᳓ पितृ᳓षु कि᳓ल्बिषम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -539,14 +539,14 @@ Terrible is her cutting-up: her bitter flesh is cast away, And it is counted sin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/06_ugro_rAjA.md">
-<details open><summary><h3>०६ उग्रो राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उग्रो राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. A king who thinks himself formidable, \[and\] who desires to devour a  
 Brahman—that kingdom is poured away, where a Brahman is scathed (*jyā*).
 
-##### Notes
+###### Notes
 *Yáj jíghatsati* in **b** is an error for *yó j-*. 'Pour away,'  
 doubtless a figure from the pouring off onto the ground of worthless  
 liquid. With **a, b** compare RV. ii. 23. 12.
@@ -557,10 +557,10 @@ liquid. With **a, b** compare RV. ii. 23. 12.
 If any King who deems himself mighty would eat a Brahman up, Rent and disrupted is that realm wherein a Brahman is oppres- sed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒ग्रो राजा॒ मन्य॑मानो ब्राह्म॒णं यो जिघ॑त्सति।  
-परा॒ तत्सि॑च्यते रा॒ष्ट्रं ब्रा॑ह्म॒णो यत्र॑ जी॒यते॑ ॥
+उग्रो᳓ रा᳓जा म᳓न्यमानो ब्राह्मणं᳓ यो᳓ जि᳓घत्सति ।  
+प᳓रा त᳓त् सिच्यते राष्ट्रं᳓ ब्राह्मणो᳓ य᳓त्र जीय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -624,15 +624,15 @@ If any King who deems himself mighty would eat a Brahman up, Rent and disrupted 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/07_aShTApadI_chaturaxI.md">
-<details open><summary><h3>०७ अष्टापदी चतुरक्षी ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अष्टापदी चतुरक्षी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Becoming eight-footed, four-eyed, four-eared, four-jawed,  
 two-mouthed, two-tongued, she shakes down the kingdom of the  
 Brahman-scather.
 
-##### Notes
+###### Notes
 Ppp. reads, in **c**, *dvijihvā dviprāṇā bhūtvā*, and omits  
 *brahmajyásya* at the end.
 </details>
@@ -642,10 +642,10 @@ Ppp. reads, in **c**, *dvijihvā dviprāṇā bhūtvā*, and omits
 She grows eight-footed, and four-eyed, four-eared, four-jawed, two-faced, two-tongued, And shatters down the kingdom of the man who doth the Brahman wrong.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टाप॑दी चतुर॒क्षी चतुः॑श्रोत्रा॒ चतु॑र्हनुः।  
-द्व्या॑स्या॒ द्विजि॑ह्वा भू॒त्वा सा रा॒ष्ट्रमव॑ धूनुते ब्रह्म॒ज्यस्य॑ ॥
+अष्टा᳓पदी चतुरक्षी᳓ च᳓तुःश्रोत्रा च᳓तुर्हनुः ।  
+द्व्या᳙स्या द्वि᳓जिह्वा भूत्वा᳓ सा᳓ राष्ट्र᳓म् अ᳓व धूनुते ब्रह्मज्य᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -707,14 +707,14 @@ She grows eight-footed, and four-eyed, four-eared, four-jawed, two-faced, two-to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/08_tadvai_rAShTramA.md">
-<details open><summary><h3>०८ तद्वै राष्ट्रमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ तद्वै राष्ट्रमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. It leaks verily into that kingdom, as water into a split boat  
 (*nāú*); where they injure a Brahman, that kingdom misfortune smites.
 
-##### Notes
+###### Notes
 Ppp. puts *bhinnām* before *nāvam* in **b**, and has for **c** *brāhmaṇo  
 yatra jīyate* (like our 6 **d**). Zimmer and Muir prefer to understand  
 in **a** a subject, coördinate with *udakam* in **b**: "ruin flows into  
@@ -728,10 +728,10 @@ commerce. But cf. Hopkins, AJP. xix. 139.⌋
 As water swamps a leaky ship so ruin overflows that realm. Misfortune smites the realm wherein a Brahman suffers scath and harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वै रा॒ष्ट्रमा स्र॑वति॒ नावं॑ भि॒न्नामि॑वोद॒कम्।  
-ब्र॒ह्माणं॒ यत्र॒ हिंस॑न्ति॒ तद्रा॒ष्ट्रं ह॑न्ति दु॒च्छुना॑ ॥
+त᳓द् वै᳓ राष्ट्र᳓म् आ᳓ स्रवति ना᳓वं भिन्ना᳓म् इवोदक᳓म् ।  
+ब्रह्मा᳓णं य᳓त्र हिं᳓सन्ति त᳓द् राष्ट्रं᳓ हन्ति दुछु᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -797,14 +797,14 @@ As water swamps a leaky ship so ruin overflows that realm. Misfortune smites the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/09_taM_vRxA.md">
-<details open><summary><h3>०९ तं वृक्षा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ तं वृक्षा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Him the trees drive away, saying "do not come unto our shadow," who,  
 O Nārada, plots against that which is the riches of the Brahman.
 
-##### Notes
+###### Notes
 Or, 'against the real (*sát*) riches' etc.; emendation of *sát* to *tát*  
 (BR. v. 515) seems uncalled for. The verse reads as if taken from a  
 collection of adages.
@@ -815,10 +815,10 @@ collection of adages.
 The very trees repel the man, and drive him from their sheltering shade, Whoever claims, O Narada, the treasure that a Brahman owns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं वृ॒क्षा अप॑ सेधन्ति च्छा॒यां नो॒ मोप॑गा॒ इति॑।  
-यो ब्रा॑ह्म॒णस्य॒ सद्धन॑म॒भि ना॑रद॒ मन्य॑ते ॥
+तं᳓ वृक्षा᳓ अ᳓प सेधन्ति छायां᳓ नो मो᳓प गा इ᳓ति ।  
+यो᳓ ब्राह्मण᳓स्य स᳓द् ध᳓नम् अभि᳓ नारद म᳓न्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -886,14 +886,14 @@ The very trees repel the man, and drive him from their sheltering shade, Whoever
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/10_viShametaddevakRtaM_rAjA.md">
-<details open><summary><h3>१० विषमेतद्देवकृतं राजा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० विषमेतद्देवकृतं राजा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  10. King Varuṇa called that a god-made poison; no one soever, having  
 devoured the cow of the Brahman, keeps watch in the kingdom.
 
-##### Notes
+###### Notes
 That is, guards successfully his realm: *jāgāra*, as such passages as  
 xiii. i. 9, xix. 24. 2; 48. 5 plainly show, belongs to *gṛ* (*jāgṛ*)  
 'wake,' and not to *jṛ* 'waste away, grow old,' as claimed in the minor  
@@ -905,10 +905,10 @@ Pet. Lex. Ppp. has *jāgara*, and *dugdhvā* in **c**.
 That wealth, King Varuna hath said, is poison by the Gods prepared. None hath kept watch to guard his realm who hath devoured a Brahman's cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षमे॒तद्दे॒वकृ॑तं॒ राजा॒ वरु॑णोऽब्रवीत्।  
-न ब्रा॑ह्म॒णस्य॒ गां ज॒ग्ध्वा रा॒ष्ट्रे जा॑गार॒ कश्च॒न ॥
+विष᳓म् एत᳓द् देव᳓कृतं रा᳓जा व᳓रुणो ऽब्रवीत् ।  
+न᳓ ब्राह्मण᳓स्य गां᳓ जग्ध्वा᳓ रास्त्रे᳓ जागार क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -973,14 +973,14 @@ That wealth, King Varuna hath said, is poison by the Gods prepared. None hath ke
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/11_navaiva_tA.md">
-<details open><summary><h3>११ नवैव ता ...{Loading}...</h3></summary>
+<details open><summary><h6>११ नवैव ता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Those same nine nineties whom the earth shook off, having injured  
 the progeny of the Brahman, perished irretrievably.
 
-##### Notes
+###### Notes
 This verse is nearly the same with 18. 12 above; and the various  
 accentuations of *vyádhūnuta* are precisely the same here as there.
 </details>
@@ -990,10 +990,10 @@ accentuations of *vyádhūnuta* are precisely the same here as there.
 Those nine-and-ninety people whom Earth shook and cast away from her, When they had wronged the Brahman race were ruined incon- ceivably.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नवै॒व ता न॑व॒तयो॒ या भूमि॒र्व्य॑धूनुत।  
-प्र॒जां हिं॑सि॒त्वा ब्राह्म॑णीमसंभ॒व्यं परा॑भवन् ॥
+न᳓वैव᳓ ता᳓ नवत᳓यो या᳓ भू᳓मिर् व्य᳙धूनुत ।  
+प्रजां᳓ हिंसित्वा᳓ ब्रा᳓ह्मणीम् असंभव्यं᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1057,15 +1057,15 @@ Those nine-and-ninety people whom Earth shook and cast away from her, When they 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/12_yAM_mRtAyAnubadhnanti.md">
-<details open><summary><h3>१२ यां मृतायानुबध्नन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ यां मृतायानुबध्नन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The *kūdī́* which they tie on after a dead man, as effacer (?) of the  
 track, that verily, O Brahman-scather, did the gods call thy couch  
 (*upastáraṇa*).
 
-##### Notes
+###### Notes
 *Kūdī́*, which occurs several times in the Kāuś. (see Bloomfield's  
 edition, p. xliv \[where read Kāuś. 21.2,13\], and AJP. xi. 355), is  
 identified by the scholiasts with *badarī* 'jujube.' For the habit of  
@@ -1078,10 +1078,10 @@ Böhtlingk*, p. 98 ⌊and Bloomfield, AJP. xii. 416⌋.
 Oppressor of the Brahmans! thus the Gods have spoken and declared, The step-effacing wisp they bind upon the dead shall be thy couch.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां मृ॒ताया॑नुब॒ध्नन्ति॑ कू॒द्यं॑ पद॒योप॑नीम्।  
-तद्वै ब्र॑ह्मज्य ते दे॒वा उ॑प॒स्तर॑णमब्रुवन् ॥
+या᳓म् मृता᳓यानुबध्न᳓न्ति कूद्यं᳙ पदयो᳓पनीम् ।  
+त᳓द् वै᳓ ब्रह्मज्य ते देवा᳓ उपस्त᳓रणम् अब्रुवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1143,15 +1143,15 @@ Oppressor of the Brahmans! thus the Gods have spoken and declared, The step-effa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/13_ashrUNi_kRpamANasya.md">
-<details open><summary><h3>१३ अश्रूणि कृपमाणस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ अश्रूणि कृपमाणस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. The tears of one weeping (*kṛp*), which rolled \[down\] when he was  
 scathed, these verily, O Brahman-scather, did the gods maintain as thy  
 portion of water.
 
-##### Notes
+###### Notes
 *Vāvṛtús* (p. *vavṛtúḥ*) is quoted as example under Prāt. iii. 13; iv.  
 84. P.M.W. read *jīvásya* in **b**.
 </details>
@@ -1161,10 +1161,10 @@ portion of water.
 Oppressor of the Brahmans! tears wept by the man who suffers wrong, These are the share of water which the Gods have destined to be thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्रू॑णि॒ कृप॑माणस्य॒ यानि॑ जी॒तस्य॑ वावृ॒तुः।  
-तं वै ब्र॑ह्मज्य ते दे॒वा अ॒पां भा॒गम॑धारयन् ॥
+अ᳓श्रूणि कृ᳓पमानस्य या᳓नि जीत᳓स्य वावृतुः᳓ ।  
+तं᳓ वै᳓ ब्रह्मज्य ते देवा᳓ अपां᳓ भाग᳓म् अधारयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1228,15 +1228,15 @@ Oppressor of the Brahmans! tears wept by the man who suffers wrong, These are th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/14_yena_mRtam.md">
-<details open><summary><h3>१४ येन मृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ येन मृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. With what they bathe a dead man, with what they wet (*ud*) beards,  
 that verily, O Brahman-scather, did the gods maintain as thy portion of  
 water.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1244,10 +1244,10 @@ water.
 The share of water which the Gods have destined to be thine, is that, Oppressor of the priest! wherewith men lave the corpse and wet the beard.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ मृ॒तं स्न॒पय॑न्ति॒ श्मश्रू॑णि॒ येनो॒न्दते॑।  
-तं वै ब्र॑ह्मज्य ते दे॒वा अ॒पां भा॒गम॑धारयन् ॥
+ये᳓न मृतं᳓ स्नप᳓यन्ति श्म᳓श्रूणि ये᳓नोन्द᳓ते ।  
+तं᳓ वै᳓ ब्रह्मज्य ते देवा᳓ अपां᳓ भाग᳓म् अधारयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1312,15 +1312,15 @@ The share of water which the Gods have destined to be thine, is that, Oppressor 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/15_na_varSham.md">
-<details open><summary><h3>१५ न वर्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ न वर्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The rain of Mitra-and- Varuna does not rain upon the  
 Brahman-scather; the assembly (*sámiti*) does not suit (*kḷp*) him; he  
 wins (*nī*) no friend to his control.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *-jyām*. With **c** compare vi. 88. 3 **d**.
 </details>
 
@@ -1329,10 +1329,10 @@ Ppp. reads in **b** *-jyām*. With **c** compare vi. 88. 3 **d**.
 The rain of Mitra-Varuna falls not on him who wrongs the priest. To him no counsel brings success: he wins, no friend to do his will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न व॒र्षं मै॑त्रावरु॒णं ब्र॑ह्म॒ज्यम॒भि व॑र्षति।  
-नास्मै॒ समि॑तिः कल्पते॒ न मि॒त्रं न॑यते॒ वश॑म् ॥
+न᳓ वर्षं᳓ मैत्रावरुणं᳓ ब्रह्मज्य᳓म् अभि᳓ वर्षति ।  
+ना᳓स्मै स᳓मितिः कल्पते न᳓ मित्रं᳓ नयते व᳓शम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

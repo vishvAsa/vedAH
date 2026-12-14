@@ -46,15 +46,15 @@ A hymn to Agni for protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/01_rAtriMrAtrimaprayAtaM_bharanto-shvAyeva.md">
-<details open><summary><h3>०१ रात्रिंरात्रिमप्रयातं भरन्तोऽश्वायेव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ रात्रिंरात्रिमप्रयातं भरन्तोऽश्वायेव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Night after night bringing to him without mixture, as fodder to a  
 horse that stands, let not us, O Agni, thy neighbors, receive harm,  
 reveling with abundance of wealth, with food (*íṣ*).
 
-##### Notes
+###### Notes
 The verse corresponds nearly with VS. xi. 75, also with a verse in TS.  
 iv. i. 10¹ and MS. ii. 7. 7. VS. begins **a** with *áhar-ahar* (but śB.  
 vi. 6. 4¹ ⌊like KśS. xvi. 6. 2⌋ gives a *pratīka* with *rā́trīṁ-rātrīm*  
@@ -136,10 +136,10 @@ Night after night bringing [food] without negligence, as grass to a horse standi
 rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbors, not suffer harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रात्रिं॑रात्रि॒मप्र॑यातं॒ भर॒न्तोऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॒स्मै।  
-रा॒यस्पोषे॑ण॒ समि॒षा मद॑न्तो॒ मा ते॑ अग्ने॒ प्रति॑वेशा रिषाम ॥
+रा᳓त्रिंरात्रिम् अ᳓प्रयातं भ᳓रन्तो᳓ ऽश्वायेव ति᳓ष्ठते घास᳓म् अस्मै᳓ ।  
+राय᳓स् पो᳓षेण स᳓म् इषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -194,6 +194,7 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- अ᳓प्र-यावम्
 - अ᳓श्वाय (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - इव (अनुदात्तम्, पा॰ ८.१.१८)
 - अस्मै (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
@@ -303,7 +304,7 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/02_yA_te.md">
-<details open><summary><h3>०२ या ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ या ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 या ते॒ वसो॒र्वात॒ इषुः॒ सा त॑ ए॒षा तया॑ नो मृड ।  
@@ -315,10 +316,10 @@ rejoicing together in vigor with wealth's increase, o Agni, may we, your neighbo
 Here is thine own desire for wealth: through this be gracious unto us. Joying in food and in the growth of riches, may we thy neigh- bours, Agni, ne'er be injured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या ते॒ वसो॒र्वात॒ इषुः॒ सा त॑ ए॒षा तया॑ नो मृड।  
-रा॒यस्पोषे॑ण॒ समि॒षा मद॑न्तो॒ मा ते॑ अग्ने॒ प्रति॑वेशा रिषाम ॥
+या᳓ ते व᳓सोर् वा᳓त इ᳓षुः सा᳓ त एषा᳓ त᳓या नो मृड ।  
+राय᳓स् पो᳓षेण स᳓म् इषा᳓ म᳓दन्तो मा᳓ ते अग्ने प्र᳓तिवेशा रिषाम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -390,15 +391,15 @@ Here is thine own desire for wealth: through this be gracious unto us. Joying in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/03_sAyaMsAyaM_gRhapatirno.md">
-<details open><summary><h3>०३ सायंसायं गृहपतिर्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सायंसायं गृहपतिर्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Evening after evening \[is\] Agni our house-lord; morning after  
 morning \[is he\] giver of well-willing; be thou giver of good to us of  
 every kind; may we, kindling thee, adorn (*puṣ*) ourselves.
 
-##### Notes
+###### Notes
 The third pāda is literally 'of good thing after good thing be thou  
 giver of good.' The *pada*-mss. divide *vasu॰dā́naḥ: edhi* instead of  
 *vasu°dā́ḥ: naḥ: edhi*, as is implied by our text; the meter makes us  
@@ -411,10 +412,10 @@ fourth pāda is v. 3. 1 **b** etc. (see under that verse). ⌊Cf. vs. 4.⌋
 Each eve that comes our household's Lord is Agni, showing his. loving-kindness every morning. Bestow upon us treasure after treasure: enkindling thee may we increase thy body.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॒यंसा॑यं गृ॒हप॑तिर्नो अ॒ग्निः प्रा॒तःप्रा॑तः सौमन॒सस्य॑ दा॒ता।  
-वसो॑र्वसोर्वसु॒दान॑ एधि व॒यं त्वेन्धा॑नास्त॒न्वं᳡ पुषेम ॥
+सायं᳓सायं गृह᳓पतिर् नो अग्निः᳓ प्रातः᳓प्रातः सौमनस᳓स्य दाता᳓ ।  
+व᳓सोर्वसोर् वसुदा᳓न एधि वयं᳓ त्वे᳓न्धानास् तन्वं᳙ पुषेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -510,15 +511,15 @@ Each eve that comes our household's Lord is Agni, showing his. loving-kindness e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/04_prAtaHprAtargRhapatirno_agniH.md">
-<details open><summary><h3>०४ प्रातःप्रातर्गृहपतिर्नो अग्निः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्रातःप्रातर्गृहपतिर्नो अग्निः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Morning after morning \[is\] Agni our house-lord; evening after  
 evening \[is he\] giver of well-willing; be thou giver of good to us of  
 every kind; kindling thee, may we thrive (*ṛdh*) a hundred winters.
 
-##### Notes
+###### Notes
 In **d** the mss. read *śatáṁhimās* (p. *śatám॰himāḥ*); the comm. takes  
 it as two words, *śataṁ himās*, ⌊ignoring the accent⌋. ⌊With pāda **d**,  
 cf. RV. i. 64. 14 **d**.⌋ ⌊Cf. vs. 3.⌋
@@ -529,10 +530,10 @@ cf. RV. i. 64. 14 **d**.⌋ ⌊Cf. vs. 3.⌋
 Each morn that comes our household's Lord is Agni, showing. his loving-kindness every evening. Vouchsafe us treasure after treasure: kindling thee may we prosper through a hundred winters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒तःप्रा॑तर्गृ॒हप॑तिर्नो अ॒ग्निः सा॒यंसा॑यं सौमन॒सस्य॑ दा॒ता।  
-वसो॑र्वसोर्वसु॒दान॑ ए॒धीन्धा॑नास्त्वा श॒तंहि॑मा ऋधेम ॥
+प्रातः᳓प्रातर् गृह᳓पतिर् नो अग्निः᳓ सायं᳓सायं सौमनस᳓स्य दाता᳓ ।  
+व᳓सोर्वसोर् वसुदा᳓न एधी᳓न्धानास् त्वा शतं᳓हिमा ऋधेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -619,22 +620,22 @@ Each morn that comes our household's Lord is Agni, showing. his loving-kindness 
 
 ## ०५ अपश्चा दग्धान्नस्य
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/055_rAyaspoShaprAptiH/05_apashchA_dagdhAnnasya.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓पश्चा दग्धा᳓न्नस्य भूयासम्।  
-अन्नादा᳓यान्नपतये रुद्रा᳓य न᳓मो अग्न᳓ये।  
+अन्नादा᳓या᳓न्नपतये रुद्रा᳓य न᳓मो अग्न᳓ये।  
 सभ्यः᳓ सभां᳓ मे पाहि ये᳓ च सभ्याः᳓ सभास᳓दः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/05_apashchA_dagdhAnnasya.md">
-<details open><summary><h3>०५ अपश्चा दग्धान्नस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अपश्चा दग्धान्नस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. May I be one not falling short of food; to the food-eating lord of  
 food, to Agni \[as\] Rudra be homage.
 
-##### Notes
+###### Notes
 Here also there is discordance as to the verse-division; the Anukr. ⌊and  
 comm.⌋ further add to vs. 5 what in our edition is 6 **a, b,** and then  
 make one verse of what remains of the hymn; and SPP. follows them. The  
@@ -674,11 +675,11 @@ RV. i. 123. 5 **c**; vii. 56. 21 **b**.⌋ †⌊Cf. SPP's notes to xviii. 4.
 Never may I come short of food to feed me. Glory to Agni, Rudra, the consumer and the Lord of food!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑श्चा द॒ग्धान्न॑स्य भूयासम्।  
-अ॑न्ना॒दाया॑न्नपतये रु॒द्राय॒ नमो॑ अ॒ग्नये॑।  
-स॒भ्यः स॒भां मे॑ पाहि॒ ये च॑ स॒भ्याः स॑भा॒सदः॑ ॥
+अ᳓पश्चा दग्धा᳓न्नस्य भूयासम् ।  
+अन्नादा᳓या᳓न्नपतये रुद्रा᳓य न᳓मो अग्न᳓ये ।  
+सभ्यः᳓ सभां᳓ मे पाहि ये᳓ च सभ्याः᳓ सभास᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -745,17 +746,17 @@ Never may I come short of food to feed me. Glory to Agni, Rudra, the consumer an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/055_rAyaspoShaprAptiH/06_tvamindrA_puruhUta.md">
-<details open><summary><h3>०६ त्वमिन्द्रा पुरुहूत ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ त्वमिन्द्रा पुरुहूत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. O thou of the assembly, protect my assembly (*sabhā́*), and \[them\]  
 who are of the assembly, sitters in the assembly; having much invoked  
 thee, O Indra, may they attain their whole life-time.
 
 Day after day taking tribute to thee, O Agni, as fodder to a horse that stands [, let not us, O Agni, thy neighbors, receive harm, reveling with abundance of wealth, with food (_íṣ_)].
 
-##### Notes
+###### Notes
 The translation is to be taken simply for what it is worth, as it does  
 not follow the mss., nor either printed text. At the beginning, the mss.  
 ⌊except several of W's, which have the impossible *sabhyá*⌋, SPP., and  
@@ -784,10 +785,10 @@ None of the mss. have the second half-verse; it was added because it seemed call
 Protect my company, protect its courteous members, courteous. God! Only through thee, O much-invoked, may I be ever rich in kine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्रा पुरुहूत॒ विश्व॒मायु॒र्व्य᳡श्नवत्।  
-अह॑रहर्ब॒लिमित्ते॒ हर॒न्तोऽश्वा॑येव॒ तिष्ठ॑ते घा॒सम॑ग्ने ॥
+त्वा᳓म् इन्द्रा पुरुहूत वि᳓श्वम् आ᳓युर् व्य् अ᳙श्नवन् ।  
+अ᳓हरहर् बलि᳓म् इ᳓त् ते ह᳓रन्तो᳓ ऽश्वायेव ति᳓ष्ठते घास᳓म् अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

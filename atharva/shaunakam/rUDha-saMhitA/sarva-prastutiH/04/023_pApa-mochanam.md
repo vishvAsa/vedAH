@@ -46,16 +46,16 @@ Magnification of Agni and prayer for his protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/01_agnermanve_prathamasya.md">
-<details open><summary><h3>०१ अग्नेर्मन्वे प्रथमस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्नेर्मन्वे प्रथमस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I reverence (*man-u*) first the forethoughtful (*prácetas*) Agni, him  
 of the five peoples, whom men kindle in many places; we pray to him who  
 hath entered (*pra-viś*) into clans after clans (*víś*): let him free us  
 from distress.
 
-##### Notes
+###### Notes
 Ppp. has in **b** *pañcaj-*; the comm., *pāñcayajñasya*, for which he  
 gives three different interpretations, the last one making *-yajñasya*  
 equivalent to *-janasya*. *Manve* he paraphrases by *jānāmi*. In **a**,  
@@ -74,10 +74,10 @@ in detail are too inaccurate to be worthy of attention throughout.
 I fix my heart on wise and ancient Agni, the Five Tribes' Lord, in many a place enkindled. We seek him who hath entered all our houses. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेर्म॑न्वे प्रथ॒मस्य॒ प्रचे॑तसः॒ पाञ्च॑जन्यस्य बहु॒धा यमि॒न्धते॑।  
-विशो॑विशः प्रविशि॒वांस॑मीमहे॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+अग्ने᳓र् मन्वे प्रथम᳓स्य प्र᳓चेतसः पा᳓ञ्चजन्यस्य बहुधा᳓ य᳓म् इन्ध᳓ते ।  
+वि᳓शोविशः प्रविशिवां᳓सम् ईमहे स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -143,15 +143,15 @@ I fix my heart on wise and ancient Agni, the Five Tribes' Lord, in many a place 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/02_yathA_havyam.md">
-<details open><summary><h3>०२ यथा हव्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथा हव्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As thou carriest the oblation, O Jātavedas; as, foreknowing, thou  
 adaptest the sacrifice—so do thou convey to us favor from the gods: let  
 him free us from distress.
 
-##### Notes
+###### Notes
 Ppp. offers no variants in vss. 2-4, but puts 4 next after 1. The comm.  
 takes *devebhyas* in **c** first as dative and then as ablative.
 </details>
@@ -161,10 +161,10 @@ takes *devebhyas* in **c** first as dative and then as ablative.
 As thou conveyest offerings, Jatavedas! and fashionest the sacri- fice with knowledge, So bear thou to the Gods the prayer we utter. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ ह॒व्यं वह॑सि जातवेदो॒ यथा॑ य॒ज्ञं क॒ल्पय॑सि प्रजा॒नन्।  
-ए॒वा दे॒वेभ्यः॑ सुम॒तिं न॒ आ व॑ह॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓था हव्यं᳓ व᳓हसि जातवेदो य᳓था यज्ञं᳓ कल्प᳓यसि प्रजान᳓न् ।  
+एवा᳓ देवे᳓भ्यः सुमतिं᳓ न आ᳓ वह स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -264,16 +264,16 @@ As thou conveyest offerings, Jatavedas! and fashionest the sacri- fice with know
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/03_yAmanyAmannupayuktaM_vahiShTham.md">
-<details open><summary><h3>०३ यामन्यामन्नुपयुक्तं वहिष्ठम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यामन्यामन्नुपयुक्तं वहिष्ठम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Put to service at every course (*yā́man*), best carrier, sharer  
 (*ā́bhaga*) at every rite, Agni I praise, demon-slayer,  
 sacrifice-increaser, offered to with ghee: let him free us from  
 distress.
 
-##### Notes
+###### Notes
 All the mss. (and SPP. with them) make the division of the verse, with  
 obvious impropriety, before instead of after *agním īḍe*, being  
 apparently led into the blunder by remembering the two words as  
@@ -290,10 +290,10 @@ misdivision (11 + 7: 8 + 8 + 8), it is no *purastajjyotiṣmatī* (44).⌋
 I pray to Agni in each act successful, employed in every sacrifice, the strongest, Fiend-slayer, served with fatness, strengthening worship. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याम॑न्याम॒न्नुप॑युक्तं॒ वहि॑ष्ठं॒ कर्म॑ङ्कर्म॒न्नाभ॑गम॒ग्निमी॑डे।  
-र॑क्षो॒हणं॑ यज्ञ॒वृधं॑ घृ॒ताहु॑तं॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+या᳓मन्यामन्न् उ᳓पयुक्तं व᳓हिष्ठं क᳓र्मङ्कर्मन्न् आ᳓भगम् अग्नि᳓म् ईडे ।  
+रक्षोह᳓णं यज्ञवृ᳓धं घृता᳓हुतं स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -367,15 +367,15 @@ I pray to Agni in each act successful, employed in every sacrifice, the stronges
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/04_sujAtaM_jAtavedasamagnim.md">
-<details open><summary><h3>०४ सुजातं जातवेदसमग्निम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सुजातं जातवेदसमग्निम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The well-born Jātavedas, the mighty (*vibhú*) Agni belonging to all  
 men (*vāiśvānará*), the carrier of oblations, we call on: let him free  
 us from distress.
 
-##### Notes
+###### Notes
 The verse, as already noticed, comes second in the Ppp. version of the  
 hymn. The comm. explains *vibhu* as "pervading" (*vyāpaka*).
 </details>
@@ -385,10 +385,10 @@ hymn. The comm. explains *vibhu* as "pervading" (*vyāpaka*).
 We invoke the oblation-bearer, well-born Agni Jatavedas, Him, Vaisvanara, almighty. May he set us free from trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुजा॑तं जा॒तवे॑दसम॒ग्निं वै॑श्वान॒रं वि॒भुम्।  
-ह॑व्य॒वाहं॑ हवामहे॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+सु᳓जातं जात᳓वेदसम् अग्निं᳓ वैश्वानरं᳓ विभु᳓म् ।  
+हव्यवा᳓हं हवामहे स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -450,15 +450,15 @@ We invoke the oblation-bearer, well-born Agni Jatavedas, Him, Vaisvanara, almigh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/05_yena_RShayo.md">
-<details open><summary><h3>०५ येन ऋषयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ येन ऋषयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With whom as ally the seers made \[their\] strength shine out; with  
 whom they repelled the wiles of the Asuras; with whom, Agni, Indra  
 conquered the Paṇis—let him free us from distress.
 
-##### Notes
+###### Notes
 Ppp. makes in **a** the combination *yena rṣ-*, and reads in **b**  
 *idyotayan;* for the latter, the comm. (with two or three of SPP's mss.)  
 gives *uddyotayan;* a few of the mss. (including our Bp.K.) have  
@@ -470,10 +470,10 @@ gives *uddyotayan;* a few of the mss. (including our Bp.K.) have
 With whom as friend the Rishis gave their power new splendour, with whom they kept aloof the Asuras' devices, Agni, with whom Indra subdued the Panis. May he deliver us. from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ ऋष॑यो ब॒लमद्यो॑तयन्यु॒जा येनासु॑राणा॒मयु॑वन्त मा॒याः।  
-येना॒ग्निना॑ प॒णीनिन्द्रो॑ जि॒गाय॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+ये᳓न ऋ᳓षयो बल᳓म् अ᳓द्योतयन् युजा᳓ ये᳓ना᳓सुराणाम् अ᳓युवन्त मायाः᳓ ।  
+ये᳓नाग्नि᳓ना पणी᳓न् इ᳓न्द्रो जिगा᳓य स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -574,15 +574,15 @@ With whom as friend the Rishis gave their power new splendour, with whom they ke
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/06_yena_devA.md">
-<details open><summary><h3>०६ येन देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ येन देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. By whom the gods discovered the immortal; by whom they made the herbs  
 rich in honey; by whom the gods brought the heaven (*svàr*)—let him free  
 us from distress.
 
-##### Notes
+###### Notes
 The comm. takes *amṛta* in **a** as meaning the drink of immortality;  
 more probably it signifies immortality itself.
 </details>
@@ -592,10 +592,10 @@ more probably it signifies immortality itself.
 Through whom the Gods discovered life eternal, through whom they stored the plants with pleasant juices, Through whom they brought to men the light of heaven. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ दे॒वा अ॒मृत॑म॒न्ववि॑न्द॒न्येनौष॑धी॒र्मधु॑मती॒रकृ॑ण्वन्।  
-येन॑ दे॒वाः स्व१॒॑राभ॑र॒न्त्स नो॑ मुञ्च॒त्वंह॑सः ॥
+ये᳓न देवा᳓ अमृ᳓तम् अन्व᳓विन्दन् ये᳓नौ᳓षधीर् म᳓धुमतीर् अ᳓कृण्वन् ।  
+ये᳓न देवाः᳓ स्व᳙१र् आ᳓भरन्त् स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -694,15 +694,15 @@ Through whom the Gods discovered life eternal, through whom they stored the plan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/023_pApa-mochanam/07_yasyedaM_pradishi.md">
-<details open><summary><h3>०७ यस्येदं प्रदिशि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यस्येदं प्रदिशि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. In whose direction \[is\] whatever shines forth (*vi-ruc*) here, what  
 is born and to be born, all of it—I praise Agni, \[as a\] suppliant I  
 call loudly on \[him\]—let him free us from distress.
 
-##### Notes
+###### Notes
 TS. and MS. have a quite different first half-verse: *yásye ’dám prāṇán  
 nimiṣád yád éjati yásya jātáṁ jánamānaṁ ca kévalam*. The comm. renders  
 *nāthitas* first by *nāthamānaḥ, phalaṁ kāmayamānaḥ*, and then by  
@@ -714,10 +714,10 @@ nimiṣád yád éjati yásya jātáṁ jánamānaṁ ca kévalam*. The comm. re
 I, suppliant, praise and ever call on Agni, sole Lord of all this world, of all that shineth, Of what exists and shall exist hereafter. May he deliver us from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ये॒दं प्र॒दिशि॒ यद्वि॒रोच॑ते॒ यज्जा॒तं ज॑नित॒व्यं॑ च॒ केव॑लम्।  
-स्तौम्य॒ग्निं ना॑थि॒तो जो॑हवीमि॒ स नो॑ मुञ्च॒त्वंह॑सः ॥
+य᳓स्येदं᳓ प्रदि᳓शि य᳓द् विरो᳓चते य᳓ज् जातं᳓ जनितव्यं᳙ च के᳓वलम् ।  
+स्तौ᳓म्य् अग्निं᳓ नाथितो᳓ जोहवीमि स᳓ नो मुञ्चत्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

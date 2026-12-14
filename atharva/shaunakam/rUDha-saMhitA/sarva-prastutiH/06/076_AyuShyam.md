@@ -46,15 +46,15 @@ A benediction on a new-born Kshatriya child
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/01_ya_enam.md">
-<details open><summary><h3>०१ य एनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ य एनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They who sit about him, who pile on \[fuel\] in order to beholding  
 \[him\]—let Agni, fully kindled, with his tongues arise out of \[their\]  
 heart.
 
-##### Notes
+###### Notes
 The sense is somewhat obscure. In **b**, *cákṣase* probably 'that he may  
 become conspicuous'; the comm. very strangely renders it 'for injury'  
 (*hiṅsāyāi*) and regards the "they" as demons and the like. Ppp. begins  
@@ -66,10 +66,10 @@ become conspicuous'; the comm. very strangely renders it 'for injury'
 Those who are sitting round this babe prepare him to be looked upon. Let Agni thoroughly inflamed with all his tongues rise from his- heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑नं परि॒षीद॑न्ति समा॒दध॑ति॒ चक्ष॑से।  
-सं॒प्रेद्धो॑ अ॒ग्निर्जि॒ह्वाभि॒रुदे॑तु॒ हृद॑या॒दधि॑ ॥
+य᳓ एनं परिषी᳓दन्ति समाद᳓धति च᳓क्षसे ।  
+संप्रे᳓द्धो अग्नि᳓र् जिह्वा᳓भिर् उ᳓द् एतु हृ᳓दयाद् अ᳓धि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -159,15 +159,15 @@ Those who are sitting round this babe prepare him to be looked upon. Let Agni th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/02_agneH_sAntapanasyAhamAyuShe.md">
-<details open><summary><h3>०२ अग्नेः सान्तपनस्याहमायुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्नेः सान्तपनस्याहमायुषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Of the heating (? *sāṁtapaná*) Agni I take hold of the track (?  
 *padá*), in order to length of life (*ā́yus*)—out of whose mouth the  
 soothsayer (*addhātí*) sees the smoke arising.
 
-##### Notes
+###### Notes
 Ppp. reads, for **c, d**, *dhātur yasya paśyata mama dyantaś śritaḥ*,  
 corrupt. The comm. explains *pada* as either 'place' (*sthāna*) or  
 'sound' (*śabda*).
@@ -178,10 +178,10 @@ corrupt. The comm. explains *pada* as either 'place' (*sthāna*) or
 For length of life I use the name of Agni the Consuming God, Whose smoke the sage who knows the truth beholds proceeding. from his mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नेः सां॑तप॒नस्या॒हमायु॑षे प॒दमा र॑भे।  
-अ॑द्धा॒तिर्यस्य॒ पश्य॑ति धू॒ममु॒द्यन्त॑मास्य॒तः ॥
+अग्नेः᳓ साम्तपन᳓स्याह᳓म् आ᳓युषे पद᳓म् आ᳓ रभे ।  
+अद्धाति᳓र् य᳓स्य प᳓श्यति धूम᳓म् उद्य᳓न्तम् आस्यतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -253,14 +253,14 @@ For length of life I use the name of Agni the Consuming God, Whose smoke the sag
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/03_yo_asya.md">
-<details open><summary><h3>०३ यो अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो अस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who knoweth the fuel of him, piled on by the *kṣatríya*—he setteth  
 not the foot (*padá*) in detriment unto death.
 
-##### Notes
+###### Notes
 Ppp. elides the initial *a* of *asya* in **a**, and begins **c** *mā  
 vihvare*. To the comm., *abhihvāra* is 'a roundabout crooked cause of  
 meeting death.'
@@ -271,10 +271,10 @@ meeting death.'
 The man who knows his fuel laid in order by the Kshatriya Sets not his foot upon the steep declivity that leads to Death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्य स॒मिधं॒ वेद॑ क्ष॒त्रिये॑ण स॒माहि॑ताम्।  
-नाभि॑ह्वा॒रे प॒दं नि द॑धाति॒ स मृ॒त्यवे॑ ॥
+यो᳓ अस्य समि᳓धं वे᳓द क्षत्रि᳓येण समा᳓हिताम् ।  
+ना᳓भिह्वारे᳓ पदं᳓ नि᳓ दधाति स᳓ मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -338,15 +338,15 @@ The man who knows his fuel laid in order by the Kshatriya Sets not his foot upon
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/076_AyuShyam/04_nainaM_ghnanti.md">
-<details open><summary><h3>०४ नैनं घ्नन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नैनं घ्नन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. They that go about (*paryāyín*) do not slay him, he goes not down to  
 the dead (? *sanná*)—the *kṣatríya* who, knowing, takes the name of Agni  
 unto length of life.
 
-##### Notes
+###### Notes
 Ppp. has, in **b**, *evam* for *ava;* and, in **c**, *viśvā* for  
 *vidvān*. The comm. understands *sannān* as '(the enemies) even when in  
 his neighborhood'; Ludwig, 'die \[im Hinterhalt?\] gelagerten': cf. TB.  
@@ -363,10 +363,10 @@ iv. 9. 5 **d**).⌋
 Those who encompass slay him not: he goes not near his lurk-- ing foes The Kshatriya who, knowing well, takes Agni's name for length of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॑ घ्नन्ति पर्या॒यिणो॒ न स॒न्नाँ अव॑ गछति।  
-अ॒ग्नेर्यः क्ष॒त्रियो॑ वि॒द्वान्नाम॑ गृ॒ह्णात्यायु॑षे ॥
+नै᳓नं घ्नन्ति पर्यायि᳓नो न᳓ सन्नाँ᳓ अ᳓व गछति ।  
+अग्ने᳓र् यः᳓ क्षत्रि᳓यो विद्वा᳓न् ना᳓म गृह्ना᳓ति आ᳓युषे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -42,16 +42,16 @@ A dialogue between Atharvan and Varuna
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/01_kathaM_mahe.md">
-<details open><summary><h3>०१ कथं महे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कथं महे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. How unto the great Asura didst thou speak here? how, with shining  
 manliness, unto the yellow (*hári*) father? having given, O Varuṇa, a  
 spotted \[cow\] as sacrificial fee, thou hast with the mind intended (?  
 *cikits*) re-bestowal (?).
 
-##### Notes
+###### Notes
 The second half-verse is probably meant as what was "spoken." The  
 translation of **d** implies Aufrecht's acute emendation (in Muir) of  
 the reading to *punarmaghatvám*. The sense of *punarmagha* is very  
@@ -71,10 +71,10 @@ acceptable. Ppp. begins *kathā diva asurāya bravāmaḥ kathā*, and reads
 How, terrible in might, hast thou here spoken to the great God, how to the gold-hued Father! Thy mind watched, greedy Varuna! to recover the brindled cow thou hadst bestowed as guerdon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒थं म॒हे असु॑रायाब्रवीरि॒ह क॒थं पि॒त्रे हर॑ये त्वे॒षनृ॑म्णः।  
-पृश्निं॑ वरुण॒ दक्षि॑णां ददा॒वान्पुन॑र्मघ॒ त्वं मन॑साचिकित्सीः ॥
+कथं᳓ महे᳓ अ᳓सुरायाब्रवीर् इह᳓ कथं᳓ पित्रे᳓ ह᳓रये त्वेष᳓नृम्णः ।  
+पृ᳓श्निं वरुण द᳓क्षिणां ददावा᳓न् पु᳓नर्मघ त्वं᳓ म᳓नसाचिकित्सीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -172,16 +172,16 @@ How, terrible in might, hast thou here spoken to the great God, how to the gold-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/02_na_kAmena.md">
-<details open><summary><h3>०२ न कामेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ न कामेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Not at pleasure am I a re-bestower; for examination (?) do I drive  
 home this spotted \[cow\]; by what poesy (*kā́vya*) now, O Atharvan,  
 \[art\] thou \[poet\]? by what that is produced (*jātá*) art thou  
 *jātávedas?*
 
-##### Notes
+###### Notes
 The rendering of **b** implies the necessary and obvious emendation of  
 *sáṁ cakṣe* (P.M.W. *-kṣve*) to *saṁcákṣe*, infinitive. *Kā́mena* seems  
 taken adverbially, = *kāmāya, kāmam, kāmāt;* the god is not to be moved  
@@ -198,10 +198,10 @@ Varuṇa. Ppp. reads in **b** *saṁpṛcchi* and *upājet*.
 Not through desire do I revoke my present: I bring this brind- led cow to contemplate her. Now by what lore, by what inherent nature, knowest thou all things that exist, Atharvan?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न कामे॑न॒ पुन॑र्मघो भवामि॒ सं च॑क्षे॒ कं पृश्नि॑मे॒तामुपा॑जे।  
-केन॒ नु त्वम॑थर्व॒न्काव्ये॑न॒ केन॑ जा॒तेना॑सि जा॒तवे॑दाः ॥
+न᳓ का᳓मेन पु᳓नर्मघो भवामि सं᳓ चक्षे कं᳓ पृ᳓श्निम् एता᳓म् उ᳓पाजे ।  
+के᳓न नु᳓ त्व᳓म् अथर्वन् का᳓व्येन के᳓न जाते᳓नासि जात᳓वेदाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -305,15 +305,15 @@ Not through desire do I revoke my present: I bring this brind- led cow to contem
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/03_satyamahaM_gabhIraH.md">
-<details open><summary><h3>०३ सत्यमहं गभीरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सत्यमहं गभीरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I verily am profound by poesy; verily by what is produced I am  
 *jātávedas;* not barbarian (*dāsá*), not Aryan, by his might, damageth  
 (*mī*) the course which I shall maintain.
 
-##### Notes
+###### Notes
 Muir ascribes the verse to Atharvan; Roth, better, to Varuṇa; the god  
 asserts that it is he himself to whom wisdom and possession belong; his  
 worshiper is comparatively nothing. Ppp. begins with *satvasaṁ* and  
@@ -330,10 +330,10 @@ English.⌋
 Truly I am profound in wisdom, truly I know by nature all existing creatures. No Dasa by his greatness, not an Arya, may violate the law that I will stablish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्यम॒हं ग॑भी॒रः काव्ये॑न स॒त्यं जा॒तेना॑स्मि जा॒तवे॑दाः।  
-न मे॑ दा॒सो नार्यो॑ महि॒त्वा व्र॒तं मी॑माय॒ यद॒हं ध॑रि॒ष्ये ॥
+सत्य᳓म् अहं᳓ गभीरः᳓ का᳓व्येन सत्यं᳓ जाते᳓नास्मि जात᳓वेदाः ।  
+न᳓ मे दासो᳓ ना᳓र्यो महित्वा᳓ व्रतं᳓ मीमाय य᳓द् अहं᳓ धरिष्ये᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -435,15 +435,15 @@ Truly I am profound in wisdom, truly I know by nature all existing creatures. No
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/04_na_tvadanyaH.md">
-<details open><summary><h3>०४ न त्वदन्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ न त्वदन्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. None else than thou is more poet, nor by wisdom (*medhá*) more wise  
 (*dhī́ra*), O Varuṇa, self-ruling one (*svadhā́vant*); thou knowest all  
 these beings; even that wily man (*jána*) now is afraid of thee.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *vedhā anu* (for *medháyā*), and has at end of **b**  
 the more antique form *svadhāvas;* as second half-verse it gives: *tvam  
 an̄ga viśvā janmāni vettha mataṁ na tuj jano māṁ bibhāyaḥ*.
@@ -454,10 +454,10 @@ an̄ga viśvā janmāni vettha mataṁ na tuj jano māṁ bibhāyaḥ*.
 None, self-dependent Varuna! existeth wiser than thou or sager by his wisdom. Thou knowest well all these created beings: even the man of wondrous powers fears thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न त्वद॒न्यः क॒वित॑रो॒ न मे॒धया॒ धीर॑तरो वरुण स्वधावन्।  
-त्वं ता विश्वा॒ भुव॑नानि वेत्थ॒ स चि॒न्नु त्वज्जनो॑ मा॒यी बि॑भाय ॥
+न᳓ त्व᳓द् अन्यः᳓ कवि᳓तरो न᳓ मेध᳓या धी᳓रतरो वरुण स्वधावन् ।  
+त्वं᳓ ता᳓ वि᳓श्वा भु᳓वनानि वेत्थ स᳓ चिन् नु᳓ त्व᳓ज् ज᳓नो मायी᳓ बिभाय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -565,15 +565,15 @@ None, self-dependent Varuna! existeth wiser than thou or sager by his wisdom. Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/05_tvaM_hyanga.md">
-<details open><summary><h3>०५ त्वं ह्यङ्ग ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्वं ह्यङ्ग ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Since thou verily, O self-ruling Varuṇa, knowest all births, O  
 well-conducting one—is there anything else beyond the welkin (*rájas*)?  
 is there anything below what is beyond, O unerring one (? *amura*)?
 
-##### Notes
+###### Notes
 The version given implies that *kím* is interrog. particle in **c, d**,  
 as best suits the answer in the next verse: else, 'what other is beyond'  
 etc. *Amura* in **b** is understood as *amūra*, as required by the  
@@ -592,10 +592,10 @@ anything beyond that (*enā́*, substantive pronoun) which is beyond
 O self-dependent Varuna, wise director, thou knowest verily all generations. What is, unerring one! beyond this region? What more remote than that which is most distant?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं ह्य१॒॑ङ्ग व॑रुण स्वधाव॒न्विश्वा॒ वेत्थ॒ जनि॑मा सुप्रणीते।  
-किं रज॑स ए॒ना प॒रो अ॒न्यद॑स्त्ये॒ना किं परे॒णाव॑रममुर ॥
+त्वं᳓ ह्य् अ᳙ङ्ग᳓ वरुण स्वधावन् वि᳓श्वा वे᳓त्थ ज᳓निम सुप्रणीते ।  
+किं᳓ र᳓जस एना᳓ परो᳓ अन्य᳓द् अस्त्य् एना᳓ किं᳓ प᳓रेणा᳓वरम् अमुर ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -666,16 +666,16 @@ O self-dependent Varuna, wise director, thou knowest verily all generations. Wha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/06_ekaM_rajasa.md">
-<details open><summary><h3>०६ एकं रजस ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ एकं रजस ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. There is one other thing beyond the welkin; there is something, hard  
 to attain, hitherward from what is beyond: this I Varuṇa, knowing it,  
 proclaim to thee. Be the *paṇi*'s of degraded speech; let the barbarians  
 creep (*sṛp*) downward to the earth.
 
-##### Notes
+###### Notes
 The translation implies emendation of *varuṇa* to *váruṇaḥ* in **c**,  
 which seems necessary, as the verse evidently belongs in Varuṇa's mouth;  
 both Roth and Muir so understand it. In **d** is implied *adhóvacasas*,  
@@ -706,10 +706,10 @@ from *te* to *nīcāir*.⌋
 One thing there is beyond this air, and something beyond that one, most hard to reach, remotest. I, Varuna, who know, to thee declare it. Let churls be mighty in the lower regions. Let Dasas sink into the earth beneath them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एकं॒ रज॑स ए॒ना प॒रो अ॒न्यदस्त्ये॒ना प॒र एके॑न दु॒र्णशं॑ चिद॒र्वाक्।  
-तत्ते॑ वि॒द्वान्व॑रुण॒ प्र ब्र॑वीम्य॒धोव॑चसः प॒णयो॑ भवन्तु नी॒चैर्दा॒सा उप॑ सर्पन्तु॒ भूमि॑म् ॥
+ए᳓कं र᳓जस एना᳓ परो᳓ अन्य᳓द् अ᳓स्त्य् एना᳓ पर᳓ ए᳓केन दुर्ण᳓शं चिद् अर्वा᳓क् ।  
+त᳓त् ते विद्वा᳓न् वरुण प्र᳓ ब्रवीम्य् अधो᳓वचसः पण᳓यो भवन्तु नीचै᳓र् दासा᳓ उ᳓प सर्पन्तु भू᳓मिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -786,15 +786,15 @@ One thing there is beyond this air, and something beyond that one, most hard to 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/07_tvaM_hyanga.md">
-<details open><summary><h3>०७ त्वं ह्यङ्ग ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ त्वं ह्यङ्ग ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Since thou verily, O Varuṇa, speakest many reproachful things among  
 (as to?) re-bestowers, do not thou, I pray, belong to (*abhi-bhū*) such  
 *paṇís;* let not people call thee ungenerous (*arādhás*).
 
-##### Notes
+###### Notes
 The rendering implies emendation of *bhūt* to *bhūs* at end of **c**,  
 which is made also by Roth and Muir. The pāda is corrupt in Pāipp.
 </details>
@@ -804,10 +804,10 @@ which is made also by Roth and Muir. The pāda is corrupt in Pāipp.
 Many reproaches, Varuna, dost thou utter against the misers. who revoke their presents. Be not thou added to that crowd of niggards: let not men call thee an illiberal giver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं ह्य१॒॑ङ्ग व॑रुण॒ ब्रवी॑षि॒ पुन॑र्मघेष्वव॒द्यानि॒ भूरि॑।  
-मो षु प॒णीँर॑भ्ये॒३॒॑ताव॑तो भू॒न्मा त्वा॑ वोचन्नरा॒धसं॒ जना॑सः ॥
+त्वं᳓ ह्य् अ᳙ङ्ग᳓ वरुण ब्र᳓वीषि पु᳓नर्मघेष्व् अवद्या᳓नि भू᳓रि ।  
+मो᳓ षु᳓ पणीँ᳓र् अभ्य् एता᳓वतो भून् मा᳓ त्वा वोचन्न् अराध᳓सं ज᳓नासः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -911,15 +911,15 @@ Many reproaches, Varuna, dost thou utter against the misers. who revoke their pr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/08_mA_mA.md">
-<details open><summary><h3>०८ मा मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ मा मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let not people call me ungenerous; I give thee back the spotted  
 \[cow\], O singer; come thou mightily (*śácībhis*) to every song of  
 praise (*stotrá*) of mine, among all human regions (*díś*).
 
-##### Notes
+###### Notes
 Roth's suggested emendation of *dikṣú* at the end to *vikṣú* 'settlers,  
 tribes,' accepted by Muir, is unquestionably an improvement of the text;  
 Ppp. has unfortunately a different reading: *ā yāhi janeṣu antar deveṣu  
@@ -931,10 +931,10 @@ mānuṣeṣu riprā*. *Dikṣu* is read in Prāt. iv. 34 c.
 Let not men call me an illiberal giver. I give thee back the brindled cow, O singer. Attend in every place where men inhabit, with all thy powers, the hymn that tells my praises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा मा॑ वोचन्नरा॒धसं॒ जना॑सः॒ पुन॑स्ते॒ पृश्निं॑ जरितर्ददामि।  
-स्तो॒त्रं मे॒ विश्व॒मा या॑हि॒ शची॑भिर॒न्तर्विश्वा॑सु॒ मानु॑षीषु दि॒क्षु ॥
+मा᳓ मा वोचन्न् अराध᳓सं ज᳓नासः पु᳓नस् ते पृ᳓श्निं जरितर् ददामि ।  
+स्तोत्रं᳓ मे वि᳓श्वम् आ᳓ याहि श᳓चीभिर् अन्त᳓र् वि᳓श्वासु मा᳓नुषीषु दिक्षु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1005,15 +1005,15 @@ Let not men call me an illiberal giver. I give thee back the brindled cow, O sin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/09_A_te.md">
-<details open><summary><h3>०९ आ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ आ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let uplifted (*ud-yam*) songs of praise of thee come, among all human  
 regions. Give now to me what thou hast not given me; thou art my  
 suitable comrade of seven steps;—
 
-##### Notes
+###### Notes
 That is, apparently, ready to go seven steps (or any indefinite  
 distance) with me. Roth suggests as an improved reading *ā́dattas* 'hast  
 taken from me' in **c**, and Muir so renders. Both words are alike, and  
@@ -1029,10 +1029,10 @@ apparently has *dikṣu* in **b**.
 Let hymns of praise ascend to thee, uplifted in every place of human habitation. But give me now the gift thou hast not given. Thou art my friend for ever firm and faithful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ स्तो॒त्राण्युद्य॑तानि यन्त्व॒न्तर्विश्वा॑सु॒ मानु॑षीषु दि॒क्षु।  
-दे॒हि नु मे॒ यन्मे॒ अद॑त्तो॒ असि॒ युज्यो॑ मे स॒प्तप॑दः॒ सखा॑सि ॥
+आ᳓ ते स्तोत्रा᳓ण्य् उ᳓द्यतानि यन्त्व् अन्त᳓र् वि᳓श्वासु मा᳓नुषीषु दिक्षु᳓ ।  
+देहि᳓ नु᳓ मे य᳓न् मे अ᳓दत्तो अ᳓सि यु᳓ज्यो मे सप्त᳓पदः स᳓खासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1104,14 +1104,14 @@ Let hymns of praise ascend to thee, uplifted in every place of human habitation.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/10_samA_nau.md">
-<details open><summary><h3>१० समा नौ ...{Loading}...</h3></summary>
+<details open><summary><h6>१० समा नौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Of us two, O Varuṇa, \[there is\] the same connection, the same  
 birth (*jā́*).
 
-##### Notes
+###### Notes
 I know that which is of us two this same birth; I give that which I have  
 not given thee; I am thy suitable comrade of seven steps;—  
   
@@ -1137,10 +1137,10 @@ tubhyaṁ yadi tatvam asti;* and it omits **d**. ⌊The translation implies
 One origin, Varuna! one bond unites us I know the nature of that common kinship. I give thee now the gift that I retracted. I am thy friend for ever firm and faithful.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒मा नौ॒ बन्धु॑र्वरुण स॒मा जा वेदा॒हं तद्यन्ना॑वे॒षा स॒मा जा।  
-ददा॑मि॒ तद्यत्ते॒ अद॑त्तो॒ अस्मि॒ युज्य॑स्ते स॒प्तप॑दः॒ सखा॑स्मि ॥
+समा᳓ नौ ब᳓न्धुर् वरुण समा᳓ जा᳓ वे᳓दाहं᳓ त᳓द् य᳓न् नाव् एषा᳓ समा᳓ जा᳓ ।  
+द᳓दामि त᳓द् य᳓त् ते अ᳓दत्तो अ᳓स्मि यु᳓ज्यस् ते सप्त᳓पदः स᳓खास्मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1217,14 +1217,14 @@ One origin, Varuna! one bond unites us I know the nature of that common kinship.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/011_saMpatkarma/11_devo_devAya.md">
-<details open><summary><h3>११ देवो देवाय ...{Loading}...</h3></summary>
+<details open><summary><h6>११ देवो देवाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. A god, bestower of vigor on a singing god; a sage (*vípra*), of good  
 wisdom for a praising sage.
 
-##### Notes
+###### Notes
 Since thou, O self-ruling Varuṇa, hast generated father Atharvan,  
 connection of the gods, for him do thou make well-extolled generosity;  
 our comrade art thou, and highest connection.  
@@ -1251,11 +1251,11 @@ dialogue.⌋
 God, giving life unto the god who lauds me, Sage strengthener of the sage who sings my praises. Thou, self-dependent Varuna! hast begotten the kinsman of the Gods, our sire Atharvan. On him bestow most highly-lauded riches. Thou art our friend, high over all, our kinsman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वो दे॒वाय॑ गृण॒ते व॑यो॒धा विप्रो॒ विप्रा॑य स्तुव॒ते सु॑मे॒धाः।  
-अजी॑जनो॒ हि व॑रुण स्वधाव॒न्नथ॑र्वाणं पि॒तरं॑ दे॒वब॑न्धुम्।  
-तस्मा॑ उ॒ राधः॑ कृणुहि सुप्रश॒स्तं सखा॑ नो असि पर॒मं च॒ बन्धुः॑ ॥
+देवो᳓ देवा᳓य गृणते᳓ वयोधा᳓ वि᳓प्रो वि᳓प्राय स्तुवते᳓ सुमेधाः᳓ ।  
+अ᳓जीजनो हि᳓ वरुण स्वधावन्न् अ᳓थर्वाणं पित᳓रं देव᳓बन्धुम् ।  
+त᳓स्मा उ रा᳓धः कृणुहि सुप्रशस्तं᳓ स᳓खा नो असि परमं᳓ च ब᳓न्धुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1281,7 +1281,7 @@ God, giving life unto the god who lauds me, Sage strengthener of the sage who si
 - पित᳓रम्
 - देव᳓-बन्धुम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - त᳓स्मै
-- ऊं᳓
+- ऊं
 - रा᳓धः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - कृणुहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सु-प्रशस्त᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)

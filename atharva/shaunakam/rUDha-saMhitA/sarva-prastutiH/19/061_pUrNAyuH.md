@@ -46,15 +46,15 @@ A prayer for long life prosperity and final happiness in heaven
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/061_pUrNAyuH/01_tanUstanvA_me.md">
-<details open><summary><h3>०१ तनूस्तन्वा मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तनूस्तन्वा मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. A body together with my body. ⌊...⌋ May I attain all my life-time.  
 Sit thou on what is pleasant; fill thyself full, cleansing thyself in  
 heaven (*svargá*).
 
-##### Notes
+###### Notes
 The verse is utterly obscure and disconnected, and we might long for the  
 comm., if we had found that he ever gave any help in such a case. The  
 first clause is translated as corresponding with that in TS. etc. (see  
@@ -71,10 +71,10 @@ the mss. *syonáṁ me s-*, and *purúḥ pṛ-*.
 May my self remain in my body: may I enjoy the full time of life, Rest thee pleasantly: pour forth abundance, purifying thyself in Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒नूस्त॒न्वा᳡ मे सहे द॒तः सर्व॒मायु॑रशीय।  
-स्यो॒नं मे॑ सीद पु॒रुः पृ॑णस्व॒ पव॑मानः स्व॒र्गे ॥
+तनू᳓स् तन्वा᳙ मे सहे दतः᳓ स᳓र्वम् आ᳓युर् अशीय ।  
+स्योनं᳓ मे सीद पुरुः᳓ पृणस्व प᳓वमानः स्वर्गे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

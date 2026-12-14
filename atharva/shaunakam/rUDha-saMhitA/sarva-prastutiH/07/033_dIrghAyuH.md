@@ -46,15 +46,15 @@ A prayer for long life, children, and riches
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/033_dIrghAyuH/01_saM_mA.md">
-<details open><summary><h3>०१ सं मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the Maruts pour me together, together Pūshan, together  
 Brihaspati, together let Agni here pour me with both progeny and wealth;  
 long life-time let him make for me.
 
-##### Notes
+###### Notes
 'Pour together' (*sam-sic*), i.e. mingle, combine, unite; the expression  
 probably chosen as accompanying an action of mixing things together by  
 pouring. In their corresponding verses, TA. (ii. 18⁴), JB. (i. 362),  
@@ -71,10 +71,10 @@ accessible.
 Let Pushan, let the Maruts, let Brihaspati pour forth on me; This present Agni pour on me children and riches in a stream! May he bestow long life on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं मा॑ सिञ्चन्तु म॒रुतः॒ सं पू॑ष॒ सं बृह॒स्पतिः॑।  
-सं मा॒यम॒ग्निः सि॑ञ्चतु प्र॒जया॑ च॒ धने॑न च दी॒र्घमायुः॑ कृणोतु मे ॥
+सं᳓ मा सिञ्चन्तु मरु᳓तः सं᳓ पूष सं᳓ बृ᳓हस्प᳓तिः ।  
+सं᳓ माय᳓म् अग्निः᳓ सिञ्चतु प्रज᳓या च ध᳓नेन च दीर्घ᳓म् आ᳓युः कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

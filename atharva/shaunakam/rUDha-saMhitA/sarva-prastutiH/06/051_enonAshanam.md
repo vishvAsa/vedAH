@@ -46,14 +46,14 @@ A prayer for purification and forgiveness of sins
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/051_enonAshanam/01_vAyoH_pUtaH.md">
-<details open><summary><h3>०१ वायोः पूतः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वायोः पूतः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Purified with Vāyu's purifier, Soma \[hath\] run over opposite  
 (*pratyán̄*), Indra's suitable companion.
 
-##### Notes
+###### Notes
 The translation implies, at the end of **b**, *áti drutás* (or  
 *atidrutas*, as the comm. appears to read), which SPP. has rightly in  
 his text. In most mss. *dru* and *hru* are hardly distinguishable (and  
@@ -115,10 +115,10 @@ the allied friend of Indra.
 the allied friend of Indra, [purified by] Vāyu."
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒योः पू॒तः प॒वित्रे॑ण प्र॒त्यङ्सोमो॒ अति॑ द्रु॒तः।  
-इन्द्र॑स्य॒ युजः॒ सखा॑ ॥
+वायोः᳓ पूतः᳓ पवि᳓त्रेण प्रत्य᳓ङ् सो᳓मो अ᳓ति द्रुतः᳓ ।  
+इ᳓न्द्रस्य यु᳓जः स᳓खा ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -183,9 +183,19 @@ the allied friend of Indra, [purified by] Vāyu."
 वा॒योः। पू॒तः। प॒वित्रे॑ण। प्र॒त्यङ्। सोमः॑। अतिद्रु॑त॒ इत्यति॑ऽद्रुतः। इन्द्र॑स्य। युज्यः॑। सखा॑।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- अ᳓ति-द्रुतः (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 वा॒योः। पू॒तः। प॒वित्रे॑ण। प्र॒त्यङ्। सोमः॑। अतिद्रु॑त॒। इत्यति॑ऽद्रुतः। इन्द्र॑स्य। युज्यः॑। सखा॑। १।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- अ᳓ति-द्रुतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -197,6 +207,7 @@ the allied friend of Indra, [purified by] Vāyu."
 
 - वायुः᳓ (पादादावनिघातः पा॰ ८.१.२८; यासुट् परस्मैपदेषूदात्तो ङिच्च पा॰ ३.४.१०३)
 - प्रत्य᳓ङ्ङ्
+- अ᳓ति-द्रुतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
@@ -449,7 +460,7 @@ the allied friend of Indra, [purified by] Vāyu."
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/017/10_Apo_asmAnmAtaraH.md">
-<details open><summary><h3>०२ आपो अस्मान्मातरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आपो अस्मान्मातरः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - आपः
@@ -564,10 +575,10 @@ pūtáḥ ← √pū- (root)
 उद् इद् आभ्यः शुचिर् आ पूत एमि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ अ॒स्मान्मा॒तरः॑ सूदयन्तु घृ॒तेन॑ नो घृत॒प्वः᳡ पुनन्तु।  
-विश्वं॒ हि रि॒प्रं प्र॒वह॑न्ति दे॒वीरुदिदा॑भ्यः॒ शुचि॒रा पू॒त ए॑मि ॥
+आ᳓पो अस्मा᳓न् मात᳓रः सूदयन्तु घृते᳓न नो घृतप्वः᳙ पुनन्तु ।  
+वि᳓श्वं हि᳓ रिप्रं᳓ प्रव᳓हन्ति देवी᳓र् उ᳓द् इ᳓द् आभ्यः शु᳓चिर् आ᳓ पूत᳓ एमि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -884,12 +895,12 @@ Die mütterlichen Gewässer sollen uns reinigen, sie sollen uns mit Schmalz läu
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Let the mother waters further (*sūd*) us; let the ghee-purifying ones  
 purify us with ghee; since the heavenly ones carry forth all evil  
 (*riprá*), forth from them, indeed, I come clean, purified.
 
-##### Notes
+**Notes**
 The verse is found also as RV. x. 17. 10, with the single variant  
 *śundhayantu* at end of **a**; the comm. gives to *sūd-* the same  
 meaning (*kṣālayantu pāparahitān śuddhān kurvantu*). VS. (iv. 2) also  
@@ -953,7 +964,7 @@ Die Gewässer, die Mütter, mögen uns reinigen, die Butter läuternden mögen u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/089/05_yatkiM_chedaM.md">
-<details open><summary><h3>०३ यत्किं चेदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्किं चेदम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -1049,7 +1060,7 @@ tásmāt ← sá- ~ tá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
+यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
 अचि॑त्ती॒ यत्तव॒ धर्मा॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
 </details>
 
@@ -1059,10 +1070,10 @@ tásmāt ← sá- ~ tá- (pronoun)
 अ᳓चित्ती य᳓त् त᳓व ध᳓र्मा युयोपिम᳓ मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चर॑न्ति।  
-अचि॑त्त्या॒ चेत्तव॒ धर्मं॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
+य᳓त् किं᳓ चेदं᳓ वरुण दै᳓व्ये ज᳓ने ऽभिद्रोहं᳓ मनुष्या᳙३श् च᳓रन्ति ।  
+अ᳓चित्त्या चे᳓त् त᳓व ध᳓र्म युयोपिम᳓ मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1314,7 +1325,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
+पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -1376,12 +1387,12 @@ Was wir Menschen auch als Frevel am göttlichen Volke hier begehen, o Varuna, we
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Whatever, O Varuṇa, that is hateful to the people of the gods human  
 beings practise here, if without intention we have obstructed thine  
 ordinances (*dhármān*), do not, O god, harm us for that sin.
 
-##### Notes
+**Notes**
 The verse is RV. vii. 89. 5, which, however, reads at end of **b**  
 *cárāmasi*, and at beginning of **c** *ácittī yát táva* etc. TS. (iii.  
 4. 11⁶) and MS. (iv. 12. 6) agree precisely with RV.  

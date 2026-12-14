@@ -42,14 +42,14 @@ A charm against sores and pustules (apachitas)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/01_apachitaH_pra.md">
-<details open><summary><h3>०१ अपचितः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपचितः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O *apacíts*, fly forth, like a bird (*suparṇá*) from its nest; let  
 the sun make remedy; let the moon shine you away.
 
-##### Notes
+###### Notes
 It was Bloomfield (in the article referred to above) who first  
 maintained that the *apacít* is a pustule or sore. The comm. directly  
 identifies the *apacits* with the *gaṇḍamālās*, "scrofulous swellings of  
@@ -67,10 +67,10 @@ unnecessary and very venturesome suggestion to explain it.
 Hence, Sores and Pustules, fly away even as the eagle from his home. Let Surya bring a remedy, the Moon shine forth and banish you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑चितः॒ प्र प॑तत सुप॒र्णो व॑स॒तेरि॑व।  
-सूर्यः॑ कृ॒णोतु॑ भेष॒जं च॒न्द्रमा॒ वोऽपो॑च्छतु ॥
+अ᳓पचितः प्र᳓ पतत सुपर्णो᳓ वसते᳓र् इव ।  
+सू᳓र्यः कृणो᳓तु भेषजं᳓ चन्द्र᳓मा वो᳓ ऽपोछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,14 +133,14 @@ Hence, Sores and Pustules, fly away even as the eagle from his home. Let Surya b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/02_enyekA_shyenyekA.md">
-<details open><summary><h3>०२ एन्येका श्येन्येका ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ एन्येका श्येन्येका ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. One \[is\] spotted, one whitish (*śyénī*), one black, two red; of all  
 have I taken the name; go ye away, not slaying \[our\] men.
 
-##### Notes
+###### Notes
 The comm. explains *enī* as *īṣadraktamiśraśveta*.
 </details>
 
@@ -149,10 +149,10 @@ The comm. explains *enī* as *īṣadraktamiśraśveta*.
 One bright with variegated tints, one white, one black, a couple red:-- The'names of all have I declared. Begone, and injure not our men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एन्येका॒ श्येन्येका॑ कृ॒ष्णैका॒ रोहि॑णी॒ द्वे।  
-सर्वा॑सा॒मग्र॑भं॒ नामावी॑रघ्नी॒रपे॑तन ॥
+ए᳓न्य् ए᳓का श्ये᳓न्य् ए᳓का कृष्णै᳓का रो᳓हिणी द्वे᳓ ।  
+स᳓र्वासाम् अ᳓ग्रभं ना᳓मा᳓वीरघ्नीर् अ᳓पेतन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -217,15 +217,15 @@ One bright with variegated tints, one white, one black, a couple red:-- The'name
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/03_asUtikA_rAmAyaNyapachitpra.md">
-<details open><summary><h3>०३ असूतिका रामायण्यपचित्प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ असूतिका रामायण्यपचित्प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Barren shall the *apacít*, daughter of the black one, fly forth; the  
 boil (*glāú*) shall fly forth from here; it shall disappear from the  
 neck (? *galuntás*).
 
-##### Notes
+###### Notes
 The translation here given of '*galuntás* is the purest conjecture, as  
 if the word were a corruption of some form of *gala* (our W.O.D. read  
 *galantás*), with ablative-suffix *tas*. It might contain *gaḍu*  
@@ -240,10 +240,10 @@ up.' For *rāmāyaṇī*, compare vii. 74. 1.
 Hence, childless, shall the Pustule flee, grand-daughter of the dusky one. The Boil shall fly away from us, the morbid growth shall vanish hence. Taste, happy in thy mind, thine own oblation, as I with Svaha with my heart present it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सूति॑का रामाय॒ण्य᳡प॒चित्प्र प॑तिष्यति।  
-ग्लौरि॒तः प्र प॑तिष्यति॒ स ग॑लु॒न्तो न॑शिष्यति ॥
+असू᳓तिका रामायण्य् अ᳙पचि᳓त् प्र᳓ पतिष्यति ।  
+ग्लौ᳓र् इतः᳓ प्र᳓ पतिष्यति स᳓ गलुन्तो᳓ नशिष्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -331,14 +331,14 @@ Hence, childless, shall the Pustule flee, grand-daughter of the dusky one. The B
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/083_bhaiShajyam/04_vIhi_svAmAhutim.md">
-<details open><summary><h3>०४ वीहि स्वामाहुतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वीहि स्वामाहुतिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Partake (*vī*) of \[thine\] own oblation, enjoying with the mind;  
 hail! as now I make oblation with the mind.
 
-##### Notes
+###### Notes
 This verse, which breaks the uniformity of the book, is evidently an  
 intrusion, and has no apparent connection with the rest of the hymn,  
 although it is acknowledged by both Anukr. and comm. The latter  
@@ -353,9 +353,9 @@ following verse, thus ⌊making 83 a *tṛca* and 84 a *caturṛca*.⌋ ⌊An
 वी॒हि स्वामाहु॑तिं जुषा॒णो मन॑सा॒ स्वाहा॒ मन॑सा॒ यदि॒दं जु॒होमि॑ ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॒हि स्वामाहु॑तिं जुषा॒णो मन॑सा॒ स्वाहा॒ मन॑सा॒ यदि॒दं जु॒होमि॑ ॥
+वीहि᳓ स्वा᳓म् आ᳓हुतिं जुषानो᳓ म᳓नसा स्वा᳓हा म᳓नसा य᳓द् इदं᳓ जुहो᳓मि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

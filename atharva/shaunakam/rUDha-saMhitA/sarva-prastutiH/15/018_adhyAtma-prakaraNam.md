@@ -44,13 +44,13 @@ Vratya
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/01_tasyavrAtyasya.md">
-<details open><summary><h3>०१ तस्यव्रात्यस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तस्यव्रात्यस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of that Vrātya—
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -58,9 +58,9 @@ Vratya
 Of that Vratya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्य॒व्रात्य॑स्य ॥
+त᳓स्य व्रा᳓त्यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -112,14 +112,14 @@ Of that Vratya.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/02_yadasyadaxiNamaxyasau_sa.md">
-<details open><summary><h3>०२ यदस्यदक्षिणमक्ष्यसौ स ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यदस्यदक्षिणमक्ष्यसौ स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As for (*yát*) his right eye, that is yonder sun (*ādityá*) as for  
 his left eye, that is yonder moon.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -127,9 +127,9 @@ his left eye, that is yonder moon.
 The right eye is the Sun and the left eye is the Moon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्य॒दक्षि॑ण॒मक्ष्य॒सौ स आ॑दि॒त्यो यद॑स्य स॒व्यमक्ष्य॒सौ स च॒न्द्रमाः॑ ॥
+य᳓द् अस्य द᳓क्षिणम् अ᳓क्ष्य् असौ᳓ स᳓ आदित्यो᳓ य᳓द् अस्य सव्य᳓म् अ᳓क्ष्य् असौ᳓ स᳓ चन्द्र᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -193,14 +193,14 @@ The right eye is the Sun and the left eye is the Moon.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/03_yo-syadaxiNaH_karNo-yam.md">
-<details open><summary><h3>०३ योऽस्यदक्षिणः कर्णोऽयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ योऽस्यदक्षिणः कर्णोऽयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As for his right ear, that is this fire; as for his left ear, that  
 is this cleansing one ('wind').
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -208,9 +208,9 @@ is this cleansing one ('wind').
 His right ear is Agni and his left ear is Pavamana.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳡ऽस्य॒दक्षि॑णः॒ कर्णो॒ऽयं सो अ॒ग्निर्यो᳡ऽस्य॑ स॒व्यः कर्णो॒ऽयं स पव॑मानः ॥
+यो᳓ ऽस्य द᳓क्षिणः क᳓र्णो ऽयं᳓ सो᳓ अग्नि᳓र् यो᳓ ऽस्य सव्यः᳓ क᳓र्णो ऽयं᳓ स᳓ प᳓वमानः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -274,14 +274,14 @@ His right ear is Agni and his left ear is Pavamana.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/04_ahorAtrenAsike_ditishchAditishcha.md">
-<details open><summary><h3>०४ अहोरात्रेनासिके दितिश्चादितिश्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अहोरात्रेनासिके दितिश्चादितिश्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Day-and-night \[are his\] two nostrils; Diti and Aditi \[his\] two  
 skull-halves; the year \[his\] head.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -289,9 +289,9 @@ skull-halves; the year \[his\] head.
 Day and Night are his nostrils. Diti and Aditi are his head and skull.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्रेनासि॑के॒ दिति॒श्चादि॑तिश्च शीर्षकपा॒ले सं॑वत्स॒रः शिरः॑ ॥
+अहोरात्रे᳓ ना᳓सिके दि᳓तिश् चा᳓दितिश् च शीर्षकपाले᳓ संवत्सरः᳓ शि᳓रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -350,14 +350,14 @@ Day and Night are his nostrils. Diti and Aditi are his head and skull.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/15/018_adhyAtma-prakaraNam/05_ahnApratya~NvrAtyo_rAtryA.md">
-<details open><summary><h3>०५ अह्नाप्रत्यङ्व्रात्यो रात्र्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अह्नाप्रत्यङ्व्रात्यो रात्र्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With the day \[is\] the Vrātya westward, with the night eastward:  
 homage to the Vrātya.
 
-##### Notes
+###### Notes
 ⌊Here ends the second *anuvāka*, with 11 *paryāyas:* see above, p. 770.  
 For the summations of *avasānarcas* (questionable), see p. 771.⌋  
   
@@ -369,9 +369,9 @@ For the summations of *avasānarcas* (questionable), see p. 771.⌋
 By day the Vratya is turned westward, by night he is turned eastward. Worship to the Vratya!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अह्ना॑प्र॒त्यङ्व्रात्यो॒ रात्र्या॒ प्राङ्नमो॒ व्रात्या॑य ॥
+अ᳓ह्ना प्रत्य᳓ङ् व्रा᳓त्यो रा᳓त्र्या प्रा᳓ङ् न᳓मो व्रा᳓त्याय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

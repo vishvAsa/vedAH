@@ -46,15 +46,15 @@ A prayer for freedom from sin and the overthrow of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/034_shatrunAshanam/01_agne_jAtAnpra.md">
-<details open><summary><h3>०१ अग्ने जातान्प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्ने जातान्प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Agni, thrust forth my rivals that are born; thrust back, O  
 Jātavedas, those unborn; put underfoot those that want to fight \[me\];  
 may we be guiltless for thee unto Aditi.
 
-##### Notes
+###### Notes
 The first half-verse (with a totally different second half) occurs also  
 in VS. (xv. 1), TS. (iv. 3. 12¹), TA. (ii. 5. 2), and MS. (ii. 8. 7).  
 ⌊Cf. *Kaṭha-hss.*, p. 73.⌋ They all read *nas* instead of *me* in **a**;  
@@ -73,10 +73,10 @@ worse than superfluous *te* would make all regular, 11 + 11: 12 + 11.⌋
 Agni, drive off my rivals born and living, repel those yet unborn, O Jatavedas. Cast down beneath my feet mine adversaries. In Aditi's regard may we be sinless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ जा॒तान्प्र णु॑दा मे स॒पत्ना॒न्प्रत्यजा॑ताञ्जातवेदो नुदस्व।  
-अ॑धस्प॒दं कृ॑णुष्व॒ ये पृ॑त॒न्यवोऽना॑गस॒स्ते व॒यमदि॑तये स्याम ॥
+अ᳓ग्ने जाता᳓न् प्र᳓ णुदा मे सप᳓त्नान् प्र᳓त्य् अ᳓जातान् जातवेदो नुदस्व ।  
+अधस्पदं᳓ कृणुष्व ये᳓ पृतन्य᳓वो᳓ ऽनागसस् ते᳓ वय᳓म् अ᳓दितये स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

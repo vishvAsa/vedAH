@@ -46,15 +46,15 @@ A prayer for deliverance from affliction
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/063_duritanAshanam/01_pRtanAjitaM_sahamAnamagnimukthyairhavAmahe.md">
-<details open><summary><h3>०१ पृतनाजितं सहमानमग्निमुक्थ्यैर्हवामहे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पृतनाजितं सहमानमग्निमुक्थ्यैर्हवामहे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The fight-conquering, overpowering Agni do we call with songs from  
 the highest station; may he pass us across all difficult things; may  
 divine Agni stride (?) across arduous things.
 
-##### Notes
+###### Notes
 The translation implies emendation of *kṣā́mat* to *krā́mat* in **d**, as  
 suggested by BR. (and adopted also by Henry), since the former seems to  
 give no good sense, and both form and composition with *ati* are  
@@ -73,10 +73,10 @@ The verse has no *jagatī* character at all.
 We call with lauds from his most lofty dwelling victorious Agni, conqueror in battles. May he conveyus over all distresses, may the God Agni bear us past our troubles.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑तना॒जितं॒ सह॑मानम॒ग्निमु॒क्थ्यैर्ह॑वामहे पर॒मात्स॒धस्था॑त्।  
-स नः॑ पर्ष॒दति॑ दु॒र्गाणि॒ विश्वा॒ क्षाम॑द्दे॒वोऽति॑ दुरि॒तान्य॒ग्निः ॥
+पृतनाजि᳓तं स᳓हमानम् अग्नि᳓म् उक्थ्यै᳓र् हवामहे परमा᳓त् सध᳓स्थात् ।  
+स᳓ नः पर्षद् अ᳓ति दुर्गा᳓णि वि᳓श्वा क्षा᳓मद् देवो᳓ ऽति दुरिता᳓न्य् अग्निः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

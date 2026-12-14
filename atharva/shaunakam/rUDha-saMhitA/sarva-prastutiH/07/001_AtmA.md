@@ -46,16 +46,16 @@ Glorification of the power of prayer and to Agni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/01_dhItI_vA.md">
-<details open><summary><h3>०१ धीती वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ धीती वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. They either who by meditation led the beginning (*ágra*) of speech,  
 or who by mind spoke righteous things (*ṛtá*)—they, increasing with the  
 third incantation (*bráhman*), perceived (*man*) with the fourth the  
 name of the milch cow.
 
-##### Notes
+###### Notes
 The book, like some of those preceding, begins with mystic, obscure, and  
 un-Atharvanic material. The comm. has no idea what it means, and sets  
 forth his ignorance at immense length, giving about five quarto pages of  
@@ -74,10 +74,10 @@ treat it as *pragṛhya*.
 They who by thought have guided all that Speech hath best, or they who with their heart have uttered words of truth, Made stronger by the strength which the third prayer bestows, have by the fourth prayer learned the nature of the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धी॒ती वा॒ ये अन॑यन्वा॒चो अग्रं॒ मन॑सा वा॒ येऽव॑दन्नृ॒तानि॑।  
-तृ॒तीये॑न॒ ब्रह्म॑णा वावृधा॒नास्तु॒रीये॑णामन्वत॒ नाम॑ धे॒नोः ॥
+धीती᳓ वा ये᳓ अ᳓नयन् वाचो᳓ अ᳓ग्रं म᳓नसा वा ये᳓ ऽवदन्न् ऋता᳓नि ।  
+तृती᳓येन ब्र᳓ह्मणा वावृधाना᳓स् तुरी᳓येणामन्वत ना᳓म धेनोः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -179,16 +179,16 @@ They who by thought have guided all that Speech hath best, or they who with thei
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/001_AtmA/02_sa_veda.md">
-<details open><summary><h3>०२ स वेद ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ स वेद ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He, \[as a\] son, knows his father, he his mother; he is (*bhuvat*) a  
 son (*sūnú*), he is one of generous returns (? *púnarmagha*); he  
 enveloped the sky, the atmosphere, he the heaven (*svàr*); he became  
 this all; he came to be here (*ā-bhū*).
 
-##### Notes
+###### Notes
 This verse is found also in TS. (ii. 2. 12¹) and TB. (iii. 5. 7²), with  
 difference of reading only in the second half, where they have *āúrṇod  
 antárikṣaṁ sá súvaḥ sá víśvā bhúvo abh-*. Ppp. so far agrees with them  
@@ -205,10 +205,10 @@ syllables of being a full *jagatī*.
 Well knows this son his sire, he knows his mother well: he hath been son, and he hath been illiberal. He hath encompassed heaven, and air's mid-realm, and sky; he hath become this All; he hath come nigh to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वे॑द पु॒त्रः पि॒तरं॒ स मा॒तरं॒ स सू॒नुर्भु॑व॒त्स भु॑व॒त्पुन॑र्मघः।  
-स द्यामौ॑र्णोद॒न्तरि॑क्षं॒ स्वः१॒॑ स इ॒दं विश्व॑मभव॒त्स आभ॑वत् ॥
+स᳓ वेद पुत्रः᳓ पित᳓रं स᳓ मात᳓रं स᳓ सूनु᳓र् भुवत् स᳓ भुवत् पु᳓नर्मघः ।  
+स᳓ द्या᳓म् और्णोद् अन्त᳓रिक्षं स्वः᳙ स᳓ इदं᳓ वि᳓श्वम् अभवत् स᳓ आ᳓भरत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

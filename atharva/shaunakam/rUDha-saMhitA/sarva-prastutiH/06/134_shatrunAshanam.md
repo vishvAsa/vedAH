@@ -41,15 +41,15 @@ Translated: Ludwig, p. 448; Griffith, i. 320.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/01_ayaM_vajrastarpayatAmRtasyAvAsya.md">
-<details open><summary><h3>०१ अयं वज्रस्तर्पयतामृतस्यावास्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं वज्रस्तर्पयतामृतस्यावास्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let this thunderbolt gratify itself with right (? *ṛtásya*), let it  
 smite down his kingdom, away his life; let it crush \[his\] neck, crush  
 up his nape, as Cachīpati of Vritra.
 
-##### Notes
+###### Notes
 Ppp. reads *vratena* instead of *ṛtasya* in **a**, meaning perhaps  
 *mṛtena*, which would be a welcome improvement, suggesting emendation of  
 our text to *-tām mṛtásya* 'on the dead man,' anticipating the result of  
@@ -70,10 +70,10 @@ and **c**.⌋
 This Thunderbolt shall take its fill of Order, scare life away and overthrow the kingdom. Tear necks in pieces. rend napes asunder, even as the Lord of Might the neck of Vritra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं वज्र॑स्तर्पयतामृ॒तस्या॑वास्य रा॒ष्ट्रमप॑ हन्तु जीवि॒तम्।  
-शृ॒णातु॑ ग्री॒वाः प्र शृ॑णातू॒ष्णिहा॑ वृ॒त्रस्ये॑व॒ शची॒पतिः॑ ॥
+अयं᳓ व᳓ज्रस् तर्पयताम् ऋत᳓स्यावास्य ऋआष्ट्र᳓म् अ᳓प हन्तु जीवित᳓म् ।  
+शृणा᳓तु ग्रीवाः᳓ प्र᳓ शृणातूष्णि᳓हा वृत्र᳓स्येव श᳓चीप᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,14 +141,14 @@ This Thunderbolt shall take its fill of Order, scare life away and overthrow the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/02_adharo-dhara_uttarebhyo.md">
-<details open><summary><h3>०२ अधरोऽधर उत्तरेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अधरोऽधर उत्तरेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Beneath, beneath them that are above, hidden, may he not creep out of  
 the earth; let him lie smitten down by the thunderbolt.
 
-##### Notes
+###### Notes
 ⌊The mark which should divide **a** from **b** is not noted in W's  
 collation-book.⌋
 </details>
@@ -158,10 +158,10 @@ collation-book.⌋
 Down, down beneath the conquerors, let him not rise, concealed in earth, but lie down-smitten with the bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अध॑रोऽधर॒ उत्त॑रेभ्यो गू॒ढः पृ॑थि॒व्या मोत्सृ॑पत्।  
-वज्रे॒णाव॑हतः शयाम् ॥
+अ᳓धरोऽधर उ᳓त्तरेभ्यो गूढः᳓ पृथिव्या᳓ मो᳓त् सृपत् ।  
+व᳓ज्रेणा᳓वहतः शयाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -222,15 +222,15 @@ Down, down beneath the conquerors, let him not rise, concealed in earth, but lie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/134_shatrunAshanam/03_yo_jinAti.md">
-<details open><summary><h3>०३ यो जिनाति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो जिनाति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whoever scathes, him seek thou after; whoever scathes, him smite; the  
 crown of the scather, O thunderbolt, do thou cause to fall following  
 after.
 
-##### Notes
+###### Notes
 The last pāda is very obscure; it is rendered as if it meant an  
 involving of the offender's crown (*sīmanta:=śiraso madhyadeśa*, comm.)  
 in the fall of the thunderbolt (but the comm. explains *anvañcam* by  
@@ -245,10 +245,10 @@ in the Anukr.
 Seek out the fierce oppressor, yea, strike only the oppressor dead. Down on the fierce oppressor's head strike at full length, O Thunderbolt!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो जि॒नाति॒ तमन्वि॑च्छ॒ यो जि॒नाति॒ तमिज्ज॑हि।  
-जि॑न॒तो व॑ज्र॒ त्वं सी॒मन्त॑म॒न्वञ्च॒मनु॑ पातय ॥
+यो᳓ जिना᳓ति त᳓म् अ᳓न्विछ यो᳓ जिना᳓ति त᳓म् इ᳓ज् जहि ।  
+जिनतो᳓ वज्र त्वं᳓ सीम᳓न्तम् अन्व᳓ञ्चम् अ᳓नु पातय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

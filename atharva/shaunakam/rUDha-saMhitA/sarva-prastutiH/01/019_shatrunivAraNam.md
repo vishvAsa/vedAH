@@ -47,14 +47,14 @@ A prayer for protection from arrows and for the punishment of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/01_mA_no.md">
-<details open><summary><h3>०१ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ मा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let not the piercers find us, nor let the penetraters find \[us\];  
 far from us make the volleys (*śaravyā̀*) fly, dispersing, O Indra.
 
-##### Notes
+###### Notes
 Ppp. combines *mo 'bhi-* in **b**. The rendering of *śaravyā* follows  
 the comm., here and to vs. 3 (*śarasaṁhati*).
 </details>
@@ -64,10 +64,10 @@ the comm., here and to vs. 3 (*śarasaṁhati*).
 Let not the piercers find us, nor let those who wound discover us. O Indra, make the arrows fall, turned, far from us, to every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ विदन्विव्या॒धिनो॒ मो अ॑भिव्या॒धिनो॑ विदन्।  
-आ॒राच्छ॑र॒व्या॑ अ॒स्मद्विषू॑चीरिन्द्र पातय ॥
+मा᳓ नो विदन् विव्याधि᳓नो मो᳓ अभिव्याधि᳓नो विदन् ।  
+आरा᳓च् छरव्या᳙ अस्म᳓द् वि᳓षूचीर् इन्द्र पातय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,15 +131,15 @@ Let not the piercers find us, nor let those who wound discover us. O Indra, make
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/02_viShvancho_asmachCharavaH.md">
-<details open><summary><h3>०२ विष्वञ्चो अस्मच्छरवः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विष्वञ्चो अस्मच्छरवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Dispersing from us let the shafts fly, those that are hurled and that  
 are to be hurled; ye divine arrows of men (*manuṣyà-*), pierce my  
 enemies.
 
-##### Notes
+###### Notes
 The comm. inserts an "and" in **c**: "divine and human arrows"; this is  
 possible, but opposed by the accent. Ppp. has for **c, d**: *devā  
 manuṣyā ṛṣayo 'mitrān no vi viddhatu;* the comm. also reads *vidhyatu*.
@@ -150,10 +150,10 @@ manuṣyā ṛṣayo 'mitrān no vi viddhatu;* the comm. also reads *vidhyatu*.
 Turned from us let the arrows fall, those shot and those that will be shot. Shafts of the Gods and shafts of men, strike and transfix mine enemies:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्व॑ञ्चो अ॒स्मच्छर॑वः पतन्तु॒ ये अ॒स्ता ये चा॒स्याः॑।  
-दै॑वीर्मनुष्येसषवो॒ ममा॑मित्रा॒न्वि वि॑ध्यत ॥
+वि᳓ष्वञ्चो अस्म᳓च् छ᳓रवः पतन्तु ये᳓ अस्ता᳓ ये᳓ चास्याः᳙ ।  
+दै᳓वीर् मनुष्येसवो म᳓मामित्रान् वि᳓ विध्यत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,15 +219,15 @@ Turned from us let the arrows fall, those shot and those that will be shot. Shaf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/03_yo_naH.md">
-<details open><summary><h3>०३ यो नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whether one of our own or whether a stranger, fellow or outsider,  
 whoso assails (*abhi-dās*) us—let Rudra with a volley pierce those my  
 enemies.
 
-##### Notes
+###### Notes
 Ppp's version is somewhat different: *yas samāno yo 'samāno 'mitro no  
 jighāṅsati: rudraś śavyā tān amitrān vi viddhata*. With **a, b** compare  
 RV. vi. 75. 19 **a, b:** *yó naḥ svó draṇo yáś ca níṣṭyo jíghāṅsati* (=  
@@ -244,10 +244,10 @@ nikṛṣṭabalaḥ śatruḥ.*
 Whoever treateth us as foes, be he our own or strange to us, a kinsman or a foreigner, May Rudra with his arrows pierce and slay these enemies of mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॒ स्वो यो अर॑णः सजा॒त उ॒त निष्ट्यो॒ यो अ॒स्माँ अ॑भि॒दास॑ति।  
-रु॒द्रः श॑र॒व्य॑यै॒तान्ममा॒मित्रा॒न्वि वि॑ध्यतु ॥
+यो᳓ नः स्वो᳓ यो᳓ अ᳓रणः सजात᳓ उत᳓ नि᳓ष्ट्यो यो᳓ अस्माँ᳓ अभिदा᳓सति ।  
+रुद्रः᳓ शरव्य᳙यैता᳓न् म᳓मामि᳓त्रान् वि᳓ विध्यतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -314,15 +314,15 @@ Whoever treateth us as foes, be he our own or strange to us, a kinsman or a fore
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/019_shatrunivAraNam/04_yaH_sapatno.md">
-<details open><summary><h3>०४ यः सपत्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यः सपत्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whatever rival (*sapátna*), whatever non-rival, and whatever hater  
 shall curse us, him let all the gods damage (*dhūrv*); incantation  
 (*bráhman*) is my inner defense.
 
-##### Notes
+###### Notes
 Ppp. has as first half-verse *sabandhuś cā 'sabandhuś ca yo na indrā  
 'bhidāsati.* The second half-verse is found, without variant, in RV.  
 (and SV.: see under vs. 3). The comm. explains *sapatna* well as  
@@ -337,10 +337,10 @@ i. 33. 2, ii. 4. 6, and see Prāt. ii. 10, 17, and especially 11.—The
 The rival and non-rival, he who in his hatred curses us May all the deities injure him! My nearest, closest mail is prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः स॒पत्नो॒ यो ऽस॑पत्नो॒ यश्च॑ द्वि॒षन्छपा॑ति नः।  
-दे॒वास्तं सर्वे॑ धूर्वन्तु॒ ब्रह्म॒ वर्म॒ ममान्त॑रम् ॥
+यः᳓ सप᳓त्नो यो᳓ ऽसपत्नो य᳓श् च द्विष᳓न् छ᳓पाति नः ।  
+देवा᳓स् तं᳓ स᳓र्वे धूर्वन्तु ब्र᳓ह्म व᳓र्म म᳓मा᳓न्तरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

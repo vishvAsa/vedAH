@@ -42,15 +42,15 @@ Imprecations directed against a hostile army
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/01_indro_manthatu.md">
-<details open><summary><h3>०१ इन्द्रो मन्थतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रो मन्थतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Indra the shaker shake (*math*) \[them\], he the mighty hero,  
 stronghold-splitter, in order that we may slay by thousands the armies  
 of our enemies.
 
-##### Notes
+###### Notes
 Quoted in Kāuś. 16.9 ⌊see introd.⌋.
 </details>
 
@@ -59,10 +59,10 @@ Quoted in Kāuś. 16.9 ⌊see introd.⌋.
 Indra the Shaker shake them up, brave, hero, fortdemolisher, That into thousand fragments we may strike the armies of our foes!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ मन्थतु॒ मन्थि॑ता श॒क्रः शूरः॑ पुरंद॒रः।  
-यथा॒ हना॑म॒ सेना॑ अ॒मित्रा॑णां सहस्र॒शः ॥
+इ᳓न्द्रो मन्थतु म᳓न्थिता शक्रः᳓ शू᳓रः पुरंदरः᳓ ।  
+य᳓था ह᳓नाम से᳓ना अमि᳓त्राणां सहस्रशः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -132,14 +132,14 @@ Indra the Shaker shake them up, brave, hero, fortdemolisher, That into thousand 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/02_pUtirajjurupadhmAnI_pUtim.md">
-<details open><summary><h3>०२ पूतिरज्जुरुपध्मानी पूतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पूतिरज्जुरुपध्मानी पूतिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let the putrid rope, breathing on \[it\], make yonder army putrid;  
 seeing afar smoke, fire, let our enemies set fear in their hearts.
 
-##### Notes
+###### Notes
 Ppp. reads *agniṁ dhāmaṁ* in **c.** The different parts of the verse are  
 quoted in Kāuś. 16. 10, 12, 13, where the 'putrid rope' appears to be  
 understood as an actual rope which is burnt, and of which the 'smoke'  
@@ -155,10 +155,10 @@ the last and to the whole verse, see the introd.⌋
 Let Putirajju with her breath corrupt and putrefy that host, And terror smite our foemen's heart when fire and smoke are seen afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॑तिर॒ज्जुरु॑प॒ध्मानी॒ पूतिं॒ सेनां॑ कृणोत्व॒मूम्।  
-धू॒मम॒ग्निं प॑रा॒दृश्या॒ऽमित्रा॑ हृ॒त्स्वा द॑धतां भ॒यम् ॥
+पूतिरज्जु᳓र् उपध्मा᳓नी पू᳓तिं से᳓नां कृणोत्व् अमू᳓म् ।  
+धूम᳓म् अग्नि᳓म् परादृ᳓श्या ऽमि᳓त्रा हृत्स्व् आ᳓ दधतां भय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -250,16 +250,16 @@ Let Putirajju with her breath corrupt and putrefy that host, And terror smite ou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/03_amUnashvattha_niH.md">
-<details open><summary><h3>०३ अमूनश्वत्थ निः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अमूनश्वत्थ निः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Crush yonder men out, O *aśvattá;* devour (*khād*) them speedily, O  
 *khadirá;* let them be suddenly ⌊*tājád*⌋ broken ⌊*bhāñj*⌋ like hemp  
 *bhán̄ga*⌋; let the slayer (*vádhaka*) slay (*han*) them with deadly  
 weapons (*vadhá*).
 
-##### Notes
+###### Notes
 The translation implies the emendation (which is made in our text) of  
 ajiram (p. khadira॰jiram!) to *-rám,*\* and the treatment of *tāját* and  
 *bhán̄gas* (p. *tājádbhán̄gḥ॰iva!*) as two separate words. Ppp. reads in  
@@ -279,10 +279,10 @@ badhaka* (cf. *bādhaka* and root *bādh*), are evident. See also introd.⌋
 Asvattha, rend those men; do thou devour them quickly, Khadira! Like reeds let them be broken through, down-smitten by a lifted rush.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मून॑श्वत्थ॒ निः शृ॑णीहि॒ खादा॒मून्ख॑दिराजि॒रम्।  
-ता॒जद्भङ्ग॑ इव भज्यन्तां॒ हन्त्वे॑ना॒न्वध॑को व॒धैः ॥
+अमू᳓न् अश्वत्थ निः᳓ शृणीहि खा᳓दामू᳓न् खदिराजिर᳓म् ।  
+ताज᳓द्भ᳓ङ्ग इव भजन्तां ह᳓न्त्व् एनान् व᳓धको वधैः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -346,15 +346,15 @@ Asvattha, rend those men; do thou devour them quickly, Khadira! Like reeds let t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/04_paruShAnamUnparuShAhvaH_kRNotu.md">
-<details open><summary><h3>०४ परुषानमून्परुषाह्वः कृणोतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ परुषानमून्परुषाह्वः कृणोतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let the rough-called one make yonder men rough (*paruṣá*); let the  
 slayer slay them with deadly weapons; let them be broken quickly like a  
 reed (*śará*), tied together with a great net.
 
-##### Notes
+###### Notes
 Ppp. combines *śare ’va* in **c**,\* and has at the end (as in 3 **d**)  
 *saṁcitās;* it puts the verse before our vs. 3. The Pet. Lexx.  
 conjecture *paruṣāhvá* to be 'a kind of reed.' ⌊For the materials of the  
@@ -368,10 +368,10 @@ it?⌋
 Let Parushahva make them reeds, and let the bulrush strike them down: Bound in a mighty net let them break quickly like an arrow's shaft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॑रु॒षान॒मून्प॑रुषा॒ह्वः कृ॑णोतु॒ हन्त्वे॑ना॒न्वध॑को व॒धैः।  
-क्षि॒प्रं श॒र इ॑व भज्यन्तां बृहज्जा॒लेन॒ संदि॑ताः ॥
+परुषा᳓न् अमू᳓न् परुषाह्वः᳓ कृणोतु ह᳓न्त्व् एनान् व᳓धको वधैः᳓ ।  
+क्षिप्रं᳓ शर᳓ इव भजन्तां बृहज्जाले᳓न सं᳓दिताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -463,15 +463,15 @@ Let Parushahva make them reeds, and let the bulrush strike them down: Bound in a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/05_antarixaM_jAlamAsIjjAladaNDA.md">
-<details open><summary><h3>०५ अन्तरिक्षं जालमासीज्जालदण्डा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अन्तरिक्षं जालमासीज्जालदण्डा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The atmosphere was the net; the great quarters \[were\] the  
 net-stakes; therewith encircling \[them\], the mighty one (*śakrá*)  
 scattered away the army of the barbarians (*dásyu*).
 
-##### Notes
+###### Notes
 Ppp. has an easier but virtually equivalent version of **c, d**: *tenā  
 ’bhidhāya senām indro dasyūn apā ’vapat.* Vss. 5-8 are translated by  
 Muir (v. 88). ⌊"Net-stakes": cf. introd.—For "encircling" W. first had  
@@ -484,10 +484,10 @@ restraining: cf. vss. 7, 8, 9 and note to iii. 11. 8.⌋
 Air was the net; the poles thereof were the great quarters of the sky: Sakra therewith enveloped and cast on the ground the Dasyus' host.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षं॒ जाल॑मासीज्जालद॒ण्डा दिशो॑ म॒हीः।  
-तेना॑भि॒धाय॒ दस्यू॑नां श॒क्रः सेना॒मपा॑वपत् ॥
+अन्त᳓रिक्षं जा᳓लम् आसीज् जालदण्डा᳓ दि᳓शो महीः᳓ ।  
+ते᳓नाभिधा᳓य द᳓स्यूनां शक्रः᳓ से᳓नाम् अ᳓पावपत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -551,15 +551,15 @@ Air was the net; the poles thereof were the great quarters of the sky: Sakra the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/06_bRhaddhi_jAlam.md">
-<details open><summary><h3>०६ बृहद्धि जालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ बृहद्धि जालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Since great \[is\] the net of the great mighty one, the vigorous  
 (*vājínīvant*)—therewith do thou crowd (*ubj*) down upon all \[our\]  
 foes, that no one soever of them may be released.
 
-##### Notes
+###### Notes
 Ppp. adds to our first half-verse (with *rocanāvatas* for *vāj-* in  
 **b**) the second half-verse of our 7 (omitting *nyarbudaṁ* and reading  
 at the end *senām*), then putting the whole after 7. All the mss. accent  
@@ -574,10 +574,10 @@ holds *mucyā́tāi* to be a gloss.⌋
 Verily mighty is the net of mighty Sakra rich in wealth: Therewith press all the foemen down so that not one of them escape!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हद्धि जालं॑ बृह॒तः श॒क्रस्य॑ वा॒जिनी॑वतः।  
-तेन॒ शत्रू॑न॒भि सर्वा॒न्न्यु᳡ब्ज॒ यथा॒ न मुच्या॑तै कत॒मश्च॒नैषा॑म् ॥
+बृह᳓द् धि᳓ जा᳓लं बृहतः᳓ शक्र᳓स्य वाजि᳓नीवतः ।  
+ते᳓न श᳓त्रून् अभि᳓ स᳓र्वान् न्य् उ᳙ब्ज य᳓था न᳓ मु᳓च्यातै कतम᳓श् चनै᳓षाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -646,16 +646,16 @@ Verily mighty is the net of mighty Sakra rich in wealth: Therewith press all the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/07_bRhatte_jAlam.md">
-<details open><summary><h3>०७ बृहत्ते जालम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ बृहत्ते जालम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Great, O Indra, hero (*śū́ra*), is the net of thee that art great,  
 that art worth a thousand, that hast hundred-fold heroism; therewith  
 encircling the army of the barbarians, the mighty one slew a hundred, a  
 thousand, ten thousand, a hundred million.
 
-##### Notes
+###### Notes
 The translation follows Ppp. (see under the preceding verse) in reading  
 *senām* at the end. Instead of our **c, d**, Ppp. has *tena ny ubja  
 maghavann amitrāṅ śaśvatībhyaḥ.*
@@ -666,10 +666,10 @@ maghavann amitrāṅ śaśvatībhyaḥ.*
 Great is thy net, brave Indra, thine the mighty match for a thousand, Lord of Hundred Powers! Holding them, with his host, therewith hath Indra slaughtered Dasyus a hundred, thousand, myriad, hundred millions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हत्ते॒ जालं॑ बृह॒त इ॑न्द्र शूर सहस्रा॒र्घस्य॑ श॒तवी॑र्यस्य।  
-तेन॑ श॒तं स॒हस्र॑म॒युतं॒ न्य᳡र्बुदं ज॒घान॑ श॒क्रो दस्यू॑नामभि॒धाय॒ सेन॑या ॥
+बृह᳓त् ते जा᳓लं बृहत᳓ इन्द्र शूर सहस्रार्घ᳓स्य शत᳓वीर्यस्य ।  
+ते᳓न शतं᳓ सह᳓स्रम् अयु᳓तं न्य᳙र्बुदं जघा᳓न शक्रो᳓ द᳓स्यूनाम् अभिधा᳓य से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -738,14 +738,14 @@ Great is thy net, brave Indra, thine the mighty match for a thousand, Lord of Hu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/08_ayaM_loko.md">
-<details open><summary><h3>०८ अयं लोको ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अयं लोको ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. This great world was the net of the great mighty one; by that net of  
 Indra do I encircle all yon men with darkness.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -753,10 +753,10 @@ Indra do I encircle all yon men with darkness.
 This world so mighty was the net of Sakra, of the Mighty One: With this, the net of Indra, I envelop all those men with gloom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं लो॒को जाल॑मासीच्छ॒क्रस्य॑ मह॒तो म॒हान्।  
-तेना॒हमि॑न्द्रजा॒लेना॒मूंस्तम॑सा॒भि द॑धामि॒ सर्वा॑न् ॥
+अयं᳓ लोको᳓ जा᳓लम् आसीच् छक्र᳓स्य महतो᳓ महा᳓न् ।  
+ते᳓नाह᳓म् इन्द्रजाले᳓नामूं᳓स् त᳓मसाभि᳓ दधामि स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -851,15 +851,15 @@ This world so mighty was the net of Sakra, of the Mighty One: With this, the net
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/09_sedirugrA_vyRddhirArtishchAnapavAchanA.md">
-<details open><summary><h3>०९ सेदिरुग्रा व्यृद्धिरार्तिश्चानपवाचना ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ सेदिरुग्रा व्यृद्धिरार्तिश्चानपवाचना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Debility, formidable ill-success, and mishap that is not to be  
 exorcised away (*an-apavācaná*), toil, and weariness, and confusion—with  
 these do I encircle all yon men.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -867,10 +867,10 @@ these do I encircle all yon men.
 Great weakness and misfortune, pain which words can never charm away, Languor, fatigue, bewilderment, with these I compass all the foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-से॒दिरु॒ग्रा व्यृ᳡द्धि॒रार्ति॑श्चानपवाच॒ना।  
-श्रम॑स्त॒न्द्रीश्च॒ मोह॑श्च॒ तैर॒मून॒भि द॑धामि॒ सर्वा॑न् ॥
+सेदि᳓र् उग्रा᳓ व्यृ᳙द्धिर् आ᳓र्तिश् चानपवाचना᳓ ।  
+श्र᳓मस् तन्द्री᳓श् च मो᳓हश् च तै᳓र् अमू᳓न् अभि᳓ दधामि स᳓र्वान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -967,15 +967,15 @@ Great weakness and misfortune, pain which words can never charm away, Languor, f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/10_mRtyave-mUnpra_yachChAmi.md">
-<details open><summary><h3>१० मृत्यवेऽमून्प्र यच्छामि ...{Loading}...</h3></summary>
+<details open><summary><h6>१० मृत्यवेऽमून्प्र यच्छामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. To death do I deliver those yonder; with fetters of death \[are\]  
 they bound (*sā*); the sad messengers that are death's—them I lead them  
 to meet, having bound (*bandh*) \[them\].
 
-##### Notes
+###### Notes
 Ppp. reads *khālās* for *aghalās* in **c**, and at the end *baddhān*.  
 All our mss. agree in giving the abbreviated form *badhvā́*. ⌊"Fetters":  
 cf. introd.⌋
@@ -986,10 +986,10 @@ cf. introd.⌋
 I give those foemen up to Death: bound in the bonds of Death are they. I bind and carry them away to meet Death's wicked messengers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्यवे॒ऽमून्प्र य॑च्छामि मृत्युपा॒शैर॒मी सि॒ताः।  
-मृ॒त्योर्ये अ॑घ॒ला दू॒तास्तेभ्य॑ एना॒न्प्रति॑ नयामि ब॒द्ध्वा ॥
+मृत्य᳓वे ऽमू᳓न् प्र᳓ यछामि मृत्युपाशै᳓र् अमी᳓ सिताः᳓ ।  
+मृत्यो᳓र् ये᳓ अघला᳓ दूता᳓स् ते᳓भ्य एनान् प्र᳓ति नयामि बद्ध्वा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1056,15 +1056,15 @@ I give those foemen up to Death: bound in the bonds of Death are they. I bind an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/11_nayatAmUnmRtyudUtA_yamadUtA.md">
-<details open><summary><h3>११ नयतामून्मृत्युदूता यमदूता ...{Loading}...</h3></summary>
+<details open><summary><h6>११ नयतामून्मृत्युदूता यमदूता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Lead ye them, O messengers of death; O messengers of Yama, restrain  
 (*apa-umbh*) \[them\]; be they slain to more than thousands; let Bhava's  
 club (? *matyà*) shatter them.
 
-##### Notes
+###### Notes
 Ppp. reads for **a** *mṛtyudūtā amuṁ nayata;* **d** is corrupt, but  
 apparently is the same with our **d**.
 </details>
@@ -1074,10 +1074,10 @@ apparently is the same with our **d**.
 Bear them away, Death's messengers! envoys of Yama! bind them fast. More than a thousand be their slain: the club of Bhava pierce them through!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नय॑ता॒मून्मृ॑त्युदूता॒ यम॑दूता॒ अपो॑म्भत।  
-प॑रःसह॒स्रा ह॑न्यन्तां तृ॒णेढ्वे॑नान्म॒त्यं᳡ भ॒वस्य॑ ॥
+न᳓यतामू᳓न् मृत्युदूता य᳓मदूता अ᳓पोम्भत ।  
+परःसहस्रा᳓ हन्यन्तां तृणे᳓द्व् एनान् मत्यं᳙ भव᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1140,14 +1140,14 @@ Bear them away, Death's messengers! envoys of Yama! bind them fast. More than a 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/12_sAdhyA_ekam.md">
-<details open><summary><h3>१२ साध्या एकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ साध्या एकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The Perfectibles (*sādhyá*) go lifting with force one net-stake, the  
 Rudras one, the Vasus one; by the Ādityas one is lifted.
 
-##### Notes
+###### Notes
 Ppp. has for second half-verse: *rudrā dvitīyaṁ vasavas tṛtīyam ādītyāir  
 ekā udyatā*.
 </details>
@@ -1157,10 +1157,10 @@ ekā udyatā*.
 Forth go the Sadhyas in their might bearing one netpole raised aloft. One pole the Rudras carry, one the Vasus, and the Adityas one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा॒ध्या एकं॑ जालद॒ण्डमु॒द्यत्य॑ य॒न्त्योज॑सा।  
-रु॒द्रा एकं॒ वस॑व॒ एक॑मादि॒त्यैरेक॒ उद्य॑तः ॥
+साध्या᳓ ए᳓कं जालदण्ड᳓म् उद्य᳓त्य यन्त्य् ओ᳓जसा ।  
+रुद्रा᳓ ए᳓कं व᳓सव ए᳓कम् आदित्यै᳓र् ए᳓क उ᳓द्यतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1224,14 +1224,14 @@ Forth go the Sadhyas in their might bearing one netpole raised aloft. One pole t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/13_vishve_devA.md">
-<details open><summary><h3>१३ विश्वे देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ विश्वे देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Let all the gods from above go crowding with force; let the  
 An̄girases go slaying midway the great army.
 
-##### Notes
+###### Notes
 Ppp. has at the end *vadhāis* instead of *mahīm*.
 </details>
 
@@ -1240,10 +1240,10 @@ Ppp. has at the end *vadhāis* instead of *mahīm*.
 The Visve Devas from above shall come depressing it with might, And in the midst the Angirases, slaying the mighty host, shall go.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वे॑ दे॒वा उ॒परि॑ष्टादु॒ब्जन्तो॑ य॒न्त्वोज॑सा।  
-मध्ये॑न॒ घ्नन्तो॑ यन्तु॒ सेना॒मङ्गि॑रसो म॒हीम् ॥
+वि᳓श्वे देवाः᳓ उप᳓रिष्टाद् उब्ज᳓न्तो यन्त्व् ओ᳓जसा ।  
+म᳓ध्येन घ्न᳓न्तो यन्तु से᳓नाम् अ᳓ङ्गिरसो मही᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1306,15 +1306,15 @@ The Visve Devas from above shall come depressing it with might, And in the midst
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/14_vanaspatInvAnaspatyAnoShadhIruta_vIrudhaH.md">
-<details open><summary><h3>१४ वनस्पतीन्वानस्पत्यानोषधीरुत वीरुधः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ वनस्पतीन्वानस्पत्यानोषधीरुत वीरुधः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. The forest trees, them of the forest trees, the herbs and the  
 plants, what is biped, what is quadruped I despatch (*iṣ*), that they  
 may slay yonder army.
 
-##### Notes
+###### Notes
 'Them of the forest trees,' *vānaspatyān*, acc. pl. masc.; the  
 lexicographers explain the word to mean 'fruit tree with conspicuous  
 flowers.' At the end both of this verse and of the next, Ppp. reads  
@@ -1327,10 +1327,10 @@ see introd.⌋
 Trees of the forest, trees that bear flower and fruit, and herbs and plants, Quadruped, biped send I forth that they may strike this army dead,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वन॒स्पती॑न्वानस्प॒त्यानोष॑धीरु॒त वी॒रुधः॑।  
-द्वि॒पाच्चतु॑ष्पादिष्णामि॒ यथा॒ सेना॑म॒मूं हन॑न् ॥
+व᳓नस्प᳓तीन् वानस्पत्या᳓न् ओ᳓षधीर् उत᳓ वीरु᳓धः ।  
+द्विपा᳓च् च᳓तुष्पाद् इष्णामि य᳓था से᳓नाम् अमूं᳓ ह᳓नन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1419,15 +1419,15 @@ Trees of the forest, trees that bear flower and fruit, and herbs and plants, Qua
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/15_gandharvApsarasaH_sarpAndevAnpuNyajanAnpitRRn.md">
-<details open><summary><h3>१५ गन्धर्वाप्सरसः सर्पान्देवान्पुण्यजनान्पितॄन् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ गन्धर्वाप्सरसः सर्पान्देवान्पुण्यजनान्पितॄन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The Gandharvas and Apsarases, the serpents, the gods, the  
 pure-folks, the Fathers, those seen, those unseen I despatch, that they  
 may slay yonder army.
 
-##### Notes
+###### Notes
 Ppp. makes *devān* and *sarpān* change places ⌊and reads *hatāṁ* again  
 at the end⌋. ⌊Muir, v. 296, cites MBh. ii. 11. 45 = 461, where the  
 Fathers are divided into seven troops, four of embodied and three of  
@@ -1439,10 +1439,10 @@ bodiless.⌋
 Gandharvas, and Apsarases, Gods, Serpents, Fathers, Holy Men, Seen and unseen, I send them forth that they may strike this army dead.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॑न्धर्वाप्स॒रसः॑ स॒र्पान्दे॒वान्पु॑ण्यज॒नान्पि॒तॄन्।  
-दृ॒ष्टान॒दृष्टा॑निष्णामि॒ यथा॒ सेना॑म॒मूं हन॑न् ॥
+गन्धर्वाप्सर᳓सः सर्पा᳓न् देवा᳓न् पुण्यजना᳓न् पितॄ᳓न् ।  
+दृष्टा᳓न् अदृ᳓ष्टान् इष्णामि य᳓था से᳓नाम् अमूं᳓ ह᳓नन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1531,14 +1531,14 @@ Gandharvas, and Apsarases, Gods, Serpents, Fathers, Holy Men, Seen and unseen, I
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/16_ima_uptA.md">
-<details open><summary><h3>१६ इम उप्ता ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ इम उप्ता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Here are spread the fetters of death, which stepping into thou art  
 not released; let this horn (*kū́ṭa*) slay of yonder army by thousands.
 
-##### Notes
+###### Notes
 Ppp. gives for **a** *mṛtyupaśā yama* ⌊that is, *ime*?⌋ *yuktā*. Kāuś.  
 (16. 16) speaks of *kūṭas* of *aśvattha*\[-wood\] and nets of hemp.'  
 ⌊Geldner, Ved. Stud. i. 139, renders the vs. and takes *kū́ṭa* as "trap";  
@@ -1551,10 +1551,10 @@ p. 585), "hammer."⌋
 Here spread are snares of Death wherefrom thou, once within them, ne'er art freed: Full many a thousand of the host yonder this horn shall smite and slay.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒म उ॒प्ता मृ॑त्युपा॒शा याना॒क्रम्य॒ न मु॒च्यसे॑।  
-अ॒मुष्या॑ हन्तु॒ सेना॑या इ॒दं कूटं॑ सहस्र॒शः ॥
+इम᳓ उप्ता᳓ मृत्युपाशा᳓ या᳓न् आक्र᳓म्य न᳓ मुच्य᳓से ।  
+अमु᳓ष्या हन्तु से᳓नाया इदं᳓ कू᳓तं सहस्रशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1618,15 +1618,15 @@ Here spread are snares of Death wherefrom thou, once within them, ne'er art free
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/17_gharmaH_samiddho.md">
-<details open><summary><h3>१७ घर्मः समिद्धो ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ घर्मः समिद्धो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The hot drink (*gharmá*) \[is\] kindled with fire, this  
 thousand-slaying oblation (*hóma*); both Bhava and the spotted-armed  
 one—O śarva, slay ye (two) yonder army.
 
-##### Notes
+###### Notes
   
   
   
@@ -1644,10 +1644,10 @@ and *hatām* at the end of the two lines respectively.
 The Gharma hath been warmed with fire: this Homa slays a thousand men. Let Bhava, Prisnibahu, and Sarva destroy that armament.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घ॒र्मः समि॑द्धो अ॒ग्निना॒यं होमः॑ सहस्र॒हः।  
-भ॒वश्च॒ पृश्नि॑बाहुश्च॒ शर्व॒ सेना॑म॒मूं ह॑तम् ॥
+घर्मः᳓ स᳓मिद्धो अग्नि᳓नायं᳓ हो᳓मः सहस्रहः᳓ ।  
+भव᳓श् च पृ᳓श्निबाहुश् च श᳓र्व से᳓नाम् अमूं᳓ हतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1739,15 +1739,15 @@ The Gharma hath been warmed with fire: this Homa slays a thousand men. Let Bhava
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/18_mRtyorAShamA_padyantAm.md">
-<details open><summary><h3>१८ मृत्योराषमा पद्यन्ताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ मृत्योराषमा पद्यन्ताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Let them go unto death's burning (?), unto hunger, debility, the  
 deadly weapon, fear; by snare (*ákṣu*) and net, O śarva, \[do thou\] and  
 Indra slay yonder army.
 
-##### Notes
+###### Notes
 Only P. and R.s.m. have *óṣam*, all the rest *ā́ṣam*, which must  
 accordingly be regarded as the traditional text, though unintelligible.  
 Fusther emendation to *oṣám* 'quickly' is hardly advisable. Ppp. has  
@@ -1761,10 +1761,10 @@ in **d**. ⌊Geldner discusses *ákṣu*, Ved. Stud. i. 136.⌋
 Their portion be the fire of Death, hunger, exhaustion, slaughter, fear. With your entangling snares and nets, Sarva and Indra! slay that host.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्योराष॒मा प॑द्यन्तां॒ क्षुधं॑ से॒दिं व॒धं भ॒यम्।  
-इन्द्र॑श्चाक्षुजा॒लाभ्यां॒ शर्व॒ सेना॑म॒मूं ह॑तम् ॥
+मृत्यो᳓र् आ᳓षम् आ᳓ पद्यन्तां क्षु᳓धं सेदिं᳓ वध᳓म् भय᳓म् ।  
+इ᳓न्द्रश् चाक्षुजाला᳓भ्यां श᳓र्व से᳓नाम् अमूं᳓ हतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1859,15 +1859,15 @@ Their portion be the fire of Death, hunger, exhaustion, slaughter, fear. With yo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/19_parAjitAH_pra.md">
-<details open><summary><h3>१९ पराजिताः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ पराजिताः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Flee (*tras*) forth, O enemies, being conquered; run, ⌊being⌋ thrust  
 by the charm (*bráhman*); of them yonder, thrust forth by Brihaspati,  
 let none soever be freed.
 
-##### Notes
+###### Notes
 The second half-verse is nearly repeated as xi. 10. 19 **c, d**, below.  
 The *pada*-mss. absurdly read *nuttā́* (not *nuttā́ḥ*) in **b**. *Amitrās*  
 is metrically redundant in **a**. ⌊Rather 11 + 8: 8 + 8.⌋ The  
@@ -1880,10 +1880,10 @@ iii. 76, iv. 77, the commentary quoting it under each rule.
 Fly, conquered, in alarm, ye foes, run driven by the spell away! Let not one man escape of those when routed by Brihaspati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑जिताः॒ प्र त्र॑सतामित्रा नु॒त्ता धा॑वत॒ ब्रह्म॑णा।  
-बृह॒स्पति॑प्रणुत्तानां॒ मामीषां॑ मोचि॒ कश्च॒न ॥
+प᳓राजिताः प्र᳓ त्रसतामित्रा नुत्ता᳓ धावत ब्र᳓ह्मणा ।  
+बृ᳓हस्प᳓तिप्रनुत्तानां मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1962,14 +1962,14 @@ Fly, conquered, in alarm, ye foes, run driven by the spell away! Let not one man
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/20_ava_padyantAmeShAmAyudhAni.md">
-<details open><summary><h3>२० अव पद्यन्तामेषामायुधानि ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अव पद्यन्तामेषामायुधानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Let their weapons (*ā́yudha*) fall down; let them not be able to fit  
 the arrow; then, of them fearing much let arrows strike in the vitals.
 
-##### Notes
+###### Notes
 Ppp. reads *śiṣaṁ* for *śakan* in **d**.
 </details>
 
@@ -1978,10 +1978,10 @@ Ppp. reads *śiṣaṁ* for *śakan* in **d**.
 Down fall their weapons on the ground: no strength be theirs to point a shaft: Then in their dreadful terror let their arrows wound their vital parts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ पद्यन्तामेषा॒मायु॑धानि॒ मा श॑कन्प्रति॒धामिषु॑म्।  
-अथै॑षां ब॒हु बिभ्य॑ता॒मिष॑वः घ्नन्तु॒ मर्म॑णि ॥
+अ᳓व पद्यन्ताम् एषाम् आ᳓युधानि मा᳓ शकन् प्रतिधा᳓म् इ᳓षुम् ।  
+अ᳓थैषां बहु᳓ बि᳓भ्यताम् इ᳓षवः घ्नन्तु म᳓र्मणि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2055,15 +2055,15 @@ Down fall their weapons on the ground: no strength be theirs to point a shaft: T
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/21_saM_kroshatAmenAndyAvApRthivI.md">
-<details open><summary><h3>२१ सं क्रोशतामेनान्द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ सं क्रोशतामेनान्द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Together let heaven-and-earth yell at them; together let the  
 atmosphere, along with the deities; let them not find a knower, nor a  
 foundation; mutually destroying one another let them go unto death.
 
-##### Notes
+###### Notes
 The second half-verse is identical with vi. 32. 3 **c, d**, above. Ppp.  
 puts *enāṅ* before *krośatām*, and adds *ubhe* at the end of **a**.
 </details>
@@ -2073,10 +2073,10 @@ puts *enāṅ* before *krośatām*, and adds *ubhe* at the end of **a**.
 Let Heaven and Earth roar out in wrath against them, and Air with all the Deities in concert, Let them not find a surety or a refuge, but torn away go down to Death together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं क्रो॑शतामेना॒न्द्यावा॑पृथि॒वी सम॒न्तरि॑क्षं स॒ह दे॒वता॑भिः।  
-मा ज्ञा॒तारं॒ मा प्र॑ति॒ष्ठां वि॑दन्त मि॒थो वि॑घ्ना॒ना उप॑ यन्तु मृ॒त्युम् ॥
+सं᳓ क्रोशताम् एनान् द्या᳓वापृथिवी᳓ स᳓म् अन्त᳓रिक्षं सह᳓ देव᳓ताभिः ।  
+मा᳓ ज्ञाता᳓रं मा᳓ प्रतिष्ठां᳓ विदन्त मिथो᳓ विघ्नाना᳓ उ᳓प यन्तु मृत्यु᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2145,16 +2145,16 @@ Let Heaven and Earth roar out in wrath against them, and Air with all the Deitie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/22_dishashchatasro-shvataryo_devarathasya.md">
-<details open><summary><h3>२२ दिशश्चतस्रोऽश्वतर्यो देवरथस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ दिशश्चतस्रोऽश्वतर्यो देवरथस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. The four quarters \[are\] the she-mules of the god-chariot; the  
 sacrificial cakes \[are\] the hoofs, the atmosphere the seat (?  
 *uddhí*), heaven-and-earth the two sides, the seasons the reins, the  
 intermediate directions the attendants, speech the rim (? *párirathya*).
 
-##### Notes
+###### Notes
 Ppp. reads *śaphā ’ntarikṣa buddhiḥ* and omits the clause *antardeśāḥ  
 kiṁkarāḥ*. The verse is quoted in Kāuś. 15. 11 ⌊see introd.⌋.
 </details>
@@ -2164,10 +2164,10 @@ kiṁkarāḥ*. The verse is quoted in Kāuś. 15. 11 ⌊see introd.⌋.
 The mules of the Gods' car are heaven's four quarters; their hooves are sacred cakes, the air its body. Its sides are Heaven and Earth, its reins the Seasons, Voice is its hood, its grooms are sky's mid-regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिश॒श्चत॑स्रोऽश्वत॒र्यो᳡ देवर॒थस्य॑ पुरो॒डाशाः॑ श॒फा अ॒न्तरि॑क्षमु॒द्धिः।  
-द्यावा॑पृथि॒वी पक्ष॑सी ऋ॒तवो॒ऽभीश॑वोऽन्तर्दे॒शाः किं॑करा वाक्परि॑रथ्यम् ॥
+दि᳓शश् च᳓तस्रो ऽश्वतर्यो᳙ देवरथ᳓स्य पुरोदा᳓शाः शफा᳓ अन्त᳓रिक्षम् उद्धिः᳓ ।  
+द्या᳓वापृथिवी᳓ प᳓क्षसी ऋत᳓वो ऽभी᳓शवो ऽन्तर्देशाः᳓ किम्करा᳓ वा᳓क् प᳓रिरथ्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2234,15 +2234,15 @@ The mules of the Gods' car are heaven's four quarters; their hooves are sacred c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/23_saMvatsaro_rathaH.md">
-<details open><summary><h3>२३ संवत्सरो रथः ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ संवत्सरो रथः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. The year (*saṁvatsará*) is the chariot, the complete year  
 (*parivatsará*) the chariot-lap, *virā́j* the pole (*īṣá*), Agni the  
 chariot-mouth, Indra the left-stander, the moon the charioteer.
 
-##### Notes
+###### Notes
 Ppp. reads, for the first part of the paragraph, *ahorātre cakre māma  
 ārāt saṁvatsaro adhiṣṭhānam: virāḍ* etc. *Savyaṣṭhā́s* (p. *savya॰sthā́ḥ*)  
 is a subject of Prāt. ii. 95. ⌊As for the "years," see n. to vi. 55. 3.⌋
@@ -2253,10 +2253,10 @@ is a subject of Prāt. ii. 95. ⌊As for the "years," see n. to vi. 55. 3.⌋
 Year is the car, Full Year the seat for driving, Viraj the pole, the chariot's front is Agni, Indra the warrior, and the Moon the driver.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रो रथः॑ परिवत्स॒रो र॑थोप॒स्थो वि॒राडी॒षाग्नी र॑थमु॒खम्।  
-इन्द्रः॑ सव्य॒ष्ठाश्च॒न्द्रमाः॒ सार॑थिः ॥
+संवत्सरो᳓ र᳓थः परिवत्सरो᳓ रथोपस्थो᳓ विरा᳓ड् ईषा᳓ग्नी᳓ रथमुख᳓म् ।  
+इ᳓न्द्रः सव्यष्ठा᳓श् चन्द्र᳓माः सा᳓रथिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2320,16 +2320,16 @@ Year is the car, Full Year the seat for driving, Viraj the pole, the chariot's f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/008_shatruparAjayaH/24_ito_jayeto.md">
-<details open><summary><h3>२४ इतो जयेतो ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ इतो जयेतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. On this side conquer thou; on this side conquer away, conquer  
 completely, conquer; hail! let these here conquer, let those yonder be  
 conquered; hail ⌊*svā́hā*⌋ to these! wail (*duráhā*) to those! with the  
 blue-red one I stretch down upon them yonder.
 
-##### Notes
+###### Notes
 That is, probably, with śiva's aid I bring the net down upon them. ⌊Ppp.  
 omits all after the first *svā́ha*.⌋ Parts of the verse are quoted in  
 Kāuś. 16. 18-20: 'with "hail to these" he makes a libation for his  
@@ -2350,11 +2350,11 @@ quoted Anukr. says *indro manthatu*.⌋
 Hence conquer, conquer, Hail! be thou the victor! Let these be conquerors and those be conquered. Good luck to these, ill luck to those men yonder! With the dark-blue-and-red our foes I cover.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒तो ज॑ये॒तो वि ज॑य॒ सं ज॑य॒ जय॒ स्वाहा॑।  
-इ॒मे ज॑यन्तु॒ परा॒मी ज॑यन्तां॒ स्वाहै॒भ्यो दु॒राहा॒मीभ्यः॑।  
-नी॑ललोहि॒तेना॒मून॒भ्यव॑तनोमि ॥
+इतो᳓ जयेतो᳓ वि᳓ जय सं᳓ जय ज᳓य स्वा᳓हा ।  
+इमे᳓ जयन्तु प᳓रामी᳓ जयन्तां स्वा᳓हैभ्यो᳓ दुरा᳓हामी᳓भ्यः ।  
+नीललोहिते᳓नामू᳓न् अभ्य᳓वतनोमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -41,15 +41,15 @@ Translated: Henry, 41, 116; Griffith, i. 379.—Cf. above, v. 11, introduction.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/104_gauH/01_kaH_pRshnim.md">
-<details open><summary><h3>०१ कः पृश्निम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कः पृश्निम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Who, enjoying companionship with Brihaspati, shall shape \[its\] body  
 at his will—the spotted milch-cow, well-milking, with constant calf,  
 given by Varuṇa to Atharvan?
 
-##### Notes
+###### Notes
 The translation implies in **d** *tanvàm* as read by Ppp.; compare RV.  
 x. 15. 14 **d** (AV. xviii. 3. 59 reads *tanvàs*, but with much better  
 reason than here), also iii. 48.4 **b** and vii. 101. 3 **b**. The comm.  
@@ -65,10 +65,10 @@ bṛhaspatyā sakhyā.*
 Who will prepare the dappled Cow, good milker, ne'er without calf, whom Varuna gave Atharvan, And, joying in Brihaspati's alliance, arrange according to his will her body?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कः पृश्निं॑ धे॒नुं वरु॑णेन द॒त्तामथ॑र्वणे सु॒दुघां॒ नित्य॑वत्साम्।  
-बृह॒स्पति॑ना स॒ख्यं᳡ जुषा॒णो य॑थाव॒शं त॒न्वः᳡ कल्पयाति ॥
+कः᳓ पृ᳓श्निं धेनुं᳓ व᳓रुणेन दत्ता᳓म् अ᳓थर्वने सुदु᳓घां नि᳓त्यवत्साम् ।  
+बृ᳓हस्प᳓तिना सख्यं᳙ जुषणो᳓ यथावशं᳓ तन्वः᳙ कल्पयाति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

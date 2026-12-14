@@ -47,17 +47,17 @@ A priest's prayer for protection and assistance
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/01_savitA_prasavAnAmadhipatiH.md">
-<details open><summary><h3>०१ सविता प्रसवानामधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सविता प्रसवानामधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Savitar ('the impeller') is overlord of impulses; let him favor  
 (*av*) me, in this worship (*bráhman*), in this rite (*kárman*), in this  
 representation (*purodhā́*), in this firm-standing, in this intent, in  
 this design, in this benediction (*āśís*), in this invocation of the  
 gods: hail!
 
-##### Notes
+###### Notes
 This is the tenth item in Ppp.; TS. (with PGS.) and śśS. have the same.  
 The Ppp. order of actions is different, and includes fewer members:  
 *brahman, karman, purodhā, devahūti, ākūti, āśis* (*āśiṣas* ⌊so! twice⌋  
@@ -75,11 +75,11 @@ noting. In our edition, the accent mark under the first syllable of
 Savitar, Lord of furthering aids, protect me, in this my prayer, in this mine act, in this my sacerdotal charge, in this perfor- mance, in this thought, in this my plan and wish, in this my calling on the Gods! All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑वि॒ता प्र॑स॒वाना॒मधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां।  
-चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+सविता᳓ प्रसवा᳓नाम् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्या᳓म् प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -153,13 +153,13 @@ Savitar, Lord of furthering aids, protect me, in this my prayer, in this mine ac
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/02_agnirvanaspatInAmadhipatiH_sa.md">
-<details open><summary><h3>०२ अग्निर्वनस्पतीनामधिपतिः स ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्निर्वनस्पतीनामधिपतिः स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Agni is overlord of forest-trees; let him favor etc. etc.
 
-##### Notes
+###### Notes
 This is the eighth item in Ppp. In TS. and PGS., Agni is made lord of  
 beings (*bhūtá*); in śśS., of the earth.
 </details>
@@ -169,10 +169,11 @@ beings (*bhūtá*); in śśS., of the earth.
 May Agni, Lord of forest trees, protect, me, in, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्वन॒स्पती॑ना॒मधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+अग्नि᳓र् व᳓नस्प᳓तीनाम् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -244,13 +245,13 @@ May Agni, Lord of forest trees, protect, me, in, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/03_dyAvApRthivI_dAtRRNAmadhipatnI.md">
-<details open><summary><h3>०३ द्यावापृथिवी दातॄणामधिपत्नी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ द्यावापृथिवी दातॄणामधिपत्नी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Heaven-and-earth are overlords of givers; let them favor etc. etc.
 
-##### Notes
+###### Notes
 Literally, 'are overladies' (*ádhipatnī*). Neither Ppp. nor the other  
 texts have anything corresponding to this verse. As in a number of other  
 similar cases, the mss. make very awkward work of writing the *tṝ* of  
@@ -264,10 +265,11 @@ text has wrongly *trā*.
 May Heaven and Earth, the Queens of bounties, save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यावा॑पृथि॒वी दा॑तॄ॒णामधि॑पत्नी॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+द्या᳓वापृथिवी᳓ दातॄणा᳓म् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -279,6 +281,7 @@ May Heaven and Earth, the Queens of bounties, save me.
 
 - द्या᳓वापृथिवी᳓
 - दातृणा᳓म्
+- अ᳓धिपत्नी
 - ते᳓
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अस्मि᳓न्
@@ -337,13 +340,13 @@ May Heaven and Earth, the Queens of bounties, save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/04_varuNo-pAmadhipatiH_sa.md">
-<details open><summary><h3>०४ वरुणोऽपामधिपतिः स ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वरुणोऽपामधिपतिः स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Varuṇa is overlord of the waters; let him favor etc. etc.
 
-##### Notes
+###### Notes
 This item stands second in Ppp.; TS. has it also; but in śśS., Varuṇa is  
 addressed as overlord of ordinances (*dharma*).
 </details>
@@ -353,10 +356,11 @@ addressed as overlord of ordinances (*dharma*).
 May Varuna, the Lord of waters, save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वरु॑णो॒ऽपामधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+व᳓रुणो ऽपा᳓म् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -428,13 +432,13 @@ May Varuna, the Lord of waters, save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/05_mitrAvaruNau_vRShTyAdhipatI.md">
-<details open><summary><h3>०५ मित्रावरुणौ वृष्ट्याधिपती ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मित्रावरुणौ वृष्ट्याधिपती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Mitra-and-Varuṇa are overlords of rain; let them favor etc. etc.
 
-##### Notes
+###### Notes
 This item is wanting in all the other texts. The mss. all read *vṛṣṭyā́  
 ’dhip-* (p. *vṛṣṭyā́: ádhip-*), the error doubtless originating in a  
 double *saṁdhi*, such as is extremely frequent in Ppp.
@@ -445,10 +449,11 @@ double *saṁdhi*, such as is extremely frequent in Ppp.
 May Mitra-Varuna, Lords of rain, preserve me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रावरु॑णौ वृ॒ष्ट्याधि॑पती॒ तौ मा॑वताम्।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+मित्रा᳓व᳓रुणौ वृष्ट्या᳓धिपती तौ᳓ मावताम् ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -460,6 +465,7 @@ May Mitra-Varuna, Lords of rain, preserve me.
 
 - मित्रा᳓व᳓रुणौ
 - वृष्ट्याः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+- अ᳓धि-पती (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - तौ᳓
 - मा (अनुदात्तम्, पा॰ ८.१.२३)
 - अवताम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -519,13 +525,13 @@ May Mitra-Varuna, Lords of rain, preserve me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/06_marutaH_parvatAnAmadhipatayaste.md">
-<details open><summary><h3>०६ मरुतः पर्वतानामधिपतयस्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ मरुतः पर्वतानामधिपतयस्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The Maruts are overlords of the mountains; let them favor etc. etc.
 
-##### Notes
+###### Notes
 According to Ppp. (11) and TS., Vishṇu is overlord of the mountains; TS.  
 sets the Maruts over the troops (*gaṇa*), and śśS. gives them no place.
 </details>
@@ -535,10 +541,11 @@ sets the Maruts over the troops (*gaṇa*), and śśS. gives them no place.
 Lords of the mountains, may the Maruts save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒रुतः॒ पर्व॑ताना॒मधि॑पतय॒स्ते मा॑वन्तु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+मरु᳓तः प᳓र्वतानाम् अ᳓धिपतयस् ते᳓ मावन्तु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -610,13 +617,13 @@ Lords of the mountains, may the Maruts save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/07_somo_vIrudhAmadhipatiH.md">
-<details open><summary><h3>०७ सोमो वीरुधामधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ सोमो वीरुधामधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Soma is overlord of plants; let him favor etc. etc.
 
-##### Notes
+###### Notes
 In Ppp. (14) Soma is overlord of milks (*payasām*); in TS. and śśS., of  
 herbs.
 </details>
@@ -626,10 +633,11 @@ herbs.
 May, Soma, Lord of plants and herbs, protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॑ वी॒रुधा॒मधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+सो᳓मो वीरु᳓धाम् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -701,13 +709,13 @@ May, Soma, Lord of plants and herbs, protect me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/08_vAyurantarixasyAdhipatiH_sa.md">
-<details open><summary><h3>०८ वायुरन्तरिक्षस्याधिपतिः स ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ वायुरन्तरिक्षस्याधिपतिः स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Vāyu is overlord of the atmosphere; let him favor etc. etc.
 
-##### Notes
+###### Notes
 Here Ppp. (3) and the other texts give the same overlordship.
 </details>
 
@@ -716,10 +724,11 @@ Here Ppp. (3) and the other texts give the same overlordship.
 May Vayu, Lord of middle air, protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युर॒न्तरि॑क्ष॒स्याधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+वायु᳓र् अन्त᳓रिक्षस्या᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -791,14 +800,14 @@ May Vayu, Lord of middle air, protect me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/09_sUryashchaxuShAmadhipatiH_sa.md">
-<details open><summary><h3>०९ सूर्यश्चक्षुषामधिपतिः स ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ सूर्यश्चक्षुषामधिपतिः स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The sun (*sū́rya*) is overlord of sights (or eyes: *cákṣus*); let him  
 favor etc. etc.
 
-##### Notes
+###### Notes
 In Ppp. (4), the sun is called overlord of heaven (*div*); and so also  
 in TS.; but śśS. sets him over the asterisms.
 </details>
@@ -808,10 +817,11 @@ in TS.; but śśS. sets him over the asterisms.
 May Surya, sovran Lord of eyes, protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॒श्चक्षु॑षा॒मधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+सू᳓र्यश् च᳓क्षुषाम् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -883,13 +893,13 @@ May Surya, sovran Lord of eyes, protect me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/10_chandramA_naxatrANAmadhipatiH.md">
-<details open><summary><h3>१० चन्द्रमा नक्षत्राणामधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० चन्द्रमा नक्षत्राणामधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The moon is overlord of asterisms; let him favor etc. etc.
 
-##### Notes
+###### Notes
 This item comes fifth in Ppp.; TS. has it also; in śśS. the moon is not  
 mentioned, while the asterisms, as noted above, are put under the sun.
 </details>
@@ -899,10 +909,11 @@ mentioned, while the asterisms, as noted above, are put under the sun.
 May the Moon, Lord of constellations, save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒न्द्रमा॒ नक्ष॑त्राणा॒मधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+चन्द्र᳓मा न᳓क्षत्राणाम् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -974,13 +985,13 @@ May the Moon, Lord of constellations, save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/11_indro_divo-dhipatiH.md">
-<details open><summary><h3>११ इन्द्रो दिवोऽधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ इन्द्रो दिवोऽधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Indra is overlord of heaven; let him favor etc. etc.
 
-##### Notes
+###### Notes
 In Ppp. (9) Indra is overlord of acts or rites (*kárman*); in TS. and  
 śśS., of chiefs (*jyeṣṭhá*).
 </details>
@@ -990,10 +1001,11 @@ In Ppp. (9) Indra is overlord of acts or rites (*kárman*); in TS. and
 May Indra who is Lord of heaven protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ दि॒वोऽधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+इ᳓न्द्रो दिवो᳓ ऽधिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1065,14 +1077,14 @@ May Indra who is Lord of heaven protect me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/12_marutAM_pitA.md">
-<details open><summary><h3>१२ मरुतां पिता ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ मरुतां पिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The father of the Maruts is overlord of cattle; let him favor etc.  
 etc.
 
-##### Notes
+###### Notes
 In Ppp. (13) and in TS., this overlordship is ascribed, equivalently, to  
 Rudra; it is wanting in śśS.
 </details>
@@ -1082,10 +1094,11 @@ Rudra; it is wanting in śśS.
 The Maruts' father, Lord of cattle, save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒रुतां॑ पि॒ता प॑शू॒नामधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+मरु᳓तां पिता᳓ पशूना᳓म् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्या᳓म् पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1158,13 +1171,13 @@ The Maruts' father, Lord of cattle, save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/13_mRtyuH_prajAnAmadhipatiH.md">
-<details open><summary><h3>१३ मृत्युः प्रजानामधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ मृत्युः प्रजानामधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Death is overlord of creatures (*prajā́*); let him favor etc. etc.
 
-##### Notes
+###### Notes
 In Ppp. (18) it is Prajāpati instead of death; and so also in śśS.; TS.  
 has nothing corresponding.
 </details>
@@ -1174,10 +1187,11 @@ has nothing corresponding.
 May Mrityu, Lord of living creatures, save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मृ॒त्युः प्र॒जाना॒मधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+मृत्युः᳓ प्रजा᳓नाम् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्या᳓म् पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1249,13 +1263,13 @@ May Mrityu, Lord of living creatures, save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/14_yamaH_pitRRNAmadhipatiH.md">
-<details open><summary><h3>१४ यमः पितॄणामधिपतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यमः पितॄणामधिपतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Yama is overlord of the Fathers; let him etc. etc.
 
-##### Notes
+###### Notes
 This item is number 19 in Ppp.; but in śśS. it is wanting; and in TS.  
 Yama is set over the earth. Here, again, the reading *pitreṇā́m* is found  
 in one ms. (Bp.). Additional items in TS. are *bṛ́haspátir bráhmaṇaḥ,  
@@ -1269,10 +1283,11 @@ only those already given.
 May Yama, Regent of the Fathers, save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मः पि॑तॄ॒णामधि॑पतिः॒ स मा॑वतु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+यमः᳓ पितॄणा᳓म् अ᳓धिपतिः स᳓ मावतु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1344,13 +1359,13 @@ May Yama, Regent of the Fathers, save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/15_pitaraH_pare.md">
-<details open><summary><h3>१५ पितरः परे ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ पितरः परे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The upper (*pára*) Fathers—let them favor etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1358,10 +1373,11 @@ May Yama, Regent of the Fathers, save me.
 May the Forefathers of old time protect me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॒तरः॒ परे॑ ते मावन्तु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+पित᳓रः प᳓रे ते मावन्तु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1432,13 +1448,13 @@ May the Forefathers of old time protect me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/16_tatA_avare.md">
-<details open><summary><h3>१६ तता अवरे ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ तता अवरे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The lower (*ávara*) Fathers (*tatá*)—let them favor etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1446,10 +1462,11 @@ May the Forefathers of old time protect me.
 May Fathers of succeeding ages save me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒ता अव॑रे ते मावन्तु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+तता᳓ अ᳓वरे ते मावन्तु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिस्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1520,14 +1537,14 @@ May Fathers of succeeding ages save me.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/024_brahmakarma/17_tatastatAmahAste_mAvantu.md">
-<details open><summary><h3>१७ ततस्ततामहास्ते मावन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ततस्ततामहास्ते मावन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The Fathers (*tatá*), the grandfathers (*tatāmahá*)—let them favor  
 etc. etc.
 
-##### Notes
+###### Notes
 The translation implies emendation to *tatā́s* at the beginning of vs.  
 17, as the sense seems to require, and as the other texts suggest. Ppp.  
 combines vss. 15-17, reading *pitaras pare ‘varas tatas tadāmahas te mā*  
@@ -1543,10 +1560,11 @@ them.
 Next may the Fathers of our fathers save me, in this my prayer,. in this mine act, in this my sacerdotal charge, in this perfor- mance, in this thought, in this my plan and wish, in this my calling on the Gods! All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒तस्त॑ताम॒हास्ते॑ मावन्तु।  
-अ॒स्मिन्ब्रह्म॑ण्य॒स्मिन्कर्म॑ण्य॒स्यां पु॑रो॒धाया॑म॒स्यां प्र॑ति॒ष्ठाया॑म॒स्यां चित्त्या॑म॒स्यामाकू॑त्याम॒स्यामा॒शिष्य॒स्यां दे॒वहू॑त्यां॒ स्वाहा॑ ॥
+तत᳓स् ततामहा᳓स् ते मावन्तु ।  
+अस्मि᳓न् ब्र᳓ह्मण्य् अस्मि᳓न् क᳓र्मण्य् अस्यां᳓ पुरोधा᳓याम् अस्यां᳓ प्रतिष्ठा᳓याम् अस्यां᳓ ।  
+चि᳓त्त्याम् अस्या᳓म् आ᳓कूत्याम् अस्या᳓म् आशि᳓ष्य् अस्यां᳓ देव᳓हूत्यां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

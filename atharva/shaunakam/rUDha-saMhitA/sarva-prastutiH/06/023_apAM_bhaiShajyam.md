@@ -46,14 +46,14 @@ To the Waters
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/01_sasruShIstadapaso_divA.md">
-<details open><summary><h3>०१ सस्रुषीस्तदपसो दिवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सस्रुषीस्तदपसो दिवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Flowing on, devoted to it; by day and by night flowing on; I, of  
 desirable activity, call upon the heavenly waters.
 
-##### Notes
+###### Notes
 The verse is found as a *khila* or appendix to RV. x. 9, as vs. 10 of  
 that hymn. It reads there, in **a**, *tádapasas*, which is an obvious  
 and called-for emendation of our text, and assumed in our translation;  
@@ -68,10 +68,10 @@ syllable, unless we resolve *sa-sṛ-u-*.
 Here flow the restless ones, they flow unceasing through the day and night, Most excellently wise I call the Goddess Waters hitherward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒स्रुषी॒स्तद॒पसो॒ दिवा॒ नक्तं॑ च स॒स्रुषीः॑।  
-वरे॑ण्यक्रतुर॒हम॒पो दे॒वीरुप॑ ह्वये ॥
+सस्रु᳓षीस् त᳓द् अप᳓सो दि᳓वा न᳓क्तं च सस्रु᳓षीः ।  
+व᳓रेण्यक्रतुर् अह᳓म् अपो᳓ देवी᳓र् उ᳓प ह्वये ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -162,14 +162,14 @@ Here flow the restless ones, they flow unceasing through the day and night, Most
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/02_otA_ApaH.md">
-<details open><summary><h3>०२ ओता आपः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ओता आपः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let them release here the worked-in waters of the ceremony for  
 conducting forward; let them at once make \[them\] to go.
 
-##### Notes
+###### Notes
 The translation implies emendation of *ā́pas* in **a** to *apás*, or else  
 the use of the former as accusative, as in more than one other passage.  
 *Ótās*, lit. 'woven in': i.e. brought in as part of the ceremony. But  
@@ -183,10 +183,10 @@ ours; but in **c** it has *bhavantu etave*.⌋ ⌊Cf. v. 23. 1 for *ótās*.⌋
 Let the deft Waters, summoned, give permission that we bear them off, And quickly set us on our way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओता॒ आपः॑ कर्म॒ण्या॑ मु॒ञ्चन्त्वि॒तः प्रणी॑तये।  
-स॒द्यः कृ॑ण्व॒न्त्वेत॑वे ॥
+ओ᳓ता आ᳓पः कर्मण्या᳙ मुञ्च᳓न्त्व् इतः᳓ प्र᳓णीतये ।  
+सद्यः᳓ कृण्वन्त्व् ए᳓तवे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -268,15 +268,15 @@ Let the deft Waters, summoned, give permission that we bear them off, And quickl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/023_apAM_bhaiShajyam/03_devasya_savituH.md">
-<details open><summary><h3>०३ देवस्य सवितुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ देवस्य सवितुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  3. In the impulse (*savá*) of the divine impeller (*savitár*) let men  
 do their \[sacred\] work; weal to us be the waters, the herbs  
 propitious.
 
-##### Notes
+###### Notes
 Ppp. reads *kṛṇvanti* in **b**. Here, to preserve the balance of forms,  
 *apás* has to be understood as nominative.
 </details>
@@ -286,10 +286,10 @@ Ppp. reads *kṛṇvanti* in **b**. Here, to preserve the balance of forms,
 Let all the people celebrate the rite of Savitar the God. Sweet unto us be Waters, Plants propitious!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वस्य॑ सवि॒तुः स॒वे कर्म॑ कृण्वन्तु॒ मानु॑षाः।  
-शं नो॑ भवन्त्व॒प ओष॑धीः शि॒वाः ॥
+देव᳓स्य सवितुः᳓ सवे᳓ क᳓र्म कृण्वन्तु मा᳓नुषाः ।  
+शं᳓ नो भवन्त्व् अप᳓ ओ᳓षधीः शिवाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

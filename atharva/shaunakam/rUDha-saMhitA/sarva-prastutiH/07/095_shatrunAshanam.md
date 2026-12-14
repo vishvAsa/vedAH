@@ -41,15 +41,15 @@ Translated: Ludwig, p. 517; Henry, 38, 109; Griffith, i. 375.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/01_udasya_shyAvau.md">
-<details open><summary><h3>०१ उदस्य श्यावौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उदस्य श्यावौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Up have flown his two dark-brown (*śyāvá*) quiverers (? *vithurá*),  
 as two vultures to the sky—up-heater-and-forth-heater, up-heaters of his  
 heart.
 
-##### Notes
+###### Notes
 The comm. renders *vithurāú* by *saṁtataṁ calanaśīlāu* (also  
 *vyathanaśīlāu bhayavantāu*), and understands by them (through the hymn)  
 either the two lips or the breath and expiration of the enemy who is  
@@ -64,10 +64,10 @@ love, which are to be expelled from some woman's heart.
 To heaven, as 'twere, have soared this man's two vultures, staggering, dusky hued. The Parcher and the Drier-up, the pair who parch and dry his heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॑स्य श्या॒वौ वि॑थु॒रौ गृध्रौ॒ द्यामि॑व पेततुः।  
-उ॑च्छोचनप्रशोच॒नाव॒स्योच्छोच॑नौ हृ॒दः ॥
+उ᳓द् अस्य श्यावौ᳓ विथुरौ᳓ गृ᳓ध्रौ द्या᳓म् इव पेततुः ।  
+उच्छोचनप्रशोचन᳓व् अस्यो᳓च्छो᳓चनौ हृदः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,14 +128,14 @@ To heaven, as 'twere, have soared this man's two vultures, staggering, dusky hue
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/02_ahamenAvudatiShThipaM_gAvau.md">
-<details open><summary><h3>०२ अहमेनावुदतिष्ठिपं गावौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अहमेनावुदतिष्ठिपं गावौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I have made them (dual) rise up, like (two) weary-sitting kine, like  
 (two) growling dogs, like (two) lurking (? *ud-av*) wolves.
 
-##### Notes
+###### Notes
 The comm. explains *udavantāu* by *goyūthamadhye vatsān udgṛhya  
 gacchantāu;* Henry renders "that watch one another." ⌊He would reject  
 *úd* in **a**.⌋
@@ -146,10 +146,10 @@ gacchantāu;* Henry renders "that watch one another." ⌊He would reject
 I verily have stirred them up like oxen resting after toil. Like two loud-snarling curs, or like two wolves who watch to make their spring:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमे॑ना॒वुद॑तिष्ठिपं॒ गावौ॑ श्रान्त॒सदा॑विव।  
-कु॑र्कु॒रावि॑व॒ कूज॑न्तावु॒दव॑न्तौ॒ वृका॑विव ॥
+अह᳓म् एनाव् उ᳓द् अतिष्ठिपं गा᳓वौ श्रान्तस᳓दाव् इव ।  
+कुर्कुरा᳓व् इव कू᳓जन्ताव् उद᳓वन्तौ वृ᳓काव् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -210,15 +210,15 @@ I verily have stirred them up like oxen resting after toil. Like two loud-snarli
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/095_shatrunAshanam/03_Atodinau_nitodinAvatho.md">
-<details open><summary><h3>०३ आतोदिनौ नितोदिनावथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आतोदिनौ नितोदिनावथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The (two) on-thrusters, down-thrusters, also together-thrusters: I  
 shut up his urinator who bore \[away\] from here—\[whether\] woman  
 \[or\] man.
 
-##### Notes
+###### Notes
 *Strī́m* in **d** would be a welcome emendation: "of the man who bore  
 away the woman from here"; but the analogy of i. 8. 1 **c** favors the  
 text as given by the mss. The comm. supplies *āsmākīnaṁ dhanam* as  
@@ -235,10 +235,10 @@ only a small minority of his mss.
 Like two that thrust, like two that pierce, like two that strike with mutual blows. I bind the conduit of the man or dame who hence hath taken aught.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑तो॒दिनौ॑ नितो॒दिना॒वथो॑ संतो॒दिना॑वु॒त।  
-अपि॑ नह्याम्यस्य॒ मेढ्रं॒ य इ॒तः स्त्री पुमा॑ञ्ज॒भार॑ ॥
+आतोदि᳓नौ नितोदि᳓नाव् अ᳓थो संतोदि᳓नाव् उत᳓ ।  
+अ᳓पि नह्याम्य् अस्य मे᳓ढ्रं य᳓ इतः᳓ स्त्री᳓ पु᳓मान् जभा᳓र ॥
 </details>
 
 <details><summary>पदपाठः</summary>

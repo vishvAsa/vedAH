@@ -46,15 +46,15 @@ A prayer to fever, as a charm against his attacks
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/01_yadagnirApo_adahatpravishya.md">
-<details open><summary><h3>०१ यदग्निरापो अदहत्प्रविश्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदग्निरापो अदहत्प्रविश्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As Agni, entering, burned the waters, where the maintainers of duty  
 (*dhárma-*) paid acts of homage, there they declare to be thy highest  
 birth-place; then do thou, O fever (*takmán*), complaisant, avoid us.
 
-##### Notes
+###### Notes
 The comm. explains pāda **a** in accordance with the ceremonial act  
 founded on its mechanical interpretation; **c** ⌊cf. RV. i. 163. 4  
 **d**⌋ shows that it is part of the heavenly waters that is intended.  
@@ -70,10 +70,10 @@ combines to *tā "huḥ.* ⌊Cf. Grohmann's interpretation. l.c., 403, 404.⌋
 When Agni blazed when he had pierced the Waters, whereat the Law-observers paid him homage, There, men assever, was thy loftiest birthplace: O Fever, yield- ing to our prayer avoid us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒ग्निरापो॒ अद॑हत्प्र॒विश्य॒ यत्राकृ॑ण्वन्धर्म॒धृतो॒ नमां॑सि।  
-तत्र॑ त आहुः पर॒मं ज॒नित्रं॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ॥
+य᳓द् अग्नि᳓र् आ᳓पो अ᳓दहत् प्रवि᳓श्य य᳓त्रा᳓कृण्वन् धर्मधृ᳓तो न᳓मांसि ।  
+त᳓त्र त आहुः परमं᳓ जनि᳓त्रं स᳓ नः संविद्वा᳓न् प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -178,15 +178,15 @@ When Agni blazed when he had pierced the Waters, whereat the Law-observers paid 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/02_yadyarchiryadi_vAsi.md">
-<details open><summary><h3>०२ यद्यर्चिर्यदि वासि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यद्यर्चिर्यदि वासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. If thou art flame (*arcís*) or if heat (*śocís*), or if thy  
 birth-place seeks the shavings (?), *hrū́ḍu* by name art thou, O god of  
 the yellow one; then do thou, O fever, complaisant, avoid us.
 
-##### Notes
+###### Notes
 The *pada*-reading *śakalya॰eṣí* in **b** is assured by Prāt. iii. 52,  
 but the meaning is extremely obscure. Ppp. has the better reading  
 *śākalyeṣu* 'among the shavings'; *janitram* rather requires a locative.  
@@ -215,10 +215,10 @@ de l'histoire des religions*, xxxix. 26.⌋
 If thou be fiery glow, or inflammation, or if thy birthplace call for chips of fuel, Rack is thy name, God of the sickly yellow! O Fever, yielding to our prayer avoid us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॒र्चिर्यदि॒ वासि॑ शो॒चिः श॑कल्ये॒षि यदि॑ वा ते ज॒नित्र॑म्।  
-ह्रूडु॒र्नामा॑सि हरितस्य देव॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ॥
+य᳓द्य् अर्चि᳓र् य᳓दि वा᳓सि शोचिः᳓ शकल्येषि᳓ य᳓दि वा ते जनि᳓त्रम् ।  
+ह्रू᳓डुर् ना᳓मासि हरितस्य देव स᳓ नः संविद्वा᳓न् प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -328,14 +328,14 @@ If thou be fiery glow, or inflammation, or if thy birthplace call for chips of f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/03_yadi_shoko.md">
-<details open><summary><h3>०३ यदि शोको ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदि शोको ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If heating (*śoká*) or if scorching (*abhiśoká*), or if thou art son  
 of king Varuṇa, *hrúḍu* by name etc. etc.
 
-##### Notes
+###### Notes
 Ppp. has for **b** the more sensible version *rudrasya prāṇo yadi  
 vāruṇo* (*vā 'ruṇo?*) *'si*.
 </details>
@@ -345,10 +345,10 @@ vāruṇo* (*vā 'ruṇo?*) *'si*.
 Be thou distress, or agonizing torment, be thou the son King Varuna hath begotten, Rack isthy name, God of the sickly yellow! O Fever, yielding to our prayer avoid us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ शो॒को यदि॑ वाभिशो॒को यदि॑ वा॒ राज्ञो॒ वरु॑ण॒स्यासि॑ पु॒त्रः।  
-ह्रूडु॒र्नामा॑सि हरितस्य देव॒ स नः॑ संवि॒द्वान्परि॑ वृङ्ग्धि तक्मन् ॥
+य᳓दि शोको᳓ य᳓दि वाभिशोको᳓ य᳓दि वा रा᳓ज्ञो व᳓रुणस्या᳓सि पुत्रः᳓ ।  
+ह्रू᳓डुर् ना᳓मासि हरितस्य देव स᳓ नः संविद्वा᳓न् प᳓रि वृङ्ग्धि तक्मन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -421,15 +421,15 @@ Be thou distress, or agonizing torment, be thou the son King Varuna hath begotte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/025_jvara-nAshanam/04_namaH_shItAya.md">
-<details open><summary><h3>०४ नमः शीताय ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नमः शीताय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Homage to the cold fever, homage I pay to the fierce (*rūrá*) heat  
 (*śocís*); to the one that befalls on every other day, on both days, to  
 the third-day fever be homage.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *durāya kṛṇvā vayaṁ te*, and in **c** *ubhayebhyaś  
 ca hatas*. The compound *ubhayadyus* is noticed in Prāt. iv. 21. ⌊As for  
 rhythmical fevers—tertian, quartan, etc., see Grohmann, l.c., 387, 3S8.⌋
@@ -440,10 +440,10 @@ rhythmical fevers—tertian, quartan, etc., see Grohmann, l.c., 387, 3S8.⌋
 I offer homage to the chilly Fever, to his fierce burning glow I offer homage. Be adoration paid to Fever coming each other day, the third, of two days running.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमः॑ शी॒ताय॑ त॒क्मने॒ नमो॑ रू॒राय॑ शो॒चिषे॑ कृणोमि।  
-यो अ॑न्ये॒द्युरु॑भय॒द्युर॒भ्येति॒ तृती॑यकाय॒ नमो॑ अस्तु त॒क्मने॑ ॥
+न᳓मः शीता᳓य तक्म᳓ने न᳓मो रूरा᳓य शोचि᳓षे कृणोमि ।  
+यो᳓ अन्येद्यु᳓र् उभयद्यु᳓र् अभ्ये᳓ति तृ᳓तीयकाय न᳓मो अस्तु तक्म᳓ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

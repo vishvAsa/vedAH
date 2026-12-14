@@ -46,15 +46,15 @@ A charm to secure long life and dominion to a prince
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/01_idaM_varcho.md">
-<details open><summary><h3>०१ इदं वर्चो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं वर्चो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This splendor hath come, given by Agni, brightness (*bhárga*), glory,  
 power, force, vigor (*vájas*), strength; and the heroisms that are  
 thirty-three—those let Agni give forth to me.
 
-##### Notes
+###### Notes
 Most of the mss. accent *balám* at end of **b**. The first half-verse  
 corresponds to a first half-verse in TB. (ii. 5. 7¹), MS. (ii. 3. 4),  
 and AśS. (vi. 12. 2); all these read at end of **a** *ā́ ’gāt*, and AśS.  
@@ -69,10 +69,10 @@ called simply a triṣṭubh. ⌊With **c**, cf. 27. 10 **a**, above.⌋
 To me hath come this word given by Agni, fame, force and might, and strength, and life, and lustre. May Agni too bestow on me three-times a hundred manly powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं वर्चो॑ अ॒ग्निना॑ द॒त्तमाग॒न्भर्गो॒ यशः॒ सह॒ ओजो॒ वयो॒ बल॑म्।  
-त्रय॑स्त्रिंश॒द्यानि॑ च वी॒र्या᳡णि॒ तान्य॒ग्निः प्र द॑दातु मे ॥
+इदं᳓ व᳓र्चो अग्नि᳓ना दत्त᳓म् आ᳓गन् भ᳓र्गो य᳓शः स᳓ह ओ᳓जो व᳓यो ब᳓लम् ।  
+त्र᳓यस्त्रिंशद् या᳓नि च वीर्या᳙णि ता᳓न्य् अग्निः᳓ प्र᳓ ददातु मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,15 +177,15 @@ To me hath come this word given by Agni, fame, force and might, and strength, an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/02_varcha_A.md">
-<details open><summary><h3>०२ वर्च आ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वर्च आ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Splendor set thou in my body (*tanū́*), power, force, vigor, strength;  
 unto Indra-like action, unto heroism, unto \[life\] of a hundred  
 autumns, do I accept thee.
 
-##### Notes
+###### Notes
 The majority of mss. again accent *balám*. In **a**, SPP. has the better  
 reading *tanvā̀m*, with the comm. and a single ms. (accidental i"). ⌊The  
 transition-form ought probably to be oxytone, *tanvā́m:* see my  
@@ -205,10 +205,10 @@ unusual restraint on his part.
 For mighty strength, for action, I receive thee, for manly power, to last a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्च॒ आ धे॑हि मे त॒न्वां॒३॒॑ सह॒ ओजो॒ वयो॒ बल॑म्।  
-इ॑न्द्रि॒याय॑ त्वा॒ कर्म॑णे वी॒र्या᳡य॒ प्रति॑ गृह्णामि श॒तशा॑रदाय ॥
+व᳓र्च आ᳓ धेहि मे तन्वा᳙३ं स᳓ह ओ᳓जो व᳓यो ब᳓लम् ।  
+इन्द्रिया᳓य त्वा क᳓र्मणे वीर्या᳙य प्र᳓ति गृह्णामि शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -275,15 +275,15 @@ For mighty strength, for action, I receive thee, for manly power, to last a hund
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/03_Urje_tvA.md">
-<details open><summary><h3>०३ ऊर्जे त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ऊर्जे त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unto refreshment thee, unto strength thee, unto force, unto power  
 thee, unto superiority thee do I carry about, unto the wearing of  
 royalty for a hundred autumns.
 
-##### Notes
+###### Notes
 Very likely the last word is best rendered as a noun; the comm. so takes  
 it. The mss. all accent *ráṣṭrābhṛt-*, which SPP. retains; our text  
 makes the necessary emendation to *-ṭrabhṛ́t-* ⌊cf. *Gram.* §1213 c⌋.  
@@ -298,10 +298,10 @@ much an *āstārapan̄kti* as vs. 2; ⌊both are doubtless to be scanned as 8
 For conquering strength and energy and vigour I fasten thee for chieftainship, for bearing royal dominion through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्जे त्वा॒ बला॑य॒ त्वौज॑से॒ सह॑से त्वा।  
-अ॑भि॒भूया॑य त्वा राष्ट्र॒भृत्या॑य॒ पर्यू॑हामि श॒तशा॑रदाय ॥
+ऊर्जे᳓ त्वा ब᳓लाय त्वौ᳓जसे स᳓हसे त्वा ।  
+अभिभू᳓याय त्वा राष्ट्रभृ᳓त्याय प᳓र्य् ऊहामि शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -365,15 +365,15 @@ For conquering strength and energy and vigour I fasten thee for chieftainship, f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/037_balaprAptiH/04_RtubhyaShTvArtavebhyo_mAdbhyaH.md">
-<details open><summary><h3>०४ ऋतुभ्यष्ट्वार्तवेभ्यो माद्भ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ऋतुभ्यष्ट्वार्तवेभ्यो माद्भ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thee with the seasons, with them of the seasons; thee unto lifetime,  
 unto splendor; with the brilliancy of the year—with that we make  
 \[thee\] cheek by jowl.
 
-##### Notes
+###### Notes
 ⌊All the mss. give here *ṛtúbhiṣ ṭvé ’ty ékā* (= v. 28. 13), except W's  
 O. and SPP's careful Dc., which have, disregarding the accents,  
 *ṛtubhyaṣ ṭve ’ty ekā* (= iii. 10. 10). The metrical definition of the  
@@ -402,10 +402,10 @@ lock-jaw,' not applicable here: cf. viii. 1. 16.⌋
 With Seasons and with Season-groups, for vigour and extended life. With splendour of the perfect year we fasten thee about the neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तुभ्य॑ष्ट्वार्त॒वेभ्यो॑ मा॒द्भ्यः सं॑वत्स॒रेभ्यः॑।  
-धा॒त्रे वि॑धा॒त्रे स॒मृधे॑ भू॒तस्य॒ पत॑ये यजे ॥
+ऋतु᳓भ्यष् ट्वार्तवे᳓भ्यो माद्भ्यः᳓ संवत्सरे᳓भ्यः ।  
+धात्रे᳓ विधात्रे᳓ समृ᳓धे भूत᳓स्य प᳓तये यजे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

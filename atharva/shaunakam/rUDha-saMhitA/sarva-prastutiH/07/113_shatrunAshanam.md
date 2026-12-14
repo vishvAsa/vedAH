@@ -42,14 +42,14 @@ Translated: Weber, Ind. Stud. v. 250; Henry, 44, 122; Griffith, i. 382.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/01_tRShTike_tRShTavandana.md">
-<details open><summary><h3>०१ तृष्टिके तृष्टवन्दन ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तृष्टिके तृष्टवन्दन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O rough one! thou of rough creepers! cut up yon woman, O rough  
 one!—that thou mayest be hateful (?) to yon man of virile power.
 
-##### Notes
+###### Notes
 Ppp. reads *triṣṭ-* everywhere, and *triṣṭinandanā;* and its second  
 half-verse is: *adhāgṛdṛṣṭayadyamas tam asmāi śepyāvataḥ*. The comm.  
 gives, as one of his suggested synonyms for *tṛṣṭikā, dāhajanikā* or  
@@ -69,10 +69,10 @@ good *anuṣṭubh*, not *virāj*.
 Rough Plant, thou rough rude parasite, cut thou that man, O Rough and Rude, That thou mayst hinder from his act that man in all his manly strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृष्टि॑के॒ तृष्ट॑वन्दन॒ उद॒मूं छि॑न्धि तृष्टिके।  
-यथा॑ कृ॒तद्वि॒ष्टासो॒ऽमुष्मै॑ शे॒प्याव॑ते ॥
+तृ᳓ष्टिके तृ᳓ष्टवन्दन उ᳓द् अमूं᳓ छिन्धि तृष्टिके ।  
+य᳓था कृत᳓द्विष्टा᳓सो ऽमु᳓ष्मै शेप्या᳓वते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,14 +134,14 @@ Rough Plant, thou rough rude parasite, cut thou that man, O Rough and Rude, That
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/113_shatrunAshanam/02_tRShTAsi_tRShTikA.md">
-<details open><summary><h3>०२ तृष्टासि तृष्टिका ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तृष्टासि तृष्टिका ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Rough art thou, a rough one; poisonous, a poisonous one art  
 thou;—that thou mayest be avoided, as a barren cow (? *vaśā́*) of a bull.
 
-##### Notes
+###### Notes
 The first part in Ppp. reads: *triṣṭā ’si triṣṭakā ’si vṛṣā vṛṣātaky  
 asi*. The comm. tries to find root *tañc* + *ā* in *viṣātakī́* (= *viṣam  
 ātan̄kayati*); *vaśā* he paraphrases with *-vandhyā gāuḥ*. The verse is  
@@ -154,10 +154,10 @@ rather *kakummatī* than *śan̄kumatī*. ⌊It becomes a perfectly regular
 Thou, rugged Plant, art rude and rough, Visha, Vishataki art thou. That thou mayest be cast off by him, as by a bull a barren cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तृ॒ष्टासि॑ तृष्टि॒का वि॒षा वि॑षात॒क्य᳡सि।  
-परि॑वृक्ता॒ यथास॑स्यृष॒भस्य॑ व॒शेव॑ ॥
+तृष्टा᳓सि तृष्टिका᳓ विषा᳓ विषातक्य् अ᳙सि ।  
+प᳓रिवृक्ता य᳓था᳓सस्य् ऋषभ᳓स्य वशे᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

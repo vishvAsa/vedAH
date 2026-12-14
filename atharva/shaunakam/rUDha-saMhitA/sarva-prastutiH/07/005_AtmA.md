@@ -47,7 +47,7 @@ A glorification of sacrifice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090/16_yajnena_yajnamayajanta.md">
-<details open><summary><h3>०१ यज्ञेन यज्ञमयजन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यज्ञेन यज्ञमयजन्त ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - पुरुषः
@@ -138,10 +138,10 @@ yátra ← yátra (invariable)
 ते ह॒ नाकं॑ महि॒मानः॑ सचन्त॒ यत्र॒ पूर्वे॑ सा॒ध्याः सन्ति॑ दे॒वाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञेन॑ य॒ज्ञम॑यजन्त दे॒वास्तानि॒ धर्मा॑णि प्रथ॒मान्या॑सन्।  
-ते ह॒ नाकं॑ महि॒मानः॑ सचन्त॒ यत्र॒ पूर्वे॑ सा॒ध्याः सन्ति॑ दे॒वाः ॥
+यज्ञे᳓न यज्ञ᳓म् अयजन्त देवा᳓स् ता᳓नि ध᳓र्माणि प्रथमा᳓न्य् आसन् ।  
+ते᳓ ह ना᳓कं महिमा᳓नः सचन्त य᳓त्र पू᳓र्वे साध्याः᳓ स᳓न्ति देवाः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -448,6 +448,68 @@ Durch Opfer opferten die Götter das Opfer; das waren die ersten Bräuche; sie, 
 
 पदार्थान्वयभाषाः -  (देवाः) आदिविद्वांसः परमर्षयः (यज्ञेन-यज्ञम्-अयजन्त) अध्यात्मयज्ञेन यजनीयं सङ्गमनीयं परमात्मानं स्वस्मिन् सङ्गमयन्ति (तानि धर्माणि प्रथमानि-आसन्) तानि ध्यानसमाधिरूपाणि कर्माणि प्राथमिकानि खल्वासन् (ते ह नाकं महिमानः सचन्त) ते जीवन्मुक्तात्मानः नितान्तसुखं मोक्षं सेवन्ते (यत्र साध्याः देवाः सन्ति) यत्र साधनासिद्धा आत्मानः सन्ति ॥१६॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P28]] ROOT (BASI©S) of DHARMA (dharmasya mUlam)
+
+ya-gn^yE-na ya-gn^ya-ma
+
+-ya-Jan-ta dE-vA-ha ।  
+
+tA-ni dhar-mA-Ni
+
+pra-tha- mAn-yA-sann~ ।  
+
+tE ha nA-kam ma-hi-mA-nas
+
+-sa-chan-tE ।  
+
+ya-tra pUr-vE sA-dhyAs-san-ti
+
+dE-vA-ha ॥18॥  
+
+ya-gn^yE-na (by yagn^ya)
+
+ya-gn^yam (to yagn^ya)
+
+a-ya-Jan-ta (performed yagn^ya)
+
+dE-vA-ha (celestials) ।  
+
+tA-ni (these)
+
+dhar-mA-Ni (acts of dharma)
+
+pra-tha-mAni (the first)
+
+A-san (became) ।  
+
+tE ha (these very)
+
+nA-kam (heaven, pious abode)
+
+ma-hi-mA-nah (glory of)
+
+sa-chan-tE (attain)।  
+
+ya-tra (where)
+
+pU-rvE (before)
+
+sA-dhyAh (sA-dh-yAs or achievers)
+
+san-ti (are)
+
+dE-vA-ha (celestials) ॥18॥  
+
+dEvAs (celestials) performed yagn^ya, offering the yagn^ya to yagn^ya. Those were the first acts of dharma (right conduct). Thus, they attained heaven just as the sAdhyAs and dEvAs of the lore.
+
+[Note 1: Like pouring water from a river back to the river! Any act of charity is like this. We should be humble and not claim ownership. To claim ownership, we will first have to create this universe!] [Note 2: yagn^ya here is the yagn^ya of creation of this world from the body of the puruSHa, "the one who fulfills or encompasses everything." puruSHa also refers to man. A city is called a pura, because it has many attributes]
+
+[Note 3: sAdhyAs, is perhaps, the root word for: sAdhya (possible); siddhi (accomplishment); sAdhana, (attempt to accomplish, tools for accomplishment); sAdhaka (seeker); sAdhu (the right thing to do, or one who does right things)] [Note 4: This mantra is commonly recited at the conclusion of worship] (Mantra 18)
+
+</details>
 </details>
 </div>
 
@@ -460,15 +522,15 @@ Durch Opfer opferten die Götter das Opfer; das waren die ersten Bräuche; sie, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/02_yajno_babhUva.md">
-<details open><summary><h3>०२ यज्ञो बभूव ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यज्ञो बभूव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The sacrifice came to be; it came to be here; it was propagated; it  
 increased again; it became over-lord of the gods; let it assign wealth  
 to us.
 
-##### Notes
+###### Notes
 This verse is found also in TS. (i. 6. 6³⁻⁴ et al.) and śśS. (iv. 12.  
 15); TS. omits *u* and *punaḥ* in **b**, and both have, for **d**, *só  
 asmā́ṅ ádhipatīn karotu* (śśS. *kṛṇotu*), TS. adding further *vayáṁ syāma  
@@ -483,10 +545,10 @@ last pāda. The Anukr. overlooks the metrical deficiency of **a**.
 Sacrifice was, was manifest among us: it sprang to life and then in time grew stronger. Then it became thedeities' lord and ruler: may it bestow on us abundant riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञो ब॑भूव॒ स आ ब॑भूव॒ स प्र ज॑ज्ञे॒ स उ॑ वावृधे॒ पुनः॑।  
-स दे॒वाना॒मधि॑पतिर्बभूव॒ सो अ॒स्मासु॒ द्रवि॑ण॒मा द॑धातु ॥
+यज्ञो᳓ बभूव स᳓ आ᳓ बभूव स᳓ प्र᳓ जज्ञे स᳓ उ वावृधे पु᳓नः ।  
+स᳓ देवा᳓नाम् अ᳓धिपतिर् बभूव सो᳓ अस्मा᳓सु द्र᳓विणम् आ᳓ दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -505,7 +567,7 @@ Sacrifice was, was manifest among us: it sprang to life and then in time grew st
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - जज्ञे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सः᳓
-- ऊं᳓
+- ऊं
 - ववृधे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - पु᳓नः (निपाता आद्युदात्ताः फि॰ ४.१२)
 - सः᳓
@@ -558,15 +620,15 @@ Sacrifice was, was manifest among us: it sprang to life and then in time grew st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/03_yaddevA_devAnhaviShA-yajantAmartyAnmanasA.md">
-<details open><summary><h3>०३ यद्देवा देवान्हविषाऽयजन्तामर्त्यान्मनसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यद्देवा देवान्हविषाऽयजन्तामर्त्यान्मनसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As the gods sacrificed to the gods with oblation, to immortals, with  
 immortal mind—may we revel there in the highest firmament; may we see  
 that at the rising of the sun.
 
-##### Notes
+###### Notes
 The verse is no *pan̄kti*, but a good *triṣṭubh*.
 </details>
 
@@ -575,10 +637,10 @@ The verse is no *pan̄kti*, but a good *triṣṭubh*.
 Where the Gods worshipped Gods with their oblation, worship- ped immortals with immortal spirit, There in the loftiest heaven may we be happy, and look upon that light when Surya rises.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्दे॒वा दे॒वान्ह॒विषा॑ऽयज॒न्ताम॑र्त्या॒न्मन॒सा म॑र्त्येन।  
-मदे॑म॒ तत्र॑ पर॒मे व्यो᳡म॒न्पश्ये॑म॒ तदुदि॑तौ॒ सूर्य॑स्य ॥
+य᳓द् देवा᳓ देवा᳓न् हवि᳓षा ऽयजन्ता᳓मर्त्यान् म᳓नसा᳓ मर्त्येन ।  
+म᳓देम त᳓त्र परमे᳓ व्यो᳙मन् प᳓श्येम त᳓द् उ᳓दितौ सू᳓र्यस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -645,15 +707,15 @@ Where the Gods worshipped Gods with their oblation, worship- ped immortals with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/04_yatpuruSheNa_haviShA.md">
-<details open><summary><h3>०४ यत्पुरुषेण हविषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यत्पुरुषेण हविषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. When, with man (*púruṣa*) for oblation, the gods extended the  
 sacrifice—even than that is it of more force that they sacrificed with  
 the *vihávya*.
 
-##### Notes
+###### Notes
 Nearly all the mss. read *atanvata*, without accent, in **b** (our Bp.  
 and O. have *á-*, and both editions give it); in **c** they have *ásthi*  
 instead of *ásti*, which latter is read in both editions, SPP. having  
@@ -670,10 +732,10 @@ question.
 With their oblation, Purusha, the Gods performed a sacrifice. A sacrifice more potent still they paid with the invoking hymn.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पुरु॑षेण ह॒विषा॑ य॒ज्ञं दे॒वा अत॑न्वत।  
-अ॑स्ति॒ नु तस्मा॒दोजी॑यो॒ यद्वि॒हव्ये॑नेजि॒रे ॥
+य᳓त् पु᳓रुषेण हवि᳓षा यज्ञं᳓ देवा᳓ अ᳓तन्वत ।  
+अ᳓स्ति नु᳓ त᳓स्माद् ओ᳓जीयो य᳓द् विह᳓व्येनेजिरे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -737,15 +799,15 @@ With their oblation, Purusha, the Gods performed a sacrifice. A sacrifice more p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/005_AtmA/05_mugdhA_devA.md">
-<details open><summary><h3>०५ मुग्धा देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मुग्धा देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The gods, confounded, both sacrificed with a dog and sacrificed  
 variously with limbs of a cow; he who knoweth with the mind this  
 sacrifice—him mayest thou proclaim to us here, here mayest thou speak.
 
-##### Notes
+###### Notes
 The second half-verse is the same with 2. 1 **c, d** above. *Tam*  
 (rendered 'him') in **d** might refer grammatically to the offering  
 itself, instead of to him who knows it. All the *pada*-mss. read at the  
@@ -759,10 +821,10 @@ Henry emends to *mūrdhnā* ⌊cf. also *Mém. Soc. Ling.* ix. 248⌋.
 With dog the Gods, perplexed, have paid oblation, and with cow's limbs in sundry sacrifices. Invoke for us, in many a place declare him who with his mind. hath noticed this our worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ग्धा दे॒वा उ॒त शुनाऽय॑जन्तो॒त गोरङ्गैः॑ पुरु॒धाऽय॑जन्त।  
-य इ॒मं य॒ज्ञं मन॑सा चि॒केत॒ प्र णो॑ वोच॒स्तमि॒हेह ब्र॑वः ॥
+मुग्धा᳓ देवा᳓ उत᳓ शु᳓ना᳓ ऽयजन्तोत᳓ गो᳓र् अ᳓ङ्गैः पुरुधा᳓ ऽयजन्त ।  
+य᳓ इमं᳓ यज्ञं᳓ म᳓नसा चिके᳓त प्र᳓ णो वोचस् त᳓म् इहे᳓ह᳓ ब्रवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

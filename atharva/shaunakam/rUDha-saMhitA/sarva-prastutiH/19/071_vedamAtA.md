@@ -47,16 +47,16 @@ A hymn, accompanying libations, for wealth and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/071_vedamAtA/01_stutA_mayA.md">
-<details open><summary><h3>०१ स्तुता मया ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ स्तुता मया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Praised by me \[is\] the boon-giving Veda-mother. Let them urge on  
 the soma-hymn of the twice-born. Having given to me life-time, breath,  
 progeny, cattle, fame, property, Vedic splendor, go ye to the  
 *brahma*-world.
 
-##### Notes
+###### Notes
 A corresponding verse is found in the supplement (p. 915 of the Calc.  
 ed.) ⌊p. 855 of the Poona ed.⌋ to TA. x. 36, reading thus: *stuto mayā  
 varadā vedamātā pracodayantī pavane dvijātā: āyuḥ pṛthivyāṁ draviṇam  
@@ -86,11 +86,11 @@ and resolves *stuto* into *stutā u*.⌋
 Let my libations, giving boons, adoring, further the Twice-born's song that honours Soma. Go ye to Brahma's world having enriched me with life and breath, with children and with cattle, with fame and wealth, and with a Brahman's lustre.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒ता मया॑ वर॒दा वे॑दमा॒ता प्र चो॑दयन्तां पावमा॒नी द्वि॒जाना॑म्।  
-आयुः॑ प्रा॒णं प्र॒जां प॒शुं की॒र्तिं द्रवि॑णं ब्रह्मवर्च॒सम्।  
-मह्यं॑ द॒त्त्वा व्र॑जत ब्रह्मलो॒कम् ॥
+स्तुता᳓ म᳓या वरदा᳓ वेदमाता᳓ प्र᳓ चोदयन्तां पावमानी᳓ द्विजा᳓नाम् ।  
+आ᳓युः प्राणं᳓ प्रजां᳓ पशुं᳓ कीर्तिं᳓ द्र᳓विणं ब्रह्मवर्चस᳓म् ।  
+म᳓ह्यं दत्त्वा᳓ व्रजत ब्रह्मलोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

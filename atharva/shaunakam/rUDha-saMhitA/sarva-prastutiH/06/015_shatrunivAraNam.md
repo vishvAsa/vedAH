@@ -46,14 +46,14 @@ A charm for power and preeminence
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/01_uttamo_asyoShadhInAm.md">
-<details open><summary><h3>०१ उत्तमो अस्योषधीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत्तमो अस्योषधीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou art the highest of herbs; of thee the trees are subjects  
 (*upastí*); let him be our subject who assails us.
 
-##### Notes
+###### Notes
 The verse is RV. x. 97. 23 (with which VS. xii. 101 precisely agrees),  
 which has, for **a**, *tvám uttamā́ ’sy oṣadhe*, and accents *úpastayas  
 úpastis*. Ppp. elides the *a* of *asi* in **a**, and in **c, d** has  
@@ -66,10 +66,10 @@ as addressed.
 Most excellent of all the plants art thou: thy vassals are the trees. Let him be subject to our power, the man who seeks to injure us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑त्त॒मो अ॒स्योष॑धीनां॒ तव॑ वृ॒क्षा उ॑प॒स्तयः॑।  
-उ॑प॒स्तिर॑स्तु॒ सो॒३॒॑स्माकं॒ यो अ॒स्माँ अ॑भि॒दास॑ति ॥
+उत्तमो᳓ अस्य् ओ᳓षधीनां त᳓व वृक्षा᳓ उपस्त᳓यः ।  
+उपस्ति᳓र् अस्तु सो᳓ ऽस्मा᳓कं यो᳓ अस्माँ᳓ अभिदा᳓सति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -160,14 +160,14 @@ Most excellent of all the plants art thou: thy vassals are the trees. Let him be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/02_sabandhushchAsabandhushcha_yo.md">
-<details open><summary><h3>०२ सबन्धुश्चासबन्धुश्च यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सबन्धुश्चासबन्धुश्च यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whoever, both kindred and not of kin, assails us, of them may I be  
 highest, as this one of trees.
 
-##### Notes
+###### Notes
 The Ppp. version of i. 19. 4 **a, b** is (as pointed out at that place)  
 nearly our **a, b** here. In this verse Ppp. reads *samb-* and *asamb-*,  
 and its **c** is *sambandhūn sarvāṅs tīn tvā*.
@@ -178,10 +178,10 @@ and its **c** is *sambandhūn sarvāṅs tīn tvā*.
 Whoever seeks to injure us, with kinsmen or no kin to aid, May I be uppermost of all, even as this Plant is queen of trees.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सब॑न्धु॒श्चास॑बन्धुश्च॒ यो अ॒स्माँ अ॑भि॒दास॑ति।  
-तेषां॒ सा वृ॒क्षाणा॑मिवा॒हं भू॑यासमुत्त॒मः ॥
+स᳓बन्धुश् चा᳓सबन्धुश् च यो᳓ अस्माँ᳓ अभिदा᳓सति ।  
+ते᳓षां सा᳓ वृक्षा᳓णाम् इवाहं᳓ भूयासम् उत्तमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -245,14 +245,14 @@ Whoever seeks to injure us, with kinsmen or no kin to aid, May I be uppermost of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/015_shatrunivAraNam/03_yathA_soma.md">
-<details open><summary><h3>०३ यथा सोम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा सोम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As of herbs soma is made highest of oblations, as the *talā́śā* of  
 trees, \[so\] may I be highest.
 
-##### Notes
+###### Notes
 Ppp. reads, for **b, c**, *uttamaṁ havir ucyate* (which is better):  
 *yavā tvam āiva vṛkṣāṇām*. The comm. has *palāśa* in **c**. If *talā́śā*  
 is a good reading, it may mean the same as *tālīśā* (*Flacourtia  
@@ -264,10 +264,10 @@ cataphracta*).
 As Soma hath been made the best of all oblations 'mid the plants, So, as Talasa is the queen of trees, may I be chief of all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ सोम॒ ओष॑धीनामुत्त॒मो ह॒विषां॑ कृ॒तः।  
-त॒लाशा॑ वृ॒क्षाना॑मिवा॒हं भू॑यासमुत्त॒मः ॥
+य᳓था सो᳓म ओ᳓षधीनाम् उत्तमो᳓ हवि᳓षां कृतः᳓ ।  
+तला᳓शा वृक्षा᳓नाम् इवाहं᳓ भूयासम् उत्तमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

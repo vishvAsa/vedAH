@@ -41,14 +41,14 @@ Translated: Muir, i2 255; Griffith, i. 304.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/01_tvaM_no.md">
-<details open><summary><h3>०१ त्वं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ त्वं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Do thou, O wisdom (*medhā́*), come first to us, with kine, with  
 horses, thou with the sun's rays; thou art worshipful to us.
 
-##### Notes
+###### Notes
 The comm. explains *medhā* as *śrutadhāraṇasāmarthyarūpiṇī devī*, and  
 finds in **c** an elliptical comparison (*luptopamā*): "as the rays of  
 the sun quickly pervade the whole world, so come to us with own  
@@ -60,10 +60,10 @@ capacities able to pervade all subjects."
 Intelligence, come first to us with store of horses and of kine! Thou with the rays of Surya art our worshipful and holy one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॑ मेधे प्रथ॒मा गोभि॒रश्वे॑भि॒रा ग॑हि।  
-त्वं सूर्य॑स्य र॒श्मिभि॒स्त्वं नो॑ असि य॒ज्ञिया॑ ॥
+त्वं᳓ नो मेधे प्रथमा᳓ गो᳓भिर् अ᳓श्वेभिर् आ᳓ गहि ।  
+त्वं᳓ सू᳓र्यस्य रश्मि᳓भिस् त्व᳓म् नो असि यज्ञि᳓या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -159,15 +159,15 @@ Intelligence, come first to us with store of horses and of kine! Thou with the r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/02_medhAmahaM_prathamAm.md">
-<details open><summary><h3>०२ मेधामहं प्रथमाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मेधामहं प्रथमाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I call first, unto the aid of the gods, wisdom filled with *bráhman*,  
 quickened by *bráhman*, praised by seers, drunk of (?) by Vedic  
 students.
 
-##### Notes
+###### Notes
 Ppp. omits *brahmajūtām* in **b**, without rectifying the meter, which  
 can only be saved by leaving out the superfluous *prathamā́m* in **a**.  
 It avoids, in **c**, the doubtful *prapītām* by reading instead  
@@ -187,10 +187,10 @@ refers it to *pibati* by *sevitām* and to *pī* or *pyā* by
 The first, devout Intelligence, lauded by sages, sped by prayer, Drunk by Brahmacharis, for the favour of the Gods I call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒धाम॒हं प्र॑थ॒मां ब्रह्म॑ण्वतीं॒ ब्रह्म॑जूता॒मृषि॑ष्टुताम्।  
-प्रपी॑तां ब्रह्मचा॒रिभि॑र्दे॒वाना॒मव॑से हुवे ॥
+मेधा᳓म् अहं᳓ प्रथमां᳓ ब्र᳓ह्मण्वतीं ब्र᳓ह्मजूताम् ऋ᳓षिष्टुताम् ।  
+प्र᳓पीतां ब्रह्मचारि᳓भिर् देवा᳓नाम् अ᳓वसे हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -252,14 +252,14 @@ The first, devout Intelligence, lauded by sages, sped by prayer, Drunk by Brahma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/03_yAM_medhAmRbhavo.md">
-<details open><summary><h3>०३ यां मेधामृभवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यां मेधामृभवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The wisdom that the Ribhus know, the wisdom that the Asuras know, the  
 excellent wisdom that the seers know—that do we cause to enter into me.
 
-##### Notes
+###### Notes
 It is the intrusion of *bhadrām* in **c** that spoils the *anuṣṭubh*,  
 but does not make a regular *bṛhatī*.
 </details>
@@ -269,10 +269,10 @@ but does not make a regular *bṛhatī*.
 That excellent Intelligence which Ribhus know, and Asuras, Intelligence which sages know, we cause to enter into me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां मे॒धामृ॒भवो॑ वि॒दुर्यां मे॒धामसु॑रा वि॒दुः।  
-ऋष॑यो भ॒द्रां मे॒धां यां वि॒दुस्तां मय्या वे॑शयामसि ॥
+यां᳓ मेधा᳓म् ऋभ᳓वो विदु᳓र् यां᳓ मेधा᳓म् अ᳓सुरा विदुः᳓ ।  
+ऋ᳓षयो भद्रां᳓ मेधां᳓ यां᳓ विदु᳓स् तां᳓ म᳓य्य् आ᳓ वेशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -340,15 +340,15 @@ That excellent Intelligence which Ribhus know, and Asuras, Intelligence which sa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/04_yAmRShayo_bhUtakRto.md">
-<details open><summary><h3>०४ यामृषयो भूतकृतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यामृषयो भूतकृतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The wisdom that the being-making seers, possessed of wisdom,  
 know—with that wisdom do thou make me today, O Agni, possessed of  
 wisdom.
 
-##### Notes
+###### Notes
 Many of the mss. (including our P.M.H.I.K.O.) leave *vidus* unaccented  
 at the end of **b**. The second half-verse is VS. xxxii. 14 **c, d**  
 (which has *kuru* for *kṛṇu*); ⌊so also RV. *khila* to x. 151⌋.
@@ -359,10 +359,10 @@ at the end of **b**. The second half-verse is VS. xxxii. 14 **c, d**
 Do thou, O Agni, make me wise this day with that Intelligence. Which the creative ishis, which the men endowed with wisdom knew.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामृष॑यो भूत॒कृतो॑ मे॒धां मे॑धा॒विनो॑ वि॒दुः।  
-तया॒ माम॒द्य मे॒धयाग्ने॑ मेधा॒विनं॑ कृणु ॥
+या᳓म् ऋ᳓षयो भूतकृ᳓तो मेधां᳓ मेधावि᳓नो विदुः᳓ ।  
+त᳓या मा᳓म् अद्य᳓ मेध᳓या᳓ग्ने मेधावि᳓नं कृणु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -415,14 +415,14 @@ Do thou, O Agni, make me wise this day with that Intelligence. Which the creativ
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/108_medhAvardhanam/05_medhAM_sAyam.md">
-<details open><summary><h3>०५ मेधां सायम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ मेधां सायम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Wisdom at evening, wisdom in the morning, wisdom about noon, wisdom  
 by the sun's rays, by the spell (*vácas*), do we make enter into us.
 
-##### Notes
+###### Notes
 Ppp. is corrupt in **c, d**: *medhāṁ sūryeṇo ’dyato dhīrāṇā uta stvama*.
 </details>
 
@@ -431,10 +431,10 @@ Ppp. is corrupt in **c, d**: *medhāṁ sūryeṇo ’dyato dhīrāṇā uta stv
 Intelligence at eve, at morn, Intelligence at noon of day, With the Sun's beams, and by our speech we plant in us Intelligence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒धां सा॒यं मे॒धां प्रा॒तर्मे॒धां म॒ध्यन्दि॑नं॒ परि॑।  
-मे॒धां सूर्य॑स्य र॒श्मिभि॒र्वच॒सा वे॑शयामहे ॥
+मेधां᳓ सायं᳓ मेधां᳓ प्रात᳓र् मेधां᳓ मध्य᳓न्दिनं प᳓रि ।  
+मेधां᳓ सू᳓र्यस्य रश्मि᳓भिर् व᳓चसा᳓ वेशयामहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

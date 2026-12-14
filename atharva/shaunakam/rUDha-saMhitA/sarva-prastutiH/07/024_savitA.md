@@ -48,15 +48,15 @@ A prayer for riches
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/024_savitA/01_yanna_indro.md">
-<details open><summary><h3>०१ यन्न इन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यन्न इन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What Indra dug for us, what Agni, all the gods, what the well-singing  
 Maruts—that may Savitar of true ordinances, may Prajāpati, may Anumati  
 confirm to us.
 
-##### Notes
+###### Notes
 The comm. reads *asanat* (= *adadāt*) in **a**, and so do our Bp.I. (E.  
 *aṣanat* p.m.), although SPP. reports no such variant among his  
 authorities.
@@ -67,10 +67,10 @@ authorities.
 What treasure hath been dug for us by Indra, by Agni, Visve- devas, tuneful Maruts, On us may Savitar whose laws are faithful, Prajapati, and Heavenly Grace bestow it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्न॒ इन्द्रो॒ अख॑न॒द्यद॒ग्निर्विश्वे॑ दे॒वा म॒रुतो॒ यत्स्व॒र्काः।  
-तद॒स्मभ्यं॑ सवि॒ता स॒त्यध॑र्मा प्र॒जाप॑ति॒रनु॑मति॒र्नि य॑च्छात् ॥
+य᳓न् न इ᳓न्द्रो अ᳓खनद् य᳓द् अग्नि᳓र् वि᳓श्वे देवा᳓ मरु᳓तो य᳓त् स्वर्काः᳓ ।  
+त᳓द् अस्म᳓भ्यं सविता᳓ सत्य᳓धर्मा प्रजा᳓पतिर् अ᳓नुमतिर् नि᳓ यछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

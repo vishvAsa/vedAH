@@ -46,15 +46,15 @@ A curative and protective charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/01_RNAdRNamiva_sam.md">
-<details open><summary><h3>०१ ऋणादृणमिव सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऋणादृणमिव सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Bringing together witchcraft to the house of the witchcraft-maker, as  
 it were debt from debt, do thou, O ointment, crush in the ribs of the  
 hostile eye-conjurer.
 
-##### Notes
+###### Notes
 With the second half-verse compare ii. 7. 5 **c, d**. The first half  
 seems to mean "paying back or returning...as debt upon debt, or repeated  
 debt"; this is, except for the sense given to the ablative *ṛṇāt* (which  
@@ -76,10 +76,10 @@ ends **d** with *āñjanam*.
 As debt from debt repay and send sorcery to the sorcerer's house. Split, Salve! the cruel villain's ribs whose evil eye bewitches us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒णादृ॒णमि॑व॒ सं न॑यन् कृ॒त्यां कृ॑त्या॒कृतो॑ गृ॒हम्।  
-चक्षु॑र्मन्त्रस्य दु॒र्हार्दः॑ पृ॒ष्टीरपि॑ शृणाञ्जन ॥
+ऋणा᳓द् ऋण᳓म् इव सं᳓ नय कृत्यां᳓ कृत्याकृ᳓तो गृह᳓म् ।  
+च᳓क्षुर्मन्त्रस्य दुर्हा᳓र्दः पृष्टी᳓र् अ᳓पि शृणाञ्जन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -170,15 +170,15 @@ As debt from debt repay and send sorcery to the sorcerer's house. Split, Salve! 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/02_yadasmAsu_duHShvapnyam.md">
-<details open><summary><h3>०२ यदस्मासु दुःष्वप्न्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यदस्मासु दुःष्वप्न्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What evil-dreaming \[is\] in us, what in \[our\] kine, and what in  
 our house, also the...of one hostile, let him that is unfriendly take  
 upon himself (*prati-muc*).
 
-##### Notes
+###### Notes
 Both sense and meter require the emendation in **d** of *priyás* to  
 *ápriyas*, and the comm. has the latter, but all the authorities,\* and  
 Ppp. (*durhārdaṣ priya pra-*), and SPP. give the former. In **c**, the  
@@ -255,10 +255,10 @@ grammatical and not intolerable in the texts, and to be unparalleled
 Whatever evil dream we have, what'er befall our kine or home, Be this that is salubrity, the evil-hearted's foe applied.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒स्मासु॑ दुः॒ष्वप्न्यं॒ यद्गोषु॒ यच्च॑ नो गृ॒हे।  
-अना॑मग॒स्तं च॑ दु॒र्हार्दः॑ प्रि॒यः प्रति॑ मुञ्चताम् ॥
+य᳓द् अस्मा᳓सु दुष्व᳓प्न्यं य᳓द् गो᳓षु य᳓च् च नो गृहे᳓ ।  
+अ᳓नामगस् तं᳓ च दुर्हा᳓र्दः प्रियः᳓ प्र᳓ति मुञ्चताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -347,22 +347,22 @@ Whatever evil dream we have, what'er befall our kine or home, Be this that is sa
 
 ## ०३ अपामूर्ज ओजसो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/045_Anjanam/03_apAmUrja_ojaso.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अपा᳓मूर्ज᳓ ओ᳓जसो वावृधान᳓मग्ने᳓र्जात᳓म᳓धि जात᳓वेदसः।  
-च᳓तुर्वीरं पर्वती᳓यं य᳓दा᳓ञ्जनं दि᳓शः प्रदिशः करदि᳓च्छिवा᳓स्ते ॥
+च᳓तुर्वीरं पर्वती᳓यं य᳓दा᳓ञ्जनं दि᳓शः प्रदि᳓शः करदि᳓च्छिवा᳓स्ते ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/03_apAmUrja_ojaso.md">
-<details open><summary><h3>०३ अपामूर्ज ओजसो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अपामूर्ज ओजसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Increasing from the force of the refreshment of the waters, born out  
 of Agni Jātavedas—may the ointment that is four-heroed, that is of the  
 mountains, make the quarters, the directions, propitious to thee.
 
-##### Notes
+###### Notes
 In **a**, *ūrjás* might, of course, be ablative, coördinate with  
 *ójasas;* the whole expression is too obscure to help the construction  
 by the sense. The comm. reads *ūrjam;* Ppp. combines *ūrjo ’jaso*, and  
@@ -375,10 +375,10 @@ in **c**.
 Increasing from the Waters' strength and vigour, sprung into life from Agni Jatavedas, Strong as four heroes, mountain born, this Ointment make for thee quarters and mind-points auspicious!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामू॒र्ज ओज॑सो वावृधा॒नम॒ग्नेर्जा॒तमधि॑ जा॒तवे॑दसः।  
-चतु॑र्वीरं पर्व॒तीयं॒ यदाञ्ज॑नं॒ दिशः॑ प्रदिशः कर॒दिच्छि॒वास्ते॑ ॥
+अपा᳓म् ऊर्ज᳓ ओ᳓जसो वावृधान᳓म् अग्ने᳓र् जात᳓म् अ᳓धि जात᳓वेदसः ।  
+च᳓तुर्वीरं पर्वती᳓यं य᳓द् आ᳓ञ्जनं दि᳓शः प्रदि᳓शः करद् इ᳓च् छिवा᳓स् ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -447,15 +447,15 @@ Increasing from the Waters' strength and vigour, sprung into life from Agni Jata
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/04_chaturvIraM_badhyata.md">
-<details open><summary><h3>०४ चतुर्वीरं बध्यत ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ चतुर्वीरं बध्यत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The four-heroed ointment is bound to thee; be all the quarters free  
 from fear for thee; firm shalt thou stand, like Savitar desirable; let  
 these people (*víśas*) render thee tribute.
 
-##### Notes
+###### Notes
 In **a, b** Ppp. combines *badhyatā ”ñj-, diśo ‘bhayās*. In **c**, the  
 mss. ⌊with one or two exceptions⌋ read *cāryà i-* (p. *ca: āryàḥ*); SPP.  
 alters the accent to *cā́rya* (p. *ca: ā́ryaḥ*); our emendation to  
@@ -476,10 +476,10 @@ which the Anukr. takes no notice.
 On thee is laid the Chaturvira Ointment: let all the regions give thee peace and safety. Secure like precious Savitar thou standest: to thee let all these regions bring their tribute.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चतु॑र्वीरं बध्यत॒ आञ्ज॑नं ते॒ सर्वा॒ दिशो॒ अभ॑यास्ते भवन्तु।  
-ध्रु॒वस्ति॑ष्ठासि सवि॒तेव॒ चार्य॑ इ॒मा विशो॑ अ॒भि ह॑रन्तु ते ब॒लिम् ॥
+च᳓तुर्वीरं बध्यत आ᳓ञ्जनं ते स᳓र्वा दि᳓शो अ᳓भयास् ते भवन्तु ।  
+ध्रुव᳓स् तिष्ठासि सविते᳓व चा᳓र्य इमा᳓ वि᳓शो अभि᳓ हरन्तु ते बलि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -585,15 +585,15 @@ On thee is laid the Chaturvira Ointment: let all the regions give thee peace and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/05_AxvaikaM_maNimekam.md">
-<details open><summary><h3>०५ आक्ष्वैकं मणिमेकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आक्ष्वैकं मणिमेकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Use thou one as ointment; make one an amulet; bathe with one; drink  
 one of them; let the four-heroed one protect us about from the four  
 destructive bonds of seizure (*grā́hi*).
 
-##### Notes
+###### Notes
 All the mss.\* have at the beginning *ā́kṣva*, which the *pada*-text  
 leaves undivided; SPP. goes so far as to emend the latter to *ā́: akṣva*,  
 but is unwilling to follow us in reading *ā́ ’n̄kṣva*, although *akṣva* is  
@@ -631,10 +631,10 @@ emendation to *-hyāḥ*. \*⌊But SPP's S^(m)., *ākṣvā́ikam*.⌋
 Make one thy salve, thine amulet another, drink one, and with another bathe thy body. So let the Chaturvira keep us guarded from the four bonds of Nirriti and Grahi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आक्ष्वैकं॑ म॒णिमेकं॑ कृणुष्व स्ना॒ह्येके॒ना पि॒बैक॑मेषाम्।  
-चतु॑र्वीरं नैरृ॒तेभ्य॑श्च॒तुर्भ्यो॒ ग्राह्या॑ ब॒न्धेभ्यः॒ परि॑ पात्व॒स्मान् ॥
+आ᳓क्ष्वै᳓कं मणि᳓म् ए᳓कं क्र्णुष्व स्नाह्य् ए᳓केना᳓ पिबै᳓कम् एषाम् ।  
+च᳓तुर्वीरं नैरृते᳓भ्यश् चतु᳓र्भ्यो ग्रा᳓ह्या बन्धे᳓भ्यः प᳓रि पात्व् अस्मा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -729,21 +729,21 @@ Make one thy salve, thine amulet another, drink one, and with another bathe thy 
 
 ## ०६ अग्निर्माग्निनावतु प्राणायापानायायुषे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/045_Anjanam/06_agnirmAgninAvatu_prANAyApAnAyAyuShe.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अग्नि᳓र्माग्नि᳓नावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे᳓ ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
+अग्नि᳓र्माग्नि᳓नावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/06_agnirmAgninAvatu_prANAyApAnAyAyuShe.md">
-<details open><summary><h3>०६ अग्निर्माग्निनावतु प्राणायापानायायुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अग्निर्माग्निनावतु प्राणायापानायायुषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let Agni favor (*av*) me with fire (? *agní*), in order to breath, to  
 expiration, to life-time, to splendor, to force, to brilliancy, to  
 well-being, to welfare: hail!
 
-##### Notes
+###### Notes
 The comm. is uncertain whether by the second *agni* (*agninā*) is meant  
 *agniīvadharmeṇa*, or *pāvakādiguṇakena svamūrtyaniareṇā ’gninā  
 sahitaḥ*. All the mss. accent *subhūtáye* here, ⌊but *súbhūtyā* at iii.  
@@ -769,9 +769,10 @@ Ppp. again has *mā indriy-*.
 May Agni protect me with fire for inspiration and expiration, for strength, for energy, for vigour, for weal and prosperity. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्मा॒ग्निना॑वतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+अग्नि᳓र् माग्नि᳓नावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -855,13 +856,13 @@ May Agni protect me with fire for inspiration and expiration, for strength, for 
 
 ## ०७ इन्द्रो मेन्द्रियेणावतु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/045_Anjanam/07_indro_mendriyeNAvatu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-इ᳓न्द्रो मेन्द्रिये᳓णावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे᳓ ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
+इ᳓न्द्रो मेन्द्रिये᳓णावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/07_indro_mendriyeNAvatu.md">
-<details open><summary><h3>०७ इन्द्रो मेन्द्रियेणावतु ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इन्द्रो मेन्द्रियेणावतु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 इन्द्रो॑ मेन्द्रि॒येणा॑वतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से॒ तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑॥७॥
@@ -872,9 +873,10 @@ May Agni protect me with fire for inspiration and expiration, for strength, for 
 May Indra protect me with his Indra-power for inspiration, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ मेन्द्रि॒येणा॑वतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+इ᳓न्द्रो मेन्द्रिये᳓णावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -958,20 +960,20 @@ May Indra protect me with his Indra-power for inspiration, etc.
 
 ## ०८ सोमो मा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/045_Anjanam/08_somo_mA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-सो᳓मो मा सौ᳓म्येनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे᳓ ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
+सो᳓मो मा सौ᳓म्येनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/08_somo_mA.md">
-<details open><summary><h3>०८ सोमो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ सोमो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let Soma favor me with what is Soma's (*sāúmya*), in order to breath  
 etc. etc.
 
-##### Notes
+###### Notes
 The comm. explains *sāúmyena* as *somatvasampādakena dharmeṇa  
 jagadāpyāyanakāritvādidharmeṇa*.
 </details>
@@ -981,9 +983,10 @@ jagadāpyāyanakāritvādidharmeṇa*.
 May Soma protect me with Soma-power, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमो॑ मा॒ सौम्ये॑नावतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+सो᳓मो मा सौ᳓म्येनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1067,20 +1070,20 @@ May Soma protect me with Soma-power, etc.
 
 ## ०९ भगो म
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/045_Anjanam/09_bhago_ma.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-भ᳓गो म भ᳓गेनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे᳓ ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
+भ᳓गो म भ᳓गेनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/09_bhago_ma.md">
-<details open><summary><h3>०९ भगो म ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ भगो म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Let Bhaga favor me with fortune (*bhága*), in order to breath etc.  
 etc.
 
-##### Notes
+###### Notes
 The comm. has here a lacuna, embracing the commentary to this verse and  
 the text of the next. ⌊The verse is wanting in Ppp., as noted above.⌋
 </details>
@@ -1090,9 +1093,10 @@ the text of the next. ⌊The verse is wanting in Ppp., as noted above.⌋
 May Bhaga with good fortune protect me, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भगो॑ म॒ भगे॑नावतु प्रा॒णाया॑पा॒नायायु॑षे॒ वर्च॑स॒ ओज॑से तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+भ᳓गो म भ᳓गेनावतु प्राणा᳓यापाना᳓या᳓युषे व᳓र्चस ओ᳓जसे ।  
+ते᳓जसे स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1181,13 +1185,13 @@ May Bhaga with good fortune protect me, etc.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/045_Anjanam/10_maruto_mA.md">
-<details open><summary><h3>१० मरुतो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० मरुतो मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Let the Maruts favor me with troops, in order to breath etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads this time *suprabhūtaye*. It is possible to make out of these  
 prose "verses" the number of syllables demanded by the Anukr. Perhaps  
 the modification *nicṛt* belongs only to vss. 7-9 (the manuscripts are  
@@ -1201,9 +1205,10 @@ discordant and unclear).
 May the Maruts protect me with their troops for inspiration and expiration, for strength, for energy, for vigour, for weal and prosperity. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒रुतो॑ मा ग॒णैर॑वन्तु प्रा॒णाया॑पा॒नायु॑षे॒ वर्च॑स॒ ओज॑से॒ तेज॑से स्व॒स्तये॑ सुभू॒तये॒ स्वाहा॑ ॥
+मरु᳓तो मा गणै᳓र् अवन्तु प्राणा᳓यापाना᳓युषे व᳓र्चस ओ᳓जसे ते᳓जसे ।  
+स्वस्त᳓ये सुभूत᳓ये स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

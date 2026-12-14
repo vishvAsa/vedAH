@@ -41,15 +41,15 @@ Translated: Ludwig, p. 511; Griffith, i. 300; Bloomfield, 27, 511.—See also Be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/01_devA_aduH.md">
-<details open><summary><h3>०१ देवा अदुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ देवा अदुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The gods have given, the sun has given, the sky has given, the earth  
 has given, the three Sarasvatīs have given, accordant, the  
 poison-spoiler.
 
-##### Notes
+###### Notes
 Ppp. combines *devā ’duḥ* in **a**, and has *sarvās* instead of *tīsras*  
 in **c**. The comm. renders the first verb correctly, by *dattavantas*,  
 but the others as imperatives.
@@ -60,10 +60,10 @@ but the others as imperatives.
 The Gods and Surya gave the gift, the Earth and Heaven best- owed the boon. The three Sarasvatis in full accord bestowed the antidote.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा अ॑दुः॒ सूर्यो॒ द्यौर॑दात्पृथि॒व्य᳡दात्।  
-ति॒स्रः सर॑स्वतिरदुः॒ सचि॑त्ता विष॒दूष॑णम् ॥
+देवा᳓ अदुः सू᳓र्यो द्यौ᳓र् अदात् पृथिव्य् अ᳙दात् ।  
+तिस्रः᳓ स᳓रस्वतिर् अदुः स᳓चित्ता विषदू᳓षणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -154,14 +154,14 @@ The Gods and Surya gave the gift, the Earth and Heaven best- owed the boon. The 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/02_yadvo_devA.md">
-<details open><summary><h3>०२ यद्वो देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यद्वो देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The water which the gods poured for you, O *upajī́kās*, on the waste,  
 with that, which is impelled by the gods, spoil ye this poison.
 
-##### Notes
+###### Notes
 All the authorities\* read *upajīkās*, vocative, which was, without good  
 reason, altered to *upajī́kās* in our edition. The comm., however, with  
 his ordinary disregard of accent, understands *devā́s* as vocative, and  
@@ -177,10 +177,10 @@ reads *upacīkā*, and combines *-kā ”siñcan;* also, in **b**, *dhanvann*.
 That water, Upajikas! which Gods poured for you on thirsty land, With that same water sent by Gods, drive ye away this poison here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वो॑ दे॒वा उ॑पजीका॒ आसि॑ञ्च॒न्धन्व॑न्युद॒कम्।  
-तेन॑ दे॒वप्र॑सूतेने॒दं दू॑षयता वि॒षम् ॥
+य᳓द् वो देवा᳓ उपजीका आ᳓सिञ्चन् ध᳓न्वन्य् उदक᳓म् ।  
+ते᳓न देव᳓प्रसूतेनेदं᳓ दूषयता विष᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -270,15 +270,15 @@ That water, Upajikas! which Gods poured for you on thirsty land, With that same 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/100_viShadUShaNam/03_asurANAM_duhitAsi.md">
-<details open><summary><h3>०३ असुराणां दुहितासि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ असुराणां दुहितासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou art daughter of the Asuras; thou, the same, art sister of the  
 gods; arisen from the sky, from the earth, thou hast made the poison  
 sapless.
 
-##### Notes
+###### Notes
 Ppp. omits *sā* in **b**, and reads *jajñiṣe* instead of *sambhatā* in  
 **c**. The second pāda is found also as v. 5. 1 **d**. The comm. has, in  
 **d**, *cakarṣa* instead of *cakartha;* he regards earth from the  
@@ -291,10 +291,10 @@ ant-hill (*valmīkamṛttikā*) as addressed in the verse.
 दि॒वस्पृ॑थि॒व्याः संभू॑ता॒ सा च॑कर्थार॒सं वि॒षम्॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असु॑राणां दुहि॒तासि॒ सा दे॒वाना॑मसि॒ स्वसा॑।  
-दि॒वस्पृ॑थि॒व्याः संभू॑ता॒ सा च॑कर्थार॒सं वि॒षम् ॥
+अ᳓सुराणां दुहिता᳓सि सा᳓ देवा᳓नाम् असि स्व᳓सा ।  
+दिव᳓स् पृथिव्याः᳓ सं᳓भूता सा᳓ चकर्थारसं᳓ विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

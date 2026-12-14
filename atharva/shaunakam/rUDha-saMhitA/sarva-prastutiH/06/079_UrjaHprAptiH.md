@@ -46,14 +46,14 @@ A prayer for seasonable rain and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/01_ayaM_no.md">
-<details open><summary><h3>०१ अयं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the lord of the cloud (*nábhas*) here, the fattener, protect us,  
 \[grant\] unequalledness (?) in our houses.
 
-##### Notes
+###### Notes
 For the obscure *ásamāti* in **c**, the minor Pet. Lex. conjectures  
 *ásamarti* 'unharmedness,' which TS. has in the corresponding pāda,  
 making an *anuṣṭubh* of the verse, with *gṛhā́ṇām ásamartyāi bahávo no  
@@ -73,10 +73,10 @@ measure."⌋
 May this our Lord of Cloudy Sky, bedewed with liquid drops preserve unequalled riches in our homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं नो॒ नभ॑स॒स्पतिः॑ सं॒स्फानो॑ अ॒भि र॑क्षतु।  
-अस॑मातिं गृ॒हेषु॑ नः ॥
+अयं᳓ नो न᳓भसस् प᳓तिः संस्फा᳓नो अभि᳓ रक्षतु ।  
+अ᳓समातिम् गृहे᳓षु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,14 +137,14 @@ May this our Lord of Cloudy Sky, bedewed with liquid drops preserve unequalled r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/02_tvaM_no.md">
-<details open><summary><h3>०२ त्वं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ त्वं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Do thou, O lord of the cloud, maintain for us sustenance (*ū́rj*) in  
 our houses; let prosperity, let good (*vásu*) come.
 
-##### Notes
+###### Notes
 TS. prefixes *sá* at the beginning, and has, for **b**, *ū́rjaṁ no dhehi  
 bhadráyā*, then running off into an entirely different close. The comm.  
 regards Vāyu as addressed.
@@ -155,10 +155,10 @@ regards Vāyu as addressed.
 Lord of the Cloudy Sky, bestow vigour and strength on our abodes. Let wealth and treasure come to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॒ नभ॑सस्पत॒ ऊर्जं॑ गृ॒हेषु॑ धारय।  
-आ पु॒ष्टमे॒त्वा वसु॑ ॥
+त्वं᳓ नो न᳓भसस् पते ऊ᳓र्जं गृहे᳓सु धारय ।  
+आ᳓ पुष्ट᳓म् एत्व् आ᳓ व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -246,15 +246,15 @@ Lord of the Cloudy Sky, bestow vigour and strength on our abodes. Let wealth and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/079_UrjaHprAptiH/03_deva_saMsphAna.md">
-<details open><summary><h3>०३ देव संस्फान ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ देव संस्फान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O divine fattener, thou art master of thousand-fold prosperity;  
 bestow upon us of that; assign to us of that; of that from thee may we  
 be sharers.
 
-##### Notes
+###### Notes
 In the first clause, Ppp. corrupts to *sahasrapośiṣe;* it omits *tasya  
 no rāsva*, and has *bhakṣīmahi* for *bhaktivāṅsaḥ syāma*. TS. has  
 *sahasrap-*, and, after the division-mark, *sā́ no rāsvā́ ’jyānim* etc.  
@@ -270,10 +270,10 @@ comm., is addressed to the sun.*
 Thou, God bedewed with drops, art Lord of infinite prosperity. Grant us thereof, give us thereof: may we enjoy this boon of thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देव॑ सं॒स्फान॑ सहस्रापो॒षस्ये॑शिषे।  
-तस्य॑ नो रास्व॒ तस्य॑ नो धेहि॒ तस्य॑ ते भक्ति॒वांसः॑ स्याम ॥
+दे᳓व संस्फा᳓न सहस्रापोष᳓स्येशिषे ।  
+त᳓स्य नो रास्व त᳓स्य नो धेहि त᳓स्य ते भक्तिवा᳓म्सः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>

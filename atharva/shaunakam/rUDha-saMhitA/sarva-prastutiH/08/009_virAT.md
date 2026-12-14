@@ -47,16 +47,16 @@ An enunciation of cosmogonical, ritual, and metrical doctrine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/01_kutastau_jAtau.md">
-<details open><summary><h3>०१ कुतस्तौ जातौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कुतस्तौ जातौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Whence \[were\] those two born? which side (*árdha*) was that? out of  
 what world? out of which earth? the two young (*vatsá*) of the *virā́j*  
 rose out of the sea (*salilá*); of those I ask thee: by whether \[of  
 them was\] she milked?
 
-##### Notes
+###### Notes
 The 'which' is both times *katama*, implying the existence of more than  
 two; but Ppp. has instead *katarasyāḥ pṛihivyāḥ.*
 </details>
@@ -66,10 +66,10 @@ two; but Ppp. has instead *katarasyāḥ pṛihivyāḥ.*
 Whence were these two produced? which was that region?' From what world, from which earth had they their being? Calves of Viraj, these two arose from water. I ask thee of these twain, who was their milker.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कुत॒स्तौ जा॒तौ क॑त॒मः सो अर्धः॒ कस्मा॑ल्लो॒कात्क॑त॒मस्याः॑ पृथि॒व्याः।  
-व॒त्सौ वि॒राजः॑ सलि॒लादुदै॑तां॒ तौ त्वा॑ पृच्छामि कत॒रेण॑ दु॒ग्धा ॥
+कु᳓तस् तौ᳓ जातौ᳓ कतमः᳓ सो᳓ अ᳓र्धः क᳓स्माल् लोका᳓त् कतम᳓स्याः पृथिव्याः᳓ ।  
+वत्सौ᳓ विरा᳓जः सलिला᳓द् उ᳓द् ऐतां तौ᳓ त्वा पृछामि कतरे᳓ण दुग्धा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -174,15 +174,15 @@ Whence were these two produced? which was that region?' From what world, from wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/02_yo_akrandayatsalilam.md">
-<details open><summary><h3>०२ यो अक्रन्दयत्सलिलम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो अक्रन्दयत्सलिलम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who caused the sea to resound (*krand*) with greatness, making a  
 threefold lair (*yóni*) as he lay, the desire-milking young of the  
 *virā́j;* he made his bodies secret (*gúhā*) in the distance.
 
-##### Notes
+###### Notes
 Ppp. combines *yo ‘krand-* at the beginning, and reads in **b**  
 *tyabhijaṁ śayānaṁ*.
 </details>
@@ -192,10 +192,10 @@ Ppp. combines *yo ‘krand-* at the beginning, and reads in **b**
 He who prepared a threefold home, and lying there made the water bellow through his greatness, Calf of Viraj, giving each wish fulfilment, made bodies for him- self far off, in secret.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अक्र॑न्दयत्सलि॒लं म॑हि॒त्वा योनिं॑ कृ॒त्वा त्रि॒भुजं॒ शया॑नः।  
-व॒त्सः का॑म॒दुघो॑ वि॒राजः॒ स गुहा॑ चक्रे त॒न्वः᳡ परा॒चैः ॥
+यो᳓ अ᳓क्रन्दयत् सलिलं᳓ महित्वा᳓ यो᳓निं कृत्वा᳓ त्रिभु᳓जं श᳓यानः ।  
+वत्सः᳓ कामदु᳓घो विरा᳓जः स᳓ गु᳓हा चक्रे तन्वः᳙ पराचैः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -291,16 +291,16 @@ He who prepared a threefold home, and lying there made the water bellow through 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/03_yAni_trINi.md">
-<details open><summary><h3>०३ यानि त्रीणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यानि त्रीणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What three great ones (*bṛhát*, n.) there are, the fourth of which  
 \[one\] disjoins \[as\] speech—the priest (*brahmán*) may know it by  
 penance, the inspired one, in which one (*ékam*) is joined, in which one  
 \[is joined\].
 
-##### Notes
+###### Notes
 Ppp. reads *catvāri* instead of *trīṇi* in **a**. *Caturthám* 'fourth'  
 might also be subject of 'disjoins.' Compare ix. 10. 27 (RV. i. 164.  
 45).
@@ -311,10 +311,10 @@ might also be subject of 'disjoins.' Compare ix. 10. 27 (RV. i. 164.
 Which are the three, the mighty three, whereof the fourth divides the voice, This may the Brahman know by prayer and fervour, whereto belongs the one, whereto the other.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॒ त्रीणि॑ बृ॒हन्ति॒ येषां॑ चतु॒र्थं वि॑यु॒नक्ति॒ वाच॑म्।  
-ब्र॒ह्मैन॑द्विद्या॒त्तप॑सा विप॒श्चिद्यस्मि॒न्नेकं॑ यु॒ज्यते॒ यस्मि॒न्नेक॑म् ॥
+या᳓नि त्री᳓णि बृह᳓न्ति ये᳓षां चतुर्थं᳓ वियुन᳓क्ति वा᳓चम् ।  
+ब्रह्मै᳓नद् विद्यात् त᳓पसा विपश्चि᳓द् य᳓स्मिन्न् ए᳓कं युज्य᳓ते य᳓स्मिन्न् ए᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -414,14 +414,14 @@ Which are the three, the mighty three, whereof the fourth divides the voice, Thi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/04_bRhataH_pari.md">
-<details open><summary><h3>०४ बृहतः परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ बृहतः परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Forth out of *bṛhát* \[as\] sixth five sāmans \[were\] fashioned;  
 *bṛhát* was fashioned out of *bṛhatī́;* out of what was *bṛhatī́* made?
 
-##### Notes
+###### Notes
 Ppp. reads *ṣaṣṭhaḥ* instead of -*ṭhāt*.
 </details>
 
@@ -430,10 +430,10 @@ Ppp. reads *ṣaṣṭhaḥ* instead of -*ṭhāt*.
 Out of the Brihat as the sixth five Salmons have been fashioned forth: From Brihati was Brihat formed: whence was the Brihati com- posed?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒तः परि॒ सामा॑नि ष॒ष्ठात्पञ्चाधि॒ निर्मि॑ता।  
-बृ॒हद्बृ॑ह॒त्या निर्मि॑तं॒ कुतोऽधि॑ बृह॒ती मि॒ता ॥
+बृहतः᳓ प᳓रि सा᳓मानि षष्ठा᳓त् प᳓ञ्चा᳓धि नि᳓र्मिता ।  
+बृह᳓द् बृहत्या᳓ नि᳓र्मितं कु᳓तो᳓ ऽधि बृहती᳓ मिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -498,15 +498,15 @@ Out of the Brihat as the sixth five Salmons have been fashioned forth: From Brih
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/05_bRhatI_pari.md">
-<details open><summary><h3>०५ बृहती परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ बृहती परि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. *Bṛhatī́* the measure (*mā́trā*) was fashioned forth out of measure  
 \[as\] a mother; illusion (*māyā́*) was born from illusion, Mātalī out of  
 illusion.
 
-##### Notes
+###### Notes
   
   
   
@@ -523,10 +523,10 @@ of *ha*.
 On measure Brihati is based, and measure on the measurer: From magic might came magic might, from magic might came Matali.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒ती परि॒ मात्रा॑या मा॒तुर्मात्राधि॒ निर्मि॑ता।  
-मा॒या ह॑ जज्ञे मा॒याया॑ मा॒याया॒ मात॑ली॒ परि॑ ॥
+बृहती᳓ प᳓रि मा᳓त्राया मातु᳓र् मा᳓त्रा᳓धि नि᳓र्मिता ।  
+माया᳓ ह जज्ञे माया᳓या माया᳓या मा᳓तली प᳓रि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -619,15 +619,15 @@ On measure Brihati is based, and measure on the measurer: From magic might came 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/06_vaishvAnarasya_pratimopari.md">
-<details open><summary><h3>०६ वैश्वानरस्य प्रतिमोपरि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ वैश्वानरस्य प्रतिमोपरि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Vāiśvānara's counterpart \[is\] the sky above, as far as Agni forced  
 (*bādh*) apart the two firmaments; from that sixth yonder come the  
 *sómas*; up from here they go unto the sixth of the day.
 
-##### Notes
+###### Notes
 For *ā́ ’múto*, in **c**, Ppp. reads *āmico*. The remainder of the hymn,  
 from this verse on, is by Vāit. 33. 8 allowed to be introduced at  
 pleasure in the *navarātra* ceremony.
@@ -638,10 +638,10 @@ pleasure in the *navarātra* ceremony.
 Vaisvanara's image is the sky above us, so far as Agni forced both spheres asunder. Thence from that region as the sixth come praise-songs, and every sixth day hence again go upward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रस्य॑ प्रति॒मोपरि॒ द्यौर्याव॒द्रोद॑सी विबबा॒धे अ॒ग्निः।  
-ततः॑ ष॒ष्ठादामुतो॑ यन्ति॒ स्तोमा॒ उदि॒तो य॑न्त्य॒भि ष॒ष्ठमह्नः॑ ॥
+वैश्वानर᳓स्य प्रतिमो᳓प᳓रि द्यौ᳓र् या᳓वद् रो᳓दसी विबबाधे᳓ अग्निः᳓ ।  
+त᳓तः षष्ठा᳓द् आ᳓मु᳓तो यन्ति स्तो᳓मा उ᳓द् इतो᳓ यन्त्य् अभि᳓ षष्ठ᳓म् अ᳓ह्नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -712,16 +712,16 @@ Vaisvanara's image is the sky above us, so far as Agni forced both spheres asund
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/07_ShaTtvA_pRchChAma.md">
-<details open><summary><h3>०७ षट्त्वा पृच्छाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ षट्त्वा पृच्छाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. We these six seers ask thee, O Kaśyapa, for thou didst join what is  
 joined and what is to be joined; they call (*ah*) *virā́j* the father of  
 the *bráhman;* distribute (? *vi-dhā*) it to us \[thy\] friends  
 according to \[our\] numbers.
 
-##### Notes
+###### Notes
 Ppp. reads *pṛchāmi ṛṣ-* in **a**.
 </details>
 
@@ -730,10 +730,10 @@ Ppp. reads *pṛchāmi ṛṣ-* in **a**.
 We, Kagyapa! six present Rishis, ask thee--for thou hast prov- ed things tried and meet for trial They call Viraj the Father of Devotion: tell her to us thy friends in all her figures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षट्त्वा॑ पृच्छाम॒ ऋष॑यः कश्यपे॒मे त्वं हि यु॒क्तं यु॑यु॒क्षे योग्यं॑ च।  
-वि॒राज॑माहु॒र्ब्रह्म॑णः पि॒तरं॒ तां नो॒ वि धे॑हि यति॒धा सखि॑भ्यः ॥
+ष᳓ट् त्वा पृछाम ऋ᳓षयः कश्यपेमे᳓ त्वं᳓ हि᳓ युक्तं᳓ युयुक्षे᳓ यो᳓ग्यं च ।  
+विरा᳓जम् आहुर् ब्र᳓ह्मणः पित᳓रं तां᳓ नो वि᳓ धेहि यतिधा᳓ स᳓खिभ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -835,23 +835,23 @@ We, Kagyapa! six present Rishis, ask thee--for thou hast prov- ed things tried a
 
 ## ०८ यां प्रच्युतामनु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/009_virAT/08_yAM_prachyutAmanu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 यां᳓ प्र᳓च्युताम᳓नु यज्ञाः᳓ प्रच्य᳓वन्त उपति᳓ष्ठन्त उपति᳓ष्ठमानाम्।  
-य᳓स्या व्रते᳓ प्रसवे᳓ यक्ष᳓मे᳓जति सा᳓ विरा᳓डृषयः परमे᳓ व्योमन् ॥
+य᳓स्या व्रते᳓ प्रसवे᳓ यक्ष᳓मे᳓जति सा᳓ विरा᳓डृषयः परमे᳓ व्यो᳙मन् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/08_yAM_prachyutAmanu.md">
-<details open><summary><h3>०८ यां प्रच्युतामनु ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यां प्रच्युतामनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. After whom, when removed, the sacrifices remove (*pra-cyu*),  
 \[whom\], when attending, they attend on (*upa-sthā*), in whose course  
 (*vratá*) ⌊and?⌋ impulse the monster (? *yakṣá*) stirs—that, O seers, is  
 the *virā́j* in the highest firmament.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -859,10 +859,10 @@ the *virā́j* in the highest firmament.
 She whom, advancing, sacrifices follow, and when she takes her station stand beside her, By whose control and hest the spirit moveth, she is Viraj, in highest heaven, O Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां प्रच्यु॑ता॒मनु॑ य॒ज्ञाः प्र॒च्यव॑न्त उप॒तिष्ठ॑न्त उप॒तिष्ठ॑मानाम्।  
-यस्या॑ व्र॒ते प्र॑स॒वे य॒क्षमेज॑ति॒ सा वि॒राडृ॑षयः पर॒मे व्यो॑मन् ॥
+यां᳓ प्र᳓च्युताम् अ᳓नु यज्ञाः᳓ प्रच्य᳓वन्त उपति᳓ष्ठन्त उपति᳓ष्ठमानाम् ।  
+य᳓स्या व्रते᳓ प्रसवे᳓ यक्ष᳓म् ए᳓जति सा᳓ विरा᳓ट् ऋषयः परमे᳓ व्यो᳙मन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -962,15 +962,15 @@ She whom, advancing, sacrifices follow, and when she takes her station stand bes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/09_aprANaiti_prANena.md">
-<details open><summary><h3>०९ अप्राणैति प्राणेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अप्राणैति प्राणेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Breathless, she goes by the breath of breathing ones (f.); *virā́j*  
 goes unto *svarā́j* from behind; *virā́j* that touches, that is adapted  
 to, everything—some see her, some see her not.
 
-##### Notes
+###### Notes
 No ms. ⌊of ours⌋ inserts *t* between *-rā́ṭ* and *sva-* in **b** ⌊but  
 four of SPP's do so⌋, as required by Prāt. ii. 8 (under which this is  
 one of the passages quoted). In **d** we ought properly to have emended  
@@ -985,10 +985,10 @@ locative of the 2d pers. pronoun (as in v. 2. 3).
 Breathless, she moves by breath of living creatures, Svaraj pre- cedes, Viraj comes closely after. Some men behold her not, and some behold her, Viraj meet- shaped, who thinks of all existence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्रा॒णैति॑ प्रा॒णेन॑ प्राण॒तीनां॑ वि॒राट् स्व॒राज॑म॒भ्य᳡ति प॒श्चात्।  
-विश्वं॑ मृ॒शन्ती॑म॒भिरू॑पां वि॒राजं॒ पश्य॑न्ति॒ त्वे न॒ त्वे प॑श्यन्त्येनाम् ॥
+अप्राणै᳓ति प्राणे᳓न प्राणती᳓नां विरा᳓ट् स्वरा᳓जम् अभ्य् ए᳙ति पश्चा᳓त् ।  
+वि᳓श्वं मृश᳓न्तीम् अभि᳓रूपां विरा᳓जं प᳓श्यन्ति त्वे᳓ न᳓ त्वे᳓ पश्यन्त्य् एनाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1007,13 +1007,13 @@ Breathless, she moves by breath of living creatures, Svaraj pre- cedes, Viraj co
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अप्राणा᳓
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - प्राणे᳓न (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - प्राणती᳓नाम्
 - वि-रा᳓ट् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - स्व-रा᳓जम्
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - पश्चा᳓त् (अस्ताति प्रत्ययस्वरः पा॰ ३.१.३)
 - वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - मृश᳓न्तीम्
@@ -1092,16 +1092,16 @@ Breathless, she moves by breath of living creatures, Svaraj pre- cedes, Viraj co
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/10_ko_virAjo.md">
-<details open><summary><h3>१० को विराजो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० को विराजो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Who understandeth (*pra-vid*) the pair-ness of *virā́j?* who the  
 seasons, who the ordering (*kálpa*) of her? who her steps (*kráma*), how  
 many times milked out (*vi-duh*)? who her abode (*dhā́man*), how many  
 times dawnings (*vyùṣṭi*)?
 
-##### Notes
+###### Notes
 The version is much more literal than intelligent, especially at the  
 end, where we expect rather *vyùṣṭam* than *-ṭīs*. 'Pair-ness,'  
 *mithunatvám*, means especially the condition of being a pair of  
@@ -1113,10 +1113,10 @@ opposite sexes.
 Who hath perceived Viraj's duplication, perceived her seasons and her rule and practice? Who knows her steps, how oft, how far extended, who knows her home and number of her dawnings?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को वि॒राजो॑ मिथुन॒त्वं प्र वे॑द॒ क ऋ॒तून्क उ॒ कल्प॑मस्याः।  
-क्रमा॒न्को अ॑स्याः कति॒धा विदु॑ग्धा॒न्को अ॑स्या॒ धाम॑ कति॒धा व्यु᳡ष्टीः ॥
+को᳓ विरा᳓जो मिथुनत्वं᳓ प्र᳓ वेद क᳓ ऋतू᳓न् क᳓ उ क᳓ल्पम् अस्याः ।  
+क्र᳓मान् को᳓ अस्याः कतिधा᳓ वि᳓दुग्धान् को᳓ अस्या धा᳓म कतिधा᳓ व्यु᳙ष्टीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1141,7 +1141,7 @@ Who hath perceived Viraj's duplication, perceived her seasons and her rule and p
 - वेद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - कः᳓
 - ऋतू᳓न् (उणा॰ १.७१ तु, प्रत्ययस्वरः पा॰ ३.१.३)
-- ऊं᳓
+- ऊं
 - क᳓ल्पम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अस्याः (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२)
 - क्र᳓मान् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -1222,15 +1222,15 @@ Who hath perceived Viraj's duplication, perceived her seasons and her rule and p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/11_iyameva_sA.md">
-<details open><summary><h3>११ इयमेव सा ...{Loading}...</h3></summary>
+<details open><summary><h6>११ इयमेव सा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. This same is she that first shone forth; among these other ones (f.)  
 she goes about having entered; great mightinesses \[are\] within her;  
 the woman, the new-going generatrix, hath conquered.
 
-##### Notes
+###### Notes
 This verse occurred above, as iii. 10. 4. It is found also in other  
 texts in connection with the four verses which follow it here. Ppp. has  
 ⌊in **a, b**⌋ the same readings as in iii. 10. ⌊4 **a, b**⌋; ⌊and, here  
@@ -1242,10 +1242,10 @@ also, it inverts the order of **c** and **d**⌋.
 She here who first of all sent forth her lustre moves onward resting on these lower creatures. Exalted power and might are stored within her: the woman hath prevailed, the new-come mother.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यमे॒व सा या प्र॑थ॒मा व्यौच्छ॑दा॒स्वित॑रासु चरति॒ प्रवि॑ष्टा।  
-म॒हान्तो॑ अस्यां महि॒मानो॑ अ॒न्तर्व॒धूर्जि॑गाय नव॒गज्जनि॑त्री ॥
+इय᳓म् एव᳓ सा᳓ या᳓ प्रथमा᳓ व्यौ᳓छद् आस्व् इ᳓तरासु चरति प्र᳓विष्टा ।  
+महा᳓न्तो अस्यां महिमा᳓नो अन्त᳓र् वधू᳓र् जिगाय नवग᳓ज् ज᳓नित्री ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1314,15 +1314,15 @@ She here who first of all sent forth her lustre moves onward resting on these lo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/12_ChandaHpaxe_uShasA.md">
-<details open><summary><h3>१२ छन्दःपक्षे उषसा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ छन्दःपक्षे उषसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The two meter-winged dawns, greatly adorning themselves, move on  
 together toward the same lair (*yóni*); spouses of the sun, they move on  
 together, understanding, having ensigns, unaging, having abundant seed.
 
-##### Notes
+###### Notes
   
   
   
@@ -1343,10 +1343,10 @@ have *ví* for *sám* in **c**, and TS. *ketúṁ kṛṇvāné* for *ketumátī
 Both Dawns on wings of song, with rich adornment, move on together to their common dwelling. Surya's two wives, unwasting, most prolific, knowing their way, move, rich in light, together.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-छन्दः॑पक्षे उ॒षसा॒ पेपि॑शाने समा॒नं योनि॒मनु॒ सं च॑रेते।  
-सूर्य॑पत्नी॒ सं च॑रतः प्रजान॒ती के॑तु॒मती॑ अ॒जरे॒ भूरि॑रेतसा ॥
+छ᳓न्दःपक्षे उष᳓सा पे᳓पिशाने समानं᳓ यो᳓निम् अ᳓नु सं᳓ चरेमे ।  
+सू᳓र्यपत्नी सं᳓ चरतः प्रजानती᳓ केतुम᳓ती अज᳓रे भू᳓रिरेतसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1371,6 +1371,7 @@ Both Dawns on wings of song, with rich adornment, move on together to their comm
 - यो᳓निम्
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- चरेते
 - सू᳓र्य-पत्नी (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - चरतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1440,15 +1441,15 @@ Both Dawns on wings of song, with rich adornment, move on together to their comm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/13_Rtasya_panthAmanu.md">
-<details open><summary><h3>१३ ऋतस्य पन्थामनु ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ ऋतस्य पन्थामनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Three (f.) have come along the road of righteousness; three heats  
 (*gharmá*) have come after the seed; one (f.) enlivens the progeny, one  
 the refreshment (*ū́rj*); one defends the realm of the godly ones.
 
-##### Notes
+###### Notes
 The verse follows the preceding in the other three texts also. TS.MS.  
 rectify the meter of **b** by reading *gharmā́sas*, and for *rétas* MS.  
 has *rétasā* and TS. *jyótiṣā;* TS. gives rákṣati for *jínvati* in  
@@ -1460,10 +1461,10 @@ has *rétasā* and TS. *jyótiṣā;* TS. gives rákṣati for *jínvati* in
 The three have passed along the path of Order--three warm libations have regarded offspring One quickens progeny, one strengthens vigour, and one protects the kingdom of the pious.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तस्य॒ पन्था॒मनु॑ ति॒स्र आगु॒स्त्रयो॑ घ॒र्मा अनु॒ रेत॒ आगुः॑।  
-प्र॒जामेका॒ जिन्व॒त्यूर्ज॒मेका॑ रा॒ष्ट्रमेका॑ रक्षति देवयू॒नाम् ॥
+ऋत᳓स्य प᳓न्थाम् अ᳓नु तिस्र᳓ आ᳓गुस् त्र᳓यो घर्मा᳓ अ᳓नु रे᳓त आ᳓गुः ।  
+प्रजा᳓म् ए᳓का जि᳓न्वत्य् ऊ᳓र्जम् ए᳓का राष्ट्र᳓म् ए᳓का रक्षति देवयूना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1535,15 +1536,15 @@ The three have passed along the path of Order--three warm libations have regarde
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/14_agnIShomAvadadhuryA_turIyAsIdyajnasya.md">
-<details open><summary><h3>१४ अग्नीषोमावदधुर्या तुरीयासीद्यज्ञस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ अग्नीषोमावदधुर्या तुरीयासीद्यज्ञस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. She that was fourth set Agni-and-Soma; the seers arranging the (two)  
 wings of the sacrifice—*gāyatrī́, triṣṭúbh, jágatī, anuṣṭúbh, bṛhadarkī́*,  
 bringing heaven (*svàr*) for the sacrificer.
 
-##### Notes
+###### Notes
 The meter-names in the second half-verse are all in the accusative,  
 possibly as coordinate with 'wings' in **b**; but comparison with the  
 other texts indicates that the verse is very corrupt. The translation  
@@ -1564,10 +1565,10 @@ alone; and both follow it with *yuñjānā́ḥ svàr* (TS., of course, *súvar*
 She who was fourth was made by Agni, Soma, and Rishis as. they formed both halves of worship, Gayatri, Trishtup, Jagati, Anushtup, Brihadarki lightening the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नीषोमा॑वदधु॒र्या तु॒रीयासी॑द्य॒ज्ञस्य॑ प॒क्षावृष॑यः क॒ल्पय॑न्तः।  
-गा॑य॒त्रीं त्रि॒ष्टुभं॒ जग॑तीमनु॒ष्टुभं॑ बृहद॒र्कीं यज॑मानाय॒ स्व᳡रा॒भर॑न्तीम् ॥
+अग्नी᳓षो᳓माव् अदधुर् या᳓ तुरी᳓या᳓सीद् यज्ञ᳓स्य पक्षा᳓व् ऋ᳓षयः कल्प᳓यन्तः ।  
+गायत्रीं᳓ त्रिष्टु᳓भं ज᳓गतीम् अनुष्टु᳓भं बृहदर्कीं᳓ य᳓जमानाय स्व᳙र् आभ᳓रन्तीम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1668,15 +1669,15 @@ She who was fourth was made by Agni, Soma, and Rishis as. they formed both halve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/15_pancha_vyuShTIranu.md">
-<details open><summary><h3>१५ पञ्च व्युष्टीरनु ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ पञ्च व्युष्टीरनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Five milkings after five dawnings; five seasons after the five-named  
 cow; five quarters arranged by the fifteenth—those (f.) \[are\]  
 one-headed toward one world.
 
-##### Notes
+###### Notes
 'The fifteenth' (masc. or neut. sing.) might mean also 'fifteen-fold, of  
 fifteen parts,' etc. The verse is found in the three other texts (as  
 above), but in TS.MS. (also in K.?) separated at some distance from  
@@ -1708,10 +1709,10 @@ Along the five dawnings are the five milkings, the seasons five along the five-n
 the five quarters arranged by the fifteenfold [stoma], having a common summit toward one world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॒ व्यु᳡ष्टी॒रनु॒ पञ्च॒ दोहा॒ गां पञ्च॑नाम्नीमृ॒तवोऽनु॒ पञ्च॑।  
-पञ्च॒ दिशः॑ पञ्चद॒शेन॒ क्लृप्तास्ता एक॑मूर्ध्नीर॒भि लो॒कमेक॑म् ॥
+प᳓ञ्च व्यु᳙ष्टीर् अ᳓नु प᳓ञ्च दो᳓हा गां᳓ प᳓ञ्चनाम्नीम् ऋत᳓वो᳓ ऽनु प᳓ञ्च ।  
+प᳓ञ्च दि᳓शः पञ्चदशे᳓न क्ळ्प्ता᳓स् ता᳓ ए᳓कमूर्ध्नीर् अभि᳓ लोक᳓म् ए᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1776,6 +1777,7 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - कॢप्ताः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- समान᳓-मूर्ध्नीः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -1852,16 +1854,16 @@ the five quarters arranged by the fifteenfold [stoma], having a common summit to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/16_ShaDjAtA_bhUtA.md">
-<details open><summary><h3>१६ षड्जाता भूता ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ षड्जाता भूता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Six \[are\] born the beings first-born of righteousness; six  
 *sā́mans* carry the six-day (?) \[sacrifice\]; after the six-yoked plough  
 (*sī́ra*) severally a *sā́man;* six they call (*ah*) the heavens and  
 earths, six the wide \[spaces\].
 
-##### Notes
+###### Notes
 The translation implies in **b** the reading *ṣaḍahám;* this is given in  
 our text, against the authority of our *pada*-mss. ⌊which have *ṣáṭ:  
 ahám*⌋; the *saṁhitā*-mss. (except O.p.m.) have *ṣaḍ-*. All the latter  
@@ -1873,10 +1875,10 @@ read in **a** *-já rtásya* (p. *prathama॰jā́: ṛtásya* ⌊cf. JAGS. x. 4
 Six Elements arose, first-born of Order: the six-day time is carried by six Samans. Six-yoked the plough is, as each trace is numbered: they call both broad ones six; six, Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षड्जाता भू॒ता प्र॑थम॒जर्तस्य॒ षडु॒ सामा॑नि षड॒हं व॑हन्ति।  
-ष॑ड्यो॒गं सीर॒मनु॒ साम॑साम॒ षडा॑हु॒र्द्यावा॑पृथि॒वीः षडु॒र्वीः ॥
+ष᳓ट् जाता᳓ भूता᳓ प्रथमजा᳓ ऋत᳓स्य ष᳓ट् उ सा᳓मानि षटहं᳓ वहन्ति ।  
+षट्योगं᳓ सी᳓रम् अ᳓नु सा᳓मसाम ष᳓ट् आहुर् द्या᳓वापृथिवीः᳓ ष᳓ट् उर्वीः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1900,7 +1902,7 @@ Six Elements arose, first-born of Order: the six-day time is carried by six Sama
 - प्रथम-जा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - ऋत᳓स्य (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - ष᳓ट्
-- ऊं᳓
+- ऊं
 - सा᳓मानि (उणा॰ ४.१५२ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - षट्-अह᳓म् (समासस्य पा॰ ६.१.२२३)
 - वहन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1979,15 +1981,15 @@ Six Elements arose, first-born of Order: the six-day time is carried by six Sama
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/17_ShaDAhuH_shItAnShaDu.md">
-<details open><summary><h3>१७ षडाहुः शीतान्षडु ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ षडाहुः शीतान्षडु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Six they call the cold, and six the hot months; tell ye us the  
 season, which one \[is\] in excess (*átirikta*); seven eagles  
 (*suparṇá*), poets, sat down; seven meters after seven consecrations.
 
-##### Notes
+###### Notes
   
   
   
@@ -2002,10 +2004,10 @@ In **d** the construction of the two nouns is reversible.
 They call the cold months six, and six the hot ones. Which, tell us, of the seasons is redundant? Seven sages, eagles, have sat down together: seven metres match the seven Consecrations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-षडा॑हुः शी॒तान्षडु॑ मा॒स उ॒ष्णानृ॒तुं नो॒ ब्रूत॑ यत॒मोऽति॑रिक्तः।  
-स॒प्त सु॑प॒र्णाः क॒वयो॒ नि षे॑दुः स॒प्त च्छन्दां॒स्यनु॑ स॒प्त दी॒क्षाः ॥
+ष᳓ड् आहुः शीता᳓न् ष᳓ड् उ मास᳓ उष्णा᳓न् ऋतुं᳓ नो ब्रू᳓त यतमो᳓ ऽतिरिक्तः ।  
+सप्त᳓ सुपर्णाः᳓ कव᳓यो नि᳓ षेदुः सप्त᳓ छ᳓न्दांस्य् अ᳓नु सप्त᳓ दीक्षाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2027,7 +2029,7 @@ They call the cold months six, and six the hot ones. Which, tell us, of the seas
 - आहुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - शीता᳓न्
 - ष᳓ट्
-- ऊं᳓
+- ऊं
 - मासः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - उष्णा᳓न्
 - ऋतु᳓म् (उणा॰ १.७१ तु, प्रत्ययस्वरः पा॰ ३.१.३)
@@ -2114,16 +2116,16 @@ They call the cold months six, and six the hot ones. Which, tell us, of the seas
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/18_sapta_homAH.md">
-<details open><summary><h3>१८ सप्त होमाः ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ सप्त होमाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Seven \[are\] the offerings (*hóma*), the fuels seven, the sweet  
 things (*mádhu*, n.) seven, the seasons seven; seven sacrificial butters  
 (*ā́jya*) went about the existent thing (*bhūtá*); those (f .) are  
 seven-vultured, so have we heard.
 
-##### Notes
+###### Notes
 The version is as literal as possible; to modify it would imply an  
 understanding of it. The nearest fem. word for 'those' in **d** to  
 relate to is 'fuels' in **a**. All the *saṁhitā*-mss. combine *saptá  
@@ -2138,10 +2140,10 @@ E.) read *āyam* (the *saṁhitā*-mss. *-aṁ*) at end of **c**.
 Seven are the Homas, seven the logs for burning, seven are the streams of mead, and seven the seasons. Into the world have come seven streams of butter; those we have heard of as the Seven Vultures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त होमाः॑ स॒मिधो॑ ह स॒प्त मधू॑नि स॒प्तर्तवो॑ ह स॒प्त।  
-स॒प्ताज्या॑नि॒ परि॑ भू॒तमा॑य॒न्ताः स॑प्तगृ॒ध्रा इति॑ शुश्रुमा व॒यम् ॥
+सप्त᳓ हो᳓माः समि᳓धो ह सप्त᳓ म᳓धूनि सप्त᳓ ऋत᳓वो ह सप्त᳓ ।  
+सप्ता᳓ज्यानि प᳓रि भूत᳓म् आयन् ताः᳓ सप्तगृध्रा᳓ इ᳓ति शुश्रुमा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2212,15 +2214,15 @@ Seven are the Homas, seven the logs for burning, seven are the streams of mead, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/19_sapta_ChandAMsi.md">
-<details open><summary><h3>१९ सप्त छन्दांसि ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ सप्त छन्दांसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Seven \[are\] the meters increasing (*-úttara*) by four, the one set  
 upon the other: how do the praises (*stóma*) stand firm in them? how are  
 they set in the praises?
 
-##### Notes
+###### Notes
 The gender of *anyás* at beginning of **b** speaks strongly for a  
 compound like the later *anyo ‘nya;* but the double accent and the  
 *pada*-reading (*anyáḥ: anyásmin*) are against it. The *pada*-text  
@@ -2233,10 +2235,10 @@ The verse is wanting in Ppp.
 Seven metres, by four syllables increasing, each of the seven founded upon another How are the hymns of praise on these supported, and how are these imposed upon the praise-songs?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त छन्दां॑सि चतुरुत्त॒राण्य॒न्यो अ॒न्यस्मि॒न्नध्यार्पि॑तानि।  
-क॒थं स्तोमाः॒ प्रति॑ तिष्ठन्ति॒ तेषु॒ तानि॒ स्तोमे॑षु क॒थमार्पि॑तानि ॥
+सप्त᳓ छ᳓न्दांसि चतुरुत्तरा᳓ण्य् अन्यो᳓ अन्य᳓स्मिन्न् अ᳓ध्य् आ᳓र्पितानि ।  
+कथं᳓ स्तो᳓माः प्र᳓ति तिष्ठन्ति ते᳓षु ता᳓नि स्तो᳓मेषु कथ᳓म् आ᳓र्पितानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2303,15 +2305,15 @@ Seven metres, by four syllables increasing, each of the seven founded upon anoth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/20_kathaM_gAyatrI.md">
-<details open><summary><h3>२० कथं गायत्री ...{Loading}...</h3></summary>
+<details open><summary><h6>२० कथं गायत्री ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. How did gāyatrī permeate (*vi-āp*) the triple \[*stóma*\]? how is  
 *triṣṭúbh* adapted to that of fifteen? how *jāgatī* to that of  
 thirty-three? how \[is\] *anuṣṭúbh* that of twenty-one?
 
-##### Notes
+###### Notes
 This verse, like the preceding, is wanting in Ppp.; and they are in a  
 manner interruptions of the progress of the hymn.
 </details>
@@ -2321,10 +2323,10 @@ manner interruptions of the progress of the hymn.
 How hath the Gayatri filled out three triads? On the fifteen how is the Trishtup moulded, Jagati fashioned on the three-and-thirty? How is Anushtup formed? how Ekavinsa?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒थं गा॑य॒त्री त्रि॒वृतं॒ व्या᳡प क॒थं त्रि॒ष्टुप्प॑ञ्चद॒शेन॑ कल्पते।  
-त्र॑यस्त्रिं॒शेन॒ जग॑ती क॒थम॑नु॒ष्टुप्क॒थमे॑कविं॒शः ॥
+कथं᳓ गायत्री᳓ त्रिवृ᳓तं व्य् आ᳙प कथं᳓ त्रिष्टु᳓प् पञ्चदशे᳓न कल्पते ।  
+त्रयस्त्रिंशे᳓न ज᳓गती कथ᳓म् अनुष्टु᳓प् कथ᳓म् एकविंशः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2390,16 +2392,16 @@ How hath the Gayatri filled out three triads? On the fifteen how is the Trishtup
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/21_aShTa_jAtA.md">
-<details open><summary><h3>२१ अष्ट जाता ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ अष्ट जाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Eight \[are\] born the beings first-born of righteousness; eight, O  
 Indra, are the priests (*ṛtvíj*) who are of the gods; Aditi has eight  
 wombs (*yóni*), eight sons; the oblation (*havyám*) goes unto the eighth  
 night.
 
-##### Notes
+###### Notes
 With **a** compare 16 **a** above; here as there all the *saṁhitā*-mss.  
 combine *-já rtásya*, as in **b** all combine *indra rtv-*. Ppp. reads  
 from the beginning: *aṣṭāu dhāmāni prathamajaṁ tasyā ’ṣṭe ’ndra ṛtv-;*  
@@ -2411,10 +2413,10 @@ and, in **d**, *api* for *abhi*.
 Eight Elements sprang up, first born of Order: the Priests divine are eight in number, Indra! Eight are the wombs of Aditi, eight her children; for the eighth night is the libation destined.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्ट जा॒ता भू॒ता प्र॑थम॒जर्तस्या॒ष्टेन्द्र॒र्त्विजो॒ दैव्या॒ ये।  
-अ॒ष्टयो॑नि॒रदि॑तिर॒ष्टपु॑त्राष्ट॒मीं रात्रि॑म॒भि ह॒व्यमे॑ति ॥
+अष्ट᳓ जाता᳓ भूता᳓ प्रथमजा᳓ ऋत᳓स्याष्टे᳓न्द्र ऋत्वि᳓जो दै᳓व्या ये᳓ ।  
+अष्ट᳓योनिर् अ᳓दितिर् अष्ट᳓पुत्रास्तमीं᳓ रा᳓त्रिम् अभि᳓ हव्य᳓म् एति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2441,7 +2443,7 @@ Eight Elements sprang up, first born of Order: the Priests divine are eight in n
 - रा᳓त्रिम्
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - हव्य᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -2476,22 +2478,22 @@ Eight Elements sprang up, first born of Order: the Priests divine are eight in n
 
 ## २२ इत्थं श्रेयो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/009_virAT/22_itthaM_shreyo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 इत्थं᳓ श्रे᳓यो म᳓न्यमानेद᳓मा᳓गमं युष्मा᳓कं सख्ये᳓ अह᳓मस्मि शे᳓वा।  
-समान᳓जन्मा क्र᳓तुरस्ति वः᳓ शिवः᳓ स᳓ वः स᳓र्वाः सं᳓ चरति प्रजान᳓न् ॥
+समान᳓जन्मा क्र᳓तुरस्ति वः शिवः᳓ स᳓ वः स᳓र्वाः सं᳓ चरति प्रजान᳓न् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/22_itthaM_shreyo.md">
-<details open><summary><h3>२२ इत्थं श्रेयो ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ इत्थं श्रेयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Thus thinking what is better have I come hither; in your friendship  
 I am auspicious (*śéva*); being of the same birth, your skill is  
 propitious; it (m.), understanding, goes about to you all (f.).
 
-##### Notes
+###### Notes
 The adjectives in **a, b** are fem., seeming to indicate that the  
 *virāj* is regarded as speaking. Ppp. has *ā ’gaṁ* at end of **a**, and  
 *nas* for *vas* both times in *c, d*. 'It' in **d** apparently refers to  
@@ -2503,10 +2505,10 @@ The adjectives in **a, b** are fem., seeming to indicate that the
 So planning bliss for you have I come hither to win your friendship: kind am I, and gracious. Born from one source, propitious is your wisdom: knowing full well to all of you it cometh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒त्थं श्रेयो॒ मन्य॑माने॒दमाग॑मं यु॒ष्माकं॑ स॒ख्ये अ॒हम॑स्मि॒ शेवा॑।  
-स॑मा॒नज॑न्मा॒ क्रतु॑रस्ति॒ वः शि॒वः स वः॒ सर्वाः॒ सं च॑रति प्रजा॒नन् ॥
+इत्थं᳓ श्रे᳓यो म᳓न्यमानेद᳓म् आ᳓गमं युष्मा᳓कं सख्ये᳓ अह᳓म् अस्मि शे᳓वा ।  
+समान᳓जन्मा क्र᳓तुर् अस्ति वः शिवः᳓ स᳓ वः स᳓र्वाः सं᳓ चरति प्रजान᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2615,14 +2617,14 @@ So planning bliss for you have I come hither to win your friendship: kind am I, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/23_aShTendrasya_ShaDyamasya.md">
-<details open><summary><h3>२३ अष्टेन्द्रस्य षड्यमस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ अष्टेन्द्रस्य षड्यमस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Eight of Indra, six of Yama, seven of the seers, seven-fold; waters,  
 men (*manuṣyà*), herbs—them five followed (*sac*) after.
 
-##### Notes
+###### Notes
 The nouns in **c** are accusatives, and are apparently summed up in  
 'them' (*tā́n*). All the mss. this time read with our text *yamásya ṛ́ṣ-*  
 in **a-b**. Ppp. puts the verse after our 24.
@@ -2633,10 +2635,10 @@ in **a-b**. Ppp. puts the verse after our 24.
 To Indra eight, to Yama six, seven to the Rishis, seven to each: The number five accompanies waters and men and healing herbs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ष्टेन्द्र॑स्य॒ षड्य॒मस्य॒ ऋषी॑णां स॒प्त स॑प्त॒धा।  
-अ॒पो म॑नु॒ष्या॒३॒॑नोष॑धी॒स्ताँ उ॒ पञ्चानु॑ सेचिरे ॥
+अष्टे᳓न्द्रस्य ष᳓ड् यम᳓स्य ऋ᳓षीणां सप्त᳓ सप्तधा᳓ ।  
+अपो᳓ मनुष्या᳙३न् ओ᳓षधीस् ताँ᳓ उ प᳓ञ्चा᳓नु सेचिरे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2665,7 +2667,7 @@ To Indra eight, to Yama six, seven to the Rishis, seven to each: The number five
 - मनुष्या᳙न् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 - ओ᳓षधीः
 - ता᳓न्
-- ऊं᳓
+- ऊं
 - प᳓ञ्च
 - अ᳓नु (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - सेचिरे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -2731,15 +2733,15 @@ To Indra eight, to Yama six, seven to the Rishis, seven to each: The number five
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/24_kevalIndrAya_duduhe.md">
-<details open><summary><h3>२४ केवलीन्द्राय दुदुहे ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ केवलीन्द्राय दुदुहे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Since the heifer milked solely (*kévalī*) for Indra \[his\] will  
 (*váśa*), the beestings, \[when\] first milked, then \[she\] gratified  
 in four ways the four—gods, men, Asuras, and seers.
 
-##### Notes
+###### Notes
 Ppp. reads at the end *atha rṣīn;* all our mss. save O. make the  
 combination *utá ṛ́ṣin* as in the printed text.
 </details>
@@ -2749,10 +2751,10 @@ combination *utá ṛ́ṣin* as in the printed text.
 The Heifer, all his own, poured forth for Indra control and milk at her first time of milking; And he then satisfied the four divisions, the Gods and men and Asuras and Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-केव॒लीन्द्रा॑य दुदु॒हे हि गृ॒ष्टिर्वशं॑ पी॒यूषं॑ प्रथ॒मं दुहा॑ना।  
-अथा॑तर्पयच्च॒तुर॑श्चतु॒र्धा दे॒वान्म॑नु॒ष्याँ॒३॒॑ असु॑रानु॒त ऋषी॑न् ॥
+के᳓वली᳓न्द्राय दुदुहे᳓ हि᳓ गृष्टि᳓र् व᳓शम् पीयू᳓षं प्रथमं᳓ दु᳓हाना ।  
+अ᳓थातर्पयच् चतु᳓रश् चतुर्धा᳓ देवा᳓न् मनुष्या᳙३ँ अ᳓सुरान् उत᳓ ऋ᳓षीन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2829,15 +2831,15 @@ The Heifer, all his own, poured forth for Indra control and milk at her first ti
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/25_ko_nu.md">
-<details open><summary><h3>२५ को नु ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ को नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. What now \[is\] the ox (*gó*), who the sole seer, what the abode  
 (*dhā́man*), what the blessings (*āśís*)? the monster on the earth \[is\]  
 simple (*ekavṛ́t*); the sole season—which now is that?
 
-##### Notes
+###### Notes
 Ppp. reads *sāma* for *dhāma* in **b**. All our mss. combine *ekaṛṣís*  
 in **a**, but all *ekartús* (also Ppp.) in **d**. It is necessary here  
 and in the next verse to render *gāús* 'ox,' because the accompanying  
@@ -2850,10 +2852,10 @@ adjectives are masculine. 'Which' in **d** is the superlative *katamá*.
 Who is the Cow? Who is the Single Rishi? What is the law, what are the benedictions? What on the earth is the one only Spirit? Which of the number is the Single Season?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-को नु गौः क ए॑कऋ॒षिः किमु॒ धाम॒ का आ॒शिषः॑।  
-य॒क्षं पृ॑थि॒व्यामे॑क॒वृदे॑क॒र्तुः क॑त॒मो नु सः ॥
+को᳓ नु᳓ गौः᳓ क᳓ एकऋषिः᳓ कि᳓म् उ धा᳓म का᳓ आशि᳓षः ।  
+यक्ष᳓म् पृथिव्या᳓म् एकवृ᳓द् एकर्तुः᳓ कतमो᳓ नु᳓ सः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2877,7 +2879,7 @@ Who is the Cow? Who is the Single Rishi? What is the law, what are the benedicti
 - कः᳓
 - एक-ऋषिः᳓ (समासस्य पा॰ ६.१.२२३)
 - कि᳓म्
-- ऊं᳓
+- ऊं
 - धा᳓म (ग्रामादीनां च फि॰ २.१५)
 - काः᳓
 - आ-शि᳓षः
@@ -2945,22 +2947,22 @@ Who is the Cow? Who is the Single Rishi? What is the law, what are the benedicti
 
 ## २६ एको गौरेक
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/08/009_virAT/26_eko_gaureka.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-एको᳓ गौ᳓रे᳓क एकऋषि᳓रे᳓कं धा᳓मैकधा᳓शि᳓षः।  
+ए᳓को गौ᳓रे᳓क एकऋषि᳓रे᳓कं धा᳓मैकधा᳓शि᳓षः।  
 यक्षं᳓ पृथिव्या᳓मेकवृ᳓देकर्तु᳓र्ना᳓ति रिच्यते ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/009_virAT/26_eko_gaureka.md">
-<details open><summary><h3>२६ एको गौरेक ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ एको गौरेक ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. One \[is\] the ox, one the sole seer, one the abode, singly the  
 blessings; the monster on the earth \[is\] single; the sole season is  
 not in excess.
 
-##### Notes
+###### Notes
 Again Ppp. reads *sāma* for *dhāma*, and all the mss. (with Ppp.) have  
 *ekaṛṣís* but *ekartús*.  
   
@@ -2973,10 +2975,10 @@ Anukr. here says *kutaḥ*.⌋
 One is the Cow, one is the Single Spirit, one is the law, single are benedictions. The Spirit dwelling on the earth is single: the Single Season never is transcended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒को गौरेक॑ एकऋ॒षिरेकं॒ धामै॑क॒धाशिषः॑।  
-य॒क्षं पृ॑थि॒व्यामे॑क॒वृदे॑क॒र्तुर्नाति॑ रिच्यते ॥
+ए᳓को गौ᳓र् ए᳓क एकऋषि᳓र् ए᳓कं धा᳓मैकधा᳓शि᳓षः ।  
+यक्षं᳓ पृथिव्या᳓म् एकवृ᳓द् एकर्तु᳓र् ना᳓ति रिच्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

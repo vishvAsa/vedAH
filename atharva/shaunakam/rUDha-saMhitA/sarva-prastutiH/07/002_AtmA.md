@@ -46,15 +46,15 @@ Praise of Atharvan
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/002_AtmA/01_atharvANaM_pitaram.md">
-<details open><summary><h3>०१ अथर्वाणं पितरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अथर्वाणं पितरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Father Atharvan, god-relative, mother's fœtus, father's spirit  
 (*ásu*), young, who understands (*cit*) with the mind this sacrifice—him  
 mayest thou proclaim to us here, here mayest thou speak.
 
-##### Notes
+###### Notes
 Ppp. has a quite different version, reading *viśvadevam* instead of  
 *devabandhum* in **a**, and, for **c, d**, *ayaṁ ciketā ’mṛtasya dhāma  
 nityasya rājaṣ paridhir apaśyat*. The second half-verse is the same with  
@@ -68,10 +68,10 @@ reads the second *iha* as accentless. Cf. *Gram.* §1260 **c**.⌋
 Invoke for us, proclaim in sundry places, the kinsman of the Gods, our sire Atharvan, His mother's germ, his father's breath, the youthful, who with his mind hath noticed this oblation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथ॑र्वाणं पि॒तरं॑ दे॒वब॑न्धुं मा॒तुर्गर्भं॑ पि॒तुरसुं॒ युवा॑नम्।  
-य इ॒मं य॒ज्ञं मन॑सा चि॒केत॒ प्र णो॑ वोच॒स्तमि॒हेह ब्र॑वः ॥
+अ᳓थर्वाणं पित᳓रं देव᳓बन्धुं मातु᳓र् ग᳓र्भं पितु᳓र् अ᳓सुं यु᳓वानम् ।  
+य᳓ इमं᳓ यज्ञ᳓म् म᳓नसा चिके᳓त प्र᳓ णो वोचस् त᳓म् इहे᳓ह᳓ ब्रवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

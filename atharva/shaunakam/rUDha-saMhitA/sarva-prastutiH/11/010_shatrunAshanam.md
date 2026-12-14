@@ -41,14 +41,14 @@ Translated: Ludwig, p. 531; Henry, 129, 169; Griffith, ii. 88; Bloomfield, 126, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/01_uttiShThata_sam.md">
-<details open><summary><h3>०१ उत्तिष्ठत सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत्तिष्ठत सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Stand ye up, equip yourselves, ye specters, together with ensigns; ye  
 serpents, other-folks, demons, run after our enemies.
 
-##### Notes
+###### Notes
 ⌊Pāda **a** = 9. 2 **a**, 26 **b**; **c** = 9. 16 **e**.⌋
 </details>
 
@@ -57,10 +57,10 @@ serpents, other-folks, demons, run after our enemies.
 Rise up, with all your banners rise; prepare your strength, ye vapoury Forms! Serpents and fiends and Other Folk, charge and pursue our enemies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठत॒ सं न॑ह्यध्व॒मुदा॑राः के॒तुभिः॑ स॒ह।  
-सर्पा॒ इत॑रजना॒ रक्षां॑स्य॒मित्रा॒ननु॑ धावत ॥
+उ᳓त् तिष्ठत सं᳓ नह्यध्वम् उ᳓दाराः केतु᳓भिः सह᳓ ।  
+स᳓र्पा इ᳓तरजना र᳓क्षांस्य् अमि᳓त्रान् अ᳓नु धावत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -125,16 +125,16 @@ Rise up, with all your banners rise; prepare your strength, ye vapoury Forms! Se
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/02_IshAM_vo.md">
-<details open><summary><h3>०२ ईशां वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ईशां वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Your mastery I know, \[your\] kingdom, O Trishandhi, together with  
 red ensigns; what in the atmosphere, what in the sky, and what men  
 (*mānavá*) \[are\] on the earth, let those ill-named ones sit (?  
 *upa-ās*) in the mind (*cétas*) of Trishandhi.
 
-##### Notes
+###### Notes
 The translation implies *veda rā́jyam* in **a**, while all the  
 *pada*-mss. treat the word as a compound (*veda॰rā́jyani*). The comm.  
 takes *veda* as an independent word, but renders it as a 3d sing., with  
@@ -152,11 +152,11 @@ beginning *trisandhe tve* ("= *tava*"); explaining *upāsatām* by
 Let those who bear an evil name, in air, in heaven on earth, and men, After Trishandhi's will, revere your power, the sway that Know- ledge gives, together with your ruddy flags.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒शां वो॑ वेद॒ राज्यं॒ त्रिष॑न्धे अरु॒णैः के॒तुभिः॑ स॒ह।  
-ये अ॒न्तरि॑क्षे॒ ये दि॒वि पृ॑थि॒व्यां ये च॑ मान॒वाः।  
-त्रिष॑न्धे॒स्ते चेत॑सि दु॒र्णामा॑न॒ उपा॑सताम् ॥
+ईशां᳓ वो वेद रा᳓ज्यं त्रि᳓षन्धे अरुणैः᳓ केतु᳓भिः सह᳓ ।  
+ये᳓ अन्त᳓रिक्षे ये᳓ दिवि᳓ पृथिव्यां᳓ ये᳓ च मनवाः᳓ ।  
+त्रि᳓षन्धेस् ते᳓ चे᳓तसि दुर्णा᳓मान उ᳓पासताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -229,7 +229,7 @@ Let those who bear an evil name, in air, in heaven on earth, and men, After Tris
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/03_ayomukhAH_sUchImukhA.md">
-<details open><summary><h3>०३ अयोमुखाः सूचीमुखा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अयोमुखाः सूचीमुखा ...{Loading}...</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Metal-headed, point-headed, barb-headed, flesh-eating, with the speed of wind, stick to the enemies, together with the three-pronged vajra.
@@ -237,13 +237,13 @@ Metal-headed, point-headed, barb-headed, flesh-eating, with the speed of wind, s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Iron-(*áyas-*)mouthed, needle-mouthed, likewise  
 thorn-tree-(*vikan̄kaṭī-*)mouthed, let the flesh-eaters, of  
 wind-swiftness, fasten on our enemies with the three-jointed  
 (*tríṣandhi*) thunderbolt.
 
-##### Notes
+###### Notes
 The comm. regards the epithets as signifying flesh-eating birds, and  
 supplies ⌊alternatively⌋ 'sent forth' (*preritās*) to the concluding  
 instrumentals.
@@ -254,10 +254,10 @@ instrumentals.
 Let those with iron faces, with faces like needles or like combs, Flesh-eaters, rapid as the wind, cling closely to our foemen with Trishandhi for their thunderbolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयो॑मुखाः सू॒चीमु॑खा॒ अथो॑ विकङ्क॒तीमु॑खाः।  
-क्र॒व्यादो॒ वात॑रंहस॒ आ स॑जन्त्व॒मित्रा॒न्वज्रे॑ण॒ त्रिष॑न्धिना ॥
+अ᳓योमुखाः सूची᳓मुखा अ᳓थो विकङ्कती᳓मुखाः ।  
+क्रव्या᳓दो वा᳓तरंहसः आ᳓ सजन्त्व् अमि᳓त्रान् व᳓ज्रेण त्रि᳓षन्धिना ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -319,14 +319,14 @@ Let those with iron faces, with faces like needles or like combs, Flesh-eaters, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/04_antardhehi_jAtaveda.md">
-<details open><summary><h3>०४ अन्तर्धेहि जातवेद ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अन्तर्धेहि जातवेद ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O Jatavedas, Aditya, put thou between much human flesh; let this army  
 of Trishandhi be well-placed in my control.
 
-##### Notes
+###### Notes
 Most of SPP's *pada*-mss. give *sénāḥ* in **c**; no such reading has  
 been noted among our mss. One would like to improve meter and sense  
 together by emending *tríṣandhes* to *-dhinā*, understanding the 'army'  
@@ -340,10 +340,10 @@ corpses of our enemies hide the sun'!
 Omniscient Aditya, make full many a corpse to disappear. Let this devoted army of Trishandhi be in my control.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तर्धे॑हि जातवेद॒ आदि॑त्य॒ कुण॑पं ब॒हु।  
-त्रिष॑न्धेरि॒यं सेना॒ सुहि॑तास्तु मे॒ वशे॑ ॥
+अन्त᳓र् धेहि जातवेद आ᳓दित्य कु᳓णपम् बहु᳓ ।  
+त्रि᳓सन्धेर् इयं᳓ से᳓ना सु᳓हितास्तु मे व᳓शे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -407,14 +407,14 @@ Omniscient Aditya, make full many a corpse to disappear. Let this devoted army o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/05_uttiShTha_tvam.md">
-<details open><summary><h3>०५ उत्तिष्ठ त्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ उत्तिष्ठ त्वम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Stand thou up, O god-folk, O Arbudi, with the army; this tribute is  
 offered (*ā-hu*) to you ⌊pl.⌋; the offering \[is\] dear to Trishandhi.
 
-##### Notes
+###### Notes
 The comm. reads *āhutis* (for *-tas*) in **c**, and āhutipriyā as  
 compound in **d**. ⌊In some copies the *i* of *priyā* is broken.⌋
 </details>
@@ -424,10 +424,10 @@ compound in **d**. ⌊In some copies the *i* of *priyā* is broken.⌋
 Rise up, O Godlike Being, rise, Arbudi, with thine army: this, Tribute is sacrificed to thee, Trishandhi's welcome offering
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ॒ त्वं दे॑वज॒नार्बु॑दे॒ सेन॑या स॒ह।  
-अ॒यं ब॒लिर्व॒ आहु॑त॒स्त्रिष॑न्धे॒राहु॑तिः प्रि॒या ॥
+उ᳓त् तिष्ठ त्वं᳓ देवजना᳓र्बुदे से᳓नया सह᳓ ।  
+अयं᳓ बलि᳓र् व आ᳓हुतस् त्रि᳓षन्धेर् आ᳓हुतिः प्रिया᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -492,15 +492,15 @@ Rise up, O Godlike Being, rise, Arbudi, with thine army: this, Tribute is sacrif
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/06_shitipadI_sam.md">
-<details open><summary><h3>०६ शितिपदी सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शितिपदी सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let the white-footed one tie together, this shaft (*śaravyā̀*),  
 four-footed; O witchcraft, be thou for our enemies, together with the  
 army of Trishandhi.
 
-##### Notes
+###### Notes
 The comm. reads for *dyatu*, in **a**, *patatu:* cf. vs. 7 **a**. By  
 *śitipadī* he understands a white-footed cow, called a *śaravyà* as  
 being a *śarūṇām bāṇānāṁ samūhaḥ*.
@@ -511,10 +511,10 @@ being a *śarūṇām bāṇānāṁ samūhaḥ*.
 May this four-footed White-foot, may this arrow brace and bind thee fast: Together with Trishandhi's host, be thou, O Witchcraft, meant for foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॑तिप॒दी सं द्य॑तु शर॒व्ये॒३॒॑यं चतु॑ष्पदी।  
-कृत्ये॒ऽमित्रे॑भ्यो भव॒ त्रिष॑न्धेः स॒ह सेन॑या ॥
+शितिपदी᳓ सं᳓ द्यतु शरव्ये᳙यं᳓ च᳓तुष्पदी ।  
+कृ᳓त्ये ऽमि᳓त्रेभ्यो भव त्रि᳓षन्धेः सह᳓ से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -577,15 +577,15 @@ May this four-footed White-foot, may this arrow brace and bind thee fast: Togeth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/07_dhUmAxI_sam.md">
-<details open><summary><h3>०७ धूमाक्षी सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ धूमाक्षी सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let the smoke-eyed (f.) one fall together, and the crop-eared one  
 (f.) yell; it being conquered by the army of Trishandhi, let the ensigns  
 be red.
 
-##### Notes
+###### Notes
 The comm. supplies *parakīye bale* to *jité;* the *pada*-reading (simply  
 *jité*) forbids us to regard the word as fem. dual. He takes the  
 epithets in the first half-verse first as applying to the enemy's army,  
@@ -598,10 +598,10 @@ translated by Bloomfield, as noted above (see 9. 7), at AJP. xi. 340.
 Down let the dim-eyed demon fly, and let her shorteared sister shriek: Red be the banners when the host of Arbudi hath won the day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धू॑मा॒क्षी सं प॑ततु कृधुक॒र्णी च॑ क्रोशतु।  
-त्रिष॑न्धेः॒ सेन॑या जि॒ते अ॑रु॒णाः स॑न्तु के॒तवः॑ ॥
+धूमाक्षी᳓ सं᳓ पततु कृधुकर्नी᳓ च क्रोशतु ।  
+त्रि᳓षन्धेः से᳓नया जिते᳓ अरुणाः᳓ सन्तु केत᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -664,16 +664,16 @@ Down let the dim-eyed demon fly, and let her shorteared sister shriek: Red be th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/08_avAyantAM_paxiNo.md">
-<details open><summary><h3>०८ अवायन्तां पक्षिणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अवायन्तां पक्षिणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Let the winged ones descend, the birds, they that go about in the  
 atmosphere, in the sky; let the wild beasts, the flies, take hold  
 together; let the raw-flesh-eating vultures scratch at the human  
 carrion.
 
-##### Notes
+###### Notes
   
   
   
@@ -688,10 +688,10 @@ The comm. explains *radantām* by *svatuṇḍāiḥ pādāiś ca vilikhantu*.
 Let all the birds that move on wings come downward, all fowls that roam the heavens and air's midregion. Let beasts of prey and flies attacks, and vultures that eat raw flesh mangle and gnaw the carcase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अवा॑यन्तां प॒क्षिणो॒ ये वयां॑स्य॒न्तरि॑क्षे दि॒वि ये चर॑न्ति।  
-श्वाप॑दो॒ मक्षि॑काः॒ सं र॑भन्तामा॒मादो॒ गृध्राः॒ कुण॑पे रदन्ताम् ॥
+अ᳓वायन्तां पक्षि᳓णो ये᳓ व᳓यांस्य् अन्त᳓रिक्षे दिवि᳓ ये᳓ च᳓रन्ति ।  
+श्वा᳓पदो म᳓क्षिकाः सं᳓ रभन्ताम् आमा᳓दो गृ᳓ध्राः कु᳓णपे रदन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -758,15 +758,15 @@ Let all the birds that move on wings come downward, all fowls that roam the heav
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/09_yAmindreNa_sandhAm.md">
-<details open><summary><h3>०९ यामिन्द्रेण सन्धाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यामिन्द्रेण सन्धाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The agreement (*saṁdhā*) which thou hast agreed on with Indra and  
 with the *bráhman*, O Brihaspati, by that Indra-agreement do I call  
 hither all the gods: conquer ye on this side, not on that!
 
-##### Notes
+###### Notes
 The comm. (with two or three of SPP's authorities) reads *-adhattās* in  
 **a**; and he treats *indra-saṁdhayā* as two independent words in **c**.  
 *Saṁdhā́m* in **a** is clearly proved an intrusion by the meter.
@@ -777,10 +777,10 @@ The comm. (with two or three of SPP's authorities) reads *-adhattās* in
 By that same binding treaty which thou madest, Brihaspati! with Indra! and with Brahma, By Indra's pledge I bid the Gods come hither. Conquer on this side, not on their side yonder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यामिन्द्रे॑ण सं॒धां स॒मध॑त्था॒ ब्रह्म॑णा च बृहस्पते।  
-तया॒हमि॑न्द्रसं॒धया॒ सर्वा॑न्दे॒वानि॒ह हु॑व इ॒तो ज॑यत॒ मामुतः॑ ॥
+या᳓म् इ᳓न्द्रेण संधां᳓ सम᳓धत्था ब्र᳓ह्मणा च बृहस्पते ।  
+त᳓याह᳓म् इन्द्रसंध᳓या स᳓र्वान् देवा᳓न् इह᳓ हुव इतो᳓ जयत मा᳓मु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -849,15 +849,15 @@ By that same binding treaty which thou madest, Brihaspati! with Indra! and with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/10_bRhaspatirAngirasa_RShayo.md">
-<details open><summary><h3>१० बृहस्पतिराङ्गिरस ऋषयो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० बृहस्पतिराङ्गिरस ऋषयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Brihaspati of the An̄giras race, the seers sharpened by the  
 *bráhman*, set up (*ā-śri*) in the sky the Asura-destroying weapon,  
 Trishandhi.
 
-##### Notes
+###### Notes
 One would like to emend *ān̄girasás* to *án̄girasas* (as Ludwig  
 translates). The comm. renders *ā́ ’śrayan* by *asevanta*, as if it were  
 *ā́ ’śrayanta*.
@@ -868,10 +868,10 @@ translates). The comm. renders *ā́ ’śrayan* by *asevanta*, as if it were
 Brihaspati Angirasa, Rishis made strong and keen by prayer, Have set Trishandhi in the heaven, dire weapon that destroys the fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑राङ्गिर॒स ऋष॑यो॒ ब्रह्म॑संशिताः।  
-अ॑सुर॒क्षय॑णं व॒धं त्रिष॑न्धिं दि॒व्याश्र॑यन् ॥
+बृ᳓हस्प᳓तिर् आङ्गिरस᳓ ऋ᳓षयो ब्र᳓ह्मसंशिताः ।  
+असुरक्ष᳓यणं वधं᳓ त्रि᳓षन्धिम् दिव्य् आ᳓स्रयन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -932,14 +932,14 @@ Brihaspati Angirasa, Rishis made strong and keen by prayer, Have set Trishandhi 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/11_yenAsau_gupta.md">
-<details open><summary><h3>११ येनासौ गुप्त ...{Loading}...</h3></summary>
+<details open><summary><h6>११ येनासौ गुप्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. By whom yonder sun, and Indra, both stand protected—Trishandhi the  
 gods shared, in order to both force and strength.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -947,10 +947,10 @@ gods shared, in order to both force and strength.
 The Gods enjoyed Trishandhi for the sake of energy and power, Him under whose protection, both, Indra and yon Aditya stand.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॒सौ गु॒प्त आ॑दि॒त्य उ॒भाविन्द्र॑श्च॒ तिष्ठ॑तः।  
-त्रिष॑न्धिं दे॒वा अ॑भज॒न्तौज॑से च॒ बला॑य च ॥
+ये᳓नासौ᳓ गुप्त᳓ आदित्य᳓ उभा᳓व् इ᳓न्द्रश् च ति᳓ष्ठतः ।  
+त्रि᳓षन्धिं देवा᳓ अभजन्तौ᳓जसे च ब᳓लाय च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1016,15 +1016,15 @@ The Gods enjoyed Trishandhi for the sake of energy and power, Him under whose pr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/12_sarvAMllokAntsamajayandevA_AhutyAnayA.md">
-<details open><summary><h3>१२ सर्वांल्लोकान्त्समजयन्देवा आहुत्यानया ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ सर्वांल्लोकान्त्समजयन्देवा आहुत्यानया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. All worlds did the gods completely conquer by means of that  
 offering (*ā́huti*)—the thunderbolt which Brihaspati of the An̄giras race  
 poured, an Asura-destroying weapon.
 
-##### Notes
+###### Notes
 'Poured,' i.e. 'cast': a term used also elsewhere of the thunderbolt  
 (BR. vii. 980).
 </details>
@@ -1034,10 +1034,10 @@ poured, an Asura-destroying weapon.
 The Gods, victorious, won themselves all worlds by this oblation, which Brihaspati Angirasa effused, a very thunderbolt, a weapon to destory the friends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वां॑ल्लो॒कान्त्सम॑जयन्दे॒वा आहु॑त्या॒नया॑।  
-बृह॒स्पति॑राङ्गिर॒सो वज्रं॒ यमसि॑ञ्चतासुर॒क्षय॑णं व॒धम् ॥
+स᳓र्वांल् लोका᳓न्त् स᳓म् अजयन् देवा᳓ आ᳓हुत्यान᳓या ।  
+बृ᳓हस्प᳓तिर् आङ्गिरसो᳓ व᳓ज्रं य᳓म् अ᳓सिञ्चतासुरक्ष᳓यणं वध᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1102,15 +1102,15 @@ The Gods, victorious, won themselves all worlds by this oblation, which Brihaspa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/13_bRhaspatirAngiraso_vajram.md">
-<details open><summary><h3>१३ बृहस्पतिराङ्गिरसो वज्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ बृहस्पतिराङ्गिरसो वज्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. The thunderbolt which Brihaspati of the An̄giras race poured, an  
 Asura-destroying weapon—therewith do I blot out (*ni-lip*) yon army, O  
 Brihaspati; I slay the enemies with force.
 
-##### Notes
+###### Notes
 The comm. renders *ní limpāmi* by *nitarāṁ chinadmi*. He also has the  
 strange reading *amūs* for *amūm* before *sénām*.
 </details>
@@ -1120,10 +1120,10 @@ strange reading *amūs* for *amūm* before *sénām*.
 That fiend-destroying weapon which Brihaspati Angirasa poured out and made a thunderbolt. Even therewith, Brihaspati, I brush that hostile armament, and strike the foemen down with might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॒स्पति॑राङ्गिर॒सो वज्रं॒ यमसि॑ञ्चतासुर॒क्षय॑णं व॒धम्।  
-तेना॒हम॒मूं सेनां॒ नि लि॑म्पामि बृहस्पते॒ऽमित्रा॑न्ह॒न्म्योज॑सा ॥
+बृ᳓हस्प᳓तिर् आङ्गिरसो᳓ व᳓ज्रं य᳓म् अ᳓सिञ्चतासुरक्ष᳓यणं वध᳓म् ।  
+ते᳓नाह᳓म् अमूं᳓ से᳓नां नि᳓ लिम्पामि बृहस्पते ऽमि᳓त्रान् हन्म्य् ओ᳓जसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1191,15 +1191,15 @@ That fiend-destroying weapon which Brihaspati Angirasa poured out and made a thu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/14_sarve_devA.md">
-<details open><summary><h3>१४ सर्वे देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ सर्वे देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. All the gods come over hither, who partake of \[the offering\] made  
 with *váṣat;* enjoy ye this offering; conquer ye on this side, not on  
 that!
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1207,10 +1207,10 @@ that!
 Over to us come all the Gods who eat the hallowed sacrifice With this oblation be ye pleased: conquer on this side, not on that.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ दे॒वा अ॒त्याय॑न्ति॒ ये अ॒श्नन्ति॒ वष॑ट्कृतम्।  
-इ॒मां जु॑षध्व॒माहु॑तिमि॒तो ज॑यत॒ मामुतः॑ ॥
+स᳓र्वे देवा᳓ अत्या᳓यन्ति ये᳓ अश्न᳓न्ति व᳓षट्कृतम् ।  
+इमां᳓ जुषध्वम् आ᳓हुतिम् इतो᳓ जयत मा᳓मु᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1274,15 +1274,15 @@ Over to us come all the Gods who eat the hallowed sacrifice With this oblation b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/15_sarve_devA.md">
-<details open><summary><h3>१५ सर्वे देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ सर्वे देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Let all the gods come over hither; the offering \[is\] dear to  
 Trishandhi; defend ye the great agreement by which in the beginning the  
 Asuras were conquered.
 
-##### Notes
+###### Notes
 The comm. appears to read in **a** *-yanti*, as in vs. 14 **a**, but he  
 interprets it as an imperative this time.
 </details>
@@ -1292,10 +1292,10 @@ interprets it as an imperative this time.
 Over,to us let all Gods come: dear is Trishandhi's offering. Keen the great pledge through which, of old, the Asuras were overthrown.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वे॑ देवा अ॒त्याय॑न्तु॒ त्रिष॑न्धे॒राहु॑तिः प्रि॒या।  
-सं॒धां म॑ह॒तीं र॑क्षत॒ ययाग्रे॒ असु॑रा जि॒ताः ॥
+स᳓र्वे देवा अत्या᳓यन्तु त्रि᳓षन्धेर् आ᳓हुतिः प्रिया᳓ ।  
+संधां᳓ महतीं᳓ रक्षत य᳓या᳓ग्रे अ᳓सुरा जिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1360,16 +1360,16 @@ Over,to us let all Gods come: dear is Trishandhi's offering. Keen the great pled
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/16_vAyuramitrANAmiShvagrANyAnchatu_indra.md">
-<details open><summary><h3>१६ वायुरमित्राणामिष्वग्राण्याञ्चतु इन्द्र ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ वायुरमित्राणामिष्वग्राण्याञ्चतु इन्द्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Let Vāyu bend up the arrow-points of the enemies; let Indra break  
 back their arms; let them not be able to set the arrow; let Āditya make  
 their missile weapon (*astrá*) disappear; let the moon put (*yu*) them  
 on the track of what is not gone.
 
-##### Notes
+###### Notes
 The last clause is very doubtful and difficult; the comm. gives no aid,  
 explaining with *aprāptasyā ”jigamiṣataḥ śatroḥ...panthānam  
 asmatprāptyupāyabhūtam mārgaṁ yutāṁ tataḥ pṛthakkurutām* (taking *yutām*  
@@ -1383,11 +1383,11 @@ arthaḥ*. He divides the verse into two, making the second begin with
 Let Vayu bend the arrow-points of those who are our enemies. Let Indra break their arms away: no power to lay the shaft be theirs! Aditya utterly destroy their missile! Chandramas bar the path of him who lingers!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒युर॒मित्रा॑णामिष्व॒ग्राण्याञ्च॑तु।  
-इन्द्र॑ एषां बा॒हून्प्रति॑ भनक्तु॒ मा श॑कन्प्रति॒धामिषु॑म्।  
-आ॑दि॒त्य ए॑षाम॒स्त्रं वि ना॑शयतु च॒न्द्रमा॑ युता॒मग॑तस्य॒ पन्था॑म् ॥
+वायु᳓र् अमि᳓त्राणाम् इष्वग्रा᳓ण्य् आ᳓ञ्चतु ।  
+इ᳓न्द्र एषां बहू᳓न् प्र᳓ति भनक्तु मा᳓ शकन् प्रतिधा᳓म् इ᳓षुम् ।  
+आदित्य᳓ एषाम् अस्त्रं᳓ वि᳓ नाशयतु चन्द्र᳓मा युताम् अ᳓गतस्य प᳓न्थाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1461,16 +1461,16 @@ Let Vayu bend the arrow-points of those who are our enemies. Let Indra break the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/17_yadi_preyurdevapurA.md">
-<details open><summary><h3>१७ यदि प्रेयुर्देवपुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ यदि प्रेयुर्देवपुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. If they have gone forward to the gods' strongholds, have made the  
 *bráhman* their defenses; if (? *yát*) they have encouraged (?  
 *upa-vac*) themselves, making a body-protection, a complete  
 protection—all that do thou make sapless.
 
-##### Notes
+###### Notes
 The verse occurred above as v. 8. 6, and the comm. declines to repeat  
 his explanation there given—which, however, is not in our hands.
 </details>
@@ -1480,10 +1480,10 @@ his explanation there given—which, however, is not in our hands.
 If they have issued forth strongholds of Gods, and made their shields of prayer, Gaining protection for their lives, protection round about, make all their instigation powerless
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ प्रे॒युर्दे॑वपु॒रा ब्रह्म॒ वर्मा॑णि चक्रि॒रे।  
-त॑नू॒पानं॑ परि॒पाणं॑ कृण्वा॒ना यदु॑पोचि॒रे सर्वं॒ तद॑र॒सं कृ॑धि ॥
+य᳓दि प्रेयु᳓र् देवपुरा᳓ ब्र᳓ह्म व᳓र्माणि चक्रिरे᳓ ।  
+तनूपा᳓नं परिपा᳓णं कृण्वाना᳓ य᳓द् उपोचिरे᳓ स᳓र्वं त᳓द् अरसं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1549,15 +1549,15 @@ If they have issued forth strongholds of Gods, and made their shields of prayer,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/18_kravyAdAnuvartayanmRtyunA_cha.md">
-<details open><summary><h3>१८ क्रव्यादानुवर्तयन्मृत्युना च ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ क्रव्यादानुवर्तयन्मृत्युना च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Causing to follow the *puróhita* with the flesh-eating \[fire\] and  
 with death, O Trishandhi, go forth with the army; conquer the enemies;  
 go forward.
 
-##### Notes
+###### Notes
 The last pāda is identical with iii. 19. 8 **c**.
 </details>
 
@@ -1566,10 +1566,10 @@ The last pāda is identical with iii. 19. 8 **c**.
 With the Flesh-eater and with Death, following the Purohita, On! forward with Trishandhi's host! conquering enemies advance!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्र॒व्यादा॑नुव॒र्तय॑न्मृ॒त्युना॑ च पु॒रोहि॑तम्।  
-त्रिष॑न्धे॒ प्रेहि॒ सेन॑या जयामित्रा॒न्प्र प॑द्यस्व ॥
+क्रव्या᳓दानुवर्त᳓यन् मृत्यु᳓ना च पुरो᳓हितम् ।  
+त्रि᳓षन्धे प्रे᳓हि से᳓नया जयामित्रान् प्र᳓ पद्यस्व ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1633,14 +1633,14 @@ With the Flesh-eater and with Death, following the Purohita, On! forward with Tr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/19_triShandhe_tamasA.md">
-<details open><summary><h3>१९ त्रिषन्धे तमसा ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ त्रिषन्धे तमसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. O Trishandhi, do thou envelop our enemies with darkness; of them  
 yonder, thrust forth by the speckled butter, let none soever be freed.
 
-##### Notes
+###### Notes
 The last half-verse is nearly identical with viii. 8. 19 **c, d**. ⌊For  
 the stock-phrase **d**, see iii. 19. 8, note.⌋
 </details>
@@ -1650,10 +1650,10 @@ the stock-phrase **d**, see iii. 19. 8, note.⌋
 Do thou, Trishandhi, with the gloom of darkness compass round our foes; Let none escape of them expelled with speckled butter mixt with curds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिष॑न्धे॒ तम॑सा॒ त्वम॒मित्रा॒न्परि॑ वारय।  
-पृ॑षदा॒ज्यप्र॑णुत्तानां॒ मामीषां॑ मोचि॒ कश्च॒न ॥
+त्रि᳓षन्धे त᳓मसा त्व᳓म् अमि᳓त्रान् प᳓रि वारय ।  
+पृषदाज्य᳓प्रणुत्तानां मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1716,15 +1716,15 @@ Do thou, Trishandhi, with the gloom of darkness compass round our foes; Let none
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/20_shitipadI_sam.md">
-<details open><summary><h3>२० शितिपदी सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० शितिपदी सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Let the white-footed one (f.) fall upon (? *sam-pat*) yonder lines  
 of our enemies; let yonder armies of our enemies be confounded today, O  
 Nyarbudi.
 
-##### Notes
+###### Notes
 The second pāda is identical with 9. 18 **b**; to be put in any  
 connection with it, the words of the first pāda require to be rendered  
 otherwise than in 6 **a**, 7 **a**, above. The comm. again reads *śucas*  
@@ -1736,10 +1736,10 @@ for *sicas*, as in the other passage ⌊9. 18: comm. p. 181¹⁷⌋.
 Let White-foot fall upon those wings of our opponents' arma- ment; Mazed and bewildered be those hands of foes this day, O Nyar- budi.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॑तिप॒दी सं प॑तत्व॒मित्रा॑नाम॒मूः सिचः॑।  
-मुह्य॑न्त्व॒द्यामूः सेना॑ अ॒मित्रा॑णां न्यर्बुदे ॥
+शितिपदी᳓ सं᳓ पतत्व् अमि᳓त्रानाम् अमूः᳓ शि᳓चः ।  
+मु᳓ह्यन्त्व् अद्या᳓मूः᳓ से᳓नाः अमि᳓त्रानां न्यर्बुदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1802,14 +1802,14 @@ Let White-foot fall upon those wings of our opponents' arma- ment; Mazed and bew
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/21_mUDhA_amitrA.md">
-<details open><summary><h3>२१ मूढा अमित्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ मूढा अमित्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Confounded \[be\] our enemies, O Nyarbudi; slay thou of them each  
 best man (*vára*); slay \[them\] with this army.
 
-##### Notes
+###### Notes
 The comm. strangely reads *amitrān* beside *mūḍhās*. ⌊The rationale of  
 his variant is perhaps as in 9. 6 above (*nnya* = *nya*). The  
 *pada*-text has *amítrāḥ*. But the comm. also takes *mūḍhāḥ* as =  
@@ -1821,10 +1821,10 @@ his variant is perhaps as in 9. 6 above (*nnya* = *nya*). The
 Mazed are the foemen, Nyarbudi! Slay thou each bravest man of them: with this our army slaughter them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒ढा अ॒मित्रा॑ न्यर्बुदे ज॒ह्ये᳡षां॒ वरं॑वरम्।  
-अ॒नया॑ जहि॒ सेन॑या ॥
+मूढा᳓ अमि᳓त्रा न्यर्बुदे जह्य् ए᳙षां व᳓रंवरम् ।  
+अन᳓या जहि से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1884,15 +1884,15 @@ Mazed are the foemen, Nyarbudi! Slay thou each bravest man of them: with this ou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/22_yashcha_kavachI.md">
-<details open><summary><h3>२२ यश्च कवची ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यश्च कवची ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Whoever is mailed, and who without mail, and what enemy is in march  
 (? *ájman*); by bowstring-fetters, by mail-fetters, smitten by the march  
 let him lie.
 
-##### Notes
+###### Notes
 The mss. are in good part awkward about the combination *jm* (in  
 *ajmani*, *ajmanā*), writing what looks like a *ṭm* or *pm*, but there  
 is no real variant. The comm. explains *ájman* as *ajati gacchaty anene  
@@ -1905,10 +1905,10 @@ is no real variant. The comm. explains *ájman* as *ajati gacchaty anene
 Low lie the warrior, mailed, unmailed, each foeman in the rush of war. Down-smitten with the strings of bows, the fastenings of mail, the charge!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑ कव॒ची यश्चा॑कव॒चो॒३॒॑मित्रो॒ यश्चाज्म॑नि।  
-ज्या॑पा॒शैः क॑वचपा॒शैरज्म॑ना॒भिह॑तः शयाम् ॥
+य᳓श् च कवची᳓ य᳓श् चाकवचो᳓ ऽमि᳓त्रो य᳓श् चा᳓ज्मनि ।  
+ज्यापाशैः᳓ कवचपाशै᳓र् अ᳓ज्मनाभि᳓हतः शयाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1974,14 +1974,14 @@ Low lie the warrior, mailed, unmailed, each foeman in the rush of war. Down-smit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/23_ye_varmiNo.md">
-<details open><summary><h3>२३ ये वर्मिणो ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ ये वर्मिणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Who have defenses, who have no defenses, and the enemies who have  
 defenses—all those, O Arbudi, being slain, let dogs eat on the ground.
 
-##### Notes
+###### Notes
 The accent *yé ‘varmā́ṇaḥ*, though read by all the mss. ⌊save R.⌋, is  
 wholly inadmissible, and should be emended to *yè ‘v-*.
 </details>
@@ -1991,10 +1991,10 @@ wholly inadmissible, and should be emended to *yè ‘v-*.
 The armour-clad, the armourless, enemies clothed with coats of mail, All these struck down, O Arbudi, let dogs devour upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये व॒र्मिणो॒ येऽव॒र्माणो॑ अ॒मित्रा॒ ये च॑ व॒र्मिणः॑।  
-सर्वां॒स्ताँ अ॑र्बुदे ह॒ताञ्छ्वानो॑ऽदन्तु॒ भूम्या॑म् ॥
+ये᳓ वर्मि᳓णो ये᳓ ऽवर्मा᳓णो अमि᳓त्रा ये᳓ च वर्मि᳓णः ।  
+स᳓र्वांस् ताँ᳓ अर्बुदे हतां᳓ छ्वा᳓नो ऽदन्तु भू᳓म्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2060,15 +2060,15 @@ The armour-clad, the armourless, enemies clothed with coats of mail, All these s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/24_ye_rathino.md">
-<details open><summary><h3>२४ ये रथिनो ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ ये रथिनो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. Who have chariots, who have no chariots, those without seats and  
 they who have seats (*sādá*)—all those, being slain, let vultures,  
 falcons, birds (*patatrín*) eat.
 
-##### Notes
+###### Notes
   
   
   
@@ -2084,10 +2084,10 @@ The comm. explains *asādās* by *aśvādiyānarahitāḥ padātayaḥ*, and
 Car-borne and carless fighting men, riders and those who go on foot, All these, struck down, let vultures, kites, and all, the birds of air devour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये र॒थिनो॒ ये अ॑र॒था अ॑सा॒दा ये च॑ सा॒दिनः॑।  
-सर्वा॑नदन्तु॒ तान्ह॒तान्गृध्राः॑ श्ये॒नाः प॑त॒त्रिणः॑ ॥
+ये᳓ रथि᳓नो ये᳓ अरथा᳓ असादा᳓ ये᳓ च सादि᳓नः ।  
+स᳓र्वान् अदन्तु ता᳓न् हता᳓न् गृ᳓ध्राः श्येनाः᳓ पतत्रि᳓णः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2153,14 +2153,14 @@ Car-borne and carless fighting men, riders and those who go on foot, All these, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/25_sahasrakuNapA_shetAmAmitrI.md">
-<details open><summary><h3>२५ सहस्रकुणपा शेतामामित्री ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ सहस्रकुणपा शेतामामित्री ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Let the army of our enemies lie with thousand corpses (-*kúṇapa*) in  
 the conflict of weapons, pierced through, cut to pieces (?).
 
-##### Notes
+###### Notes
 The obscure *kakajā́kṛtā* at the end is guessed by the comm. to mean  
 *kutsitajananā vilolajananā vā kṛtā;* he attempts no etymology, but  
 evidently sees in it the root *jā*. In **a** he has the strange reading  
@@ -2172,10 +2172,10 @@ evidently sees in it the root *jā*. In **a** he has the strange reading
 Low let the hostile army lie, thousands of corpses, on the ground, Pierced through and rent to pieces where the deadly weapons clash in fight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑कुणपा शेतामामि॒त्री सेना॑ सम॒रे व॒धाना॑म्।  
-विवि॑द्धा कक॒जाकृ॑ता ॥
+सह᳓स्रकुणपा शेताम् आमित्री᳓ से᳓ना समरे᳓ वधा᳓नाम् ।  
+वि᳓विद्धा ककजा᳓कृता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2234,15 +2234,15 @@ Low let the hostile army lie, thousands of corpses, on the ground, Pierced throu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/26_marmAvidhaM_roruvatam.md">
-<details open><summary><h3>२६ मर्माविधं रोरुवतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ मर्माविधं रोरुवतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Let the eagles (*suparṇá*) eat him, pierced to the vitals, crying  
 loudly, lying crushed, the evil-minded one—what enemy of ours wishes to  
 fight against this opposing offering.
 
-##### Notes
+###### Notes
 The translation implies the emendation (which Ludwig's version also  
 makes) of *suparṇāís* to *suparṇā́s* in **a**. The comm. takes it as  
 qualifying *śarāis* understood and adjunct of *marmāvídham:* 'pierced  
@@ -2263,10 +2263,10 @@ instance of non-separation in *pada*-text.⌋
 With eagles let them eat the evil-hearted, pierced in the vitals, lying crushed and howling. The foe whoe'er will fight against this our protecting sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॑र्मा॒विधं॒ रोरु॑वतं सुप॒र्णैर॒दन्तु॑ दु॒श्चितं॑ मृदि॒तं शया॑नम्।  
-य इ॒मां प्र॒तीची॒माहु॑तिम॒मित्रो॑ नो॒ युयु॑त्सति ॥
+मर्मावि᳓धं रो᳓रुवतं सुपर्णै᳓र् अद᳓न्तु दुश्चि᳓तं मृदित᳓म् श᳓यानम् ।  
+य᳓ इमां᳓ प्रती᳓चीम् आ᳓हुतिम् अमि᳓त्रो नो यु᳓युत्सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2331,7 +2331,7 @@ With eagles let them eat the evil-hearted, pierced in the vitals, lying crushed 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/010_shatrunAshanam/27_yAM_devA.md">
-<details open><summary><h3>२७ यां देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ यां देवा ...{Loading}...</h6></summary>
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 With the [ritual] the deva-s attend, which has no failure, by that indra, the slayer of vR^itra, shall kill with the three-pronged vajra.
@@ -2339,12 +2339,12 @@ With the [ritual] the deva-s attend, which has no failure, by that indra, the sl
 
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. \[The offering\] which the gods follow (*anu-sthā*), of which there  
 is no failure—with that let Indra, Vṛitra-slayer, slay, with the  
 three-jointed thunderbolt.
 
-##### Notes
+###### Notes
 ⌊Here ends the fifth *anuvāka*, with 2 hymns and 53 verses. The quoted  
 Anukr. says, referring to this last hymn, *antyo viṅśatiḥ sapta cā  
 ’parāḥ.*⌋  
@@ -2369,10 +2369,10 @@ the discrepancy I do not see. One ms. sums up the last *anuvāka* as 51
 With this which Gods attend, with this which never fails to gain its end, Let Indra, Vritra-slayer, smite, and with Trishandhi as a bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां दे॒वा अ॑नु॒तिष्ठ॑न्ति॒ यस्या॒ नास्ति॑ वि॒राध॑नम्।  
-तयेन्द्रो॑ हन्तु वृत्र॒हा वज्रे॑ण॒ त्रिष॑न्धिना ॥
+यां᳓ देवा᳓ अनुति᳓स्ठन्ति य᳓स्या ना᳓स्ति विरा᳓धनम् ।  
+त᳓ये᳓न्द्रो हन्तु वृत्रहा᳓ व᳓ज्रेण त्रि᳓षंधिना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A counter-charm against the incantations of an enemy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/01_yAM_te.md">
-<details open><summary><h3>०१ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What \[witchcraft\] they have made for thee in a raw vessel, what  
 they have made in one of mixed grains; in raw flesh what witchcraft they  
 have made—I take that back again.
 
-##### Notes
+###### Notes
 That is, doubtless, 'back to its maker': cf. iv. 18. 4; and, for the  
 whole verse, iv. 17. 4. The Anukr. makes no account of the redundant  
 syllable in **c**.
@@ -65,10 +65,10 @@ syllable in **c**.
 The spell that they have cast for thee on unbaked dish or ming- led meal, The witchcraft wrought on undressed meat, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुरा॒मे पात्रे॒ यां च॒क्रुर्मि॒श्रधा॑न्ये।  
-आ॒मे मां॒से कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् आमे᳓ पा᳓त्रे यां᳓ चक्रु᳓र् मिश्र᳓धान्ये ।  
+आमे᳓ मांसे᳓ कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,15 +136,15 @@ The spell that they have cast for thee on unbaked dish or ming- led meal, The wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/02_yAM_te.md">
-<details open><summary><h3>०२ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What \[witchcraft\] they have made for thee in a cock, or what in a  
 *kurī́ra*-wearing goat; in a ewe what witchcraft they have made—I take  
 that back again.
 
-##### Notes
+###### Notes
 Geldner discusses *kurī́ra* 'horn,' *Ved. Stud.* i. 130.
 </details>
 
@@ -153,10 +153,10 @@ Geldner discusses *kurī́ra* 'horn,' *Ved. Stud.* i. 130.
 The spell that they have cast for thee on jungle-cock, goat, horned ram, The witchcraft wrought upon thy ewe, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः कृ॑क॒वाका॑व॒जे वा॒ यां कु॑री॒रिणि॑।  
-अव्यां॑ ते कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ कृकवा᳓काव् अजे᳓ वा यां᳓ कुरीरि᳓णि ।  
+अ᳓व्यां ते कृत्यां᳓ या᳓म् चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -224,15 +224,15 @@ The spell that they have cast for thee on jungle-cock, goat, horned ram, The wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/03_yAM_te.md">
-<details open><summary><h3>०३ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What \[witchcraft\] they have made for thee in the one-hoofed, in the  
 one with teeth in both jaws, among cattle; in a donkey what witchcraft  
 they have made—I take that back again.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -240,10 +240,10 @@ they have made—I take that back again.
 The spell that they have cast upon thy beast that hath uncloven hooves, The ass with teeth in both his jaws, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुरेक॑शफे पशू॒नामु॑भ॒याद॑ति।  
-ग॑र्द॒भे कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् ए᳓कशफे पशूना᳓म् उभया᳓दति ।  
+गर्दभे᳓ कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -308,15 +308,15 @@ The spell that they have cast upon thy beast that hath uncloven hooves, The ass 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/04_yAM_te.md">
-<details open><summary><h3>०४ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. What \[witchcraft\] they have made for thee in a rootless \[plant\],  
 or \[what\] secret spell (? *valagá*) in a *narācī́;* in thy field what  
 witchcraft they have made—I take that back again.
 
-##### Notes
+###### Notes
 The *pada*-text does not divide *valagám*.
 </details>
 
@@ -325,10 +325,10 @@ The *pada*-text does not divide *valagám*.
 The secret spell upon thy plants Amula or Narachi, spell That they have cast upon thy field, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुर॑मू॒लायां॑ वल॒गं वा॑ नरा॒च्याम्।  
-क्षेत्रे॑ ते कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् अमूला᳓यां वलगं᳓ वा नराच्या᳓म् ।  
+क्षे᳓त्रे ते कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -395,15 +395,15 @@ The secret spell upon thy plants Amula or Narachi, spell That they have cast upo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/05_yAM_te.md">
-<details open><summary><h3>०५ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. What \[witchcraft\] they have made for thee in the householder's  
 fire, also, malevolent (*duścít*), in the eastern fire; in the dwelling  
 what witchcraft they have made—I take that back again.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -411,10 +411,10 @@ what witchcraft they have made—I take that back again.
 The spell that wicked men have cast on thine original household- fire, And on thy sacrificial hall, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुर्गार्ह॑पत्ये पूर्वा॒ग्नावु॒त दु॒श्चितः॑।  
-शाला॑यां कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रु᳓र् गा᳓र्हपत्ये पूर्वाग्ना᳓व् उत᳓ दुश्चि᳓तः ।  
+शा᳓लायां कृत्यां᳓ या᳓म् चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -480,15 +480,15 @@ The spell that wicked men have cast on thine original household- fire, And on th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/06_yAM_te.md">
-<details open><summary><h3>०६ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. What \[witchcraft\] they have made for thee in the assembly  
 (*sabhá*), what they have made at the gambling-board; in the dice what  
 witchcraft they have made—I take that back again.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -496,10 +496,10 @@ witchcraft they have made—I take that back again.
 The spell that they have cast upon thy public room thy gambl- ing-board, Spell they have cast upon thy dice, this I strike back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः स॒भायां॒ यां च॒क्रुर॑धि॒देव॑ने।  
-अ॒क्षेषु॑ कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ सभा᳓यां या᳓म् चक्रु᳓र् अधिदे᳓वने ।  
+अक्षे᳓षु कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -565,15 +565,15 @@ The spell that they have cast upon thy public room thy gambl- ing-board, Spell t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/07_yAM_te.md">
-<details open><summary><h3>०७ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What \[witchcraft\] they have made for thee in the army (*sénā*),  
 what they have made in arrow-and-weapon; in the drum what witchcraft  
 they have made—I take that back again.
 
-##### Notes
+###### Notes
 To make the meter complete in the two preceding verses, we need to make  
 the unusual resolution *-ya-am* at end of **a**.
 </details>
@@ -583,10 +583,10 @@ the unusual resolution *-ya-am* at end of **a**.
 The spell that they have cast upon thine army or thy shafts and arms, Spell they have cast upon the drum, this I throw back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः सेना॑यां॒ यां च॒क्रुरि॑ष्वायु॒धे।  
-दु॑न्दु॒भौ कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ से᳓नायां यां᳓ चक्रु᳓र् इष्वायुधे᳓ ।  
+दुन्दुभौ᳓ कृत्यां᳓ यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -652,15 +652,15 @@ The spell that they have cast upon thine army or thy shafts and arms, Spell they
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/08_yAM_te.md">
-<details open><summary><h3>०८ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. What witchcraft they have put down for thee in the well, or have dug  
 in at the cemetery; in the seat (*sádman*) what witchcraft they have  
 made—I take that back again.
 
-##### Notes
+###### Notes
 The indefinite 'seat' may be used for 'dwelling,' or for 'place of  
 sacrifice.' The Anukr. takes no notice of the metrical irregularities in  
 **a, b**.
@@ -671,10 +671,10 @@ sacrifice.' The Anukr. takes no notice of the metrical irregularities in
 Charm they have laid within thy well or buried in the burning- ground, Charm they have laid within thy home, this I throw back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ कृ॒त्यां कूपे॑ऽवद॒धुः श्म॑शा॒ने वा॑ निच॒ख्नुः।  
-सद्म॑नि कृ॒त्यां यां च॒क्रुः पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते कृत्या᳓म् कू᳓पे ऽवदधुः᳓ श्मशाने᳓ वा निचख्नुः᳓ ।  
+स᳓द्मनि कृत्या᳓म् यां᳓ चक्रुः᳓ पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -741,15 +741,15 @@ Charm they have laid within thy well or buried in the burning- ground, Charm the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/09_yAM_te.md">
-<details open><summary><h3>०९ यां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. What \[witchcraft\] they have made for thee in the human-bone, and  
 what in the destroying (? *sáṁkasuka*) fire, \[what\] dimming,  
 out-burning, flesh-eating one—I take that back again.
 
-##### Notes
+###### Notes
 'Human-bone' (if not a corrupt reading) is perhaps an epithet of the  
 funeral fire = 'the fire which leaves of the human body nothing but  
 fragments of bone.'
@@ -760,10 +760,10 @@ fragments of bone.'
 The spell that they have wrought for thee in flickering fire of human bones,-- Mroka, consuming, cannibal, this I throw back again on them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां ते॑ च॒क्रुः पु॑रुषा॒स्थे अ॒ग्नौ संक॑सुके च॒ याम्।  
-म्रो॒कं नि॑र्दा॒हं क्र॒व्यादं॒ पुनः॒ प्रति॑ हरामि॒ ताम् ॥
+यां᳓ ते चक्रुः᳓ पुरुषास्थे᳓ अग्नौ᳓ सं᳓कसुके च या᳓म् ।  
+म्रोकं᳓ निर्दाहं᳓ क्रव्या᳓दं पु᳓नः प्र᳓ति हरामि ता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -829,15 +829,15 @@ The spell that they have wrought for thee in flickering fire of human bones,-- M
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/10_apathenA_jabhAraiNAm.md">
-<details open><summary><h3>१० अपथेना जभारैणाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अपथेना जभारैणाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. He hath brought it by what was not the road; we send it forth from  
 here by the road; he unwise, O men, hath brought \[it\] together, out of  
 thoughtlessness, for the wise (*dhī́ra*).
 
-##### Notes
+###### Notes
 The translation implies the reading *maryāḥ; dhī́rebhyaḥ:* in **c**,  
 instead of *maryā॰dhī́rebhyaḥ*, as given by the *pada*-mss.; the  
 emendation is suggested by BR. v. 1668; but cf. *maryādhāírya*  
@@ -852,10 +852,10 @@ hiṇmaḥ*) after* pra*, here as elsewhere.*
 He brought this by no proper path, by the right path we drive it back. The fool in folly brought it to those who observe established bounds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑थे॒ना ज॑भारैणां॒ तां प॒थेतः प्र हि॑ण्मसि।  
-अधी॑रो मर्या॒धीरे॑भ्यः॒ सं ज॑भा॒राचि॑त्त्या ॥
+अ᳓पथेना᳓ जभारैनां तां᳓ पथे᳓तः᳓ प्र᳓ हिण्मसि ।  
+अ᳓धीरो मर्याधी᳓रेभ्यः सं᳓ जभारा᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -920,15 +920,15 @@ He brought this by no proper path, by the right path we drive it back. The fool 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/11_yashchakAra_na.md">
-<details open><summary><h3>११ यश्चकार न ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यश्चकार न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. He who hath made hath not been able to make; he hath crushed a foot,  
 a finger; he, fortuneless, hath made what is excellent for us \[who  
 are\] fortunate ones.
 
-##### Notes
+###### Notes
 The first three pādas are identical with iv. 18. 6 **a-c**, and our  
 **d** here is read by Ppp. in that hymn ⌊but with *abhagā* for *-gó*⌋.  
 The Anukr. gives the same false definition of meter in both places. ⌊See  
@@ -940,10 +940,10 @@ notes to iv. 18. 6.⌋
 No power had he who wrought the spell: he hurt his foot, he broke his toe. Unlucky for his wealthy lords, he hath wrought happiness for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॒कार॒ न श॒शाक॒ कर्तुं॑ श॒श्रे पाद॑म॒ङ्गुरि॑म्।  
-च॒कार॑ भ॒द्रम॒स्मभ्य॑मभ॒गो भग॑वद्भ्यः ॥
+य᳓श् चका᳓र न᳓ शशा᳓क क᳓र्तुं शश्रे᳓ पा᳓दम् अङ्गु᳓रिम् ।  
+चका᳓र भद्र᳓म् अस्म᳓भ्यम् अभगो᳓ भ᳓गवद्भ्यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1026,22 +1026,22 @@ No power had he who wrought the spell: he hurt his foot, he broke his toe. Unluc
 
 ## १२ कृत्याकृतं वलगिनम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/031_kRtyApariharaNam/12_kRtyAkRtaM_valaginam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-कृत्याकृ᳓तं᳓ व᳓लगि᳓नं मूलि᳓नं शपथेय्य᳙म्।  
+कृत्याकृ᳓तं वलगि᳓नं मूलि᳓नं शपथेय्य᳙म्।  
 इ᳓न्द्रस्तं᳓ हन्तु महता᳓ वधे᳓नाग्नि᳓र्विध्यत्वस्त᳓या ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/031_kRtyApariharaNam/12_kRtyAkRtaM_valaginam.md">
-<details open><summary><h3>१२ कृत्याकृतं वलगिनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ कृत्याकृतं वलगिनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The witchcraft-maker, spell-hider, root-possessor, worthy of  
 cursing—let Indra smite him with his great deadly weapon; let Agni  
 pierce him with a hurled \[arrow\].
 
-##### Notes
+###### Notes
 This verse is found in Ppp. i., where, for **c, d**, is read: *indras tu  
 sarvāṅs tāṅ hantu sattvaghnena bhavām iva*.  
   
@@ -1057,10 +1057,10 @@ With the Book ends also the twelfth *prapāṭhaka*.
 May Indra slay with mighty bolt, may Agni with his missible pierce. The sorcerer who brings the curse, who deals with roots and secret spells.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॑त्या॒कृतं वल॒गिनं॑ मू॒लिनं॑ शपथे॒य्य॑म्।  
-इन्द्र॒स्तं ह॑न्तु मह॒ता व॒धेना॒ग्निर्वि॑ध्यत्व॒स्तया॑ ॥
+कृत्याकृ᳓तम् वलगि᳓नं मूलि᳓नं शपथेय्य᳙म् ।  
+इ᳓न्द्रस् तं᳓ हन्तु महता᳓ वधे᳓नाग्नि᳓र् विध्यत्व् अस्त᳓या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

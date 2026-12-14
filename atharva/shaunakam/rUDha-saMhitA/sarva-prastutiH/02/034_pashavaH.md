@@ -46,16 +46,16 @@ A prayer accompanying an animal sacrifice
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/01_ya_Ishe.md">
-<details open><summary><h3>०१ य ईशे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ य ईशे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The lord of cattle, who rules over (*īś*) the cattle, the  
 four-footed, and who also over the two-footed—let him, bought off, go to  
 \[his\] sacrificial portion; let abundances of wealth attach themselves  
 to (*sac*) the sacrificer.
 
-##### Notes
+###### Notes
   
   
   
@@ -82,10 +82,10 @@ dvipadaḥ!*⌋
 May this, of all the beasts that Pasupati rules, Lord of animals,. quadruped and biped, Come, purchased, to the sacrificial portion. May growth of wealth attend the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ईशे॑ पशु॒पतिः॑ पशू॒नां चतु॑ष्पदामु॒त यो द्वि॒पदा॑म्।  
-निष्क्री॑तः॒ स य॒ज्ञियं॑ भा॒गमे॑तु रा॒यस्पोषा॒ यज॑मानं सचन्ताम् ॥
+य᳓ ई᳓शे पशुप᳓तिः पशूना᳓म् च᳓तुष्पदाम् उत᳓ यो᳓ द्विप᳓दाम् ।  
+नि᳓ष्क्रीतः स᳓ यज्ञि᳓यं भाग᳓म् एतु राय᳓स् पो᳓षा य᳓जमानं सचन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -153,16 +153,16 @@ May this, of all the beasts that Pasupati rules, Lord of animals,. quadruped and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/02_pramunchanto_bhuvanasya.md">
-<details open><summary><h3>०२ प्रमुञ्चन्तो भुवनस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्रमुञ्चन्तो भुवनस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Do ye, releasing (*pra-muc*) the seed of being, assign progress  
 (*gātú*) to the sacrificer, O gods; what hath stood brought hither  
 (*upákṛta*), strenuous (*śaśamāná*), let it go upon the dear path of the  
 gods.
 
-##### Notes
+###### Notes
 TS. (and K.?) rectifies the meter of **a** (whose irregularity the  
 Anukr. ignores) by reading *pramuñcámānās;* it also has *jīvám* for  
 *priyám* in **d**. Ppp. gives *gopā* for *retas* in **a**, and in **b**  
@@ -188,10 +188,10 @@ the dedicated [victim] that stood laboring, let it go to the dear abode of the g
 Distinct is the breath of the sacrificer from the animal;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑मु॒ञ्चन्तो॒ भुव॑नस्य॒ रेतो॑ गा॒तुं ध॑त्त॒ यज॑मानाय देवाः।  
-उ॒पाकृ॑तं शशमा॒नं यदस्था॑त्प्रि॒यम्दे॒वाना॒मप्ये॑तु॒ पाथः॑ ॥
+प्रमुञ्च᳓न्तो भु᳓वनस्य रे᳓तो गातुं᳓ धत्त य᳓जमानाय देवाः ।  
+उपा᳓कृतं शशमानं᳓ य᳓द् अ᳓स्थात् प्रिय᳓म् देवा᳓नाम् अ᳓प्य् एतु पा᳓थः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -295,16 +295,16 @@ Distinct is the breath of the sacrificer from the animal;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/03_ye_badhyamAnamanu.md">
-<details open><summary><h3>०३ ये बध्यमानमनु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ये बध्यमानमनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They who, giving attention to (*anu-dhī*) the one being bound, looked  
 after \[him\] with mind and with eye—let the divine Agni at first  
 (*ágre*) release them, he the all-working, in unison with (*saṁ-rā*)  
 progeny.
 
-##### Notes
+###### Notes
 TS. and MS. (i. 2. 15) have *badhyámānās* for *dī́dyānās*, and TS.  
 follows it with *abhyāíkṣ-;* and in **c** combines *agnís tā́ṅ;* MS. also  
 has *ṭā́ṅ.* Both read in **d** *prajā́patis* for *viśvákarmā;* and TS.  
@@ -324,10 +324,10 @@ the other animals, comrades of the victim, to be aimed at in the verse.
 Those who are looking, deep in meditation, on the bound ani- mal with eye and spirit To them, the first, may Agni, God, give freedom, rejoicing in his creatures, Visvakarman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ब॒ध्यमा॑न॒मनु॒ दीध्या॑ना अ॒न्वैक्ष॑न्त॒ मन॑सा॒ चक्षु॑षा च।  
-अ॒ग्निष्टानग्रे॒ प्र मु॑मोक्तु दे॒वो वि॒श्वक॑र्मा प्र॒जया॑ संररा॒णः ॥
+ये᳓ बध्य᳓मानम् अ᳓नु दी᳓ध्याना अन्वै᳓क्षन्त म᳓नसा च᳓क्षुषा च ।  
+अग्नि᳓ष् टा᳓न् अ᳓ग्रे प्र᳓ मुमोक्तु देवो᳓ विश्व᳓कर्मा प्रज᳓या संरराणः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -395,15 +395,15 @@ Those who are looking, deep in meditation, on the bound ani- mal with eye and sp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/04_ye_grAmyAH.md">
-<details open><summary><h3>०४ ये ग्राम्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ये ग्राम्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The cattle that are of the village, all-formed, being of various  
 forms, manifoldly of one form—let the divine Vāyu at first release them,  
 Prajāpati, in unison with progeny.
 
-##### Notes
+###### Notes
 TS. and K. have *āraṇyā́s* 'of the forest' in a, for *grāmyā́s*, and TS.  
 combines *vāyús tā́ṅ* in **c**, and ends again with *-vidānaḥ.* TA. (iii.  
 11) has two versions (vss. 29, 32), of which the second precisely agrees  
@@ -417,10 +417,10 @@ kūrūpāḥ:...mumukta devaḥ prajāpatiṣ prajābhis saṁvidānāṁ.*
 Tame animals of every shape, though varied in colour, manifold. alike in nature To them, the first, may Vayu, God, give freedom, Prajapati. rejoicing in his creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ग्रा॒म्याः प॒शवो॑ वि॒श्वरू॑पा॒ विरू॑पाः॒ सन्तो॑ बहु॒धैक॑रूपाः।  
-वा॒युष्टानग्रे॒ प्र मु॑मोक्तु दे॒वः प्र॒जाप॑तिः प्र॒जया॑ संररा॒णः ॥
+ये᳓ ग्राम्याः᳓ पश᳓वो विश्व᳓रूपा वि᳓रूपाः स᳓न्तो बहुधै᳓करूपाः ।  
+वायु᳓ष् टा᳓न् अ᳓ग्रे प्र᳓ मुमोक्तु देवः᳓ प्रजा᳓पतिः प्रज᳓या संरराणः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -488,15 +488,15 @@ Tame animals of every shape, though varied in colour, manifold. alike in nature 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/034_pashavaH/05_prajAnantaH_prati.md">
-<details open><summary><h3>०५ प्रजानन्तः प्रति ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ प्रजानन्तः प्रति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Foreknowing, let them first (*pū́rva*) receive the breath (*prāṇá*)  
 coming to \[them\] forth from the limbs. Go to heaven; stand firm with  
 thy bodies; go to paradise (*svargá*) by god-traveled roads.
 
-##### Notes
+###### Notes
   
   
   
@@ -516,10 +516,10 @@ demons get hold of it.'
 Let those who know receive before all others the vital breath proceeding from the body. Go to the sky. Stay there with all thy members. By paths which Gods have travelled go to Svarga.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑जा॒नन्तः॒ प्रति॑ गृह्णन्तु॒ पूर्वे॑ प्रा॒णमङ्गे॑भ्यः॒ पर्या॒चर॑न्तम्।  
-दिवं॑ गछ॒ प्रति॑ तिष्ठा॒ शरी॑रैः स्व॒र्गं या॑हि प॒थिभि॑र्देव॒यानैः॑ ॥
+प्रजान᳓न्तः प्र᳓ति गृह्णन्तु पू᳓र्वे प्राण᳓म् अ᳓ङ्गेभ्यः प᳓र्य् आच᳓रन्तम् ।  
+दि᳓वं गछ प्र᳓ति तिष्ठा श᳓रीरैः स्वर्गं᳓ याहि पथि᳓भिर् देवया᳓नैः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

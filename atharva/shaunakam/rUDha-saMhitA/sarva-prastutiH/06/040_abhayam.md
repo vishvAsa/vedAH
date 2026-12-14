@@ -46,15 +46,15 @@ A prayer for peace and security
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/01_abhayaM_dyAvApRthivI.md">
-<details open><summary><h3>०१ अभयं द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अभयं द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let fearlessness, O heaven-and-earth, be here for us; let Soma,  
 Savitar, make us fearlessness; be the wide atmosphere fearlessness for  
 us; and by the oblation of the seven seers be there fearlessness for us.
 
-##### Notes
+###### Notes
 In **d**, *saptarṣīṇām* is read by one or two mss. Ppp. has only the  
 first pāda of this verse. Neither vs. 1 nor vs. 2 is a good *jagatī;*  
 easy emendations would make both good *triṣṭubh*.
@@ -65,10 +65,10 @@ easy emendations would make both good *triṣṭubh*.
 Here may we dwell, O Heaven and Earth, in safety. May Savitar and Soma send us safety. Our safety be the wide air: ours be safety through the oblation of the Seven Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अभ॑यं द्यावापृथिवी इ॒हास्तु॒ नोऽभ॑यं॒ सोमः॑ सवि॒ता नः॑ कृणोतु।  
-अभ॑यं नोऽस्तू॒र्व१॒॑न्तरि॑क्षं सप्तऋषी॒णां च॑ ह॒विषाभ॑यं नो अस्तु ॥
+अ᳓भयं द्यावापृथिवी इहा᳓स्तु नो᳓ ऽभयं सो᳓मः सविता᳓ नः कृणोतु ।  
+अ᳓भयं नो ऽस्तूर्व् अ᳙न्त᳓रिक्षं सप्तऋषीणां᳓ च हवि᳓षा᳓भयं नो अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -79,6 +79,7 @@ Here may we dwell, O Heaven and Earth, in safety. May Savitar and Soma send us s
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अ᳓भयम्
+- द्यावापृथिवी
 - इह᳓
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -139,15 +140,15 @@ Here may we dwell, O Heaven and Earth, in safety. May Savitar and Soma send us s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/02_asmai_grAmAya.md">
-<details open><summary><h3>०२ अस्मै ग्रामाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अस्मै ग्रामाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. For this village \[let\] the four directions—let Savitar make for us  
 sustenance, well-being, welfare; let Indra make for us freedom from  
 foes, fearlessness; let the fury of kings fall on (*abhi-yā*) elsewhere.
 
-##### Notes
+###### Notes
 Ppp. rectifies the redundancy of **b** by reading *subhūtaṁ savitā  
 dadhātu;* in **c**, it reads *aśatrum* and omits *nas;* for **d**, it  
 has *madhye ca viṣāṁ sukṛte syāma*. The comm. reads *aśatrus* in **c**.
@@ -158,10 +159,10 @@ has *madhye ca viṣāṁ sukṛte syāma*. The comm. reads *aśatrus* in **c**.
 May the Four Quarters give this hamlet power: Savitar favour us and make us happy! May Indra make us free from foes and danger: may wrath of Kings be turned to other places.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै ग्रामा॑य प्र॒दिश॒श्चत॑स्र॒ ऊर्जं॑ सुभू॒तं स्व॒स्ति स॑वि॒ता नः॑ कृणोतु।  
-अ॑श॒त्र्विन्द्रो॒ अभ॑यं नः कृणोत्व॒न्यत्र॒ राज्ञा॑म॒भि या॑तु म॒न्युः ॥
+अस्मै᳓ ग्रा᳓माय प्रदि᳓शश् च᳓तस्र ऊ᳓र्जं सुभूतं᳓ स्वस्ति᳓ सविता᳓ नः कृणोतु ।  
+अशत्र्व् इ᳓न्द्रो अ᳓भयं नः कृणोत्व् अन्य᳓त्र रा᳓ज्ञाम् अभि᳓ यातु मन्युः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,15 +233,15 @@ May the Four Quarters give this hamlet power: Savitar favour us and make us happ
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/040_abhayam/03_anamitraM_no.md">
-<details open><summary><h3>०३ अनमित्रं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अनमित्रं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Freedom from enemies for us below, freedom from enemies for us above;  
 O Indra, make freedom from enemies for us behind, freedom from enemies  
 in front.
 
-##### Notes
+###### Notes
 Or, these four directions admit of being understood (so the comm.) as  
 from the south, from the north, from the west, in the east. The verse is  
 found also in the Kāṇva version of the Vājasaneyi-Saṁhitā (iii. 11. 6),  
@@ -253,10 +254,10 @@ with *me adharā́g* in **a**, *udák kṛdhi* in **b**, and *paścā́n me* in
 Make thou us free from enemies both from below and from above. O Indra, give us perfect peace, peace from behind and from be- fore.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नमि॒त्रं नो॑ अध॒राद॑नमि॒त्रं न॑ उत्त॒रात्।  
-इन्द्रा॑नमि॒त्रं नः॑ प॒श्चाद॑नमि॒त्रं पु॒रस्कृ॑धि ॥
+अनमित्रं᳓ नो अधरा᳓द् अनमित्रं᳓ न उत्तरा᳓त् ।  
+इ᳓न्द्रानमित्रं᳓ नः पश्चा᳓द् अनमित्रं᳓ पुर᳓स् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

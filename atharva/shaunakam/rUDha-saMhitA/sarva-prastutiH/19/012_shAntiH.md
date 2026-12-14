@@ -46,15 +46,15 @@ A prayer to Ushas or Dawn for wealth and long life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/012_shAntiH/01_uShA_apa.md">
-<details open><summary><h3>०१ उषा अप ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उषा अप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The dawn, with nobleness, makes the darkness roll together \[and\]  
 away on her sister's track; therewith may we win the prize (*vā́ja*) set  
 by the gods; may we revel, living a hundred winters, rich in heroes.
 
-##### Notes
+###### Notes
 The sense of the first half-verse is difficult and doubtful. *Ápa* in  
 **a** is really an emendation ⌊following RV.⌋, all our mss. ⌊save B.,  
 which has *áṣaḥ*⌋, and very nearly all SPP's (only one has *ápa* ⌊and  
@@ -68,10 +68,10 @@ amuses himself with etymologizing *svasṛ* as *svayant eva sāriṇī*.
 Dawn drives away her sister's gloom, and through her excellence makes her retrace her path. Through her may we gain God-appointed treasure, and with brave sons be glad through hundred winters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒षा अप॒ स्वसु॒स्तमः॒ सं व॑र्तयति वर्त॒निं सु॑जा॒तता॑।  
-अ॒या वाजं॑ दे॒वहि॑तं सनेम॒ मदे॑म श॒तहि॑माः सु॒वीराः॑ ॥
+उषा᳓ अ᳓प स्व᳓सुस् त᳓मः सं᳓ वर्तयति वर्तनिं᳓ सुजात᳓ता ।  
+अया᳓ वा᳓जं देव᳓हितं सनेम म᳓देम शत᳓हिमाः सुवी᳓राः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,14 +46,14 @@ A Charm against tigers, wolves, thieves and other noxious creatures
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/01_uditastrayo_akramanvyAghraH.md">
-<details open><summary><h3>०१ उदितस्त्रयो अक्रमन्व्याघ्रः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उदितस्त्रयो अक्रमन्व्याघ्रः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Up from here have stridden three—tiger, man (*púruṣa*), wolf; since  
 hey! go the rivers, hey! the divine forest-tree, hey! let the foes bow.
 
-##### Notes
+###### Notes
 Ppp. reads for **a** *ud ity akramaṅs trayo;* in **c-d** it gives *hṛk*  
 each time for *híruk*, and for **c** has *hṛg deva sūryas*. The comm.  
 understands *híruk* to mean "in secret, out of sight," and *hírun̄  
@@ -72,10 +72,10 @@ Down, verily, the rivers flow, down-goeth the celestial Tree,.
 down let our foemen bend and bow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदि॒तस्त्रयो॑ अक्रमन्व्या॒घ्रः पुरु॑षो॒ वृकः॑।  
-हिरु॒ग्घि यन्ति॒ सिन्ध॑वो॒ हिरु॑ग्दे॒वो वन॒स्पति॒र्हिरु॑ङ्नमन्तु॒ शत्र॑वः ॥
+उ᳓द् इत᳓स् त्र᳓यो अक्रमन् व्याघ्रः᳓ पु᳓रुषो वृ᳓कः ।  
+हि᳓रुग् घि᳓ य᳓न्ति सि᳓न्धवो हि᳓रुग् देवो᳓ व᳓नस्प᳓तिर् हि᳓रुङ् नमन्तु श᳓त्रवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -143,15 +143,15 @@ down let our foemen bend and bow.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/02_pareNaitu_pathA.md">
-<details open><summary><h3>०२ परेणैतु पथा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परेणैतु पथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. By a distant (*pára*) road let the wolf go, by a most distant also  
 the thief; by a distant one the toothed rope, by a distant one let the  
 malignant hasten (*ṛṣ*).
 
-##### Notes
+###### Notes
 The latter half-verse is found again as xix. 47. 8 **a, b**. Ppp's  
 version is *parameṇa pathā vṛkaḥ pareṇa steno rarṣatu: tato vyāghraṣ  
 paramā*. The comm. naturally explains the "toothed rope" as a serpent;  
@@ -166,10 +166,10 @@ On a far road speed forth the rope with teeth, and the malicious
 man!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परे॑णैतु प॒था वृकः॑ पर॒मेणो॒त तस्क॑रः।  
-परे॑ण द॒त्वती॒ रज्जुः॒ परे॑णाघा॒युर॑र्षतु ॥
+प᳓रेणैतु पथा᳓ वृ᳓कः परमे᳓णोत᳓ त᳓स्करः ।  
+प᳓रेण दत्व᳓ती र᳓ज्जुः प᳓रेणाघायु᳓र् अर्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -233,14 +233,14 @@ man!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/03_axyau_cha.md">
-<details open><summary><h3>०३ अक्ष्यौ च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अक्ष्यौ च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Both thy (two) eyes and thy mouth, O tiger, we grind up; then all thy  
 twenty claws (*nakhá*).
 
-##### Notes
+###### Notes
 The majority of mss. (including our Bp.I.O.Op.K.D.) read at the  
 beginning *akṣāù*, as do also Ppp. and the comm., but only (as the  
 accent alone suffices to show) by the ordinary omission of *y* after *ś*  
@@ -258,10 +258,10 @@ We crush and rend to pieces both thine eyes, O Tiger, and thy
 jaws and all the twenty claws we break.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्ष्यौ॑ च ते॒ मुखं॑ च ते॒ व्याघ्र॑ जम्भयामसि।  
-आत्सर्वा॑न्विंश॒तिं न॒खान् ॥
+अक्ष्यौ᳙ च ते मु᳓खं च ते व्या᳓घ्र जम्भयामसि ।  
+आ᳓त् स᳓र्वान् विंशतिं᳓ नखा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -349,14 +349,14 @@ jaws and all the twenty claws we break.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/04_vyAghraM_datvatAm.md">
-<details open><summary><h3>०४ व्याघ्रं दत्वताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ व्याघ्रं दत्वताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The tiger first of \[creatures\] with teeth do we grind up, upon that  
 also the thief, then the snake, the sorcerer, then the wolf.
 
-##### Notes
+###### Notes
 The conversion of *stenám* to *ṣṭe-* after *u* is an isolated case. The  
 verse in Ppp. is defaced, but apparently has no variants.
 </details>
@@ -369,10 +369,10 @@ The robber then, and then the snake, the sorcerer, and then the
 wolf.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॒घ्रं द॒त्वतां॑ व॒यं प्र॑थ॒मं ज॑म्भयामसि।  
-आदु॑ ष्टे॒नमथो॒ अहिं॑ यातु॒धान॒मथो॒ वृक॑म् ॥
+व्याघ्रं᳓ दत्व᳓तां वयं᳓ प्रथमं᳓ जम्भयामसि ।  
+आ᳓द् उ ष्टेन᳓म् अ᳓थो अ᳓हिं यातुधा᳓नम् अ᳓थो वृ᳓कम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -396,7 +396,7 @@ wolf.
 - प्रथम᳓म्
 - जम्भयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - आ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - स्तेन᳓म्
 - अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अ᳓हिम्
@@ -462,15 +462,15 @@ wolf.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/05_yo_adya.md">
-<details open><summary><h3>०५ यो अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यो अद्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. What thief shall come today, he shall go away smashed; let him  go  
 by the falling-off (*apadhvaṅsá*) of roads; let Indra smite him with the  
 thunderbolt.
 
-##### Notes
+###### Notes
 The first half-verse is identical with xix. 49. 9 **a**, 10 **d**. The  
 comm. separates *apa* from *dhvaṅsena*, and construes it with *etu;*  
 *dhvaṅsa* he renders "bad road" (*kaṣṭena mārgeṇa*).
@@ -483,10 +483,10 @@ By nearest way let him be gone. Let Indra slay him with his
 bolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य स्ते॒न आय॑ति॒ स संपि॑ष्टो॒ अपा॑यति।  
-प॒थाम॑पध्वं॒सेनै॒त्विन्द्रो॒ वज्रे॑ण हन्तु॒ तम् ॥
+यो᳓ अद्य᳓ स्तेन᳓ आ᳓यति स᳓ सं᳓पिष्टो अ᳓पायति ।  
+पथा᳓म् अपध्वंसे᳓नैत्व् इ᳓न्द्रो व᳓ज्रेण हन्तु त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -552,15 +552,15 @@ bolt.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/06_mUrNA_mRgasya.md">
-<details open><summary><h3>०६ मूर्णा मृगस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ मूर्णा मृगस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Ruined (*mūrṇá*) \[are\] the teeth of the beast (*mṛgá*); crushed in  
 also \[are its\] ribs; disappearing be for thee the *godhā́;* downward go  
 (*ayat*) the lurking (? *śaśayú*) beast.
 
-##### Notes
+###### Notes
 The comm. takes *mūrṇās* from *mūrch*, and renders it *mūḍhās;* in **b**  
 he reads *api śīrṣṇās*, the latter being horns and the like, that grow  
 "on the head." The second half-verse is extremely obscure and doubtful:  
@@ -586,10 +586,10 @@ Slack be thy bowstring: downward go the wild beast that
 pursues the hare!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मू॒र्णा मृ॒गस्य॒ दन्ता॒ अपि॑शीर्णा उ पृ॒ष्टयः॑।  
-नि॒म्रुक्ते॑ गो॒धा भ॑वतु नी॒चाय॑च्छश॒युर्मृ॒गः ॥
+मूर्णा᳓ मृग᳓स्य द᳓न्ता अ᳓पिशीर्णा उ पृष्ट᳓यः ।  
+निम्रु᳓क् ते गोधा᳓ भवतु नीचा᳓यच् छशयु᳓र् मृगः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -603,7 +603,7 @@ pursues the hare!
 - मृग᳓स्य
 - द᳓न्ताः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अ᳓पि-शीर्णाः (गतिरनन्तरः पा॰ ६.२.४९)
-- ऊं᳓
+- ऊं
 - पृष्ट᳓यः
 - नि-म्रु᳓क् (समासस्य पा॰ ६.१.२२३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
@@ -654,15 +654,15 @@ pursues the hare!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/003_shatrunAshanam/07_yatsaMyamo_na.md">
-<details open><summary><h3>०७ यत्संयमो न ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यत्संयमो न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. What thou contractest (*sam-yam*) mayest thou not protract  
 (*vi-yam*); mayest thou protract what thou dost not contract;  
 Indra-born, soma-born art thou, an Atharvan tiger-crusher (*-jámbhana*).
 
-##### Notes
+###### Notes
 The sense of **a, b** is obscure; the comm. takes *viyamas* and  
 *saṁyamas* as two nouns. Ppp. makes one verse of our 7 **a, b** and 6  
 **a, b** (omitting the other half-verses), and puts it next after our  
@@ -679,10 +679,10 @@ Indra's and Soma's child, thou art Atharvan's tiger-crushing
 charm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्सं॒यमो॒ न वि य॑मो॒ वि य॑मो॒ यन्न सं॒यमः॑।  
-इ॑न्द्र॒जाः सो॑म॒जा आ॑थर्व॒णम॑सि व्याघ्र॒जम्भ॑नम् ॥
+य᳓त् संय᳓मो न᳓ वि᳓ यमो वि᳓ यमो य᳓न् न᳓ संय᳓मः ।  
+इन्द्रजाः᳓ सोमजा᳓ आथर्वण᳓म् असि व्याघ्रज᳓म्भनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

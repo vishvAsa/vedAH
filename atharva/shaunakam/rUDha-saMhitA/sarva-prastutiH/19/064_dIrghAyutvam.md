@@ -46,14 +46,14 @@ A prayer to Agni for children, long life, and various blessings
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/01_agne_samidhamAhArSham.md">
-<details open><summary><h3>०१ अग्ने समिधमाहार्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्ने समिधमाहार्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Agni, I have taken fuel for the great Jātavedas; let that Jātavedas  
 extend to me both faith and wisdom.
 
-##### Notes
+###### Notes
 The whole verse is found in śGS. ii. 10, the only variant being *agnaye*  
 at the beginning; ⌊Oldenberg's text (cf. his note, p. 139) should read  
 *āhārṣam*, with his codex F.⌋; the first half-verse occurs in several  
@@ -75,10 +75,10 @@ as Oldenberg, note to śGS., p. 139, overlooking the meter, suggests.⌋
 For lofty Jatavedas I have brought the fuel hither first. May he who knoweth all bestow faith and intelligence on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ स॒मिध॒माहा॑र्षं बृह॒ते जा॒तवे॑दसे।  
-स मे॑ श्र॒द्धां च॑ मे॒धां च॑ जा॒तवे॑दाः॒ प्र य॑च्छतु ॥
+अ᳓ग्ने समि᳓धम् आ᳓हार्षं बृहते᳓ जात᳓वेदसे ।  
+स᳓ मे श्रद्धां᳓ च मेधां᳓ च जात᳓वेदाः प्र᳓ यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -144,14 +144,14 @@ For lofty Jatavedas I have brought the fuel hither first. May he who knoweth all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/02_idhmena_tvA.md">
-<details open><summary><h3>०२ इध्मेन त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इध्मेन त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. With firing, O Jātavedas, with fuel do we increase thee; so do thou  
 increase us, both with progeny and with riches.
 
-##### Notes
+###### Notes
 The ⌊text and explanation of the⌋ comm. add ⌊as does the Daśa Karmāṇi:  
 see Kāuś. 57. 26 note⌋ the further pāda *dīrgham āyuḥ kṛṇotu me*, and  
 two or three of SPP's authorities give it or have traces of it.
@@ -162,10 +162,10 @@ two or three of SPP's authorities give it or have traces of it.
 With fuel and with flaming wood we, Jatavedas, strengthen thee; So do thou strengthen us in turn with children and with store of wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ध्मेन॑ त्वा जातवेदः स॒मिधा॑ वर्धयामसि।  
-तथा॒ त्वम॒स्मान्व॑र्धय प्र॒जया॑ च॒ धने॑न च ॥
+इध्मे᳓न त्वा जातवेदः समि᳓धा वर्धयामसि ।  
+त᳓था त्व᳓म् अस्मा᳓न् वर्धय प्रज᳓या च ध᳓नेन च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -229,14 +229,14 @@ With fuel and with flaming wood we, Jatavedas, strengthen thee; So do thou stren
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/03_yadagne_yAni.md">
-<details open><summary><h3>०३ यदग्ने यानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदग्ने यानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In that, O Agni, we put on for thee any pieces of wood whatever, be  
 all that propitious to me; enjoy thou that, O youngest one.
 
-##### Notes
+###### Notes
 The first two pādas and the fourth are RV. viii. 91 (or 102). 20, which  
 reads *kā́ni kā́ni cid* in **a** ⌊and *tā́* for the *tád* of our **d**⌋.  
 The Yajus-texts, VS. xi. 73, MS. (in ii. 7. 7), TS. (in iv. 1. 10¹), all  
@@ -266,10 +266,10 @@ Whatever, whichever pieces of wood we place for you, O Agni,
 may all that be clarified butter for you; relish that, O youngest one!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ग्ने॒ यानि॒ कानि॑ चि॒दा ते॒ दारू॑णि द॒ध्मसि॑।  
-सर्वं॒ तद॑स्तु मे शि॒वं तज्जु॑षस्व यविष्ठ्य ॥
+य᳓द् अग्ने या᳓नि का᳓नि चिद् आ᳓ ते दा᳓रूणि दध्म᳓सि ।  
+स᳓र्वं त᳓द् अस्तु मे शिवं᳓ त᳓ज् जुषस्व यविष्ठ्य ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -526,15 +526,15 @@ may all that be clarified butter for you; relish that, O youngest one!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/064_dIrghAyutvam/04_etAste_agne.md">
-<details open><summary><h3>०४ एतास्ते अग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ एतास्ते अग्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. These pieces of fuel are for thee, O Agni; with them, O burning one,  
 become thou united; put in us \[long\] life-time; put immortality in the  
 Āryan.
 
-##### Notes
+###### Notes
 The second and fourth pādas are wholly corrupt; the translation follows  
 in part our emended text. ⌊For **b**, the translation implies *tā́bhir  
 dhakṣo* (cf. RV. x. 115. 4; ii. 4. 4, where the *saṁhitā* has *dákṣoḥ;*  
@@ -565,10 +565,10 @@ of the ms.-reading *ācāryā̀ya:* this dative, no less than the locative
 Agni, these logs are thine: with these be, fain to burn! a flaming brand. Vouchsafe us length of life and give us hope of immortality.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तास्ते॑ अग्ने स॒मिध॒स्त्वमि॒द्धः स॒मिद्भ॑व।  
-आयु॑र॒स्मासु॑ धेह्यमृत॒त्वमा॑चा॒र्या᳡य ॥
+एता᳓स् ते अग्ने समि᳓धस् त्व᳓म् इद्धः᳓ समि᳓द् भव ।  
+आ᳓युर् अस्मा᳓सु धेह्य् अमृतत्व᳓म् आचार्या᳙य ॥
 </details>
 
 <details><summary>पदपाठः</summary>

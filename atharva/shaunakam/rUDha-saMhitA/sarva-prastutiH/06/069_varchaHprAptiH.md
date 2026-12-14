@@ -42,15 +42,15 @@ A priest's prayer for power and glory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/01_girAvaragarATeShu_hiraNye.md">
-<details open><summary><h3>०१ गिरावरगराटेषु हिरण्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ गिरावरगराटेषु हिरण्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What glory \[is\] in the mountain, in the *aragárāṭas*, in gold, in  
 kine, in strong-drink when poured out, \[what\] honey in sweet-drink,  
 \[be\] that in me.
 
-##### Notes
+###### Notes
 The verse corresponds nearly to ix. 1. 18, below; but the latter has a  
 quite different first half, and with it Ppp. precisely agrees. What our  
 *aragarāṭa*'s are is wholly obscure, and the word is most probably a  
@@ -65,10 +65,10 @@ corruption. The comm. explains it in two alternative ways: as kings that
 Mine be the glory in the hill, in vales, in cattle, and in gold, Mine be the sweetness that is found in nectar and in flowing wine!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒राव॑र॒गरा॑टेषु॒ हिर॑ण्ये॒ गोषु॒ यद्यशः॑।  
-सुरा॑यां सि॒च्यमा॑नायां की॒लाले॒ मधु॒ तन्मयि॑ ॥
+गिरा᳓व् अरग᳓राटेषु हि᳓रन्ये गो᳓षु य᳓द् य᳓शः ।  
+सु᳓रायां सिच्य᳓मानायां कीला᳓ले म᳓धु त᳓न् म᳓यि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,14 +131,14 @@ Mine be the glory in the hill, in vales, in cattle, and in gold, Mine be the swe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/02_ashvinA_sAragheNa.md">
-<details open><summary><h3>०२ अश्विना सारघेण ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अश्विना सारघेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O ye Aśvins, lords of beauty! anoint me with the honey of bees, that  
 I may speak brilliant words among the people.
 
-##### Notes
+###### Notes
 The verse is found below as ix. 1. 19, with the difference of a single  
 word (*várcasvatīm* for *bhárgasv-*). The comm. reads *āvadāmi* in  
 **d**. ⌊SPP. gives the fuller spelling *an̄ktam:* cf. *Gram.* § 231 a.⌋
@@ -149,10 +149,10 @@ word (*várcasvatīm* for *bhárgasv-*). The comm. reads *āvadāmi* in
 With your delicious honey balm me, Asvins, Lords of splendid light! That clear and resonant may be the voice I utter to mankind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्वि॑ना सार॒घेण॑ मा॒ मधु॑नाङ्क्तं शुभस्पती।  
-यथा॒ भर्ग॑स्वतीं॒ वाच॑मा॒वदा॑नि॒ जनाँ॒ अनु॑ ॥
+अ᳓श्विना सारघे᳓ण मा म᳓धुनाङ्क्तं शुभस् पती ।  
+य᳓था भ᳓र्गस्वतीं वा᳓चम् आव᳓दानि ज᳓नाँ अ᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -168,6 +168,7 @@ With your delicious honey balm me, Asvins, Lords of splendid light! That clear a
 - म᳓धुना
 - अङ्क्तम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - शुभः
+- पती
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
 - भ᳓र्गस्वतीम् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - वा᳓चम्
@@ -215,15 +216,15 @@ With your delicious honey balm me, Asvins, Lords of splendid light! That clear a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/069_varchaHprAptiH/03_mayi_varcho.md">
-<details open><summary><h3>०३ मयि वर्चो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ मयि वर्चो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In me \[be\] splendor, also glory, also the fatness (*páyas*) that  
 belongs to the offering; let Prajāpati fix (*dṛṅh*) that in me, as the  
 heaven in the sky.
 
-##### Notes
+###### Notes
 The verse corresponds to iii. 1 in the Nāigeya supplement to the  
 Sāma-Veda (or SV. i. 603), which, however, rectifies the meter of **c**  
 by reading *parameṣṭhī́* for *tán máyi*. "Heaven" and "sky" in **d** are  
@@ -236,10 +237,10 @@ does not note the deficiency in **c**.
 In me be strength, in me be fame, in me the power of sacrifice: Prajapati establish this in me as firm as light in heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मयि॒ वर्चो॒ अथो॒ यशोऽथो॑ य॒ज्ञस्य॒ यत्पयः॑।  
-तन्मयि॑ प्र॒जाप॑तिर्दि॒वि द्यामि॑व दृंहतु ॥
+म᳓यि व᳓र्चो अ᳓थो य᳓शो᳓ ऽथो यज्ञ᳓स्य य᳓त् प᳓यः ।  
+त᳓न् म᳓यि प्रजा᳓पतिर् दिवि᳓ द्या᳓म् इव दृंहतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

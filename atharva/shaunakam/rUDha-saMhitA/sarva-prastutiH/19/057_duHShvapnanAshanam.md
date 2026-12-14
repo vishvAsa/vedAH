@@ -47,15 +47,15 @@ A charm against evil dreams
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/01_yathA_kalAm.md">
-<details open><summary><h3>०१ यथा कलाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा कलाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As a sixteenth, as an eighth, as a \[whole\] debt they bring  
 together, so do we bring together all evil-dreaming on one who is  
 offensive (*ápriya*).
 
-##### Notes
+###### Notes
 The verse is nearly identical with vi. 46. 3, differing only by  
 substituting *ápriye* in **d** for *dviṣaté*. *Apriye* comes near to the  
 *āptyé* of RV. viii. 47. 17, with which both verses correspond: see note  
@@ -67,10 +67,10 @@ to vi. 46. 3. The comm., in fact, reads *āptye*.
 As men discharge the utmost debt, collect the eighth and sixteenth part, So to the foeman we transfer together all the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ क॒लां यथा॑ श॒फं यथ॒र्णं सं॒नय॑न्ति।  
-ए॒वा दुः॒ष्वप्न्यं॒ सर्व॒मप्रि॑ये॒ सं न॑यामसि ॥
+य᳓था कलां᳓ य᳓था शफं᳓ य᳓था र्णं᳓ सम्न᳓यन्ति ।  
+एवा᳓ दुष्व᳓प्न्यं स᳓र्वम् अ᳓प्रिये सं᳓ नयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -166,15 +166,15 @@ As men discharge the utmost debt, collect the eighth and sixteenth part, So to t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/02_saM_rAjAno.md">
-<details open><summary><h3>०२ सं राजानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं राजानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Kings have gathered (*sam-gā*), debts have gathered, *kuṣṭhás* have  
 gathered, sixteenths have gathered; all evil-dreaming that is in us—let  
 us impel away evil-dreaming to him that hates us.
 
-##### Notes
+###### Notes
 The *pada*-mss. read *sáḥ: mṛṇā́ni* for *sám: ṛṇā́ni*, and *sáḥ: kalā́ḥ*  
 (the *saṁhitā*-mss. also *sá kalā́ ag-*) for *sám: kalā́ḥ;* SPP. follows  
 us in emending in both places to *sám*, which the comm. also has. At the  
@@ -197,10 +197,10 @@ count as 43 syllables.⌋
 Princes came together, debts came together, Kushthas came to- gether, Sixteenths came together. The whole evil dream that hath visited us we send away as a bad dream to the man who hates us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं राजा॑नो अगुः॒ समृ॒णान्य॑गुः॒ सं कु॒ष्ठा अ॑गुः॒ सं क॒ला अ॑गुः।  
-सम॒स्मासु॒ यद्दुः॒ष्वप्न्यं॒ निर्द्वि॑ष॒ते दुः॒ष्वप्न्यं॑ सुवाम ॥
+सं᳓ रा᳓जानो अगुः स᳓म् ऋणा᳓म्य् अगुः सं᳓ कुष्ठा᳓ अगुः सं᳓ कला᳓ अगुः ।  
+स᳓म् अस्मा᳓सु य᳓द् दुष्व᳓प्न्यं नि᳓र् द्विषते᳓ दुष्व᳓प्न्यं सुवाम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -305,15 +305,15 @@ Princes came together, debts came together, Kushthas came to- gether, Sixteenths
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/03_devAnAM_patnInAm.md">
-<details open><summary><h3>०३ देवानां पत्नीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ देवानां पत्नीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Embryo of the wives of the gods, instrument of Yama, excellent dream;  
 the evil \[dream\] that is mine, that do we send forth to him that hates  
 us.
 
-##### Notes
+###### Notes
 The mss. all read *devā́nām pátnīnāṁ gárbha* (one *pada*-mss. *-bham*)  
 *yamásya kárayo bhadrásvapnaḥ;* the translation implies no further  
 emendation than to *gárbho* and *káraṇo;* ⌊the minor Pet. Lex., iv. 249,  
@@ -338,11 +338,11 @@ may be made to count (8 + 10: 13: 13?) as 44 syllables.⌋
 Child of Gods' Consorts, minister of Yama is the good Dream: that which is my trouble we drive away to the enemy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवा॑नां पत्नीनां गर्भ॒ यम॑स्य कर॒ यो भ॒द्रः स्व॑प्न।  
-स मम॒ यः पा॒पस्तद्द्वि॑ष॒ते प्र हि॑ण्मः।  
-मा तृ॒ष्टाना॑मसि कृष्णशकु॒नेर्मुख॑म् ॥
+दे᳓वानां पत्नीनां गर्भ य᳓मस्य कर यो᳓ भद्रः᳓ स्वप्न ।  
+स᳓ म᳓म यः᳓ पाप᳓स् त᳓द् द्विषते᳓ प्र᳓ हिण्मः ।  
+मा᳓ तृष्टा᳓नाम् असि कृष्णशकुने᳓र् मु᳓खम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -414,16 +414,16 @@ Child of Gods' Consorts, minister of Yama is the good Dream: that which is my tr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/04_taM_tvA.md">
-<details open><summary><h3>०४ तं त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ तं त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thee that art "harsh" by name, mouth of the black bird  
 (*-śakúni*)—thee, O sleep, we thus know completely; do thou, O sleep, as  
 a horse a halter, as a horse a girth, scatter him who is not of us, the  
 god-reviler, the mocker.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ The translation here is of no authority, including various  
 venturesome emendations of the text; it follows our text except at the  
 end, where, instead of *badhāna*, it implies the (unsatisfactory) *vapa*  
@@ -460,10 +460,10 @@ verse (*taṁ tvā* to *gṛhe*) as 9 + 9 + 7 + 13 (reading *vapa*): 8 + 8 =
 Thou whose name is Rough art the mouth of the Black Bird. As such we know thee, Dream, as such we know thee well. Like a horse art thou, O Dream. As they bind girth and surcingle on a horse, so bind the alien mischief-maker, the scorner of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं त्वा॑ स्वप्न॒ तथा॒ सं वि॑द्म॒ स त्वं स्व॒प्नाश्व॑ इव का॒यमश्व॑ इव नीना॒हम्।  
-अ॑नास्मा॒कं दे॑वपी॒युं पिया॑रुं वप॒ यद॒स्मासु॑ दुः॒ष्वप्न्यं॒ यद्गोषु॒ यच्च॑ नो गृ॒हे ॥
+तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ त्वं᳓ स्वप्ना᳓श्व इव काय᳓म् अ᳓श्व इव नीनाह᳓म् ।  
+अनास्माकं᳓ देवपीयुं᳓ पि᳓यारुं वप य᳓द् अस्मा᳓सु दुष्व᳓प्न्यं य᳓द् गो᳓षु य᳓च् च नो गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -541,10 +541,10 @@ Thou whose name is Rough art the mouth of the Black Bird. As such we know thee, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/057_duHShvapnanAshanam/05_anAsmAkastaddevapIyuH_piyArurniShkamiva.md">
-<details open><summary><h3>०५ अनास्माकस्तद्देवपीयुः पियारुर्निष्कमिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अनास्माकस्तद्देवपीयुः पियारुर्निष्कमिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. What evil-dreaming is in us, what in our kine, and what in our house,  
 that let him who is not of us, the god-reviler, the mocker, put on like  
 a necklace (*niṣká*).
@@ -552,7 +552,7 @@ a necklace (*niṣká*).
 6. Having measured off nine cubits, forth from that do we divide off to him who hates us all our evil-dreaming.
 
 
-##### Notes
+###### Notes
 ⌊Pādas **a** and **b** are identical with 45. 2 **a, b**, above; and the  
 rest of the verse seems to throw much light on 45. 2 **c, d**: see my  
 note to that verse. In his Collation-Book, Whitney here made a note of  
@@ -577,11 +577,11 @@ mss., after *pári*, as does SPP.⌋
 The evil dream that threatens us, threatens our cattle or our home. That let the scorner of the Gods, the alien mischief-maker bind as a gold jewel round his neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नास्मा॒कस्तद्दे॑वपी॒युः पिया॑रुर्नि॒ष्कमि॑व॒ प्रति॑ मुञ्चताम्।  
-नवा॑र॒त्नीनप॑मया अ॒स्माकं॒ ततः॒ परि॑।  
-दुः॒ष्वप्न्यं॒ सर्वं॑ द्विष॒ते निर्द॑यामसि ॥
+अनास्माक᳓स् त᳓द् देवपीयुः᳓ पि᳓यारुर् निष्क᳓म् इव प्र᳓ति मुञ्चताम् ।  
+न᳓वारत्नी᳓न् अ᳓पमया अस्मा᳓कं त᳓तः प᳓रि ।  
+दुष्व᳓प्न्यं स᳓र्वं द्विषते᳓ नि᳓र् दयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

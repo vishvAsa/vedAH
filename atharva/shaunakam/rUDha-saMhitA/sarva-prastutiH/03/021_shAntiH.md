@@ -46,15 +46,15 @@ In honour of fire in all shapes, to appease Agni of the funeral pile and to quen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/01_ye_agnayo.md">
-<details open><summary><h3>०१ ये अग्नयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये अग्नयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The fires that are within the waters, that are in Vṛtra, that are in  
 man, that are in stones, the one that hath entered the herbs, the  
 forest-trees—to those fires be this oblation made.
 
-##### Notes
+###### Notes
 Verses 1-4 are found also in MS. (ii. 13. 13) and in K. (xl. 3); both  
 texts read *yás* for *yé* through the first half-verse, and *áśmani* for  
 *áśmasu;* MS. begins *yó apsv àntár agnír*, and K. *yó apsv àgnír  
@@ -80,10 +80,10 @@ which seems more probable. The division of the verse by the Anukr., 8 +
 All Fires that are in water and in Vritra, all those that man and stones contain within them, That which hath entered herbs and trees and bushes--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये अ॒ग्नयो॑ अ॒प्स्व१॒॑न्तर्ये वृ॒त्रे ये पुरु॑षे॒ ये अश्म॑सु।  
-य आ॑वि॒वेशौष॑धी॒र्यो वन॒स्पतीं॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+ये᳓ अग्न᳓यो अप्स्व् अ᳙१न्त᳓र् ये᳓ वृत्रे᳓ ये᳓ पु᳓रुषे ये᳓ अ᳓श्मसु ।  
+य᳓ आविवे᳓शो᳓षधीर् यो᳓ व᳓नस्प᳓तींस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -154,15 +154,15 @@ All Fires that are in water and in Vritra, all those that man and stones contain
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/02_yaH_some.md">
-<details open><summary><h3>०२ यः सोमे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यः सोमे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. \[The fire\] that is within soma, that is within the kine, that is  
 entered into the birds, into the wild beasts (*mṛgá*), that entered into  
 bipeds, into quadrupeds—to those fires be this oblation made.
 
-##### Notes
+###### Notes
 MS. and K. begin **b** with *váyāṅsi yá āvivéṣa;* Ppp. with *yo viṣṭo  
 vayasi*. The comm. takes the kine in **a** as representing the domestic  
 animals in general, the fire being that which makes their milk cooked  
@@ -185,10 +185,10 @@ That which is within soma, that within cows, that which has entered birds, that 
 that which has entered two-footed [creatures], that four-footed—to those fires let this be offered!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः सोमे॑ अ॒न्तर्यो गोष्व॒न्तर्य आवि॑ष्टो॒ वयः॑सु॒ यो मृ॒गेषु॑।  
-य आ॑वि॒वेश॑ द्वि॒पदो॒ यश्चतु॑ष्पद॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+यः᳓ सो᳓मे अन्त᳓र् यो᳓ गो᳓ष्व् अन्त᳓र् य᳓ आ᳓विष्टो व᳓यःसु यो᳓ मृगे᳓षु ।  
+य᳓ आविवे᳓श द्विप᳓दो य᳓स् च᳓तुष्पदस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -374,15 +374,15 @@ that which has entered two-footed [creatures], that four-footed—to those fires
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/03_ya_indreNa.md">
-<details open><summary><h3>०३ य इन्द्रेण ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ य इन्द्रेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who, a god, goes in the same chariot with Indra, he that belongs  
 to all men (*vāiśvānará*) and to all gods (?), whom, very powerful in  
 fights, I call loudly on—to those fires be this oblation made.
 
-##### Notes
+###### Notes
 MS. and K. have for **a** *yéné ’ndrasya ráthaṁ sambabhūvúr*, and Ppp.  
 partly agrees with them, reading *ye ’ndreṇa sarathaṁ saṁbabhūva*. In  
 **b**, the translation ventures to follow Ppp's reading *viśvadevyas*  
@@ -399,10 +399,10 @@ syllables ⌊read *utá vā?*⌋.
 The Fire that rideth by the side of Indra, the God Vaisvanara,. yea all-consuming, Whom, as the victor, I invoke in battles--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इन्द्रे॑ण स॒रथं॒ याति॑ दे॒वो वै॑श्वान॒र उ॒त वि॑श्वदा॒व्यः॑।  
-यं जोह॑वीमि॒ पृत॑नासु सास॒हिं तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+य᳓ इ᳓न्द्रेण सर᳓थं या᳓ति देवो᳓ वैश्वानर᳓ उत᳓ विश्वदाव्यः᳙ ।  
+यं᳓ जो᳓हवीमि पृ᳓तनासु सासहिं᳓ ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -501,15 +501,15 @@ The Fire that rideth by the side of Indra, the God Vaisvanara,. yea all-consumin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/04_yo_devo.md">
-<details open><summary><h3>०४ यो देवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यो देवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. He who is the all-eating god, and whom they call Desire (*kā́ma*),  
 whom they call giver, receiving one, who is wise, mighty, encompassing,  
 unharmable—to those fires be this oblation made.
 
-##### Notes
+###### Notes
 MS. begins the verse with *viśvā́dam agním;* K., with *hutādam agnim;* of  
 **b**, both spoil the meter by reading *pratigrahītā́ram;* MS. begins  
 **c** with *dhī́ro yáḥ;* K's **c** is corrupt. Ppp. reads *āha* for  
@@ -525,10 +525,10 @@ gods. In our edition, an accent-mark belonging under *ā* of *āhús* in
 The all-devouring God whom men call Kama, he whom they call the Giver and Receiver, Invincible, pervading, wise, and mighty--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो दे॒वो वि॒श्वाद्यमु॒ काम॑मा॒हुर्यं दा॒तारं॑ प्रतिगृ॒ह्णन्त॑मा॒हुः।  
-यो धीरः॑ श॒क्रः प॑रि॒भूरदा॑भ्य॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+यो᳓ देवो᳓ विश्वा᳓द् य᳓म् उ का᳓मम् आहु᳓र् यं᳓ दाता᳓रं प्रतिगृह्ण᳓न्तम् आहुः᳓ ।  
+यो᳓ धी᳓रः शक्रः᳓ परिभू᳓र् अ᳓दाभ्यस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -542,7 +542,7 @@ The all-devouring God whom men call Kama, he whom they call the Giver and Receiv
 - देवः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
 - विश्व-अ᳓त् (समासस्य पा॰ ६.१.२२३)
 - य᳓म्
-- ऊं᳓
+- ऊं
 - का᳓मम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - आहुः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
 - य᳓म्
@@ -600,16 +600,16 @@ The all-devouring God whom men call Kama, he whom they call the Giver and Receiv
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/05_yaM_tvA.md">
-<details open><summary><h3>०५ यं त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यं त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Thou on whom as priest (*hótar*) agreed with their mind the thirteen  
 kinds of beings (*bhāuvaná*), the five races of men (*mānavá*): to the  
 splendor-bestowing, glorious one, rich in pleasantness—to those fires be  
 this oblation made.
 
-##### Notes
+###### Notes
 The unusual and obscure number "thirteen" here seduces the comm. into  
 declaring first that *bhāuvaná* signifies "-month," coming from  
 *bhuvana* "year"; and then the *mānavā́s* are the seasons! But he further  
@@ -625,10 +625,10 @@ last pāda is *triṣṭubh*.
 To thee, strength-giver, glorious, rich in pleasant strains, whom. in their minds the thirteen creatures of the world, And the five sons of man regard as Hotar-priest--to all these- Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं त्वा॒ होता॑रं॒ मन॑सा॒भि सं॑वि॒दुस्त्रयो॑दश भौव॒नाः पञ्च॑ मान॒वाः।  
-व॑र्चो॒धसे॑ य॒शसे॑ सू॒नृता॑वते॒ तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+यं᳓ त्वा हो᳓तारं म᳓नसाभि᳓ संविदु᳓स् त्र᳓योदश भौवनाः᳓ प᳓ञ्च मानवाः᳓ ।  
+वर्चोध᳓से यश᳓से सूनृ᳓तावते ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -697,15 +697,15 @@ To thee, strength-giver, glorious, rich in pleasant strains, whom. in their mind
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/06_uxAnnAya_vashAnnAya.md">
-<details open><summary><h3>०६ उक्षान्नाय वशान्नाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उक्षान्नाय वशान्नाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. To him whose food is oxen, whose food is cows, to the soma-backed,  
 the pious: to those of whom the one for all men (*vāiśvānará-*) is  
 chief—to those fires be this oblation made.
 
-##### Notes
+###### Notes
 The first half-verse is RV. viii. 43. 11 **a, b** (also found, without  
 variant, in TS. i. 3. 147). MS. (ii. 13. 13) has the whole verse as  
 pādas **a, b, d, e**, interposing as **c** the pāda (*stómair vidhemā  
@@ -724,10 +724,10 @@ To the one having an ox for food, having a barren cow for food, having soma on t
 to those fires of whom Vaiśvānara is the eldest, let this be offered!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒क्षान्ना॑य व॒शान्ना॑य॒ सोम॑पृष्ठाय वे॒धसे॑।  
-वै॑श्वान॒रज्ये॑ष्ठेभ्य॒स्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+उक्षा᳓न्नाय वशा᳓न्नाय सो᳓मपृष्ठाय वेध᳓से ।  
+वैश्वानर᳓ज्येष्ठेभ्यस् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -817,15 +817,15 @@ to those fires of whom Vaiśvānara is the eldest, let this be offered!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/07_divaM_pRthivImanvantarixam.md">
-<details open><summary><h3>०७ दिवं पृथिवीमन्वन्तरिक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ दिवं पृथिवीमन्वन्तरिक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. They who move on along the sky, the earth, the atmosphere, along the  
 lightning; who are within the quarters, who within the wind—to those  
 fires be this oblation made.
 
-##### Notes
+###### Notes
 Our P.M.W. read in **b** *vīdyútam*, and P.M.W.I, end the pāda with  
 *-carati*. SPP. regards the exposition of the comm. as implying that the  
 latter takes *anu* in **b** as an independent word: *ánu saṁc-*. In the  
@@ -844,10 +844,10 @@ vs. 6 would reduce the first part ⌊vss. 1-7⌋ to the norm of this book.
 All fiery flames that follow after lightning, flashing o'er earth, through firmament and heaven, All that are in the wind and skyey regions--to all these Fires be this oblation offered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवं॑ पृथि॒वीमन्व॒न्तरि॑क्षं॒ ये वि॒द्युत॑मनुसं॒चर॑न्ति।  
-ये दि॒क्ष्व॑१न्तर्ये वाते॑ अ॒न्तस्तेभ्यो॑ अ॒ग्निभ्यो॑ हु॒तम॑स्त्वे॒तत् ॥
+दि᳓वं पृथिवी᳓म् अ᳓न्व् अन्त᳓रिक्षम् ये᳓ विद्यु᳓तम् अनुसंच᳓रन्ति ।  
+ये᳓ दिक्ष्व् अ᳙१न्त᳓र् ये᳓ वा᳓ते अन्त᳓स् ते᳓भ्यो अग्नि᳓भ्यो हुत᳓म् अस्त्व् एत᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -950,15 +950,15 @@ All fiery flames that follow after lightning, flashing o'er earth, through firma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/08_hiraNyapANiM_savitAramindram.md">
-<details open><summary><h3>०८ हिरण्यपाणिं सवितारमिन्द्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ हिरण्यपाणिं सवितारमिन्द्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Gold-handed Savitar, Indra, Brihaspati, Varuṇa, Mitra, Agni, all the  
 gods, the Angirases, do we call; let them appease (*śam*) this  
 flesh-eating fire.
 
-##### Notes
+###### Notes
 Ppp. inverts the order of **a** and **b**. ⌊MGS. has the vs. at ii. i.  
 6.⌋ The comm. gives a double explanation of "gold-handed": either  
 "having gold in his hand to give to his praisers," or "having a hand of  
@@ -971,10 +971,10 @@ nominative, "we the Angirases." The Anukr. notes that **c** is *jagatī*.
 The golden-handed Savitar and Indra, Brihaspati, Varuna, Mitra, and Agni, The Angirases we call, the Visve Devas: let them appease this Agni, Flesh-devourer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्यपाणिं सवि॒तार॒मिन्द्रं॒ बृह॒स्पतिं॒ वरु॑णं मि॒त्रम॒ग्निम्।  
-विश्वा॑न्दे॒वानङ्गि॑रसो हवामह इ॒मं क्र॒व्यादं॑ शमयन्त्व॒ग्निम् ॥
+हि᳓रण्यपाणिं सविता᳓रम् इ᳓न्द्रं बृ᳓हस्प᳓तिं व᳓रुणं मित्र᳓म् अग्नि᳓म् ।  
+वि᳓श्वान् देवा᳓न् अ᳓ङ्गिरसो हवामहे इमं᳓ क्रव्या᳓दं शमयन्त्व् अग्नि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1040,15 +1040,15 @@ The golden-handed Savitar and Indra, Brihaspati, Varuna, Mitra, and Agni, The An
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/09_shAnto_agniH.md">
-<details open><summary><h3>०९ शान्तो अग्निः ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ शान्तो अग्निः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Appeased is the flesh-eating, appeased the men-injuring fire; so also  
 the one that is of all conflagrations, him, the flesh-eating, have I  
 appeased.
 
-##### Notes
+###### Notes
 Ppp. has *atho puruṣareṣiṇaḥ* for **b**, and this time *viśvadavyas* in  
 **c**. The *anuṣṭubh* is rather *virāj* than *nicṛt*.
 </details>
@@ -1058,10 +1058,10 @@ Ppp. has *atho puruṣareṣiṇaḥ* for **b**, and this time *viśvadavyas* in
 Flesh-eating Agni is appeased, appeased is he who hurteth men. Now him who burneth every thing, the Flesh-consumer, have I stilled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒न्तो अ॒ग्निः क्र॒व्याच्छा॒न्तः पु॑रुष॒रेष॑णः।  
-अथो॒ यो वि॑श्वदा॒व्य॑१स्तं क्र॒व्याद॑मशीशमम् ॥
+शान्तो᳓ अग्निः᳓ क्रव्या᳓च् छान्तः᳓ पुरुषरे᳓षणः ।  
+अ᳓थो यो᳓ विश्वदाव्य᳙१स् तं᳓ क्रव्या᳓दम् अशीशमम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1148,14 +1148,14 @@ Flesh-eating Agni is appeased, appeased is he who hurteth men. Now him who burne
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/021_shAntiH/10_ye_parvatAH.md">
-<details open><summary><h3>१० ये पर्वताः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० ये पर्वताः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The mountains that are soma-backed, the waters that lie supine, the  
 wind, Parjanya, then also Agni—these have appeased the flesh-eating one.
 
-##### Notes
+###### Notes
 All our mss. save one (O.), and all SPP's save two or three that follow  
 the comm., read *aśīśamam* (apparently by infection from the end of vs.  
 9) at the end; both editions emend to *-man*, which is the reading of  
@@ -1169,10 +1169,10 @@ see Hillebrandt, *Ved. Mythol.* i. 60 f.⌋
 The mountains where the Soma grows, the waters lying calm and still, Vata, Parjanya, Agni's self have made the Flesh-consumer rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पर्व॑ताः॒ सोम॑पृष्ठा॒ आप॑ उत्तान॒शीव॑रीः।  
-वातः॑ प॒र्जन्य॒ आद॒ग्निस्ते क्र॒व्याद॑मशीशमन् ॥
+ये᳓ प᳓र्वताः सो᳓मपृष्ठा आ᳓प उत्तानशी᳓वरीः ।  
+वा᳓तः पर्ज᳓न्य आ᳓द् अग्नि᳓स् ते᳓ क्रव्या᳓दम् अशीशमन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

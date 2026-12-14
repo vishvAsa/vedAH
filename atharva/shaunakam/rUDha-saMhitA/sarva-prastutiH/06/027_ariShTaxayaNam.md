@@ -44,7 +44,7 @@ A charm to avert misfortune foreshown by the coming of a dove
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/165/01_devAH_kapota.md">
-<details open><summary><h3>०१ देवाः कपोत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ देवाः कपोत ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कपोपहतौ प्रायश्चित्तं वैश्वदेवं
@@ -146,10 +146,10 @@ naḥ ← ahám (pronoun)
 शं नो अस्तु द्विपदे चतुष्पदे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवाः॑ क॒पोत॑ इषि॒तो यदि॒छन्दू॒तो निरृ॑त्या इ॒दमा॑ज॒गाम॑।  
-तस्मा॑ अर्चाम कृ॒णवा॑म॒ निष्कृ॑तिं॒ शं नो॑ अस्तु द्वि॒पदे॒ शं चतु॑ष्पदे ॥
+दे᳓वाः कपो᳓त इषितो᳓ य᳓द् इछ᳓न् दूतो᳓ नि᳓रृत्या इद᳓म् आजगा᳓म ।  
+त᳓स्मा अर्चाम कृण᳓वाम नि᳓ष्कृतिं शं᳓ नो अस्तु द्विप᳓दे शं᳓ च᳓तुष्पदे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -411,12 +411,12 @@ Ihr Götter, in welcher Absicht die Taube als Bote der Todesgöttin ausgesandt h
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Seeking what, O gods, the sent dove, messenger of perdition, hath  
 come hither, to it will we sing praises, make removal; weal be \[it\] to  
 our bipeds, weal to our quadrupeds.
 
-##### Notes
+**Notes**
 RV. has precisely the same text in this verse. Ppp. begins with *devaṣ  
 k-*. Some of the mss. (including our P.M.W.T.) read *níḥkṛtiṁ* in **c**.  
 The verse lacks two syllables of being a full *jagatī*.
@@ -474,7 +474,7 @@ The verse lacks two syllables of being a full *jagatī*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/165/02_shivaH_kapota.md">
-<details open><summary><h3>०२ शिवः कपोत ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शिवः कपोत ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कपोपहतौ प्रायश्चित्तं वैश्वदेवं
@@ -571,10 +571,10 @@ vr̥ṇaktu ← √vr̥j- 1 (root)
 अ॒ग्निर्हि विप्रो॑ जु॒षतां॑ ह॒विर्नः॒ परि॑ हे॒तिः प॒क्षिणी॑ नो वृणक्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वः क॒पोत॑ इषि॒तो नो॑ अस्त्वना॒गा दे॒वाः श॑कु॒नो गृ॒हं नः॑।  
-अ॒ग्निर्हि विप्रो॑ जु॒षतां॑ ह॒विर्नः॒ परि॑ हे॒तिः प॒क्षिणी॑ नो वृणक्तु ॥
+शिवः᳓ कपो᳓त इषितो᳓ नो अस्त्व् अनागा᳓ देवाः शकुनो᳓ गृहं᳓ नः ।  
+अग्नि᳓र् हि᳓ वि᳓प्रो जुष᳓ताम् हवि᳓र् नः प᳓रि हेतिः᳓ पक्षि᳓णी नो वृणक्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -845,12 +845,12 @@ Günstig soll uns die ausgesandte Taube sein, ohne Harm sei der Vogel in unserem
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Propitious to us be the sent dove, harmless, O gods, the hawk  
 (*śakuná*) \[sent\] to our house; for let the inspired (*vípra*) Agni  
 enjoy our oblation, let the winged missile avoid us.
 
-##### Notes
+**Notes**
 Ppp. agrees with RV. in the better reading *gṛhéṣu* (for *gṛháṁ naḥ*) at  
 end of **b**. ⌊One suspects that "hawk" may be too specific.⌋
 </details>
@@ -902,15 +902,15 @@ Heilsames Glück wünscht man sich; zum Heile setzt man die rechte Hand in Thät
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/027_ariShTaxayaNam/03_hetiH_paxiNI.md">
-<details open><summary><h3>०३ हेतिः पक्षिणी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ हेतिः पक्षिणी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May the winged missile not harm us; it maketh its track on the  
 hearth, in the fire-holder; propitious be it unto our kine and men; let  
 not the dove, O gods, injure us here.
 
-##### Notes
+###### Notes
 The form *āṣṭrī́* (p. *āṣṭrī́ íti*) is quoted under Prāt. i. 74 as an  
 example of a locative in *ī* (*pragṛhya*); RV. has the less primitive  
 form *āṣṭryā́m;* the comm. explains it by *vyāptāyām araṇyānyām*. For  
@@ -924,10 +924,10 @@ spoils the meter of **c**, but the Anukr. does not heed this.
 Let not the arrow that hath wings distract us. Beside the fire- place, on the hearth it settles. May it bring welfare to our men and cattle: here let the Dove, ye Gods, forbear to harm us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हे॒तिः प॒क्षिणी॒ न द॑भात्य॒स्माना॒ष्ट्री प॒दं कृ॑णुते अग्नि॒धाने॑।  
-शि॒वो गोभ्य॑ उ॒त पुरु॑षेभ्यो नो अस्तु॒ मा नो॑ देवा इ॒ह हिं॑सीत्क॒पोतः॑ ॥
+हेतिः᳓ पक्षि᳓णी न᳓ दभात्य् अस्मा᳓न् आष्ट्री᳓ पदं᳓ कृणुते अग्निधा᳓ने ।  
+शिवो᳓ गो᳓भ्य उत᳓ पु᳓रुषेभ्यो नो अस्तु मा᳓ नो देवा इह᳓ हिंसीत् कपो᳓त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -42,16 +42,16 @@ Accompanying the sacrifice of a he-goat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/01_ajo_hyagnerajaniShTa.md">
-<details open><summary><h3>०१ अजो ह्यग्नेरजनिष्ट ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अजो ह्यग्नेरजनिष्ट ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Since the goat has been born from the heat of Agni (the fire), it saw  
 \[its\] generator in the beginning; by it the gods in the beginnings  
 attained (*i*) \[their\] godhead; by (with?) it the sacrificial ones  
 (*médhya*) ascended the ascents (*róha*).
 
-##### Notes
+###### Notes
 Found also in VS. (xiii. 51), MS. (ii. 7. 17; like VS. throughout), and  
 TS. (iv. 2. 10⁴). VS. and MS. have in **c, d** *devátām ágram āyaṅs téna  
 róham āyann úpa médh-*. TS. has at the beginning *ajā́*, and,  
@@ -75,10 +75,10 @@ Anukr. takes no notice of the deficiency of a syllable in **b**. ⌊As to
 The Goat was verily produced from Agni. Through sorrow he beheld, at first, his father. Through him at first the Gods attained to godhead, and, meet for sacrifices, were exalted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जो ह्य१॒॑ग्नेरज॑निष्ट॒ शोका॒त्सो अ॑पश्यज्जनि॒तार॒मग्रे॑।  
-तेन॑ दे॒वा दे॒वता॒मग्र॑ आय॒न्तेन॒ रोहा॑न्रुरुहु॒र्मेध्या॑सः ॥
+अजो᳓ ह्य् अ᳙ग्ने᳓र् अ᳓जनिष्ट शो᳓कात् सो᳓ अपश्यज् जनिता᳓रम् अ᳓ग्रे ।  
+ते᳓न देवा᳓ देव᳓ताम् अ᳓ग्रा आयन् ते᳓न रो᳓हान् रुरुहुर् मे᳓ध्यासः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,22 +140,22 @@ The Goat was verily produced from Agni. Through sorrow he beheld, at first, his 
 
 ## ०२ क्रमध्वमग्निना नाकमुख्यान्हस्तेषु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 क्र᳓मध्वमग्नि᳓ना ना᳓कमु᳓ख्यान्ह᳓स्तेषु बि᳓भ्रतः।  
-दिव᳓स्पृष्ठं᳓ स्वर्गत्वा᳓ मिश्रा᳓ देवे᳓भिराध्वम् ॥
+दिव᳓स्पृष्ठं᳓ स्व᳙र्गत्वा᳓ मिश्रा᳓ देवे᳓भिराध्वम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/02_kramadhvamagninA_nAkamukhyAnhasteShu.md">
-<details open><summary><h3>०२ क्रमध्वमग्निना नाकमुख्यान्हस्तेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ क्रमध्वमग्निना नाकमुख्यान्हस्तेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Stride ye with the fire to the firmament (*nā́ka*), bearing in your  
 hands vessel-\[fires\] (*úkhya*); having gone to the back of the sky, to  
 the heaven (*svàr*), sit ye mingled with the gods.
 
-##### Notes
+###### Notes
 The other texts (VS. xvii. 65; TS. iv. 6. 5¹; MS. ii. 10. 6) differ but  
 slightly from ours: all have the sing. *úkhyam* at beginning of **b**,  
 and TS.MS. combine *diváḥ p-* in **c**. Ppp. reads *agníbhis* in **a**,  
@@ -184,10 +184,10 @@ Do ye eat, mingled with the gods.
 Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights of sky and heaven stay intermingled with the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क्रम॑ध्वम॒ग्निना॒ नाक॒मुख्या॒न्हस्ते॑षु॒ बिभ्र॑तः।  
-दि॒वस्पृ॒ष्ठं स्व॑र्ग॒त्वा मि॒श्रा दे॒वेभि॑राध्वम् ॥
+क्र᳓मध्वम् अग्नि᳓ना ना᳓कम् उ᳓ख्यान् ह᳓स्तेषु बि᳓भ्रतः ।  
+दिव᳓स् पृष्ठं᳓ स्व᳙र् गत्वा᳓ मिश्रा᳓ देवे᳓भिर् आध्वम् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -436,15 +436,15 @@ Go ye by Agni to the sky bearing the Ukhya in your hands. Reaching the heights o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/03_pRShThAtpRthivyA.md">
-<details open><summary><h3>०३ पृष्ठात्पृथिव्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पृष्ठात्पृथिव्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. From the back of earth I have ascended to the atmosphere; from the  
 atmosphere I have ascended to the sky; from the back of the sky, of the  
 firmament (*nā́ka*), I have gone to heaven (*svàr*), to light.
 
-##### Notes
+###### Notes
 The other three texts (VS. xvii. 67; TS. and MS. as above) agree in  
 omitting *pṛṣṭhā́t* in **a** and adding *úd* after *ahám* before  
 *antárikṣam*. In this verse, the comm. takes *svàr* as the sun (in vs.  
@@ -459,10 +459,10 @@ get an orderly *purastādbṛhatī*.⌋
 From earth's high ridge to middle air I mounted, and from mid- air ascended up to heaven. From the high pitch of heaven's cope I came into the world of light.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॒ष्ठात्पृ॑थि॒व्या अ॒हम॒न्तरि॑क्ष॒मारु॑हम॒न्तरि॑क्षा॒द्दिव॒मारु॑हम्।  
-दि॒वो नाक॑स्य पृ॒ष्ठात्स्व॑१र्ज्योति॑रगाम॒हम् ॥
+पृष्ठा᳓त् पृथिव्या᳓ अह᳓म् अन्त᳓रिक्षम् आ᳓रुहम् अन्त᳓रिक्षाद् दि᳓वम् आ᳓रुहम् ।  
+दिवो᳓ ना᳓कस्य पृष्ठा᳓त् स्व᳙१र् ज्यो᳓तिर् अगाम् अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -530,15 +530,15 @@ From earth's high ridge to middle air I mounted, and from mid- air ascended up t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/04_svaryanto_nApexanta.md">
-<details open><summary><h3>०४ स्वर्यन्तो नापेक्षन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स्वर्यन्तो नापेक्षन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Going to heaven (*svàr*) they look not away; they ascend to the sky,  
 the two firmaments (*ródasī*)—they who, well-knowing, have extended the  
 everywhere-streaming sacrifice.
 
-##### Notes
+###### Notes
 The other texts (VS. xvii. 68; TS. and MS. as above) have no variants;  
 but Ppp. ends **b** with *rohantu rādhasaḥ*. The comm. again takes  
 *svar* as *svarga;* and *viśvatodhāram* as either *sarvato dhārakam* or  
@@ -564,10 +564,10 @@ Going to the heavenly world they look not back; they mount up to the two rodases
 who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व१॒॑र्यन्तो॒ नापे॑क्षन्त॒ आ द्यां रो॑हन्ति॒ रोद॑सी।  
-य॒ज्ञं ये वि॒श्वतो॑धारं॒ सुवि॑द्वांसो वितेनि॒रे ॥
+स्व᳙१र् य᳓न्तो ना᳓पेक्षन्त आ᳓ द्यां᳓ रोहन्ति रो᳓दसी ।  
+यज्ञं᳓ ये᳓ विश्व᳓तोधारं सु᳓विद्वांसो वितेनिरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -838,15 +838,15 @@ who, knowing well, have extended the sacrifice of all-sided stream.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/05_agne_prehi.md">
-<details open><summary><h3>०५ अग्ने प्रेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अग्ने प्रेहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O Agni, go forth first of the divinities, eye of gods and of human  
 beings (*mā́nuṣa*)—pressing on (? *íyakṣa-*) in unison with the Bhṛgus,  
 let the sacrificers go to heaven (*svàr*), to well-being.
 
-##### Notes
+###### Notes
 The other texts (VS. xvii. 69; TS. and MS. as above) all read  
 *mártyānām* at end of **b**; and for *devátānām* in **a** VS.TS. have  
 *devayatā́m*, MS. *devāyatā́m;* and Ppp. also reads *martyānām* and  
@@ -865,10 +865,10 @@ First among all the deities, come forward, thou who art eye of Gods and men, O A
 Foremost of those who seek the Gods come forward, thou who art eye of Gods and men, O Agni. Accordant with the Bhrigus, fain to worship, to heaven in safety go the Sacrificers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ प्रेहि॑ प्रथ॒मो दे॒वता॑नां॒ चक्षु॑र्दे॒वाना॑मु॒त मानु॑षाणाम्।  
-इय॑क्षमाणा॒ भृगु॑भिः स॒जोषाः॒ स्व॑र्यन्तु॒ यज॑मानाः स्व॒स्ति ॥
+अ᳓ग्ने प्रे᳓हि प्रथमो᳓ देव᳓तानां च᳓क्षुर् देवा᳓नाम् उत᳓ मा᳓नुषानाम् ।  
+इ᳓यक्षमाणा भृ᳓गुभिः सजो᳓षाः स्व᳙र् यन्तु य᳓जमानाः स्वस्ति᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -907,6 +907,7 @@ Foremost of those who seek the Gods come forward, thou who art eye of Gods and m
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- देव-यता᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - म᳓र्त्यानाम्
 </details>
 
@@ -917,6 +918,7 @@ Foremost of those who seek the Gods come forward, thou who art eye of Gods and m
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- देव-यता᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्तः प्रत्ययस्वरः पा॰ ३.१.३))
 - म᳓र्त्यानाम्
 - य᳓जमानाः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
 - स्वस्ति᳓ (उणा॰ ४.१८० ति, प्रत्ययस्वरः पा॰ ३.१.३)
@@ -1050,22 +1052,22 @@ Foremost of those who seek the Gods come forward, thou who art eye of Gods and m
 
 ## ०६ अजमनज्मि पयसा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/014_svarjyotiH_prAptiH/06_ajamanajmi_payasA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अज᳓मनज्मि प᳓यसा घृते᳓न दिव्यं᳓ सुपर्णं᳓ पयसं᳓ बृह᳓न्तम्।  
-ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ स्वरारो᳓हन्तो अभि᳓ ना᳓कमुत्तम᳓म् ॥
+ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ स्व᳙रारो᳓हन्तो अभि᳓ ना᳓कमुत्तम᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/06_ajamanajmi_payasA.md">
-<details open><summary><h3>०६ अजमनज्मि पयसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अजमनज्मि पयसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. With milk, with ghee, I anoint the goat, the heavenly eagle, milky,  
 great; by it may we go to the world of the well-done, ascending the  
 heaven (*svàr*), unto the highest firmament (*nā́ka*).
 
-##### Notes
+###### Notes
 TS. (iv. 7. 13) and MS. (ii. 12. 3) have a parallel verse, with which  
 Ppp. also corresponds in the first half: *agníṁ* (Ppp. *-nīṁ*) *yunajmi  
 śávasā ghṛténa divyáṁ suparṇáṁ* (Ppp. *samudraṁ*) *váyasā* (MS.  
@@ -1087,10 +1089,10 @@ simply acatalectic. Ought we perhaps to read *súāróh-*, i.e. *súar róh-*
 With milk and butter I anoint the mighty, celestial Goat, strong- winged, and full of juices. Through him will we attain the world of virtue, ascending to the loftiest cope, to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒जम॑नज्मि॒ पय॑सा घृ॒तेन॑ दि॒व्यं सु॑प॒र्णं प॑य॒सं बृ॒हन्त॑म्।  
-तेन॑ गेष्म सुकृ॒तस्य॑ लो॒कं स्व॑रा॒रोह॑न्तो अ॒भि नाक॑मुत्त॒मम् ॥
+अज᳓म् अनज्मि प᳓यसा घृते᳓न दिव्यं᳓ सुपर्नं᳓ पयसं᳓ बृह᳓न्तम् ।  
+ते᳓न गेष्म सुकृत᳓स्य लोकं᳓ स्व᳙र् आरो᳓हन्तो अभि᳓ ना᳓कम् उत्तम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1158,16 +1160,16 @@ With milk and butter I anoint the mighty, celestial Goat, strong- winged, and fu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/07_panchaudanaM_panchabhirangulibhirdarvyoddhara.md">
-<details open><summary><h3>०७ पञ्चौदनं पञ्चभिरङ्गुलिभिर्दर्व्योद्धर ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ पञ्चौदनं पञ्चभिरङ्गुलिभिर्दर्व्योद्धर ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Accompanied by five rice-messes (*-odaná*), by the five fingers, with  
 the spoon, take thou up five-fold that rice-mess. In the eastern quarter  
 set thou the head of the goat; in the southern (*dákṣiṇa*) quarter set  
 his right (*dákṣiṇa*) side.
 
-##### Notes
+###### Notes
 Verses 7-9 are not found in other texts, not even in Ppp.\* The comm.  
 (against the accent) explains *páñcāudanam* as *pañcadhā vibhaktam  
 odanam; uddhara* as "take out of the kettle (*sthālī*) and set on the  
@@ -1185,10 +1187,10 @@ above) in Ppp. xvi.⌋
 Set the Goat's head toward the eastern region, and turn his right side to the southern quarter. His hinder part turn to the western quarter, and set his left side to the northern region.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्चौ॑दनं प॒ञ्चभि॑र॒ङ्गुलि॑भि॒र्दर्व्योद्ध॑र पञ्च॒धैतमो॑द॒नम्।  
-प्राच्यां॑ दि॒शि शिरो॑ अ॒जस्य॑ धेहि॒ दक्षि॑णायां दि॒शि दक्षि॑णं धेहि पा॒र्श्वम् ॥
+प᳓ञ्चौदनं पञ्च᳓भिर् अङ्गु᳓लिभिर् द᳓र्व्यो᳓द्धर पञ्चधै᳓त᳓म् ओदन᳓म् ।  
+प्रा᳓च्यां दिशि᳓ शि᳓रो अज᳓स्य धेहि द᳓क्षिणायां दिशि᳓ द᳓क्षिणं धेहि पार्श्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1258,16 +1260,16 @@ Set the Goat's head toward the eastern region, and turn his right side to the so
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/08_pratIchyAM_dishi.md">
-<details open><summary><h3>०८ प्रतीच्यां दिशि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ प्रतीच्यां दिशि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. In the western quarter set his rump (*bhasád*); in the northern  
 (*úttara*) quarter set his other (*úttara*) side; in the upward quarter  
 set the goat's back-bone; in the fixed quarter set his belly (?  
 *pājasyà*); midway in the atmosphere his middle.
 
-##### Notes
+###### Notes
 The comm. explains *pājasyàm* thus: *pāja iti balanāma: tatra hitam  
 udaragatam ūvadhyam;* and *dhehi* in connection with it as meaning *ni  
 khana*—which looks quite improbable. It is only by violence that this  
@@ -1282,10 +1284,10 @@ get five good *triṣṭubh* pādas.⌋ Our edition inserts after *pājasyàm* a
 Set the Goat's backbone upmost in the zenith, and lay his belly downward in the nadir; set his midportion in mid-air between them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीच्यां॑ दि॒शि भ॒सद॑मस्य धे॒ह्युत्त॑रस्यां दि॒श्युत्त॑रं धेहि पा॒र्श्वम्।  
-ऊ॒र्ध्वायां॑ दि॒श्य१॒॑जस्यानू॑कं धेहि दि॒शि ध्रु॒वायां॑ धेहि पाज॒स्य॑म॒न्तरि॑क्षे मध्य॒तो मध्य॑मस्य ॥
+प्रती᳓च्यां दिशि᳓ भस᳓दम् अस्य धेह्य् उ᳓त्तरस्यां दिश्य् उ᳓त्तरं धेहि पार्श्व᳓म् ।  
+ऊर्ध्वा᳓यां दिश्य् अ᳙१ज᳓स्या᳓नूकं धेहि दिशि᳓ ध्रुवा᳓यां धेहि पाजस्य᳙म् अन्त᳓रिक्षे मध्यतो᳓ म᳓ध्यम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1359,16 +1361,16 @@ Set the Goat's backbone upmost in the zenith, and lay his belly downward in the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/014_svarjyotiH_prAptiH/09_shRtamajaM_shRtayA.md">
-<details open><summary><h3>०९ शृतमजं शृतया ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ शृतमजं शृतया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Do thou envelop with cooked skin the cooked goat, brought together  
 with all his limbs, all-formed. Do thou rise up from here unto the  
 highest firmament (*nā́ka*); with thy four feet stand firm in the  
 quarters.
 
-##### Notes
+###### Notes
 One would expect in **a** rather *áśṛtayā*, as the hide can hardly have  
 been cooked; the comm. reads instead *śrathayā*, explaining it as  
 *viśasanena vibhaktayā;* but no such word as *śratha* appears to be  
@@ -1385,10 +1387,10 @@ second and fourth pādas are *triṣṭubh*. ⌊Ppp. has *śrutam ekaṁ
 O'er the dressed Goat lay a dressed skin to robe him prepared, in perfect form, with all his members. Rise upward to the loftiest vault of heaven: with thy four feet stand firmly in the regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शृ॒तम॒जं शृ॒तया॒ प्रोर्णु॑हि त्व॒चा सर्वै॒रङ्गैः॒ संभृ॑तं वि॒श्वरू॑पम्।  
-स उत्ति॑ष्ठे॒तो अ॑भि॒ नाक॑मुत्त॒मं प॒द्भिश्च॒तुर्भिः॒ प्रति॑ तिष्ठ दि॒क्षु ॥
+शृत᳓म् अजं᳓ शृत᳓या प्रो᳓र्णुहि त्वचा᳓ स᳓र्वैर् अ᳓ङ्गैः सं᳓भृतं विश्व᳓रूपम् ।  
+स᳓ उ᳓त् तिस्ठेतो᳓ अभि ना᳓कम् उत्तमं᳓ पद्भि᳓श् चतु᳓र्भिः प्र᳓ति तिष्ठ दिक्षु᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

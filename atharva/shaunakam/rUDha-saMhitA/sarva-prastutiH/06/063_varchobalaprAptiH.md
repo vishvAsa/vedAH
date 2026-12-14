@@ -46,16 +46,16 @@ The symbolical liberation of a sacrificial victim
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/01_yatte_devI.md">
-<details open><summary><h3>०१ यत्ते देवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यत्ते देवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The tie that the divine Nirṛti (perdition) bound upon thy neck,  
 \[and\] that was unreleasable, that do I untie for thee, in order to  
 long life (*ā́yus*), splendor, strength; do thou, quickened (*pra-su*),  
 eat uninjurious (?) food.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *avicṛtyam*, omits *várcase*, which is metrically  
 redundant and probably intruded, in **c**, and has, for **d**, *anamīvaṁ  
 pitum addhi prasūtaḥ*, thus getting rid of the extremely obscure  
@@ -77,10 +77,10 @@ prámuktaḥ*, VS. *áthāi ’tám pitúm addhi prásūtaḥ*. The verse has no
 That collar round thy neck, not to be loosened, which Nirriti the Goddess bound and fastened, I loose for thy long life and strength and vigour. Eat, liberated, food that brings no sorrow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दे॒वी निरृ॑तिराब॒बन्ध॒ दाम॑ ग्री॒वास्व॑विमो॒क्यं यत्।  
-तत्ते॒ वि ष्या॒म्यायु॑षे॒ वर्च॑से॒ बला॑यादोम॒दमन्न॑मद्धि॒ प्रसू॑तः ॥
+य᳓त् ते देवी᳓ नि᳓रृतिर् आबब᳓न्ध दा᳓म ग्रीवा᳓स्व् अविमोक्यं᳓ य᳓त् ।  
+त᳓त् ते वि᳓ ष्याम्य् आ᳓युषे व᳓र्चसे ब᳓लायादोमद᳓म् अ᳓न्नम् अद्धि प्र᳓सूतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -151,15 +151,15 @@ That collar round thy neck, not to be loosened, which Nirriti the Goddess bound 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/02_namo-stu_te.md">
-<details open><summary><h3>०२ नमोऽस्तु ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नमोऽस्तु ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Homage be to thee, O Nirṛti, thou of keen keenness; unfasten the  
 bond-fetters of iron. Yama verily giveth thee back to me; to that Yama,  
 to death, be homage.
 
-##### Notes
+###### Notes
 The "thee" of the second half-verse is doubtless the person on whose  
 behalf the spell is uttered. The first half-verse is found combined with  
 our 3 **c, d** into one verse in VS. (xii. 63) and TS.MS. (as above).  
@@ -175,10 +175,10 @@ bandhám etám*. Ppp. has *-yān pra mumugdhi pāśān* for **b**, and, for
 To thee, sharp-pointed Nirriti, be homage! Loose thou the binding fetters wrought of iron. To me, in truth, again doth Yama give thee. To him, to Yama, yea, to Death, be homage!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नमो॑ऽस्तु ते निरृते तिग्मतेजोऽय॒स्मया॒न्वि चृ॑ता बन्धपा॒शान्।  
-य॒मो मह्यं॒ पुन॒रित्त्वां द॑दाति॒ तस्मै॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॑ ॥
+न᳓मो ऽस्तु ते निरृते तिग्मतेजो ऽयस्म᳓यान् वि᳓ चृता बन्धपाशा᳓न् ।  
+यमो᳓ म᳓ह्यम् पु᳓नर् इ᳓त् त्वा᳓म् ददाति त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -249,15 +249,15 @@ To thee, sharp-pointed Nirriti, be homage! Loose thou the binding fetters wrough
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/063_varchobalaprAptiH/03_ayasmaye_drupade.md">
-<details open><summary><h3>०३ अयस्मये द्रुपदे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अयस्मये द्रुपदे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou wast bound here to an iron post (*drupadá*), bridled with deaths  
 that are a thousand. Do thou, in concord with Yama, with the Fathers,  
 make this man ascend to the highest firmament.
 
-##### Notes
+###### Notes
 We have the same change of address here as in the preceding verse, and  
 it proves that the make-up of the material as given by the Yajus texts  
 is more original and correct. They read, in **c, d**, *yaména tváṁ  
@@ -274,10 +274,10 @@ has **c, d** of this verse as 2 **c, d**, reading *-dāno ’ttame nāke*
 Compassed by death which comes in thousand manners, here art thou fastened to the iron pillar. Unanimous with Yama and the Fathers, make this man rise and reach the loftiest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑य॒स्मये॑ द्रुप॒दे बे॑धिष इ॒हाभिहि॑तो मृ॒त्युभि॒र्ये स॒हस्र॑म्।  
-य॒मेन॒ त्वं पि॒तृभिः॑ संविदा॒न उ॑त्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+अयस्म᳓ये द्रुपदे᳓ बेधिषे इहा᳓भि᳓हितो मृत्यु᳓भिर् ये᳓ सह᳓स्रम् ।  
+यमे᳓न त्वं᳓ पितृ᳓भिः संविदान᳓ उत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -345,7 +345,7 @@ Compassed by death which comes in thousand manners, here art thou fastened to th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/191/01_saMsamidyuvase_vRShannagne.md">
-<details open><summary><h3>०४ संसमिद्युवसे वृषन्नग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ संसमिद्युवसे वृषन्नग्ने ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -433,10 +433,10 @@ vásūni ← vásu- (nominal stem)
 इ॒ळस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संस॒मिद्यु॑वसे वृष॒न्नग्ने॒ विश्वा॑न्य॒र्य आ।  
-इ॒डस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्या भ॑र ॥
+सं᳓सम् इ᳓द् युवसे वृषन्न् अ᳓ग्ने वि᳓श्वान्य् अर्य᳓ आ᳓ ।  
+इड᳓स् पदे᳓ स᳓म् इध्यसे स᳓ नो व᳓सून्य् आ᳓ भर ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -830,12 +830,12 @@ Alle Schätze, auch des hohen Herren, nimmst du, Bulle Agni, ganz in Beschlag. A
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Thou collectest together for thyself, O Agni, bull, all things from  
 the foe (?); thou art kindled in the track of sacrifice (*íḍ*); do thou  
 bring to us good things.
 
-##### Notes
+**Notes**
 This is a RV. verse, found at x. 191. 1 (vss. 2-4 are our next hymn),  
 and is also to be met with at VS. xv. 30, TS. ii. 6. 11⁴, and MS. ii.  
 13. 7—in all its occurrences offering precisely the same text. It was  

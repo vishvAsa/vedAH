@@ -46,15 +46,15 @@ A charm to remove pustules or scrofulous swellings (apachitas)
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/01_pancha_cha.md">
-<details open><summary><h3>०१ पञ्च च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पञ्च च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Both the five and the fifty that gather against those of the nape—let  
 them all disappear from here, like the noises (? *vāká*) of the  
 *apacíts*.
 
-##### Notes
+###### Notes
   
   
   
@@ -77,10 +77,10 @@ comm. renders *vākā́s* by *vākyāni*.
 May all the five-and-fifty which meet round the tendons of the neck. Depart and vanish hence away like plaguing insects buzz and hum!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ च॒ याः प॑ञ्चा॒शच्च॑ सं॒यन्ति॒ मन्या॑ अ॒भि।  
-इ॒तस्ताः सर्वा॑ नश्यन्तु वा॒का अ॑प॒चिता॑मिव ॥
+प᳓ञ्च च याः᳓ पञ्चाश᳓च् च संय᳓न्ति म᳓न्या अभि᳓ ।  
+इत᳓स् ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓ताम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -175,14 +175,14 @@ May all the five-and-fifty which meet round the tendons of the neck. Depart and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/02_sapta_cha.md">
-<details open><summary><h3>०२ सप्त च ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सप्त च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Both the seven and the seventy that gather against those of the  
 neck—let them all etc. etc.
 
-##### Notes
+###### Notes
 Part of the mss. (including our D.R.) accent *saptá* at the beginning,  
 and SPP. with good reason adopts that in his text.
 </details>
@@ -192,10 +192,10 @@ and SPP. with good reason adopts that in his text.
 Those seventy-and-seven which meet round the upper vertebrae, Let them all vanish hence away like plaguing insects' buzz and hum!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त च॒ याः स॑प्त॒तिश्च॑ सं॒यन्ति॒ ग्रैव्या॑ अ॒भि।  
-इ॒तस्ताः सर्वा॑ नश्यन्तु वा॒का अ॑प॒चिता॑मिव ॥
+सप्त᳓ च याः᳓ सप्तति᳓श् च संय᳓न्ति ग्रै᳓व्या अभि᳓ ।  
+इत᳓स् ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓ताम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -290,14 +290,14 @@ Those seventy-and-seven which meet round the upper vertebrae, Let them all vanis
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/025_manyAvinAshanam/03_nava_cha.md">
-<details open><summary><h3>०३ नव च ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नव च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Both the nine and the ninety that gather against those of the  
 shoulders—let them all etc. etc.
 
-##### Notes
+###### Notes
 Ppp., in these verses, exchanges the numbers of 1 and 3, omits *yās*  
 every time in **a**, and combines *manyā ’bhi, grāivyā ’bhi, skandā  
 ’bhi*.
@@ -308,10 +308,10 @@ every time in **a**, and combines *manyā ’bhi, grāivyā ’bhi, skandā
 Those nine-and-ninety which, combined, attack the shoulder round about, Let them all vanish hence away like plaguing insects' buzz and hum!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नव॑ च॒ या न॑व॒तिश्च॑ सं॒यन्ति॒ स्कन्ध्या॑ अ॒भि।  
-इ॒तस्ताः सर्वा॑ नश्यन्तु वा॒का अ॑प॒चिता॑मिव ॥
+न᳓व च या᳓ नवति᳓श् च संय᳓न्ति स्क᳓न्ध्या अभि᳓ ।  
+इत᳓स् ताः᳓ स᳓र्वा नश्यन्तु वाका᳓ अपचि᳓ताम् इव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

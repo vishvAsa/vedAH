@@ -46,16 +46,16 @@ A hymn to Agni identified with the Sun
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/065_avanam/01_hariH_suparNo.md">
-<details open><summary><h3>०१ हरिः सुपर्णो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ हरिः सुपर्णो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. A yellow eagle, thou hast ascended unto heaven (*dív*) with radiance  
 (*arcís*); whoso (pl.) would injure thee flying up to heaven, them smite  
 thou down with flame (*háras*), O Jātavedas, unfearing; ascend unto  
 heaven, O sun, formidable, with radiance.
 
-##### Notes
+###### Notes
 By metrical evidence, *jātavedas* in **c** is an intrusion ⌊although  
 obviously older than the Anukr.⌋, besides being at least superfluous in  
 sense. The mss. read *bíbhyad ugro ‘rc-* (p. *bíbhyat: ugraḥ*) but SPP.  
@@ -72,10 +72,10 @@ numbering it 66, the one-versed RV. i. 99, without variant.
 A Golden Eagle thou hast soared with light to heaven. Those who would harm thee as thou fliest skyward. Beat down, O Jatavedas, with thy fury. The strong hath feared: to heaven mount up with light, O Surya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हरिः॑ सुप॒र्णो दिव॒मारु॑हो॒ऽर्चिषा॒ ये त्वा॒ दिप्स॑न्ति॒ दिव॑मु॒त्पत॑न्तम्।  
-अव॒ तां ज॑हि॒ हर॑सा जातवे॒दोऽबि॑भ्यदु॒ग्रोऽर्चिषा॒ दिव॒मा रो॑ह सूर्य ॥
+ह᳓रिः सुपर्णो᳓ दि᳓वम् आ᳓रुहो ऽर्चि᳓षा ये᳓ त्वा दि᳓प्सन्ति दि᳓वम् उत्प᳓तन्तम् ।  
+अ᳓व तां᳓ जहि ह᳓रसा जातवेदो᳓ ऽबिभ्यद् उग्रो᳓ ऽर्चि᳓षा दि᳓वम् आ᳓ रोह सूर्य ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

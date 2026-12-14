@@ -49,14 +49,14 @@ A glorification of the Sun as the only Deity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/01_sa_eti.md">
-<details open><summary><h3>०१ स एति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ स एति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He goes \[as\] impeller (Savitar) to the heaven (*svàr*), looking  
 down upon the back of the sky.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -64,9 +64,9 @@ down upon the back of the sky.
 Down looking, on the ridge of sky Savitar goes to highest heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स ए॑ति सवि॒ता स्व᳡र्दि॒वस्पृ॒ष्ठे᳡व॒चाक॑शत् ॥
+स᳓ एति सविता᳓ स्व᳙र् दिव᳓स् पृष्ठे᳓ ऽवचा᳓कशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -77,7 +77,7 @@ Down looking, on the ridge of sky Savitar goes to highest heaven.
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - सः᳓
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - स्वः᳙ (न्यङ्स्वरौ स्वरितौ फि॰ ४.६)
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
@@ -123,14 +123,14 @@ Down looking, on the ridge of sky Savitar goes to highest heaven.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/02_rashmibhirnabha_AbhRtam.md">
-<details open><summary><h3>०२ रश्मिभिर्नभ आभृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ रश्मिभिर्नभ आभृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. To the cloud-mass (*nábhas*) brought by rays he goes \[as\] great  
 Indra, covered.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -138,9 +138,9 @@ Indra, covered.
 To misty cloud filled with his rays Mahendra goes encompassed round.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-र॒श्मिभि॒र्नभ॒ आभृ॑तं महे॒न्द्र ए॒त्यावृ॑तः ॥
+रश्मि᳓भिर् न᳓भ आ᳓भृतं महेन्द्र᳓ एत्य् आ᳓वृतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -154,7 +154,7 @@ To misty cloud filled with his rays Mahendra goes encompassed round.
 - न᳓भः
 - आ᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - महा-इन्द्रः᳓ (समासस्य पा॰ ६.१.२२३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - आ᳓-वृतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
@@ -196,14 +196,14 @@ To misty cloud filled with his rays Mahendra goes encompassed round.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/03_sa_dhAtA.md">
-<details open><summary><h3>०३ स धाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स धाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He \[is\] the Creator (*dhātṛ́*), he the disposer, he Vāyu, the  
 upraised (*ut-śri*) cloud-mass.
 
-##### Notes
+###### Notes
 A syllable is lacking, unless we make harsh resolution, in **a**.
 </details>
 
@@ -212,9 +212,9 @@ A syllable is lacking, unless we make harsh resolution, in **a**.
 Creator and Ordainer, he is Vayu, he is lifted cloud.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स धा॒ता स वि॑ध॒र्ता स वा॒युर्नभ॒ उच्छ्रि॑तम् ॥
+स᳓ धाता᳓ स᳓ विधर्ता᳓ स᳓ वायु᳓र् न᳓भ उ᳓च्छ्रितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -266,19 +266,19 @@ Creator and Ordainer, he is Vayu, he is lifted cloud.
 
 ## ०४ सोर्यमा स
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/004_adhyAtmam/04_soryamA_sa.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-सोर्यमा᳓ स᳓ व᳓रुणः स᳓ रुद्रः᳓ स᳓ महादेवः᳓ ॥
+सो᳓र्यमा᳓ स᳓ व᳓रुणः स᳓ रुद्रः᳓ स᳓ महादेवः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/04_soryamA_sa.md">
-<details open><summary><h3>०४ सोर्यमा स ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सोर्यमा स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. He \[is\] Aryaman, he Varuṇa, he Rudra, he the great god.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -286,9 +286,9 @@ Creator and Ordainer, he is Vayu, he is lifted cloud.
 Rudra, and Mahadeva, he is Aryaman and Varuna.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो᳡र्य॒मा स वरु॑णः॒ स रु॒द्रः स म॑हादे॒वः ॥
+सो᳓ ऽर्यमा᳓ स᳓ व᳓रुणः स᳓ रुद्रः᳓ स᳓ महादेवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -346,13 +346,13 @@ Rudra, and Mahadeva, he is Aryaman and Varuna.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/05_so_agniH.md">
-<details open><summary><h3>०५ सो अग्निः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सो अग्निः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He \[is\] Agni, he also the Sun, he indeed great Yama.
 
-##### Notes
+###### Notes
 Parts of this verse are quoted as examples under Prāt. ii. 21, 24; iii.  
 35, 36; iv. 116.
 </details>
@@ -362,9 +362,9 @@ Parts of this verse are quoted as examples under Prāt. ii. 21, 24; iii.
 Agni is he, and Siirya, he is verily Mahayama.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सो अ॒ग्निः स उ॒ सूर्यः॒ स उ॑ ए॒व म॑हाय॒मः ॥
+सो᳓ अग्निः᳓ स᳓ उ सू᳓र्यः स᳓ उ एव᳓ महायमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -377,10 +377,10 @@ Agni is he, and Siirya, he is verily Mahayama.
 - सः᳓
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - सः᳓
-- ऊं᳓
+- ऊं
 - सू᳓र्यः
 - सः᳓
-- ऊं᳓
+- ऊं
 - एव᳓ (एवादीनामन्तः फि॰ ४.१४)
 - महा-यमः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
@@ -417,20 +417,20 @@ Agni is he, and Siirya, he is verily Mahayama.
 
 ## ०६ तं वत्सा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/004_adhyAtmam/06_taM_vatsA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्ये᳓कशी᳓र्षाणो युता᳓ द᳓श ॥
+तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्ये᳓कशीर्षाणो युता᳓ द᳓श ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/06_taM_vatsA.md">
-<details open><summary><h3>०६ तं वत्सा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तं वत्सा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. On him wait (*upa-sthā*) young ones (*vatsá*), ten, united, having  
 one head.
 
-##### Notes
+###### Notes
 Henry acutely suggests emendation in **b** to *-ṇo ‘yútā dáśa* 'ten  
 myriads'—i.e. of rays, all heading in the sun itself. It seems probable  
 that the original text had *ékaśīrṣās:* cf. *dáśaśīrṣas*, iv. 6. 1; the  
@@ -442,9 +442,9 @@ verse as it stands is redundant.
 Calves, joined, stand close beside him, ten in number, with one single head.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं व॒त्सा उप॑ तिष्ठ॒न्त्येक॒शीर्षा॑णो यु॒ता दश॑ ॥
+तं᳓ वत्सा᳓ उ᳓प तिष्ठन्त्य् ए᳓कशीर्षाणो युता᳓ द᳓श ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -501,13 +501,13 @@ Calves, joined, stand close beside him, ten in number, with one single head.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/07_pashchAtprAncha_A.md">
-<details open><summary><h3>०७ पश्चात्प्राञ्च आ ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ पश्चात्प्राञ्च आ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. From behind they stretch on forward; when he rises, he shines forth.
 
-##### Notes
+###### Notes
 *Vibhā́sati* would seem a better reading at the end.
 </details>
 
@@ -516,9 +516,9 @@ Calves, joined, stand close beside him, ten in number, with one single head.
 From west to east they bend their way: when he mounts up he shines afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒श्चात्प्राञ्च॒ आ त॑न्वन्ति॒ यदु॒देति॒ वि भा॑सति ॥
+पश्चा᳓त् प्रा᳓ञ्च आ᳓ तन्वन्ति य᳓द् उदे᳓ति वि᳓ भासति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -576,13 +576,13 @@ From west to east they bend their way: when he mounts up he shines afar.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/08_tasyaiSha_mAruto.md">
-<details open><summary><h3>०८ तस्यैष मारुतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ तस्यैष मारुतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. His is this troop of Maruts; he goes sling-made.
 
-##### Notes
+###### Notes
 That is (?), 'as if hung in slings ' ⌊OB. 'an Schnüre gehängt'⌋. Henry  
 makes a venturesome and unacceptable emendation, and regards the  
 adjective as referring to the 'troop '—which is not impossible.
@@ -593,9 +593,9 @@ adjective as referring to the 'troop '—which is not impossible.
 His are these banded Maruts: they move gathered close like porters' thongs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्यै॒ष मारु॑तो ग॒णः स ए॑ति शि॒क्याकृ॑तः ॥
+त᳓स्यैष᳓ मा᳓रुतो गणः᳓ स᳓ एति शिक्या᳓कृतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -610,7 +610,7 @@ His are these banded Maruts: they move gathered close like porters' thongs.
 - मा᳓रुतः
 - गणः᳓
 - सः᳓
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - शिक्या᳓-कृतः
 </details>
 
@@ -652,14 +652,14 @@ His are these banded Maruts: they move gathered close like porters' thongs.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/09_rashmibhirnabha_AbhRtam.md">
-<details open><summary><h3>०९ रश्मिभिर्नभ आभृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ रश्मिभिर्नभ आभृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. To the cloud-mass brought by rays he goes \[as\] great Indra,  
 covered.
 
-##### Notes
+###### Notes
 This is a repetition of vs. 2; all the mss. give it in full.
 </details>
 
@@ -668,9 +668,9 @@ This is a repetition of vs. 2; all the mss. give it in full.
 To misty cloud filled with his rays Mahendra goes encompassed round,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-र॒श्मिभि॒र्नभ॒ आभृ॑तं महे॒न्द्र ए॒त्यावृ॑तः ॥
+रश्मि᳓भिर् न᳓भ आ᳓भृतं महेन्द्र᳓ एत्य् आ᳓वृतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -684,7 +684,7 @@ To misty cloud filled with his rays Mahendra goes encompassed round,
 - न᳓भः
 - आ᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - महा-इन्द्रः᳓ (समासस्य पा॰ ६.१.२२३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - आ᳓-वृतः (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
@@ -726,13 +726,13 @@ To misty cloud filled with his rays Mahendra goes encompassed round,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/10_tasyeme_nava.md">
-<details open><summary><h3>१० तस्येमे नव ...{Loading}...</h3></summary>
+<details open><summary><h6>१० तस्येमे नव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. His are these nine vessels (*kóśa*), the props set nine-fold.
 
-##### Notes
+###### Notes
 The *pada*-text reads *viṣṭambhā́ḥ*, undivided.
 </details>
 
@@ -741,9 +741,9 @@ The *pada*-text reads *viṣṭambhā́ḥ*, undivided.
 His are the nine supports, the casks set in nine several places here.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्ये॒मे नव॒ कोशा॑ विष्ट॒म्भा न॑व॒धा हि॒ताः ॥
+त᳓स्येमे᳓ न᳓व को᳓शा विष्टम्भा᳓ नवधा᳓ हिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -800,14 +800,14 @@ His are the nine supports, the casks set in nine several places here.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/11_sa_prajAbhyo.md">
-<details open><summary><h3>११ स प्रजाभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ स प्रजाभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. He looks abroad for living creatures (*prajā́*), both what breathes  
 and what does not.
 
-##### Notes
+###### Notes
 Cf. vs. 19, below; 'for,' apparently 'for the advantage of.'
 </details>
 
@@ -816,9 +816,9 @@ Cf. vs. 19, below; 'for,' apparently 'for the advantage of.'
 He keeppeth watch o'er creatures, all that breatheth and that breatheth not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स प्र॒जाभ्यो॒ वि प॑श्यति॒ यच्च॑ प्रा॒णति॒ यच्च॒ न ॥
+स᳓ प्रजा᳓भ्यो वि᳓ पश्यति य᳓च् च प्राण᳓ति य᳓च् च न᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -878,14 +878,14 @@ He keeppeth watch o'er creatures, all that breatheth and that breatheth not.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/12_tamidaM_nigatam.md">
-<details open><summary><h3>१२ तमिदं निगतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ तमिदं निगतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Into him is entered (*ni-gam*) this power; he himself is one,  
 single (*ekavṛ́t*), one only.
 
-##### Notes
+###### Notes
 The verse lacks four syllables of the *gāyatrī* number, instead of two,  
 as the Anukr. counts.
 </details>
@@ -895,9 +895,9 @@ as the Anukr. counts.
 This conquering might hath entered him, He is the sole the simple One, the One alone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमि॒दं निग॑तं॒ सहः॒ स ए॒ष एक॑ एक॒वृदेक॑ ए॒व ॥
+त᳓म् इदं᳓ नि᳓गतं स᳓हः स᳓ एष᳓ ए᳓क एकवृ᳓द् ए᳓क एव᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -957,13 +957,13 @@ This conquering might hath entered him, He is the sole the simple One, the One a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/004_adhyAtmam/13_ete_asmindevA.md">
-<details open><summary><h3>१३ एते अस्मिन्देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ एते अस्मिन्देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. These gods in him become single.
 
-##### Notes
+###### Notes
 The Anukr. counts fourteen syllables in the verse; one does not see  
 where it finds more than thirteen.  
   
@@ -978,9 +978,9 @@ where it finds more than thirteen.
 In him these Deities become simple and One
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ते अ॑स्मिन्दे॒वा ए॑क॒वृतो॑ भवन्ति ॥
+एते᳓ अस्मिन् देवा᳓ एकवृ᳓तो भवन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -39,23 +39,23 @@ A glorification of the office of a king's household priest
 
 ## ०१ संशितं म
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/019_ajaraM_xatram/01_saMshitaM_ma.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 सं᳓शितं म इदं᳓ ब्र᳓ह्म सं᳓शितं वीर्यं᳙ ब᳓लम्।  
-सं᳓शितं क्षत्र᳓मज᳓रमस्तु जिष्णु᳓र्ये᳓षामस्मि पुरो᳓हितः ॥
+सं᳓शितं क्षत्र᳓मज᳓रमस्तु जिष्णु᳓र्ये᳓षाम᳓स्मि पुरो᳓हितः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/01_saMshitaM_ma.md">
-<details open><summary><h3>०१ संशितं म ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ संशितं म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Sharpened up is this incantation (? *bráhman*) of mine; sharpened up  
 \[my\] heroism, strength; sharpened up, victorious, be the unwasting  
 authority (*kṣatrá*) \[of them\] of whom I am the household priest  
 (*puróhita*).
 
-##### Notes
+###### Notes
 Or *bráhman* and *kṣatrám* may signify respectively the Brāhman and  
 Kṣatriya quality or dignity of the *puróhita* and his constituency. The  
 verse is found also in VS. (xi. 81), TS. (iv. 1. 10³), TA. (ii. 5. 2,  
@@ -75,10 +75,10 @@ itself mixed up with vs. 5 **c**.
 Quickened is this my priest rank, quickened is manly strength and force, Quickened be changeless power, whereof I am the conquering President!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संशि॑तं म इ॒दं ब्रह्म॒ संशि॑तं वी॒र्यं१॒॑ बल॑म्।  
-संशि॑तं क्ष॒त्रम॒जर॑मस्तु जि॒ष्णुर्येषा॑मस्मि पु॒रोहि॑तः ॥
+सं᳓शितं म इदं᳓ ब्र᳓ह्म सं᳓शितं वीर्य᳙१ं ब᳓लम् ।  
+सं᳓शितं क्षत्र᳓म् अज᳓रम् अस्तु जिष्णु᳓र् ये᳓षाम् अ᳓स्मि पुरो᳓हितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -172,14 +172,14 @@ Quickened is this my priest rank, quickened is manly strength and force, Quicken
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/02_samahameShAM_rAShTram.md">
-<details open><summary><h3>०२ समहमेषां राष्ट्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ समहमेषां राष्ट्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Up I sharpen the royalty of them, up their force, heroism, strength;  
 I hew \[off\] the arms of the foes with this oblation.
 
-##### Notes
+###### Notes
 The translation implies emendation of the *syāmi* of all the mss. and of  
 both editions to *śyāmi;* it is obviously called for (suggested first by  
 the Pet. Lex.), and the comm., reads *śyāmi;* Ppp. probably intends it  
@@ -193,10 +193,10 @@ aśvām aśvān aham*). The Anukr. ignores the redundant syllable in **a**.
 I quicken these men's princely sway, the might, the manly strength and force; I rend away the foemen's arms with this presented sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॒हमे॒षां रा॒ष्ट्रं स्या॑मि॒ समोजो॑ वी॒र्यं१॒॑ बल॑म्।  
-वृ॒श्चामि॒ शत्रू॑णां बा॒हून॒नेन॑ ह॒विषा॒हम् ॥
+स᳓म् अह᳓म् एषां᳓ राष्ट्रं᳓ स्यामि स᳓म् ओ᳓जो वीर्य᳙१ं ब᳓लम् ।  
+वृश्चा᳓मि श᳓त्रूणां बाहू᳓न् अने᳓न हवि᳓षा अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -262,15 +262,15 @@ I quicken these men's princely sway, the might, the manly strength and force; I 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/03_nIchaiH_padyantAmadhare.md">
-<details open><summary><h3>०३ नीचैः पद्यन्तामधरे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नीचैः पद्यन्तामधरे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Downward let them fall, let them become inferior, who shall fight  
 against (*pṛtany-*) our bounteous patron (*sūrí*); I destroy the enemies  
 by my incantation; I lead up our own men.
 
-##### Notes
+###### Notes
 Ppp. reads *adhas pad-* at the beginning, and *indram* for *sūrim* in  
 **b**. The second half-verse is found in VS. (xi. 82 **c, d**), TS.  
 (iv. 1.10³), and MS. (ii. 7. 7), with the various readings *kṣiṇómi* and  
@@ -284,10 +284,10 @@ prastārapan̄kti*, since it properly scans as 11 + 11: 8 + 8 = 38.
 Down fall the men, low let them lie, who fight against our mighty prince, I ruin foemen with my spell, and raise my friends to high estate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नी॒चैः प॑द्यन्ता॒मध॑रे भवन्तु॒ ये नः॑ सू॒रिं म॒घवा॑नं पृत॒न्यान्।  
-क्षि॒णामि॒ ब्रह्म॑णा॒मित्रा॒नुन्न॑यामि॒ स्वान॒हम् ॥
+नीचैः᳓ पद्यन्ताम् अ᳓धरे भवन्तु ये᳓ नः सूरिं᳓ मघ᳓वानं पृतन्या᳓न् ।  
+क्षिणा᳓मि ब्र᳓ह्मणामि᳓त्रान् उ᳓न् नयामि स्वा᳓न् अह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -354,14 +354,14 @@ Down fall the men, low let them lie, who fight against our mighty prince, I ruin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/04_tIxNIyAMsaH_parashoragnestIxNatarA.md">
-<details open><summary><h3>०४ तीक्ष्णीयांसः परशोरग्नेस्तीक्ष्णतरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ तीक्ष्णीयांसः परशोरग्नेस्तीक्ष्णतरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Sharper than an ax, also sharper than fire, sharper than Indra's  
 thunderbolt—\[they\] of whom I am the household priest.
 
-##### Notes
+###### Notes
 Emendation to *indravajrā́t* would rectify the meter of **c**; but the  
 Anukr. apparently accepts the redundancy there as balancing the  
 deficiency in **a**.
@@ -372,10 +372,10 @@ deficiency in **a**.
 Keener than is the axe's edge, keener than Agni's self are they, Keener than Indra's bolt are they whose Priest and President am I.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तीक्ष्णी॑यांसः पर॒शोर॒ग्नेस्ती॒क्ष्णत॑रा उ॒त।  
-इन्द्र॑स्य॒ वज्रा॒त्तीक्ष्णी॑यांसो॒ येषा॒मस्मि॑ पु॒रोहि॑तः ॥
+ती᳓क्ष्णीयांसः परशो᳓र् अग्ने᳓स् तीक्ष्ण᳓तरा उत᳓ ।  
+इ᳓न्द्रस्य व᳓ज्रात् ती᳓क्ष्णीयांसो ये᳓षाम् अ᳓स्मि पुरो᳓हितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -466,15 +466,15 @@ Keener than is the axe's edge, keener than Agni's self are they, Keener than Ind
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/05_eShAmahamAyudhA_sam.md">
-<details open><summary><h3>०५ एषामहमायुधा सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ एषामहमायुधा सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The weapons of them I sharpen up; their royalty having good heroes, I  
 increase; be their authority unwasting, victorious; their intent let all  
 the gods aid.
 
-##### Notes
+###### Notes
 The translation again (as in vs. 2) implies emendation of *syāmi* in  
 **a** to *śyāmi*, which is read by Ppp. and by the comm. Most of our  
 mss. (all save O.Op.), as of SPP's, accent in **b** *súvīram*, and both  
@@ -492,10 +492,10 @@ does give it.⌋
 The weapons of these men I whet and sharpen, with valiant heroes I increase their kingdom. Victorious be their power and ever ageless! May all the Gods promote their thoughts and wishes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षाम॒हमायु॑धा॒ सं स्या॑म्ये॒षां रा॒ष्ट्रं सु॒वीरं॑ वर्धयामि।  
-ए॒षां क्ष॒त्रम॒जर॑मस्तु जि॒ष्ण्वे॒३॒॑षां चि॒त्तं विश्वे॑ऽवन्तु दे॒वाः ॥
+एषा᳓म् अह᳓म् आ᳓युधा सं᳓ स्याम्य् एषां᳓ राष्ट्रं᳓ सुवी᳓रं वर्धयामि ।  
+एषा᳓म् क्षत्र᳓म् अज᳓रम् अस्तु जिष्ण्व् ए᳙षां᳓ चित्तं᳓ वि᳓श्वे ऽवन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -600,16 +600,16 @@ The weapons of these men I whet and sharpen, with valiant heroes I increase thei
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/06_uddharShantAM_maghavanvAjinAnyudvIrANAm.md">
-<details open><summary><h3>०६ उद्धर्षन्तां मघवन्वाजिनान्युद्वीराणाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उद्धर्षन्तां मघवन्वाजिनान्युद्वीराणाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let their energies (*vā́jina*) be excited, O bounteous one  
 (*maghávan*); let the noise of the conquering heroes arise; let the  
 noises, the clear (*ketumánt*) halloos, go up severally; let the divine  
 Maruts, with Indra as their chief, go with the army.
 
-##### Notes
+###### Notes
 With the first two pādas compare RV. x. 103. 10 **a, d**: *úd dharṣaya  
 maghavann ā́yudhāni...úd ráthānāṁ jáyatṁ yantu ghóṣāḥ.* Some of our mss.  
 (P.M.W.O.Op.Kp.), as of SPP's, read in **c** *ulūláyas*, but both  
@@ -632,11 +632,11 @@ ketumantu udīratām;* with **e** and **f** as in our text.
 दे॒वा इन्द्र॑ज्येष्ठा म॒रुतो॑ यन्तु॒ सेन॑या ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्ध॑र्षन्तां मघव॒न्वाजि॑ना॒न्युद्वी॒राणां॒ जय॑तामेतु॒ घोषः॑।  
-पृथ॒ग्घोषा॑ उलु॒लयः॑ केतु॒मन्त॒ उदी॑रताम्।  
-दे॒वा इन्द्र॑ज्येष्ठा म॒रुतो॑ यन्तु॒ सेन॑या ॥
+उ᳓द् धर्षन्तां मघवन् वा᳓जिनान्य् उ᳓द् वीरा᳓णां ज᳓यताम् एतु घो᳓षः ।  
+पृ᳓थग् घो᳓षा उलुल᳓यः केतुम᳓न्त उ᳓द् ईरताम् ।  
+देवा᳓ इ᳓न्द्रज्येष्ठा मरु᳓तो यन्तु से᳓नया ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -707,15 +707,15 @@ ketumantu udīratām;* with **e** and **f** as in our text.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/07_pretA_jayatA.md">
-<details open><summary><h3>०७ प्रेता जयता ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ प्रेता जयता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Go forth, conquer, O men; formidable be your arms (*bāhú*); having  
 sharp arrows, slay them of weak bows; having formidable weapons, having  
 formidable arms (*bāhú*), \[slay\] the weak ones.
 
-##### Notes
+###### Notes
 The first half-verse is RV. x. 103. 13 **a, c** (found also in SV. ii.  
 1212; VS. xvii. 46), without variation; TS. (iv. 6. 4⁴) has the same two  
 pādas together, but reads *úpa pré ’ta jáyatā nara sthirā́ vaḥ* etc. Ppp.  
@@ -729,10 +729,10 @@ half *indro vaś śarma yacchaty anādhṛṣyā yathā ’satā*. The verse is 
 Advance and be victorious, men I Exceeding mighty be your arms! Smite with sharp-pointed arrows those whose bows are weak. With your strong arms and weapons smite the feeble foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रेता॒ जय॑ता नर उ॒ग्रा वः॑ सन्तु बा॒हवः॑।  
-ती॒क्ष्णेष॑वोऽब॒लध॑न्वनो हतो॒ग्रायु॑धा अब॒लानु॒ग्रबा॑हवः ॥
+प्रे᳓ता ज᳓यता नर उग्रा᳓ वः सन्तु बाह᳓वः ।  
+तीक्ष्णे᳓षवो ऽबल᳓धन्वनो हतोग्रा᳓युधा अबला᳓न् उग्र᳓बाहवः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -797,15 +797,15 @@ Advance and be victorious, men I Exceeding mighty be your arms! Smite with sharp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/019_ajaraM_xatram/08_avasRShTA_parA.md">
-<details open><summary><h3>०८ अवसृष्टा परा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अवसृष्टा परा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Being let loose, fly thou away, O volley, thou that art sharpened up  
 by incantation; conquer the enemies; go forth; slay of them each best  
 one; let no one soever of them yonder be released.
 
-##### Notes
+###### Notes
 Pādas **a-c** and **e** are RV. vi. 75. 16, a verse found also in a  
 number of other texts: SV. ii. 1213; VS. xvii. 45; TS. iv. 6. 4⁴; TB.  
 iii. 7. 6²³; ĀpśS. iii. 14. 3. RV.SV.VS. agree throughout, having  
@@ -829,10 +829,10 @@ chiṣaḥ* (nearly as RV.). Correct the accent-mark in **d** so as to read
 Loosed from the bowstring fly away, thou Arrow, sharpened by our prayer. Assail the foemen, vanquish them, conquer each bravest man of theirs, and let not one of them escape.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑सृष्टा॒ परा॑ पत॒ शर॑व्ये॒ ब्रह्म॑संशिते।  
-जया॒मित्रा॒न्प्र प॑द्यस्व ज॒ह्ये॑षां॒ वरं॑वरं॒ मामीषां॑ मोचि॒ कश्च॒न ॥
+अ᳓वसृष्टा प᳓रा पत श᳓रव्ये ब्र᳓ह्मसंशिते ।  
+ज᳓य अमि᳓त्रान् प्र᳓ पद्यस्व जह्य् ए᳙षां व᳓रंवरं मा᳓मी᳓षां मोचि क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

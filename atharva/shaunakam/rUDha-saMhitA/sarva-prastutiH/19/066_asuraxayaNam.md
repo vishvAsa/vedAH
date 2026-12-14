@@ -39,22 +39,22 @@ A hymn to Agni as the Sun
 
 ## ०१ अयोजाला असुरा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/066_asuraxayaNam/01_ayojAlA_asurA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓योजाला अ᳓सुरा मायि᳓नोऽयस्म᳓यैः पा᳓शैरङ्कि᳓नो ये᳓ च᳓रन्ति।  
-तां᳓स्ते रन्धयामि ह᳓रसा जातवेदः सह᳓स्र᳓ऋष्टिः सप᳓त्नान्प्रमृण᳓न्पाहि व᳓ज्रः ॥
+तां᳓स्ते रन्धयामि ह᳓रसा जातवेदः सह᳓स्रऋष्टिः सप᳓त्नान्प्रमृण᳓न्पाहि व᳓ज्रः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/066_asuraxayaNam/01_ayojAlA_asurA.md">
-<details open><summary><h3>०१ अयोजाला असुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयोजाला असुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The trickish Asuras that go about, having metal nets, hooking with  
 fetters of metal, them I make subject to thee with flame, O Jātavedas;  
 go thou, a thousand-barbed thunderbolt, slaughtering our rivals.
 
-##### Notes
+###### Notes
 Ppp. combines in **a** *-jālā ’surā*, and reads in **b** *ayasmāi p-*;  
 in **c** it seems to give *harase*, which would be an acceptable  
 emendation. Our *sahásrabhṛṣṭis* in **d** is for the *-hṛṣṭis* (the  
@@ -72,10 +72,10 @@ is of especial weight, and they (his K. and V.) gave *yāhi*⌋.
 The Asuras with iron nets, magicians, who roam about with hooks and bonds of iron, With wrath I make thy thralls, O Jatavedas. Come as a bolt foe- quelling, thousand pointed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयो॑जाला॒ असु॑रा मा॒यिनो॑ऽय॒स्मयैः॒ पाशै॑र॒ङ्किनो॒ ये चर॑न्ति।  
-तांस्ते॑ रन्धयामि॒ हर॑सा जातवेदः स॒हस्रऋ॑ष्टिः स॒पत्ना॑न्प्रमृ॒णन्पा॑हि॒ वज्रः॑ ॥
+अ᳓योजाला अ᳓सुरा मायि᳓नो ऽयस्म᳓यैः पा᳓शैर् अङ्कि᳓नो ये᳓ च᳓रन्ति ।  
+तां᳓स् ते रन्धयामि ह᳓रसा जातवेदः सह᳓स्रऋष्टिः सप᳓त्नान् प्रमृण᳓न् पाहि व᳓ज्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -47,15 +47,15 @@ A King's charm to secure the fidelity of his people
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/01_saM_vaH.md">
-<details open><summary><h3>०१ सं वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Together let your bodies be mixed (*pṛc*), together your minds,  
 together your courses; together hath this Brahmaṇaspati, together hath  
 Bhaga made you come.
 
-##### Notes
+###### Notes
 Ppp. has, for **d**, *somaḥ saṁ sparśayātu mām*. The comm. renders  
 *sampṛcyantām* by *parasparānurāgeṇa saṁsṛjyantām*.
 </details>
@@ -65,10 +65,10 @@ Ppp. has, for **d**, *somaḥ saṁ sparśayātu mām*. The comm. renders
 Close gathered be your bodies: be your minds and vows in. unison! Here present Brahmanaspati and Bhaga have assembled you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वः॑ पृच्यन्तां त॒न्वः१॒॑ सं मनां॑सि॒ समु॑ व्र॒ता।  
-सं वो॒ऽयं ब्रह्म॑ण॒स्पति॒र्भगः॒ सं वो॑ अजीगमत् ॥
+सं᳓ वः पृच्यन्तां तन्व᳙१ः सं᳓ म᳓नांसि स᳓म् उ व्रता᳓ ।  
+स᳓म् वो ऽय᳓म् ब्र᳓ह्मणस् प᳓तिर् भ᳓गः सं᳓ वो अजीगमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -85,7 +85,7 @@ Close gathered be your bodies: be your minds and vows in. unison! Here present B
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - म᳓नांसि
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - व्रता᳓
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
@@ -137,14 +137,14 @@ Close gathered be your bodies: be your minds and vows in. unison! Here present B
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/02_sanjnapanaM_vo.md">
-<details open><summary><h3>०२ सञ्ज्ञपनं वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सञ्ज्ञपनं वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Concurrence of the mind for you, also concurrence of the heart, also  
 what of Bhaga is wearied (*śrāntá*)—therewith I make you concur.
 
-##### Notes
+###### Notes
 Ppp. has, in **d**, *saṁ jñapayāti mām*. It is one of the most peculiar  
 and unaccountable of the occasional peculiarities of the *pada*-text  
 that in **d** it reads *sám॰jñapayāmi*, combining the preposition with  
@@ -167,10 +167,10 @@ suspect that the *avagraha* of *sám॰jñapayāmi* has blundered in from the
 Let there be union of your minds, let there be union of your hearts: All that is troubled in your lot with this I mend and harmonize.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॒ज्ञप॑नं वो॒ मन॒सोऽथो॑ संज्ञप॑नं हृ॒दः।  
-अथो॒ भग॑स्य॒ यच्छ्रा॒न्तं तेन॒ संज्ञ॑पयामि वः ॥
+सम्ज्ञ᳓पनं वो म᳓नसो᳓ ऽथो सम्ज्ञ᳓पनम् हृदः᳓ ।  
+अ᳓थो भ᳓गस्य य᳓च् छ्रान्तं᳓ ते᳓न सं᳓ज्ञपयामि वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -264,15 +264,15 @@ Let there be union of your minds, let there be union of your hearts: All that is
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/074_sAMmanasyam/03_yathAdityA_vasubhiH.md">
-<details open><summary><h3>०३ यथादित्या वसुभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथादित्या वसुभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As the Ādityas, severe (*ugrá*), not bearing enmity, united with the  
 Vasus, with the Maruts, so, O three-named one, not bearing enmity, do  
 thou make these people here like-minded.
 
-##### Notes
+###### Notes
 Ppp. reads, in **a**, *vasavas* instead of *vasubhis*, and, in **c, d**,  
 *-yamānam imaṁ janā saṁmanasaṁ kṛṇu tvam*, which is better in so far as  
 it makes *ahṛṇ-* adjunct of the object rather than of the subject in the  
@@ -289,10 +289,10 @@ conjectured by BR., and also explained by the comm.
 As, free from jealousy, the strong Adityas have been the Vasus' and the Rudras' fellows. So free from jealousy, Lord of Three Titles! cause thou these people here to be one-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑दि॒त्या वसु॑भिः सम्बभू॒वुर्म॒रुद्भि॑रु॒ग्रा अहृ॑णीयमानाः।  
-ए॒वा त्रि॑णाम॒न्नहृ॑णीयमान इ॒माञ्जना॒न्त्संम॑नसस्कृधी॒ह ॥
+य᳓थादित्या᳓ व᳓सुभिः सम्बभूवु᳓र् मरु᳓द्भिर् उग्रा᳓ अ᳓हृणीयमानाः ।  
+एवा᳓ त्रिणामन्न् अ᳓हृणीयमान इमा᳓न् ज᳓नान्त् सं᳓मनसस् कृधीह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,14 +46,14 @@ A prayer and charm against demons
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/01_ye-mAvAsyAM3.md">
-<details open><summary><h3>०१ ये ऽमावास्यां३ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ये ऽमावास्यां३ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What devourers, on the night of new moon, have arisen troop-wise  
 (?)—the fourth Agni is the demon-slayer; he shall bless us.
 
-##### Notes
+###### Notes
 *Vrājam* in **b** is obscure; 'troopwise' is the conjecture of BR.; the  
 comm. reads instead *bhrājam*, and absurdly explains it as *bhrājamānām*  
 or *-nam* 'shining,' and qualifying either the night or the "hearty" man  
@@ -73,10 +73,10 @@ pātu tebhyaḥ.*
 May potent Agni who destroys the demons bless and shelter us. From greedy fiends who rise in troops at night-time when the moon is dark.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ऽमा॑वा॒स्यां॑३॒ रात्रि॑मु॒दस्थु॑र्व्रा॒जम॒त्त्रिणः॑।  
-अ॒ग्निस्तु॒रीयो॑ यातु॒हा सो अ॒स्मभ्य॒मधि॑ ब्रवत् ॥
+ये᳓ ऽमावास्या᳙३ं रा᳓त्रिम् उद᳓स्थुर् व्राज᳓म् अत्त्रि᳓णः ।  
+अग्नि᳓स् तुरी᳓यो यातुहा᳓ सो᳓ अस्म᳓भ्यम् अ᳓धि ब्रवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,14 +140,14 @@ May potent Agni who destroys the demons bless and shelter us. From greedy fiends
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/02_sIsAyAdhyAha_varuNaH.md">
-<details open><summary><h3>०२ सीसायाध्याह वरुणः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सीसायाध्याह वरुणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The lead Varuṇa blesses; the lead Agni favors; Indra bestowed on me  
 the lead; it, surely, is a dispeller of familiar demons.
 
-##### Notes
+###### Notes
 Ppp. combines *māi 'ndra p-* in **c**, and has for **d** *amīvāyas tu  
 cātam* (for *cātanam*). The comm. ascribes the mention of Varuṇa to the  
 fact that river-foam is one of the articles declared (Kāuś. 8. 18)  
@@ -160,10 +160,10 @@ JAOS. xv. 158.⌋
 Varuna's benison hath blessed the lead, and Agni strengthens it. Indra hath given me the lead: this verily repels the fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीसा॒याध्या॑ह॒ वरु॑णः॒ सीसा॑या॒ग्निरुपा॑वति।  
-सीसं॑ म॒ इन्द्रः॒ प्राय॑च्छ॒त्तद॒ङ्ग या॑तु॒चात॑नम् ॥
+सी᳓साया᳓ध्य् आह व᳓रुणः सी᳓सायाग्नि᳓र् उ᳓पावति ।  
+सी᳓सं म इ᳓न्द्रः प्रा᳓यछत् त᳓द् अङ्ग᳓ यातुचा᳓तनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -260,15 +260,15 @@ Varuna's benison hath blessed the lead, and Agni strengthens it. Indra hath give
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/03_idaM_viShkandham.md">
-<details open><summary><h3>०३ इदं विष्कन्धम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इदं विष्कन्धम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. This overpowers the *víṣkandha;* this drives off (*bādh*) the  
 devourers; with this I overpower all the races (*jātá*) that are the  
 piśācī́'s.
 
-##### Notes
+###### Notes
 The first half-verse is nearly repeated below, as ii. 4. 3 **a, b**. The  
 short *a* in the reduplication of *sasahe* in **c**, though against the  
 meter and in part against usage, is read by all the mss., and in the  
@@ -284,10 +284,10 @@ and obstructing motion (*gatipratibandhaka*): cf. below ii. 4 and iii.
 This overcomes Vishkandha, -this drives the voracious fiends away: By means of this have I, o'erthrown all the Pisachi's demon brood.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं विष्क॑न्धं सहत इ॒दं बा॑धते अ॒त्त्रिणः॑।  
-अ॒नेन॒ विश्वा॑ ससहे॒ या जा॒तानि॑ पिशा॒च्याः ॥
+इदं᳓ वि᳓ष्कन्धं सहत इदं᳓ बाधते अत्त्रि᳓णः ।  
+अने᳓न वि᳓श्वा ससहे या᳓ जाता᳓नि पिशाच्याः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -376,15 +376,15 @@ This overcomes Vishkandha, -this drives the voracious fiends away: By means of t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/016_shatrubAdhanam/04_yadi_no.md">
-<details open><summary><h3>०४ यदि नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यदि नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. If our cow thou slayest, if \[our\] horse, if \[our\] man  
 (*púruṣa*), we pierce thee there with lead, that thou be no slayer of  
 our heroes.
 
-##### Notes
+###### Notes
 Ppp. has for **c** *sīsena vidhyāmas tvā*.  
   
   
@@ -414,10 +414,10 @@ The first *prapāṭhaka* ends here.
 If thou destroy a cow of ours, a human being, or a steed, We pierce thee with this piece of lead so that thou mayst not slay our men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ नो॒ गां हंसि॒ यद्यश्वं॒ यदि॒ पूरु॑षम्।  
-तं त्वा॒ सीसे॑न विध्यामो॒ यथा॒ नो ऽसो॒ अवी॑रहा ॥
+य᳓दि नो गां᳓ हं᳓सि य᳓द्य् अ᳓श्वं य᳓दि पू᳓रुषम् ।  
+तं᳓ त्वा सी᳓सेन विध्यामो य᳓था नो᳓ ऽसो अ᳓वीरहा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

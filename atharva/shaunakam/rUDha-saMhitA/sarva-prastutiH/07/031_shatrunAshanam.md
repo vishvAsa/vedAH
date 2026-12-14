@@ -46,7 +46,7 @@ A prayer for the overthrow of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/03/053/21_indrotibhirbahulAbhirno_adya.md">
-<details open><summary><h3>०१ इन्द्रोतिभिर्बहुलाभिर्नो अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रोतिभिर्बहुलाभिर्नो अद्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः (अभिशापः)
@@ -149,10 +149,10 @@ yám ← yá- (pronoun)
 यो नो॒ द्वेष्ट्यध॑रः॒ सस्प॑दीष्ट॒ यमु॑ द्वि॒ष्मस्तमु॑ प्रा॒णो ज॑हातु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॒तिभि॑र्बहु॒लाभि॑र्नो अ॒द्य या॑वच्छ्रे॒ष्ठाभि॑र्मघवन्छूर जिन्व।  
-यो नो॒ द्वेष्ट्यध॑रः॒ सस्प॑दीष्ट॒ यमु॑ द्वि॒ष्मस्तमु॑ प्रा॒णो ज॑हातु ॥
+इ᳓न्द्रोति᳓भिर् बहुला᳓भिर् नो अद्य᳓ यावच्छ्रेष्ठा᳓भिर् मघवन् छूर जिन्व ।  
+यो᳓ नो द्वे᳓ष्ट्य् अ᳓धर स᳓स् पदीष्ट य᳓म् उ द्विष्म᳓स् त᳓म् उ प्राणो᳓ जहातु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -179,10 +179,10 @@ yám ← yá- (pronoun)
 - सः᳓
 - पदीष्ट (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - य᳓म्
-- ऊं᳓
+- ऊं
 - द्विष्मः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ३.१.३)
 - त᳓म्
-- ऊं᳓
+- ऊं
 - प्राणः᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - जहातु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -396,8 +396,8 @@ leave him.
 ᳓
 </details>
 
-<div class="js_include" includetitle="true" newlevelforh1="4" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/052/21-24.md">
-<details><summary><h2>21-24 ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/052/21-24.md">
+<details><summary><h6>21-24 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -421,12 +421,12 @@ Mit den zahlreichen bestmöglichen Hilfen mach uns heute regsam, du gabenreicher
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. O Indra, with abundant best possible aids, O generous hero, quicken  
 us today; whoever hates us, may he fall downward; and whom we hate, him  
 let breath quit.
 
-##### Notes
+**Notes**
 The verse is RV. iii. 53. 21, which has for sole variant  
 *yācchreṣṭhā́bhis* ⌊which the meter alone would suggest as an emendation⌋  
 (p. *yāt॰śre-*) in **b**. The combination *sás padīṣṭa* is prescribed by  

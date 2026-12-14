@@ -41,15 +41,15 @@ Translated: Henry, 40, 112; Griffith, i. 377.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/098_haviH/01_saM_barhiraktam.md">
-<details open><summary><h3>०१ सं बर्हिरक्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं बर्हिरक्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *barhis* is all (*sám*) anointed with oblation, with ghee, all by  
 the good Indra, all by the Maruts; \[it is\] all anointed by the gods,  
 by the all-gods; let the oblation go to Indra: hail!
 
-##### Notes
+###### Notes
 A corresponding but quite different verse is found as VS. ii. 22  
 (immediately following a repetition of the VS. version of our 97. 7, 8):  
 it reads *an̄ktām* instead of *aktám* in **a** and **c**, has *ādityāír  
@@ -65,10 +65,10 @@ lacks three syllables in its second half.
 Balmed is the Grass with butter and libation, with Indra. gracious Lord, and with the Maruts. Hail! let the sacrifice go forth anointed to Indra with the Gods and Visve Devas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ब॒र्हिर॒क्तं ह॒विषा॑ घृ॒तेन॒ समिन्द्रे॑ण॒ वसु॑ना॒ सं म॒रुद्भिः॑।  
-सं दे॒वैर्वि॒श्वदे॑वेभिर॒क्तमिन्द्रं॑ गछतु ह॒विः स्वाहा॑ ॥
+सं᳓ बर्हि᳓र् अक्तं᳓ हवि᳓षा घृते᳓न स᳓म् इ᳓न्द्रेण व᳓सुना सं᳓ मरु᳓द्भिः ।  
+सं᳓ देवै᳓र् विश्व᳓देवेभिर् अक्त᳓म् इ᳓न्द्रं गछतु हविः᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -49,14 +49,14 @@ A prayer to all Divinities and Sanctities for deliverance from distress
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/01_agniM_brUmo.md">
-<details open><summary><h3>०१ अग्निं ब्रूमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्निं ब्रूमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. We address (*brū*) Agni, the forest trees, the herbs and the plants,  
 Indra, Brihaspati, the sun: let them free us from distress.
 
-##### Notes
+###### Notes
 The comm. questions whether to render *brūmas* by *stumas* or by  
 *iṣṭaphalaṁ yācāmahe*.
 </details>
@@ -66,10 +66,10 @@ The comm. questions whether to render *brūmas* by *stumas* or by
 We call on Agni, on the trees lords of the forest, herbs and. plants, Indra, Surya, Brihaspati: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं ब्रू॑मो॒ वन॒स्पती॒नोष॑धीरु॒त वी॒रुधः॑।  
-इन्द्रं॒ बृह॒स्पतिं॒ सूर्यं॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अग्नि᳓म् ब्रूमो व᳓नस्प᳓तीन् ओ᳓षधीर् उत᳓ वीरु᳓धः ।  
+इ᳓न्द्रं बृ᳓हस्प᳓तिं सू᳓र्यं ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,14 +133,14 @@ We call on Agni, on the trees lords of the forest, herbs and. plants, Indra, Sur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/02_brUmo_rAjAnam.md">
-<details open><summary><h3>०२ ब्रूमो राजानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ब्रूमो राजानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We address king Varuṇa, Mitra, Vishṇu, likewise Bhaga; Aṅśa,  
 Vivasvant we address: let them free us from distress.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -148,10 +148,10 @@ Vivasvant we address: let them free us from distress.
 We call on Vishnu, Bhaga, on Mitra and Varuna the King, Ansa Vivasvan we address: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रू॒मो राजा॑नं॒ वरु॑णं मि॒त्रं विष्णु॒मथो॒ भग॑म्।  
-अंशं॒ विव॑स्वन्तं ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ब्रूमो᳓ रा᳓जानं व᳓रुणं मित्रं᳓ वि᳓ष्णुम् अ᳓थो भ᳓गम् ।  
+अं᳓शं वि᳓वस्वन्तं ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -216,14 +216,14 @@ We call on Vishnu, Bhaga, on Mitra and Varuna the King, Ansa Vivasvan we address
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/03_brUmo_devam.md">
-<details open><summary><h3>०३ ब्रूमो देवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ब्रूमो देवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. We address god Savitar, Dhatar and Pūshan; we address Tvashṭar at  
 the head (*agriyá*): let them free us from distress.
 
-##### Notes
+###### Notes
 MS. has nearly the same verse in ii. 7. 13, but with **a** like our 2  
 **a**.
 </details>
@@ -233,10 +233,10 @@ MS. has nearly the same verse in ii. 7. 13, but with **a** like our 2
 We call on Savitar the God, on Pushan the establisher, Tvashtar the foremost we address: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रू॒मो दे॒वं स॑वि॒तारं॑ धा॒तार॑मु॒त पू॒षण॑म्।  
-त्वष्टा॑रमग्रि॒यं ब्रू॑म॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ब्रूमो᳓ देवं᳓ सविता᳓रं धाता᳓रम् उत᳓ पूष᳓णम् ।  
+त्व᳓ष्टारम् अग्रियं᳓ ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -327,15 +327,15 @@ We call on Savitar the God, on Pushan the establisher, Tvashtar the foremost we 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/04_gandharvApsaraso_brUmo.md">
-<details open><summary><h3>०४ गन्धर्वाप्सरसो ब्रूमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ गन्धर्वाप्सरसो ब्रूमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The Gandharvas-and-Apsarases we address, the (two) Aśvins,  
 Brahmaṇaspati, the god that is Aryaman by name: let them free us from  
 distress.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -343,10 +343,10 @@ distress.
 Gandharvas and Apsarases; the Asvins, Brahmanaspati, Aryaman, God, by name we call: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग॑न्धर्वाप्स॒रसो॑ ब्रूमो अ॒श्विना॒ ब्रह्म॑ण॒स्पति॑म्।  
-अ॑र्य॒मा नाम॒ यो दे॒वस्ते॑ नो मुञ्च॒न्त्वंह॑सः ॥
+गन्धर्वाप्सर᳓सो ब्रूमो अश्वि᳓ना ब्र᳓ह्मणस् प᳓तिम् ।  
+अर्यमा᳓ ना᳓म यो᳓ देव᳓स् ते नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -410,14 +410,14 @@ Gandharvas and Apsarases; the Asvins, Brahmanaspati, Aryaman, God, by name we ca
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/05_ahorAtre_idam.md">
-<details open><summary><h3>०५ अहोरात्रे इदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अहोरात्रे इदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Day-and-night now we address, sun-and-moon both; all the Ādityas we  
 address: let them free us from distress.
 
-##### Notes
+###### Notes
 Ppp. combines, in **b**, *-masā ubhā*, and reads in **c** *ādityān  
 sarvān*.
 </details>
@@ -427,10 +427,10 @@ sarvān*.
 This word of ours to Day and Night, and to the Sun and Moon we speak, All the Adityas we address: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्रे इ॒दं ब्रू॑मः सूर्याचन्द्र॒मसा॑वु॒भा।  
-विश्वा॑नादि॒त्यान्ब्रू॑म॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अहोरात्रे᳓ इदं᳓ ब्रूमः सूर्याचन्द्रम᳓साव् उभा᳓ ।  
+वि᳓श्वान् आदित्या᳓न् ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -493,14 +493,14 @@ This word of ours to Day and Night, and to the Sun and Moon we speak, All the Ad
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/06_vAtaM_brUmaH.md">
-<details open><summary><h3>०६ वातं ब्रूमः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ वातं ब्रूमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The wind we address, Parjanya, the atmosphere, also the quarters, and  
 all regions we address: let them free us from distress.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -508,10 +508,10 @@ all regions we address: let them free us from distress.
 Vata, Parjanya we address, the Quarters, and the Firmament, And all the Regions of the sky: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वातं॑ ब्रूमः प॒र्जन्य॑म॒न्तरि॑क्ष॒मथो॒ दिशः॑।  
-आशा॑श्च॒ सर्वा॑ ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+वा᳓तं ब्रूमः पर्ज᳓न्यम् अन्त᳓रिक्षम् अ᳓थो दि᳓शः ।  
+आ᳓शाश् च स᳓र्वा ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -576,14 +576,14 @@ Vata, Parjanya we address, the Quarters, and the Firmament, And all the Regions 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/07_munchantu_mA.md">
-<details open><summary><h3>०७ मुञ्चन्तु मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ मुञ्चन्तु मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let day-and-night, likewise dawn, free me from what comes from a  
 curse; let god Soma free me, whom they call the moon.
 
-##### Notes
+###### Notes
 Ppp. reads at end of **b** *vṛṣā* for *uṣāḥ*, and in **c** *ādityas* for  
 *devas*. ⌊C.f. Hillebrandt, *Ved. Mythol.*, i. 270.⌋
 </details>
@@ -593,10 +593,10 @@ Ppp. reads at end of **b** *vṛṣā* for *uṣāḥ*, and in **c** *ādityas* 
 From all that brings a curse may Day and Night and Dawn deliver me, May Soma free me, God to whom they give the name of Chan- dramas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या᳡दहोरा॒त्रे अथो॑ उ॒षाः।  
-सोमो॑ मा दे॒वो मु॑ञ्चतु॒ यमा॒हुश्च॒न्द्रमा॒ इति॑ ॥
+मुञ्च᳓न्तु मा शपथ्या᳙द् अहोरात्रे᳓ अ᳓थो उषाः᳓ ।  
+सो᳓मो मा देवो᳓ मुञ्चतु य᳓म् आहु᳓श् चन्द्र᳓मा इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -689,15 +689,15 @@ From all that brings a curse may Day and Night and Dawn deliver me, May Soma fre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/08_pArthivA_divyAH.md">
-<details open><summary><h3>०८ पार्थिवा दिव्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ पार्थिवा दिव्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The earthly, the heavenly cattle, also the beasts (*mṛgá*) that are  
 of the forest; we address the hawks (*śakúnta*), the birds (*pakṣín*):  
 let them free us from distress.
 
-##### Notes
+###### Notes
 Or, 'the winged hawks.' Ppp. has a better and more independent **a**  
 (ours = 5. 21 **a**, above): *ye grāmyās sapta paśavaḥ* ⌊cf. iii. 10. 6  
 note⌋.
@@ -708,10 +708,10 @@ note⌋.
 All creatures both of heaven and earth, wild beasts and sylvan animals, And winged birds of air we call: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पार्थि॑वा दि॒व्याः प॒शव॑ आर॒ण्या उ॒त ये मृ॒गाः।  
-श॒कुन्ता॑न्प॒क्षिणो॑ ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+पा᳓र्थिवा दिव्यः᳓ पश᳓व आरण्या᳓ उत᳓ ये᳓ मृगाः᳓ ।  
+शकु᳓न्तान् पक्षि᳓नो ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -776,15 +776,15 @@ All creatures both of heaven and earth, wild beasts and sylvan animals, And wing
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/09_bhavAsharvAvidaM_brUmo.md">
-<details open><summary><h3>०९ भवाशर्वाविदं ब्रूमो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ भवाशर्वाविदं ब्रूमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Bhava-and-śarva now we address, Rudra and him that is lord of cattle;  
 the arrows of them which we well know (*saṁ-vid*)—let those be ever  
 propitious to us.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *ugraṣ* for *rudram*, and, instead of **d**, the  
 refrain *te no muñcantv aṅhasaḥ*. The comm. has *vidmas* for *-ma* in  
 **c**. ⌊Pāda **d** is nearly repeated at vs. 22 **d**.⌋
@@ -795,10 +795,10 @@ refrain *te no muñcantv aṅhasaḥ*. The comm. has *vidmas* for *-ma* in
 Bhava and Sarva we address, and Rudra who is Lord of Beasts, Their arrows which we feel and know: may they be ever kind to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑वाश॒र्वावि॒दं ब्रू॑मो रु॒द्रं प॑शु॒पति॑श्च॒ यः।  
-इषू॒र्या ए॑षां संवि॒द्म ता नः॑ सन्तु॒ सदा॑ शि॒वाः ॥
+भवाशर्वा᳓व् इदं᳓ ब्रूमो रुद्रं᳓ पशुप᳓तिश् च यः᳓ ।  
+इ᳓षूर् या᳓ एषां संविद्म᳓ ता᳓ नः सन्तु स᳓दा शिवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -865,15 +865,15 @@ Bhava and Sarva we address, and Rudra who is Lord of Beasts, Their arrows which 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/10_divaM_brUmo.md">
-<details open><summary><h3>१० दिवं ब्रूमो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० दिवं ब्रूमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. We address the sky, the asterisms, the earth, the *yakṣās*, the  
 mountains; the oceans, the rivers, the pools—let them free us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *bhāumam*. The comm. explains *yakṣāṇi* as *pūjyāni  
 tatrayāni puṇyakṣetrāṇi*. MS. has the verse in ii. 7. 13, but reads  
 *samudrā́n* and *veśantā́n* in **c**.
@@ -890,10 +890,10 @@ We speak to heaven, to the lunar mansions, to earth, to the spirits, to the moun
 to the oceans, the rivers, the pools: may they release us from distress!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवं॑ ब्रूमो॒ नक्ष॑त्राणि॒ भूमिं॑ य॒क्षाणि॒ पर्व॑तान्।  
-स॑मु॒द्रा न॒द्यो᳡ वेश॒न्तास्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+दि᳓वं ब्रूमो न᳓क्षत्राणि भू᳓मिं यक्षा᳓णि प᳓र्वतान् ।  
+समुद्रा᳓ नद्यो᳙ वेशन्ता᳓स् ते᳓ नो मुञ्चन्त्व् अँ᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -982,15 +982,15 @@ to the oceans, the rivers, the pools: may they release us from distress!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/11_saptarShInvA_idam.md">
-<details open><summary><h3>११ सप्तर्षीन्वा इदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ सप्तर्षीन्वा इदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The seven seers now we address, the heavenly waters, Prajāpati; the  
 Fathers with Yama as their chief (*śréṣṭha*) we address: let them free  
 us from distress.
 
-##### Notes
+###### Notes
 Most of the mss. (including all of ours that are noted) read *saptarṣī́n*  
 in **a**, and SPP. gives it in his text; the comm. has *saptaṛṣīn*.
 </details>
@@ -1000,10 +1000,10 @@ in **a**, and SPP. gives it in his text; the comm. has *saptaṛṣīn*.
 Or the Seven Rishis we address, Waters divine, Prajapati, Fathers with Yama at their head: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सप्त॒र्षीन्वा इ॒दं ब्रू॑मो॒ऽपो दे॒वीः प्र॒जाप॑तिम्।  
-पि॒तॄन्य॒मश्रे॑ष्ठान्ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+सप्तर्षी᳓न् वा᳓ इदं᳓ ब्रूमो ऽपो᳓ देवीः᳓ प्रजा᳓पतिम् ।  
+पितॄ᳓न् यम᳓श्रेष्ठान् ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1097,15 +1097,15 @@ Or the Seven Rishis we address, Waters divine, Prajapati, Fathers with Yama at t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/12_ye_devA.md">
-<details open><summary><h3>१२ ये देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ ये देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The gods that are seated in the sky, and that are seated in the  
 atmosphere, the mighty ones (*śakrá*) that are set (*śri*) on the  
 earth—let them free us from distress.
 
-##### Notes
+###### Notes
 ⌊We had **a, b** above at x. 9. 12. In **a** read *devaso?*⌋
 </details>
 
@@ -1114,10 +1114,10 @@ earth—let them free us from distress.
 Gods whose abode is in the heaven and those who dwell in middle air, And Mighty ones who rest on earth: may they deliver us from. woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वा दि॑वि॒षदो॑ अन्तरिक्ष॒सद॑श्च॒ ये।  
-पृ॑थि॒व्यां श॒क्रा ये श्रि॒तास्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ये᳓ देवा᳓ दिविष᳓दो अन्तरिक्षस᳓दश् च ये᳓ ।  
+पृथिव्यां᳓ शक्रा᳓ ये᳓ श्रिता᳓स् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1182,14 +1182,14 @@ Gods whose abode is in the heaven and those who dwell in middle air, And Mighty 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/13_AdityA_rudrA.md">
-<details open><summary><h3>१३ आदित्या रुद्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ आदित्या रुद्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. The Ādityas, the Rudras, the Vasus, the gods in heaven, the  
 Atharvans, the An̄girases full of wisdom—let them free us from distress.
 
-##### Notes
+###### Notes
 Perhaps **b** is rather 'the divine Atharvans in heaven'; Ppp. reads  
 *devā dāivā atharvaṇaḥ*.
 </details>
@@ -1199,10 +1199,10 @@ Perhaps **b** is rather 'the divine Atharvans in heaven'; Ppp. reads
 Adityas, Rudra, Vasus, Gods aloft in heaven, Atharvan's sons, The sages, sons of Angiras: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑दि॒त्या रु॒द्रा वस॑वो दि॒वि दे॒वा अथ॑र्वाणः।  
-अङ्गि॑रसो मनी॒षिण॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+आदित्या᳓ रुद्रा᳓ व᳓सवो दिवि᳓ देवा᳓ अ᳓थर्वानः ।  
+अ᳓ङ्गिरसो मनीषि᳓णस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1291,15 +1291,15 @@ Adityas, Rudra, Vasus, Gods aloft in heaven, Atharvan's sons, The sages, sons of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/14_yajnaM_brUmo.md">
-<details open><summary><h3>१४ यज्ञं ब्रूमो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यज्ञं ब्रूमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. We address the sacrifice, the sacrificer, the verses (*ṛ́c*), the  
 chants (*sā́man*), the remedies; the sacred formulas (*yā́jus*), the  
 invocations we address: let them free us from distress.
 
-##### Notes
+###### Notes
 *Bheṣajā*, which probably refers to material like that included in the  
 Atharva-Veda, is explained by the comm. as *śāntikarāṇi vāmadevyādīni;*  
 no hymns in our collection receive any such title in the Kāuśika.
@@ -1310,10 +1310,10 @@ no hymns in our collection receive any such title in the Kāuśika.
 To sacrifice, to worshipper, hymns, songs, and healing charms, we speak, To priestly acts and Yajus texts: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञं ब्रू॑मो॒ यज॑मान॒मृचः॒ सामा॑नि भेष॒जा।  
-यजूं॑षि॒ होत्रा॑ ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+यज्ञं᳓ ब्रूमो य᳓जमानम् ऋ᳓चः सा᳓मानि भेषजा᳓ ।  
+य᳓जूंषि हो᳓त्रा ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1404,15 +1404,15 @@ To sacrifice, to worshipper, hymns, songs, and healing charms, we speak, To prie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/15_pancha_rAjyAni.md">
-<details open><summary><h3>१५ पञ्च राज्यानि ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ पञ्च राज्यानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. The five kingdoms of plants, having Soma as their chief (*śréṣṭha*),  
 we address; the *darbhá*, hemp, barley, *sáha*—let them free us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. rectifies the meter of **b** by reading *brūmasi;* in **c** it puts  
 *bhan̄gas* before *darbhas*. The mss., as usual, differ as to the accent  
 of *rājya;* several (including our O.) read *rā́jyāni*, and our R.s.m.  
@@ -1424,10 +1424,10 @@ has *rājyā̀ni*. The comm. calls *saha* simply 'a kind of herb.'
 To the five kingdoms of the plants which Soma rules as Lord we speak. Darbha, hemp, barley, mighty power: may these deliver us from woe,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्च॑ रा॒ज्यानि॑ वी॒रुधां॒ सोम॑श्रेष्ठानि ब्रूमः।  
-द॒र्भो भ॒ङ्गो यवः॒ सह॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+प᳓ञ्च राज्या᳓नि वीरु᳓धां सो᳓मश्रेष्ठानि ब्रूमः ।  
+दर्भो᳓ भङ्गो᳓ य᳓वः स᳓हस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1518,15 +1518,15 @@ To the five kingdoms of the plants which Soma rules as Lord we speak. Darbha, he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/16_arAyAnbrUmo_raxAMsi.md">
-<details open><summary><h3>१६ अरायान्ब्रूमो रक्षांसि ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ अरायान्ब्रूमो रक्षांसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The niggards we address, the demons, the serpents, the pure-folk,  
 the Fathers; the hundred-and-one deaths we address: let them free us  
 from distress.
 
-##### Notes
+###### Notes
 ⌊With **b**, cf. viii. 8. 15, and 9. 24 below. Cf. note to iii. 1 1. 5  
 for the "hundred-and-one deaths." Cf. also Chāndogya Up., viii. 7³, 9³,  
 10³, where Indra passes three thirty-two-year terms of studentship with  
@@ -1539,10 +1539,10 @@ make out the full tale of 101 years.⌋
 To demons and fierce fiends we speak, to Holy Genii, Fathers,. Snakes, And to the hundred deaths and one: may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒राया॑न्ब्रूमो॒ रक्षां॑सि स॒र्पान्पु॑ण्यज॒नान्पि॒तॄन्।  
-मृ॒त्यूनेक॑शतं ब्रूम॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+अरा᳓यान् ब्रूमो र᳓क्षांसि सर्पा᳓न् पुण्यजना᳓न् पितॄ᳓न् ।  
+मृत्यू᳓न् ए᳓कशतं ब्रूमस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1633,15 +1633,15 @@ To demons and fierce fiends we speak, to Holy Genii, Fathers,. Snakes, And to th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/17_RtUnbrUma_RtupatInArtavAnuta.md">
-<details open><summary><h3>१७ ऋतून्ब्रूम ऋतुपतीनार्तवानुत ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ऋतून्ब्रूम ऋतुपतीनार्तवानुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The seasons we address, the lords of the seasons, the year-divisions  
 and the winters, the summers, the years, the months: let them free us  
 from distress.
 
-##### Notes
+###### Notes
 The verse nearly agrees with iii. 10. 9. The comm. quotes from Tāitt.  
 Brah. ii. 6. 19 in explanation of what gods are lords of the several  
 seasons. *Ārtavān* he defines as *tattadṛtuviśeṣasatnbandhinaḥ  
@@ -1654,10 +1654,10 @@ padārthān;* *hāyana* and *samā* are to him simply other names for
 We speak to Seasons, Season-Lords, to years and sections of the year, To Months, half-months, and years complete: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तून्ब्रू॑म ऋतु॒पती॑नार्त॒वानु॒त हा॑य॒नान्।  
-समाः॑ संवत्स॒रान्मासां॒स्ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ऋतू᳓न् ब्रूम ऋतुप᳓तीन् आर्तवा᳓न् उत᳓ हायना᳓न् ।  
+स᳓माः संवत्सरा᳓न् मा᳓सांस् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1748,15 +1748,15 @@ We speak to Seasons, Season-Lords, to years and sections of the year, To Months,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/18_eta_devA.md">
-<details open><summary><h3>१८ एत देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ एत देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Come, ye gods, from the south; from the west come up eastward; from  
 the east, from the north, mighty, all the gods, coming together: let  
 them free us from distress.
 
-##### Notes
+###### Notes
 Ppp. rectifies the meter of **b** by adding *nas* at the end.
 </details>
 
@@ -1765,10 +1765,10 @@ Ppp. rectifies the meter of **b** by adding *nas* at the end.
 Come hither from the south, ye Gods, rise and come forward from the west. Gathered together, all ye Gods, ye mighty Ones, from east and and north: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एत॑ देवा दक्षिण॒तः प॒श्चात्प्राञ्च॑ उ॒देत॑।  
-पु॒रस्ता॑दुत्त॒राच्छ॒क्रा विश्वे॑ दे॒वाः स॒मेत्य॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+ए᳓त देवा दक्षिणतः᳓ पश्चा᳓त् प्रा᳓ञ्च उदे᳓त ।  
+पुर᳓स्ताद् उत्तरा᳓च् छक्रा᳓ वि᳓श्वे देवाः᳓ समे᳓त्य ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1870,15 +1870,15 @@ Come hither from the south, ye Gods, rise and come forward from the west. Gather
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/19_vishvAndevAnidaM_brUmaH.md">
-<details open><summary><h3>१९ विश्वान्देवानिदं ब्रूमः ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ विश्वान्देवानिदं ब्रूमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. All the gods now we address, of true agreements, increasers of  
 righteousness, together with all their spouses: let them free us from  
 distress.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1886,10 +1886,10 @@ distress.
 This we address to all the Gods, faithful, maintainers of the Right, With all their Consorts by their side: may they deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विश्वा॑न्दे॒वानि॒दं ब्रू॑मः स॒त्यसं॑धानृता॒वृधः॑।  
-विश्वा॑भिः॒ पत्नी॑भिः स॒ह ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+वि᳓श्वान् देवा᳓न् इदं᳓ ब्रूमः सत्य᳓संधान् ऋतवृ᳓धः ।  
+वि᳓श्वाभिः प᳓त्नीभिः सह᳓ ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1980,15 +1980,15 @@ This we address to all the Gods, faithful, maintainers of the Right, With all th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/20_sarvAndevAnidaM_brUmaH.md">
-<details open><summary><h3>२० सर्वान्देवानिदं ब्रूमः ...{Loading}...</h3></summary>
+<details open><summary><h6>२० सर्वान्देवानिदं ब्रूमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The collective gods now we address, of true agreements, increasers  
 of righteousness, together with their collective spouses: let them free  
 us from distress.
 
-##### Notes
+###### Notes
 This verse (omitted in Ppp.) differs from the preceding only by twice  
 reading *sarva* instead of *viśva*. The epithet *ṛtāvṛ́dh* may also  
 signify 'increasing by righteousness.'
@@ -1999,10 +1999,10 @@ signify 'increasing by righteousness.'
 We speak to the collected Gods, faithful, maintainers of the Right. Present with their collective Dames: may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॑न्दे॒वानि॒दं ब्रू॑मः स॒त्यसं॑धानृता॒वृधः॑।  
-सर्वा॑भिः॒ पत्नी॑भिः स॒ह ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+स᳓र्वान् देवा᳓न् इदं᳓ ब्रूमः सत्य᳓संधान् ऋतावृ᳓धः ।  
+स᳓र्वाभिः प᳓त्नीभिः सह᳓ ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2066,15 +2066,15 @@ We speak to the collected Gods, faithful, maintainers of the Right. Present with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/21_bhUtaM_brUmo.md">
-<details open><summary><h3>२१ भूतं ब्रूमो ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ भूतं ब्रूमो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Existence we address, the lord of existences, and who is controller  
 of existences; all existences, assembling—let them free us from  
 distress.
 
-##### Notes
+###### Notes
 *Bhūtám* at the beginning may be adjective, 'him who is.' Ppp. reads  
 *patis* for *vaśī* at end of **b**, and, for **c**, *bhūtāni sarvā  
 brūmas*.
@@ -2085,10 +2085,10 @@ brūmas*.
 The spirit, yea, the spirits' Lord, ruler of spirits, we address. Together let all spirits meet: may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भू॒तं ब्रू॑मो भूत॒पतिं॑ भू॒ताना॑मु॒त यो व॒शी।  
-भू॒तानि॒ सर्वा॑ सं॒गत्य॒ ते नो॑ मुञ्च॒न्त्वंह॑सः ॥
+भूतं᳓ ब्रूमो भूतप᳓तिं भूता᳓नाम् उत᳓ यो᳓ वशी᳓ ।  
+भूता᳓नि स᳓र्वा संग᳓त्य ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2153,15 +2153,15 @@ The spirit, yea, the spirits' Lord, ruler of spirits, we address. Together let a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/22_yA_devIH.md">
-<details open><summary><h3>२२ या देवीः ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ या देवीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. They that are the five divine directions, that are the twelve  
 divine seasons, that are the fangs of the year—let them be ever  
 propitious to us.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. happen to read together in **b** *dvā́daśa  
 rtávaḥ*, which SPP. adopts; Ppp. makes the same combination. ⌊Pāda **d**  
 is nearly 9 **d** above.⌋
@@ -2172,10 +2172,10 @@ is nearly 9 **d** above.⌋
 The five Sky regions, Goddesses, and the twelve Seasons which are Gods. The teeth of the completed year, may these deliver us from woe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या दे॒वीः पञ्च॑ प्र॒दिशो॒ ये दे॒वा द्वाद॑श॒र्तवः॑।  
-सं॑वत्स॒रस्य॒ ये दंष्ट्रा॒स्ते नः॑ सन्तु॒ सदा॑ शि॒वाः ॥
+या᳓ देवीः᳓ प᳓ञ्च प्रदि᳓शो ये᳓ देवा᳓ द्वा᳓दश र्त᳓वः ।  
+संवत्सर᳓स्य ये᳓ दं᳓ष्ट्रास् ते᳓ नः सन्तु स᳓दा शिवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2242,14 +2242,14 @@ The five Sky regions, Goddesses, and the twelve Seasons which are Gods. The teet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/23_yanmAtalI_rathakrItamamRtam.md">
-<details open><summary><h3>२३ यन्मातली रथक्रीतममृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यन्मातली रथक्रीतममृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. The immortal remedy, chariot-bought, which Mātalī knows—that Indra  
 made enter into the waters; that remedy, O waters, give ye.
 
-##### Notes
+###### Notes
 The *pada*-text reads *mā́talī* also. ⌊Concerning Mātalī, see Weber, Sb.  
 1895, p. 837.⌋ All the mss. accent *ā́po* in **d**, and it accordingly is  
 read by both editions; but the sense requires the emendation to *āpo*,  
@@ -2271,10 +2271,10 @@ there are three \[over twenty\].'⌋
 The deathless balm that Matali knows, purchased at a chariot's price, Indra effused into the floods. Waters, give us that healing balm!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्मात॑ली रथक्री॒तम॒मृतं॒ वेद॑ भेष॒जम्।  
-तदिन्द्रो॑ अ॒प्सु प्रावे॑शय॒त्तदा॑पो दत्त भेष॒जम् ॥
+य᳓न् मा᳓तली रथक्रीत᳓म् अमृ᳓तं वे᳓द भेषज᳓म् ।  
+त᳓द् इ᳓न्द्रो अप्सु᳓ प्रा᳓वेशयत् त᳓द् आपो दत्त भेषज᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

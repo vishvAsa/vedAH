@@ -41,14 +41,14 @@ Translated: Griffith, i. 474.—Cf. iv. 4; vi. 72.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/01_A_vRShAyasva.md">
-<details open><summary><h3>०१ आ वृषायस्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ वृषायस्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Play thou the bull, blow, increase and spread; let thy member  
 increase limb by limb; with it smite the woman.
 
-##### Notes
+###### Notes
 The comm. takes *yathā* and *an̄gam* in **c** as two separate words, and  
 many of SPP's *saṁhitā* mss. accent *yáthā ’n̄gám* According to the  
 comm., the amulet of *arka*-wood is the remedy here used. ⌊Cf. also the  
@@ -61,10 +61,10 @@ pomegranate rind and mustard oil take the place of *arka*.⌋
 Taurum age, palpita, incresce et teipsum extende: per totum membrum increscat penis: hoc tu caede feminam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ वृ॑षायस्व श्वसिहि॒ वर्ध॑स्व प्र॒थय॑स्व च।  
-य॑था॒ङ्गं व॑र्धतां॒ शेप॒स्तेन॑ यो॒षित॒मिज्ज॑हि ॥
+आ᳓ वृषायस्व श्वसिहि व᳓र्धस्व प्रथ᳓यस्व च ।  
+यथाङ्गं᳓ वर्धतां शे᳓पस् ते᳓न योषि᳓तम् इ᳓ज् जहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -156,15 +156,15 @@ Taurum age, palpita, incresce et teipsum extende: per totum membrum increscat pe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/02_yena_kRSham.md">
-<details open><summary><h3>०२ येन कृषम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येन कृषम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Wherewith they invigorate one who is lean, wherewith they incite  
 (*hi*) one who is ill—with that, O Brahmaṇaspati, make thou his member  
 taut like a bow.
 
-##### Notes
+###### Notes
   
   
   
@@ -180,10 +180,10 @@ repetition of iv. 4. 6 **c, d**. The comm. reads *vaśam* for *kṛśam* in
 Quo debilem stimulant, quo aegrum excitant (homines), hoc, O Brahmanaspatis, hujus penem in arcus modum extende.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ कृ॒षं वा॒जय॑न्ति॒ येन॑ हि॒न्वन्त्यातु॑रम्।  
-तेना॒स्य ब्र॑ह्मणस्पते॒ धनु॑रि॒वा ता॑नया॒ पसः॑ ॥
+ये᳓न कृषं᳓ वाज᳓यन्ति ये᳓न हिन्व᳓न्त्य् आ᳓तुरम् ।  
+ते᳓नास्य᳓ ब्रह्मणस् पते ध᳓नुर् इवा᳓ तानया प᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -248,14 +248,14 @@ Quo debilem stimulant, quo aegrum excitant (homines), hoc, O Brahmanaspatis, huj
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/101_vAjIkaraNam/03_AhaM_tanomi.md">
-<details open><summary><h3>०३ आहं तनोमि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आहं तनोमि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I make thy member taut, like a bowstring on a bow; mount, as it were  
 a stag a doe, unrelaxingly always.
 
-##### Notes
+###### Notes
 This verse is a repetition of iv. 4. 7. The Anukr. passes unnoticed the  
 abbreviated *iva* both here and in vs. 2.
 </details>
@@ -265,10 +265,10 @@ abbreviated *iva* both here and in vs. 2.
 Velut nervum in arcu ego tuum fascinum extendo. Aggredere (mulierem) semper indefessus velut cervus damam.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहं त॑नोमि ते॒ पसो॒ अधि॒ ज्यामि॑व॒ धन्व॑नि।  
-क्रम॑स्वर्श॑ इव रो॒हित॒मन॑वग्लायता॒ सदा॑ ॥
+आ᳓हं᳓ तनोमि ते प᳓सो अ᳓धि ज्या᳓म् इव ध᳓न्वनि ।  
+क्र᳓मस्व ऋ᳓ष इव रोहि᳓तम् अ᳓नवग्लायता स᳓दा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

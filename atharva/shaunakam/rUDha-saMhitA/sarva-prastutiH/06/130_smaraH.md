@@ -41,15 +41,15 @@ Translated: Weber, Ind. Stud. v. 244; Ludwig, p. 515; Grill, 58, 174; Griffith, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/01_rathajitAM_rAthajiteyInAmapsarasAmayam.md">
-<details open><summary><h3>०१ रथजितां राथजितेयीनामप्सरसामयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ रथजितां राथजितेयीनामप्सरसामयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of the Apsarases, chariot-conquering, belonging to the  
 chariot-conquering, \[is\] this the love (*smará*): ye gods, send forth  
 love; let yon \[man\] burn for (*anu-śuc*) me.
 
-##### Notes
+###### Notes
 Our *pada*-mss. (and three of SPP's) make in a the absurd division  
 *rātha॰jite: yī́nām*, for which the comm. reads *rathājite dhīnām* (=  
 *rathena jetavye māṣākhye oṣadhi;* and *dhyānajananīmām*). The two terms  
@@ -67,10 +67,10 @@ postulated for the Apsarases in this spell. Ludwig renders *smara* by
 This is the Apsarases' love-spell, the conquering, resistless ones'. Send the spell forth, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-र॑थ॒जितां॑ राथजिते॒यीना॑मप्स॒रसा॑म॒यं स्म॒रः।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+रथजि᳓तां राथजितेयी᳓नाम् अप्सर᳓साम् अयं᳓ स्मरः᳓ ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,14 +134,14 @@ This is the Apsarases' love-spell, the conquering, resistless ones'. Send the sp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/02_asau_me.md">
-<details open><summary><h3>०२ असौ मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ असौ मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let yon \[man\] love (*smṛ*) me; being dear, let him love me: ye  
 gods, send etc. etc.
 
-##### Notes
+###### Notes
 At the end of pādas **a** and **b** is added *íti*, not translated; it  
 appears to indicate an expression of the purpose for which the gods are  
 to despatch love. The comm. combines vss. 2 and 3 into one verse, thus  
@@ -156,10 +156,10 @@ love is sought.⌋
 I pray, may he remember me, think of me, loving and beloved. Send forth the spell, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒सौ मे॑ स्मरता॒दिति॑ प्रि॒यो मे॑ स्मरता॒दिति॑।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+असौ᳓ मे स्मरताद् इ᳓ति प्रियो᳓ मे स्मरताद् इ᳓ति ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,14 +226,14 @@ I pray, may he remember me, think of me, loving and beloved. Send forth the spel
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/03_yathA_mama.md">
-<details open><summary><h3>०३ यथा मम ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा मम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. That yon \[man\] may love me, not I him at any time, ye gods, send  
 etc. etc.
 
-##### Notes
+###### Notes
 SPP's *pada*-ttxt, probably by an oversight, leaves *amuṣya* unaccented;  
 the comm. undauntedly explains it by *amūṁ striyam*.
 </details>
@@ -243,10 +243,10 @@ the comm. undauntedly explains it by *amūṁ striyam*.
 That he may think of me, that I may never, never think of him,. Send forth the spell, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ मम॒ स्मरा॑द॒सौ नामुष्या॒हं क॒दा च॒न।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+य᳓था म᳓म स्म᳓राद् असौ᳓ ना᳓मु᳓ष्याहं᳓ कदा᳓ चन᳓ ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -314,14 +314,14 @@ That he may think of me, that I may never, never think of him,. Send forth the s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/130_smaraH/04_unmAdayata_maruta.md">
-<details open><summary><h3>०४ उन्मादयत मरुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उन्मादयत मरुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Craze (*un-māday-*) \[him\], O Maruts; O atmosphere, craze \[him\]; O  
 Agni, do thou craze \[him\]; let yon \[man\] burn for me.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -329,10 +329,10 @@ Agni, do thou craze \[him\]; let yon \[man\] burn for me.
 Madden him, Maruts, madden him. Madden him, madden him, O Air. Madden him, Agni, madden him. Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उन्मा॑दयत मरुत॒ उद॑न्तरिक्ष मादय।  
-अग्न॒ उन्मा॑दया॒ त्वम॒सौ मामनु॑ शोचतु ॥
+उ᳓न् मादयत मरुत उ᳓द् अन्तरिक्ष मादय ।  
+अ᳓ग्न उ᳓न् मादया त्व᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

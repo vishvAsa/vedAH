@@ -45,13 +45,13 @@ A prayer or charm for long life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/069_ApaH/01_jIvA_stha.md">
-<details open><summary><h3>०१ जीवा स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ जीवा स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Living are ye; may I live; may I live my whole life-time.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -59,9 +59,9 @@ A prayer or charm for long life
 Ye are alive. I fain would live. I fain would live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॒वा स्थ॑ जी॒व्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+जीवा᳓ स्थ जीव्या᳓सं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -117,13 +117,13 @@ Ye are alive. I fain would live. I fain would live my complete term of life.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/069_ApaH/02_upajIvA_sthopa.md">
-<details open><summary><h3>०२ उपजीवा स्थोप ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उपजीवा स्थोप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Living on are ye; may I live on; may I live my whole life-time.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -131,9 +131,9 @@ Ye are alive. I fain would live. I fain would live my complete term of life.
 Ye live dependent. I fain would live dependent. I fain would live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑पजी॒वा स्थोप॑ जीव्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+उपजीवा᳓ स्थो᳓प जीव्यासं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -190,14 +190,14 @@ Ye live dependent. I fain would live dependent. I fain would live my complete te
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/069_ApaH/03_sanjIvA_stha.md">
-<details open><summary><h3>०३ सञ्जीवा स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सञ्जीवा स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Living together are ye; may I live together; may I live my whole  
 life-time.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -205,9 +205,9 @@ life-time.
 Ye remain alive. I fain would remain alive. I fain would live my complete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑जी॒वा स्थ॒ सं जी॑व्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+संजीवा᳓ स्थ सं᳓ जीव्यासं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,13 +264,13 @@ Ye remain alive. I fain would remain alive. I fain would live my complete term o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/069_ApaH/04_jIvalA_stha.md">
-<details open><summary><h3>०४ जीवला स्थ ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ जीवला स्थ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Lively are ye; may I live; may I live my whole life-time.
 
-##### Notes
+###### Notes
 The comm. adds our hymn 70 as fifth verse to this hymn, and then commits  
 the blunder of understanding Indra etc., there spoken of, as addressed  
 with "living are ye" etc.; it is, of course, the waters that are meant,  
@@ -288,9 +288,9 @@ with you.' Ppp. reads throughout *stu* instead of *stha*.
 Ye are life-givers. I fain would live. I fain would live my com- plete term of life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जी॑व॒ला स्थ॑ जी॒व्यासं॒ सर्व॒मायु॑र्जीव्यासम् ॥
+जीवला᳓ स्थ जीव्या᳓सं स᳓र्वम् आ᳓युर् जीव्यासम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

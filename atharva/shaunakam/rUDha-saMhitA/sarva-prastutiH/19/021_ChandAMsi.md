@@ -45,13 +45,13 @@ A single line giving the names of the chief Vedic metres
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/021_ChandAMsi/01_gAyatryuShNiganuShTubbRhatI.md">
-<details open><summary><h3>०१ गायत्र्युष्णिगनुष्टुब्बृहती ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ गायत्र्युष्णिगनुष्टुब्बृहती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Gāyatrī, uṣṇih, anuṣṭubh, bṛhatī, pan̄kti, triṣṭubh-and-jagatī.
 
-##### Notes
+###### Notes
 The mss. are at variance as to the use of any *kampa*-sign between the  
 first two words. ⌊The metrical definition (18 syllables) calls for the  
 resolution *gāyatrī uṣ-*.⌋ SPP's authorities appear all (except one  
@@ -73,9 +73,9 @@ division by the Anukr. into two pādas (in the *pada*-mss., after
 Gayatri, Ushnih, Anushtup, Brihati, Trishtup, Jagati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गा॑य॒त्र्यु१॒॑ष्णिग॑नु॒ष्टुब्बृ॑ह॒ती प॒ङ्क्तिस्त्रि॒ष्टुब्जग॑त्यै ॥
+गायत्र्य् उ᳙१ष्णि᳓ग् अनुष्टु᳓ब् बृहती᳓ पङ्क्ति᳓स् त्रिष्टु᳓ब् ज᳓गत्यै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

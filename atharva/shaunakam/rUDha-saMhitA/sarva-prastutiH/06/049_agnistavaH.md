@@ -46,15 +46,15 @@ In praise of Agni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/01_nahi_te.md">
-<details open><summary><h3>०१ नहि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नहि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Surely no mortal, O Agni, hath attained the cruelty of thy self  
 (*tanū́*). The ape gnaws (*bhas*) the shaft (*téjana*), as a cow her own  
 after-birth.
 
-##### Notes
+###### Notes
 That is, perhaps (**a**) hath succeeded in inflicting a wound on thee.  
 Ppp. differs only in reading *martyam* at end of **a**. For *tanvas* in  
 **a**, TA.Āp. have the equivalent *tanúvāi;* for *ānáṅśa* in **b**, TA.  
@@ -73,10 +73,10 @@ For no mortal has reached the raw nature of your body, O Agni;
 the ape chews the reed, like a cow its own placenta.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॒हि ते॑ अग्ने त॒न्वः॑᳡ क्रू॒रमा॒नंश॒ मर्त्यः॑।  
-क॒पिर्ब॑भस्ति॒ तेज॑नं॒ स्वं ज॒रायु॒ गौरि॑व ॥
+नहि᳓ ते अग्ने तन्वः᳙ क्रूर᳓म् आनं᳓श म᳓र्त्यः ।  
+कपि᳓र् बभस्ति ते᳓जनं स्वं᳓ जरा᳓यु गौ᳓र् इव ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -200,16 +200,16 @@ the ape chews the reed, like a cow its own placenta.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/049_agnistavaH/02_meSha_iva.md">
-<details open><summary><h3>०२ मेष इव ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मेष इव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Like a ram, thou art bent both together and wide apart, when in the  
 upper wood \[the upper\] and the lower stone devour; exciting (*ard*)  
 head with head, breast (*ápsas*) with breast, he gnaws the soma-stalks  
 (*aṅśu*) with green mouths.
 
-##### Notes
+###### Notes
 In **a**, 'ram' (*meṣá*) perhaps means something made of ram's wool or  
 skin; or the action of the stones is compared to that of a ram, butting  
 and drawing back. K. (of which I happen to have the readings in this  
@@ -233,10 +233,10 @@ KZ. xxxiv. 458. Hillebrandt discusses this vs., *Ved. Mythol.* i. 154.⌋
 Thou like a fleece contractest and expandest thee what time the upper stone and that below devour. Closely compressing head with head and breast with breast he crunches up the tendrils with his yellow jaws.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मे॒ष इ॑व॒ वै सं च॒ वि चो॒र्व᳡च्यसे॒ यदु॑त्तर॒द्रावुप॑रश्च॒ खाद॑तः।  
-शी॒र्ष्णा शिरोऽप्स॒साप्सो॑ अ॒र्दय॑न्नं॒शून्ब॑भस्ति॒ हरि॑तेभिरा॒सभिः॑ ॥
+मेष᳓ इव वै᳓ सं᳓ च वि᳓ चोर्व् अ᳙च्यसे य᳓द् उत्तरद्रा᳓व् उ᳓परश् च खा᳓दतः ।  
+शीर्ष्णा᳓ शि᳓रो᳓ ऽप्ससा᳓प्सो अर्द᳓यन्न् अंशू᳓न् बभस्ति ह᳓रितेभिर् आस᳓भिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -309,7 +309,7 @@ Thou like a fleece contractest and expandest thee what time the upper stone and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/094/05_suparNA_vAchamakratopa.md">
-<details open><summary><h3>०३ सुपर्णा वाचमक्रतोप ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सुपर्णा वाचमक्रतोप ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ग्रावाणः
@@ -397,13 +397,13 @@ sūryaśvítaḥ ← sūryaśvít- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 सु॒प॒र्णा वाच॑मक्र॒तोप॒ द्यव्या॑ख॒रे कृष्णा॑ इषि॒रा अ॑नर्तिषुः ।  
-न्य१॒॑ङ्नि य॒न्त्युप॑रस्य निष्कृ॒तं पु॒रू रेतो॑ दधिरे सूर्य॒श्वितः॑ ॥
+न्य१॒॑ङ्नि य॒न्त्युप॑रस्य निष्कृ॒तं पु॒रू रेतो॑ दधिरे सूर्य॒श्वितः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑प॒र्णा वाच॑मक्र॒तोप॒ द्यव्या॑ख॒रे कृष्णा॑ इषि॒रा अ॑नर्तिषुः।  
-नि यन्नि॒यन्ति॒ उप॑रस्य॒ निष्कृ॑तिं पु॒रू रेतो॑ दधिरे सूर्यश्रितः ॥
+सुपर्णा᳓ वा᳓चम् अक्रतो᳓प द्य᳓व्य् आखरे᳓ कृ᳓ष्णा इषिरा᳓ अनर्तिषुः ।  
+नि᳓ य᳓न् निय᳓न्ति उ᳓परस्य नि᳓ष्कृतिं पुरू᳓ रे᳓तो दधिरे सूर्यश्रितः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -707,13 +707,13 @@ Die Adler haben ihre Stimme gen Himmel erhoben, die schwarzen Antilopen haben ei
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. The eagles have uttered (*kṛ*) their voice close in the sky; in the  
 lair (*ākhará*) the black lively ones have danced; when they come down  
 to the removal of the lower \[stone\], they have assumed much seed, they  
 that resort to the sun.
 
-##### Notes
+**Notes**
 In **c**, RV. has *nyàn̄* (p. *nyàk*) *ní yanti*, for which our reading  
 is evidently a corruption—as is probably also *níṣkṛtim* for RV.  
 *niṣkṛtám*, and *sūryaśrítas* for RV. *-śvítas* at the end. The comm.  

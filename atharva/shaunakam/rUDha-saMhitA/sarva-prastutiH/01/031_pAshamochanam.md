@@ -46,15 +46,15 @@ A prayer for protection and general prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/01_AshAnAmAshApAlebhyashchaturbhyo_amRtebhyaH.md">
-<details open><summary><h3>०१ आशानामाशापालेभ्यश्चतुर्भ्यो अमृतेभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आशानामाशापालेभ्यश्चतुर्भ्यो अमृतेभ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To the four immortal region-guardians of the regions (*áśā*), to the  
 overseers of existence (*bhūtá*), would we now pay worship (*vidh*) with  
 oblation.
 
-##### Notes
+###### Notes
 The verse occurs also in TB. (ii. 5. 3³) and AśS. (ii. 10. 18): in the  
 latter, without variants; TB. inserts *tvā* after *ā́śānām* in **a**. The  
 comm. paraphrases *āśās* by *prācyādidiśas,* which is plainly its  
@@ -66,10 +66,10 @@ meaning here.
 Here will we serve with sacrifice the great Controllers of the world, The four immortal Warders who protect the regions of the sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आशा॑नामाशापा॒लेभ्य॑श्च॒तुर्भ्यो॑ अ॒मृते॑भ्यः।  
-इ॒दं भू॒तस्याध्य॑क्षेभ्यो वि॒धेम॑ ह॒विषा॑ व॒यम् ॥
+आ᳓शानाम् आशापाले᳓भ्यश् चतु᳓र्भ्यो अमृ᳓तेभ्यः ।  
+इदं᳓ भूत᳓स्या᳓ध्यक्षेभ्यो विधे᳓म हवि᳓षा वय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -130,15 +130,15 @@ Here will we serve with sacrifice the great Controllers of the world, The four i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/02_ya_AshAnAmAshApAlAshchatvAra.md">
-<details open><summary><h3>०२ य आशानामाशापालाश्चत्वार ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ य आशानामाशापालाश्चत्वार ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye, O gods, who are the four region-guardians of the regions—do ye  
 release us from the fetters (*pā́śa*) of perdition (*nírṛti*), from every  
 distress (*áṅhas*).
 
-##### Notes
+###### Notes
 The comm. reads *stana* for *sthana* in **b**. The Anukr. does not note  
 **b** as metrically deficient, doubtless making the harsh resolution  
 *ca-tu-ā́-ro*.
@@ -149,10 +149,10 @@ The comm. reads *stana* for *sthana* in **b**. The Anukr. does not note
 Ye, Guardians of the regions, Gods who keep the quarters of the heavens, Rescue and free us from the bonds of Nirriti, from grief and woe!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आशा॑नामाशापा॒लाश्च॒त्वार॒ स्थन॑ देवाः।  
-ते नो॒ निरृ॑त्याः॒ पाशे॑भ्यो मु॒ञ्चतांह॑सोअंहसः ॥
+य᳓ आ᳓शानाम् आशापाला᳓श् चत्वा᳓र स्थ᳓न देवाः ।  
+ते᳓ नो नि᳓रृत्याः पा᳓शेभ्यो मुञ्च᳓तां᳓हसोअंहसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -207,22 +207,22 @@ Ye, Guardians of the regions, Gods who keep the quarters of the heavens, Rescue 
 
 ## ०३ अस्रामस्त्वा हविषा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/031_pAshamochanam/03_asrAmastvA_haviShA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अ᳓स्रामस्त्वा हवि᳓षा यजाम्य᳓श्लोणस्त्वा घृते᳓न जुहोमि।  
-य᳓ आ᳓शानामाशापाल᳓स्तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓मेह᳓ वक्षत् ॥
+य᳓ आ᳓शानामाशापाल᳓स्तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓मे᳓ह᳓ वक्षत् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/03_asrAmastvA_haviShA.md">
-<details open><summary><h3>०३ अस्रामस्त्वा हविषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अस्रामस्त्वा हविषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Unlamed I sacrifice to thee with oblation; unmaimed I make oblation  
 to thee with ghee; the god that is fourth region-guardian of the  
 regions, he shall bring hither to us welfare (*subhūtá*).
 
-##### Notes
+###### Notes
 At the beginning, *áśrāmas* is read by half the mss. (including our E.  
 I. O. Op. K. Kp.) and by the comm.; SPP. gives *ásr-* in his text, as we  
 in ours. *Aślonas* in **b** in our edition is an erratum for *áśloṇas,*  
@@ -239,10 +239,10 @@ to sanction the resolutions to *tu-ā* which would fill out **a** and
 I, free from stiffness, serve thee with oblation, not lame I sacri- fice with oil and fatness. Let the strong Warder God, who keeps the regions bring to us hither safety and well-being.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्रा॑मस्त्वा ह॒विषा॑ यजा॒म्यश्लो॑णस्त्वा घृ॒तेन॑ जुहोमि।  
-य आशा॑नामाशापा॒लस्तु॒रीयो॑ दे॒वः स नः॑ सुभू॒तमे॒ह व॑क्षत् ॥
+अ᳓स्रामस् त्वा हवि᳓षा यजाम्य् अ᳓श्लोणस् त्वा घृते᳓न जुहोमि ।  
+य᳓ आ᳓शानाम् आशापाल᳓स् तुरी᳓यो देवः᳓ स᳓ नः सुभूत᳓म् ए᳓ह᳓ वक्षत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -312,15 +312,15 @@ I, free from stiffness, serve thee with oblation, not lame I sacri- fice with oi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/031_pAshamochanam/04_svasti_mAtra.md">
-<details open><summary><h3>०४ स्वस्ति मात्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स्वस्ति मात्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Well-being (*svastí*) be to our mother and father, well-being to  
 kine, to creatures (*jágat*), to men (*púruṣa*); all welfare \[and\]  
 beneficence (? *suvidátra*) be ours; long may we see the sun.
 
-##### Notes
+###### Notes
 For *jagate* in **b** Ppp- has *uta,* with manifest advantage to both  
 meter and sense; and it reads *pū́ruṣebhyas* (with our H.s. m.), and in  
 **d** *dṛśeva.* Many of the *saṁhitā-*mss. (including our H. K.) give  
@@ -337,10 +337,10 @@ interpretations (taking it always, however, from *vid* and not from
 Well be it with our mother and our father, well be it with our cows, and beasts, and people. Ours be all happy fortune, grace, and favour. Long, very long may we behold the sunlight.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒स्ति मा॒त्र उ॒त पि॒त्रे नो॑ अस्तु स्व॒स्ति गोभ्यो॒ जग॑ते॒ पुरु॑षेभ्यः।  
-विश्व॑म्सुभू॒तम्सु॑वि॒दत्रं॑ नो अस्तु॒ ज्योगे॒व दृ॑शेम॒ सूर्य॑म् ॥
+स्वस्ति᳓ मात्र᳓ उत᳓ पित्रे᳓ नो अस्तु स्वस्ति᳓ गो᳓भ्यो ज᳓गते पु᳓रुषेभ्यः ।  
+वि᳓श्वम् सुभूत᳓म् सुविद᳓त्रं नो अस्तु ज्यो᳓ग् एव᳓ दृशेम सू᳓र्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

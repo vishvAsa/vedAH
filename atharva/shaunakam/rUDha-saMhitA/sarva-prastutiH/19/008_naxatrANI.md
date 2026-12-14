@@ -37,15 +37,15 @@ The mss., and so SPP., have the incorrect accent prákalpayan in c; it is emende
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/01_yAni_naxatrANi.md">
-<details open><summary><h3>०१ यानि नक्षत्राणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यानि नक्षत्राणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What asterisms are in the sky, in the atmosphere, in the waters, on  
 the earth, what ones in the mountains, in the quarters, what ones the  
 moon goes on preparing (*pra-kḷp*), let all those be propitious to me.
 
-##### Notes
+###### Notes
 The mss., and so SPP., have the incorrect accent *prákalpayan* in **c**;  
 it is emended in our text. It is possible, but not natural, to count in  
 the verse 46 syllables, with the Anukr.
@@ -56,10 +56,10 @@ the verse 46 syllables, with the Anukr.
 Benign to me be all those Lunar Mansions to which the Moon as he moves on doth honour. All that are in the sky, the air, the waters, on earth, on moun- tains, in the heavenly regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॒ नक्ष॑त्राणि दि॒व्य१॒॑न्तरि॑क्षे अ॒प्सु भूमौ॒ यानि॒ नगे॑षु दि॒क्षु।  
-प्र॑क॒ल्पयं॑श्च॒न्द्रमा॒ यान्येति॒ सर्वा॑णि॒ ममै॒तानि॑ शि॒वानि॑ सन्तु ॥
+या᳓नि न᳓क्षत्राणि दिव्य् अ᳙१न्त᳓रिक्षे अप्सु᳓ भू᳓मौ या᳓नि न᳓गेषु दिक्षु᳓ ।  
+प्रकल्प᳓यंश् चन्द्र᳓मा या᳓न्य् ए᳓ति स᳓र्वाणि म᳓मैता᳓नि शिवा᳓नि सन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,16 +128,16 @@ Benign to me be all those Lunar Mansions to which the Moon as he moves on doth h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/02_aShTAviMshAni_shivAni.md">
-<details open><summary><h3>०२ अष्टाविंशानि शिवानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अष्टाविंशानि शिवानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let them of the series of twenty-eight, propitious, helpful, together  
 allot to me acquisition (*yóga*); I go forward to acquisition and  
 possession (*kṣéma*); I go forward to possession and acquisition; homage  
 be to day-and-night.
 
-##### Notes
+###### Notes
   
   
   
@@ -156,10 +156,10 @@ see introduction to hymn 7.⌋
 Propitious, mighty, let the eight-and-twenty together deal me out my share of profit. Profit and wealth be mine, and wealth and profit! To Day and Night be adoration rendered!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्टाविं॒शानि॑ शि॒वानि॑ श॒ग्मानि॑ स॒ह योगं॑ भजन्तु मे।  
-योगं॒ प्र प॑द्ये॒ क्षेमं॑ च॒ क्षेमं॒ प्र प॑द्ये॒ योगं॑ च॒ नमो॑ऽहोरा॒त्राभ्या॑मस्तु ॥
+अष्टाविंशा᳓नि शिवा᳓नि शग्मा᳓नि सह᳓ यो᳓गं भजन्तु मे ।  
+यो᳓गं प्र᳓ पद्ये क्षे᳓मं च क्षे᳓मं प्र᳓ पद्ये यो᳓गं च न᳓मो ऽहोरात्रा᳓भ्याम् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -230,16 +230,16 @@ Propitious, mighty, let the eight-and-twenty together deal me out my share of pr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/03_svastitaM_me.md">
-<details open><summary><h3>०३ स्वस्तितं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स्वस्तितं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Be it for me well at sunset (?), well in early morning, well at  
 evening, well by day; be it for me well with beasts, well with birds;  
 with easy invocation, O Agni, having gone with well-being to a mortal,  
 come thou again enjoying.
 
-##### Notes
+###### Notes
 In **a** the translation follows our conjectural emendation of  
 *svástitam* (or *svastí tám*, or *svastítam*, as some of the mss.  
 variously read; the *pada*-mss. have *svastí: tám* or *svástitam;* ⌊one.  
@@ -263,10 +263,10 @@ daring, considering how unsatisfactory a result it yields after all.
 Fair be my sunset, fair my morn and evening and day with. lucky chase and happy omens; With blessing and success, immortal Agni, go to the mortal and. return rejoicing.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वस्ति॑तं मे सुप्रा॒तः सु॑सा॒यं सु॑दि॒वं सु॑मृ॒गं सु॑शकु॒नं मे॑ अस्तु।  
-सु॒हव॑मग्ने स्व॒स्त्य१॒॑म॒र्त्यं ग॒त्वा पुन॒राया॑भि॒नन्द॑न् ॥
+स्व᳓स्तितं मे सुप्रातः᳓ सुसायं᳓ सुदिवं᳓ सुमृगं᳓ सुशकुनं᳓ मे अस्तु ।  
+सुह᳓वम् अग्ने स्वस्त्य् अ᳙१मर्त्यं᳓ गत्वा᳓ पु᳓नर् आ᳓याभिन᳓न्दन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -327,21 +327,21 @@ Fair be my sunset, fair my morn and evening and day with. lucky chase and happy 
 
 ## ०४ अनुहवं परिहवम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/008_naxatrANI/04_anuhavaM_parihavam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अनुहवं᳓ परिहवं᳓ परिवादं᳓ परिक्षव᳓म्।  
-स᳓र्वैर्मे रिक्तकुम्भा᳓न्प᳓रा ता᳓न्त्स᳓वितः सुव ॥
+स᳓र्वैर्मे रिक्तकुम्भा᳓न्प᳓रा ता᳓न्त्सवितः सुव ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/04_anuhavaM_parihavam.md">
-<details open><summary><h3>०४ अनुहवं परिहवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अनुहवं परिहवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Detraction, evil gossip, reproach, sneezing about (?)—them, O  
 Savitar, drive (*suva*) away for me empty-handed (?), with all.
 
-##### Notes
+###### Notes
 The translation implies the text of the mss., which is also read by  
 SPP., in the second half-verse: *sárvāir me riktakuinbhā́n párā* ⌊most  
 mss. *parā* or *yarā*⌋ *tā́nt savitaḥ suva;* we might alter *sárvāis* to  
@@ -395,10 +395,10 @@ etc., and Whitney adds JB. ii. 155.⌋
 Excitement and invoking cry, ill-omened sneezing and reproof, All sounds of empty pitchers send into the distance, Savitar!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नुह॒वं प॑रिह॒वं प॑रिवा॒दं प॑रिक्ष॒वम्।  
-सर्वै॑र्मे रिक्तकु॒म्भान्परा॒ तान्त्सवि॑तः सुव ॥
+अनुहवं᳓ परिहवं᳓ परिवादं᳓ परिक्षव᳓म् ।  
+स᳓र्वैर् मे रिक्तकुम्भा᳓न् प᳓रा ता᳓न्त् सवितः सुव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -460,15 +460,15 @@ Excitement and invoking cry, ill-omened sneezing and reproof, All sounds of empt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/05_apapApaM_parixavam.md">
-<details open><summary><h3>०५ अपपापं परिक्षवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अपपापं परिक्षवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. \[Drive\] away evil sneezing about; may we enjoy (*bhaj*) propitious  
 (*púṇya*) sneezing; let the evil-nosed jackal and *púṇyaga* urinate upon  
 \[it\] for thee.
 
-##### Notes
+###### Notes
 Part of the mss. read in **a, b** *parichavam* and *chavam:* \[see  
 note\* to vs. 4⌋. All the mss., and so SPP., have at the beginning  
 *apapāpám;* the comm., with us, *ápa pāpám*. Again, all the mss. and  
@@ -493,10 +493,10 @@ to help us. The reading of the line in our edition is not to be praised.
 May we escape an evil sneeze, enjoy the sneeze of happy luck, And may our nostrils smelling what is pleasant pour forth fragrant scent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॑पा॒पं प॑रिक्ष॒वं पुण्यं॑ भक्षी॒महि॒ क्षव॑म्।  
-शि॒वा ते॑ पाप॒ नासि॑कां॒ पुण्य॑गश्चा॒भि मे॑हताम् ॥
+अ᳓पपापं᳓ परिक्षवं᳓ पु᳓ण्यं भक्षीम᳓हि क्ष᳓वम् ।  
+शिवा᳓ ते पाप ना᳓सिकां पु᳓ण्यगश् चाभि᳓ मेहताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -587,15 +587,15 @@ May we escape an evil sneeze, enjoy the sneeze of happy luck, And may our nostri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/06_imA_yA.md">
-<details open><summary><h3>०६ इमा या ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इमा या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. These (fem.), O Brahmaṇaspati, that go dispersing upon the wind—do  
 thou, O Indra, making them come together, make them most propitious for  
 me.
 
-##### Notes
+###### Notes
 The *pada*-mss. give in **b** *vā́taḥ* instead of *vā́te*, which latter is  
 evidently the true reading. The comm. also understands *vātas*, which  
 compels him to take *īrate* as = *īrte*, and to translate it as if  
@@ -616,10 +616,10 @@ see p. 912, line 9.⌋
 These flames of Brahmanaspati borne to all quarters in the- wind, Turn them all hither, Indra, and make them most gracious unto, me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा या ब्र॑ह्मणस्पते॒ विषु॑ची॒र्वात॒ ईर॑ते।  
-स॒ध्रीची॑रिन्द्र॒ ताः कृ॒त्वा मह्यं॑ शि॒वत॑मास्कृधि ॥
+इमा᳓ या᳓ ब्रह्मणस् पते वि᳓षुचीर् वा᳓त ई᳓रते ।  
+सध्री᳓चीर् इन्द्र ताः᳓ कृत्वा᳓ म᳓ह्यं शिव᳓तमास् कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -710,14 +710,14 @@ These flames of Brahmanaspati borne to all quarters in the- wind, Turn them all 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/008_naxatrANI/07_svasti_no.md">
-<details open><summary><h3>०७ स्वस्ति नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ स्वस्ति नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Let well-being be ours; let fearlessness be ours; homage be to  
 day-and-night.
 
-##### Notes
+###### Notes
 The verse is wanting in Ppp.
 </details>
 
@@ -726,9 +726,9 @@ The verse is wanting in Ppp.
 स्व॒स्ति नो॑ अ॒स्त्वभ॑यं नो अस्तु॒ नमो॑ऽहोर॒त्राभ्या॑मस्तु ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒स्ति नो॑ अ॒स्त्वभ॑यं नो अस्तु॒ नमो॑ऽहोर॒त्राभ्या॑मस्तु ॥
+स्वस्ति᳓ नो अस्त्व् अ᳓भयं नो अस्तु न᳓मो ऽहोरत्रा᳓भ्याम् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

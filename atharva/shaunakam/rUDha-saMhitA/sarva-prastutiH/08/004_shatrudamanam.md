@@ -49,7 +49,7 @@ Imprecations on demons
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/01_indrAsomA_tapataM.md">
-<details open><summary><h3>०१ इन्द्रासोमा तपतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रासोमा तपतम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -140,10 +140,10 @@ nudéthām ← √nud- (root)
 परा॑ शृणीतम॒चितो॒ न्यो॑षतं ह॒तं नु॒देथां॒ नि शि॑शीतम॒त्रिणः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑सोमा॒ तप॑तं॒ रक्ष॑ उ॒ब्जतं॒ न्य᳡र्पयतं वृषणा तमो॒वृधः॑।  
-परा॑ शृणीतम॒चितो॒ न्यो᳡षतं ह॒तं नु॒देथां॒ नि शि॑शीतम॒त्त्रिणः॑ ॥
+इ᳓न्द्रासोमा त᳓पतं र᳓क्ष उब्ज᳓तं न्य् अ᳙र्पयतं वृषणा तमोवृ᳓धः ।  
+प᳓रा शृणीतम् अचि᳓तो न्य् ओ᳙षतं हतं᳓ नुदे᳓थां नि᳓ शिशीतम् अत्त्रि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -414,13 +414,13 @@ Indra und Soma! Verbrennet den bösen Geist, fanget ihn ein; streckt die im Dunk
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. O Indra-and-Soma, burn the demon, oppress (*ubj*) \[him\]; put  
 (*arpay-*) down, ye two bulls, them that thrive in darkness; crush away,  
 scorch down the fools (*acít*); slay, push, pin (*śā*) down the  
 devourers.
 
-##### Notes
+**Notes**
 *Tamovṛ́dh* may be (so Ludwig) 'increaser of darkness.' The comm. has  
 nothing better than *hiṅs* to suggest for *ubj*.
 </details>
@@ -488,7 +488,7 @@ Verbrennt, versenkt, o Indra-Soma, das Gespenst, o Stiere stürzt, die sich des 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/02_indrAsomA_samaghashaMsamabhya1ghaM.md">
-<details open><summary><h3>०२ इन्द्रासोमा समघशंसमभ्यघम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इन्द्रासोमा समघशंसमभ्यघम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -572,14 +572,14 @@ kimīdíne ← kimīdín- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य१॒॑घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒वाँ इ॑व ।  
+इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य१॒॑घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒वाँ इ॑व ।  
 ब्र॒ह्म॒द्विषे॑ क्र॒व्यादे॑ घो॒रच॑क्षसे॒ द्वेषो॑ धत्तमनवा॒यं कि॑मी॒दिने॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य१॒॑घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒माँ इ॑व।  
-ब्र॑ह्म॒द्विषे॑ क्र॒व्यादे॑ घो॒रच॑क्षसे॒ द्वेषो॑ धत्तमनवा॒यं कि॑मीदिने ॥
+इ᳓न्द्रासोमा स᳓म् अघ᳓शंसम् अभ्य् अ᳙घं᳓ त᳓पुर् ययस्तु चरु᳓र् अग्निमाँ᳓ इव ।  
+ब्रह्मद्वि᳓षे क्रव्या᳓दे घोर᳓चक्षसे द्वे᳓षो धत्तम् अनवायं᳓ किमीदि᳓ने ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -844,12 +844,12 @@ Indra und Soma! Rings um den Bösredenden soll die böse Glut sieden wie ein vom
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. O Indra-and-Soma, against ⌊*abhí*⌋ the evil-plotter, the evil, let  
 heat boil all up ⌊*sam-yas*⌋ like a fiery pot; assign unavoidable hate  
 unto the brahman-hating, flesh-eating *kimīdín* of terrible aspect.
 
-##### Notes
+**Notes**
 The construction and meaning of the first half-verse are doubtful; the  
 comm. glosses *yayastu* with simple *gacchatu*. RV. has *agnivā́ṅ*  
 instead of *-mā́ṅ* in **b**. In our edition, the accent-sign which should  
@@ -912,7 +912,7 @@ Den Bösewicht verbrühe selbst des Frevels Glut o Indra-Soma, wie der Topf, der
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/03_indrAsomA_duShkRto.md">
-<details open><summary><h3>०३ इन्द्रासोमा दुष्कृतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्रासोमा दुष्कृतो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -1020,10 +1020,10 @@ vām ← tvám (pronoun)
 तद् वाम् अस्तु सहसे मन्युमच् छवः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑सोमा दु॒ष्कृतो॑ व॒व्रे अ॒न्तर॑नारम्भ॒णे तम॑सि॒ प्र वि॑ध्यतम्।  
-यतो॒ नैषां॒ पुन॒रेक॑श्च॒नोदय॒त्तद्वा॑मस्तु॒ सह॑से मन्यु॒मच्छवः॑ ॥
+इ᳓न्द्रासोमा दुष्कृ᳓तो वव्रे᳓ अन्त᳓र् अनारम्भणे᳓ त᳓मसि प्र᳓ विध्यतम् ।  
+य᳓तो नै᳓षां पु᳓नर् ए᳓कश् चनो᳓द᳓यत् त᳓द् वाम् अस्तु स᳓हसे मन्युम᳓च् छ᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1317,12 +1317,12 @@ Indra und Soma! Stoßet die Übeltäter in die Grube, in die haltlose Finsternis
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. O Indra-and-Soma, pierce ye the evil-doers within their hiding-place  
 (*vavrá*), in untenable darkness, whence there shall not come up again  
 any one soever of them; be that your furious might unto overpowering.
 
-##### Notes
+**Notes**
 RV. reads at beginning of **c** *yáthā nā́ ’taḥ pún-*. In our edition  
 read *duṣkṛ́to* in **a**.
 </details>
@@ -1374,7 +1374,7 @@ Die Uebelthäter, Indra-Soma, stürzt hinab in Finsterniss und in des tiefsten B
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/04_indrAsomA_vartayataM.md">
-<details open><summary><h3>०४ इन्द्रासोमा वर्तयतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इन्द्रासोमा वर्तयतम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -1456,13 +1456,13 @@ yéna ← yá- (pronoun)
 <details><summary>मूलम् - शाकलम्</summary>
 
 इन्द्रा॑सोमा व॒र्तय॑तं दि॒वो व॒धं सं पृ॑थि॒व्या अ॒घशं॑साय॒ तर्ह॑णम् ।  
-उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
+उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑सोमा व॒र्तय॑तं दि॒वो व॒धं सं पृ॑थि॒व्या अ॒घशं॑साय॒ तर्ह॑णम्।  
-उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
+इ᳓न्द्रासोमा वर्त᳓यतं दिवो᳓ वधं᳓ सं᳓ पृथिव्या᳓ अघ᳓शंसाय त᳓र्हणम् ।  
+उ᳓त् तक्षतं स्वर्यं᳙१ प᳓र्वतेभ्यो ये᳓न र᳓क्षो वावृधानं᳓ निजू᳓र्वथः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1705,13 +1705,13 @@ Indra und Soma! Schleudert gemeinsam die zermalmende Waffe vom Himmel, von der E
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. O Indra-and-Soma, cause to roll (*vṛt*) from the sky the deadly  
 weapon, from the earth also, a shattering for the evil-plotter; shape  
 out from the mountains (*párvata*) the noisy one, wherewith ye burn down  
 the increasing demon.
 
-##### Notes
+**Notes**
 The comm. glosses *svaryà* with *svaraṇārha*. Ppp. has the easier  
 reading *pra harataṁ* for *vartayatam* in **a**.
 </details>
@@ -1778,7 +1778,7 @@ Vom Himmel schleudert, Indra-Soma, eur Geschoss, das von der Erde tilge den, der
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/05_indrAsomA_vartayataM.md">
-<details open><summary><h3>०५ इन्द्रासोमा वर्तयतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ इन्द्रासोमा वर्तयतम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -1860,10 +1860,10 @@ yántu ← √i- 1 (root)
 तपु॑र्वधेभिर॒जरे॑भिर॒त्रिणो॒ नि पर्शा॑ने विध्यतं॒ यन्तु॑ निस्व॒रम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑सोमा व॒र्तय॑तं दि॒वस्पर्य॑ग्नित॒प्तेभि॑र्यु॒वमश्म॑हन्मभिः।  
-तपु॑र्वधेभिर॒जरे॑भिर॒त्त्रिणो॒ नि पर्शा॑ने विध्यतं॒ यन्तु॑ निस्व॒रम् ॥
+इ᳓न्द्रासोमा वर्त᳓यतं दिव᳓स् प᳓र्य् अग्नितप्ते᳓भिर् युव᳓म् अ᳓श्महन्मभिः ।  
+त᳓पुर्वधेभिर् अज᳓रेभिर् अत्त्रि᳓णो नि᳓ प᳓र्शाने विध्यतं य᳓न्तु निस्वर᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2101,12 +2101,12 @@ Indra und Soma! Schleudert vom Himmel her die Geschosse! Mit den feuergeglühten
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. O Indra-and-Soma, cause \[it\] to roll forth from the sky; with  
 fireheated, stone-smiting, unaging heat-weapons do ye pierce the  
 devourers in the abyss; let them go to silence.
 
-##### Notes
+**Notes**
 Ppp. reads *divas* for *yuvam* in **b**; the comm. has in **d**  
 *niḥsvaram*, which would be a good reading, but is against the  
 *pada*-texts of both RV. and AV. (*ni॰svarám*).
@@ -2164,7 +2164,7 @@ Vom Himmel, Indra-Soma, schleudert nun herab die gluterhitzten Steingeschosse be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/06_indrAsomA_pari.md">
-<details open><summary><h3>०६ इन्द्रासोमा परि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इन्द्रासोमा परि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -2264,10 +2264,10 @@ nr̥pátī ← nr̥páti- (nominal stem)
 यां वां॒ होत्रां॑ परिहि॒नोमि॑ मे॒धये॒मा ब्रह्मा॑णि नृ॒पती॑व जिन्वतम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑सोमा॒ परि॑ वां भूतु वि॒श्वत॑ इ॒यं म॒तिः क॒क्ष्याश्वे॑व वाजिना।  
-यां वां॒ होत्रां॑ परिहि॒नोमि॑ मे॒धये॒मा ब्रह्मा॑णि नृ॒पती॑ इव जिन्वतम् ॥
+इ᳓न्द्रासोमा प᳓रि वां भूतु विश्व᳓त इयं᳓ मतिः᳓ कक्ष्या᳓श्वेव वाजि᳓ना ।  
+यां᳓ वां हो᳓त्रां परिहिनो᳓मि मेध᳓येमा᳓ ब्र᳓ह्माणि नृप᳓ती इव जिन्वतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2303,6 +2303,7 @@ nr̥pátī ← nr̥páti- (nominal stem)
 - मेध᳓या
 - इमा᳓
 - ब्र᳓ह्माणि (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- नृप᳓ती-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - जिन्वतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -2551,13 +2552,13 @@ Indra und Soma! Dieses Lied soll euch rings umfangen wie der Gurt die Streitross
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. O Indra-and-Soma, be there about you on all sides this prayer  
 (*matí*), as a girth \[about\] two vigorous (*vājín*) horses, the  
 invocation (*hótrā*) that I send forth to you with wisdom; these acts of  
 worship (*bráhman*) quicken ye like two lords of men.
 
-##### Notes
+**Notes**
 RV. reads in **d** *nṛpátī ’va*, as the meter demands, and so do our  
 P.M.W.R.T.K. and part of SPP's authorities, also the comm., and Ppp.,  
 and this is, almost beyond question, the true text; but SPP. adopts in  
@@ -2621,7 +2622,7 @@ Euch, Indra-Soma, möge dies Gebet umfahn, wie rings des Leibes Gurt ein Rossepa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/07_prati_smarethAM.md">
-<details open><summary><h3>०७ प्रति स्मरेथाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ प्रति स्मरेथाम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -2715,10 +2716,10 @@ yáḥ ← yá- (pronoun)
 इन्द्रा॑सोमा दु॒ष्कृते॒ मा सु॒गं भू॒द्यो नः॑ क॒दा चि॑दभि॒दास॑ति द्रु॒हा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॑ स्मरेथां तु॒जय॑द्भि॒रेवै॑र्ह॒तं द्रु॒हो र॒क्षसो॑ भङ्गु॒राव॑तः।  
-इन्द्रा॑सोमा दु॒ष्कृते॒ मा सु॒गं भू॒द्यो मा॑ क॒दा चि॑दभि॒दास॑ति द्रु॒हुः ॥
+प्र᳓ति स्मरेथां तुज᳓यद्भिर् ए᳓वैर् हतं᳓ द्रुहो᳓ रक्ष᳓सो भङ्गुरा᳓वतः ।  
+इ᳓न्द्रासोमा दुष्कृ᳓ते मा᳓ सुगं᳓ भूद् यो᳓ मा कदा᳓ चिद् अभिदा᳓सति द्रुहुः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2939,12 +2940,12 @@ Gedenket daran; in fliegender Eile erschlaget die Tückebolde, die hinterlistige
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Remember ye with \[your\] rapid courses; smite the haters, the  
 destructive demoniacs; O Indra-and-Soma, let there not be ease (*sugá*)  
 for the evil-doer, the hater that at any time vexes me.
 
-##### Notes
+**Notes**
 RV. reads, in **d**, *nas* for *mā*, and *druhā́* for *druhús*. Ppp. ends  
 with (for *abhi*...) *api kā cid ud ūhuḥ*. The retention of dental *s*  
 in *práti smar-* is by Prāt. ii. 102; the passage is there quoted in the  
@@ -2999,7 +3000,7 @@ Gedenkt an uns auf euren schnellen Gängen doch, die bösen Geister, die Zerbrec
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/08_yo_mA.md">
-<details open><summary><h3>०८ यो मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यो मा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -3087,10 +3088,10 @@ vaktā́ ← vaktár- (nominal stem)
 आप॑ इव का॒शिना॒ सङ्गृ॑भीता॒ अस॑न्न॒स्त्वास॑त इन्द्र व॒क्ता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो मा॒ पाके॑न॒ मन॑सा॒ चर॑न्तमभि॒चष्टे॒ अनृ॑तेभि॒र्वचो॑भिः।  
-आप॑ इव काशिना॒ संगृभीता॒ अस॑न्न॒स्त्वास॑त इन्द्र व॒क्ता ॥
+यो᳓ मा पा᳓केन म᳓नसा च᳓रन्तम् अभिच᳓ष्टे अ᳓नृतेभिर् व᳓चोभिः ।  
+आ᳓प इव काशि᳓ना स᳓म्गृभीता अ᳓सन्न् अस्त्व् अ᳓सतः इन्द्र वक्ता᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3320,12 +3321,12 @@ Wer mich, der ich schlichten Sinnes wandle, mit unwahren Worten beschuldigt, der
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. Whoever reviles with untrue speeches me walking with simple mind—like  
 waters grasped with the fist, let the speaker of what is not be  
 \[himself\] non-existent, O Indra.
 
-##### Notes
+**Notes**
 The comm. glosses *abhicáṣṭe* with *abhiśāpaṁ karoti*. The long initial  
 vowel of *ā́satas* (p. *ásataḥ*) is by Prāt. iii. 21, iv. 90; the passage  
 is there quoted.
@@ -3380,7 +3381,7 @@ Wer mich, wenn ich nichts arges denkend wandre, mit lügenhaften Zornesworten an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/09_ye_pAkashaMsaM.md">
-<details open><summary><h3>०९ ये पाकशंसम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ये पाकशंसम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -3474,10 +3475,10 @@ vā ← vā (invariable)
 अह॑ये वा॒ तान्प्र॒ददा॑तु॒ सोम॒ आ वा॑ दधातु॒ निरृ॑तेरु॒पस्थे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये पा॑कशं॒सं वि॒हर॑न्त॒ एवै॒र्ये वा॑ भ॒द्रं दू॒षय॑न्ति स्व॒धाभिः॑।  
-अह॑ये वा॒ तान्प्र॒ददा॑तु॒ सोम॒ आ वा॑ दधातु॒ निरृ॑तेरु॒पस्थे॑ ॥
+ये᳓ पाकशंसं᳓ विह᳓रन्त ए᳓वैर् ये᳓ वा भद्रं᳓ दूष᳓यन्ति स्वधा᳓भिः ।  
+अ᳓हये वा ता᳓न् प्रद᳓दातु सो᳓म आ᳓ वा दधातु नि᳓रृतेर् उप᳓ष्ठे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3673,7 +3674,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (ये) जो [दुष्ट] (एवैः) शीघ्रगामी [पुरुषार्थी] पुरुषों के साथ [वर्तमान] (पाकशंसम्) दृढ़ स्तुतिवाले पुरुष को (विहरन्ते) विशेष करके नष्ट करते हैं, (वा) अथवा (स्वधाभिः) आत्मधारणाओं के साथ [रहनेवाले] (भद्रम्) कल्याण को (दूषयन्ति) दूषित करते हैं। (सोमः) ऐश्वर्यवान् राजा (वा) अवश्य (तान्) उन्हें (अहये) सर्प [समान क्रूर पुरुष] को (प्र ददातु) दे देवे, (वा) अथवा (निर्ऋतेः) अलक्ष्मी की (उपस्थे) गोद में (आ दधातु) रख देवे ॥९॥
+पदार्थान्वयभाषाः -  (ये) जो [दुष्ट] (एवैः) शीघ्रगामी [पुरुषार्थी] पुरुषों के साथ [वर्तमान] (पाकशंसम्) दृढ़ स्तुतिवाले पुरुष को (विहरन्ते) विशेष करके नष्ट करते हैं, (वा) अथवा (स्वधाभिः) आत्मधारणाओं के साथ [रहनेवाले] (भद्रम्) कल्याण को (दूषयन्ति) दूषित करते हैं। (सोमः) ऐश्वर्यवान् राजा (वा) अवश्य (तान्) उन्हें (अहये) सर्प [समान क्रूर पुरुष] को (प्र ददातु) दे देवे, (वा) अथवा (निर्ऋतेः) अलक्ष्मी की (उपस्थे) गोद में (आ दधातु) रख देवे ॥९॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -3728,13 +3729,13 @@ Die die schlichte Rede absichtlich verdrehen, oder die das Gute willkürlich sch
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. They who distract (*vi-hṛ*) with \[their\] courses him of simple  
 intent, or who spoil at their will (*svadhā́bhis*) what is excellent—let  
 Soma either deliver them up to the serpent, or let him set them in the  
 lap of perdition.
 
-##### Notes
+**Notes**
 The comm. declares *svadhā* in **b** an *annanāma*, and renders  
 *svadhābhis* by *annāir nimittabhūtāiḥ*, 'for food'! An accent-mark is  
 wanting in our text over the *ya* of *dūṣáyanti* in **b**.
@@ -3787,7 +3788,7 @@ Wer den, der arglos redet, tückisch anfällt, den glücklichen beschädiget mit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/10_yo_no.md">
-<details open><summary><h3>१० यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यो नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -3890,13 +3891,13 @@ tanvā̀ ← tanū́- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यो नो॒ रसं॒ दिप्स॑ति पि॒त्वो अ॑ग्ने॒ यो अश्वा॑नां॒ यो गवां॒ यस्त॒नूना॑म् ।  
-रि॒पुः स्ते॒नः स्ते॑य॒कृद्द॒भ्रमे॑तु॒ नि ष ही॑यतां त॒न्वा॒३॒॑ तना॑ च ॥
+रि॒पुः स्ते॒नः स्ते॑य॒कृद्द॒भ्रमे॑तु॒ नि ष ही॑यतां त॒न्वा॒३॒॑ तना॑ च ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॒ रसं॒ दिप्स॑ति पि॒त्वो अ॑ग्ने॒ अश्वा॑नां॒ गवां॒ यस्त॒नूना॑म्।  
-रि॒पु स्ते॒न स्ते॑य॒कृद्द॒भ्रमे॑तु॒ नि ष ही॑यतां त॒न्वा॒३॒॑ तना॑ च ॥
+यो᳓ नो र᳓सं दि᳓प्सति पित्वो᳓ अग्ने अ᳓श्वानां ग᳓वां य᳓स् तनू᳓नाम् ।  
+रिपु᳓ स्तेन᳓ स्तेयकृ᳓द् दभ्र᳓म् एतु नि᳓ ष᳓ हीयतां तन्वा᳙३ त᳓ना च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4178,13 +4179,13 @@ Wer uns den Saft der Speise verderben will, den unserer Rosse, Kühe oder unsere
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. Whoever, O Agni, tries to harm our taste of drink, of horses, of  
 kine, whoever of our bodies—let the enemy, the thief, the  
 theft-committer, go to want (*dabhrá*); let him be degraded with self  
 and with posterity.
 
-##### Notes
+**Notes**
   
   
   
@@ -4245,7 +4246,7 @@ Wer uns die Kraft des Trunks verdirbt, o Agni, der Ross und Rinder und der eigne
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/11_paraH_so.md">
-<details open><summary><h3>११ परः सो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ परः सो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - देवाः
@@ -4347,14 +4348,14 @@ yáḥ ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-प॒रः सो अ॑स्तु त॒न्वा॒३॒॑ तना॑ च ति॒स्रः पृ॑थि॒वीर॒धो अ॑स्तु॒ विश्वाः॑ ।  
+प॒रः सो अ॑स्तु त॒न्वा॒३॒॑ तना॑ च ति॒स्रः पृ॑थि॒वीर॒धो अ॑स्तु॒ विश्वाः॑ ।  
 प्रति॑ शुष्यतु॒ यशो॑ अस्य देवा॒ यो नो॒ दिवा॒ दिप्स॑ति॒ यश्च॒ नक्त॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒रः सो अ॑स्तु त॒न्वा॒३॒॑ तना॑ च ति॒स्रः पृ॑थि॒वीर॒धो अ॑स्तु॒ विश्वाः॑।  
-प्रति॑ शुष्यतु॒ यशो॑ अस्य देवा॒ यो मा॒ दिवा॒ दिप्स॑ति॒ यश्च॒ नक्त॑म् ॥
+परः᳓ सो᳓ अस्तु तन्वा᳙३ त᳓ना च तिस्रः᳓ पृथिवी᳓र् अधो᳓ अस्तु वि᳓श्वाः ।  
+प्र᳓ति शुष्यतु य᳓शो अस्य देवा यो᳓ मा दि᳓वा दि᳓प्सति य᳓श् च न᳓क्तम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4658,12 +4659,12 @@ Der soll um Leib und Kinder kommen; er soll unter alle drei Erdräume versinken.
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Be he far away, with self and with posterity, be he beneath all the  
 three earths, let his glory dry up, ye gods, who by day and who by night  
 tries to harm me.
 
-##### Notes
+**Notes**
 RV. reads in **d** *nas* instead of *mā*.
 </details>
 
@@ -4714,7 +4715,7 @@ Verkümmern mög' er an sich selbst, an Kindern, tief lieg' er unter den drei Er
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/12_suvijnAnaM_chikituShe.md">
-<details open><summary><h3>१२ सुविज्ञानं चिकितुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ सुविज्ञानं चिकितुषे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -4811,10 +4812,10 @@ tát ← sá- ~ tá- (pronoun)
 तयो॒र्यत्स॒त्यं य॑त॒रदृजी॑य॒स्तदित्सोमो॑ऽवति॒ हन्त्यास॑त् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑विज्ञा॒नं चि॑कि॒तुषे॒ जना॑य॒ सच्चास॑च्च॒ वच॑सी पस्पृधाते।  
-तस्यो॒र्यत्स॒त्यं य॑त॒रदृजी॑य॒स्तदित्सोमो॑ऽवति॒ हन्त्यास॑त् ॥
+सुविज्ञानं᳓ चिकितु᳓षे ज᳓नाय स᳓च् चा᳓सच् च व᳓चसी पस्पृधाते ।  
+त᳓स्योर् य᳓त् सत्यं᳓ यतर᳓द् ऋ᳓जीयस् त᳓द् इ᳓त् सो᳓मो ऽवति ह᳓न्त्य् अ᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4841,6 +4842,7 @@ tát ← sá- ~ tá- (pronoun)
 - अ᳓सत् (चवायोगे प्रथमा पा॰ ८.१.५९; पा॰ ६.४.७१)
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - व᳓चसी (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- पस्पृधाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓योः (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - य᳓त्
 - सत्य᳓म्
@@ -5096,12 +5098,12 @@ Für den kundigen Mann ist das leicht zu unterscheiden: das wahre und das falsch
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 12. It is easy of understanding for a knowing man (*jána*) \[that\] true  
 and untrue words (*vácas*) are at variance; of them what is true,  
 whichever is more right, that Soma verily favors; he smites the untrue.
 
-##### Notes
+**Notes**
 Ppp. reads *paspṛśāte* at end of **b**.
 </details>
 
@@ -5162,7 +5164,7 @@ Der weise Mann weiss klar zu unterscheiden, wenn wahre Red' und Lüge sich bekä
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/13_na_vA.md">
-<details open><summary><h3>१३ न वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ न वा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सोमः
@@ -5256,10 +5258,10 @@ ubhaú ← ubhá- (pronoun)
 हन्ति॒ रक्षो॒ हन्त्यास॒द्वद॑न्तमु॒भाविन्द्र॑स्य॒ प्रसि॑तौ शयाते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न वा उ॒ सोमो॑ वृजि॒नं हि॑नोति॒ न क्ष॒त्रियं॑ मिथु॒या धा॒रय॑न्तम्।  
-हन्ति॒ रक्षो॒ हन्त्यास॒द्वद॑न्तमु॒भाविन्द्र॑स्य॒ प्रसि॑तौ शयाते ॥
+न᳓ वा᳓ उ सो᳓मो वृजिनं᳓ हिनोति न᳓ क्षत्रि᳓यम् मिथुया᳓ धार᳓यन्तम् ।  
+ह᳓न्ति र᳓क्षो ह᳓न्त्य् आ᳓सद् व᳓दन्तम् उभा᳓व् इ᳓न्द्रस्य प्र᳓सितौ शयाते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5272,7 +5274,7 @@ ubhaú ← ubhá- (pronoun)
 
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - वै᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - वृजिन᳓म्
 - हिनोति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -5288,6 +5290,7 @@ ubhaú ← ubhá- (pronoun)
 - उभौ᳓
 - इ᳓न्द्रस्य (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - प्र᳓-सितौ (गतिरनन्तरः पा॰ ६.२.४९)
+- शयाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -5491,12 +5494,12 @@ Wahrlich, der Soma fördert nicht den Unredlichen, nicht den Herrscher, der fäl
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 13. Soma by no means furthers the wicked \[man\], nor the *kshatríya*  
 who maintains \[anything\] falsely; he smites the demon; he smites the  
 speaker of untruth; both lie within reach of Indra.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>
@@ -5546,7 +5549,7 @@ Nicht wahrlich liebt den falschen Heuchler Soma, noch den, der Herrschaft trüge
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/14_yadi_vAhamanRtadeva.md">
-<details open><summary><h3>१४ यदि वाहमनृतदेवो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यदि वाहमनृतदेवो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -5637,10 +5640,10 @@ te ← tvám (pronoun)
 किम॒स्मभ्यं॑ जातवेदो हृणीषे द्रोघ॒वाच॑स्ते निरृ॒थं स॑चन्ताम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ वा॒हमनृ॑तदेवो॒ अस्मि॒ मोघं॑ वा दे॒वाँ अ॑प्यू॒हे अ॑ग्ने।  
-किम॒स्मभ्यं॑ जातवेदो हृणीषे द्रोघ॒वाच॑स्ते निरृ॒थं स॑चन्ताम् ॥
+य᳓दि वाह᳓म् अ᳓नृतदेवो अ᳓स्मि मो᳓घं वा देवाँ᳓ अप्यूहे᳓ अग्ने ।  
+कि᳓म् अस्म᳓भ्यं जातवेदो हृणीषे द्रोघवा᳓चस् ते निरृथं᳓ सचन्ताम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5893,12 +5896,12 @@ Als ob ich je falsche Götter gehabt hätte, oder als ob ich nur zum Schein die 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 14. If I am one of false gods, or if I put upon (? *api-ūh*) the gods  
 what is vain, O Agni—why art thou angry with us, O Jātavedas? let them  
 of hateful speech obtain (*sac*) misery of thee.
 
-##### Notes
+**Notes**
 RV. reads *ā́sa* instead of *ásmi* at end of **a**. The comm. renders  
 *te* in **d** as if it were *té;* for the difficult *apy-ūhé* he gives  
 simply *vahāmi* (*moghaṁ vyarthaṁ devān stotavyān yaṣṭavyāṅś ca apyūhe  
@@ -5962,7 +5965,7 @@ Wenn, Agni, ich ein falscher Spieler wäre, wenn heuchlerisch die Götter ich ve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/15_adyA_murIya.md">
-<details open><summary><h3>१५ अद्या मुरीय ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ अद्या मुरीय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -6065,10 +6068,10 @@ yā́tudhāna ← yātudhā́na- (nominal stem)
 अधा॒ स वी॒रैर्द॒शभि॒र्वि यू॑या॒ यो मा॒ मोघं॒ यातु॑धा॒नेत्याह॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒द्या मु॑रीय॒ यदि॑ यातु॒धानो॒ अस्मि॒ यदि॒ वायु॑स्त॒तप॒ पूरु॑षस्य।  
-अधा॒ स वी॒रैर्द॒शभि॒र्वि यू॑या॒ यो मा॒ मोघं॒ यातु॑धा॒नेत्याह॑ ॥
+अद्या᳓ मुरीय य᳓दि यातुधा᳓नो अ᳓स्मि य᳓दि वा᳓युस् तत᳓प पु᳓रुषस्य ।  
+अ᳓धा स᳓ वीरै᳓र् दश᳓भिर् वि᳓ यूया यो᳓ मा मो᳓घं या᳓तुधाने᳓त्य् आ᳓ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6350,12 +6353,12 @@ Noch heute will ich sterben, wenn ich ein Zauberer bin oder wenn ich das Leben e
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 15. May I die today if I am a sorcerer, or if I have burnt (*tap*) a  
 man's lifetime; then let him be divided from ten heroes who vainly says  
 to me "thou sorcerer."
 
-##### Notes
+**Notes**
 The comm. glosses *vīrāis* with *putrāis*, which is probably its virtual  
 meaning: 'may he lose ten heroic sons.' Our *pada*-text differs from  
 that of RV. by dividing *daśá॰bhiḥ* in **c**. Ppp. reads *pāuruṣasya* in  
@@ -6409,7 +6412,7 @@ Heut will ich sterben, wenn ich Zauber übte, und wenn ich quälte eines Mensche
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/16_yo_mAyAtuM.md">
-<details open><summary><h3>१६ यो मायातुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ यो मायातुम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -6512,10 +6515,10 @@ víśvasya ← víśva- (nominal stem)
 इन्द्र॒स्तं ह॑न्तु मह॒ता व॒धेन॒ विश्व॑स्य ज॒न्तोर॑ध॒मस्प॑दीष्ट ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो माया॑तुं॒ यातु॑धाने॒त्याह॒ यो वा॑ र॒क्षाः शुचि॑र॒स्मीत्याह॑।  
-इन्द्र॒स्तं ह॑न्तु मह॒ता व॒धेन॒ विश्व॑स्य ज॒न्तोर॑ध॒मस्प॑दीष्ट ॥
+यो᳓ मा᳓यातुं या᳓तुधानेत्य् आ᳓ह यो᳓ वा रक्षाः᳓ शि᳓चिर् अस्मी᳓त्य् आ᳓ह ।  
+इ᳓न्द्रस् तं᳓ हन्तु महता᳓ वधे᳓न वि᳓श्वस्य जन्तो᳓र् अधम᳓स् पदीष्ट ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6812,12 +6815,12 @@ Wer zu mir, der ich kein Zauberer bin, sagt, du Zauberer, oder welcher Dunkelman
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 16. Whoever to me that am no sorcerer (*áyātu*) says "thou sorcerer," or  
 whatever demoniac says "I am pure (*śúci*)"—let Indra smite him with a  
 great deadly weapon; may he fall lowest of every creature.
 
-##### Notes
+**Notes**
 *Áyātu* doubtless literally 'that have no *yātú* or familiar demon'  
 (though the proper accent in such case would be *ayātú*), opposite of  
 *yātumánt* 'possessing such a *yātú*,' or *yātudhā́na* 'holding or  
@@ -6871,7 +6874,7 @@ Der mir dem reinen »Zaubrer bist du« sagte, der selbst ein Unhold »heilig bin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/17_pra_yA.md">
-<details open><summary><h3>१७ प्र या ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ प्र या ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - ग्रावाणः
@@ -6961,7 +6964,7 @@ upabdaíḥ ← upabdá- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-प्र या जिगा॑ति ख॒र्गले॑व॒ नक्त॒मप॑ द्रु॒हा त॒न्वं१॒॑ गूह॑माना ।  
+प्र या जिगा॑ति ख॒र्गले॑व॒ नक्त॒मप॑ द्रु॒हा त॒न्वं१॒॑ गूह॑माना ।  
 व॒व्राँ अ॑न॒न्ताँ अव॒ सा प॑दीष्ट॒ ग्रावा॑णो घ्नन्तु र॒क्षस॑ उप॒ब्दैः ॥
 </details>
 
@@ -6973,10 +6976,10 @@ upabdaíḥ ← upabdá- (nominal stem)
 ग्रावाणो घ्नन्तु रक्षस उपब्दैः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र या जिगा॑ति ख॒र्गले॑व॒ नक्त॒मप॑ द्रु॒हुस्त॒न्वं१॒॑ गूह॑माना।  
-व॒व्रम॑न॒न्तमव॒ सा प॑दीष्ट॒ ग्रावा॑णो घ्नन्तु र॒क्षस॑ उप॒ब्दैः ॥
+प्र᳓ या᳓ जि᳓गाति खर्ग᳓लेव न᳓क्तम् अ᳓प द्रुहु᳓स् तन्वं᳙१ गू᳓हमाना ।  
+वव्र᳓म् अनन्त᳓म् अ᳓व सा᳓ पदीष्टिअ ग्रा᳓वाणो घ्नन्तु रक्ष᳓स उपब्दैः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7234,12 +7237,12 @@ Die Unholdin, die wie eine Eule des Nachts zum Vorschein kommt, sich hinter eine
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 17. She who goes forth in the night like an owl (?), hateful, hiding  
 herself away—may she fall down into an endless hole (*vavrá*); let the  
 \[pressing-\] stones smite the demoniacs with \[their\] noises.
 
-##### Notes
+**Notes**
 RV. again (as in 7 **d**) reads *druhā́* for *druhús* in **b**; also  
 *vavrā̈ṅ anantā́ṅ áva* in **c**. Ppp. reads *dūhas* in **b**; and the  
 comm. has *upa* instead of *apa*. He glosses *khargálā* with *ulūkī*.
@@ -7292,7 +7295,7 @@ Die gleich der Eule in der Nacht einherschleicht, mit trügerischem Sinn den Lei
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/18_vi_tiShThadhvaM.md">
-<details open><summary><h3>१८ वि तिष्ठध्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ वि तिष्ठध्वम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मरुतः
@@ -7385,14 +7388,14 @@ yé ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-वि ति॑ष्ठध्वं मरुतो वि॒क्ष्वि१॒॑च्छत॑ गृभा॒यत॑ र॒क्षसः॒ सं पि॑नष्टन ।  
+वि ति॑ष्ठध्वं मरुतो वि॒क्ष्वि१॒॑च्छत॑ गृभा॒यत॑ र॒क्षसः॒ सं पि॑नष्टन ।  
 वयो॒ ये भू॒त्वी प॒तय॑न्ति न॒क्तभि॒र्ये वा॒ रिपो॑ दधि॒रे दे॒वे अ॑ध्व॒रे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ति॑ष्ठध्वं मरुतो वि॒क्ष्वि॒३॒॑च्छत॑ गृभा॒यत॑ र॒क्षसः॒ सं पि॑नष्टन्।  
-वयो॒ ये भू॒त्वा प॒तय॑न्ति न॒क्तभि॒र्ये वा॒ रिपो॑ दधि॒रे दे॒वे अ॑ध्व॒रे ॥
+वि᳓ तिष्ठध्वम् मरुतो विक्ष्व् इ᳙३छ᳓त गृभाय᳓त रक्ष᳓सः सं᳓ पिनष्टन् ।  
+व᳓यो ये᳓ भूत्वा᳓ पत᳓यन्ति नक्त᳓भिर् ये᳓ वा रि᳓पो दधिरे᳓ देवे᳓ अध्वरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -7650,12 +7653,12 @@ Verteilet euch, ihr Marut, in den Ansiedlungen, suchet, nehmet fest, zerquetsche
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 18. Scatter yourselves, O Maruts, among the people (*vikṣú*); seek,  
 seize, crush (*sam-piṣ*) the demoniacs, who, becoming birds, fly in the  
 nights, or who have put defilements (*rípas*) on the heavenly sacrifice.
 
-##### Notes
+**Notes**
 RV. has *bhūtvī́* in **c**. SPP. reads *i3cchata* in **a**, because the  
 great majority of his authorities give it. This is contrary to the  
 established usage of both RV. and AV. (but in accordance with that of  
@@ -7711,7 +7714,7 @@ Vertheilet euch, o Maruts, in den Häusern; sucht auf, ergreift, zermalmt die b�
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/19_pra_vartaya.md">
-<details open><summary><h3>१९ प्र वर्तय ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ प्र वर्तय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -7799,10 +7802,10 @@ rakṣásaḥ ← rakṣás- (nominal stem)
 प्राक्ता॒दपा॑क्तादध॒रादुद॑क्ताद॒भि ज॑हि र॒क्षसः॒ पर्व॑तेन ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र व॑र्तय दि॒वोऽश्मा॑नमिन्द्र॒ सोम॑शितं मघव॒न्त्सं शि॑शाधि।  
-प्रा॒क्तो अ॑पा॒क्तो अ॑ध॒रादु॑द॒क्तो॒३॒॑भि ज॑हि र॒क्षसः॒ पर्व॑तेन ॥
+प्र᳓ वर्तय दिवो᳓ ऽश्मानम् इन्द्र सो᳓मशितं मघवन्त् सं᳓ शिशाधि ।  
+प्राक्तो᳓ अपाक्तो᳓ अधरा᳓द् उदक्तो᳓ ऽभि᳓ जहि रक्ष᳓सः प᳓र्वतेन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -8038,13 +8041,13 @@ Schleudere vom Himmel den Stein, o Indra; den somageschärften mach ganz scharf,
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 19. Cause the stone to roll forth from the sky, O Indra; \[it,\]  
 sharpened by Soma, do thou wholly sharpen, O liberal one; from before,  
 from away, from below, from above, do thou smite upon the demoniacs with  
 a mountain.
 
-##### Notes
+**Notes**
 RV. reads in **a** *áśm-* after *divó*, and some of SPP's authorities do  
 the same. RV. has also *prā́ktād ápāktād* and *údaktād* in **c**; the  
 directions admit also of being understood as from east, west, south, and  
@@ -8108,7 +8111,7 @@ Vom Himmel schleudre deinen Pfeil, o Indra, den Soma schärfte, schärf ihn neu,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/20_eta_u.md">
-<details open><summary><h3>२० एत उ ...{Loading}...</h3></summary>
+<details open><summary><h6>२० एत उ ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -8196,10 +8199,10 @@ yātumádbhyaḥ ← yātumánt- (nominal stem)
 शिशी॑ते श॒क्रः पिशु॑नेभ्यो व॒धं नू॒नं सृ॑जद॒शनिं॑ यातु॒मद्भ्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒त उ॒ त्ये प॑तयन्ति॒ श्वया॑तव॒ इन्द्रं॑ दिप्सन्ति दि॒प्सवोऽदा॑भ्यम्।  
-शिशी॑ते श॒क्रः पिशु॑नेभ्यो व॒धं नू॒नं सृ॑जद॒शनिं॑ यातु॒मद्भ्यः॑ ॥
+एत᳓ उ त्ये᳓ पतयन्ति श्व᳓यातव इ᳓न्द्रं दिप्सन्ति दिप्स᳓वो᳓ ऽदाभ्यम् ।  
+शि᳓शीते शक्रः᳓ पि᳓शुनेभ्यो वधं᳓ नुनं᳓ सृजद् अश᳓निं यातुम᳓द्भ्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -8211,7 +8214,7 @@ yātumádbhyaḥ ← yātumánt- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - एते᳓ (क्त प्रत्ययस्वरः पा॰ ३.१.३)
-- ऊं᳓
+- ऊं
 - त्ये᳓
 - पतयन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - श्व᳓-यातवः
@@ -8405,13 +8408,13 @@ Diese fliegen als Werwölfe umher. Den vor Schädigung sicheren Indra suchen die
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 20. Here fly these dog-sorcerers (*śváyātu*); Indra the unharmable they  
 the harm-seeking seek to harm; the mighty one (*śakrá*) sharpens his  
 deadly weapon for the treacherous ones (*píśuna*); now may he let fly  
 (*sṛj*) the thunderbolt at the sorcerers (*yātumánt*).
 
-##### Notes
+**Notes**
 The epithets like *śváyātu* in this verse and below in vs. 22 seem by  
 their accent (and by comparison with *yātumánt* and *yātudhā́na*) to  
 signify strictly 'one having a dog (etc.) for his familiar demon.' The  
@@ -8466,7 +8469,7 @@ Es rennen dort die hundegleichen Geister, zu schäd'gen Indra, ihn, den niemand 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/21_indro_yAtUnAmabhavatparAsharo.md">
-<details open><summary><h3>२१ इन्द्रो यातूनामभवत्पराशरो ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ इन्द्रो यातूनामभवत्पराशरो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -8559,14 +8562,14 @@ satáḥ ← √as- 1 (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-इन्द्रो॑ यातू॒नाम॑भवत्पराश॒रो ह॑वि॒र्मथी॑नाम॒भ्या॒३॒॑विवा॑सताम् ।  
+इन्द्रो॑ यातू॒नाम॑भवत्पराश॒रो ह॑वि॒र्मथी॑नाम॒भ्या॒३॒॑विवा॑सताम् ।  
 अ॒भीदु॑ श॒क्रः प॑र॒शुर्यथा॒ वनं॒ पात्रे॑व भि॒न्दन्त्स॒त ए॑ति र॒क्षसः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ यातू॒नाम॑भवत्पराश॒रो ह॑वि॒र्मथी॑नाम॒भ्या॒३॒॑विवा॑सताम्।  
-अ॒भीदु॑ श॒क्रः प॑र॒शुर्यथा॒ वनं॒ पात्रे॑व भि॒न्दन्त्स॒त ए॑तु र॒क्षसः॑ ॥
+इ᳓न्द्रो यातूना᳓म् अभवत् पराशरो᳓ हविर्म᳓थीनाम् अभ्य् आ᳙३वि᳓वासताम् ।  
+अभी᳓द् उ शक्रः᳓ परशु᳓र् य᳓था व᳓नं पा᳓त्रेव भिन्द᳓न्त् सत᳓ एतु रक्ष᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -8595,7 +8598,7 @@ satáḥ ← √as- 1 (root)
 - आ-वि᳓वासताम् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१, शप् अनुदात्त पा॰ ३.१.४)
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
 - इ᳓त् (निपाता आद्युदात्ताः फि॰ ४.१२)
-- ऊं᳓
+- ऊं
 - शक्रः᳓
 - परशुः᳓
 - य᳓था (निपाता आद्युदात्ताः फि॰ ४.१२)
@@ -8603,7 +8606,7 @@ satáḥ ← √as- 1 (root)
 - पा᳓त्रा-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - भिन्द᳓न्
 - सतः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - रक्ष᳓सः
 </details>
 
@@ -8825,13 +8828,13 @@ Indra ward der Zerschmetterer der bösen Geister, die das Opfer stören, und die
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 21. Indra was the crusher-away of the familiar demons (*yātú*), of the  
 oblation-disturbers, of them who strive to win upon \[it\]; let the  
 mighty one (*śakrá*) attack them that are demoniacs as an ax the woods,  
 splitting \[them\] like vessels.
 
-##### Notes
+**Notes**
 RV. reads *eti* in **d**, and no small share of the AV. mss. (the  
 majority of SPP's) do the same (including our P.s.m.I.D.R.p.m.Kp.); both  
 editions give *etu*. The AV. *pada*-text, like the RV., divides and  
@@ -8890,7 +8893,7 @@ Indra war der Vernichter der Zaubergeister und der Opferstörer, die sich wider 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/22_ulUkayAtuM_shushulUkayAtuM.md">
-<details open><summary><h3>२२ उलूकयातुं शुशुलूकयातुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ उलूकयातुं शुशुलूकयातुम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -8972,10 +8975,10 @@ rákṣaḥ ← rákṣas- (nominal stem)
 सु॒प॒र्णया॑तुमु॒त गृध्र॑यातुं दृ॒षदे॑व॒ प्र मृ॑ण॒ रक्ष॑ इन्द्र ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उलू॑कयातुं शुशु॒लूक॑यातुं ज॒हि श्वया॑तुमु॒त कोक॑यातुम्।  
-सु॑प॒र्णया॑तुमु॒त गृध्र॑यातुं दृ॒षदे॑व॒ प्र मृ॑ण॒ रक्ष॑ इन्द्र ॥
+उ᳓लूकयातुं शुशुलू᳓कयातुं जहि᳓ श्व᳓यातुम् उत᳓ को᳓कयातुम् ।  
+सुपर्ण᳓यातुम् उत᳓ गृ᳓ध्रयातुं दृष᳓देव प्र᳓ मृण र᳓क्ष इन्द्र ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9223,13 +9226,13 @@ Den Zauberer in Eulengestalt, in Käuzchengestalt erschlage, den Zauberer in Adl
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 22. The owl-sorcerer, the owlet-(?)sorcerer smite thou, the dog-sorcerer  
 and the cuckoo-sorcerer, the eagle-(? *suparṇá*)sorcerer and the  
 vulture-sorcerer—do thou destroy (*pra-mṛṇ*) the demon, O Indra, as if  
 with a mill-stone.
 
-##### Notes
+**Notes**
 As to the renderings of these various names for sorcerers, see under vs.  
 20. For *śuśulūka-* Ppp. has *śulūka-*, the comm. *śiśulūka-*. The  
 translation of it is a mere guess, to avoid transferring the word.
@@ -9281,7 +9284,7 @@ Den Käuzchengeist, den Uhugeist vernichte, den Hundegeist, den Kukuksgeist ersc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/23_mA_no.md">
-<details open><summary><h3>२३ मा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ मा नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वसिष्ठः;पृथिव्यन्तरिक्षे
@@ -9386,10 +9389,10 @@ pātu ← √pā- 1 (root)
 अन्तरिक्षं दिव्यात् पात्व् अस्मान् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॒ रक्षो॑ अ॒भि न॑ड्यातु॒माव॒दपो॑च्छन्तु मिथु॒ना ये कि॑मी॒दिनः॑।  
-पृ॑थि॒वी नः॒ पार्थि॑वात्पा॒त्वंह॑सो॒ऽन्तरि॑क्षं दि॒व्यात्पा॑त्व॒स्मान् ॥
+मा᳓ नो र᳓क्षो अभि᳓ नड् यातुमा᳓वद् अ᳓पोछन्तु मिथुना᳓ ये᳓ किमीदि᳓नः ।  
+पृथिवी᳓ नः पा᳓र्थिवात् पात्व् अं᳓हसो ऽन्त᳓रिक्षं दिव्या᳓त् पात्व् अस्मा᳓न् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9654,12 +9657,12 @@ Nicht soll der Zauberer böser Geist uns beikommen, die Morgenröte soll das Kim
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 23. Let not the sorcerous demon reach us; let the *kimīdíns* that are  
 paired fade away; let the earth protect us from earthly distress, let  
 the atmosphere protect us from heavenly.
 
-##### Notes
+**Notes**
 RV. reads, in **a, b**, *yātumā́vatām ápo ’chatu mithunā́ yā́ kimīdínā*.  
 Ppp. has *kimādinām*. The comm. glosses *apo ’chantu* with simple *apa  
 gacchantu*. The *pada*-division of *yāt-* in **a** is *yātu॰mā́vat* both  
@@ -9715,7 +9718,7 @@ Nicht möge uns der Zaubrer Wuth erreichen, fort jag' er die gepaarten Frevelgei
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/24_indra_jahi.md">
-<details open><summary><h3>२४ इन्द्र जहि ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ इन्द्र जहि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -9808,10 +9811,10 @@ uccárantam ← √carⁱ- (root)
 मा ते दृशन् सूर्यम् उच्चरन्तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ ज॒हि पुमां॑सं यातु॒धान॑मु॒त स्त्रियं॑ मा॒यया॒ शाश॑दानाम्।  
-विग्री॑वासो॒ मूर॑देवा ऋदन्तु॒ मा ते दृ॑श॒न्त्सूर्य॑मु॒च्चर॑न्तम् ॥
+इ᳓न्द्र जहि᳓ पु᳓मांसं यातुधा᳓नम् उत᳓ स्त्रि᳓यं माय᳓या शा᳓शदानाम् ।  
+वि᳓ग्रीवासो मू᳓रदेवा ऋदन्तु मा᳓ ते᳓ दृशन्त् सू᳓र्यम् उच्च᳓रन्तम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -9998,7 +10001,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (इन्द्र) हे परम ऐश्वर्यवाले राजा ! (यातुधानम्) दुःखदायी (पुमांसम्) पुरुष को (उत) और (मायया) कपट से (शाशदानाम्) अति तीक्ष्णस्वभाववाली (स्त्रियम्) स्त्री को (जहि) नष्ट कर दे। (मूरदेवाः) मूढ़ [निर्बुद्धि] व्यवहारवाले (विग्रीवासः) ग्रीवारहित होकर (ऋदन्तु) नष्ट हो जावें, (ते) वे (उच्चरन्तम्) उदय होते हुए (सूर्यम्) सूर्य को (मा दृशन्) न देखें ॥२४॥
+पदार्थान्वयभाषाः -  (इन्द्र) हे परम ऐश्वर्यवाले राजा ! (यातुधानम्) दुःखदायी (पुमांसम्) पुरुष को (उत) और (मायया) कपट से (शाशदानाम्) अति तीक्ष्णस्वभाववाली (स्त्रियम्) स्त्री को (जहि) नष्ट कर दे। (मूरदेवाः) मूढ़ [निर्बुद्धि] व्यवहारवाले (विग्रीवासः) ग्रीवारहित होकर (ऋदन्तु) नष्ट हो जावें, (ते) वे (उच्चरन्तम्) उदय होते हुए (सूर्यम्) सूर्य को (मा दृशन्) न देखें ॥२४॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -10052,12 +10055,12 @@ Indra, erschlag den männlichen Zauberer und seine Frau, die auf ihr Blendwerk p
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 24. O Indra, smite the man sorcerer, likewise the woman ⌊who is⌋  
 prevailing with magic (*māyā́*); let the neckless false-worshipers vanish  
 (? *ṛd*); let them not see the sun moving upward.
 
-##### Notes
+**Notes**
 The obscure *ṛdantu* in **c** is glossed by the comm. with *naśyantu;*  
 Ppp. reads *rujanta* instead. *śā́śadānām* the comm. explains as =  
 *hiṅsatīm*.
@@ -10110,7 +10113,7 @@ Den männlichen Bezaubrer tödt, o Indra, das Weib auch, das mit Zauberei sich b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/104/25_prati_chaxva.md">
-<details open><summary><h3>२५ प्रति चक्ष्व ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ प्रति चक्ष्व ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रासोमौ रक्षोहणौ
@@ -10186,10 +10189,10 @@ yātumádbhyaḥ ← yātumánt- (nominal stem)
 रक्षो॑भ्यो व॒धम॑स्यतम॒शनिं॑ यातु॒मद्भ्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॑ चक्ष्व॒ वि च॒क्ष्वेन्द्र॑श्च सोम जागृतम्।  
-रक्षो॑भ्यो व॒धम॑स्यतम॒शनिं॑ यातु॒मद्भ्यः॑ ॥
+प्र᳓ति चक्ष्व वि᳓ चक्ष्वे᳓न्द्रश् च सोम जागृतम् ।  
+र᳓क्षोभ्यो वध᳓म् अस्यतम् अश᳓निं यातुम᳓द्भ्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -10367,12 +10370,12 @@ Schau hin, schau aus; seid wachsam, Indra und Soma! Schleudert die Waffe nach de
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 25. Look thou on; look abroad; O Soma, Indra also, watch ye; hurl ye the  
 deadly weapon at the demons, the thunderbolt at the sorcerers  
 (*yātumánt*).
 
-##### Notes
+**Notes**
 ⌊Here ends the second *anuvāka*, with 2 hymns and 51 verses. The quoted  
 Anukr. says *turīyam āhur iha pañcaviṅśakam.*⌋
 </details>

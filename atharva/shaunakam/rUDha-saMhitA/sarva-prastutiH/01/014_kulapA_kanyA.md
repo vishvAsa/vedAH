@@ -46,15 +46,15 @@ A woman's incantation against a rival
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/01_bhagamasyA_varcha.md">
-<details open><summary><h3>०१ भगमस्या वर्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भगमस्या वर्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Her portion (*bhága*), splendor have I taken to myself, as from off a  
 tree a garland; like a mountain with great base, let her sit long with  
 the Fathers.
 
-##### Notes
+###### Notes
 Ppp. has for **a** *ahaṁ te bhagam ā dade;* its **b** is defaced; in  
 **c** it gives *mahāmūlāi 'va*. The comm. renders *bhagam* by *bhāgyam*,  
 here and in the other verse, recognizing no sexual meaning. *Pitṛṣu* he  
@@ -75,10 +75,10 @@ counts six syllables in **d**.
 As from the tree a wreath, have I assumed her fortune and her fame: Among her kinsfolk long may she dwell, like a mountain broadly- based.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑मस्या॒ वर्च॒ आदि॒ष्यधि॑ वृ॒क्षादि॑व॒ स्रज॑म्।  
-म॒हाबु॑ध्न इव॒ पर्व॑तो॒ ज्योक्पि॒तृष्वा॑स्ताम् ॥
+भ᳓गम् अस्या व᳓र्च आ᳓दिष्य् अ᳓धि वृक्षा᳓द् इव स्र᳓जम् ।  
+महा᳓बुध्न इव प᳓र्वतो ज्यो᳓क् पितृ᳓ष्व् आस्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,15 +142,15 @@ As from the tree a wreath, have I assumed her fortune and her fame: Among her ki
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/02_eShA_te.md">
-<details open><summary><h3>०२ एषा ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ एषा ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let this girl, O king, be shaken down to thee \[as\] bride, O Yama;  
 be she bound in her mother's house, also in her brother's, also in her  
 father's.
 
-##### Notes
+###### Notes
 Ppp. has *yat* for *eṣā* at the beginning. The comm. foolishly  
 interprets *rājan* as indicating Soma, because Soma is first husband of  
 a bride (he quotes RV. x. 85. 40: cf. AV. xiv. 2. 3 ff.), and takes  
@@ -165,10 +165,10 @@ sense, may be as old as the Veda?⌋
 King Yama, let this maiden be surrendered as a wife to thee: Bound let her be meanwhile within, her mother's, brother's, father's house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा ते॑ राजन्क॒न्या॑ व॒धूर्नि धू॑यतां यम।  
-सा मा॒तुर्ब॑ध्यतां गृ॒हे ऽथो॒ भ्रातु॒रथो॑ पि॒तुः ॥
+एषा᳓ ते राजन् कन्या᳙ वधू᳓र् नि᳓ धूयताम् यम ।  
+सा᳓ मातु᳓र् बध्यतां गृहे᳓ ऽथो भ्रा᳓तुर् अ᳓थो पितुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -265,14 +265,14 @@ King Yama, let this maiden be surrendered as a wife to thee: Bound let her be me
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/03_eShA_te.md">
-<details open><summary><h3>०३ एषा ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ एषा ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. She is thy housekeeper, O king; we commit her to thee; she shall sit  
 long with the Fathers, until the covering in of her head.
 
-##### Notes
+###### Notes
 The translation of **d** implies the obvious emendation to *samopyāt*,  
 which SPP. even admits into his text, on the authority of the comm., but  
 against every known ms.; Ppp., however, gives *samopyā*. The comm.  
@@ -294,10 +294,10 @@ second half.
 Queen of thy race is she, O King: to thee do we deliver her. Long with her kinsfolk may she sit, until her hair be white with age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒षा ते॑ कुल॒पा रा॑ज॒न्तामु॑ ते॒ परि॑ दद्मसि।  
-ज्योक्पि॒तृष्वा॑साता॒ आ शी॒र्ष्णः स॒मोप्या॑त् ॥
+एषा᳓ ते कुलपा᳓ राजन् ता᳓म् उ ते प᳓रि दद्मसि ।  
+ज्यो᳓क् पितृ᳓ष्व् आसाता आ᳓ शीर्ष्णः᳓ शमो᳓प्यात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -312,7 +312,7 @@ Queen of thy race is she, O King: to thee do we deliver her. Long with her kinsf
 - कुल-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - राजन्
 - ता᳓म्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - प᳓रि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - दद्मसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -363,15 +363,15 @@ Queen of thy race is she, O King: to thee do we deliver her. Long with her kinsf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/014_kulapA_kanyA/04_asitasya_te.md">
-<details open><summary><h3>०४ असितस्य ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ असितस्य ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. With the incantation (*bráman*) of Asita, of Kaśyapa, and of Gaya, I  
 shut up (*api-nah*) thy portion (*vulva?*), as sisters do what is within  
 a box (*-kóśa*).
 
-##### Notes
+###### Notes
 ⌊For the names, see Bloomfield, 255, and AJP. xvii. 403.⌋ *Bhaga*  
 perhaps has here a double meaning. Three of our mss. (E.I.H.) with one  
 or two of SPP's, read in **c** *antaṣkośám*, against Prāt. ii. 62, which  
@@ -385,10 +385,10 @@ The Anukr. appears to sanction the abbreviation *-kośaṁ 'va.*
 With Asita's and Kasyapa's and Gaya's incantation, thus As sisters pack within a chest, I bind and tie thy fortune up.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असि॑तस्य ते॒ ब्रह्म॑णा क॒श्यप॑स्य॒ गय॑स्य च।  
-अ॑न्तःको॒शमि॑व जा॒मयो ऽपि॑ नह्यामि ते॒ भग॑म्।
+अ᳓सितस्य ते ब्र᳓ह्मणा कश्य᳓पस्य ग᳓यस्य च ।  
+अन्तःकोश᳓म् इव जाम᳓यो᳓ ऽपि नह्यामि ते भ᳓गम् ॥ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -34,22 +34,22 @@ Translated: Ludwig, p. 460; Griffith, i. 298; Bloomfield, 122, 510.
 
 ## ०१ अभिभूर्यज्ञो अभिभूरग्निरभिभूः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/097_abhibhUrvIraH/01_abhibhUryajno_abhibhUragnirabhibhUH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अभिभू᳓र्यज्ञो᳓ अभिभू᳓रग्नि᳓रभिभूः᳓ सो᳓मो अभिभू᳓रि᳓न्द्रः।  
-अभ्य᳙हं᳓ विश्वाः पृ᳓तना य᳓था᳓सान्येवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
+अभ्य᳙हं᳓ वि᳓श्वाः पृ᳓तना य᳓था᳓सान्येवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/01_abhibhUryajno_abhibhUragnirabhibhUH.md">
-<details open><summary><h3>०१ अभिभूर्यज्ञो अभिभूरग्निरभिभूः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अभिभूर्यज्ञो अभिभूरग्निरभिभूः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. An overcomer (*abhibhū́*) \[is\] the sacrifice, an overcomer Agni, an  
 overcomer Soma, an overcomer Indra; that I may overcome (*abhi-as*) all  
 fighters, so would we, Agni-offerers, pay worship with this oblation.
 
-##### Notes
+###### Notes
 The comm. paraphrases *agnihotrās* by *agnāu juhvataḥ*. ⌊The Anukr.  
 balances the deficiencies of **a, b** by the redundancies of **c, d**.⌋
 </details>
@@ -59,10 +59,10 @@ balances the deficiencies of **a, b** by the redundancies of **c, d**.⌋
 The sacrifice is victor, Agni victor, victorious is Soma, Indra conquers: So will we bring oblation unto Agni, this sacrifice that I may win all battles.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भि॒भूर्य॒ज्ञो अ॑भि॒भूर॒ग्निर॑भि॒भूः सोमो॑ अभि॒भूरिन्द्रः॑।  
-अ॒भ्य१॒॑हं वि॑श्वाः॒ पृत॑ना॒ यथासा॑न्ये॒वा वि॑धेमा॒ग्निहो॑त्रा इ॒दं ह॒विः ॥
+अभिभू᳓र् यज्ञो᳓ अभिभू᳓र् अग्नि᳓र् अभिभूः᳓ सो᳓मो अभिभू᳓र् इ᳓न्द्रः ।  
+अभ्य् अ᳙हं᳓ वि᳓श्वाः पृ᳓तना य᳓था᳓सान्य् एवा᳓ विधेमाग्नि᳓होत्रा इदं᳓ हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -166,15 +166,15 @@ The sacrifice is victor, Agni victor, victorious is Soma, Indra conquers: So wil
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/02_svadhAstu_mitrAvaruNA.md">
-<details open><summary><h3>०२ स्वधास्तु मित्रावरुणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ स्वधास्तु मित्रावरुणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Be there *svadhā́*, O Mitra-and-Varuṇa, inspired ones; fatten (*pinv*)  
 ye here with honey our dominion, rich in progeny; drive off perdition  
 far away; put away from us any committed sin.
 
-##### Notes
+###### Notes
 Ppp. has, in **a, b**, *prajāpatis* for *vip. praj.*; in **c**, *dveṣas*  
 for *dūram;* and, for **d**, *asmāi kṣatraṁ vacā dhattam ojaḥ*. The  
 second half-verse is RV. i. 24. 9 **c, d**, also found in TS. (1. 4.  
@@ -191,10 +191,10 @@ omits it, prefixing instead *āré* to *bādhasva*. The comm. takes
 बाधे॑थां दू॒रं निरृ॑तिं परा॒चैः कृ॒तं चि॒देनः॒ प्र मु॑मुक्तम॒स्मत्॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॒धास्तु॑ मित्रावरुणा विपश्चिता प्र॒जाव॑त्क्ष॒त्रं मधु॑ने॒ह पि॑न्वतम्।  
-बाधे॑थां दू॒रं निरृ॑तिं परा॒चैः कृ॒तं चि॒देनः॒ प्र मु॑मुक्तम॒स्मत् ॥
+स्वधा᳓स्तु मित्रावरुणा विपश्चिता प्रजा᳓वत् क्षत्रं᳓ म᳓धुनेह᳓ पिन्वतम् ।  
+बा᳓धेथां दूरं᳓ नि᳓रृतिं पराचैः᳓ कृतं᳓ चिद् ए᳓नः प्र᳓ मुमुक्तम् अस्म᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,15 +264,15 @@ omits it, prefixing instead *āré* to *bādhasva*. The comm. takes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/097_abhibhUrvIraH/03_imaM_vIramanu.md">
-<details open><summary><h3>०३ इमं वीरमनु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इमं वीरमनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Be ye excited after this formidable hero; take hold, O companions,  
 after Indra, the troop-conqueror, kine-conqueror, thunderbolt-armed,  
 conquering in the course (*ájman*), slaughtering with force.
 
-##### Notes
+###### Notes
 This verse appears again as xix. 13. 6, in the midst of the hymn to  
 which it belongs, and which is found also in various other texts. The  
 verse corresponds to RV. x. 103. 6, SV. ii. 1204, VS. xvii. 38, and one  
@@ -289,10 +289,10 @@ better omitted from the translation of **d**.⌋
 In this strong hero be ye glad and joyful: cleave ye to him even as ye cleave to Indra. Victorious, kine-winner, thunder-wielder, who quells a host and with his might destroys it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मं वी॒रमनु॑ हर्षध्वमु॒ग्रमिन्द्रं॑ सखायो॒ अनु॒ सं र॑भध्वम्।  
-ग्रा॑म॒जितं॑ गो॒जितं॒ वज्र॑बाहुं॒ जय॑न्त॒मज्म॑ प्रमृ॒णन्त॒मोज॑सा ॥
+इमं᳓ वीर᳓म् अ᳓नु हर्षध्वम् उग्र᳓म् इ᳓न्द्रं सखायो अ᳓नु सं᳓ रभध्वम् ।  
+ग्रामजि᳓तं गोजि᳓तं व᳓ज्रबाहुं ज᳓यन्तम् अ᳓ज्म प्रमृण᳓न्तम् ओ᳓जसा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

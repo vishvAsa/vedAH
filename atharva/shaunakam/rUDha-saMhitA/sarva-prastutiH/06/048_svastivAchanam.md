@@ -46,14 +46,14 @@ Formulas to be used at the three daily libations
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/01_shyeno-si_gAyatrachChandA.md">
-<details open><summary><h3>०१ श्येनोऽसि गायत्रच्छन्दा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ श्येनोऽसि गायत्रच्छन्दा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. A falcon art thou, with *gāyatrá* for meter; I take hold after thee;  
 carry me along to welfare at the close (*udṛ́c*) of this offering: hail!
 
-##### Notes
+###### Notes
 All the other texts read *sám pāraya* for *sáṁ vaha*, and  
 śB.TS.PB.GB.KśS. end there; śśS. adds our further refrain, but with  
 *udṛcam* (for *-ci*), and omitting *svāhā;* śśS. also adds *patvā* after  
@@ -68,10 +68,10 @@ far correct that the verses can be read as 28 syllables.
 Thou art the Hawk, Gayatri's lord: I hold thee fast. Happily bear me to the goal of this my sacrifice. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्ये॒नो᳡ऽसि॑ गाय॒त्रच्छ॑न्दा॒ अनु॒ त्वा र॑भे।  
-स्व॒स्ति मा॒ सं व॑हा॒स्य य॒ज्ञस्यो॒दृचि॒ स्वाहा॑ ॥
+श्येनो᳓ ऽसि गायत्र᳓छन्दा अ᳓नु त्वा᳓ रभे ।  
+स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,13 +137,13 @@ Thou art the Hawk, Gayatri's lord: I hold thee fast. Happily bear me to the goal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/02_Rbhurasi_jagachChandA.md">
-<details open><summary><h3>०२ ऋभुरसि जगच्छन्दा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ऋभुरसि जगच्छन्दा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. A Ribhu art thou, with *jágat* for meter; I take hold etc. etc.
 
-##### Notes
+###### Notes
 All the other texts put this verse last, as it properly belongs.  
 śB.TS.GB. end all three verses in the same way; CCS. omits the refrain  
 after the first verse, but states that it is the same in the others;  
@@ -157,10 +157,10 @@ of *ṛbhúr asi*, TS. has *sághā ’si* (*jágatīchandās*), GB. and PB. hav
 Thou art the Ribhu, lord of Jagati: I hold thee fast. Happily bear me to the goal of this my sacrifice. Al I hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒भुर॑सि॒ जग॑च्छन्दा॒ अनु॒ त्वा र॑भे।  
-स्व॒स्ति मा॒ सं व॑हा॒स्य य॒ज्ञस्यो॒दृचि॒ स्वाहा॑ ॥
+ऋभु᳓र् असि ज᳓गछन्दा अ᳓नु त्वा᳓ रभे ।  
+स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,13 +226,13 @@ Thou art the Ribhu, lord of Jagati: I hold thee fast. Happily bear me to the goa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/048_svastivAchanam/03_vRShAsi_triShTupChandA.md">
-<details open><summary><h3>०३ वृषासि त्रिष्टुप्छन्दा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वृषासि त्रिष्टुप्छन्दा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. A bull art thou, with *triṣṭúbh* for meter; I take hold etc. etc.
 
-##### Notes
+###### Notes
 At the beginning of this verse the authorities vary greatly: śB.TS.KśS.  
 have *suparṇò ‘si;* śśS. the same, with *patvā* added (as in the other  
 verses); PB. *vṛṣako ‘si;* GB. *samrāḍ asi*. The comm. identifies the  
@@ -244,10 +244,10 @@ verses); PB. *vṛṣako ‘si;* GB. *samrāḍ asi*. The comm. identifies the
 Thou art the Bull, the Trishtup's lord: I hold thee fast. Happily bear me to the goal of this my sacrifice. All hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषा॑सि त्रि॒ष्टुप्छ॑न्दा॒ अनु॒ त्वा र॑भे।  
-स्व॒स्ति मा॒ सं व॑हा॒स्य य॒ज्ञस्यो॒दृचि॒ स्वाहा॑ ॥
+वृ᳓षासि त्रिष्टु᳓प्छन्दा अ᳓नु त्वा᳓ रभे ।  
+स्वस्ति᳓ मा सं᳓ वहास्य᳓ यज्ञ᳓स्योदृ᳓चि स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

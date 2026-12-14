@@ -46,15 +46,15 @@ A curative and protective charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/01_AyuSho-si_prataraNam.md">
-<details open><summary><h3>०१ आयुषोऽसि प्रतरणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आयुषोऽसि प्रतरणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou art an extender of life-time; all-healing art thou called; so, O  
 ointment, do thou \[make\] wealfulness; make, O ye waters, weal \[and\]  
 fearlessness.
 
-##### Notes
+###### Notes
 The translation follows our text, which is variously emended. In **b**,  
 the mss. and comm. and SPP. read *vípram bheṣajám;* the comm. explains  
 *vipram* as *prīṇayitṛ* (as if it were somehow *priyam*) *vipravac  
@@ -76,10 +76,10 @@ which is too corrupt to be of any assistance.
 Thou art the lengthening of life, thy name is Universal Cure: Then, Ointment! send felicity; Waters, send happiness and peace.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयु॑षोऽसि प्र॒तर॑णं॒ विप्रं॑ भेष॒जमु॑च्यसे।  
-तदा॑ञ्जन॒ त्वं श॑न्ताते॒ शमापो॒ अभ॑यं कृतम् ॥
+आ᳓युषो ऽसि प्रत᳓रणं वि᳓प्रं भेषज᳓म् उच्यसे ।  
+त᳓द् आञ्जन त्वं᳓ शंताते श᳓म् आ᳓पो अ᳓भयं कृतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -144,15 +144,15 @@ Thou art the lengthening of life, thy name is Universal Cure: Then, Ointment! se
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/02_yo_harimA.md">
-<details open><summary><h3>०२ यो हरिमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो हरिमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What the jaundice is, the *jāyā́nya*, the limb-splitter, the  
 *visálpaka*—all *yákṣma* from thy limbs let the ointment expel  
 (*nir-han*) out.
 
-##### Notes
+###### Notes
 The mss. make very bad work with the last pāda, nearly all (the  
 variations are of no account) giving *barhír nírahantv* (p. *barhíḥ:  
 níḥ: ahantu*); SPP. makes the same emendation that we had made; and ⌊it  
@@ -169,10 +169,10 @@ vi. 127 and ix. 8), the comm. gives *visarpakas*, explaining it as
 The yellow hue, the feverish heat, the shooting pain that rends II the limbs, All the consumptive malady let the Ointment drive from out thy frame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो ह॑रि॒मा जा॒यान्यो॑ऽङ्गभे॒दो वि॒सल्प॑कः।  
-सर्वं॑ ते॒ यक्ष्म॒मङ्गे॑भ्यो ब॒हिर्निर्ह॒न्त्वाञ्ज॑नम् ॥
+यो᳓ हरिमा᳓ जाया᳓न्यो ऽङ्गभेदो᳓ विष᳓ल्पकः ।  
+स᳓र्वं ते य᳓क्ष्मम् अ᳓ङ्गेभ्यो बहि᳓र् नि᳓र् हन्त्व् आ᳓ञ्जनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -236,14 +236,14 @@ The yellow hue, the feverish heat, the shooting pain that rends II the limbs, Al
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/03_AnjanaM_pRthivyAm.md">
-<details open><summary><h3>०३ आञ्जनं पृथिव्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आञ्जनं पृथिव्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The ointment, born on the earth, excellent, giving life to men—let it  
 make \[me\] unperishing, of chariot-swiftness, free from offense.
 
-##### Notes
+###### Notes
 Ppp. reads in **d** *rathajūtam*. The comm. thinks the word may mean  
 either *rathavadvegagāminam* or *rathavantam*.
 </details>
@@ -253,10 +253,10 @@ either *rathavadvegagāminam* or *rathavantam*.
 Let the Salve born upon the earth, benignant, giving life to man. Make the swift rider on the car sinless, exempt from sudden death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आञ्ज॑नं पृथि॒व्यां जा॒तं भ॒द्रं पु॑रुष॒जीव॑नम्।  
-कृ॒णोत्वप्र॑मायुकं॒ रथ॑जूति॒मना॑गसम् ॥
+आ᳓ञ्जनं पृथिव्यां᳓ जातं᳓ भद्रं᳓ पुरुषजी᳓वनम् ।  
+कृणो᳓त्व् अ᳓प्रमायुकं र᳓थजूतिम् अ᳓नागसम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -339,14 +339,14 @@ Let the Salve born upon the earth, benignant, giving life to man. Make the swift
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/04_prANa_prANam.md">
-<details open><summary><h3>०४ प्राण प्राणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्राण प्राणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O breath, rescue thou breath; O life-breath (*ásu*), be gracious to  
 life-breath; O destruction, free us from the fetters of destruction.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ The comm. follows a different division in verses 4-7, making of  
 them but three verses,\* and of the whole hymn but nine. The method of  
 the mss. and the Anukr. is plainly decidedly preferable; it is followed  
@@ -365,10 +365,10 @@ of the vs. by Kāuś., see introd. to this hymn, and cf. especially p.
 Preserve our breath, O Vital Breath, have mercy on our life, O Life. From snares of Nirriti do thou, O Nirriti, deliver us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राण॑ प्रा॒णं त्रा॑यस्वासो॒ अस॑वे मृड।  
-निरृ॑ते॒ निरृ॑त्या नः॒ पाशे॑भ्यो मुञ्च ॥
+प्रा᳓ण प्राणं᳓ त्रायस्वासो अ᳓सवे मृड ।  
+नि᳓रृते नि᳓रृत्या नः पा᳓शेभ्यो मुञ्च ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -430,14 +430,14 @@ Preserve our breath, O Vital Breath, have mercy on our life, O Life. From snares
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/05_sindhorgarbho-si_vidyutAm.md">
-<details open><summary><h3>०५ सिन्धोर्गर्भोऽसि विद्युताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सिन्धोर्गर्भोऽसि विद्युताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Embryo of the river art thou, flower of the lightnings; the wind  
 \[thy\] breath, the sun \[thine\] eye, from the sky \[thy\] milk.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ SPP. and the comm. read *púṣpam*, and all the mss. probably are  
 to be regarded as having it; *ṣpa* and *ṣya* are practically  
 indistinguishable in the mss. Ppp. also gives *puṣpam*. At the beginning  
@@ -454,10 +454,10 @@ vs., AJP. xvii. 405.⌋
 Thou art the babe of Sindhu, thou art lightnings' flower, wind, breath, and Sun: thou art the eye and milk of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिन्धो॒र्गर्भो॑ऽसि वि॒द्युतां॑ पुष्प॑म्।  
-वा॑तः प्रा॒णः सूर्य॒श्चक्षु॑र्दि॒वस्पयः॑ ॥
+सि᳓न्धोर् ग᳓र्भो ऽसि विद्यु᳓तं पु᳓ष्पम् ।  
+वा᳓तः प्राणः᳓ सू᳓र्यश् च᳓क्षुर् दिव᳓स् प᳓यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -519,15 +519,15 @@ Thou art the babe of Sindhu, thou art lightnings' flower, wind, breath, and Sun:
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/06_devAnjana_traikakudam.md">
-<details open><summary><h3>०६ देवाञ्जन त्रैककुदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ देवाञ्जन त्रैककुदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. O divine ointment, thou from the three-peaked \[mountain\], do thou  
 protect me all about; the herbs do not surpass (*tṛ*) thee—those from  
 abroad and those from the mountains.
 
-##### Notes
+###### Notes
 All the mss. ⌊save one of SPP's⌋ read *dévāñjanam* (p. *déva॰āñj-*)  
 *trāíkakudam;* SPP. emends the former to *-na*, but not the latter to  
 *-da*, although this is as indisputably vocative as the other; the comm.  
@@ -547,10 +547,10 @@ Ppp. reads corruptly *bāhyaṁ parvatyā*.
 Gods' Ointment from the Three Peaked Hill, preserve thou me on every side. No plants of earth surpass thee, none from mountain or from cultured ground.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-देवा॑ञ्जन॒ त्रैक॑कुदं॒ परि॑ मा पाहि वि॒श्वतः॑।  
-न त्वा॑ तर॒न्त्योष॑धयो॒ बाह्याः॑ पर्व॒तीया॑ उ॒त ॥
+दे᳓वाञ्जन त्रै᳓ककुद प᳓रि मा पाहि विश्व᳓तः ।  
+न᳓ त्वा तरन्त्य् ओ᳓षधयो बा᳓ह्याः पर्वती᳓या उत᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -633,21 +633,21 @@ Gods' Ointment from the Three Peaked Hill, preserve thou me on every side. No pl
 
 ## ०७ वीदं मध्यमवासृपद्रक्षोहामीवचातनः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/044_bhaiShajyam/07_vIdaM_madhyamavAsRpadraxohAmIvachAtanaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-वीदं᳓ म᳓ध्यम᳓वासृपद्रक्षोहा᳓मीवचा᳓तनः।  
+वी᳓दं᳓ म᳓ध्यम᳓वासृपद्रक्षोहा᳓मीवचा᳓तनः।  
 अ᳓मीवाः स᳓र्वाश्चात᳓यन्नाश᳓यदभिभा᳓ इतः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/07_vIdaM_madhyamavAsRpadraxohAmIvachAtanaH.md">
-<details open><summary><h3>०७ वीदं मध्यमवासृपद्रक्षोहामीवचातनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ वीदं मध्यमवासृपद्रक्षोहामीवचातनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The demon-slayer, disease-expeller, hath crept down over the middle  
 here, expelling all diseases, making portents vanish from here.
 
-##### Notes
+###### Notes
 The change to masculine here in **b** is obscure and questionable;  
 emendation to *-cā́tanam* is desirable; it would allow *idám* to be  
 understood as 'this \[ointment\],' which is easier and more natural.  
@@ -675,10 +675,10 @@ harmony.⌋
 Now hath it gently crept within, fiend-slaying, chasing malady. And driving all diseases hence, and evil omens, banished them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॒३॒॑दं मध्य॒मवा॑सृपद्रक्षो॒हामी॑व॒चात॑नः।  
-अमी॑वाः॒ सर्वा॑श्चा॒तय॑न्ना॒शय॑दभि॒भा इ॒तः ॥
+वी᳓दं᳓ म᳓ध्यम् अ᳓वासृपद् रक्षोहा᳓मीवचा᳓तनः ।  
+अ᳓मीवाः स᳓र्वाश् चात᳓यन् नाश᳓यद् अभिभा᳓ इतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -769,14 +769,14 @@ Now hath it gently crept within, fiend-slaying, chasing malady. And driving all 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/08_bahvidaM_rAjanvaruNAnRtamAha.md">
-<details open><summary><h3>०८ बह्विदं राजन्वरुणानृतमाह ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ बह्विदं राजन्वरुणानृतमाह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Much untruth, O king Varuṇa, doth man (*pū́ruṣa*) say here; from that  
 sin (*áṅhas*) do thou free us, O thou of thousand-fold heroism.
 
-##### Notes
+###### Notes
 The mss. vary between *rā́jan* and *rājan*, and between *ánṛtam*,  
 *anṛ́tam*, and *ánṛ́tam*. The great majority accent at the end  
 *páryaṅhasaḥ*, and all the *pada*-mss. have *pári॰aṅhasaḥ*. SPP. reads  
@@ -792,10 +792,10 @@ mss. ⌊save W's I.⌋, as here, ought not to count. Ppp. reads in **b**
 Full many a falsehood, O thou King Varuna, man hath uttered here: Do thou who hast a thousand powers preserve us from that misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒ह्वि॒३॒॑दं रा॑जन्वरु॒णानृ॑तमाह॒ पूरु॑षः।  
-तस्मा॑त्सहस्रवीर्य मु॒ञ्च नः॒ पर्यंह॑सः ॥
+बह्व् इ᳙३दं᳓ राजन् वरुणा᳓नृतम् आह पू᳓रुषः ।  
+त᳓स्मात् सहस्रवीर्य मुञ्च᳓ नः प᳓र्य् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -867,14 +867,14 @@ Full many a falsehood, O thou King Varuna, man hath uttered here: Do thou who ha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/09_yadApo_aghnyA.md">
-<details open><summary><h3>०९ यदापो अघ्न्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यदापो अघ्न्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. In that we have said O waters, O inviolable \[kine\], O Varuṇa, from  
 that sin do thou free us, O thou of thousand-fold heroism.
 
-##### Notes
+###### Notes
 That is, if we have called these divinities to witness an untruth: cf.  
 the nearly equivalent vii. 83. 2 **c-e**. The translation implies  
 emendation to *ághnyās;* *váruṇa*, which can be only vocative, proves  
@@ -891,10 +891,10 @@ SPP's, although he does not distinctly say so; ⌊his note to vs. 8 (note
 If we have cried, O Waters! Cows! if we have cried, O Varuna! For this endowed with thousand powers! deliver us from misery.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॑पो अ॒घ्न्या इति॒ वरु॒णेति॒ यदू॑चि॒म।  
-तस्मा॑त्सहस्रवीर्य मु॒ञ्च नः॒ पर्यंह॑सः ॥
+य᳓द् आपो अघ्न्या᳓ इ᳓ति व᳓रुणे᳓ति य᳓द् ऊचिम᳓ ।  
+त᳓स्मात् सहस्रवीर्य मुञ्च᳓ नः प᳓र्य् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -941,14 +941,14 @@ If we have cried, O Waters! Cows! if we have cried, O Varuna! For this endowed w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/044_bhaiShajyam/10_mitrashcha_tvA.md">
-<details open><summary><h3>१० मित्रश्च त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० मित्रश्च त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Both Mitra and Varuṇa went forth after thee, O ointment; they,  
 having gone far after thee, brought thee back for enjoyment (*bhogá*).
 
-##### Notes
+###### Notes
 All the authorities ⌊save W's E. and one of SPP's reciters⌋, and Ppp.  
 also, give at the end *púnar ohatu;* but the *pada*-mss. give *púnaḥ;  
 rohatu*, which is a blunder, since the corresponding *saṁhitā* would be  
@@ -972,10 +972,10 @@ with us *ánu préy-* in **b**; SPP. gives *anu*, with the *pada*-text
 Mitra and Varuna, O Salve have closely followed after thee May they, when they have followed thee afar, restore thee for our use.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्रश्च॑ त्वा॒ वरु॑णश्चानु॒प्रेय॑तुराञ्जन।  
-तौ त्वा॑नु॒गत्य॑ दू॒रं भो॒गाय॒ पुन॒रोह॑तुः ॥
+मित्र᳓श् च त्वा व᳓रुणश् चानुप्रे᳓यतुर् आञ्जन ।  
+तौ᳓ त्वानुग᳓त्य दूरं᳓ भोगा᳓य पु᳓नर् ओ᳓हतुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

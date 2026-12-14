@@ -46,15 +46,15 @@ A benediction on a newly cut water channel
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/01_yadadaH_samprayatIrahAvanadatA.md">
-<details open><summary><h3>०१ यददः सम्प्रयतीरहावनदता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यददः सम्प्रयतीरहावनदता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Since formerly (? *adás*), going forth together, ye resounded  
 (*nad*) when the dragon was slain, thenceforth ye are streams (*nadī́*)  
 by name: these are your names, O rivers.
 
-##### Notes
+###### Notes
 The *pada*-mss. all commit the very gratuitous blunder of writing *tā́ḥ*  
 instead of *tā́* at the beginning of **d**, as if it belonged to  
 *sindhavas* instead of to *nā́māni;* SPP. emends to *tā́*, and the comm.  
@@ -84,10 +84,10 @@ When yonder, streaming forth together, you sounded when the dragon was slain,
 therefore you are indeed named "rivers" (nadyàḥ); those are your names, O streams.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒दः सं॑प्रय॒तीरहा॒वन॑दता ह॒ते।  
-तस्मा॒दा न॒द्यो॒३॒॑ नाम॑ स्थ॒ ता वो॒ नामा॑नि सिन्धवः ॥
+य᳓द् अदः᳓ संप्रयती᳓र् अ᳓हाव् अ᳓नदता हते᳓ ।  
+त᳓स्माद् आ᳓ नद्यो᳙३ ना᳓म स्थ ता᳓ वो ना᳓मानि सिन्धवः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -135,6 +135,11 @@ therefore you are indeed named "rivers" (nadyàḥ); those are your names, O str
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यत् । अ॒दः । स॒म्प्र॒य॒तीरिति॑ सम्-प्र॒य॒तीः । अहौ॑ । अन॑दत । ह॒ते ॥ तस्मा॑त् । एति॑ । न॒द्यः॑ । नाम॑ । स्थ॒ । ता । वः॒ । नामा॑नि । सि॒न्ध॒वः॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- सम्-प्रयतीः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -236,15 +241,15 @@ therefore you are indeed named "rivers" (nadyàḥ); those are your names, O str
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/02_yatpreShitA_varuNenAchChIbham.md">
-<details open><summary><h3>०२ यत्प्रेषिता वरुणेनाच्छीभम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यत्प्रेषिता वरुणेनाच्छीभम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. When, sent forth by Varuna, ye thereupon (*ā́t*) quickly skipped  
 (*valg*) together, then Indra obtained (*āp*) you as ye went; therefore  
 are ye waters (*ā́p*) afterward.
 
-##### Notes
+###### Notes
 TS. and MS. have in **d** *ā́pas* (nomin.), and this is obviously the  
 true reading, and assumed in the translation; both editions follow the  
 mss. (except our Op.) in giving *āpas.* MS. begins the verse with  
@@ -266,10 +271,10 @@ Then Indra obtained (apnot) you as ye went
 Therefore ye are waters (ápah).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्प्रेषि॑ता॒ वरु॑णे॒नाच्छीभं॑ स॒मव॑ल्गत।  
-तदा॑प्नो॒दिन्द्रो॑ वो य॒तीस्तस्मा॒दापो॒ अनु॑ ष्ठन ॥
+य᳓त् प्रे᳓षिता व᳓रुणेना᳓च् छी᳓भम् सम᳓वल्गत ।  
+त᳓द् आप्नोद् इ᳓न्द्रो वो यती᳓स् त᳓स्माद् आ᳓पो अ᳓नु ष्ठन ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -357,15 +362,15 @@ Therefore ye are waters (ápah).
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/03_apakAmaM_syandamAnA.md">
-<details open><summary><h3>०३ अपकामं स्यन्दमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अपकामं स्यन्दमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As ye were flowing perversely (*apakāmám*), since Indra verily  
 hindered (*var*) you by his powers, you, ye divine ones, therefore the  
 name water (*vā́r*) is assigned you.
 
-##### Notes
+###### Notes
 Ppp. has for **c** *indro vas saktabhir devāís.* TS. combines in **d**  
 *vā́r ṇā́ma.* The comm. apparently takes *híkam* as a single word (the TS.  
 *pada*-text so regards it), quoting as his authority *Nāighaṇṭuka* iii.  
@@ -392,10 +397,10 @@ Flowing against your will, he indeed held you back;
 Indra, with his powers, [held back] you, the divine [waters]; therefore the name "water" (vā́r) was assigned to you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑पका॒मं स्यन्द॑माना॒ अवी॑वरत वो॒ हि क॑म्।  
-इन्द्रो॑ वः॒ शक्ति॑भिर्देवी॒स्तस्मा॒द्वार्नाम॑ वो हि॒तम् ॥
+अपकामं᳓ स्य᳓न्दमाना अ᳓वीवरत वो हि᳓ कम् ।  
+इ᳓न्द्रो वः श᳓क्तिभिर् देवीस् त᳓स्माद् वा᳓र् ना᳓म वो हित᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -521,15 +526,15 @@ Indra, with his powers, [held back] you, the divine [waters]; therefore the name
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/04_eko_vo.md">
-<details open><summary><h3>०४ एको वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ एको वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The one god stood up to you, flowing at \[your\] will; "the great  
 ones have breathed up (*ud-an*)," said he; therefore water (*udaká*) is  
 \[so\] called.
 
-##### Notes
+###### Notes
 The name here really had in mind must be, it would seem, *udan*, but  
 *udakám* has to be substituted for it in the nominative; none of the  
 other texts offer a different form. TS. improves the meter of **a** by  
@@ -572,10 +577,10 @@ One god stood by when you came flowing;
 'The great ones have breathed upward (ud āniṣuḥ)!' [he cried]; therefore it is called water (udaka).
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एको॑ वो दे॒वोऽप्य॑तिष्ठ॒त्स्यन्द॑माना यथाव॒शम्।  
-उदा॑निषुर्म॒हीरिति॒ तस्मा॑दुद॒कमु॑च्यते ॥
+ए᳓कः वो देवो᳓ ऽप्य् अतिष्ठत् स्य᳓न्दमाना यथावश᳓म् ।  
+उ᳓द् आनिषुर् मही᳓र् इ᳓ति त᳓स्माद् उदक᳓म् उच्यते ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -698,16 +703,16 @@ One god stood by when you came flowing;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/05_Apo_bhadrA.md">
-<details open><summary><h3>०५ आपो भद्रा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आपो भद्रा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The waters \[are\] excellent; the waters verily were ghee; these  
 waters verily bear Agni-and-Soma; may the strong (*tīvrá*) satisfying  
 savor (*rása*) of the honey-mixed (*-pṛc*) come to me along with breath,  
 with splendor.
 
-##### Notes
+###### Notes
   
   
   
@@ -750,10 +755,10 @@ The waters are divine; the waters were indeed clarified butter; the waters bear 
 sharp is the sap of those that blend with sweetness, coming readily; may it come to me with breath and splendor!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॑ भ॒द्रा घृ॒तमिदाप॑ आसन्न॒ग्नीषोमौ॑ बिभ्र॒त्याप॒ इत्ताः।  
-ती॒व्रो रसो॑ मधु॒पृचा॑मरंग॒म आ मा॑ प्रा॒णेन॑ स॒ह वर्च॑सा गमेत् ॥
+आ᳓पो भद्रा᳓ घृत᳓म् इ᳓द् आ᳓प आसन्न् अग्नी᳓षो᳓मौ बिभ्रत्य् आ᳓प इ᳓त् ताः᳓ ।  
+तीव्रो᳓ र᳓सो मधुपृ᳓चाम् अरंगम᳓ आ᳓ मा प्राणे᳓न सह᳓ व᳓र्चसा गमेत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -814,8 +819,9 @@ sharp is the sap of those that blend with sweetness, coming readily; may it come
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - आसुः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- अग्नी᳓षो᳓मावि᳓त्यग्नी᳓-सो᳓मौ
+- अग्नी᳓-सो᳓मौ (देवताद्वन्द्वे च पा॰ ६.२.१४१)
 - बिभ्रति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- प्र-अने᳓न (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - गन्
 </details>
 
@@ -952,15 +958,15 @@ sharp is the sap of those that blend with sweetness, coming readily; may it come
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/06_AditpashyAmyuta_vA.md">
-<details open><summary><h3>०६ आदित्पश्याम्युत वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ आदित्पश्याम्युत वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Then indeed I see, or also hear; unto me comes the noise, to me the  
 voice of them; I think myself then to have partaken ambrosia (*amṛ́ta*)  
 when, ye gold-colored ones, I have enjoyed (*tṛp*) you.
 
-##### Notes
+###### Notes
 TS. has the inferior readings *nas* for *mā* at end of **b** and *yád*  
 for *yadā́* in **d**. MS. is corrupt in **b**; its *pada*-text reads  
 *vā́k: nu: āsām*, but the editor gives in *saṁhitā*-text *vā́r nv āsām.*  
@@ -991,10 +997,10 @@ Now indeed I see, or rather I hear; the noise, the voice of these [waters] comes
 I considered myself a partaker of nectar then, when I satisfied you, the golden-hued.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदित्प॑श्याम्यु॒त वा॑ शृणो॒म्या मा॒ घोषो॑ गच्छति॒ वाङ्मा॑साम्।  
-मन्ये॑ भेजा॒नो अ॒मृत॑स्य॒ तर्हि॒ हिर॑ण्यवर्णा॒ अतृ॑पं य॒दा वः॑ ॥
+आ᳓द् इ᳓त् पश्याम्य् उत᳓ वा शृणोम्य् आ᳓ मा घो᳓षो गछति वा᳓ङ् मासाम् ।  
+म᳓न्ये भेजानो᳓ अमृ᳓तस्य त᳓र्हि हि᳓रण्यवर्णा अ᳓तृपं यदा᳓ वः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1165,15 +1171,15 @@ I considered myself a partaker of nectar then, when I satisfied you, the golden-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/013_ApaH/07_idaM_va.md">
-<details open><summary><h3>०७ इदं व ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इदं व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. This, O waters, \[is\] your heart, this your young (*vatsá*), ye  
 righteous ones; come thus hither, ye mighty ones, where I now make you  
 enter.
 
-##### Notes
+###### Notes
 The preceding verses have been simple laudation of the waters; this  
 appended one (which is found neither in Ppp. nor in the other texts)  
 adds a practical application, and is the sole foundation of the  
@@ -1189,10 +1195,10 @@ water is conducted in.
 इ॒हेत्थमेत॑ शक्वरी॒र्यत्रे॒दं वे॒शया॑मि वः ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं व॑ आपो॒ हृद॑यम॒यं व॒त्स ऋ॑तावरीः।  
-इ॒हेत्थमेत॑ शक्वरी॒र्यत्रे॒दं वे॒शया॑मि वः ॥
+इदं᳓ व आपो हृ᳓दयम् अयं᳓ वत्स᳓ ऋतावरीः ।  
+इहे᳓त्थ᳓म् ए᳓त शक्वरीर् य᳓त्रेदं᳓ वेश᳓यामि वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

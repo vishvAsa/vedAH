@@ -41,15 +41,15 @@ Translated: Ludwig, p. 509; Zimmer, p. 389; Griffith, i. 305; Bloomfield, 21, 51
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/109_pippalI-bhaiShajyam/01_pippalI_xiptabheShajyutAtividdhabheShajI.md">
-<details open><summary><h3>०१ पिप्पली क्षिप्तभेषज्युतातिविद्धभेषजी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पिप्पली क्षिप्तभेषज्युतातिविद्धभेषजी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The berry (*pippalī́*), remedy for what is bruised (? *kṣiptá*), and  
 remedy for what is pierced—that did the gods prepare (*sam-kalpay-*)  
 that is sufficient for life.
 
-##### Notes
+###### Notes
 As elsewhere, the mss. waver between *pippalī* and *piṣpalī* (our  
 Bp.E.O.R.p.m. read the latter). All the *pada*-mss. stupidly give  
 *jī́vita: vāí* as two independent words. Ppp. has, in **a**, *kṣupta-*  
@@ -69,10 +69,10 @@ two alternatives both for *kṣipta-* and for *atividdha-*: for the former
 The Berry heals the missile's rent, it heals the deeply-piercing wound. The Gods prepared and fashioned it. This hath sufficient power for life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॑प्प॒ली क्षि॑प्तभेष॒ज्यु॒३॒॑ताति॑विद्धभेष॒जी।  
-तां दे॒वाः सम॑कल्पयन्नि॒यं जीवि॑त॒वा अल॑म् ॥
+पिप्पली᳓ क्षिप्तभेषज्य् उ᳙३ता᳓तिविद्धभेषजी᳓ ।  
+तां᳓ देवाः᳓ स᳓म् अकल्पयन्न् इयं᳓ जी᳓वितवा᳓ अ᳓लम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,21 +127,21 @@ The Berry heals the missile's rent, it heals the deeply-piercing wound. The Gods
 
 ## ०२ पिप्पल्यः समवदन्तायतीर्जननादधि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/109_pippalI-bhaiShajyam/02_pippalyaH_samavadantAyatIrjananAdadhi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-पि᳙प्पल्यः᳙ स᳓मवदन्तायती᳓र्ज᳓ननाद᳓धि।  
+पिप्पल्यः᳙ स᳓मवदन्तायती᳓र्ज᳓ननाद᳓धि।  
 यं᳓ जीव᳓मश्न᳓वामहै न᳓ स᳓ रिष्याति पू᳓रुषः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/109_pippalI-bhaiShajyam/02_pippalyaH_samavadantAyatIrjananAdadhi.md">
-<details open><summary><h3>०२ पिप्पल्यः समवदन्तायतीर्जननादधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पिप्पल्यः समवदन्तायतीर्जननादधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The berries talked together, coming from their birth: whomever we  
 shall reach living, that man shall not be harmed.
 
-##### Notes
+###### Notes
 The second half-verse is the same, without variant, as RV. x. 97. 17  
 **c, d** (found also as VS. xii. 91 **c, d**, and in TS. iv. 2. 65 and  
 MS. ii. 7. 13: the latter reading *-mahe* in **c**); while the first  
@@ -160,10 +160,10 @@ ends with *pāuruṣaḥ*.⌋
 When from their origin they came, the Berries spake among themselves: The man whom we shall find alive shall never suffer injury.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पि॑प्प॒ल्यः१॒॑ सम॑वदन्ताय॒तीर्जन॑ना॒दधि॑।  
-यं जी॒वम॒श्नवा॑महै॒ न स रि॑ष्याति॒ पूरु॑षः ॥
+पिप्पल्य᳙१ः स᳓म् अवदन्तायती᳓र् ज᳓ननाद् अ᳓धि ।  
+यं᳓ जीव᳓म् अश्न᳓वामहै न᳓ स᳓ रिष्याति पू᳓रुषः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -227,14 +227,14 @@ When from their origin they came, the Berries spake among themselves: The man wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/109_pippalI-bhaiShajyam/03_asurAstvA_nyakhanandevAstvodavapanpunaH.md">
-<details open><summary><h3>०३ असुरास्त्वा न्यखनन्देवास्त्वोदवपन्पुनः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ असुरास्त्वा न्यखनन्देवास्त्वोदवपन्पुनः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The Asuras dug thee in; the gods cast thee up again, a remedy for the  
 *vātī́kṛta*, likewise a remedy for what is bruised.
 
-##### Notes
+###### Notes
 The comm. understands *vātikṛta* as *vātarogāviṣṭaśarīra*. ⌊Cf. vi. 44.  
 3.⌋ ⌊In Ppp., **d** is wanting, perhaps by accident.⌋
 </details>
@@ -244,10 +244,10 @@ The comm. understands *vātikṛta* as *vātarogāviṣṭaśarīra*. ⌊Cf. vi.
 Asuras buried thee in earth: the Gods again uplifted thee. Healer of sickness caused by wounds and healer of the missile's rent.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असु॑रास्त्वा॒ न्य᳡खनन्दे॒वास्त्वोद॑वप॒न्पुनः॑।  
-वा॒तीकृ॑तस्य भेष॒जीमथो॑ क्षि॒प्तस्य॑ भेष॒जीम् ॥
+अ᳓सुरास् त्वा न्य् अ᳙खनन् देवा᳓स् त्वो᳓द् अवपन् पु᳓नः ।  
+वाती᳓कृतस्य भेषजी᳓म् अ᳓थो क्षिप्त᳓स्य भेषजी᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

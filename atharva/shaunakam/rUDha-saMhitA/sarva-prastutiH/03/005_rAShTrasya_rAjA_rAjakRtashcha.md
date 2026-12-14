@@ -46,15 +46,15 @@ A King's address to an amulet which is to strengthen his authority
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/01_AyamaganparNamaNirbalI_balena.md">
-<details open><summary><h3>०१ आयमगन्पर्णमणिर्बली बलेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आयमगन्पर्णमणिर्बली बलेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hither hath come this *parṇá*-amulet, strong, by strength  
 slaughtering our rivals; force of the gods, milk of the herbs, let it  
 quicken me with splendor unremittingly.
 
-##### Notes
+###### Notes
 Ppp. has for **d** *mayi rāṣṭraṁ jinvatv aprayucchan.* *Áprayāvan* in  
 **d**, which is read by all the mss. (hence by both editions) and the  
 comm., is unquestionably to be emended (as suggested by BR., v. 1015) to  
@@ -72,10 +72,10 @@ else *aprayātar*, i.e. *sarvadā dhāryamāṇa.*
 This Parna-Amulet hath come, strong and destroying with its strength my rivals. The power of the Gods, the plants' sweet essence, may it incite me ceaselessly with vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑गन्पर्णम॒णिर्ब॒ली बले॑न प्रमृ॒णन्त्स॒पत्ना॑न्।  
-ओजो॑ दे॒वानां॒ पय॒ ओष॑धीनां॒ वर्च॑सा मा जिन्व॒त्वप्र॑यावन् ॥
+आ᳓य᳓म् अगन् पर्णमणि᳓र् बली᳓ ब᳓लेन प्रमृण᳓न्त् सप᳓त्नान् ।  
+ओ᳓जो देवा᳓नां प᳓य ओ᳓षधीनां व᳓र्चसा मा जिन्वन्त्व् अ᳓प्रयावन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,14 +142,14 @@ This Parna-Amulet hath come, strong and destroying with its strength my rivals. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/02_mayi_xatram.md">
-<details open><summary><h3>०२ मयि क्षत्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मयि क्षत्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. In me \[maintain\] dominion, O *parṇá*-amulet, in me maintain wealth;  
 may I in the sphere of royalty be familiar (? *nijá*), supreme.
 
-##### Notes
+###### Notes
 Compare the nearly corresponding vi. 54. 2, which suggests emendation of  
 *nijás* to *yujás* ⌊'may I be supreme above \[any\] ally or fellow-king'  
 (*yujás* as abl.)⌋. Ppp. has *rāṣṭram* for *kṣatram* in **a**, and its  
@@ -165,10 +165,10 @@ give 'beständig' for *nija.*⌋
 O Parna-Amulet, in me set firmly might and opulence. Within the compass of my rule may I be rooted and supreme.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मयि॑ क्ष॒त्रं प॑र्णमणे॒ मयि॑ धारयताद्र॒यिम्।  
-अ॒हं रा॒ष्ट्रस्या॑भीव॒र्गे नि॒जो भू॑यासमुत्त॒मः ॥
+म᳓यि क्षत्रं᳓ पर्णमणे म᳓यि धारयताद् रयि᳓म् ।  
+अहं᳓ राष्ट्र᳓स्याभीवर्गे᳓ निजो᳓ भूयासम् उत्तमः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -231,15 +231,15 @@ O Parna-Amulet, in me set firmly might and opulence. Within the compass of my ru
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/03_yaM_nidadhurvanaspatau.md">
-<details open><summary><h3>०३ यं निदधुर्वनस्पतौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यं निदधुर्वनस्पतौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The dear amulet which the gods deposited hidden in the  
 forest-tree—that let the gods give to us to wear, together with length  
 of life (*ā́yus*).
 
-##### Notes
+###### Notes
 Ppp. has for **b** *vājiṁ devāḥ priyaṁ nidhim*, and its second  
 half-verse is *taṁ ma indras sahā ”yuṣā maṇiṁ dadātu bhartave.*
 </details>
@@ -249,10 +249,10 @@ half-verse is *taṁ ma indras sahā ”yuṣā maṇiṁ dadātu bhartave.*
 That dear mysterious Amulet which Gods have set within the tree, May the Gods grant to me to wear together with extended life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं नि॑द॒धुर्वन॒स्पतौ॒ गुह्यं॑ दे॒वाः प्रि॒यं म॒णिम्।  
-तम॒स्मभ्यं॑ स॒हायु॑षा दे॒वा द॑दतु॒ भर्त॑वे ॥
+यं᳓ निदधु᳓र् व᳓नस्प᳓तौ गु᳓ह्यं देवाः᳓ प्रियं᳓ मणि᳓म् ।  
+त᳓म् अस्म᳓भ्यं सहा᳓युषा देवा᳓ ददतु भ᳓र्तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -317,15 +317,15 @@ That dear mysterious Amulet which Gods have set within the tree, May the Gods gr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/04_somasya_parNaH.md">
-<details open><summary><h3>०४ सोमस्य पर्णः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सोमस्य पर्णः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The *parṇá*, Soma's formidable power, hath come, given by Indra,  
 governed (*śās*) by Varuṇa; may I, shining greatly, wear it in order to  
 length of life for a hundred autumns.
 
-##### Notes
+###### Notes
 The translation implies emendation in **c** of the unmanageable  
 *priyāsam* to *bhriyāsam*, an obvious improvement, adopted also by  
 Weber, and supported by the reading of Ppp., *tam ahaṁ bibharmi;* the  
@@ -343,10 +343,10 @@ definition of the verse is wanting in the Anukr. mss.; we may call it a
 As Indra's gift, by Varuna instructed, Parna hath come, the mighty strength of Soma: This would I, brightly shining, love and cherish for long life lasting through a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑स्य प॒र्णः सह॑ उ॒ग्रमाग॒न्निन्द्रे॑ण द॒त्तो वरु॑णेन शि॒ष्टः।  
-तं प्रि॑यासं ब॒हु रोच॑मानो दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+सो᳓मस्य पर्णः᳓ स᳓ह उग्र᳓म् आ᳓गन्न् इ᳓न्द्रेण दत्तो᳓ व᳓रुणेन शिष्टः᳓ ।  
+तं᳓ प्रियासं बहु᳓ रो᳓चमानो दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -406,21 +406,21 @@ As Indra's gift, by Varuna instructed, Parna hath come, the mighty strength of S
 
 ## ०५ आ मारुक्षत्पर्णमणिर्मह्या
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/005_rAShTrasya_rAjA_rAjakRtashcha/05_A_mAruxatparNamaNirmahyA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-आ᳓ मारुक्षत्पर्णमणि᳓र्मह्या᳓ अरिष्टता᳓तये।  
+आ᳓ मारुक्षत्पर्णमणि᳓र्मह्या᳓ अरिष्ट᳓तातये।  
 य᳓थाह᳓मुत्तरो᳓ऽसान्यर्यम्ण᳓ उत᳓ संवि᳓दः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/05_A_mAruxatparNamaNirmahyA.md">
-<details open><summary><h3>०५ आ मारुक्षत्पर्णमणिर्मह्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ आ मारुक्षत्पर्णमणिर्मह्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The *parṇá*-amulet hath ascended me, in order to great unharmedness,  
 so that I may be superior to patron (*aryamán*) and to ally (*saṁvíd*).
 
-##### Notes
+###### Notes
 *Saṁvíd* is here taken as corresponding noun to the common adjective  
 *saṁvidāná* (the Pet. Lex., "possession"; Weber, "favor"); the comm.  
 makes it *samānajñānāt* or *samabalāt;* and *aryaman*, according to him,  
@@ -436,10 +436,10 @@ Weber's note.⌋
 The Parna-Charm hath come to me for great security from ill. That I may be exalted, yea, above the wealth of Aryaman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मा॑रुक्षत्पर्णम॒णिर्म॒ह्या अ॑रिष्ट॒तात॑ये।  
-यथा॒हमु॑त्त॒रोऽसा॑न्यर्य॒म्ण उ॒त सं॒विदः॑ ॥
+आ᳓ मारुक्षत् पर्णमणि᳓र् मह्या᳓ अरिष्ट᳓तातये ।  
+य᳓थाह᳓म् उत्तरो᳓ ऽसान्य् अर्यम्ण᳓ उत᳓ संवि᳓दः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -496,21 +496,21 @@ The Parna-Charm hath come to me for great security from ill. That I may be exalt
 
 ## ०६ ये धीवानो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/005_rAShTrasya_rAjA_rAjakRtashcha/06_ye_dhIvAno.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ये᳓ धी᳓वानो रथकाराः᳓ कर्मा᳓रा ये᳓ मनीषि᳓णः।  
-उपस्ती᳓न्पर्ण म᳓ह्यं त्वं स᳓र्वान्कृण्वभि᳓तो ज᳓नान् ॥
+उपस्ती᳓न्पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान्कृण्वभि᳓तो ज᳓नान् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/06_ye_dhIvAno.md">
-<details open><summary><h3>०६ ये धीवानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ये धीवानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. They that are clever chariot-makers, that are skilful smiths—subjects  
 to me do thou, O *parṇá*, make all people (*jána*) round about.
 
-##### Notes
+###### Notes
 Ppp. begins *yat takṣāṇo rath-*, and its second half-verse is *sarvāṅs  
 tvā ’nṛṇa randhayo ’pastiṁ kṛṇu medinam.* The comm. renders *dhīvānas*  
 by *dhīvarā mātsikāḥ* 'fishermen,' and gives the technical definition of  
@@ -524,10 +524,10 @@ enough correctly, by *sevārthaṁ samīpe vidyamānān upāsīnām vā.*
 Sagacious builders of the car, cleaver and skilful artisans,-- Make all the men on every side, Parna, obedient to my will
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये धीवा॑नो रथका॒राः क॒र्मारा॒ ये म॑नी॒षिणः॑।  
-उ॑प॒स्तीन्प॑र्ण॒ मह्यं॑ त्वं॒ सर्वा॑न्कृण्व॒भितो॒ जना॑न् ॥
+ये᳓ धी᳓वानो रथकाराः᳓ कर्मा᳓रा ये᳓ मनीषि᳓णः ।  
+उपस्ती᳓न् पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान् कृण्व् अभि᳓तो ज᳓नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -592,15 +592,15 @@ Sagacious builders of the car, cleaver and skilful artisans,-- Make all the men 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/07_ye_rAjAno.md">
-<details open><summary><h3>०७ ये राजानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ये राजानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. They that are kings, king-makers, that are charioteers and  
 troop-leaders—subjects to me do thou, O *parṇá*, make all people round  
 about.
 
-##### Notes
+###### Notes
 Our Bp. reads in **b** *grāma॰ṇyàḥ*, emended to *॰nyàḥ;* Kp. has  
 *grāmanyàḥ;* Op. and D. (and, so far as appears, all SPP's *pada*-mss.)  
 *grāmaṇyàḥ;* the word is divided by the RV. *pada*-text (*grāma॰nī́ḥ*),  
@@ -620,10 +620,10 @@ reported as dividing *grāma॰nyàḥ.*⌋
 The kings and makers of the kings, troop-leaders, masters of the horse, Make all the men on every side, Parna, obedient to my will.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये राजा॑नो राज॒कृतः॑ सू॒ता ग्रा॑म॒ण्य॑श्च॒ ये।  
-उ॑प॒स्तीन्प॑र्ण॒ मह्यं॒ त्वं सर्वा॑न्कृण्व॒भितो॒ जना॑न् ॥
+ये᳓ रा᳓जानो राजकृ᳓तः सूता᳓ ग्रामण्य᳙श् च ये᳓ ।  
+उपस्ती᳓न् पर्ण म᳓ह्यं त्वं᳓ स᳓र्वान् कृण्व् अभि᳓तो ज᳓नान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -689,15 +689,15 @@ The kings and makers of the kings, troop-leaders, masters of the horse, Make all
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/005_rAShTrasya_rAjA_rAjakRtashcha/08_parNo-si_tanUpAnaH.md">
-<details open><summary><h3>०८ पर्णोऽसि तनूपानः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ पर्णोऽसि तनूपानः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. *Parṇá* art thou, body-protecting; a hero, from the same womb  
 (*yóni*) with me a hero; with the year's brilliancy—therewith I bind  
 thee on, O amulet.
 
-##### Notes
+###### Notes
 Wanting in Ppp. The second pāda is damaged, in meter and in sense, by  
 the apparently intruded *vīrás.*  
   
@@ -710,10 +710,10 @@ Anukr. says: *triṅśannimittāḥ ṣaḍṛceṣu* (mss. *-ḍarc-*) *kāryā
 Thou, Parna, art my body's guard, man kin my birth to me a man. With splendour of the circling year I bind thee on me, Amulet!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒र्णोऽसि॑ तनू॒पानः॒ सयो॑निर्वी॒रो वी॒रेण॒ मया॑।  
-सं॑वत्स॒रस्य॒ तेज॑सा॒ तेन॑ बध्नामि त्वा मणे ॥
+पर्णो᳓ ऽसि तनूपा᳓नः स᳓योनिर् वीरो᳓ वीरे᳓ण म᳓या ।  
+संवत्सर᳓स्य ते᳓जसा ते᳓न बध्नामि त्वा मणे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

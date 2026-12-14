@@ -46,7 +46,7 @@ Praise of Vishnu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/154/01_viShNornu_kaM.md">
-<details open><summary><h3>०१ विष्णोर्नु कम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ विष्णोर्नु कम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -140,10 +140,10 @@ vicakramāṇáḥ ← √kramⁱ- (root)
 यो᳓ अ᳓स्कभायदु᳓त्तरँ सध᳓स्थं विचक्रमाण᳓स्त्रेधो᳓रुगायः᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णो॒र्नु कं॒ प्रा वो॑चं वी॒र्या᳡णि॒ यः पार्थि॑वानि विम॒मे रजां॑सि।  
-यो अस्क॑भाय॒दुत्त॑रं स॒धस्थं॑ विचक्रमा॒णस्त्रे॒धोरु॑गा॒यः ॥
+वि᳓ष्णोर् नु᳓ कं प्रा᳓ वोचं वीर्या᳙णि यः᳓ पा᳓र्थिवानि विममे᳓ र᳓जांसि ।  
+यो᳓ अ᳓स्कभायद् उ᳓त्तरं सध᳓स्थं विचक्रमाण᳓स् त्रेधो᳓रुगायः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -509,12 +509,12 @@ Des Vishnu Heldentaten will ich nun verkünden, der die irdischen Räume durchme
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Of Vishnu now I would speak forth the heroisms, who traversed  
 (*vi-mā*) the spaces of the earth, who established the upper station,  
 striding out triply, he the wide-going one.
 
-##### Notes
+**Notes**
 The verse is RV. i. 154. 1 (also VS. v. 18; TS. i. 2. 13³; MS. i. 2. 9,  
 all precisely like RV.), which reads at end of **a**, in different  
 order, *vīryā̀ṇi prá vocam*. *Prá* in our text is a misprint for *prá*,  
@@ -587,6 +587,20 @@ Des Vischnu grosse Thaten will ich preisen, der weit durchmessen hat der Erde R�
 
 भावार्थभाषाः -  जसा सूर्य आपल्या आकर्षणशक्तीने संपूर्ण भूगोलाला धारण करतो तसे सूर्य इत्यादी लोक, कारण व जीव यांना जगदीश्वर धारण करीत आहे. जो या असंख्य लोकांना निर्माण करतो, ज्याच्यात प्रलय होतो त्याचीच सर्वांनी उपासना केली पाहिजे. ॥ १ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P6]] विष्णोर्नुकं वीर्याणि प्रवोचं यः पार्थिवानि विममे रजाग्ंसि।  
+यो अस्कभायदुत्तरग्ं सधस्थं विचक्रमाणस्रेधोरुगायः॥  
+
+vishNOrnukam veeryANi pravOcam ya: paarthivAni vimamE rajAgumsi yO askabhayaduttaragum sadhastham vicakramANastrEdhOrugAya: --TaitthirIya Samhithai: 1.2.27 & Rg.vedam 1.154.1
+
+**MEANING**
+
+With reverence, adiyEn will describe now the brave, divine and wondrous deeds of the Lord Thrivikraman. He measured the Universes with three steps. He is the One eulogized profoundly by the sages, who had the bhAgyam to witness this great performance. This amazing Lord set in order the Earth and the other worlds, which in dimensions are like dust specks from His Thiruvadi. He stabilized the upper regions like Svargam and made them stay firm through His power.
+
+[[P7]] Lord Thrivikraman
+</details>
 </details>
 </div>
 
@@ -599,14 +613,14 @@ Des Vischnu grosse Thaten will ich preisen, der weit durchmessen hat der Erde R�
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/026_viShNuH/02_pra_tadviShNu.md">
-<details open><summary><h3>०२ प्र तद्विष्णु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्र तद्विष्णु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. So Vishnu praises forth his heroisms, like a fearful wild beast,  
 wandering, mountain-staying,—
 
-##### Notes
+###### Notes
 From distant distance may he come hither.—  
   
   
@@ -634,10 +648,10 @@ made in our text; and SPP. also follows them.
 Loud boast doth Vishnu make of this achievement, like some wild beast, dread, prowling, mountain-roaming. May he approach us from the farthest distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र तद्विष्णु॑ स्तवते वी॒र्या᳡णि मृ॒गो न भी॒मः कु॑च॒रो गि॑रि॒ष्ठाः।  
-प॑रा॒वत॒ आ ज॑गम्या॒त्पर॑स्याः ॥
+प्र᳓ त᳓द् वि᳓ष्णु स्तवते वीर्या᳙णि मृगो᳓ न᳓ भीमः᳓ कुचरो᳓ गिरिष्ठाः᳓ ।  
+पराव᳓त आ᳓ जगम्यात् प᳓रस्याः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -703,13 +717,13 @@ Loud boast doth Vishnu make of this achievement, like some wild beast, dread, pr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/026_viShNuH/03_yasyoruShu_triShu.md">
-<details open><summary><h3>०३ यस्योरुषु त्रिषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्योरुषु त्रिषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Upon whose three wide out-stridings dwell all beings.
 
-##### Notes
+###### Notes
 Widely, O Vishnu, stride out; widely make us to dwell; drink the ghee, O  
 thou ghee-wombed one; prolong the master of the sacrifice on and on.  
   
@@ -732,11 +746,11 @@ variants (only TS. combines *naḥ kṛdhi* in **b**, and MS. reads
 Thou within whose three wide-extended paces all worlds and creatures have their habitation, Drink oil, thou homed in oil! promote the sacrificer more and more.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यो॒रुषु॑ त्रि॒षु वि॒क्रम॑णेष्वधिक्षि॒यन्ति॒ भुव॑नानि॒ विश्वा॑।  
-उ॒रु वि॑ष्णो॒ वि क्र॑मस्वो॒रु क्षया॑य नस्कृधि।  
-घृ॒तं घृ॑तयोने पिब॒ प्रप्र॑ य॒ज्ञप॑तिं तिर ॥
+य᳓स्योरु᳓षु त्रिषु᳓ विक्र᳓मनेष्व् अधिक्षिय᳓न्ति भु᳓वनानि वि᳓श्वा ।  
+उरु᳓ विष्णो वि᳓ क्रमस्वोरु᳓ क्ष᳓याय नस् कृधि ।  
+घृतं᳓ घृतयोने पिब प्र᳓प्र यज्ञ᳓पतिं तिर ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -753,6 +767,7 @@ Thou within whose three wide-extended paces all worlds and creatures have their 
 - भु᳓वनानि
 - वि᳓श्वा (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - उरु᳓
+- विष्णो
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - क्रमस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उरु᳓
@@ -806,7 +821,7 @@ Thou within whose three wide-extended paces all worlds and creatures have their 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/17_idaM_viShNurvi.md">
-<details open><summary><h3>०४ इदं विष्णुर्वि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इदं विष्णुर्वि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -880,10 +895,10 @@ sámūḷham ← √vah- (root)
 स᳓मूढमस्य पाँसुरे᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दा।  
-समू॑ढमस्य पांसु॒रे ॥
+इदं᳓ वि᳓ष्णुर् वि᳓ चक्रमे त्रेधा᳓ नि᳓ दधे पदा᳓ ।  
+स᳓मूढम् अस्य पंसुरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -1110,11 +1125,11 @@ Vishnu hat dieses All ausgeschritten, dreimal hat er seine Spur hinterlassen. In
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Here Vishṇu strode out; thrice he set down his steps; \[it is\]  
 collected in his dust.
 
-##### Notes
+**Notes**
 This and the three following verses form one connected passage also in  
 RV. (i. 22. 17-20) and SV. (ii. 1019-22), but not in the other texts in  
 which they are, in part or all, found. In this verse, RV.SV. read  
@@ -1196,6 +1211,22 @@ Vischnu durchschritt die ganze Welt, trat dreimal nieder mit dem Fuss, An seinem
 
 टिप्पणी:   यापैकी आकाशात राहणारे वायूच्या आधारे कारणरूप आहेत. तेच पृथ्वी व सूर्य इत्यादींना वाढविणारे आहे. ईश्वराखेरीज कोणीही हे जग उत्पन्न करण्यास समथ नाही, कारण असे कुणाचेच सामर्थ्य नाही. ॥ १७ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P15]] इदं विष्णुर्विचक्रमे त्रेधा निदधे पदम्।  
+समूढमस्य पाग्ंसुरे॥  
+idam vishNurvihakramE thrEdhA nidadhE padam ।  
+samUDhamasya paagumsurE ॥  
+
+--Rg Vedam: I.22.17
+
+**MEANING**
+
+“The Omnipresent and the all-powerful Lord dominates over all the three regions, earth, mid-region and the celestial. His one step is deeply rooted in the deep dark mystery, beyond the knowledge of mankind.”
+
+The Lord used three steps to measure the Universe at every level (trEdhA nidadhE padam). This earth filled with dust is brilliantly administered by the Lord. “SamUDhamasya paagumsurE (enveloped in dust)”: Here, niruktham says that the usage is metaphorical (i.e.), the foot steps of the Lord are not visible, as if they are enveloped in dust.
+</details>
 </details>
 </div>
 
@@ -1208,7 +1239,7 @@ Vischnu durchschritt die ganze Welt, trat dreimal nieder mit dem Fuss, An seinem
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/18_trINi_padA.md">
-<details open><summary><h3>०५ त्रीणि पदा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्रीणि पदा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -1280,10 +1311,10 @@ dhármāṇi ← dhárman- (nominal stem)
 अतो॒ धर्मा॑णि धा॒रय॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॑ प॒दा वि च॑क्रमे॒ विष्णु॑र्गो॒पा अदा॑भ्यः।  
-इ॒तो धर्मा॑णि धा॒रय॑न् ॥
+त्री᳓णि पदा᳓ वि᳓ चक्रमे वि᳓ष्णुर् गोपा᳓ अ᳓दाभ्यः ।  
+इतो᳓ ध᳓र्माणि धार᳓यन् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1548,11 +1579,11 @@ Drei Schritte schritt er aus, der untrügliche Wächter Vishnu, von dort die Ges
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Three steps Vishnu strode out, the unharmable shepherd, ordaining  
 (*dhṛ*) here (*itás*) \[his\] ordinances.
 
-##### Notes
+**Notes**
 RV.SV. read *átas* at beginning of **c**, and VS. (xxxiv. 43) agrees  
 with them; TB. (ii. 4. 6¹) has instead *tátas*. It seems hardly possible  
 to give *itás* its distinctive meaning 'from here'; but Henry combines  
@@ -1623,6 +1654,26 @@ Drei Schritte hat durchschritten er, Vischnu, der nie getäuschte Hirt, Die Stü
 
 भावार्थभाषाः -  ईश्वराने धारण केल्याशिवाय कोणत्याही पदार्थाचे अस्तित्त्व टिकू शकत नाही. त्याच्या रक्षणाखेरीज कुणाच्याही व्यवहाराची सिद्धी होऊ शकत नाही. ॥ १८ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P16]] त्रीणि पदा विचक्रमे विष्णुर्गोपा अदाभ्यः।  
+ततो धर्माणि धारयन्॥  
+trINi padA vicakramE vishNurgOpA adAbhya: ।  
+tatO dharmANi dhArayan ॥  
+
+-- Rg Vedam: I.22.18
+
+**MEANING**
+
+“The Omnipresent Lord, the preserver of the indomitable, created all the three regions, Earth, the mid-region and the celestial. He sustains and preserves the sanctity of all vital functions that keep life pulsating”.
+
+The other interpretation is: Our Lord Thrivikraman, who can not be subdued by anyone, took back from MahA Bali the Universe through the ruse of request of three steps of land as dhAnam and saved the world from his excesses.
+
+He could then let the dEvAs receive the Havis and through that anugraham protected the dharmams based on Yaagams.
+
+“Took back the universe”
+</details>
 </details>
 </div>
 
@@ -1636,7 +1687,7 @@ Drei Schritte hat durchschritten er, Vischnu, der nie getäuschte Hirt, Die Stü
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/19_viShNoH_karmANi.md">
-<details open><summary><h3>०६ विष्णोः कर्माणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ विष्णोः कर्माणि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -1698,10 +1749,10 @@ yújyaḥ ← yújya- (nominal stem)
 इन्द्र॑स्य॒ युज्यः॒ सखा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णोः॒ कर्मा॑णि पश्यत॒ यतो॑ व्र॒तानि॑ पस्प॒शे।  
-इन्द्र॑स्य॒ युज्यः॒ सखा॑ ॥
+वि᳓ष्णोः क᳓र्माणि पश्यत य᳓तो व्रता᳓नि पस्पशे᳓ ।  
+इ᳓न्द्रस्य यु᳓ज्यः स᳓खा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2010,11 +2061,11 @@ Schaut die Werke des Vishnu, von wo aus er auf seine Gebote acht gibt, des Indra
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Behold ye the deeds of Vishṇu, from where he beholds \[your\] courses  
 (*vratá*), \[he\] Indra's suitable companion.
 
-##### Notes
+**Notes**
 Or *yátas* in **b** may mean simply 'as.' Not only RV.SV., but also the  
 other texts containing this verse (VS. vi. 4 et al.; TS. 1. 3. 6²; MS.  
 i. 2. 14), have the same readings with ours. The comm. explains  
@@ -2111,6 +2162,24 @@ Des Vischnu Thaten schauet an, durch die die Ordnungen er sah, Des Indra eng ver
 
 भावार्थभाषाः -  ज्या कारणांपासून (प्रकृतीपासून) सर्वांचा मित्र असलेल्या जगदीश्वराने पृथ्वी इत्यादी लोक तसेच जीवांच्या साधनांसह शरीरे उत्पन्न केलेली आहेत, त्याद्वारे सर्व प्राणी आपापले कार्य करण्यास समर्थ होतात. ॥ १९ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P17]] विष्णोः कर्माणि पश्यत यतो व्रतानि पस्पशे।  
+इन्द्रस्य युज्यः सखा॥  
+vishNO: karmANi paSyata yatO vratAni paspaSE ।  
+indrasya yujya: sakhA ॥  
+
+--Rg Vedam: I.22.19
+
+**MEANING**
+
+“Behold the marvelous creations of the Omnipresent Lord, who fulfils our noble aspirations. He is a true friend of the Soul (Jeevan)”.
+
+The Other interpretation is: Oh People of the World! Enjoy witnessing the divine activities of the Lord. Through these divine acts, the Lord facilitates the initiation of vrathams done by the humans without fear. This Thrivikraman is an inseparable friend and helper of Indhran.
+
+Thirukovalur Ayan (Thanks SrI Gopal (gopalramanuja@gmail.com)
+</details>
 </details>
 </div>
 
@@ -2124,7 +2193,7 @@ Des Vischnu Thaten schauet an, durch die die Ordnungen er sah, Des Indra eng ver
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/022/20_tadviShNoH_paramaM.md">
-<details open><summary><h3>०७ तद्विष्णोः परमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ तद्विष्णोः परमम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विष्णुः
@@ -2234,10 +2303,10 @@ iva ← iva (invariable)
 ह- तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः दिवीव चक्षुराततमिति ॥ १८ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्विष्णोः॑ पर॒मं प॒दं सदा॑ पश्यन्ति सू॒रयः॑।  
-दि॒वी᳡व॒ चक्षु॒रात॑तम् ॥
+त᳓द् वि᳓ष्णोः परमं᳓ पदं᳓ स᳓दा पश्यन्ति सूर᳓यः ।  
+दिवी᳓व च᳓क्षुर् आ᳓ततम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2276,6 +2345,12 @@ iva ← iva (invariable)
 तत्। विष्णोः॑। प॒र॒मम्। प॒दम्। सदा॑। प॒श्य॒न्ति॒। सू॒रयः॑। दि॒वी᳙वेति॑ दिविऽइ॑व। चक्षुः॑। आत॑त॒मित्यात॑तम्। ५।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- दिवी᳙वेति दिवि-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- आ᳓ततम् (गतिरनन्तरः पा॰ ६.२.४९)
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 सत्। विष्णोः॑। प॒र॒मम्। प॒दम्। सदा॑। प॒श्य॒न्ति॒। सू॒रयः॑। दि॒वी᳙वेति॑ दिविऽइ॑व। चक्षुः॑। आत॑त॒मित्यात॑तम्। ६।
@@ -2284,6 +2359,8 @@ iva ← iva (invariable)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - स᳓त्
+- दिवी᳙वेति दिवि-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- आ᳓ततम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
@@ -2586,11 +2663,11 @@ he means to say when he says, 'The wise ever behold that highest step of Vishṇ
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. That highest step of Vishṇu the patrons (*sūrí*) ever behold, like an  
 eye stretched on the sky.
 
-##### Notes
+**Notes**
 In all the texts, this verse is given in connection with the preceding  
 one. RV.SV., and also VS. (vi. 5), have precisely our text; TS. (i. 3.  
 6² et al.) differs only by accenting, according to its usage, *divī́  
@@ -2667,6 +2744,22 @@ Auf ihn, des Vischnu höchsten Tritt; der wie des Himmels Auge glänzt, Schaun f
 
 टिप्पणी:   या मंत्रात ‘परमम्’ पदम् या पदाचा अर्थ युरोपियन विल्सन साहेबांनी स्वर्ग होऊ शकत नाही, असे म्हटले आहे. हा त्यांचा भ्रम आहे. कारण परमपदाचा अर्थ स्वर्गच आहे. ॥ २० ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P18]] तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः।  
+दिवीव चक्षुराततम्॥  
+tad vishNO: paramam padam sadA pasyanti sooraya: ।  
+divIva cakshurAtatam ॥  
+
+--Rg Vedam: I.22.20
+
+**MEANING**
+
+“The wise and true seekers realize the Lord through meditation within their own self; they see Him vividly as the eye ranges over the sky”.
+
+antaryAmi (thanks madhavapriya devidAsi)
+</details>
 </details>
 </div>
 
@@ -2679,15 +2772,15 @@ Auf ihn, des Vischnu höchsten Tritt; der wie des Himmels Auge glänzt, Schaun f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/026_viShNuH/08_divo_viShNa.md">
-<details open><summary><h3>०८ दिवो विष्ण ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ दिवो विष्ण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. From the sky, O Vishṇu, or also from the earth; from the great wide  
 atmosphere, O Vishṇu, fill thy hands abundantly with good things; reach  
 forth hither from the right, hither also from the left.
 
-##### Notes
+###### Notes
 The verse is found also in VS. (v. 19), TS. (i. 2. 13²), and MS. (i. 2.  
 9). VS.TS. insert *vā* after *divás* in **a** and *mahás* in **b**, and  
 TS. reads *utá vā* for *urós* in **b**, while MS. has, for **b**, *urór  
@@ -2724,10 +2817,10 @@ fill your hands with many treasures, bestow from the right and from the left!
 fill your hands with many treasures, bestow [them] from the right and from the left!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो वि॑ष्ण उ॒त वा॑ पृ॑थि॒व्या म॒हो वि॑ष्ण उ॒रोर॒न्तरि॑क्षात्।  
-हस्तौ॑ पृणस्व ब॒हुभि॑र्वस॒व्यैरा॒प्रय॑च्छ॒ दक्षि॑णा॒दोत स॒व्यात् ॥
+दिवो᳓ विष्ण उत᳓ पृथिव्या᳓ महो᳓ विष्ण उरो᳓र् अन्त᳓रिक्षात् ।  
+ह᳓स्तौ पृणस्व बहु᳓भिर् वसव्यै᳓र् आप्र᳓यछ द᳓क्षिणाद् ओ᳓त᳓ सव्या᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -2756,10 +2849,12 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - दिवः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
+- विष्णो
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - वा (अनुदात्तम्, पा॰ ८.१.१८)
 - पृथिव्याः᳓
 - महः᳓
+- विष्णो
 - उरोः᳓
 - अन्त᳓रिक्षात्
 - ह᳓स्तौ (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -2781,8 +2876,6 @@ fill your hands with many treasures, bestow [them] from the right and from the l
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- विष्णो
-- विष्णो
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - यच्छ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>

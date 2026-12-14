@@ -46,14 +46,14 @@ A charm for a prince's prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/01_vi_te.md">
-<details open><summary><h3>०१ वि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I loosen off thy strap, off thy harness, off thy halter; be thou just  
 here, unfailing, O Agni.
 
-##### Notes
+###### Notes
 TS. (i. 6.4³) and MS. (i. 4. 1) have a verse corresponding to the first  
 part of this and the second half of the next following verse: the first  
 half reads thus: *ví te muñcāmi raśanā́* (MS. *-nāṁ*) *ví raśmī́n ví  
@@ -70,10 +70,10 @@ sticks of *paridhi* as intended by the harness etc.
 I free thee from the cord, I loose the bond, I loose the fastening. Even here, perpetual, Agni, wax thou strong.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॑ मुञ्चामि रश॒नां वि योक्त्रं॒ वि नि॒योज॑नम्।  
-इ॒हैव त्वमज॑स्र एध्यग्ने ॥
+वि᳓ ते मुञ्चामि रशनां᳓ वि᳓ यो᳓क्त्रं वि᳓ नियो᳓जनम् ।  
+इहै᳓व᳓ त्व᳓म् अ᳓जस्र एध्य् अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,16 +138,16 @@ I free thee from the cord, I loose the bond, I loose the fastening. Even here, p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/078_vandamochanam/02_asmai_xatrANi.md">
-<details open><summary><h3>०२ अस्मै क्षत्राणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अस्मै क्षत्राणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thee, O Agni, maintaining dominions for this man, I harness (*yuj*)  
 with the incantation of the gods; shine thou unto us here excellent  
 property; mayest thou proclaim this man as oblation-giver among the  
 deities.
 
-##### Notes
+###### Notes
 The second half-verse is given quite differently by TS. and MS. (as  
 above): thus, *dhattā́d asmā́su* (MS. *asmábhyaṁ*) *dráviṇaṁ yác ca* (MS.  
 *dráviṇe ’há*) *bhadrám prá ṇo* (MS. *mā*) *brūtād bhāgadhā́n* (MS.  
@@ -161,10 +161,10 @@ value was *-viṇam*, and this the translation assumes.
 I with celestial prayer appoint thee, Agni, maintainer of this man in princely powers. Here brightly shine for us with wealth: declare thou to Gods this favoured giver of oblations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै क्ष॒त्राणि॑ धा॒रय॑न्तमग्ने यु॒नज्मि॑ त्वा॒ ब्रह्म॑णा॒ दैव्ये॑न।  
-दी॑दि॒ह्य१॒॑स्मभ्यं॒ द्रवि॑णे॒ह भ॒द्रं प्रेमं वो॑चो हवि॒र्दां दे॒वता॑सु ॥
+अस्मै᳓ क्षत्रा᳓णि धार᳓यन्तम् अग्ने युन᳓ज्मि त्वा ब्र᳓ह्मणा दै᳓व्येन ।  
+दीदिह्य् अ᳙स्म᳓भ्यं द्र᳓विणेह᳓ भद्रं᳓ प्रे᳓मं᳓ वोचो हविर्दा᳓म् देव᳓तासु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

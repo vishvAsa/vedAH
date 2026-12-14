@@ -46,15 +46,15 @@ A hymn to Agni for protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/01_divaspRthivyAH_paryantarixAdvanaspatibhyo.md">
-<details open><summary><h3>०१ दिवस्पृथिव्याः पर्यन्तरिक्षाद्वनस्पतिभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दिवस्पृथिव्याः पर्यन्तरिक्षाद्वनस्पतिभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Forth from the sky, from the earth, from the atmosphere, out of the  
 forest trees, the herbs—whithersoever borne, O Jātavedas, come thou,  
 enjoying, thence to us.
 
-##### Notes
+###### Notes
 The translation implies emendation to *jātavedas*, voc., in **c**. SPP.  
 reads in **d** *táta stutó j-*, with nearly all the mss.; one or two  
 read *tátas-tato j-*; ⌊this report coincides virtually with the *Index*,  
@@ -77,10 +77,10 @@ agrees with TB. ⌊precisely: reading *sambabhūtha*⌋.
 Whithersoe'er, from sky, earth, air's mid-regions from plants ands herbs, from tall trees, Jatavedas. Is carried here and there to divers places, even thence come thou to us with loving-kindness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वस्पृ॑थि॒व्याः पर्य॒न्तरि॑क्षा॒द्वन॒स्पति॑भ्यो॒ अध्योष॑धीभ्यः।  
-यत्र॑यत्र॒ विभृ॑तो जा॒तवे॑दा॒स्तत॑ स्तु॒तो जु॒षमा॑णो न॒ एहि॑ ॥
+दिव᳓स् पृथिव्याः᳓ प᳓र्य् अन्त᳓रिक्षाद् व᳓नस्प᳓तिभ्यो अ᳓ध्य् ओ᳓षधीभ्यः ।  
+य᳓त्रयत्र वि᳓भृतो जात᳓वेदास् त᳓त स्तुतो᳓ जुष᳓माणो न ए᳓हि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,15 +177,15 @@ Whithersoe'er, from sky, earth, air's mid-regions from plants ands herbs, from t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/02_yaste_apsu.md">
-<details open><summary><h3>०२ यस्ते अप्सु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यस्ते अप्सु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What thy greatness is in the waters, what in the woods, what in the  
 herbs, in the cattle, within the waters—all thy bodies (*tanū́*), O Agni,  
 grasp together; with them come to us, a giver of property, unfailing.
 
-##### Notes
+###### Notes
   
   
   
@@ -204,10 +204,10 @@ double sandhi (as often in Ppp.).⌋
 All majesty of thine in floods, in forest, in plants, in cattle, in the depths of waters Closely uniting all thy forms, O Agni, come unto us wealth-giv- ing, undecaying.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ अ॒प्सु म॑हि॒मा यो वने॑षु॒ य ओष॑धीषु प॒शुष्व॒प्स्व१॒॑न्तः।  
-अग्ने॒ सर्वा॑स्त॒न्वः१॒॑ सं र॑भस्व॒ ताभि॑र्न॒ एहि॑ द्रविणो॒दा अज॑स्रः ॥
+य᳓स् ते अप्सु᳓ महिमा᳓ यो᳓ व᳓नेषु य᳓ ओ᳓षधीषु पशु᳓ष्व् अप्स्व् अ᳙न्तः᳓ ।  
+अ᳓ग्ने स᳓र्वास् तन्व᳙१ः सं᳓ रभस्व ता᳓भिर् न ए᳓हि द्रविणोदा᳓ अ᳓जस्रः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -280,15 +280,15 @@ All majesty of thine in floods, in forest, in plants, in cattle, in the depths o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/03_yaste_deveShu.md">
-<details open><summary><h3>०३ यस्ते देवेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्ते देवेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. What thy heavenly (*svargá*) greatness is, among the gods, what body  
 of thine entered into the Fathers, what prosperity of thine was spread  
 among men (*manuṣyà*)—therewith, O Agni, assign wealth to us.
 
-##### Notes
+###### Notes
 The translation implies at end of **a** *svargás* ⌊so SPP.⌋; our text  
 has *-gé* on the authority of only a single ms., and against the comm.  
 ⌊*svargaḥ*⌋ and the parallel texts ⌊*suvargáḥ*⌋ as found in TB. (in i.  
@@ -304,10 +304,10 @@ the redundant syllable in **c**.
 Thy majesty among the Gods in Svarga, thy body which hath past into the Fathers. Thy plenty far-diffused mid human beings, even with this, O Agni, give us riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ दे॒वेषु॑ महि॒मा स्व॒र्गो या ते॑ त॒नूः पि॒तृष्वा॑वि॒वेश॑।  
-पुष्टि॒र्या ते॑ मनु॒ष्ये᳡षु पप्र॒थेऽग्ने॒ तया॑ र॒यिम॒स्मासु॑ धेहि ॥
+य᳓स् ते देवे᳓षु महिमा᳓ स्वर्गो᳓ या᳓ ते तनुः᳓ पितृ᳓ष्व् आविवे᳓श ।  
+पु᳓ष्टिर् या᳓ ते मनुष्ये᳙षु पप्रथे᳓ ऽग्ने त᳓या रयि᳓म् अस्मा᳓सु धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -378,16 +378,16 @@ Thy majesty among the Gods in Svarga, thy body which hath past into the Fathers.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/003_jAtavedAH/04_shrutkarNAya_kavaye.md">
-<details open><summary><h3>०४ श्रुत्कर्णाय कवये ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ श्रुत्कर्णाय कवये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. To him of hearing ears, the poet, worthy to be known, I apply for  
 gifts (*rātí*) with words, with speeches; whence \[there is\] fear, be  
 there no fear for us; pacify (*ava-yaj*), O Agni, the wrath (*héḍas*) of  
 the gods.
 
-##### Notes
+###### Notes
 The verse is found also in Āp. xiv. 17. 1, but with very different  
 **b**: *namobhir nākam upa yāmi śaṅsan;* with *tat kṛdkī naḥ* at end of  
 **c**; and, for **d**, *‘gne devānām ava heḍa iyakṣva:* cf. also Āp. v.  
@@ -400,10 +400,10 @@ The verse is found also in Āp. xiv. 17. 1, but with very different
 To him the wise, the famous, swift to listen, with words and verses I come nigh for bounty. May we be safe from threatening danger. Soften by sacrifice the- wrath of Gods, O Agni.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श्रुत्क॑र्णाय क॒वये॒ वेद्या॑य॒ वचो॑भिर्वा॒कैरुप॑ यामि रा॒तिम्।  
-यतो॑ भ॒यमभ॑यं॒ तन्नो॑ अ॒स्त्वव॑ दे॒वानां॑ यज॒ हेडो॑ अग्ने ॥
+श्रु᳓त्कर्णाय कव᳓ये वे᳓द्याय व᳓चोभिर् वाकै᳓र् उ᳓प यामि राति᳓म् ।  
+य᳓तो भय᳓म् अ᳓भयं त᳓न् नो अस्त्व् अ᳓व देवा᳓नां यज हे᳓डो अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

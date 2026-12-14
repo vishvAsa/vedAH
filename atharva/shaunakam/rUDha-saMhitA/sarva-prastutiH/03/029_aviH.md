@@ -42,16 +42,16 @@ On the means to obtain immunity from taxation in the next world
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/01_yadrAjAno_vibhajanta.md">
-<details open><summary><h3>०१ यद्राजानो विभजन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यद्राजानो विभजन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What the kings share among themselves—the sixteenth of what is  
 offered-and-bestowed—yon assessors (*sabhāsád*) of Yama: from that the  
 white-footed sheep, given \[as\] ancestral offering (*svadhā́*),  
 releases.
 
-##### Notes
+###### Notes
 By this offering, one is released from the payment otherwise due to  
 Yama's councilors on admission into the other world: the ideas are not  
 familiar from other parts of the mythology and ritual. ⌊But cf.  
@@ -70,10 +70,10 @@ reads in **b** *-pūrttásya;* ⌊for consistency, delete one *t*⌋.
 When yonder kings who sit beside Yama divide among them- selves the sixteenth part of hopes fulfilled, A ram bestowed as sacrifice, white-footed, frees us from the tax.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्राजा॑नो वि॒भज॑न्त इष्टापू॒र्तस्य॑ षोड॒शं य॒मस्या॒मी स॑भा॒सदः॑।  
-अवि॒स्तस्मा॒त्प्र मु॑ञ्चति द॒त्तः शि॑ति॒पात्स्व॒धा ॥
+य᳓द् रा᳓जानो विभ᳓जन्त इष्टापूर्त᳓स्य षोडश᳓म् यम᳓स्यामी᳓ सभास᳓दः ।  
+अ᳓विस् त᳓स्मात् प्र᳓ मुञ्चति दत्तः᳓ शितिपा᳓त् स्वधा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ When yonder kings who sit beside Yama divide among them- selves the sixteenth pa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/02_sarvAnkAmAnpUrayatyAbhavanprabhavanbhavan.md">
-<details open><summary><h3>०२ सर्वान्कामान्पूरयत्याभवन्प्रभवन्भवन् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सर्वान्कामान्पूरयत्याभवन्प्रभवन्भवन् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. All desires (*kā́ma*) it fulfils, arising (*ā-bhū*), coming forth  
 (*pra-bhū*), becoming (*bhū*); \[as\] fulfiller of designs, the  
 white-footed sheep, being given, is not exhausted (*upa-das*).
 
-##### Notes
+###### Notes
 The precise sense of the three related participles in **b** is very  
 questionable (Weber renders "da seiend, tüchtig, und kräftig"; Ludwig,  
 "kommend, entstehend, lebend"); the comm. says "permeating, capable ⌊of  
@@ -159,10 +159,10 @@ rewarding⌋, increasing."
 He satisfies each hope and want, prevailing, present and pre- pared. The wish-fulfilling ram, bestowed, white-footed is exhaustless still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒न्कामा॑न्पूरयत्या॒भव॑न्प्र॒भव॒न्भव॑न्।  
-आ॑कूति॒प्रोऽवि॑र्द॒त्तः शि॑ति॒पान्नोप॑ दस्यति ॥
+स᳓र्वान् का᳓मान् पूरयत्य् आभ᳓वन् प्रभ᳓वन् भ᳓वन् ।  
+आकूतिप्रो᳓ ऽविर् दत्तः᳓ शितिपा᳓न्न् नो᳓प दस्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,14 +226,14 @@ He satisfies each hope and want, prevailing, present and pre- pared. The wish-fu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/03_yo_dadAti.md">
-<details open><summary><h3>०३ यो ददाति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो ददाति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let earth accept thee, this great atmosphere; let me not, having  
 accepted, be parted with breath, nor with self, nor with progeny.
 
-##### Notes
+###### Notes
 Addressed to the thing accepted (*he deya dravya*, comm.). The Anukr.  
 regards pāda **c** as ending with *ātmánā*, and the *pada*-text divides  
 at the same place.
@@ -244,10 +244,10 @@ at the same place.
 He who bestows a white-hooved ram, adequate to the place he holds. Ascends to the celestial height, the heaven where tribute is not paid to one more mighty by the weak.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो ददा॑ति शिति॒पाद॒मविं॑ लो॒केन॒ संमि॑तम्।  
-स नाक॑म॒भ्यारो॑हति॒ यत्र॑ शु॒ल्को न क्रि॒यते॑ अब॒लेन॒ बली॑यसे ॥
+यो᳓ द᳓दाति शितिपा᳓दम् अ᳓विं लोके᳓न सं᳓मितम् ।  
+स᳓ ना᳓कम् अभ्या᳓रोहति य᳓त्र शुल्को᳓ न᳓ क्रिय᳓ते अबले᳓न ब᳓लीयसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -313,15 +313,15 @@ He who bestows a white-hooved ram, adequate to the place he holds. Ascends to th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/04_panchApUpaM_shitipAdamavim.md">
-<details open><summary><h3>०४ पञ्चापूपं शितिपादमविम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पञ्चापूपं शितिपादमविम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The white-footed sheep, accompanied with five cakes, commensurate  
 with \[his\] world, the giver lives upon, \[as\] unexhausted in the  
 world of the Fathers.
 
-##### Notes
+###### Notes
 That is ⌊the giver lives upon the sheep⌋, as an inexhaustible supply for  
 his needs. The comm. explains **d** by *vasvādirūpam prāptānāṁ  
 somalokākhye sthāne.*
@@ -332,10 +332,10 @@ somalokākhye sthāne.*
 He who bestows a white-hooved ram, adequate to the place he holds. Offered with five cakes, lives on that, unwasting, in the Fathers' world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्चा॑पूपं शिति॒पाद॒मविं॑ लो॒केन॒ संमि॑तम्।  
-प्र॑दा॒तोप॑ जीवति पितॄ॒णां लो॒केऽक्षि॑तम् ॥
+प᳓ञ्चापूपं शितिपा᳓दम् अ᳓विं लोके᳓न सं᳓मितम् ।  
+प्रदातो᳓प जीवति पितॄणां᳓ लोके᳓ ऽक्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -397,15 +397,15 @@ He who bestows a white-hooved ram, adequate to the place he holds. Offered with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/05_panchApUpaM_shitipAdamavim.md">
-<details open><summary><h3>०५ पञ्चापूपं शितिपादमविम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पञ्चापूपं शितिपादमविम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The white-footed sheep, accompanied with five cakes, commensurate  
 with \[his\] world, the giver lives upon, \[as\] unexhausted in the sun  
 and moon.
 
-##### Notes
+###### Notes
 The five cakes are those laid on the victim as prescribed in Kāuś. (see  
 above). In our edition, *sūryamāsáyor* is a misprint for *sūryām-*.
 </details>
@@ -415,10 +415,10 @@ above). In our edition, *sūryamāsáyor* is a misprint for *sūryām-*.
 He who bestows a white-hooved ram, adequate to the place he holds, Offered with five cakes, lives on that, wasteless, while Sun and. Moon endure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पञ्चा॑पूपं शिति॒पाद॒मविं॑ लो॒केन॒ संमि॑तम्।  
-प्र॑दा॒तोप॑ जीवति सूर्यामा॒सयो॒रक्षि॑तम् ॥
+प᳓ञ्चापूपं शितिपा᳓दम् अ᳓विं लोके᳓न सं᳓मितम् ।  
+प्रदातो᳓प जीवति सूर्यामास᳓योर् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -479,15 +479,15 @@ He who bestows a white-hooved ram, adequate to the place he holds, Offered with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/06_ireva_nopa.md">
-<details open><summary><h3>०६ इरेव नोप ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इरेव नोप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Like refreshing drink (*írā*), it is not exhausted; like the ocean, a  
 great draught (*páyas*); like the two jointly-dwelling gods, the  
 white-footed one is not exhausted.
 
-##### Notes
+###### Notes
 The comparison in **c** is so little apt that what it refers to is hard  
 to see: the comm. regards the Aśvins as intended, and Weber does the  
 same, understanding *savāsín* as "dressed alike" (the comm. says  
@@ -502,10 +502,10 @@ contraction *samudrá ’va* in **b**.
 Like a refreshing draught, like sea, the mighty flood, he faileth not. Like the two Gods whose home is one, the ram white-footed, faileth not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इरे॑व॒ नोप॑ दस्यति समु॒द्र इ॑व॒ पयो॑ म॒हत्।  
-दे॒वौ स॑वा॒सिना॑विव शिति॒पान्नोप॑ दस्यति ॥
+इ᳓रेव नो᳓प दस्यति समुद्र᳓ इव प᳓यो मह᳓त् ।  
+देवौ᳓ सवासि᳓नाव् इव शितिपा᳓न् नो᳓प दस्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -570,15 +570,15 @@ Like a refreshing draught, like sea, the mighty flood, he faileth not. Like the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/07_ka_idam.md">
-<details open><summary><h3>०७ क इदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ क इदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Who hath given this to whom? Love hath given unto love; love \[is\]  
 giver, love acceptor; love entered into the ocean; with love I accept  
 thee; love, that for thee!
 
-##### Notes
+###### Notes
 ⌊Not metrical.⌋ This "verse" and the following appear to have nothing to  
 do with the preceding part of the hymn, which has 6 vss.\* (according to  
 the norm of this book). This "verse" is found in a whole series of  
@@ -608,11 +608,11 @@ introduction to this hymn.⌋
 Whose gift was this, and given to whom? Kama to Kama gave the gift. Kama is giver, Kama is receiver. Kama has passed into the sea. Through Kama do I take thee to myself. O Kama, this is thine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क इ॒दं कस्मा॑ अदा॒त्कामः॒ कामा॑यादात्।  
-कामो॑ दा॒ता कामः॑ प्रतिग्रही॒ता कामः॑ समु॒द्रमा वि॑वेश।  
-कामे॑न त्वा॒ प्रति॑ गृह्णामि॒ कामै॒तत्ते॑ ॥
+क᳓ इदं᳓ क᳓स्मा अदात् का᳓मः का᳓मायादात् ।  
+का᳓मो दाता᳓ का᳓मः प्रतिग्रहीता᳓ का᳓मः समुद्र᳓म् आ᳓ विवेश ।  
+का᳓मेन त्वा प्र᳓ति गृह्णामि का᳓मैत᳓त् ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -685,7 +685,7 @@ Whose gift was this, and given to whom? Kama to Kama gave the gift. Kama is give
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/029_aviH/08_bhUmiShTvA_prati.md">
-<details open><summary><h3>०८ भूमिष्ट्वा प्रति ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ भूमिष्ट्वा प्रति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 भूमि॑ष्ट्वा॒ प्रति॑ गृह्णात्व॒न्तरि॑क्षमि॒दं म॒हत्।  
@@ -698,10 +698,10 @@ Whose gift was this, and given to whom? Kama to Kama gave the gift. Kama is give
 माहं प्रा॒णेन॒ मात्मना॒ मा प्र॒जया॑ प्रति॒गृह्य॒ वि रा॑धिषि ॥८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमि॑ष्ट्वा॒ प्रति॑ गृह्णात्व॒न्तरि॑क्षमि॒दं म॒हत्।  
-माहं प्रा॒णेन॒ मात्मना॒ मा प्र॒जया॑ प्रति॒गृह्य॒ वि रा॑धिषि ॥
+भू᳓मिष् ट्वा प्र᳓ति गृह्णात्व् अन्त᳓रिक्षम् इदं᳓ मह᳓त् ।  
+मा᳓हं᳓ प्राणे᳓न मा᳓त्म᳓ना मा᳓ प्रज᳓या प्रतिगृ᳓ह्य वि᳓ राधिषि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

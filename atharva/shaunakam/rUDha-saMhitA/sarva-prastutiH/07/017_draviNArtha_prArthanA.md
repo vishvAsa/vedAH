@@ -43,14 +43,14 @@ A prayer for wealth and children
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/017_draviNArtha_prArthanA/01_dhAtA_dadhAtu.md">
-<details open><summary><h3>०१ धाता दधातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ धाता दधातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Dhātar assign (*dhā*) to us wealth, \[he\] being master (*īś*),  
 lord of the moving creation; let him yield to us with fulness.
 
-##### Notes
+###### Notes
 Literally (at the end) 'with full,' to which the comm. supplies  
 *dhanena*. Ppp. shows no variants. TS. (ii. 4. 5¹ et al.) has *dadātu*  
 in **a**, and *vāvanat* for *yachatu* at the end. MS. ⌊iv. 12. 6⌋ has  
@@ -62,10 +62,10 @@ only **a** (with *dadhātu*), combining it with our 2 **b-d**.
 May the Ordainer give us wealth, Lord, ruler of the world of life: with full hand may he give to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता द॑धातु नो र॒यिमीशा॑नो॒ जग॑त॒स्पतिः॑।  
-स नः॑ पू॒र्णेन॑ यच्छतु ॥
+धाता᳓ दधातु नो रयि᳓म् ई᳓शानो ज᳓गतस् प᳓तिः ।  
+स᳓ नः पूर्णे᳓न यछतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,14 +127,14 @@ May the Ordainer give us wealth, Lord, ruler of the world of life: with full han
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/017_draviNArtha_prArthanA/02_dhAtA_dadhAtu.md">
-<details open><summary><h3>०२ धाता दधातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ धाता दधातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Dhātar assign to his worshiper an unexhausted further life; may  
 we obtain the favor of the all-bestowing god.
 
-##### Notes
+###### Notes
 TS. (iii. 3. 11³), MS. (iv. 12. 6), AśS. (vi. 14. 16)\*, śśS. (ix. 28.  
 3), and śGS. (i. 22), have the same verse, with sundry differences: all†  
 read *dadātu* in **a**, and TS.MS. have *no rayím* for *dāśúṣe* (thus  
@@ -151,10 +151,10 @@ note, as in AśS.⌋ †⌊Save MS.⌋
 May Dhatar grant the worshipper henceforth imperishable life. May we obtain the favour of the God who giveth every boon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता द॑धातु दा॒शुषे॒ प्राचीं॑ जी॒वातु॒मक्षि॑ताम्।  
-व॒यं दे॒वस्य॑ धीमहि सुम॒तिं वि॒श्वरा॑धसः ॥
+धाता᳓ दधातु दाशु᳓षे प्रा᳓चीं जीवा᳓तुम् अ᳓क्षिताम् ।  
+वय᳓म् देव᳓स्य धीमहि सुमतिं᳓ विश्व᳓राधसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -216,15 +216,15 @@ May Dhatar grant the worshipper henceforth imperishable life. May we obtain the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/017_draviNArtha_prArthanA/03_dhAtA_vishvA.md">
-<details open><summary><h3>०३ धाता विश्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ धाता विश्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let Dhātar assign all desirable things unto the progeny-wishing  
 worshiper in his home; for him let the gods wrap up immortality  
 (*amṛ́ta*)—all the gods, Aditi, in unison.
 
-##### Notes
+###### Notes
 This verse occurs only in TS. (iii. 3. 11³) and MS. (iv. 12. 6), both  
 reading alike: for **a**, *dhatā́ dadātu dāśúṣe vásūni; mīḍhúṣe* (for  
 *dāśúṣe*) in **b**; *amṛ́tāḥ sáṁ vyayantām* in **c**; and *devā́sas* in  
@@ -240,10 +240,10 @@ conjecture made at the former occurrence of this pāda at iii. 22. 1
 To him may Dhatar grant all kinds of blessings who, craving children, serves him in his dwelling. Him may the Gods invest with life eternal, yea, all the Gods and Aditi accordant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता विश्वा॒ वार्या॑ दधातु प्र॒जाका॑माय दा॒शुषे॑ दुरो॒णे।  
-तस्मै॑ दे॒वा अ॒मृतं॒ सं व्य॑यन्तु॒ विश्वे॑ दे॒वा अदि॑तिः स॒जोषाः॑ ॥
+धाता᳓ वि᳓श्वा वा᳓र्या दधातु प्रजा᳓कामाय दाशु᳓षे दुरोणे᳓ ।  
+त᳓स्मै देवा᳓ अमृ᳓तं सं᳓ व्ययन्तु वि᳓श्वे देवा᳓ अ᳓दितिः सजो᳓षाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -310,15 +310,15 @@ To him may Dhatar grant all kinds of blessings who, craving children, serves him
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/017_draviNArtha_prArthanA/04_dhAtA_rAtiH.md">
-<details open><summary><h3>०४ धाता रातिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ धाता रातिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let Dhātar, Rāti, Savitar enjoy this, let Prajāpati, Agni our  
 treasure-lord; let Tvashṭar, Vishṇu, sharing (*rā*) together with  
 progeny, assign wealth to the sacrificer.
 
-##### Notes
+###### Notes
 The beginning of this corresponds with that of iii. 8. 2, above. The  
 verse is found without variant\* in TS. (1. 4. 44¹); VS. (viii. 17) and  
 MS. (i. 3. 38) have different readings: in **b**, after *prajā́patir*,  
@@ -341,10 +341,10 @@ May Tvastr, Visnu, accord generously
 Wealth with offspring to the sacrificer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता रा॒तिः स॑वि॒तेदं जु॑षन्तां प्र॒जाप॑तिर्नि॒धिप॑तिर्नो अ॒ग्निः।  
-त्वष्टा॒ विष्णुः॑ प्र॒जया॑ संररा॒णो यज॑मानाय॒ द्रवि॑णं दधातु ॥
+धाता᳓ रातिः᳓ सविते᳓दं᳓ जुषन्तां प्रजा᳓पतिर् निधि᳓पतिर् नो अग्निः᳓ ।  
+त्व᳓ष्टा वि᳓ष्णुः प्रज᳓या संरराणो᳓ य᳓जमानाय द्र᳓विणं दधातु ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -389,6 +389,12 @@ Wealth with offspring to the sacrificer.
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 धा॒ता । रा॒तिः । स॒वि॒ता । इ॒दम् । जु॒ष॒न्ता॒म् । प्र॒जाप॑ति॒रिति॑ प्र॒जा-प॒तिः॒ । नि॒धि॒पति॒रिति॑ निधि-पतिः॑ । नः॒ । अ॒ग्निः ॥ त्वष्टा॑ । विष्णुः॑ । प्र॒जयेति॑ प्र-जया॑ । सँ॒र॒रा॒ण इति॑ सम्-र॒रा॒णः । यज॑मानाय । द्रवि॑णम् । द॒धा॒तु॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- निधि-प᳓तिः
+- सम्-रराणः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (कानच् चितः पा॰ ६.१.१६३))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>

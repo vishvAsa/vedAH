@@ -41,15 +41,15 @@ Translated: Weber, Ind. Stud. 243; Grill, 54, 169; Griffith, i. 301; Bloomfield,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/102_abhisAMmanasyam/01_yathAyaM_vAho.md">
-<details open><summary><h3>०१ यथायं वाहो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथायं वाहो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As this draft-horse (*vāhá*), O Aśvins, comes together and moves  
 together \[with his mate\], so unto me let thy mind come together and  
 move together.
 
-##### Notes
+###### Notes
 The comm. paraphrases *vāhas* with *suśikṣito ’śvaḥ*, 'a well-trained  
 horse,' but regards the driver (*vāhaka*) as the unexpressed object ⌊?  
 or adjunct⌋ of the verbs—which is also possible.
@@ -60,10 +60,10 @@ or adjunct⌋ of the verbs—which is also possible.
 Even as this ox, O Asvins, steps and turns together with his mate, So let thy fancy turn itself, come nearer, and unite with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒यं वा॒हो अ॑श्विना स॒मैति॒ सं च॒ वर्त॑ते।  
-ए॒वा माम॒भि ते॒ मनः॑ स॒मैतु॒ सं च॑ वर्तताम् ॥
+य᳓थयं᳓ वाहो᳓ अश्विना समै᳓ति सं᳓ च व᳓र्तते ।  
+एवा᳓ मा᳓म् अभि᳓ ते म᳓नः समै᳓तु सं᳓ च वर्तताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -131,14 +131,14 @@ Even as this ox, O Asvins, steps and turns together with his mate, So let thy fa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/102_abhisAMmanasyam/02_AhaM_khidAmi.md">
-<details open><summary><h3>०२ आहं खिदामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आहं खिदामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I drag along (*ā-khid*) thy mind, as a king-horse a side-mare (?);  
 like grass cut by a whirlwind, let thy mind twine itself to me.
 
-##### Notes
+###### Notes
 Some of SPP's authorities give *pṛṣṭhyā́m* in **b**; but in general the  
 mss. cannot be relied on to distinguish *ṣṭy* and *ṣṭhy*. The Pet. Lex.  
 understands the word with *ṭh*, but the minor Pet. Lex. with *ṭ*, in the  
@@ -157,10 +157,10 @@ ends **b** with *pṛṣṭyāmayaḥ*.
 I, as the shaft-horse draws the mare beside him, draw thee to myself. Like grass that storm and wind have rent, so be thy mind at- tached to me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहं खि॑दामि ते॒ मनो॑ राजा॒श्वः पृ॒ष्ट्यामि॑व।  
-रे॒ष्मच्छि॑न्नं॒ यथा॒ तृणं॒ मयि॑ ते वेष्टतां॒ मनः॑ ॥
+आ᳓हं᳓ खिदामि ते म᳓नो राजाश्वः᳓ पृष्ट्या᳓म् इव ।  
+रेष्म᳓छिन्नम् य᳓था तृ᳓णं म᳓यि ते वेष्टतां म᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -253,14 +253,14 @@ I, as the shaft-horse draws the mare beside him, draw thee to myself. Like grass
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/102_abhisAMmanasyam/03_Anjanasya_madughasya.md">
-<details open><summary><h3>०३ आञ्जनस्य मदुघस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आञ्जनस्य मदुघस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Of ointment, of *madúgha*, of *kúṣṭha*, and of nard, by the hands of  
 Bhaga, I bring up quick a means of subjection.
 
-##### Notes
+###### Notes
 The construction of the genitives in the first half-verse is obscure.  
 The comm. makes them depend on *anurodhanam*, and so also Grill. They  
 are perhaps rather the means by which the *anurodhana* (= *anulepana*,  
@@ -284,10 +284,10 @@ Here ends also the fourteenth *prapāṭhaka*.
 Swiftly from Bhaga's hands I bear away a love-compelling charm Of ointment and of sugar-cane, of Spikenard and the Kushtha plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आञ्ज॑नस्य म॒दुघ॑स्य॒ कुष्ठ॑स्य॒ नल॑दस्य च।  
-तु॒रो भग॑स्य॒ हस्ता॑भ्यामनु॒रोध॑न॒मुद्भ॑रे ॥
+आ᳓ञ्जनस्य मदु᳓घस्य कु᳓ष्ठस्य न᳓लदस्य च ।  
+तुरो᳓ भ᳓गस्य ह᳓स्ताभ्याम् अनुरो᳓धनम् उ᳓द् भरे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

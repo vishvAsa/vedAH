@@ -41,15 +41,15 @@ A hymn of prayer and praise to Prithivi or deified Earth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/01_satyaM_bRhadRtamugram.md">
-<details open><summary><h3>०१ सत्यं बृहदृतमुग्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सत्यं बृहदृतमुग्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Great (*bṛhánt*) truth, formidable right, consecration, penance,  
 *bráhman*, sacrifice sustain the earth; let her for us, mistress of what  
 is and what is to be—let the earth make for us wide room (*loká*);—
 
-##### Notes
+###### Notes
 Found also in MS. (iv. 14. 11), which reads *yajnā́s* in **b**, and  
 *bhúvanasya* (for *bhávyasya*) in **c**. The Anukr. does not heed that  
 pāda **a** is *jagatī*. The verse (unless more of the hymn is meant to  
@@ -71,10 +71,10 @@ Truth, great cosmic order, severe consecration, ascetic heat, prayer, and sacrif
 May she, the mistress of what has been and what is to be, the earth, make wide room for us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्यं बृ॒हदृ॒तमु॒ग्रं दी॒क्षा तपो॒ ब्रह्म॑ य॒ज्ञः पृ॑थि॒वीं धा॑रयन्ति।  
-सा नो॑ भू॒तस्य॒ भव्य॑स्य॒ पत्न्यु॒रुं लो॒कं पृ॑थि॒वी नः॑ कृणोतु ॥
+सत्यं᳓ बृह᳓द् ऋत᳓म् उग्रं᳓ दीक्षा᳓ त᳓पो ब्र᳓ह्म यज्ञः᳓ पृथिवीं᳓ धारयन्ति ।  
+सा᳓ नो भूत᳓स्य भ᳓व्यस्य प᳓त्न्य् उरुं᳓ लोकं᳓ पृथिवी᳓ नः कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -177,16 +177,16 @@ May she, the mistress of what has been and what is to be, the earth, make wide r
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/02_asambAdhaM_badhyato.md">
-<details open><summary><h3>०२ असम्बाधं बध्यतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ असम्बाधं बध्यतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Unoppressedness in the midst of men (*mānavá*). Whose are the ascents  
 (*udvát*), the advances (*pravát*), the much plain (*samá*); who bears  
 the herbs of various virtue (*nā́nāvīrya*)—let the earth be spread out  
 for us, be prosperous for us.
 
-##### Notes
+###### Notes
 The mss, vary in **a** between *badhyatás* and *madhyatás* (Bp.P.M.I.  
 have *ba-*), but only the latter can be right, and the translation  
 adopts it; the former (which Ppp. also has, and *mānaveṣu*) seems to  
@@ -204,10 +204,10 @@ verse ⌊in the preparation of the *vedi*⌋.
 Not over awded by the crowd of Manu's sons, she who hath many heights and floods and level plains; She who bears plants endowed with many varied powers, may Prithivi for us spread wide and favour us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑संबा॒धं ब॑ध्य॒तो मा॑न॒वानां॒ यस्या॑ उ॒द्वतः॑ प्र॒वतः॑ स॒मं ब॒हु।  
-नाना॑वीर्या॒ ओष॑धी॒र्या बिभ॑र्ति पृथि॒वी नः॑ प्रथतां॒ राध्य॑तां नः ॥
+असंबाधं᳓ मध्यतो᳓ मानवा᳓नां य᳓स्या उद्व᳓तः प्रव᳓तः समं᳓ बहु᳓ ।  
+ना᳓नावीर्या ओ᳓षधीर् या᳓ बि᳓भर्ति पृथिवी᳓ नः प्रथतां रा᳓ध्यतां नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -275,15 +275,15 @@ Not over awded by the crowd of Manu's sons, she who hath many heights and floods
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/03_yasyAM_samudra.md">
-<details open><summary><h3>०३ यस्यां समुद्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्यां समुद्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. On whom \[are\] the ocean and the river (*síndhu*), the waters; on  
 whom food, plowings, came into being; on whom quickens this that  
 breathes, that stirs—let that earth (*bhū́mi*) set us in first drinking.
 
-##### Notes
+###### Notes
 That is, doubtless, give us precedence over others (but MS. reads  
 *pūrvapéyam:* see note to vs. 5). Ppp. reads for **b** *yasyāṁ devā  
 ’mṛtam anvavindan;* and for second half-verse it has our 4 **c, d**,  
@@ -297,10 +297,10 @@ giving our 3 **c, d** as second half of vs. 5, with the easier reading
 In whom the sea, and Sindhu, and the waters, in whom our food and corn-lands had their being, In whom this all that breathes and moves is active, this Earth. assign us foremost rank and station!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ समु॒द्र उ॒त सिन्धु॒रापो॒ यस्या॒मन्नं॑ कृ॒ष्टयः॑ संबभू॒वुः।  
-यस्या॑मि॒दं जिन्व॑ति प्रा॒णदेज॒त्सा नो॒ भूमिः॑ पूर्व॒पेये॑ दधातु ॥
+य᳓स्यां समुद्र᳓ उत᳓ सि᳓न्धुर् आ᳓पो य᳓स्याम् अ᳓न्नं कृष्ट᳓यः संबभूवुः᳓ ।  
+य᳓स्याम् इदं᳓ जि᳓न्वति प्राण᳓द् ए᳓जत् सा᳓ नो भू᳓मिः पूर्वपे᳓ये दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -363,23 +363,23 @@ In whom the sea, and Sindhu, and the waters, in whom our food and corn-lands had
 
 ## ०४ यस्याश्चतस्रः प्रदिशः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/001_bhUmisUktam/04_yasyAshchatasraH_pradishaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓स्याश्च᳓तस्रः प्रदि᳓शः पृथिव्या᳓ य᳓स्याम᳓न्नं᳓ कृष्ट᳓यः संबभूवुः᳓।  
+य᳓स्याश्च᳓तस्रः प्रदि᳓शः पृथिव्या᳓ य᳓स्याम᳓न्नं कृष्ट᳓यः संबभूवुः᳓।  
 या᳓ बि᳓भर्ति बहुधा᳓ प्राण᳓दे᳓जत्सा᳓ नो भू᳓मिर्गो᳓ष्व᳓प्य᳓न्ने दधातु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/04_yasyAshchatasraH_pradishaH.md">
-<details open><summary><h3>०४ यस्याश्चतस्रः प्रदिशः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यस्याश्चतस्रः प्रदिशः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whose, the earth's, \[are\] the four quarters; on whom food,  
 plowings, came into being; who bears manifoldly what breathes, what  
 stirs—let that earth (*bhū́mi*) set us among kine, also in  
 inexhaustibleness (? *ánya*).
 
-##### Notes
+###### Notes
   
   
   
@@ -401,10 +401,10 @@ verse is, if we make no resolutions in **d**, a regular triṣṭubh.
 She who is Lady of the earth's four regions, in whom our food and corn-lands had their being, Nurse in each place of breathing, moving creatures, this Earth. vouchsafe us kine with milk that fails not!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॒श्चत॑स्रः प्र॒दिशः॑ पृथि॒व्या यस्या॒मन्नं कृ॒ष्टयः॑ संबभू॒वुः।  
-या बिभ॑र्ति बहु॒धा प्रा॒णदेज॒त्सा नो॒ भूमि॒र्गोष्वप्यन्ने॑ दधातु ॥
+य᳓स्याश् च᳓तस्रः प्रदि᳓शः पृथिव्या᳓ य᳓स्याम् अ᳓न्नम् कृष्ट᳓यः संबभूवुः᳓ ।  
+या᳓ बि᳓भर्ति बहुधा᳓ प्राण᳓द् ए᳓जत् सा᳓ नो भू᳓मिर् गो᳓ष्व् अ᳓प्य् अ᳓न्ने दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -475,16 +475,16 @@ She who is Lady of the earth's four regions, in whom our food and corn-lands had
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/05_yasyAM_pUrve.md">
-<details open><summary><h3>०५ यस्यां पूर्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्यां पूर्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. On whom the people of eld (*pūrvajaná*) formerly spread themselves (?  
 *vi-kṛ*); on whom the gods overcame the Asuras; the station (? *viṣṭhā́*)  
 of kine, of horses, of birds (*váyas*)—let the earth assign us fortune  
 (*bhága*), splendor.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *nicakrire*, and in **b** *atyavartayan;* also in  
 **c** (found as ⌊its⌋ 4 **c**) *vayasayya* ⌊?⌋. MS. has a verse made up  
 of our 5 **a, b** (without variant), 4 **c** (accenting *bibhárti*), and  
@@ -499,10 +499,10 @@ the Vulgate as they stand in Ppp. seems therefore to be as follows: 3
 On whom the men of old before us battled, on whom the Gods attacked the hostile demons, The varied home of bird, and kine and horses, this Prithivi vouchsafe us luck and splendour!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ पूर्वे॑ पूर्वज॒ना वि॑चक्रि॒रे यस्यां॑ दे॒वा असु॑रान॒भ्यव॑र्तयन्।  
-गवा॒मश्वा॑नां॒ वय॑सश्च वि॒ष्ठा भगं॒ वर्चः॑ पृथि॒वी नो॑ दधातु ॥
+य᳓स्यां पू᳓र्वे पूर्वजना᳓ विचक्रिरे᳓ य᳓स्यां देवा᳓ अ᳓सुरान् अभ्य᳓वर्तयन् ।  
+ग᳓वाम् अ᳓श्वानां व᳓यसश् च विष्ठा᳓ भ᳓गं व᳓र्चः पृथिवी᳓ नो दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -564,22 +564,22 @@ On whom the men of old before us battled, on whom the Gods attacked the hostile 
 
 ## ०६ विश्वम्भरा वसुधानी
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/001_bhUmisUktam/06_vishvambharA_vasudhAnI.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 विश्वंभरा᳓ वसुधा᳓नी प्रतिष्ठा᳓ हि᳓रण्यवक्षा ज᳓गतो निवे᳓शनी।  
-वैश्वानरं᳓ बि᳓भ्रती भू᳓मिरग्नि᳓मि᳓न्द्र᳓ऋषभा द्र᳓विणे नो दधातु ॥
+वैश्वानरं᳓ बि᳓भ्रती भू᳓मिरग्नि᳓मि᳓न्द्रऋषभा द्र᳓विणे नो दधातु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/06_vishvambharA_vasudhAnI.md">
-<details open><summary><h3>०६ विश्वम्भरा वसुधानी ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ विश्वम्भरा वसुधानी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. All-bearing, good-holding, firm-standing, gold-backed (*-vákṣas*),  
 reposer of moving things (*jágat*), bearing the universal (*vāiśvānará*)  
 fire, let the earth (*bhū́mi*), whose bull is Indra, set us in property.
 
-##### Notes
+###### Notes
 The verse is found also in MS. (iv. 14. 11), which reads, in **a-b**,  
 *purukṣúd dhíraṇyavarṇā jágataḥ pratiṣṭhā́;* and in **d** *dráviṇam* (the  
 editor also admits in his text the bad reading *índra ṛṣabhā́*). It is  
@@ -593,10 +593,10 @@ means 'bringer-to-rest.'⌋
 Firm standing-place, all-bearing, store of treasures, gold-breasted, harbourer of all that moveth. May Earth who bears Agni Vaisvanara, Consort of mighty Indra, give us great possessions
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑श्वंभ॒रा व॑सु॒धानी॑ प्रति॒ष्ठा हिर॑ण्यवक्षा॒ जग॑तो नि॒वेश॑नी।  
-वै॑श्वान॒रं बिभ्र॑ती॒ भूमि॑र॒ग्निमिन्द्रऋ॑षभा॒ द्रवि॑णे नो दधातु ॥
+विश्वंभरा᳓ वसुधा᳓नी प्रतिष्ठा᳓ हि᳓रण्यवक्षा ज᳓गतो निवे᳓शनी ।  
+वैश्वानरं᳓ बि᳓भ्रती भू᳓मिर् अग्नि᳓म् इ᳓न्द्रऋषभा द्र᳓विणे नो दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -689,15 +689,15 @@ Firm standing-place, all-bearing, store of treasures, gold-breasted, harbourer o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/07_yAM_raxantyasvapnA.md">
-<details open><summary><h3>०७ यां रक्षन्त्यस्वप्ना ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यां रक्षन्त्यस्वप्ना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. She the earth (*bhū́mi pṛthivī́*), whom the gods, sleepless, defend all  
 the time without failure—let her yield (*duh*) to us honey, what is  
 dear; then let her sprinkle us with splendor.
 
-##### Notes
+###### Notes
 The verse is found also in MS. (iv. 14. 11), which reads in **c**  
 *ghṛtám* instead of *priyám*.
 </details>
@@ -707,10 +707,10 @@ The verse is found also in MS. (iv. 14. 11), which reads in **c**
 May Earth, may Prithivi, always protected with ceaseless care by Gods who never slumber, May she pour out for us delicious nectar, may she bedew us with a flood of splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां रक्ष॑न्त्यस्व॒प्ना वि॑श्व॒दानीं॑ दे॒वा भूमिं॑ पृथि॒वीमप्र॑मादम्।  
-सा नो॒ मधु॑ प्रि॒यं दु॑हा॒मथो॑ उक्षतु॒ वर्च॑सा ॥
+यां᳓ र᳓क्षन्त्य् अस्वप्ना᳓ विश्वदा᳓नीं देवा᳓ भू᳓मिं पृथिवी᳓म् अ᳓प्रमादम् ।  
+सा᳓ नो म᳓धु प्रियं᳓ दुहाम् अ᳓थो उक्षतु व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -778,17 +778,17 @@ May Earth, may Prithivi, always protected with ceaseless care by Gods who never 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/08_yArNave-dhi_salilamagra.md">
-<details open><summary><h3>०८ यार्णवेऽधि सलिलमग्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यार्णवेऽधि सलिलमग्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. She who in the beginning was sea (*salilá*) upon the ocean  
 (*arṇavá*); whom the skilful (*manīṣín*) moved after with their devices  
 (*māyā́*); the earth whose immortal heart covered with truth is in the  
 highest firmament (*vyòman*)—let that earth (*bhū́mi*) assign to us  
 brilliancy, strength, in highest royalty.
 
-##### Notes
+###### Notes
 The verse is properly 11 + 12: 11 + 11; 8 + 8 = 61 syllables, and not  
 very well described by the Anukr. The last two clauses perhaps have  
 independent construction: '\[assign\] to us brilliancy \[and\] strength,  
@@ -800,11 +800,11 @@ independent construction: '\[assign\] to us brilliancy \[and\] strength,
 She who at first was water in the ocean, whom with their wond- rous powers the sages followed, May she whose heart is in the highest heaven, compassed about wit h truth, and everlasting, May she, this Earth, bestow upon us lustre, and grant us power in loftiest dominion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यार्ण॒वेऽधि॑ सलि॒लमग्र॒ आसी॒द्यां मा॒याभि॑र॒न्वच॑रन्मनी॒षिणः॑।  
-यस्या॒ हृद॑यं पर॒मे व्यो᳡मन्त्स॒त्येनावृ॑तम॒मृतं॑ पृथि॒व्याः।  
-सा नो॒ भूमि॒स्त्विषिं॒ बलं॑ रा॒ष्ट्रे द॑धातूत्त॒मे ॥
+या᳓र्णवे᳓ ऽधि सलिल᳓म् अ᳓ग्र आ᳓सीत् यां᳓ माया᳓भिर् अन्व᳓चरन् मनीषि᳓णः ।  
+य᳓स्या हृ᳓दयं परमे᳓ व्यो᳙मन्त् सत्ये᳓ना᳓वृतम् अमृ᳓तं पृथिव्याः᳓ ।  
+सा᳓ नो भू᳓मिस् त्वि᳓षिं ब᳓लं राष्ट्रे᳓ दधातूत्तमे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -924,15 +924,15 @@ She who at first was water in the ocean, whom with their wond- rous powers the s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/09_yasyAmApaH_paricharAH.md">
-<details open><summary><h3>०९ यस्यामापः परिचराः ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यस्यामापः परिचराः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. On whom the circulating waters flow the same, night and day, without  
 failure—let that earth (*bhū́mi*), of many streams (*-dhā́rā*) yield  
 (*duh*) us milk; then let her sprinkle \[us\] with splendor.
 
-##### Notes
+###### Notes
 The Anukr. does not heed that **c** is *jagatī* pāda. ⌊In Ppp., this  
 verse precedes our 7.⌋
 </details>
@@ -942,10 +942,10 @@ verse precedes our 7.⌋
 On whom the running universal waters flow day and night with never-ceasing motion, May she with many streams pour milk to feed us, may she bedew us with a flood of splendour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॒मापः॑ परिच॒राः स॑मा॒नीर॑होरा॒त्रे अप्र॑मादं॒ क्षर॑न्ति।  
-सा नो॒ भूमि॒र्भूरि॑धारा॒ पयो॑ दुहा॒मथो॑ उक्षतु॒ वर्च॑सा ॥
+य᳓स्याम् आ᳓पः परिचराः᳓ समानी᳓र् अहोरात्रे᳓ अ᳓प्रमादं क्ष᳓रन्ति ।  
+सा᳓ नो भू᳓मिर् भू᳓रिधारा प᳓यो दुहाम् अ᳓थो उक्षतु व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1013,16 +1013,16 @@ On whom the running universal waters flow day and night with never-ceasing motio
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/10_yAmashvinAvamimAtAM_viShNuryasyAm.md">
-<details open><summary><h3>१० यामश्विनावमिमातां विष्णुर्यस्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यामश्विनावमिमातां विष्णुर्यस्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Whom the Aśvins measured; on whom Vishṇu strode out; whom Indra,  
 lord of might (*śacī-*), made free from enemies for himself—let that  
 earth (*bhū́mi*) to us, a mother to a son, release (*vi-sṛj*) milk ⌊to  
 me⌋.
 
-##### Notes
+###### Notes
 Some of the mss. read in **d** *-trā́ṅ chácī-*, and Bp. has accordingly  
 *-trā́n*. Ppp. also has *cakrā ”tmane ‘namitrāṅ cchacī-;* and, at the  
 end, *naṣ payaḥ*. ⌊Ppp's repetition of *nas* is more tolerable than the  
@@ -1034,11 +1034,11 @@ harsh change from pl. to sing, which W. seems to have overlooked.⌋
 She whom the Asvins measured out, o'er whom the foot of Vishnu strode, Whom Indra, Lord of Power and Might, freed from all foemen for himself, May Earth pour out her milk for us, a mother unto me her son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याम॒श्विना॒वमि॑मातां॒ विष्णु॒र्यस्यां॑ विचक्र॒मे।  
-इन्द्रो॒ यां च॒क्र आ॒त्मने॑ऽनमि॒त्रां शची॒पतिः॑।  
-सा नो॒ भूमि॒र्वि सृ॑जतां मा॒ता पु॒त्राय॑ मे॒ पयः॑ ॥
+या᳓म् अश्वि᳓नाव् अ᳓मिमातां वि᳓ष्णुर् य᳓स्यां विचक्रमे᳓ ।  
+इ᳓न्द्रो यां᳓ चक्र᳓ आत्म᳓ने ऽनमित्रां᳓ श᳓चीप᳓तिः ।  
+सा᳓ नो भू᳓मिर् वि᳓ सृजतां माता᳓ पुत्रा᳓य मे प᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1149,17 +1149,17 @@ She whom the Asvins measured out, o'er whom the foot of Vishnu strode, Whom Indr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/11_girayaste_parvatA.md">
-<details open><summary><h3>११ गिरयस्ते पर्वता ...{Loading}...</h3></summary>
+<details open><summary><h6>११ गिरयस्ते पर्वता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Let thy hills (*girí*) \[and\] snowy mountains (*párvata*), let thy  
 forest-land (*áraṇya*), O earth, be pleasant (*syoná*); upon the brown,  
 black, red, all-formed, fixed (*dhruvá*) earth (*bhū́mi*), the earth  
 guarded by Indra—I, unharassed, unsmitten, unwounded, have stood upon  
 the earth.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *āraṇyaṁ* corrected to *ar-*, and *naḥ* after  
 *astu;* also in **c** *lohinīṁ*, and in **f** *adhi ṣṭhāṁ*, which is  
 better. ⌊Roth's Collation has in fact *addhi*.⌋ The verse (11 + 11: 11 +  
@@ -1173,11 +1173,11 @@ Kāuś. 25. 36).
 O Prithivi, auspicious be thy woodlands, auspicious be thy hills and snow-clad mountains. Unslain, unwounded, unsubdued, I have set foot upon the Earth, On earth brown, black, ruddy and every-coloured, on the firm earth that Indra guards from danger.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒रय॑स्ते॒ पर्व॑ता हि॒मव॒न्तोऽर॑ण्यं ते पृथिवि स्यो॒नम॑स्तु।  
-ब॒भ्रुं कृ॒ष्णां रोहि॑णीं वि॒श्वरू॑पां ध्रु॒वां भूमिं॑ पृथि॒वीमिन्द्र॑गुप्ताम्।  
-अजी॒तोऽह॑तो॒ अक्ष॒तोऽध्य॑ष्ठां पृथि॒वीमह॑म् ॥
+गिर᳓यस् ते प᳓र्वता हिम᳓वन्तो᳓ ऽरण्यं ते पृथिवि स्योन᳓म् अस्तु ।  
+बभ्रुं᳓ कृष्णा᳓म् रो᳓हिणीं विश्व᳓रूपां ध्रुवां᳓ भू᳓मिं पृथिवी᳓म् इ᳓न्द्रगुप्ताम् ।  
+अ᳓जीतो᳓ ऽहतो अ᳓क्षतो᳓ ऽध्य् अष्ठाम् पृथिवी᳓म् अ᳓हम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1292,16 +1292,16 @@ O Prithivi, auspicious be thy woodlands, auspicious be thy hills and snow-clad m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/12_yatte_madhyam.md">
-<details open><summary><h3>१२ यत्ते मध्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ यत्ते मध्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. What is thy middle, O earth, and what thy navel, what refreshments  
 (*ū́rj*) arose (*sam-bhū*) out of thy body—in them do thou set us; be  
 purifying (*pū*) toward us; earth (*bhū́mi*) is mother, I am earth's son;  
 Parjanya is father—let him save (fill? *pṛ*) us.
 
-##### Notes
+###### Notes
 Ppp. reads at end of **a** *yaś ca nādyā*.
 </details>
 
@@ -1310,10 +1310,10 @@ Ppp. reads at end of **a** *yaś ca nādyā*.
 O Prithivi, thy centre and thy navel, all forces that have issued from thy body Set us amid those forces; breathe upon us. I am the son of Earth, Earth is my Mother. Parjanya is my Sire; may he promote me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॒ मध्यं॑ पृथिवि॒ यच्च॒ नभ्यं॒ यास्त॒ ऊर्ज॑स्त॒न्वः संबभू॒वुः।  
-तासु॑ नो धेह्य॒भि नः॑ पवस्व मा॒ता भूमिः॑ पु॒त्रो अ॒हं पृ॑थि॒व्याः प॒र्जन्यः॑ पि॒ता स उ॑ नः पिपर्तु ॥
+य᳓त् ते म᳓ध्यं पृथिवि य᳓च् च न᳓भ्यं या᳓स् त ऊ᳓र्जस् तन्वः᳙ संबभूवुः᳓ ।  
+ता᳓सु नो धेह्य् अभि᳓ नः पवस्व माता᳓ भू᳓मिः पुत्रो᳓ अहं᳓ पृथिव्याः᳓ पर्ज᳓न्यः पिता᳓ स᳓ उ नः पिपर्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1349,7 +1349,7 @@ O Prithivi, thy centre and thy navel, all forces that have issued from thy body 
 - पर्ज᳓न्यः
 - पिता᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - सः᳓
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - पिपर्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1394,16 +1394,16 @@ O Prithivi, thy centre and thy navel, all forces that have issued from thy body 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/13_yasyAM_vedim.md">
-<details open><summary><h3>१३ यस्यां वेदिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यस्यां वेदिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. On what earth (*bhū́mi*) they enclose the sacrificial hearth; on what  
 \[earth\] men of all works extend the sacrifice; on what earth are set  
 up (*mi*) the sacrificial posts, erect, bright, before the oblation—let  
 that earth (*bhū́mi*), increasing, make us increase.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *viśvakarmaṇaḥ*, and in **d** reads and combines  
 *śukrā ”hutyā pur-*. All the mss. accent at the end *vardhamānā́*. In  
 Vāit. 15. 8, the verse is used to accompany the enclosing of the  
@@ -1418,11 +1418,11 @@ a full *śakvarī* (56 syll.).
 सा नो॒ भूमि॑र्वर्धय॒द् वर्ध॑माना ॥१३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ वेदिं॑ परिगृ॒ह्णन्ति॒ भूम्यां॒ यस्यां॑ य॒ज्ञं त॒न्वते॑ वि॒श्वक॑र्माणः।  
-यस्यां॑ मी॒यन्ते॒ स्वर॑वः पृथि॒व्यामू॒र्ध्वाः शु॒क्रा आहु॑त्याः पु॒रस्ता॑त्।  
-सा नो॒ भूमि॑र्वर्धय॒द्वर्ध॑माना ॥
+य᳓स्यां वे᳓दिं परिगृह्ण᳓न्ति भू᳓म्यां य᳓स्यां यज्ञं᳓ तन्व᳓ते विश्व᳓कर्माणः ।  
+य᳓स्यां मीय᳓न्ते स्व᳓रवः पृथिव्या᳓म् ऊर्ध्वाः᳓ शुक्रा᳓ आ᳓हुत्याः पुर᳓स्तात् ।  
+सा᳓ नो भू᳓मिर् वर्धयद् व᳓र्धमाना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1532,15 +1532,15 @@ a full *śakvarī* (56 syll.).
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/14_yo_no.md">
-<details open><summary><h3>१४ यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यो नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Whoso shall hate us, O earth; whoso shall fight \[us\]; whoso shall  
 vex \[us\] with mind, who with deadly weapon—him, O prior-acting earth  
 (*bhū́mi*), do thou put in our power.
 
-##### Notes
+###### Notes
 'Prior-acting,' i.e., apparently, 'getting the start of him'; we should  
 expect a nom. rather than a vocative case. Ppp. reads instead  
 *pūrvakṛtvane;* also, in **b**, *‘bhimanyā tāindanamā dhanena*. Read in  
@@ -1558,10 +1558,10 @@ under vs. 17.⌋
 The man who hates us, Earth! who fights against us, who threaten us with thought or deadly weapon, make him our thrall as thou hast done aforetime.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॒ द्वेष॑त्पृथिवि॒ यः पृ॑त॒न्याद्यो᳡भि॒दासा॒न्मन॑सा॒ यो व॒धेन॑।  
-तं नो॑ भूमे रन्धय पूर्वकृत्वरि ॥
+यो᳓ नो द्वे᳓षत् पृथिवि यः᳓ पृतन्या᳓द् यो᳓ ऽभिदा᳓सान् म᳓नसा यो᳓ वधे᳓न ।  
+तं᳓ नो भूमे रन्धय पूर्वकृत्वरि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1628,15 +1628,15 @@ The man who hates us, Earth! who fights against us, who threaten us with thought
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/15_tvajjAtAstvayi_charanti.md">
-<details open><summary><h3>१५ त्वज्जातास्त्वयि चरन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ त्वज्जातास्त्वयि चरन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Born from thee, mortals go about upon thee; thou bearest bipeds,  
 thou quadrupeds; thine, O earth, are these five \[races\] of men, for  
 whom, mortals, the rising sun extends with his rays immortal light.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *ca* instead of the second *tvam*.
 </details>
 
@@ -1645,10 +1645,10 @@ Ppp. reads in **b** *ca* instead of the second *tvam*.
 Produced from thee, on thee move mortal creatures: thou bearest them, both quadruped and biped. Thine, Prithivi, are these Five human Races, for whom, though mortal, Surya as he rises spreads with his rays the light that is immortal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वज्जा॒तास्त्वयि॑ चरन्ति॒ मर्त्या॒स्त्वं बि॑भर्षि द्वि॒पद॒स्त्वं चतु॑ष्पदः।  
-तवे॒मे पृ॑थिवि॒ पञ्च॑ मान॒वा येभ्यो॒ ज्योति॑र॒मृतं॒ मर्त्ये॑भ्य उ॒द्यन्त्सूर्यो॑ र॒श्मिभि॑रात॒नोति॑ ॥
+त्व᳓ज् जाता᳓स् त्व᳓यि चरन्ति म᳓र्त्यास् त्वं᳓ बिभर्षि द्विप᳓दस् त्वं᳓ च᳓तुष्पदः ।  
+त᳓वेमे᳓ पृथिवि प᳓ञ्च मानवा᳓ ये᳓भ्यो ज्यो᳓तिर् अमृ᳓तं म᳓र्त्येभ्य उद्य᳓न्त् सू᳓र्यो रश्मि᳓भिर् आतनो᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1759,15 +1759,15 @@ Produced from thee, on thee move mortal creatures: thou bearest them, both quadr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/16_tA_naH.md">
-<details open><summary><h3>१६ ता नः ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ ता नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Let those creatures, without exception (*samagrá*), together yield  
 fruit (*duh*) to us; the honey of speech, O earth, do thou assign unto  
 me.
 
-##### Notes
+###### Notes
 *Té* for *tā́s* at the beginning, allowing us to regard *prajā́s* as  
 accus., would be a welcome emendation.
 </details>
@@ -1777,9 +1777,9 @@ accus., would be a welcome emendation.
 In concert may these creatures yield us blessings. With honey of discourse, O Earth, endow me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता नः॑ प्र॒जाः सं दु॑ह्रतां सम॒ग्रा वा॒चो मधु॑ पृथिवि धेहि॒ मह्य॑म् ॥
+ता᳓ नः प्रजाः᳓ सं᳓ दुह्रतां समग्रा᳓ वाचो᳓ म᳓धु पृथिवि धेहि म᳓ह्यम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1857,22 +1857,22 @@ In concert may these creatures yield us blessings. With honey of discourse, O Ea
 
 ## १७ विश्वस्वं मातरमोषधीनाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/001_bhUmisUktam/17_vishvasvaM_mAtaramoShadhInAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-वि᳙श्वस्वं᳙ मात᳓रमो᳓षधीनां ध्रुवां᳓ भू᳓मिं पृथिवीं᳓ ध᳓र्मणा धृता᳓म्।  
+विश्वस्वं᳙ मात᳓रमो᳓षधीनां ध्रुवां᳓ भू᳓मिं पृथिवीं᳓ ध᳓र्मणा धृता᳓म्।  
 शिवां᳓ स्योना᳓म᳓नु चरेम विश्व᳓हा ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/17_vishvasvaM_mAtaramoShadhInAm.md">
-<details open><summary><h3>१७ विश्वस्वं मातरमोषधीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ विश्वस्वं मातरमोषधीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. The all-producing (*-sū́*) mother of herbs, the fixed earth  
 (*bhū́mi*), the earth maintained by ordinance, the auspicious, the  
 pleasant, may we go about over always.
 
-##### Notes
+###### Notes
 This verse (10 ⌊properly 11⌋ + 12: 12 = 34 syll.) is overlooked by the  
 Anukr.; it nearly accords in structure with vs. 14, above. ⌊Dr. Ryder  
 observes that the dual (*mahābṛhatyāu*) of the Anukr.-text suggests the  
@@ -1886,10 +1886,10 @@ reproduced in translation.⌋
 Kind, ever gracious be the Earth we tread on, the firm Earth, Prithivi, borne up by Order, mother of plants and herbs, the all-producer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑श्व॒स्वं᳡ मा॒तर॒मोष॑धीनां ध्रु॒वां भूमिं॑ पृथि॒वीं धर्म॑णा धृ॒ताम्।  
-शि॒वां स्यो॒नामनु॑ चरेम वि॒श्वहा॑ ॥
+विश्वस्वं᳙ मात᳓रम् ओ᳓षधीनां ध्रुवां᳓ भू᳓मिं पृथिवीं᳓ ध᳓र्मणा धृता᳓म् ।  
+शिवां᳓ स्योना᳓म् अ᳓नु चरेम विश्व᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1954,16 +1954,16 @@ Kind, ever gracious be the Earth we tread on, the firm Earth, Prithivi, borne up
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/18_mahatsadhasthaM_mahatI.md">
-<details open><summary><h3>१८ महत्सधस्थं महती ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ महत्सधस्थं महती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Thou hast become great, a great station (*sadhástha*) great is thy  
 trembling, stirring, quaking; great Indra defends thee unremittingly. Do  
 thou, O earth (*bhū́mi*), make us to shine forth as in the aspect  
 (*saṁdṛ́ś*) of gold; let no one soever hate us.
 
-##### Notes
+###### Notes
 Ppp. reads *vīryeṇa* for *apramādam* in **c**, and from **e**  
 ⌊*samdṛśi*⌋ passes directly on to our 19 **c** (*agnir antaṣ pur-*  
 etc.): probably an accidental omission. The verse (12 + 11: 8 + 8 + 8 =  
@@ -1975,11 +1975,11 @@ etc.): probably an accidental omission. The verse (12 + 11: 8 + 8 + 8 =
 A vast abode hast thou become, the Mighty. Great stress is on thee, press and agitation, but with unceasing care great Indra guards thee. So make us shine, O Earth, us with the splendour of gold. Let no man look on us with hatred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हत्स॒धस्थं॑ मह॒ती ब॒भूवि॑थ म॒हान्वेग॑ ए॒जथु॑र्वे॒पथु॑ष्टे।  
-म॒हांस्त्वेन्द्रो॑ रक्ष॒त्यप्र॑मादम्।  
-सा नो॑ भूमे॒ प्र रो॑चय॒ हिर॑ण्यस्येव सं॒दृशि॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+मह᳓त् सध᳓स्थं महती᳓ बभू᳓विथ महा᳓न् वे᳓ग एज᳓थुर् वेप᳓थुष् टे ।  
+महां᳓स् त्वे᳓न्द्रो रक्षत्य् अ᳓प्रमादम् ।  
+सा᳓ नो भूमे प्र᳓ रोचय हि᳓रण्यस्येव संदृ᳓शि मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2055,15 +2055,15 @@ A vast abode hast thou become, the Mighty. Great stress is on thee, press and ag
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/19_agnirbhUmyAmoShadhIShvagnimApo_bibhratyagnirash.md">
-<details open><summary><h3>१९ अग्निर्भूम्यामोषधीष्वग्निमापो बिभ्रत्यग्निरश्मसु ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ अग्निर्भूम्यामोषधीष्वग्निमापो बिभ्रत्यग्निरश्मसु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Agni is in the earth (*bhū́mi*), in the herbs; the waters bear Agni;  
 Agni \[is\] in the stones (*áśman*); Agni is within men; in kine, in  
 horses are Agnis.
 
-##### Notes
+###### Notes
 This and the two following verses are quite out of connection here, and  
 seem to be an intrusion. They are quoted together in Kāuś. 2. 41 as  
 accompanying the feeding of the fire with fuel; in 120. 5, in a ceremony  
@@ -2077,10 +2077,10 @@ The first part of the verse (as noted above) is wanting in Ppp.
 Agni is in the earth, in plants; the waters hold Agni in them, in the stones is Agni. Agni abideth deep in men: Agnis abide in cows and steeds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्भूम्या॒मोष॑धीष्व॒ग्निमापो॑ बिभ्रत्य॒ग्निरश्म॑सु।  
-अ॒ग्निर॒न्तः पुरु॑षेषु॒ गोष्वश्वे॑ष्व॒ग्नयः॑ ॥
+अग्नि᳓र् भू᳓म्याम् ओ᳓षधीष्व् अग्नि᳓म् आ᳓पो बिभ्रत्य् अग्नि᳓र् अ᳓श्मसु ।  
+अग्नि᳓र् अन्तः᳓ पु᳓रुषेषु गो᳓ष्व् अ᳓श्वेष्व् अग्न᳓यः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2174,14 +2174,14 @@ Agni is in the earth, in plants; the waters hold Agni in them, in the stones is 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/20_agnirdiva_A.md">
-<details open><summary><h3>२० अग्निर्दिव आ ...{Loading}...</h3></summary>
+<details open><summary><h6>२० अग्निर्दिव आ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. Agni sends heat from the sky; the wide atmosphere is god Agni's;  
 mortals kindle Agni \[as\] oblation-bearer, ghee-lover.
 
-##### Notes
+###### Notes
 Ppp. combines in **a** *divā ”tapaty*.
 </details>
 
@@ -2190,10 +2190,10 @@ Ppp. combines in **a** *divā ”tapaty*.
 Agni gives shine and heat in heaven: the spacious air is his, the God's Lover of fatness, bearer of oblation, men enkindle him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्दि॒व आ त॑पत्य॒ग्नेर्दे॒वस्यो॒र्व१॒॑न्तरि॑क्षम्।  
-अ॒ग्निं मर्ता॑स इन्धते हव्य॒वाहं॑ घृत॒प्रिय॑म् ॥
+अग्नि᳓र् दिव᳓ आ᳓ तपत्य् अग्ने᳓र् देव᳓स्योर्व् अ᳙१न्त᳓रिक्षम् ।  
+अग्निं᳓ म᳓र्तास इन्धते हव्यवा᳓हं घृतप्रि᳓यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2257,14 +2257,14 @@ Agni gives shine and heat in heaven: the spacious air is his, the God's Lover of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/21_agnivAsAH_pRthivyasitajnUstviShImantam.md">
-<details open><summary><h3>२१ अग्निवासाः पृथिव्यसितज्ञूस्त्विषीमन्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ अग्निवासाः पृथिव्यसितज्ञूस्त्विषीमन्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Let the earth, fire-clad, black-kneed, make me sharpened, brilliant  
 (*tvíṣīmant*).
 
-##### Notes
+###### Notes
 This verse is quoted by *pratīka* in GB. i. 2. 9. As to the ritual uses  
 of it and of vs. 20, see the note to vs. 19. Ppp. reads *tviṣīvantaṁ* in  
 b.
@@ -2275,9 +2275,9 @@ b.
 Dark-kneed, invested with a fiery mantle, Prithivi sharpen me and give me splendour!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निवा॑साः पृथि॒व्य᳡सित॒ज्ञूस्त्विषी॑मन्तं॒ संशि॑तं मा कृणोतु ॥
+अग्नि᳓वासाः पृथिव्य् अ᳙सितज्ञू᳓स् त्वि᳓षीमन्तं सं᳓शितं मा कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2336,16 +2336,16 @@ Dark-kneed, invested with a fiery mantle, Prithivi sharpen me and give me splend
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/22_bhUmyAM_devebhyo.md">
-<details open><summary><h3>२२ भूम्यां देवेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ भूम्यां देवेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. On the earth (*bhū́mi*) they give to the gods the sacrifice, the  
 oblation, duly prepared; on the earth (*bhū́mi*) mortal men (*manuṣyà*)  
 live by *svadhā́*, by food; let that earth (*bhū́mi*) assign us breath,  
 life-time; let earth make me one who attains old age.
 
-##### Notes
+###### Notes
 The verse (8 + 8: 8 + 8: 11 + 11 = 54) should be called by the Anukr.  
 *svarāj* instead of *virāj*. Ppp. reads in **a** *juhvati* instead of  
 *dadati*.
@@ -2356,11 +2356,11 @@ The verse (8 + 8: 8 + 8: 11 + 11 = 54) should be called by the Anukr.
 On earth they offer sacrifice and dressed oblation to the Gods. Men, mortals, live upon the earth by food in their accustomed way. May that Earth grant us breath and vital power. Prithivi give me life of long duration!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूम्यां॑ दे॒वेभ्यो॑ ददति य॒ज्ञं ह॒व्यमरं॑कृतम्।  
-भूम्यां॑ मनु॒ष्या॑ जीवन्ति स्व॒धयान्ने॑न॒ मर्त्याः॑।  
-सा नो॒ भूमिः॑ प्रा॒णमायु॑र्दधातु ज॒रद॑ष्टिं मा पृथि॒वी कृ॑णोतु ॥
+भू᳓म्यां देवे᳓भ्यो ददति यज्ञं᳓ हव्य᳓म् अ᳓रंकृतम् ।  
+भू᳓म्यां मनुष्या᳙ जीवन्ति स्वध᳓या᳓न्नेन म᳓र्त्याः ।  
+सा᳓ नो भू᳓मिः प्राण᳓म् आ᳓युर् दधातु जर᳓दष्टिं मा पृथिवी᳓ कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2433,15 +2433,15 @@ On earth they offer sacrifice and dressed oblation to the Gods. Men, mortals, li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/23_yaste_gandhaH.md">
-<details open><summary><h3>२३ यस्ते गन्धः ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ यस्ते गन्धः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. What odor of thine, O earth, came into being, which the herbs,  
 which the waters bear, which the Gandharvas and Apsarases shared—with  
 that do thou make me odorous; let no one soever hate us.
 
-##### Notes
+###### Notes
 Ppp. adds, after *bhejire*, *yas te gām aśvam arhati;* and it reads for  
 our **d** *tenā ’smān surabhīṣ kṛṇu*, and, in our **e**, *dvakṣata*. The  
 verse (11 + 11: 12: 8 + 8 = 50) is as well described by the Anukr. as  
@@ -2456,10 +2456,10 @@ Kāuś. 13. 12 and 54. 5 *gandhapravādās* (likewise in the comm. to 24.
 Scent that hath risen from thee, O Earth, the fragrance which. growing herbs and plants and waters carry, Shared by Apsarases, shared by Gandharvas therewith make thou me sweet: let no man hate me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ ग॒न्धः पृ॑थिवि संब॒भूव॒ यं बिभ्र॒त्योष॑धयो॒ यमापः॑।  
-यं ग॑न्ध॒र्वा अ॑प्स॒रस॑श्च भेजि॒रे तेन॑ मा सुर॒भिं कृ॑णु॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+य᳓स् ते गन्धः᳓ पृथिवि संबभू᳓व यं᳓ बि᳓भ्रत्य् ओ᳓षधयो य᳓म् आ᳓पः ।  
+यं᳓ गन्धर्वा᳓ अप्सर᳓सश् च भेजिरे᳓ ते᳓न मा सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2525,22 +2525,22 @@ Scent that hath risen from thee, O Earth, the fragrance which. growing herbs and
 
 ## २४ यस्ते गन्धः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/001_bhUmisUktam/24_yaste_gandhaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 य᳓स्ते गन्धः᳓ पु᳓ष्करमाविवे᳓श यं᳓ संजभ्रुः᳓ सूर्या᳓या विवाहे᳓।  
-अ᳓मर्त्याः पृथिवि गन्ध᳓म᳓ग्रे ते᳓न मा᳓ सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श्चन᳓ ॥
+अ᳓मर्त्याः पृथिवि गन्ध᳓म᳓ग्रे ते᳓न मा सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श्चन᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/24_yaste_gandhaH.md">
-<details open><summary><h3>२४ यस्ते गन्धः ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ यस्ते गन्धः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. What odor of thine entered into the blue lotus; which they brought  
 together at Sūryā's wedding—the immortals, O earth, \[what\] odor in the  
 beginning—with that do thou make me odorous; let no one soever hate us.
 
-##### Notes
+###### Notes
 Ppp. has again *tenā ’smān surabhīṣ kṛṇu*, and *dvakṣata*. ⌊To the  
 definition of the⌋ verse (11 + 11: 11 + 8 + 8 = 49) ⌊should be added  
 "*bhurij*"⌋.
@@ -2551,10 +2551,10 @@ definition of the⌋ verse (11 + 11: 11 + 8 + 8 = 49) ⌊should be added
 Thy scent which entered and possessed the lotus, the scent which they prepared at Surya's bridal, Scent which Immortals Earth! of old collected, therewith make thou me sweet: let no man hate me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ ग॒न्धः पुष्क॑रमावि॒वेश॒ यं सं॑ज॒भ्रुः सू॒र्याया॑ विवा॒हे।  
-अम॑र्त्याः पृथिवि ग॒न्धमग्रे॒ तेन॒ मा सु॑र॒भिं कृ॑णु॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+य᳓स् ते गन्धः᳓ पु᳓ष्करम् आविवे᳓श यं᳓ संजभ्रुः᳓ सूर्या᳓या विवाहे᳓ ।  
+अ᳓मर्त्याः पृथिवि गन्ध᳓म् अ᳓ग्रे ते᳓न मा सुरभिं᳓ कृणु मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2666,16 +2666,16 @@ Thy scent which entered and possessed the lotus, the scent which they prepared a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/25_yaste_gandhaH.md">
-<details open><summary><h3>२५ यस्ते गन्धः ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ यस्ते गन्धः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. What odor of thine is in human beings (*púruṣa*); in women, in men,  
 \[what\] portion, pleasure; what in horses, in heroes, what in wild  
 animals and in elephants; what splendor, O earth (*bhū́mi*), in a  
 maiden—with that do thou unite us also; let no one soever hate us.
 
-##### Notes
+###### Notes
 Or, in **d**, *mṛgeṣu hastiṣu* may mean simply 'elephants' (lit. 'wild  
 beasts having a hand'). Ppp. reads *yas te bhāume puruṣeṣu...rucir yo  
 vadhūṣu: yo goṣv aśveṣu yo mṛgeṣu:...yad bhāume abhi sāṁ sṛja;* and in  
@@ -2688,11 +2688,11 @@ the resolution *aś-u-eṣu* being rejected), it is *nicṛt* as a *śakvarī*.
 Thy scent in women and in men, the luck and light that is in. males, That is in heroes and in steeds in sylvan beasts and elephants, The splendid energy of maids, therewith do thou unite us,. Earth! Let no man look on us with hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ ग॒न्धः पुरु॑षेषु स्त्री॒षु पुं॒सु भगो॒ रुचिः॑।  
-यो अश्वे॑षु वी॒रेषु॒ यो मृ॒गेषू॒त ह॒स्तिषु॑।  
-क॒न्या᳡यां॒ वर्चो॒ यद्भू॑मे॒ तेना॒स्माँ अपि॒ सं सृ॑ज॒ मा नो॑ द्विक्षत॒ कश्च॒न ॥
+य᳓स् ते गन्धः᳓ पु᳓रुषेषु स्त्रीषु᳓ पुंसु᳓ भ᳓गो रु᳓चिः ।  
+यो᳓ अ᳓श्वेषु वीरे᳓षु यो᳓ मृगे᳓षूत᳓ हस्ति᳓षु ।  
+कन्या᳙यां व᳓र्चो य᳓द् भूमे ते᳓नास्माँ᳓ अ᳓पि सं᳓ सृज मा᳓ नो द्विक्षत क᳓श् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2771,15 +2771,15 @@ Thy scent in women and in men, the luck and light that is in. males, That is in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/26_shilA_bhUmirashmA.md">
-<details open><summary><h3>२६ शिला भूमिरश्मा ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ शिला भूमिरश्मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Rock \[is?\] earth (*bhū́mi*), stone, dust; this earth (*bhū́mi*)  
 \[is\] held together, held; to that earth, gold-backed (*-vákṣas*) have  
 I paid homage.
 
-##### Notes
+###### Notes
 Ppp. reads, in **a-b**, *pāṅsv aryā bhūmi stṛtā dhṛtā*, and omits **c,  
 d**. ⌊Cf. note to vs. 6.⌋
 </details>
@@ -2789,10 +2789,10 @@ d**. ⌊Cf. note to vs. 6.⌋
 Rock earth, and stone, and dust, this Earth is held together,. firmly bound. To this gold-breasted Prithivi mine adoration have I paid.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒ला भूमि॒रश्मा॑ पां॒सुः सा भूमिः॒ संधृ॑ता धृ॒ता।  
-तस्यै॒ हिर॑ण्यवक्षसे पृथि॒व्या अ॑करं॒ नमः॑ ॥
+शिला᳓ भू᳓मिर् अ᳓श्मा पांसुः᳓ सा᳓ भू᳓मिः सं᳓धृता धृता᳓ ।  
+त᳓स्यै हि᳓रण्यवक्षसे पृथिव्या᳓ अकरं न᳓मः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2856,15 +2856,15 @@ Rock earth, and stone, and dust, this Earth is held together,. firmly bound. To 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/27_yasyAM_vRxA.md">
-<details open><summary><h3>२७ यस्यां वृक्षा ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ यस्यां वृक्षा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. On whom stand always fixed the trees, the forest trees  
 (*vānaspatyá*), the all-supporting earth that is held \[together\] do we  
 address.
 
-##### Notes
+###### Notes
 Ppp. reads for **d** *bhūmyāi hiraṇyavakṣasi dhṛtam acchāv-*. Vāit. 2. 8  
 quotes the verse to accompany the laying down of the enclosing sticks.
 </details>
@@ -2874,10 +2874,10 @@ quotes the verse to accompany the laying down of the enclosing sticks.
 Hither we call the firmly held, the all-supporting Prithivi, On whom the trees, lords of the wood, stand evermore immov- able.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ वृ॒क्षा वा॑नस्प॒त्या ध्रु॒वास्तिष्ठ॑न्ति वि॒श्वहा॑।  
-पृ॑थि॒वीं वि॒श्वधा॑यसं धृ॒ताम॒च्छाव॑दामसि ॥
+य᳓स्यां वृक्षा᳓ वानस्पत्या᳓ ध्रुवा᳓स् ति᳓ष्ठन्ति विश्व᳓हा ।  
+पृथिवीं᳓ विश्व᳓धायसं धृता᳓म् अछा᳓वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2938,14 +2938,14 @@ Hither we call the firmly held, the all-supporting Prithivi, On whom the trees, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/28_udIrANA_utAsInAstiShThantaH.md">
-<details open><summary><h3>२८ उदीराणा उतासीनास्तिष्ठन्तः ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ उदीराणा उतासीनास्तिष्ठन्तः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. Arising (*ud-īr*), also sitting, standing, striding forth, with  
 right and left feet, let us not stagger upon the earth.
 
-##### Notes
+###### Notes
 The Anukr. seems to assume the resolution *-kṛ-ā-* in **b**. This verse  
 and 33 below are quoted in Kāuś. 24. 33 to accompany the taking of three  
 steps, while looking around, in the *āgrahāyaṇī* ceremony.
@@ -2956,10 +2956,10 @@ steps, while looking around, in the *āgrahāyaṇī* ceremony.
 Sitting at ease or rising up, standing or going on our way. With our right foot and with our left we will not reel upon the earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒दीरा॑णा उ॒तासी॑ना॒स्तिष्ठ॑न्तः प्र॒क्राम॑न्तः।  
-प॒द्भ्यां द॑क्षिणस॒व्याभ्यां॒ मा व्य॑थिष्महि॒ भूम्या॑म् ॥
+उदी᳓राणा उता᳓सीनास् ति᳓ष्ठन्तः प्रक्रा᳓मन्तः ।  
+पद्भ्यां᳓ दक्षिणसव्या᳓भ्यां मा᳓ व्यथिष्महि भू᳓म्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3020,16 +3020,16 @@ Sitting at ease or rising up, standing or going on our way. With our right foot 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/29_vimRgvarIM_pRthivImA.md">
-<details open><summary><h3>२९ विमृग्वरीं पृथिवीमा ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ विमृग्वरीं पृथिवीमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. The cleansing (*vimṛ́gvan*) earth do I address, the patient (*kṣamá*)  
 earth (*bhū́mi*), increasing by worship (*bráhman*); may we sit down, O  
 earth (*bhū́mi*), upon thee, that bearest refreshment, prosperity  
 (*puṣṭá*), food-portion, ghee.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *vimargvāya*, in **b** *vāvṛdhānaḥ*, in  
 **c** *puṣṭiṁ*, in **d** *bhāume*. The verse is quoted four times in  
 Kāuś.: in 3. 8; 24. 28; 137. 40, to accompany a sitting down in  
@@ -3042,10 +3042,10 @@ a cushion.
 I speak to Prithivi the purifier, to patient Earth who groweth strong through Brahma. O Earth, may we recline on thee who bearest strength, increase, portioned share of food, and fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒मृग्व॑रीं पृथि॒वीमा व॑दामि क्ष॒मां भूमिं॒ ब्रह्म॑णा वावृधा॒नाम्।  
-ऊर्जं॑ पु॒ष्टं बिभ्र॑तीमन्नभा॒गं घृ॒तं त्वा॑भि॒ नि षी॑देम भूमे ॥
+विमृ᳓ग्वरीं पृथिवी᳓म् आ᳓ वदामि क्षमां᳓ भू᳓मिं ब्र᳓ह्मणा वावृधाना᳓म् ।  
+ऊ᳓र्जं पुष्टं᳓ बि᳓भ्रतीम् अन्नभागं᳓ घृतं᳓ त्वाभि नि᳓ षीदेम भूमे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3146,15 +3146,15 @@ I speak to Prithivi the purifier, to patient Earth who groweth strong through Br
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/30_shuddhA_na.md">
-<details open><summary><h3>३० शुद्धा न ...{Loading}...</h3></summary>
+<details open><summary><h6>३० शुद्धा न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. Let cleansed (*śuddhá*) waters flow for our body; what mucus (?  
 *syédu*) is ours, that we deposit on him we love not (*ápriya*); with a  
 purifier (*pavítra*), O earth, do I purify myself.
 
-##### Notes
+###### Notes
 Part of the *pada*-mss. (Bp. ⌊and one of SPP's⌋) accent *mā́* in **c**.  
 Ppp. has *mā* for *nas* in **a**; and, in **b**, *yo me sehnur*. The  
 verse is quoted in Kāuś. 58. 7 (and at second hand under 24. 24) in  
@@ -3167,10 +3167,10 @@ connection with easing nature.
 Purified for our bodies flow the waters: we bring distress on him who would attack us. I cleanse myself, O Earth, with that which cleanseth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒द्धा न॒ आप॑स्त॒न्वे᳡ क्षरन्तु॒ यो नः॒ सेदु॒रप्रि॑ये॒ तं नि द॑ध्मः।  
-प॒वित्रे॑ण पृथिवि॒ मोत्पु॑नामि ॥
+शुद्धा᳓ न आ᳓पस् तन्वे᳙ क्षरन्तु यो᳓ नः से᳓दुर् अ᳓प्रिये तं᳓ नि᳓ दध्मः ।  
+पवि᳓त्रेण पृथिवि मो᳓त् पुनामि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3267,16 +3267,16 @@ Purified for our bodies flow the waters: we bring distress on him who would atta
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/31_yAste_prAchIH.md">
-<details open><summary><h3>३१ यास्ते प्राचीः ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ यास्ते प्राचीः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. What forward directions are thine, what upward, what are thine, O  
 earth (*bhū́mi*), downward, and what behind, let those be pleasant to me  
 going about; let me not fall down \[when\] supported (*śri*) on creation  
 (*bhúvana*).
 
-##### Notes
+###### Notes
 The verse is found also in MS. (iv. 14. 11), which reads, for **b**,  
 *yā́ś ca bhūmy adharā́g yā́ś ca paścā́;* also *śivā́s* for *syonā́s* in **c**.  
 Ppp. has in **b** *bhāume ‘dharād*, and in **d** *śuśriyāṇe*. This and  
@@ -3295,10 +3295,10 @@ Those eastern quarters of yours, those northern, and those below, O earth, and t
 may they be auspicious to me as I wander; may I, leaning upon the world, not fall down!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यास्ते॒ प्राचीः॑ प्र॒दिशो॒ या उदी॑ची॒र्यास्ते॑ भूमे अध॒राद्याश्च॑ प॒श्चात्।  
-स्यो॒नास्ता मह्यं॒ चर॑ते भवन्तु॒ मा नि प॑प्तं॒ भुव॑ने शिश्रिया॒णः ॥
+या᳓स् ते प्रा᳓चीः प्रदि᳓शो या᳓ उ᳓दीचीर् या᳓स् ते भूमे अधरा᳓द् या᳓श् च पश्चा᳓त् ।  
+स्योना᳓स् ता᳓ म᳓ह्यं च᳓रते भवन्तु मा᳓ नि᳓ पप्तं भु᳓वने शिश्रियाणः᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -3443,15 +3443,15 @@ may they be auspicious to me as I wander; may I, leaning upon the world, not fal
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/32_mA_naH.md">
-<details open><summary><h3>३२ मा नः ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ मा नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. Do not push (*nud*) us behind, nor in front, nor above and below;  
 become thou welfare for us, O earth (*bhū́mi*); let not the waylayers  
 find \[us\]; keep very far off the deadly weapon.
 
-##### Notes
+###### Notes
 The directions 'forward' etc., in this and the preceding verse, are also  
 equivalent, as elsewhere, to 'eastern' etc. Pāda **d** occurs below as  
 xiv. 2. 11 **a**; **e** was found above as i. 20. 3 **d** etc. Ppp.  
@@ -3466,10 +3466,10 @@ is curiously defined by the Anukr.
 Drive us not from the west or east, drive us not from the north or south, Be gracious unto us, O Earth: let not the robbers find us; keep the deadly weapon far away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नः॑ प॒श्चान्मा पु॒रस्ता॑न्नुदिष्ठा॒ मोत्त॒राद॑ध॒रादु॒त।  
-स्व॒स्ति भू॑मे नो भव॒ मा वि॑दन्परिप॒न्थिनो॒ वरी॑यो यावया व॒धम् ॥
+मा᳓ नः पश्चा᳓न् मा᳓ पुर᳓स्तान् नुदिष्ठा मो᳓त्तरा᳓द् अधरा᳓द् उत᳓ ।  
+स्वस्ति᳓ भूमे नो भव मा᳓ विदन् परिपन्थि᳓नो व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3540,15 +3540,15 @@ Drive us not from the west or east, drive us not from the north or south, Be gra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/33_yAvatte-bhi_vipashyAmi.md">
-<details open><summary><h3>३३ यावत्तेऽभि विपश्यामि ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ यावत्तेऽभि विपश्यामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. How much of thee I look forth upon, O earth (*bhū́mi*), with the sun  
 for ally (*medín*), so far let my sight not fail (*mī*), from one year  
 (*sámā*) to another.
 
-##### Notes
+###### Notes
 Ppp. has again *bhāume* in **b**. For the use of the verse in Kāuś., see  
 note to vs. 28. It is quoted also in Vāit. 27. 7 as used by one gazing  
 at the earth after mounting the sacrificial post. ⌊Pāda **d** we had at  
@@ -3560,10 +3560,10 @@ iii. 10. i; 17. 4.⌋
 Long as, on thee, I look around, possessing Surya as a friend, So long, through each succeeding year, let not my power of vision fail.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑त्ते॒ऽभि वि॒पश्या॑मि॒ भूमे॒ सूर्ये॑ण मे॒दिना॑।  
-ताव॑न्मे॒ चक्षु॒र्मा मे॒ष्टोत्त॑रामुत्तरां॒ समा॑म् ॥
+या᳓वत् ते ऽभि᳓ विप᳓श्यामि भू᳓मे सू᳓र्येण मेदि᳓ना ।  
+ता᳓वन् मे च᳓क्षुर् मा᳓ मेष्टो᳓त्तरामुत्तरां स᳓माम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3629,16 +3629,16 @@ Long as, on thee, I look around, possessing Surya as a friend, So long, through 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/34_yachChayAnaH_paryAvarte.md">
-<details open><summary><h3>३४ यच्छयानः पर्यावर्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ यच्छयानः पर्यावर्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. In that, lying, I turn myself about upon the right \[or\] the left  
 side, O earth (*bhū́mi*); in that we with our ribs lie stretched out upon  
 thee that meetest us—do not in that case injure us, O earth (*bhū́mi*),  
 thou underlier of everything.
 
-##### Notes
+###### Notes
 'Underlier,' lit. 'counter-lier, one whose lying answers to that of  
 another.' In **a, b**, perhaps rather 'in that I turn over toward  
 \[thee\] the one or the other side' ⌊cf. vii. 100. 1⌋. Our Bp. puts its  
@@ -3658,11 +3658,10 @@ both times for *bhūme*.
 When, as I lie, O Earth, I turn upon my right side and my left, When stretched at all our length we lay our ribs on thee who meetest us. Do us no injury there, O Earth who furnishest a bed for all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यच्छया॑नः प॒र्याव॑र्ते॒ दक्षि॑णं स॒ख्यम॒भि भू॑मे पा॒र्श्वम्।  
-उ॒त्ता॒नास्त्वा॑ प्र॒तीचीं॒ यत्पृ॒ष्टीभि॑रधि॒शेम॑हे।  
-मा हिं॑सी॒स्तत्र॑ नो भूमे॒ सर्व॑स्य प्रतिशीवरि ॥
+य᳓च् छ᳓यानः पर्या᳓वर्ते द᳓क्षिणं सव्य᳓म् अभि᳓ भूमे पार्श्व᳓म् उत्ताना᳓स् त्वा प्रती᳓चीं य᳓त् पृष्टी᳓भिर् अधिशे᳓महे ।  
+मा᳓ हिंसीस् त᳓त्र नो भूमे स᳓र्वस्य प्रतिशीवरि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3774,15 +3773,15 @@ When, as I lie, O Earth, I turn upon my right side and my left, When stretched a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/35_yatte_bhUme.md">
-<details open><summary><h3>३५ यत्ते भूमे ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ यत्ते भूमे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. What of thee, O earth (*bhū́mi*), I dig out, let that quickly grow  
 over; let me not hit (*arpay-*) thy vitals nor thy heart, O cleansing  
 one.
 
-##### Notes
+###### Notes
 'Grow over,' i.e. heal up, like a wound. Ppp. has again *bhāume* in  
 **a**; also *oṣaṁ* for *kṣipram* in **b**, and *arpitam* in **d**; this  
 time (cf. vs. 29) it agrees with our text in the peculiar epithet  
@@ -3796,10 +3795,10 @@ similarly at 137. 12.
 Let what I dig from thee, O Earth, rapidly spring and grow again. O Purifier, let me not pierce through thy vitals or thy heart.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ भूमे वि॒खना॑मि क्षि॒प्रं तदपि॑ रोहतु।  
-मा ते॒ मर्म॑ विमृग्वरि॒ मा ते॒ हृद॑यमर्पिपम् ॥
+य᳓त् ते भूमे विख᳓नामि क्षिप्रं᳓ त᳓द् अ᳓पि रोहतु ।  
+मा᳓ ते म᳓र्म विमृग्वरि मा᳓ ते हृ᳓दयम् अर्पिपम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3897,15 +3896,15 @@ Let what I dig from thee, O Earth, rapidly spring and grow again. O Purifier, le
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/36_grIShmaste_bhUme.md">
-<details open><summary><h3>३६ ग्रीष्मस्ते भूमे ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ ग्रीष्मस्ते भूमे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. Let thy hot season, O earth (*bhū́mi*), rainy season, autumn, winter,  
 cool season, spring—let thine arranged seasons, years, let  
 day-and-night, O earth, yield milk (*duh*) to us.
 
-##### Notes
+###### Notes
 One would expect in **c** *hāyanā́s* 'belonging to or constituting the  
 year'; and Ppp., combining *hāyanā ’hor-*, favors that reading. Ppp. has  
 also again *bhāume* in **a**. The irregularity of the verse (8 + 11: 10  
@@ -3919,10 +3918,10 @@ measure out the sacrificial hearth. ⌊Cf. 137. 4, note.⌋
 Earth, may thy summer, and thy rains, and autumn, thy winter, and thy dewy frosts, and spring-time. May thy years, Prithivi! and ordered seasons, and day and night pour out for us abundance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ग्री॒ष्मस्ते॑ भूमे व॒र्षाणि॑ श॒रद्धे॑म॒न्तः शिशि॑रो वस॒न्तः।  
-ऋ॒तव॑स्ते॒ विहि॑ता हाय॒नीर॑होरा॒त्रे पृ॑थिवि नो दुहाताम् ॥
+ग्रीष्म᳓स् ते भूमे वर्षा᳓णि शर᳓द् धेमन्तः᳓ शि᳓शिरो वसन्तः᳓ ।  
+ऋत᳓वस् ते वि᳓हिता हायनी᳓र् अहोरात्रे᳓ पृथिवि नो दुहाताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4020,16 +4019,16 @@ Earth, may thy summer, and thy rains, and autumn, thy winter, and thy dewy frost
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/37_yApa_sarpam.md">
-<details open><summary><h3>३७ याप सर्पम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ याप सर्पम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. She who, cleansing one, trembling away the serpent; on whom were the  
 fires that are within the waters, abandoning the god-insulting  
 barbarians, choosing, she the earth, Indra \[and\] not Vṛitra, kept  
 herself (*dhṛ*) for the mighty one (*śakrá*), the virile bull.
 
-##### Notes
+###### Notes
 The first pāda is extremely obscure; it is here translated mechanically,  
 as closely as possible to the text. Bruce understands at the beginning  
 *yā́: ā́pa* (instead of the *yā́: ápa* of the *pada*-text); and that would  
@@ -4047,11 +4046,10 @@ true *śakvarī*.
 The purifier, shrinking from the Serpent, she who held fires that lie within the waters, Who gives as prey the God-blaspheming Dasyus, Earth choosing Indra for her Lord, not Vritra, hath clung to Sakra, to the Strong and Mighty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याप॑ स॒र्पं वि॒जमा॑ना वि॒मृग्व॑री॒ यस्या॒मास॑न्न॒ग्नयो॒ ये अ॒प्स्व१॒॑न्तः।  
-परा॒ दस्यू॒न्दद॑ती देवपी॒यूनिन्द्रं॑ वृणा॒ना पृ॑थि॒वी न वृ॒त्रम्।  
-श॒क्राय॑ दध्रे वृष॒भाय॒ वृष्णे॑ ॥
+या᳓प सर्पं᳓ विज᳓माना विमृ᳓ग्वरी य᳓स्याम् आ᳓सन्न् अग्न᳓यो ये᳓ अप्स्व् अ᳙न्तः᳓ ।  
+प᳓रा द᳓स्यून् द᳓दती देवपीयू᳓न् इ᳓न्द्रं वृणाना᳓ पृथिवी᳓ न᳓ वृत्र᳓म् शक्रा᳓य दध्रे वृषभा᳓य वृ᳓ष्णे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4127,16 +4125,16 @@ The purifier, shrinking from the Serpent, she who held fires that lie within the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/38_yasyAM_sadohavirdhAne.md">
-<details open><summary><h3>३८ यस्यां सदोहविर्धाने ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ यस्यां सदोहविर्धाने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. On whom are the seat and oblation-holder; on whom the sacrificial  
 post (*yū́pa*) is planted; on whom worshipers (*brahmán*) praise (*arc*)  
 with verses, with the chant, knowing the sacrificial formulas; on whom  
 are joined the priests (*ṛtvíj*), for Indra to drink the soma;—
 
-##### Notes
+###### Notes
 Ppp. reads in **e** *yujyante ‘syām ṛtyavas s-*. The verse is quoted in  
 Kāuś. 24. 37 to accompany an oblation ⌊and by Dārila to 24. 24, in the  
 *āgrahāyaṇī* ceremony⌋. It is also reckoned with vs. 1 among the  
@@ -4151,11 +4149,10 @@ post.
 Base of the seat and sheds, on whom the sacrificial stake is reared, On whom the Yajus-knowing priests recite their hymns and chant their psalms, And ministers are busied that Indra may drink the Soma juice;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ सदोहविर्धा॒ने यूपो॒ यस्यां॑ निमी॒यते॑।  
-ब्र॒ह्माणो॒ यस्या॒मर्च॑न्त्यृ॒ग्भिः साम्ना॑ यजु॒र्विदः॑।  
-यु॒ज्यन्ते॒ यस्या॑मृ॒त्विजः॒ सोम॒मिन्द्रा॑य॒ पात॑वे ॥
+य᳓स्यां सदोहविर्धाने᳓ यू᳓पो य᳓स्यां निमीय᳓ते ।  
+ब्रह्मा᳓णो य᳓स्याम् अ᳓र्चन्त्य् ऋग्भिः᳓ सा᳓म्ना यजुर्वि᳓दः युज्य᳓न्ते य᳓स्याम् ऋत्वि᳓जः सो᳓मम् इ᳓न्द्राय पा᳓तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4223,15 +4220,15 @@ Base of the seat and sheds, on whom the sacrificial stake is reared, On whom the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/39_yasyAM_pUrve.md">
-<details open><summary><h3>३९ यस्यां पूर्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ यस्यां पूर्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. On whom the former being-making seers sang out (*ud-arc*) the  
 kine—the seven pious ones (*vedhás*), by their session, together with  
 sacrifice \[and\] penance;—
 
-##### Notes
+###### Notes
 Ppp. reads *udānāt* for *udānṛcus* in **b**; all our mss. accent *úd  
 ānṛcús*, but the edited text has emended to *udān-*. Vāit. 22. 1 gives  
 the verse as prescribed by a certain authority to be used instead of  
@@ -4243,10 +4240,10 @@ iii. 14. 2, in driving out the kine from the place of sacrifice.
 On whom the ancient Rishis, they who made the world, sang forth the cows, Seven worshippers, by session, with their fervent zeal and sacrifice;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ पूर्वे॑ भूत॒कृत॒ ऋष॑यो॒ गा उदा॑नृ॒चुः।  
-स॒प्त स॒त्रेण॑ वे॒धसो॑ य॒ज्ञेन॒ तप॑सा स॒ह ॥
+य᳓स्यां पू᳓र्वे भूतकृ᳓त ऋ᳓षयो गा᳓ उ᳓दानृचुः᳓ ।  
+सप्त᳓ सत्रे᳓ण वेध᳓सो यज्ञे᳓न त᳓पसा सह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4310,14 +4307,14 @@ On whom the ancient Rishis, they who made the world, sang forth the cows, Seven 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/40_sA_no.md">
-<details open><summary><h3>४० सा नो ...{Loading}...</h3></summary>
+<details open><summary><h6>४० सा नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. Let that earth (*bhū́mi*) appoint unto us what riches we desire; let  
 Bhaga join on after; let Indra go \[as our\] forerunner.
 
-##### Notes
+###### Notes
 For consistency, our text should read in **c** *-yun̄tām*, as called for  
 by Prāt. ii. 20 (see the note). As noticed above, this verse is in Ppp.  
 joined on to 37 as a part of it; in its place, as conclusion of 39, is  
@@ -4330,10 +4327,10 @@ kṛṇotu*. ⌊In **d** of our vs. 40, Ppp. reads *indro yātu*.⌋
 May she, the Earth, assign to us the opulence for which we yearn, May Bhaga share and aid the task and Indra come to lead the way.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सा नो॒ भूमि॒रा दि॑शतु॒ यद्धनं॑ का॒मया॑महे।  
-भगो॑ अनु॒प्रयु॑ङ्क्ता॒मिन्द्र॑ एतु पुरोग॒वः ॥
+सा᳓ नो भू᳓मिर् आ᳓ दिशतु य᳓द् ध᳓नं काम᳓यामहे ।  
+भ᳓गो अनुप्र᳓युङ्क्ताम् इ᳓न्द्र एतु पुरोगवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4398,16 +4395,16 @@ May she, the Earth, assign to us the opulence for which we yearn, May Bhaga shar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/41_yasyAM_gAyanti.md">
-<details open><summary><h3>४१ यस्यां गायन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ यस्यां गायन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. On whom, the earth (*bhū́mi*), mortals sing \[and\] dance with loud  
 noises (? *vyāìlaba*); on whom they fight; on whom speaks the shout  
 (*ākrandá*), the drum—let that earth (*bhū́mi*) push forth our rivals;  
 let earth make me free from rivals.
 
-##### Notes
+###### Notes
 *Yudhyánte* should be emended to *yúdhyante*. The verse (8 + 8: 8 + 8:  
 11 + 11 = 54) has no *kakubh* element in it, but as *śakvarī* it is  
 *virāj*. Ppp. puts the verse after our vs. 42, and reads for **b**:  
@@ -4420,11 +4417,11 @@ let earth make me free from rivals.
 May she, the Earth, whereon men sing and dance with varied shout and noise, Whereon men meet in battle, and the war-cry and the drum resound, May she drive off our foemen, may Prithivi rid me of my foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॒ गाय॑न्ति॒ नृत्य॑न्ति॒ भूम्यां॒ मर्त्या॒ व्यै᳡लबाः।  
-यु॒ध्यन्ते॒ यस्या॑माक्र॒न्दो यस्यां॒ वद॑ति दुन्दु॒भिः।  
-सा नो॒ भूमिः॒ प्र णु॑दतां स॒पत्ना॑नसप॒त्नं मा॑ पृथि॒वी कृ॑णोतु ॥
+य᳓स्यां गा᳓यन्ति नृ᳓त्यन्ति भू᳓म्यां म᳓र्त्या व्यै᳙लबाः ।  
+युध्य᳓न्ते य᳓स्याम् आक्रन्दो᳓ य᳓स्याम् व᳓दति दुन्दुभिः᳓ ।  
+सा᳓ नो भू᳓मिः प्र᳓ णुदतां सप᳓त्नान् असपत्नं᳓ मा पृथिवी᳓ कृणोतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4497,15 +4494,15 @@ May she, the Earth, whereon men sing and dance with varied shout and noise, Wher
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/42_yasyAmannaM_vrIhiyavau.md">
-<details open><summary><h3>४२ यस्यामन्नं व्रीहियवौ ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ यस्यामन्नं व्रीहियवौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. On whom is food, rice-and-barley; whose are these five races  
 (*kṛṣṭí*)—to the earth, whose spouse is Parjanya, fattened (*-médas*) by  
 the rain, be homage.
 
-##### Notes
+###### Notes
 With the irregular, but not infrequent, combination *yásye ’mā́ḥ* in  
 **b**, the verse is a regular *anuṣṭubh;* for the epithet *svarāj* of  
 the Anukr. there is no ⌊sufficient⌋ reason. Ppp. reads for **b** *yatre  
@@ -4519,10 +4516,10 @@ the Anukr. there is no ⌊sufficient⌋ reason. Ppp. reads for **b** *yatre
 On whom is food, barley and rice, to whom these Races Five belong, Homage to her, P arjanya's wife, to her whose marrow is the rain!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्या॒मन्नं॑ व्रीहिय॒वौ यस्या॑ इ॒माः पञ्च॑ कृ॒ष्टयः॑।  
-भूम्यै॑ प॒र्जन्य॑पत्न्यै॒ नमो॑ऽस्तु व॒र्षमे॑दसे ॥
+य᳓स्याम् अ᳓न्नं व्रीहियवौ᳓ य᳓स्या इमाः᳓ प᳓ञ्च कृष्ट᳓यः ।  
+भू᳓म्यै पर्ज᳓न्यपत्न्यै न᳓मो ऽस्तु वर्ष᳓मेदसे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4612,15 +4609,15 @@ On whom is food, barley and rice, to whom these Races Five belong, Homage to her
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/43_yasyAH_puro.md">
-<details open><summary><h3>४३ यस्याः पुरो ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ यस्याः पुरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. Whose are the god-made strongholds; in whose field \[men\] fall out  
 (? *vi-kṛ*)—the earth, womb of everything, let Prajāpati make pleasant  
 (*ráṇya*) to us, spot by spot.
 
-##### Notes
+###### Notes
 ⌊BR. render *viśvágarbha* by 'Alles im Schoosse tragend.'⌋ Ppp. reads  
 *yasyāṁ* both times for *yasyāḥ;* also, at the end, *niṣ ṭaṇotu*. The  
 Anukr. is more than usually scrupulous in calling the verse *virāj*.  
@@ -4635,10 +4632,10 @@ The Lord of Life make Prithivī, who beareth all things in her
 womb, pleasant to us on every side!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्याः॒ पुरो॑ दे॒वकृ॑ताः॒ क्षेत्रे॒ यस्या॑ विकु॒र्वते॑।  
-प्र॒जाप॑तिः पृथि॒वीं वि॒श्वग॑र्भा॒माशा॑माशां॒ रण्यां॑ नः कृणोतु ॥
+य᳓स्याः पु᳓रो देव᳓कृताः क्षे᳓त्रे य᳓स्या विकुर्व᳓ते ।  
+प्रजा᳓पतिः पृथिवीं᳓ विश्व᳓गर्भाम् आ᳓शामाशां र᳓ण्यां नः कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4710,15 +4707,15 @@ womb, pleasant to us on every side!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/44_nidhiM_bibhratI.md">
-<details open><summary><h3>४४ निधिं बिभ्रती ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ निधिं बिभ्रती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. Bearing treasure \[and\] good in many places hiddenly, let the earth  
 give me jewel (*maṇí*), gold; giver of good, bestowing good things on  
 us, let the divine one assign \[them to us\] with favoring mind.
 
-##### Notes
+###### Notes
 Ppp. ⌊puts the verse after our 30, and⌋ reads at end of **b** *dadhātu  
 naḥ*. Kāuś. quotes the verse at 24. 39, as used by one who desires  
 jewels or gold. ⌊So Keś., p. 322: also SPP. (*maṇihiraṇyādikāmaḥ*) at p.  
@@ -4731,10 +4728,10 @@ hir-*); cf. Caland, p. 66.⌋
 May Earth the Goddess, she who bears her treasure stored up in many a place, gold, gems, and riches, Giver of opulence, grant great possessions to us bestowing them with love and favour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒धिं बिभ्र॑ती बहु॒धा गुहा॒ वसु॑ म॒णिं हिर॑ण्यं पृथि॒वी द॑दातु मे।  
-वसू॑नि नो वसु॒दा रास॑माना दे॒वी द॑धातु सुमन॒स्यमा॑ना ॥
+निधिं᳓ बि᳓भ्रती बहुधा᳓ गु᳓हा व᳓सु मणिं᳓ हि᳓रण्यं पृथिवी᳓ ददातु मे ।  
+व᳓सूनि नो वसुदा᳓ रा᳓समाना देवी᳓ दधातु सुमनस्य᳓माना ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4833,16 +4830,16 @@ May Earth the Goddess, she who bears her treasure stored up in many a place, gol
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/45_janaM_bibhratI.md">
-<details open><summary><h3>४५ जनं बिभ्रती ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ जनं बिभ्रती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 45. Let the earth, bearing in many places people of different speech, of  
 diverse customs (*-dhárman*), according to their homes, yield (*duh*) me  
 a thousand streams of property, like a steady (*dhruvá*) unresisting  
 milch-cow.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *janaṁ yaṁ bibhratī bahuvācasaṁ*, and in **c** *nas*  
 for *me*. The Anukr. does not heed that the last pāda in this verse, and  
 the last two in vs. 44, are triṣṭubh. ⌊Keś., p. 322³¹, couples this vs.  
@@ -4854,10 +4851,10 @@ with the preceding: cf. note to vs. 44.⌋
 Earth, bearing folk of many a varied language with divers rites as suits their dwelling-places, Pour, like a constant cow that never faileth, a thousand streams of treasure to enrich me!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जनं॒ बिभ्र॑ती बहु॒धा विवा॑चसं॒ नाना॑धर्माणं पृथि॒वी य॑थौक॒सम्।  
-स॒हस्रं॒ धारा॒ द्रवि॑णस्य मे दुहां ध्रु॒वेव॑ धे॒नुरन॑पस्फुरन्ती ॥
+ज᳓नं बि᳓भ्रती बहुधा᳓ वि᳓वाचसं ना᳓नाधर्माणं पृथिवी᳓ यथौकस᳓म् ।  
+सह᳓स्रं धा᳓रा द्र᳓विणस्य मे दुहां ध्रुवे᳓व धेनु᳓र् अ᳓नपस्फुरन्ती ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4953,16 +4950,16 @@ Earth, bearing folk of many a varied language with divers rites as suits their d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/46_yaste_sarpo.md">
-<details open><summary><h3>४६ यस्ते सर्पो ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ यस्ते सर्पो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 46. What stinging (*vṛ́ścika*) harsh-biting serpent of thine lies in  
 secret, winter-harmed, torpid (? *bhṛmalá*); whatever worm, O earth,  
 becoming lively, stirs in the early rainy season—let that, crawling, not  
 crawl upon us; be thou gracious to us with that which is propitious.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *vṛścakas*, and for **b** ff. *hemantalabdho  
 bhramalo (!) kṛmir lisaṁ pṛthivyāi prāvṛṣī yad ejati*. The treatment of  
 *krímis* in **c** as neuter is very strange. ⌊Is it a collective neuter  
@@ -4981,10 +4978,10 @@ Kāuś. 50. 13). In Vāit. 29. 10 it accompanies a libation to Rudra.
 Thy snake, thy sharply stinging scorpion, lying concealed, be- wildered, chilled with cold of winter, The worm, O Prithivi, each thing that in the Rains revives and stirs, Creeping, forbear to creep on us! With all things gracious bless thou us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ स॒र्पो वृश्चि॑कस्तृ॒ष्टदं॑श्मा हेम॒न्तज॑ब्धो भृम॒लो गुहा॒ शये॑।  
-क्रिमि॒र्जिन्व॑त्पृथिवि॒ यद्य॒देज॑ति प्रा॒वृषि॒ तन्नः॒ सर्प॒न्मोप॑ सृप॒द्यच्छि॒वं तेन॑ नो मृड ॥
+य᳓स् ते सर्पो᳓ वृ᳓श्चिकस् तृष्ट᳓दंश्मा हेमन्त᳓जब्धो भृमलो᳓ गु᳓हा श᳓ये ।  
+क्रि᳓मिर् जि᳓न्वत् पृथिवि य᳓द्यद् ए᳓जति प्रावृ᳓षि त᳓न् नः स᳓र्पन् मो᳓प सृपद् य᳓च् छिवं᳓ ते᳓न नो मृड ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5103,17 +5100,17 @@ Thy snake, thy sharply stinging scorpion, lying concealed, be- wildered, chilled
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/47_ye_te.md">
-<details open><summary><h3>४७ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. What many roads thou hast, for people to go upon, a track  
 (*vártman*) for the chariot, and for the going of the cart, by which  
 (pl.) men of both kinds, excellent and evil, go about—that road, free  
 from enemies, free from robbers, may we conquer; be thou gracious to us  
 with that which is propitious.
 
-##### Notes
+###### Notes
 Ppp. reads *bahudhā* (for *bahavas*) in **a**, *yebhiś car-* at  
 beginning of **c**, and *panthām* in **d**; and it omits the last pāda  
 ⌊repeated from vs. 46⌋. The *pratīka* (*ye te panthānaḥ*), quoted in  
@@ -5126,10 +5123,10 @@ comm. to vii. 55 declares the latter to be intended.
 Thy many ways on which the people travel, the road for car and wain to journey over, Thereon meet both the good and bad, that pathway may we attain without a foe or robber. With all things gracious bless thou us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ पन्था॑नो ब॒हवो॑ ज॒नाय॑ना॒ रथ॑स्य॒ वर्त्मान॑सश्च॒ यात॑वे।  
-यैः सं॒चर॑न्त्यु॒भये॑ भद्रपा॒पास्तं पन्था॑नं जयेमानमि॒त्रम॑तस्क॒रं यच्छि॒वं तेन॑ नो मृड ॥
+ये᳓ ते प᳓न्थानो बह᳓वो जना᳓यना र᳓थस्य व᳓र्त्मा᳓नसश् च या᳓तवे ।  
+यैः᳓ संच᳓रन्त्य् उभ᳓ये भद्रपापा᳓स् तं᳓ प᳓न्थानं जयेमानमित्र᳓म् अतस्करं᳓ य᳓च् छिवं᳓ ते᳓न नो मृड ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5204,15 +5201,15 @@ Thy many ways on which the people travel, the road for car and wain to journey o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/48_malvaM_bibhratI.md">
-<details open><summary><h3>४८ मल्वं बिभ्रती ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ मल्वं बिभ्रती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 48. Bearing the fool, bearer of what is heavy, enduring (*titikṣú*) the  
 death (? *nidhána*) of the excellent and of the evil, the earth, in  
 concord with the boar, opens itself to the wild (*mṛgá*) hog.
 
-##### Notes
+###### Notes
 Ludwig understands *gurubhṛ́t* in **a** as 'bearer of the wise' (*guru*  
 as antithesis of *malva*); the Pet. Lexx. translate *nidhána* as  
 'residence' (and so Bruce, 'abode'). Ppp. has at the beginning a very  
@@ -5225,10 +5222,10 @@ different text: *sarpaṁ bibhratī surabhir;* and it reads *sūkareṇa* in
 Supporting both the foolish and the weighty she bears the death both of the good and evil. In friendly concord with the boar, Earth opens herself for the wild swine that roams the forest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒ल्वं बिभ्र॑ती गुरु॒भृद्भ॑द्रपा॒पस्य॑ नि॒धनं॑ तिति॒क्षुः।  
-व॑रा॒हेण॑ पृथि॒वी सं॑विदा॒ना सू॑क॒राय॒ वि जि॑हीते मृ॒गाय॑ ॥
+मल्वं᳓ बि᳓भ्रती गुरुभृ᳓द् भद्रपाप᳓स्य निध᳓नं तितिक्षुः᳓ ।  
+वराहे᳓ण पृथिवी᳓ संविदाना᳓ सूकरा᳓य वि᳓ जिहीते मृगा᳓य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5292,16 +5289,16 @@ Supporting both the foolish and the weighty she bears the death both of the good
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/49_ye_ta.md">
-<details open><summary><h3>४९ ये त ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ ये त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 49. What forest animals of thine, wild beasts set in the woods, lions,  
 tigers, go about man-eating—the jackal (? *ulá*), the wolf, O earth,  
 misfortune, the *ṛkṣī́kā*, the demon, do thou force (*bādh*) away from us  
 here.
 
-##### Notes
+###### Notes
 The translation here given agrees with its predecessors in assuming  
 emendation of *té* in **a** to *te*. Some of our mss. read in **c-d**  
 *itá rakṣī́kām;* and Bp. has after it *ṛ́kṣaḥ*. Ppp. gives *eta rakṣīkāṁ  
@@ -5319,10 +5316,10 @@ note to xv. 5. 7.⌋
 All sylvan beasts of thine that love the woodlands, man-eaters,. forest-haunting, lions, tigers, Hyena, wolf, Misfortune, evil spirit, drive from us, chase the demons to a distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त॑ आर॒ण्याः प॒शवो॑ मृ॒गा वने॑ हि॒ताः सिं॒हा व्या॒घ्राः पु॑रु॒षाद॒श्चर॑न्ति।  
-उ॒लं वृकं॑ पृथिवि दु॒च्छुना॑मि॒त ऋ॒क्षीकां॒ रक्षो॒ अप॑ बाधया॒स्मत् ॥
+ये᳓ त आरण्याः᳓ पश᳓वो मृगा᳓ व᳓ने हिताः᳓ सिंहा᳓ व्याघ्राः᳓ पुरुषा᳓दश् च᳓रन्ति ।  
+उलं᳓ वृ᳓कं पृथिवि दुछु᳓नाम् इत᳓ ऋक्षी᳓कां र᳓क्षो अ᳓प बाधयास्म᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5430,15 +5427,15 @@ All sylvan beasts of thine that love the woodlands, man-eaters,. forest-haunting
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/50_ye_gandharvA.md">
-<details open><summary><h3>५० ये गन्धर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>५० ये गन्धर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 50. What Gandharvas, Apsarases \[there are\], and what *arā́yas,  
 kimīdíns:* the *piśācás*, all demons—them do thou keep away from us, O  
 earth (*bhū́mi*).
 
-##### Notes
+###### Notes
 Ppp. combines in **a** *gandharvā ’ps-*, and has at the end *bhāume  
 yāvayaḥ*.
 </details>
@@ -5448,10 +5445,10 @@ yāvayaḥ*.
 Gandharvas and Apsarases, Kimidins, and malignant sprites, Pisachas all, and Rakshasas, these keep thou, Earth! afar from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ग॑न्ध॒र्वा अ॑प्स॒रसो॒ ये चा॒रायाः॑ किमी॒दिनः॑।  
-पि॑शा॒चान्त्सर्वा॒ रक्षां॑सि॒ तान॒स्मद्भू॑मे यावय ॥
+ये᳓ गन्धर्वा᳓ अप्सर᳓सो ये᳓ चारा᳓याः किमीदि᳓नः ।  
+पिशाचा᳓न्त् स᳓र्वा र᳓क्षांसि ता᳓न् अस्म᳓द् भूमे यावय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5543,16 +5540,16 @@ Gandharvas and Apsarases, Kimidins, and malignant sprites, Pisachas all, and Rak
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/51_yAM_dvipAdaH.md">
-<details open><summary><h3>५१ यां द्विपादः ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ यां द्विपादः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 51. She to whom two-footed winged-ones fly together, swans, eagles,  
 hawks, birds; on whom the wind, Mātariśvan, goes about, making clouds of  
 dust (? *rájas*) and setting in motion the trees—flame (*arcís*) blows  
 after the forth-blowing, the toward-blowing, of the wind.
 
-##### Notes
+###### Notes
 The second pāda is identical with xi. 2. 24 **b**. *Upavā́m* is  
 metrically an intrusion into **e**: with the pāda is to be compared RV.  
 i. 148. 4 **c** (which, however, casts little light upon it). Ppp. reads  
@@ -5570,11 +5567,11 @@ friction of branches is here alluded to, and cites parallels. We may add
 To whom the winged bipeds fly together, birds of each various kind, the swans, the eagles; On whom the Wind comes rushing, Matarisvan, rousing the dust and causing trees to tremble, and flame pursues the blast. hither and thither;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां द्वि॒पादः॑ प॒क्षिणः॑ सं॒पत॑न्ति हं॒साः सु॑प॒र्णाः श॑कु॒ना वयां॑सि।  
-यस्यां॒ वातो॑ मात॒रिश्वेय॑ते॒ रजां॑सि कृ॒ण्वंश्च्या॒वयं॑श्च वृ॒क्षान्।  
-वात॑स्य प्र॒वामु॑प॒वामनु॑ वात्य॒र्चिः ॥
+यां᳓ द्विपा᳓दः पक्षि᳓णः संप᳓तन्ति हंसाः᳓ सुपर्णाः᳓ शकुना᳓ व᳓यांसि ।  
+य᳓स्यां वा᳓तो मातरि᳓श्वे᳓यते र᳓जांसि कृण्वं᳓श् च्याव᳓यंश् च वृक्षा᳓न् ।  
+वा᳓तस्य प्रवा᳓म् उपवा᳓म् अ᳓नु वात्य् अर्चिः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5647,16 +5644,16 @@ To whom the winged bipeds fly together, birds of each various kind, the swans, t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/52_yasyAM_kRShNamaruNam.md">
-<details open><summary><h3>५२ यस्यां कृष्णमरुणम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ यस्यां कृष्णमरुणम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 52. On whom the black and the ruddy, combined, \[namely\] day-and-night,  
 \[are\] disposed upon the earth (*bhū́mi*); the broad (*pṛthivī́*) earth  
 (*bhū́mi*), wrapped \[and\] covered with rain—let her kindly (*bhadráyā*)  
 set us in each loved abode.
 
-##### Notes
+###### Notes
 Ppp. reads *gṛṣṭam* for *kṛṣṇam* in **a**, reads and combines *saṁbhṛte  
 ‘horātre* in **a-b**, and reads *vṛtāvṛdhā* in **c**, and *dhāmnidhāmni*  
 in **e**. In **c** is to be understood, with the *pada*-text, *vṛtā́:  
@@ -5675,10 +5672,10 @@ in 137. 23, with a sprinkling with water.
 Earth, upon whom are settled, joined together, the night and day, the dusky and the ruddy, Prithivi compassed by the rain about her, Happily may she stablish us in each delightful dwelling place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यां॑ कृ॒ष्णम॑रु॒णं च॒ संहि॑ते अहोरा॒त्रे विहि॑ते॒ भूम्या॒मधि॑।  
-व॒र्षेण॒ भूमिः॑ पृथि॒वी वृ॒तावृ॑ता॒ सा नो॑ दधातु भ॒द्रया॑ प्रि॒ये धाम॑निधामनि ॥
+य᳓स्यां कृष्ण᳓म् अरुणं᳓ च सं᳓हिते अहोरात्रे᳓ वि᳓हिते भू᳓म्याम् अ᳓धि ।  
+वर्षे᳓ण भू᳓मिः पृथिवी᳓ वृता᳓वृता सा᳓ नो दधातु भद्र᳓या प्रिये᳓ धा᳓मनिधामनि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5749,15 +5746,15 @@ Earth, upon whom are settled, joined together, the night and day, the dusky and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/53_dyaushcha_ma.md">
-<details open><summary><h3>५३ द्यौश्च म ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ द्यौश्च म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 53. Both heaven and earth and atmosphere \[have given\] me this expanse;  
 fire, sun, waters, and all the gods have together given me wisdom  
 (*medhā́*).
 
-##### Notes
+###### Notes
 The translation of **a, b** is doubtful; *vyácas* may be in apposition  
 with *antárikṣam*, and the gift as in the second line. The Anukr. takes  
 no notice of the irregular combination *me ’dam* in **a**, which is  
@@ -5773,10 +5770,10 @@ intended⌋.
 Heaven, Earth, the realm of Middle Air have granted me this ample room, Agni, Sun, Waters, all the Gods have joined to give me mental power.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौश्च॑ म इ॒दं पृ॑थि॒वी चा॒न्तरि॑क्षं च मे॒ व्यचः॑।  
-अ॒ग्निः सूर्य॒ आपो॑ मे॒धां विश्वे॑ दे॒वाश्च॒ सं द॑दुः ॥
+द्यौ᳓श् च म इदं᳓ पृथिवी᳓ चान्त᳓रिक्षं च मे व्य᳓चः ।  
+अग्निः᳓ सू᳓र्य आ᳓पो मेधां᳓ वि᳓श्वे देवा᳓श् च सं᳓ ददुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5879,14 +5876,14 @@ Heaven, Earth, the realm of Middle Air have granted me this ample room, Agni, Su
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/54_ahamasmi_sahamAna.md">
-<details open><summary><h3>५४ अहमस्मि सहमान ...{Loading}...</h3></summary>
+<details open><summary><h6>५४ अहमस्मि सहमान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 54. I am overpowering, superior by name on the earth (*bhū́mi*); I am  
 subduing, all-overpowering, vanquishing in every region.
 
-##### Notes
+###### Notes
 The treatment of the compounds of *sah* (p. also *abhīṣā́ṭ*, *viśvāṣā́ṭ*)  
 is the subject of several rules in the Prāt. (ii. 82; iii. 1; iv. 70).  
 ⌊Cf. above, iii. 18. 5.⌋ The verse is by Kāuś. 38. 30 prescribed to be  
@@ -5927,10 +5924,10 @@ vāmabhūtam av-*. The Anukr. does not heed the redundant syllable in
 I am victorious, I am called the lord superior on earth, Triumphant, all-o'erpowering the conqueror on every side
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हम॑स्मि॒ सह॑मान॒ उत्त॑रो॒ नाम॒ भूम्या॑म्।  
-अ॑भी॒षाड॑स्मि विश्वा॒षाडाशा॑माशां विषास॒हिः ॥
+अह᳓म् अस्मि स᳓हमान उ᳓त्तरो ना᳓म भू᳓म्याम् ।  
+अभीषा᳓ड् अस्मि विश्वाषा᳓ड् आ᳓शामाशां विषासहिः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6017,7 +6014,7 @@ I am victorious, I am called the lord superior on earth, Triumphant, all-o'erpow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/55_ado_yaddevi.md">
-<details open><summary><h3>५५ अदो यद्देवि ...{Loading}...</h3></summary>
+<details open><summary><h6>५५ अदो यद्देवि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 अ॒दो यद् दे॑वि॒ प्रथ॑माना पु॒रस्ता॑द् दे॒वैरु॒क्ता व्यस॑र्पो महि॒त्वम्।  
@@ -6029,10 +6026,10 @@ I am victorious, I am called the lord superior on earth, Triumphant, all-o'erpow
 There, when the Gods, O Goddess, named thee, spreading thy wide expanse as thou wast broadening eastward, Then into thee passed many a charm and glory: thou madest for thyself the world's four regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यद्दे॑वि॒ प्रथ॑माना पु॒रस्ता॑द्दे॒वैरु॒क्ता व्यस॑र्पो महि॒त्वम्।  
-आ त्वा॑ सुभू॒तम॑विशत्त॒दानी॒मक॑ल्पयथाः प्र॒दिश॒श्चत॑स्रः ॥
+अदो᳓ य᳓द् देवि प्र᳓थमाना पुर᳓स्ताद् देवै᳓र् उक्ता᳓ व्य᳓सर्पो महित्व᳓म् ।  
+आ᳓ त्वा सुभूत᳓म् अविशत् तदा᳓नीम् अ᳓कल्पयथाः प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6132,15 +6129,15 @@ There, when the Gods, O Goddess, named thee, spreading thy wide expanse as thou 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/56_ye_grAmA.md">
-<details open><summary><h3>५६ ये ग्रामा ...{Loading}...</h3></summary>
+<details open><summary><h6>५६ ये ग्रामा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 56. What villages, what forest, what assemblies, \[are\] upon the earth  
 (*bhū́mi*), what hosts, gatherings—in them may we speak what is pleasant  
 (*cā́ru*) to thee.
 
-##### Notes
+###### Notes
 With the first half-verse may be compared VS. iii. 45 **a, b**. Ppp.  
 reads for a *ye grāmyā yāny araṇyāni*, and for **c, d** *teṣv ahaṁ devi  
 pṛthvi vibhyāsaṁ mayu satva ca*.
@@ -6151,10 +6148,10 @@ pṛthvi vibhyāsaṁ mayu satva ca*.
 In hamlets and in woodland, and in all assemblages on earth, In gatherings, meeting of the folk, we will speak glorious things of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ग्रामा॒ यदर॑ण्यं॒ याः स॒भा अधि॒ भूम्या॑म्।  
-ये सं॑ग्रा॒माः समि॑तय॒स्तेषु॒ चारु॑ वदेम ते ॥
+ये᳓ ग्रा᳓मा य᳓द् अ᳓रण्यं याः᳓ सभा᳓ अ᳓धि भू᳓म्याम् ।  
+ये᳓ संग्रामाः᳓ स᳓मितयस् ते᳓षु चा᳓रु वदेम ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -6220,15 +6217,15 @@ In hamlets and in woodland, and in all assemblages on earth, In gatherings, meet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/57_ashva_iva.md">
-<details open><summary><h3>५७ अश्व इव ...{Loading}...</h3></summary>
+<details open><summary><h6>५७ अश्व इव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 57. As a horse the dust, she has shaken apart those people who dwelt  
 upon the earth since (*yā́t*) she was born—pleasing, going at the head,  
 keeper of creation (*bhúvana*), container of forest trees, of herbs.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *aśvī ’va* and is corrupt throughout; ⌊but  
 it reads *gṛbhir* like our text⌋. The Anukr. calls the first pāda an  
 *atijagatī* rather than admit the abbreviated form *’va* for *iva*.
@@ -6239,10 +6236,10 @@ it reads *gṛbhir* like our text⌋. The Anukr. calls the first pāda an
 As the horse scattereth the dust, the people who dwelt upon the land, at birth, she scattered, Leader and head of all the world, delightful, the trees' protectress and the plants' upholder.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अश्व॑ इव॒ रजो॑ दुधुवे॒ वि ताञ्जना॒न्य आक्षि॑यन्पृथि॒वीं यादजा॑यत।  
-म॒न्द्राग्रेत्व॑री॒ भुव॑नस्य गो॒पा वन॒स्पती॑नां॒ गृभि॒रोष॑धीनाम् ॥
+अ᳓श्व इव र᳓जो दुधुवे वि᳓ ता᳓न् ज᳓नान् य᳓ आ᳓क्षियन् पृथिवीं᳓ या᳓द् अ᳓जायत ।  
+मन्द्रा᳓ग्रे᳓त्वरी भु᳓वनस्य गोपा᳓ व᳓नस्प᳓तीनां गृ᳓भिर् ओ᳓षधीनाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -6311,15 +6308,15 @@ As the horse scattereth the dust, the people who dwelt upon the land, at birth, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/58_yadvadAmi_madhumattadvadAmi.md">
-<details open><summary><h3>५८ यद्वदामि मधुमत्तद्वदामि ...{Loading}...</h3></summary>
+<details open><summary><h6>५८ यद्वदामि मधुमत्तद्वदामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 58. What I speak, rich in honey I speak it; what I view, that they win  
 (? van) me; brilliant am I, possessed of swiftness; I smite down others  
 that are violent (? *dódhat*).
 
-##### Notes
+###### Notes
 The sense of **b** is obscure. Ppp. reads *vadantu* (for *vananti*); Bp.  
 has *vadanti*, and O.s.m. (p.m.?) *vahanti*. Ppp. has at the end  
 *dodhata*. Kāuś. quotes the verse at 24. 14 and 38. 29, each time adding  
@@ -6332,10 +6329,10 @@ our 57.⌋
 Whate'er I say I speak with honey-sweetness, whatever I behold for that they love me. Dazzling, impetuous am I: others who fiercely stir I slay.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वदा॑मि॒ मधु॑म॒त्तद्व॑दामि॒ यदीक्षे॒ तद्व॑नन्ति मा।  
-त्विषी॑मानस्मि जूति॒मानवा॒न्यान्ह॑न्मि॒ दोध॑तः ॥
+य᳓द् व᳓दामि म᳓धुमत् त᳓द् वदामि य᳓द् ई᳓क्षे त᳓द् वनन्ति मा ।  
+त्वि᳓षीमान् अस्मि जूतिमा᳓न् अ᳓वान्या᳓न् हन्मि दो᳓धतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6432,14 +6429,14 @@ Whate'er I say I speak with honey-sweetness, whatever I behold for that they lov
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/59_shantivA_surabhiH.md">
-<details open><summary><h3>५९ शन्तिवा सुरभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>५९ शन्तिवा सुरभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 59. Tranquil, fragrant, pleasant, with sweet drink in her udder, rich in  
 milk, let earth (*bhū́mi*) bless me, earth together with milk.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *santivā* ⌊cf. iii. 30. 2, note⌋, and in  
 **c** *no ‘dhi* (in place of *adhi*). The verse is quoted in Kāuś. 24.  
 31, among many other verses from this hymn; ⌊further, by Dārila to 3. 4,  
@@ -6451,10 +6448,10 @@ and by Keś. to 70. 8, 9⌋.
 Mild, gracious, sweetly odorous, milky, with nectar in her breast, May Earth, may Prithivi bestow her benison, with milk, on me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑न्ति॒वा सु॑र॒भिः स्यो॒ना की॒लालो॑ध्नी॒ पय॑स्वती।  
-भूमि॒रधि॑ ब्रवीतु मे पृथि॒वी पय॑सा स॒ह ॥
+शन्तिवा᳓ सुरभिः᳓ स्योना᳓ कीला᳓लोध्नी प᳓यस्वती ।  
+भू᳓मिर् अ᳓धि ब्रवीतु मे पृथिवी᳓ प᳓यसा सह᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6544,16 +6541,16 @@ Mild, gracious, sweetly odorous, milky, with nectar in her breast, May Earth, ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/60_yAmanvaichChaddhaviShA_vishvakarmAntararNave.md">
-<details open><summary><h3>६० यामन्वैच्छद्धविषा विश्वकर्मान्तरर्णवे ...{Loading}...</h3></summary>
+<details open><summary><h6>६० यामन्वैच्छद्धविषा विश्वकर्मान्तरर्णवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 60. Whom Viśvakarman sought after with oblation within the ocean, when  
 she was entered into the mist (? *rájas*); an enjoyable vessel that was  
 deposited in secret became manifest in enjoyment (*bhóga*) for them that  
 have mothers.
 
-##### Notes
+###### Notes
 Ppp. reads for *b* *yasyām āsann ugrayo* ⌊intending *agnayo?*⌋ *‘psv  
 antaḥ;* and, in *c, d*, *guhā śāir āvir bhor abhavan mātṛmadbhiḥ:* which  
 casts no light on the strange and obscure meaning.
@@ -6564,10 +6561,10 @@ casts no light on the strange and obscure meaning.
 Whom Visvakarman with oblation followed, when she was set in mid-air's billowy ocean A useful vessel, hid, when, for enjoyment, she was made mani- fest to those with mothers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याम॒न्वैच्छ॑द्ध॒विषा॑ वि॒श्वक॑र्मा॒न्तर॑र्ण॒वे रज॑सि॒ प्रवि॑ष्टाम्।  
-भु॑जि॒ष्यं१॒॑ पात्रं॒ निहि॑तं॒ गुहा॒ यदा॒विर्भोगे॑ अभवन्मातृ॒मद्भ्यः॑ ॥
+या᳓म् अन्वै᳓छद् धवि᳓षा विश्व᳓कर्मान्त᳓र् अर्णवे᳓ र᳓जसि प्र᳓विष्टाम् ।  
+भुजिष्य᳙१ं पा᳓त्रं नि᳓हितं गु᳓हा य᳓द् आवि᳓र् भो᳓गे अभवन् मातृम᳓द्भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -6635,16 +6632,16 @@ Whom Visvakarman with oblation followed, when she was set in mid-air's billowy o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/61_tvamasyAvapanI_janAnAmaditiH.md">
-<details open><summary><h3>६१ त्वमस्यावपनी जनानामदितिः ...{Loading}...</h3></summary>
+<details open><summary><h6>६१ त्वमस्यावपनी जनानामदितिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 61. Thou art the scatterer (? *āvápana*) of people, \[art\] a  
 wish-fulfilling (*kāmadúgha*) Aditi, spreading out; what of thee is  
 deficient, may Prajāpati, first-born of righteousness, fill that up for  
 thee.
 
-##### Notes
+###### Notes
 The word *āvápana* seems to mean sometimes, and perhaps here, a (wide,  
 shallow?) receptacle onto which things are strewn or scattered. Ppp. has  
 at the beginning *vim* for *tvam*, and in **b** *viśvarūpā* for  
@@ -6662,10 +6659,10 @@ removing elsewhither the dirt taken out.
 Thou art the vessel that containeth people, Aditi, granter of the wish, far-spreading. Prajapati, the first-born Son of Order, supplieth thee with what- soe'er thou lackest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑स्या॒वप॑नी॒ जना॑ना॒मदि॑तिः काम॒दुघा॑ पप्रथा॒ना।  
-यत्त॑ ऊ॒नं तत्त॒ आ पू॑रयाति प्र॒जाप॑तिः प्रथम॒जा ऋ॒तस्य॑ ॥
+त्व᳓म् अस्य् आव᳓पनी ज᳓नानाम् अ᳓दितिः कामदु᳓घा पप्रथाना᳓ ।  
+य᳓त् त ऊनं᳓ त᳓त् त आ᳓ पूरयाति प्रजा᳓पतिः प्रथमजा᳓ ऋत᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -6733,15 +6730,15 @@ Thou art the vessel that containeth people, Aditi, granter of the wish, far-spre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/62_upasthAste_anamIvA.md">
-<details open><summary><h3>६२ उपस्थास्ते अनमीवा ...{Loading}...</h3></summary>
+<details open><summary><h6>६२ उपस्थास्ते अनमीवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 62. Let slanders upon thee, free from disease, free from *yákṣma*, be  
 produced (*prásūta*) for us, O earth; awakening to meet our long  
 lifetime, may we be tribute-bearers to thee.
 
-##### Notes
+###### Notes
 The sense of *upasthā́s* (p. *upa॰sthā́ḥ*) in **a** is doubtful; Ludwig  
 renders 'laps,' as if *upásthās;* ⌊and so Bloomfield⌋; Bruce 'that shall  
 dwell in thee.' The verse is quoted in Kāuś. 50. 10, in a ceremony for  
@@ -6754,10 +6751,10 @@ is a perfectly regular *triṣṭubh*.
 Let thy breasts, frec from sickness and Consumption, be. Prithivi, produced for our advantage. Through long-extended life wakeful and watching still may we be thy tributary servants.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒स्थास्ते॑ अनमी॒वा अ॑य॒क्ष्मा अ॒स्मभ्यं॑ सन्तु पृथिवि॒ प्रसू॑ताः।  
-दी॒र्घं न॒ आयुः॑ प्रति॒बुध्य॑माना व॒यं तुभ्यं॑ बलि॒हृतः॑ स्याम ॥
+उपस्था᳓स् ते अनमीवा᳓ अयक्ष्मा᳓ अस्म᳓भ्यं सन्तु पृथिवि प्र᳓सूताः ।  
+दीर्घं᳓ न आ᳓युः प्रतिबु᳓ध्यमाना वयं᳓ तु᳓भ्यं बलिहृ᳓तः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -6824,15 +6821,15 @@ Let thy breasts, frec from sickness and Consumption, be. Prithivi, produced for 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/001_bhUmisUktam/63_bhUme_mAtarni.md">
-<details open><summary><h3>६३ भूमे मातर्नि ...{Loading}...</h3></summary>
+<details open><summary><h6>६३ भूमे मातर्नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 63. O mother earth (*bhū́mi*), do thou kindly set me down well  
 established; in concord with the heaven, O sage (*kávi*), do thou set me  
 in fortune, in prosperity (*bhū́ti*).
 
-##### Notes
+###### Notes
 The verse is used by Kāuś. (24. 27) in connection with vss. 1-7; also by  
 the comm. to 58. 19 in the *annaprāśana* ceremony. Vāit. 27. 8  
 prescribes it on descending from the sacrificial post (cf. note to vs.  
@@ -6848,10 +6845,10 @@ Anukr. says *bhāumas tryadhikā ṣaṣṭiḥ*.
 O Earth, my Mother, set thou me happily in a place secure. Of one accord with Heaven, O Sage, set me in glory and in wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमे॑ मात॒र्नि धे॑हि मा भ॒द्रया॒ सुप्र॑तिष्ठितम्।  
-सं॑विदा॒ना दि॒वा क॑वे श्रि॒यां मा॑ धेहि॒ भूत्या॑म् ॥
+भू᳓मे मातर् नि᳓ धेहि मा भद्र᳓या सु᳓प्रतिष्ठितम् ।  
+संविदाना᳓ दिवा᳓ कवे श्रियां᳓ मा धेहि भू᳓त्याम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

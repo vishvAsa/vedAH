@@ -46,15 +46,15 @@ A prayer for general protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/01_shAntA_dyauH.md">
-<details open><summary><h3>०१ शान्ता द्यौः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शान्ता द्यौः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Appeased (*śāntá*) be heaven (*dyú*), appeased be earth, appeased be  
 this wide atmosphere, appeased the waters rich in moisture (*udanvánt*),  
 appeased be the herbs for us.
 
-##### Notes
+###### Notes
 ⌊With **a, b**, cf. AGS. ii. 4. 14; PGS. iii. 3. 6; MGS. ii. 8. 6 b.⌋
 </details>
 
@@ -63,10 +63,10 @@ appeased be the herbs for us.
 Gentle be heaven, gentle be earth, gentle this spacious, atmosphere. Gentle be waters as they flow, gentle to us be plants and herbs!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒न्ता द्यौः शा॒न्ता पृ॑थि॒वी शा॒न्तमि॒दमु॒र्व१॒॑न्तरि॑क्षम्।  
-शा॒न्ता उ॑द॒न्वती॒रापः॑ शा॒न्ता नः॑ स॒न्त्वोष॑धीः ॥
+शान्ता᳓ द्यौः᳓ शान्ता᳓ पृथिवी᳓ शान्त᳓म् इद᳓म् उर्व् अ᳙१न्त᳓रिक्षम् ।  
+शान्ता᳓ उदन्व᳓तीर् आ᳓पः शान्ता᳓ नः सन्त्व् ओ᳓षधीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -132,14 +132,14 @@ Gentle be heaven, gentle be earth, gentle this spacious, atmosphere. Gentle be w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/02_shAntAni_pUrvarUpANi.md">
-<details open><summary><h3>०२ शान्तानि पूर्वरूपाणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शान्तानि पूर्वरूपाणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Appeased be the foretokens, appeased for us be the-done-and-undone,  
 appeased both what is and what is to be: be just everything weal for us.
 
-##### Notes
+###### Notes
 The comm. explains *pūrvarūpāṇi* first as *kāryāpekṣayā  
 kāraṇāvasthāpannāni vastūni*, and again as "former births, the fruit of  
 evil deeds." Instead of *nas* in **b** it reads *me;* and it points out  
@@ -153,10 +153,10 @@ from necessary or certain.
 Gentle be signs of coming change, and that which is and is not. done! Gentle be past and future, yea, let all be gracious unto us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शा॒न्तानि॑ पूर्वरू॒पाणि॑ शा॒न्तं नो॑ अस्तु कृताकृ॒तम्।  
-शा॒न्तं भू॒तं च॒ भव्यं॑ च॒ सर्व॑मे॒व शम॑स्तु नः ॥
+शान्ता᳓नि पूर्वरूपा᳓णि शान्तं᳓ नो अस्तु कृताकृत᳓म् ।  
+शान्तं᳓ भूतं᳓ च भ᳓व्यं च स᳓र्वम् एव᳓ श᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -223,15 +223,15 @@ Gentle be signs of coming change, and that which is and is not. done! Gentle be 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/03_iyaM_yA.md">
-<details open><summary><h3>०३ इयं या ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इयं या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. This speech that is most exalted, divine, sharpened by *bráhman*, by  
 which is produced (*sṛj*) what is terrible—by that be there appeasement  
 for us.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -239,10 +239,10 @@ for us.
 Quickened by Prayer, this Goddess Vak who standeth in the highest place, By whom the awful spell was made, even through her to us be peace!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं या प॑रमे॒ष्ठिनी॒ वाग्दे॒वी ब्रह्म॑संशिता।  
-ययै॒व स॑सृ॒जे घो॒रं तयै॒व शान्ति॑रस्तु नः ॥
+इयं᳓ या᳓ परमेष्ठि᳓नी वा᳓ग् देवी᳓ ब्र᳓ह्मसंशिता ।  
+य᳓यैव᳓ ससृजे᳓ घोरं᳓ त᳓यैव᳓ शा᳓न्तिर् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -307,14 +307,14 @@ Quickened by Prayer, this Goddess Vak who standeth in the highest place, By whom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/04_idaM_yatparameShThinam.md">
-<details open><summary><h3>०४ इदं यत्परमेष्ठिनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इदं यत्परमेष्ठिनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Or (?) this mind that is most exalted, sharpened by *bráhman*, by  
 which is produced what is terrible—by that be there appeasement for us.
 
-##### Notes
+###### Notes
 All the mss. read in **b** *vām* instead of *vā*, and SPP's text follows  
 them. The comm. makes no mention of either in its exposition of the  
 verse; but its text (so SPP. reports) reads *vā*, as does ours by  
@@ -326,10 +326,10 @@ emendation.
 Or, made more keen by Prayer, this mind that standeth in the highest place, Whereby the awful spell was made, even through this be peace to us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं यत्प॑रमे॒ष्ठिनं॒ मनो॑ वां॒ ब्रह्म॑संशितम्।  
-येनै॒व स॑सृ॒जे घो॒रं तेनै॒व शान्ति॑रस्तु नः ॥
+इदं᳓ य᳓त् परमेष्ठि᳓नं म᳓नो वां ब्र᳓ह्मसंशितम् ।  
+ये᳓नैव᳓ ससृजे᳓ घोरं᳓ ते᳓नैव᳓ शा᳓न्तिर् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -395,15 +395,15 @@ Or, made more keen by Prayer, this mind that standeth in the highest place, Wher
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/05_imAni_yAni.md">
-<details open><summary><h3>०५ इमानि यानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ इमानि यानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. These five senses, with mind as sixth, that are in my heart,  
 sharpened by *bráhman*, by which is produced what is terrible—by them be  
 there appeasement for us.
 
-##### Notes
+###### Notes
 The mss. read *mána ṣaṣṭhā́ni* (p. *mánaḥ: ṣaṣṭhā́ni*), but SPP., as well  
 as our text, emends to *-ṭhāni*, and this the comm. also understands. In  
 all the verses 3-5, some of the mss. leave *sasṛje* unaccented. This  
@@ -415,10 +415,10 @@ verse (10 + 8 + 7: 8 + 8 = 41) is ill defined by the Anukr.
 These five sense-organs with the mind as sixth, sharpened by Prayer, abiding in my heart, By which the awful spell was made, even by these be peace to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मानि॒ यानि॒ पञ्चे॑न्द्रि॒याणि॒ मनः॑षष्ठानि मे हृ॒दि ब्रह्म॑णा॒ संशि॑तानि।  
-यैरे॒व स॑सृ॒जे घो॒रं तैरे॒व शान्ति॑रस्तु नः ॥
+इमा᳓नि या᳓नि प᳓ञ्चेन्द्रिया᳓नि म᳓नःषष्ठानि मे हृदि᳓ ब्र᳓ह्मणा सं᳓शितानि ।  
+यै᳓र् एव᳓ ससृजे᳓ घोरं᳓ तै᳓र् एव᳓ शा᳓न्तिर् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -487,14 +487,14 @@ These five sense-organs with the mind as sixth, sharpened by Prayer, abiding in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/06_shaM_no.md">
-<details open><summary><h3>०६ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Weal for us be Mitra, weal Varuṇa, weal Vishṇu, weal Prajāpati, weal  
 for us Indra, Bṛihaspati, weal for us be Aryaman.
 
-##### Notes
+###### Notes
   
   
   
@@ -510,10 +510,10 @@ for our **b** *śáṁ no víṣṇur urukramáḥ*.
 Favour us Mitra, Varuna, and Vishnu, and Prajapati! Gracious* to us be Indra and Brihaspati and Aryaman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ मि॒त्रः शं वरु॑णः॒ शं विष्णुः॒ शं प्र॒जाप॑तिः।  
-शं न॒ इन्द्रो॒ बृह॒स्पतिः॒ शं नो॑ भवत्वर्य॒मा ॥
+शं᳓ नो मित्रः᳓ शं᳓ व᳓रुणः शं᳓ वि᳓ष्णुः शं᳓ प्रजा᳓पतिः ।  
+शं᳓ न इ᳓न्द्रो बृ᳓हस्प᳓तिः शं᳓ नो भवत्व् अर्यमा᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -581,15 +581,15 @@ Favour us Mitra, Varuna, and Vishnu, and Prajapati! Gracious* to us be Indra and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/07_shaM_no.md">
-<details open><summary><h3>०७ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Weal for us be Mitra, weal Varuṇa, weal Vivasvant, weal the destroyer  
 (*ántaka*), \[weal\] the portents from earth and from atmosphere, weal  
 for us the planets (?) moving in the sky.
 
-##### Notes
+###### Notes
 The mss. vary between *utpā́tās* and *utpātā́s*, the great majority  
 favoring the former. SPP. reads *pā́rthivā ”ntárikṣās*, giving in  
 *pada*-text *-vā: ānt-*, while the *pada*-mss. read *-vā: ant-*; but his  
@@ -612,10 +612,10 @@ in 7 **c**.
 Favour us Mitra, Varuna, Vivasvan, and the Finisher, Portents on earth and in the air, and planets wandering in heaven!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ मि॒त्रः शं वरु॑णः॒ शं वि॒वस्वा॒ञ्छमन्त॑कः।  
-उ॒त्पाताः॒ पार्थि॑वा॒न्तरि॑क्षाः॒ शं नो॑ दि॒विच॑रा॒ ग्रहाः॑ ॥
+शं᳓ नो मित्रः᳓ शं᳓ व᳓रुणः शं᳓ विव᳓स्वां छ᳓म् अ᳓न्तकः ।  
+उत्पा᳓ताः पा᳓र्थिवान्त᳓रिक्षाः शं᳓ नो दिवि᳓चरा ग्र᳓हाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -682,15 +682,15 @@ Favour us Mitra, Varuna, Vivasvan, and the Finisher, Portents on earth and in th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/08_shaM_no.md">
-<details open><summary><h3>०८ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Weal for us be the quaking (*vip*) earth, and weal what is  
 meteor-smitten; weal be the red-milked kine, weal the earth when  
 cleaving down.
 
-##### Notes
+###### Notes
 All the mss. accent *vepyamāná* in **a**, and nearly all (including the  
 *pada*-mss.) end it as a nom. pl. *-mānā́ḥ;* SPP. emends by dropping the  
 blundering *visarga*, but does not venture to alter the equally  
@@ -719,10 +719,10 @@ SPP's reciters gives *áva dīryatī́*⌋.
 Gracious to us be trembling earth, gracious the flaming meteor stroke! Gracious be kine who yield red milk, gracious be earth when sinking down!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ भूमि॑र्वेप्यमा॒ना शमु॒ल्का निर्ह॑तं च॒ यत्।  
-शं गावो॒ लोहि॑तक्षीराः॒ शं भूमि॒रव॑ तीर्य॒तीः ॥
+शं᳓ नो भू᳓मिर् वेप्यमाना᳓ श᳓म् उल्का᳓ नि᳓र्हतं च य᳓त् ।  
+शं᳓ गा᳓वो लो᳓हितक्षीराः शं᳓ भू᳓मिर् अ᳓व तीर्यतीः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -789,15 +789,15 @@ Gracious to us be trembling earth, gracious the flaming meteor stroke! Gracious 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/09_naxatramulkAbhihataM_shamastu.md">
-<details open><summary><h3>०९ नक्षत्रमुल्काभिहतं शमस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ नक्षत्रमुल्काभिहतं शमस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Be the meteor-smitten asterism weal for us; weal for us the  
 enchantments and weal be the witchcrafts; weal for us the buried spells  
 (*valagá*), weal the meteors; and weal be for us the land-plagues.
 
-##### Notes
+###### Notes
 Literally, 'the afflictions (*upasarga*) of a region.' All the mss. read  
 in **a** *ulkā́bhíh* (p. *ulkā́: abhí॰h-*), which SPP. accordingly adopts;  
 the comm. again (as in 8 **b**) regards it as a compound, which it is  
@@ -821,10 +821,10 @@ as bad as possible.
 Gracious be meteor-stricken constellation, gracious to us be magic spells and witchcraft! Gracious to us be buried charms, and gracious the meteors and the portents of the region!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नक्ष॑त्रमु॒ल्काभिह॑तं॒ शम॑स्तु नः॒ शं नो॑ऽभिचा॒राः शमु॑ सन्तु कृ॒त्याः।  
-शं नो॒ निखा॑ता व॒ल्गाः शमु॒ल्का दे॑शोपस॒र्गाः शमु॑ नो भवन्तु ॥
+न᳓क्षत्रम् उल्का᳓भि᳓हतं श᳓म् अस्तु नः शं᳓ नो ऽभिचाराः᳓ श᳓म् उ सन्तु कृत्याः᳓ ।  
+शं᳓ नो नि᳓खाता वल्गाः᳓ श᳓म् उल्का᳓ देशोपसर्गाः᳓ श᳓म् उ नो भवन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -843,7 +843,7 @@ Gracious be meteor-stricken constellation, gracious to us be magic spells and wi
 - श᳓म्
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - श᳓म्
-- ऊँ᳓
+- ऊँ
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - कृत्याः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
 - श᳓म्
@@ -854,7 +854,7 @@ Gracious be meteor-stricken constellation, gracious to us be magic spells and wi
 - उल्काः᳓
 - देशोप-सर्गाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - श᳓म्
-- ऊँ᳓
+- ऊँ
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - भवन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -898,15 +898,15 @@ Gracious be meteor-stricken constellation, gracious to us be magic spells and wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/10_shaM_no.md">
-<details open><summary><h3>१० शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Weal for us be the planets belonging to the moon, and weal the sun  
 (*ādityá*) with Rāhu; weal for us smoke-bannered death, weal the Rudras  
 of keen brightness.
 
-##### Notes
+###### Notes
 The translation follows in **b** the text of the comm. *ādityaś ca  
 rāhuṇā*, as is read also by SPP., who follows the comm. and three or  
 four authorities. Most of the mss. have *-tyaḥ śarāhuṇā* (p. also  
@@ -924,10 +924,10 @@ pyre?⌋.
 Kind be the Powers who seize the Moon, with Rahu be Adityas kind! Favour us Death and Cornet, and Rudras with penetrating. might!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ ग्रहा॑श्चान्द्रम॒साः शमा॑दि॒त्यश्च॑ राहु॒णा।  
-शं नो॑ मृ॒त्युर्धू॒मके॑तुः॒ शं रु॒द्रास्ति॒ग्मते॑जसः ॥
+शं᳓ नो ग्र᳓हाश् चान्द्रमसाः᳓ श᳓म् आदित्य᳓श् च राहुणा᳓ ।  
+शं᳓ नो मृत्यु᳓र् धूम᳓केतुः शं᳓ रुद्रा᳓स् तिग्म᳓तेजसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -993,15 +993,15 @@ Kind be the Powers who seize the Moon, with Rahu be Adityas kind! Favour us Deat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/11_shaM_rudrAH.md">
-<details open><summary><h3>११ शं रुद्राः ...{Loading}...</h3></summary>
+<details open><summary><h6>११ शं रुद्राः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Weal \[for us be\] the Rudras, weal the Vasus, weal the Ādityas,  
 weal the fires; weal for us the divine great seers, weal the gods, weal  
 Bṛihaspati.
 
-##### Notes
+###### Notes
 In **c**, SPP. reads *maharṣáyas*, against most of his authorities  
 (although he gives *saptaṛṣáyas* in the two following verses). Some of  
 the mss. leave *devās* in **c** unaccented; and two of SPP's treat the  
@@ -1016,10 +1016,10 @@ separately.
 Rudras and Vasus favour us, Adityas, Agnis favour us! Favour us mighty Rishis, Gods, Goddesses, and Brihaspati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं रु॒द्राः शं वस॑वः॒ शमा॑दि॒त्याः शम॒ग्नयः॑।  
-शं नो॑ मह॒र्षयो॑ दे॒वाः शं दे॒वाः शं बृह॒स्पतिः॑ ॥
+शं᳓ रुद्राः᳓ शं᳓ व᳓सवः श᳓म् आदित्याः᳓ श᳓म् अग्न᳓यः ।  
+शं᳓ नो महर्ष᳓यो देवाः᳓ शं᳓ देवाः᳓ शं᳓ बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1087,16 +1087,16 @@ Rudras and Vasus favour us, Adityas, Agnis favour us! Favour us mighty Rishis, G
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/12_brahma_prajApatirdhAtA.md">
-<details open><summary><h3>१२ ब्रह्म प्रजापतिर्धाता ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ ब्रह्म प्रजापतिर्धाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The *bráhman*, Prajāpati, Dhātar, the worlds, the Vedas, the seven  
 seers, the fires—by them happy progress (*svastyáyana*) is made for me:  
 let Indra grant (*yam*) me refuge; let Brahmán grant me refuge; let all  
 the gods grant me refuge; let the gods all grant me refuge.
 
-##### Notes
+###### Notes
 The Anukr., the comm., and a better connection are here followed, by  
 adding to this verse the two pādas which in our edition are printed as  
 13 **a, b**, in accordance with the numbering of our mss. (8 + 10: 8 + 8  
@@ -1114,11 +1114,11 @@ intended⌋. We should expect at the beginning *brahmā́*. ⌊With **c**, cf.
 Brahma, Dhatar, Prajapati, Worlds, Vedas, Agnis, Rishis Seven. All these have blessed my happy way. May Indra be my guardian, may Brahma protect and shelter me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्म॑ प्र॒जाप॑तिर्धा॒ता लो॒का वेदाः॑ सप्तऋ॒षयो॒ऽग्नयः॑।  
-तैर्मे॑ कृ॒तं स्व॒स्त्यय॑न॒मिन्द्रो॑ मे॒ शर्म॑ यच्छतु ब्र॒ह्मा मे॒ शर्म॑ यच्छतु।  
-विश्वे॑ मे दे॒वाः शर्म॑ यच्छन्तु॒ सर्वे॑ मे दे॒वाः शर्म॑ यच्छन्तु ॥
+ब्र᳓ह्म प्रजा᳓पतिर् धाता᳓ लोका᳓ वे᳓दाः सप्तऋष᳓यो ऽग्न᳓यः ।  
+तै᳓र् मे कृतं᳓ स्वस्त्य᳓यनम् इ᳓न्द्रो मे श᳓र्म यछतु ब्रह्मा᳓ मे श᳓र्म यछतु ।  
+वि᳓श्वे मे देवाः᳓ श᳓र्म यछन्तु स᳓र्वे मे देवाः᳓ श᳓र्म यछन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1198,15 +1198,15 @@ Brahma, Dhatar, Prajapati, Worlds, Vedas, Agnis, Rishis Seven. All these have bl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/13_yAni_kAni.md">
-<details open><summary><h3>१३ यानि कानि ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यानि कानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Whatsoever things that are appeased in the world the seven seers  
 know, be they all weal for me; let weal be mine, let fearlessness be  
 mine.
 
-##### Notes
+###### Notes
 Many of the mss. accent in **b** *lóke* and *saptárṣayo*. ⌊In **d**  
 *asty* is a misprint for *astv*.⌋
 </details>
@@ -1216,10 +1216,10 @@ Many of the mss. accent in **b** *lóke* and *saptárṣayo*. ⌊In **d**
 May all the Gods protect me, may the Gods united shield me well. May all alleviations in the world which the Seven Rishis know. Be kind and gracious unto me. Bliss and security be mine!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॒ कानि॑ चिच्छा॒न्तानि॑ लो॒के स॑प्तऋ॒षयो॑ वि॒दुः।  
-सर्वा॑णि॒ शं भ॑वन्तु मे॒ शं मे॑ अ॒स्त्वभ॑यं मे अस्तु ॥
+या᳓नि का᳓नि चिच् छान्ता᳓नि लोके᳓ सप्तऋष᳓यो विदुः᳓ ।  
+स᳓र्वाणि शं᳓ भवन्तु मे शं᳓ मे अस्त्व् अ᳓भयं मे अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1287,10 +1287,10 @@ May all the Gods protect me, may the Gods united shield me well. May all allevia
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/009_shAntiH/14_pRthivI_shAntirantarixam.md">
-<details open><summary><h3>१४ पृथिवी शान्तिरन्तरिक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ पृथिवी शान्तिरन्तरिक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. \[Be\] earth appeasement, atmosphere appeasement, sky appeasement,  
 waters appeasement, herbs appeasement, forest trees appeasement; \[be\]  
 all the gods appeasement for me, the gods all appeasement for me,  
@@ -1299,7 +1299,7 @@ appease what here is terrible, what here is cruel, what here is evil;
 \[be\] that appeased, \[be\] that propitious; be just everything weal  
 for us.
 
-##### Notes
+###### Notes
 With a large minority of his authorities, and with the comm., SPP. adds  
 one more *śā́ntiḥ* before *śā́ntibhis* at the end of the first division;  
 in the second division, he follows the mss. slavishly in reading *sárva  
@@ -1330,10 +1330,10 @@ line 4.⌋
 Earth alleviation, air alleviation, heaven alleviation, waters alleviation, plants alleviation, trees alleviation, all Gods my al- leviation, collective Gods my alleviation, alleviation by allevia- tions. By these alleviations, these universal alleviations, I allay all that is terrific here, all that is cruel, all that is wicked. This hath been calmed, this is now auspicious. Let all be favourable to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वी शान्ति॑र॒न्तरि॑क्षं॒ शान्ति॒र्द्यौः शान्ति॒रापः॒ शान्ति॒रोष॑धयः॒ शान्ति॒र्वन॒स्पत॑यः॒ शान्ति॒र्विश्वे॑ मे दे॒वाः शान्तिः॒ सर्वे॑ मे देवाः॒ शान्तिः॒ शान्तिः॒ शान्तिः॒ शान्ति॑भिः।  
-ताभिः॒ शान्ति॑भिः॒ सर्व॒ शान्ति॑भिः॒ शम॑यामो॒ऽहं यदि॒ह घो॒रं यदि॒ह क्रू॒रं यदि॒ह पा॒पं तच्छा॒न्तं तच्छि॒वं सर्व॑मे॒व शम॑स्तु नः ॥
+पृथिवी᳓ शा᳓न्तिर् अन्त᳓रिक्षं शा᳓न्तिर् द्यौः᳓ शा᳓न्तिर् आ᳓पः शा᳓न्तिर् ओ᳓षधयः शा᳓न्तिर् व᳓नस्प᳓तयः शा᳓न्तिर् वि᳓श्वे मे देवाः᳓ शा᳓न्तिः स᳓र्वे मे देवाः शा᳓न्तिः शा᳓न्तिः शा᳓न्तिः शा᳓न्तिभिः ।  
+य᳓द् इह᳓ घोरं᳓ य᳓द् इह᳓ क्रूरं᳓ य᳓द् इह᳓ पापं᳓ त᳓च् छान्तं᳓ त᳓च् छिवं᳓ स᳓र्वम् एव᳓ श᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

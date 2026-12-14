@@ -46,15 +46,15 @@ A charm to restore or increase virile power
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/01_yathAsitaH_prathayate.md">
-<details open><summary><h3>०१ यथासितः प्रथयते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथासितः प्रथयते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the black snake spreads himself at pleasure, making wondrous forms  
 (*vápus*), by the Asura's magic (*māyá*), so let this arid suddenly make  
 thy member altogether correspondent (? *sáṁsamaka*), limb with limb.
 
-##### Notes
+###### Notes
 The comm. reads *sitas* instead of *asitás* in **a**, and explains it as  
 'a man that is bound.' He takes *arka* as 'an amulet of *arka*-tree'  
 (*Calotropis gigantea*, of which various medicinal use is made). In  
@@ -69,10 +69,10 @@ going' (*samānagamana*). The Petersburg Lexicon conjectures for
 Sicut anguis niger ad voluntatem se extendit, Asurarum arte magica formas novas efficiens, sic fascinum tuum, partem cum parte, conjunctum, hic hymnus efficiat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑सि॒तः प्र॒थय॑ते॒ वशाँ॒ अनु॒ वपूं॑षि कृ॒ण्वन्नसु॑रस्य मा॒यया॑।  
-ए॒वा ते॒ शेपः॒ सह॑सा॒यम॒र्कोऽङ्गे॒नाङ्गं॒ संस॑मकं कृणोतु ॥
+य᳓थासितः᳓ प्रथ᳓यते व᳓शाम् अ᳓नु व᳓पूंषि कृण्व᳓न्न् अ᳓सुरस्य माय᳓या ।  
+एवा᳓ ते शे᳓पः स᳓हसाय᳓म् अर्को᳓ ऽङ्गेना᳓ङ्गं सं᳓समकं कृणोतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -168,21 +168,21 @@ Sicut anguis niger ad voluntatem se extendit, Asurarum arte magica formas novas 
 
 ## ०२ यथा पसस्तायादरम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/072_vAjIkaraNam/02_yathA_pasastAyAdaram.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 य᳓था प᳓सस्तायादरं᳓ वा᳓तेन स्थूलभं᳓ कृत᳓म्।  
-या᳓वत्परस्व᳓तः प᳓सस्ता᳓वत्ते वर्धतां प᳓सः ॥
+या᳓वत्प᳓रस्वतः प᳓सस्ता᳓वत्ते वर्धतां प᳓सः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/02_yathA_pasastAyAdaram.md">
-<details open><summary><h3>०२ यथा पसस्तायादरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यथा पसस्तायादरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. As the member of the *tayādara* is made big by the wind—as great as  
 is the member of the *párasvant*, so great let thy member grow.
 
-##### Notes
+###### Notes
 What creature the *parasvant* is is unknown (Pet. Lex. "perhaps the wild  
 ass"); the *tayādara* is yet more obscure, being mentioned only here.  
 The comm. reads *tāyodaram*, and defines the *tayodara* as 'a kind of  
@@ -195,10 +195,10 @@ root: *sthāulyena bhāsamānam*.
 Velut penis (tayadarus quem ventus permagnum fecit, quantus. est onagri penis, tantus penis tuus increscat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॒ पस॑स्तायाद॒रं वाते॑न स्थूल॒भं कृ॒तम्।  
-याव॑त्पर॒स्वतः॒ पस॒स्ताव॑त्ते वर्धतां॒ पसः॑ ॥
+य᳓था प᳓सस् तायादरं᳓ वा᳓तेन स्थूलभं᳓ कृत᳓म् ।  
+या᳓वत् प᳓रस्वतः प᳓सस् ता᳓वत् ते वर्धतां प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -289,15 +289,15 @@ Velut penis (tayadarus quem ventus permagnum fecit, quantus. est onagri penis, t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/072_vAjIkaraNam/03_yAvadangInaM_pArasvatam.md">
-<details open><summary><h3>०३ यावदङ्गीनं पारस्वतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यावदङ्गीनं पारस्वतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As much of a limb as is that of the *párasvant*, that of the  
 elephant, and that of the ass—as great as of the vigorous (*vājín*)  
 horse, so great let thy member grow.
 
-##### Notes
+###### Notes
 The comm. reads and explains *yāvad an̄gīnam* at the beginning as two  
 independent words; the metrical irregularity, as well as the  
 anomalousness of the word as a derivative and compound, suggest  
@@ -314,10 +314,10 @@ saptamaḥ syāt*.
 Quantum estonagri membrum masculinum, elephanti, asinique, quantum est fortis equi, tantus penis tuus increscat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑द॒ङ्गीनं॒ पार॑स्वतं॒ हास्ति॑नं॒ गार्द॑भं च॒ यत्।  
-याव॒दश्व॑स्य वा॒जिन॒स्ताव॑त्ते वर्धतां॒ पसः॑ ॥
+या᳓वद् अङ्गी᳓नं पा᳓रस्वतं हा᳓स्तिनं गा᳓र्दभम् च य᳓त् ।  
+या᳓वद् अ᳓श्वस्य वजि᳓नस् ता᳓वत् ते वर्धतां प᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

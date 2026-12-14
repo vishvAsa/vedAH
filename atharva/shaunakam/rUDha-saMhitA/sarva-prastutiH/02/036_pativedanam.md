@@ -46,16 +46,16 @@ A charm to secure a husband for a marriageable girl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/01_A_no.md">
-<details open><summary><h3>०१ आ नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Unto our favor, O Agni, may a wooer come, to this girl, along with  
 our fortune (*bhága*). Enjoyable (*juṣṭá*) \[is she\] to suitors  
 (*vará*), agreeable at festivals (*sámana*); be there quickly  
 good-fortune for her with a husband.
 
-##### Notes
+###### Notes
 The text is not improbably corrupt. Ppp. reads in **a, b** *sumatiṁ  
 skandaloke idam āṁ kumāryāmāno bhagena;* but it combines **c** and **d**  
 much better into one sentence by reading for **d** *oṣaṁ patyā bhavati*  
@@ -73,10 +73,9 @@ accented *júṣṭā*. In **d** he reads *ūṣam*, and declares it to signify
 To please us may the suitor come, O Agni, seeking this maid and bringing us good fortune. Approved by wooers, lovely in assemblies, may she be soon made happy with a husband.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नो॑ अग्ने सुम॒तिं सं॑भ॒लो ग॑मेदि॒मां कु॑मा॒रीं स॒ह नो॒ भगे॑न।  
-जु॒ष्टा व॒रेषु॒ सम॑नेषु व॒ल्गुरो॒षं पत्या॒ सौभ॑गमस्त्व॒स्यै ॥
+आ᳓ नो अग्ने सुमतिं᳓ संभलो᳓ गमेद् इमां᳓ कुमारीं᳓ सह᳓ नो भ᳓गेन । जुष्टा᳓ वरे᳓षु स᳓मनेषु वल्गु᳓र् ओषं᳓ प᳓त्या सौ᳓भगम् अस्तु अस्यै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -147,15 +146,15 @@ To please us may the suitor come, O Agni, seeking this maid and bringing us good
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/02_somajuShTaM_brahmajuShTamaryamNA.md">
-<details open><summary><h3>०२ सोमजुष्टं ब्रह्मजुष्टमर्यम्णा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सोमजुष्टं ब्रह्मजुष्टमर्यम्णा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Fortune enjoyed by Soma, enjoyed by Brahman, brought together by  
 Aryaman; with the truth of divine Dhātar, the husband-finder I perform  
 (*kṛ*).
 
-##### Notes
+###### Notes
 Ppp. has a mutilated first half-verse: *somajuṣṭo aryamṇā saṁbhṛto  
 bhaga;* and at the end *patirvedanam.* The comm. understands in **a**  
 *brahma-* to mean the Gandharva, who and Soma are the first husbands of  
@@ -175,10 +174,9 @@ notes that *saṁbhṛta* contains a conscious allusion to *sambhala*, vs.
 As bliss beloved by Soma, dear to Prayer, and stored by Arya- man, With the God Dhatar's truthfulness I work the bridal oracle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोम॑जुष्टं॒ ब्रह्म॑जुष्टमर्य॒म्णा संभृ॑तं॒ भग॑म्।  
-धा॒तुर्दे॒वस्य॑ स॒त्येन॑ कृ॒णोमि॑ पति॒वेद॑नम् ॥
+सो᳓मजुष्टं ब्र᳓ह्मजुष्टम् अर्यम्ना᳓ सं᳓भृतं भ᳓गम् । धातु᳓र् देव᳓स्य सत्ये᳓न कृणो᳓मि पतिवे᳓दनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -247,16 +245,16 @@ As bliss beloved by Soma, dear to Prayer, and stored by Arya- man, With the God 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/03_iyamagne_nArI.md">
-<details open><summary><h3>०३ इयमग्ने नारी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इयमग्ने नारी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May this woman, O Agni, find a husband; for king Soma maketh her of  
 good-fortune; giving birth to sons, she shall become chief consort  
 (*máhiṣī*); having gone to a husband, let her, having good-fortune, bear  
 rule (*vi-rāj*).
 
-##### Notes
+###### Notes
   
   
   
@@ -275,10 +273,9 @@ with resolution *ga-tu-ā́* ⌊or insert *sā́* before *subhágā*⌋.
 O Agni, may this woman find a husband. Then verily King Soma makes her happy. May she bear sons, chief lady of the household, blessed and bearing rule beside her consort.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यम॑ग्ने॒ नारी॒ पतिं॑ विदेष्ट॒ सोमो॒ हि राजा॑ सु॒भगां॑ कृ॒णोति॑।  
-सुवा॑ना पु॒त्रान्महि॑षी भवाति ग॒त्वा पतिं॑ सु॒भगा॒ वि रा॑जतु ॥
+इय᳓म् अग्ने ना᳓री प᳓तिम् विदेष्ट सो᳓मो हि᳓ रा᳓जा सुभ᳓गां कृणो᳓ति । सु᳓वाना पुत्रा᳓न् म᳓हिषी भवाति गत्वा᳓ प᳓तिं सुभ᳓गा वि᳓ राजतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -381,15 +378,15 @@ O Agni, may this woman find a husband. Then verily King Soma makes her happy. Ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/04_yathAkharo_maghavaMshchArureSha.md">
-<details open><summary><h3>०४ यथाखरो मघवंश्चारुरेष ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यथाखरो मघवंश्चारुरेष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. As, O bounteous one (*maghávan*), this pleasant covert hath been dear  
 to the well-settled (*suṣád*) wild beasts, so let this woman be enjoyed  
 of Bhaga, mutually dear, not disagreeing with her husband.
 
-##### Notes
+###### Notes
 The translation here involves emendation of the unmanageable *suṣádā* in  
 **b** to *suṣádām*, as suggested by iii. 22. 6. SPP. has in his  
 *pada*-text. *su॰sádāḥ* (as if nom. of *suṣádas*), and makes no note  
@@ -418,10 +415,9 @@ intensive value to *sam* ('very dear').⌋
 As this lair, Maghavan! that is fair to look on was dear to wild things as a pleasant dwelling, So may this woman here be Bhaga's darling. Loved by her lord and prizing his affection.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ख॒रो म॑घवं॒श्चारु॑रे॒ष प्रि॒यो मृ॒गाणां॑ सु॒षदा॑ ब॒भूव॑।  
-ए॒वा भग॑स्य जु॒ष्टेयम॑स्तु॒ नारी॒ संप्रि॑या॒ पत्यावि॑राधयन्ती ॥
+य᳓थाखरो᳓ मघवंश् चा᳓रुर् एष᳓ प्रियो᳓ मृगा᳓णां सुष᳓दा बभू᳓व । एवा᳓ भ᳓गस्य जुष्टे᳓य᳓म् अस्तु ना᳓री सं᳓प्रिया प᳓त्या᳓विराधयन्ती ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -490,14 +486,14 @@ As this lair, Maghavan! that is fair to look on was dear to wild things as a ple
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/05_bhagasya_nAvamA.md">
-<details open><summary><h3>०५ भगस्य नावमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ भगस्य नावमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Ascend thou the boat of Bhaga, full, unfailing; with that cause to  
 cross over hither a suitor who is according to thy wish.
 
-##### Notes
+###### Notes
 Or *pratikāmyà* may perhaps mean 'responsive to thy love.' Ppp. has in  
 **a** *ā ruha*, in **b** *anuparas-*, and for **c, d** *trayo pūṣā hitaṁ  
 yaṣ patiṣ patikāmyaḥ.* The comm. understands *upa-* in **c** as an  
@@ -510,10 +506,9 @@ made to ascend a properly prepared boat.
 Mount up, embark on Bhaga's ship, the full, the inexhaustible, Thereon bring hitherward to us the lover whom thou fain wouldst wed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑स्य॒ नाव॒मा रो॑ह पू॒र्णामनु॑पदस्वतीम्।  
-तयो॑प॒प्रता॑रय॒ यो व॒रः प्र॑तिका॒म्यः॑ ॥
+भ᳓गस्य ना᳓वम् आ᳓ रोह पूर्णा᳓म् अ᳓नुपदस्वतीम् । त᳓योपप्र᳓तारय यो᳓ वरः᳓ प्रतिकाम्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -575,14 +570,14 @@ Mount up, embark on Bhaga's ship, the full, the inexhaustible, Thereon bring hit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/06_A_krandaya.md">
-<details open><summary><h3>०६ आ क्रन्दय ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ आ क्रन्दय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Shout to \[him\], O lord of riches; make a suitor hither-minded; turn  
 the right side to every one who is a suitor according to thy wish.
 
-##### Notes
+###### Notes
 Circumambulation with the right side toward one is a sign of reverence.  
 *Ā krandaya* in **a** is perhaps a real causative, 'make him call out to  
 us'; the comm. takes it so. His explanation ⌊page 332⌋ of the  
@@ -595,10 +590,9 @@ girl step forward to the right."
 Call out to him, O Lord of Wealth! Make thou the lover well- inclined. Set each on thy right hand who is a lover worthy of her choice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ क्र॑न्दय धनपते व॒रमाम॑नसं कृणु।  
-सर्वं॑ प्रदक्षि॒णं कृ॑णु॒ यो व॒रः प्र॑तिका॒म्यः॑ ॥
+आ᳓ क्रन्दय धनपते वर᳓म् आ᳓मनसं कृणु । स᳓र्वं प्रदक्षिणं᳓ कृणु यो᳓ वरः᳓ प्रतिकाम्यः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -661,15 +655,15 @@ Call out to him, O Lord of Wealth! Make thou the lover well- inclined. Set each 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/07_idaM_hiraNyam.md">
-<details open><summary><h3>०७ इदं हिरण्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ इदं हिरण्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Here \[is\] gold, bdellium; here \[is\] *āukṣá*, likewise fortune;  
 these have given thee unto husbands, in order to find one according to  
 thy wish.
 
-##### Notes
+###### Notes
 *Āukṣá* (cf. *āukṣagandhi*, iv. 37. 3) seems to be some fragrant product  
 of the ox; or it may perhaps come from *ukṣ* 'sprinkle,' but not through  
 *ukṣan*. The mss. vary here, as everywhere else, in an indiscriminate  
@@ -692,10 +686,9 @@ bdellium, and *āukṣa* respectively. ⌊BR., iv. 947, suggests
 Here is the Bdellium and the gold, the Auksha and the bliss are here: These bring thee to the husbands, so to find the man whom thou. wouldst have.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं हिर॑ण्यं॒ गुल्गु॑ल्व॒यमौ॒क्षो अ॑थो॒ भगः॑।  
-ए॒ते पति॑भ्य॒स्त्वाम॑दुः प्रतिका॒माय॒ वेत्त॑वे ॥
+इदं᳓ हि᳓रण्यं गु᳓ल्गुल्व् अय᳓म् औक्षो᳓ अथो भ᳓गः । एते᳓ प᳓तिभ्यस् त्वा᳓म् अदुः प्रतिकामा᳓य वे᳓त्तवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -759,14 +752,14 @@ Here is the Bdellium and the gold, the Auksha and the bliss are here: These brin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/036_pativedanam/08_A_te.md">
-<details open><summary><h3>०८ आ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Hither let Savitar conduct for thee, conduct a husband that is  
 according to thy wish; do thou assign \[him\] to her, O herb.
 
-##### Notes
+###### Notes
 The second *nayatu* is a detriment equally to sense and to meter; the  
 Anukr. counts it to **a**, and the *pada*-mss. mark the division  
 accordingly. Emendation of *tvám* in **c** to *tám* is strongly  
@@ -787,10 +780,9 @@ This is the end also of the fourth *prapāṭhaka.*
 May Savitar lead and bring to thee the husband whom thy heart desires. O Plant, be this thy gift to her!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ नयतु सवि॒ता न॑यतु॒ पति॒र्यः प्र॑तिका॒म्यः॑।  
-त्वम॑स्यै धेहि ओषधे ॥
+आ᳓ ते नयतु सविता᳓ नयतु प᳓तिर् यः᳓ प्रतिकाम्यः᳙ । त्व᳓म् अस्यै धेहि ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

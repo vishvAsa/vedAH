@@ -46,14 +46,14 @@ A charm to mend a broken bone
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/01_rohaNyasi_rohaNyasthnashChinnasya.md">
-<details open><summary><h3>०१ रोहण्यसि रोहण्यस्थ्नश्छिन्नस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ रोहण्यसि रोहण्यस्थ्नश्छिन्नस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Grower art thou, grower; grower of severed bone; make this grow, O  
 *arundhatī́*.
 
-##### Notes
+###### Notes
 *Arundhatī́*, lit. 'non-obstructing,' appears to be the name of a  
 climbing plant having healing properties; it is mentioned more than once  
 elsewhere, and in v. 5 (vss. 5 and 9) along with *lākṣā* (vs. 7) 'lac';  
@@ -76,10 +76,10 @@ an *anuṣṭubh*. The comm. gives *asnas* for *asthnas* in **b**.
 Thou art the healer, making whole, the healer of the broken bone: Make thou this whole, Arundhati!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रोह॑ण्यसि॒ रोह॑ण्य॒स्थ्नश्छि॒न्नस्य॒ रोह॑णी।  
-रो॒हये॒दम॑रुन्धति ॥
+रो᳓हण्य् असि रो᳓हण्य् अस्थ्न᳓श् छिन्न᳓स्य रो᳓हणी ।  
+रोह᳓येद᳓म् अरुन्धति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ Thou art the healer, making whole, the healer of the broken bone: Make thou this
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/02_yatte_riShTam.md">
-<details open><summary><h3>०२ यत्ते रिष्टम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यत्ते रिष्टम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What of thee is torn (*riś*), what of thee is inflamed (? *dyut*), is  
 crushed (? *péṣṭra*) in thyself—may Dhātar excellently put that together  
 again, joint with joint.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *śīrṇaṁ* for *riṣṭam;* it reads *tā ”tmanaḥ* in  
 **b**; and in **c, d** it has *tat sarvaṁ kalpayāt saṁ dadat*. The comm.  
 (with one of SPP's mss.) reads *preṣṭham* (= *priyatamam*) for the  
@@ -163,10 +163,10 @@ which seems acceptable.
 Whatever bone of thine within thy body hath been wrenched or cracked, May Dhatar set it properly and join together limb by limb.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ रि॒ष्टं यत्ते॑ द्यु॒त्तमस्ति॒ पेष्ट्रं॑ त आ॒त्मनि॑।  
-धा॒ता तद्भ॒द्रया॒ पुनः॒ सं द॑ध॒त्परु॑षा॒ परुः॑ ॥
+य᳓त् ते रिष्टं᳓ य᳓त् ते द्युत्त᳓म् अ᳓स्ति पे᳓ष्ट्रं त आत्म᳓नि ।  
+धाता᳓ त᳓द् भद्र᳓या पु᳓नः सं᳓ दधत् प᳓रुषा प᳓रुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -235,15 +235,15 @@ Whatever bone of thine within thy body hath been wrenched or cracked, May Dhatar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/03_saM_te.md">
-<details open><summary><h3>०३ सं ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सं ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let thy marrow come together with marrow, and thy joint together with  
 joint; together let what of thy flesh has fallen apart, together let thy  
 bone grow over.
 
-##### Notes
+###### Notes
 Ppp. rectifies the meter of **a** by omitting *te*, and has for **d** ⌊?  
 **b**?⌋ *saṁstrāvam asu parva te*. A few of the mss. (including our  
 H.O.Op.) give *viśrastam* in **c**. The comm. reads *śam* instead of  
@@ -257,10 +257,10 @@ also elsewhere ⌊see ii. 12. 7, note⌋, have *manyā́* for *majjñā́* in
 With marrow be the marrow joined, thy limb united with the limb. Let what hath fallen of thy flesh, and the bone also grow again.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं ते॑ म॒ज्जा म॒ज्ज्ञा भ॑वतु॒ समु॑ ते॒ परु॑षा॒ परुः॑।  
-सं ते॑ मां॒सस्य॒ विस्र॑स्तं॒ समस्थ्यपि॑ रोहतु ॥
+सं᳓ ते मज्जा᳓ मज्ञा᳓ भवतु स᳓म् उ ते प᳓रुषा प᳓रुः ।  
+सं᳓ ते मांस᳓स्य वि᳓स्रस्तं स᳓म् अ᳓स्थ्य् अ᳓पि रोहतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -276,7 +276,7 @@ With marrow be the marrow joined, thy limb united with the limb. Let what hath f
 - मज्ज्ञा᳓
 - भवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - प᳓रुषा
 - प᳓रुः
@@ -329,14 +329,14 @@ With marrow be the marrow joined, thy limb united with the limb. Let what hath f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/04_majjA_majjnA.md">
-<details open><summary><h3>०४ मज्जा मज्ज्ञा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ मज्जा मज्ज्ञा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let marrow be put together with marrow; let skin (*cárman*) grow  
 (*ruh*) with skin; let thy blood, bone grow; let flesh grow with flesh.
 
-##### Notes
+###### Notes
 The third pāda is translated as it stands ⌊cf. vs. 5 **c**⌋, but we can  
 hardly avoid emending *ásṛk* to *asthnā́*, or else *ásthi* to *asnā́*, to  
 agree with the others; the comm. ⌊as an alternative⌋ fills it out to two  
@@ -350,10 +350,10 @@ rohatu*.
 Let marrow close with marrow, let skin grow united with the skin. Let blood and bone grow strong in thee, flesh grow together with the flesh.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒ज्जा म॒ज्ज्ञा सं धी॑यतां॒ चर्म॑णा॒ चर्म॑ रोहतु।  
-असृ॑क्ते॒ अस्थि॑ रोहतु मां॒सं मां॒सेन॑ रोहतु ॥
+मज्जा᳓ मज्ञा᳓ सं᳓ धीयतां च᳓र्मणा च᳓र्म रोहतु ।  
+अ᳓सृक् ते अ᳓स्थि रोहतु मांसं᳓ मांसे᳓न रोहतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -418,14 +418,14 @@ Let marrow close with marrow, let skin grow united with the skin. Let blood and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/05_loma_lomnA.md">
-<details open><summary><h3>०५ लोम लोम्ना ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ लोम लोम्ना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Fit thou together hair with hair; fit together skin (*tvác*) with  
 skin; let thy blood, bone grow; put together what is severed, O herb.
 
-##### Notes
+###### Notes
 The prolongation of the final vowel of a pāda is so anomalous that we  
 can hardly help regarding *kalpayā* in **a** as wrong, perhaps imitated  
 from **b**; Ppp. avoids the difficulty by reading in **a** *saṁ  
@@ -438,10 +438,10 @@ dhīyatām*. ⌊For **c**, compare vs. 4.⌋ Ppp. also has for **d** our 4
 Join thou together hair with hair, join thou together skin with skin. Let blood and bone grow strong in thee. Unite the broken part,. O Plant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लोम॒ लोम्ना॒ सं क॑ल्पया त्व॒चा सं क॑ल्पया॒ त्वच॑म्।  
-असृ॑क्ते॒ अस्थि॑ रोहतु छि॒न्नं सं धे॑ह्योषधे ॥
+लो᳓म लो᳓म्ना सं᳓ कल्पया त्वचा᳓ सं᳓ कल्पया त्व᳓चम् ।  
+अ᳓सृक् ते अ᳓स्थि रोहतु छिन्नं᳓ सं᳓ धेह्य् ओषधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -508,14 +508,14 @@ Join thou together hair with hair, join thou together skin with skin. Let blood 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/06_sa_uttiShTha.md">
-<details open><summary><h3>०६ स उत्तिष्ठ ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स उत्तिष्ठ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Do thou here stand up, go forth, run forth, a chariot well-wheeled,  
 well-tired, well-naved; stand firm upright.
 
-##### Notes
+###### Notes
 Ppp. is very different: *ut tiṣṭha pre ’hi samudhā hi te paruḥ: saṁ te  
 dhātā dadhātu tan no viriṣṭaṁ rathasya cakra py upavaryathāir yathāi ’ti  
 sukhasya nābhiṣ prati tiṣṭha evaṁ*. The Anukr. scans the verse as 9 +  
@@ -527,10 +527,10 @@ sukhasya nābhiṣ prati tiṣṭha evaṁ*. The Anukr. scans the verse as 9 +
 Arise, advance, speed forth; the car hath goodly fellies, naves, and wheels!! Stand up erect upon thy feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स उत्ति॑ष्ठ॒ प्रेहि॒ प्र द्र॑व॒ रथः॑ सुच॒क्रः सु॑प॒विः सु॒नाभिः॒।  
-प्रति॑ तिष्ठो॒र्ध्वः ॥
+स᳓ उ᳓त् तिष्ठ प्रे᳓हि प्र᳓ द्रव र᳓थः सुचक्रः᳓ ।  
+सुपविः᳓ सुना᳓भिः प्र᳓ति तिष्ठोर्ध्वः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -595,15 +595,15 @@ Arise, advance, speed forth; the car hath goodly fellies, naves, and wheels!! St
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/012_rohiNI-_vanaspatiH/07_yadi_kartam.md">
-<details open><summary><h3>०७ यदि कर्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यदि कर्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. If, falling into a pit, he hath been crushed (*sam-śṛ*), or if a  
 stone hurled (*pra-kṛ*) hath smitten \[him\]—as a Ṛbhu the parts of a  
 chariot, may it put together joint with joint.
 
-##### Notes
+###### Notes
 A number of the mss. (including our P.M.O.Op.) read *kártum* for  
 *kartám* in **a**; the comm. explains *kartam* as meaning *kartakaṁ  
 chedakam āyudham*, and makes it subject of *saṁśaśré* = *saṁhinasti;* he  
@@ -620,10 +620,10 @@ comm. makes the "Atharvanic spell" the subject in **d**.⌋
 If he be torn and shattered, having fallen into a pit, or a cast stone have struck him, Let the skilled leech join limb with limb, as 'twere the portions of a car.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ क॒र्तं प॑ति॒त्वा सं॑श॒श्रे यदि॒ वाश्मा॒ प्रहृ॑तो ज॒घान॑।  
-ऋ॒भू रथ॑स्ये॒वाङ्गा॑नि॒ सं द॑ध॒त्परु॑षा॒ परुः॑ ॥
+य᳓दि कर्तं᳓ पतित्वा᳓ संशश्रे᳓ य᳓दि वा᳓स्मा प्र᳓हृतो जघा᳓न ।  
+ऋभू᳓ र᳓थस्येवा᳓ङ्गानि सं᳓ दधत् प᳓रुषा प᳓रुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

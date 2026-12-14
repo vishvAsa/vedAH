@@ -46,15 +46,15 @@ A glorification of Indra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/01_tadidAsa_bhuvaneShu.md">
-<details open><summary><h3>०१ तदिदास भुवनेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तदिदास भुवनेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. That verily was the chief among beings whence was born the formidable  
 one, of bright manliness; as soon as born, he dissolves \[his\] foes,  
 when all \[his\] aids (*ū́ma*) revel after him.
 
-##### Notes
+###### Notes
 RV. reads in **d** *ánu yáṁ víśve mádanty ū́māḥ*, and all the other texts  
 (SV. ii. 833; VS. xxxiii. 80; AA. i. 3. 4) agree with it. The Anukr.  
 ignores the considerable metrical irregularities.
@@ -65,10 +65,10 @@ ignores the considerable metrical irregularities.
 In all the worlds That was the best and highest whence sprang the Mighty One of splendid valour. As soon as born he overcomes his foemen, when those rejoice in him who bring him succour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तदिदा॑स॒ भुव॑नेषु॒ ज्येष्ठं॒ यतो॑ य॒ज्ञ उ॒ग्रस्त्वे॒षनृ॑म्णः।  
-स॒द्यो ज॑ज्ञा॒नो नि रि॑णाति॒ शत्रू॒ननु॒ यदे॑नं॒ मद॑न्ति॒ विश्व॒ ऊमाः॑ ॥
+त᳓द् इ᳓द् आस भु᳓वनेषु ज्ये᳓ष्ठम् य᳓तो यज्ञ᳓ उग्र᳓स् त्वेष᳓नृम्णः ।  
+सद्यो᳓ जज्ञानो᳓ नि᳓ रिणाति श᳓त्रून् अ᳓नु य᳓द् एनं म᳓दन्ति वि᳓श्व ऊ᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,7 +139,7 @@ In all the worlds That was the best and highest whence sprang the Mighty One of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/02_vAvRdhAnaH_shavasA.md">
-<details open><summary><h3>०२ वावृधानः शवसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वावृधानः शवसा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -227,12 +227,13 @@ te ← tvám (pronoun)
 अव्य॑नच्च व्य॒नच्च॒ सस्नि॒ सं ते॑ नवन्त॒ प्रभृ॑ता॒ मदे॑षु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॒वृ॒धा॒नः शव॑सा॒ भूर्यो॑जाः॒ शत्रु॑र्दा॒साय॑ भि॒यसं॑ दधाति।  
-अव्य॑नच्च व्य॒नच्च॒ सस्नि॒ सं ते॑ नवन्त॒ प्रभृ॑ता॒ मदे॑षु ॥  
-वा॑वृधा॒नः शव॑सा॒ भूर्यो॑जाः॒ शत्रु॑र्दा॒साय॑ भि॒यसं॑ दधाति।  
-अव्य॑नच्च व्य॒नच्च॒ सस्नि॒ सं ते॑ नवन्त॒ प्रभृ॑ता॒ मदे॑षु ॥
+ववृधानः᳓ श᳓वसा भू᳓र्योजाः श᳓त्रुर् दासा᳓य भिय᳓सं दधाति ।  
+अ᳓व्यनच् च व्यन᳓च् च स᳓स्नि सं᳓ ते नवन्त प्र᳓भृता म᳓देषु ॥
+
+वावृधानः᳓ श᳓वसा भू᳓र्योजाः श᳓त्रुर् दासा᳓य भिय᳓सं दधाति ।  
+अ᳓व्यनच् च व्यन᳓च् च स᳓स्नि सं᳓ ते नवन्त प्र᳓भृता म᳓देषु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -458,13 +459,13 @@ An Stärke gewachsen, kraftvoll, bringt er als Gegner Furcht über den Dasa. Wä
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Increasing with might (*śávas*), he of much force, a foe, assigns  
 (*dhā*) fear to the barbarian, winning (n.) both what breathes not out  
 and what breathes out; brought forward (n.), they resound together for  
 thee in the revelings.
 
-##### Notes
+**Notes**
 Sense and connection are extremely obscure; but all the texts (SV. ii.  
 834; AA. as above) agree throughout. *Prábhṛtā*, of course, might be  
 loc. sing. of *-ti*. *Sásni* in **c** is (with Grassmann) rendered as if  
@@ -518,7 +519,7 @@ An Macht erstarkend als der vielgewalt'ge, versetzt den Dämon er als Feind, in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/03_tve_kratumapi.md">
-<details open><summary><h3>०३ त्वे क्रतुमपि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्वे क्रतुमपि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -627,10 +628,10 @@ yodhīḥ ← √yudh- (root)
 स्वा॒दोस्स्वादी॑यस्स्वा॒दुना॑ सृजा॒ समत॑ ऊ॒ षु मधु॒ मधु॑ना॒भि यो॑धि  ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वे क्रतु॒मपि॑ पृञ्चन्ति॒ भूरि॒ द्विर्यदे॒ते त्रिर्भ॑व॒न्त्यूमाः॑।  
-स्वा॒दोः स्वादी॑यः स्वा॒दुना॑ सृजा॒ सम॒दः सु मधु॒ मधु॑ना॒भि यो॑धीः ॥
+त्वे᳓ क्र᳓तुम् अ᳓पि पृञ्चन्ति भू᳓रि द्वि᳓र् य᳓द् एते᳓ त्रि᳓र् भवन्त्य् ऊ᳓माः ।  
+स्वादोः᳓ स्वा᳓दीयः स्वादु᳓ना सृजा स᳓म् अदः᳓ सु᳓ म᳓धु म᳓धुनाभि᳓ योधीः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -955,12 +956,12 @@ Nach dir richten alle ihren Willen, wenn auch diese Helfer zweimal und dreimal s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. In thee they mingle skill abundantly, when they twice, thrice become  
 \[thine\] aids; unite thou with sweet (*svādú*) what is sweeter than  
 sweet; mayest thou fight against yonder honey with honey (*mádhu*).
 
-##### Notes
+**Notes**
 RV. differs only by reading *vṛñjanti víśve* at end of **a**; and SV.  
 (ii. 835) and AA. (as above) agree with it throughout; as does also  
 Ppp.; TS. (iii. 5. 10¹) begins **d** with *áta ū ṣú*, and ends it with  
@@ -1013,23 +1014,23 @@ Sie alle wecken in dir Geisteskräfte, wenn zweimal oder dreimal sie dir beisteh
 
 ## ०४ यदि चिन्नु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/002_bhuvaneShu_jyeShThaH/04_yadi_chinnu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓दि चिन्नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति विप्राः।  
+य᳓दि चिन्नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति वि᳓प्राः।  
 ओ᳓जीयः शुष्मिन्त्स्थिर᳓मा᳓ तनुष्व मा᳓ त्वा दभन्दुरे᳓वासः कशो᳓काः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/04_yadi_chinnu.md">
-<details open><summary><h3>०४ यदि चिन्नु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यदि चिन्नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. If now after thee that conquerest riches in contest after contest  
 (*ráṇa*) the devout ones (*vípra*) revel, more forcible, O vehement one,  
 extend thou what is stanch; let not the ill-conditioned Kaśokas damage  
 thee.
 
-##### Notes
+###### Notes
 RV. begins **a** with *íti cid dhí tvā*, and **b** with *máde-made;* in  
 **c** it reads (with Ppp.) *dhṛṣṇo* for *śuṣmin*, and at the end of the  
 verse *yātudhā́nā durévāḥ;* Ppp. has instead *durevā yātudhānāḥ*.
@@ -1040,10 +1041,10 @@ verse *yātudhā́nā durévāḥ;* Ppp. has instead *durevā yātudhānāḥ*.
 If verily in every war the sages joy and exult in thee who win- nest treasures, With mightier power, strong God, extend thy firmness: let not malevolent Kaokas harm thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ चि॒न्नु त्वा॒ धना॒ जय॑न्तं॒ रणे॑रणे अनु॒मद॑न्ति विप्राः।  
-ओजी॑यः शुष्मिन्त्स्थि॒रमा त॑नुष्व॒ मा त्वा॑ दभन्दु॒रेवा॑सः क॒शोकाः॑ ॥
+य᳓दि चिन् नु᳓ त्वा ध᳓ना ज᳓यन्तं र᳓णेरणे अनुम᳓दन्ति वि᳓प्राः ।  
+ओ᳓जीयः शुष्मिन्त् स्थिर᳓म् आ᳓ तनुष्व मा᳓ त्वा दभन् दुरे᳓वासः कशो᳓काः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1113,7 +1114,7 @@ If verily in every war the sages joy and exult in thee who win- nest treasures, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/05_tvayA_vayaM.md">
-<details open><summary><h3>०५ त्वया वयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ त्वया वयम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1198,10 +1199,10 @@ váyāṁsi ← váyas- 2 (nominal stem)
 चो॒दया॑मि त॒ आयु॑धा॒ वचो॑भिः॒ सं ते॑ शिशामि॒ ब्रह्म॑णा॒ वयां॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वया॑ व॒यं शा॑शद्महे॒ रणे॑षु प्र॒पश्य॑न्तो यु॒धेन्या॑नि॒ भूरि॑।  
-चो॒दया॑मि त॒ आयु॑धा॒ वचो॑भिः॒ सं ते॑ शिशामि॒ ब्रह्म॑णा॒ वयां॑सि ॥
+त्व᳓या वयं᳓ शाशद्महे र᳓णेषु प्रप᳓श्यन्तो युधे᳓न्यानि भू᳓रि ।  
+चोद᳓यामि त आ᳓युधा व᳓चोभिः सं᳓ ते शिशामि ब्र᳓ह्मणा व᳓यांसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1436,13 +1437,13 @@ Auf dich setzen wir in den Kämpfen unser Vertrauen, die wir viele zu bestehende
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. By thee do we prevail in the contests, looking forward to many   
 things to be fought \[for\]; I stir up thy weapons with spells  
 (*vácas*); I sharpen up thy powers (*váyas*) with incantation  
 (*bráhman*).
 
-##### Notes
+**Notes**
 RV. and Ppp. have no variants.
 </details>
 
@@ -1493,15 +1494,15 @@ Auf dich vertraun wir freudig in den Schlachten, erblickend vieles was des Kampf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/06_ni_taddadhiShe-vare.md">
-<details open><summary><h3>०६ नि तद्दधिषेऽवरे ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ नि तद्दधिषेऽवरे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Thou didst set that down in the lower and the higher, in what abode  
 (*duroṇá*) thou didst aid with aid; cause ye to stand there the moving  
 mother; from it send ye many exploits.
 
-##### Notes
+###### Notes
 RV. and Ppp. put the verse after our 7. Ppp. has no variants; RV. reads  
 in **a** *ávaram páraṁ ca*, and, for **c, d**, *ā́ mātárā sthāpayase  
 jigatnū́ áta inoṣi kárvarā purū́ṇi:* a quite different, but little less  
@@ -1514,10 +1515,10 @@ order to gain time for his deeds." R.
 Thou in that house, the highest or the lowest, which thy protec- tion guards, bestowest riches. Establish ye the ever-wandering mother, and bring full many deeds to their completion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि तद्द॑धि॒षेऽव॑रे॒ परे॑ च॒ यस्मि॒न्नावि॒थाव॑सा दुरो॒णे।  
-आ स्था॑पयत मा॒तरं॑ जिग॒त्नुमत॑ इन्वत॒ कर्व॑राणि॒ भूरि॑ ॥
+नि᳓ त᳓द् दधिषे᳓ ऽवरे प᳓रे च य᳓स्मिन्न् आ᳓विथा᳓वसा दुरोणे᳓ ।  
+आ᳓ स्थापयत मात᳓रं जिगत्नु᳓म् अ᳓त इन्वत क᳓र्वराणि भू᳓रि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1586,15 +1587,15 @@ Thou in that house, the highest or the lowest, which thy protec- tion guards, be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/07_stuShva_varShmanpuruvartmAnam.md">
-<details open><summary><h3>०७ स्तुष्व वर्ष्मन्पुरुवर्त्मानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ स्तुष्व वर्ष्मन्पुरुवर्त्मानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Praise thou fully, O summit, the many-tracked, skilful (? *ṛ́bhvan*),  
 most active (*iná*) Āptya of the Āptyas; may he look on with might, he  
 of much force; may he overpower the counterpart of the earth.
 
-##### Notes
+###### Notes
 The RV. version is different throughout: *stuṣéyyam puruvárpasam ṛ́bhvam  
 inátamam āptyám āptyā́nām: ā́ darṣate śávasā saptá dā́nūn prá sākṣate  
 pratimā́nāni bhū́ri;* and with this Ppp. agrees. The translation follows  
@@ -1609,10 +1610,10 @@ as merely a *triṣṭubh*.
 Praise in the height Him who hath many pathways, courageous, strongest, Aptya of the Aptyas Through strength he shows himself of ample power: pattern of Prithivi, he fights and conquers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒ष्व व॑र्ष्मन्पुरु॒वर्त्मा॑नं॒ समृभ्वा॑णमि॒नत॑ममा॒प्तमा॒प्त्याना॑म्।  
-आ द॑र्शति॒ शव॑सा॒ भूर्यो॑जाः॒ प्र स॑क्षति प्रति॒मानं॑ पृथि॒व्याः ॥
+स्तुष्व᳓ वर्ष्मन् पुरुव᳓र्त्मानं स᳓म् ऋ᳓भ्वाणम् इन᳓तमम् आप्त᳓म् आप्त्या᳓नाम् ।  
+आ᳓ दर्शति श᳓वसा भू᳓र्योजाः प्र᳓ सक्षति प्रतिमा᳓नं पृथिव्याः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1679,16 +1680,16 @@ Praise in the height Him who hath many pathways, courageous, strongest, Aptya of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/002_bhuvaneShu_jyeShThaH/08_imA_brahma.md">
-<details open><summary><h3>०८ इमा ब्रह्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इमा ब्रह्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. These incantations (*bráhman*) may Brihaddiva, foremost  
 heaven-winner, make, a strain (*śūṣá*) for Indra; he rules, an autocrat,  
 over the great stall (*gotrá*); may he, quick (? *túra*), rich in  
 fervor, send (?) all.
 
-##### Notes
+###### Notes
 The fourth pāda is attempted to be rendered literally from our text,  
 although this is plainly a gross corruption of the RV. text: *dúraś ca  
 víśvā avṛṇod ápa svā́ḥ*. RV. has also before it *svarā́jas*, and in **a**  
@@ -1701,10 +1702,10 @@ víśvā avṛṇod ápa svā́ḥ*. RV. has also before it *svarā́jas*, and i
 Brihaddiva, the foremost of light-winners, hath made these holy prayers, this strength for Indra. Free Lord, he rules the mighty fold of cattle, winning, aglow, even all the billowy waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा ब्रह्म॑ बृ॒हद्दि॑वः कृणव॒दिन्द्रा॑य शू॒षम॑ग्रि॒यः स्व॒र्षाः।  
-म॒हो गो॒त्रस्य॑ क्षयति स्व॒राजा॒ तुर॑श्चि॒द्विश्व॑मर्णव॒त्तप॑स्वान् ॥
+इमा᳓ ब्र᳓ह्म बृह᳓द्दिवः कृणवद् इ᳓न्द्राय शूष᳓म् अग्रियः᳓ स्वर्षाः᳓ ।  
+महो᳓ गोत्र᳓स्य क्षयति स्वरा᳓जा तु᳓रश् चिद् वि᳓श्वम् अर्णवत् त᳓पस्वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1772,7 +1773,7 @@ Brihaddiva, the foremost of light-winners, hath made these holy prayers, this st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/120/09_evA_mahAnbRhaddivo.md">
-<details open><summary><h3>०९ एवा महान्बृहद्दिवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ एवा महान्बृहद्दिवो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1856,7 +1857,7 @@ vardháyanti ← √vr̥dh- (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-ए॒वा म॒हान्बृ॒हद्दि॑वो॒ अथ॒र्वावो॑च॒त्स्वां त॒न्व१॒॑मिन्द्र॑मे॒व ।  
+ए॒वा म॒हान्बृ॒हद्दि॑वो॒ अथ॒र्वावो॑च॒त्स्वां त॒न्व१॒॑मिन्द्र॑मे॒व ।  
 स्वसा॑रो मात॒रिभ्व॑रीररि॒प्रा हि॒न्वन्ति॑ च॒ शव॑सा व॒र्धय॑न्ति च ॥
 </details>
 
@@ -1868,10 +1869,10 @@ vardháyanti ← √vr̥dh- (root)
 हिन्वन्ति च शवसा वर्धयन्ति च ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा म॒हान्बृ॒हद्दि॑वो॒ अथ॒र्वावो॑च॒त्स्वां त॒न्व१॒॑मिन्द्र॑मे॒व।  
-स्वसा॑रौ मात॒रिभ्व॑री अरि॒प्रे हि॒न्वन्ति॑ चैने॒ शव॑सा व॒र्धय॑न्ति च ॥
+एवा᳓ महा᳓न् बृह᳓द्दिवो अ᳓थर्वा᳓वोचत् स्वां᳓ तन्व᳙१म् इ᳓न्द्रम् एव᳓ ।  
+स्व᳓सारौ मातरि᳓भ्वरी अरिप्रे᳓ हिन्व᳓न्ति चैने श᳓वसा वर्ध᳓यन्ति च ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1934,6 +1935,7 @@ vardháyanti ← √vr̥dh- (root)
 - स्व᳓सारौ (उनर्वन्नन्तानाम् फि॰ २.९)
 - मातरि᳓भ्वरी
 - अरिप्रे᳓
+- एने (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2120,12 +2122,12 @@ Also hat der große Brihaddiva Atharvan zu ihm selbst, zu Indra gesprochen: Die 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. So hath the great Brihaddiva Atharvan spoken of his own self (*tanū́*)  
 \[as of\] Indra; the two blameless, mother-growing sisters—\[men\] both  
 impel them with might (*śávas*) and increase them.
 
-##### Notes
+**Notes**
 The second half-verse seems again a corruption of the RV. version, which  
 has plurals instead of duals in **c**, and omits the meter-disturbing  
 *ene* (p. *ene íti*) in **d**. Ppp. again agrees with RV.; but in **b**  

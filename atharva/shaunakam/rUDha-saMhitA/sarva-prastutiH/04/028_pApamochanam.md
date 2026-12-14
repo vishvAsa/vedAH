@@ -46,15 +46,15 @@ A hymn to Bhava and Sarva
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/01_bhavAsharvau_manve.md">
-<details open><summary><h3>०१ भवाशर्वौ मन्वे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ भवाशर्वौ मन्वे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Bhava-and-śarva, I reverence you, know ye that; ye in whose  
 direction is all that shines out (*vi-ruc*) here, who lord it over these  
 bipeds \[and\] quadrupeds: do ye free us from distress.
 
-##### Notes
+###### Notes
 Ppp. has, for **b**, *yayor vāṁ yad idaṁ vitiṣṭhate;* our *vāṁ* makes  
 this pāda redundant. In **c**, some of the *pada*-mss. (including our  
 Bp.) have *asya* (but *asyá*, correctly, in 6 **c**). The expression in  
@@ -68,10 +68,10 @@ comm., the name Bhava signifies *bhavaty asmāt sarvaṁ jagad;* and śarva,
 I Reverence you--mark this--Bhava and Sarva, ye under whose control is this that shineth. Lords of this world both quadruped and biped. Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भवा॑शर्वौ म॒न्वे वां॒ तस्य॑ वित्तं॒ ययो॑र्वामि॒दं प्र॒दिशि॒ यद्वि॒रोच॑ते।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+भ᳓वाशर्वौ मन्वे᳓ वां त᳓स्य वित्तं य᳓योर् वाम् इदं᳓ प्रदि᳓शि य᳓द् विरो᳓चते ।  
+या᳓व् अस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -142,14 +142,14 @@ I Reverence you--mark this--Bhava and Sarva, ye under whose control is this that
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/02_yayorabhyadhva_uta.md">
-<details open><summary><h3>०२ ययोरभ्यध्व उत ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ययोरभ्यध्व उत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye whose is whatever is on the way and afar; who are known as best  
 shooters among arrow-bearers; who lord it etc. etc.
 
-##### Notes
+###### Notes
 Ppp. has *vitatāu* for *viditāu* (perhaps *vīḍitāu?*) in **b**, and its  
 **c** reads *bhavāśarvāu bhavatam me syonāu*, which then continues to be  
 (as in 26. 2-6) part of the refrain through vs. 6, taking the place of  
@@ -163,10 +163,10 @@ means rather 'on whose way \[is\] even whatever is afar.'
 Lords of all near and even of what is distant, famed as the best and skilfullest of archers, Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययो॑रभ्य॒ध्व उ॒त यद्दू॒रे चि॒द्यौ वि॑दि॒तावि॑षु॒भृता॒मसि॑ष्ठौ।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+य᳓योर् अभ्यभ्व᳓ उत᳓ य᳓द् दूरे᳓ चिद् यौ᳓ विदिता᳓व् इषुभृ᳓ताम् अ᳓सिष्ठौ ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -237,14 +237,14 @@ Lords of all near and even of what is distant, famed as the best and skilfullest
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/03_sahasrAxau_vRtrahaNA.md">
-<details open><summary><h3>०३ सहस्राक्षौ वृत्रहणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सहस्राक्षौ वृत्रहणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I call on the (two) thousand-eyed Vṛtra-slayers; I go praising the  
 (two) formidable ones, having pastures afar: who lord it etc. etc.
 
-##### Notes
+###### Notes
 One of the oddest *pada*-text blunders of the whole work is made in  
 **b**; *stuvánnemi* is resolved into *stuván: nemi* instead of *stuván:  
 emi;* and then one or two of the mss. (including our Op.) corrupt  
@@ -259,10 +259,10 @@ sunemi ugrāu*. ⌊Add *avasāna*-mark after *ugrāu*.⌋
 Thousand-eyed foe-destroyers, I invoke you, still praising you the strong, of wide dominion: Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒क्षौ वृ॑त्र॒हणा॑ हुवे॒हं दू॒रेग॑व्यूती स्तु॒वन्ने॑म्यु॒ग्रौ।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+सहस्राक्षौ᳓ वृत्रह᳓ना हुवेहं᳓ दूरे᳓गव्यूती स्तुव᳓न्न् एम्य् उग्रौ᳓ ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -331,15 +331,15 @@ Thousand-eyed foe-destroyers, I invoke you, still praising you the strong, of wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/04_yAvArebhAthe_bahu.md">
-<details open><summary><h3>०४ यावारेभाथे बहु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यावारेभाथे बहु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Ye who have taken hold (*ā-rabh*) of much together in the beginning,  
 if ye have let loose (*pra-sṛj*) the portent (*abhibhā́*) among the  
 people (*jána*): who lord it etc. etc.
 
-##### Notes
+###### Notes
 The sense of the verse is very obscure. All the mss. without exception  
 have in **b** the absurd reading *ásrāṣṭram*, which our edition emends  
 to *-ṭam*, but which SPP. retains, though the comm. gives *-ṭam*. Ppp.  
@@ -352,10 +352,10 @@ has the better reading *ugrāu* for *agre* in **a**. The comm. treats
 Ye who of old wrought many a deed in concert, and showed among mankind unhappy omens; Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यावा॑रे॒भाथे॑ ब॒हु सा॒कमग्रे॒ प्र चेदस्रा॑ष्ट्रमभि॒भां जने॑षु।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+या᳓व् आरेभा᳓थे बहु᳓ साक᳓म् अ᳓ग्रे प्र᳓ चे᳓द् अ᳓स्राष्ट्रम् अभिभां᳓ ज᳓नेषु ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -366,7 +366,7 @@ Ye who of old wrought many a deed in concert, and showed among mankind unhappy o
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - यौ᳓
-- आरेभा᳓थे
+- आ-रेभा᳓थे (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; तिङि चोदात्तवति पा॰ ८.१.७१)
 - बहु
 - साक᳓म्
 - अ᳓ग्रे (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -427,14 +427,14 @@ Ye who of old wrought many a deed in concert, and showed among mankind unhappy o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/05_yayorvadhAnnApapadyate_kashchanAntardeveShUta.md">
-<details open><summary><h3>०५ ययोर्वधान्नापपद्यते कश्चनान्तर्देवेषूत ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ययोर्वधान्नापपद्यते कश्चनान्तर्देवेषूत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. From whose deadly weapon no one soever escapes (*apa-pad*), among  
 gods and among men (*mā́nuṣa*); who lord it etc. etc.
 
-##### Notes
+###### Notes
 Ppp. reads in **a, b** *kiṁ canā ’ntar deveṣu uta*.
 </details>
 
@@ -443,10 +443,10 @@ Ppp. reads in **a, b** *kiṁ canā ’ntar deveṣu uta*.
 Ye from the stroke of whose destroying weapon not one among the Gods or men escapeth, Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ययो॑र्व॒धान्नाप॒पद्य॑ते॒ कश्च॒नान्तर्दे॒वेषू॒त मानु॑षेषु।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+य᳓योर् वधा᳓न् ना᳓पप᳓द्यते क᳓श् चना᳓न्त᳓र् देवे᳓षूत᳓ मा᳓नुषेषु ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -510,21 +510,21 @@ Ye from the stroke of whose destroying weapon not one among the Gods or men esca
 
 ## ०६ यः कृत्याकृन्मूलकृद्यातुधानो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/028_pApamochanam/06_yaH_kRtyAkRnmUlakRdyAtudhAno.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यः᳓ कृत्याकृ᳓न्मूलकृ᳓द्यातुधा᳓नो नि᳓ त᳓स्मिन्धत्तं व᳓ज्रमुग्रौ᳓।  
+यः᳓ कृत्याकृ᳓न्मूलकृ᳓द्यातुधा᳓नो नि᳓ त᳓स्मिन्धत्तं व᳓ज्रमुग्रौ।  
 या᳓वस्ये᳓शाथे द्विप᳓दो यौ᳓ च᳓तुष्पदस्तौ᳓ नो मुञ्चतमं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/06_yaH_kRtyAkRnmUlakRdyAtudhAno.md">
-<details open><summary><h3>०६ यः कृत्याकृन्मूलकृद्यातुधानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यः कृत्याकृन्मूलकृद्यातुधानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Whoso is witchcraft-maker, root-cutter (?), sorcerer, down on him put  
 \[your\] thunderbolt, O formidable ones; who lord it etc. etc.
 
-##### Notes
+###### Notes
 Ppp. is defaced in this verse, and omits *mūlakṛt*. The comm. takes  
 *-kṛ́t* in a both times as from *kṛt* 'cut,' and *mūla-* as "offspring,  
 the root of increase of a family"; the Pet. Lex. conjectures "preparing  
@@ -539,10 +539,10 @@ reading *dhattām* in **b**; both editions give *-tam*.
 Hurl your bolt, strong Gods, at the Yatudhana, him who makes ready roots and deals in magic: Lords of this world both quadruped and biped, Deliver us, ye twain, from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कृ॑त्या॒कृन्मू॑ल॒कृद्या॑तु॒धानो॒ नि तस्मि॑न्धत्तं॒ वज्र॑मु॒ग्रौ।  
-याव॒स्येशा॑थे द्वि॒पदो॒ यौ चतु॑ष्पद॒स्तौ नो॑ मुञ्चत॒मंह॑सः ॥
+यः᳓ कृत्याकृ᳓न् मूलकृ᳓द् यातुधा᳓नो नि᳓ त᳓स्मिन् धत्तं व᳓ज्रम् उग्रौ ।  
+या᳓व् अस्ये᳓शथे द्विप᳓दो यौ᳓ च᳓तुष्पदस् तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -612,16 +612,16 @@ Hurl your bolt, strong Gods, at the Yatudhana, him who makes ready roots and dea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/028_pApamochanam/07_adhi_no.md">
-<details open><summary><h3>०७ अधि नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अधि नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Bless us in fights, O formidable ones; visit (*sam-sṛj*) with  
 \[your\] thunderbolt whoever is a *kimīdín:* I praise Bhava-and-śarva;  
 \[as\] a suppliant I call loudly on \[them\]; do ye free us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. reads *me* for *nas* in **a**, and leaves *-su ugrāu* uncombined.  
 ⌊Its closing half-verse is as in the Vulgate (as may be inferred from  
 the note to vs. 2).⌋
@@ -632,10 +632,10 @@ the note to vs. 2).⌋
 Comfort and aid us, ye strong Gods, in battles, at each Kimidin send your bolt of thunder. I, suppliant, praise and ever call on Bhav and Sarva. Set us free from grief and trouble.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधि॑ नो ब्रूतं॒ पृत॑नासूग्रौ॒ सं वज्रे॑ण सृजतं॒ यः कि॑मी॒दी।  
-स्तौमि॑ भवाश॒र्वौ ना॑थि॒तो जो॑हवीमि॒ तौ नो॑ मुञ्चत॒मंह॑सः ॥
+अ᳓धि नो ब्रूतं पृ᳓तनासूग्रौ सं᳓ व᳓ज्रेण सृजतं यः᳓ किमीदी᳓ ।  
+स्तौ᳓मि भवाशर्वौ᳓ नाथितो᳓ जोहवीमि तौ᳓ नो मुञ्चतम् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

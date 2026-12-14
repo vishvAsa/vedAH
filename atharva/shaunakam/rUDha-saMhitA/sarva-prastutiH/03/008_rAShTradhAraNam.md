@@ -47,15 +47,15 @@ A charm to secure the submission, love, and fidelity of kinsmen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/01_A_yAtu.md">
-<details open><summary><h3>०१ आ यातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आ यातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Mitra come, arranging with the seasons, uniting (? *sam-veśaya-*)  
 the earth with the ruddy ones (*usríyā*); then to us let Varuṇa, Vāyu,  
 Agni, assign great royalty of union (? *saṁveśyà*).
 
-##### Notes
+###### Notes
 The verse is very obscure, and probably corrupt, though found almost  
 without variant (only *tat* for *atha* in **c**) in Ppp. also. The  
 epithet *saṁveśyà* (found only here) seems fashioned to correspond to  
@@ -77,10 +77,10 @@ richtend nach.'⌋
 Let Mitra come, arranging, with the Seasons, lulling the Earth to rest with gleams of splendour. And so let Agni, Varuna, and Vayu make our dominion tran- quil and exalted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ या॑तु मि॒त्र ऋ॒तुभिः॒ कल्प॑मानः संवे॒शय॑न्पृथि॒वीमु॒स्रिया॑भिः।  
-अथा॒स्मभ्यं॒ वरु॑णो वा॒युर॒ग्निर्बृ॒हद्रा॒ष्ट्रं सं॑वे॒श्यं॑ दधातु ॥
+आ᳓ यातु मित्र᳓ ऋतु᳓भिः क᳓ल्पमानः संवेश᳓यन् पृथिवी᳓म् उस्रि᳓याभिः ।  
+अ᳓थास्म᳓भ्यम् व᳓रुणो वायु᳓र् अग्नि᳓र् बृह᳓द् राष्ट्रं᳓ संवेश्य᳙म् दधातु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -178,15 +178,15 @@ Let Mitra come, arranging, with the Seasons, lulling the Earth to rest with glea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/02_dhAtA_rAtiH.md">
-<details open><summary><h3>०२ धाता रातिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ धाता रातिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Dhātar, Rāti, Savitar enjoy here (*idám*); let Indra, Tvashṭar,  
 welcome my words (*vácas*); I call the divine Aditi, mother of heroes  
 (*śū́ra-*), that I may be midmost man of my fellows.
 
-##### Notes
+###### Notes
 The first pada is also vii. 17. 4 **a**, and VS. viii. 17 **a**. The  
 plural verb in **b** seems to imply that all the deities mentioned in  
 the line are to be regarded as its subjects. *Madhyameṣṭhā́* (like  
@@ -204,10 +204,10 @@ stage of the language) for *ásāni*. The verse as it stands (11 + 12: 11
 May Indra, Tvashtar hear my word with favour, may Dhatar, Rati, Savitar accept it. I call the Goddess Aditi, heroes' mother, that I may be the centre of my kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धा॒ता रा॒तिः स॑वि॒तेदं जु॑षन्ता॒मिन्द्र॒स्त्वष्टा॒ प्रति॑ हर्यन्तु मे॒ वचः॑।  
-हु॒वे दे॒वीमदि॑तिं॒ शूर॑पुत्रां सजा॒तानां॑ मध्यमे॒ष्ठा यथासा॑नि ॥
+धाता᳓ रातिः᳓ सविते᳓दं᳓ जुशन्ताम् इ᳓न्द्रस् त्व᳓ष्टा प्र᳓ति हर्यन्तु मे व᳓चः ।  
+हुवे᳓ देवी᳓म् अ᳓दितिं शू᳓रपुत्रां सजाता᳓नां मध्यमेष्ठा᳓ य᳓था᳓सानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -277,15 +277,15 @@ May Indra, Tvashtar hear my word with favour, may Dhatar, Rati, Savitar accept i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/03_huve_somam.md">
-<details open><summary><h3>०३ हुवे सोमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ हुवे सोमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I call, with acts of homage. Soma, Savitar, all the Ādityas, in the  
 contest for preëminence; may this fire shine for very long, kindled by  
 \[my\] fellows who gainsay not.
 
-##### Notes
+###### Notes
   
   
   
@@ -305,10 +305,10 @@ and Prāt. iii. 22 and iv. 89 deal with its conversion to *dīdāyat* in
 Soma I call, and Savitar with homage, and all the Adityas in the time of contest. Long may this fire send forth its splendour, lighted by kinsmen uttering no word against me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हु॒वे सोमं॑ सवि॒तारं॒ नमो॑भि॒र्विश्वा॑नादि॒त्याँ अ॒हमु॑त्तर॒त्वे।  
-अ॒यम॒ग्निर्दी॑दायद्दी॒र्घमे॒व स॑जा॒तैरि॒द्धोऽप्र॑तिब्रुवद्भिः ॥
+हुवे᳓ सो᳓मं सविता᳓रं न᳓मोभिर् वि᳓श्वान् आदित्याँ᳓ अह᳓म् उत्तरत्वे᳓ ।  
+अय᳓म् अग्नि᳓र् दीदायद् दीर्घ᳓म् एव᳓ सजातै᳓र् इद्धो᳓ ऽप्रतिब्रुवद्भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -404,16 +404,16 @@ Soma I call, and Savitar with homage, and all the Adityas in the time of contest
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/04_ihedasAtha_na.md">
-<details open><summary><h3>०४ इहेदसाथ न ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इहेदसाथ न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. May ye be just here; may ye not go away (*parás*); may an active  
 herdsman (*gopā́*), lord of prosperity, drive you hither; do ye, with  
 \[your\] desires, \[attend\] upon (?) his desire; let all the gods  
 conduct you together hither.
 
-##### Notes
+###### Notes
 The translation implies emendation in **d** of *-yantu* to *-nayantu*,  
 as called for by both meter and sense, and also the addition of a verb,  
 *sta* or *ita*, at end of **c**, for a like reason. If, as seems very  
@@ -438,10 +438,10 @@ diesem, dem Hausherrn, *kāmāya* zu Liebe; oder gehört *asmāi* zu
 Here, verily, may you stay: go ye no farther. The strong Herd, Lord of Increase, drive you hither! To please this man may all the Gods together come unto you and be as dames who love him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हेद॑साथ॒ न प॒रो ग॑मा॒थेर्यो॑ गो॒पाः पु॑ष्ट॒पति॑र्व॒ आज॑त्।  
-अ॒स्मै कामा॒योप॑ का॒मिनी॒र्विश्वे॑ वो दे॒वा उ॑प॒संय॑न्तु ॥
+इहे᳓द् असाथ न᳓ परो᳓ गमाथे᳓र्यो गोपाः᳓ पुष्टप᳓तिर् व आ᳓जत् ।  
+अस्मै᳓ का᳓मायो᳓प कामि᳓नीर् वि᳓श्वे वो देवा᳓ उपसं᳓यन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -511,15 +511,15 @@ Here, verily, may you stay: go ye no farther. The strong Herd, Lord of Increase,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/05_saM_vo.md">
-<details open><summary><h3>०५ सं वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सं वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. We bend together your minds, together your courses (*vratá*),  
 together your designs; ye yonder who are of discordant courses, we make  
 you bend \[them\] together here.
 
-##### Notes
+###### Notes
 This and the following verse, not found with the others in Ppp., occur  
 again below as vi. 94. 1, 2 ⌊cf. also ii. 30. 2⌋, and vs. 1 occurs in  
 Ppp. xix., with the other material of our sixth book; they are so far  
@@ -543,10 +543,10 @@ it to a following initial sibilant. The comm. reads *stana* instead of
 We bend together all your minds, your vows and purposes we bend. We bend together you who stand apart with hopes opposed to ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॒ मनां॑सि॒ सं व्र॒ता समाकू॑तीर्नमामसि।  
-अ॒मी ये विव्र॑ता॒ स्थन॒ तान्वः॒ सं न॑मयामसि ॥
+सं᳓ वो म᳓नांसि सं᳓ व्रता᳓ स᳓म् आ᳓कूतीर् नमामसि ।  
+अमी᳓ ये᳓ वि᳓व्रता स्थ᳓न ता᳓न् वः सं᳓ नमयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -644,15 +644,15 @@ We bend together all your minds, your vows and purposes we bend. We bend togethe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/008_rAShTradhAraNam/06_ahaM_gRbhNAmi.md">
-<details open><summary><h3>०६ अहं गृभ्णामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अहं गृभ्णामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. I seize \[your\] minds with \[my\] mind; come ye after my intent with  
 \[your\] intents; I put your hearts in my control; come with \[your\]  
 tracks following my motion (*yātá*).
 
-##### Notes
+###### Notes
 The comm. reads *gṛhnāmi* in **a**, and three or four of SPP's mss.  
 follow him; he also makes in **b** a compound of *anucittebhis.* Quite a  
 number of mss. (including our P.M.W.H.s.m.I.) very strangely combine at  
@@ -670,10 +670,10 @@ as if it had blundered in from the end of **b**.⌋
 I with my spirit seize and hold your spirits. Follow with thought and wish my thoughts and wishes. I make your hearts the thralls of my dominion; on me attendant come thy way I guide you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं गृ॑भ्णामि॒ मन॑सा॒ मनां॑सि॒ मम॑ चि॒त्तमनु॑ चि॒त्तेभि॒रेत॑।  
-मम॒ वशे॑षु॒ हृद॑यानि वः कृणोमि॒ मम॑ या॒तमनु॑वर्त्मान॒ एत॑ ॥
+अहं᳓ गृभ्णामि म᳓नसा म᳓नांसि म᳓म चित्त᳓म् अ᳓नु चित्ते᳓भिर् ए᳓त ।  
+म᳓म व᳓शेषु हृ᳓दयानि वः कृणोमि म᳓म यात᳓म् अ᳓नुवर्त्मान ए᳓त ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

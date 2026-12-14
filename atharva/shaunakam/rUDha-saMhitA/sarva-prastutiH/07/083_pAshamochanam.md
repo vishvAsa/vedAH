@@ -46,14 +46,14 @@ A prayer for deliverance from sin and other evils
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/01_apsu_te.md">
-<details open><summary><h3>०१ अप्सु ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अप्सु ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In the waters, O king Varuṇa, is built for thee a golden house;  
 thence let the king of firm courses release all bonds (*dā́man*).
 
-##### Notes
+###### Notes
 All the authorities have *mithás* at end of **b**, and SPP. admits this  
 in his text, although it is a palpable misreading for *mitás* ⌊c.f.  
 Roth, ZDMG. xlviii. 107⌋, which is given by Ppp. and by AśS. in the  
@@ -77,10 +77,10 @@ like AśS.; in **d** it reads *dhāmā vi no suce*.
 Stablished amid the waters is, King Varuna, thy golden home. Thence let the Sovran who maintains the statutes loose all bind- ing cords.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु ते॑ राजन्वरुण गृ॒हो हि॑र॒ण्ययो॑ मि॒थः।  
-ततो॑ धृ॒तव्र॑तो॒ राजा॒ सर्वा॒ धामा॑नि मुञ्चतु ॥
+अप्सु᳓ ते राजन् वरुण गृहो᳓ हिरण्य᳓यो मिथः᳓ ।  
+त᳓तो धृत᳓व्रतो रा᳓जा स᳓र्वा धा᳓मानि मुञ्चतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -172,14 +172,14 @@ Stablished amid the waters is, King Varuna, thy golden home. Thence let the Sovr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/02_dhAmnodhAmno_rAjannito.md">
-<details open><summary><h3>०२ धाम्नोधाम्नो राजन्नितो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ धाम्नोधाम्नो राजन्नितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. From every bond, O king, here, O Varuṇa, release us;  
 if "O waters, inviolable ones!" if "O Varuṇa!" we have said, from that, O Varuṇa, release us.
 
-##### Notes
+###### Notes
 The whole verse is found in many other texts: VS. vi. 22 **b, c**; TS.  
 i. 3. 11¹; MS. i. 2. 18; AśS. iii. 6. 24; śśS. viii. 12. 11; LśS. v. 4.  
 6: TB. 11. 6. 6² and VS. xx. 18 have pādas **c-e**; ⌊and MGS., ii. 1.  
@@ -213,10 +213,10 @@ From every rule of thine, O King Varuna, set us free;
 From whatever oath by the waters, by the kine, by Varuna, we have sworn, From that, O Varuna, set us free.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धाम्नो॑धाम्नो राजन्नि॒तो व॑रुण मुञ्च नः।  
-यदापो॑ अ॒घ्न्या इति॒ वरु॒णेति॒ यदू॑चि॒म ततो॑ वरुण मुञ्च नः ॥
+दा᳓म्नोदाम्नो राजन्न् इतो᳓ वरुण मुञ्च नः ।  
+य᳓द् आ᳓पो अघ्न्या᳓ इ᳓ति व᳓रुणे᳓ति य᳓द् ऊचिम᳓ त᳓तो वरुण मुञ्च नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -287,7 +287,7 @@ From whatever oath by the waters, by the kine, by Varuna, we have sworn, From th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
-<details open><summary><h3>०३ उदुत्तमं वरुण ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उदुत्तमं वरुण ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -378,12 +378,13 @@ syāma ← √as- 1 (root)
 अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
-अधा॑ व॒यमा॑दित्य व्र॒ते त॒वाना॑गसो॒ अदि॑तये स्याम ॥  
-उदु॑त्त॒मंव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
-अधा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तयेस्याम ॥
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय ।  
+अ᳓धा वय᳓म् आदित्य व्रते᳓ तवा᳓नागसो अ᳓दितये स्याम ॥
+
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमं᳓ श्रथाय ।  
+अ᳓धा वय᳓म् आदित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -780,12 +781,12 @@ Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die m
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
 lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
 be guiltless unto Aditi.
 
-##### Notes
+**Notes**
 The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
 (i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
 i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
@@ -793,12 +794,12 @@ i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of
 further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
 in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
 verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
-##### Translation
+**Translation**
 69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
 the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
 guiltless unto Aditi.
 
-##### Notes
+**Notes**
 The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
 ⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
 notices the repetition, yet goes on to give a full explication. In Kāuś.  
@@ -916,15 +917,15 @@ O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchs
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/083_pAshamochanam/04_prAsmatpAshAnvaruNa_muncha.md">
-<details open><summary><h3>०४ प्रास्मत्पाशान्वरुण मुञ्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ प्रास्मत्पाशान्वरुण मुञ्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Release from us, O Varuṇa, all fetters, that are uppermost, lowest,  
 that are Varuṇa's; remove from us evil-dreaming \[and\] difficulty; then  
 may we go to the world of the well-done.
 
-##### Notes
+###### Notes
   
   
   
@@ -940,10 +941,10 @@ text ought to read in **c**, as there, *níḥ ṣv-*. ⌊Pronounce, as there,
 Varuna, free us from all snares that bind us, Varuna's bonds, the upper and the lower. Drive from us evil dream, drive off misfortune: then let us pass into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रास्मत्पाशा॑न्वरुण मुञ्च॒ सर्वा॒न्य उ॑त्त॒मा अ॑ध॒मा वा॑रु॒णा ये।  
-दुः॒ष्वप्न्यं॑ दुरि॒तं निः ष्वा॒स्मदथ॑ गच्छेम सुकृ॒तस्य॑ लो॒कम् ॥
+प्रा᳓स्म᳓त् पा᳓शान् वरुण मुञ्च स᳓र्वान् य᳓ उत्तमा᳓ अधमा᳓ वारुणा᳓ ये᳓ ।  
+दुष्व᳓प्न्यं दुरितं᳓ नि᳓ ष्वास्म᳓द् अ᳓थ गछेम सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

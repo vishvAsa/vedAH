@@ -46,15 +46,15 @@ A charm to ensure general protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/01_nava_prANAnnavabhiH.md">
-<details open><summary><h3>०१ नव प्राणान्नवभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नव प्राणान्नवभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Nine breaths with nine he combines (? *sam-mā*), in order to length  
 of life for a hundred autumns; in the yellow (*hárita*), three; in  
 silver, three; in iron (? *áyas*), three—enveloped with fervor.
 
-##### Notes
+###### Notes
 'Yellow,' doubtless 'gold.' Ppp. reads *rajasā* for *tapasā* in **d**.  
 The second half-verse can hardly be called anything but prose, though  
 the Anukr. takes it as good *triṣṭubh* meter. It appears doubtful  
@@ -68,10 +68,10 @@ intended in it.
 For lengthened life, to last through hundred autumns, they equalize with nine the nine aspirations. Three in gold, three in silver, three in iron by heat are stablished in their several places.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नव॑ प्रा॒णान्न॒वभिः॒ सं मि॑मीते दीर्घायु॒त्वाय॑ श॒तशा॑रदाय।  
-हरि॑ते॒ त्रीणि॑ रज॒ते त्रीण्यय॑सि॒ त्रीणि॒ तप॒सावि॑ष्ठितानि ॥
+न᳓व प्राणा᳓न् नव᳓भिः सं᳓ मिमीते दीर्घायुत्वा᳓य शत᳓शारदाय ।  
+ह᳓रिते त्री᳓णि रजते᳓ त्री᳓ण्य् अ᳓यसि त्री᳓णि त᳓पसा᳓विष्ठितानि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -166,15 +166,15 @@ For lengthened life, to last through hundred autumns, they equalize with nine th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/02_agniH_sUryashchandramA.md">
-<details open><summary><h3>०२ अग्निः सूर्यश्चन्द्रमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्निः सूर्यश्चन्द्रमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Fire, sun, moon, earth, waters, sky, atmosphere, directions, and  
 quarters, they of the seasons in concord with the seasons—let them  
 rescue (*pāray*) me by this triple one.
 
-##### Notes
+###### Notes
 The verse, as was noted above, is wanting in Ppp. One and another ms.,  
 here as later, reads *tṛvṛ́t*. To fill out the meter of **c** we have to  
 make the harsh and unusual resolution of the first *ā* of *ārtavās*.
@@ -185,10 +185,10 @@ make the harsh and unusual resolution of the first *ā* of *ārtavās*.
 May Agni, Sun, and Moon, and Earth, and Waters, Sky, Air, the Quarters and the Points between them, And Parts of Years accordant with the Seasons by this three- threaded Amulet preserve me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निः सूर्य॑श्च॒न्द्रमा॒ भूमि॒रापो॒ द्यौर॒न्तरि॑क्षं प्र॒दिशो॒ दिश॑श्च।  
-आ॑र्त॒वा ऋ॒तुभिः॑ संविदा॒ना अ॒नेन॑ मा त्रि॒वृता॑ पारयन्तु ॥
+अग्निः᳓ सू᳓र्यश् चन्द्र᳓मा भू᳓मिर् आ᳓पो द्यौ᳓र् अन्त᳓रिक्षं प्रदि᳓शो दि᳓शश् च ।  
+आर्तवा᳓ ऋतु᳓भिः संविदाना᳓ अने᳓न मा त्रिवृ᳓ता पारयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -256,15 +256,15 @@ May Agni, Sun, and Moon, and Earth, and Waters, Sky, Air, the Quarters and the P
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/03_trayaH_poShastrivRti.md">
-<details open><summary><h3>०३ त्रयः पोषस्त्रिवृति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्रयः पोषस्त्रिवृति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let three abundances (*póṣa*) resort to the triple one; let Pūshan  
 anoint it with milk, with ghee; affluence of food, affluence of man  
 (*púruṣa*), affluence of cattle—let these resort hither.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *trivṛtaś;* in **c** *anyasya*, and *bhāumā* both  
 times (*bhū-* in **d**). We need in **a** to resolve *tṛ-ayaḥ*.
 </details>
@@ -274,10 +274,10 @@ times (*bhū-* in **d**). We need in **a** to resolve *tṛ-ayaḥ*.
 In three-threaded Charm rest triple fulness! Let Pushan cover it with milk and butter. Here rest abundant store of food and people, may ample store of cattle rest within it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयः॒ पोष॑स्त्रि॒वृति॑ श्रयन्ताम॒नक्तु॑ पू॒षा पय॑सा घृ॒तेन॑।  
-अन्न॑स्य भू॒मा पुरु॑षस्य भू॒मा भू॒मा प॑शू॒नां त॑ इ॒ह श्र॑यन्ताम् ॥
+त्र᳓यः पो᳓षस् त्रिवृ᳓ति श्रयन्ताम् अन᳓क्तु पूषा᳓ प᳓यसा घृते᳓न ।  
+अ᳓न्नस्य भूमा᳓ पु᳓रुषस्य भूमा᳓ भूमा᳓ पशूनां᳓ त इह᳓ श्रयन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -376,15 +376,15 @@ In three-threaded Charm rest triple fulness! Let Pushan cover it with milk and b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/04_imamAdityA_vasunA.md">
-<details open><summary><h3>०४ इममादित्या वसुना ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इममादित्या वसुना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O Ādityas, sprinkle this man well with good (*vásu*); O Agni, do  
 thou, thyself increasing, increase him; unite him, O Indra, with  
 heroism; let the prospering triple one resort to him.
 
-##### Notes
+###### Notes
 Ppp. has, for **c, d**, *yasmin trivṛc chetāṁ pūṣayiṣṇur imam* etc. (our  
 **c**). Our mss. vary at the end between *poṣayiṣṇú* and *-ṇúḥ*, the  
 majority having *-ṇúḥ* (only B.O.I, *-ṇú*); our text should be emended  
@@ -397,10 +397,10 @@ usual, does not note that **a** is a *jagatī* pāda.
 Enrich this charm, Adityas, with your treasure; magnify this, when magnified, O Agni. Endow it with heroic strength, O Indra: therein be lodged a triple power of increase.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममा॑दित्या॒ वसु॑ना॒ समु॑क्षते॒मम॑ग्ने वर्धय वावृधा॒नः।  
-इ॒ममि॑न्द्र॒ सं सृ॑ज वी॒र्ये॑णा॒स्मिन्त्रि॒वृच्छ्र॑यतां पोषयि॒ष्णु ॥
+इम᳓म् आदित्या व᳓सुना स᳓म् उक्षतेम᳓म् अग्ने वर्धय ववृधानः᳓ ।  
+इम᳓म् इन्द्र सं᳓ सृज वीर्ये᳙णास्मि᳓न् त्रिवृ᳓च् छ्रयतां पोषयिष्णु᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -469,16 +469,16 @@ Enrich this charm, Adityas, with your treasure; magnify this, when magnified, O 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/05_bhUmiShTvA_pAtu.md">
-<details open><summary><h3>०५ भूमिष्ट्वा पातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ भूमिष्ट्वा पातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let earth, the all-bearing, protect thee with the yellow one; let  
 Agni rescue \[thee\] in accord with the iron; let the silver one  
 (*árjuna*), in concord with the plants, bestow (*dhā*) on thee  
 dexterity, with favoring mind.
 
-##### Notes
+###### Notes
 Ppp. reads in **c** *vīrudbhis te arjuno saṁ-*. The meter is like that  
 of verse 4.
 </details>
@@ -488,10 +488,10 @@ of verse 4.
 With gold let Earth protect thee, and with iron, accordant, all- sustaining Agni save thee! And in accordance with the plants may silver, regarding thee with favour, grant thee vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमि॑ष्ट्वा पातु॒ हरि॑तेन विश्व॒भृद॒ग्निः पि॑प॒र्त्वय॑सा स॒जोषाः॑।  
-वी॒रुद्भि॑ष्टे॒ अर्जु॑नं संविदा॒नं दक्षं॑ दधातु सुमन॒स्यमा॑नम् ॥
+भू᳓मिष् ट्वा पातु ह᳓रितेन विश्वभृ᳓द् अग्निः᳓ पिपर्त्व् अ᳓यसा सजो᳓षाः ।  
+वीरु᳓द्भिष् टे अ᳓र्जुनं संविदानं᳓ द᳓क्षं दधातु सुमनस्य᳓मानम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -587,15 +587,15 @@ With gold let Earth protect thee, and with iron, accordant, all- sustaining Agni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/06_tredhA_jAtam.md">
-<details open><summary><h3>०६ त्रेधा जातम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ त्रेधा जातम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Triply born by birth \[is\] this gold: one was Agni's dearest; one  
 fell away of Soma when injured; one they call the seed of devout waters;  
 let that triple gold be thine in order to life-time.
 
-##### Notes
+###### Notes
   
   
   
@@ -614,10 +614,10 @@ only 57 (11 + 11 + 12: 11 + 12) can be fairly counted.
 This gold, born threefold at its first production, grew the one thing that Agni loved most dearly: it fell away, one part of injured Soma. One part they call seed of the sapient Waters. This gold bring thee long life when triply threaded!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रे॒धा जा॒तं जन्म॑ने॒दं हिर॑ण्यम॒ग्नेरेकं॑ प्रि॒यत॑मं बभूव॒ सोम॒स्यैकं॑ हिंसि॒तस्य॒ परा॑पतत्।  
-अ॒पामेकं॑ वे॒धसां॒ रेत॑ आहु॒स्तत्ते॒ हिर॑ण्यं त्रि॒वृद॒स्त्वायु॑षे ॥
+त्रेधा᳓ जात᳓म् ज᳓न्मनेदं᳓ हि᳓रण्यम् अग्ने᳓र् ए᳓कं प्रिय᳓तमं बभूव सो᳓मस्यै᳓कं हिंसित᳓स्य प᳓रापतत् ।  
+अपा᳓म् ए᳓कं वेध᳓सां रे᳓त आहुस् त᳓त् ते हि᳓रण्यं त्रिवृ᳓द् अस्त्व् आ᳓युषे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -733,14 +733,14 @@ This gold, born threefold at its first production, grew the one thing that Agni 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/07_tryAyuShaM_jamadagneH.md">
-<details open><summary><h3>०७ त्र्यायुषं जमदग्नेः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ त्र्यायुषं जमदग्नेः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Triple life-time of Jamadagni, Kaśyapa's triple life-time, sight of  
 the immortal (*amṛ́ta*) triply, three life-times have I made for thee.
 
-##### Notes
+###### Notes
 Ppp. reads *triyāyuṣam;* and, at the end, *nas kṛdhi* for *te ‘karam*.  
 JUB. iv. 3. 1 has this version: *triyāyuṣaṁ kaśyapasya jamadagnes  
 triyāyuṣam: trīṇy amṛtasya puṣpāṇi trīṇ āyūṅṣi me ‘kṛṇoḥ;* and several  
@@ -755,10 +755,10 @@ different ending; ⌊also VS. iii. 62. GGS. ii. 9. 21 gives the
 Three lives of Jamadagni, thrice the vital force of Kasyapa, Three sights of immortality, three lives have I prepared for thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्र्या॑यु॒षं ज॒मद॑ग्नेः क॒श्यप॑स्य त्र्यायु॒षम्।  
-त्रे॒धामृत॑स्य॒ चक्ष॑णं॒ त्रीण्यायूं॑षि तेऽकरम् ॥
+त्र्यायुषं᳓ जम᳓दग्नेः कश्य᳓पस्य त्र्यायुष᳓म् ।  
+त्रेधा᳓मृ᳓तस्य च᳓क्षणं त्री᳓ण्य् आ᳓यूंषि ते ऽकरम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -820,15 +820,15 @@ Three lives of Jamadagni, thrice the vital force of Kasyapa, Three sights of imm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/08_trayaH_suparNAstrivRtA.md">
-<details open><summary><h3>०८ त्रयः सुपर्णास्त्रिवृता ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ त्रयः सुपर्णास्त्रिवृता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. When the three eagles (*suparṇá*) went with the triple one, becoming,  
 mighty ones (*śakrá*), a single syllable, they bore back death along  
 with (*sākám*) the immortal, warding off (*antar-dhā*) all difficulties.
 
-##### Notes
+###### Notes
 'Warding off,' literally 'interposing \[something between\] themselves  
 \[and\]'; 'along with,' doubtless = 'by means of' (cf. vii. 53. 1: xii.  
 2. 29). 'Single syllable,' or 'the one indissoluble': probably the  
@@ -840,10 +840,10 @@ syllable *om* is intended.
 When with the three-stringed charm came three strong eagles, sharing the Sacred Syllable and mighty, With immortality they drove off Mrityu, obscuring and conceal- ing all distresses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रयः॑ सुप॒र्णास्त्रि॒वृता॒ यदाय॑न्नेकाक्ष॒रम॑भिसं॒भूय॑ श॒क्राः।  
-प्रत्यौ॑हन्मृ॒त्युम॒मृते॑न सा॒कम॑न्त॒र्दधा॑ना दुरि॒तानि॒ विश्वा॑ ॥
+त्र᳓यः सुपर्णा᳓स् त्रिवृ᳓ता य᳓द् आ᳓यन्न् एकाक्षर᳓म् अभिसंभू᳓य शक्राः᳓ ।  
+प्र᳓त्य् औहन् मृत्यु᳓म् अमृ᳓तेन साक᳓म् अन्तर्द᳓धाना दुरिता᳓नि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -940,15 +940,15 @@ When with the three-stringed charm came three strong eagles, sharing the Sacred 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/09_divastvA_pAtu.md">
-<details open><summary><h3>०९ दिवस्त्वा पातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ दिवस्त्वा पातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. From the sky let the yellow one protect thee; from the midst let the  
 silver one protect thee; from the earth let that made of iron protect  
 \[thee\]; this \[man\] hath gone forward to strongholds of the gods.
 
-##### Notes
+###### Notes
 Ppp. combines at the end *-purā ’yam*. This verse also is called  
 *kakummatī* by the Anukr. without any reason.
 </details>
@@ -958,10 +958,10 @@ Ppp. combines at the end *-purā ’yam*. This verse also is called
 The golden guard thee from the sky, the silvern guard thee from the air, The iron guard thee from the earth! This man hath reached the forts of Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वस्त्वा॑ पातु॒ हरि॑तं॒ मध्या॑त्त्वा पा॒त्वर्जु॑नम्।  
-भूम्या॑ अय॒स्मयं॑ पातु॒ प्रागा॑द्देवपु॒रा अ॒यम् ॥
+दिव᳓स् त्वा पातु ह᳓रितं म᳓ध्यात् त्वा पात्व् अ᳓र्जुनम् ।  
+भू᳓म्या अयस्म᳓यं पातु प्रा᳓गाद् देवपुरा᳓ अय᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1027,15 +1027,15 @@ The golden guard thee from the sky, the silvern guard thee from the air, The iro
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/10_imAstisro_devapurAstAstvA.md">
-<details open><summary><h3>१० इमास्तिस्रो देवपुरास्तास्त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० इमास्तिस्रो देवपुरास्तास्त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. These \[are\] three strongholds of the gods; let them defend thee on  
 all sides; bearing these, do thou, possessing splendor, become superior  
 to them that hate thee.
 
-##### Notes
+###### Notes
 It needs only the usual resolution *tu-ám* in **c** to make this verse a  
 regular *anuṣṭubh*.
 </details>
@@ -1045,10 +1045,10 @@ regular *anuṣṭubh*.
 May these three castles of the Gods keep thee secure on every side. Endowed with strength, possessing these, be thou the master of thy foes,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मास्ति॒स्रो दे॑वपु॒रास्तास्त्वा॑ रक्षन्तु स॒र्वतः॑।  
-तास्त्वं बिभ्र॑द्वर्च॒स्व्युत्त॑रो द्विष॒तां भ॑व ॥
+इमा᳓स् तिस्रो᳓ देवपुरा᳓स् ता᳓स् त्वा रक्षन्तु सर्व᳓तः ।  
+ता᳓स् त्वं᳓ बि᳓भ्रद् वर्चस्व्य् उ᳓त्तरो द्विषतां᳓ भव ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1142,15 +1142,15 @@ May these three castles of the Gods keep thee secure on every side. Endowed with
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/11_puraM_devAnAmamRtam.md">
-<details open><summary><h3>११ पुरं देवानाममृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ पुरं देवानाममृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The stronghold of the gods, deathless (*amṛ́ta*) gold, what god first  
 bound on in the beginning, to him I pay homage, \[my\] ten extended  
 \[fingers\]; let him approve my binding-on the triple one.
 
-##### Notes
+###### Notes
 Ppp. has at the end *trivṛtā vadhena*. The translation implies in **d**  
 the reading *manyatām*, which is given in our edition, though against  
 part of the mss., that read *manyantām*. ⌊'Let him (or it) assent to my  
@@ -1162,10 +1162,10 @@ binding-on,' dative infinitive.⌋
 The God who first bound on in the beginning the deities' im- mortal golden castle,-- Him I salute with ten extended fingers. Blest be the three- stringed charm I bind upon thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुरं॑ दे॒वाना॑म॒मृतं॒ हिर॑ण्यं॒ य आ॑बे॒धे प्र॑थ॒मो दे॒वो अग्रे॑।  
-तस्मै॒ नमो॒ दश॒ प्राचीः॑ कृणो॒म्यनु॑ मन्यतां त्रि॒वृदा॒बधे॑ मे ॥
+पु᳓रं देवा᳓नाम् अमृ᳓तं हि᳓रण्यम् य᳓ आबेधे᳓ प्रथमो᳓ देवो᳓ अ᳓ग्रे ।  
+त᳓स्मै न᳓मो द᳓श प्रा᳓चीः कृणोम्य् अ᳓नु मन्यतां त्रिवृ᳓द् आब᳓धे मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1267,14 +1267,14 @@ The God who first bound on in the beginning the deities' im- mortal golden castl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/12_A_tvA.md">
-<details open><summary><h3>१२ आ त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ आ त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Let Aryaman fasten (*cṛt*) thee on, let Pūshan, let Brihaspati; what  
 is the name of the day-born one, therewith we fasten thee over.
 
-##### Notes
+###### Notes
 For the obscure third pāda compare iii. 14. 1. The verse is a regular  
 *anuṣṭubh*, if **b** is properly read, as *ā́ pūṣā́ ā́ bṛ́haspátiḥ* (so the  
 *pada*-text). This and the two following verses, which are not found in  
@@ -1286,10 +1286,10 @@ Ppp., seem to be independent of what precedes.
 Aryaman be thy binder-on, and Pushan and Brihaspati: Whatever name the brood of day possess, therewith we fasten thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ चृतत्वर्य॒मा पू॒षा बृह॒स्पतिः॑।  
-अह॑र्जातस्य॒ यन्नाम॒ तेन॒ त्वाति॑ चृतामसि ॥
+आ᳓ त्वा चृतत्व् अर्यमा᳓ पूषा᳓ बृ᳓हस्प᳓तिः ।  
+अ᳓हर्जातस्य य᳓न् ना᳓म ते᳓न त्वा᳓ति चृतामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1382,15 +1382,15 @@ Aryaman be thy binder-on, and Pushan and Brihaspati: Whatever name the brood of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/13_RtubhiShTvArtavairAyuShe_varchase.md">
-<details open><summary><h3>१३ ऋतुभिष्ट्वार्तवैरायुषे वर्चसे ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ ऋतुभिष्ट्वार्तवैरायुषे वर्चसे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Thee with the seasons, with them of the seasons; thee unto lifetime,  
 unto splendor; with the brilliancy of the year—with that we make  
 \[thee\] of closed jaw (? *sáṁhanu*).
 
-##### Notes
+###### Notes
   
   
   
@@ -1414,10 +1414,10 @@ foolishly calls the verse a *purauṣṇih*.
 With Seasons and with Lengths of Time, for vigour and exten- ded life, With all the splendour of the Sun we fasten thee about the neck.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तुभि॑ष्ट्वार्त॒वैरायु॑षे॒ वर्च॑से त्वा।  
-सं॑वत्स॒रस्य॒ तेज॑सा॒ तेन॒ संह॑नु कृण्मसि ॥
+ऋतु᳓भिष् ट्वार्तवै᳓र् आ᳓युषे व᳓र्चसे त्वा ।  
+संवत्सर᳓स्य ते᳓जसा ते᳓न सँ᳓हनु कृण्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1479,15 +1479,15 @@ With Seasons and with Lengths of Time, for vigour and exten- ded life, With all 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/028_dIrghAyuH/14_ghRtAdulluptaM_madhunA.md">
-<details open><summary><h3>१४ घृतादुल्लुप्तं मधुना ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ घृतादुल्लुप्तं मधुना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Snatched (*lup*) out of ghee, anointed over with honey, fixing the  
 earth, unmoved, rescuing, splitting \[our\] rivals, and putting them  
 down, do thou ascend me in order to great good-fortune.
 
-##### Notes
+###### Notes
 The verse agrees nearly with xix. 33. 2. The mss. read *bhindánt* (p.  
 *bhindán*) for *bhindát* in **c**. A corresponding verse is found in a  
 RV. *khila* to x. 128: *ghṛtād ulluptam madhumat suvarṇaṁ dhanaṁjayaṁ  
@@ -1501,10 +1501,10 @@ sāubhagāya*. ⌊Given also by von Schroeder, *Tübinger Kaṭha-hss.*, p.
 Drawn forth from butter and with meath besprinkled, firm as the earth, unshakable, triumphant. Breaking down foes and casting them beneath me, be fastened on me for exalted fortune!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तादुल्लु॑प्तं॒ मधु॑ना॒ सम॑क्तं भूमिदृं॒हमच्यु॑तं पारयि॒ष्णु।  
-भि॒न्दन्त्स॒पत्ना॒नध॑रांश्च कृ॒ण्वदा मा॑ रोह मह॒ते सौभ॑गाय ॥
+घृता᳓द् उ᳓ल्लुप्तम् म᳓धुना स᳓मक्तं भूमिदृंह᳓म् अ᳓च्युतम् पारयिष्णु᳓ ।  
+भिन्द᳓त् सप᳓त्नान् अ᳓धरांश् च कृण्व᳓द् आ᳓ मा रोह महते᳓ सौ᳓भगाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

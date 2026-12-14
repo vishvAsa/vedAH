@@ -46,15 +46,15 @@ A charm against evil dreams
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/01_yo_na.md">
-<details open><summary><h3>०१ यो न ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यो न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Thou who art not alive, not dead, immortal-embryo of the gods art  
 thou, O sleep; *Varuṇāni* is thy mother, Yama thy father; Araru by name  
 art thou.
 
-##### Notes
+###### Notes
 Ppp. reads *yamaṣ pitā*. The mss. are much at variance as to two points  
 in this verse: whether *asi* or *ási* after *-garbhás*, and whether  
 *árarus* or *arárus*. As regards the former, they are nearly equally  
@@ -71,10 +71,10 @@ have been preferred.
 Thou, neither quick nor dead, O Sleep, art fraught with Amrit of the Gods. Thy name is Araru: thy sire is Yama; Varunani bare thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो न जी॒वोऽसि॒ न मृ॒तो दे॒वाना॑ममृतग॒र्भो᳡ऽसि॑ स्वप्न।  
-व॑रुणा॒नी ते॑ मा॒ता य॒मः पि॒ताररु॒र्नामा॑सि ॥
+यो᳓ न᳓ जीवो᳓ ऽसि न᳓ मृतो᳓ देवा᳓नाम् अमृतगर्भो᳓ ऽसि स्वप्न ।  
+वरुणानी᳓ ते माता᳓ यमः᳓ पिता᳓र᳓रुर् ना᳓मासि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -144,16 +144,16 @@ Thou, neither quick nor dead, O Sleep, art fraught with Amrit of the Gods. Thy n
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/02_vidma_te.md">
-<details open><summary><h3>०२ विद्म ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विद्म ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We know thy place of birth (*janítra*), O sleep; thou art son of the  
 gods' sisters (*-jāmí*), agent of Yama; end-maker art thou; death art  
 thou; so, O sleep, do we comprehend thee here; do thou, O sleep,  
 protect us from evil-dreaming.
 
-##### Notes
+###### Notes
 This verse is repeated below as xvi. 5. 6. The comm. renders *-jāmi* by  
 *-strī*.
 </details>
@@ -163,11 +163,10 @@ This verse is repeated below as xvi. 5. 6. The comm. renders *-jāmi* by
 We know thy birth, O Sleep, thou art son of the sisters of the Gods; the minister of Yama thou, thou art Antaka, thou art Death. So well we know thee who thou art. Sleep, guard us from the evil dream.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॑ स्वप्न ज॒नित्रं॑ देवजामी॒नां पु॒त्रो᳡ऽसि॑ य॒मस्य॒ कर॑णः।  
-अन्त॑कोऽसि मृ॒त्युर॑सि॒।  
-तं त्वा॑ स्वप्न॒ तथा॒ सं वि॑द्म॒ स नः॑ स्वप्न दुः॒ष्वप्न्या॑त्पाहि ॥
+विद्म᳓ ते स्वप्न जनि᳓त्रं देवजामीनां᳓ पुत्रो᳓ ऽसि यम᳓स्य क᳓रणः ।  
+अ᳓न्तको ऽसि मृत्यु᳓र् असि तं᳓ त्वा स्वप्न त᳓था सं᳓ विद्म स᳓ नः स्वप्न दुष्व᳓प्न्यात् पाहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -242,15 +241,15 @@ We know thy birth, O Sleep, thou art son of the sisters of the Gods; the ministe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/046_duHShvapnanAshanam/03_yathA_kalAm.md">
-<details open><summary><h3>०३ यथा कलाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यथा कलाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. As a sixteenth, as an eighth, as a \[whole\] debt they bring  
 together, so do we bring together all evil-dreaming for him who hates  
 us.
 
-##### Notes
+###### Notes
 'Bring together,' i.e. 'pay off, discharge.' This verse is RV. viii. 47.  
 17 **a-d**, where, however, is read *saṁ-náyāmasi* also at end of **b**  
 (instead of *-yanti*), and *āptyé* for *dviṣaté* in **d**; it is also  
@@ -266,10 +265,10 @@ accordingly received in both published texts.
 As men discharge a debt, as they pay up an eighth and half-an- eighth, So the whole evil dream do we pay and assign unto our foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ क॒लां यथा॑ श॒फं यथ॒र्णं सं॒नय॑न्ति।  
-ए॒वा दुः॒ष्वप्न्यं॒ सर्वं॑ द्विष॒ते सं न॑यामसि ॥
+य᳓था कलां᳓ य᳓था शफं᳓ य᳓थर्णं᳓ संन᳓यन्ति ।  
+एवा᳓ दुष्व᳓प्न्यं स᳓र्वं द्विषते᳓ सं᳓ नयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

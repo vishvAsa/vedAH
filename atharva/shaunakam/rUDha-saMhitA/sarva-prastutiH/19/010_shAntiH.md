@@ -46,7 +46,7 @@ A prayer for the same
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/01_shaM_na.md">
-<details open><summary><h3>०१ शं न ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शं न ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -145,10 +145,10 @@ vā́jasātau ← vā́jasāti- (nominal stem)
 शं न इन्द्रापूषणा वाजसातौ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं न॑ इन्द्रा॒ग्नी भ॑वता॒मवो॑भिः॒ शं न॑ इन्द्रा॒वरु॑णा रा॒तह॑व्या।  
-शमि॑न्द्रा॒सोमा॑ सुवि॒ताय॒ शं योः शं न॒ इन्द्रा॑पू॒षणा॒ वाज॑सातौ ॥
+शं᳓ न इन्द्राग्नी᳓ भवताम् अ᳓वोभिः शं᳓ न इन्द्राव᳓रुणा रात᳓हव्या ।  
+श᳓म् इन्द्रासो᳓मा सुविता᳓य शं᳓ योः᳓ शं᳓ न इ᳓न्द्रापूष᳓णा वा᳓जसातौ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -418,13 +418,13 @@ Zum Glück sollen uns Indra und Agni mit ihren Gnaden sein, zum Glück uns Indra
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Weal for us be Indra-and-Agni, with their aids; weal for us  
 Indra-and-Varuṇa, on whom offerings are bestowed; weal Indra-and-Soma,  
 for welfare, weal \[and\] profit (*yós*); weal for us Indra-and-Pūshan  
 in booty-winning.
 
-##### Notes
+**Notes**
 This verse is found also in VS. xxxvi. 11, which inverts the order of  
 pādas **c** and **d**. The comm. takes *indrāgnī* in **a** as vocative  
 ⌊and says so expressly; but⌋ apparently out of mere carelessness, as he  
@@ -508,7 +508,7 @@ Zum Heile sein mit Huld uns Indra, Agni, und die verehrten Varuna und Indra, Zu 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/02_shaM_no.md">
-<details open><summary><h3>०२ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -620,10 +620,10 @@ purujātáḥ ← purujātá- (nominal stem)
 शं नः॑ स॒त्यस्य॑ सु॒यम॑स्य॒ शंसः॒ शं नो॑ अर्य॒मा पु॑रुजा॒तो अ॑स्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ भगः॒ शमु॑ नः॒ शंसो॑ अस्तु॒ शं नः॒ पुर॑न्धिः॒ शमु॑ सन्तु॒ रायः॑।  
-शं नः॑ स॒त्यस्य॑ सु॒यम॑स्य॒ शंसः॒ शं नो॑ अर्य॒मा पु॑रुजा॒तो अ॑स्तु ॥
+शं᳓ नो भ᳓गः श᳓म् उ नः शं᳓सो अस्तु शं᳓ नः पु᳓रंधिः श᳓म् उ सन्तु रा᳓यः ।  
+शं᳓ नः सत्य᳓स्य सुय᳓मस्य शं᳓सः शं᳓ नो अर्यमा᳓ पुरुजातो᳓ अस्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -646,7 +646,7 @@ purujātáḥ ← purujātá- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - भ᳓गः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - शं᳓सः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -654,7 +654,7 @@ purujātáḥ ← purujātá- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - पु᳓रम्-धिः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - रा᳓यः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - श᳓म्
@@ -958,12 +958,12 @@ Zum Glück soll uns Bhaga und zum Glück uns Samsa sein, zum Glück sollen uns P
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Weal for us be Bhaga, and weal for us śaṅsa; weal for us Purandhi,  
 and weal be wealths; weal for us the tribute (*śáṅsa*) of well-ordered  
 (*suyáma*) truth; weal for us be the much-born Aryaman.
 
-##### Notes
+**Notes**
 About half the mss. read in **c** *suyámaṣ tu* (p. *su॰yámastu*). Pādas  
 **b** and **c** have dropped out of Ppp. The comm. takes *śaṅsas* in  
 **a** to be by abbreviation for *narāśaṅsas*.
@@ -1043,7 +1043,7 @@ Zum Heile sei uns Bhaga, sei uns Çansa, zum Heil die Güter und die Segensfüll
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/03_shaM_no.md">
-<details open><summary><h3>०३ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1152,10 +1152,10 @@ suhávāni ← suháva- (nominal stem)
 शं रोद॑सी बृह॒ती शं नो॒ अद्रिः॒ शं नो॑ दे॒वानां॑ सु॒हवा॑नि सन्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ धा॒ता शमु॑ ध॒र्ता नो॑ अस्तु॒ शं न॑ उरू॒ची भ॑वतु स्व॒धाभिः॑।  
-शं रोद॑सी बृह॒ती शं नो॒ अद्रिः॒ शं नो॑ दे॒वानां॑ सु॒हवा॑नि सन्तु ॥
+शं᳓ नो धाता᳓ श᳓म् उ धर्ता᳓ नो अस्तु शं᳓ न उरूची᳓ भवतु स्वधा᳓भिः ।  
+शं᳓ रो᳓दसी बृहती᳓ शं᳓ नो अ᳓द्रिः शं᳓ नो देवा᳓नां सुह᳓वानि सन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1170,7 +1170,7 @@ suhávāni ← suháva- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - धाता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - धर्ता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1195,6 +1195,11 @@ suhávāni ← suháva- (nominal stem)
 <details><summary>पदपाठः - शौनकः</summary>
 
 शम्। नः॒। धा॒ता। शम्। ऊं॒ इति॑। ध॒र्ता। नः॒। अ॒स्तु॒। शम्। नः॒। उ॒रू॒ची। भ॒व॒तु॒। स्व॒धाभिः॑। शम्। रोद॑सी॒ इति॑। बृ॒ह॒ती॒ इति॑। शम्। नः॒। अद्रिः॑। शम्। नः॒। दे॒वाना॑म्। सु॒ऽहवा॑नि। स॒न्तु॒। १०.३।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
+
+- बृहती
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1431,13 +1436,13 @@ Zum Glück soll uns der Schöpfer und zum Glück uns der Erhalter sein; zum Glü
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Weal for us be Dhātar, and weal for us Dhartar; weal for us be the  
 wide-spreading one (*urūcī́*) with her powers (? *svadhā́*); weal the two  
 great firmaments (*ródasī*), weal for us the rock (*ádri*); weal for us  
 be the successful invocations of the gods.
 
-##### Notes
+**Notes**
 The mss. write in **b** *urūcī́*, *urucī́*, and *ūrūcī́;* the comm.  
 explains it as the earth, *dhartṛ* as Varuṇa, separator (*vidhārayitṛ*)  
 of the good and bad, and *svadhā* as *anna;* *adri* he simply glosses by  
@@ -1516,7 +1521,7 @@ Zum Heil sei uns der Schöpfer und Erhalter, zum Heil durch eigne Kraft die beid
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/04_shaM_no.md">
-<details open><summary><h3>०४ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1616,10 +1621,10 @@ vātu ← √vā- 1 (root)
 शं नः॑ सु॒कृतां॑ सुकृ॒तानि॑ सन्तु॒ शं न॑ इषि॒रो अ॒भि वा॑तु॒ वातः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ अ॒ग्निर्ज्योति॑रनीको अस्तु॒ शं नो॑ मि॒त्रावरु॑णाव॒श्विना॒ शम्।  
-शं नः॑ सु॒कृतां॑ सुकृ॒तानि॑ सन्तु॒ शं न॑ इषि॒रो अ॒भि वा॑तु॒ वातः॑ ॥
+शं᳓ नो अग्नि᳓र् ज्यो᳓तिरनीको अस्तु शं᳓ नो मित्रा᳓व᳓रुणाव् अश्वि᳓ना श᳓म् ।  
+शं᳓ नः सुकृ᳓तां सुकृता᳓नि सन्तु शं᳓ न इषिरो᳓ अभि᳓ वातु वा᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1911,12 +1916,12 @@ Zum Glück soll uns Agni sein, dessen Antlitz Licht ist, zum Glück uns Mitra un
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Weal for us be Agni with front of light, weal for us  
 Mitra-and-Varuṇa, weal the two Aśvins; weal for us be the things well  
 done of the well-doers; weal let the lively (*iṣirá*) wind blow upon us.
 
-##### Notes
+**Notes**
 Ppp. has in **b** *-ṇā aśvinā*.
 </details>
 
@@ -1994,7 +1999,7 @@ Zum Heil uns Agni, dessen Antlitz leuchtet, zum Heil uns Mitra-Varuna, die Ritte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/05_shaM_no.md">
-<details open><summary><h3>०५ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2099,10 +2104,10 @@ rájasaḥ ← rájas- (nominal stem)
 शं नो रजसः पतिर् अस्तु जिष्णुः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ द्यावा॑पृथि॒वी पू॒र्वहू॑तौ॒ शम॒न्तरि॑क्षं दृ॒शये॑ नो अस्तु।  
-शं न॒ ओष॑धीर्व॒निनो॑ भवन्तु॒ शं नो॒ रज॑स॒स्पति॑रस्तु जि॒ष्णुः ॥
+शं᳓ नो द्या᳓वापृथिवी᳓ पूर्व᳓हूतौ श᳓म् अन्त᳓रिक्षं दृश᳓ये नो अस्तु ।  
+शं᳓ न ओ᳓षधीर् वनि᳓नो भवन्तु शं᳓ नो र᳓जसस् प᳓तिर् अस्तु जिष्णुः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2355,12 +2360,12 @@ Zum Glück sollen Himmel und Erde bei dem Frühanruf sein. Das Luftreich soll un
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Weal for us be heaven-and-earth in our early invocation; the  
 atmosphere be weal for us to see; weal for us be the herbs, the trees  
 (*vanín*), weal for us be the conquering lord of the welkin (*rájas*).
 
-##### Notes
+**Notes**
 The comm. regards Indra as intended in the last pāda.
 </details>
 
@@ -2436,7 +2441,7 @@ Zum Heile sein beim Frühruf Erd' und Himmel, zum Heile uns die Luft, damit wir 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/06_shaM_na.md">
-<details open><summary><h3>०६ शं न ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शं न ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2536,10 +2541,10 @@ tváṣṭā ← tváṣṭar- (nominal stem)
 शं नो॑ रु॒द्रो रु॒द्रेभि॒र्जला॑षः॒ शं न॒स्त्वष्टा॒ ग्नाभि॑रि॒ह शृ॑णोतु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं न॒ इन्द्रो॒ वसु॑भिर्दे॒वो अ॑स्तु॒ शमा॑दि॒त्येभि॒र्वरु॑णः सु॒शंसः॑।  
-शं नो॑ रु॒द्रो रु॒द्रेभि॒र्जला॑षः॒ शं न॒स्त्वष्टा॒ ग्नाभि॑रि॒ह शृ॑णोतु ॥
+शं᳓ न इ᳓न्द्रो व᳓सुभिर् देवो᳓ अस्तु श᳓म् आदित्ये᳓भिर् व᳓रुणः सुशं᳓सः ।  
+शं᳓ नो रुद्रो᳓ रुद्रे᳓भिर् ज᳓लाषः शं᳓ नस् त्व᳓ष्टा ग्ना᳓भिर् इह᳓ शृणोतु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2787,13 +2792,13 @@ Zum Glück soll uns Gott Indra mit den Vasu´s sein, zum Glück Varuna, der segn
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Weal for us be god Indra with the Vasus; weal Varuṇa of excellent  
 praise ⌊*su-śáṅsa*⌋ with the Ādityas; weal for us healing (*jálāsa*)  
 Rudra with the Rudras; unto weal for us let Tvashṭar listen here with  
 his spouses (*gnā́*).
 
-##### Notes
+**Notes**
 The comm. declares *jalāṣa* a *sukhanāman*. All the *pada*-mss. have in  
 **d** *tváṣṭā: agnā́bhiḥ!* SPP. emends to *gnā́bhiḥ;* the comm. of course  
 has *gnābhis* and glosses it with *devapatnībhis*. ⌊As to *suśáṅsa*, cf.  
@@ -2872,7 +2877,7 @@ Zum Heil sei uns Gott Indra mit den Vasu's, mit den Aditja's Varuna, der Segner,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/07_shaM_naH.md">
-<details open><summary><h3>०७ शं नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ शं नः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2987,10 +2992,10 @@ védiḥ ← védi- (nominal stem)
 शं नः॒ स्वरू॑णां मि॒तयो॑ भवन्तु॒ शं नः॑ प्र॒स्व१॑ः॒ शम्व॑स्तु॒ वेदिः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नः॒ सोमो॑ भवतु॒ ब्रह्म॒ शं नः॒ शं नो॒ ग्रावा॑णः॒ शमु॑ सन्तु य॒ज्ञाः।  
-शं नः॒ स्वरू॑णां मि॒तयो॑ भवन्तु॒ शं नः॑ प्र॒स्वः१॒॑ शम्व॑स्तु॒ वेदिः॑ ॥
+शं᳓ नः सो᳓मो भवतु ब्र᳓ह्म शं᳓ नः शं᳓ नो ग्रा᳓वाणः श᳓म् उ सन्तु यज्ञाः᳓ ।  
+शं᳓ नः स्व᳓रूनां मित᳓यो भवन्तु शं᳓ नः प्रस्व᳙१ः श᳓म् व् अस्तु वे᳓दिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3020,7 +3025,7 @@ védiḥ ← védi- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - ग्रा᳓वाणः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - यज्ञाः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - श᳓म्
@@ -3032,7 +3037,7 @@ védiḥ ← védi- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - प्र-स्वः᳙ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वे᳓दिः
 </details>
@@ -3275,13 +3280,13 @@ Zum Glück soll uns Soma sein, zum Glück uns das Segenswort, zum Glück sollen 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Weal for us be soma, weal for us the *bráhman;* weal for us the  
 pressing-stones, and weal be the sacrifices; weal for us be the settings  
 of the sacrificial posts; weal for us the sprouts (*prasū́*), and weal be  
 the sacrificial hearth (*védi*).
 
-##### Notes
+**Notes**
 The sprouts, namely, of sacrificial grass. The comm. declares *svaru*  
 used in the sense of *yūpa* as the thing possessed for the possessor.  
 ⌊The last pāda has dropped out of Ppp.⌋
@@ -3359,15 +3364,15 @@ Zum Heile sei uns Soma, sei Gebet uns, zum Heile uns die Steine und die Opfer, Z
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/010_shAntiH/08_shaM_naH.md">
-<details open><summary><h3>०८ शं नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ शं नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. With weal for us let the wide-looking sun arise; weal for us be the  
 four directions; weal for us be the firm mountains; weal for us the  
 rivers, and weal be the waters.
 
-##### Notes
+###### Notes
 The RV. order of words in **b** ⌊cf. introd.⌋ is this: *śáṁ naś cátasraḥ  
 pradíśo bhavantu*. ⌊The first pāda has dropped out of Ppp.⌋
 </details>
@@ -3377,10 +3382,10 @@ pradíśo bhavantu*. ⌊The first pāda has dropped out of Ppp.⌋
 May the far-seeing Sun rise up to bless us: be the four quarters- of the heaven auspicious. Auspicious be the firmly-seated Mountains, auspicious be the Rivers and the Waters.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नः॒ सूर्य॑ उरु॒चक्षा॒ उदे॑तु॒ शं नो॑ भवन्तु प्र॒दिश॒श्चत॑स्रः।  
-शं नः॒ पर्व॑ता ध्रु॒वयो॑ भवन्तु॒ शं नः॒ सिन्ध॑वः॒ शमु॑ स॒न्त्वापः॑ ॥
+शं᳓ नः सू᳓र्य उरुच᳓क्षा उ᳓द् एतु शं᳓ नो भवन्तु प्रदि᳓शश् च᳓तस्रः ।  
+शं᳓ नः प᳓र्वता ध्रुव᳓यो भवन्तु शं᳓ नः सि᳓न्धवः श᳓म् उ सन्त्व् आ᳓पः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3410,7 +3415,7 @@ May the far-seeing Sun rise up to bless us: be the four quarters- of the heaven 
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - सि᳓न्धवः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
@@ -3454,7 +3459,7 @@ May the far-seeing Sun rise up to bless us: be the four quarters- of the heaven 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/09_shaM_no.md">
-<details open><summary><h3>०९ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -3566,10 +3571,10 @@ vāyúḥ ← vāyú- (nominal stem)
 शं नो॒ विष्णुः॒ शमु॑ पू॒षा नो॑ अस्तु॒ शं नो॑ भ॒वित्रं॒ शम्व॑स्तु वा॒युः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॒ अदि॑तिर्भवतु व्र॒तेभिः॒ शं नो॑ भवन्तु म॒रुतः॑ स्व॒र्काः।  
-शं नो॒ विष्णुः॒ शमु॑ पू॒षा नो॑ अस्तु॒ शं नो॑ भ॒वित्रं॒ शम्व॑स्तु वा॒युः ॥
+शं᳓ नो अ᳓दितिर् भवतु व्रते᳓भिः शं᳓ नो भवन्तु मरु᳓तः स्वर्काः᳓ ।  
+शं᳓ नो वि᳓ष्णुः श᳓म् उ पूषा᳓ नो अस्तु शं᳓ नो भवि᳓त्रं श᳓म् व् अस्तु वायुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3602,7 +3607,7 @@ vāyúḥ ← vāyú- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - वि᳓ष्णुः
 - श᳓म्
-- ऊं᳓
+- ऊं
 - पूषा᳓
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -3610,7 +3615,7 @@ vāyúḥ ← vāyú- (nominal stem)
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
 - भवि᳓त्रम्
 - श᳓म्
-- ऊं᳓
+- ऊं
 - अस्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वायुः᳓
 </details>
@@ -3855,12 +3860,12 @@ Zum Glück sei uns Aditi durch ihre Gebote, zum Glück sollen uns die Marut, die
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. Weal for us be Aditi with her courses (*vratá*); weal for us be the  
 tuneful (*svarká*) Maruts; weal for us Vishṇu, and weal be for us  
 Pūshan; weal for us the place of being (? *bhavítra*), and weal be Vāyu.
 
-##### Notes
+**Notes**
 The comm. glosses *vratebhis* with *karmabhiḥ sārdham*, and *bhavitram*  
 by *bhuvanam udakam antarikṣaṁ vā*. ⌊Ppp. also reads *bhavitram*.⌋
 </details>
@@ -3937,7 +3942,7 @@ Durch ihr Gesetz sei Aditi uns heilvoll, zum Heile uns die glanzbegabten Maruts;
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/035/10_shaM_no.md">
-<details open><summary><h3>१० शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० शं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -4037,10 +4042,10 @@ pátiḥ ← páti- (nominal stem)
 शं नः॑ प॒र्जन्यो॑ भवतु प्र॒जाभ्यः॒ शं नः॒ क्षेत्र॑स्य॒ पति॑रस्तु श॒म्भुः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वः स॑वि॒ता त्राय॑माणः॒ शं नो॑ भवन्तू॒षसो॑ विभा॒तीः।  
-शं नः॑ प॒र्जन्यो॑ भवतु प्र॒जाभ्यः॒ शं नः॒ क्षेत्र॑स्य॒ पति॑रस्तु श॒म्भुः ॥
+शं᳓ नो देवः᳓ सविता᳓ त्रा᳓यमाणः शं᳓ नो भवन्तूष᳓सो विभातीः᳓ ।  
+शं᳓ नः पर्ज᳓न्यो भवतु प्रजा᳓भ्यः शं᳓ नः क्षे᳓त्रस्य प᳓तिर् अस्तु शंभुः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4297,12 +4302,12 @@ Zum Glück soll uns der schirmende Gott Savitri sein, zum Glück sollen uns die 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. Weal for us be the rescuing god Savitar; weal for us be the  
 outshining dawns; weal for us be Parjanya for our progeny; weal for us  
 be the wealful lord of the field (*kṣétra*).
 
-##### Notes
+**Notes**
 The comm. quotes a verse to the effect that some regard Rudra, and some  
 Agni, as 'lord of the field.'
 </details>

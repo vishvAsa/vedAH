@@ -39,22 +39,22 @@ An invitation to the Asvins
 
 ## ०१ समिद्धो अग्निर्वृषणा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/073_gharmaH/01_samiddho_agnirvRShaNA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 स᳓मिद्धो अग्नि᳓र्वृषणा रथी᳓ दिव᳓स्तप्तो᳓ घर्मो᳓ दुह्यते वामिषे᳓ म᳓धु।  
-वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना हवामहे सधमा᳓देषु कार᳓वः ॥
+वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना ह᳓वामहे सधमा᳓देषु कार᳓वः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/01_samiddho_agnirvRShaNA.md">
-<details open><summary><h3>०१ समिद्धो अग्निर्वृषणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ समिद्धो अग्निर्वृषणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Kindled, O ye two bulls, is Agni, the charioteer of heaven; heated is  
 the *gharmá;* honey is milked for your food (*íṣ*); for we singers  
 (*kārú*), of many houses, call on you, O Aśvins, in joint revelings.
 
-##### Notes
+###### Notes
 The translation implies in **b** the accent *duhyáte*, which is found in  
 no ms.; the comm. makes the same construction. Ppp. reads *aśvinā* for  
 *vṛṣaṇā* in **a**; and also, with both AśS. and śśS., *purutamāsas* in  
@@ -71,10 +71,10 @@ the *gharma* as the heated sacrificial butter in the *mahāvīra* dish.
 Inflamed is Agni, Heroes! charioteer of heaven. The caldron boils: the meath is drained to be your food. For we, O Asvins, singers sprung from many a house, invite you to be present at our banquetings.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अ॒ग्निर्वृ॑षणा र॒थी दि॒वस्त॒प्तो घ॒र्मो दु॑ह्यते वामि॒षे मधु॑।  
-व॒यं हि वां॑ पुरु॒दमा॑सो अश्विना हवामहे सध॒मादे॑षु का॒रवः॑ ॥
+स᳓मिद्धो अग्नि᳓र् वृषणा रथी᳓ दिव᳓स् तप्तो᳓ घर्मो᳓ दुह्यते वाम् इषे᳓ म᳓धु ।  
+वयं᳓ हि᳓ वां पुरुद᳓मासो अश्विना ह᳓वामहे सधमा᳓देषु कार᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -177,15 +177,15 @@ Inflamed is Agni, Heroes! charioteer of heaven. The caldron boils: the meath is 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/02_samiddho_agnirashvinA.md">
-<details open><summary><h3>०२ समिद्धो अग्निरश्विना ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ समिद्धो अग्निरश्विना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Kindled is Agni, O ye Aśvins; heated is your *gharmá;* come! now, ye  
 bulls, the milch-kine are milked here, ye wondrous ones (*dasrá*)-, the  
 pious ones are reveling.
 
-##### Notes
+###### Notes
 AśS. and śśS. both read *gāvas* for *nūnam* in **c**, and (with Ppp.)  
 *kāravas* for *vedhasas* at the end. The first half-verse occurs also in  
 VS. (as xx. 55 **a, b**), which omits *vām* in **b**, and reads *virā́ṭ  
@@ -197,10 +197,10 @@ sutáḥ* for *ā́ gatam*.
 Asvins, the fire is all aglow: your caldron hath been heated;. come! Here, even now, O Heroes, are the milch-kine milked. The priests, ye mighty ones! rejoice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑द्धो अ॒ग्निर॑श्विना त॒प्तो वां॑ घ॒र्म आ ग॑तम्।  
-दु॒ह्यन्ते॑ नू॒नं वृ॑षणे॒ह धे॒नवो॒ दस्रा॒ मद॑न्ति वे॒धसः॑ ॥
+स᳓मिद्धो अग्नि᳓र् अश्विना तप्तो᳓ वां घर्म᳓ आ᳓ गतम् ।  
+दुह्य᳓न्ते नूनं᳓ वृषणेह᳓ धेन᳓वो द᳓स्रा म᳓दन्ति वेध᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -297,15 +297,15 @@ Asvins, the fire is all aglow: your caldron hath been heated;. come! Here, even 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/03_svAhAkRtaH_shuchirdeveShu.md">
-<details open><summary><h3>०३ स्वाहाकृतः शुचिर्देवेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स्वाहाकृतः शुचिर्देवेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The bright (*śúci*) sacrifice to the gods accompanied with "hail,"  
 the Aśvins' bowl that is for the gods to drink of—this all the  
 immortals, enjoying, lick respectively by the Gandharva's mouth.
 
-##### Notes
+###### Notes
 The two Sūtras and Ppp. agree in reading *gharmas* for *yajñas* in  
 **a**; the former have also *īm* for *u* in **c**. The comm. declares  
 this verse to be used after the *gharma* offering; the "bowl" is the one  
@@ -317,10 +317,10 @@ called *upayamana;* the "Gandharva" is either the sun or the fire.
 Pure with the Gods is sacrifice with cry of Hail! That is the Asvins' cup whence Gods are wont to drink. Yea, the Immortal Ones accept it, one and all, and come to kiss that cup with the Gandharva's mouth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वाहा॑कृतः॒ शुचि॑र्दे॒वेषु॑ य॒ज्ञो यो अ॒श्विनो॑श्चम॒सो दे॑व॒पानः॑।  
-तमु॒ विश्वे॑ अ॒मृता॑सो जुषा॒णा ग॑न्ध॒र्वस्य॒ प्रत्या॒स्ना रि॑हन्ति ॥
+स्वा᳓हाकृतः शु᳓चिर् देवे᳓षु यज्ञो᳓ यो᳓ अश्वि᳓नोश् चमसो᳓ देवपा᳓नः ।  
+त᳓म् उ वि᳓श्वे अमृ᳓तासो जुषाणा᳓ गन्धर्व᳓स्य प्र᳓त्य् आस्ना᳓ रिहन्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -347,7 +347,7 @@ Pure with the Gods is sacrifice with cry of Hail! That is the Asvins' cup whence
 - चमसः
 - देव-पा᳓नः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 - त᳓म्
-- ऊं᳓
+- ऊं
 - वि᳓श्वे (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अमृ᳓तासः
 - जुषाणाः᳓
@@ -419,16 +419,16 @@ Pure with the Gods is sacrifice with cry of Hail! That is the Asvins' cup whence
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/04_yadusriyAsvAhutaM_ghRtam.md">
-<details open><summary><h3>०४ यदुस्रियास्वाहुतं घृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यदुस्रियास्वाहुतं घृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The offered ghee, the milk, which is in the ruddy \[kine\], that is  
 your portion here, ye Aśvins; come; ye sweet ones, maintainers of the  
 council (*vidátha*), lords of the good, drink ye the heated *gharmá* in  
 the shining space of the sky.
 
-##### Notes
+###### Notes
   
   
   
@@ -445,10 +445,10 @@ which is doubtful. The comm. takes *mādhvī* as *madhuvidyāveditārāu*.
 Milk, molten butter offered when the mornings break,--this is your portion, Asvins! Come ye hitherward. Lords of the brave, balm-lovers, guards of sacrifice, drink ye the warm libation in the light of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदु॒स्रिया॒स्वाहु॑तं घृ॒तं पयो॒ऽयं स वा॑मश्विना भा॒ग आ ग॑तम्।  
-माध्वी॑ धर्तारा विदथस्य सत्पती त॒प्तं घ॒र्मं पि॑बतं रोचने दि॒वः ॥
+य᳓द् उस्रि᳓यास्व् आ᳓हुतं घृतं᳓ प᳓यो ऽयं᳓ स᳓ वाम् अश्विना भाग᳓ आ᳓ गतम् ।  
+मा᳓ध्वी धर्तारा विदथस्य सत्पती तप्तं᳓ घर्मं᳓ पिबतं रोचने᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -481,6 +481,7 @@ Milk, molten butter offered when the mornings break,--this is your portion, Asvi
 - मा᳓ध्वी
 - धर्तारा
 - विदथस्य
+- सत्-पती
 - तप्त᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
 - घर्म᳓म्
 - पिबतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -547,23 +548,23 @@ Milk, molten butter offered when the mornings break,--this is your portion, Asvi
 
 ## ०५ तप्तो वाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/07/073_gharmaH/05_tapto_vAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 तप्तो᳓ वां घर्मो᳓ नक्षतु स्व᳓होता प्र᳓ वामध्वर्यु᳓श्चरतु प᳓यस्वान्।  
-म᳓धोर्दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रियायाः ॥
+म᳓धोर्दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रि᳓यायाः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/05_tapto_vAm.md">
-<details open><summary><h3>०५ तप्तो वाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तप्तो वाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let the heated *gharmá*, its own invoker (*hótar*), attain to you;  
 let your offerer (*adhvaryú*) move forward, rich in milk; of the milked  
 sweet, O Aśvins, of the offspring (?), eat (*vī*) ye, drink ye, of the  
 milk of the ruddy \[cow\].
 
-##### Notes
+###### Notes
 The two Sūtras read *nakṣati* in **a**, and *carati prayasvān* at end of  
 **b**; the comm. also has *pray-*, and explains it as  
 *prīṇanakāripayoyuktaḥ; pray-* is doubtless the more genuine reading.  
@@ -582,10 +583,10 @@ of *yājñā* verses in the ceremony. \*⌊In fact Ludwig does render
 Let the warm drink approach you with its Hotar-priest: let the Adhvaryu come to you with store of milk. Come, O ye Asvins, taste the meath that hath been drained, drink of the milk provided by this radiant cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒प्तो वां॑ घ॒र्मो न॑क्षतु॒ स्वहो॑ता॒ प्र वा॑मध्व॒र्युश्च॑रतु॒ पय॑स्वान्।  
-मधो॑र्दु॒ग्धस्या॑श्विना त॒नाया॑ वी॒तं पा॒तं पय॑स उस्रियायाः ॥
+तप्तो᳓ वां घर्मो᳓ नक्षतु स्व᳓होता प्र᳓ वाम् अध्वर्यु᳓श् चरतु प᳓यस्वान् ।  
+म᳓धोर् दुग्ध᳓स्याश्विना तना᳓या वीतं᳓ पातं᳓ प᳓यस उस्रि᳓यायाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -686,16 +687,16 @@ Let the warm drink approach you with its Hotar-priest: let the Adhvaryu come to 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/073_gharmaH/06_upa_drava.md">
-<details open><summary><h3>०६ उप द्रव ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उप द्रव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Run up with milk, O cow-milker, quickly; pour in the milk of the  
 ruddy \[cow\] in the *gharmá;* the desirable Savitar hath irradiated  
 (*vi-khyā*) the firmament; after the forerunning of the dawn he shines  
 forth (*vi-rāj*).
 
-##### Notes
+###### Notes
 SPP's text has *godhuk* (voc.) in **a**, but nearly half his authorities  
 have *godhúk*, and so also nearly all ours (all those noted save Bp.),  
 for which reason our text gives it; *godhuk* is doubtless the true  
@@ -720,10 +721,10 @@ three, of the pādas are *triṣṭubh*.
 Come hither, quickly come, thou milker of the kine; into the caldron pour milk of the radiant cow. Most precious Savitar hath looked upon the heaven. After Dawn's going-forth he sends his light abroad.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ द्रव॒ पय॑सा गोधुगो॒षमा घ॒र्मे सि॑ञ्च॒ पय॑ उ॒स्रिया॑याः।  
-वि नाक॑मख्यत्सवि॒ता वरे॑ण्योऽनुप्र॒याण॑मु॒षसो॒ वि रा॑जति ॥
+उ᳓प द्रव प᳓यसा गोधुग् ओष᳓म् आ᳓ घर्मे᳓ सिञ्च प᳓य उस्रि᳓यायाः ।  
+वि᳓ ना᳓कम् अख्यत् सविता᳓ व᳓रेण्यो ऽनुप्रया᳓णम् उष᳓सो वि᳓ राजति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -793,7 +794,7 @@ Come hither, quickly come, thou milker of the kine; into the caldron pour milk o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/26_upa_hvaye.md">
-<details open><summary><h3>०७ उप ह्वये ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उप ह्वये ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -896,10 +897,10 @@ vocam ← √vac- (root)
 श्रेष्ठं॑ स॒वं स॑वि॒ता सा॑विषन्नो॒ऽभी॑द्धो घ॒र्मस्तदु॒ षु प्र वो॑चम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ ह्वये सु॒दुघां॑ धे॒नुमे॒तां सु॒हस्तो॑ गो॒धुगु॒त दो॑हदेनाम्।  
-श्रेष्ठं॑ स॒वं स॑वि॒ता सा॑विषन्नो॒ऽभी᳡द्धो॑ घ॒र्मस्तदु॒ षु प्र वो॑चत् ॥
+उ᳓प ह्वये सुदु᳓घां धेनु᳓म् एतां᳓ सुह᳓स्तो गोधु᳓ग् उत᳓ दोहद् एनाम् ।  
+श्रे᳓ष्ठं सवं᳓ सविता᳓ साविषन् नो ऽभी᳓द्धो घर्म᳓स् त᳓द् उ षु᳓ प्र᳓ वोचत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -936,7 +937,7 @@ vocam ← √vac- (root)
 - अभि᳓-इद्धः (गतिरनन्तरः पा॰ ६.२.४९)
 - घर्मः᳓
 - त᳓त्
-- ऊं᳓
+- ऊं
 - सु᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - वोचम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -1189,23 +1190,23 @@ Ich locke diese gutmelkende Kuh heran und der Melker mit geschickter Hand soll s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. I call upon that easy-milking milch-cow; a skilful-handed milker also  
 shall milk her; may the impeller (*savitár*) impel us the best impulse;  
 the hot drink is kindled upon—that may he kindly proclaim.
 
-##### Notes
+**Notes**
 This and the following verse are also two successive verses in RV. (i.  
 164. 26, 27; they are repeated below as ix. 10. 4, 5, where the whole  
 RV. hymn is given). RV. has at the end the better reading *vocam*. The  
 comm. declares the verse to be used in the calling up of the cow that  
 furnishes the *gharma* drink, that she may be milked.  
-##### Translation
+**Translation**
 4. I invite that well-milking milch-cow; a skilful-handed milker also  
 shall milk her; may the impeller impel us the best impulse; the hot  
 drink is kindled about: that may he kindly proclaim.
 
-##### Notes
+**Notes**
 We had this verse above as vii. 73. 7. The only variant in RV. ⌊vs. 26⌋  
 is the better *vocam* at the end. ⌊Oldenberg discusses verses 4-7, IFA.  
 vi. 182.⌋
@@ -1283,7 +1284,7 @@ Ich rufe herbei diese schönmilchende Kuh und der schönhändige Kuhmelker [der 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/27_hinkRNvatI_vasupatnI.md">
-<details open><summary><h3>०८ हिङ्कृण्वती वसुपत्नी ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ हिङ्कृण्वती वसुपत्नी ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -1374,12 +1375,13 @@ vardhatām ← √vr̥dh- (root)
 दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑ङ्कृण्व॒ती व॑सु॒पत्नी॒ वसू॑नां व॒त्समि॒छन्ती॒ मन॑सा॒ न्याग॑न्।  
-दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥  
-हि॑ङ्कृण्व॒ती व॑सु॒पत्नी॒ वसू॑नां व॒त्समि॒च्छन्ती॒ मन॑सा॒भ्यागा॑त्।  
-दु॒हाम॒श्विभ्यां॒ पयो॑ अ॒घ्न्येयं सा व॑र्धतां मह॒ते सौभ॑गाय ॥
+हिङ्कृण्वती᳓ वसुप᳓त्नी व᳓सूनां वत्स᳓म् इछ᳓न्ती म᳓नसा न्या᳓गन् ।  
+दुहा᳓म् अश्वि᳓भ्यां प᳓यो अघ्न्ये᳓यं᳓ सा᳓ वर्धतां महते᳓ सौ᳓भगाय ॥
+
+हिङ्कृण्वती᳓ वसुप᳓त्नी व᳓सूनां वत्स᳓म् इछ᳓न्ती म᳓नसाभ्या᳓गात् ।  
+दुहा᳓म् अश्वि᳓भ्यां प᳓यो अघ्न्ये᳓यं᳓ सा᳓ वर्धतां महते᳓ सौ᳓भगाय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1610,24 +1612,24 @@ Schnüffelnd und ihr Kalb im Gedanken suchend ist die Herrin der Schätze herzug
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. Lowing (*hin̄-kṛ*), mistress of good things, seeking her calf with her  
 mind, hath she come in; let this inviolable one (*aghnyā́*) yield (*duh*)  
 milk for the Aśvins; let her increase unto great good-fortune.
 
-##### Notes
+**Notes**
 RV. (as above) reads *abhyā́gāt* (p. *abhí: ā́: agāt*) at end of **b**.  
 The RV. *pada*-text divides *hin̄॰kṛṇvatī́* at the beginning, and SPP.  
 gives the same reading; but our *pada*-mss. (with the doubtful  
 exception of D.) read here *hin̄kṛ-*, without division; at ix. 10. 5 they  
 agree with RV. The verse accompanies, says the comm., the coming up of  
 the cow for milking.  
-##### Translation
+**Translation**
 5. Lowing, mistress of good things, seeking her calf with her mind,  
 hath she come unto \[it\]; let this inviolable one yield milk for the  
 Aśvins; let her increase unto great good-fortune.
 
-##### Notes
+**Notes**
 This verse, again, is vii. 73. 8, above, excepting that the latter reads  
 *nyā́gan* at end of **b**. Our *pada*-text has here *abhi॰ā́gāt*, while  
 that of RV. ⌊vs. 27⌋ gives *abhí: ā́: agāt;* both yield the same  
@@ -1706,7 +1708,7 @@ Die Schatzherrin der Schätze, beim Suchen des Kalbes ihr »Hing« ertönen lass
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/05_juShTo_damUnA.md">
-<details open><summary><h3>०९ जुष्टो दमूना ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ जुष्टो दमूना ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1797,10 +1799,10 @@ bhójanāni ← bhójana- (nominal stem)
 विश्वा॑ अग्ने अभि॒युजो॑ वि॒हत्या॑ शत्रूय॒तामा भ॑रा॒ भोज॑नानि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जुष्टो॒ दमू॑ना॒ अति॑थिर्दुरो॒ण इ॒मं नो॑ य॒ज्ञमुप॑ याहि वि॒द्वान्।  
-विश्वा॑ अग्ने अभि॒युजो॑ वि॒हत्य॑ शत्रूय॒तामा भ॑रा॒ भोज॑नानि ॥
+जु᳓ष्टो द᳓मूना अ᳓तिथिर् दुरोण᳓ इमं᳓ नो यज्ञ᳓म् उ᳓प याहि विद्वा᳓न् ।  
+वि᳓श्वा अग्ने अभियु᳓जो विह᳓त्य शत्रूयता᳓म् आ᳓ भरा भो᳓जनानि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -2096,13 +2098,13 @@ Gern gesehen als Hausherr, als Gast im Hause komm her zu diesem Opfer von uns al
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. As enjoyable (*júṣṭa*) household guest in our home (*duroṇá*), do  
 thou come, knowing, unto this our sacrifice; smiting away, O Agni, all  
 assaulters (*abhiyúj*), do thou bring in the enjoyments of them that  
 play the foe.
 
-##### Notes
+**Notes**
 This verse and the following one are found in RV. (v. 4. 5; 28. 3), and  
 also occur together in TB. ii. 4. 1¹ and MS. iv. 11. 1. RV.MS. read at  
 end of **c** *vihátyā*, p. *vi॰hátya;* there is no other variant. The  
@@ -2189,7 +2191,7 @@ Als lieber Hausfreund und als Gast im Hause komm kundig her zu diesem unsern Opf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/028/03_agne_shardha.md">
-<details open><summary><h3>१० अग्ने शर्ध ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अग्ने शर्ध ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -2277,10 +2279,10 @@ tiṣṭha ← √sthā- (root)
 सं जा॑स्प॒त्यं सु॒यम॒मा कृ॑णुष्व शत्रूय॒ताम॒भि ति॑ष्ठा॒ महां॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ शर्ध॑ मह॒ते सौभ॑गाय॒ तव॑ द्यु॒म्नान्यु॑त्त॒मानि॑ सन्तु।  
-सं जा॑स्प॒त्यं सु॒यम॒मा कृ॑णुष्व शत्रूय॒ताम॒भि ति॑ष्ठा॒ महां॑सि ॥
+अ᳓ग्ने श᳓र्ध महते᳓ सौ᳓भगाय त᳓व द्युम्ना᳓न्य् उत्तमा᳓नि सन्तु ।  
+सं᳓ जास्पत्यं᳓ सुय᳓मम् आ᳓ कृणुष्व शत्रूयता᳓म् अभि᳓ तिष्ठा म᳓हांसि ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -2349,6 +2351,8 @@ tiṣṭha ← √sthā- (root)
 
 - श᳓र्द्ध
 - जास्पत्य᳓म्
+- जाः-पत्य᳙म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् तित्स्वरितम् पा॰ ६.१.१८५))
+- शत्रू-यताम्
 - म᳓हाँसि (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
@@ -2361,6 +2365,8 @@ tiṣṭha ← √sthā- (root)
 
 - श᳓र्द्ध
 - जास्पत्य᳓म्
+- जाः-पत्य᳙म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (यत् तित्स्वरितम् पा॰ ६.१.१८५))
+- शत्रू-यताम्
 - म᳓हाँसि (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 </details>
 
@@ -2678,12 +2684,12 @@ Agni, sei stark zu großem Glücke, dein Glanz soll der höchste sein! Bring ein
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. O Agni, be bold unto great good-fortune; let thy brightnesses  
 (*dyumná*) be highest; put together a well-ordered house-headship;  
 trample on the greatnesses of them that play the foe.
 
-##### Notes
+**Notes**
 The verse is (as noted above) RV. v. 28. 3, and found also in TB. and  
 MS., and further in VS. xxxiii. 12 and ĀpśS. iii. 15. 5—everywhere  
 without variant. Our comm. explains *śardha* as = *ārdrahṛdayo bhava*.  
@@ -2778,7 +2784,7 @@ Erweise kühn zu hohem Glück dich, Agni; es seien dein die höchsten Herrlichke
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/164/40_sUyavasAdbhagavatI_hi.md">
-<details open><summary><h3>११ सूयवसाद्भगवती हि ...{Loading}...</h3></summary>
+<details open><summary><h6>११ सूयवसाद्भगवती हि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -2874,12 +2880,13 @@ udakám ← udaká- (nominal stem)
 पिब शुद्धम् उदकम् आचरन्ती ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सू॑यव॒साद्भग॑वती॒ हि भू॒या अधा॑ व॒यं भग॑वन्तः स्याम।  
-अ॒द्धि तृण॑मघ्न्ये विश्व॒दानीं॑ पिब शु॒द्धमु॑द॒कमा॒चर॑न्ती ॥  
-सू॑यव॒साद्भग॑वती॒ हि भू॒या अधा॑ व॒यं भग॑वन्तः स्याम।  
-अ॒द्धि तृण॑मघ्न्ये विश्व॒दानीं॒ पिब॑ शु॒द्धमु॑द॒कमा॒चर॑न्ती ॥
+सूयवसा᳓द् भ᳓गवती हि᳓ भूया᳓ अ᳓धा वयं᳓ भ᳓गवन्तः स्याम ।  
+अद्धि᳓ तृ᳓णम् अघ्न्ये विश्वदा᳓नीं पिब शुद्ध᳓म् उदक᳓म् आच᳓रन्ती ॥
+
+सूयवसा᳓द् भ᳓गवती हि᳓ भूया᳓ अ᳓धा वयं᳓ भ᳓गवन्तः स्याम ।  
+अद्धि᳓ तृ᳓णम् अघ्न्ये विश्वदा᳓नीं पि᳓ब शुद्ध᳓म् उदक᳓म् आच᳓रन्ती ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3105,12 +3112,12 @@ So mögest du denn auf guter Weide grasend glücklich sein und auch wir möchten
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Mayest thou ⌊verily⌋ be well-portioned, feeding in excellent  
 meadows; so also may we be well-portioned; eat thou grass, O inviolable  
 one, at all times; drink clear water, moving hither.
 
-##### Notes
+**Notes**
 The verse is RV. i. 164. 40 (hence repeated below, as ix. 10. 20), found  
 also in ĀpśS. ix. 5. 4, and KśS. xxv. 1. 19; all these read *átho* for  
 *ádhā* in **b**, and KśS. has *bhagavati* in **a** (if it be not a  
@@ -3119,12 +3126,12 @@ misprint).
 The sixth *anuvāka*, with 14 (or 16) hymns and 42 verses, finishes here.  
 The quoted Anukr. says of the verses *dvir ekaviṅśatiḥ ṣaṣṭhaḥ*, and, of  
 the hymns, *ṣaṣṭhaś caturdaśa*.  
-##### Translation
+**Translation**
 20. Mayest thou be well-portioned, feeding in excellent meadows; so also  
 may we be well-portioned; eat thou grass, O inviolable one, at all  
 times; drink clear water, moving hither.
 
-##### Notes
+**Notes**
 We had this verse ⌊RV. vs. 40⌋ above, as vii. 73. 11.
 </details>
 

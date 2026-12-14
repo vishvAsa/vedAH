@@ -41,15 +41,15 @@ Translated: Henry, 39, iii; Griffith, i. 376.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/096_shatrunAshanam/01_asadangAvaH_sadane-paptadvasatim.md">
-<details open><summary><h3>०१ असदन्गावः सदनेऽपप्तद्वसतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ असदन्गावः सदनेऽपप्तद्वसतिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The kine have sat in their seat; the bird has flown to its nest; the  
 mountains have stood in their site; I have made the (two) kidneys stand  
 in their station.
 
-##### Notes
+###### Notes
 Instead of the unsatisfactory and questionable\* *vṛkkāú*, the comm.  
 reads *vṛkāu*, and understands it to mean "the he-wolf and the  
 she-wolf"; they are to be made to stay in an enemy's house. He also  
@@ -69,10 +69,10 @@ this one here?⌋
 The kine are resting in the stall, home to her nest hath flown the bird, The hills are firmly rooted: I have fixed the kidneys in their place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस॑द॒न्गावः॒ सद॒नेऽप॑प्तद्वस॒तिं वयः॑।  
-आ॒स्थाने॒ पर्व॑ता अस्थुः॒ स्थाम्नि॑ वृ॒क्काव॑तिष्ठिपम् ॥
+अ᳓सदन् गा᳓वः स᳓दने᳓ ऽपप्तद् वसतिं᳓ व᳓यः ।  
+आस्था᳓ने प᳓र्वता अस्थुः स्था᳓म्नि वृक्का᳓व् अतिष्ठिपम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

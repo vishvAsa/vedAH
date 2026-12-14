@@ -46,16 +46,16 @@ A prayer for a boy's long and happy life
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/01_tubhyameva_jarimanvardhatAmayammemamanye.md">
-<details open><summary><h3>०१ तुभ्यमेव जरिमन्वर्धतामयम्मेममन्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तुभ्यमेव जरिमन्वर्धतामयम्मेममन्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. For just thee, O old age, let this one grow; let not the other  
 deaths, that are a hundred, harm him; as a forethoughtful mother in her  
 lap a son, let Mitra protect him from distress that comes from a friend  
 (*mitríya*).
 
-##### Notes
+###### Notes
   
   
   
@@ -75,10 +75,10 @@ his version he has quite overlooked the verb-accent.⌋
 This Child, Old Age! shall grow to meet thee only: none of the hundred other deaths shall harm him. From trouble caused by friends let Mitra guard him, as a kind mother guards the son she nurses.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॑मे॒व ज॑रिमन्वर्धताम॒यम्मेमम॒न्ये मृ॒त्यवो॑ हिंसिषुः श॒तं ये।  
-मा॒तेव॑ पु॒त्रं प्रम॑ना उ॒पस्थे॑ मि॒त्र ए॑नं मि॒त्रिया॑त्पा॒त्वंह॑सः ॥
+तु᳓भ्यम् एव᳓ जरिमन् वर्धताम् अय᳓म् मे᳓म᳓म् अन्ये᳓ मृत्य᳓वो हिंसिषुः शतं᳓ ये᳓ ।  
+माते᳓व पुत्रं᳓ प्र᳓मना उप᳓स्थे मित्र᳓ एनं मित्रि᳓यात् पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -185,15 +185,15 @@ This Child, Old Age! shall grow to meet thee only: none of the hundred other dea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/02_mitra_enam.md">
-<details open><summary><h3>०२ मित्र एनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ मित्र एनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Mitra or helpful (? *riśā́dās*) Varuṇa in concord make him one  
 that dies of old age; so Agni the offerer (*hótar*), knowing the ways  
 (*vayúna*), bespeaks all the births of the gods.
 
-##### Notes
+###### Notes
 All our *pada*-mss. read in **a** *riśā́dā* instead of *-dāḥ;* SPP.  
 properly emends to *-dāḥ.* This wholly obscure word is found  
 independently only here in AV.; its rendering above is intended only to  
@@ -210,10 +210,10 @@ of **d** *-māni vakti.*
 Mitra or Varuna the foe-destroyer, accordant, grant him death in course of nature! Thus Agni, Hotar-priest, skilled in high statutes, declareth all the deities' generations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मि॒त्र ए॑नं॒ वरु॑णो वा रि॒शादा॑ ज॒रामृ॑त्युं कृणुतां संविदा॒नौ।  
-तद॒ग्निर्होता॑ व॒युना॑नि वि॒द्वान्विश्वा॑ दे॒वानां॒ जनि॑मा विवक्ति ॥
+मित्र᳓ एनं व᳓रुणो वा रिशा᳓दा जरा᳓मृत्युं कृणुतां संविदानौ᳓ ।  
+त᳓द् अग्नि᳓र् हो᳓ता वयु᳓नानि विद्वा᳓न् वि᳓श्वा देवा᳓नां ज᳓निमा विवक्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -281,15 +281,15 @@ Mitra or Varuna the foe-destroyer, accordant, grant him death in course of natur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/03_tvamIshiShe_pashUnAm.md">
-<details open><summary><h3>०३ त्वमीशिषे पशूनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ त्वमीशिषे पशूनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou art master (*īś*) of earthly cattle, that are born, or also that  
 are to be born; let not breath leave this one, nor expiration; let not  
 friends slay (*vadh*) this one, nor enemies.
 
-##### Notes
+###### Notes
 All the mss., and the comm., read at end of **b** *janítrās*, which SPP.  
 accordingly retains, while our text makes the necessary emendation to  
 *jánitvās*, which Ppp. also has. Ppp. ⌊omits *vā* in **b**;⌋ elides the  
@@ -303,10 +303,10 @@ after our vs. 4. Pāda **b** lacks a syllable, unnoticed by the Anukr.
 Thou art the Lord of all terrestrial cattle, of cattle born and to be born hereafter. Let not breath drawn or breath emitted fail him. Let not his friends, let not his foemen slay him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमी॑शिषे पशू॒नां पार्थि॑वानां॒ ये जा॒ता उ॒त वा॒ ये ज॒नित्राः॑।  
-मेमं प्रा॒णो हा॑सीन्मो अपा॒नो मेमं मि॒त्रा व॑धिषु॒र्मो अ॒मित्राः॑ ॥
+त्व᳓म् ईशिषे पशूना᳓म् पा᳓र्थिवानां ये᳓ जाता᳓ उत᳓ वा ये᳓ जनि᳓त्राः ।  
+मे᳓मं᳓ प्राणो᳓ हासीन् मो अपानो᳓ मे᳓मं᳓ मित्रा᳓ वधिषुर् मो᳓ अमि᳓त्राः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -415,15 +415,15 @@ Thou art the Lord of all terrestrial cattle, of cattle born and to be born herea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/04_dyauShTvA_pitA.md">
-<details open><summary><h3>०४ द्यौष्ट्वा पिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ द्यौष्ट्वा पिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Let father heaven, let mother earth, in concord, make thee one that  
 dies of old age; that thou mayest live in the lap of Aditi, guarded by  
 breath and expiration, a hundred winters.
 
-##### Notes
+###### Notes
 Ppp. reads *ṭe* for *ṭvā* in **a**, and *dīrgham āyuḥ* for *saṁvidāne*  
 in **b**; also *ṛtyā* for *adites* in **c.** The Anukr. takes no notice  
 of the irregularity of the meter (9 + 11: 10 + 12 = 42: a poor  
@@ -439,10 +439,10 @@ orderly, 11 + 11: 11 + 12. The accent-mark over *pṛ-* is gone.⌋
 Let Heaven thy father and let Earth thy mother, accordant, give thee death in course of nature, That thou mayst live on Aditi's bosom, guarded, a hundred winters, through thy respirations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौष्ट्वा॑ पि॒ता पृ॑थि॒वी मा॒ता ज॒रामृ॑त्युं कृणुतां संविदा॒ने।  
-यथा॒ जीवा॒ अदि॑तेरु॒पस्थे॑ प्राणापा॒नाभ्यां॑ गुपि॒तः श॒तं हिमाः॑ ॥
+द्यौ᳓ष् ट्वा पिता᳓ पृथिवी᳓ माता᳓ जरा᳓मृत्युं कृणुतां संविदाने᳓ ।  
+य᳓था जी᳓वा अ᳓दितेर् उप᳓स्थे प्राणापाना᳓भ्यां गुपितः᳓ शतं᳓ हि᳓माः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -502,22 +502,22 @@ Let Heaven thy father and let Earth thy mother, accordant, give thee death in co
 
 ## ०५ इममग्न आयुषे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-इम᳓मग्न᳓ आ᳓युषे व᳓र्चसे नय प्रियं᳓ रे᳓तो वरुण मित्र राजन्।  
+इम᳓मग्न आ᳓युषे व᳓र्चसे नय प्रियं᳓ रे᳓तो वरुण मित्र राजन्।  
 माते᳓वास्मा अदिते श᳓र्म यच्छ वि᳓श्वे देवा जर᳓दष्टिर्य᳓था᳓सत् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/028_dIrghAyuHprAptiH/05_imamagna_AyuShe.md">
-<details open><summary><h3>०५ इममग्न आयुषे ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ इममग्न आयुषे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. This one, O Agni, do thou lead for life-time, for splendor, to dear  
 seed, O Varuṇa, Mitra, king! like a mother, O Aditi, yield (*yam*) him  
 refuge; O all ye gods, that he be one reaching old age.
 
-##### Notes
+###### Notes
 All the *pada*-mss. read at end of **b** *mitra॰rājan*, as a compound;  
 and SPP. so gives it; the comm. understands *rājan* correctly as an  
 independent word, but perhaps only as he in general is superior to the  
@@ -546,10 +546,10 @@ Like a mother, O Aditi, give him protection,
 O ye All-gods, that he may win old age.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मम॒ग्न आयु॑षे॒ वर्च॑से नय प्रि॒यं रेतो॑ वरुण मित्र राजन्।  
-मा॒तेवा॑स्मा अदिते॒ शर्म॑ यच्छ॒ विश्वे॑ देवा ज॒रद॑ष्टि॒र्यथास॑त् ॥
+इम᳓म् अग्ने आ᳓युषे व᳓र्चसे नय प्रियं᳓ रे᳓तो वरुण मित्र राजन् ।  
+माते᳓वास्मा अदिते श᳓र्म यछ वि᳓श्वे देवा जर᳓दष्टिर् य᳓था᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

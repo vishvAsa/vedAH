@@ -42,15 +42,15 @@ Translated: Ludwig, p. 429; Henry, 39, 111; Griffith, i. 376.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/01_yadadya_tvA.md">
-<details open><summary><h3>०१ यदद्य त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदद्य त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Since today, as this sacrifice goes forward, we chose thee here, O  
 knowing *hótar*, mayest thou go fixedly, and, O mightiest one, do thou,  
 foreknowing, go unto the fixed sacrifice, the soma.
 
-##### Notes
+###### Notes
 The translation follows our text, but this is, as the parallel texts  
 plainly show, much corrupted in **c**. The verse is RV. iii. 29. 16,  
 found also in VS. (viii. 20), TS. (i. 4. 44²), MS. (i. 3. 38). In **a**,  
@@ -74,10 +74,10 @@ otherwise agrees with RV.
 As we have here elected thee, skilled Hotar! to-day as this our sacrifice proceedeth, Come to the firm place, mightiest! yea, come firmly. Knowing the sacrifice, approach the Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒द्य त्वा॑ प्रय॒ति य॒ज्ञे अ॒स्मिन्होत॑श्चिकित्व॒न्नवृ॑णीमही॒ह।  
-ध्रु॒वम॑यो ध्रु॒वमु॒ता श॑विष्ठैप्रवि॒द्वान्य॒ज्ञमुप॑ याहि॒ सोम॑म् ॥
+य᳓द् अद्य᳓ त्वा प्रयति᳓ यज्ञे᳓ अस्मि᳓न् हो᳓तश् चिकित्वन्न् अ᳓वृणीमहीह᳓ ।  
+ध्रुव᳓म् अयो ध्रुव᳓म् उता᳓ शविष्ठैप्रविद्वा᳓न् यज्ञ᳓म् उ᳓प याहि सो᳓मम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -148,7 +148,7 @@ As we have here elected thee, skilled Hotar! to-day as this our sacrifice procee
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/042/04_samindra_No.md">
-<details open><summary><h3>०२ समिन्द्र नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ समिन्द्र नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवाः
@@ -251,10 +251,10 @@ yajñíyānām ← yajñíya- (nominal stem)
 सं᳓ ब्र᳓ह्मणा देव᳓कृतं य᳓द᳓स्ति सं᳓ देवा᳓नाँ सुमत्या᳓ यज्ञि᳓यानाम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-समि॑न्द्र नो॒ मन॑सा नेष॒ गोभिः॒ सं सू॒रिभि॑र्हरिव॒न्त्सं स्व॒स्त्या।  
-सं ब्रह्म॑णा दे॒वहि॑तं॒ यदस्ति॒ सं दे॒वानां॑ सुम॒तौ य॒ज्ञिया॑नाम् ॥
+स᳓म् इन्द्र नो म᳓नसा नेष गो᳓भिः सं᳓ सूरि᳓भिर् हरिवन्त् सं᳓ स्वस्त्या᳓ ।  
+सं᳓ ब्र᳓ह्मणा देव᳓हितं य᳓द् अ᳓स्ति सं᳓ देवा᳓नां सुमतौ᳓ यज्ञि᳓यानाम् ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -579,13 +579,13 @@ Verhilf uns, Indra, durch unsere Einsicht zu Kühen, zu freigebigen Herren, o Fa
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Lead us together, O Indra, with mind, with kine, together with  
 patrons, thou of the bay horses, together with well-being, together with  
 what of the prayers (*bráhman*) is pleasing (*-hitá*) to the gods,  
 together with the favor of the worshipful gods.
 
-##### Notes
+**Notes**
 The verse is RV. v. 42. 4, and also occurs in VS. (viii. 15), TS. (i. 4.  
 44¹), TB. (ii. 8. 2⁶), and MS. (i. 3. 38). All save MS. read *ṇo* after  
 *indra* in **a** (also the comm., and one of SPP's mss.), and all (also  
@@ -681,16 +681,16 @@ Beschenk uns, Indra, holden Sinns mit Rindern, mit reichen Gebern und mit Heil, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/03_yAnAvaha_ushato.md">
-<details open><summary><h3>०३ यानावह उशतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यानावह उशतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The eager gods, O god, that thou didst bring—them, O Agni, send  
 forward in \[thine\] own station (*sadhástha*); having eaten, having  
 drunk sweet things, assign to this man good things, ye good ones  
 (*vásu*).
 
-##### Notes
+###### Notes
 This and the following verse are given together in VS. (viii. 18, 19),  
 TS. (i. 4. 44¹⁻³), MS. (i. 3. 38), but in different order and  
 combination: namely, in VS., our 4 before 3,\* and in the others our 4  
@@ -708,10 +708,10 @@ precisely, our 4 **a-c** with 3 **d** before our 3 **a-c** with 4
 The willing Gods whom, God, thou hast brought hither, send thou to their own dwelling-place, O Agni. When ye have eaten and have drunk sweet juices, endow this man with precious wealth, ye Vasus.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानाव॑ह उश॒तो दे॑व दे॒वांस्तान्प्रेर॑य॒ स्वे अ॑ग्ने स॒धस्थे॑।  
-ज॑क्षि॒वांसः॑ पपि॒वांसो॒ मधू॑न्य॒स्मै ध॑त्त वसवो॒ वसू॑नि ॥
+या᳓न् आ᳓वह उशतो᳓ देव देवां᳓स् ता᳓न् प्रे᳓रय स्वे᳓ अग्ने सध᳓स्थे ।  
+जक्षिवां᳓सः पपिवां᳓सो म᳓धून्य् अस्मै᳓ धत्त वसवो व᳓सूनि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -814,15 +814,15 @@ The willing Gods whom, God, thou hast brought hither, send thou to their own dwe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/04_sugA_vo.md">
-<details open><summary><h3>०४ सुगा वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सुगा वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. We have made for you easily accessible seats, O gods, ye that have  
 come enjoying me at the libation; carrying, bearing \[your\] own good  
 things, ascend ye to heaven after the good hot drink (?).
 
-##### Notes
+###### Notes
 TS. (as above) reads at the beginning *svagā́*, and later in **a**  
 *sádanam*, MS. *sádanā kṛṇomi;* in **b**, VS. MS. have *-gmé ’dáṁ  
 sávanaṁ juṣ-*, TS. *sávane ’dáṁ j-*; Ppp. also has *kṛṇomi*, followed by  
@@ -850,10 +850,10 @@ notice the redundancy of **c**, due to the apparently intruded *svā*.
 Gods, we have made your seats of easy access, who, pleased with me, have come to my libation. Bearing and bringing hitherward your treasures, after the rich warm beverage mount to heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒गा वो॑ देवाः॒ सद॑ना अकर्म॒ य आ॑ज॒ग्म सव॑ने मा जुषा॒णाः।  
-वह॑माना॒ भर॑माणाः॒ स्वा वसू॑नि॒ वसुं॑ घ॒र्मं दिव॒मा रो॑ह॒तानु॑ ॥
+सुगा᳓ वो देवाः स᳓दना अकर्म य᳓ आजग्म᳓ स᳓वने मा जुषाणाः᳓ ।  
+व᳓हमाना भ᳓रमाणाः स्वा᳓ व᳓सूनि व᳓सुं घर्मं᳓ दि᳓वम् आ᳓ रोहता᳓नु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -924,14 +924,14 @@ Gods, we have made your seats of easy access, who, pleased with me, have come to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/05_yajna_yajnam.md">
-<details open><summary><h3>०५ यज्ञ यज्ञम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यज्ञ यज्ञम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O sacrifice, go to the sacrifice; go to the lord of sacrifice; go to  
 \[thine\] own source (*yóni*): hail!
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ The same formula is found, without variant, as VS. viii. 22 a,  
 and in TS. i. 4. 44³\* and MS. i. 3. 38. The *saṁhitā*-mss. add a stroke  
 of punctuation before *svā́ṁ* which is wanting in the other texts, and  
@@ -969,10 +969,10 @@ go to thine own birthplace;
 hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यज्ञ॑ य॒ज्ञं ग॑च्छ य॒ज्ञप॑तिं गच्छ।  
-स्वां योनिं॑ गच्छ॒ स्वाहा॑ ॥
+य᳓ज्ञ यज्ञं᳓ गछ यज्ञ᳓पतिं गछ ।  
+स्वां᳓ यो᳓निं गछ स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -1172,14 +1172,14 @@ hail!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/06_eSha_te.md">
-<details open><summary><h3>०६ एष ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ एष ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. This \[is\] thy sacrifice, O lord of sacrifice, accompanied with  
 song-utterance, of excellent heroism: hail!
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ Again the A V. mss. add a punctuation-mark before *suvī́ryaḥ*,\*  
 omitted in our text, but given by SPP.; the other texts (VS. viii. 22 b;  
 TS.MS. as above) do not have it. TS. differs only by reading *suvī́raḥ;*  
@@ -1207,10 +1207,10 @@ hail!
 This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with good heroes, svāhā!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒ष ते॑ य॒ज्ञो य॑ज्ञपते स॒हसू॑क्तवाकः।  
-सु॒वीर्यः॒ स्वाहा॑ ॥
+एष᳓ ते यज्ञो᳓ यज्ञपते सह᳓सूक्तवाकः ।  
+सुवी᳓र्यः स्वा᳓हा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -1247,6 +1247,7 @@ This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with g
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - सह᳓सूक्त-वाकः
+- सु-वी᳓रः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७))
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/7 व्यत्यस्त-स्वराः)</summary>
@@ -1306,14 +1307,14 @@ This is your sacrifice, O lord of the sacrifice, with the hymn of praise, with g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/07_vaShaDDhutebhyo_vaShaDahutebhyaH.md">
-<details open><summary><h3>०७ वषड्ढुतेभ्यो वषडहुतेभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ वषड्ढुतेभ्यो वषडहुतेभ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. *Váshaṭ* to those offered to; *váshaṭ* to those not offered to; ye  
 way-(*gātú-*)finding gods, having found the way, go ye on the way.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ The second part of the formula is found without a variant in  
 VS. viii. 21 et al., TS. i. 4. 44³ et al., MS. i. 3. 38. Ppp. reads  
 *svāhūtebhyo vaṣaḍhūtebhyaḥ*.
@@ -1324,10 +1325,10 @@ VS. viii. 21 et al., TS. i. 4. 44³ et al., MS. i. 3. 38. Ppp. reads
 Vashat to paid and yet unpaid oblations! Ye Gods who know the way, find and pursue it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वष॑ड्ढु॒तेभ्यो॒ वष॒डहु॑तेभ्यः।  
-देवा॑ गातुविदो गा॒तुं वि॒त्त्वा गा॒तुमि॑त ॥
+व᳓षड् धुते᳓भ्यो व᳓षड् अ᳓हुतेभ्यः ।  
+दे᳓वा गातुविदो गातुं᳓ वित्त्वा᳓ गातु᳓म् इत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1388,15 +1389,15 @@ Vashat to paid and yet unpaid oblations! Ye Gods who know the way, find and purs
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/097_yajnaH/08_manasaspata_imam.md">
-<details open><summary><h3>०८ मनसस्पत इमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ मनसस्पत इमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. O lord of mind! \[put\] this offering of ours in heaven among the  
 gods; hail! in heaven—hail! on earth—hail! in atmosphere—hail! in wind  
 may I put \[it\]; hail!
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ In VS.TS.MS. (as above) a corresponding formula immediately  
 follows our 7 **b**; but it is briefer: thus, VS. *mánasas pata imáṁ  
 deva yajñáṁ svā́hā vā́te dhāḥ;* TS. *m. p. i. no deva devéṣu yajñáṁ svā́hā  
@@ -1411,10 +1412,10 @@ vācaye dhās svāhā*. The Anukr. apparently scans this bit of prose as 8 +
 Lord of the Mind, lay this our sacrifice in heaven among the Gods. Svaha in heaven! Svaha on earth! Svaha in air! In wind have I paid offerings. Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सस्पत इ॒मं नो॑ दि॒वि दे॒वेषु॑ य॒ज्ञम्।  
-स्वाहा॑ दि॒वि स्वाहा॑ पृथि॒व्यां स्वाहा॒न्तरि॑क्षे॒ स्वाहा॒ वाते॑ धां॒ स्वाहा॑ ॥
+म᳓नसस् पत इमं᳓ नो दिवि᳓ देवे᳓षु यज्ञ᳓म् ।  
+स्वा᳓हा दिवि᳓ स्वा᳓हा पृथिव्यां᳓ स्वा᳓हान्त᳓रिक्षे स्वा᳓हा वा᳓ते धां स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

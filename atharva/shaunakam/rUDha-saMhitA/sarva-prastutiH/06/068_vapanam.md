@@ -46,15 +46,15 @@ A charm to accompany the shaving of the beard
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/068_vapanam/01_AyamagantsavitA_xureNoShNena.md">
-<details open><summary><h3>०१ आयमगन्त्सविता क्षुरेणोष्णेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आयमगन्त्सविता क्षुरेणोष्णेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Savitar here hath come with razor; come, O Vāyu, with hot water; let  
 the Ādityas, the Rudras, the Vasus, wet \[him\] in accordance; do ye,  
 forethoughtful, shave \[the head\] of king Soma.
 
-##### Notes
+###### Notes
 'Wet,' corresponding to our 'lather.' Dignity is sought to be given to  
 the operation by identifying the participants in it with various  
 divinities. The second pāda is given, without variation, in AGS. i. 17.  
@@ -71,10 +71,10 @@ may be consulted.⌋
 Savitar hath come hither with the razor: come thou, O Vayu, with the heated water. One-minded let Adityas, Rudras, Vasus moisten the hair: shave ye who know King Soma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑गन्त्सवि॒ता क्षु॒रेणो॒ष्णेन॑ वाय उद॒केनेहि॑।  
-आ॑दि॒त्या रु॒द्रा वस॑व उन्दन्तु॒ सचे॑तसः॒ सोम॑स्य॒ राज्ञो॑ वपत॒ प्रचे॑तसः ॥
+आ᳓य᳓म् अगन्त् सविता᳓ क्षुरे᳓णोष्णे᳓न वाय उदके᳓ने᳓हि ।  
+आदित्या᳓ रुद्रा᳓ व᳓सव उन्दन्तु स᳓चेतसः सो᳓मस्य रा᳓ज्ञो वपत प्र᳓चेतसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -98,6 +98,7 @@ Savitar hath come hither with the razor: come thou, O Vayu, with the heated wate
 - सविता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
 - क्षुरे᳓ण
 - उष्णे᳓न
+- वायो
 - उदके᳓न
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इहि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -174,15 +175,15 @@ Savitar hath come hither with the razor: come thou, O Vayu, with the heated wate
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/068_vapanam/02_aditiH_shmashru.md">
-<details open><summary><h3>०२ अदितिः श्मश्रु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अदितिः श्मश्रु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Aditi shave the beard; let the waters wet \[it\] with splendor;  
 let Prajāpati nurse (*cikits*) \[it\], in order to length of life, to  
 sight.
 
-##### Notes
+###### Notes
 Ppp's version of **c, d** is *dhārayatu prajāpatiḥ punaḥ-punaḥ  
 suvaptave*. AGS. (i. 17. 7) has **a, b**, reading *keśān* for *śmaśru*,  
 and *varcase* for *-sā*; PGS. (ii. 1. 6) has *adite keśān vapa*,  
@@ -194,10 +195,10 @@ parallel to our **a**.
 Let Aditi shave the beard, and let the Waters bathe it with their strength: Prajapati restore his health for sight and days of lengthened life!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदि॑तिः॒ श्मश्रु॑ वप॒त्वाप॑ उन्दन्तु॒ वर्च॑सा।  
-चिकि॑त्सतु प्र॒जाप॑तिर्दीर्घायु॒त्वाय॒ चक्ष॑से ॥
+अ᳓दितिः श्म᳓श्रु वपत्व् आ᳓प उन्दन्तु व᳓र्चसा ।  
+चि᳓कित्सतु प्रजा᳓पतिर् दीर्घायुत्वा᳓य च᳓क्षसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -258,15 +259,15 @@ Let Aditi shave the beard, and let the Waters bathe it with their strength: Praj
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/068_vapanam/03_yenAvapatsavitA_xureNa.md">
-<details open><summary><h3>०३ येनावपत्सविता क्षुरेण ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ येनावपत्सविता क्षुरेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With what razor the knowing Savitar shaved \[the head\] of king Soma,  
 of Varuṇa, therewith, ye priests (*brahmán*), shave \[it\] now of this  
 man; be he rich in kine, in horses, in progeny.
 
-##### Notes
+###### Notes
 Ppp. reads, for **d**, *aśyāmodīyur ayam astu vīraḥ*. AGS. (i. 17. 10)  
 and PGS. (ii. 1. 11) have our **a, b, c** without variant, but add as  
 **d**, *āyuṣmāñ jaradaṣṭir yathā ’ sat*. TB. (ii. 7. 17²) also has the  
@@ -287,10 +288,10 @@ R. notes that **c, d** appears in Ppp. ii.⌋
 The razor used by Savitar, for shaving, who knoweth Varuna and royal Soma, Even with this shave ye this man, O Brahman. Let him be rich in horses, kine, and children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येनाव॑पत्सवि॒ता क्षु॒रेण॒ सोम॑स्य॒ राज्ञो॒ वरु॑णस्य वि॒द्वान्।  
-तेन॑ ब्रह्माणो वपते॒दम॒स्य गोमा॒नश्व॑वान॒यम॑स्तु प्र॒जावा॑न् ॥
+ये᳓ना᳓वपत् सविता᳓ क्षुरे᳓ण सो᳓मस्य रा᳓ज्ञो व᳓रुणस्य विद्वा᳓न् ।  
+ते᳓न ब्रह्माणो वपतेद᳓म् अस्य᳓ गो᳓मान् अ᳓श्ववान् अय᳓म् अस्तु प्रजा᳓वान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

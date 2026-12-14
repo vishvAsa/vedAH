@@ -45,13 +45,13 @@ A charm for the increase of cattle
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/01_yadyekavRSho-si_sRjAraso-si.md">
-<details open><summary><h3>०१ यद्येकवृषोऽसि सृजारसोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यद्येकवृषोऽसि सृजारसोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. If thou art sole chief, let go; sapless art thou.
 
-##### Notes
+###### Notes
 We have *ekavṛṣá*, lit. 'one bull,' in other passages (iv. 22; vi. 86),  
 but *dvivṛṣá* etc. only here, and they are plainly nothing but schematic  
 variations of it, not admitting of real translation. Perhaps the hymn is  
@@ -66,9 +66,9 @@ as *yádi ekavṛṣó ási sṛjá arasò ‘si* (or *sṛjā́ ’rasó asi*).
 Bull! if thou art the single bull, beget. Thou hast no vital sap.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ये॑कवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓द्य् एकवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -124,13 +124,13 @@ Bull! if thou art the single bull, beget. Thou hast no vital sap.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/02_yadi_dvivRSho-si.md">
-<details open><summary><h3>०२ यदि द्विवृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यदि द्विवृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. If thou art twice chief etc. etc.
 
-##### Notes
+###### Notes
 Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'  
 ' one of three,' etc.
 </details>
@@ -140,9 +140,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ द्विवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ द्विवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि द्विवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -198,13 +198,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/03_yadi_trivRSho-si.md">
-<details open><summary><h3>०३ यदि त्रिवृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदि त्रिवृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If thou art thrice chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -212,9 +212,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ त्रिवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ त्रिवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि त्रिवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -270,13 +270,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/04_yadi_chaturvRSho-si.md">
-<details open><summary><h3>०४ यदि चतुर्वृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यदि चतुर्वृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. If thou art four times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -284,9 +284,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ चतुर्वृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ चतुर्वृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि चतुर्वृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -342,13 +342,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/05_yadi_panchavRSho-si.md">
-<details open><summary><h3>०५ यदि पञ्चवृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यदि पञ्चवृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. If thou art five times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -356,9 +356,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ पञ्चवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ पञ्चवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि पञ्चवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -415,13 +415,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/06_yadi_ShaDvRSho-si.md">
-<details open><summary><h3>०६ यदि षड्वृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यदि षड्वृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. If thou art six times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -429,9 +429,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ षड्-वृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ षड्वृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि षड्वृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -487,13 +487,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/07_yadi_saptavRSho-si.md">
-<details open><summary><h3>०७ यदि सप्तवृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यदि सप्तवृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. If thou art seven times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -501,9 +501,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ सप्तवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ सप्तवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि सप्तवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -559,13 +559,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/08_yadyaShTavRSho-si_sRjAraso-si.md">
-<details open><summary><h3>०८ यद्यष्टवृषोऽसि सृजारसोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यद्यष्टवृषोऽसि सृजारसोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. If thou art eight times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -573,9 +573,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यद्य॑ष्टवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्य॑ष्टवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓द्य् अष्टवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -631,13 +631,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/09_yadi_navavRSho-si.md">
-<details open><summary><h3>०९ यदि नववृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यदि नववृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. If thou art nine times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -645,9 +645,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ नववृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ नववृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि नववृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -703,13 +703,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/10_yadi_dashavRSho-si.md">
-<details open><summary><h3>१० यदि दशवृषोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यदि दशवृषोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. If thou art ten times chief etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -717,9 +717,9 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 यदि॑ दशवृ॒षोऽसि॑ सृ॒जार॒सोऽसि ॥१०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ दशवृ॒षोऽसि॑ सृ॒जार॒सोऽसि॑ ॥
+य᳓दि दशवृषो᳓ ऽसि सृजा᳓रसो᳓ ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -775,13 +775,13 @@ Or perhaps rather 'double chief,' 'triple chief,' etc., or 'one of two,'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/016_vRSharogashamanam/11_yadyekAdasho-si_so-podako-si.md">
-<details open><summary><h3>११ यद्येकादशोऽसि सोऽपोदकोऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>११ यद्येकादशोऽसि सोऽपोदकोऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. If thou art eleven-fold, then thou art waterless.
 
-##### Notes
+###### Notes
 All the elided *a*'s must be restored in this verse to make out the  
 fifteen syllables called for by the Anukr. Ppp. has *yūpodako ‘si sṛjā  
 ’raso ‘si*.
@@ -792,9 +792,9 @@ fifteen syllables called for by the Anukr. Ppp. has *yūpodako ‘si sṛjā
 यद्ये॑काद॒शोऽसि॒ सोऽपो॑दको ऽसि ॥११॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्ये॑काद॒शोऽसि॒ सोऽपो॑दकोऽसि ॥
+य᳓द्य् एकादशो᳓ ऽसि सो᳓ ऽपोदको ऽसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

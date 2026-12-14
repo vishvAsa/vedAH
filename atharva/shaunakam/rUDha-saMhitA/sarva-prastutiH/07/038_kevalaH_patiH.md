@@ -46,14 +46,14 @@ A maiden's love-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/01_idaM_khanAmi.md">
-<details open><summary><h3>०१ इदं खनामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं खनामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I dig this remedy, me-regarding, greatly wailing, the returner of one  
 going away, greeter of one coming.
 
-##### Notes
+###### Notes
 Only the first half-verse is found in Ppp. The comm., after Kāuś.,  
 understands the remedy to be that named *sāuvarcala*,\* "Sochal salt."  
 *Māmpaśyam* he explains as either *mām eva nārīm paśyat* or *mām eva  
@@ -95,10 +95,10 @@ further my addition to note on vs. 5.⌋
 I dig this Healing Herb that makes my lover look on me and weep; That bids the parting friend return and kindly greets him as he comes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ख॑नामि भेष॒जं मां॑प॒श्यम॑भिरोरु॒दम्।  
-प॑राय॒तो नि॒वर्त॑नमाय॒तः प्र॑ति॒नन्द॑नम् ॥
+इद᳓म् खनामि भेषजं᳓ मांपश्य᳓म् अभिरोरुद᳓म् ।  
+परायतो᳓ निव᳓र्तनम् आयतः᳓ प्रतिन᳓न्दनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -158,14 +158,14 @@ I dig this Healing Herb that makes my lover look on me and weep; That bids the p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/02_yenA_nichakra.md">
-<details open><summary><h3>०२ येना निचक्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येना निचक्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Wherewith the Āsurī put down Indra from among the gods, therewith put  
 I thee down, that I may be very dear ⌊fem.!⌋ to thee.
 
-##### Notes
+###### Notes
 The comm. explains *āsurī* alternatively as *asurasya māyā*, and renders  
 *ni cakre* by *yuddhe svādhīnaṁ kṛtavatī*. ⌊Weber, Henry, and Bloomfield  
 understand this vs. as relating to Indra's seduction by an *āsurī:* cf.  
@@ -177,10 +177,10 @@ Oertel, JAOS. xix². 120.⌋ ⌊Ppp. corrupt, as noted above.⌋
 This Herb wherewith the Asuri drew Indra downward from the Gods, With this same Herb I draw thee close that I may be most dear to thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑ निच॒क्र आ॑सु॒रीन्द्रं॑ दे॒वेभ्य॒स्परि॑।  
-तेना॒ नि कु॑र्वे॒ त्वाम॒हं यथा॒ तेऽसा॑नि॒ सुप्रि॑या ॥
+ये᳓ना निचक्र᳓ आसुरी᳓न्द्रं देवे᳓भ्यस् प᳓रि ।  
+ते᳓ना नि᳓ कुर्वे त्वा᳓म् अहं᳓ य᳓था ते᳓ ऽसानि सु᳓प्रिया ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -246,15 +246,15 @@ This Herb wherewith the Asuri drew Indra downward from the Gods, With this same 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/03_pratIchI_somamasi.md">
-<details open><summary><h3>०३ प्रतीची सोममसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रतीची सोममसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Correspondent (*pratī́cī*) to Soma art thou, correspondent also to the  
 sun, correspondent to all the gods; as such we address ⌊*acha-ā-vad*⌋  
 thee.
 
-##### Notes
+###### Notes
 'Correspondent,' perhaps 'a match for, as effective as'; Henry  
 translates: "looking in the face." The comm. declares the plant  
 *śan̄khapuṣpī* to be addressed in the verse, and paraphrases *pratīcī* by  
@@ -268,10 +268,10 @@ artificially, as 7 × 4 = 28.
 Thou art the peer of Soma, yea, thou art the equal of the Sun, The peer of all the Gods art thou: therefore we call thee hither-- ward.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒तीची॒ सोम॑मसि प्र॒तीच्यु॒त सूर्य॑म्।  
-प्र॒तीची॒ विश्वा॑न्दे॒वान्तां त्वा॒च्छाव॑दामसि ॥
+प्रती᳓ची सो᳓मम् असि प्रती᳓ची उत᳓ सू᳓र्यम् ।  
+प्रती᳓ची वि᳓श्वान् देवा᳓न् तां᳓ त्वाछा᳓वदामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -362,14 +362,14 @@ Thou art the peer of Soma, yea, thou art the equal of the Sun, The peer of all t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/04_ahaM_vadAmi.md">
-<details open><summary><h3>०४ अहं वदामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अहं वदामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. I am speaking; not thou; in the assembly verily do thou speak; mayest  
 thou be mine wholly; mayest thou not make mention of other women.
 
-##### Notes
+###### Notes
 Ppp. has, in **a**, *vadāni mahattvam*, and *vadāni* would be a  
 preferable reading, but it is given by only one of our mss. (D.) and  
 three of SPP's, and is not admitted in either printed text. All the mss.  
@@ -385,10 +385,10 @@ nearly unchanged.
 I am the speaker here, not thou: speak thou where the assembly meets. Thou shalt be mine and only mine, and never mention other dames.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं व॑दामि॒ नेत्त्वं स॒भाया॒मह॒ त्वं वद॑।  
-ममेदस॒स्त्वं केव॑लो॒ नान्यासां॑ की॒र्तया॑श्च॒न ॥
+अहं᳓ वदामि ने᳓त् त्वं᳓ सभा᳓याम् अ᳓ह त्वं᳓ व᳓द ।  
+म᳓मे᳓द् अ᳓सस् त्वं᳓ के᳓वलो ना᳓न्या᳓सां कीर्त᳓याश् चन᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -457,14 +457,14 @@ I am the speaker here, not thou: speak thou where the assembly meets. Thou shalt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/038_kevalaH_patiH/05_yadi_vAsi.md">
-<details open><summary><h3>०५ यदि वासि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यदि वासि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. If thou art either beyond people, or if beyond streams, may this  
 herb, having as it were bound \[thee\], conduct thee in hither to me.
 
-##### Notes
+###### Notes
 With *tirojanám* compare the oftener used *atijanám\*;* the virtual  
 meaning is 'in uninhabited regions.' Ppp. makes better meter in **c** by  
 reading *iyaṁ tvā mahyam oṣadhiḥ.* The comm. curiously reads  
@@ -492,10 +492,10 @@ tisraś cā ’vabodhyās tṛtīye*.
 If thou art far away beyond the rivers, far away from men, This Herb shall seem to bind thee fast and bring thee back my prisoner.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॒ वासि॑ तिरोज॒नं यदि॑ वा न॒द्य᳡स्तिरः।  
-इ॒यं ह॒ मह्यं॒ त्वामोष॑धिर्ब॒द्ध्वेव॒ न्यान॑यत् ॥
+य᳓दि वा᳓सि तिरोजनं᳓ य᳓दि वा नद्य᳙स् तिरः᳓इ ।  
+इयं᳓ ह म᳓ह्यं त्वा᳓म् ओ᳓षधिर् बद्ध्वे᳓व न्या᳓नयत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

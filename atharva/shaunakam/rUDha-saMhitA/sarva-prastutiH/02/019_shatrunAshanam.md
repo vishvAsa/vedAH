@@ -45,14 +45,14 @@ A prayer to Agni for aid against an enemy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/01_agne_yatte.md">
-<details open><summary><h3>०१ अग्ने यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अग्ने यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Agni! with the heat that is thine, be hot against him who hates us,  
 whom we hate.
 
-##### Notes
+###### Notes
 MS. leaves (in all the verses) the *a* of *asmā́n* unelided, and both MS.  
 and Āp. insert *ca* before *vayám.*
 </details>
@@ -67,9 +67,9 @@ Burn thou, O Agni, with that heat of thine against the man who hates us, whom we
 O Agni, with whatever brilliance you have, sharpen against him who hates us and whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ तप॒स्तेन॒ तं प्रति॑ तप॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते त᳓पस् ते᳓न तं᳓ प्र᳓ति तप यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -185,14 +185,14 @@ O Agni, with whatever brilliance you have, sharpen against him who hates us and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/02_agne_yatte.md">
-<details open><summary><h3>०२ अग्ने यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्ने यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Agni! with the rage (*háras*) that is thine, rage against him who  
 hates us, whom we hate.
 
-##### Notes
+###### Notes
 *Práti hara* has to be strained in rendering, to preserve the  
 parallelism of the expression. ⌊Or, 'with the seizing-force that is  
 thine, force back him' etc.?⌋
@@ -203,9 +203,9 @@ thine, force back him' etc.?⌋
 Flame thou, O Agni, with that flame of thine against the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ हर॒स्तेन॒ तं प्रति॑ हर॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते ह᳓रस् ते᳓न तं᳓ प्र᳓ति हर यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -269,14 +269,14 @@ Flame thou, O Agni, with that flame of thine against the man who hates us, whom 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/03_agne_yatte-rchistena.md">
-<details open><summary><h3>०३ अग्ने यत्तेऽर्चिस्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अग्ने यत्तेऽर्चिस्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O Agni! with the gleam (*arcís*) that is thine, gleam against him who  
 hates us, whom we hate.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -284,9 +284,9 @@ hates us, whom we hate.
 Shine out, O Agni, with that sheen of thine against the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ऽर्चिस्तेन॒ तं प्रत्य॑र्च॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते ऽर्चि᳓स् ते᳓न तं᳓ प्र᳓त्य् अर्च यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -350,14 +350,14 @@ Shine out, O Agni, with that sheen of thine against the man who hates us, whom w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/04_agne_yatte.md">
-<details open><summary><h3>०४ अग्ने यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अग्ने यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O Agni! with the burning (*śocís*) that is thine, burn against him  
 who hates us, whom we hate.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -365,9 +365,9 @@ who hates us, whom we hate.
 Blaze thou, O Agni, with that blaze of thine against the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॑ शो॒चिस्तेन॒ तं प्रति॑ शोच॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते शोचि᳓स् ते᳓न तं᳓ प्र᳓ति शोच यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -431,14 +431,14 @@ Blaze thou, O Agni, with that blaze of thine against the man who hates us, whom 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/019_shatrunAshanam/05_agne_yatte.md">
-<details open><summary><h3>०५ अग्ने यत्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अग्ने यत्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. O Agni! with the brilliancy (*téjas*) that is thine, make him  
 unbrilliant who hates us, whom we hate.
 
-##### Notes
+###### Notes
 Ppp. has *jyotis* for *tejas,* and *prati daha* for *atejasaṁ kṛṇu;* for  
 the latter, MS. and Āp. read *prati titigdhi* (also K., *tityagdhi*).  
   
@@ -452,9 +452,9 @@ of *asmān,* and in vss. 1-4 scans 6 + 7 + 10 = 23, and, in vs. 5, 6 + 9
 O Agni, with the splendour that is thine darken the man who hates us, whom we hate.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ यत्ते॒ तेज॒स्तेन॒ तम॑ते॒जसं॑ कृणु॒ यो॑३ ऽस्मान्द्वेष्टि॒ यं व॒यं द्वि॒ष्मः ॥
+अ᳓ग्ने य᳓त् ते ते᳓जस् ते᳓न त᳓म् अतेज᳓सं कृणु यो᳙३ ऽस्मा᳓न् द्वे᳓ष्टि यं᳓ वयं᳓ द्विष्मः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

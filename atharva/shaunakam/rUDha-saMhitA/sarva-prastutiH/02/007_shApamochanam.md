@@ -46,14 +46,14 @@ A counter-charm against imprecation and malignity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/01_aghadviShTA_devajAtA.md">
-<details open><summary><h3>०१ अघद्विष्टा देवजाता ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अघद्विष्टा देवजाता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Hated by mischief, god-born, the curse-effacing plant hath washed  
 away from me all curses, as waters do filth.
 
-##### Notes
+###### Notes
 Āp. (vi. 20. 2) has a verse much like this: *atharvyuṣṭā devajūtā vīḍu  
 śapathajambhanīḥ: āpo malam iva prā ’ṇijann asmat su śapathāṅ adhi.* The  
 comm. explains *-yopanī* in **c** ⌊discussed by Bloomfield, AJP. xii.  
@@ -69,10 +69,10 @@ infrequent contraction *málam ’va* in **c**.
 Hated by sinners, sprung from Gods, this Plant that turns the curse away Hath washed from me all curses, as water makes clean from spot and stain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒घद्वि॑ष्टा दे॒वजा॑ता वी॒रुच्छ॑पथ॒योप॑नी।  
-आपो॒ मल॑मिव॒ प्राणै॑क्षी॒त्सर्वा॒न्मच्छ॒पथाँ॒ अधि॑ ॥
+अघ᳓द्विष्टा देव᳓जाता वीरु᳓च् छपथयो᳓पनी ।  
+आ᳓पो म᳓लम् इव प्रा᳓णैक्षीत् स᳓र्वान् म᳓च् छप᳓थाँ अ᳓धि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -135,15 +135,15 @@ Hated by sinners, sprung from Gods, this Plant that turns the curse away Hath wa
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/02_yashcha_sApatnaH.md">
-<details open><summary><h3>०२ यश्च सापत्नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यश्च सापत्नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Both the curse that is a rival's, and the curse that is a sister's,  
 what a priest (? *brahmán*) from fury may curse—all that \[be\]  
 underneath our feet.
 
-##### Notes
+###### Notes
 *Sāpatná* perhaps here 'of a fellow wife,' and *jāmyā́s* perhaps 'of a  
 near female relative'; the comm. explains *jāmi* as "sister, but  
 connoting one's fellows (*sahajāta*)."
@@ -154,10 +154,10 @@ connoting one's fellows (*sahajāta*)."
 All curses of a rival, each curse of a female relative, Curse uttered by an augry priest, all these we tread beneath our feet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्च॑ साप॒त्नः श॒पथो॑ जा॒म्याः श॒पथ॑श्च॒ यः।  
-ब्र॒ह्मा यन्म॑न्यु॒तः शपा॒त्सर्वं॒ तन्नो॑ अधस्प॒दम् ॥
+य᳓श् च सापत्नः᳓ शप᳓थो जाम्याः᳓ शप᳓थश् च यः᳓ ।  
+ब्रह्मा᳓ य᳓न् मन्युतः᳓ श᳓पात् स᳓र्वं त᳓न् नो अधस्पद᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -224,15 +224,15 @@ All curses of a rival, each curse of a female relative, Curse uttered by an augr
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/03_divo_mUlamavatatam.md">
-<details open><summary><h3>०३ दिवो मूलमवततम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ दिवो मूलमवततम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. From the sky \[is\] the root stretched down, from off the earth  
 stretched up; with this, thousand-jointed (*-kā́ṇḍa*), do thou protect us  
 about on all sides.
 
-##### Notes
+###### Notes
 Compare xix. 32.3, where *darbha*-grass is the plant simllarly described  
 and used.
 </details>
@@ -242,10 +242,10 @@ and used.
 Spread on the surface of the earth, downward from heaven thy root depends: With this that hath a thousand joints keep thou us safe on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वो मूल॒मव॑ततं पृथि॒व्या अध्युत्त॑तम्।  
-तेन॑ स॒हस्र॑काण्डेन॒ परि॑ णः पाहि वि॒श्वतः॑ ॥
+दिवो᳓ मू᳓लम् अ᳓वततं पृथिव्या᳓ अ᳓ध्य् उ᳓त्ततम् ।  
+ते᳓न सह᳓स्रकाण्डेन प᳓रि णः पाहि विश्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -308,15 +308,15 @@ Spread on the surface of the earth, downward from heaven thy root depends: With 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/04_pari_mAm.md">
-<details open><summary><h3>०४ परि माम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ परि माम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Protect me about, my progeny, \[and\] what riches are ours; let not  
 the niggard get the better (*tṛ*) of us; let not hostile plotters get  
 the better of us.
 
-##### Notes
+###### Notes
 Our text reads at the beginning *párī ’mā́m*, with the majority of our  
 mss. (only P.p.m. W.K.Kp. are noted as not doing so); but *pári mā́m*,  
 which SPP. gives, and which all his authorities, as reported by him,  
@@ -333,10 +333,10 @@ that our **c** is in disorder.⌋
 Guard on all sides this woman, guard my children, us, and all our wealth! Let not malignity o'ercome, nor adversaries conquer us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ मां परि॑ मे प्र॒जां परि॑ णः पाहि॒ यद्धन॑म्।  
-अरा॑तिर्नो॒ मा ता॑री॒न्मा न॑स्तारि॒शुर॒भिमा॑तयः ॥
+प᳓रि मां᳓ प᳓रि मे प्रजां᳓ प᳓रि णः पाहि य᳓द् ध᳓नम् ।  
+अ᳓रातिर् नो मा᳓ तारीन् मा᳓ नस् तारिशु᳓र् अभि᳓मातयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -405,15 +405,15 @@ Guard on all sides this woman, guard my children, us, and all our wealth! Let no
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/007_shApamochanam/05_shaptArametu_shapatho.md">
-<details open><summary><h3>०५ शप्तारमेतु शपथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शप्तारमेतु शपथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let the curse go to the curser; our \[part\] is along with him that  
 is friendly (*suhā́rd*); of the eye-conjurer (*-mántra*), the unfriendly,  
 we crush in the ribs (*pṛṣṭí*).
 
-##### Notes
+###### Notes
 Nearly all our mss. (except P.M.K.), and part of SPP's, read in **b**  
 *suhā́t;* many also have in **d** *pṛṣṭhī́s*, but the distinction of *ṣṭ*  
 and *ṣṭh* is not clearly made in any of the mss. The comm. takes  
@@ -426,10 +426,10 @@ Griflith's note, and mine to xix. 45. 2.⌋
 Upon the curser fall his curse! Dwell we with him whose heart is true! We split the cruel villain's ribs whose evil eye bewitches us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒प्तार॑मेतु श॒पथो॒ यः सु॒हार्त्तेन॑ नः स॒ह।  
-चक्षु॑र्मन्त्रस्य दु॒र्हार्दः॑ पृ॒ष्टीरपि॑ शृणीमसि ॥
+शप्ता᳓रम् एतु शप᳓थो यः᳓ सुहा᳓र्त् ते᳓न नः सह᳓ ।  
+च᳓क्षुर्मन्त्रस्य दुर्हा᳓र्दः पृष्टी᳓र् अ᳓पि शृणीमसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

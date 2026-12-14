@@ -30,13 +30,13 @@ title = "००७ अध्यात्मम्"
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/01_sa_vA.md">
-<details open><summary><h3>०१ स वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ स वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. He verily was born of the day; of him the day was born.
 
-##### Notes
+###### Notes
 The Anukr. unaccountably ratifies the elision *áhno ‘j-*, instead of  
 restoring *aj-* and recognizing the pāda for what it is, eight  
 syllables.
@@ -47,9 +47,9 @@ syllables.
 स वा अह्नो॑ऽजायत॒ तस्मा॒दह॑रजायत ॥२९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अह्नो॑ऽजायत॒ तस्मा॒दह॑रजायत ॥
+स᳓ वा᳓ अ᳓ह्नो ऽजायत त᳓स्माद् अ᳓हर् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -106,13 +106,13 @@ syllables.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/02_sa_vai.md">
-<details open><summary><h3>०२ स वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ स वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. He verily was born of the night; of him the night was born.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -120,9 +120,9 @@ syllables.
 स वै रात्र्या॑ अजायत॒ तस्मा॒द् रात्रि॑रजायत ॥३०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै रात्र्या॑ अजायत॒ तस्मा॒द्रात्रि॑रजायत ॥
+स᳓ वै᳓ रा᳓त्र्या अजायत त᳓स्माद् रा᳓त्रिर् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -179,14 +179,14 @@ syllables.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/03_sa_vA.md">
-<details open><summary><h3>०३ स वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. He verily was born of the atmosphere; of him the atmosphere was  
 born.
 
-##### Notes
+###### Notes
 The verse lacks four syllables, instead of two, of the twenty-four that  
 make a *gāyatrī*.
 </details>
@@ -196,9 +196,9 @@ make a *gāyatrī*.
 स वा अ॒न्तरि॑क्षादजायत॒ तस्मा॑द॒न्तरि॑क्षमजायत ॥३१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अ॒न्तरि॑क्षादजायत॒ तस्मा॑द॒न्तरि॑क्षमजायत ॥
+स᳓ वा᳓ अन्त᳓रिक्षाद् अजायत त᳓स्माद् अन्त᳓रिक्षम् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -255,13 +255,13 @@ make a *gāyatrī*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/04_sa_vai.md">
-<details open><summary><h3>०४ स वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ स वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. He verily was born of Vāyu (wind); of him Vāyu was born.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -269,9 +269,9 @@ make a *gāyatrī*.
 स वै वा॒योर॑जायत॒ तस्मा॑द् वा॒युर॑जायत ॥३२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै वा॒योर॑जायत॒ तस्मा॑द्वा॒युर॑जायत ॥
+स᳓ वै᳓ वायो᳓र् अजायत त᳓स्माद् वायु᳓र् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -328,13 +328,13 @@ make a *gāyatrī*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/05_sa_vai.md">
-<details open><summary><h3>०५ स वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ स वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. He verily was born of the sky; out of him the sky was born.
 
-##### Notes
+###### Notes
 Here again the Anukr. requires us to read *divò ‘j-*.
 </details>
 
@@ -343,9 +343,9 @@ Here again the Anukr. requires us to read *divò ‘j-*.
 स वै दि॒वोऽजायत॒ तस्मा॒द् द्यौरध्य॑जायत ॥३३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै दि॒वो᳡जा॑यत॒ तस्मा॒द्द्यौरधि॑ अजायत ॥
+स᳓ वै᳓ दिवो᳓ ऽजायत त᳓स्माद् द्यौ᳓र् अ᳓धि अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -403,13 +403,13 @@ Here again the Anukr. requires us to read *divò ‘j-*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/06_sa_vai.md">
-<details open><summary><h3>०६ स वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. He verily was born of the quarters; of him the quarters were born.
 
-##### Notes
+###### Notes
 Here we are to make both elisions, in **a** and **b**.
 </details>
 
@@ -418,9 +418,9 @@ Here we are to make both elisions, in **a** and **b**.
 स वै दि॒ग्भ्योऽजायत॒ तस्मा॒द् दिशोऽजायन्त ॥३४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै दि॒ग्भ्यो᳡जा॑यत॒ तस्मा॒द्दिशो᳡जायन्त ॥
+स᳓ वै᳓ दिग्भ्यो᳓ ऽजायत त᳓स्माद् दि᳓शो ऽजायन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -477,13 +477,13 @@ Here we are to make both elisions, in **a** and **b**.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/07_sa_vai.md">
-<details open><summary><h3>०७ स वै ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ स वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. He verily was born of the earth; of him the earth was born.
 
-##### Notes
+###### Notes
 Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 </details>
 
@@ -492,9 +492,9 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 स वै भूमे॑रजायत॒ तस्मा॒द् भूमि॑रजायत ॥३५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै भूमे॑रजायत॒ तस्मा॒द्भूमि॑रजायत ॥
+स᳓ वै᳓ भू᳓मेर् अजायत त᳓स्माद् भू᳓मिर् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -551,13 +551,13 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/08_sa_vA.md">
-<details open><summary><h3>०८ स वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ स वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. He verily was born of fire; of him fire was born.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -565,9 +565,9 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 स वा अ॒ग्नेर॑जायत॒ तस्मा॑द॒ग्निर॑जायत ॥३६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अ॒ग्नेर॑जायत॒ तस्मा॑द॒ग्निर॑जायत ॥
+स᳓ वा᳓ अग्ने᳓र् अजायत त᳓स्माद् अग्नि᳓र् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -624,13 +624,13 @@ Nearly all our mss. (all save Bp.D.R.) accent *bhūmés* and *bhūmís*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/09_sa_vA.md">
-<details open><summary><h3>०९ स वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ स वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. He verily was born of the waters; of him the waters were born.
 
-##### Notes
+###### Notes
 The metrical description is the same as that of vs. 34, and with the  
 same lack of good reason (the mss. read *sa vā adbhya ṛgbhyaḥ  
 sāmnyuṣṇiganuṣṭubhāu*, which is senseless, and should doubtless be  
@@ -642,9 +642,9 @@ emended to *-uṣṇihāu*).
 स वा अ॒द्भ्योऽजायत॒ तस्मा॒दापो॑ऽजायन्त ॥३७॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा अ॒द्भ्यो᳡जा॑यत॒ तस्मा॒दापो॑ऽजायन्त ॥
+स᳓ वा᳓ अद्भ्यो᳓ ऽजायत त᳓स्माद् आ᳓पो ऽजायन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -701,14 +701,14 @@ emended to *-uṣṇihāu*).
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/10_sa_vA.md">
-<details open><summary><h3>१० स वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१० स वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. He verily was born of the verses (*ṛ́c*); of him the verses were  
 born.
 
-##### Notes
+###### Notes
 As to the meter, see the note to the preceding verse.
 </details>
 
@@ -717,9 +717,9 @@ As to the meter, see the note to the preceding verse.
 स वा ऋ॒ग्भ्योऽजायत॒ तस्मा॒दृचो॑ऽजायन्त ॥३८॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वा ऋ॒ग्भ्यो᳡जा॑यत॒ तस्मा॒दृचो॑ऽजायन्त ॥
+स᳓ वा᳓ ऋग्भ्यो᳓ ऽजायत त᳓स्माद् ऋ᳓चो ऽजायन्त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -776,13 +776,13 @@ As to the meter, see the note to the preceding verse.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/11_sa_vai.md">
-<details open><summary><h3>११ स वै ...{Loading}...</h3></summary>
+<details open><summary><h6>११ स वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. He verily was born of the sacrifice; of him the sacrifice was born.
 
-##### Notes
+###### Notes
 The Anukr., as above, forces the elision *yajñò ‘j-*.
 </details>
 
@@ -791,9 +791,9 @@ The Anukr., as above, forces the elision *yajñò ‘j-*.
 स वै य॒ज्ञाद॑जायत॒ तस्मा॑द् य॒ज्ञोऽजायत ॥३९॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वै य॒ज्ञाद॑जायत॒ तस्मा॑द्य॒ज्ञो᳡जा॑यत ॥
+स᳓ वै᳓ यज्ञा᳓द् अजायत त᳓स्माद् यज्ञो᳓ ऽजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -850,14 +850,14 @@ The Anukr., as above, forces the elision *yajñò ‘j-*.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/12_sa_yajnastasya.md">
-<details open><summary><h3>१२ स यज्ञस्तस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ स यज्ञस्तस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. He is the sacrifice; his is the sacrifice; he \[is\] made the head  
 of the sacrifice.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -865,9 +865,9 @@ of the sacrifice.
 स य॒ज्ञस्तस्य॑ य॒ज्ञः स य॒ज्ञस्य॒ शिर॑स्कृ॒तम्॥४०॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स य॒ज्ञस्तस्य॑ य॒ज्ञः स य॒ज्ञस्य॒ शिर॑स्कृ॒तम् ॥
+स᳓ यज्ञ᳓स् त᳓स्य यज्ञः᳓ स᳓ यज्ञ᳓स्य शि᳓रस् कृत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -925,13 +925,13 @@ of the sacrifice.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/13_sa_stanayati.md">
-<details open><summary><h3>१३ स स्तनयति ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ स स्तनयति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. He thunders; he lightens; he indeed hurls the stone.
 
-##### Notes
+###### Notes
 That is, the thunderbolt. The second pāda is one of the examples under  
 Prāt. iii. 36.
 </details>
@@ -941,9 +941,9 @@ Prāt. iii. 36.
 स स्त॑नयति॒ स वि द्यो॑तते॒ स उ॒ अश्मा॑नमस्यति ॥४१॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स स्त॑नयति॒ स वि द्यो॑तते॒ स उ॒ अश्मा॑नमस्यति ॥
+स᳓ स्तनयति स᳓ वि᳓ द्योतते स᳓ उ अ᳓श्मानम् अस्यति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -959,7 +959,7 @@ Prāt. iii. 36.
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - द्योतते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सः᳓
-- ऊं᳓
+- ऊं
 - अ᳓श्मानम् (उणा॰ ४.१४६ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अस्यति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -1002,14 +1002,14 @@ Prāt. iii. 36.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/14_pApAya_vA.md">
-<details open><summary><h3>१४ पापाय वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ पापाय वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. Either for the evil \[man\] or for the excellent; for man or for  
 Asura.
 
-##### Notes
+###### Notes
 'For,' i.e. 'at,' ⌊taking the verse as a continuation of 41⌋.
 </details>
 
@@ -1018,9 +1018,9 @@ Asura.
 पा॒पाय॑ वा भ॒द्राय॑ वा पुरु॑षा॒यासु॑राय वा ॥४२॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒पाय॑ वा भ॒द्राय॑ वा॒ पुरु॑षा॒यासु॑राय वा ॥
+पापा᳓य वा भद्रा᳓य वा पु᳓रुषाया᳓सुराय वा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1071,20 +1071,20 @@ Asura.
 
 ## १५ यद्वा कृणोष्योषधीर्यद्वा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/007_adhyAtmam/15_yadvA_kRNoShyoShadhIryadvA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓द्वा कृणो᳓ष्यो᳓षधीर्य᳓द्वा वर्षसि भद्र᳓या य᳓द्वा जन्य᳓म᳓वीवृधः ॥
+य᳓द्वा कृणो᳓ष्यो᳓षधीर्य᳓द्वा व᳓र्षसि भद्र᳓या य᳓द्वा जन्य᳓म᳓वीवृधः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/15_yadvA_kRNoShyoShadhIryadvA.md">
-<details open><summary><h3>१५ यद्वा कृणोष्योषधीर्यद्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यद्वा कृणोष्योषधीर्यद्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. Either when thou makest the herbs, or when thou rainest excellently,  
 or when thou hast increased him of the people (? *janyá*).
 
-##### Notes
+###### Notes
 This appears to be the only example known of the accent *janyá* instead  
 of *jánya*, and how little authoritative it is may be inferred from the  
 fact that all our mss. leave *avīvṛdhas* unaccented after it. Our text  
@@ -1098,9 +1098,9 @@ latter he also emends to *áv-*.⌋
 यद् वा॑ कृ॒णोष्योष॑धी॒र्यद् वा॒ वर्ष॑सि भ॒द्रया॒ यद् वा॑ ज॒न्यमवी॑वृधः ॥४३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा॑ कृ॒णोष्योष॑धी॒र्यद्वा॑ वर्षसि भ॒द्रया॒ यद्वा॑ ज॒न्यमवी॑वृधः ॥
+य᳓द् वा कृणो᳓ष्य् ओ᳓षधीर् य᳓द् वा व᳓र्षसि भद्र᳓या य᳓द् वा जन्य᳓म् अ᳓वीवृधः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1162,14 +1162,14 @@ latter he also emends to *áv-*.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/16_tAvAMste_maghavanmahimopo.md">
-<details open><summary><h3>१६ तावांस्ते मघवन्महिमोपो ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ तावांस्ते मघवन्महिमोपो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. Such, O bountiful one, is thy greatness; and thine, too (*úpa*), are  
 a hundred bodies.
 
-##### Notes
+###### Notes
 There is no difficulty in counting the verse into 16 syllables, as  
 required by the Anukr. ⌊It reads naturally as 9 + 8.⌋
 </details>
@@ -1179,9 +1179,9 @@ required by the Anukr. ⌊It reads naturally as 9 + 8.⌋
 तावां॑स्ते मघवन् महि॒मोपो॑ ते त॒न्वः श॒तम्॥४४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तावां॑स्ते मघवन्महि॒मोपो॑ ते त॒न्वः᳡ श॒तम् ॥
+ता᳓वांस् ते मघवन् महिमो᳓पो ते तन्वः᳙ शत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1239,14 +1239,14 @@ required by the Anukr. ⌊It reads naturally as 9 + 8.⌋
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/007_adhyAtmam/17_upo_te.md">
-<details open><summary><h3>१७ उपो ते ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ उपो ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 45. Thine, too, are two billions, \[many\] billions (?); or else thou  
 art a hundred million.
 
-##### Notes
+###### Notes
 The translation implies the readings *bádve bádvāni*, which, on account  
 of the accent, seem probably meant by the mss., which vary between  
 *bádhv-, báddh-, báddhv-;* K. reads *baddhve vádvāni*, D. *báddhe  
@@ -1270,9 +1270,9 @@ gāyatrī.*\]
 उपो॑ ते॒ बध्वे॒ बद्धा॑नि॒ यदि॒ वासि॒ न्यर्बुदम्॥४५॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपो॑ ते॒ बध्वे॒ बद्धा॑नि॒ यदि॒ वासि॒ न्य᳡र्बुदम् ॥
+उ᳓पो ते ब᳓ध्वे ब᳓द्धानि य᳓दि वा᳓सि न्य᳙र्बुदम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

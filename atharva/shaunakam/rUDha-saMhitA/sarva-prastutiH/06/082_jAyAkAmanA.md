@@ -46,15 +46,15 @@ A charm to win a bride
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/01_AgachChata_Agatasya.md">
-<details open><summary><h3>०१ आगच्छत आगतस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आगच्छत आगतस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I take the name of the arriving, the arrived, the coming one; Indra  
 the Vritra-slayer I win (*van*), him of the Vasus, of a hundred-fold  
 power.
 
-##### Notes
+###### Notes
 The construction of *van* with a genitive is apparently elsewhere  
 unknown, and is of doubtful sense. Ppp. has instead *rājño* 'of the  
 king,' which makes the correctness of *vanve* very doubtful. Ppp. also  
@@ -69,10 +69,10 @@ combines *āgachatā ”gatasya* in **a**. The comm. reads at the end
 I call the name of him who comes, hath come, and still draws- nigh to us. Foe-slaying Indra's name I love, the Vasus' friend with hundred powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒गच्छ॑त॒ आग॑तस्य॒ नाम॑ गृह्णाम्याय॒तः।  
-इन्द्र॑स्य वृत्र॒घ्नो व॑न्वे वास॒वस्य॑ श॒तक्र॑तोः ॥
+आग᳓छत आ᳓गतस्य ना᳓म गृह्णाम्य् आयतः᳓ ।  
+इ᳓न्द्रस्य वृत्रघ्नो᳓ वन्वे वासव᳓स्य शत᳓क्रतोः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -157,14 +157,14 @@ I call the name of him who comes, hath come, and still draws- nigh to us. Foe-sl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/02_yena_sUryAm.md">
-<details open><summary><h3>०२ येन सूर्याम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ येन सूर्याम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. By what road the Aśvins carried Sūryā, daughter of Savitar, by that,  
 Bhaga said to me, do thou bring a wife.
 
-##### Notes
+###### Notes
 In **b**, *aśvíno ”hátus* is perhaps better to be taken apart to  
 *aśvínā: ā-ūhátus*, but the *pada*-text has no **ā**. ⌊Cf. Bergaigne,  
 *Rel. Véd.*, ii. 486-7.⌋
@@ -175,10 +175,10 @@ In **b**, *aśvíno ”hátus* is perhaps better to be taken apart to
 Thus Bhaga spake to me: Let him bring thee a consort by the path. Whereon the Asvins brought the bride Surya the child of Savitar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ सू॒र्यां सा॑वि॒त्रीम॒श्विनो॒हतुः॑ प॒था।  
-तेन॒ माम॑ब्रवी॒द्भगो॑ जा॒यामा व॑हता॒दिति॑ ॥
+ये᳓न सूर्यां᳓ सावित्री᳓म् अश्वि᳓नोह᳓तुः पथा᳓ ।  
+ते᳓न मा᳓म् अब्रवीद् भ᳓गो जया᳓म् आ᳓ वहताद् इ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -271,14 +271,14 @@ Thus Bhaga spake to me: Let him bring thee a consort by the path. Whereon the As
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/082_jAyAkAmanA/03_yaste-nkusho_vasudAno.md">
-<details open><summary><h3>०३ यस्तेऽङ्कुशो वसुदानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्तेऽङ्कुशो वसुदानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The good-giving, great, golden hook that is thine, O Indra—with that,  
 O lord of might (*śácī-*), assign thou a wife to me who seek a wife.
 
-##### Notes
+###### Notes
 Ppp. retains the *a* of *an̄kuśas*, and has, for **d**, *tvaṁ dhehi  
 śatakrato*. The comm. reads, in **a**, *vasudhānas*.  
   
@@ -291,10 +291,10 @@ hymn; the old Anukr. says: *ekatriṅśakam aṣṭamaṁ vadanti*.
 Great, Indra. is that hook of thine, bestowing treasure, wrought of gold: Therewith, O Lord of Might, bestow a wife on me who long to wed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ऽङ्कु॒शो व॑सु॒दानो॑ बृ॒हन्नि॑न्द्र हिर॒ण्ययः॑।  
-तेना॑ जनीय॒ते जा॒यां मह्यं॑ धेहि शचीपते ॥
+य᳓स् ते ऽङ्कुशो᳓ वसुदा᳓नो बृह᳓न्न् इन्द्र हिरण्य᳓यः ।  
+ते᳓ना जनीयते᳓ जायां᳓ म᳓ह्यं धेहि शचीपते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

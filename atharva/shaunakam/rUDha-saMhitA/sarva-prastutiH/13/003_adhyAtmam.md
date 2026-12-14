@@ -53,10 +53,10 @@ A glorification of Rohita. with a malediction on the man who wrongs a Brahman
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/01_ya_ime.md">
-<details open><summary><h3>०१ य इमे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ य इमे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. He who generated these two, heaven-and-earth; who clothes himself in  
 existences, making them a garment (*drā́pi*); in whom abide the six wide  
 directions, toward which he, the flying one, looks all abroad—against  
@@ -64,7 +64,7 @@ that god, angered, \[is\] this offense (*ā́gas*); whoso scathes a Brahman
 that knows thus, do thou, O ruddy one, make him quake, destroy him;  
 fasten on the fetters of the Brahman-scather.
 
-##### Notes
+###### Notes
   
   
   
@@ -89,12 +89,12 @@ the laying on of fetters; and Bloomfield suggests that the whole hymn
 He who engendered these, the earth and heaven, who made the worlds the mantle that he weareth, In whom abide the six wide-spreading regions through which the Bird's keen vision penetrateth, This God is wroth offended by the sinner who wrongs the Brahman who hath gained this knowledge Agitate him, O Rohita; destroy him: entangle in thy snares the Braman's tyrant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॒मे द्यावा॑पृथि॒वी ज॒जान॒ यो द्रापिं॑ कृ॒त्वा भुव॑नानि॒ वस्ते॑।  
-यस्मि॑न्क्षि॒यन्ति॑ प्र॒दिशः॒ षडु॒र्वीर्याः प॑त॒ङ्गो अनु॑ वि॒चाक॑शीति।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓ इमे᳓ द्या᳓वापृथिवी᳓ जजा᳓न यो᳓ द्रा᳓पिम् कृत्वा᳓ भु᳓वनानि व᳓स्ते ।  
+य᳓स्मिन् क्षिय᳓न्ति प्रदि᳓शः ष᳓ड् उर्वी᳓र् याः᳓ पतङ्गो᳓ अ᳓नु विचा᳓कशीति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -184,14 +184,14 @@ He who engendered these, the earth and heaven, who made the worlds the mantle th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/02_yasmAdvAtA_RtuthA.md">
-<details open><summary><h3>०२ यस्माद्वाता ऋतुथा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यस्माद्वाता ऋतुथा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. From whom the winds in their season go purifying (*pū*), out of whom  
 the oceans flow forth—against that god etc. etc.
 
-##### Notes
+###### Notes
 With **b** compare 1. 42 **d**. The verse (10 + 11: 44 = 65) has one  
 more syllable than a regular *aṣṭi*, as the Anukr. notices. ⌊The longer  
 grammatical equivalent of *vā́tās* would improve the rhythm.⌋
@@ -202,11 +202,11 @@ grammatical equivalent of *vā́tās* would improve the rhythm.⌋
 He from whom winds blow pure in ordered season, from whom the seas flow forth in all directions, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒द्वाता॑ ऋतु॒था पव॑न्ते॒ यस्मा॑त्समु॒द्रा अधि॑ वि॒क्षर॑न्ति।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓स्माद् वा᳓ता ऋतुथा᳓ प᳓वन्ते य᳓स्मात् समुद्रा᳓ अ᳓धि विक्ष᳓रन्ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -285,14 +285,14 @@ He from whom winds blow pure in ordered season, from whom the seas flow forth in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/03_yo_mArayati.md">
-<details open><summary><h3>०३ यो मारयति ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यो मारयति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Who causes to die \[and\] causes to breathe; from whom all existences  
 breathe—against that god etc. etc.
 
-##### Notes
+###### Notes
 An exact *aṣṭi* (9 + 11: 44 = 64).
 </details>
 
@@ -301,11 +301,11 @@ An exact *aṣṭi* (9 + 11: 44 = 64).
 He who takes life away, he who bestows it; from whom comes breath to every living creature, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो मा॒रय॑ति प्रा॒णय॑ति॒ यस्मा॑त्प्रा॒णन्ति॒ भुव॑नानि॒ विश्वा॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+यो᳓ मार᳓यति प्राण᳓यति य᳓स्मात् प्राण᳓न्ति भु᳓वनानि वि᳓श्वा ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -383,14 +383,14 @@ He who takes life away, he who bestows it; from whom comes breath to every livin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/04_yaH_prANena.md">
-<details open><summary><h3>०४ यः प्राणेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यः प्राणेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Who gratifies heaven-and-earth with breath; who fills the belly of  
 the ocean with respiration—against that god etc. etc.
 
-##### Notes
+###### Notes
 The meter is correctly enough described by the Anukr. The omission of  
 either *apānena* or *samudrasya* would rectify the meter of **b**.
 </details>
@@ -400,11 +400,11 @@ either *apānena* or *samudrasya* would rectify the meter of **b**.
 Who with the breath he draws sates earth and heaven, with expiration fills the ocean's belly, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्राणे॑न॒ द्यावा॑पृथि॒वी त॒र्पय॑त्यपा॒नेन॑ समु॒द्रस्य॑ ज॒ठरं॒ यः पिप॑र्ति।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+यः᳓ प्रा᳓णेन द्या᳓वापृथिवी᳓ तर्प᳓यत्य् अपाने᳓न समुद्र᳓स्य जठ᳓रं यः᳓ पि᳓पर्ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -485,16 +485,16 @@ Who with the breath he draws sates earth and heaven, with expiration fills the o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/05_yasminvirATparameShThI_prajApatiragnirvaishvAna.md">
-<details open><summary><h3>०५ यस्मिन्विराट्परमेष्ठी प्रजापतिरग्निर्वैश्वानरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्मिन्विराट्परमेष्ठी प्रजापतिरग्निर्वैश्वानरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. In whom is set (*śritá*) Virāj, the most exalted one, Prajāpati, Agni  
 Vāiśvānara with the series (*pan̄ktí*); who took to himself the breath of  
 the lofty one, the brilliancy of the loftiest one—against that god etc.  
 etc.
 
-##### Notes
+###### Notes
 We had nearly the same combination of divine personages above in viii.  
 5. 10 **c, d**; and the *pan̄kti* here perhaps corresponds to the 'all  
 the seers' there. The verse, of very irregular meter (12 + 12: 15: 44 =  
@@ -506,12 +506,12 @@ the seers' there. The verse, of very irregular meter (12 + 12: 15: 44 =
 In whom Viraj, Prajapati, Parameshthin, Agni Vaisvanara abide with Pankti, He who hath taken to himself the breathing of the Supreme, the vigour of the Highest, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्वि॒राट्प॑रमे॒ष्ठी प्र॒जाप॑तिर॒ग्निर्वै॑श्वान॒रः स॒ह प॒ङ्क्त्या श्रि॒तः।  
-यः पर॑स्य प्रा॒णं प॑र॒मस्य॒ तेज॑ आद॒दे।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓स्मिन् विरा᳓ट् परमेष्ठी᳓ प्रजा᳓पतिर् अग्नि᳓र् वैश्वानरः᳓ सह᳓ पङ्क्त्या᳓ श्रितः᳓ ।  
+यः᳓ प᳓रस्य प्राणं᳓ परम᳓स्य ते᳓ज आददे᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -598,16 +598,16 @@ In whom Viraj, Prajapati, Parameshthin, Agni Vaisvanara abide with Pankti, He wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/06_yasminShaDurvIH_pancha.md">
-<details open><summary><h3>०६ यस्मिन्षडुर्वीः पञ्च ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यस्मिन्षडुर्वीः पञ्च ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Upon whom are set (*śritá*) the six wide \[spaces\], the five  
 quarters, the four waters, the three syllables (? *akṣára*) of the  
 sacrifice; who, angered, looked with his eye between the two firmaments  
 (*ródaṣī*)—against that god etc. etc.
 
-##### Notes
+###### Notes
 All our mss. read at end of **b** *akṣárā* (not *-rāḥ*), doubtless under  
 the influence of the ordinary use of *akṣára* as neuter. The omission in  
 **c** of *cākṣuṣā* would better both sense and meter. The verse as best  
@@ -623,12 +623,12 @@ ceremony of the "water-thunderbolts": cf. introd. to x. 5.⌋
 On whom rest six expenses and five regions, four waters, and three syllables of worship, He who hath looked between both spheres in anger, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॒न्षडु॒र्वीः पञ्च॒ दिशो॒ अधि॑श्रि॒ताश्चत॑स्र॒ आपो॑ य॒ज्ञस्य॒ त्रयो॒ऽक्षराः॑।  
-यो अ॑न्त॒रा रोद॑सी क्रु॒द्धश्चक्षु॒षैक्ष॑त।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓स्मिन् ष᳓ड् उर्वीः᳓ प᳓ञ्च दि᳓शो अ᳓धिश्रिता᳓श् च᳓तस्र आ᳓पो यज्ञ᳓स्य त्र᳓यो ऽक्ष᳓राः ।  
+यो᳓ अन्तरा᳓ रो᳓दसी क्रुद्ध᳓श् च᳓क्षुषै᳓क्षत ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मण᳓म् जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -718,15 +718,15 @@ On whom rest six expenses and five regions, four waters, and three syllables of 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/07_yo_annAdo.md">
-<details open><summary><h3>०७ यो अन्नादो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यो अन्नादो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Who became food-eater, lord of food, and also Brahmaṇaspati (lord of  
 worship); who is and shall be lord of existence—against that god etc.  
 etc.
 
-##### Notes
+###### Notes
   
   
   
@@ -745,12 +745,12 @@ note to vs. 6 for use by Kāuś.⌋
 He who, consuming food, became its master, the Lord of Prayer, the Regent of Devotion, The world's Lord, present and to be hereafter, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑न्ना॒दो अन्न॑पतिर्ब॒भूव॒ ब्रह्म॑ण॒स्पति॑रु॒त यः।  
-भू॒तो भ॑वि॒ष्यद्भुव॑नस्य॒ यस्पतिः॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+यो᳓ अन्नादो᳓ अ᳓न्नपतिर् बभू᳓व ब्र᳓ह्मणस् प᳓तिर् उत᳓ यः᳓ ।  
+भूतो᳓ भविष्य᳓त् भु᳓वनस्य य᳓स् प᳓तिः ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -834,14 +834,14 @@ He who, consuming food, became its master, the Lord of Prayer, the Regent of Dev
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/08_ahorAtrairvimitaM_triMshadangam.md">
-<details open><summary><h3>०८ अहोरात्रैर्विमितं त्रिंशदङ्गम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अहोरात्रैर्विमितं त्रिंशदङ्गम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. He who measures out the thirteenth month, fabricated (*vi-mā*) of  
 days-and-nights, having thirty members—against that god etc. etc.
 
-##### Notes
+###### Notes
 The verse (6 × 11 = 66) lacks two syllables of a full *atyaṣṭi* (68  
 syll.).
 </details>
@@ -851,11 +851,11 @@ syll.).
 He who metes out the thirteenth month, constructed with days and nights, containing thirty members, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्रैर्विमि॑तं त्रिं॒शद॑ङ्गं त्रयोद॒शं मासं॒ यो नि॒र्मिमी॑ते।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+अहोरात्रै᳓र् वि᳓मितं त्रिंश᳓दङ्गं त्रयोदशं᳓ मा᳓सं यो᳓ निर्मि᳓मीते ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -934,15 +934,15 @@ He who metes out the thirteenth month, constructed with days and nights, contain
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/09_kRShNaM_niyAnam.md">
-<details open><summary><h3>०९ कृष्णं नियानम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ कृष्णं नियानम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Black the descent, the yellow eagles, clothing themselves in waters,  
 fly up to the sky; they have come hither from the seat of  
 righteousness—against that god etc. etc.
 
-##### Notes
+###### Notes
 The first three pādas are RV. i. 164. 47 **a-c**, found also twice  
 above, as vi. 22. 1; ix. 10. 22. The verse (7 × 11 = 77) is accurately  
 described by the Anukr. It, with a good part of those that follow  
@@ -954,12 +954,12 @@ described by the Anukr. It, with a good part of those that follow
 Dark the descent; the strong-winged birds are golden: they fly aloft to heaven, enrobed in waters. They have come hither from the seat of Order, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒ष्णं नि॒यानं॒ हर॑यः सुप॒र्णा अ॒पो वसा॑ना॒ दिव॒मुत्प॑तन्ति।  
-त आव॑वृत्र॒न्त्सद॑नादृ॒तस्य॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+कृष्णं᳓ निया᳓नं ह᳓रयः सुपर्णा᳓ अपो᳓ व᳓साना दि᳓वम् उ᳓त् पतन्ति ।  
+त᳓ आ᳓ववृत्रन्त् स᳓दनाद् ऋत᳓स्य ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1045,16 +1045,16 @@ Dark the descent; the strong-winged birds are golden: they fly aloft to heaven, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/10_yatte_chandram.md">
-<details open><summary><h3>१० यत्ते चन्द्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० यत्ते चन्द्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. What of thee, O Kaśyapa, is bright (*candrá*), full of shining  
 (*rocanā́vant*), what that is combined (*saṁhitá*), splendid (*puṣkalá*),  
 of wondrous light, in which seven suns are set (*ā́rpita*)  
 together—against that god etc. etc.
 
-##### Notes
+###### Notes
 One of our mss. (T.: ⌊and perhaps also M.⌋) ⌊and one of SPP's⌋ accent  
 *púṣkalam* (like *púṣkara*) in **b**. All ⌊of W's and of SPP's⌋ agree in  
 the anomalous and probably incorrect accent *saṁhitám*. ⌊C.f., however,  
@@ -1073,12 +1073,11 @@ division-sign of rocaná॰vat in **a**.
 What silver. Kasyapa, thou hast refulgent, what brightly-shining lotus-flower collected, Wherein are gathered seven Suns together, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ च॒न्द्रं क॑श्यप रोच॒नाव॒द्यत्सं॑हि॒तं पु॑ष्क॒लं चि॒त्रभा॑नु॒।  
-यस्मि॒न्त्सूर्या॒ आर्पि॑ताः स॒प्त सा॒कम्।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓त् ते चन्द्रं᳓ कश्यप रोचना᳓वद् य᳓त् संहितं᳓ पुष्कलं᳓ चित्र᳓भानु य᳓स्मिन्त् सू᳓र्या आ᳓र्पिताः सप्त᳓ साक᳓म् ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1164,15 +1163,15 @@ What silver. Kasyapa, thou hast refulgent, what brightly-shining lotus-flower co
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/11_bRhadenamanu_vaste.md">
-<details open><summary><h3>११ बृहदेनमनु वस्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>११ बृहदेनमनु वस्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The *bṛhát* dresses itself in him in front; the *rathaṁtará* accepts  
 \[him\] behind: \[both\] clothing themselves always in light  
 unremittingly—against that god etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1180,12 +1179,12 @@ unremittingly—against that god etc. etc.
 In front the Brihat-Saman is his mantle, and from behind Rathantara enfolds him, Ever with care robing themselves in splendour. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हदे॑न॒मनु॑ वस्ते पु॒रस्ता॑द्रथन्त॒रं प्रति॑ गृह्णाति प॒श्चात्।  
-ज्योति॒र्वसा॑ने॒ सद॒मप्र॑मादम्।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+बृह᳓द् एनम् अ᳓नु वस्ते पुर᳓स्ताद् रथंतरं᳓ प्र᳓ति गृह्णाति पश्चा᳓त् ।  
+ज्यो᳓तिर् व᳓साने स᳓दम् अ᳓प्रमादम् ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1270,15 +1269,15 @@ In front the Brihat-Saman is his mantle, and from behind Rathantara enfolds him,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/12_bRhadanyataH_paxa.md">
-<details open><summary><h3>१२ बृहदन्यतः पक्ष ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ बृहदन्यतः पक्ष ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The *bṛhát* was his wing on the one side, *rathaṁtará* on the  
 other, \[both\] of like strength, of like motion (? *sadhryàñc*), when  
 the gods generated the ruddy one—against that god etc. etc.
 
-##### Notes
+###### Notes
 This verse counts 77 syllables, as required, but is irregular (9 + 13:  
 11: 44).
 </details>
@@ -1288,12 +1287,12 @@ This verse counts 77 syllables, as required, but is irregular (9 + 13:
 One of his wings was Brihat, and the other Rathantarr., vigorous with one same purpose, What time the Gods gave Rohita his being. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॒हद॒न्यतः॑ प॒क्ष आसी॑द्रथन्त॒रम॒न्यतः॒ सब॑ले स॒ध्रीची॑।  
-यद्रोहि॑त॒मज॑नयन्त दे॒वाः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+बृह᳓द् अन्य᳓तः पक्ष᳓ आ᳓सीद् रथंतर᳓म् अन्य᳓तः स᳓बले सध्री᳓ची ।  
+य᳓द् रो᳓हितम् अ᳓जनयन्त देवाः᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1368,28 +1367,28 @@ One of his wings was Brihat, and the other Rathantarr., vigorous with one same p
 
 ## १३ स वरुणः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/003_adhyAtmam/13_sa_varuNaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 +++([Generality](/devaH/meta/generality/) of Gods इति स्मारयति।)+++
 
 स᳓ व᳓रुणः साय᳓म् अग्नि᳓र् भवति, स᳓ मित्रो᳓ भवति प्रात᳓र् उद्य᳓न्।  
 स᳓ सविता᳓ भूत्वा᳓ ऽन्त᳓रिक्षेण याति, स᳓ इ᳓न्द्रो भूत्वा᳓ तपति मध्यतो᳓ दि᳓वम्।  
 त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो - य᳓ एवं᳓ +++(मन्त्रस्य)+++ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति+++(=हिनस्ति)+++।  
-उ᳓द्-वेपय रोहित! प्र᳓ क्षिणीहि, ब्र᳓ह्मज्य᳓स्य+++(=ब्रह्महिंसकस्य)+++ प्र᳓ति मुञ्च पा᳓शान् ।।१३।।
+उ᳓द्-वेपय रोहित! प्र᳓ क्षिणीहि, ब्रह्मज्य᳓स्य+++(=ब्रह्महिंसकस्य)+++ प्र᳓ति मुञ्च पा᳓शान् ।।१३।।
 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/13_sa_varuNaH.md">
-<details open><summary><h3>१३ स वरुणः ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ स वरुणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. This Agni becomes Varuṇa in the evening; in the morning, rising, he  
 becomes Mitra; he, having become Savitar, goes through the atmosphere;  
 he, having become Indra, burns (*tap*) through the midst of the  
 sky.—Against that god etc. etc.
 
-##### Notes
+###### Notes
 Or (**a**) 'he becomes Varuṇa at evening \[and\] Agni' (so Henry: cf.  
 Ludwig). The verse is very irregular, but can be made to count a  
 *vikṛti* (92 syll.).
@@ -1400,12 +1399,12 @@ Ludwig). The verse is very irregular, but can be made to count a
 At evening he is Varuna and Agni, ascending in the morning he is Mitra. As Savitar, he moves through air's mid region, as Indra warms- the heavens from the centre. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स वरु॑णः सा॒यम॒ग्निर्भ॑वति॒ स मि॒त्रो भ॑वति प्रा॒तरु॒द्यन्।  
-स स॑वि॒ता भू॒त्वान्तरि॑क्षेण याति॒ स इन्द्रो॑ भू॒त्वा त॑पति मध्य॒तो दिव॑म्।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+स᳓ व᳓रुणः साय᳓म् अग्नि᳓र् भवति स᳓ मित्रो᳓ भवति प्रात᳓र् उद्य᳓न् ।  
+स᳓ सविता᳓ भूत्वा᳓न्त᳓रिक्षेण याति स᳓ इ᳓न्द्रो भूत्वा᳓ तपति मध्यतो᳓ दि᳓वम् ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1498,15 +1497,15 @@ At evening he is Varuna and Agni, ascending in the morning he is Mitra. As Savit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/14_sahasrAhNyaM_viyatAvasya.md">
-<details open><summary><h3>१४ सहस्राह्ण्यं वियतावस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ सहस्राह्ण्यं वियतावस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. A thousand days' journey are expanded the wings of him, of the  
 yellow swan flying to heaven; he, putting all the gods in his breast,  
 goes viewing together all existences.—Against that god etc. etc.
 
-##### Notes
+###### Notes
 The verse proper here is a repetition of x. 8. 18 and xiii. 2. 38; it is  
 written in full in all the mss., because they have no other way of  
 indicating the attachment here of the refrain. It is properly an *ākṛti*  
@@ -1518,12 +1517,12 @@ indicating the attachment here of the refrain. It is properly an *ākṛti*
 This gold-hued Harisa's wings, soaring to heaven spread o'er a thousand days' continued journey. Supporting all the Gods upon his bosom, he goes his way behol- ding every creature. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑हस्रा॒ह्ण्यं विय॑तावस्य प॒क्षौ हरे॑र्हं॒सस्य॒ पत॑तः स्व॒र्गम्।  
-स दे॒वान्त्सर्वा॒नुर॑स्युप॒दद्य॑ सं॒पश्य॑न्याति॒ भुव॑नानि॒ विश्वा॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+सहस्राह्ण्यं᳓ वि᳓यताव् अस्य पक्षौ᳓ ह᳓रेर् हंस᳓स्य प᳓ततः स्वर्ग᳓म् ।  
+स᳓ देवा᳓न्त् स᳓र्वान् उ᳓रस्य् उपद᳓द्य संप᳓श्यन् याति भु᳓वनानि वि᳓श्वा ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1603,24 +1602,24 @@ This gold-hued Harisa's wings, soaring to heaven spread o'er a thousand days' co
 
 ## १५ अयं स
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/003_adhyAtmam/15_ayaM_sa.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अयं᳓ स᳓ देवो᳓ अप्स्व᳓न्तः᳓ सह᳓स्रमूलः पुरुशा᳓को अ᳓त्त्रिः।  
-य᳓ इदं᳓ वि᳓श्वं भु᳓वनं ज᳓जान।  
+य᳓ इदं᳓ वि᳓श्वं भु᳓वनं जजा᳓न।  
 त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓दा᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति।  
 उ᳓द्वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/15_ayaM_sa.md">
-<details open><summary><h3>१५ अयं स ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ अयं स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. This is that god within the waters, the thousand-rooted,  
 many-powered (?) Atri; he who generated all this existence—against that  
 god etc. etc.
 
-##### Notes
+###### Notes
 Henry makes in **b** the naturally-suggested emendation to *puruśā́khas*,  
 'many-branched'; ⌊cf. Bloomfield, AJP. xii. 436, and, *per contra*,  
 Deussen, p. 228, note⌋. The verse is most naturally read as (9 + 11: 11:  
@@ -1633,12 +1632,12 @@ Anukr.
 This is the God who dwells-within the waters, the thousand- rooted, many-powered Atri, He who brought all this world into existence. This God; etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स दे॒वो अ॒प्स्वन्तः स॒हस्र॑मूलः पुरु॒शाको॒ अत्त्रिः॑।  
-य इ॒दं विश्वं॒ भुव॑नं॒ जजा॑न।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+अयं᳓ स᳓ देवो᳓ अप्स्व् अ᳙१न्तः᳓ सह᳓स्रमूलः परुशा᳓को अ᳓त्त्रिः ।  
+य᳓ इदं᳓ वि᳓श्वं भु᳓वनं जजा᳓न ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1714,25 +1713,25 @@ This is the God who dwells-within the waters, the thousand- rooted, many-powered
 
 ## १६ शुक्रं वहन्ति
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/003_adhyAtmam/16_shukraM_vahanti.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 शुक्रं᳓ वहन्ति ह᳓रयो रघुष्य᳓दो देवं᳓ दिवि᳓ व᳓र्चसा भ्रा᳓जमानम्।  
-य᳓स्योर्ध्वा᳓ दि᳓वं तन्व᳙स्त᳓पन्त्यर्वा᳓ङ्सुव᳓र्णैः पटरै᳓र्वि᳓ भा᳓ति।  
+य᳓स्योर्ध्वा᳓ दि᳓वं तन्व᳙स्त᳓पन्त्यर्वा᳓ङ्सुव᳓र्णैः पटरै᳓र्वि᳓ भाति।  
 त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓दा᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति।  
 उ᳓द्वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/16_shukraM_vahanti.md">
-<details open><summary><h3>१६ शुक्रं वहन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ शुक्रं वहन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Swift-running yellow \[horses\] draw the bright one (*śukrá*), the  
 god shining with splendor in the sky, whose lofty bodies heat the sky;  
 hitherward with well-colored gleams (? *paṭará*) he shines  
 forth.—Against that god etc. etc.
 
-##### Notes
+###### Notes
 Our edition ought to give in **c** *tanvàs*, since that is the  
 *pada*-reading, and it is only by accident that nearly all the  
 *saṁhitā*-mss. (all save R.K.) unite in protracting the *à* to *ā̀*. The  
@@ -1745,12 +1744,12 @@ verse reads most naturally as a *bhurig ākṛti* (12 + ll: l1 + 11: 44 =
 With flying feet his tawny coursers carry the bright God through, the sky, aglow with splendour. Whose limbs uplifted fire and heat the heavens: hither he shines- with beams of golden colour. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒क्रं व॑हन्ति॒ हर॑यो रघु॒ष्यदो॑ दे॒वं दि॒वि वर्च॑सा॒ भ्राज॑मानम्।  
-यस्यो॒र्ध्वा दिवं॑ त॒न्व१॒॑स्तप॑न्त्य॒र्वाङ्सु॒वर्णैः॑ पट॒रैर्वि भाति॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+शुक्रं᳓ वहन्ति ह᳓रयो रघुष्य᳓दो देवं᳓ दिवि᳓ व᳓र्चसा भ्रा᳓जमानम् ।  
+य᳓स्योर्ध्वा᳓ दि᳓वं तन्व᳙१स् त᳓पन्त्य् अर्वा᳓ङ् सुव᳓र्णैः पटरै᳓र् वि᳓ भाति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1840,15 +1839,15 @@ With flying feet his tawny coursers carry the bright God through, the sky, aglow
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/17_yenAdityAnharitaH_saMvahanti.md">
-<details open><summary><h3>१७ येनादित्यान्हरितः संवहन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ येनादित्यान्हरितः संवहन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. By whom the yellow steeds draw the Ādityas together; by what  
 sacrifice go many foreknowing; which, sole light, shines forth  
 variously—against that god etc. etc.
 
-##### Notes
+###### Notes
 *Yajñéna* 'sacrifice' in **b** looks as if it needed emendation, and the  
 irregularity of the pāda suggests corruption. Our mss. read at the end  
 *ví bhāti* and the *pada*-text has *ví॰bhāti\*;* our text makes a change  
@@ -1870,12 +1869,12 @@ be Similar. Cf. also the accent of *sarvé* at xiii. 4. 21, and note.⌋
 He beside whom his bay steeds bear the Adityas, by whom as sacrifice go many knowing. The sole light shining spread through various places. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑दि॒त्यान्ह॒रितः॑ सं॒वह॑न्ति॒ येन॑ य॒ज्ञेन॑ ब॒हवो॒ यन्ति॑ प्रजा॒नन्तः॑।  
-यदेकं॒ ज्योति॑र्बहु॒धा वि॒भाति॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+ये᳓नादित्या᳓न् हरि᳓तः सम्व᳓हन्ति ये᳓न यज्ञे᳓न बह᳓वो य᳓न्ति प्रजान᳓न्तः ।  
+य᳓द् ए᳓कं ज्यो᳓तिर् बहुधा᳓ विभा᳓ति ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1961,15 +1960,15 @@ He beside whom his bay steeds bear the Adityas, by whom as sacrifice go many kno
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/18_sapta_yunjanti.md">
-<details open><summary><h3>१८ सप्त युञ्जन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ सप्त युञ्जन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Seven harness a one-wheeled chariot; one horse, having seven names,  
 draws \[it\]; of three naves \[is\] the wheel, unwasting, unassailed,  
 whereon stand all these existences.—Against that god etc. etc.
 
-##### Notes
+###### Notes
 We had the verse (which is RV. i. 164. 2) above as ix. 9. 2. The mss.  
 all give it in full here (as in the case of vs. 14 above).
 </details>
@@ -1979,12 +1978,12 @@ all give it in full here (as in the case of vs. 14 above).
 This seven make the one-wheeled chariot ready: bearing seven names the single courser draws it. The wheel, three-naved, is sound and undecaying: thereon these worlds of life are all dependent. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त यु॑ञ्जन्ति॒ रथ॒मेक॑चक्र॒मेको॒ अश्वो॑ वहति स॒प्तना॑मा।  
-त्रि॒नाभि॑ च॒क्रम॒जर॑मन॒र्वं यत्रे॒मा विश्वा॒ भुव॒नाधि॑ त॒स्थुः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+सप्त᳓ युञ्जन्ति र᳓थम् ए᳓कचक्रम् ए᳓को अ᳓श्वो वहति सप्त᳓नामा ।  
+त्रिना᳓भि चक्र᳓म् अज᳓रम् अनर्वं᳓ य᳓त्रेमा᳓ वि᳓श्वा भु᳓वना᳓धि तस्थुः᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2065,25 +2064,25 @@ This seven make the one-wheeled chariot ready: bearing seven names the single co
 
 ## १९ अष्टधा युक्तो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/003_adhyAtmam/19_aShTadhA_yukto.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अष्टधा᳓ युक्तो᳓ व᳓हति व᳓ह्निरुग्रः᳓ पिता᳓ देवा᳓नां जनिता᳓ मतीना᳓म्।  
+अष्टधा᳓ युक्तो᳓ वहति व᳓ह्निरुग्रः᳓ पिता᳓ देवा᳓नां जनिता᳓ मतीना᳓म्।  
 ऋत᳓स्य त᳓न्तुं म᳓नसा मिमा᳓नः स᳓र्वा दि᳓शः पवते मातरि᳓श्वा।  
 त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓दा᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति।  
 उ᳓द्वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/19_aShTadhA_yukto.md">
-<details open><summary><h3>१९ अष्टधा युक्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ अष्टधा युक्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Harnessed eight-fold draws the formidable draft-horse (*váhni*),  
 father of gods, generator of prayers (*mati*); measuring with the mind  
 the line of righteousness, Mātariśvan goes cleansing (*pū*) to all the  
 quarters.—Against that god etc. etc.
 
-##### Notes
+###### Notes
   
   
   
@@ -2099,12 +2098,12 @@ only by D. The Anukr. notices this time the redundant syllable in **a**.
 Eight times attached the potent Courser draws it, Sire of the Gods, father of hymns and praises. So Matarisvan, measuring in spirit the thread of Order, purifies all regions. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ष्ट॒धा यु॒क्तो वह॑ति॒ वह्नि॑रु॒ग्रः पि॒ता दे॒वानां॑ जनि॒ता म॑ती॒नाम्।  
-ऋ॒तस्य॒ तन्तुं॒ मन॑सा मि॒मानः॒ सर्वा॒ दिशः॑ पवते मात॒रिश्वा॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+अष्टधा᳓ युक्तो᳓ वहति व᳓ह्निर् उग्रः᳓ पिता᳓ देवा᳓नां जनिता᳓ मतीना᳓म् ।  
+ऋत᳓स्य त᳓न्तुं म᳓नसा मिमा᳓नः स᳓र्वा दि᳓शः पवते मातरि᳓श्वा ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2191,15 +2190,15 @@ Eight times attached the potent Courser draws it, Sire of the Gods, father of hy
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/20_samyanchaM_tantum.md">
-<details open><summary><h3>२० सम्यञ्चं तन्तुम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० सम्यञ्चं तन्तुम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. A united (*saviyáñc*) line along all the directions, within the  
 *gāyatrī́*, the womb (embryo?) of the immortal.—Against that god etc.  
 etc.
 
-##### Notes
+###### Notes
 'Line' here is accus., as taking up and carrying on the idea of 19  
 **c**. The verse lacks two syllables of being a full *atyaṣṭi* (68  
 syll.).
@@ -2210,11 +2209,11 @@ syll.).
 The thread that goes through all celestial quarters within the Gayatri, womb of life eternal. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒म्यञ्चं॒ तन्तुं॑ प्र॒दिशोऽनु॒ सर्वा॑ अ॒न्तर्गा॑य॒त्र्याम॒मृत॑स्य॒ गर्भे॑।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+संय᳓ञ्चं त᳓न्तुं प्रदि᳓शो᳓ ऽनु स᳓र्वा अन्त᳓र् गायत्र्या᳓म् अमृ᳓तस्य ग᳓र्भे ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2286,24 +2285,24 @@ The thread that goes through all celestial quarters within the Gayatri, womb of 
 
 ## २१ निम्रुचस्तिस्रो व्युषो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/13/003_adhyAtmam/21_nimruchastisro_vyuSho.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 निम्रु᳓चस्तिस्रो᳓ व्यु᳓षो ह तिस्र᳓स्त्री᳓णि र᳓जांसि दि᳓वो अङ्ग᳓ तिस्रः᳓।  
-विद्मा᳓ ते अग्ने त्रेधा᳓ जनि᳓त्रं त्रेधा᳓ देवा᳓नां ज᳓निमानि विद्म᳓।  
+विद्मा᳓ ते अग्ने त्रेधा᳓ जनि᳓त्रं त्रेधा᳓ देवा᳓नां ज᳓निमानि विद्म।  
 त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓दा᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति।  
 उ᳓द्वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/21_nimruchastisro_vyuSho.md">
-<details open><summary><h3>२१ निम्रुचस्तिस्रो व्युषो ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ निम्रुचस्तिस्रो व्युषो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. Three settings, dawnings also three; three welkins, skies verily  
 three: we know, O Agni, the birth-place of thee threefold; threefold the  
 births of the gods we know.—Against that god etc. etc.
 
-##### Notes
+###### Notes
 The verse is regular if *tredhā́* in **c** (not in **d**) is made, as  
 often elsewhere, trisyllabic.
 </details>
@@ -2313,12 +2312,12 @@ often elsewhere, trisyllabic.
 There are the settings, three the upward risings, three are the- spaces, yea, and three the heavens. We know thy triple place of birth, O Agni, we know the deities'' triple generations.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि॒म्रुच॑स्ति॒स्रो व्युषो॑ ह ति॒स्रस्त्रीणि॒ रजां॑सि॒ दिवो॑ अ॒ङ्ग ति॒स्रः।  
-वि॒द्मा ते॑ अग्ने त्रे॒धा ज॒नित्रं॑ त्रे॒धा दे॒वानां॒ जनि॑मानि वि॒द्म।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+निम्रु᳓चस् तिस्रो᳓ व्यु᳓षो ह तिस्र᳓स् त्री᳓णि र᳓जांसि दि᳓वो अङ्ग᳓ तिस्रः᳓ ।  
+विद्मा᳓ ते अग्ने त्रेधा᳓ जनि᳓त्रं त्रेधा᳓ देवा᳓नां ज᳓निमानि विद्म ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2408,14 +2407,14 @@ There are the settings, three the upward risings, three are the- spaces, yea, an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/22_vi_ya.md">
-<details open><summary><h3>२२ वि य ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ वि य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. He who in birth (*jā́yamāna*) opened out the earth, \[who\] set the  
 ocean in the atmosphere—against that god etc. etc.
 
-##### Notes
+###### Notes
 The meter is the same as that of vs. 20.
 </details>
 
@@ -2424,11 +2423,11 @@ The meter is the same as that of vs. 20.
 He who, as soon as born, laid broad earth open, and set the ocean in the air's mid-region, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि य और्णो॑त्पृथि॒वीं जाय॑मान॒ आ स॑मु॒द्रमद॑धाद॒न्तरि॑क्षे।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+वि᳓ य᳓ औ᳓र्णोत् पृथिवीं᳓ जा᳓यमान आ᳓ समुद्र᳓म् अ᳓दधात् अन्त᳓रिक्षे ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2509,16 +2508,16 @@ He who, as soon as born, laid broad earth open, and set the ocean in the air's m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/23_tvamagne_kratubhiH.md">
-<details open><summary><h3>२३ त्वमग्ने क्रतुभिः ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ त्वमग्ने क्रतुभिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Thou, O Agni, impelled by powers (*krátu*), by lights (*ketú*),  
 didst shine up, a kindled song (? *arká*) in the sky; unto what did the  
 Maruts, having the spotted one for mother, sing, when the gods generated  
 the ruddy one?—Against that god etc. etc.
 
-##### Notes
+###### Notes
 Pischel (*Ved. Stud.* i. 26) takes *arká* as 'sun'; the connection with  
 *abhy ārcan* in **c** is strongly opposed to this. The last pāda is the  
 same with 12 **c** above. The verse (12 + 12: 12 + 11: 44) counts  
@@ -2530,12 +2529,12 @@ properly 91 syllables, one short of a full *vikṛti*.
 Thou, Agni, kind with lights and mental powers, hast up in heaven shone as the Sun, enkindled. The Maruts, sons of Prisni, sang his praises what time the Gods gave Rohita his being. This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वम॑ग्ने॒ क्रतु॑भिः के॒तुभि॑र्हि॒तो॒३॒॑र्कः समि॑द्ध॒ उद॑रोचथा दि॒वि।  
-किम॒भ्या᳡र्चन्म॒रुतः॒ पृश्नि॑मातरो॒ यद्रोहि॑त॒मज॑नयन्त दे॒वाः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+त्व᳓म् अग्ने क्र᳓तुभिः केतु᳓भिर् हितो᳙३ ऽर्कः᳓ स᳓मिद्ध उ᳓द् अरोचथा दिवि᳓ ।  
+कि᳓म् अभ्य् आ᳙र्चन् मरु᳓तः पृ᳓श्निमातरो य᳓द् रो᳓हितम् अ᳓जनयन्त देवाः᳓ ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2626,15 +2625,15 @@ Thou, Agni, kind with lights and mental powers, hast up in heaven shone as the S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/24_ya_AtmadA.md">
-<details open><summary><h3>२४ य आत्मदा ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ य आत्मदा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. He who is self-giving, strength-giving, of whom all, of whom  
 \[even\] the gods wait upon the direction, who is master of these  
 bipeds, who of quadrupeds—against that god etc. etc.
 
-##### Notes
+###### Notes
 The verse proper is identical with the first three pādas of iv. 2. 1  
 (found also in other texts: see the notes to that hymn). Bp. here reads  
 (doubtless by accident) *asya* in **c**. Two more syllables are needed  
@@ -2646,12 +2645,12 @@ to make a full *kṛti* (80 syll.).
 Giver of breath, giver of strength and vigour, he whose com- mandment all the Gods acknowledge, He who is Lord of this, of man and cattle, This God, etc.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑त्म॒दा ब॑ल॒दा यस्य॒ विश्व॑ उ॒पास॑ते प्र॒शिषं॒ यस्य॑ दे॒वाः।  
-यो॒३॒॑स्येशे॑ द्वि॒पदो॒ यश्चतु॑ष्पदः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+य᳓ आत्मदा᳓ बलदा᳓ य᳓स्य वि᳓श्व उपा᳓सते प्रशि᳓षं य᳓स्य देवाः᳓ ।  
+यो᳙३ ऽस्ये᳓शे द्विप᳓दो य᳓श् च᳓तुष्पदः ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2737,16 +2736,16 @@ Giver of breath, giver of strength and vigour, he whose com- mandment all the Go
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/25_ekapAddvipado_bhUyo.md">
-<details open><summary><h3>२५ एकपाद्द्विपदो भूयो ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ एकपाद्द्विपदो भूयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. The one-footed strode out more than the two-footed; the two-footed  
 falls upon the three-footed from behind; the four-footed acted within  
 the call of the two-footed ones, beholding the series (*pan̄tí*), drawing  
 near (*upa-sthā*).—Against that god etc. etc.
 
-##### Notes
+###### Notes
 The first two pādas are identical with 2. 27 **a, b**, and the whole  
 verse corresponds to RV. X. 117. 8. RV. reads in **a** *bhū́yo dvipádo*,  
 in **b** *dvipā́t tripā́dam*, in **c** *eti* (for *cakre*) *dvipádām*, in  
@@ -2760,12 +2759,12 @@ full *vikṛti*.
 The single-footed hath outstepped the biped, the biped overtakes the triple-footed. The quadruped hath wrought when bipeds called him, standing and looking on the five collected. This God is wroth offended by the sinner that wrongs the Brahman who hath gained this knowledge. Agitate him, O Rohita; destroy him: entangle in thy snares the Brahman's tyrant.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑पा॒द्द्विप॑दो॒ भूयो॒ वि च॑क्रमे॒ द्विपा॒त्त्रिपा॑दम॒भ्ये᳡ति प॒श्चात्।  
-चतु॑ष्पाच्चक्रे॒ द्विप॑दामभिस्व॒रे सं॒पश्य॑न्प॒ङ्क्तिमु॑प॒तिष्ठ॑मानः।  
-तस्य॑ दे॒वस्य॑ क्रु॒द्धस्यै॒तदागो॒ य ए॒वं वि॒द्वांसं॑ ब्राह्म॒णं जि॒नाति॑।  
-उद्वे॑पय रोहित॒ प्र क्षि॑णीहि ब्रह्म॒ज्यस्य॒ प्रति॑ मुञ्च॒ पाशा॑न् ॥
+ए᳓कपाद् द्वि᳓पदो भू᳓यो वि᳓ चक्रमे द्वि᳓पात् त्रि᳓पादम् अभ्य् ए᳙ति पश्चा᳓त् ।  
+च᳓तुष्पाच् चक्रे द्वि᳓पदाम् अभिस्वरे᳓ संप᳓श्यन् पङ्क्ति᳓म् उपति᳓ष्ठमानः ।  
+त᳓स्य देव᳓स्य क्रुद्ध᳓स्यैत᳓द् आ᳓गो य᳓ एवं᳓ विद्वां᳓सं ब्राह्मणं᳓ जिना᳓ति ।  
+उ᳓द् वेपय रोहित प्र᳓ क्षिणीहि ब्रह्मज्य᳓स्य प्र᳓ति मुञ्च पा᳓शान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2783,7 +2782,7 @@ The single-footed hath outstepped the biped, the biped overtakes the triple-foot
 - द्वि᳓-पात् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - त्रि᳓-पादम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - पश्चा᳓त् (अस्ताति प्रत्ययस्वरः पा॰ ३.१.३)
 - च᳓तुः-पात्
 - चक्रे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
@@ -2852,14 +2851,14 @@ The single-footed hath outstepped the biped, the biped overtakes the triple-foot
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/13/003_adhyAtmam/26_kRShNAyAH_putro.md">
-<details open><summary><h3>२६ कृष्णायाः पुत्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ कृष्णायाः पुत्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. The white son of the black \[mother\], the young of night, was born;  
 he ascends upon the sky; the ruddy one ascended the ascents.
 
-##### Notes
+###### Notes
 ⌊Here ends the third *anuvāka*, with 1 hymn and 26 verses. The quoted  
 Anukr. says *ṣaḍviṅśat* (*ṣaḍviṅśa?*).⌋
 </details>
@@ -2869,10 +2868,10 @@ Anukr. says *ṣaḍviṅśat* (*ṣaḍviṅśa?*).⌋
 Born is the darksome Mother's Son, the whitely shining Calf of Night. He, Rohita, ascendeth up to heaven, hath mounted to the heights.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒ष्णायाः॑ पु॒त्रो अर्जु॑नो॒ रात्र्या॑ व॒त्सो᳡जा॑यत।  
-स ह॒ द्यामधि॑ रोहति॒ रुहो॑ रुरोह॒ रोहि॑तः ॥
+कृष्णा᳓यः पुत्रो᳓ अ᳓र्जुनो रा᳓त्र्या वत्सो᳓ ऽजायत ।  
+स᳓ ह द्या᳓म् अ᳓धि रोहति रु᳓हो रुरोह रो᳓हितः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

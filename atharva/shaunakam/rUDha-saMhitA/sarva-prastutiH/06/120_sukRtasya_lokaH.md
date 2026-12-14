@@ -41,15 +41,15 @@ Translated: Ludwig, p. 442; Grill, 72, 173; Griffith, i. 311; Bloomfield, 165, 5
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/01_yadantarixaM_pRthivImuta.md">
-<details open><summary><h3>०१ यदन्तरिक्षं पृथिवीमुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदन्तरिक्षं पृथिवीमुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. If (*yát*) atmosphere, earth, and sky, if father or mother we have  
 injured (*hiṅs*), may this householder's-fire lead us up from that to  
 the world of the well-done.
 
-##### Notes
+###### Notes
 The first half-verse is found, without variation, in a number of other  
 texts: in TS. (i. 8. 5³), TB. (iii. 7. 12⁴), TA. (ii. 6. 2⁸), MS. (i.  
 10. 3), AśS. (ii. 7. 11); they do not agree entirely in the second half  
@@ -63,10 +63,10 @@ which they put in place of ours. Ppp. agrees with some of them, reading
 If we have injured Air, or Earth, or Heaven, if we have wronged our Mother or our Father, May Agni Garhapatya here absolve us, and bear us up into the world of virtue.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒न्तरि॑क्षं पृथि॒वीमु॒त द्यां यन्मा॒तरं॑ पि॒तरं॑ वा जिहिंसि॒म।  
-अ॒यं तस्मा॒द्गार्ह॑पत्यो नो अ॒ग्निरुदिन्न॑याति सुकृ॒तस्य॑ लो॒कम् ॥
+य᳓द् अन्त᳓रिक्षं पृथिवी᳓म् उत᳓ द्या᳓म् य᳓न् मात᳓रं पित᳓रं वा जिहिंसिम᳓ ।  
+अयं᳓ त᳓स्माद् गा᳓र्हपत्यो नो अग्नि᳓र् उ᳓द् इ᳓न् नयाति सुकृत᳓स्य लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,16 +137,16 @@ If we have injured Air, or Earth, or Heaven, if we have wronged our Mother or ou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/02_bhUmirmAtAditirno_janitram.md">
-<details open><summary><h3>०२ भूमिर्मातादितिर्नो जनित्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ भूमिर्मातादितिर्नो जनित्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. May mother earth, Aditi our birthplace, brother atmosphere, \[save\]  
 us from imprecation; may our father heaven be weal to us from paternal  
 \[guilt\]; having gone to my relatives (*jāmí*), let me not fall down  
 from \[their?\] world.
 
-##### Notes
+###### Notes
 The verse is found also in TA. (ii. 6. 29), which reads at end of **a**  
 *ábhiśasta énaḥ;* and, in **c, d**, *bhavāsi jāmi mitvā́* (*jāmím itvā́?*)  
 *mā́ vivitsi lokā́n:* the variants are of the kind that seem to show that  
@@ -167,10 +167,10 @@ in Roth's collations. Might it represent a *trā́tv antárikṣam?*⌋
 Earth is our Mother, Aditi our birth-place: our brother Air save us from imprecation! Dyaus, Father, save us, from the world of Fathers! My world not lost, may I approach my kindred.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भूमि॑र्मा॒तादि॑तिर्नो ज॒नित्रं॒ भ्राता॒न्तरि॑क्षम॒भिश॑स्त्या नः।  
-द्यौर्नः॑ पि॒ता पित्र्या॒च्छं भ॑वाति जा॒मिमृ॒त्वा माव॑ पत्सि लो॒कात् ॥
+भू᳓मिर् माता᳓दितिर् नो जनि᳓त्रं भ्रा᳓तान्त᳓रिक्षम् अभि᳓शस्त्या नः ।  
+द्यौ᳓र् नः पिता᳓ पि᳓त्र्याच् छं᳓ भवाति जामि᳓म् ऋत्वा᳓ मा᳓व पत्सि लोका᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -290,15 +290,15 @@ Earth is our Mother, Aditi our birth-place: our brother Air save us from impreca
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/120_sukRtasya_lokaH/03_yatrA_suhArdaH.md">
-<details open><summary><h3>०३ यत्रा सुहार्दः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्रा सुहार्दः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Where the well-hearted, the well-doing revel, having abandoned  
 disease of their own selves, not lame with their limbs, undamaged in  
 heaven (*svargá*)—there may we see \[our\] parents and sons.
 
-##### Notes
+###### Notes
 ⌊The first half we had at iii. 28. 5.⌋ The verse corresponds to TA. ii.  
 6. 2¹⁰, which reads *mádante* at end of **a**, *tanvā̀ṁ svā́yām* at end of  
 **b**, *aśloṇā́n̄gāir* (so Ppp. also) in **c** (also *áhṛtās*, but this is  
@@ -313,10 +313,10 @@ the substance of the vs., cf. Weber, *Sb.* 1894, p. 775.⌋
 There where our virtuous friends, who left behind them their bodily infirmities, are happy, Free from distortion of the limbs and lameness, may we behold, in heaven, our sons and parents.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रा॑ सु॒हार्दः॑ सु॒कृतो॒ मद॑न्ति वि॒हाय॒ रोगं॑ त॒न्वः१॒॑ स्वायाः॑।  
-अश्लो॑णा॒ अङ्गै॒रह्रु॑ताः स्व॒र्गे तत्र॑ पश्येम पि॒तरौ॑ च पु॒त्रान् ॥
+य᳓त्रा सुहा᳓र्दः सुकृ᳓तो म᳓दन्ति विहा᳓य रो᳓गं तन्व᳙१ः स्वा᳓याः ।  
+अ᳓श्लोना अ᳓ङ्गैर् अ᳓ह्रुताः स्वर्गे᳓ त᳓त्र पश्येम पित᳓रौ च पुत्रा᳓न् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>

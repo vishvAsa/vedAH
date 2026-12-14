@@ -46,15 +46,15 @@ A charm for success in gambling
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/01_udbhindatIM_sanjayantImapsarAm.md">
-<details open><summary><h3>०१ उद्भिन्दतीं सञ्जयन्तीमप्सराम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उद्भिन्दतीं सञ्जयन्तीमप्सराम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The up-shooting, all-conquering, successfully-playing Apsaras, that  
 wins (*kṛ*) the winnings in the pool (? *gláha*)—that Apsaras I call on  
 here.
 
-##### Notes
+###### Notes
 The form *apsarā́*, instead of *apsarás*, is used throughout this hymn;  
 the comm. regards it as a specialized name for the Apsaras in this  
 character or office: *dyūtakriyādhidevatām apsarojātīyam*. *Udbhindatīm*  
@@ -71,10 +71,10 @@ kalpyata iti dyūtakriyājeyo* (mss. *-jayo*) *‘rtho glahaḥ*.
 Hither I call the Apsaras, victorious, who plays with skill, Her who comes freely fort to view, who wins the stakes in games of dice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑द्भिन्द॒तीं सं॒जय॑न्तीमप्स॒रां सा॑धुदे॒विनी॑म्।  
-ग्लहे॑ कृ॒तानि॑ कृण्वा॒नाम॑प्स॒रां तामि॒ह हु॑वे ॥
+उद्भिन्दतीं᳓ संज᳓यन्तीम् अप्सरां᳓ साधुदेवि᳓नीम् ।  
+ग्ल᳓हे कृता᳓नि कृण्वाना᳓म् अप्सरां᳓ ता᳓म् इह᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -136,15 +136,15 @@ Hither I call the Apsaras, victorious, who plays with skill, Her who comes freel
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/02_vichinvatImAkirantImapsarAM_sAdhudevinIm.md">
-<details open><summary><h3>०२ विचिन्वतीमाकिरन्तीमप्सरां साधुदेविनीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विचिन्वतीमाकिरन्तीमप्सरां साधुदेविनीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The distributing (*vi-ci*), on-strewing (*ā-kir*),  
 successfully-playing Apsaras, that seizes (*grah*) the winnings in the  
 pool—that Apsaras I call on here.
 
-##### Notes
+###### Notes
 The comm. explains the first two epithets respectively by "collecting"  
 (taking *vi* as intensive) and "scattering."
 </details>
@@ -154,10 +154,10 @@ The comm. explains the first two epithets respectively by "collecting"
 Hither I call that Apsaras who scatters and who gathers up. The Apsaras who plays with skill and takes her winnings in the game.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑चिन्व॒तीमा॑कि॒रन्ती॑मप्स॒रां सा॑धुदे॒विनी॑म्।  
-ग्लहे॑ कृ॒तानि॑ गृह्णा॒नाम॑प्स॒रां तामि॒ह हु॑वे ॥
+विचिन्वती᳓म् आकिर᳓न्तीम् अप्सरां᳓ साधुदेवि᳓नीम् ।  
+ग्ल᳓हे कृता᳓नि गृह्णाना᳓म् अप्सरां᳓ ता᳓म् इह᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -220,16 +220,16 @@ Hither I call that Apsaras who scatters and who gathers up. The Apsaras who play
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/03_yAyaiH_parinRtyatyAdadAnA.md">
-<details open><summary><h3>०३ यायैः परिनृत्यत्याददाना ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यायैः परिनृत्यत्याददाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. She who dances about with the dice (? *áya*), taking to herself the  
 winning from the pool—let her, trying to gain (?) for us the winnings,  
 obtain the stake (? *prahā́*) by magic (*māyā́*); let her come to us rich  
 in milk; let them not conquer from us this riches.
 
-##### Notes
+###### Notes
 The wholly anomalous *sīṣatī́* in **c** is here translated, in accordance  
 with the current understanding of it, as somehow coming from the root  
 *san* or *sā* ⌊i.e., as if it were for the normal *sí-ṣā-s-atī:*  
@@ -254,11 +254,11 @@ of the "unclassified residuum" of AV. material.⌋
 Dancing around us with the dice, winning the wager by her play. May she obtain the stake for us and gain the victory with skill. May she approach us full of strength: let them not win this wealth of ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यायैः॑ परि॒नृत्य॑त्या॒ददा॑ना कृ॒तं ग्लहा॑त्।  
-सा नः॑ कृ॒तानि॑ सीष॒ती प्र॒हामा॑प्नोतु मा॒यया॑।  
-सा नः॒ पय॑स्व॒त्यैतु॒ मा नो॑ जैषुरि॒दं धन॑म् ॥
+या᳓यैः परिनृ᳓त्यत्य् आद᳓दाना कृतं᳓ ग्ल᳓हात् ।  
+सा᳓ नः कृता᳓नि सीषती᳓ प्रहा᳓म् आप्नोतु माय᳓या ।  
+सा᳓ नः प᳓यस्वत्य् ऐ᳓तु मा᳓ नो जैषुर् इदं᳓ ध᳓नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -332,15 +332,15 @@ Dancing around us with the dice, winning the wager by her play. May she obtain t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/04_yA_axeShu.md">
-<details open><summary><h3>०४ या अक्षेषु ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ या अक्षेषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. She who delights (*pra-mud*) in the dice (*akṣá*), bringing (*bhṛ*)  
 pain and anger—the rejoicing, the dehghting one: that Apsaras I call on  
 here.
 
-##### Notes
+###### Notes
 The translation implies retention of *bíbhratī* at end of **b**, read by  
 all the mss. and by the comm., and retained by SPP., and the emendation  
 instead in **a** to *yā́ ’kṣéṣu pramódate*, which is metrically better,  
@@ -355,10 +355,10 @@ K. who follows Sāyaṇa," is unintelligible, since the latter has also
 Hither I call that Apsaras, the joyous, the delightful one-- Those nymphs who revel in the dice, who suffer grief and yield to wrath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या अ॒क्षेषु॑ प्र॒मोद॑न्ते॒ शुचं॒ क्रोधं॑ च॒ बिभ्र॑ती।  
-आ॑न॒न्दिनीं॑ प्रमो॒दिनी॑मप्स॒रां तामि॒ह हु॑वे ॥
+या᳓ अक्षे᳓षु प्रमो᳓दन्ते शु᳓चं क्रो᳓धं च बि᳓भ्रती ।  
+आनन्दि᳓नीं प्रमोदि᳓नीम् अप्सरां᳓ ता᳓म् इह᳓ हुवे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -423,17 +423,17 @@ Hither I call that Apsaras, the joyous, the delightful one-- Those nymphs who re
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/05_sUryasya_rashmInanu.md">
-<details open><summary><h3>०५ सूर्यस्य रश्मीननु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ सूर्यस्य रश्मीननु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. They who (f.) go about (*sam-car*) after the rays of the sun, or who  
 go about after \[its\] beams (*márīci*); of whom the mighty (?  
 *vājínīvant*) bull from afar moves around (*pari-i*) at once all the  
 worlds, defending—let him come unto us, enjoying this libation, together  
 with the atmosphere, he the mighty one.
 
-##### Notes
+###### Notes
 According to the comm., the "they who" and "of whom" in **a** and **c**  
 are the Apsarases, this being apparently to him the tie of connection  
 between the two divisions of the hymn; and *vājinī* is the dawn, and  
@@ -459,11 +459,11 @@ in **C**.⌋
 Who follow in their course the rays of Surya, or as a particle of light attend him. Whose leader from afar, with store of riches, compasses quickly all the worlds and guards them. Pleased, may he come to this our burnt oblation, together with the Air, enriched with treasure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सूर्य॑स्य र॒श्मीननु॒ याः स॒ञ्चर॑न्ति॒ मरी॑चीर्वा॒ या अ॑नुस॒ञ्चर॑न्ति।  
-यासा॑मृष॒भो दू॑र॒तो वा॒जिनी॑वान्त्स॒द्यः सर्वा॑न्लो॒कान्प॒र्येति॒ रक्ष॑न्।  
-स न॒ ऐतु॒ होम॑मि॒मं जु॑षाणो॑३ऽन्तरि॑क्षेण स॒ह वा॒जिनी॑वान् ॥
+सू᳓र्यस्य रश्मी᳓न् अ᳓नु याः᳓ सञ्च᳓रन्ति म᳓रीचीर् वा या᳓ अनुसञ्च᳓रन्ति ।  
+या᳓साम् ऋषभो᳓ दूरतो᳓ वाजि᳓नीवान्त् सद्यः᳓ स᳓र्वान् लोका᳓न् पर्ये᳓ति र᳓क्षन् ।  
+स᳓ न ऐ᳓तु हो᳓मम् इमं᳓ जुसाणो᳙३ ऽन्त᳓रिक्षेण सह᳓ वाजि᳓नीवान् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -542,16 +542,16 @@ Who follow in their course the rays of Surya, or as a particle of light attend h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/06_antarixeNa_saha.md">
-<details open><summary><h3>०६ अन्तरिक्षेण सह ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अन्तरिक्षेण सह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Together with the atmosphere, O mighty one; defend thou here the  
 *karkī́* calf, O vigorous one (*vājín*); here are abundant drops  
 (*stoká*) for thee; come hitherward; this is thy *karkī́;* here be thy  
 mind.
 
-##### Notes
+###### Notes
 The comm. reads in **a** *vājinīvān*, as in 5 **f**; in **b** he has  
 *karkīn vatsān* (and one of SPP's mss. gives *karkī́n*); and, in **d**,  
 *namas* instead of *manas*, and SPP. reports three of his four  
@@ -567,10 +567,10 @@ ignores the deficiency of a syllable in **b**.
 Together with the Air, O rich in treasure, guard here the white cow and the calf, O mighty! Here are abundant drops for thee, come hither! Here is thy white calf, let thy mind be with us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षेण स॒ह वा॑जिनीवन्क॒र्कीं व॒त्सामि॒ह र॑क्ष वाजिन्।  
-इ॒मे ते॑ स्तो॒का ब॑हु॒ला एह्य॒र्वाङि॒यं ते॑ क॒र्कीह ते॒ मनो॑ऽस्तु ॥
+अन्त᳓रिक्षेन सह᳓ वाजिनीवन् कर्कीं᳓ वत्सा᳓म् इह᳓ रक्ष वाजिन् ।  
+इमे᳓ ते स्तोका᳓ बहुला᳓ ए᳓ह्य् अर्वा᳓ङ् इयं᳓ ते कर्की᳓ह᳓ ते म᳓नो ऽस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -644,15 +644,15 @@ Together with the Air, O rich in treasure, guard here the white cow and the calf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/038_vAjinIvAn_RShabhaH/07_antarixeNa_saha.md">
-<details open><summary><h3>०७ अन्तरिक्षेण सह ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अन्तरिक्षेण सह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Together with the atmosphere, O mighty one; defend thou here the  
 *karkī́* calf, O vigorous one; this is fodder; this is the pen; here we  
 bind (*ni-bandh*) the calf; according to name we master you: hail!
 
-##### Notes
+###### Notes
 The comm., with one of SPP's oral authorities, has again *vatsān* in  
 **b**, and also *vatsān* in **d** (this time, with our P.M.W.E.). Kāuś.  
 (21. 11) quotes **c** and **d**, with the direction to do "as directed  
@@ -674,11 +674,11 @@ fem., ought to be oxytone (JAOS. x. 385); but *karkyàs*, pronounced
 Together with the Air, O rich in treasure, keep the white calf in safety here, O mighty! Here is the grass, here is the stall, here do we bind the calf. We are your masters, name by name. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षेण स॒ह वा॑जिनीवन्क॒र्कीं व॒त्सामि॒ह र॑क्ष वाजिन्।  
-अ॒यं घा॒सो अ॒यं व्र॒ज इ॒ह व॒त्सां नि ब॑ध्नीमः।  
-य॑थाना॒म व॑ ईश्महे॒ स्वाहा॑ ॥
+अन्त᳓रिक्षेण सह᳓ वाजिनीवन् कर्कीं᳓ वत्सा᳓म् इह᳓ रक्ष वाजिन् ।  
+अयं᳓ घासो᳓ अयं᳓ व्रज᳓ इह᳓ वत्सां᳓ नि᳓ बध्नीमः ।  
+यथानाम᳓ व ईश्महे स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -41,14 +41,14 @@ Translated: Weber, Omina und Portenta (1858), p. 363; Zimmer, p. 353; Griffith, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/128_rAjA/01_shakadhUmaM_naxatrANi.md">
-<details open><summary><h3>०१ शकधूमं नक्षत्राणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शकधूमं नक्षत्राणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. When the asterisms made the *śakadhū́ma* their king, they bestowed on  
 him auspicious (*bhadrá-*) day, saying "This shall be \[his\] royalty."
 
-##### Notes
+###### Notes
 *śakadhū́ma* (with irregular but not unparalleled accent: see my *Skt.  
 Gr.* §1267 b) means primarily 'dung-smoke,' i.e. smoke arising from  
 burning dung (or else the vapor from fresh dung). According to the  
@@ -74,10 +74,10 @@ any known rule. \*⌊So Keśava to Kāuś. 50. 16.⌋
 What time the heavenly bodies chose the Weather Prophet as their King, They brought him favouring weather, and, Let this be his do- main, they said.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॑क॒धूमं॒ नक्ष॑त्राणि॒ यद्राजा॑न॒मकु॑र्वत।  
-भ॑द्रा॒हम॑स्मै॒ प्राय॑च्छन्नि॒दं रा॒ष्ट्रमसा॒दिति॑ ॥
+शकधू᳓मं न᳓क्षत्राणि य᳓द् रा᳓जानम् अ᳓कुर्वत ।  
+भद्राह᳓म् अस्मै प्रा᳓यछन् इदं᳓ राष्ट्र᳓म् अ᳓साद् इ᳓ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,15 +141,15 @@ What time the heavenly bodies chose the Weather Prophet as their King, They brou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/128_rAjA/02_bhadrAhaM_no.md">
-<details open><summary><h3>०२ भद्राहं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ भद्राहं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Auspicious day ours at noon, auspicious day be ours at evening,  
 auspicious day ours in the morning of the days; be night auspicious day  
 for us.
 
-##### Notes
+###### Notes
 That is, may each of these times be free from omens and influences of  
 ill-luck. The Ppp. version runs thus: *bh. astu nas sāyaṁ bh. prātar  
 astu naḥ: bh. asmabhyaṁ tvaṁ śakadhūma sadā kṛṇu* (as in the appendix to  
@@ -161,10 +161,10 @@ the Nakṣatra-kalpa just cited).
 May we have weather fair at noon, May we have weather fair at eve, Fair weather when the morning breaks, fair weather when the night is come.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॑द्रा॒हं नो॑ म॒ध्यन्दि॑ने भद्रा॒हं सा॒यम॑स्तु नः।  
-भ॑द्रा॒हं नो॒ अह्नां॑ प्रा॒ता रात्री॑ भद्रा॒हम॑स्तु नः ॥
+भद्राहं᳓ नो मध्यं᳓दिने भद्राहं᳓ साय᳓म् अस्तु नः ।  
+भद्राहं᳓ नो अ᳓ह्नां प्राता᳓ रा᳓त्री भद्राह᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -228,14 +228,14 @@ May we have weather fair at noon, May we have weather fair at eve, Fair weather 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/128_rAjA/03_ahorAtrAbhyAM_naxatrebhyaH.md">
-<details open><summary><h3>०३ अहोरात्राभ्यां नक्षत्रेभ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अहोरात्राभ्यां नक्षत्रेभ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. From day-and-night, from the asterisms, from sun-and-moon, do thou, O  
 king *śakadhū́ma*, make auspicious day for us.
 
-##### Notes
+###### Notes
 This verse, as already noted, is wanting in Ppp., but its second half  
 nearly agrees with that of the Ppp. version of vs. 2. The accent in  
 **b** should be emended to *sūryācandramasā́bhyām*, as is read below ⌊see  
@@ -247,10 +247,10 @@ W's note⌋ in xi. 3. 34. The first half-verse is metrically irregular.
 Fair weather to the day and night, and to the stars and sun and moon. Give favourable weather thou, King, Weather Prophet, unto us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑होरा॒त्राभ्यां॒ नक्ष॑त्रेभ्यः सूर्याचन्द्र॒मसा॑भ्याम्।  
-भ॑द्रा॒हम॒स्मभ्यं॑ राज॒ञ्छक॑धूम॒ त्वं कृ॑धि ॥
+अहोरात्रा᳓भ्यां न᳓क्षत्रेभ्यः सुर्याचन्द्रम᳓साभ्याम् ।  
+भद्राह᳓म् अस्म᳓भ्यं राजन् छ᳓कधूम त्वं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -310,15 +310,15 @@ Fair weather to the day and night, and to the stars and sun and moon. Give favou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/128_rAjA/04_yo_no.md">
-<details open><summary><h3>०४ यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यो नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Thou who hast made auspicious day for us at evening, by night, also  
 by day—to thee as such, O *śakadhū́ma*, king of the asterisms, \[be\]  
 always homage.
 
-##### Notes
+###### Notes
 Ppp. reads *akarat* at end of **a**, and *prātar* for *naktam* in **b**.  
 All the mss. leave *akaras* unaccented, and SPP. accordingly gives  
 *akaras*. in his text; ours emends to *ákaras*.  
@@ -336,10 +336,10 @@ hanging low, may have been really a weather-sign.
 Be worship ever paid to thee, O Weather Prophet, King of Star s, Who gavest us oo weather in the evening and by night and day!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ भद्रा॒हमक॑रः सा॒यं नक्त॑मथो॒ दिवा॑।  
-तस्मै॑ ते नक्षत्रराज॒ शक॑धूम॒ सदा॒ नमः॑ ॥
+यो᳓ नो भद्राह᳓म् अ᳓करः सायं᳓ न᳓क्तम् अथो दि᳓वा ।  
+त᳓स्मै ते नक्षत्रराज श᳓कधूम स᳓दा न᳓मः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

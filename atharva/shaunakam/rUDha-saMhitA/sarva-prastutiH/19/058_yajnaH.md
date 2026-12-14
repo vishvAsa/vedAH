@@ -39,22 +39,22 @@ A prayer for prosperity, accompanying a sacrifice
 
 ## ०१ घृतस्य जूतिः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/058_yajnaH/01_ghRtasya_jUtiH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-घृत᳓स्य जूतिः᳓ स᳓मना᳓ स᳓देवा संवत्सरं᳓ हवि᳓षा वर्ध᳓यन्ती।  
+घृत᳓स्य जूतिः᳓ स᳓मना स᳓देवा संवत्सरं᳓ हवि᳓षा वर्ध᳓यन्ती।  
 श्रो᳓त्रं च᳓क्षुः प्राणो᳓ऽच्छिन्नो नो अस्त्व᳓च्छिन्ना वय᳓मा᳓युषो व᳓र्चसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/058_yajnaH/01_ghRtasya_jUtiH.md">
-<details open><summary><h3>०१ घृतस्य जूतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ घृतस्य जूतिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The swiftness of ghee evenly always increasing the year with  
 oblation—be our hearing, sight, breath unsevered; unsevered be we from  
 life-time, from splendor.
 
-##### Notes
+###### Notes
 The translation implies in **a** *samanā́ sadāí ’vá*. ⌊This last may be a  
 slip for *sádāivá*, p. *sádā: evá;* the Berlin text and the *Index*  
 imply *sádeva*, p. *sádā॰iva*.⌋ Five authorities give *samanā́* (so in  
@@ -77,10 +77,10 @@ carrying as a consequence the continuance of physical blessings.
 Still equal be the flow of butter ever causing the Year to prosper with oblation. Still be our hearing, sight, and breath uninjured: let us lose nothing of our life and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तस्य॑ जू॒तिः सम॑ना सदे॑वा संवत्स॒रं ह॒विषा॑ व॒र्धय॑न्ती।  
-श्रोत्रं॒ चक्षुः॑ प्रा॒णोऽच्छि॑न्नो नो अ॒स्त्वच्छि॑न्ना व॒यमायु॑षो॒ वर्च॑सः ॥
+घृत᳓स्य जूतिः᳓ स᳓मना स᳓देवा संवत्सरं᳓ हवि᳓षा वर्ध᳓यन्ती ।  
+श्रो᳓त्रं च᳓क्षुः प्राणो᳓ ऽछिन्नो नो अस्त्व् अ᳓छिन्ना वय᳓म् आ᳓युषो व᳓र्चसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -180,15 +180,15 @@ Still equal be the flow of butter ever causing the Year to prosper with oblation
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/058_yajnaH/02_upAsmAnprANo_hvayatAmupa.md">
-<details open><summary><h3>०२ उपास्मान्प्राणो ह्वयतामुप ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ उपास्मान्प्राणो ह्वयतामुप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let breath call unto us; we call unto breath; the earth, the  
 atmosphere hath seized (*grah*) splendor; splendor \[also\] Soma,  
 Bṛihaspati, the maintainer.
 
-##### Notes
+###### Notes
 Some mss. (including most of the *pada*-mss.) begin **b** with *úpa  
 hvayám*. In **c**, one of SPP's mss. and Ppp. combine *pṛthivy ānt-*. At  
 the end, the *pada*-mss. have correctly *dhartā́;* the *saṁhitā*-mss.  
@@ -209,10 +209,10 @@ lack each a syllable. ⌊A similar antithesis with *upahū* occurred at i.
 Let lively breath invite us: we call vital breath to visit us. Earth and air's middle realm have gathered, Soma, Brihaspati and Dhartar gathered vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उपा॒स्मान्प्रा॒णो ह्व॑यता॒मुप॑ प्रा॒णं ह॑वामहे।  
-वर्चो॑ जग्राह पृथि॒व्य१॒॑न्तरि॑क्षं॒ वर्चः॒ सोमो॒ बृह॒स्पति॑र्विध॒त्ता ॥
+उ᳓पास्मा᳓न् प्राणो᳓ ह्वयताम् उ᳓प प्राणं᳓ हवामहे ।  
+व᳓र्चो जग्राह पृथिव्य् अ᳙१न्त᳓रिक्षं व᳓र्चः सो᳓मो बृ᳓हस्प᳓तिर् विधत्ता᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -309,16 +309,16 @@ Let lively breath invite us: we call vital breath to visit us. Earth and air's m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/058_yajnaH/03_varchaso_dyAvApRthivI.md">
-<details open><summary><h3>०३ वर्चसो द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वर्चसो द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Heaven-and-earth have become joint-seizers of splendor; seizing  
 splendor may we go about upon the earth; with glory the kine, coming,  
 wait upon (*upa-sthā*) the lord of kine; seizing glory may we go about  
 upon the earth.
 
-##### Notes
+###### Notes
 ⌊The verse is by no means one of 4 pādas, but rather one of 6 (**a-f**:  
 so designated below): in fact, it is a regular *anuṣṭubh*, to each half  
 of which is added in prose an *ūha*-refrain (*varco* etc., *yaśo* etc.)  
@@ -347,10 +347,10 @@ qualify. The verse counts (16 + 14: 16 + 14 = 60) as a full
 The earth and heaven have come to be two gatherers up of vigo- rous might. So let us gather vigour up and closely follow after Earth. With glory come the cows and stand beside the master of the herd. Let us when we have gathered fame and glory closely follow Earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्च॑सो द्यावापृथि॒वी सं॒ग्रह॑णी बभू॒वथु॒र्वर्चो॑ गृहीत्वा पृथि॒वीमनु॒ सं च॑रेम।  
-य॒शसं॒ गावो॒ गोप॑ति॒मुप॑ तिष्ठन्त्याय॒तीर्यशो॑ गृही॒त्वा पृ॑थि॒वीमनु॒ सं च॑रेम ॥
+व᳓र्चसो द्यावापृथिवी᳓ संग्र᳓हणी बभूव᳓थुर् व᳓र्चो गृहीत्वा पृथिवी᳓म् अ᳓नु सं᳓ चरेम ।  
+यश᳓सम् गा᳓वो गो᳓पतिम् उ᳓प तिष्ठन्त्य् आयती᳓र् य᳓शो गृहीत्वा᳓ पृथिवी᳓म् अ᳓नु सं᳓ चरेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -372,7 +372,7 @@ The earth and heaven have come to be two gatherers up of vigo- rous might. So le
 
 - व᳓र्चसः
 - द्या᳓वापृथिवी᳓
-- संग्र᳓हणी
+- सम्-ग्र᳓हणी (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 - बभूव᳓थुः
 - व᳓र्चः
 - गृहीत्वा᳓ (क्त्वा पा॰ ३.१.३)
@@ -461,7 +461,7 @@ The earth and heaven have come to be two gatherers up of vigo- rous might. So le
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/101/08_vrajaM_kRNudhvaM.md">
-<details open><summary><h3>०४ व्रजं कृणुध्वम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ व्रजं कृणुध्वम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवा ऋत्विजो वा
@@ -558,10 +558,10 @@ vaḥ ← tvám (pronoun)
 पुरः॑ कृणुध्व॒माय॑सी॒रधृ॑ष्टा॒ मा वः॑ सुस्रोच्चम॒सो दृंह॑ता॒ तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्र॒जं कृ॑णुध्वं॒ स हि वो॑ नृ॒पाणो॒ वर्मा॑ सीव्यध्वं बहु॒ला पृ॒थूनि॑।  
-पुरः॑ कृणुध्व॒माय॑सी॒रधृ॑ष्टा॒ मा वः॑ सुस्रोच्चम॒सो दृं॑हता॒ तम् ॥
+व्रजं᳓ कृणुध्वं स᳓ हि᳓ वो नृपा᳓णो व᳓र्मा सीव्यध्वं बहुला᳓ पृथू᳓नि ।  
+पु᳓रः कृणुध्वम् आ᳓यसीर् अ᳓धृष्टा मा᳓ वः सुस्रोच् चमसो᳓ दृं᳓हत त᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -825,13 +825,13 @@ Machet einen Pferch, denn dieser dienet euren Herren zum Trunke! Nähet die Koll
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Make ye a pen (*vrajá*), for that is men-protecting for you; sew ye  
 coats-of-mail (*várman*), abundant, broad; make ye strongholds of metal,  
 unattackable (*ádhṛṣṭā*); let not your bowl leak (*sru*); make it  
 strong.
 
-##### Notes
+**Notes**
 The verse is RV. x. 101. 8, with slight variation: RV. has *várma* in  
 *saṁhitā* as well as in *pada* in **b**; the mss., too, leave *dṛ́ṅhatā*  
 in **d** without accent, and SPP. does not correct their error. ⌊Roth  
@@ -893,15 +893,15 @@ Den Kuhstall rüstet, der den Männern Trunk gibt, und flechtet eure dichten, br
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/058_yajnaH/05_yajnasya_chaxuH.md">
-<details open><summary><h3>०५ यज्ञस्य चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यज्ञस्य चक्षुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of the sacrifice the eye, beginning, and face; with voice, with  
 hearing, with mind do I make oblation; to this sacrifice, extended by  
 the all-working one, let the gods come ⌊*ā-i*⌋, with favoring minds.
 
-##### Notes
+###### Notes
 We had this verse above, as ii. 35. 5 ⌊see note thereon⌋. Our mss. cite  
 it by the whole first pāda: *yajñásya cákṣuḥ prábhṛtir múkhaṁ cé ’ty  
 ékā*. ⌊The Anukr. does not ignore the *ā́* at the beginning of **d**.⌋
@@ -912,10 +912,10 @@ it by the whole first pāda: *yajñásya cákṣuḥ prábhṛtir múkhaṁ cé 
 The eye of sacrifice, source and beginning with voice, car, spirit unto him I offer. To this our sacrifice, wrought by Visvakarman, may the Gods come gracious and kindly-hearted.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञस्य॒ चक्षुः॒ प्रभृ॑ति॒र्मुखं॑ च वा॒चा श्रोत्रे॑ण॒ मन॑सा जुहोमि।  
-इ॒मं य॒ज्ञं वित॑तं वि॒श्वक॑र्म॒णा दे॒वा य॑न्तु सुमन॒स्यमा॑नाः ॥
+यज्ञ᳓स्य च᳓क्षुः प्र᳓भृतिर् मु᳓खं च वाचा᳓ श्रो᳓त्रेण म᳓नसा जुहोमि ।  
+इमं᳓ यज्ञं᳓ वि᳓ततं विश्व᳓कर्मणा᳓ देवा᳓ यन्तु सुमनस्य᳓मानाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -983,16 +983,16 @@ The eye of sacrifice, source and beginning with voice, car, spirit unto him I of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/058_yajnaH/06_ye_devAnAmRtvijo.md">
-<details open><summary><h3>०६ ये देवानामृत्विजो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ये देवानामृत्विजो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. They that are priests (*ṛtvíj*) of the gods, and that are worshipful,  
 for whom the oblation (*havyá*) is made the portion—coming to this  
 sacrifice together with their spouses, let the gods, as many as they are  
 (*yā́vant*), revel on the oblation.
 
-##### Notes
+###### Notes
 In **b**, the mss. have also *kriyate, kṛyate*, ⌊*kṛyáte*,⌋ and  
 *kṛṇute*. In **c**, the *pada*-mss. read *sahá॰patnībhiḥ*, and nearly  
 all the *saṁhitā*-mss. agree with them; SPP. also emends to *pát-*. In  
@@ -1010,10 +1010,10 @@ place of which we should expect only two syllables⌋.
 Let the Gods' Priests and those who merit worship, to whom oblation as their share is offered, Come to this holy service with their Consorts, and all Gods revel in the food we bring them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वाना॑मृ॒त्विजो॒ ये च॑ य॒ज्ञिया॒ येभ्यो॑ ह॒व्यं क्रि॒यते॑ भाग॒धेय॑म्।  
-इ॒मं य॒ज्ञं स॒ह पत्नी॑भि॒रेत्य॒ याव॑न्तो दे॒वास्त॑वि॒षा मा॑दयन्ताम् ॥
+ये᳓ देवा᳓नाम् ऋत्वि᳓जो ये᳓ च यज्ञि᳓या ये᳓भ्यो हव्यं᳓ क्रिय᳓ते भागधे᳓यम् ।  
+इमं᳓ यज्ञं᳓ सह᳓ प᳓त्नीभिर् ए᳓त्य या᳓वन्तो देवा᳓स् तविषा᳓ मादयन्ताम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -46,7 +46,7 @@ A charm to secure the supremacy of a dethroned King
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/01_abhIvartena_haviShA.md">
-<details open><summary><h3>०१ अभीवर्तेन मणिना ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अभीवर्तेन मणिना ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -119,10 +119,10 @@ vartaya ← √vr̥t- (root)
 तेना॒स्मान्ब्र॑ह्मणस्पते॒ऽभि रा॒ष्ट्राय॑ वर्तय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भीव॒र्तेन॑ म॒णिना॒ येनेन्द्रो॑ अभिवावृ॒धे।  
-तेना॒स्मान्ब्र॑ह्मणस्पते॒ ऽभि रा॒ष्ट्राय॑ वर्धय ॥
+अभीवर्ते᳓न मणि᳓ना ये᳓ने᳓न्द्रो अभिववृधे᳓ ।  
+ते᳓नास्मा᳓न् ब्रह्मणस् पते ऽभि᳓ राष्ट्रा᳓य वर्धय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -323,12 +323,12 @@ Mit dem Oberhandopfer durch das Indra die Oberhand bekam, mit dem gib uns, Brahm
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. With an over-rolling amulet (*maṇí*), wherewith Indra  
 increased—therewith, O Brahmaṇaspati, make us increase unto royalty  
 (*rāṣṭrá*).
 
-##### Notes
+**Notes**
 *Abhi*, literally 'on to,' so as to overwhelm. Our version spoils the  
 consistency of the verse by reading *-vāvṛdhé* and *vardhaya* in **b**  
 and **d** for RV. (x. 174. i) *-vāvṛte* and *vartaya*, which Ppp. also  
@@ -399,7 +399,7 @@ Durch Opfer, welches Sieg verleiht, durch das auch Indra Sieg gewann, Durch das 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/02_abhivRtya_sapatnAnabhi.md">
-<details open><summary><h3>०२ अभिवृत्य सपत्नानभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अभिवृत्य सपत्नानभि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -475,10 +475,10 @@ yáḥ ← yá- (pronoun)
 अ॒भि पृ॑त॒न्यन्तं॑ तिष्ठा॒भि यो न॑ इर॒स्यति॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भि॒वृत्य॑ स॒पत्ना॑न॒भि या नो॒ अरा॑तयः।  
-अ॒भि पृ॑त॒न्यन्तं॑ तिष्ठा॒भि यो नो॑ दुर॒स्यति॑ ॥
+अभिवृ᳓त्य सप᳓त्नान् अभि᳓ या᳓ नो अ᳓रातयः ।  
+अभि᳓ पृतन्य᳓न्तं तिष्ठाभि᳓ यो᳓ नो दुरस्य᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -692,11 +692,11 @@ Den Nebenbuhlern über, denen über, die unsere Neider sind, übermeistere den F
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Rolling over our rivals, over them that are niggards to us, do thou  
 trample on him who fights—on whoever abuses (*durasy-*) us.
 
-##### Notes
+**Notes**
 RV. (x. 174. 2) has in **d** *irasyáti;* Ppp., by a not infrequent  
 blunder, reads *durasyatu.* Pāda **a** lacks a syllable, unless we  
 resolve *-patnān* into three syllables.
@@ -749,7 +749,7 @@ Besiege, die uns feindlich sind und unsre Nebenbuhler auch; Dem, der uns angreif
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/174/03_abhi_tvA.md">
-<details open><summary><h3>०३ अभि त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अभि त्वा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -828,10 +828,10 @@ yáthā ← yáthā (invariable)
 अ॒भि त्वा॒ विश्वा॑ भू॒तान्य॑भीव॒र्तो यथास॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॑ दे॒वः स॑वि॒ताभि सोमो॑ अवीवृधत्।  
-अ॒भि त्वा॒ विश्वा॑ भू॒तान्य॑भीव॒र्तो यथास॑सि ॥
+अभि᳓ त्वा देवः᳓ सविता᳓भि᳓ षो᳓मो अवीवृधत् ।  
+अभि᳓ त्वा वि᳓श्वा भूता᳓न्य् अभीवर्तो᳓ य᳓था᳓ससि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1055,12 +1055,12 @@ Dir hat Gott Savitri, dir Soma die Oberhand gegeben, dir über alle Geschöpfe, 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Thee hath god Savitar, hath Soma made to increase, thee have all  
 existences (*bhūtá*) \[made to increase\], that thou mayest be  
 over-rolling.
 
-##### Notes
+**Notes**
 The connection is again spoiled in our text by the substitution of  
 *avīvṛdhat* in **b** for *avīvṛtat* (which is read by RV. x. 174. 3);  
 with the former it is impossible to render the prefix *abhi.* This time  
@@ -1114,14 +1114,14 @@ Zum Sieg hat dich Gott Savitar, zum Siege Soma dich geführt, Zum Siege alle Wes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/04_abhIvarto_abhibhavaH.md">
-<details open><summary><h3>०४ अभीवर्तो अभिभवः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अभीवर्तो अभिभवः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The over-rolling, overcoming, rival-destroying amulet be bound upon  
 me unto royalty, unto the perishing (*parābhū́*) of rivals.
 
-##### Notes
+###### Notes
 The verse is wanting in both RV. and Ppp. Its excision, with the  
 following verse  (which, however, Ppp. has), would leave the hymn of  
 normal length, and composed of four out of the five verses of RV. x. 174  
@@ -1133,10 +1133,10 @@ normal length, and composed of four out of the five verses of RV. x. 174
 Slayer of rivals, vanquisher, may that victorious Amulet Be bound on me for regal sway and conquest of mine enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भीव॒र्तो अ॑भिभ॒वः स॑पत्न॒क्षय॑णो म॒णिः।  
-रा॒ष्ट्राय॒ मह्यं॑ बध्यतां स॒पत्ने॑भ्यः परा॒भुवे॑ ॥
+अभीवर्तो᳓ अभिभवः᳓ सपत्नक्ष᳓यणो मणिः᳓ ।  
+राष्ट्रा᳓य म᳓ह्यं बध्यतां सप᳓त्नेभ्यः पराभु᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1196,14 +1196,14 @@ Slayer of rivals, vanquisher, may that victorious Amulet Be bound on me for rega
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/05_udasau_sUryo.md">
-<details open><summary><h3>०५ उदसौ सूर्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ उदसौ सूर्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Up hath gone yon sun, up this spell (*vácas*) of mine, that I may be  
 slayer of foes, without rivals, rival-slayer.
 
-##### Notes
+###### Notes
 RV. X. 159. 1 **a, b** is to be compared (**b** reading *úd ayám māmakó  
 bhágaḥ*); Ppp. appears to mix the versions of **b**, giving,  
 ungrammatically, *ayam* with *vacas.* ⌊Cf. also MP. i. 16. 5.⌋
@@ -1214,10 +1214,10 @@ ungrammatically, *ayam* with *vacas.* ⌊Cf. also MP. i. 16. 5.⌋
 Yon Sun hath mounted up on high, and this my word hath mounted up That I may smite my foes and be slayer of rivals, rivalless.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद॒सौ सूर्यो॑ अगा॒दुदि॒दं मा॑म॒कं वचः॑।  
-यथा॒हं श॑त्रु॒हो ऽसा॑न्यसप॒त्नः स॑पत्न॒हा ॥
+उ᳓द् असौ᳓ सू᳓र्यो अगाद् उ᳓द् इदं᳓ मामकं᳓ व᳓चः ।  
+य᳓थाहं᳓ शत्रुहो᳓ ऽसान्य् असपत्नः᳓ सपत्नहा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1309,14 +1309,14 @@ Yon Sun hath mounted up on high, and this my word hath mounted up That I may smi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/029_rAShTrAbhivardhanam_sapatnaxayaNaM_cha/06_sapatnaxayaNo_vRShAbhirAShTro.md">
-<details open><summary><h3>०६ सपत्नक्षयणो वृषाभिराष्ट्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ सपत्नक्षयणो वृषाभिराष्ट्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. A rival-destroying bull, conquering royalty, overpowering—that I may  
 bear rule over these heroes and the people (*jána*).
 
-##### Notes
+###### Notes
 RV. (i. 174. 5) has instead of **a** our 5 **d** (found also as x. 6. 30  
 **c**, and xix. 46. 7 **b**); in **c** it reads *bhūtānām.* ⌊Cf. MP. i.  
 16. 5.⌋
@@ -1327,10 +1327,10 @@ RV. (i. 174. 5) has instead of **a** our 5 **d** (found also as x. 6. 30
 Destroyer of my rivals, strong, victorious, with royal sway, May I be ruler of these men, and King and sovran of the folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑पत्न॒क्षय॑णो॒ वृषा॒भिरा॑ष्ट्रो विषास॒हिः।  
-यथा॒हमे॒षां वी॒राणां॑ वि॒राजा॑नि॒ जन॑स्य च ॥
+सपत्नक्ष᳓यणो वृ᳓षाभि᳓रष्ट्रो विषासहिः᳓ ।  
+य᳓थाह᳓म् एषां᳓ वीरा᳓णां विरा᳓जानि ज᳓नस्य च ॥
 </details>
 
 <details><summary>पदपाठः</summary>

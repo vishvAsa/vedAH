@@ -46,14 +46,14 @@ A prayer to Agni and Indra for the well being of a princely patron
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/01_udenamuttaraM_nayAgne.md">
-<details open><summary><h3>०१ उदेनमुत्तरं नयाग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उदेनमुत्तरं नयाग्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Lead him up higher, O Agni, \[thou\] to whom oblations of ghee are  
 made; unite him with splendor, and make him abundant with progeny.
 
-##### Notes
+###### Notes
 VS.TS. have in **a** the later form *uttarā́m*. In **b**, *ghṛténa*  
 presents the rare case of an instrumental dependent on a vocative, and  
 ought, like a genitive in the like construction, to be unaccented; it is  
@@ -70,10 +70,10 @@ reads *bahūn* in **d**.
 Agni, adored with sacred oil, lift up this man to high estate. Endow him with full store of strength and make him rich in progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदे॑नमुत्त॒रं न॒याग्ने॑ घृ॒तेना॑हुत।  
-समे॑नं॒ वर्च॑सा सृज प्र॒जया॑ च ब॒हुं कृ॑धि ॥
+उ᳓द् एनम् उत्तरं᳓ नया᳓ग्ने घृते᳓नाहुत ।  
+स᳓म् एनं व᳓र्चसा सृज प्रज᳓या च बहुं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ Agni, adored with sacred oil, lift up this man to high estate. Endow him with fu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/02_indremaM_prataram.md">
-<details open><summary><h3>०२ इन्द्रेमं प्रतरम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ इन्द्रेमं प्रतरम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Indra, put this man far forward; may he be controler of his  
 fellows; unite him with abundance of wealth; conduct him unto life  
 (*jīvā́tu*), unto old age.
 
-##### Notes
+###### Notes
 In **a**, VS.TS. have again *pratarā́m;* VS. MS. have *naya* for *kṛdhi;*  
 for **c** (as already noted), VS.TS. have our 1 **c**; for **d**, MS.  
 has *devébhyo bhāgadā́ asat*, VS. and TS. nearly the same, VS.  
@@ -162,10 +162,10 @@ to *-tvāi* (a form found in MS.śB. and Āp.), or by emending it to
 Advance him, Indra! Let him be ruler of all akin to him. Grant him sufficiency of wealth: guide him to life and length of days.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॒मं प्र॑त॒रं कृ॑धि सजा॒ताना॑मसद्व॒शी।  
-रा॒यस्पोषे॑ण॒ सं सृ॑ज जी॒वात॑वे ज॒रसे॑ नय ॥
+इ᳓न्द्रेमं᳓ प्रतरं᳓ कृधि सजाता᳓नाम् असद् वशी᳓ ।  
+राय᳓स् पो᳓षेण सं᳓ सृज जीवा᳓तवे जर᳓से नय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,14 +226,14 @@ Advance him, Indra! Let him be ruler of all akin to him. Grant him sufficiency o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/005_varchaH_prAptiH/03_yasya_kRNmo.md">
-<details open><summary><h3>०३ यस्य कृण्मो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यस्य कृण्मो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In whose house we make oblation, him, O Agni, do thou increase; him  
 may Soma bless, and this Brahmaṇaspati.
 
-##### Notes
+###### Notes
 The three Yajus texts have, in **a**, *kurmás* for *kṛṇmás*, and VS.MS.  
 (with Ppp.) put *havís* after *gṛhé*. In **c**, all three have *devā́  
 ádhi bravan* (but MS. *bruvan*). The last half-verse occurs below, as  
@@ -245,10 +245,10 @@ The three Yajus texts have, in **a**, *kurmás* for *kṛṇmás*, and VS.MS.
 Prosper this man, O Agni, in whose house we offer sacrifice. May Soma bless him, and the God here present, Brahmanaspati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ कृ॒ण्मो ह॒विर्गृ॒हे तम॑ग्ने वर्धया॒ त्वम्।  
-तस्मै॒ सोमो॒ अधि॑ ब्रवद॒यं च॒ ब्रह्म॑ण॒स्पतिः॑ ॥
+य᳓स्य कृण्मो᳓ हवि᳓र् गृहे᳓ त᳓म् अग्ने वर्धया त्व᳓म् ।  
+त᳓स्मै सो᳓मो अ᳓धि ब्रवद् अयं᳓ च ब्र᳓ह्मणस् प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

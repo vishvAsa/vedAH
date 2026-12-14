@@ -46,15 +46,15 @@ A charm against all sorts of worms
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/031_krimijambhanam/01_indrasya_yA.md">
-<details open><summary><h3>०१ इन्द्रस्य या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्रस्य या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The great mill-stone that is Indra's, bruiser (*tárhaṇa*) of every  
 worm—with that I mash (*piṣ*) together the worms, as *khálva*-grains  
 with a mill-stone.
 
-##### Notes
+###### Notes
 Our mss. and those of SPP., as well as Ppp., vary, in this hymn and  
 elsewhere, quite indiscriminately between *krími* and *kṛ́mi*, so that it  
 is not at all worth while to report the details; SPP. agrees with us in  
@@ -68,10 +68,10 @@ comm. explains *krimīn* by *śarīrāntargatān sarvān kṣudrajantūn.*
 With Indra's mighty millstone, that which crushes worms of every sort, I bray and bruise the worms to bits like vetches on the grinding stone.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑स्य॒ या म॒ही दृ॒षत्क्रिमे॒र्विश्व॑स्य॒ तर्ह॑णी।  
-तया॑ पिनष्मि॒ सं क्रिमी॑न्दृ॒षदा॒ खल्वाँ॑ इव ॥
+इ᳓न्द्रस्य या᳓ मही᳓ दृष᳓त् क्रि᳓मेर् वि᳓श्वस्य त᳓र्हणी ।  
+त᳓या पिनष्मि सं᳓ क्रि᳓मीन् दृष᳓दा ख᳓ल्वाँ इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -135,15 +135,15 @@ With Indra's mighty millstone, that which crushes worms of every sort, I bray an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/031_krimijambhanam/02_dRShTamadRShTamatRhamatho_kurUrumatRham.md">
-<details open><summary><h3>०२ दृष्टमदृष्टमतृहमथो कुरूरुमतृहम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ दृष्टमदृष्टमतृहमथो कुरूरुमतृहम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The seen, the unseen one have I bruised, also the *kurū́ru* have I  
 bruised; all the *algáṇḍus*, the *śalúnas*, the worms we grind up with  
 our spell (*vácas*).
 
-##### Notes
+###### Notes
 The distinction of *-lga-* and *-lā-* in the manuscripts is very  
 imperfect; I had noted only one of our mss. as apparently having  
 *algáṇḍūn*, here and in the next verse; but SPP. gives this as found in  
@@ -165,10 +165,10 @@ to *sarvāṅ ch-*, cf. iii. 11. 5, iv. 8. 3, and Prāt. ii. 17, note.⌋
 The Seen and the Invisible, and the Kururu have I crushed: Alandus, and all Chhalunas, we bruise to pieces with our spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दृ॒ष्टम॒दृष्ट॑मतृह॒मथो॑ कु॒रूरु॑मतृहम्।  
-अ॒ल्गण्डू॒न्त्सर्वा॑न्छ॒लुना॒न्क्रिमी॒न्वच॑सा जम्भयामसि ॥
+दृष्ट᳓म् अदृ᳓ष्टम् अतृहम् अ᳓थो कुरू᳓रुम् अतृहम् ।  
+अल्ग᳓ण्डून्त् स᳓र्वान् छलु᳓नान् क्रि᳓मीन् व᳓चसा जम्भयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -257,15 +257,15 @@ The Seen and the Invisible, and the Kururu have I crushed: Alandus, and all Chha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/031_krimijambhanam/03_algaNDUnhanmi_mahatA.md">
-<details open><summary><h3>०३ अल्गण्डून्हन्मि महता ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अल्गण्डून्हन्मि महता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. I smite the *algáṇḍus* with a great deadly weapon; burnt \[or\]  
 unburnt, they have become sapless; those left \[or\] not left I draw  
 down by my spell (*vā́c*), that no one of the worms be left.
 
-##### Notes
+###### Notes
 It seems hardly possible to avoid amending at the end to *uchiṣyā́tāi*,  
 passive. Ppp. reads in **b** *dunāddunā*, and its last half-verse is  
 defaced.
@@ -276,10 +276,10 @@ defaced.
 I kill Alandus with a mighty weapon: burnt or not burnt they now have lost their vigour . Left or not left, I with the spell subdue them: let not a single worm remain uninjured.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ल्गण्डू॑न्हन्मि मह॒ता व॒धेन॑ दू॒ना अदू॑ना अर॒सा अ॑भूवन्।  
-शि॒ष्टानशि॑ष्टा॒न्नि ति॑रामि वा॒चा यथा॒ क्रिमी॑णां॒ नकि॑रु॒च्छिषा॑तै ॥
+अल्ग᳓ण्डून् हन्मि महता᳓ वधे᳓न दूना᳓ अ᳓दूना अरसा᳓ अभूवन् ।  
+शिष्टा᳓न् अ᳓शिष्टान् नि᳓ तिरामि वाचा᳓ य᳓था क्रि᳓मीणां न᳓किर् उछि᳓षातै ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -347,15 +347,15 @@ I kill Alandus with a mighty weapon: burnt or not burnt they now have lost their
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/031_krimijambhanam/04_anvAntryaM_shIrShaNya1matho.md">
-<details open><summary><h3>०४ अन्वान्त्र्यं शीर्षण्य१मथो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अन्वान्त्र्यं शीर्षण्य१मथो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The one along the entrails, the one in the head, likewise the worm in  
 the ribs, the *avaskavá*, the *vyadhvará*—the worms we grind up with our  
 spell (*vácas*).
 
-##### Notes
+###### Notes
 The comm., and two of SPP's mss., read in **b** *pā́rṣṇeyam* 'in the  
 heel'; and SPP. admits into his text after it *krímīn*, against the  
 great majority of his mss. and against the comm.; none of ours have it,  
@@ -378,10 +378,10 @@ not defined together, to make repetition needless, does not appear. ⌊in
 The worm that lives within the ribs, within the bowels, in the head. Avaskava and Borer, these we bruise to pieces with the spell.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अन्वा॑न्त्र्यं॒ शीर्ष॒ण्य॑१मथो॒ पार्ष्टे॑यं॒ क्रिमी॑न्।  
-अ॑वस्क॒वं व्य॑ध्व॒रं क्रिमी॒न्वच॑सा जम्भयामसि ॥
+अ᳓न्वान्त्र्यं शीर्षण्य᳙१म् अ᳓थो पा᳓र्ष्टेयं क्रि᳓मीन् ।  
+अवस्कवं᳓ व्यध्वरं᳓ क्रि᳓मीन् व᳓चसा जम्भयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -467,15 +467,15 @@ The worm that lives within the ribs, within the bowels, in the head. Avaskava an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/031_krimijambhanam/05_ye_krimayaH.md">
-<details open><summary><h3>०५ ये क्रिमयः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ये क्रिमयः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The worms that are in the mountains, in the woods, in the herbs, in  
 the cattle, within the waters, that have entered our selves  
 (*tanū́*)—that whole generation (*jåniman*) of worms I smite.
 
-##### Notes
+###### Notes
 Two of SPP's mss. agree with the comm. in reading *té* for *yé* at  
 beginning of **c**; and the comm. has further *tanvas* for *tanvam*.  
 Ppp. inserts *ye* before *vaneṣu*, and *ye* (with an *avasāna* before  
@@ -493,10 +493,10 @@ old Anukr. says *tato ‘parātāi* or *‘parānte.*
 Worms that are found on mountains, in the forests, that live in plants, in cattle, in the waters, Those that have made their way within our bodies,--these I destroy, the worms' whole generation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये क्रिम॑यः॒ पर्व॑तेषु॒ वने॒ष्वोष॑धीषु प॒शुष्व॒प्स्व॑१न्तः।  
-ये अ॒स्माकं॑ त॒न्व॑माविवि॒शुः सर्वं॒ तद्ध॑न्मि॒ जनि॑म॒ क्रिमी॑णाम् ॥
+ये᳓ क्रि᳓मयः प᳓र्वतेशु व᳓नेष्व् ओ᳓षधीषु पशु᳓ष्व् अप्स्व् अ᳙१न्तः᳓ ।  
+ये᳓ अस्मा᳓कं तन्व᳙म् आविविशुः᳓ स᳓र्वं त᳓द् धन्मि ज᳓निम क्रि᳓मीणाम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

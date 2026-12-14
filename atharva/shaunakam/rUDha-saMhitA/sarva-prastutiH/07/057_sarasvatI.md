@@ -46,15 +46,15 @@ A charm for some physical disorder
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/057_sarasvatI/01_yadAshasA_vadato.md">
-<details open><summary><h3>०१ यदाशसा वदतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदाशसा वदतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What has gone wrong (*vi-kṣubh*) on the part of me speaking with  
 expectation, what of \[me\] going about among people begging, what in  
 myself of my body is torn apart—that may Sarasvatī fill up with ghee.
 
-##### Notes
+###### Notes
 Ppp. arranges differently the matter in **a, b**: *yad aśasā me carato  
 janāṅ anu yad yācamānasya vadato vicukṣubhe;* and it has a different  
 **c**: *yan me tanvo rajasi praviṣṭam;* further, it reads *pṛṇād* in  
@@ -70,10 +70,10 @@ and one (E.) has correspondingly *pṛṇa*. Both verses are irregular
 Whatever trouble hath disturbed and shaken me--I speak with hope, I move, imploring, 'mid the folk What harm my body in myself hath suffered, now let Sarasvati relieve with fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदा॒शसा॒ वद॑तो मे विचुक्षु॒भे यद्याच॑मानस्य॒ चर॑तो॒ जनाँ॒ अनु॑।  
-यदा॒त्मनि॑ त॒न्वो᳡ मे॒ विरि॑ष्टं॒ सर॑स्वती॒ तदा पृ॑णद्घृ॒तेन॑ ॥
+य᳓द् आश᳓सा व᳓दतो मे विचुक्षुभे᳓ य᳓द् या᳓चमानस्य च᳓रतो ज᳓नाँ अ᳓नु ।  
+य᳓द् आत्म᳓नि तन्वो᳙ मे वि᳓रिष्टं स᳓रस्वती त᳓द् आ᳓ पृणद् घृते᳓न ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -144,7 +144,7 @@ Whatever trouble hath disturbed and shaken me--I speak with hope, I move, implor
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/013/05_sapta_xaranti.md">
-<details open><summary><h3>०२ सप्त क्षरन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सप्त क्षरन्ति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - हविर्धाने
@@ -235,10 +235,10 @@ yatete ← √yat- (root)
 उ॒भे इद॑स्यो॒भय॑स्य राजत उ॒भे य॑तेते उ॒भय॑स्य पुष्यतः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त क्ष॑रन्ति॒ शिश॑वे म॒रुत्व॑ते पि॒त्रे पु॒त्रासो॒ अप्य॑वीवृतन्नृ॒तानि॑।  
-उ॒भे इद॑स्यो॒भे अ॑स्य राजत उ॒भे य॑तेते उ॒भे अ॑स्य पुष्यतः ॥
+सप्त᳓ क्षरन्ति सि᳓शवे मरु᳓त्वते पित्रे᳓ पुत्रा᳓सो अ᳓प्य् अवीवृतन्न् ऋता᳓नि ।  
+उभे᳓ इ᳓द् अस्योभे᳓ अस्य राजत उभे᳓ यतेते उभे᳓ अस्य पुष्यतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -264,6 +264,7 @@ yatete ← √yat- (root)
 - उभ᳓यस्य
 - राजतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उभे᳓
+- यतेते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उभ᳓यस्य
 - पुष्यतः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -459,13 +460,13 @@ Sieben Flüsse fließen für den Jungen, der von den Marut begleitet wird. Die S
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Seven flow for the Marut-accompanied young one (*śíśu*); for the  
 father the sons have made to understand righteous things; both indeed  
 bear rule over this of both kinds; both strive, both prosper (*puṣ*) of  
 it.
 
-##### Notes
+**Notes**
 The verse is RV. x. 13. 5; but RV. reads *ṛtám* at end of **b**, and  
 twice (in **c, d**) *ubháyasya* for *ubhé asya*. The translation follows  
 the RV. reading in **c**. "Both," it is to be noticed (in **c, d**), is  

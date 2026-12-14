@@ -41,16 +41,16 @@ Translated: Ludwig, p. 443; Griffith, i. 309.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/01_yadyAmaM_chakrurnikhananto.md">
-<details open><summary><h3>०१ यद्यामं चक्रुर्निखनन्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यद्यामं चक्रुर्निखनन्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What that was Yama's the Kārshīvaṇas made, digging down in the  
 beginning, food-acquiring, not with knowledge, that I make an oblation  
 unto the king, Vivasvant's son; so let our food be sacrificial  
 (*yajñíya*), rich in sweet.
 
-##### Notes
+###### Notes
 Perhaps better emend at beginning to *yády āmám* ⌊Bloomfield makes the  
 same suggestion, AJP. xvii.428, SBE. xlii. 457⌋; the comm. explains by  
 *yamasambandhi krūram*. The *kārṣīvaṇas* are doubtless the plowmen, they  
@@ -66,10 +66,10 @@ metrical irregularities are ignored by the Anukr.
 The wealth which husbandmen aforetime, digging, like men who find their food with knowledge, buried, This to the King, Vivasvan's son, I offer, Sweet be our food and fit for sacrificing!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्या॒मं च॒क्रुर्नि॒खन॑न्तो॒ अग्रे॒ कार्षी॑वणा अन्न॒विदो॒ न वि॒द्यया॑।  
-वै॑वस्व॒ते राज॑नि॒ तज्जु॑हो॒म्यथ॑ य॒ज्ञियं॒ मधु॑मदस्तु॒ नोऽन्न॑म् ॥
+य᳓द् याम᳓म् चक्रु᳓र् निख᳓नन्तो अ᳓ग्रे का᳓र्षीवणा अन्नवि᳓दो न᳓ विद्य᳓या ।  
+वैवस्वते᳓ रा᳓जनि त᳓ज् जुहोम्य् अ᳓थ यज्ञि᳓यं म᳓धुमद् अस्तु नो᳓ ऽन्नम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,16 +139,16 @@ The wealth which husbandmen aforetime, digging, like men who find their food wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/02_vaivasvataH_kRNavadbhAgadheyam.md">
-<details open><summary><h3>०२ वैवस्वतः कृणवद्भागधेयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वैवस्वतः कृणवद्भागधेयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Vivasvant's son shall make \[us\] an apportionment; having a portion  
 of sweet, he shall unite \[us\] with sweet—whatever sin of \[our\]  
 mother's, sent forth, hath come to us, or what \[our\] father,  
 wronged,\* hath done in wrath.
 
-##### Notes
+###### Notes
 For *bhāgadheyam* in **a**, Ppp. reads *bheṣajāni*. The two half-verses  
 hardly belong together. The comm. explains *aparāddhas* by  
 *asmatkṛtāparādhena vimukhaḥ san*. \*⌊In his ms. Whitney wrote "guilty"  
@@ -160,10 +160,10 @@ hardly belong together. The comm. explains *aparāddhas* by
 May he, Vaivasvata, prepare our portion; May he whose share is mead with mead besprinkle. Our sin in hasty mood against our mother, or guilt whereby a sire is wronged and angered.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑वस्व॒तः कृ॑णवद्भाग॒धेयं॒ मधु॑भागो॒ मधु॑ना॒ सं सृ॑जाति।  
-मा॒तुर्यदेन॑ इषि॒तं न॒ आग॒न्यद्वा॑ पि॒ताऽप॑राद्धो जिही॒डे ॥
+वैवस्वतः᳓ कृणवद् भागधे᳓यं म᳓धुभागो म᳓धुना सं᳓ सृजाति ।  
+मातु᳓र् य᳓द् ए᳓न इषितं᳓ न आ᳓गन् य᳓द् वा पिता᳓ ऽपराद्धो जिहीदे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -264,16 +264,16 @@ May he, Vaivasvata, prepare our portion; May he whose share is mead with mead be
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/116_madhumadannam/03_yadIdaM_mAturyadi.md">
-<details open><summary><h3>०३ यदीदं मातुर्यदि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यदीदं मातुर्यदि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If from \[our\] mother or if from our father, forth from brother,  
 from son, from thought (*cétas*), this sin hath come to \[us\]—as many  
 Fathers as have fastened on (*sac*) us, of them all be the fury  
 propitious \[to us\].
 
-##### Notes
+###### Notes
 In most of the *pada*-mss. *ā́gan* at end of **b** is wrongly resolved  
 into *ā́: agan*, instead of *ā॰ágan* (our Kp. has *ā॰agan*). *Cétasas*  
 the comm. understands to mean 'our own mind'; we should be glad to get  
@@ -288,10 +288,10 @@ api parijanāt!*
 Whether this sin into our heart hath entered regarding mother, father, son or brother, Auspicious be to us the zeal and spirit of all the fathers who are here among us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदी॒दं मा॒तुर्यदि॑ पि॒तुर्नः॒ परि॒ भ्रातुः॑ पु॒त्राच्चेत॑स॒ एन॒ आग॑न्।  
-याव॑न्तो अ॒स्मान्पि॒तरः॒ सच॑न्ते॒ तेषां॒ सर्वे॑षां शि॒वो अ॑स्तु म॒न्युः ॥
+य᳓दीदं᳓ मातु᳓र् य᳓दि पितु᳓र् नः प᳓रि भ्रा᳓तुः पुत्रा᳓च् चे᳓तस ए᳓न आ᳓गन् ।  
+या᳓वन्तो अस्मा᳓न् पित᳓रः स᳓चन्ते ते᳓षां स᳓र्वेषां शिवो᳓ अस्तु मन्युः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

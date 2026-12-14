@@ -46,15 +46,15 @@ The wickedness of oppressing and robbing Brahmans
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/01_naitAM_te.md">
-<details open><summary><h3>०१ नैतां ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नैतां ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Her the gods did not give thee for thee to eat, O lord of men  
 (*nṛpáti*); do not thou, O noble, desire to devour (*ghas*) the cow of  
 the Brahman, that is not to be eaten.
 
-##### Notes
+###### Notes
 An accent-mark under the *nya* of *rājanya* in **c** has been lost.
 </details>
 
@@ -63,10 +63,10 @@ An accent-mark under the *nya* of *rājanya* in **c** has been lost.
 The Gods, O Prince, have not bestowed this cow on thee to eat thereof. Seek not, Rajanya, to devour the Brahman's cow which none may eat.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैतां ते॑ दे॒वा अ॑ददु॒स्तुभ्यं॑ नृपते॒ अत्त॑वे।  
-मा ब्रा॑ह्म॒णस्य॑ राजन्य॒ गां जि॑घत्सो अना॒द्याम् ॥
+नै᳓तां᳓ ते देवा᳓ अददुस् तु᳓भ्यं नृपते अ᳓त्तवे ।  
+मा᳓ ब्राह्मण᳓स्य राजन्य गां᳓ जिघत्सो अनाद्या᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -124,21 +124,21 @@ The Gods, O Prince, have not bestowed this cow on thee to eat thereof. Seek not,
 
 ## ०२ अक्षद्रुग्धो राजन्यः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/018_brahmarAvI/02_axadrugdho_rAjanyaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अक्ष᳓द्रुग्धो राजन्यः᳙ पाप᳓ आत्मपराजितः᳓।  
-स᳓ ब्राह्मण᳓स्य गा᳓मद्यादद्य᳓ जीवा᳓नि मा᳓ श्वः᳓ ॥
+स᳓ ब्राह्मण᳓स्य गा᳓मद्यादद्य᳓ जीवानि मा᳓ श्वः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/02_axadrugdho_rAjanyaH.md">
-<details open><summary><h3>०२ अक्षद्रुग्धो राजन्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अक्षद्रुग्धो राजन्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. A noble hated of the dice, evil, self-ruined (*-párājita*)—he may eat  
 the cow of the Brahman: "let me live today, not tomorrow."
 
-##### Notes
+###### Notes
 I.e., if such is his wish. Ppp. reads, for **b**, *pāpātmam aparājitaḥ*.  
 ⌊Cf. Isaiah xxii. 13; I Cor. xv. 32.⌋
 </details>
@@ -148,10 +148,10 @@ I.e., if such is his wish. Ppp. reads, for **b**, *pāpātmam aparājitaḥ*.
 A base Rajanya, spoiled at dice, and ruined by himself, may eat. The Brahman's cow and think, To-day and not tomorrow, let me live!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒क्षद्रु॑ग्धो राज॒न्यः॑ पा॒प आ॑त्मपराजि॒तः।  
-स ब्रा॑ह्म॒णस्य॒ गाम॑द्याद॒द्य जी॒वानि॒ मा श्वः ॥
+अक्ष᳓द्रुग्धो राजन्यः᳙ पाप᳓ आत्मपराजितः᳓ ।  
+स᳓ ब्राह्मण᳓स्य गा᳓म् अद्याद् अद्य᳓ जीवानि मा᳓ श्वः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -213,14 +213,14 @@ A base Rajanya, spoiled at dice, and ruined by himself, may eat. The Brahman's c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/03_AviShTitAghaviShA_pRdAkUriva.md">
-<details open><summary><h3>०३ आविष्टिताघविषा पृदाकूरिव ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आविष्टिताघविषा पृदाकूरिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Like an ill-poisonous adder enveloped with \[cow-\] hide, this cow of  
 the Brahman, O noble, is harsh, not to be eaten.
 
-##### Notes
+###### Notes
 That is (**a, b**) a poisonous serpent in disguise. At beginning of  
 **c**, *mā́* in our text is an error for *sā́*.
 </details>
@@ -230,10 +230,10 @@ That is (**a, b**) a poisonous serpent in disguise. At beginning of
 The Brahman's cow is like a snake, charged with due poison, clothed with skin. Rajanya! bitter to the taste is she, and none may eat of her.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आवि॑ष्टिता॒घवि॑षा पृदा॒कूरि॑व॒ चर्म॑णा।  
-सा ब्रा॑ह्म॒णस्य॑ राजन्य तृ॒ष्टैषा गौर॑ना॒द्या ॥
+आ᳓विष्टिताघ᳓विषा पृदाकू᳓र् इव च᳓र्मणा ।  
+सा᳓ ब्राह्मण᳓स्य राजन्य तृष्टै᳓षा᳓ गौ᳓र् अनाद्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -288,22 +288,22 @@ The Brahman's cow is like a snake, charged with due poison, clothed with skin. R
 
 ## ०४ निर्वै क्षत्रम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/018_brahmarAvI/04_nirvai_xatram.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-नि᳓र्वै᳓ क्षत्रं᳓ न᳓यति हन्ति व᳓र्चोऽग्नि᳓रिवा᳓रब्धो वि᳓ दुनोति स᳓र्वम्।  
+नि᳓र्वै᳓ क्षत्रं᳓ न᳓यति ह᳓न्ति व᳓र्चोऽग्नि᳓रिवा᳓रब्धो वि᳓ दुनोति स᳓र्वम्।  
 यो᳓ ब्राह्मणं᳓ म᳓न्यते अ᳓न्नमेव᳓ स᳓ विष᳓स्य पिबति तैमात᳓स्य ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/04_nirvai_xatram.md">
-<details open><summary><h3>०४ निर्वै क्षत्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ निर्वै क्षत्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Verily it conducts away his authority, smites his splendor; like fire  
 taken hold of it burns up all; he who thinks the Brahman to be food, he  
 drinks of Timātan poison.
 
-##### Notes
+###### Notes
 Or 'she' (the cow), or 'he' (the Brahman), instead of 'it,' in **a, b**.  
 Ppp. reads in **b** *ālabdhaḥ pṛtannota rāṣṭaṁ*, and has a wholly  
 different second half-verse, nearly agreeing with our 13 **c, d**: *yo  
@@ -317,10 +317,10 @@ is to be shortened to *’va*.
 She takes away his strength, she mars his splendour, she ruins everything like fire enkindled. That man drinks poison of the deadly serpent who counts the Brahman as mere food to feed him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्वै क्ष॒त्रं नय॑ति हन्ति॒ वर्चो॒ऽग्निरि॒वार॑ब्धो॒ वि दु॑नोति॒ सर्व॑म्।  
-यो ब्रा॑ह्म॒णं मन्य॑ते॒ अन्न॑मे॒व स वि॒षस्य॑ पिबति तैमा॒तस्य॑ ॥
+नि᳓र् वै᳓ क्षत्रं᳓ न᳓यति ह᳓न्ति व᳓र्चो ऽग्नि᳓र् इवा᳓रब्धो वि᳓ दुनोति स᳓र्वम् ।  
+यो᳓ ब्राह्मणं᳓ म᳓न्यते अ᳓न्नम् एव᳓ स᳓ विष᳓स्य पिबति तैमात᳓स्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -391,15 +391,15 @@ She takes away his strength, she mars his splendour, she ruins everything like f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/05_ya_enam.md">
-<details open><summary><h3>०५ य एनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ य एनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Whatever insulter of the gods, desirous of riches, not from  
 knowledge, slays him, thinking him gentle, in his heart Indra kindles a  
 fire; both the firmaments (*nábhas*) hate him as he goes about.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *enām*, which is better. The *pada*-text absurdly  
 reads *yé* instead of *yáḥ* at the beginning. The Anukr. seems to  
 combine *ubhā́i ’nam* in **d**, as the meter demands, although *ubhé* is  
@@ -411,10 +411,10 @@ even a *pragṛhya;* part of the mss. (M.W.I.H.O.) read *ubhá e-*.
 Whoever smites him, deeming him a weakling-blasphemer, coveting his wealth through folly Indra sets fire alight within his bosom. He who acts thus is loathed by Earth and Heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑नं॒ हन्ति॑ मृ॒दुं मन्य॑मानो देवपी॒युर्धन॑कामो॒ न चि॒त्तात्।  
-सं तस्येन्द्रो॒ हृद॑ये॒ऽग्निमि॑न्ध उ॒भे ए॑नं द्विष्टो॒ नभ॑सी॒ चर॑न्तम् ॥
+य᳓ एनं ह᳓न्ति मृदुं᳓ म᳓न्यमानो देवपीयु᳓र् ध᳓नकामो न᳓ चित्ता᳓त् ।  
+सं᳓ त᳓स्ये᳓न्द्रो हृ᳓दये ऽग्नि᳓म् इन्धे उभे᳓ एनं द्विष्टो न᳓भसी च᳓रन्तम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -519,14 +519,14 @@ Whoever smites him, deeming him a weakling-blasphemer, coveting his wealth throu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/06_na_brAhmaNo.md">
-<details open><summary><h3>०६ न ब्राह्मणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ न ब्राह्मणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The Brahman is not to be injured, like fire, by one who holds himself  
 dear; for Soma is his heir, Indra his protector against imprecation.
 
-##### Notes
+###### Notes
 The Pet. Lex. suggests the (acceptable, but unnecessary) emendation of  
 **b** to *agnéḥ priyā́ tanū́r iva;* this, however, is favored by the  
 reading of Ppp., *agneṣ priyatamā tanūḥ*. The expression seems to be  
@@ -540,10 +540,10 @@ not divide *dāyādáḥ* ⌊BR. *dāyá* + *āda*⌋ as a compound word.
 No Brahman must be injured, safe as fire from him who loves himself. For Soma is akin to him and Indra guards him from the curse.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ब्रा॑ह्म॒णो हिं॑सित॒व्यो॒३॒॑ऽग्निः प्रि॒यत॑नोरिव।  
-सोमो॒ ह्य॑स्य दाया॒द इन्द्रो॑ अस्याभिशस्ति॒पाः ॥
+न᳓ ब्राह्मणो᳓ हिंसितव्यो᳙३ ऽग्निः᳓ प्रिय᳓तनोर् इव ।  
+सो᳓मो ह्य् अ᳙स्य दायाद᳓ इ᳓न्द्रो अस्याभिशस्तिपाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -634,15 +634,15 @@ No Brahman must be injured, safe as fire from him who loves himself. For Soma is
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/07_shatApAShThAM_ni.md">
-<details open><summary><h3>०७ शतापाष्ठां नि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ शतापाष्ठां नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. He swallows down what (f.) has a hundred barbs; he is not able to  
 tear it out—the fool who thinks of the food of Brahmans "I am eating  
 what is sweet."
 
-##### Notes
+###### Notes
 The verse is wanting in Ppp. (as noticed above). The mss. read  
 *niḥkhídan* at end of **b**; our edition has made the necessary  
 emendation to *-dam*. The cow, of course, is meant in **a, b**. Many  
@@ -654,10 +654,10 @@ mss. (B.M.E.I.H.D.K.) accent *malvàḥ* in **c**.
 The fool who eats the Brahmans' food and thinks it pleasant to the taste, Eats, but can ne'er digest, the cow that bristles with a hundred barbs,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तापा॑ष्ठां॒ नि गि॑रति॒ तां न श॑क्नोति निः॒खिद॑न्।  
-अन्नं॒ यो ब्र॒ह्मणां॑ म॒ल्वः स्वा॒द्व१॒॑द्मीति॒ मन्य॑ते ॥
+शता᳓पाष्ठां नि᳓ गिरति तां᳓ न᳓ शक्नोति निःखि᳓दम् ।  
+अ᳓न्नं यो᳓ ब्रह्म᳓णाम् मल्वः᳓ स्वाद्व् अ᳙१द्मी᳓ति म᳓न्यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -753,16 +753,16 @@ The fool who eats the Brahmans' food and thinks it pleasant to the taste, Eats, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/08_jihvA_jyA.md">
-<details open><summary><h3>०८ जिह्वा ज्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ जिह्वा ज्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. His tongue becomes a bow-string, his voice an \[arrow-\] neck, his  
 teeth \[become\] shafts (*nāḍīkā́*) smeared with penance; with these the  
 Brahman (*brahmán*) pierces the insulters of the gods, with bows having  
 force from the heart \[and\] speeded by the gods.
 
-##### Notes
+###### Notes
 Pāda **d** lacks a syllable, though the Anukr. takes no notice of it.  
 *Hṛdbalāís* is a questionable formation; Ppp. has instead *nirjalāis*,  
 which may contain hidden a better reading ⌊R. *nirjyāis* 'without  
@@ -774,10 +774,10 @@ bow-string'?⌋.
 His voice an arrow's neck, his tongue a bowstring, his windpipes fire-enveloped heads of arrows, With these the Brahman pierces through blasphemers, with God-sped bows that quell the hearts within them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जि॒ह्वा ज्या भव॑ति॒ कुल्म॑लं॒ वाङ्ना॑डी॒का दन्ता॒स्तप॑सा॒भिदि॑ग्धाः।  
-तेभि॑र्ब्र॒ह्मा वि॑ध्यति देवपी॒यून् हृ॑द्ब॒लैर्धनु॑र्भिर्दे॒वजू॑तैः ॥
+जिह्वा᳓ ज्या᳓ भ᳓वति कु᳓ल्मलं वा᳓ङ् नाडीका᳓ द᳓न्तास् त᳓पसाभि᳓दिग्धाः ।  
+ते᳓भिर् ब्रह्मा᳓ विध्यति देवपीयू᳓न् हृद्बलै᳓र् ध᳓नुर्भिर् देव᳓जूतैः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -875,15 +875,15 @@ His voice an arrow's neck, his tongue a bowstring, his windpipes fire-enveloped 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/09_tIxNeShavo_brAhmaNA.md">
-<details open><summary><h3>०९ तीक्ष्णेषवो ब्राह्मणा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ तीक्ष्णेषवो ब्राह्मणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The Brahmans have sharp arrows, have missiles; what volley  
 (*śaravyā̀*) they hurl, it is not in vain; pursuing (*anu-hā*) with  
 fervor and with fury, they split him down even from afar.
 
-##### Notes
+###### Notes
 Ppp. bas *te tayā* at the end, instead of *enam*. ⌊Pāda **b** is of  
 course *jagatī*.⌋
 </details>
@@ -893,10 +893,10 @@ course *jagatī*.⌋
 Keen arrows have the Brahmans, armed with missiles: the shaft, when they discharge it, never faileth. Pursuing him with fiery zeal and anger, they pierce the foeman even from a distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ती॒क्ष्णेष॑वो ब्राह्म॒णा हे॑ति॒मन्तो॒ यामस्य॑न्ति शर॒व्यां॒३॒॑ न सा मृषा॑।  
-अ॑नु॒हाय॒ तप॑सा म॒न्युना॑ चो॒त दु॒रादव॑ भिन्दन्त्येनम् ॥
+तीक्ष्णे᳓षवो ब्राह्मणा᳓ हेतिम᳓न्तो या᳓म् अ᳓स्यन्ति शरव्या᳙३ं न᳓ सा᳓ मृ᳓षा ।  
+अनुहा᳓य त᳓पसा मन्यु᳓ना चोत᳓ दुरा᳓द् अ᳓व भिन्दन्त्य् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -965,15 +965,15 @@ Keen arrows have the Brahmans, armed with missiles: the shaft, when they dischar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/10_ye_sahasramarAjannAsandashashatA.md">
-<details open><summary><h3>१० ये सहस्रमराजन्नासन्दशशता ...{Loading}...</h3></summary>
+<details open><summary><h6>१० ये सहस्रमराजन्नासन्दशशता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. They that ruled, a thousand, and were ten hundreds, those  
 Vāitahavyas, having devoured the cow of the Brahman, perished  
 (*parā-bhū*).
 
-##### Notes
+###### Notes
 *Sahásram* is taken as in apposition with *yé*, since *rāj* properly  
 governs a genitive. Ppp. has a different **c**, *tebhyaḥ prabravīmi  
 tvā*. A syllable is lacking in **a**, unnoted by the Anukr.
@@ -984,10 +984,10 @@ tvā*. A syllable is lacking in **a**, unnoted by the Anukr.
 They who, themselves ten hundred, were the rulers of a thousand men, The Vaitahavyas, were destroyed for that they ate a Brahman's cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स॒हस्र॒मरा॑ज॒न्नास॑न्दशश॒ता उ॒त।  
-ते ब्रा॑ह्म॒णस्य॒ गां ज॒ग्ध्वा वै॑तह॒व्याः परा॑भवन् ॥
+ये᳓ सह᳓स्रम् अ᳓राजन्न् आ᳓सन् दशशता᳓ उत᳓ ।  
+ते᳓ ब्राह्मण᳓स्य गां᳓ जग्ध्वा᳓ वैतहव्याः᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1051,14 +1051,14 @@ They who, themselves ten hundred, were the rulers of a thousand men, The Vaitaha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/11_gaureva_tAnhanyamAnA.md">
-<details open><summary><h3>११ गौरेव तान्हन्यमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>११ गौरेव तान्हन्यमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The cow herself, being slain, pulled down those Vāitahavyas, who  
 cooked the last she-goat of Kesaraprābandhā (?).
 
-##### Notes
+###### Notes
 The second half-verse is totally defaced in Ppp. The *pada*-text reads  
 in **d** *carama॰ájām;* the accent is anomalous, and the sense  
 unacceptable; Ludwig's translation, "letztgeboren," implying emendation  
@@ -1072,10 +1072,10 @@ in Prāt. iv. 96. Ppp. reads *ivā ’carat* in **b**.
 The cow, indeed, when she was slain o'erthrew those Vaitahavyas, who Cooked the last she-goat that remained of Kesaraprabandha's flock.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गौरे॒व तान्ह॒न्यमा॑ना वैतह॒व्याँ अवा॑तिरत्।  
-ये केस॑रप्राबन्धायाश्चर॒माजा॒मपे॑चिरन् ॥
+गौ᳓र् एव᳓ ता᳓न् हन्य᳓माना वैतहव्याँ᳓ अ᳓वातिरत् ।  
+ये᳓ के᳓सरप्राबन्धायाश् चरमा᳓जाम् अ᳓पेचिरन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1164,14 +1164,14 @@ The cow, indeed, when she was slain o'erthrew those Vaitahavyas, who Cooked the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/12_ekashataM_tA.md">
-<details open><summary><h3>१२ एकशतं ता ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ एकशतं ता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Those hundred and one fellows (? *janátā*) whom the earth shook off,  
 having injured the progeny of the Brahmans, perished irretrievably.
 
-##### Notes
+###### Notes
 Bp. accents properly *vi॰ádhūnuta* in **b**, but all the saṁhitā mss.  
 give *vyàdh-*, and D. has correspondingly *ví॰adh-*: cf. 19. 11 . Ppp.  
 reads *vāi* for *tās* in **a**, and *bhūmir yā* in **b**.
@@ -1182,10 +1182,10 @@ reads *vāi* for *tās* in **a**, and *bhūmir yā* in **b**.
 One and a hundred were the folk, those whom the earth shook off from her: When they had wronged the Brahman race they perished incon- ceivably.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एक॑शतं॒ ता ज॒नता॒ या भूमि॒र्व्य॑धूनुत।  
-प्र॒जां हिं॑सि॒त्वा ब्राह्म॑णीमसंभ॒व्यं परा॑भवन् ॥
+ए᳓कशतं ता᳓ जन᳓ता या᳓ भू᳓मिर् व्य᳙धूनुत ।  
+प्रजां᳓ हिंसित्वा᳓ ब्रा᳓ह्मणीम् असंभव्यं᳓ प᳓राभवन् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1275,16 +1275,16 @@ One and a hundred were the folk, those whom the earth shook off from her: When t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/13_devapIyushcharati_martyeShu.md">
-<details open><summary><h3>१३ देवपीयुश्चरति मर्त्येषु ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ देवपीयुश्चरति मर्त्येषु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. The insulter of the gods goes about among mortals; he becomes one  
 who has swallowed poison, \[becomes\] mainly composed of bones; he who  
 injures the Brahman, the connection of the gods, he goes not to the  
 world to which the Fathers go.
 
-##### Notes
+###### Notes
 *Garagīrṇá* is an anomalous compound, but its meaning is hardly  
 doubtful; it is so interpreted by the comm. to AśS. ix. 5. 1;  
 *ásthibhūyān*, virtually 'reduced to a skeleton.' Ppp. exchanges our 4  
@@ -1296,10 +1296,10 @@ doubtful; it is so interpreted by the comm. to AśS. ix. 5. 1;
 Among mankind the Gods' despiser moveth: he hath drunk poison, naught but bone is left him. Who wrongs the kinsman of the Gods, the Brahman, gains not the sphere to which the Fathers travelled.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑वपी॒युश्च॑रति॒ मर्त्ये॑षु गरगी॒र्णो भ॑व॒त्यस्थि॑भूयान्।  
-यो ब्रा॑ह्म॒णं दे॒वब॑न्धुं हि॒नस्ति॒ न स पि॑तृ॒याण॒मप्ये॑ति लो॒कम् ॥
+देवपीयु᳓श् चरति म᳓र्त्येषु गरगीर्णो᳓ भवत्य् अ᳓स्थिभूयान् ।  
+यो᳓ ब्राह्मणं᳓ देव᳓बन्धुं हिन᳓स्ति न᳓ स᳓ पितृया᳓णम् अ᳓प्य् एति लोक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1323,7 +1323,7 @@ Among mankind the Gods' despiser moveth: he hath drunk poison, naught but bone i
 - सः᳓
 - पितृ-या᳓नम्
 - अ᳓पि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - लोक᳓म्
 </details>
 
@@ -1366,14 +1366,14 @@ Among mankind the Gods' despiser moveth: he hath drunk poison, naught but bone i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/14_agnirvai_naH.md">
-<details open><summary><h3>१४ अग्निर्वै नः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ अग्निर्वै नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Agni verily our guide. Soma is called \[our\] heir, Indra slayer of  
 imprecation (?): so know the devout that.
 
-##### Notes
+###### Notes
 Ppp. reads, for second half-verse, *jayatā ’bhiśasta indras tat satyaṁ  
 devasaṁhitam*. Pāda **c** plainly calls for correction (*pada* has  
 *abhí॰śastā*); Zimmer proposes *abhíśastam*, the Pet. Lex. ⌊vii. 1515⌋  
@@ -1386,10 +1386,10 @@ might be suggested as yet more probable.
 Agni, in sooth, is called our guide, Soma is called our next of kin. Indra quells him who curses us. Sages know well that this is so.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निर्वै नः॑ पदवा॒यः सोमो॑ दाया॒द उ॑च्यते।  
-ह॒न्ताभिश॒स्तेन्द्र॒स्तथा॒ तद्वे॒धसो॑ विदुः ॥
+अग्नि᳓र् वै᳓ नः पदवायः᳓ सो᳓मो दायाद᳓ उच्यते ।  
+हन्ता᳓भि᳓शस्ते᳓न्द्रस् त᳓था त᳓द् वेध᳓सो विदुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1454,15 +1454,15 @@ Agni, in sooth, is called our guide, Soma is called our next of kin. Indra quell
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/018_brahmarAvI/15_iShuriva_digdhA.md">
-<details open><summary><h3>१५ इषुरिव दिग्धा ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ इषुरिव दिग्धा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Like an arrow smeared \[with poison\], O lord of men, like an adder,  
 O lord of cattle—that arrow of the Brahman is terrible; with it he  
 pierces the insulting.
 
-##### Notes
+###### Notes
 Ppp. reads *digdhā* instead of *ghorā* in **c**. The Anukr. does not  
 call the verse *bhurij*, although the full pronunciation of the *iva* in  
 **a** would make it so. In the first half-verse doubtless the two lower  
@@ -1474,10 +1474,10 @@ castes are addressed.
 Prince! like a poisoned arrow, like a deadly snake, O lord of kine! Dire is the Brahman's arrow: he pierces his enemies therewith.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इषु॑रिव दि॒ग्धा नृ॑पते पृदा॒कूरि॑व गोपते।  
-सा ब्रा॑ह्म॒णस्येषु॑र्घो॒रा तया॑ विध्यति॒ पीय॑तः ॥
+इ᳓षुर् इव दिग्धा᳓ नृपते पृदाकू᳓र् इव गोपते ।  
+सा᳓ ब्राह्मण᳓स्ये᳓षुर् घोरा᳓ त᳓या विध्यति पी᳓यतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

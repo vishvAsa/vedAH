@@ -47,14 +47,14 @@ A water-cure charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/01_ado_yadavadhAvatyavatkamadhi.md">
-<details open><summary><h3>०१ अदो यदवधावत्यवत्कमधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अदो यदवधावत्यवत्कमधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. What runs down yonder, aiding (?), off the mountain, that do I make  
 for thee a remedy, that thou mayest be a good remedy.
 
-##### Notes
+###### Notes
 At the end, *ásati* would be a very acceptable emendation: 'that there  
 may be.' *Avatká* (p. *avat॰kám:* quoted in the comment to Prāt. i. 103;  
 ii. 38; iv. 25) is obscure, but is here translated as from the present  
@@ -70,10 +70,10 @@ meant for *avatkam: avatakaṁ mama bheṣajam avatakaṁ parivācanam*). In
 That little spring of water which is running downward from the hill I turn to healing balm for thee that thou mayst be good medicine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒दो यद॑व॒धाव॑त्यव॒त्कमधि॒ पर्व॑तात्।  
-तत्ते॑ कृणोमि भेष॒जं सुभे॑षजं॒ यथास॑सि ॥
+अदो᳓ य᳓द् अवधा᳓वत्य् अवत्क᳓म् अ᳓धि प᳓र्वतात् ।  
+त᳓त् ते कृणोमि भेषजं᳓ सु᳓भेषजं य᳓था᳓ससि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -137,15 +137,15 @@ That little spring of water which is running downward from the hill I turn to he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/02_AdangA_kuvidangA.md">
-<details open><summary><h3>०२ आदङ्गा कुविदङ्गा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आदङ्गा कुविदङ्गा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Now then, forsooth! how then, forsooth? what hundred remedies are  
 thine, of them art thou the chief (*uttamá*), free from flux, free from  
 disease (*árogaṇa*).
 
-##### Notes
+###### Notes
 In **b**, me 'are mine' is an almost necessary emendation. Yet Ppp. also  
 has *te:* *ād an̄gāś śataṁ yad bheṣajāni te sahasraṁ vā ca yāni te;* and,  
 in **d**, *arohaṇam;* cf. also vi. 44. 2. The obscure first pāda is here  
@@ -161,10 +161,10 @@ Zimmer, p. 392.⌋
 Hither and onward! Well! Come on! Among thy hundred remedies Most excellent of all art thou, curing disease and morbid flow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आद॒ङ्गा कु॒विद॒ङ्गा श॒तं या भे॑ष॒जानि॑ ते।  
-तेषा॑मसि॒ त्वमु॑त्त॒मम॑नास्रा॒वमरो॑गणम् ॥
+आ᳓द् अङ्गा᳓ कुवि᳓द् अङ्गा᳓ शतं᳓ या᳓ भेषजा᳓नि ते ।  
+ते᳓षाम् असि त्व᳓म् उत्तम᳓म् अनास्राव᳓म् अ᳓रोगणम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -229,14 +229,14 @@ Hither and onward! Well! Come on! Among thy hundred remedies Most excellent of a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/03_nIchaiH_khanantyasurA.md">
-<details open><summary><h3>०३ नीचैः खनन्त्यसुरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ नीचैः खनन्त्यसुरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The Asuras dig low down this great wound-healer; that is the remedy  
 of flux; that has made the disease (*róga*) disappear.
 
-##### Notes
+###### Notes
 The *pada*-text in **b** is *aruḥ॰srā́ṇam*, and the word is quoted under  
 Prāt. ii. 40 as an example of the assimilation of a final *ḥ* to an  
 initial sibilant; there can be no question, therefore, that the proper  
@@ -254,10 +254,10 @@ our text in 4 **d**).
 The Asuras bury deep in earth this mighty thing that healeth wounds. This is the cure for morbid flow, this driveth malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नी॒चैः ख॑न॒न्त्यसु॑रा अरु॒स्राण॑मि॒दं म॒हत्।  
-तदा॑स्रा॒वस्य॑ भेष॒जं तदु॒ रोग॑मनीनशत् ॥
+नीचैः᳓ खनन्त्य् अ᳓सुरा अरुस्रा᳓णम् इदं᳓ मह᳓त् ।  
+त᳓द् आस्राव᳓स्य भेषजं᳓ त᳓द् उ रो᳓गम् अनीनशत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -277,7 +277,7 @@ The Asuras bury deep in earth this mighty thing that healeth wounds. This is the
 - आ-स्राव᳓स्य (समासस्य पा॰ ६.१.२२३)
 - भेषज᳓म्
 - त᳓त्
-- ऊं᳓
+- ऊं
 - रो᳓गम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अनीनशत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -321,14 +321,14 @@ The Asuras bury deep in earth this mighty thing that healeth wounds. This is the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/04_upajIkA_udbharanti.md">
-<details open><summary><h3>०४ उपजीका उद्भरन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ उपजीका उद्भरन्ति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The ants (*upajī́kā*) bring up the remedy from out the ocean; that is  
 the remedy of flux; that has quieted (*śam*) the disease.
 
-##### Notes
+###### Notes
 The comm. explains *upajī́kās* as *valmīkaniṣpādikā vamryaḥ;* Ppp. has  
 instead *upacīkās;* elsewhere is found *upadī́kā*(see Bloomfield in AJP.  
 vii. 482 ff., where the word is ably discussed); ⌊cf. also Pāli  
@@ -348,10 +348,10 @@ pool. Ppp. has an independent second half-verse: *aruspānam asy
 The emmets from the water-flood produce this healing medicine: This is the cure for morbid flow, this driveth malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॑प॒जीका॒ उद्भ॑रन्ति समु॒द्रादधि॑ भेष॒जम्।  
-तदा॑स्रा॒वस्य॑ भेष॒जं तदु॒ रोग॑मशीशमत् ॥
+उपजी᳓का उ᳓द् भरन्ति समुद्रा᳓द् अ᳓धि भेषज᳓म् ।  
+त᳓द् आस्राव᳓स्य भेषजं᳓ त᳓द् उ रो᳓गम् अशीशमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -371,7 +371,7 @@ The emmets from the water-flood produce this healing medicine: This is the cure 
 - आ-स्राव᳓स्य (समासस्य पा॰ ६.१.२२३)
 - भेषज᳓म्
 - त᳓त्
-- ऊं᳓
+- ऊं
 - रो᳓गम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अशीशमत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -415,14 +415,14 @@ The emmets from the water-flood produce this healing medicine: This is the cure 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/05_arusrANamidaM_mahatpRthivyA.md">
-<details open><summary><h3>०५ अरुस्राणमिदं महत्पृथिव्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अरुस्राणमिदं महत्पृथिव्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. This is a great wound-healer, brought up from out the earth; that is  
 the remedy of the flux; that has made the disease disappear.
 
-##### Notes
+###### Notes
 Ppp. reads *aruspānam* (or *-syā-*) in **a**, and in **b** *pṛthivyā  
 ’bhy.*
 </details>
@@ -432,10 +432,10 @@ Ppp. reads *aruspānam* (or *-syā-*) in **a**, and in **b** *pṛthivyā
 Mighty is this wound-healing balm: from out the earth was it produced. This is the cure for morbid flow, this driveth malady away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑रु॒स्राण॑मि॒दं म॒हत्पृ॑थि॒व्या अध्युद्भृ॑तम्।  
-तदा॑स्रा॒वस्य॑ भेष॒जं तदु॒ रोग॑मनीनशत् ॥
+अरुस्रा᳓णम् इदं᳓ मह᳓त् पृथिव्या᳓ अ᳓ध्य् उ᳓द्भृतम् ।  
+त᳓द् आस्राव᳓स्य भेषजं᳓ त᳓द् उ रो᳓गम् अनीनशत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -463,7 +463,7 @@ Mighty is this wound-healing balm: from out the earth was it produced. This is t
 - आ-स्राव᳓स्य (समासस्य पा॰ ६.१.२२३)
 - भेषज᳓म्
 - त᳓त्
-- ऊं᳓
+- ऊं
 - रो᳓गम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - अनीनशत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -527,15 +527,15 @@ Mighty is this wound-healing balm: from out the earth was it produced. This is t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/02/003_AsrAvasya/06_shaM_no.md">
-<details open><summary><h3>०६ शं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Weal be to us the waters, propitious the herbs; let Indra's  
 thunderbolt smite away the demoniacs {*rakṣás*); far away let the  
 discharged arrows of the demoniacs fly.
 
-##### Notes
+###### Notes
 In **a** all the mss. read apás, which SPP. rightly retains in his text;  
 other examples of the use of this accusative form as nominative occur in  
 the text (see the *Index Verborum*); the comm. has *āpas*, as our  
@@ -551,10 +551,10 @@ similar treatise.
 Bless us the Waters! be the Plants auspicious! May Indra's thunderbolt drive off the demons. Far from us fall the shafts they shoot against us!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ भवन्त्वा॒प ओष॑धयः शि॒वाः।  
-इन्द्र॑स्य॒ वज्रो॒ अप॑ हन्तु र॒क्षस॑ आ॒राद्विसृ॑ष्टा॒ इष॑वः पतन्तु र॒क्षसा॑म् ॥
+शं᳓ नो भवन्त्व् अप᳓ ओ᳓षधयः शिवाः᳓ ।  
+इ᳓न्द्रस्य व᳓ज्रो अ᳓प हन्तु रक्ष᳓स आरा᳓द् वि᳓सृष्टा इ᳓षवः पतन्तु रक्ष᳓साम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

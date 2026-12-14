@@ -45,14 +45,14 @@ A charm accompanying investiture with an amulet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/01_ayaM_pratisaro.md">
-<details open><summary><h3>०१ अयं प्रतिसरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अयं प्रतिसरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This reverting amulet, a hero, is bound on a hero; heroic,  
 rival-slaying, true hero, a very propitious protection.
 
-##### Notes
+###### Notes
 The comm. calls the amulet *tīlakavṛkṣanirmita*, thus ⌊cf. comm. to vss.  
 4, 8⌋ identifying *tilaka* and *srāktya*. Ppp. omits our **b** and the  
 first words of our **c**, reading as its **b** *sapatnahas suvīraḥ:*  
@@ -64,10 +64,10 @@ then *paripāṇaḥ* etc.
 Upon the strong is bound the strong, this magic cord, this Amu- let, Potent, foe-slayer, served by valiant heroes, happy and fortu- nate defence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं प्र॑तिस॒रो म॒णिर्वी॒रो वी॒राय॑ बध्यते।  
-वी॒र्य᳡वान्त्सपत्न॒हा शूर॑वीरः परि॒पाणः॑ सुम॒ङ्गलः॑ ॥
+अयं᳓ प्रतिसरो᳓ मणि᳓र् वीरो᳓ वीरा᳓य बध्यते ।  
+वीर्य᳙वान्त् सपत्नहा᳓ शू᳓रवीरः परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -137,15 +137,15 @@ Upon the strong is bound the strong, this magic cord, this Amu- let, Potent, foe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/02_ayaM_maNiH.md">
-<details open><summary><h3>०२ अयं मणिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अयं मणिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This amulet, rival-slaying, having excellent heroes, powerful,  
 vigorous, overpowering, formidable, a hero, goes to meet the  
 witchcrafts, spoiling \[them\].
 
-##### Notes
+###### Notes
 Ppp. reads *etu* in **c**.
 </details>
 
@@ -154,10 +154,10 @@ Ppp. reads *etu* in **c**.
 This Charm, foe-slayer, served by many heroes, strong, power- ful, victorious, and mighty, goes bravely forth to meet and ruin witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं म॒णिः स॑पत्न॒हा सु॒वीरः॒ सह॑स्वान्वा॒जी सह॑मान उ॒ग्रः।  
-प्र॒त्यक्कृ॒त्या दू॒षय॑न्नेति वी॒रः ॥
+अयं᳓ मणिः᳓ सपत्नहा᳓ सुवी᳓रः स᳓हस्वान् वाजी᳓ स᳓हमान उग्रः᳓ ।  
+प्रत्य᳓क् कृत्या᳓ दूष᳓यन्न् एति वीरः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -184,7 +184,7 @@ This Charm, foe-slayer, served by many heroes, strong, power- ful, victorious, a
 - उग्रः᳓
 - प्रत्य᳓क्
 - कृत्याः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - वीरः᳓
 </details>
 
@@ -246,15 +246,15 @@ This Charm, foe-slayer, served by many heroes, strong, power- ful, victorious, a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/03_anenendro_maNinA.md">
-<details open><summary><h3>०३ अनेनेन्द्रो मणिना ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अनेनेन्द्रो मणिना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With this amulet Indra smote Vritra; with this he, being filled with  
 wisdom, ruined the Asuras; with this he conquered both, heaven-and-earth  
 here; with this he conquered the four directions.
 
-##### Notes
+###### Notes
 Ppp. reads, for **c**, *anena dyāvāpṛthivī ubhe ajayat*.
 </details>
 
@@ -263,10 +263,10 @@ Ppp. reads, for **c**, *anena dyāvāpṛthivī ubhe ajayat*.
 With this same Amulet wise Indra routed the Asuras, with this he slaughtered Vritra, With this he won this pair, both Earth and Heaven, and made the sky's four regions his possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒नेनेन्द्रो॑ म॒णिना॑ वृ॒त्रम॑हन्न॒नेनासु॑रा॒न्परा॑भावयन्मनी॒षी।  
-अ॒नेना॑जय॒द्द्यावा॑पृथि॒वी उ॒भे इ॒मे अ॒नेना॑जयत्प्र॒दिश॒श्चत॑स्रः ॥
+अने᳓ने᳓न्द्रो मणि᳓ना वृत्र᳓म् अहन्न् अने᳓ना᳓सुरान् प᳓राभावयन् मनीषी᳓ ।  
+अने᳓नाजयद् द्या᳓वापृथिवी᳓ उभे᳓ इमे᳓ अने᳓नाजयत् प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -368,14 +368,14 @@ With this same Amulet wise Indra routed the Asuras, with this he slaughtered Vri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/04_ayaM_srAktyo.md">
-<details open><summary><h3>०४ अयं स्राक्त्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अयं स्राक्त्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. This amulet of *sraktyá*, back-turning, reverting, forcible, remover  
 of scorners, controlling—let it protect us on all sides.
 
-##### Notes
+###### Notes
 Ppp. reads *maṇis* again for *vaśī* in **c**; also *viśvatas* at the  
 end.
 </details>
@@ -385,10 +385,10 @@ end.
 May this encircling magic cord, this Amulet of Sraktya wood, Mighty, subduing enemies, keep us secure on every side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स्रा॒क्त्यो म॒णिः प्र॑तीव॒र्तः प्र॑तिस॒रः।  
-ओज॑स्वान्विमृ॒धो व॒शी सो अ॒स्मान्पा॑तु स॒र्वतः॑ ॥
+अयं᳓ स्राक्त्यो᳓ मणिः᳓ प्रतीवर्तः᳓ प्रतिसरः᳓ ।  
+ओ᳓जस्वान् विमृधो᳓ वशी᳓ सो᳓ अस्मा᳓न् पातु सर्व᳓तः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -477,15 +477,15 @@ May this encircling magic cord, this Amulet of Sraktya wood, Mighty, subduing en
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/05_tadagnirAha_tadu.md">
-<details open><summary><h3>०५ तदग्निराह तदु ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ तदग्निराह तदु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. This Agni says, this also Soma says, this Brihaspati, Savitar, Indra;  
 let these gods, my representatives (*puróhita*), drive the witchcrafts  
 backward with the reverters.
 
-##### Notes
+###### Notes
 In this verse and the next, Ppp. has the better reading *pratisareṇa*  
 for *-rāis* in **d**. The first half-verse is found again below as xix.  
 24. 8 **c, d**. ⌊Cf. also MS. i. 5. 3. The first pāda recurs at xvi. 9.  
@@ -497,10 +497,10 @@ for *-rāis* in **d**. The first half-verse is found again below as xix.
 This Agni hath declared, Soma declared it, Brihaspati, and Savitar, and Indra. So may these Gods whom I have set before me oppose with saving charms and banish witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॒ग्निरा॑ह॒ तदु॒ सोम॑ आह॒ बृह॒स्पतिः॑ सवि॒ता तदिन्द्रः॑।  
-ते मे॑ दे॒वाः पु॒रोहि॑ताः प्र॒तीचीः॑ कृ॒त्याः प्र॑तिस॒रैर॑जन्तु ॥
+त᳓द् अग्नि᳓र् आह त᳓द् उ सो᳓म आह बृ᳓हस्प᳓तिः सविता᳓ त᳓द् इ᳓न्द्रः ।  
+ते᳓ मे देवाः᳓ पुरो᳓हिताः प्रती᳓चीः कृत्याः᳓ प्रतिसरै᳓र् अजन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -522,7 +522,7 @@ This Agni hath declared, Soma declared it, Brihaspati, and Savitar, and Indra. S
 - अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓त्
-- ऊं᳓
+- ऊं
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - आह (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - बृ᳓हस्प᳓तिः
@@ -603,15 +603,15 @@ This Agni hath declared, Soma declared it, Brihaspati, and Savitar, and Indra. S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/06_antardadhe_dyAvApRthivI.md">
-<details open><summary><h3>०६ अन्तर्दधे द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अन्तर्दधे द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. I interpose heaven-and-earth, also the day, also the sun; let these  
 gods, my representatives, drive the witchcrafts backward with the  
 reverters.
 
-##### Notes
+###### Notes
 'Interpose'—i.e. between me and what I dread. Ppp. *pratisareṇa* in  
 **d**, as noted above; also, for **b**, *utāi ’va brahmaṇaspatim;* and,  
 at beginning of **c**, *te te devāṣ pu-*.
@@ -622,10 +622,10 @@ at beginning of **c**, *te te devāṣ pu-*.
 I have obscured the heaven and earth, yea, and the daylight and the sun. So may these Gods whom I have set before me oppose with saving charms and banish witchcraft.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तर्द॑धे॒ द्यावा॑पृथि॒वी उ॒ताह॑रु॒त सूर्य॑म्।  
-ते मे॑ दे॒वाः पु॒रोहि॑ताः प्र॒तीचीः॑ कृ॒त्याः प्र॑तिस॒रैर॑जन्तु ॥
+अन्त᳓र् दधे द्या᳓वापृथिवी᳓ उता᳓हर् उत᳓ सू᳓र्यम् ।  
+ते᳓ मे देवाः᳓ पुरो᳓हिताः प्रती᳓चीः कृत्याः᳓ प्रतिसरै᳓र् अजन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -691,14 +691,14 @@ I have obscured the heaven and earth, yea, and the daylight and the sun. So may 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/07_ye_srAktyam.md">
-<details open><summary><h3>०७ ये स्राक्त्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ये स्राक्त्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The people who make the amulet of *sraktyá* their defenses—like the  
 sun ascending the sky, it, controlling, drives away the witchcrafts.
 
-##### Notes
+###### Notes
 Ppp. puts *iva* after *divam* in **c**.
 </details>
 
@@ -707,10 +707,10 @@ Ppp. puts *iva* after *divam* in **c**.
 Whoever for his armour takes an amulet of the Sraktya tree, Like the Sun risen up to heaven, quells witchcraft with superior might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये स्रा॒क्त्यं म॒णिं जना॒ वर्मा॑णि कृ॒ण्वते॑।  
-सूर्य॑ इव॒ दिव॑मा॒रुह्य॒ वि कृ॒त्या बा॑धते व॒शी ॥
+ये᳓ स्राक्त्यं᳓ मणिं᳓ ज᳓ना व᳓र्माणि कृण्व᳓ते ।  
+सू᳓र्य इव दि᳓वम् आरु᳓ह्य वि᳓ कृत्या᳓ बाधते वशी᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -802,14 +802,14 @@ Whoever for his armour takes an amulet of the Sraktya tree, Like the Sun risen u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/08_srAktyena_maNinA.md">
-<details open><summary><h3>०८ स्राक्त्येन मणिना ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ स्राक्त्येन मणिना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. By the amulet of *sraktyá*, as by a seer (*ṛ́ṣi*) full of wisdom, I  
 have conquered all fighters; I smite away the scorners, the demoniacs.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -817,10 +817,10 @@ have conquered all fighters; I smite away the scorners, the demoniacs.
 With Amulet of Sraktya wood, as with a thoughtful Rishi's aid, In every fight have I prevailed; I smite the foes and Rakshasas.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्रा॒क्त्येन॑ म॒णिना॒ ऋषि॑णेव मनी॒षिणा॑।  
-अजै॑षं॒ सर्वाः॒ पृत॑ना॒ वि मृधो॑ हन्मि र॒क्षसः॑ ॥
+स्राक्त्ये᳓न मणि᳓ना ऋ᳓षिणेव मनीषि᳓णा ।  
+अ᳓जैषं स᳓र्वाः पृ᳓तना वि᳓ मृ᳓धो हन्मि रक्ष᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -908,16 +908,16 @@ With Amulet of Sraktya wood, as with a thoughtful Rishi's aid, In every fight ha
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/09_yAH_kRtyA.md">
-<details open><summary><h3>०९ याः कृत्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ याः कृत्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. The witchcrafts that are of the An̄girases, the witchcrafts that are  
 of the Asuras, the witchcrafts that are self-made, and those that are  
 brought by others—let these, of both kinds, go away to the distances,  
 across ninety navigable \[streams\].
 
-##### Notes
+###### Notes
 'Self-made' (*svayaṁkṛta*), doubtless 'made by ourselves'; the comm. so  
 understands. 'Navigable'—i.e. not to be crossed without the help of a  
 boat. SPP's mss. do not punctuate between **b** and **c**, but the comm.  
@@ -932,10 +932,11 @@ combines in **f** *nāvyā ’ti;* and in **c** it puts *yās* after
 All witchcraft of Angirases,"all witchcraft wrought by Asuras, All witchcraft self-originate, and all that others have prepared, May these depart to both remotest spaces, past ninety ample water-floods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याः कृ॒त्या आ॑ङ्गिर॒सीर्याः कृ॒त्या आ॑सु॒रीर्याः कृ॒त्याः स्व॒यंकृ॑ता॒ या उ॑ चा॒न्येभि॒राभृ॑ताः।  
-उ॒भयी॒स्ताः परा॑ यन्तु परा॒वतो॑ नव॒तिं ना॒व्या३॒॑ अति॑ ॥
+याः᳓ कृत्या᳓ आङ्गिरसी᳓र् याः᳓ कृत्या᳓ आसुरी᳓र् याः᳓ ।  
+कृत्याः᳓ स्वयं᳓कृता या᳓ उ चान्ये᳓भिर् आ᳓भृताः ।  
+उभ᳓यीस् ताः᳓ प᳓रा यन्तु पराव᳓तो नवतिं᳓ नाव्या᳙३ अ᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -964,7 +965,7 @@ All witchcraft of Angirases,"all witchcraft wrought by Asuras, All witchcraft se
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - कृत्याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
 - याः᳓ (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
-- ऊं᳓
+- ऊं
 - च (अनुदात्तम्, पा॰ ८.१.१८)
 - अन्ये᳓भिः
 - आ᳓-भृताः (गतिरनन्तरः पा॰ ६.२.४९)
@@ -1046,15 +1047,15 @@ All witchcraft of Angirases,"all witchcraft wrought by Asuras, All witchcraft se
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/10_asmai_maNim.md">
-<details open><summary><h3>१० अस्मै मणिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अस्मै मणिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. On this man let the gods bind the amulet \[as\] defense: \[namely,\]  
 Indra, Vishṇu, Savitar, Rudra, Agni, Prajāpati, Parameshṭhin, Virāj,  
 Vāiśvānara, and all\_ the seers.
 
-##### Notes
+###### Notes
 ⌊For a somewhat similar combination of names, cf. iv. 11. 7.⌋
 </details>
 
@@ -1063,10 +1064,10 @@ Vāiśvānara, and all\_ the seers.
 May the Gods bind the Charm on him for armour, Indra, and Vishnu, Savitar Rudra, Agni, Prajapati, sublimest Parameshlhin, Viraj, Vaisvanara, and all the Rishis.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै म॒णिं वर्म॑ बध्नन्तु दे॒वा इन्द्रो॒ विष्णुः॑ सवि॒ता रु॒द्रो अ॒ग्निः।  
-प्र॒जाप॑तिः परमे॒ष्ठी वि॒राड्वै॑श्वान॒र ऋष॑यश्च॒ सर्वे॑ ॥
+अस्मै᳓ मणिं᳓ व᳓र्म बध्नन्तु देवा᳓ इ᳓न्द्रो वि᳓ष्णुः सविता᳓ रुद्रो᳓ अग्निः᳓ ।  
+प्रजा᳓पतिः परमेष्ठी᳓ विरा᳓ड् वैश्वानर᳓ ऋ᳓षयश् च स᳓र्वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1134,15 +1135,15 @@ May the Gods bind the Charm on him for armour, Indra, and Vishnu, Savitar Rudra,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/11_uttamo_asyoShadhInAmanaDvAnjagatAmiva.md">
-<details open><summary><h3>११ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव ...{Loading}...</h3></summary>
+<details open><summary><h6>११ उत्तमो अस्योषधीनामनड्वाञ्जगतामिव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. Thou art the chief (*uttamá*) of herbs, as the ox of moving  
 creatures (*jágat*), as the tiger of wild beasts (*śvápad*); whom we  
 sought, him have we found, a watcher near at hand (?).
 
-##### Notes
+###### Notes
   
   
   
@@ -1166,10 +1167,10 @@ the two masculine nouns in the double comparison.
 Thou art the chief of all the plants, even as a bull among the beasts. A tiger of the beasts of prey. Him whom we sought for have we found, him lying near in wait for us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॒मो अ॒स्योष॑धीनामन॒ड्वाञ्जग॑तामिव व्या॒घ्रः श्वप॑दामिव।  
-यमैच्छा॒मावि॑दाम॒ तं प्र॑ति॒स्पाश॑न॒मन्ति॑तम् ॥
+उत्तमो᳓ अस्य् ओ᳓षधीनाम् अनड्वा᳓न् ज᳓गताम् इव व्याघ्रः᳓ श्व᳓पदाम् इव ।  
+य᳓म् ऐ᳓छामा᳓विदाम तं᳓ प्रतिस्पा᳓शनम् अ᳓न्तितम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1233,14 +1234,14 @@ Thou art the chief of all the plants, even as a bull among the beasts. A tiger o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/12_sa_idvyAghro.md">
-<details open><summary><h3>१२ स इद्व्याघ्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ स इद्व्याघ्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. He verily becomes a tiger, likewise a lion, likewise a bull,  
 likewise a lessener of rivals, who bears this amulet.
 
-##### Notes
+###### Notes
 'Lessener'—lit'ly 'one who makes lean'; but, though all the mss. and  
 both editions have *-kárśana*, it can hardly be otherwise than a  
 misreading for *-kárṣaṇa*, which the comm. gives. Ppp. has a wholly  
@@ -1253,10 +1254,10 @@ deprives us of its witness.
 A tiger verily is he, he is a lion, and a bull, Subduer of his foes is he, the man who wears this Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स इद्व्या॒घ्रो भ॑व॒त्यथो॑ सिं॒हो अथो॒ वृषा॑।  
-अथो॑ सपत्न॒कर्श॑नो॒ यो बिभ॑र्ती॒मं म॒णिम् ॥
+स᳓ इ᳓द् व्याघ्रो᳓ भवत्य् अ᳓थो सिंहो᳓ अ᳓थो वृ᳓षा ।  
+अ᳓थो सपत्नक᳓र्शनो यो᳓ बि᳓भर्तीमं᳓ मणि᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1321,14 +1322,14 @@ A tiger verily is he, he is a lion, and a bull, Subduer of his foes is he, the m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/13_nainaM_ghnantyapsaraso.md">
-<details open><summary><h3>१३ नैनं घ्नन्त्यप्सरसो ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ नैनं घ्नन्त्यप्सरसो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Not Apsarases smite him, not Gandharvas, not mortals; he reigns over  
 (*vi-rāj*) all the quarters who bears this amulet.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1336,10 +1337,10 @@ A tiger verily is he, he is a lion, and a bull, Subduer of his foes is he, the m
 No mortal beings slay him, no Gandharvas, no Apsarases; O'er all the regions he is king, the man who wears this Amulet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैनं॑ घ्नन्त्यप्स॒रसो॒ न ग॑न्ध॒र्वा न मर्त्याः॑।  
-सर्वा॒ दिशो॒ वि रा॑जति॒ यो बिभ॑र्ती॒मं म॒णिम् ॥
+नै᳓नं घ्नन्त्य् अप्सर᳓सो न᳓ गन्धर्वा᳓ न᳓ म᳓र्त्याः ।  
+स᳓र्वा दि᳓शो वि᳓ राजति यो᳓ बि᳓भर्तीमं᳓ मणि᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1438,15 +1439,15 @@ No mortal beings slay him, no Gandharvas, no Apsarases; O'er all the regions he 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/14_kashyapastvAmasRjata_kashyapastvA.md">
-<details open><summary><h3>१४ कश्यपस्त्वामसृजत कश्यपस्त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ कश्यपस्त्वामसृजत कश्यपस्त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. Kaśyapa created thee; Kaśyapa collected thee; Indra bore thee in  
 human wise (?); bearing \[thee\], he conquered in the conflict (?); the  
 amulet, of thousand-fold might, the gods made their defense.
 
-##### Notes
+###### Notes
 The obscure *mā́nuse*, in **c**, the comm. explains as ⌊a collective⌋ =  
 *mānuṣeṣu madhye;* he reads in **d** *saṁ̧śreṣaṇe*, which is much more  
 acceptable; one is inclined also to conjecture *saṁśeṣíṇo ‘jayat*. Ppp.  
@@ -1462,11 +1463,11 @@ brings no help, only reading *abadhnata* for *akṛṇvata* at the end.
 Kasyapa formed and fashioned thee, Kasyapa raised and sent thee forth. Indra wore thee, and, wearing thee, won in the wrestling-match with man. The Amulet of boundless might the Gods have made a coat of mail.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒श्यप॒स्त्वाम॑सृजत क॒श्यप॑स्त्वा॒ समै॑रयत्।  
-अबि॑भ॒स्त्वेन्द्रो॒ मानु॑षे॒ बिभ्र॑त्संश्रेषि॒णे᳡ज॑यत्।  
-म॒णिं स॒हस्र॑वीर्यं॒ वर्म॑ दे॒वा अ॑कृण्वत ॥
+कश्य᳓पस् त्वा᳓म् असृजत कश्य᳓पस् त्वा स᳓म् ऐरयत् ।  
+अ᳓बिभस् त्वे᳓न्द्रो मा᳓नुषे बि᳓भ्रत् संश्रेषिणे᳓ ऽजयत् ।  
+मणिं᳓ सह᳓स्रवीर्यं व᳓र्म देवा᳓ अकृण्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1535,15 +1536,15 @@ Kasyapa formed and fashioned thee, Kasyapa raised and sent thee forth. Indra wor
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/15_yastvA_kRtyAbhiryastvA.md">
-<details open><summary><h3>१५ यस्त्वा कृत्याभिर्यस्त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यस्त्वा कृत्याभिर्यस्त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Whoever with witchcrafts, whoever with consecrations, whoever with  
 sacrifices desires to slay thee—him do thou, O Indra, smite back with  
 the hundred-jointed thunderbolt.
 
-##### Notes
+###### Notes
 The omission of the second *yás tvā* would rectify the meter of **a**.
 </details>
 
@@ -1552,10 +1553,10 @@ The omission of the second *yás tvā* would rectify the meter of **a**.
 Whoever would destroy thee with Diksha-rites, sacrifices, spells, Meet him and smite him, Indra! with thy hundred-knotted thunderbolt.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॑ कृ॒त्याभि॒र्यस्त्वा॑ दी॒क्षाभि॑र्य॒ज्ञैर्यस्त्वा॒ जिघां॑सति।  
-प्र॒त्यक्त्वमि॑न्द्र॒ तं ज॑हि॒ वज्रे॑ण श॒तप॑र्वणा ॥
+य᳓स् त्वा कृत्या᳓भिर् य᳓स् त्वा दीक्षा᳓भिर् यज्ञै᳓र् य᳓स् त्वा जि᳓घांसति ।  
+प्रत्य᳓क् त्व᳓म् इन्द्र तं᳓ जहि व᳓ज्रेण शत᳓पर्वणा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1623,14 +1624,14 @@ Whoever would destroy thee with Diksha-rites, sacrifices, spells, Meet him and s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/16_ayamidvai_pratIvarta.md">
-<details open><summary><h3>१६ अयमिद्वै प्रतीवर्त ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ अयमिद्वै प्रतीवर्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. Let this back-turning, forcible, all-conquering amulet verily defend  
 \[our\] progeny and riches, a very propitious protection.
 
-##### Notes
+###### Notes
 Ppp. reads *sahasvān* instead of *ojasvān* in **b**. Our text should,  
 for consistency, read *ójasvānt s-*.
 </details>
@@ -1640,10 +1641,10 @@ for consistency, read *ójasvānt s-*.
 Verily let this Amulet, circular, potent, conquering, Happy and fortunate defence, preserve thy children and thy wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमिद्वै प्र॑तीव॒र्त ओज॑स्वान्संज॒यो म॒णिः।  
-प्र॒जां धनं॑ च रक्षतु परि॒पाणः॑ सुम॒ङ्गलः॑ ॥
+अय᳓म् इ᳓द् वै᳓ प्रतीवर्त᳓ ओ᳓जस्वान् संजयो᳓ मणिः᳓ ।  
+प्रजां᳓ ध᳓नं च रक्षतु परिपा᳓णः सुमङ्ग᳓लः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1734,15 +1735,15 @@ Verily let this Amulet, circular, potent, conquering, Happy and fortunate defenc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/17_asapatnaM_no.md">
-<details open><summary><h3>१७ असपत्नं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ असपत्नं नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Freedom from rivals for us below, freedom from rivals for us above,  
 freedom from rivals for us behind, O Indra, light in front make thou, O  
 hero.
 
-##### Notes
+###### Notes
 Or the directions may be understood as south, north, west, and east.  
 Ppp. has, for **c**, *indra piśācaṁ naṣ paścāt*.
 </details>
@@ -1752,10 +1753,10 @@ Ppp. has, for **c**, *indra piśācaṁ naṣ paścāt*.
 Brave Indra, set before us light, peace and security from below, Peace and security from above, peace and security from behind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सप॒त्नं नो॑ अध॒राद॑सप॒त्नं न॑ उत्त॒रात्।  
-इन्द्रा॑सप॒त्नं नः॑ प॒श्चाज्ज्योतिः॑ शूर पु॒रस्कृ॑धि ॥
+असपत्नं᳓ नो अधरा᳓द् असपत्नं᳓ न उत्तरा᳓त् ।  
+इ᳓न्द्रासपत्नं᳓ नः पश्चा᳓ज् ज्यो᳓तिः शूर पुर᳓स् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1820,15 +1821,15 @@ Brave Indra, set before us light, peace and security from below, Peace and secur
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/18_varma_me.md">
-<details open><summary><h3>१८ वर्म मे ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ वर्म मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. A defense for me \[be\] heaven-and-earth, a defense the day, a  
 defense the sun, a defense for me both Indra and Agni; a defense let  
 Dhātar assign (*dhā*) to me.
 
-##### Notes
+###### Notes
   
   
   
@@ -1845,10 +1846,10 @@ xix. 20. 4 **a, b**.
 My coat of mail is Heaven and Earth, my coat of mail is Day and Sun: A coat of mail may Indra and Agni and Dhatar grant to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्म॑ मे॒ द्यावा॑पृथि॒वी वर्माह॒र्वर्म॒ सूर्यः॑।  
-वर्म॑ म॒ इन्द्र॑श्चा॒ग्निश्च॒ वर्म॑ धा॒ता द॑धातु मे ॥
+व᳓र्म मे द्या᳓वापृथिवी᳓ व᳓र्मा᳓हर् व᳓र्म सू᳓र्यः ।  
+व᳓र्म म इ᳓न्द्रश् चाग्नि᳓श् च व᳓र्म धाता᳓ दधातु मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1916,15 +1917,15 @@ My coat of mail is Heaven and Earth, my coat of mail is Day and Sun: A coat of m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/19_aindrAgnaM_varma.md">
-<details open><summary><h3>१९ ऐन्द्राग्नं वर्म ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ऐन्द्राग्नं वर्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Indra-and-Agni's abundant formidable defense, which not all the gods  
 together pierce through—let that, being great, save my body on all  
 sides, that I may be long-lived, attaining old age.
 
-##### Notes
+###### Notes
 With **d** compare VS. xxxiv. 52 **d**, which differs from it only by  
 reading at the end the irregular form *ásam*. Ppp. has *te* for *me* in  
 **c**, and *asat* in **d** ⌊though the pronoun calls for *asas*⌋.
@@ -1935,10 +1936,10 @@ reading at the end the irregular form *ásam*. Ppp. has *te* for *me* in
 Not all the Gods may pierce, all leagued together, the vast strong shield which Indra gives, and Agni. May that great shield on all sides guard my body, that to full old my life may be extended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐ॑न्द्रा॒ग्नं वर्म॑ बहु॒लं यदु॒ग्रं विश्वे॑ दे॒वा नाति॒विध्य॑न्ति॒ सर्वे॑।  
-तन्मे॑ त॒न्वं᳡ त्रायतां स॒र्वतो॑ बृ॒हदायु॑ष्माञ्ज॒रद॑ष्टि॒र्यथासा॑नि ॥
+ऐन्द्राग्नं᳓ व᳓र्म बहुलं᳓ य᳓द् उग्रं᳓ वि᳓श्वे देवा᳓ ना᳓तिवि᳓ध्यन्ति स᳓र्वे ।  
+त᳓न् मे तन्वं᳙ त्रायतां सर्व᳓तो बृह᳓द् आ᳓युष्मां जर᳓दष्टिर् य᳓था᳓सानि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2043,15 +2044,15 @@ Not all the Gods may pierce, all leagued together, the vast strong shield which 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/20_A_mAruxaddevamaNirmahyA.md">
-<details open><summary><h3>२० आ मारुक्षद्देवमणिर्मह्या ...{Loading}...</h3></summary>
+<details open><summary><h6>२० आ मारुक्षद्देवमणिर्मह्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The divine amulet hath ascended me, in order to great unharmedness;  
 enter ye together unto this post (? *methí*), body-protecting,  
 thrice-defending, in order to vigor (*ójas*).
 
-##### Notes
+###### Notes
 Ppp. reads *tvā* instead of *mā* in **a**, and *enyam* instead of  
 *methim* in **c**. The comm. questions whether *mahyāi* in **b** means  
 *mahatyāi* or *mahyam!* The difficult and doubtful second half-verse  
@@ -2068,10 +2069,10 @@ maṇim*).
 Let the Gods' Charm be bound on me to keep me safe from every ill. Come ye and enter all within this pillar, the safe-guard of the body, thrice-defended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मा॑रुक्षद्देवम॒णिर्म॒ह्या अ॑रि॒ष्टता॑तये।  
-इ॒मं मे॒थिम॑भि॒संवि॑शध्वं तनू॒पानं॑ त्रि॒वरू॑थ॒मोज॑से ॥
+आ᳓ मारुक्षद् देवमणि᳓र् मह्या᳓ अरिष्ट᳓तातये ।  
+इमं᳓ मेथि᳓म् अभिसं᳓विशध्वं तनूपा᳓नं त्रिव᳓रूथम् ओ᳓जसे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2160,15 +2161,15 @@ Let the Gods' Charm be bound on me to keep me safe from every ill. Come ye and e
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/21_asminnindro_ni.md">
-<details open><summary><h3>२१ अस्मिन्निन्द्रो नि ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ अस्मिन्निन्द्रो नि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. In this let Indra deposit manliness; this, O gods, enter ye together  
 unto, in order to long life-time of a hundred autumns; that he may be  
 long-lived, attaining old age.
 
-##### Notes
+###### Notes
 ⌊With **d**, cf. MP. ii. 1. 3 d.⌋
 </details>
 
@@ -2177,10 +2178,10 @@ long-lived, attaining old age.
 In this let Indra lay a store of valour: approach ye Gods, and enter it together, For his long life, to last a hundred autumns, that to full age his days may be extended.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्निन्द्रो॒ नि द॑धातु नृ॒म्णमि॒मं दे॑वासो अभि॒संवि॑शध्वम्।  
-दी॑र्घायु॒त्वाय॑ श॒तशा॑रदा॒यायु॑ष्माञ्ज॒रद॑ष्टि॒र्यथास॑त् ॥
+अस्मि᳓न्न् इ᳓न्द्रो नि᳓ दधातु नृम्ण᳓म् इमं᳓ देवासो अभिसं᳓विशध्वम् ।  
+दीर्घायुत्वा᳓य शत᳓शारदाया᳓युष्मान् जर᳓दष्टिर् य᳓था᳓सत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2275,16 +2276,16 @@ In this let Indra lay a store of valour: approach ye Gods, and enter it together
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/005_pratisaro_maNiH/22_svastidA_vishAm.md">
-<details open><summary><h3>२२ स्वस्तिदा विशाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ स्वस्तिदा विशाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Giver of welfare, lord of the people, Vritra-slayer, masterful  
 remover of scorners, let Indra bind ⌊for thee⌋ the amulet, \[he\] that  
 has conquered, is unconquered, soma-drinking, fearless-making bull; let  
 him defend thee on all sides, by day and by night on all sides.
 
-##### Notes
+###### Notes
 The majority of mss. (nearly all SPP's) put no pause at the end of **d**  
 (after *aparājitaḥ*). The first two pādas are nearly the same with i.  
 21. 1 **a, b**, above (and with other texts: see the note to that  
@@ -2302,12 +2303,12 @@ verse). Ppp. omits **a, b**, and reads (better) *sarvadā* instead of
 Lord of the clan who brings, us bliss, fiend-slayer, queller of the foe, May he, the conqueror, ne'er subdued, may Indra bind the Charm on thee, Bull, Soma-drinker, he who gives us peace. May he protect thee round about, by night and day on every, side.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
-इन्द्रो॑ बध्नातु ते म॒णिं जि॑गी॒वाँ अप॑राजितः।  
-सो॑म॒पा अ॑भयङ्क॒रो वृषा॑।  
-स त्वा॑ रक्षतु स॒र्वतो॒ दिवा॒ नक्तं॑ च वि॒श्वतः॑ ॥
+स्वस्तिदा᳓ विशां᳓ प᳓तिर् वृत्रहा᳓ विमृधो᳓ वशी᳓ ।  
+इ᳓न्द्रो बध्नातु ते मणिं᳓ जिगीवाँ᳓ अ᳓पराजितः ।  
+सोमपा᳓ अभयङ्करो᳓ वृ᳓षा ।  
+स᳓ त्वा रक्षतु सर्व᳓तो दि᳓वा न᳓क्तं च विश्व᳓तः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

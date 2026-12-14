@@ -47,14 +47,14 @@ To Agni Vaisvanara
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/01_vaishvAnaro_na.md">
-<details open><summary><h3>०१ वैश्वानरो न ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वैश्वानरो न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let Vāiśvānara, for our aid, come forth hither from the  
 distance—Agni, unto our good praises.
 
-##### Notes
+###### Notes
 AśS. has this verse precisely as in our text, and so has VS. at xviii.  
 72 ⌊and śśS. has the *pratīka*, **a**⌋, but VS. xxvi. 8 has again the  
 first two pādas, with *agnír ukthéna vā́hasā* (see under the next verse)  
@@ -74,10 +74,10 @@ Forth from the distance far away Vaisvanara come to succour us! Agni approach ou
 To aid us let Vaisvânara come from the distance far away: Come Agni, to our eulogies!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रो न॑ ऊ॒तय॒ आ प्र या॑तु परा॒वतः॑।  
-अ॒ग्निर्नः॑ सुष्टु॒तीरुप॑ ॥
+वैश्वानरो᳓ न ऊत᳓य आ᳓ प्र᳓ यातु पराव᳓तः ।  
+अग्नि᳓र् नः सुष्टुती᳓र् उ᳓प ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -235,14 +235,14 @@ To aid us let Vaisvânara come from the distance far away: Come Agni, to our eul
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/02_vaishvAnaro_na.md">
-<details open><summary><h3>०२ वैश्वानरो न ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वैश्वानरो न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Vāiśvānara, our ally (*sajū́s), hath come unto this our offering—Agni,  
 at our songs, in our distresses.*
 
-##### Notes
+###### Notes
 The two Sūtras have for **c** *agnir ukthena vāhasā* (found in VS.MS. in  
 combination with 1 **a, b**); Ppp., as also noticed above, has for **c**  
 our 1 **c**. The translation given implies that *áṅhasu* (which is read  
@@ -260,10 +260,10 @@ he come.'
 Vaisvanara with friendly thoughts hath come to this our sacrifice, Agni who saves from woe, to lauds.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रो न॒ आग॑मदि॒मं य॒ज्ञं स॒जूरुप॑।  
-अ॒ग्निरु॒क्थेष्वंह॑सु ॥
+वैश्वानरो᳓ न आ᳓गमद् इमं᳓ यज्ञं᳓ सजू᳓र् उ᳓प ।  
+अग्नि᳓र् उक्थे᳓ष्व् अं᳓हसु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -325,14 +325,14 @@ Vaisvanara with friendly thoughts hath come to this our sacrifice, Agni who save
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/035_vaishvAnaraH/03_vaishvAnaro-ngirasAM_stomamuktham.md">
-<details open><summary><h3>०३ वैश्वानरोऽङ्गिरसां स्तोममुक्थम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वैश्वानरोऽङ्गिरसां स्तोममुक्थम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May Vāiśvānara shape the praise and song of the An̄girases; may he  
 extend to them brightness (*dyumná*) \[and\] heaven (*svàr*).
 
-##### Notes
+###### Notes
 Of the two Sūtras, śśS. supports our *cākḷpat* (comm. *cakṛpat*) in  
 sense by reading *jījanat;* AśS. has the better reading *cākanat* 'take  
 pleasure in.' AśS. also has *an̄girobhyas* in **a** (both preserve the  
@@ -346,10 +346,10 @@ pleasure in.' AśS. also has *an̄girobhyas* in **a** (both preserve the
 Vaisvanara hath formed the hymn and laud of the Angirases. To these may he bring glorious right.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वै॑श्वान॒रोऽङ्गि॑रसां॒ स्तोम॑मु॒क्थं च॑ चाक्लृपत्।  
-एषु॑ द्यु॒म्नं स्व᳡र्यमत् ॥
+वैश्वानरो᳓ ऽङ्गिरसां स्तो᳓मम् उक्थं᳓ च चाक्ळ्पत् ।  
+ऐ᳓षु द्युम्नं᳓ स्व᳙र् यमत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

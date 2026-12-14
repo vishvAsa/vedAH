@@ -46,14 +46,14 @@ A prayer to the presiding deities of the four quarters for protection
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/01_ashmavarma_me-si.md">
-<details open><summary><h3>०१ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. My stone-defense art thou; whoever from the eastern quarter,  
 malicious, shall assail me, this may he come upon (*ṛch*).
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -61,10 +61,10 @@ malicious, shall assail me, this may he come upon (*ṛch*).
 Thou art my wall of stone against the sinner who fights against me from the eastern quarter. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्म॒व॒र्म मे॑ऽसि॒ यो मा॒ प्राच्या॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत् स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा प्रा᳓च्या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,14 +127,14 @@ Thou art my wall of stone against the sinner who fights against me from the east
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/02_ashmavarma_me-si.md">
-<details open><summary><h3>०२ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. My stone-defense art thou; whoever from the southern quarter etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -142,10 +142,10 @@ etc.
 Thou art my wall of stone against the sinner who fights against me from the southern quarter. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्म॒व॒र्म मे॑ऽसि॒ यो मा॒ दक्षि॑णाया दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत् स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा द᳓क्षिणाया दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -209,14 +209,14 @@ Thou art my wall of stone against the sinner who fights against me from the sout
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/03_ashmavarma_me-si.md">
-<details open><summary><h3>०३ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. My stone-defense art thou; whoever from the western quarter etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -224,10 +224,10 @@ etc.
 Thou art my wall of stone against the sinner who fights against me from the western quarter. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्म॒व॒र्म मे॑ऽसि॒ यो मा॒ प्र॒तीच्या॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत् स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा प्रती᳓च्या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -284,21 +284,21 @@ Thou art my wall of stone against the sinner who fights against me from the west
 
 ## ०४ अश्मवर्म मेऽसि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/010_AtmaraxA/04_ashmavarma_me-si.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-अश्मवर्म᳓ मेऽसि यो᳓ मा मो᳓दीच्या᳙ दिशो᳓ऽघायु᳓रभिदा᳓सात्।  
+अश्मवर्म᳓ मेऽसि यो᳓ मा मो᳓दीच्या दिशो᳓ऽघायु᳓रभिदा᳓सात्।  
 एत᳓त् स᳓ ऋच्छात् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/04_ashmavarma_me-si.md">
-<details open><summary><h3>०४ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. My stone-defense art thou; whoever from the northern quarter etc.  
 etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -306,10 +306,10 @@ etc.
 Thou art my wall of stone against the sinner who fights against me from northern quarter. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒श्म॒व॒र्म मे॑ऽसि॒ यो मा॒ मोदी॑च्या॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत् स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मो᳓दीच्या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -373,13 +373,13 @@ Thou art my wall of stone against the sinner who fights against me from northern
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/05_ashmavarma_me-si.md">
-<details open><summary><h3>०५ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. My stone-defense art thou; whoever from the fixed quarter etc. etc.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -387,10 +387,10 @@ Thou art my wall of stone against the sinner who fights against me from northern
 Thou art my wall of stone against the sinner who fights against me from the stedfast region. May he encounter it! r 6.Thou art my wall of stone against the sinner who fights against Lme from the lofty region! M iy he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्मव॒र्म मे॑ऽसि॒ यो मा॑ ध्रु॒वाया॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत्स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा ध्रुवा᳓या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -454,13 +454,13 @@ Thou art my wall of stone against the sinner who fights against me from the sted
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/06_ashmavarma_me-si.md">
-<details open><summary><h3>०६ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. My stone-defense art thou; whoever from the upward quarter etc. etc.
 
-##### Notes
+###### Notes
 It is possible to read these verses as 7 + 12 (or 13 ⌊or 14⌋): 5 = 24  
 (or 25 ⌊or 26, vs. 2⌋).
 </details>
@@ -471,10 +471,10 @@ It is possible to read these verses as 7 + 12 (or 13 ⌊or 14⌋): 5 = 24
 ए॒तत् स ऋ॑च्छात् ॥६॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्मव॒र्म मे॑ऽसि॒ यो मो॒र्ध्वाया॑ दि॒शोऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत्स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मोर्ध्वा᳓या दिशो᳓ ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -538,14 +538,14 @@ It is possible to read these verses as 7 + 12 (or 13 ⌊or 14⌋): 5 = 24
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/07_ashmavarma_me-si.md">
-<details open><summary><h3>०७ अश्मवर्म मेऽसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अश्मवर्म मेऽसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. My stone-defense art thou; whoever from the intermediate quarters of  
 the quarters etc. etc.
 
-##### Notes
+###### Notes
 O. is the only ms. that fills out the paragraphs between 1 and 7; and it  
 leaves *aghāyúr* unelided in all the verses. In paragraph 7 of our  
 edition the accent-mark has dropped out under the *va* of *aśmavarmá*.  
@@ -557,10 +557,10 @@ The Anukr. reads 7 + 16: 5 = 28 syllables.
 Thou art my wall of stone against the sinner who from points intermediate fights against me. May he encounter it!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्मव॒र्म मे॑ऽसि॒ यो मा॑ दि॒शाम॑न्तर्दे॒शेभ्यो॑ऽघा॒युर॑भि॒दासा॑त्।  
-ए॒तत्स ऋ॑च्छात् ॥
+अश्मवर्म᳓ मे ऽसि यो᳓ मा दिशा᳓म् अन्तर्देशे᳓भ्यो ऽघायु᳓र् अभिदा᳓सात् ।  
+एत᳓त् स᳓ ऋछात् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -624,16 +624,16 @@ Thou art my wall of stone against the sinner who from points intermediate fights
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/010_AtmaraxA/08_bRhatA_mana.md">
-<details open><summary><h3>०८ बृहता मन ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ बृहता मन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. By the great one (*bṛhát*) I call unto mind; by Mātariśvan, unto  
 breath and expiration; from the sun \[I call\] sight, from the  
 atmosphere hearing, from the earth body; by Sarasvatī, mind-yoked, we  
 call unto speech.
 
-##### Notes
+###### Notes
 The verse divides most naturally as 9 + 9: 16: 16 = 50; the metrical  
 definition of the Anukr. fits it very ill. ⌊For **c**, cf. v. 7. 5.⌋  
   
@@ -646,11 +646,11 @@ old Anukr. says *ādyāt para ekādaśahīnaṣaṣṭiḥ*.
 With Brihat I invoke the mind, with Matarisvan both the breaths, The eye from Surya, and the ear from Air, the body from the Earth. We, with Sarasvati who suits the mind, call Speech to come to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒ता मन॒ उप॑ ह्वये मात॒रिश्व॑ना प्राणापा॒नौ।  
-सूर्या॒च्चक्षु॑र॒न्तरि॑क्षा॒च्छ्रोत्रं॑ पृथि॒व्याः शरी॑रम्।  
-सर॑स्वत्या॒ वाच॒मुप॑ ह्वयामहे मनो॒युजा॑ ॥
+बृहता᳓ म᳓न उ᳓प ह्वये मातरि᳓श्वना प्राणापानौ᳓ ।  
+सू᳓र्याच् च᳓क्षुर् अन्त᳓रिक्षाच् छ्रो᳓त्रं पृथिव्याः᳓ श᳓रीरम् ।  
+स᳓रस्वत्या वा᳓चम् उ᳓प ह्वयामहे मनोयु᳓जा ॥
 </details>
 
 <details><summary>पदपाठः</summary>

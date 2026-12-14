@@ -46,15 +46,15 @@ Benediction on a King at his inauguration
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/01_asminvasu_vasavo.md">
-<details open><summary><h3>०१ अस्मिन्वसु वसवो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अस्मिन्वसु वसवो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In this man let the Vasus maintain good things (vásu)—Indra, Pūshan,  
 Varuṇa, Mitra, Agni; him let the Ādityas and also the All-gods maintain  
 in superior light.
 
-##### Notes
+###### Notes
 Ppp. substitutes *tvaṣṭā* for *pūṣā* in **b**, and *uta me devā* for  
 *uttarasmin* in **d**. The Anukr. appears to sanction the metrical  
 combination *ādityo 'ta* in **c**.
@@ -65,10 +65,10 @@ combination *ādityo 'ta* in **c**.
 May Indra, Pushan, Varuria, Mitra, Agni, benignant Gods, maintain this man in riches. May the Adityas and the Vive Devas set and support him in supremest lustre.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मिन्वसु॒ वस॑वो धारय॒न्त्विन्द्रः॑ पू॒षा वरु॑णो मि॒त्रो अ॒ग्निः।  
-इ॒ममा॑दि॒त्या उ॒त विश्वे॑ च दे॒वा उत्त॑रस्मि॒ञ्ज्योति॑षि धारयन्तु ॥
+अस्मि᳓न् व᳓सु व᳓सवो धारयन्त्व् इ᳓न्द्रः पूषा᳓ व᳓रुणो मित्रो᳓ अग्निः᳓ ।  
+इम᳓म् आदित्या᳓ उत᳓ वि᳓श्वे च देवा᳓ उ᳓त्तरस्मिन् ज्यो᳓तिषि धारयन्तु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -170,15 +170,15 @@ May Indra, Pushan, Varuria, Mitra, Agni, benignant Gods, maintain this man in ri
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/02_asya_devAH.md">
-<details open><summary><h3>०२ अस्य देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अस्य देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2.. At his direction (*pradiś*), O gods, be there light, sun, fire, or  
 also gold; be his rivals (*sapátna*) inferior to him; to the highest  
 firmament (*nā́ka*) make this man ascend.
 
-##### Notes
+###### Notes
 The translation implies in **c** the obviously called-for emendation of  
 *asmát* to *asmāt;* the comm. first explains it as *asmadiyāt puruṣāt*,  
 and then, alternatively, as used for *asmāt* by Vedic shortening of the  
@@ -192,10 +192,10 @@ sapatnān* (**d** = ii. 29. 3 **d**).
 May light, O Gods, be under his dominion, Agni, the Sun, all; that is bright and golden. Prostrate beneath our feet his foes and rivals. Uplift him to the. loftiest cope of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्य दे॑वाः प्र॒दिशि॒ ज्योति॑रस्तु॒ सूर्यो॑ अ॒ग्निरु॒त वा॒ हिर॑ण्यम्।  
-स॒पत्ना॑ अ॒स्मदध॑रे भवन्तूत्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+अस्य᳓ देवाः प्रदि᳓शि ज्यो᳓तिर् अस्तु सू᳓र्यो अग्नि᳓र् उत᳓ वा हि᳓रण्यम् ।  
+सप᳓त्ना अस्म᳓द् अ᳓धरे भवन्तूत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,16 +264,16 @@ May light, O Gods, be under his dominion, Agni, the Sun, all; that is bright and
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/03_yenendrAya_samabharaH.md">
-<details open><summary><h3>०३ येनेन्द्राय समभरः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ येनेन्द्राय समभरः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With what highest worship (*bráhman*), O Jātavedas, thou didst bring  
 together draughts (*páyas*) for Indra, therewith, O Agni, do thou  
 increase this man here; set him in supremacy (*śrāíṣṭhya*) over his  
 fellows (*sajātá*).
 
-##### Notes
+###### Notes
 Ppp. reads *uttareṇa* in **b**, and its **d** is *rāyas poṣaṁ śrāiṣṭhyam  
 ā dhehy asmāi.* The verse is found also in TS. (iii. 5. 4²), MS. (i. 4.  
 3), and K. (v. 6). Both TS. and MS. read *havíṣā* for *bráhmanā* in  
@@ -287,10 +287,10 @@ end; and it inserts *mádhye* before *śrāíṣṭye* in **d**.
 Through that most mighty prayer, O Jatavedas, wherewith thou. broughtest milk to strengthen Indra, Even therewith exalt this man, O Agni, and give him highest rank among his kinsmen.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येनेन्द्रा॑य स॒मभ॑रः॒ पयां॑स्युत्त॒मेन॒ ब्रह्म॑णा जातवेदः।  
-तेन॒ त्वम॑ग्न इ॒ह व॑र्धये॒मं स॑जा॒तानां॒ श्रैष्ठ्य॒ आ धे॑ह्येनम् ॥
+ये᳓ने᳓न्द्राय सम᳓भरः प᳓यांस्य् उत्तमे᳓न ब्र᳓ह्मणा जातवेदः ।  
+ते᳓न त्व᳓म् अग्न इह᳓ वर्धयेमं᳓ सजाता᳓नां श्रै᳓ष्ठ्य आ᳓ धेह्य् एनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -359,15 +359,15 @@ Through that most mighty prayer, O Jatavedas, wherewith thou. broughtest milk to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/009_vijayAya_prArthanA/04_aiShAM_yajnamuta.md">
-<details open><summary><h3>०४ ऐषां यज्ञमुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ ऐषां यज्ञमुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. I take to myself their sacrifice and splendor (*várcas*), their  
 abundance of wealth and their intents (*cittá*), O Agni; be his rivals  
 inferior to him; to the highest firmament make this man ascend.
 
-##### Notes
+###### Notes
 The second half-verse is the same with 2 **c, d** above, and the  
 translation makes the same emendation as there. Doubtless *vittā́ni*  
 'acquisitions' should be read for *cittā́ni* in **b**; the comm. glosses  
@@ -380,10 +380,10 @@ with *buddhim*. The text is defaced in Ppp.; but in **d** can be read
 I have assumed their sacrifice, O Agni, their hopes, their glory,. and their riches' fulness. Prostrate beneath our feet his foes and rivals. Uplift him to the- loftiest cope of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऐषां॑ य॒ज्ञमु॒त वर्चो॑ ददे॒ऽहं रा॒यस्पोष॑मु॒त चि॒त्तान्य॑ग्ने।  
-स॒पत्ना॑ अ॒स्मदध॑रे भवन्तूत्त॒मं नाक॒मधि॑ रोहये॒मम् ॥
+ऐ᳓षां यज्ञ᳓म् उत᳓ व᳓र्चो ददे ऽहं᳓ राय᳓स् पो᳓षम् उत᳓ चित्ता᳓न्य् अग्ने ।  
+सप᳓त्ना अस्म᳓द् अ᳓धरे भवन्तूत्तमं᳓ ना᳓कम् अ᳓धि रोहयेम᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

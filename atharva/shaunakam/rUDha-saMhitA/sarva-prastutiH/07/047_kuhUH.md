@@ -46,16 +46,16 @@ A prayer for wealth and birth of a son
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/01_kuhUM_devIm.md">
-<details open><summary><h3>०१ कुहूं देवीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कुहूं देवीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The goddess Kuhū, well-doing, working with knowledge, in this  
 sacrifice I call upon with good call; may she confirm to us wealth  
 having all choice things; let her give a hero of hundred-fold value,  
 worthy of praise.
 
-##### Notes
+###### Notes
 All the other texts read *ahám* for *devī́m* in **a**, and for *sukṛ́tam*  
 AśS.śśS. give *suvṛtam* and TS. *subhágām* (Ppp. has *amṛtam*); all, in  
 **b**, have *suhávām*, which is better (so also the comm.). Their second  
@@ -72,10 +72,10 @@ meter is not full *jagatī*. \*⌊TS. *pitṛṇā́ṁ tásyās*.⌋
 Oft in this sacrifice with favoured cry I call Kuhu, beneficent Goddess, skilled in all her works. May she vouchsafe us wealth with every boon, and give a, hero meet for praise who gives a hundred gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒हूं दे॒वीं सु॒कृतं॑ विद्म॒नाप॑सम॒स्मिन्य॒ज्ञे सु॒हवा॑ जोहवीमि।  
-सा नो॑ र॒यिं वि॒श्ववा॑रं॒ नि य॑च्छा॒द्ददा॑तु वी॒रं श॒तदा॑यमु॒क्थ्य᳡म् ॥
+कुहूं᳓ देवीं᳓ सुकृ᳓तं विद्मना᳓पसम् अस्मि᳓न् यज्ञे᳓ सुह᳓वा जोहवीमि ।  
+सा᳓ नो रयिं᳓ विश्व᳓वारं नि᳓ यछाद् द᳓दातु वीर᳓म् शत᳓दायम् उक्थ्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -143,16 +143,16 @@ Oft in this sacrifice with favoured cry I call Kuhu, beneficent Goddess, skilled
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/047_kuhUH/02_kuhUrdevAnAmamRtasya_patnI.md">
-<details open><summary><h3>०२ कुहूर्देवानाममृतस्य पत्नी ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ कुहूर्देवानाममृतस्य पत्नी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. May Kuhū, spouse of the gods, \[mistress\] of the immortal,  
 invocable, enjoy this our libation; let her listen eager to our  
 sacrifice today; let her, knowing {*cikitúṣī*), assign abundance of  
 wealth.
 
-##### Notes
+###### Notes
 *Asya*, in **b**, ought of course to be *asyá* (so TS.MS.), but this, so  
 far as noted, is read by only a single ms. (our D.), and both printed  
 texts give *asya*. At end of **a**, śśS. has *patnīr* (*h-*); at end of  
@@ -169,10 +169,10 @@ and AśS. *yajamāne*. The comm. gives several diverse explanations of
 Kuhl), the Queen of Gods and immortality, called to assist, enjoy this sacrifice of' ours! Let her, desirous of our worship, hear to-day: may she, intelligent, give increase of our wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒हूर्दे॒वाना॑म॒मृत॑स्य॒ पत्नी॒ हव्या॑ नो अस्य ह॒विषो॑ जुषेत।  
-शृ॑णोतु य॒ज्ञमु॑श॒ती नो॑ अ॒द्य रा॒यस्पोषं॑ चिकि॒तुषी॑ दधातु ॥
+कुहू᳓र् देवा᳓नाम् अमृ᳓तस्य प᳓त्नी ह᳓व्या नो अस्य हवि᳓षो जुषेत ।  
+शृनोतु यज्ञ᳓म् उशती᳓ नो अद्य᳓ राय᳓स् पो᳓षं चिकितु᳓षी दधातु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

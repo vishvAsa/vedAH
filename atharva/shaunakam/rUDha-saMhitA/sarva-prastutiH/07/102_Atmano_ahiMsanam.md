@@ -41,14 +41,14 @@ Translated: Henry, 41, 115; Griffith, i. 378.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/102_Atmano_ahiMsanam/01_namaskRtya_dyAvApRthivIbhyAmantarixAya.md">
-<details open><summary><h3>०१ नमस्कृत्य द्यावापृथिवीभ्यामन्तरिक्षाय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नमस्कृत्य द्यावापृथिवीभ्यामन्तरिक्षाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Having paid homage to heaven and earth, to the atmosphere, to Death,  
 I will urinate standing erect; let not the lords (*īśvará*) harm me.
 
-##### Notes
+###### Notes
 All the authorities read *mekṣā́mi* in **c**, and SPP. retains it in his  
 text, although it is a wholly impossible form, and the misreading of *ṣ*  
 for *ṣy* is an easy and familiar one; even the meter demands *me-kṣi-*  
@@ -71,10 +71,10 @@ says *navamo dvādaśa* and *ekaviṅśa*.
 When I have worshipped Heaven and Earth, reverenced Firma- ment and Death, I will make water standing up. Let not the Sovrans injure me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न॑म॒स्कृत्य॒ द्यावा॑पृथि॒वीभ्या॑म॒न्तरि॑क्षाय मृ॒त्यवे॑।  
-मे॒क्षाम्यू॒र्ध्वस्तिष्ठ॒न्मा मा॑ हिंसिषुरीश्व॒राः ॥
+नमस्कृ᳓त्य द्या᳓वापृथिवी᳓भ्याम् अन्त᳓रिक्षाय मृत्य᳓वे ।  
+मेक्षा᳓म्य् ऊर्ध्व᳓स् ति᳓ष्ठन् मा᳓ मा हिंसिषुर् ईश्वराः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

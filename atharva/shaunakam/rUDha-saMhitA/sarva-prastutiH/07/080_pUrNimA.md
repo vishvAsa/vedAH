@@ -46,16 +46,16 @@ A hymn to the Full Moon
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/01_pUrNA_pashchAduta.md">
-<details open><summary><h3>०१ पूर्णा पश्चादुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पूर्णा पश्चादुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Full behind, also full in front, up from the middle hath she of the  
 full moon been victorious; in her, dwelling together with the gods, with  
 greatness, may we revel together with food (*íṣ*) on the back of the  
 firmament.
 
-##### Notes
+###### Notes
 The first half-verse is met with in TS. (iii. 5. 1¹) and TB. (iii. 1.  
 1¹²), without variant; the second half-verse reads thus: *tásyāṁ devā́  
 ádhi saṁvásanta uttamé nā́ka ihá mādayantām*. Ppp., in **b**, puts  
@@ -67,10 +67,10 @@ The first half-verse is met with in TS. (iii. 5. 1¹) and TB. (iii. 1.
 Full in the front, full rearward, from the middle the Full Moon's Night hath conquered in the battle. In her: may we, dwelling with Gods and greatness, feast in the height of heaven, on strengthening viands.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पू॒र्णा प॒श्चादु॒त पू॒र्णा पु॒रस्ता॒दुन्म॑ध्यतः पौ॑र्णमा॒सी जि॑गाय।  
-तस्यां॑ दे॒वैः सं॒वस॑न्तो महि॒त्वा नाक॑स्य पृ॒ष्ठे समि॒षा म॑देम ॥
+पूर्णा᳓ पश्चा᳓द् उत᳓ पूर्णा᳓ पुर᳓स्ताद् उ᳓न्मध्यतः पौर्णमासी᳓ जिगाय ।  
+त᳓स्यां देवैः᳓ संव᳓सन्तो महित्वा᳓ ना᳓कस्य पृष्ठे᳓ स᳓म् इषा᳓ मदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -171,14 +171,14 @@ Full in the front, full rearward, from the middle the Full Moon's Night hath con
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/02_vRShabhaM_vAjinam.md">
-<details open><summary><h3>०२ वृषभं वाजिनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ वृषभं वाजिनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. We sacrifice to the vigorous bull of the full moon; let him give us  
 unexhausted unfailing wealth.
 
-##### Notes
+###### Notes
 The first half-verse occurs in TB. (iii. 7. 5¹³) and ĀpśS. (ii. 20. 5),  
 both of which read *ṛṣabhám* and *pūrṇámāsam;* their second half-verse  
 reads thus: *sá no dohatāṁ suvī́ryaṁ rāyáspóṣaṁ sahasríṇam*. The comm.  
@@ -190,10 +190,10 @@ reads *dadhātu* in **c**.
 To him, the Full Moon's mighty Bull, we pay our solemn sacri- fice. May he bestow upon us wealth unwasting, inexhaustible.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृ॑ष॒भं वा॒जिनं॑ व॒यं पौ॑र्णमा॒सं य॑जामहे।  
-स नो॑ ददा॒त्वक्षि॑तां र॒यिमनु॑पदस्वतीम् ॥
+वृषभं᳓ वाजि᳓नं वयं᳓ पौर्णमासं᳓ यजामहे ।  
+स᳓ नो ददात्व् अ᳓क्षितां रयि᳓म् अ᳓नुपदस्वतीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -255,7 +255,7 @@ To him, the Full Moon's mighty Bull, we pay our solemn sacri- fice. May he besto
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/121/10_prajApate_na.md">
-<details open><summary><h3>०३ प्रजापते न ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रजापते न ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - कः
@@ -380,10 +380,10 @@ vayám ← ahám (pronoun)
 व॒यँ स्या॑म॒ पत॑यो रयी॒णाम् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रजा॑पते॒ न त्वदे॒तान्य॒न्यो विश्वा॑ रू॒पाणि॑ परि॒भूर्ज॑जान।  
-यत्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+प्र᳓जापते न᳓ त्व᳓द् एता᳓न्य् अन्यो᳓ वि᳓श्वा रूपा᳓णि परिभू᳓र् जजान ।  
+य᳓त्कामास् ते जुहुम᳓स् त᳓न् नो अस्तु वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1008,12 +1008,12 @@ Prajapati, kein anderer als du umspannt schützend alle diese Geschöpfe. Mit we
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. O Prajāpati, no other than thou, encompassing, gave birth to all  
 these forms; what desiring we make libation to thee, be that ours; may  
 we be lords of wealth.
 
-##### Notes
+**Notes**
 ⌊Cf. vii. 79. 4.⌋ This verse is RV. x. 121. 10, and is repeated in  
 various other collections: VS. (x. 20 et al.), TS. (i. 8. 14² et al.),  
 TB. (ii. 8. 1³ et al.), MS. (ii. 6. 12; iv. 14. 1), MB. (ii. 5. 9). ⌊Cf.  
@@ -1107,15 +1107,15 @@ Pradschāpati, kein anderer als du nur hält alle diese Wesen hier umschlungen, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/080_pUrNimA/04_paurNamAsI_prathamA.md">
-<details open><summary><h3>०४ पौर्णमासी प्रथमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ पौर्णमासी प्रथमा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. She of the full moon was the first worshipful one in the depths (?)  
 of days, of nights. They who, O worshipful one, gratify (*ardháya-*)  
 thee with offerings, those well-doers are entered into thy firmament.
 
-##### Notes
+###### Notes
 The translation implies in **d** the reading *te*, given in our edition  
 on the authority of part of our mss. (Bp.P.M.T.K.\*) and as decidedly  
 better suiting the requirements of the sense ⌊than *té*⌋(a combination  
@@ -1133,10 +1133,10 @@ find no note of P.M.⌋
 First was the Full Moon meet for adoration among the days and in the nights' deep darkness. Into thy heaven, O Holy One, have entered those pious men who honour thee with worship.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पौ॑र्णमा॒सी प्र॑थ॒मा य॒ज्ञिया॑सी॒दह्नां॒ रात्री॑णामतिशर्व॒रेषु॑।  
-ये त्वां य॒ज्ञैर्य॑ज्ञिये अ॒र्धय॑न्त्य॒मी ते॒ नाके॑ सु॒कृतः॒ प्रवि॑ष्टाः ॥
+पौर्णमासी᳓ प्रथमा᳓ यज्ञि᳓यासीद् अ᳓ह्नां रा᳓त्रीणाम् अतिशर्वरे᳓षु ।  
+ये᳓ त्वा᳓म् यज्ञै᳓र् यज्ञिये अर्ध᳓यन्त्य् अमी᳓ ते ना᳓के सुकृ᳓तः प्र᳓विष्टाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

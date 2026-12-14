@@ -42,14 +42,14 @@ A gambler's prayer for success in gaming
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/01_yathA_vRxam.md">
-<details open><summary><h3>०१ यथा वृक्षम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यथा वृक्षम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. As the thunderbolt always strikes the tree irresistibly, so may I  
 today smite ⌊*badh*, *vadh*⌋ the gamblers irresistibly with the dice.
 
-##### Notes
+###### Notes
 Ppp. reads, in **b**, *viśvāhaṁ*, and, for **c**, *evā ’ham amuṁ  
 kitavam*. The comm. has *vadhyāsam* in **d**. Compare vii. 109. 4,  
 below. The Anukr. overlooks the deficiency in **a**.
@@ -60,10 +60,10 @@ below. The Anukr. overlooks the deficiency in **a**.
 As evermore the lightning flash strikes, irresistible, the tree, So, irresistible, may I conquer the gamblers with the dice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ वृ॒क्षं अ॒शनि॑र्वि॒श्वाहा॒ हन्त्य॑प्र॒ति।  
-ए॒वाहम॒द्य कि॑त॒वान॒क्षैर्ब॑ध्यासमप्र॒ति ॥
+य᳓था वृक्षं᳓ अश᳓निर् विश्वा᳓हा ह᳓न्त्य् अप्रति᳓ ।  
+एवा᳓ह᳓म् अद्य᳓ कितवा᳓न् अक्षै᳓र् बध्यासम् अप्रति᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -154,14 +154,14 @@ As evermore the lightning flash strikes, irresistible, the tree, So, irresistibl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/02_turANAmaturANAM_vishAmavarjuShINAm.md">
-<details open><summary><h3>०२ तुराणामतुराणां विशामवर्जुषीणाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ तुराणामतुराणां विशामवर्जुषीणाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Of the quick, of the slow, of the people that cannot avoid it (?),  
 let the fortune come together from all sides, my winnings in hand.
 
-##### Notes
+###### Notes
 That is, apparently, so as to be won by me. The meaning of *dvarjuṣīṇām*  
 in **b** is extremely problematical; the translators: "wehrlos" etc.  
 Comparison with *viśā́ṁ vavarjúṣīṇām*, RV. i. 134. 6, and the  
@@ -176,10 +176,10 @@ in spite of ill luck. For **d**, Ppp. has *antarhastyaṁ kṛtaṁ manaḥ*.
 From every side, from hale and sick, impotent to defend them- selves, May all the fortune of the folk as winnings pass into my hands.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तु॒राणा॒मतु॑राणां वि॒शामव॑र्जुषीणाम्।  
-स॒मैतु॑ वि॒श्वतो॒ भगो॑ अन्तर्ह॒स्तं कृ॒तं मम॑ ॥
+तुरा᳓णाम् अ᳓तुराणां विशा᳓म् अ᳓वर्जुषीणाम् ।  
+समै᳓तु विश्व᳓तो भ᳓गो अन्तर्हस्तं᳓ कृतं᳓ म᳓म ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -266,7 +266,7 @@ From every side, from hale and sick, impotent to defend them- selves, May all th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/060/01_ILe_agniM.md">
-<details open><summary><h3>०३ ईडे अग्निम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ईडे अग्निम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - मरुतो मरुतो वाग्निश्च
@@ -366,10 +366,10 @@ stómam ← stóma- (nominal stem)
 र᳓थैर् इव प्र᳓भरे वाजय᳓द्भिः प्रदक्षिणि᳓न् मरु᳓ताँ स्तो᳓मम् अश्याम्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईडे॑ अ॒ग्निं स्वाव॑सुं॒ नमो॑भिरि॒ह प्र॑स॒क्तो वि च॑यत्कृ॒तं नः॑।  
-रथै॑रिव॒ प्र भ॑रे वा॒जय॑द्भिः प्रदक्षि॒णं म॒रुतां॒ स्तोम॑मृध्याम् ॥
+ई᳓डे अग्निं᳓ स्वा᳓वसुं न᳓मोभिर् इह᳓ प्रसक्तो᳓ वि᳓ चयत् कृतं᳓ नः ।  
+र᳓थैर् इव प्र᳓ भरे वाज᳓यद्भिः प्रदक्षिणं᳓ मरु᳓तां स्तो᳓मम् ऋध्याम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -663,13 +663,13 @@ Agni, den gnädigen, rufe ich unter Verbeugungen an. Hierher gesetzt möge er f�
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. I praise Agni, who owns good things, with acts of homage; here,  
 attached, may he divide (*vi-ci*) our winnings; I am borne forward as it  
 were by booty-winning chariots; forward to the right may I further the  
 praise of the Maruts.
 
-##### Notes
+**Notes**
 The verse is RV. v. 60. 1, found also in TB. (ii. 7. 12⁴) and MS. (iv.  
 14. 11). All these texts give *sv-ávasam* in **a**, of which our reading  
 seems an awkward corruption; in **b** they have *prasattás* (but TB.  
@@ -773,7 +773,7 @@ Den güt'gen Agni preis' ich mit Verehrung, hierher gesetzt vertheil er unser Op
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/102/04_vayaM_jayema.md">
-<details open><summary><h3>०४ वयं जयेम ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वयं जयेम ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -878,10 +878,10 @@ vŕ̥ṣṇyā ← vŕ̥ṣṇya- (nominal stem)
 प्र शत्रूणां मघवन् वृष्णिया रुज ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यं ज॑येम॒ त्वया॑ यु॒जा वृत॑म॒स्माक॒मंश॒मुद॑वा॒ भरे॑भरे।  
-अ॒स्मभ्य॑मिन्द्र॒ वरी॑यः सु॒गं कृ॑धि॒ प्र शत्रू॑णां मघव॒न्वृष्ण्या॑ रुज ॥
+वयं᳓ जयेम त्व᳓या युजा᳓ वृ᳓तम् अस्मा᳓कम् अं᳓शम् उ᳓द् अव भ᳓रेभरे ।  
+अस्म᳓भ्यम् इन्द्र व᳓रीयः सुगं᳓ कृधि प्र᳓ श᳓त्रूणां मघवन् वृ᳓ष्ण्या रुज ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1168,13 +1168,13 @@ Wir möchten mit dir im Bunde das feindliche Heer besiegen. Laß unseren Einsatz
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. May we, with thee as ally, conquer the troop (? *vṛt*) do thou help  
 upward our side in every conflict; for us, O Indra, make thou wide  
 space, easy-going; do thou break up the virilities of our foes, O  
 bounteous one.
 
-##### Notes
+**Notes**
 The verse is RV. i. 102. 4, where *várivas* is read in **c** instead of  
 *várīyas*. The comm. explains *vṛt* as antagonist at play, *aṅśa* as  
 victory (*jayalakṣaṇa*), and *bhara* as the contest with dice.
@@ -1257,14 +1257,14 @@ Mit dir im Bunde lass besiegen uns den Feind, in jedem Kampfe unterstütze unser
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/05_ajaiShaM_tvA.md">
-<details open><summary><h3>०५ अजैषं त्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अजैषं त्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I have won of thee what is scored together (?); I have won also the  
 check (?); as a wolf might shake a sheep, so I shake thy winnings.
 
-##### Notes
+###### Notes
   
   
   
@@ -1284,10 +1284,10 @@ simply by *saṁroddhāram*.
 I have completely cleaned thee out, won from thee what thou keptest back. As a wolf tears and rends a sheep, so do I tear thy stake away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अजै॑षं त्वा॒ संलि॑खित॒मजै॑षमु॒त सं॒रुध॑म्।  
-अविं॒ वृको॒ यथा॒ मथ॑दे॒वा म॑थ्नामि ते कृ॒तम् ॥
+अ᳓जैषं त्वा सं᳓लिखितम् अ᳓जैषम् उत᳓ संरु᳓धम् ।  
+अ᳓विं वृ᳓को य᳓था म᳓थद् एवा᳓ मथ्नामि ते कृत᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1340,7 +1340,7 @@ I have completely cleaned thee out, won from thee what thou keptest back. As a w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/042/09_uta_prahAmatidIvyA.md">
-<details open><summary><h3>०६ उत प्रहामतिदीवा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उत प्रहामतिदीवा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -1437,10 +1437,10 @@ tám ← sá- ~ tá- (pronoun)
 यो दे॒वका॑मो॒ न धना॑ रुणद्धि॒ समित्तं रा॒या सृ॑जति स्व॒धावा॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त प्र॒हामति॑दीवा जयति कृ॒तमि॑व श्व॒घ्नी वि चि॑नोति का॒ले।  
-यो दे॒वका॑मो॒ न धनं॑ रु॒णद्धि॒ समित्तं रा॒यः सृ॑जति स्व॒धाभिः॑ ॥
+उत᳓ प्रहा᳓म् अ᳓तिदीवा जयति कृत᳓म् इव श्वघ्नी᳓ वि᳓ चिनोति काले᳓ ।  
+यो᳓ देव᳓कामो न᳓ ध᳓नम् रुण᳓द्धि स᳓म् इ᳓त् तं᳓ रायः᳓ सृजति स्वधा᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1708,12 +1708,12 @@ Und den Vorsprung des Gegners überspielend wird er gewinnen, indem er wie der S
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Also, a superior player, he wins the advance (?); he divides in time  
 the winnings like a gambler; he who, a god-lover, obstructs not  
 riches—him verily he unites with wealth at pleasure (?).
 
-##### Notes
+**Notes**
 The verse is full of technical gambling expressions, not understood by  
 us. It is RV. x. 42. 9, with variants: RV. reads *atidī́vya jayāti* in  
 **a**; in **b**, *yát* for *iva*, and hence *vicinóti;* in **c**, *dhánā  
@@ -1779,15 +1779,15 @@ Der Spieler auch gewinnt im Spiel den Vorsprung, wenn den Gewinnst zur rechten Z
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/07_gobhiShTaremAmatiM_durevAm.md">
-<details open><summary><h3>०७ गोभिष्टरेमामतिं दुरेवाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ गोभिष्टरेमामतिं दुरेवाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. By kine may we pass over ill-conditioned misery, or by barley over  
 hunger, O much-invoked one, all of us; may we first among kings,  
 unharmed, win riches by \[our\] stratagems.
 
-##### Notes
+###### Notes
 Or perhaps 'unharmed by \[others'\] stratagems.' The verse has no reason  
 here; it is RV. x. 42. 10, with variants: RV. omits the meter-disturbing  
 *vā* in **b** (the Anukr. ignores the irregularity), and reads *víśvām*  
@@ -1803,10 +1803,10 @@ Geldner, *Ved. Stud.* i. 150; Foy, KZ. xxxiv. 251.⌋
 May we all, much-invoked! repel with cattle want that brings sin, hunger with store of barley. May we uninjured, first among the princes, obtain possessions by our own exertions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गोभि॑ष्टरे॒माम॑तिं दु॒रेवां॒ यवे॑न वा॒ क्षुधं॑ पुरुहूत॒ विश्वे॑।  
-व॒यं राज॑सु प्रथ॒मा धना॒न्यरि॑ष्टासो वृज॒नीभि॑र्जयेम ॥
+गो᳓भिष् टरेमा᳓मतिं दुरे᳓वां य᳓वेन वा क्षु᳓धं पुरुहूत वि᳓श्वे ।  
+वयं᳓ रा᳓जसु प्रथमा᳓ ध᳓नान्य् अ᳓रिष्टासो वृजनी᳓भिर् जयेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1873,14 +1873,14 @@ May we all, much-invoked! repel with cattle want that brings sin, hunger with st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/08_kRtaM_me.md">
-<details open><summary><h3>०८ कृतं मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ कृतं मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. My winnings in my right hand, victory in my left is placed;  
 kine-winner may I be, horse-winner, riches-winning, gold-winner.
 
-##### Notes
+###### Notes
 Ppp. reads, for **b**, *savye me jayā ”hitaḥ*, and, in **d**,  
 *kṛtaṁcayas* for *dhanaṁjayas*.
 </details>
@@ -1890,10 +1890,10 @@ Ppp. reads, for **b**, *savye me jayā ”hitaḥ*, and, in **d**,
 My right hand holds my winnings fast, and in my left is victory. I would that I were winner of cattle and horses, wealth and gold.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒तं मे॒ दक्षि॑णे॒ हस्ते॑ ज॒यो मे॑ स॒व्य आहि॑तः।  
-गो॒जिद्भू॑यासमश्व॒जिद्ध॑नंज॒यो हि॑रण्य॒जित् ॥
+कृतं᳓ मे द᳓क्षिणे ह᳓स्ते जयो᳓ मे सव्य᳓ आ᳓हितः ।  
+गोजि᳓द् भूयासम् अश्वजि᳓द् धनंजयो᳓ हिरण्यजि᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1957,14 +1957,14 @@ My right hand holds my winnings fast, and in my left is victory. I would that I 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/050_vijayaH/09_axAH_phalavatIm.md">
-<details open><summary><h3>०९ अक्षाः फलवतीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अक्षाः फलवतीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. O ye dice, give \[me\] fruitful play, like a milking cow; fasten me  
 together with a stream (?) of winnings, as a bow with sinew.
 
-##### Notes
+###### Notes
 Ppp. reads *divam* for *dyuvam* in **a**, and *dhāraya* in **c**.  
 *Dhārā*, in whatever sense taken, makes a very unacceptable comparison;  
 the comm. paraphrases it with *saṁtatyā  
@@ -1979,10 +1979,10 @@ uparyuparilābhahetuk¿rtāyapravāheṇa*. ⌊His interpretation seems to mean
 Dice, give me play that bringeth fruit as 'twere a cow with flowing milk! And, as the bowstring binds, the bow, unite me with a stream of gains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षाः॒ फल॑वतीं॒ द्युवं॑ द॒त्त गां क्षी॒रिणी॑मिव।  
-सं मा॑ कृ॒तस्य॒ धार॑या॒ धनुः॒ स्नाव्ने॑व नह्यत ॥
+अ᳓क्षाः फ᳓लवतीम् द्यु᳓वं दत्त᳓ गां᳓ क्षीरि᳓णीम् इव ।  
+सं᳓ मा कृत᳓स्य धा᳓रया ध᳓नुः स्ना᳓व्नेव नह्यत ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

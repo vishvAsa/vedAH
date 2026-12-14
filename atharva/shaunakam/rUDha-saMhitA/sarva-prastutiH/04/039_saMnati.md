@@ -46,15 +46,15 @@ A prayer to various deities for health, wealth, and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/01_pRthivyAmagnaye_samanamantsa.md">
-<details open><summary><h3>०१ पृथिव्यामग्नये समनमन्त्स ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पृथिव्यामग्नये समनमन्त्स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. On the earth they paid reverence (*sam-nam*) to Agni; he throve  
 (*ṛdh*); as on earth they paid reverence to Agni, so let the reverencers  
 pay reverence to me.
 
-##### Notes
+###### Notes
 The TS. version reads thus: *agnáye sám anamat pṛthivyāí sám anamad  
 yáthā ’gníḥ pṛthivyā́* (!) *samánamad evám máhyam bhadrā́ḥ sáṁnatayaḥ sáṁ  
 namantu*. The comm. explains *sám anaman* by *sarvāṇi bhūtāni saṁnatāni  
@@ -70,10 +70,10 @@ from 38 to 40. ⌊We might have expected the epithet *tryavasāna*
 Agni no earth kath had mine homage. May he bless me. As I have bowed me down to Agni on the earth, so let the Favouring Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒व्याम॒ग्नये॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॑ पृथि॒व्याम॒ग्नये॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+पृथिव्या᳓म् अग्न᳓ये स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓था पृथिव्या᳓म् अग्न᳓ये सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,15 +140,15 @@ Agni no earth kath had mine homage. May he bless me. As I have bowed me down to 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/02_pRthivI_dhenustasyA.md">
-<details open><summary><h3>०२ पृथिवी धेनुस्तस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पृथिवी धेनुस्तस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Earth \[is\] milch-cow; of her Agni \[is\] calf; let her, with Agni  
 as calf, milk for me food (*íṣ*), refreshment, \[my\] desire, life-time  
 first, progeny, prosperity, wealth: hail!
 
-##### Notes
+###### Notes
 There is in TS. nothing to correspond to our vss. 2, 4, 6, 8. Our  
 edition combines *ā́yuṣ pr-*, because required by Prāt. ii. 75; but the  
 mss., except one of SPP's, have *ā́yuḥ pr-*, which SPP. retains.
@@ -159,11 +159,11 @@ mss., except one of SPP's, have *ā́yuḥ pr-*, which SPP. retains.
 Earth is the Cow, her calf is Agni. May she with her calf Agni yield me food, strength, all my wish, life first of all, and off- spring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑थि॒वी धे॒नुस्तस्या॑ अ॒ग्निर्व॒त्सः।  
-सा मे॒ऽग्निना॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+पृथिवी᳓ धेनु᳓स् त᳓स्या अग्नि᳓र् वत्सः᳓ ।  
+सा᳓ मे ऽग्नि᳓ना वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् ।  
+आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -233,15 +233,15 @@ Earth is the Cow, her calf is Agni. May she with her calf Agni yield me food, st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/03_antarixe_vAyave.md">
-<details open><summary><h3>०३ अन्तरिक्षे वायवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अन्तरिक्षे वायवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. In the atmosphere they paid reverence to Vāyu; he throve; as in the  
 atmosphere they paid reverence to Vāyu, so let the reverencers pay  
 reverence to me.
 
-##### Notes
+###### Notes
 TS. has a corresponding passage, in the form as given above.
 </details>
 
@@ -250,10 +250,10 @@ TS. has a corresponding passage, in the form as given above.
 Vayu in air hath had mine homage. May he bless me. As I have bowed me down to Vayu in the air, so let the Favour- ing Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षे वा॒यवे॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॒न्तरि॑क्षे वा॒यवे॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+अन्त᳓रिक्षे वाय᳓वे स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓थान्त᳓रिक्षे वाय᳓वे सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -320,14 +320,14 @@ Vayu in air hath had mine homage. May he bless me. As I have bowed me down to Va
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/04_antarixaM_dhenustasyA.md">
-<details open><summary><h3>०४ अन्तरिक्षं धेनुस्तस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अन्तरिक्षं धेनुस्तस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The atmosphere is milch-cow; of her Vāyu is calf; let her, with Vāyu  
 as calf, milk for me etc. etc.
 
-##### Notes
+###### Notes
 The comm. has *tasya* 'of it (i.e. the atmosphere),' instead of  
 *tasyās*.
 </details>
@@ -337,11 +337,11 @@ The comm. has *tasya* 'of it (i.e. the atmosphere),' instead of
 Air is the Cow, her calf is Vayu. May she with her calf Vayu yield me food, strength, all my wish, life first of all, and off- spring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्तरि॑क्षं धे॒नुस्तस्या॑ वायुर्व॒त्सः।  
-सा मे॑ वा॒युना॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+अन्त᳓रिक्षं धेनु᳓स् त᳓स्या वत्सः᳓ ।  
+सा᳓ मे वायु᳓ना वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् ।  
+आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -411,15 +411,15 @@ Air is the Cow, her calf is Vayu. May she with her calf Vayu yield me food, stre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/05_divyAdityAya_samanamantsa.md">
-<details open><summary><h3>०५ दिव्यादित्याय समनमन्त्स ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ दिव्यादित्याय समनमन्त्स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. In the sky they paid reverence to Āditya; he throve; as in the sky  
 they paid reverence to Āditya, so let the reverencers pay reverence to  
 me.
 
-##### Notes
+###### Notes
 The corresponding TS. passage has *sū́rya* instead of *ādityá*.
 </details>
 
@@ -428,10 +428,10 @@ The corresponding TS. passage has *sū́rya* instead of *ādityá*.
 The Sun in heaven hath had my homage. May he bless me. As I have bowed me down unto the Sun in heaven, so let the Favouring Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒व्या॑दि॒त्याय॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॑ दि॒व्या॑दि॒त्याय॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+दिव्या᳙दित्या᳓य स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓था दिव्या᳙दित्या᳓य सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -498,14 +498,14 @@ The Sun in heaven hath had my homage. May he bless me. As I have bowed me down u
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/06_dyaurdhenustasyA_Adityo.md">
-<details open><summary><h3>०६ द्यौर्धेनुस्तस्या आदित्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ द्यौर्धेनुस्तस्या आदित्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The sky is milch-cow; of her Āditya is calf; let her, with Āditya as  
 calf, milk for me etc. etc.
 
-##### Notes
+###### Notes
 ⌊in the edition, *sá* is misprinted for *sā́*.⌋
 </details>
 
@@ -514,11 +514,11 @@ calf, milk for me etc. etc.
 Heaven is the Cow, her calf Aditya. May she yield with her calf the Sun food, strength, and all my wish, life first of all, and offspring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यौर्धे॒नुस्तस्या॑ आदि॒त्यो व॒त्सः।  
-सा म॑ आदि॒त्येन॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहाम्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+द्यौ᳓र् धेनु᳓स् त᳓स्या आदित्यो᳓ वत्सः᳓ ।  
+सा᳓ म आदित्ये᳓न वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् ।  
+आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓षं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -588,15 +588,15 @@ Heaven is the Cow, her calf Aditya. May she yield with her calf the Sun food, st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/07_dixu_chandrAya.md">
-<details open><summary><h3>०७ दिक्षु चन्द्राय ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ दिक्षु चन्द्राय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. In the quarters they paid reverence to the moon (*candrá*); it  
 throve; as in the quarters they paid reverence to the moon, so let the  
 reverencers pay reverence to me.
 
-##### Notes
+###### Notes
 In TS., the asterisms (*nákṣatra*) are here connected with the moon; and  
 there follow similar passages respecting Varuṇa with the waters, and  
 several other divinities.
@@ -607,10 +607,10 @@ several other divinities.
 To Chandra in the quarters have I bowed me. May he bless me. As unto Chandra in the quarters I have bent, so let the Favour- ing Graces bow them down to me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒क्षु च॒न्द्राय॒ सम॑नम॒न्त्स आ॑र्ध्नोत्।  
-यथा॑ दि॒क्षु च॒न्द्राय॑ स॒मन॑मन्ने॒वा मह्यं॑ सं॒नमः॒ सं न॑मन्तु ॥
+दिक्षु᳓ चन्द्रा᳓य स᳓म् अनमन्त् स᳓ आर्ध्नोत् ।  
+य᳓था दिक्षु᳓ चन्द्रा᳓य सम᳓नमन्न् एवा᳓ म᳓ह्यं संन᳓मः सं᳓ नमन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -677,14 +677,14 @@ To Chandra in the quarters have I bowed me. May he bless me. As unto Chandra in 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/08_disho_dhenavastAsAm.md">
-<details open><summary><h3>०८ दिशो धेनवस्तासाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ दिशो धेनवस्तासाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The quarters are milch-cows; of them the moon is calf; let them, with  
 the moon as calf, milk for me etc. etc.
 
-##### Notes
+###### Notes
 Both editions read *duhām* in this verse, as in vss. 2, 4, 6, following  
 the authority of nearly all the mss.; only our H.D. have the true  
 reading, *duhrām*, which ought to have been adopted in our text.
@@ -695,11 +695,10 @@ reading, *duhrām*, which ought to have been adopted in our text.
 The quarters are the Cows, their calf is Chandra. May they yield with their calf the Moon food, strength and all my wish, life first of all, and offspring, plenty, wealth. All Hail!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिशो॑ धे॒नव॒स्तासां॑ च॒न्द्रो व॒त्सः।  
-ता मे॑ च॒न्द्रेण॑ व॒त्सेनेष॒मूर्जं॒ कामं॑ दुहा॒म्।  
-आयुः॑ प्रथ॒मं प्र॒जां पोषं॑ र॒यिं स्वाहा॑ ॥
+दि᳓शो धेन᳓वस् ता᳓सां चन्द्रो᳓ वत्सः᳓ ।  
+ता᳓ मे चन्द्रे᳓ण वत्से᳓ने᳓षम् ऊ᳓र्जं का᳓मं दुहाम् आ᳓युः प्रथमं᳓ प्रजां᳓ पो᳓सं रयिं᳓ स्वा᳓हा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -769,15 +768,15 @@ The quarters are the Cows, their calf is Chandra. May they yield with their calf
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/09_agnAvagnishcharati_praviShTa.md">
-<details open><summary><h3>०९ अग्नावग्निश्चरति प्रविष्ट ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ अग्नावग्निश्चरति प्रविष्ट ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. Agni moves (*car*), entered into the fire, son of the seers,  
 protector against imprecation; with homage-paying, with homage, I make  
 offering to thee; let us not make falsely the share of the gods.
 
-##### Notes
+###### Notes
 That is (**a**), 'Agni is continually to be found in the fire.' Three of  
 SPP's authorities read *mánasā* in **c**, thus ridding the verse of an  
 objectionable repetition; but both editions give *námasā*, which the  
@@ -808,10 +807,10 @@ has *avirāja eṣaḥ*, misprint for *adhi-*.⌋
 Agni moves having entered into Agni, the Rishis' son, who guards from imprecations, I offer unto thee with reverent worship. Let me not mar the Gods' appointed service.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नाव॒ग्निश्च॑रति॒ प्रवि॑ष्ट॒ ऋषी॑णां पु॒त्रो अ॑भिशस्ति॒पा उ॑।  
-न॑मस्का॒रेण॒ नम॑सा ते जुहोमि॒ मा दे॒वानां॑ मिथु॒या क॑र्म भा॒गम् ॥
+अग्ना᳓व् अग्नि᳓श् चरति प्र᳓विष्ट ऋ᳓षीणाम् पुत्रो᳓ अभिशस्तिपा᳓ उ ।  
+नमस्कारे᳓ण न᳓मसा ते जुहोमि मा᳓ देवा᳓नां मिथुया᳓ कर्म भाग᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -828,7 +827,7 @@ Agni moves having entered into Agni, the Rishis' son, who guards from imprecatio
 - ऋ᳓षीणाम्
 - पुत्रः᳓
 - अभिशस्ति-पाः᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
-- ऊं᳓
+- ऊं
 - नमः-कारे᳓ण (समासस्य पा॰ ६.१.२२३)
 - न᳓मसा
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
@@ -872,22 +871,22 @@ Agni moves having entered into Agni, the Rishis' son, who guards from imprecatio
 
 ## १० हृदा पूतम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/039_saMnati/10_hRdA_pUtam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 हृदा᳓ पूतं᳓ म᳓नसा जातवेदो वि᳓श्वानि देव वयु᳓नानि विद्वा᳓न्।  
-सप्ता᳓स्यानि त᳓व जातवेदस्ते᳓भ्यो जुहोमि स᳓ जुषस्व हव्य᳓म् ॥
+सप्ता᳓स्या᳙नि त᳓व जातवेदस्ते᳓भ्यो जुहोमि स᳓ जुषस्व हव्य᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/039_saMnati/10_hRdA_pUtam.md">
-<details open><summary><h3>१० हृदा पूतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० हृदा पूतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Purified with the heart, with the mind, O Jātavedas—knowing all the  
 ways (*vayúna*), O god; seven mouths are thine, O Jātavedas; to them I  
 make offering—do thou enjoy the oblation.
 
-##### Notes
+###### Notes
 *Pūtám* in **a** can only qualify *havyám* in **d**: compare RV. iv. 58.  
 6 **b**, *antár hṛdā́ mánasā pūyámānāḥ*. The *pada*-text makes one of its  
 frequent blunders by resolving in **c** *saptā́syāni* into *saptá:  
@@ -904,10 +903,10 @@ added to the hymn.
 Skilled in all ways, O God, O Jatavedas, I offer what is cleansed by heart and spirit. To all thy seven mouths, O Jatavedas. Do thou accept with pleasure my libation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हृ॒दा पू॒तं मन॑सा जातवेदो॒ विश्वा॑नि देव व॒युना॑नि वि॒द्वान्।  
-स॒प्तास्या॑नि॒ तव॑ जातवेद॒स्तेभ्यो॑ जुहोमि॒ स जु॑षस्व ह॒व्यम् ॥
+हृदा᳓ पूत᳓म् म᳓नसा जातवेदो वि᳓श्वानि देव वयु᳓नानि विद्वा᳓न् ।  
+सप्ता᳓स्या᳙नि त᳓व जातवेदस् ते᳓भ्यो जुहोमि स᳓ जुषस्व हव्य᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

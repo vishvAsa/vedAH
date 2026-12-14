@@ -46,7 +46,7 @@ A lover's sleep-charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/07_sahasrashRngo_vRShabho.md">
-<details open><summary><h3>०१ सहस्रशृङ्गो वृषभो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सहस्रशृङ्गो वृषभो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -116,10 +116,10 @@ svāpayāmasi ← √svap- (root)
 तेना॑ सह॒स्ये॑ना व॒यं नि जना॑न्त्स्वापयामसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑शृङ्गो वृष॒भो यः स॑मु॒द्रादु॒दाच॑रत्।  
-तेना॑ सह॒स्ये॑ना व॒यं नि जना॑न्त्स्वापयामसि ॥
+सह᳓स्रशृङ्गो वृषभो᳓ यः᳓ समुद्रा᳓द् उदा᳓चरत् ।  
+ते᳓ना सहस्ये᳙ना वयं᳓ नि᳓ ज᳓नान्त् स्वापयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -324,11 +324,11 @@ Der tausendhörnige Stier, der aus dem Meere aufging, mit diesem Mächtigen schl
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. The thousand-horned bull that came up from the ocean—with him, the  
 powerful one, do we put the people to sleep.
 
-##### Notes
+**Notes**
 The verse is RV. vii. 55. 7, without variant. Ppp. reads at the  
 beginning *hiraṇyaśṛn̄gas*. The comm. takes the "bull" to be the sun with  
 his thousand rays—but that is nothing to make people sleep; the moon is  
@@ -407,15 +407,15 @@ Der Stier, der tausend Strahlen wirft, der aus dem Meere stieg empor, durch dies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/02_na_bhUmim.md">
-<details open><summary><h3>०२ न भूमिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ न भूमिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The wind bloweth not over the earth; no one soever seeth over \[it\];  
 both all the women and the dogs do thou make to sleep, going with Indra  
 as companion.
 
-##### Notes
+###### Notes
 Ppp. has in **b** the preferable reading *sūryas* for *káś caná*. Part  
 of our mss. (P.M.W.E.I.H.K.), with apparently all of SPP's, read  
 *svāpáyas*\* at end of **c**, but both editions accept *svāpáya*, which  
@@ -429,10 +429,10 @@ Indra's companion in **d**. The verse is not *bhurij*, if we read *vā́tó
 Over the surface of the earth there breathes no wind, there looks. no eye. Lull all the women, lull the dogs to sleep, with Indra as thy friend!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न भूमिं॒ वातो॒ अति॑ वाति॒ नाति॑ पश्यति॒ कश्च॒न।  
-स्त्रिय॑श्च॒ सर्वाः॑ स्वा॒पय॒ शुन॒श्चेन्द्र॑सखा॒ चर॑न् ॥
+न᳓ भू᳓मिं वा᳓तो अ᳓ति वाति ना᳓ति पश्यति क᳓श् चन᳓ ।  
+स्त्रि᳓यश् च स᳓र्वाः स्वाप᳓य शु᳓नश् चे᳓न्द्रसखा च᳓रन् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -501,7 +501,7 @@ Over the surface of the earth there breathes no wind, there looks. no eye. Lull 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/055/08_proShTheshayA_vahyeshayA.md">
-<details open><summary><h3>०३ प्रोष्ठेशयास्तल्पेशया नारीर्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ प्रोष्ठेशयास्तल्पेशया नारीर्या ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -571,10 +571,10 @@ tā́ḥ ← sá- ~ tá- (pronoun)
 स्त्रियो॒ याः पुण्य॑गन्धा॒स्ताः सर्वाः॑ स्वापयामसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रो॑ष्ठेश॒यास्त॑ल्पेश॒या नारी॒र्या व॑ह्य॒शीव॑रीः।  
-स्त्रियो॒ याः पुण्य॑गन्धय॒स्ताः सर्वाः॑ स्वापयामसि ॥
+प्रोष्ठेशया᳓स् तल्पेशया᳓ ना᳓रीर् या᳓ वह्यशी᳓वरीः ।  
+स्त्रि᳓यो याः᳓ पु᳓ण्यगन्धयस् ताः᳓ स᳓र्वाः स्वापयामसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -770,11 +770,11 @@ Die Frauen, die auf der Bank, die auf dem Sessel, die im Bette liegen, die wohld
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. The women that are lying on a bench, lying on a couch, lying in a  
 litter; the women that are of pure odor—all of them we make to sleep.
 
-##### Notes
+**Notes**
   
   
   
@@ -857,14 +857,14 @@ Die Frauen, die auf Bänken ruhn, auf Sänften und auf weichem Bett, Die Jungfra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/04_ejadejadajagrabhaM_chaxuH.md">
-<details open><summary><h3>०४ एजदेजदजग्रभं चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ एजदेजदजग्रभं चक्षुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Whatever stirs have I seized; eye, breath have I seized; all the  
 limbs have I seized, in the depth (*atiśarvará*) of the nights.
 
-##### Notes
+###### Notes
 Ppp. reads in **d** *uta śarvare;* the comm. explains *atiś-* by  
 *tamobhūyiṣṭhe madhyarātrakāle*.
 </details>
@@ -874,10 +874,10 @@ Ppp. reads in **d** *uta śarvare;* the comm. explains *atiś-* by
 Each moving thing have I secured, have held and held the eye and breath. Each limb and member have I seized in the deep darkness of the night.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एज॑देजदजग्रभं॒ चक्षुः॑ प्रा॒णम॑जग्रभम्।  
-अङ्गा॑न्यजग्रभं॒ सर्वा॒ रात्री॑णामतिशर्व॒रे ॥
+ए᳓जदेजद् अजग्रभं च᳓क्षुः प्राण᳓म् अजग्रभम् ।  
+अ᳓ङ्गान्य् अजग्रभं स᳓र्वा रा᳓त्रीणाम् अतिशर्वरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -962,14 +962,14 @@ Each moving thing have I secured, have held and held the eye and breath. Each li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/05_ya_Aste.md">
-<details open><summary><h3>०५ य आस्ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ य आस्ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Whoso sits, whoso goes about, and whoso standing looks out—of them we  
 put together the eyes, just like this habitation (*harmyá*).
 
-##### Notes
+###### Notes
 RV. (vii. 55. 6) rectifies the meter of **a** by adding *ca* before  
 *cárati* (the Anukr. takes no notice of the deficiency of a syllable in  
 our version); its **b** is *yáś ca páśyati no jánaḥ;* and in **c** it  
@@ -989,10 +989,10 @@ and vi. 91. 2 **a** (*’va* before *vāti?*). Other cases (vii. 81. 1
 The man who sits, the man who walks, whoever stands and clearly sees Of these we closely shut the eyes, even as we closely shut this house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आस्ते॒ यश्चर॑ति॒ यश्च॒ तिष्ठ॑न्वि॒पश्य॑ति।  
-तेषां॒ सं द॑ध्मो॒ अक्षी॑णि॒ यथे॒दं ह॒र्म्यं तथा॑ ॥
+य᳓ आ᳓स्ते य᳓श् च᳓रति य᳓श् च ति᳓ष्ठन् विप᳓श्यति ।  
+ते᳓षां सं᳓ दध्मो अ᳓क्षीणि य᳓थेदं᳓ हर्म्यं᳓ त᳓था ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1091,15 +1091,15 @@ The man who sits, the man who walks, whoever stands and clearly sees Of these we
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/06_svaptu_mAtA.md">
-<details open><summary><h3>०६ स्वप्तु माता ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स्वप्तु माता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Let the mother sleep, the father sleep, the dog sleep, the  
 housemaster (*viśpáti*) sleep; let the relatives (*jñātí*) of her sleep;  
 let this folk round about sleep.
 
-##### Notes
+###### Notes
 For *sváptu* (5 times) and *svápantu*, RV. (vii. 55. 5) gives *sástu*  
 and *sasántu;* also, in **c**, *sárve* 'all' for *asyāi* 'of her'—which  
 latter is to us a welcome indication of the reason for all this putting  
@@ -1114,10 +1114,10 @@ by the comm. ⌊For *asyāi*, cf. iii. 25. 6.⌋
 Sleep mother, let the father sleep, sleep dog, and master of the home. Let all her kinsmen sleep, sleep all the people who are round about.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्तु॑ मा॒ता स्वप्तु॑ पि॒ता स्वप्तु॒ श्वा स्वप्तु॑ वि॒श्पतिः॑।  
-स्वप॑न्त्वस्यै ज्ञा॒तयः॒ स्वप्त्व॒यम॒भितो॒ जनः॑ ॥
+स्व᳓प्तु माता᳓ स्व᳓प्तु पिता᳓ स्व᳓प्तु श्वा᳓ स्व᳓प्तु विश्प᳓तिः ।  
+स्व᳓पन्त्व् अस्यै ज्ञात᳓यः स्व᳓प्त्व् अय᳓म् अभि᳓तो ज᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1183,15 +1183,15 @@ Sleep mother, let the father sleep, sleep dog, and master of the home. Let all h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/005_svApanam/07_svapna_svapnAbhikaraNena.md">
-<details open><summary><h3>०७ स्वप्न स्वप्नाभिकरणेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ स्वप्न स्वप्नाभिकरणेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. O sleep, with the imposition (*abhikaraṇa*) of sleep do thou put to.  
 sleep all the folk; till sun-up make the others sleep, till dawning let  
 me be awake, like Indra, uninjured, unexhausted.
 
-##### Notes
+###### Notes
 Several of SPP's mss. have at the beginning *svápnas*. Ppp. reads  
 *svapnādhik-*, and so does the comm. (explaining *adhik-* as  
 *adhiṣṭkānaṁ śayyādi*); the latter has in **d** *āvyūṣam;* and Ppp.  
@@ -1211,10 +1211,10 @@ Anukr., taking 30 as norm, says simply *sapta*.
 With soporific charm, O Sleep, lull thou to slumber all the folk. Let the rest sleep till break of day, I will remain awake till dawn, like Indra free from scath and harm.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वप्न॑ स्वप्नाभि॒कर॑णेन॒ सर्वं॒ नि ष्वा॑पया॒ जन॑म्।  
-ओ॑त्सू॒र्यम॒न्यान्त्स्वा॒पया॑व्यु॒षं जा॑गृताद॒हमिन्द्र॑ इ॒वारि॑ष्टो॒ अक्षि॑तः ॥
+स्व᳓प्न स्वप्नाभिक᳓रणेन स᳓र्वं नि᳓ स्वापया ज᳓नम् ।  
+ओत्सूर्य᳓म् अन्या᳓न्त् स्वाप᳓याव्युषं᳓ जागृताद् अह᳓म् इ᳓न्द्र इवा᳓रिष्टो अ᳓क्षितः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

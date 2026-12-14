@@ -46,15 +46,15 @@ To Indra, Brihaspati, Soma and Agni, for the destruction of sorcerers
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/01_idaM_haviryAtudhAnAnnadI.md">
-<details open><summary><h3>०१ इदं हविर्यातुधानान्नदी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदं हविर्यातुधानान्नदी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This oblation shall bring the sorcerers, as a stream does the foam;  
 whoever, woman \[or\] man, hath done this, here let that person speak  
 out.
 
-##### Notes
+###### Notes
 Ppp. has for **c, d** *nïdaṁ strī pumān kar yaśam bhuvatāṁ janaḥ.* ⌊For  
 *stu*, see i. 7. 1, note.⌋
 </details>
@@ -64,10 +64,10 @@ Ppp. has for **c, d** *nïdaṁ strī pumān kar yaśam bhuvatāṁ janaḥ.* �
 This sacrifice shall bring the Yatudhanas as the flood brings foam: Here let the doer of this deed woman or man, acknowledge it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं ह॒विर्या॑तु॒धाना॑न्न॒दी फेन॑मि॒वा व॑हत्।  
-य इ॒दं स्त्री पुमा॒नक॑रि॒ह स स्तु॑वतां॒ जनः॑ ॥
+इदं᳓ हवि᳓र् यातुधा᳓नान् नादी᳓ फे᳓नम् इवा᳓ वहत् ।  
+य᳓ इदं᳓ स्त्री᳓ पु᳓मान् अ᳓कर् इह᳓ स᳓ स्तुवतां ज᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -163,15 +163,15 @@ This sacrifice shall bring the Yatudhanas as the flood brings foam: Here let the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/02_ayaM_stuvAna.md">
-<details open><summary><h3>०२ अयं स्तुवान ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अयं स्तुवान ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. This man hath come, speaking out; this man do ye welcome; O  
 Brihaspati, taking \[him\] into thy control—O Agni and Soma, do ye (two)  
 pierce \[him\] through.
 
-##### Notes
+###### Notes
 Ppp. has in **a, b** *stuvānā gama tvaṁ smo 'ta prati;* in **c, d**,  
 *vaśe kṛtā 'gnīṣomāv id dhataṁ.* The comm. makes nonsense every time by  
 insisting on rendering *stu* by "praise"; here it is *yuṣmān stuvan.*
@@ -182,10 +182,10 @@ insisting on rendering *stu* by "praise"; here it is *yuṣmān stuvan.*
 This one hath come confessing all: do ye receive him eagerly. Master him thou, Brihaspati; Agni and Soma, pierce him through.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं स्तु॑वा॒न आग॑मदि॒मं स्म॒ प्रति॑ हर्यत।  
-बृह॑स्पते॒ वशे॑ ल॒ब्ध्वाग्नी॑षोमा॒ वि वि॑ध्यतम् ॥
+अयं᳓ स्तुवान᳓ आ᳓गमद् इमं᳓ स्म प्र᳓ति हर्यत ।  
+बृ᳓हस्पते व᳓शे लब्ध्वा᳓ग्नीषोमा वि᳓ विध्यतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -250,15 +250,15 @@ This one hath come confessing all: do ye receive him eagerly. Master him thou, B
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/03_yAtudhAnasya_somapa.md">
-<details open><summary><h3>०३ यातुधानस्य सोमप ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यातुधानस्य सोमप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Of the sorcerer, O soma-drinker, slay the progeny and conduct \[him  
 hither\]; of him, speaking out, make fall out (*nis-pat*) the upper eye  
 and the lower.
 
-##### Notes
+###### Notes
 The comm. fills out the ellipsis in **b** by making it mean "conduct our  
 progeny to obtain desired result"! and *stuvānasya* is *bhītyā  
 tvadviṣayāṁ stutiṁ kurvataḥ.* Ppp. reads *nyastuvānasya*. SPP's text as  
@@ -273,10 +273,10 @@ combination.
 O Soma-drinker, strike and bring the Yatudhana's progeny: Make the confessing sinner's eyes fall from his head, both right and left.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या॑तु॒धान॑स्य सोमप ज॒हि प्र॒जां नय॑स्व च।  
-नि स्तु॑वा॒नस्य॑ पातय॒ पर॒मक्ष्यु॒ताव॑रम् ॥
+यातुधा᳓नस्य सोमप जहि᳓ प्रजां᳓ न᳓यस्व च ।  
+नि᳓ स्तुवान᳓स्य पातय प᳓रम् अ᳓क्ष्य् उता᳓वरम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -348,15 +348,15 @@ O Soma-drinker, strike and bring the Yatudhana's progeny: Make the confessing si
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/008_yAtudhAnanAshanam/04_yatraiShAmagne_janimAni.md">
-<details open><summary><h3>०४ यत्रैषामग्ने जनिमानि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यत्रैषामग्ने जनिमानि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  4. Wherever, O Agni, thou knowest the births of them, of the devourers  
 that are in secret, O Jātavedas, them do thou, increasing through  
 worship (*bráhman*)—slay of them, O Agni, with hundredfold transfixion.
 
-##### Notes
+###### Notes
 The irregular meter and broken connection of the second half-verse  
 suggest possible corruption of the text: cf. *ásurāṇāṁ śatatarhā́n*, TS.  
 i. 5. 7⁶. The meter (11 + 11: 9 + 9 = 40) is well enough described by  
@@ -370,10 +370,10 @@ the Anukr. if we may take *bārhatagarbha* as meaning *dvibārh-*
 As thou, O Agni Jatavedas, knowest the races of these secret greedy beings, So strengthened by the power of prayer, O Agni, crushing them down a hundred times destroy them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रै॑षामग्ने॒ जनि॑मानि॒ वेत्थ॒ गुहा॑ स॒ताम॒त्त्रिणां॑ जातवेदः।  
-तांस्त्वं ब्रह्म॑णा वावृधा॒नो ज॒ह्ये॑षां शत॒तर्ह॑मग्ने ॥
+य᳓त्रैषाम् अग्ने ज᳓निमानि वे᳓त्थ गु᳓हा सता᳓म् अत्त्रि᳓णां जातवेदः ।  
+तां᳓स् त्वं᳓ ब्र᳓ह्मणा वावृधानो᳓ जह्य् ए᳙षां शतत᳓र्हम् अग्ने ॥
 </details>
 
 <details><summary>पदपाठः</summary>

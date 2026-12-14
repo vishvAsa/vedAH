@@ -42,7 +42,7 @@ A farmer's song and prayer to speed the plough
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/101/04_sIrA_yunjanti.md">
-<details open><summary><h3>०१ सीरा युञ्जन्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सीरा युञ्जन्ति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - विश्वेदेवा ऋत्विजो वा
@@ -113,10 +113,10 @@ sumnayā́ ← sumnayā́- (nominal stem)
 धीरा॑ दे॒वेषु॑ सुम्न॒या ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीरा॑ युञ्जन्ति क॒वयो॑ यु॒गा वि त॑न्वते॒ पृथ॑क्।  
-धीरा॑ दे॒वेषु॑ सुम्न॒यौ ॥
+सी᳓रा युञ्जन्ति कव᳓यो युगा᳓ वि᳓ तन्वते पृ᳓थक् ।  
+धी᳓रा देवे᳓षु सुम्नयौ᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -408,12 +408,12 @@ Die Seher schirren die Pflüge, sie stecken einzeln die Joche vor, die Kenner, u
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. The poets (*kaví*) harness the plows (*sī́ra*), they extend severally  
 the yokes—they the wise ones (*dhī́ra*), with desire of favor (?) toward  
 the gods.
 
-##### Notes
+**Notes**
 The verse seems to imply a hidden comparison of the poet's work with the  
 plowman's. The other texts (RV. x. 101. 4; VS. xii. 67; TS. iv. 2. 5⁵;  
 MS. ii. 7. 12; K. xvi. 11; Kap. xxv. 3) read *sumnayā́* (but K. has  
@@ -483,15 +483,15 @@ Die es verstehen, spannen die Stränge an und legen die Joche gesondert auf, die
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/02_yunakta_sIrA.md">
-<details open><summary><h3>०२ युनक्त सीरा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ युनक्त सीरा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Harness ye the plows, extend the yokes; scatter (*vap*) the seed here  
 in the prepared womb; may the bunch (?) of *virā́j* be burdened for us;  
 may the sickles draw in (*ā-yu*) the ripe \[grain\] yet closer.
 
-##### Notes
+###### Notes
 In the first half-verse, RV. (ib. 3) and VS. (ib. 68) have *tanudhvam*  
 for *tanota*, the rest (ibid.) agreeing with our text (but K. has *kṛto  
 yonir*); Ppp. reads *kṣetre* instead of *yonāu; yónāu*, of course,  
@@ -537,10 +537,10 @@ Yoke the plows, stretch the yokes apart; the womb is made, sow here the seed!
 And by our song may there be hearing, full of yield for us; nearer indeed let the sickles come to the ripe [grain]!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒नक्त॒ सीरा॒ वि यु॒गा त॑नोत कृ॒ते योनौ॑ वपते॒ह बीज॑म्।  
-वि॒राजः॒ श्नुष्टिः॒ सभ॑रा असन्नो॒ नेदी॑य॒ इत्सृ॒ण्यः॑ प॒क्वमा य॑वन् ॥
+युन᳓क्त सी᳓रा वि᳓ युगा᳓ तनोत कृते᳓ यो᳓नौ वपतेह᳓ बी᳓जम् ।  
+विरा᳓जः श्नु᳓ष्टिः स᳓भरा असन् नो ने᳓दीय इ᳓त् सृण्यः᳙ पक्व᳓म् आ᳓ यवन् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -713,15 +713,15 @@ And by our song may there be hearing, full of yield for us; nearer indeed let th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/03_lAngalaM_pavIravatsushImam.md">
-<details open><summary><h3>०३ लाङ्गलं पवीरवत्सुशीमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ लाङ्गलं पवीरवत्सुशीमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let the plow (*lā́n̄gala*), lance-pointed, well-lying, with  
 well-smoothed handle, turn up (*ud-vap*) cow, sheep, an on-going  
 chariot-frame, and a plump wench.
 
-##### Notes
+###### Notes
   
   
   
@@ -769,10 +769,10 @@ also has *pīvarīm* (= *sthūlām*); *prapharvī* he explains as
 The keen-shared plough that bringeth bliss, furnished with traces and with stilts, Shear out for me a cow, a sheep, a rapid drawer of the car, a blooming woman, plump and strong!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-लाङ्ग॑लं पवी॒रव॑त्सु॒शीमं॑ सोम॒सत्स॑रु।  
-उदिद्व॑पतु॒ गामविं॑ प्र॒स्थाव॑द्रथ॒वाह॑नं॒ पीब॑रीं च प्रफ॒र्व्य॑म् ॥
+ला᳓ङ्गलं पवीर᳓वत् सुशी᳓मं सोमस᳓त्सरु ।  
+उ᳓द् इ᳓द् वपतु गा᳓म् अ᳓विं प्रस्था᳓वद् रथवा᳓हनं पी᳓बरीं च प्रफर्व्य᳙म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -837,7 +837,7 @@ The keen-shared plough that bringeth bliss, furnished with traces and with stilt
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/07_indraH_sItAM.md">
-<details open><summary><h3>०४ इन्द्रः सीताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इन्द्रः सीताम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - सीता
@@ -916,10 +916,10 @@ sámām ← sámā- (nominal stem)
 सा नः॒ पय॑स्वती दुहा॒मुत्त॑रामुत्तरां॒ समा॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ सीतां॒ नि गृ॑ह्णातु॒ तां पू॒षाभि र॑क्षतु।  
-सा नः॒ पय॑स्वती दुहा॒मुत्त॑रामुत्तरां॒ समा॑म् ॥
+इ᳓न्द्रः सी᳓तां नि᳓ गृह्णातु तां᳓ पूषा᳓भि᳓ रक्षतु ।  
+सा᳓ नः प᳓यस्वती दुहाम् उ᳓त्तरामुत्तरां स᳓माम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1130,11 +1130,11 @@ Indra soll die Ackerfurche festlegen, Pusan soll sie einhalten. Sie soll uns mil
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Let Indra hold down the furrow; let Pūshan defend it; let it, rich in  
 milk, yield to us each further summer.
 
-##### Notes
+**Notes**
 This verse is found only in RV. (iv. 57. 7), which reads *ánu yachatu*  
 for *abhí rakșatu;* Ppp. has *mahyaṁ* instead of *abhi*. We had the  
 second half-verse above, as iii. 10. 1 **c, d**.
@@ -1177,16 +1177,16 @@ Es möge Indra in die Furche hineingreifen, die Richtung gebe ihr Puschan; sie m
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/05_shunaM_suphAlA.md">
-<details open><summary><h3>०५ शुनं सुफाला ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शुनं सुफाला ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Successfully (*śunám*) let the good plowshares thrust apart the  
 earth; successfully let the plowmen follow the beasts of draft; O  
 śunāsīrā, do ye (two), dripping (?) with oblation, make the herbs rich  
 in berries for this man.
 
-##### Notes
+###### Notes
 VS. (xii. 69) and MS. (ii. 7. 12) have the whole of this verse; RV. (iv.  
 57. 8) and TS. (iv. 2. 5⁶), only the first two pādas. For *suphālā́s* in  
 **a**, VS. (also our I.) has *sú phā́lās*, and RV.TS. *naḥ phā́lās*, both  
@@ -1208,10 +1208,10 @@ tasmāi.* The comm. ⌊quoting Yaska⌋ declares *śunāsīrāu* to be Vāyu and
 Happily let the shares turn up the ploughland, the ploughers happily follow the oxen. Pleased with our sacrifice, Suna and Sira! make the plants bring this man abundant produce.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒नं सु॑फा॒ला वि तु॑दन्तु॒ भूमिं॑ शु॒नं की॒नाशा॒ अनु॑ यन्तु वा॒हान्।  
-शुना॑सीरा ह॒विषा॒ तोश॑माना सुपिप्प॒ला ओष॑धीः कर्तम॒स्मै ॥
+शुनं᳓ सुफाला᳓ वि᳓ तुदन्तु भू᳓मिं शुनं᳓ कीना᳓शा अ᳓नु यन्तु वाहा᳓न् ।  
+शु᳓नासीरा हवि᳓षा तो᳓शमाना सुपिप्पला᳓ ओ᳓षधीः कर्तम् अस्मै᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1279,7 +1279,7 @@ Happily let the shares turn up the ploughland, the ploughers happily follow the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/04/057/04_shunaM_vAhAH.md">
-<details open><summary><h3>०६ शुनं वाहाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ शुनं वाहाः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - शुनः
@@ -1358,10 +1358,10 @@ iṅgaya ← √iṅg- (root)
 शु॒नं व॑र॒त्रा ब॑ध्यन्तां शु॒नमष्ट्रा॒मुदि॑ङ्गय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒नं वा॒हाः शु॒नं नरः॑ शु॒नं कृ॑षतु॒ लाङ्ग॑लम्।  
-शु॒नं व॑र॒त्रा ब॑ध्यन्तां शु॒नमष्ट्रा॒मुदि॑ङ्गय ॥
+शुनं᳓ वाहाः᳓ शुनं᳓ न᳓रः शुनं᳓ कृषतु ला᳓ङ्गलम् ।  
+शुनं᳓ वरत्रा᳓ बध्यन्तां शुन᳓म् अ᳓ष्ट्राम् उ᳓द् इङ्गय ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1553,12 +1553,12 @@ Zum Glück seien die Zugtiere, zum Glück die Männer. Zum Glück soll der Pflug
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. Successfully let the draft-animals, successfully the men,  
 successfully let the plow (*lā́n̄gala*) plow; successfully let the straps  
 be bound; successfully do thou brandish the goad.
 
-##### Notes
+**Notes**
 This is RV. iv. 57. 4, without variation; it is also found, with the two  
 following verses, in TA. (vi. 6. 2, vss. 6-8), which reads *nārā́s*  
 instead of *náras* at end of **a**. Part of our mss. (P.M.W.E.) have  
@@ -1601,14 +1601,14 @@ Zum Gedeihn seien die Zugstiere, zum Gedcihn die Männer, zum Gedeihen pflüge d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/07_shunAsIreha_sma.md">
-<details open><summary><h3>०७ शुनासीरेह स्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ शुनासीरेह स्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. O śunāsīrā, do ye (two) enjoy me here; what milk ye have made in  
 heaven, therewith pour ye upon this \[furrow\].
 
-##### Notes
+###### Notes
 'Milk,' i.e. nourishing fluid. Weber implies at the end "earth" (instead  
 of "furrow"), which is perhaps to be preferred. RV. (iv. 57. 5) reads  
 for **a** *śúnāsīrāv imā́ṁ vā́caṁ ju-;* TA. (as above) the same, except  
@@ -1624,10 +1624,10 @@ The comm. changes all the three verbs to 3d dual. The Anukr. forbids in
 Suna and Sira, welcome ye this laud, and with the milk that ye have made in heaven, Bedew ye both this earth of ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शुना॑सीरे॒ह स्म॑ मे जुषेथाम्।  
-यद्दि॒वि च॒क्रथुः॒ पय॒स्तेनेमामुप॑ सिञ्चतम् ॥
+शु᳓नासीरेह᳓ स्म मे जुषेथाम् ।  
+य᳓द् दिवि᳓ चक्र᳓थुः प᳓यस् ते᳓ने᳓मा᳓म् उ᳓प सिञ्चतम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1691,15 +1691,15 @@ Suna and Sira, welcome ye this laud, and with the milk that ye have made in heav
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/08_sIte_vandAmahe.md">
-<details open><summary><h3>०८ सीते वन्दामहे ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ सीते वन्दामहे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. O furrow, we reverence thee; be \[turned\] hitherward, O fortunate  
 one, that thou mayest be well-willing to us, that thou mayest become of  
 good fruit for us.
 
-##### Notes
+###### Notes
 RV. (iv. 57. 6) inverts the order of **a** and **b**, and both it and  
 TA. (as above) end **c** and **d** respectively with *subhágā́ ’sasi* and  
 *suphálā́ ’sasi*. All the pāda-mss. have the blundering reading  
@@ -1712,10 +1712,10 @@ resolution *tu-ā* in **a**.
 Auspicious Sita, come thou near: we venerate and worship thee. That thou mayst bless and prosper us and bring us fruits abundantly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीते॒ वन्दा॑महे त्वा॒र्वाची॑ सुभगे भव।  
-यथा॑ नः सु॒मना॒ असो॒ यथा॑ नः सुफ॒ला भुवः॑ ॥
+सी᳓ते व᳓न्दामहे त्वार्वा᳓ची सुभगे भव ।  
+य᳓था नः सुम᳓ना अ᳓सो य᳓था नः सुफला᳓ भु᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1779,16 +1779,16 @@ Auspicious Sita, come thou near: we venerate and worship thee. That thou mayst b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/017_kRShiH/09_ghRtena_sItA.md">
-<details open><summary><h3>०९ घृतेन सीता ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ घृतेन सीता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. With ghee, with honey (*mádhu*) \[is\] the furrow all anointed,  
 approved (*anu-man*) by all the gods, by the Maruts; do thou, O furrow,  
 turn hither unto us with milk, rich in refreshment, swelling with  
 fulness of ghee.
 
-##### Notes
+###### Notes
 The verse is found also in VS. (xii. 70), TS. (iv. 2. 5⁶), and MS. (ii.  
 7. 12). VS. MS. read *-ajyatām* for *-aktā* in **a**; all make **c** and  
 **d** exchange places, and at the beginning of **c** read *asmā́n* for  
@@ -1801,10 +1801,10 @@ MS. gives *ūrjó bhāgám mádhumat pínv-*.
 Loved by the Visvedevas and the Maruts, let Sita be bedewed. with oil and honey. Turn thou to us with wealth of milk, O Sita, in vigorous strength and pouring streams of fatness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तेन॒ सीता॒ मधु॑ना॒ सम॑क्ता॒ विश्वै॑र्दे॒वैरनु॑मता म॒रुद्भिः॑।  
-सा नः॑ सीते॒ पय॑सा॒भ्याव॑वृ॒त्स्वोर्ज॑स्वती घृ॒तव॒त्पिन्व॑माना ॥
+घृते᳓न सी᳓ता म᳓धुना स᳓मक्ता वि᳓श्वैर् देवै᳓र् अ᳓नुमता मरु᳓द्भिः ।  
+सा᳓ नः सीते प᳓यसाभ्या᳓ववृत्स्वो᳓र्जस्वती घृत᳓वत् पि᳓न्वमाना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

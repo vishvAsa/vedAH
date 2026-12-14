@@ -46,14 +46,14 @@ A charm to banish fiends and troubles
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/023_duHsvapnanAshanam/01_dauShvapnyaM_daurjIvityam.md">
-<details open><summary><h3>०१ दौष्वप्न्यं दौर्जीवित्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ दौष्वप्न्यं दौर्जीवित्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Evil-dreaming, evil-living, demon, monster, hags, all the ill-named  
 (f.), ill-voiced—them we make disappear from us.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -61,10 +61,10 @@ A charm to banish fiends and troubles
 The fearful dream, and indigence, the monster, the malignant hags. All female fiends of evil name and wicked tongue we drive afar.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दौष्व॑प्न्यं॒ दौर्जी॑वित्यं॒ रक्षो॑ अ॒भ्व॑मरा॒य्यः॑।  
-दु॒र्णाम्नीः॒ सर्वा॑ दु॒र्वाच॒स्ता अ॒स्मन्ना॑शयामसि ॥
+दौ᳓ष्वप्न्यम् दौ᳓र्जीवित्यं र᳓क्षो अभ्व᳙म् अराय्यः᳙ ।  
+दुर्णा᳓म्नीः स᳓र्वा दुर्वा᳓चस् ता᳓ अस्म᳓न् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

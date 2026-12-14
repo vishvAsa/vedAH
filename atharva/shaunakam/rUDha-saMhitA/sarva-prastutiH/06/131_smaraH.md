@@ -41,14 +41,14 @@ Translated: Weber, Ind. Stud. v. 244; Grill, 58, 175; Griffith, i. 318; Bloomfie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/01_ni_shIrShato.md">
-<details open><summary><h3>०१ नि शीर्षतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ नि शीर्षतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Down from the head, down from the feet, thy longings (*ādhī́*) I draw  
 down. Ye gods, send forth love; let yon \[man\] burn for me.
 
-##### Notes
+###### Notes
 Again the comm. stupidly (see vs. 3) understands a woman to be  
 addressed.
 </details>
@@ -58,10 +58,10 @@ addressed.
 Down upon thee, from head to foot, I draw the pangs of long- ing love. Send forth the charm, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि शी॑र्ष॒तो नि प॑त्त॒त आ॒ध्यो॒३॒॑ नि ति॑रामि ते।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+नि᳓ शीर्षतो᳓ नि᳓ पत्तत᳓ आध्यो᳙३ नि᳓ तिरामि ते ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,14 +128,14 @@ Down upon thee, from head to foot, I draw the pangs of long- ing love. Send fort
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/02_anumate-nvidaM_manyasvAkUte.md">
-<details open><summary><h3>०२ अनुमतेऽन्विदं मन्यस्वाकूते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अनुमतेऽन्विदं मन्यस्वाकूते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Anumati, assent to (*anu-man*) this; O design ('ā́kūti*), mayest  
 thou constrain (*sam-nam*) this. Ye gods, send etc. etc.*
 
-##### Notes
+###### Notes
 'Design' (*ā́kūti*) is evidently here a personification  
 (*saṁkalpābhimāninī devatā*, comm.), as is often *ánumati* 'assent.' No  
 ms. reads *namas*, without accent, and SPP. accordingly prints *námas*  
@@ -149,10 +149,10 @@ that the first pāda is *triṣṭubh*.
 Assent to this, O Heavenly Grace! Celestial Purpose, guide it well! Send forth the charm, ye Deities! Let him consume with love of me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑मतेऽन्वि॒दं म॑न्य॒स्वाकू॑ते॒ समि॒दं नमः॑।  
-देवाः॒ प्र हि॑णुत स्म॒रम॒सौ मामनु॑ शोचतु ॥
+अ᳓नुमते ऽन्व् इदं᳓ मन्यस्वा᳓कुते स᳓म् इदं᳓ न᳓मः ।  
+दे᳓वाः प्र᳓ हिणुत स्मर᳓म् असौ᳓ मा᳓म् अ᳓नु शोचतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,15 +219,15 @@ Assent to this, O Heavenly Grace! Celestial Purpose, guide it well! Send forth t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/131_smaraH/03_yaddhAvasi_triyojanam.md">
-<details open><summary><h3>०३ यद्धावसि त्रियोजनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यद्धावसि त्रियोजनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. If (*yát*) thou runnest three leagues, five leagues, a horseman's  
 day's journey, thence shalt thou come back; thou shalt be father of our  
 sons.
 
-##### Notes
+###### Notes
 The proper division of *ā́yasi* in **c** is doubtless *ā́: ayasi*, which  
 is, however, read only by one of SPP's *pada*-mss.; the others give  
 *ā॰áyasi* (cf. *ā॰áyati* at vi. 60. 2) or *ā́॰ayasi*, and this last is  
@@ -240,10 +240,10 @@ do not properly go together in any *pada*-text.
 If thou shouldst run three leagues away, five leagues, a horse's daily stage, Thence thou shalt come to me again and be the father of our sons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्धाव॑सि त्रियोज॒नं प॑ञ्चयोज॒नमाश्वि॑नम्।  
-तत॒स्त्वं पुन॒राय॑सि पु॒त्राणां॑ नो असः पि॒ता ॥
+य᳓द् धा᳓वसि त्रियोजनं᳓ पञ्चयोजन᳓म् आ᳓श्विनम् ।  
+त᳓तस् त्वं᳓ पु᳓नर् आ᳓यसि पुत्रा᳓णां नो असः पिता᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

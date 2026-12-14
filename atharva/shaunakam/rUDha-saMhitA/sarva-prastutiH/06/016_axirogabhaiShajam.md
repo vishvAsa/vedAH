@@ -50,14 +50,14 @@ A medical charm
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/01_Abayo_anAbayo.md">
-<details open><summary><h3>०१ आबयो अनाबयो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आबयो अनाबयो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O *ābayu*, non-*ābayu!* thy juice is sharp (*ugrá*), O *ābayu!* unto  
 thy broth do we eat.
 
-##### Notes
+###### Notes
 The hymn is unintelligible, and the translation only mechanical. Ppp.  
 and the comm. read *āv-*, *anāv-* in **a, b** (Ppp. combining *ugrā  
 ”v-*); and the comm. derives the words from the verbal stem *āvaya*,  
@@ -72,10 +72,10 @@ elides *‘nāvayo*⌋.
 O Abayu, non-Abayu, dire is thy juice, O Abayu; we eat the gruel made of thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आब॑यो॒ अना॑बयो॒ रस॑स्त उ॒ग्र आ॑बयो।  
-आ ते॑ कर॒म्भम॑द्मसि ॥
+आ᳓बयो अ᳓नाबयो र᳓सस् त उग्र᳓ आबयो ।  
+आ᳓ ते करम्भ᳓म् अद्मसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -90,6 +90,7 @@ O Abayu, non-Abayu, dire is thy juice, O Abayu; we eat the gruel made of thee.
 - र᳓सः
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - उग्रः᳓
+- आबयो
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - करम्भ᳓म्
@@ -135,15 +136,15 @@ O Abayu, non-Abayu, dire is thy juice, O Abayu; we eat the gruel made of thee.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/02_vihahlo_nAma.md">
-<details open><summary><h3>०२ विहह्लो नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ विहह्लो नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. *Vihálha* by name is thy father, *madávatī* ('intoxicated') by name  
 is thy mother; for thou art he, not thyself, thou that didst consume  
 thyself.
 
-##### Notes
+###### Notes
 SPP. reads in **a** *viháhlas*. The translation of the second half-verse  
 implies the altered division and accentuation of **c** that is made in  
 our edition; the mss. read *sá hina* (not divided in *pada*-text) *tvám  
@@ -162,10 +163,10 @@ mend the meter of **c** if such stuff were worth mending.⌋
 Vihalha is thy father's name, thy mother's is Madavati. Yea, verily thou art not he, thou who hast well protected life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒हह्लो॒ नाम॑ ते पि॒ता म॒दाव॑ती॒ नाम॑ ते मा॒ता।  
-स हि॑न॒ त्वम॑सि॒ यस्त्वमा॒त्मान॒माव॑यः ॥
+विह᳓ह्लो ना᳓म ते पिता᳓ मदा᳓वती ना᳓म ते माता᳓ ।  
+स᳓ हिन त्व᳓म् असि य᳓स् त्व᳓म् आत्मा᳓नम् आ᳓वयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,14 +233,14 @@ Vihalha is thy father's name, thy mother's is Madavati. Yea, verily thou art not
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/03_tauvilike-velayAvAyamailaba_ailayIt.md">
-<details open><summary><h3>०३ तौविलिकेऽवेलयावायमैलब ऐलयीत् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ तौविलिकेऽवेलयावायमैलब ऐलयीत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O *tāuvilikā*, quiet down; this racket hath quieted down; both the  
 brown and the brown-eared one: go away, O *nirāla!*
 
-##### Notes
+###### Notes
 It is perhaps by a misprint that SPP. reads *áva:* *īlaya* (for *il-*)  
 in the *pada*-text of **a** (though our D. has also *īl-*). To the  
 comm., *tāuvilikā* is the name of a *piśācī* that produces disease;  
@@ -257,10 +258,10 @@ Anukr. scans as 8 + 9: 8 + 6.⌋, \*⌊Comm. reads *nirāla;* R. has *nír
 Go thou to rest, Tauvilika! This noisy cry hath sunk to rest. Go hence, depart, Nirala, thou! the tawny and the tawny- eared.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तौवि॑लि॒केऽवे॑ल॒यावा॒यमै॑ल॒ब ऐ॑लयीत्।  
-ब॒भ्रुश्च॑ ब॒भ्रुक॑र्ण॒श्चापे॑हि॒ निरा॑ल ॥
+तौ᳓विलिके᳓ ऽवेलया᳓वाय᳓म् ऐलब᳓ ऐलयीत् ।  
+बभ्रु᳓श् च बभ्रु᳓कर्णश् चा᳓पेहि नि᳓र् आल ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -326,13 +327,13 @@ Go thou to rest, Tauvilika! This noisy cry hath sunk to rest. Go hence, depart, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/016_axirogabhaiShajam/04_alasAlAsi_pUrvA.md">
-<details open><summary><h3>०४ अलसालासि पूर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अलसालासि पूर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. *Alasálā* art thou first; *silā́njālā* art thou after; *nīlāgalasálā*.
 
-##### Notes
+###### Notes
 This verse is wanting in Pāipp. (save so far as its last word is found  
 in that version of vs. 2). The comm. understands the three obscure words  
 it contains to be names of grain-creepers (*sasyavallī*); he gives the  
@@ -349,10 +350,10 @@ nīlāgalasā́lā*. The verse is capable of being read as 8 + 7: 6.
 नी॒ला॒ग॒ल॒साला॑ ॥४॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑ल॒साला॑सि॒ पूर्वा॑ सि॒लाञ्जा॑ला॒स्युत्त॑रा।  
-नी॑लागल॒साला॑ ॥
+अलसा᳓लासि पू᳓र्व सिला᳓ञ्जालास्य् उ᳓त्तरा ।  
+नीलागलसा᳓ल ॥
 </details>
 
 <details><summary>पदपाठः</summary>

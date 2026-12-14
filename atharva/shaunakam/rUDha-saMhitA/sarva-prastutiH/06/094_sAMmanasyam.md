@@ -41,15 +41,15 @@ Translated: Ludwig, p. 514; Griffith, i. 296; Bloomfield, 138, 508.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/01_saM_vo.md">
-<details open><summary><h3>०१ सं वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. We bend together your minds, together your courses, together your  
 designs; ye yonder who are of discordant courses, we make you bend  
 \[them\] together here.
 
-##### Notes
+###### Notes
 Ppp. in **d** apparently *saṁ jñapayāmasi*.
 </details>
 
@@ -58,10 +58,10 @@ Ppp. in **d** apparently *saṁ jñapayāmasi*.
 We bend your minds in union, bend in harmony your hopes and plans: You there, who turn to sundered ways, we bend and bow in unison.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॒ मनां॑सि॒ सं व्र॒ता समाकू॑तीर्नमामसि।  
-अ॒मी ये विव्र॑ता॒ स्थन॒ तान्वः॒ सं न॑मयामसि ॥
+सं᳓ वो म᳓नांसि सं᳓ व्रता᳓ स᳓म् आ᳓कूतीर् नमामसि ।  
+अमी᳓ ये᳓ वि᳓व्रता स्थ᳓न ता᳓न् वः सं᳓ नमयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -128,15 +128,15 @@ We bend your minds in union, bend in harmony your hopes and plans: You there, wh
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/02_ahaM_gRbhNAmi.md">
-<details open><summary><h3>०२ अहं गृभ्णामि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अहं गृभ्णामि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. I seize \[your\] minds with \[my\] mind; come after my intent with  
 \[your\] intents; I put your hearts in my control; come with \[your\]  
 tracks following my motion.
 
-##### Notes
+###### Notes
 These two verses are a repetition of iii. 8. 5, 6. In our text, *-rete*  
 at the end of **b** is a misprint for *reta*. ⌊As to the meter, see note  
 to iii. 8. 6.⌋
@@ -147,10 +147,10 @@ to iii. 8. 6.⌋
 I with my spirit make your spirits captive: these with their thoughts follow my thought and wishes. I make your hearts submissive to mine order closely attending go where I precede you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं गृ॑भ्णामि॒ मन॑सा॒ मनां॑सि॒ मम॑ चि॒त्तमनु॑ चि॒त्तेभि॒रेत॑।  
-मम॒ वशे॑षु॒ हृद॑यानि वः कृणोमि॒ मम॑ या॒तमनु॑वर्त्मान॒ एत॑ ॥
+अहं᳓ गृभ्णामि म᳓नसा म᳓नांसि म᳓म चित्त᳓म् अ᳓नु चित्ते᳓भिर् ए᳓त ।  
+म᳓म व᳓शेषु हृ᳓दयानि वः कृणोमि म᳓म यात᳓म् अ᳓नुवर्त्मान ए᳓त ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -221,15 +221,15 @@ I with my spirit make your spirits captive: these with their thoughts follow my 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/094_sAMmanasyam/03_ote_me.md">
-<details open><summary><h3>०३ ओते मे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ ओते मे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Worked in for me \[are\] heaven-and-earth; worked in \[is\] divine  
 Sarasvatī; worked in for me \[are\] both Indra and Agni; may we be  
 successful here, O Sarasvatī.
 
-##### Notes
+###### Notes
 Save the last pāda, this verse is a repetition of v. 23. 1. The comm.  
 paraphrases *ota* by *ābhimukhyena saṁtata* or *parasparaṁ saṁbaddha*.
 </details>
@@ -239,10 +239,10 @@ paraphrases *ota* by *ābhimukhyena saṁtata* or *parasparaṁ saṁbaddha*.
 I have invoked both Heaven and Earth, invoked divine Sarasvati, Indra and Agni have I called: Sarasvati, so may we thrive!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओते॑ मे॒ द्यावा॑पृथि॒वी ओता॑ दे॒वी सर॑स्वती।  
-ओतौ॑ म॒ इन्द्र॑श्चा॒ग्निश्च॒र्ध्यास्मे॒दं स॑रस्वति ॥
+ओ᳓ते मे द्या᳓वापृथिवी᳓ ओ᳓ता देवी᳓ स᳓रस्वती ।  
+ओ᳓तौ म इ᳓न्द्रश् चाग्नि᳓श् च र्ध्या᳓स्मेदं᳓ सरस्वति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -252,6 +252,7 @@ I have invoked both Heaven and Earth, invoked divine Sarasvati, Indra and Agni h
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- आ᳓-उते (गतिरनन्तरः पा॰ ६.२.४९)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - द्या᳓वापृथिवी᳓
 - आ᳓-उता (गतिरनन्तरः पा॰ ६.२.४९)

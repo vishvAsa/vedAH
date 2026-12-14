@@ -46,15 +46,15 @@ A sacrificial formula
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/072_paramAtmA/01_yasmAtkoshAdudabharAma_vedam.md">
-<details open><summary><h3>०१ यस्मात्कोशादुदभराम वेदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यस्मात्कोशादुदभराम वेदम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Out of what receptacle we bore up the Veda, within that do we set it  
 down; what is performed \[and\] sacrificed by the heroic might of the  
 *bráhman*, with that fervor, O gods, favor ye me here.
 
-##### Notes
+###### Notes
 Some of the mss. accent variously *abharāma* and *vedam;* ⌊Griffith  
 renders by 'bunch of grass,' again (as at 68. 1) implying the accent  
 *vedám:* but this accent is given only by SPP's S^(m).;⌋ two or three of  
@@ -74,10 +74,10 @@ colophon.⌋
 Within the chest whence we before extracted the bunch of grass, this do we now deposit. Wrought is the sacrifice by power of Brahma. Through this assist me here, ye God, with Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मा॒त्कोशा॑दु॒दभ॑राम॒ वेदं॒ तस्मि॑न्न॒न्तरव॑ दध्म एनम्।  
-कृ॒तमि॒ष्टं ब्रह्म॑णो वी॒र्ये᳡ण॒ तेन॑ मा देवा॒स्तप॑सावते॒ह ॥
+य᳓स्मात् को᳓शाद् उद᳓भराम वे᳓दं त᳓स्मिन्न् अन्त᳓र् अ᳓व दध्म एनम् ।  
+कृत᳓म् इष्टं᳓ ब्र᳓ह्मणो वीर्ये᳙ण ते᳓न मा देवास् त᳓पसावतेह᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

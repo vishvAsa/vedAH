@@ -49,7 +49,7 @@ A prayer for the destruction of demons
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/01_raxohaNaM_vAjinamA.md">
-<details open><summary><h3>०१ रक्षोहणं वाजिनमा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ रक्षोहणं वाजिनमा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -146,10 +146,10 @@ sá ← sá- ~ tá- (pronoun)
 शिशा॑नो अ॒ग्निः क्रतु॑भिः॒ समि॑द्धः॒ स नो॒ दिवा॒ स रि॒षः पा॑तु॒ नक्त॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रक्षो॒हणं॑ वा॒जिन॒मा जि॑घर्मि मि॒त्रं प्रथि॑ष्ठ॒मुप॑ यामि॒ शर्म॑।  
-शिशा॑नो अ॒ग्निः क्रतु॑भिः॒ समि॑द्धः॒ स नो॒ दिवा॒ स रि॒षः पा॑तु॒ नक्त॑म् ॥
+रक्षोह᳓णं वाजि᳓नम् आ᳓ जिघर्मि मित्रं᳓ प्र᳓थिष्ठम् उ᳓प यामि श᳓र्म ।  
+शि᳓शानो अग्निः᳓ क्र᳓तुभिः स᳓मिद्धः स᳓ नो दि᳓वा स᳓ रिषः᳓ पातु न᳓क्तम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -411,13 +411,13 @@ Den Unholdtöter, den sieghaften, besprenge ich; bei dem Freunde suche ich breit
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I pour ghee upon (*a-ghṛ*) the vigorous (*vājín*) demon-slayer; I go  
 for broadest protection to the friend; Agni, sharpened, \[is\] kindled  
 with acts of skill (? *krátu*); let him by day, let him by night,  
 protect us from harm.
 
-##### Notes
+**Notes**
 This verse is found further in TS. (i. 2. 14⁶); neither RV. nor TS.  
 offers a variant reading.
 </details>
@@ -454,7 +454,7 @@ Ich netz' mit Fett den starken Rakschastödter und geh den Freund um ausgedehnte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/02_ayodaMShTro_archiShA.md">
-<details open><summary><h3>०२ अयोदंष्ट्रो अर्चिषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अयोदंष्ट्रो अर्चिषा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -539,10 +539,10 @@ vr̥ktvī́ ← √vr̥j- 1 (root)
 आ जि॒ह्वया॒ मूर॑देवान्रभस्व क्र॒व्यादो॑ वृ॒क्त्व्यपि॑ धत्स्वा॒सन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयो॑दंष्ट्रो अ॒र्चिषा॑ यातु॒धाना॒नुप॑ स्पृश जातवेदः॒ समि॑द्धः।  
-आ जि॒ह्वया॒ मूर॑देवान्रभस्व क्र॒व्यादो॑ वृ॒ष्ट्वापि॑ धत्स्वा॒सन् ॥
+अ᳓योदंष्ट्रो अर्चि᳓षा यातुधा᳓नान् उ᳓प स्पृश जातवेदः स᳓मिद्धः ।  
+आ᳓ जिह्व᳓या मू᳓रदेवान् रभस्व क्रव्या᳓दो वृष्ट्वा᳓पि धत्स्वास᳓न् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -790,12 +790,12 @@ Du, der Eisenzahn, fasse entzündet die Zauberer mit deiner Flamme, o Jatavedas!
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Do thou, of iron tusks, O Jātavedas, kindled, touch the sorcerers  
 with thy flame (*arcís*); take hold of the false-worshipers with thy  
 tongue; cutting off (?) the flesh-eaters, shut them in thy mouth.
 
-##### Notes
+**Notes**
 The comm. reads *dhṛṣṭvā* in **d**, paraphrasing it only with  
 *dharṣitvā*. RV. has *vṛkivī́*, which is most probably to be referred to  
 root *vṛj*. Ppp. has *datsvā* (for *dhatsva*).
@@ -833,7 +833,7 @@ Mit ehernem Gebiss ergreif, entflammter, die Zauberer mit Glut, o Wesenkenner; M
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/03_ubhobhayAvinnupa_dhehi.md">
-<details open><summary><h3>०३ उभोभयाविन्नुप धेहि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उभोभयाविन्नुप धेहि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -930,10 +930,10 @@ yātudhā́nān ← yātudhā́na- (nominal stem)
 उ॒तान्तरि॑क्षे॒ परि॑ याहि राज॒ञ्जम्भैः॒ सं धे॑ह्य॒भि या॑तु॒धाना॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒भोभ॑यावि॒न्नुप॑ धेहि॒ दंष्ट्रौ॑ हिं॒स्रः शिशा॒नोऽव॑रं॒ परं॑ च।  
-उ॒तान्तरि॑क्षे॒ परि॑ याह्यग्ने॒ जम्भैः॒ सं धे॑ह्य॒भि या॑तु॒धाना॑न् ॥
+उभो᳓भयाविन्न् उ᳓प धेहि दं᳓ष्ट्रौ हिंस्रः᳓ शि᳓शानो᳓ ऽवरं प᳓रं च ।  
+उता᳓न्त᳓रिक्षे प᳓रि याह्य् अग्ने ज᳓म्भैः सं᳓ धेह्य् अभि᳓ यातुधा᳓नान् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1203,13 +1203,13 @@ Beide Hauer, du Doppelzahniger, schlag ein als Raubtier, den unteren und den obe
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. Apply both thy tusks, thou that hast them in both jaws (*ubhayāvín*),  
 the lower one and the upper, being harmful, sharpened; also in the  
 atmosphere go about, O Agni; put together thy grinders upon the  
 sorcerers.
 
-##### Notes
+**Notes**
 RV. reads *dáṅṣṭrā* at end of **a**, and *rājan* for *agne* at end of  
 **c**. Ppp. has *dehy* ⌊in **a**, apparently⌋ and *api* for *abhi* in  
 **d**.
@@ -1247,15 +1247,15 @@ Leg an die obern und die untern Zähne, versehn mit beiden, angefacht, verwunden
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/04_agne_tvacham.md">
-<details open><summary><h3>०४ अग्ने त्वचम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अग्ने त्वचम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. O Agni, split the skin of the sorcerer; let the harmful thunderbolt  
 smite him with flame (*háras*); crush his joints, O Jātavedas; let the  
 flesh-eating, flesh-craving ⌊one⌋ divide him.
 
-##### Notes
+###### Notes
 RV. (vs. 5; its vs. 4 is our 6) reads *vṛkṇám* for *enam* at the end.  
 The comm. understands 'a wolf or the like' in **d**, and takes *vi-ci*  
 as 'scatter about, dragging him to and fro to eat him.' It more probably  
@@ -1267,10 +1267,10 @@ refers to the flesh-eating Agni.
 Pierce through the Yatudhana's skin, O Agni; let the destroying dart with fire consume him. Rend his joints, Jatavedas! let the eater of raw flesh, seeking flesh, tear and destroy him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ त्वचं॑ यातु॒धान॑स्य भिन्धि हिं॒स्राशनि॒र्हर॑सा हन्त्वेनम्।  
-प्र पर्वा॑णि जातवेदः शृणीहि क्र॒व्यात्क्र॑वि॒ष्णुर्वि चि॑नोत्वेनम् ॥
+अ᳓ग्ने त्व᳓चं यातुधा᳓नस्य भिन्धि हिंस्रा᳓श᳓निर् ह᳓रसा हन्त्व् एनम् ।  
+प्र᳓ प᳓र्वाणि जातवेदः शृणीहि क्रव्या᳓त् क्रविष्णु᳓र् वि᳓ चिनोत्व् एनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1371,15 +1371,15 @@ Pierce through the Yatudhana's skin, O Agni; let the destroying dart with fire c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/05_yatredAnIM_pashyasi.md">
-<details open><summary><h3>०५ यत्रेदानीं पश्यसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यत्रेदानीं पश्यसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Wherever now, O Jātavedas, thou seest a sorcerer standing, O Agni, or  
 also moving, also flying in the atmosphere, him \[as\] archer, pierce  
 with a shaft, being sharpened.
 
-##### Notes
+###### Notes
 RV. (vs. 6) has a quite different **c**, *yád vā ’ntárikṣe pathíbhiḥ  
 pátantam*. Ppp. (vs. 6) reads in **d** *viddhi śarvā*. Many mss.  
 (including our Bp.W.E.O.T.) have *sárvā* in **d**.
@@ -1390,10 +1390,10 @@ pátantam*. Ppp. (vs. 6) reads in **d** *viddhi śarvā*. Many mss.
 Where now thou seest, Agni Jatavedas! a Yatudhana, standing still or roaming. Or one that flieth through the air's mid-region, kindled to fury as an archer pierce him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्रे॒दानीं॒ पश्य॑सि जातवेद॒स्तिष्ठ॑न्तमग्न उ॒त वा॒ चर॑न्तम्।  
-उ॒तान्तरि॑क्षे॒ पत॑न्तं यातु॒धानं॒ तमस्ता॑ विध्य॒ शर्वा॒ शिशा॑नः ॥
+य᳓त्रेदा᳓नीं प᳓श्यसि जातवेदस् ति᳓ष्ठन्तम् अग्न उत᳓ वा च᳓रन्तम् ।  
+उता᳓न्त᳓रिक्षे प᳓तन्तं यातुधा᳓नं त᳓म् अ᳓स्ता विध्य श᳓र्वा शि᳓शानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1492,15 +1492,15 @@ Where now thou seest, Agni Jatavedas! a Yatudhana, standing still or roaming. Or
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/06_yajnairiShUH_sannamamAno.md">
-<details open><summary><h3>०६ यज्ञैरिषूः सन्नममानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यज्ञैरिषूः सन्नममानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. By sacrifices, O Agni, straightening (*sam-nam*) thine arrows, by  
 speech smearing their tips with thunderbolts—with them pierce in the  
 heart the sorcerers; break back (*pratīcás*) their arms.
 
-##### Notes
+###### Notes
 'By sacrifices,' 'by speech'—i.e. in virtue of our offerings and praise.  
 RV. (vs. 4) offers no variant; Ppp. (vs. 5) reads *śalyam* in **b**.
 </details>
@@ -1510,10 +1510,10 @@ RV. (vs. 4) offers no variant; Ppp. (vs. 5) reads *śalyam* in **b**.
 Bending thy shafts through sacrifices, Agni! dipping thine arrows in the hymn to point them, Pierce to the heart therewith the Yatudhanas, and break their arms uplifted to attack thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञैरिषूः॑ सं॒नम॑मानो अग्ने वा॒चा श॒ल्याँ अ॒शनि॑भिर्दिहा॒नः।  
-ताभि॑र्विध्य॒ हृद॑ये यातु॒धाना॑न्प्रती॒चो बा॒हून्प्रति॑ भङ्ग्ध्येषाम् ॥
+यज्ञै᳓र् इ᳓षूः संन᳓ममानो अग्ने इवाचा᳓ शल्याँ᳓ अश᳓निभिर् दिहानः᳓ ।  
+ता᳓भिर् विध्य हृ᳓दये यातुधा᳓नान् प्रतीचो᳓ बाहू᳓न् प्र᳓ति भङ्ग्ध्य् एषाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1612,16 +1612,16 @@ Bending thy shafts through sacrifices, Agni! dipping thine arrows in the hymn to
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/07_utArabdhAntspRNuhi_jAtaveda.md">
-<details open><summary><h3>०७ उतारब्धान्त्स्पृणुहि जातवेद ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ उतारब्धान्त्स्पृणुहि जातवेद ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Both those that are seized do thou win (*spṛ*), O Jātavedas, and also  
 the sorcerers that have seized with spears; do thou, O Agni, first,  
 greatly gleaming, smite \[him\] down; let the variegated  
 raw-flesh-eating *kṣvín̄kās* eat him.
 
-##### Notes
+###### Notes
 This verse differs somewhat, and inconsistently, from RV., which has  
 *ā́labdham* in **a**, and, without *utá, ālebhānā́t...yātudhā́nāt* in  
 **b**, giving the clear sense 'win away him that is seized from the  
@@ -1644,10 +1644,10 @@ take it from root *ribh:* cf. note to vs. 21.⌋ Ppp. has our version of
 Rescue the captives also, Jatavedas! yea, those whom Yatudha- nas' spears have captured. Strike down that fiend, blazing before him, Agni! Let spotted carrion-eating kites devour him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तार॑ब्धान्त्स्पृणुहि जातवेद उ॒तारे॑भा॒णाँ ऋ॒ष्टिभि॑र्यातु॒धाना॑न्।  
-अग्ने॒ पूर्वो॒ नि ज॑हि॒ शोशु॑चान आ॒मादः॒ क्ष्विङ्का॒स्तम॑द॒न्त्वेनीः॑ ॥
+उता᳓रब्धान्त् स्पृनुहि जातवेद उता᳓रेभाणाँ᳓ ऋष्टि᳓भिर् यातुधा᳓नान् ।  
+अ᳓ग्ने पू᳓र्वो नि᳓ जहि शो᳓शुचान आमा᳓दः क्ष्वि᳓ङ्कास् त᳓म् अदन्त्व् ए᳓नीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1716,7 +1716,7 @@ Rescue the captives also, Jatavedas! yea, those whom Yatudha- nas' spears have c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/08_iha_pra.md">
-<details open><summary><h3>०८ इह प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ इह प्र ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -1821,10 +1821,10 @@ randhaya ← √randh- (root)
 नृचक्षसश् चक्षुषे रन्धयैतम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह प्र ब्रू॑हि यत॒मः सो अ॑ग्ने यातु॒धानो॒ य इ॒दं कृ॑णोति।  
-तमा र॑भस्व स॒मिधा॑ यविष्ठ नृ॒चक्ष॑स॒श्चक्षु॑षे रन्धयैनम् ॥
+इह᳓ प्र᳓ ब्रूहि यतमः᳓ सो᳓ अग्ने यातुधा᳓नो य᳓ इदं᳓ कृणो᳓ति ।  
+त᳓म् आ᳓ रभस्व समि᳓धा यविष्ठ नृच᳓क्षसश् च᳓क्षुषे रन्धयैनम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2096,12 +2096,12 @@ Hier tu kund, Agni, welcher es ist, wer der Zauberer ist, welcher dies tut. Ihn 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. Proclaim thou here which that \[is\], O Agni—the sorcerer that is  
 doing this; him take hold of with the fuel, O youngest \[god\]; subject  
 him to the eye of the men-watcher.
 
-##### Notes
+**Notes**
 RV. inserts another *yás* at beginning of **b**, and Ppp. has the same.  
 The comm. reads *kṛṇoṣi* (explaining it ⌊alternatively⌋ as = *kṛṇoti*)  
 at end of **b**, and *yaviṣṭhya* at end of **c**. ⌊Better, perhaps, in  
@@ -2140,7 +2140,7 @@ Hier sprich es aus, o Agni, wer das sein mag, der Zauberer, der solche Dinge aus
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/09_tIxNenAgne_chaxuShA.md">
-<details open><summary><h3>०९ तीक्ष्णेनाग्ने चक्षुषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ तीक्ष्णेनाग्ने चक्षुषा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -2234,10 +2234,10 @@ yātudhā́nāḥ ← yātudhā́na- (nominal stem)
 हिं॒स्रं रक्षां॑स्य॒भि शोशु॑चानं॒ मा त्वा॑ दभन्यातु॒धाना॑ नृचक्षः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ती॒क्ष्णेना॑ग्ने॒ चक्षु॑षा रक्ष य॒ज्ञं प्राञ्चं॒ वसु॑भ्यः॒ प्र ण॑य प्रचेतः।  
-हिं॒स्रं रक्षां॑स्य॒भि शोशु॑चानं॒ मा त्वा॑ दभन्यातु॒धाना॑ नृचक्षः ॥
+तीक्ष्णे᳓नाग्ने च᳓क्षुषा रक्ष यज्ञं᳓ प्रा᳓ञ्चं व᳓सुभ्यः प्र᳓ णय प्रचेतः ।  
+हिंस्रं᳓ र᳓क्षांस्य् अभि᳓ शो᳓शुचानं मा᳓ त्वा दभन् यातुधा᳓ना नृचक्षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2465,13 +2465,13 @@ Mit deinem scharfen Auge, Agni, bewache das Opfer, führe es vorwärts den Gött
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. With sharp eye, O Agni, defend thou the sacrifice; conduct it forward  
 to the Vasus, O forethoughtful one; thee that art harmful, greatly  
 gleaming against the demons, let not the sorcerers injure, O  
 men-watcher.
 
-##### Notes
+**Notes**
   
   
   
@@ -2513,7 +2513,7 @@ Behüt mit scharfem Blick das Opfer, Agni, den guten Göttern führ es vor, o we
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/10_nRchaxA_raxaH.md">
-<details open><summary><h3>१० नृचक्षा रक्षः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० नृचक्षा रक्षः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -2607,10 +2607,10 @@ yātudhā́nasya ← yātudhā́na- (nominal stem)
 तस्या॑ग्ने पृ॒ष्टीर्हर॑सा शृणीहि त्रे॒धा मूलं॑ यातु॒धान॑स्य वृश्च ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नृ॒चक्षा॒ रक्षः॒ परि॑ पश्य वि॒क्षु तस्य॒ त्रीणि॒ प्रति॑ शृणी॒ह्यग्रा॑।  
-तस्या॑ग्ने पृ॒ष्टीर्हर॑सा शृणीहि त्रे॒धा मूलं॑ यातु॒धान॑स्य वृश्च ॥
+नृच᳓क्षा र᳓क्षः प᳓रि पश्य विक्षु᳓ त᳓स्य त्री᳓णि प्र᳓ति शृणीह्य् अ᳓ग्रा ।  
+त᳓स्याग्ने पृष्टी᳓र् ह᳓रसा शृणीहि त्रेधा᳓ मू᳓लं यातुधा᳓नस्य वृश्च ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2879,12 +2879,12 @@ Mit dem Herrscherauge erspähe den bösen Geist in den Niederlassungen, brich de
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. A men-watcher, do thou look around for the demon among the people  
 (*vikṣú*); crush back his three points (*ágra*); crush, O Agni, his ribs  
 with flame (*háras*); cut up threefold the root of the sorcerer.
 
-##### Notes
+**Notes**
 The comm. attempts no explanation of the 'three points,' but simply  
 glosses *agra* with *uparibhāga*.
 </details>
@@ -2921,7 +2921,7 @@ Als Männerschauer blicke das Gespenst an bei Menschen und zerbrich ihm Kopf und
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/11_triryAtudhAnaH_prasitiM.md">
-<details open><summary><h3>११ त्रिर्यातुधानः प्रसितिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ त्रिर्यातुधानः प्रसितिम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -3023,10 +3023,10 @@ vr̥ṅdhi ← √vr̥j- 1 (root)
 समक्षम् एनं गृणते नि वृङ्धि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिर्या॑तु॒धानः॒ प्रसि॑तिं त एत्वृ॒तं यो अ॑ग्ने॒ अनृ॑तेन॒ हन्ति॑।  
-तम॒र्चिषा॑ स्फूर्जय॑ञ्जातवेदः सम॒क्षमे॑नं गृण॒ते नि यु॑ङ्ग्धि ॥
+त्रि᳓र् यातुधा᳓नः प्र᳓सितिं त एत्व् ऋतं᳓ यो᳓ अग्ने अ᳓नृतेन ह᳓न्ति ।  
+त᳓म् अर्चि᳓षा स्फूर्ज᳓यन् जातवेदः समक्ष᳓म् एनम् गृणते᳓ नि᳓ युङ्ग्धि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3255,13 +3255,13 @@ Dreimal soll der Zauberer dir ins Garn gehen, der der Wahrheit mit der Lüge ins
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Let the sorcerer thrice come within thy reach (? *prásiti*), who, O  
 Agni, slays truth (*ṛtá*) with untruth; roaring \[at\] him with thy  
 flame (*arcís*), O Jātavedas, do thou put him down (*ni-yuj*) before the  
 eyes of the singer.
 
-##### Notes
+**Notes**
 Our *ní yun̄dhi* at the end is a weakened corruption of RV. *ni vṛn̄dhi*,  
 which is read also by Ppp., the comm., and one of SPP's authorities.  
 SPP. reads *yun̄gdhi*, not heeding the rule of the Prāt. (ii. 20) to the  
@@ -3323,7 +3323,7 @@ Den Zaubrer bringe dreimal in dein Fangnetz, der den Gerechten schlägt durch Un
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/13_yadagne_adya.md">
-<details open><summary><h3>१२ यदग्ने अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ यदग्ने अद्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -3414,15 +3414,16 @@ yātudhā́nān ← yātudhā́na- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॑तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः ।  
-म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
+म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॑तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः।  
-म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥  
-यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॒तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः।  
-म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
+य᳓द् अग्ने अद्य᳓ मिथुना᳓ श᳓पातो य᳓द् वाच᳓स् तृष्टं᳓ जन᳓यन्त रेभाः᳓ ।  
+मन्यो᳓र् म᳓नसः शरव्या᳙३ जा᳓यते या᳓ त᳓या विध्य हृ᳓दये यातुधा᳓नान् ॥
+
+य᳓द् अग्ने अद्य᳓ मिथुना᳓ श᳓पतो य᳓द् वाच᳓स् तृष्टं᳓ जन᳓यन्त रेभाः᳓ ।  
+मन्यो᳓र् म᳓नसः शरव्या᳙३ जा᳓यते या᳓ त᳓या विध्य हृ᳓दये यातुधा᳓नान् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3664,13 +3665,13 @@ Was heute, Agni, ein streitendes Paar flucht, was Giftiges an Rede die Barden vo
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 12. What, O Agni, the pair utter in curses today, what harshness  
 (*tṛṣṭá*) of speech the reciters (*rebhá*) produce: the shaft that is  
 born of fury of the mind—with that pierce thou the sorcerers in the  
 heart.
 
-##### Notes
+**Notes**
 'That' in **d** is fem., as if referring to the 'shaft' alone; and the  
 comm. regards **a** and **b** as describing faults caused by the  
 sorcerers, which Agni is to requite—which is doubtless the true  
@@ -3678,12 +3679,12 @@ connection. *Mithunā* is explained as = *strīpuṅsāu*, and *śapātas* as =
 *parasparam ākrośatas*. The verse is RV. vs. 13, its vs. 12 being found  
 much further on, as our vs. 21. Ppp. again reads *viddhi* for *vidhya*  
 in **d**.  
-##### Translation
+**Translation**
 48. What, O Agni, the pair utter in curses today, what harshness of  
 speech the reciters produce: the shaft that is born of fury of the  
 mind—with that pierce thou the sorcerers in the heart.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -3738,16 +3739,16 @@ Wenn paarweis' heut die Bösen fluchen, Agni, wenn redend rauhe Worte sie erzeug
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/13_parA_shRNIhi.md">
-<details open><summary><h3>१३ परा शृणीहि ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ परा शृणीहि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Crush away the sorcerers with heat; crush away, O Agni, the demon  
 with flame (*háras*); crush away with burning (*arcís*) the  
 false-worshipers; crush away the greatly gleaming ones that feed on  
 lives (? *asutṛ́p*).
 
-##### Notes
+###### Notes
 RV. (vs. 14) is quite different in **d**: *párā ’sutṛ́po abhí śóśucānaḥ*.  
 The comm. paraphrases *asutṛpas* with *paraprāṇāir ātmānaṁ tarpayantaḥ*.
 </details>
@@ -3757,10 +3758,10 @@ The comm. paraphrases *asutṛpas* with *paraprāṇāir ātmānaṁ tarpayanta�
 With fervent heat exterminate the demons: destroy the fiends with glow and flame, O Agni. Destroy with fire the foolish gods' adorers: destroy the insatiate fiercely-burning creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॑ शृणीहि॒ तप॑सा यातु॒धाना॒न्परा॑ग्ने॒ रक्षो॒ हर॑सा शृणीहि।  
-परा॒र्चिषा॒ मूर॑देवाञ्छृणीहि॒ परा॑सु॒तृपः॒ शोशु॑चतः शृणीहि ॥
+प᳓रा शृणीहि त᳓पसा यातुधा᳓नान् प᳓राग्ने र᳓क्षो ह᳓रसा शृणीहि ।  
+प᳓रार्चि᳓षा मू᳓रदेवान् छृणीहि प᳓रासुतृ᳓पः शो᳓शुचतः शृणीहि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3836,7 +3837,7 @@ With fervent heat exterminate the demons: destroy the fiends with glow and flame
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/15_parAdya_devA.md">
-<details open><summary><h3>१४ पराद्य देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ पराद्य देवा ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -3927,10 +3928,10 @@ yātudhā́naḥ ← yātudhā́na- (nominal stem)
 वा॒चास्ते॑नं॒ शर॑व ऋच्छन्तु॒ मर्म॒न्विश्व॑स्यैतु॒ प्रसि॑तिं यातु॒धानः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परा॒द्य दे॒वा वृ॑जि॒नं शृ॑णन्तु प्र॒त्यगे॑नं श॒पथा॑ यन्तु सृ॒ष्टाः।  
-वा॒चास्ते॑नं॒ शर॑व ऋच्छन्तु॒ मर्म॒न्विश्व॑स्यैतु॒ प्रसि॑तिं यातु॒धानः॑ ॥
+प᳓राद्य᳓ देवा᳓ वृजिनं᳓ शृणन्तु प्रत्य᳓ग् एनं शप᳓था यन्तु सृष्टाः᳓ ।  
+वाचा᳓स्तेनं श᳓रव ऋछन्तु म᳓र्मन् वि᳓श्वस्यैतु प्र᳓सितिं यातुधा᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4181,13 +4182,13 @@ Heute sollen die Götter den Falschen zerbrechen, auf ihn sollen die giftigen Fl
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 14. Let the gods crush away today the wicked one (*vṛjiná*); let \[his\]  
 curses sent forth go back upon him; let shafts strike (*ṛch*) in the  
 vitals him who steals by \[magic\] speech; let the sorcerer come within  
 every one's reach.
 
-##### Notes
+**Notes**
 RV. (vs. 15) reads *tṛṣṭā́s* (for *sṛṣṭā́s*) at end of **b**, and the  
 comm. and one of SPP's authorities have the same. The comm. this time  
 paraphrases *prásitim* with *prakarṣeṇa abhibhavitrīṁ hetim*, adding as  
@@ -4241,7 +4242,7 @@ Den Bösen mögen Götter heut zermalmen, die rauhen Flüche auf ihn selbst sich
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/16_yaH_pauruSheyeNa.md">
-<details open><summary><h3>१५ यः पौरुषेयेण ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ यः पौरुषेयेण ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -4332,10 +4333,10 @@ vr̥śca ← √vr̥śc- (root)
 यो अ॒घ्न्याया॒ भर॑ति क्षी॒रम॑ग्ने॒ तेषां॑ शी॒र्षाणि॒ हर॒सापि॑ वृश्च ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः पौरु॑षेयेण क्र॒विषा॑ सम॒ङ्क्ते यो अश्व्ये॑न प॒शुना॑ यातु॒धानः॑।  
-यो अ॒घ्न्याया॒ भर॑ति क्षी॒रम॑ग्ने॒ तेषां॑ शी॒र्षाणि॒ हर॒सापि॑ वृश्च ॥
+यः᳓ पौ᳓रुषेयेण क्रवि᳓षा समङ्क्ते᳓ यो᳓ अ᳓श्व्येन पशु᳓ना यातुधा᳓नः ।  
+यो᳓ अघ्न्या᳓या भ᳓रति क्षीर᳓म् अग्ने ते᳓षां शीर्षा᳓णि ह᳓रसा᳓पि वृश्च ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4559,12 +4560,12 @@ Welcher Zauberer sich mit blutigem Menschenfleisch beschmiert, wer mit dem von R
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 15. The sorcerer that smears himself (*sam-añj*) with the flesh of men,  
 who with that of horses, with cattle, who bears \[off\] the milk of the  
 inviolable \[cow\], O Agni—their heads cut thou into with flame.
 
-##### Notes
+**Notes**
 Ppp. reads *bharata* in **c**. ⌊The *áśveyena* of Aufrecht's RV.² seems  
 to be a misprint.⌋
 </details>
@@ -4616,7 +4617,7 @@ Der Böse, welcher von dem Fleisch des Menschen, des Rosses und des Viehes sich 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/18_viShaM_gavAM.md">
-<details open><summary><h3>१६ विषं गवाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ विषं गवाम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -4712,10 +4713,10 @@ párā ← párā (invariable)
 परा भागम् ओषधीनां जयन्ताम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षं गवां॑ यातु॒धाना॑ भरन्ता॒मा वृ॑श्चन्ता॒मदि॑तये दु॒रेवाः॑।  
-परै॑णान्दे॒वः स॑वि॒ता द॑दातु॒ परा॑ भा॒गमोष॑धीनां जयन्ताम् ॥
+विषं᳓ ग᳓वां यातुधा᳓ना भरन्ताम् आ᳓ वृश्चन्ताम् अ᳓दितये दुरे᳓वाः ।  
+प᳓रैणान् देवः᳓ सविता᳓ ददातु प᳓रा भाग᳓म् ओ᳓षधीनां जयन्ताम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4965,12 +4966,12 @@ Gift sollen die Zauberer von den Kühen trinken, die Bösewichter sollen sich de
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 16. Let the sorcerers bear \[off\] poison of the kine; let them of evil  
 courses fall under the wrath of Aditi; let god Savitar abandon them; let  
 them lose their share of the herbs.
 
-##### Notes
+**Notes**
 'Lose': lit. 'have it conquered from them.' RV. (vs. 18: RV. inverts the  
 order of our vss. 16 and 17) reads *pibantu* for *bharantām* (with Ppp.)  
 in **a**, has the proper passive form *vṛścyantām* in **b** (Ppp. has  
@@ -5026,7 +5027,7 @@ Das Gift der Kühe mög der Zaubrer trinken, vom ew'gen Wohlsein sei getrennt de
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/17_saMvatsarINaM_paya.md">
-<details open><summary><h3>१७ संवत्सरीणं पय ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ संवत्सरीणं पय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5122,10 +5123,10 @@ vidhya ← √vyadh- (root)
 तं प्रत्यञ्चम् अर्चिषा विध्य मर्मन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रीणं॒ पय॑ उ॒स्रिया॑या॒स्तस्य॒ माशी॑द्यातु॒धानो॑ नृचक्षः।  
-पी॒यूष॑मग्ने यत॒मस्तितृ॑प्सा॒त्तं प्र॒त्यञ्च॑म॒र्चिषा॑ विध्य॒ मर्म॑णि ॥
+संवत्सरी᳓णं प᳓य उस्रि᳓यायास् त᳓स्य मा᳓शीद् यातुधा᳓नो नृचक्षः ।  
+पीयू᳓षम् अग्ने यतम᳓स् ति᳓तृप्सात् तं᳓ प्रत्य᳓ञ्चम् अर्चि᳓षा विध्य म᳓र्मणि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5372,13 +5373,13 @@ Was die Kuh ein Jahr lang an Milch gibt, von dem soll der Zauberer nichts genie�
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 17. Yearly \[is\] the milk of the ruddy \[cow\]; of that let not the  
 sorcerer partake (*aś*), O men-watcher; whatever one \[of them\], O  
 Agni, would fain enjoy (*tṛp*) the beestings, him do thou pierce back in  
 the vitals with thy burning (*arcís*).
 
-##### Notes
+**Notes**
 Our *pada*-text divides wrongly *mā́: āśīt* in **b**; RV. has the true  
 reading, *mā́: aśīt*. RV. also has *márman* at the end, making the  
 *triṣṭubh* verse regular. Ppp. once more reads *vidhi* (not *viddhi*  
@@ -5432,7 +5433,7 @@ Die Milch der Kuh ergiesst sich alle Jahre; nicht trink von ihr der Böse, Mensc
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/19_sanAdagne_mRNasi.md">
-<details open><summary><h3>१८ सनादग्ने मृणसि ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ सनादग्ने मृणसि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5531,10 +5532,10 @@ te ← tvám (pronoun)
 मा ते हेत्या मुक्षत दैव्यायाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒नाद॑ग्ने मृणसि यातु॒धाना॒न्न त्वा॒ रक्षां॑सि॒ पृत॑नासु जिग्युः।  
-स॒हमू॑रा॒ननु॑ दह क्र॒व्यादो॒ मा ते॑ हे॒त्या मु॑क्षत॒ दैव्या॑याः ॥
+सना᳓द् अग्ने मृणसि यातुधा᳓नान् न᳓ त्वा र᳓क्षांसि पृ᳓तनासु जिग्युः ।  
+सह᳓मूरान् अ᳓नु दह क्रव्या᳓दो मा᳓ ते हेत्या᳓ मुक्षत दै᳓व्यायाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5760,20 +5761,20 @@ Von jeher zermalmst du, Agni, die Zauberer, nicht haben dich die Unholde im Kamp
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. From of old, O Agni, thou killest the sorcerers; the demons have not  
 conquered thee in fights; burn up the flesh-eaters together with their  
 dupes (?); let them not be freed from thy heavenly missile.
 
-##### Notes
+**Notes**
 This verse is repeated below as viii. 3. 18, in the midst of the RV.  
 hymn of which it forms a part: see the note upon it there.  
-##### Translation
+**Translation**
 18. From of old, O Agni, thou killest the sorcerers; the demons have not  
 conquered thee in fights; burn up the flesh-eaters together with their  
 dupes (? *mūrá*); let them not be freed from thy heavenly missile.
 
-##### Notes
+**Notes**
 We had this verse above, as v. 29. 11. The only variant in the version  
 of RV. (vs. 19) is that, in **c**, *sahámūrān* is put after *ánu daha;*  
 ⌊so also SV. i. 80, which has besides *kayā́das* for *kravyā́das*. The  
@@ -5836,7 +5837,7 @@ Du tilgst von je die Zaubergeister Agni, und nie besiegen dich im Kampf Gespenst
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/20_tvaM_no.md">
-<details open><summary><h3>१९ त्वं नो ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ त्वं नो ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -5927,10 +5928,10 @@ dahantu ← √dah- (root)
 प्रति॒ ते ते॑ अ॒जरा॑स॒स्तपि॑ष्ठा अ॒घशं॑सं॒ शोशु॑चतो दहन्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॑ अग्ने अध॒रादु॑द॒क्तस्त्वं प॒श्चादु॒त र॑क्षा पु॒रस्ता॑त्।  
-प्रति॒ त्ये ते॑ अ॒जरा॑स॒स्तपि॑ष्ठा अ॒घशं॑सं॒ शोशु॑चतो दहन्तु ॥
+त्वं᳓ नो अग्ने अधरा᳓द् उदक्त᳓स् त्वं᳓ पश्चा᳓द् उत᳓ रक्षा पुर᳓स्तात् ।  
+प्र᳓ति त्ये᳓ ते अज᳓रासस् त᳓पिष्ठा अघ᳓शंसं शो᳓शुचतो दहन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6157,12 +6158,12 @@ Schütze du uns, Agni, von unten, von oben, du von hinten und von vorne! Deine n
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 19. Do thou, O Agni, from below, from above, do thou defend us from  
 behind and from in front; let those \[flames\] of thine, unaging,  
 extremely hot, greatly paining, burn against the evil-plotter.
 
-##### Notes
+**Notes**
 RV. (vs. 20) reads *údaktāt* at end of **a**, and *té* for *tyé* in  
 **c**; in the latter case, the comm. does the same; he supplies  
 *sphulin̄gas* as the missing noun in **c, d**. An accent-mark has dropped  
@@ -6216,7 +6217,7 @@ Beschütz von unten, Agni, uns von oben, beschirme uns von hinten und von vorne,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/21_pashchAtpurastAdadharAdudaktAtkaviH_kAvyena.md">
-<details open><summary><h3>२० पश्चात्पुरस्तादधरादुतोत्तरात्कविः काव्येन ...{Loading}...</h3></summary>
+<details open><summary><h6>२० पश्चात्पुरस्तादधरादुतोत्तरात्कविः काव्येन ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -6307,10 +6308,10 @@ tvám ← tvám (pronoun)
 सखे॒ सखा॑यम॒जरो॑ जरि॒म्णेऽग्ने॒ मर्ताँ॒ अम॑र्त्य॒स्त्वं नः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒श्चात्पु॒रस्ता॑दध॒रादु॒तोत्त॒रात्क॒विः काव्ये॑न॒ परि॑ पाह्यग्ने।  
-सखा॒ सखा॑यम॒जरो॑ जरि॒म्णे अग्ने॒ मर्ताँ॒ अम॑र्त्य॒स्त्वं नः॑ ॥
+पश्चा᳓त् पुर᳓स्ताद् अधरा᳓द् उतो᳓त्तरा᳓त् कविः᳓ का᳓व्येन प᳓रि पाह्य् अग्ने ।  
+स᳓खा स᳓खायम् अज᳓रो जरिम्ने᳓ अ᳓ग्ने म᳓र्ताँ अ᳓मर्त्यस् त्वं᳓ नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6564,13 +6565,13 @@ Hinten und vorn, unten und oben, als Seher schütze uns mit deiner Sehergabe, o 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 20. From behind, in front, below, and above, do thou, O Agni, a poet,  
 protect us about with poesy; \[as\] friend a friend, \[as\] unaging in  
 order to old age, \[as\] an immortal mortals, do thou \[protect\] us, O  
 Agni.
 
-##### Notes
+**Notes**
 RV. (vs. 21) reads again *údaktāt* for *utó ’ttarā́t* in **a**, also  
 *rājan* for *agne* at end of **b**, and *sákhe* at beginning of **c**;  
 and it combines *-mṇé ‘gne* between **c** and **d**. The comm. has  
@@ -6624,7 +6625,7 @@ Von vorn, von hinten, oben und von unten mit Weisheit, weiser, schütz uns rings
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/12_tadagne_chaxuH.md">
-<details open><summary><h3>२१ तदग्ने चक्षुः ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ तदग्ने चक्षुः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -6715,10 +6716,10 @@ satyám ← satyá- (nominal stem)
 अ॒थ॒र्व॒वज्ज्योति॑षा॒ दैव्ये॑न स॒त्यं धूर्व॑न्तम॒चितं॒ न्यो॑ष ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॑ग्ने॒ चक्षुः॒ प्रति॑ धेहि रे॒भे श॑फा॒रुजो॒ येन॒ पश्य॑सि यातु॒धाना॑न्।  
-अ॑थर्व॒वज्ज्योति॑षा॒ दैव्ये॑न स॒त्यं धूर्व॑न्तम॒चितं॒ न्यो᳡ष ॥
+त᳓द् अग्ने च᳓क्षुः प्र᳓ति धेहि रेभे᳓ शफारु᳓जो ये᳓न प᳓श्यसि यातुधा᳓नान् ।  
+अथर्वव᳓ज् ज्यो᳓तिषा दै᳓व्येन सत्यं᳓ धू᳓र्वन्तम् अचि᳓तं न्यो᳙ष ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -6983,12 +6984,12 @@ Dieses Auge, o Agni, setze dem Barden ein, mit dem du den hufzerbrechenden Zaube
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 21. Set thou in the reciter, O Agni, that eye with which thou seest the  
 hoof-breaking sorcerers; Atharvan-like, with brightness of the gods,  
 scorch (*uṣ*) down the truth-damaging fool (*acít*).
 
-##### Notes
+**Notes**
 The obscure epithet in **b** is divided in *pada*-text *śapha॰ārújaḥ*  
 (RV. *-jam*, and later *yātudhā́nam*). The comm. is in part obscure:  
 *śaphārujaḥ śaphavat śaphāḥ: nakhā ity arthaḥ;* but he adds as  
@@ -7048,7 +7049,7 @@ Dies Auge, Agni, setze ein dem Sänger, mit dem du siehst den Huf-beraubten Nach
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/22_pari_tvAgne.md">
-<details open><summary><h3>२२ परि त्वाग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ परि त्वाग्ने ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -7147,10 +7148,10 @@ hantā́ram ← hantár- (nominal stem)
 हन्तारं भङ्गुरावताम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वाग्ने॒ पुरं॑ व॒यं विप्रं॑ सहस्य धीमहि।  
-धृ॒षद्व॑र्णं दि॒वेदि॑वे ह॒न्तारं॑ भङ्गु॒राव॑तः ॥
+प᳓रि त्वाग्ने पु᳓रं वयं᳓ वि᳓प्रं सहस्य धीमहि ।  
+धृष᳓द्वर्णं दिवे᳓दिवे हन्ता᳓रं भङ्गुरा᳓वतः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
@@ -7238,6 +7239,7 @@ hantā́ram ← hantár- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - भेत्ता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- भङ्गुर᳓-वतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -7531,12 +7533,12 @@ Als einen Burgwall wollen wir dich, den Redekundigen, du übermächtiger Agni um
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Thee, the devout ⌊*vípra*⌋, O Agni, powerful one, would we fain put  
 about us \[as\] a stronghold, \[thee\] of daring color, day by day,  
 slayer of the destructive one.
 
-##### Notes
+**Notes**
 The verse is RV. x. 87. 22, which has at the end the plural (*-vatām*);  
 further found in VS. (xi. 26) and MS. (ii. 7. 2), both of which agree  
 with RV., and in TS. (i. 5. 6⁴ et al.), which has for **d** *bhettā́ram  
@@ -7551,12 +7553,12 @@ means 'Found in Pāipp. xix., cited' \[from its previous occurrence in
 xvi., where, according to R's Collation for viii. 3. 22, the variants  
 are *sahasva* and *bhan̄gurāvatām*\]. R. in his Notes says expressly that  
 Ppp. too "has *vipram* for the correct *vapram*."⌋  
-##### Translation
+**Translation**
 22. Thee the devout, O Agni, powerful one, would we fain put about us  
 \[as\] a stronghold, \[thee\] of daring color, day by day, slayer of the  
 destructive one.
 
-##### Notes
+**Notes**
 We have had this verse above, as vii. 71. 1; for its different  
 correspondences and variants, see the note at that place; ⌊but Ppp. here  
 ends with *bhan̄gurāvatām*⌋. The comm., though he notes it as 'explained  
@@ -7631,7 +7633,7 @@ Dich, starker Agni, setzen wir als Burg, o weiser, um uns her; Der kühn du glä
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/087/23_viSheNa_bhangurAvataH.md">
-<details open><summary><h3>२३ विषेण भङ्गुरावतः ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ विषेण भङ्गुरावतः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्नी रक्षोहा
@@ -7701,10 +7703,10 @@ tápuragrābhiḥ ← tápuragra- (nominal stem)
 अग्ने॑ ति॒ग्मेन॑ शो॒चिषा॒ तपु॑रग्राभिरृ॒ष्टिभिः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षेण॑ भङ्गु॒राव॑तः॒ प्रति॑ स्म र॒क्षसो॑ जहि।  
-अग्ने॑ ति॒ग्मेन॑ शो॒चिषा॒ तपु॑रग्राभिर॒र्चिभिः॑ ॥
+विषे᳓ण भङ्गुरा᳓वतः प्र᳓ति स्म रक्ष᳓सो जहि ।  
+अ᳓ग्ने तिग्मे᳓न शोचि᳓षा त᳓पुरग्राभिर् अर्चि᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -7883,11 +7885,11 @@ Mit Gift die Hinterlistigen! Versenge die Unholde, Agni, mit scharfer Glut, mit 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 23. With poison smite thou back the destructive ones, the demoniacs, O  
 Agni, with keen brightness (*śocís*), with heat-pointed flames (*arcí*).
 
-##### Notes
+**Notes**
 RV. in **b** lingualizes the particle to *ṣma*, and reads *daha* for  
 *jahi;* and it ends **d** with *ṛṣṭíbhis* instead of the anomalous  
 *arcíbhis*. Ppp. has in **c** *śukrena* instead of *tigména*.  
@@ -7943,15 +7945,15 @@ Vertilge die verderblichen, durch Gift und Brand die Geisterschar, Mit flammensp
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/24_vi_jyotiShA.md">
-<details open><summary><h3>२४ वि ज्योतिषा ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ वि ज्योतिषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. With great light Agni shineth out; he maketh all things manifest by  
 his greatness; he forceth away the ill-conditioned ungodly wiles; he  
 sharpeneth his two horns to gore the demons.
 
-##### Notes
+###### Notes
 All the authorities read at the end *viníkṣve*, and even the comm. is  
 with them, calling the *v* a Vedic accretion (*vakāropajanaś  
 chāndasaḥ*). RV., in the corresponding verse (v. 2. 9: repeated without  
@@ -7966,10 +7968,10 @@ RV. (and TS.) has before it *rákṣase* (sing.).
 Agni shines far and wide with lofty splendour, and by his great- ness makes all things apparent. He conquers godless and malign enchantments, and sharpens both his horns to gore the ogres.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ज्योति॑षा बृह॒ता भा॑त्य॒ग्निरा॒विर्विश्वा॑नि कृणुते महि॒त्वा।  
-प्रादे॑वीर्मा॒याः स॑हते दु॒रेवाः॒ शिशी॑ते॒ शृङ्गे॒ रक्षो॑भ्यो वि॒निक्ष्वे॑ ॥
+वि᳓ ज्यो᳓तिषा बृहता᳓ भात्य् अग्नि᳓र् आवि᳓र् वि᳓श्वानि कृणुते महित्वा᳓ ।  
+प्रा᳓देवीर् मायाः᳓ सहते दुरे᳓वाः शि᳓शीते शृ᳓ङ्गे र᳓क्षोभ्यो विनि᳓क्षे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -8038,16 +8040,16 @@ Agni shines far and wide with lofty splendour, and by his great- ness makes all 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/08/003_shatrunAshanam/25_ye_te.md">
-<details open><summary><h3>२५ ये ते ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ ये ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. The two horns that thou hast, O Jātavedas, unaging, of keen thrust,  
 sharpened by devotion (*bráhman*)—with them do thou gore, O Jātavedas,  
 the attacking enemy (*durhā́rd*), the advancing *kimīdín* with thy flame  
 (*arcís*).
 
-##### Notes
+###### Notes
 At the end of this verse, nikṣva seems to have been taken for a 2d sing,  
 middle; but it is doubtless a corruption\* for *nikṣa*, the root showing  
 an *a*-stem elsewhere. Ppp. avoids the error by reading *nṛcakṣaḥ;* and  
@@ -8066,10 +8068,11 @@ this is a root-class imperative, *nikṣ-ṣva*.⌋
 Thy two unwasting horns, O Jatavedas, keen-pointed weapons, sharpened by devotion With these transfix the wicked-souled Kimidin, with fierce flame, Jatavedas! when he meets thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये ते॒ शृङ्गे॑ अ॒जरे॑ जातवेदस्ति॒ग्महे॑ती॒ ब्रह्म॑संशिते।  
-ताभ्यां॑ दु॒र्हार्द॑मभि॒दास॑न्तं किमी॒दिनं॑ प्र॒त्यञ्च॑म॒र्चिषा॑ जातवेदो॒ वि नि॑क्ष्व ॥
+ये᳓ ते शृ᳓ङ्गे अज᳓रे जातवेदस् तिग्म᳓हेती ब्र᳓ह्मसंशिते ।  
+ता᳓भ्यां दुर्हा᳓र्दम् अभिदा᳓सन्तं किमीदि᳓नं ।  
+प्रत्य᳓ञ्चम् अर्चि᳓षा जातवेदो वि᳓ निक्ष्व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -8167,7 +8170,7 @@ Thy two unwasting horns, O Jatavedas, keen-pointed weapons, sharpened by devotio
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/015/10_agnI_raxAMsi.md">
-<details open><summary><h3>२६ अग्नी रक्षांसि ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ अग्नी रक्षांसि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -8226,10 +8229,10 @@ pāvakáḥ ← pāvaká- (nominal stem)
 शुचिः॑ पाव॒क ईड्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नी रक्षां॑सि सेधति शु॒क्रशो॑चि॒रम॑र्त्यः।  
-शुचिः॑ पाव॒क ईड्यः॑ ॥
+अग्नी᳓ र᳓क्षांसि सेधति शुक्र᳓शोचिर् अ᳓मर्त्यः ।  
+शु᳓चिः पावक᳓ ई᳓ड्यः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -8403,11 +8406,11 @@ Agni wehrt die Unholde ab, der Unsterbliche mit heller Flamme, der Reine, Lauter
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 26. Agni drives off the demons, he of bright brightness, immortal,  
 bright, purifying, laudable.
 
-##### Notes
+**Notes**
 This verse is RV. vii. 15. 10, and is found also in TB. (ii. 4. 1⁶) and  
 MS. (iv. 11. 5); the text is the same in all. ⌊Ritual uses, above.⌋  
   

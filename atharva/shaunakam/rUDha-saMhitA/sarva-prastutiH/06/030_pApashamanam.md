@@ -46,15 +46,15 @@ A charm to promote the growth of hair
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/01_devA_imam.md">
-<details open><summary><h3>०१ देवा इमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ देवा इमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This barley, combined with honey, the gods plowed much on the  
 Sarasvatī, in behalf of Manu (?); Indra, of a hundred abilities, was  
 furrow-master; the liberal (? *sudā́nu*) Maruts were the plowmen.
 
-##### Notes
+###### Notes
 Ppp. has this verse only by citation of its *pratīka*, as if it had  
 occurred earlier; but it has not been found elsewhere in the text. It  
 occurs also in TB. (ii. 4. 87; exactly repeated in ĀpśS. vi. 30. 20;  
@@ -73,10 +73,10 @@ explains *acarkṛṣus* by *kṛtavantas*, as if it came from root *kṛ!*
 Over a magic stone, beside Sarasvati, the Gods Ploughed in this barley that was blent with mead. Lord of the plough was Indra, strong with hundred powers: the ploughers were the Maruts they who give rich gifts.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा इ॒मं मधु॑ना॒ संयु॑तं॒ यवं॒ सर॑स्वत्या॒मधि॑ म॒णाव॑चर्कृषुः।  
-इन्द्र॑ आसी॒त्सीर॑पतिः श॒तक्र॑तुः की॒नाशा॑ आसन्म॒रुतः॑ सु॒दान॑वः ॥
+देवा᳓ इमं᳓ म᳓धुना सं᳓युतं य᳓वं स᳓रस्वत्याम् अ᳓धि मणा᳓व् अचर्कृषुः ।  
+इ᳓न्द्र आसीत् सी᳓रपतिः शत᳓क्रतुः कीना᳓शा आसन् मरु᳓तः सुदा᳓नवः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -180,16 +180,16 @@ Over a magic stone, beside Sarasvati, the Gods Ploughed in this barley that was 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/02_yaste_mado-vakesho.md">
-<details open><summary><h3>०२ यस्ते मदोऽवकेशो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यस्ते मदोऽवकेशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The intoxication that is thine, with loosened hair, with disheveled  
 hair, wherewith thou makest a man to be laughed at—far from thee do I  
 wrench \[out\] other woods; do thou, O *śamī́*, grow up with a hundred  
 twigs.
 
-##### Notes
+###### Notes
 Even the lines of this verse seem unrelated. Ppp. has, in **a**, *mado  
 vikeśo vikeśyo;* and its **c, d** are entirely different: *bhrūṇaghno  
 varivāṇā janitvaṁ tasya te prajayas suvāmi keśam*. SPP. reads  
@@ -212,10 +212,10 @@ as *keśahantrī* and of its fruit as *keśanāśana*.⌋
 Thy joy in hair that falleth or is scattered, wherewith thou sub- jectest a man to laughter To other trees, far from thee will I drive it. Grow up, thou Sami, with a hundred branches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॒ मदो॑ऽवके॒शो वि॑के॒शो येना॑भि॒हस्यं॒ पुरु॑षं कृ॒णोषि॑।  
-आ॒रात्त्वद॒न्या वना॑नि वृक्षि॒ त्वं श॑मि श॒तव॑ल्शा॒ वि रो॑ह ॥
+य᳓स् ते म᳓दो ऽवकेशो᳓ विकेशो᳓ ये᳓नाभिह᳓स्यं पु᳓रुषं कृणो᳓षि ।  
+आरा᳓त् त्व᳓द् अन्या᳓ व᳓नानि वृक्षि त्वं᳓ शमि शत᳓वल्शा वि᳓ रोह ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -285,14 +285,14 @@ Thy joy in hair that falleth or is scattered, wherewith thou sub- jectest a man 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/030_pApashamanam/03_bRhatpalAshe_subhage.md">
-<details open><summary><h3>०३ बृहत्पलाशे सुभगे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ बृहत्पलाशे सुभगे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O thou of great leaves, blessed one, rain-increased, righteous! as a  
 mother to her sons, be thou gracious to the hair, O *śamī́*.
 
-##### Notes
+###### Notes
 It is possible to read sixteen syllables out of the second half-verse  
 (accenting then *mṛḍá*), but the description of the Anukr. implies 8 +  
 8: 8 + 6 = 30 syllables ⌊as does also the position of the  
@@ -306,10 +306,10 @@ inserting *nas* before *śami* in **d**; it also reads *ūrdhvasvapne*
 Auspicious, bearing mighty leaves, holy one, nurtured by the rain, Even as a mother to her sons, be gracious, Sami to our hair.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॑त्पलाशे॒ सुभ॑गे॒ वर्ष॑वृद्ध॒ ऋता॑वरि।  
-मा॒तेव॑ पु॒त्रेभ्यो॑ मृड॒ केशे॑भ्यः शमि ॥
+बृ᳓हत्पलाशे सु᳓भगे व᳓र्षवृद्ध ऋ᳓तावरि ।  
+माते᳓व पुत्रे᳓भ्यो मृड के᳓शेभ्यः शमि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

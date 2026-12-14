@@ -42,15 +42,15 @@ A charm to remove disease
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/01_asthAddyaurasthAtpRthivyasthAdvishvamidaM_jagat.md">
-<details open><summary><h3>०१ अस्थाद्द्यौरस्थात्पृथिव्यस्थाद्विश्वमिदं जगत् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अस्थाद्द्यौरस्थात्पृथिव्यस्थाद्विश्वमिदं जगत् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The heaven hath stood; the earth hath stood; all this living world  
 hath stood; the trees have stood, sleeping erect; may this disease of  
 thine stand.
 
-##### Notes
+###### Notes
 The peculiar epithet *ūrdhvasvapna* was applied by Ppp. to a tree also  
 in its version of 30. 3, above. ⌊"Stand," i.e. 'come to a standstill.'⌋
 </details>
@@ -60,10 +60,10 @@ in its version of 30. 3, above. ⌊"Stand," i.e. 'come to a standstill.'⌋
 Firm stood the heaven, firm stood the earth, firm stood this universal world. Firm stood the trees that sleep erect: let this thy malady be still.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अस्था॒द्द्यौरस्था॑त्पृथि॒व्यस्था॒द्विश्व॑मि॒दं जग॑त्।  
-अस्थु॑र्वृ॒क्षा ऊ॒र्ध्वस्व॑प्ना॒स्तिष्ठा॒द्रोगो॑ अ॒यं तव॑ ॥
+अ᳓स्थाद् द्यौ᳓र् अ᳓स्थात् पृथिव्य् अ᳓स्थाद् वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+अ᳓स्थुर् वृक्षा᳓ ऊर्ध्व᳓स्वप्नास् ति᳓ष्ठाद् रो᳓गो अयं᳓ त᳓व ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -127,15 +127,15 @@ Firm stood the heaven, firm stood the earth, firm stood this universal world. Fi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/02_shataM_yA.md">
-<details open><summary><h3>०२ शतं या ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शतं या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. What hundred remedies are thine, and \[what\] thousand,  
 assembled—\[with them thou art\] the most excellent remedy for flux, the  
 best effacer of disease.
 
-##### Notes
+###### Notes
 Ppp. has *yat* for *yā* in **a**, and *sambhṛtāni* (for *-gatāni*) in  
 **b**; instead of **c**, it reads *teṣām asi tvam uttamam anāsrāva  
 sarogaṇaṁ*\* (= ii. 3. 2 **c, d**); in **d**, *-ṣṭha*. The Ppp. reading,  
@@ -150,10 +150,10 @@ arogaṇaṁ.*⌋
 Of all thy hundred remedies, a thousand remedies combined. This is the surest cure for flux, most excellent to heal disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒तं या भे॑ष॒जानि॑ ते स॒हस्रं॒ संग॑तानि च।  
-श्रेष्ठ॑मास्रावभेष॒जं वसि॑ष्ठं रोग॒नाश॑नम् ॥
+शतं᳓ या᳓ भेषजा᳓नि ते सह᳓स्रं सं᳓गतानि च ।  
+श्रे᳓ष्ठम् आस्रावभेषजं᳓ व᳓सिष्ठं रोगना᳓शनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -214,15 +214,15 @@ Of all thy hundred remedies, a thousand remedies combined. This is the surest cu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/044_roganAshanam/03_rudrasya_mUtramasyamRtasya.md">
-<details open><summary><h3>०३ रुद्रस्य मूत्रमस्यमृतस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ रुद्रस्य मूत्रमस्यमृतस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Rudra's urine art thou, the navel of the immortal (*amṛ́ta*);  
 *viṣāṇakā́* ('horny') by name art thou, arisen from the root of the  
 Fathers, an effacer of the *vātī́kṛta*.
 
-##### Notes
+###### Notes
 This prose-stanza is reckoned by the Anukr. as if metrical. *Vātī́kṛta*,  
 like *vātīkārā*, is too doubtful to render; its derivation from *vāta*  
 'wind' is extremely unsatisfactory, and Zimmer's connection of *vāta*  
@@ -240,10 +240,10 @@ epithet "deciduous" (*svayaṁsrasta*) corroborates the etymology of
 Thou art the stream that Rudra pours, the closest kin of Amrita. Thy name is called Vishanaka: thou sprangest from the Fathers' root, removing illness caused by wind.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रु॒द्रस्य॒ मूत्र॑मस्य॒मृत॑स्य॒ नाभिः॑।  
-वि॑षाण॒का नाम॒ वा अ॑सि पितॄ॒णां मूला॒दुत्थि॑ता वातीकृत॒नाश॑नी ॥
+रुद्र᳓स्य मू᳓त्रम् अस्य् अमृ᳓तस्य ना᳓भिः ।  
+विषाणका᳓ ना᳓म वा᳓ असि पितॄणां᳓ मू᳓लाद् उ᳓त्थिता वातीकृतना᳓शनी ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ A charm to avert misfortune foreshown by the coming of a dove
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/01_RchA_kapotam.md">
-<details open><summary><h3>०१ ऋचा कपोतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऋचा कपोतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. With the praise-verse (*ṛ́ś*) drive ye the dove forth (*praṇódam*);  
 reveling in food (*íṣ*) we lead a cow about, breaking up tracks hard to  
 go in; leaving us (our?) sustenance shall it fly forth, swift-flying.
 
-##### Notes
+###### Notes
 *Praṇódam*, lit. 'with forth-driving,' a quasi gerundial cognate  
 accusative. RV. (x. 165. 5) has *nayadhvam* at end of **b**, a better  
 reading. In Ppp., **b, c** are omitted. For **c**, RV. has *saṁyopáyanto  
@@ -70,10 +70,10 @@ duritā́ni víśvā*. In **d**, both RV. and Ppp. (also the comm.) end with
 Drive forth the Dove, chase it with holy verses: rejoicing bring we hither food and cattle, Obliterating traces of misfortune. Most fleet may it fly forth and leave us vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒चा क॒पोतं॑ नुदत प्र॒णोद॒मिषं॒ मद॑न्तः॒ परि॒ गां न॑यामः।  
-सं॑लो॒भय॑न्तो दुरि॒ता प॒दानि॑ हि॒त्वा न॒ ऊर्जं॒ प्र प॑दा॒त्पथि॑ष्ठः ॥
+ऋचा᳓ कपो᳓तं नुदत प्रणो᳓दम् इ᳓षं म᳓दन्तः प᳓रि गां᳓ नयामः ।  
+संलोभ᳓यन्तो दुरिता᳓ पदा᳓नि हित्वा᳓ न ऊ᳓र्जं प्र᳓ पदात् प᳓थिष्ठः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,15 +141,15 @@ Drive forth the Dove, chase it with holy verses: rejoicing bring we hither food 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/02_parImegnimarShata_parIme.md">
-<details open><summary><h3>०२ परीमेग्निमर्षत परीमे ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ परीमेग्निमर्षत परीमे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
  2. These have taken fire about; these have led the cow about; they  
 have gained themselves fame (*śrávas*) among the gods—who shall venture  
 to attack them?
 
-##### Notes
+###### Notes
 The RV. has the same verse at x. 155. 5 (also VS., xxxv. 18, precisely  
 the same text with RV.), reading, for **a, b**, *párī ’mé gā́m aneṣata  
 páry agním ahṛṣata*. Ppp. transposes **a** and **b** and reads *pary  
@@ -163,10 +163,10 @@ have instead *ariṣata* ⌊or *arīṣata;* K. *riṣatu*⌋.
 These men have strengthened Agni's might, these men have brought the kine to us. They have sung glory to the Gods. Who is the man that con- quers them?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परी॒मे॒३॒॑ग्निम॑र्षत॒ परी॒मे गाम॑नेषत।  
-दे॒वेष्व॑क्रत॒ श्रवः॒ क इ॒माँ आ द॑धर्षति ॥
+प᳓रीमे᳓ ऽग्नि᳓म् अर्षत प᳓रीमे᳓ गा᳓म् अनेषत ।  
+देवे᳓ष्व् अक्रत श्र᳓वः क᳓ इमाँ᳓ आ᳓ दधर्षति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -225,22 +225,22 @@ These men have strengthened Agni's might, these men have brought the kine to us.
 
 ## ०३ यः प्रथमः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/028_ariShTaxayaNam/03_yaH_prathamaH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 यः᳓ प्रथमः᳓ प्रव᳓तमाससा᳓द बहु᳓भ्यः प᳓न्थामनुपस्पशानः᳓।  
-योस्ये᳓शे द्विप᳓दो य᳓श्च᳓तुष्पदस्त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
+यो᳓स्ये᳓शे द्विप᳓दो य᳓श्च᳓तुष्पदस्त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/028_ariShTaxayaNam/03_yaH_prathamaH.md">
-<details open><summary><h3>०३ यः प्रथमः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यः प्रथमः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He who first attained (*ā-sad*) the slope \[of heaven\], spying out  
 the road for many, who is master of these bipeds, who of the  
 quadrupeds—to that Yama, to death, be homage.
 
-##### Notes
+###### Notes
 With the former half-verse is to be compared RV. x. 14. 1 **a, b**:  
 *pareyivā́ṅsam praváto mahī́r ánu b. p. anupaspaśānám* (which is AV.  
 xviii. 1. 49 **a, b**); **d** is the last pāda also of RV. x. 165. 4 (of  
@@ -257,10 +257,10 @@ the verse, *Ved. Stud.* ii. 73: cf. 66.⌋ ⌊Ppp. has *pravatāsasāda*.⌋
 Be reverence paid to him who, while exploring the path for many, first approached the river, Lord of this world of quadrupeds and bipeds; to him be rever- ence paid, to Death, to Yama!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः प्र॑थ॒मः प्र॒वत॑मास॒साद॑ ब॒हुभ्यः॒ पन्था॑मनुपस्पशा॒नः।  
-यो॒३॒॑स्येशे॑ द्वि॒पदो॒ यश्चतु॑ष्पद॒स्तस्मै॑ य॒माय॒ नमो॑ अस्तु मृ॒त्यवे॑ ॥
+यः᳓ प्रथमः᳓ प्रव᳓तम् आससा᳓द बहु᳓भ्यः प᳓न्थाम् अनुपस्पशानः᳓ ।  
+यो᳓ ऽस्ये᳓शे द्विप᳓दो य᳓श् च᳓तुष्पदस् त᳓स्मै यमा᳓य न᳓मो अस्तु मृत्य᳓वे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -41,16 +41,16 @@ Translated: Henry, 41, 117; Griffith, i. 379.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/106_amRtatvam/01_yadasmRti_chakRma.md">
-<details open><summary><h3>०१ यदस्मृति चकृम ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदस्मृति चकृम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. If (*yát*) in forgetfulness we have done aught, O Agni, have  
 offended, O Jātavedas, in our behavior (*cáraṇa*), from that do thou  
 protect us, O forethoughtful one; unto beauty be there immortality for  
 us \[thy\] companions.
 
-##### Notes
+###### Notes
 The sense of the last pāda is obscure and doubtful. The comm. takes  
 *śubhé* as loc. = *śobhane sān̄ge karmaṇi*. Ppp. reads *tasmāt* for  
 *tatas* in **c**, and *śukhe* in **d**. The second half-verse is more  
@@ -62,10 +62,10 @@ irregular than the Anukr. admits.
 Each thoughtless ill that we have done, O Agni, all error in our conduct, Jatavedas! Therefrom do thou, O sapient God, preserve us. May we thy friends, for bliss, have life eternal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदस्मृ॑ति चकृ॒म किं चि॑दग्न उपारि॒म चर॑णे जातवेदः।  
-ततः॑ पाहि॒ त्वं नः॑ प्रचेतः शु॒भे सखि॑भ्यो अमृत॒त्वम॑स्तु नः ॥
+य᳓द् अ᳓स्मृति चकृम᳓ किं᳓ चिद् अग्न उपारिम᳓ च᳓रणे जातवेदः ।  
+त᳓तः पाहि त्वं᳓ नः प्रचेतः शुभे᳓ स᳓खिभ्यो अमृतत्व᳓म् अस्तु नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

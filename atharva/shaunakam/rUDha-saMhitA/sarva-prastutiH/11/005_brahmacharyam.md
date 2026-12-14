@@ -46,15 +46,15 @@ A glorification of the Brahmachgri or religious student
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/01_brahmachArIShNaMshcharati_rodasI.md">
-<details open><summary><h3>०१ ब्रह्मचारीष्णंश्चरति रोदसी ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ब्रह्मचारीष्णंश्चरति रोदसी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The Vedic student goes on setting in motion (*iṣ*) both firmaments;  
 in him the gods become like-minded; he maintains earth and heaven; he  
 fills his teacher with fervor (*tápas*).
 
-##### Notes
+###### Notes
 Ppp. has *yasmin* for *tasmin* in **b**; it rectifies the meter of **c**  
 by reading at the end *dyām utā ’mūm;* it combines *sā ”cāryam*, and  
 ends the verse with *bibharti*. The comm. explains *piparti* with  
@@ -66,10 +66,10 @@ ends the verse with *bibharti*. The comm. explains *piparti* with
 Stirring both worlds the Brahmachari moveth: in him the deities are all one-minded. He hath established firmly earth and heaven: he satisfies his Master with his Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्रह्मचा॒रीष्णंश्च॑रति॒ रोद॑सी उ॒भे तस्मि॑न्दे॒वाः संम॑नसो भवन्ति।  
-स दा॑धार पृथि॒वीं दिवं॑ च॒ स आ॑चा॒र्यं१॒॑ तप॑सा पिपर्ति ॥
+ब्रह्मचारी᳓ष्णं᳓श् चरति रो᳓दसी उभे᳓ त᳓स्मिन् देवाः᳓ सं᳓मनसो भवन्ति ।  
+स᳓ दाधार पृथिवीं᳓ दि᳓वं च स᳓ आचार्यं᳙ त᳓पसा पिपर्ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -171,15 +171,15 @@ Stirring both worlds the Brahmachari moveth: in him the deities are all one-mind
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/02_brahmachAriNaM_pitaro.md">
-<details open><summary><h3>०२ ब्रह्मचारिणं पितरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ब्रह्मचारिणं पितरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The Fathers, the god-folk, all the gods individually assemble after  
 the Vedic student; the Gandharvas went after him, thirty-three, three  
 hundred, six thousand; he fills all the gods with fervor.
 
-##### Notes
+###### Notes
 Ppp. puts the verse after 3, and reads, after *pitaras* in **a**,  
 *manuṣyā devajanā gandharvā ’nusaṁyantu sarve: trayastriṅśataṁ triśataṁ  
 ṣaṭsahasrān sarvān sa devāṅs tapasā bibharti*. None of the mss., nor  
@@ -191,10 +191,10 @@ either edition, reads *ṣaṭtsahasrāḥ*, as required by Prāt. ii. 8.
 After the Brahmachari go the Fathers, the heavenly hosts, all Gods in separate order. After him too have the Gandharvas followed, thirty and three, three hundred, and six thousand. He satisfies all Gods with his devotion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒रिणं॑ पि॒तरो॑ देवज॒नाः पृथ॑ग्दे॒वा अ॑नु॒संय॑न्ति॒ सर्वे॑।  
-ग॑न्ध॒र्वा ए॑न॒मन्वा॑य॒न्त्रय॑स्त्रिंशत्त्रिश॒ताः ष॑ट्सह॒स्राः सर्वा॒न्त्स दे॒वांस्तप॑सा पिपर्ति ॥
+ब्रह्मचारि᳓णं पित᳓रो देवजनाः᳓ पृ᳓थग् देवा᳓ अनुसं᳓यन्ति स᳓र्वे ।  
+गन्धर्वा᳓ एनम् अ᳓न्व् आयन् त्र᳓यस्त्रिंशत् त्रिशताः᳓ षट्सहस्राः᳓ स᳓र्वान्त् स᳓ देवां᳓स् त᳓पसा पिपर्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -264,15 +264,15 @@ After the Brahmachari go the Fathers, the heavenly hosts, all Gods in separate o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/03_AchArya_upanayamAno.md">
-<details open><summary><h3>०३ आचार्य उपनयमानो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ आचार्य उपनयमानो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The teacher, taking \[him\] in charge (*upa-nī*), makes the Vedic  
 student an embryo within; he bears him in his belly three nights; the  
 gods gather unto him to see him when born.
 
-##### Notes
+###### Notes
 *Upa-nī* probably already a technical term for 'receive as pupil,  
 initiate.' ⌊Prescribed in the schol. to Kāuś. 55. 18, as noted above.⌋  
 ⌊The first line seems to be prose: see at end of Anukr.-extracts.⌋
@@ -283,10 +283,10 @@ initiate.' ⌊Prescribed in the schol. to Kāuś. 55. 18, as noted above.⌋
 The Master, welcoming his new disciple, into his bowels takes the Brahmachari. Three nights he holds and bears him in this belly. When he is born, the Gods convene to see him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्य᳡ उप॒नय॑मानो ब्रह्मचा॒रिणं॑ कृणुते॒ गर्भ॑म॒न्तः।  
-तं रात्री॑स्ति॒स्र उ॒दरे॑ बिभर्ति॒ तं जा॒तं द्रष्टु॑मभि॒संय॑न्ति दे॒वाः ॥
+आचार्य᳙ उपन᳓यमानो ब्रह्मचारि᳓णं कृणुते ग᳓र्भम् अन्तः᳓ ।  
+त᳓म् रा᳓त्रीस् तिस्र᳓ उद᳓रे बिभर्ति तं᳓ जातं᳓ द्र᳓ष्टुम् अभिसं᳓यन्ति देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -353,15 +353,15 @@ The Master, welcoming his new disciple, into his bowels takes the Brahmachari. T
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/04_iyaM_samitpRthivI.md">
-<details open><summary><h3>०४ इयं समित्पृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इयं समित्पृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. This piece of fuel \[is\] earth, sky the second; also the atmosphere  
 he fills with fuel; the Vedic student fills the worlds with fuel,  
 girdle, toil, fervor.
 
-##### Notes
+###### Notes
   
   
   
@@ -376,10 +376,10 @@ time⌋ *bibharti*. ⌊We have the converse variant at xiii. 1. 1.⌋
 This log is earth, the second log is heaven: he fills the air's mid region with the fuel. With fuel, with his zone the Brahmachari contents the worlds, with labour and with Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यं स॒मित्पृ॑थि॒वी द्यौर्द्वि॒तीयो॒तान्तरि॑क्षं स॒मिधा॑ पृणाति।  
-ब्र॑ह्मचा॒री स॒मिधा॒ मेख॑लया॒ श्रमे॑ण लो॒कांस्तप॑सा पिपर्ति ॥
+इयं᳓ समि᳓त् पृथिवी᳓ द्यौ᳓र् द्विती᳓योता᳓न्त᳓रिक्षं समि᳓धा पृणाति ।  
+ब्रह्मचारी᳓ समि᳓धा मे᳓खलया श्र᳓मेण लोकां᳓स् त᳓पसा पिपर्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -446,16 +446,16 @@ This log is earth, the second log is heaven: he fills the air's mid region with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/05_pUrvo_jAto.md">
-<details open><summary><h3>०५ पूर्वो जातो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पूर्वो जातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Prior born of the *bráhman*, the Vedic student, clothing himself with  
 heat (*gharmá*), stood up with fervor; from him \[was\] born the  
 *brā́hmaṇa*, the chief *bráhman*, and all the gods, together with  
 immortality (*amṛ́ta*).
 
-##### Notes
+###### Notes
 Ppp. reads *tapaso ‘dhi tiṣṭhat* at end of **b**. Of a the meaning may  
 probably be 'was born before the *bráhman*' (so the translators).
 </details>
@@ -465,10 +465,10 @@ probably be 'was born before the *bráhman*' (so the translators).
 The Brahmachari, earlier born than Brahma, sprang up through Fervour, robed in hot libation. From him sprang heavenly lore, the highest Brahma, and all the Gods, with life that lasts for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूर्वो॑ जा॒तो ब्रह्म॑णो ब्रह्मचा॒री घ॒र्मं वसा॑न॒स्तप॒सोद॑तिष्ठत्।  
-तस्मा॑ज्जा॒तं ब्राह्म॑णं॒ ब्रह्म॑ ज्ये॒ष्ठं दे॒वाश्च॒ सर्वे॑ अ॒मृते॑न सा॒कम् ॥
+पू᳓र्वो जातो᳓ ब्र᳓ह्मणो ब्रह्मचारी᳓ घर्मं᳓ व᳓सानस् त᳓पसो᳓द् अतिष्ठत् ।  
+त᳓स्माज् जातं᳓ ब्रा᳓ह्मणं ब्र᳓ह्म ज्येष्ठं᳓ देवा᳓श् च स᳓र्वे अमृ᳓तेन साक᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -571,16 +571,16 @@ The Brahmachari, earlier born than Brahma, sprang up through Fervour, robed in h
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/06_brahmachAryeti_samidhA.md">
-<details open><summary><h3>०६ ब्रह्मचार्येति समिधा ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ ब्रह्मचार्येति समिधा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The Vedic student goes kindled with fuel, clothing himself in the  
 black-antelope-skin, consecrated, long-bearded; he goes at once from the  
 eastern to the northern ocean, having grasped the worlds, again and  
 again violently shaping (? *ācarikṛ*) \[them\].
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *kārṣṇiṁ*, and in **c** *sadyet pūrvād*. The comm.  
 has in **d** *saṁgṛhya;* he explains *muhur ācarikrat* by *atyartham  
 ābhimukhyena karoti*. ⌊'Northern ocean': cf. note to xi. 2. 25.⌋
@@ -591,10 +591,10 @@ has in **d** *saṁgṛhya;* he explains *muhur ācarikrat* by *atyartham
 Lighted by fuel goes the Brahmachari, clad in black-buck skin, consecrate, long-bearded. Swiftly he goes from east to northern ocean, grasping the worlds, oft bringing them anear him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒र्ये᳡ति स॒मिधा॒ समि॑द्धः॒ कार्ष्णं॒ वसा॑नो दीक्षि॒तो दी॒र्घश्म॑श्रुः।  
-स स॒द्य ए॑ति॒ पूर्व॑स्मा॒दुत्त॑रं समु॒द्रं लो॒कान्त्सं॒गृभ्य॒ मुहु॑रा॒चरि॑क्रत् ॥
+ब्रह्मचार्य् ए᳙ति समि᳓धा स᳓मिद्धः का᳓र्ष्णं व᳓सानो दीक्षितो᳓ दीर्घ᳓श्मश्रुः ।  
+स᳓ सद्य᳓ एति पू᳓र्वस्माद् उ᳓त्तरं समुद्रं᳓ लोका᳓न्त् सम्गृ᳓भ्य मु᳓हुर् आच᳓रिक्रत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -613,7 +613,7 @@ Lighted by fuel goes the Brahmachari, clad in black-buck skin, consecrate, long-
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - ब्रह्म-चारी᳓ (समासस्य पा॰ ६.१.२२३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - सम्-इ᳓धा
 - स᳓म्-इध्दः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - का᳓र्ष्णम्
@@ -622,7 +622,7 @@ Lighted by fuel goes the Brahmachari, clad in black-buck skin, consecrate, long-
 - दीर्घ᳓-श्मश्रुः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - सः᳓
 - सद्यः᳓
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - पू᳓र्वस्मात् (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
 - उ᳓त्तरम् (तरप् पित् अनुदात्तः पा॰ ३.१.४)
 - समुद्र᳓म्
@@ -693,16 +693,16 @@ Lighted by fuel goes the Brahmachari, clad in black-buck skin, consecrate, long-
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/07_brahmachArI_janayanbrahmApo.md">
-<details open><summary><h3>०७ ब्रह्मचारी जनयन्ब्रह्मापो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ ब्रह्मचारी जनयन्ब्रह्मापो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The Vedic student, generating the *bráhman*, the waters, the world,  
 Prajāpati, the most exalted one, the virāj, having become an embryo in  
 the womb of immortality; having become Indra, he has shattered (*tṛh*)  
 the Asuras.
 
-##### Notes
+###### Notes
 Ppp. reads in **d** *amṛtān* instead of *asurān*. More than half of  
 SPP's authorities read *bhūtvā amṛt-* uncombined in **c**.
 </details>
@@ -712,10 +712,10 @@ SPP's authorities read *bhūtvā amṛt-* uncombined in **c**.
 The Brahmachari, fathering Prayer, world, Waters, Viraj, Praja- pati, and Parameshthin, Lay as a germ within the Immortal's bosom, then became Indra and destroyed the demons.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒री ज॒नय॒न्ब्रह्मा॒पो लो॒कं प्र॒जाप॑तिं परमे॒ष्ठिनं॑ वि॒राज॑म्।  
-गर्भो॑ भू॒त्वामृत॑स्य॒ योना॒विन्द्रो॑ ह भू॒त्वासु॑रांस्ततर्ह ॥
+ब्रह्मचारी᳓ जन᳓यन् ब्र᳓ह्मापो᳓ लोकं᳓ प्रजा᳓पतिं परमेष्ठि᳓नम् विरा᳓जम् ।  
+ग᳓र्भो भूत्वा᳓मृ᳓तस्य यो᳓नाव् इ᳓न्द्रो ह भूत्वा᳓सुरांस् ततर्ह ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -813,15 +813,15 @@ The Brahmachari, fathering Prayer, world, Waters, Viraj, Praja- pati, and Parame
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/08_AchAryastataxa_nabhasI.md">
-<details open><summary><h3>०८ आचार्यस्ततक्ष नभसी ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आचार्यस्ततक्ष नभसी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. The teacher fabricated both these envelops (*nábhas*), the wide,  
 profound, \[namely\] earth and sky; them the Vedic student defends by  
 fervor; in him the gods become like-minded.
 
-##### Notes
+###### Notes
 The last pāda is identical with 1 **b** above. Ppp. is more original,  
 reading for **c, d**: *tāu brahmacārī tapasā ’bhi rakṣati tayor devās  
 sadamādam madanti;* it also omits *ime* in **a**; and it puts the verse  
@@ -834,10 +834,10 @@ after our vs. 9. The comm. ⌊and two of SPP's authorities⌋ read *tam* for
 The Master fashioned both these cloudy regions, profound and spacious pair, the earth and heaven. The Brahmachari guards them with his Fervour. In him the deities are all one-minded.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्य᳡स्ततक्ष॒ नभ॑सी उ॒भे इ॒मे उ॒र्वी ग॑म्भी॒रे पृ॑थि॒वीं दिवं॑ च।  
-ते र॑क्षति॒ तप॑सा ब्रह्मचा॒री तस्मि॑न्दे॒वाः संम॑नसो भवन्ति ॥
+आचार्य᳙स् ततक्ष न᳓भसी उभे᳓ इमे᳓ उर्वी᳓ गम्भीरे᳓ पृथिवीं᳓ दि᳓वं च ।  
+ते᳓ रक्षति त᳓पसा ब्रह्मचारी᳓ त᳓स्मिन् देवाः᳓ सं᳓मनसो भवन्ति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -906,15 +906,15 @@ The Master fashioned both these cloudy regions, profound and spacious pair, the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/09_imAM_bhUmim.md">
-<details open><summary><h3>०९ इमां भूमिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ इमां भूमिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. This broad (*pṛthivī́*) earth, and the sky, the Vedic student first  
 brought \[as\] alms (*bhikṣā́*); having made them \[both\] fuel, he  
 worships; in them are set (*ā́rpita*) all beings.
 
-##### Notes
+###### Notes
 Ppp. omits the meter-disturbing *ā́* in **b**, and reads for **c**, *te  
 brahma kṛtvā samidhā upāsata*. 'Worships': i.e., as the comm. explains,  
 'tends the fire with them.'
@@ -925,10 +925,10 @@ brahma kṛtvā samidhā upāsata*. 'Worships': i.e., as the comm. explains,
 The Brahmachari first of all brought hither this ample earth as alms, and heaven above it. He makes these twain two fuel-logs, and worships, On these sup- ported rest all living creatures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मां भूमिं॑ पृथि॒वीं ब्र॑ह्मचा॒री भि॒क्षामा ज॑भार प्रथ॒मो दिवं॑ च।  
-ते कृ॒त्वा स॒मिधा॒वुपा॑स्ते॒ तयो॒रार्पि॑ता॒ भुव॑नानि॒ विश्वा॑ ॥
+इमां᳓ भू᳓मिं पृथिवीं᳓ ब्रह्मचारी᳓ भिक्षा᳓म् आ᳓ जभार प्रथमो᳓ दि᳓वं च ।  
+ते᳓ कृत्वा᳓ समि᳓धाव् उ᳓पास्ते त᳓योर् आ᳓र्पिता भु᳓वनानि वि᳓श्वा ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1031,16 +1031,16 @@ The Brahmachari first of all brought hither this ample earth as alms, and heaven
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/10_arvAganyaH_paro.md">
-<details open><summary><h3>१० अर्वागन्यः परो ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अर्वागन्यः परो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. The one this side, the other beyond, the back of the sky, in secret  
 \[are\] deposited ⌊*ni-dhā*⌋ the two treasures (*nidhí*) of the  
 *brā́hmaṇa;* them the Vedic student defends by fervor; the whole of that  
 he, knowing, makes *bráhman* for himself.
 
-##### Notes
+###### Notes
 The construction and sense of the last pāda are very doubtful. For  
 **c**, Ppp. has its version of our 8 **c** over again: *tāu brahmacārī  
 tapasā ’bhi rakṣati;* it also combines *parā ’nyo* in **a**. ⌊To bring  
@@ -1052,10 +1052,10 @@ out the play of the original, one might render *nidhī́* by 'deposits.'⌋
 Both treasuries of sacred lore lie hidden, one hitherward, beyond heaven's ridge the other. The Brahmachari with his Fervour guards them. He makes this all his own as knowing Brahma.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाग॒न्यः प॒रो अ॒न्यो दि॒वस्पृ॒ष्ठाद्गुहा॑ नि॒धी निहि॑तौ॒ ब्राह्म॑णस्य।  
-तौ र॑क्षति॒ तप॑सा ब्रह्मचा॒री तत्केव॑लं कृणुते॒ ब्रह्म॑ वि॒द्वान् ॥
+अर्वा᳓ग् अन्यः᳓ परो᳓ अन्यो᳓ दिव᳓स् पृष्ठा᳓द् गु᳓हा निधी᳓ नि᳓हितौ ब्रा᳓ह्मणस्य ।  
+तौ᳓ रक्षति त᳓पसा ब्रह्मचारी᳓ त᳓त् के᳓वलं कृणुते ब्र᳓ह्म विद्वा᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1126,15 +1126,15 @@ Both treasuries of sacred lore lie hidden, one hitherward, beyond heaven's ridge
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/11_arvAganya_ito.md">
-<details open><summary><h3>११ अर्वागन्य इतो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ अर्वागन्य इतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. The one this side, the other hence, from earth, the two fires come  
 together between these two envelops; upon them are set (*śri*) the firm  
 rays; these the Vedic student stands upon by fervor.
 
-##### Notes
+###### Notes
 For our obscure first pāda Ppp. substitutes a more translatable version:  
 *arvāg anyo divas pṛṣṭhād ito ‘nyaṣ pṛthivyāḥ;* and it reads *ati* for  
 *‘dhi* in **c**; and the comm. has also *ati*, combining it with the  
@@ -1147,10 +1147,10 @@ see "Corrections") for *tān* in **d**.⌋
 Hitherward one, hence from the earth the other, two Agnis meet between these cloudy regions. Close to these two firm rays of light are clinging. The Brahma- chari enters them through Fervour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाग॒न्य इ॒तो अ॒न्यः पृ॑थि॒व्या अ॒ग्नी स॒मेतो॒ नभ॑सी अन्त॒रेमे।  
-तयोः॑ श्रयन्ते र॒श्मयोऽधि॑ दृ॒ढास्ताना ति॑ष्ठति॒ तप॑सा ब्रह्मचा॒री ॥
+अर्वा᳓ग् अन्य᳓ इतो᳓ अन्यः᳓ पृथिव्या᳓ अग्नी᳓ समे᳓तो न᳓भसी अन्तरे᳓मे᳓ ।  
+त᳓योः श्रयन्ते रश्म᳓यो᳓ ऽधि दृढा᳓स् ता᳓न् आ᳓ तिष्ठति त᳓पसा ब्रह्मचारी᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1258,16 +1258,16 @@ Hitherward one, hence from the earth the other, two Agnis meet between these clo
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/12_abhikrandanstanayannaruNaH_shitingo.md">
-<details open><summary><h3>१२ अभिक्रन्दन्स्तनयन्नरुणः शितिङ्गो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ अभिक्रन्दन्स्तनयन्नरुणः शितिङ्गो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Roaring on, thundering, the ruddy white-goer has introduced (?  
 *anu-bhṛ*) in the earth a great virile member; the Vedic student pours  
 seed upon the surface (*sā́nu*), on the earth; by that live the four  
 directions.
 
-##### Notes
+###### Notes
 Extremely obscure, and there are no valuable variants. Ppp. has at the  
 beginning *abhikrandann iruṇac chatin̄go;* the comm. reads *varuṇaḥ  
 śyatin̄go*, explaining the latter word by *śyetavarṇaṁ jalapūrṇam megham  
@@ -1286,10 +1286,10 @@ it, pādas **b, c, d** are good *triṣṭubhs*.
 Thundering, shouting, ruddy-hued, and pallid, he bears along the earth great manly vigour. Down on the ridge of earth the Brahmachari pours seed, and this gives life to heaven's four regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भि॒क्रन्द॑न्स्त॒नय॑न्नरु॒णः शि॑ति॒ङ्गो बृ॒हच्छेपोऽनु॒ भूमौ॑ जभार।  
-ब्र॑ह्मचा॒री सि॑ञ्चति॒ सानौ॒ रेतः॑ पृथि॒व्यां तेन॑ जीवन्ति प्र॒दिश॒श्चत॑स्रः ॥
+अभिक्र᳓न्दन् स्तन᳓यन्न् अरुणः᳓ शितिङ्गो᳓ बृह᳓च् छे᳓पो᳓ ऽनु भू᳓मौ जभार ।  
+ब्रह्मचारी᳓ सिञ्चति सा᳓नौ रे᳓तः पृथिव्यां᳓ ते᳓न जीवन्ति प्रदि᳓शश् च᳓तस्रः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1390,15 +1390,15 @@ Thundering, shouting, ruddy-hued, and pallid, he bears along the earth great man
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/13_agnau_sUrye.md">
-<details open><summary><h3>१३ अग्नौ सूर्ये ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ अग्नौ सूर्ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. In the fire, in the sun, in the moon, in Mātariśvan, in the waters,  
 the Vedic student puts fuel; their gleams (*arcís*) go about separately  
 in the cloud; their sacrificial butter (*ā́jya*) is man, rain, waters.
 
-##### Notes
+###### Notes
 Ludwig conjectures "*purīṣam* fog" in **d** for puruṣas. Ppp. is too  
 corrupt in **c, d** to be of service. 'Their' in **c, d** is *tā́sām*  
 fem., apparently relating to *samidhas* 'sticks of fuel,' though we had  
@@ -1412,10 +1412,10 @@ meter-disturbing⌋ *apsu* ' waters ') was feminine—which is possible.
 The Brahmachari stores with fuel Waters, and Fire, and Sun, and Moon, and Matarisvan. The Water's lights move separate in the rain-cloud, Man, rain, and water are their molten butter.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नौ सूर्ये॑ च॒न्द्रम॑सि मात॒रिश्व॑न्ब्रह्मचा॒र्य१॒॑प्सु स॒मिध॒मा द॑धाति।  
-तासा॑म॒र्चींषि॒ पृथ॑ग॒भ्रे च॑रन्ति॒ तासा॒माज्यं॒ पुरु॑षो व॒र्षमापः॑ ॥
+अग्नौ᳓ सू᳓र्ये चन्द्र᳓मसि मातरि᳓श्वन् ब्रह्मचार्य् अ᳙प्सु᳓ समि᳓धम् आ᳓ दधाति ।  
+ता᳓साम् अर्ची᳓षि पृ᳓थग् अभ्रे᳓ चरन्ति ता᳓साम् आ᳓ज्यं पु᳓रुषो वर्ष᳓म् आ᳓पः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1518,15 +1518,15 @@ The Brahmachari stores with fuel Waters, and Fire, and Sun, and Moon, and Matari
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/14_AchAryo_mRtyurvaruNaH.md">
-<details open><summary><h3>१४ आचार्यो मृत्युर्वरुणः ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ आचार्यो मृत्युर्वरुणः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. The teacher \[was\] death, Varuṇa, Soma, the herbs, milk; the  
 thunder-clouds were warriors; by them \[was\] this heaven (*svàr*)  
 brought.
 
-##### Notes
+###### Notes
 This verse stands in Ppp. before our vs. 13; it reads at the beginning  
 *parjanyas* instead of *ācāryas*, reads in **c** *jīmūtā ”saṅ*, and in  
 **d** *svar ābharam*. The comm., in order to put some sense into the  
@@ -1541,10 +1541,10 @@ compares śB. xi. 8. 1².⌋
 The Master is Death, Varuna, Soma, the plants of earth, and milk. The thunder-clouds were men of war. By these this heavenly light was brought.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्यो᳡ मृ॒त्युर्वरु॑णः॒ सोम॒ ओष॑धयः॒ पयः॑।  
-जी॒मूता॑ आस॒न्त्सत्वा॑न॒स्तैरि॒दं स्व१॒॑राभृ॑तम् ॥
+आचार्यो᳙ मृत्यु᳓र् व᳓रुणः सो᳓मो ओ᳓षधयः प᳓यः ।  
+जीभू᳓ता आसन्त् स᳓त्वानस् तै᳓र् इदं᳓ स्व᳙र् आ᳓भृतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1636,15 +1636,15 @@ The Master is Death, Varuna, Soma, the plants of earth, and milk. The thunder-cl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/15_amA_ghRtam.md">
-<details open><summary><h3>१५ अमा घृतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ अमा घृतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. Varuṇa, having become teacher, makes his own (? *amā́*) the entire  
 ghee; whatever he sought of Prajāpati, that the Vedic student furnished,  
 a friend (*mitrá*) from his own self.
 
-##### Notes
+###### Notes
 The translation implies *svā́t* as the proper *pada*-reading in **d**,  
 and the comm. also understands this; but all the *pada*-mss. read  
 *svā́n*, as if accus. pl. The end of this verse and the beginning of the  
@@ -1660,10 +1660,10 @@ Ludwig understands *mitrás* as signifying the god Mitra.
 Varuna, made a Master, takes at home the butter to himself. Whatever with Prajapati he sought, the Brahmachari gave like Mitra from his loftiest soul.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मा घृ॒तं कृ॑णुते॒ केव॑लमाचा॒र्यो᳡ भू॒त्वा वरु॑णो॒ यद्य॒दैच्छ॑त्प्र॒जाप॑तौ।  
-तद्ब्र॑ह्मचा॒री प्राय॑च्छ॒त्स्वान्मि॒त्रो अध्या॒त्मनः॑ ॥
+अमा᳓ घृतं᳓ कृणुते के᳓वलम् आचार्यो᳙ भूत्वा᳓ व᳓रुणो य᳓द्यद् ऐ᳓छत् प्रजा᳓पतौ ।  
+त᳓द् ब्रह्मचारी᳓ प्रा᳓यछत् स्वा᳓न् मित्रो᳓ अ᳓ध्य् आत्म᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1732,15 +1732,15 @@ Varuna, made a Master, takes at home the butter to himself. Whatever with Prajap
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/16_AchAryo_brahmachArI.md">
-<details open><summary><h3>१६ आचार्यो ब्रह्मचारी ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ आचार्यो ब्रह्मचारी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. The teacher \[is\] the Vedic student; the Vedic student \[is\]  
 Prajāpati; Prajāpati bears rule (*vi-rāj*); the *virā́j* became the  
 controlling Indra.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1748,10 +1748,10 @@ controlling Indra.
 The pupil is the Master, yea, the pupil is Prajapati. Prajapati shines bright; the bright Viraj grew potent Indra's self.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑चा॒र्यो᳡ ब्रह्मचा॒री ब्र॑ह्मचा॒री प्र॒जाप॑तिः।  
-प्र॒जाप॑ति॒र्वि रा॑जति वि॒राडिन्द्रो॑ऽभवद्व॒शी ॥
+आचार्यो᳙ ब्रह्मचारी᳓ ब्रह्मचरी᳓ प्रजा᳓पतिः ।  
+प्रजा᳓पतिर् वि᳓ राजति विरा᳓ड् इ᳓न्द्रो ऽभवद् वशी᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1813,14 +1813,14 @@ The pupil is the Master, yea, the pupil is Prajapati. Prajapati shines bright; t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/17_brahmacharyeNa_tapasA.md">
-<details open><summary><h3>१७ ब्रह्मचर्येण तपसा ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ ब्रह्मचर्येण तपसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. By Vedic-studentship, by fervor, a king defends his kingdom; a  
 teacher by Vedic-studentship (*brahmacárya*) seeks a Vedic student.
 
-##### Notes
+###### Notes
 Ppp. reads *rakṣate* in **b**, and *ichati* in **d**.
 </details>
 
@@ -1829,10 +1829,10 @@ Ppp. reads *rakṣate* in **b**, and *ichati* in **d**.
 By Fervour and by self-restraint the King protects the realm he rules. By self-restraint the Master seeks a Brahmachari to instruct.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒चर्ये॑ण॒ तप॑सा॒ राजा॑ रा॒ष्ट्रं वि र॑क्षति।  
-आ॑चा॒र्यो᳡ ब्रह्म॒चर्ये॑ण ब्रह्मचा॒रिण॑मिच्छते ॥
+ब्रह्मच᳓र्येण त᳓पसा रा᳓जा राष्ट्रं᳓ वि᳓ रक्षति ।  
+आचार्यो᳙ ब्रह्मच᳓र्येण ब्रह्मचारि᳓णम् इछते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1910,21 +1910,21 @@ By Fervour and by self-restraint the King protects the realm he rules. By self-r
 
 ## १८ ब्रह्मचर्येण कन्या
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/005_brahmacharyam/18_brahmacharyeNa_kanyA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ब्रह्मच᳓र्येण कन्या यु᳓वानं विन्दते प᳓तिम्।  
+ब्रह्मच᳓र्येण कन्या᳙ यु᳓वानं विन्दते प᳓तिम्।  
 अनड्वा᳓न्ब्रह्मच᳓र्येणा᳓श्वो घासं᳓ जिगीर्षति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/18_brahmacharyeNa_kanyA.md">
-<details open><summary><h3>१८ ब्रह्मचर्येण कन्या ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ ब्रह्मचर्येण कन्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. By Vedic-studentship a girl wins (*vid*) a young husband; by  
 Vedic-studentship a draft-ox, a horse strives to gain (*ji*) food.
 
-##### Notes
+###### Notes
 Instead of *jigīṣati* at the end, SPP. reads *jigīrṣati* 'strives to  
 swallow,' finding it in the comm., and in less than a quarter (four out  
 of seventeen) of his authorities; none of ours give it, so far as noted.  
@@ -1940,10 +1940,10 @@ to *brahmacarya:* see Deussen, p. 281, p. 278.⌋
 By self-restraint a maiden finds a youth to be her wedded lord. By self-restraint the ox and horse seek to win fodder for them- selves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒चर्ये॑ण क॒न्या॒ युवा॑नं विन्दते॒ पति॑म्।  
-अ॑न॒ड्वान्ब्र॑ह्म॒चर्ये॒णाश्वो॑ घा॒सं जि॑गीर्षति ॥
+ब्रह्मच᳓र्येण कन्या᳙ यु᳓वानम् विन्दते प᳓तिम् ।  
+अनड्वा᳓न् ब्रह्मच᳓र्येणा᳓श्वो घासं᳓ जिगीर्षति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2004,14 +2004,14 @@ By self-restraint a maiden finds a youth to be her wedded lord. By self-restrain
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/19_brahmacharyeNa_tapasA.md">
-<details open><summary><h3>१९ ब्रह्मचर्येण तपसा ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ ब्रह्मचर्येण तपसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. By Vedic-studentship, by fervor, the gods smote away death; Indra by  
 Vedic-studentship brought heaven (*svàr*) for the gods.
 
-##### Notes
+###### Notes
 Ppp. reads *apā ’jayan* at end of **b** ⌊and *amṛtaṁ* for *devebhyaḥ* in  
 **d**⌋.
 </details>
@@ -2021,10 +2021,10 @@ Ppp. reads *apā ’jayan* at end of **b** ⌊and *amṛtaṁ* for *devebhyaḥ*
 By Fervour and by self-restraint the Gods draye Death away from them, And Indra brought by self-restraint heaven's lustre to the deities.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्म॒चर्ये॑ण॒ तप॑सा दे॒वा मृ॒त्युमपा॑घ्नत।  
-इन्द्रो॑ ह ब्रह्म॒चर्ये॑ण दे॒वेभ्यः॒ स्व१॒॑राभ॑रत् ॥
+ब्रह्मच᳓र्येण त᳓पसा देवा᳓ मृत्यु᳓म् अ᳓पाघ्नत ।  
+इ᳓न्द्रो ह ब्रह्मच᳓र्येण देवे᳓भ्यः स्व᳙र् आ᳓भरत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2088,14 +2088,14 @@ By Fervour and by self-restraint the Gods draye Death away from them, And Indra 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/20_oShadhayo_bhUtabhavyamahorAtre.md">
-<details open><summary><h3>२० ओषधयो भूतभव्यमहोरात्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>२० ओषधयो भूतभव्यमहोरात्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The herbs, past and future, day and night, the forest tree, the year  
 together with the seasons—they are born of the Vedic student.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. chance to agree in **c** in reading *sahá  
 rtúbhis*, which SPP. accordingly gives in his text. Ppp. also has it;  
 and further *bhūtābhavyam* in **a**, and *brahmacāriṇā* at the end.
@@ -2106,10 +2106,10 @@ and further *bhūtābhavyam* in **a**, and *brahmacāriṇā* at the end.
 The plants, what is and what shall be, day, night, the tall tree of the wood, The year with seasons of the year, all from the Brahmachari sprang.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओष॑धयो भूतभ॒व्यम॑होरा॒त्रे वन॒स्पतिः॑।  
-सं॑वत्स॒रः स॒हर्तुभि॒स्ते जा॒ता ब्र॑ह्मचा॒रिणः॑ ॥
+ओ᳓षधयो भूतभव्य᳓म् अहोरात्रे᳓ व᳓नस्प᳓तिः ।  
+संवत्सरः᳓ सह᳓ र्तु᳓भिस् ते᳓ जाता᳓ ब्रह्मचारि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2195,15 +2195,15 @@ The plants, what is and what shall be, day, night, the tall tree of the wood, Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/21_pArthivA_divyAH.md">
-<details open><summary><h3>२१ पार्थिवा दिव्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ पार्थिवा दिव्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. The earthly, the heavenly cattle, they of the forest, and they that  
 are of the village, the wingless and they that are winged—they are born  
 of the Vedic student.
 
-##### Notes
+###### Notes
 Ppp. again reads at the end *-cāriṇā*. ⌊For *paśavas*, cf. xi. 2. 24  
 note.⌋
 </details>
@@ -2213,10 +2213,10 @@ note.⌋
 All creatures of the earth and heaven, tame animals and sylvan beasts, Winged and wingless creatures, from the Brahmachari sprang to life,
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पार्थि॑वा दि॒व्याः प॒शव॑ आर॒ण्या ग्रा॒म्याश्च॒ ये।  
-अ॑प॒क्षाः प॒क्षिण॑श्च॒ ये ते जा॒ता ब्र॑ह्मचा॒रिणः॑ ॥
+पा᳓र्थिवा दिव्याः᳓ पश᳓व आरण्या᳓ ग्राम्या᳓श् च ये᳓ ।  
+अपक्षाः᳓ पक्षि᳓णश् च ये᳓ ते᳓ जाता᳓ ब्रह्मचारि᳓णः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2289,15 +2289,15 @@ All creatures of the earth and heaven, tame animals and sylvan beasts, Winged an
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/22_pRthaksarve_prAjApatyAH.md">
-<details open><summary><h3>२२ पृथक्सर्वे प्राजापत्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ पृथक्सर्वे प्राजापत्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. Individually do all that are of Prajāpati bear breaths in their  
 bodies (*ātmán*); all these the *bráhman* defends, brought in the Vedic  
 student.
 
-##### Notes
+###### Notes
 Ppp. reads at end of **b** *bibhrate;* one would like to emend to  
 *bíbhratas*. ⌊But cf. Deussen's interpretation, p. 282.⌋ Ppp. also has  
 in **c** *sarvāṅs tān*.
@@ -2308,10 +2308,10 @@ in **c** *sarvāṅs tān*.
 All children of Prajapati have breath distinctly in themselves. The Brahma that is stored within the Brahmachari guards them all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृथ॒क्सर्वे॑ प्राजाप॒त्याः प्रा॒णाना॒त्मसु॑ बिभ्रति।  
-तान्त्सर्वा॒न्ब्रह्म॑ रक्षति ब्रह्मचा॒रिण्याभृ॑तम् ॥
+पृ᳓थक् स᳓र्वे प्राजापत्याः᳓ प्राणा᳓न् आत्म᳓सु बिभ्रति ।  
+ता᳓न्त् स᳓र्वान् ब्र᳓ह्म रक्षति ब्रह्मचारि᳓ण्य् आ᳓भृतम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2400,15 +2400,15 @@ All children of Prajapati have breath distinctly in themselves. The Brahma that 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/23_devAnAmetatpariShUtamanabhyArUDhaM_charati.md">
-<details open><summary><h3>२३ देवानामेतत्परिषूतमनभ्यारूढं चरति ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ देवानामेतत्परिषूतमनभ्यारूढं चरति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. That, sent forth (? *pariṣūtá*) of the gods, not mounted onto, goes  
 about shining; from that \[was\] born the *brā́hmana*, the chief  
 *bráhman*, and all the gods, together with immortality.
 
-##### Notes
+###### Notes
 The translation of the first half-verse is merely mechanical. The second  
 is identical with 5 **c, d**, above. Ppp. puts the verse after our vs.  
 24, reads *puruhūtam* instead of the obscure *pariṣūtam* in **a**, and  
@@ -2423,10 +2423,10 @@ half-verse is given in GB. i. 2. 7. The comm. explains *pariṣūtam* as
 Piled up on high, but never yet ascended, that power of deities is brightly shining. From that sprang heavenly lore, the loftiest Brahma, and all the Gods with, life that lasts for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाना॑मे॒तत्प॑रिषू॒तमन॑भ्यारूढं चरति॒ रोच॑मानम्।  
-तस्मा॑ज्जा॒तं ब्राह्म॑णं॒ ब्रह्म॑ ज्ये॒ष्ठं दे॒वाश्च॒ सर्वे॑ अ॒मृते॑न सा॒कम् ॥
+देवा᳓नाम् एत᳓त् परिषूत᳓म् अ᳓नभ्यारूढं चरति रो᳓चमानम् ।  
+त᳓स्माज् जातं᳓ ब्रा᳓ह्मणं ब्र᳓ह्म ज्येष्ठं᳓ देवा᳓श् च स᳓र्वे अमृ᳓तेन साक᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2493,15 +2493,15 @@ Piled up on high, but never yet ascended, that power of deities is brightly shin
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/24_brahmachArI_brahma.md">
-<details open><summary><h3>२४ ब्रह्मचारी ब्रह्म ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ ब्रह्मचारी ब्रह्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. The Vedic student bears a shining *bráhman;* in that \[are\] woven  
 together all the gods; \[he\] generating breath-and-expiration, then  
 out-breathing (*vyāná*), speech, mind, heart, *bráhman*, wisdom.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *asmin* for *tasmin;* its verse has for second half  
 our 26 **c, d**, and our 24 **c, d** is added at the end of our 23,  
 which, as above noticed, comes second of the two verses; it reads for  
@@ -2515,10 +2515,10 @@ therefore, 24 **a, b**, 26 **c, d**, 23, 24 **c, d**.⌋ The GB. cites
 The Brahmachari wields the radiant Brahma wherein all Gods are woven close together; Creating breath, inhaling and exhaling, voice, mind, and heart, Brahma and holy wisdom.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॑ह्मचा॒री ब्रह्म॒ भ्राज॑द्बिभर्ति॒ तस्मि॑न्दे॒वा अधि॒ विश्वे॑ स॒मोताः॑।  
-प्रा॑णापा॒नौ ज॒नय॒न्नाद्व्या॒नं वाचं॒ मनो॒ हृद॑यं॒ ब्रह्म॑ मे॒धाम् ॥
+ब्रह्मचारी᳓ ब्र᳓ह्म भ्रा᳓जद् बिभर्ति त᳓स्मिन् देवा᳓ अ᳓धि वि᳓श्वे समो᳓ताः ।  
+प्राणापानौ᳓ जन᳓यन्न् आ᳓द् व्यानं᳓ वा᳓चं म᳓नो हृ᳓दयं ब्र᳓ह्म मेधा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2586,14 +2586,14 @@ The Brahmachari wields the radiant Brahma wherein all Gods are woven close toget
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/25_chaxuH_shrotram.md">
-<details open><summary><h3>२५ चक्षुः श्रोत्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ चक्षुः श्रोत्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. Sight, hearing, glory put thou in us; food, seed, blood (*lóhita*),  
 belly.
 
-##### Notes
+###### Notes
 Ppp. begins differently: *vācaṁ śreṣṭhāṁ yaśo ‘smāsu*. ⌊Deussen renders  
 *udáram* by 'Leibessegen.'⌋
 </details>
@@ -2603,9 +2603,9 @@ Ppp. begins differently: *vācaṁ śreṣṭhāṁ yaśo ‘smāsu*. ⌊Deussen
 Bestow on us the power of sight and hearing, glory and food and seed and blood and belly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चक्षुः॒ श्रोत्रं॒ यशो॑ अ॒स्मासु॑ धे॒ह्यन्नं॒ रेतो॒ लोहि॑तमु॒दर॑म् ॥
+च᳓क्षुः श्रो᳓त्रं य᳓शो अस्मा᳓सु धेह्य् अ᳓न्नं रे᳓तो लो᳓हितम् उद᳓रम् ।
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2664,15 +2664,15 @@ Bestow on us the power of sight and hearing, glory and food and seed and blood a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/005_brahmacharyam/26_tAni_kalpad.md">
-<details open><summary><h3>२६ तानि कल्पद् ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ तानि कल्पद् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. Shaping (?) these things, the Vedic student stood performing penance  
 (*tapas tapya-*) on the back of the sea (*salilá*), in the ocean; he,  
 bathed, brown, ruddy (*pin̄galá*), shines much on the earth.
 
-##### Notes
+###### Notes
 The comm. explains 25 and 26 together, as if one verse. The translation  
 implies the emendation, apparently unavoidable, of *kálpat* to *kálpan;*  
 the comm. makes no scruple of glossing it with *kalpayan*.  
@@ -2687,10 +2687,10 @@ the comm. makes no scruple of glossing it with *kalpayan*.
 These, standing on the flood, the Brahmachari formed practising in sea his hot devotion. When he hath bathed, brown, yellow-hued, he shines exceedingly on earth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तानि॒ कल्प॑द् ब्रह्मचा॒री स॑लि॒लस्य॑ पृ॒ष्ठे तपो॑ऽतिष्ठत्त॒प्यमा॑नः समु॒द्रे।  
-स स्ना॒तो ब॒भ्रुः पि॑ङ्ग॒लः पृ॑थि॒व्यां ब॒हु रो॑चते ॥
+ता᳓नि क᳓ल्पन् ब्रह्मचारी᳓ सलिल᳓स्य पृष्ठे᳓ त᳓पो ऽतिष्ठत् तप्य᳓मानः समुद्रे᳓ ।  
+स᳓ स्नातो᳓ बभ्रुः᳓ पिङ्गलः᳓ पृथिव्यां᳓ बहु᳓ रोचते ॥
 </details>
 
 <details><summary>पदपाठः</summary>

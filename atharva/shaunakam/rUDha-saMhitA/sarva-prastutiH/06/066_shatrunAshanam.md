@@ -46,15 +46,15 @@ A charm for the destruction and plunder of enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/01_nirhastaH_shatrurabhidAsannastu.md">
-<details open><summary><h3>०१ निर्हस्तः शत्रुरभिदासन्नस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ निर्हस्तः शत्रुरभिदासन्नस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Handless be the assailing foe—they who come with armies to fight us;  
 make them, O Indra, collide with the great weapon; let their evildoer (?  
 *aghahārá*) run (*drā*), pierced through.
 
-##### Notes
+###### Notes
 The comm. to SV. explains *aghahāra* by *atipratyavara;* ours, by  
 *maraṇalakṣaṇasya duḥkhasya prāpayitā*.
 </details>
@@ -64,10 +64,10 @@ The comm. to SV. explains *aghahāra* by *atipratyavara;* ours, by
 Handless be every foeman who assaileth, they who with missiles come to fight against us! Dash them together with great slaughter, Indra! and let their robber chief run pierced with arrows.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ह॑स्तः॒ शत्रु॑रभि॒दास॑न्नस्तु॒ ये सेना॑भि॒र्युध॑मा॒यन्त्य॒स्मान्।  
-सम॑र्पयेन्द्र मह॒ता व॒धेन॒ द्रात्वे॑षामघहा॒रो विवि॑द्धः ॥
+नि᳓र्हस्तः श᳓त्रुर् अभिदा᳓सन्न् अस्तु ये᳓ से᳓नाभिर् यु᳓धम् आय᳓न्त्य् अस्मा᳓न् ।  
+स᳓म् अर्पयेन्द्र महता᳓ वधे᳓न द्रा᳓त्व् एषाम् अघहारो᳓ वि᳓विद्धः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -171,15 +171,15 @@ Handless be every foeman who assaileth, they who with missiles come to fight aga
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/02_AtanvAnA_AyachChanto-syanto.md">
-<details open><summary><h3>०२ आतन्वाना आयच्छन्तोऽस्यन्तो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आतन्वाना आयच्छन्तोऽस्यन्तो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Ye who run (*dhāv*) stringing \[the bow\], drawing \[the arrow\]  
 (*ā-yam*), hurling—handless are ye, O foes; Indra hath now demolished  
 you.
 
-##### Notes
+###### Notes
   
   
   
@@ -200,10 +200,10 @@ note to vi. 32. 2.⌋ SPP., contrary to his usual practice, retains the
 Ye who run hither bending bows, brandishing swords and cast- ing darts. Handless be ye, O enemies! Let Indra mangle you to-day.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑तन्वा॒ना आ॒यच्छ॒न्तोऽस्य॑न्तो॒ ये च॒ धाव॑थ।  
-निर्ह॑स्ताः शत्रवः स्थ॒नेन्द्रो॑ वो॒ऽद्य परा॑शरीत् ॥
+आतन्वाना᳓ आय᳓छन्तो᳓ ऽस्यन्तो ये᳓ च धा᳓वथ ।  
+नि᳓र्हस्ताः शत्रवः स्थने᳓न्द्रो वो ऽद्य᳓ प᳓राशरीत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -276,14 +276,14 @@ Ye who run hither bending bows, brandishing swords and cast- ing darts. Handless
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/066_shatrunAshanam/03_nirhastAH_santu.md">
-<details open><summary><h3>०३ निर्हस्ताः सन्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ निर्हस्ताः सन्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Handless be the foes; their limbs we make to relax (*mlā*); then will  
 we, O Indra, share among us their possessions hundred-fold.
 
-##### Notes
+###### Notes
 All our mss. but one (D.), and nearly all SPP's, read *śatravas*,  
 vocative, in **a**; both texts emend to *śát-*.
 </details>
@@ -293,10 +293,10 @@ vocative, in **a**; both texts emend to *śát-*.
 Handless be these our enemies! We enervate their languid limbs. So let us part among ourselves, in hundreds, Indra! all their wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ह॑स्ताः सन्तु॒ शत्र॒वोऽङ्गै॑षां म्लापयामसि।  
-अथै॑षामिन्द्र॒ वेदां॑सि शत॒शो वि भ॑जामहै ॥
+नि᳓र्हस्ताः सन्तु श᳓त्रवो᳓ ऽङ्गैषां म्लापयामसि ।  
+अ᳓थैषाम् इन्द्र वे᳓दांसि शतशो᳓ वि᳓ भजामहै ॥
 </details>
 
 <details><summary>पदपाठः</summary>

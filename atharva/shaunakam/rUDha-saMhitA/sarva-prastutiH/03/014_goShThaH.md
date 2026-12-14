@@ -46,14 +46,14 @@ A benediction on a cattle pen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/01_saM_vo.md">
-<details open><summary><h3>०१ सं वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ सं वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. With a comfortable (*suṣád*) stall, with wealth, with well-being,  
 with that which is the name of the day-born one, do we unite you.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *sapuṣṭyā* for *subhūtyā.* The obscure third pāda is  
 found again below as v. 28. 12 **c**; it is altogether diversely  
 rendered (conjecturally) by the translators (Weber, "with the blessing  
@@ -68,10 +68,10 @@ under the heaven": none of these suits the other occurrence.
 A Pen wherein to dwell at ease, abundance and prosperity, Whate'er is called the birth of day, all this do we bestow on you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वो॑ गो॒ष्ठेन॑ सु॒षदा॒ सं र॒य्या सं सुभू॑त्या।  
-अह॑र्जातस्य॒ यन्नाम॒ तेना॑ वः॒ सं सृ॑जामसि ॥
+सं᳓ वो गोष्ठे᳓न सुष᳓दा सं᳓ रय्या᳓ सं᳓ सु᳓भूत्या ।  
+अ᳓हर्जातस्य य᳓न् ना᳓म ते᳓ना वः सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -166,14 +166,14 @@ A Pen wherein to dwell at ease, abundance and prosperity, Whate'er is called the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/02_saM_vaH.md">
-<details open><summary><h3>०२ सं वः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं वः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let Aryaman unite you, let Pūshan, let Brihaspati, let Indra, who is  
 conqueror of riches; in my possession gain ye what is good.
 
-##### Notes
+###### Notes
   
   
   
@@ -194,10 +194,10 @@ beginning of **d**.
 May Aryaman pour gifts on you, and Pushan, land Brihaspati, And Indra, winner of the prize. Make ye my riches grow with me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं वः॑ सृजत्वर्य॒मा सं पू॒षा सं बृह॒स्पतिः॑।  
-समिन्द्रो॒ यो ध॑नंज॒यो मयि॑ पुष्यत॒ यद्वसु॑ ॥
+सं᳓ वः सृजत्व् अर्यमा᳓ सं᳓ पूषा᳓ सं᳓ बृ᳓हस्प᳓तिः ।  
+स᳓म् इ᳓न्द्रो यो᳓ धनंजयो᳓ म᳓यि पुष्यत य᳓द् व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -294,14 +294,14 @@ May Aryaman pour gifts on you, and Pushan, land Brihaspati, And Indra, winner of
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/03_sanjagmAnA_abibhyuShIrasmingoShThe.md">
-<details open><summary><h3>०३ सञ्जग्माना अबिभ्युषीरस्मिन्गोष्ठे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सञ्जग्माना अबिभ्युषीरस्मिन्गोष्ठे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Having come together, iinaffrighted, rich in manure, in this stall,  
 bearing the sweet of soma, come ye hither, free from disease.
 
-##### Notes
+###### Notes
 Three of the pādas (**a, b, d**) again form, with considerable variants,  
 a *gāyatrī* in MS. (ibid.) immediately following the one noted above:  
 MS. has *ávihrutās* for *ábibhyuṣīs*, *purīṣíṇīs* for *kar-*, and, in  
@@ -320,10 +320,10 @@ combination when *ā* comes between two vowels (*upa-ā-itana* like
 Moving together, free from fear, with plenteous droppings in this pen, Bearing sweet milk-like Soma-juice, come hither free from all disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑जग्मा॒ना अबि॑भ्युषीर॒स्मिन्गो॒ष्ठे क॑री॒षिणीः॑।  
-बिभ्र॑तीः सो॒म्यं मध्व॑नमी॒वा उ॒पेत॑न ॥
+संजग्माना᳓ अ᳓बिभ्युषीर् अस्मि᳓न् गोष्ठे᳓ करीषि᳓णीः ।  
+बि᳓भ्रतीः सोम्यं᳓ म᳓ध्व् अनमीवा᳓ उपे᳓तन ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -384,14 +384,14 @@ Moving together, free from fear, with plenteous droppings in this pen, Bearing s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/04_ihaiva_gAva.md">
-<details open><summary><h3>०४ इहैव गाव ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इहैव गाव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Come ye just here, O kine, and flourish here like *śákā;* also  
 multiply (*pra-jā*) just here; let your complaisance be toward me.
 
-##### Notes
+###### Notes
 *śáke ’va* (p. *śákā॰iva*) in **b** is very obscure: Weber renders "like  
 dung" (as if *śákā* = *ćákṛt*); Ludwig, "with the dung" (as if *śákā* =  
 *śáknā́*); Grill, "like plants" (implying *śākam iva* or *śākā iva*) the  
@@ -411,10 +411,10 @@ noted.
 Come hither, to this place, O Cows: here thrive as though ye were manured. Even here increase and multiply; let us be friendly, you and me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैव गा॑व॒ एत॑ने॒हो शके॑व पुष्यत।  
-इ॒हैवोत प्र जा॑यध्वं॒ मयि॑ सं॒ज्ञान॑मस्तु वः ॥
+इहै᳓व᳓ गाव ए᳓तनेहो᳓ श᳓केव पुष्यत ।  
+इहै᳓वो᳓त᳓ प्र᳓ जायध्वं म᳓यि संज्ञा᳓नम् अस्तु वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -437,6 +437,7 @@ Come hither, to this place, O Cows: here thrive as though ye were manured. Even 
 - गावः
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - इतन (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- इहो
 - श᳓का-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - पुष्यत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इह᳓
@@ -513,14 +514,14 @@ Come hither, to this place, O Cows: here thrive as though ye were manured. Even 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/05_shivo_vo.md">
-<details open><summary><h3>०५ शिवो वो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शिवो वो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Let your stall be propitious; flourish ye like *śāriśā́kā;* also  
 multiply just here; with me we unite you.
 
-##### Notes
+###### Notes
 There is no Ppp. text of this verse to help cast light on the obscure  
 and difficult *śāriśākā* (p. *śāriśā́kā॰iva*). The comm. (implying  
 *-kās*) explains the word as meaning "kinds of creatures that increase  
@@ -544,10 +545,10 @@ note), loquacity being their salient characteristic; but what is the
 Auspicious be this stall to you. Prosper like cultivated rice. Even here increase and multiply. Myself do we bestow on you.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वो वो॑ गो॒ष्ठो भ॑वतु शारि॒शाके॑व पुष्यत।  
-इ॒हैवोत प्र जा॑यध्वं॒ मया॑ वः॒ सं सृ॑जामसि ॥
+शिवो᳓ वो गोष्ठो᳓ भवतु शारिशा᳓केव पुष्यत ।  
+इहै᳓वो᳓त᳓ प्र᳓ जायध्वं म᳓या वः सं᳓ सृजामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -613,15 +614,15 @@ Auspicious be this stall to you. Prosper like cultivated rice. Even here increas
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/014_goShThaH/06_mayA_gAvo.md">
-<details open><summary><h3>०६ मया गावो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ मया गावो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Attach yourselves, O kine, to me as lord of kine; this your stall  
 here \[be\] flourishing; to you, becoming numerous with abundance of  
 wealth, to you living, may we living be near (*upa-sad*).
 
-##### Notes
+###### Notes
   
   
   
@@ -640,10 +641,10 @@ rather 'wait upon' (so Grill), only then we should expect rather
 Follow me, Cows, as master of the cattle. Here may this Cow- pen make you grow and prosper, Still while we live may we approach you living, ever increasing with the growth of riches.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मया॑ गावो॒ गोप॑तिना सचध्वम॒यं वो॑ गो॒ष्ठ इ॒ह पो॑षयि॒ष्णुः।  
-रा॒यस्पोषे॑ण बहु॒ला भव॑न्तीर्जी॒वा जीव॑न्ती॒रुप॑ वः सदेम ॥
+म᳓या गावो गो᳓पतिना सचध्वम् अयं᳓ वो गोष्ठ᳓ इह᳓ पोषयिष्णुः᳓ ।  
+राय᳓स् पो᳓षेण बहुला᳓ भ᳓वन्तीर् जीवा᳓ जी᳓वन्तीर् उ᳓प वः सदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

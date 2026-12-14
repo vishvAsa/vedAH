@@ -46,15 +46,15 @@ A hymn to Kala; a continuation of the preceding hymn
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/01_kAlAdApaH_samabhavankAlAdbrahma.md">
-<details open><summary><h3>०१ कालादापः समभवन्कालाद्ब्रह्म ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ कालादापः समभवन्कालाद्ब्रह्म ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. From time came into being the waters; from time \[came\] the  
 *bráhman*, fervor, the quarters; by time the sun rises; in time he goes  
 to rest (*ni-viś*) again.
 
-##### Notes
+###### Notes
 All the mss. save two ⌊of SPP's⌋ read *abhavat* at end of **a**; SPP.  
 also ⌊as well as the Berlin ed.⌋ gives *-an*, with the comm., and with  
 Ppp. In **b**, the comm. reads *vratatapas* for *bráhma tápas*.
@@ -65,10 +65,10 @@ Ppp. In **b**, the comm. reads *vratatapas* for *bráhma tápas*.
 From Kala sprang the Waters, sprang the regions, Brahma, Holy Fire. The Sun ascends by Kala, and in Kala sinks again to rest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लादापः॒ सम॑भवन्का॒लाद्ब्रह्म॒ तपो॒ दिशः॑।  
-का॒लेनोदे॑ति॒ सूर्यः॑ का॒ले नि वि॑शते॒ पुनः॑ ॥
+काला᳓द् आ᳓पः स᳓म् अभवन् काला᳓द् ब्र᳓ह्म त᳓पो दि᳓शः ।  
+काले᳓नो᳓द् एति सू᳓र्यः काले᳓ नि᳓ विशते पु᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -88,7 +88,7 @@ From Kala sprang the Waters, sprang the regions, Brahma, Holy Fire. The Sun asce
 - दि᳓शः (पा॰ ३.२.५९, प्रत्ययस्वरः पा॰ ३.१.३)
 - काले᳓न
 - उ᳓त् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - सू᳓र्यः
 - काले᳓
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
@@ -135,14 +135,14 @@ From Kala sprang the Waters, sprang the regions, Brahma, Holy Fire. The Sun asce
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/02_kAlena_vAtaH.md">
-<details open><summary><h3>०२ कालेन वातः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ कालेन वातः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. ⌊Comm's 2 **a, b, c**.⌋ By time the wind cleanses (*pavate*); by time  
 the earth \[is\] great; the great sky in time \[is\] set.
 
-##### Notes
+###### Notes
   
   
   
@@ -161,10 +161,10 @@ accordingly retained here.
 By Kala freshly blows the wind, mighty through Kala is the Earth: on Kala rests the mighty Sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लेन॒ वातः॑ पवते का॒लेन॑ पृथि॒वी म॒ही।  
-द्यौर्म॒ही का॒ल आहि॑ता ॥
+काले᳓न वा᳓तः पवते काले᳓न पृथिवी᳓ मही᳓ ।  
+द्यौ᳓र् मही᳓ काल᳓ आ᳓हिता ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -225,15 +225,15 @@ By Kala freshly blows the wind, mighty through Kala is the Earth: on Kala rests 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/03_kAlo_ha.md">
-<details open><summary><h3>०३ कालो ह ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ कालो ह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. ⌊Comm's 2 **d, e**.⌋ Time, \[their\] son, generated of old what is  
 and what is to be. ⌊Comm's 3 **a, b**.⌋ From time the verses (*ṛ́c*) came  
 into being; the sacrificial formula (**yájus**) was born from time;—
 
-##### Notes
+###### Notes
 In the first half-verse, the translation follows the mss. ⌊they read  
 *kāló* and *putró*⌋, rather than our emendations ⌊*kālé*\* and  
 *mántro*⌋, which seem more venturesome than there is reason for; and  
@@ -258,10 +258,10 @@ authorities do have *kālé*.⌋
 In Kala erst the text produced what is and what is yet to be. From Kala sprang the Richas, and from Kala was the Yajus born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो ह॑ भू॒तं भव्यं॑ च पु॒त्रो अ॑जनयत्पु॒रा।  
-का॒लादृचः॒ सम॑भव॒न्यजुः॑ का॒लाद॑जायत ॥
+कालो᳓ ह भूतं᳓ भ᳓व्यं च पुत्रो᳓ अजनयत् पुरा᳓ ।  
+काला᳓द् ऋ᳓चः स᳓म् अभवन् य᳓जुः काला᳓द् अजायत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -327,15 +327,15 @@ In Kala erst the text produced what is and what is yet to be. From Kala sprang t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/04_kAlo_yajnam.md">
-<details open><summary><h3>०४ कालो यज्ञम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ कालो यज्ञम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. ⌊Comm's 3 **c, d**.⌋ Time set in motion (*sam-īr*) the sacrifice, an  
 unexhausted portion for the gods. ⌊Comm's 4 **a, b**.⌋ In time are set  
 firm the Gandharvas-and-Apsarases; in time the worlds;—
 
-##### Notes
+###### Notes
 In **a**, the translation implies *kālás*, with all the authorities, but  
 *āirayat*, against nearly all of them; the comm. gives *āirayat* and  
 SPP. accepts it; ⌊and it is supported by his ms. P. (which has  
@@ -391,10 +391,10 @@ makes the sum 61 instead of 63.⌋
 They formed in Kala sacrifice, eternal portion for the Gods. In Kala the Gandharvas and Apsarasas and worlds abide.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लो य॒ज्ञं समै॑रयद्दे॒वेभ्यो॑ भा॒गमक्षि॑तम्।  
-का॒ले ग॑न्धर्वाप्स॒रसः॑ का॒ले लो॒काः प्रति॑ष्ठिताः ॥
+कालो᳓ यज्ञं᳓ स᳓म् ऐरयद् देवे᳓भ्यो भाग᳓म् अ᳓क्षितम् ।  
+काले᳓ गन्धर्वाप्सर᳓सः काले᳓ लोकाः᳓ प्र᳓तिष्ठिताः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -458,7 +458,7 @@ They formed in Kala sacrifice, eternal portion for the Gods. In Kala the Gandhar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/054_kAlaH/05_kAle-yamangirA_devo-tharvA.md">
-<details open><summary><h3>०५ कालेऽयमङ्गिरा देवोऽथर्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ कालेऽयमङ्गिरा देवोऽथर्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 का॒लेऽयमङ्गि॑रा दे॒वोऽथ॑र्वा॒ चाधि॑ तिष्ठतः ।  
@@ -471,11 +471,11 @@ They formed in Kala sacrifice, eternal portion for the Gods. In Kala the Gandhar
 Atharvan and this Angiras in Kala are supreme o'er heaven. Both this world and the world that is most lofty, the pure worlds and pure intermediate spaces,--
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-का॒लेऽयमङ्गि॑रा दे॒वोऽथ॑र्वा॒ चाधि॑ तिष्ठतः।  
-इ॒मं च॑ लो॒कं प॑र॒मं च॑ लो॒कं पुण्यां॑श्च लो॒कान्विधृ॑तीश्च॒ पुण्याः॑।  
-सर्वां॑ल्लो॒कान॑भि॒जित्य॒ ब्रह्म॑णा का॒लः स ई॑यते पर॒मो नु दे॒वः ॥
+काले᳓ ऽय᳓म् अ᳓ङ्गिरा देवो᳓ ऽथर्वा चा᳓धि तिष्ठतः ।  
+इमं᳓ च लोकं᳓ परमं᳓ च लोकं᳓ पु᳓ण्यांश् च लोका᳓न् वि᳓धृतीश् च पु᳓ण्याः ।  
+स᳓र्वांल् लोका᳓न् अभिजि᳓त्य ब्र᳓ह्मणा कालः᳓ स᳓ ईयते परमो᳓ नु᳓ देवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

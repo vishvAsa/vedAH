@@ -46,7 +46,7 @@ To Agni for protection from enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/01_prAgnaye_vAchamIraya.md">
-<details open><summary><h3>०१ प्राग्नये वाचमीरय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्राग्नये वाचमीरय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -114,10 +114,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्राग्नये॒ वाच॑मीरय वृष॒भाय॑ क्षिती॒नाम्।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+प्रा᳓ग्न᳓ये वा᳓चम् ईरय वृषभा᳓य क्षितीना᳓म् ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -288,11 +288,11 @@ Auf Agni heb die Rede an, auf den Bullen der Stämme; er helfe uns über die Fei
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Send thou forth the voice for Agni, bull of people (*kṣití*): may he  
 pass us over our haters.
 
-##### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>
@@ -356,14 +356,14 @@ Uns wehe Arzenei der Wind, die Heil und Lust dem Herzen sei, Er dehne unser Lebe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/034_shatrunAshanam/02_yo_raxAMsi.md">
-<details open><summary><h3>०२ यो रक्षांसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो रक्षांसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He who burns down the demons, Agni, with sharp heat (*śocís*): may  
 he etc. etc.
 
-##### Notes
+###### Notes
 RV. has *vṛ́ṣā śukréṇa* at beginning of **b**.
 </details>
 
@@ -372,10 +372,10 @@ RV. has *vṛ́ṣā śukréṇa* at beginning of **b**.
 That Agni who with sharpened flame of fire consumes the Rakshasas, So may he bear us past our foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो रक्षां॑सि नि॒जूर्व॑त्य॒ग्निस्ति॒ग्मेन॑ शो॒चिषा॑।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यो᳓ र᳓क्षांसि निजू᳓र्वत्य् अग्नि᳓स् तिग्मे᳓न शोचि᳓षा ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -438,7 +438,7 @@ That Agni who with sharpened flame of fire consumes the Rakshasas, So may he bea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/02_yaH_parasyAH.md">
-<details open><summary><h3>०३ यः परस्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यः परस्याः ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -513,10 +513,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः पर्षद् अति द्विषः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः पर॑स्याः परा॒वत॑स्ति॒रो धन्वा॑ति॒रोच॑ते।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यः᳓ प᳓रस्याः पराव᳓तस् तिरो᳓ ध᳓न्वातिरो᳓चते ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -707,11 +707,11 @@ Der aus fernster Ferne über die Steppe hinweg leuchtet, der helfe uns über die
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. He who from distant distance shines over across the wastes: may he  
 etc. etc.
 
-##### Notes
+**Notes**
 Ppp. reads, for **c**, *tiro viśvā ’dhirocate*.
 </details>
 
@@ -767,7 +767,7 @@ Und du, o Wind, bist Vater uns, du bist uns Bruder, bist uns Freund, Drum schaff
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/04_yo_vishvAbhi.md">
-<details open><summary><h3>०४ यो विश्वाभि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यो विश्वाभि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -841,10 +841,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो विश्वा॒भि वि॒पश्य॑ति॒ भुव॑ना॒ सं च॒ पश्य॑ति।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यो᳓ वि᳓श्वाभि᳓ विप᳓श्यति भु᳓वना सं᳓ च प᳓श्यति ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1025,11 +1025,11 @@ Der nach allen Geschöpfen ausschaut und sie überschaut, der helfe uns über di
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. Who looks forth upon and beholds together all beings: may he etc.  
 etc.
 
-##### Notes
+**Notes**
 Ppp. reads *nipaśyati* in **a**.
 </details>
 
@@ -1080,7 +1080,7 @@ He who beholds all creatures, who observes them with a careful eye, May he trans
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/187/05_yo_asya.md">
-<details open><summary><h3>०५ यो अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यो अस्य ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1151,10 +1151,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒स्य पा॒रे रज॑सः शु॒क्रो अ॒ग्निरजा॑यत।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यो᳓ अस्य᳓ पारे᳓ र᳓जसः शुक्रो᳓ अग्नि᳓र् अ᳓जायत ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1330,11 +1330,11 @@ Der am anderen Ende dieses Luftraumes als der helle Agni geboren wird, der helfe
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. Who, the bright Agni, was born on the further shore of this firmament  
 (*rájas*): may he etc. etc.
 
-##### Notes
+**Notes**
 Nearly all our mss. (all save O.D.K.), and the great majority of SPP's,  
 read *ajāyata*, without accent, at end of **b**; both editions give  
 *áj-*. RV. has *asya*, unaccented, in **a**. The verse is also found in  

@@ -46,14 +46,14 @@ A prayer for protection, guidance, and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/01_Are3-sAvasmadastu.md">
-<details open><summary><h3>०१ आरे३ ऽसावस्मदस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ आरे३ ऽसावस्मदस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Far be that from us—may \[your\] missile (*hetí*) be, O gods; far the  
 bolt (*áśman*) which ye hurl.
 
-##### Notes
+###### Notes
 The last pāda is identical with RV. i. 172. 2 **c**; the other two pādas  
 (for which Ppp. has no variants) sound in part like a misunderstood echo  
 of the RV. text: *āré sā́ vaḥ sudānavo máruta ṛñjatī́ śáruḥ*. For **c**  
@@ -68,10 +68,10 @@ foolishly supplies an "O our enemies" in **c**; *aśmā* he explains as
 Let that Destructive Weapon be far distant from us, O ye Gods; far be the Stone ye wont to hurl.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒रे॑३ ऽसा॑व॒स्मद॑स्तु हे॒तिर्दे॑वासो असत्।  
-आ॒रे अश्मा॒ यमस्य॑थ ॥
+आरे᳙३ ऽसा᳙व् अस्म᳓द् अस्तु हेति᳓र् देवासो असत् ।  
+आरे᳓ अ᳓श्मा य᳓म् अ᳓स्यथ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -133,14 +133,14 @@ Let that Destructive Weapon be far distant from us, O ye Gods; far be the Stone 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/02_sakhAsAvasmabhyamastu_rAtiH.md">
-<details open><summary><h3>०२ सखासावस्मभ्यमस्तु रातिः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सखासावस्मभ्यमस्तु रातिः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Be yon Rāti ('liberality') a companion (*sákhi*) for us; a companion  
 \[be\] Indra, Bhaga, Savitar of wondrous favors.
 
-##### Notes
+###### Notes
   
   
   
@@ -162,10 +162,10 @@ yasya.*
 Our friend be that Celestial Grace, Indra and Bhaga be our friends, and Savitar with splendid Wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सखा॒साव॒स्मभ्य॑मस्तु रा॒तिः सखेन्द्रो॒ भगः॑।  
-स॑वि॒ता चि॒त्ररा॑धाः ॥
+स᳓खासा᳓व् अस्म᳓भ्यम् अस्तु रातिः᳓ स᳓खे᳓न्द्रो भ᳓गः ।  
+सविता᳓ चित्र᳓राधाः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -226,14 +226,14 @@ Our friend be that Celestial Grace, Indra and Bhaga be our friends, and Savitar 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/03_yUyaM_naH.md">
-<details open><summary><h3>०३ यूयं नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यूयं नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. May ye, issue (*nápāt*) of the height, sun-skinned Maruts, yield us  
 breadthful protection.
 
-##### Notes
+###### Notes
 The mss. all read at the end *sapráthās*, and SPP. retains it in his  
 text; the comm. has *saprathas,* in accordance with our emendation. ⌊Cf.  
 Lanman, *Noun-Inflection,* p. 560.⌋ The comm. further has *yacchāta* in  
@@ -245,10 +245,10 @@ Lanman, *Noun-Inflection,* p. 560.⌋ The comm. further has *yacchāta* in
 Thou, Offspring of the waterflood, ye Maruts, with your sun- bright skins, give us protection reaching far.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यू॒यं नः॑ प्रवतो नपा॒न्मरु॑तः॒ सूर्य॑त्वचसः।  
-शर्म॑ यच्छाथ स॒प्रथः॑ ॥
+यूय᳓म् नः प्रवतो नपान् म᳓रुतः सू᳓र्यत्वचसः ।  
+श᳓र्म यछथ सप्र᳓थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -323,20 +323,20 @@ Thou, Offspring of the waterflood, ye Maruts, with your sun- bright skins, give 
 
 ## ०४ सुषूदत मृडत
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/01/026_sharmaprAptiH/04_suShUdata_mRData.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-सुषूद᳓त मृड᳓त मृड᳓या नस्तनू᳓भ्यो म᳓यस्तोके᳓भ्यस्कृधि᳓ ॥
+सुषूद᳓त मृड᳓त मृड᳓या नस्तनू᳓भ्यो म᳓यस्तोके᳓भ्यस्कृधि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/026_sharmaprAptiH/04_suShUdata_mRData.md">
-<details open><summary><h3>०४ सुषूदत मृडत ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सुषूदत मृडत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Do ye advance \[us\], be gracious; be thou gracious to our selves  
 (*tanū́*), show kindness (*máyas*) to our offspring (*toká*).
 
-##### Notes
+###### Notes
 Ppp. fills up the deficiency of **a**, reading *su mṛḍatā suṣúdatā mṛḍā  
 no aghābhyaḥ stokāya tanve dā* (perhaps defective at the end). The mss.,  
 supported by the Anukr., make no division of the verse before *máyas*,  
@@ -351,9 +351,10 @@ resolution *-bhi-as* being refused in **b** and **c**.
 Further us rightly, favour ye our bodies with your gracious love. Give thou our children happiness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑षू॒दत॑ मृ॒डत॑ मृ॒डया॑ नस्त॒नूभ्यो॑ मय॑स्तो॒केभ्य॑स्कृ॒धि ॥
+सुषूद᳓त मृड᳓त मृड᳓या नस् तनू᳓भ्यो ।  
+म᳓यस् तोके᳓भ्यस् कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

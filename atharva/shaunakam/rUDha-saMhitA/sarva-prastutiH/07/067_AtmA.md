@@ -46,15 +46,15 @@ A priest's prayer to the Agnayo Dhishnyah
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/067_AtmA/01_punarmaitvindriyaM_punarAtmA.md">
-<details open><summary><h3>०१ पुनर्मैत्विन्द्रियं पुनरात्मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पुनर्मैत्विन्द्रियं पुनरात्मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Again let sense (*indriyá*) come to me, again soul, property, and  
 *bráhmaṇa* (sacred knowledge); let the fires of the sacred hearth again  
 officiate just here in their respective stations.
 
-##### Notes
+###### Notes
 The verse occurs in śśS. viii. 10. 2, with *mām* for *mā* in **a**, and,  
 in **c, d**, *dhiṣṇyāso yathāsthānaṁ dhārayantām ihāi ’va;* and the  
 *pratīka púnar mā́m āítv indriyám* is found in TA. i. 32. 1, but might  
@@ -73,10 +73,10 @@ as 7 syllables each.
 May sense return to me again, and spirit, return my Sacred Power and my possessions! Again let fires, aflame on lesser altars, each duly stationed, here succeed and prosper.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुन॑र्मैत्विन्द्रि॒यं पुन॑रा॒त्मा द्रवि॑णं॒ ब्राह्म॑णं च।  
-पुन॑र॒ग्नयो॒ धिष्ण्या॑ यथास्था॒म क॑ल्पयन्तामि॒हैव ॥
+पु᳓नर् मै᳓त्व् इन्द्रियं᳓ पु᳓नर् आत्मा᳓ द्र᳓विणं ब्रा᳓ह्मणं च ।  
+पु᳓नर् अग्न᳓यो धि᳓ष्ण्या यथास्थाम᳓ कल्पयन्ताम् इहै᳓व᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

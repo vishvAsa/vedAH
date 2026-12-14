@@ -46,15 +46,15 @@ A prayer, with sacrifice, for long life and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/063_Ayurvardhanam/01_uttiShTha_brahmaNaspate.md">
-<details open><summary><h3>०१ उत्तिष्ठ ब्रह्मणस्पते ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ उत्तिष्ठ ब्रह्मणस्पते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Arise, O Brahmaṇaspati; awaken the gods with the sacrifice; increase  
 \[his\] life-time, breath, progeny, cattle, fame, and the sacrificer  
 \[himself\].
 
-##### Notes
+###### Notes
 The mss. vary between *paśúm* and *paśū́n* in the second half-verse.  
 *Kīrtím* is pretty evidently intruded, spoiling the ⌊otherwise good  
 *anuṣṭubh*⌋ meter; the Anukr. reckons it to the fourth pāda. The  
@@ -67,10 +67,10 @@ The mss. vary between *paśúm* and *paśū́n* in the second half-verse.
 Rise up, O Brahmanaspati; awake the Gods with sacrifice. Strengthen the Sacrificer: aid life, breath, and off-spring, cattle, fame.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ति॑ष्ठ ब्रह्मणस्पते दे॒वान्य॒ज्ञेन॑ बोधय।  
-आयुः॑ प्रा॒णं प्र॒जां प॒शून्की॒र्तिं यज॑मानं च वर्धय ॥
+उ᳓त् तिष्ठ ब्रह्मणस् पते देवा᳓न् यज्ञे᳓न बोधय ।  
+आ᳓युः प्राणं᳓ प्रजां᳓ पशू᳓न् कीर्तिं᳓ य᳓जमानं च वर्धय ॥
 </details>
 
 <details><summary>पदपाठः</summary>

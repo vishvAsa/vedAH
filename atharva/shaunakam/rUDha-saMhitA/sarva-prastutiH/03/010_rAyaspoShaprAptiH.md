@@ -47,14 +47,14 @@ A new year prayer
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/01_prathamA_ha.md">
-<details open><summary><h3>०१ प्रथमा ह ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रथमा ह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. She first shone out; she became a milch-cow at Yama's; let her, rich  
 in milk, yield (*duh*) to us each further summer (? *sámā*).
 
-##### Notes
+###### Notes
 The verse occurs also in several other texts: in TS. (iv. 3. 11⁵), MS.  
 (ii. 13. 10), K. (xxxix. 10), PGS. (iii. 3. 5), and MB. (ii. 2. 1; 8.  
 1); and its second half is RV. iv. 57. 7 **c, d**, and MB. i. 8. 8 **c,  
@@ -79,10 +79,10 @@ She indeed shone forth first; she became a milch cow with Yama;
 rich in milk, may she milk for us year after year.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑थ॒मा ह॒ व्यु॑वास॒ सा धे॒नुर॑भवद्य॒मे।  
-सा नः॒ पय॑स्वती दुहा॒मुत्त॑रामुत्तरां॒ समा॑म् ॥
+प्रथमा᳓ ह व्य् उ᳙वास सा᳓ धेनु᳓र् अभवद् यमे᳓ ।  
+सा᳓ नः प᳓यस्वती दुहाम् उ᳓त्तरामुत्तराम् स᳓माम् ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -184,15 +184,15 @@ rich in milk, may she milk for us year after year.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/02_yAM_devAH.md">
-<details open><summary><h3>०२ यां देवाः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यां देवाः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The night which the gods rejoice to meet, \[as\] a milch-cow coming  
 unto \[them\], which is the spouse (*pátnī*) of the year—let her be very  
 auspicious to us.
 
-##### Notes
+###### Notes
 The verse is found also in PGS. (iii. 2. 2), HGS. (ii. 17. 2) ⌊MP. (ii.  
 20. 27) and MGS. (ii. 8.4^(c))⌋, and its second half in MB. (ii. 2. 16  
 **c, d**); the first four have the better readings *janās* in **a** and  
@@ -206,10 +206,10 @@ rātrim up-*, and at the end *-galā*. For *saṁvatsarásya pátnī* (cf. vs.
 May she whom Gods accept with joy, Night who approacheth. as a cow, She who is Consort of the Year, bring us abundant happiness
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यां दे॒वाः प्र॑ति॒नन्द॑न्ति॒ रात्रिं॑ धे॒नुमु॑पाय॒तीम्।  
-सं॑वत्स॒रस्य॒ या पत्नी॒ सा नो॑ अस्तु सुमङ्ग॒ली ॥
+यां᳓ देवाः᳓ प्रतिन᳓न्दन्ति रा᳓त्रिम् धेनु᳓म् उपायती᳓म् ।  
+संवत्सर᳓स्य या᳓ प᳓त्नी सा᳓ नो अस्तु सुमङ्गली᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -302,14 +302,14 @@ May she whom Gods accept with joy, Night who approacheth. as a cow, She who is C
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/03_saMvatsarasya_pratimAm.md">
-<details open><summary><h3>०३ संवत्सरस्य प्रतिमाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ संवत्सरस्य प्रतिमाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou, O night, whom we worship (*upa-ās*) as model (*pratimā́*) of the  
 year-—do thou unite our long-lived progeny with abundance of wealth.
 
-##### Notes
+###### Notes
 Or, perhaps better (so the comm. and Weber), 'do thou \[give\] us  
 long-lived progeny; unite \[us\] with abundance of wealth.' Ppp. has for  
 **b** *ye tvā rātrim upāsate*, and in **c** *teṣām* for *sā nas.* ⌊MGS.  
@@ -331,10 +331,10 @@ Those who attend on you, O Night, as the likeness of the year,
 unite their long-lived offspring with wealth and nourishment!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रस्य॑ प्रति॒मां यां त्वा॑ रात्र्यु॒पास्म॑हे।  
-सा न॒ आयु॑ष्मतीं प्र॒जां रा॒यस्पोषे॑ण॒ सं सृ॑ज ॥
+संवत्सर᳓स्य प्रतिमां᳓ यां᳓ त्वा रात्र्य् उपा᳓स्महे ।  
+सा᳓ न आ᳓युष्मतीं प्रजां᳓ राय᳓स् पो᳓षेण सं᳓ सृज ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>
@@ -454,15 +454,15 @@ unite their long-lived offspring with wealth and nourishment!
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/04_iyameva_sA.md">
-<details open><summary><h3>०४ इयमेव सा ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ इयमेव सा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. This same is she that first shone out; among these other ones (f.)  
 she goes about (*car*), having entered; great greatnesses \[are\] within  
 her; the bride (*vadhū́*), the new-going generatrix, hath conquered.
 
-##### Notes
+###### Notes
 This verse is repeated below as viii. 9. 11. It occurs, with  
 considerable variants, in a whole series of other texts: TS. (iv. 3.  
 11¹), MS. (ii. 13. 10), K. (xxxix. 10), śGS. (iii. 12. 3), and MB. (ii.  
@@ -492,10 +492,10 @@ Ppp. ends **d** with *janitrīm.*—BR., v. 1538, give 'erst-gebärend' for
 This same is she whose light first dawned upon us: she moves established in the midst of others: Great powers and glories are contained within her: a first-born bride, she conquers and bears children.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒यमे॒व सा या प्र॑थ॒मा व्यौच्छ॑दा॒स्वित॑रासु चरति॒ प्रवि॑ष्टा।  
-म॒हान्तो॑ अस्यां महि॒मानो॑ अ॒न्तर्व॒धूर्जि॑गाय नव॒गज्जनि॑त्री ॥
+इय᳓म् एव᳓ सा᳓ या᳓ प्रथमा᳓ व्यौ᳓छद् आस्व् इ᳓तरासु चरति प्र᳓विष्टा ।  
+महा᳓न्तो अस्यां महिमा᳓नो अन्त᳓र् वधू᳓र् जिगाय नवग᳓ज् ज᳓नित्री ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -564,15 +564,15 @@ This same is she whose light first dawned upon us: she moves established in the 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/05_vAnaspatyA_grAvANo.md">
-<details open><summary><h3>०५ वानस्पत्या ग्रावाणो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ वानस्पत्या ग्रावाणो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The forest-tree pressing-stones have made their sound, making the  
 oblation of the complete year (*parivatsarī́ṇa*); O sole *áṣṭakā*, may  
 we, having good progeny and good heroes, be lords of wealths.
 
-##### Notes
+###### Notes
   
   
   
@@ -598,10 +598,10 @@ MGS. ii. 8. 4^(b).⌋ The first pāda is *jagatī*, unnoted in the Anukr.
 Loud was the wooden pass-gear's ring and rattle, as it made annual oblation ready. First Ashtaka! may we be lords of riches, with goodly children and good men about us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑नस्प॒त्या ग्रावा॑णो॒ घोष॑मक्रत ह॒विष्कृ॒ण्वन्तः॑ परिवत्स॒रीण॑म्।  
-एका॑ष्टके सुप्र॒जसः॑ सु॒वीरा॑ व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+वानस्पत्या᳓ ग्रा᳓वाणो घो᳓षम् अक्रत हवि᳓ष् कृण्व᳓न्तः परिवत्सरी᳓णम् ।  
+ए᳓काष्टके सुप्रज᳓सः सुवी᳓रा वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -666,15 +666,15 @@ Loud was the wooden pass-gear's ring and rattle, as it made annual oblation read
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/06_iDAyAspadaM_ghRtavatsarIsRpam.md">
-<details open><summary><h3>०६ इडायास्पदं घृतवत्सरीसृपम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ इडायास्पदं घृतवत्सरीसृपम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The track (*padá*) of Idā \[is\] full of ghee, greatly trickling; O  
 Jātavedas, accept thou the oblations. The cattle of the village that are  
 of all forms—of those seven let the willing stay (*ráṁti*) be with me.
 
-##### Notes
+###### Notes
 Versions are found in AśS. (ii. 2. 17), ĀpśS. (vi. 5. 7), HGS. (ii. 17.  
 2), and MB. (ii. 2. 14), and of the latter half in TA. (iii. 11. 12, vs.  
 31 **a, c**). MB. agrees with our text throughout; the three others have  
@@ -697,10 +697,10 @@ requires *iḍāyās p-.*⌋
 The shrine of Ila flows with oil and fatness: accept, O Jatavedas, our oblations. Tame animals of varied form and colour--may all the seven abide with me contented.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इडा॑यास्प॒दं घृ॒तव॑त्सरीसृ॒पं जात॑वेदः॒ प्रति॑ ह॒व्या गृ॑भाय।  
-ये ग्रा॒म्याः प॒शवो॑ वि॒श्वरू॑पा॒स्तेषां॑ सप्ता॒नां मयि॒ रन्ति॑रस्तु ॥
+इ᳓डायास् पदं᳓ घृत᳓वत् सरीसृपं᳓ जा᳓तवेदः प्र᳓ति हव्या᳓ गृभाय ।  
+ये᳓ ग्राम्याः᳓ पश᳓वो विश्व᳓रूपास् ते᳓षां सप्तानां᳓ म᳓यि र᳓न्तिर् अस्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -768,14 +768,14 @@ The shrine of Ila flows with oil and fatness: accept, O Jatavedas, our oblations
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/07_A_mA.md">
-<details open><summary><h3>०७ आ मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ आ मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. \[Set\] thou me in both prosperity and abundance; O night, may we be  
 in the favor of the gods.
 
-##### Notes
+###### Notes
 O spoon, fly away full; fly back hither well-filled; jointly enjoying  
 all sacrifices, bring to us food (*íṣ*), refreshment (*ū́rj*).  
   
@@ -809,11 +809,11 @@ title, appears to fit our Anukr.; this scans as 8 + 10; 8 + 8: 8 + 8 =
 Come thou to nourish me and make me prosper. Night! may the favour of the Gods attend us. Filled full, O Ladle, fly thou forth. Completely filled fly back again. Serving at every sacrifice bring to us food and energy.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ मा॑ पु॒ष्टे च॒ पोषे॑ च॒ रात्रि॑ दे॒वानां॑ सुम॒तौ स्या॑म।  
-पू॒र्णा द॑र्वे॒ परा॑ पत॒ सुपू॑र्णा॒ पुन॒रा प॑त।  
-सर्वा॑न्य॒ज्ञान्त्सं॑भुञ्ज॒तीष॒मूर्जं॑ न॒ आ भ॑र ॥
+आ᳓ मा पुष्टे᳓ च पो᳓षे च रा᳓त्रि देवा᳓नां सुमतौ᳓ स्याम ।  
+पूर्णा᳓ दर्वे प᳓रा पत सु᳓पूर्णा पु᳓नर् आ᳓ पत ।  
+स᳓र्वान् यज्ञा᳓न्त् संभुञ्जती᳓षम् ऊ᳓र्जं न आ᳓ भर ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -889,14 +889,14 @@ Come thou to nourish me and make me prosper. Night! may the favour of the Gods a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/08_AyamagantsaMvatsaraH_patirekAShTake.md">
-<details open><summary><h3>०८ आयमगन्त्संवत्सरः पतिरेकाष्टके ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ आयमगन्त्संवत्सरः पतिरेकाष्टके ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Hither hath come the year, thy spouse, O sole *áṣṭakā;* do thou unite  
 our long-lived progeny with abundance of wealth.
 
-##### Notes
+###### Notes
 Instead of repeating the second half-verse of vs. 3, Ppp. gives for **c,  
 d** *tasmāi juhomi: haviṣā ghṛtena śāu naś śarma yacchatu.* Against his  
 usual habit, the comm. explains **c, d** anew, but quite in accordance  
@@ -908,10 +908,10 @@ with his former explanation.
 This Year hath come to us, thy lord and consort, O Ekashtaka. Vouchsafe us children long to live, bless us with increase of our wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयम॑गन्त्संवत्स॒रः पति॑रेकाष्टके॒ तव॑।  
-सा न॒ आयु॑ष्मतीं प्र॒जां रा॒यस्पोषे॑ण॒ सं सृ॑ज ॥
+आ᳓य᳓म् अगन्त् संवत्सरः᳓ प᳓तिर् एकाष्टके त᳓व ।  
+सा᳓ न आ᳓युष्मतीं प्रजां᳓ राय᳓स् पो᳓षेण सं᳓ सृज ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -977,15 +977,15 @@ This Year hath come to us, thy lord and consort, O Ekashtaka. Vouchsafe us child
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/09_RtUnyaja_RtupatInArtavAnuta.md">
-<details open><summary><h3>०९ ऋतून्यज ऋतुपतीनार्तवानुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ऋतून्यज ऋतुपतीनार्तवानुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. I sacrifice to the seasons, the lords of the seasons, them of the  
 seasons (*ārtavá*), and the winters (*hāyaná*), to the summers (*sámā*),  
 the years, the months; for the lord of existence I sacrifice.
 
-##### Notes
+###### Notes
 The change of case, from accusative to dative, in **d**, doubtless  
 intends no change of construction. The verse, as noted above, is wanting  
 in Ppp.; it is in part repeated below, as xi. 6. 17. According to the  
@@ -1001,10 +1001,10 @@ nights," and *samā* "half-months."
 The Seasons, and the Seasons' Lords I worship, annual parts and groups. Half years, Years, Months, I offer to the Lord of all existing things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तून्य॑ज ऋतु॒पती॑नार्त॒वानु॒त हा॑य॒नान्।  
-समाः॑ संवत्स॒रान्मासा॑न्भू॒तस्य॒ पत॑ये यजे ॥
+ऋतू᳓न् यज ऋतुप᳓तीन् आर्तवा᳓न् उत᳓ हायना᳓न् ।  
+स᳓माः संवत्सरा᳓न् मा᳓सान् भूत᳓स्य प᳓तये यजे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1067,15 +1067,15 @@ The Seasons, and the Seasons' Lords I worship, annual parts and groups. Half yea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/10_RtubhyaShTvArtavebhyo_mAdbhyaH.md">
-<details open><summary><h3>१० ऋतुभ्यष्ट्वार्तवेभ्यो माद्भ्यः ...{Loading}...</h3></summary>
+<details open><summary><h6>१० ऋतुभ्यष्ट्वार्तवेभ्यो माद्भ्यः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. To thee for the seasons, them of the seasons, the months, the years,  
 the Creator (*dhātár*), the Disposer (*vidhātár*), the Prosperer (?  
 *samṛ́dh*), the lord of existence, do I sacrifice.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. combine in **a** *-bhyaṣ ṭvā*, and SPP. accepts  
 the reading in his text; ours emends to *-bhyas tvā;* such treatment of  
 final *as* is common in Ppp., and sporadic examples of it are found  
@@ -1094,10 +1094,10 @@ explains as *samardhayitre etannāmne devāya.*
 I offer to the Seasons, to their several groups, to Months, to Years. Dhatar, Vidhatar, Fortune, to the lord of all existing things.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋ॒तुभ्य॑ष्ट्वार्त॒वेभ्यो॑ मा॒द्भ्यः सं॑वत्स॒रेभ्यः॑।  
-धा॒त्रे वि॑धा॒त्रे स॒मृधे॑ भू॒तस्य॒ पत॑ये यजे ॥
+ऋतु᳓भ्यष् ट्वार्तवे᳓भ्यो माद्भ्यः᳓ संवत्सरे᳓भ्यः ।  
+धात्रे᳓ विधात्रे᳓ समृ᳓धे भूत᳓स्य प᳓तये यजे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1152,22 +1152,22 @@ I offer to the Seasons, to their several groups, to Months, to Years. Dhatar, Vi
 
 ## ११ इडया जुह्वतो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/010_rAyaspoShaprAptiH/11_iDayA_juhvato.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 इ᳓डया जु᳓ह्वतो वयं᳓ देवा᳓न्घृत᳓वता यजे।  
-गृहा᳓न᳓लुभ्यतो वयं᳓ सं विशेमो᳓प गो᳓मतः ॥
+गृहा᳓न᳓लुभ्यतो वयं᳓ सं᳓ विशेमो᳓प गो᳓मतः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/11_iDayA_juhvato.md">
-<details open><summary><h3>११ इडया जुह्वतो ...{Loading}...</h3></summary>
+<details open><summary><h6>११ इडया जुह्वतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. We, making oblation with *ídā*—I sacrifice to the gods with what is  
 rich in ghee; unto houses not disorderly (? *álubhyant*), rich in kine,  
 may we enter together.
 
-##### Notes
+###### Notes
 Or, it might be, 'may we lie down, go to rest'; the translation would  
 imply more naturally *sam úpa viśema* ⌊the *Index Verborum* takes *úpa*  
 as an independent "case-governing" preposition⌋; the comm. says *upe  
@@ -1182,10 +1182,10 @@ anacoluthon in **a, b** by declaring *yaje* = *yajāmahe*, and takes
 With fatness and libation we sacrifice and adore the Gods. Wealthy in kine may we retire to rest us in our modest homes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इड॑या॒ जुह्व॑तो व॒यं दे॒वान्घृ॒तव॑ता यजे।  
-गृ॒हानलु॑भ्यतो व॒यं सं॑ विशे॒मोप॒ गोम॑तः ॥
+इ᳓डया जु᳓ह्वतो वयं᳓ देवा᳓न् घृत᳓वता यजे ।  
+गृहा᳓न् अ᳓लुभ्यतो वयं᳓ सं᳓ विशेमो᳓प गो᳓मतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1241,22 +1241,22 @@ With fatness and libation we sacrifice and adore the Gods. Wealthy in kine may w
 
 ## १२ एकाष्टका तपसा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/03/010_rAyaspoShaprAptiH/12_ekAShTakA_tapasA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 एकाष्टका᳓ त᳓पसा तप्य᳓माना जजा᳓न ग᳓र्भं महिमा᳓नमि᳓न्द्रम्।  
-ते᳓न देवा᳓ व्यषहन्त श᳓त्रून्हन्ता᳓ द᳓स्यूनामभवच्छ᳓चीप᳓तिः ॥
+ते᳓न देवा᳓ व्य᳙षहन्त श᳓त्रून्हन्ता᳓ द᳓स्यूनामभवच्छ᳓चीप᳓तिः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/12_ekAShTakA_tapasA.md">
-<details open><summary><h3>१२ एकाष्टका तपसा ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ एकाष्टका तपसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. The sole *áṣṭakā*, paining herself (*tapyá-*) with penance,  
 generated an embryo, a greatness, Indra; by him the gods overcame their  
 foes; slayer of the barbarians became the lord of might (*śácī-*).
 
-##### Notes
+###### Notes
 The verse is found also in TS. (iv. 3. 11³), K. (xxxix. 10), PGS. (iii.  
 3. 5), and MB. (ii. 3. 21); and **a** is identical with HGS. ii. 15.9  
 **a** ⌊and MP. ii. 20. 35 **a**⌋: TS. accents *tápya-* in **a** (the  
@@ -1279,10 +1279,10 @@ different explanations of *gárbham* in **b**, adding *garaṇīyam* or
 Ekashtaka, burning with zealous fervour, brought forth her babe the great and glorious Indra. With him the Gods subdued their adversaries: the Lord of Might became the Dasyus' slayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॑काष्ट॒का तप॑सा त॒प्यमा॑ना ज॒जान॒ गर्भं॑ महि॒मान॒मिन्द्र॑म्।  
-तेन॑ दे॒वा व्य॑षहन्त॒ शत्रू॑न्ह॒न्ता दस्यू॑नामभव॒च्छची॒पतिः॑ ॥
+एकाष्टका᳓ त᳓पसा तप्य᳓माना जजा᳓न ग᳓र्भं महिमा᳓नम् इ᳓न्द्रम् ।  
+ते᳓न देवा᳓ व्य् अ᳙सहन्त श᳓त्रून् हन्ता᳓ द᳓स्यूनाम् अभवच् छ᳓चीप᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1379,14 +1379,14 @@ Ekashtaka, burning with zealous fervour, brought forth her babe the great and gl
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/010_rAyaspoShaprAptiH/13_indraputre_somaputre.md">
-<details open><summary><h3>१३ इन्द्रपुत्रे सोमपुत्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ इन्द्रपुत्रे सोमपुत्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Thou whose son is Indra, whose son is Soma, daughter art thou of  
 Prajāpati; fulfil thou our desires; accept our oblation.
 
-##### Notes
+###### Notes
 Wanting in Ppp., as above noted.  
   
 The second *anuvāka* contains 5 hymns, 40 verses; and the quotation from  
@@ -1398,10 +1398,10 @@ the old Anukr. is simply *daśa*.
 Indra's and Soma's mother! thou art daughter of Prajapati. Satisfy thou our hearts' desires. Gladly accept our sacrifice.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑पुत्रे॒ सोम॑पुत्रे दुहि॒तासि॑ प्र॒जाप॑तेः।  
-कामा॑न॒स्माकं॑ पूरय॒ प्रति॑ गृह्णाहि नो ह॒विः ॥
+इ᳓न्द्रपुत्रे सो᳓मपुत्रे दुहिता᳓सि प्रजा᳓पतेः ।  
+का᳓मान् अस्मा᳓कं पूरय प्र᳓ति गृह्णाहि नो हविः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

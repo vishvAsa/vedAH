@@ -46,15 +46,15 @@ A prayer to various deities for protection and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/01_pAtaM_na.md">
-<details open><summary><h3>०१ पातं न ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पातं न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Protect us, O Indra-and-Pūshan; let Aditi, let the Maruts protect; O  
 child of the waters, ye seven rivers, protect; let Vishṇu protect us,  
 also the heaven.
 
-##### Notes
+###### Notes
 The accent of **c** is in part against all rule and analogy, and  
 doubtless corrupt; we ought to read *síndhavaḥ sapta pātána*.
 </details>
@@ -64,10 +64,10 @@ doubtless corrupt; we ought to read *síndhavaḥ sapta pātána*.
 Guard us the Maruts! Guard us well, O Indra, Piishan, Aditi. Guard us, O Waters' Child, and Rivers Seven. May Vishnu guard us, and the Sky.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒तं न॑ इन्द्रापूष॒णादि॑तिः पान्तु म॒रुतः॑।  
-अपां॑ नपात्सिन्धवः स॒प्त पा॑तन॒ पातु॑ नो॒ विष्णु॑रु॒त द्यौः ॥
+पातं᳓ न इन्द्रापूषणा᳓दितिः पान्तु मरु᳓तः ।  
+अ᳓पां नपात् सिन्धवः सप्त᳓ पातन पा᳓तु नो वि᳓ष्णुर् उत᳓ द्यौः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -163,16 +163,16 @@ Guard us the Maruts! Guard us well, O Indra, Piishan, Aditi. Guard us, O Waters'
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/02_pAtAM_no.md">
-<details open><summary><h3>०२ पातां नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पातां नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let heaven-and-earth protect us in order to assistance (*abhíṣṭi*);  
 let the pressing-stone protect, let Soma protect us from distress; let  
 the fortunate goddess Sarasvatī protect us; let Agni protect us—the  
 propitious protections that are his.
 
-##### Notes
+###### Notes
   
   
   
@@ -189,10 +189,10 @@ for *devī́*.
 May Heaven and Earth take care of us for victory, may Pressing- Stone and Soma save us from distress. Sarasvati, auspicious Goddess, guard us well: preserve us Agni and his kind protecting powers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒तां नो॒ द्यावा॑पृथि॒वी अ॒भिष्ट॑ये॒ पातु॒ ग्रावा॒ पातु॒ सोमो॑ नो॒ अंह॑सः।  
-पातु॑ नो दे॒वी सु॒भगा॒ सर॑स्वती॒ पात्व॒ग्निः शि॒वा ये अ॑स्य पा॒यवः॑ ॥
+पातां᳓ नो द्या᳓वापृथिवी᳓ अभि᳓ष्टये पा᳓तु ग्रा᳓वा पा᳓तु सो᳓मो नो अं᳓हसः ।  
+पा᳓तु नो देवी᳓ सुभ᳓गा स᳓रस्वती पा᳓त्व् अग्निः᳓ शिवा᳓ ये᳓ अस्य पाय᳓वः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -300,16 +300,16 @@ May Heaven and Earth take care of us for victory, may Pressing- Stone and Soma s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/003_Atmagopanam/03_pAtAM_no.md">
-<details open><summary><h3>०३ पातां नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पातां नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let the divine Aśvins, lords of beauty, protect us; let  
 dawn-and-night also make broad for us; O child of the waters, in case of  
 any detriment to \[our\] household; O divine Tvashṭar, increase \[us\]  
 in order to our completeness.
 
-##### Notes
+###### Notes
 Ppp. has, in **a**, *sudaṅsasā* for *śubhas patī;* and in **c, d** it  
 reads *vihvṛtī kayasya cid devo ‘sūvandadhite śarma yacha naḥ*. The  
 comm. partly agrees with it in reading *abhihvṛtī* and *kayasya*  
@@ -326,10 +326,10 @@ would be an easier reading.
 Preserve us both the Asvins, Gods and Lords of Light, and let the Dawns and Night bring us deliverance. The Waters' Child protect our house from every harm. Do thou, God Tvashtar, make us strong for health and wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पा॒तां नो॑ दे॒वाश्विना॑ शु॒भस्पती॑ उ॒षासा॒नक्तो॒त न॑ उरुष्यताम्।  
-अपां॑ नपा॒दभि॑ह्रुती॒ गय॑स्य चि॒द्देव॑ त्वष्टर्व॒र्धय॑ स॒र्वता॑तये ॥
+पाता᳓म् नो देवा᳓श्वि᳓ना शुभ᳓स् प᳓ती उषा᳓सान᳓क्तोत᳓ न उरुष्यताम् ।  
+अ᳓पां नपाद् अ᳓भिह्रुती ग᳓यस्य चिद् दे᳓व त्वष्टर् वर्ध᳓य सर्व᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -351,7 +351,7 @@ Preserve us both the Asvins, Gods and Lords of Light, and let the Dawns and Nigh
 - उरुष्यताम्
 - अ᳓पाम्
 - नपात्
-- अ᳓भिह्रुती
+- अ᳓भि-ह्रुती
 - ग᳓यस्य (वृषादीनां च पा॰ ६.१.२०३)
 - चित् (अनुदात्तम्, पा॰ ८.१.१८)
 - दे᳓व (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)

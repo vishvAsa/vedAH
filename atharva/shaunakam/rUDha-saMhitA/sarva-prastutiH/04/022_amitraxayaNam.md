@@ -46,15 +46,15 @@ A benediction on a newly consecrated king
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/01_imamindra_vardhaya.md">
-<details open><summary><h3>०१ इममिन्द्र वर्धय ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इममिन्द्र वर्धय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Increase, O Indra, this Kshatriya for me; make thou this man sole  
 chief of the clans (*víś*); unman (*nis-akṣ*) all his enemies; make them  
 subject to him in the contests for preeminence.
 
-##### Notes
+###### Notes
 The comm. (with one of SPP's mss.) has in **b** the strange reading  
 *vṛṣām* for *viśām;* and it treats *aham* and *uttareṣu* in **d** as two  
 separate words. He takes *akṣṇuhi* as from *akṣ* 'attain' (*akṣū  
@@ -70,10 +70,10 @@ the syllable *-nra-* in **d**.
 Exalt and strengthen this my Prince, O Indra, Make him sole lord and leader of the people. Scatter his foes, deliver all his rivals into his hand in struggles for precedence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममि॑न्द्र वर्धय क्ष॒त्रियं॑ म इ॒मं वि॒शामे॑कवृ॒षं कृ॑णु॒ त्वम्।  
-निर॒मित्रा॑नक्ष्णुह्यस्य॒ सर्वां॒स्तान्र॑न्धयास्मा अहमुत्त॒रेषु॑ ॥
+इम᳓म् इन्द्र वर्धय क्षत्रि᳓यं मे इमं᳓ विशा᳓म् एकवृषं᳓ कृणु त्व᳓म् ।  
+नि᳓र् अमि᳓त्रान् अक्ष्णुह्य् अस्य स᳓र्वांस् ता᳓न् रन्धयास्मा अहमुत्तरे᳓षु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -143,15 +143,15 @@ Exalt and strengthen this my Prince, O Indra, Make him sole lord and leader of t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/02_emaM_bhaja.md">
-<details open><summary><h3>०२ एमं भज ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ एमं भज ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Portion thou this man in village, in horses, in kine; unportion that  
 man who is his enemy; let this king be the summit of authorities  
 (*kṣatrá*); O Indra, make every foe subject to him.
 
-##### Notes
+###### Notes
 Ppp. elides the *a* of *amitras* in **b**, and in **c** has the better  
 reading *varṣman* 'at the summit,' which is also offered by the comm.,  
 and by three of SPP's mss. TB. has *várṣman*, but as first word of a  
@@ -170,10 +170,10 @@ end. Nearly half the mss. (including our P.M.W.I.K.) have in **d**
 Give him a share in village, kine, and horses, and leave his enemy without a portion. Let him as King be head and chief of Princes, Give up to him, O Indra, every foeman.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमं भ॑ज॒ ग्रामे॒ अश्वे॑षु॒ गोषु॒ निष्टं भ॑ज॒ यो अ॒मित्रो॑ अ॒स्य।  
-वर्ष्म॑ क्ष॒त्राणा॑म॒यम॑स्तु॒ राजेन्द्र॒ शत्रुं॑ रन्धय॒ सर्व॑म॒स्मै ॥
+ए᳓मं᳓ भज ग्रा᳓मे अ᳓श्वेषु गो᳓षु नि᳓ष् टं᳓ भज यो᳓ अमि᳓त्रो अस्य᳓ ।  
+व᳓र्ष्म क्षत्रा᳓णाम् अय᳓म् अस्तु रा᳓जे᳓न्द्र श᳓त्रुं रन्धय स᳓र्वम् अस्मै᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -280,15 +280,15 @@ Give him a share in village, kine, and horses, and leave his enemy without a por
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/03_ayamastu_dhanapatirdhanAnAmayam.md">
-<details open><summary><h3>०३ अयमस्तु धनपतिर्धनानामयम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अयमस्तु धनपतिर्धनानामयम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let this man be riches-lord of riches; let this king be people-lord  
 of people; in him, O Indra, put great splendors; destitute of splendor  
 make thou his foe.
 
-##### Notes
+###### Notes
 As noted above, TB. combines the last three pādas of this verse with our  
 1 **a**; it reads *asmāí* instead of *asmín* at beginning of **c**. The  
 comm. foolishly gives himself much vain trouble to prove that the  
@@ -300,10 +300,10 @@ epithets in **a** and **b** are not repetitious.
 Let him be treasure-lord of goodly treasures, let him as King be master of the people. Grant unto him great power and might, O Indra, and strip his enemy of strength and vigour.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यम॑स्तु॒ धन॑पति॒र्धना॑नाम॒यं वि॒शां वि॒श्पति॑रस्तु॒ राजा॑।  
-अ॒स्मिन्नि॑न्द्र॒ महि॒ वर्चां॑सि धेह्यव॒र्चसं॑ कृणुहि॒ शत्रु॑मस्य ॥
+अय᳓म् अस्तु ध᳓नपतिर् ध᳓नानाम् अयं᳓ विशां᳓ विश्प᳓तिर् अस्तु रा᳓जा ।  
+अस्मि᳓न्न् इन्द्र म᳓हि व᳓र्चांसि धेह्य् अवर्च᳓सं कृणुहि श᳓त्रुम् अस्य ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -372,15 +372,15 @@ Let him be treasure-lord of goodly treasures, let him as King be master of the p
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/04_asmai_dyAvApRthivI.md">
-<details open><summary><h3>०४ अस्मै द्यावापृथिवी ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अस्मै द्यावापृथिवी ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. For him, O heaven-and-earth, milk ye much that is pleasant (*vāmá*),  
 like two milch kine that yield the hot-draught (*gharmá-*); may this  
 king be dear to Indra, dear to kine, herbs, cattle.
 
-##### Notes
+###### Notes
 Ppp. combines *dughe ’va* in **b**, and has *bhūyās* in **c**; and at  
 the end it agrees with TB. in reading *utā́ ’pā́m* for *paśūnā́m*. TB.  
 further has *asmé* in **a**, and *-dúghe ’va dhenúḥ* in **b** ⌊but see  
@@ -397,10 +397,10 @@ signifies the *pravargya*. ⌊The meter requires the prefix.⌋
 Like milch-kine yielding milk for warm libations, pour, Heaven and Earth! on him full many a blessing. May he as King be Indra's well-beloved, the darling of the kine, the plants, the cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मै द्या॑वापृथिवी॒ भूरि॑ वा॒मं दु॑हाथां घर्म॒दुघे॑ इ॒व धे॒नू।  
-अ॒यं राजा॑ प्रि॒य इन्द्र॑स्य भूयात्प्रि॒यो गवा॒मोष॑धीनां पशू॒नाम् ॥
+अस्मै᳓ द्यावापृथिवी भू᳓रि वामं᳓ दुहाथां घर्मदु᳓घे इव᳓ धेनू᳓ ।  
+अयं᳓ रा᳓जा प्रिय᳓ इ᳓न्द्रस्य भूयात् प्रियो᳓ ग᳓वाम् ओ᳓षधीनां पशूना᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -411,9 +411,11 @@ Like milch-kine yielding milk for warm libations, pour, Heaven and Earth! on him
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - अस्मै᳓
+- द्यावापृथिवी
 - भू᳓रि
 - वाम᳓म्
 - दुहाथाम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- घर्मदु᳓घे-इव (इव अनुदात्तम् पा॰ ८.१.१८)
 - धेनू᳓
 - अय᳓म्
 - रा᳓जा (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
@@ -465,15 +467,15 @@ Like milch-kine yielding milk for warm libations, pour, Heaven and Earth! on him
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/05_yunajmi_ta.md">
-<details open><summary><h3>०५ युनज्मि त ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ युनज्मि त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I join to thee Indra who gives superiority (? *utttarā́vant*), by whom  
 men conquer, are not conquered; who shall make thee sole chief of people  
 (*jána*), also uppermost of kings descended from Manu.
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *tam uttarāvantam indra*. TB. has in **b** *jáyāsi*  
 and *parājáyāsāi*, and in the second half-verse *sá tvā ’kar ekavṛṣabháṁ  
 svā́nām átho rājann utt-*. The comm. explains *uttarā́vantam* by  
@@ -485,10 +487,10 @@ svā́nām átho rājann utt-*. The comm. explains *uttarā́vantam* by
 I join in league with thee victorious Indra, with whom men conquer and are ne'er defeated. He shall make thee the folk's sole lord and leader, shall make thee highest of all human rulers.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒नज्मि॑ त उत्त॒राव॑न्त॒मिन्द्रं॒ येन॒ जय॑न्ति॒ न प॑रा॒जय॑न्ते।  
-यस्त्वा॒ कर॑देकवृ॒षं जना॑नामु॒त राज्ञा॑मुत्त॒मं मा॑न॒वाना॑म् ॥
+युन᳓ज्मि त उत्तरा᳓वन्तम् इ᳓न्द्रं ये᳓न ज᳓यन्ति न᳓ पराज᳓यन्ते ।  
+य᳓स् त्वा क᳓रद् एकवृषं᳓ ज᳓नानाम् उत᳓ रा᳓ज्ञाम् उत्तमं᳓ मानवा᳓नाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -588,16 +590,16 @@ I join in league with thee victorious Indra, with whom men conquer and are ne'er
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/06_uttarastvamadhare_te.md">
-<details open><summary><h3>०६ उत्तरस्त्वमधरे ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ उत्तरस्त्वमधरे ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Superior \[art\] thou, inferior thy rivals, whosoever, O king, are  
 thine opposing foes; sole chief, having Indra as companion, having  
 conquered, bring thou in the enjoyments (*bhójana*) of them that play  
 the foe.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *adhare santv anye*. TB. puts together **a** and **c**  
 as first half of a verse to the other half of which our text has nothing  
 corresponding; and it reads *ékavṛṣā* for *ehavṛṣás*. The comm. takes  
@@ -610,10 +612,10 @@ corresponding; and it reads *ékavṛṣā* for *ehavṛṣás*. The comm. takes
 Supreme art thou, beneath thee are thy rivals, and all, O King, who were thine adversaries. Sole lord and leader and allied with Indra, bring, conqueror, thy foremen's goods and treasures.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त॑र॒स्त्वमध॑रे ते स॒पत्ना॒ ये के च॑ राज॒न्प्रति॑शत्रवस्ते।  
-ए॑कवृ॒ष इन्द्र॑सखा जिगी॒वां छ॑त्रूय॒तामा भ॑रा॒ भोज॑नानि ॥
+उ᳓त्तरस् त्व᳓म् अ᳓धरे ते सप᳓त्ना ये᳓ के᳓ च राजन् प्र᳓तिशत्रवस् ते ।  
+एकवृष᳓ इ᳓न्द्रसखा जिगीवां᳓ छत्रूयता᳓म् आ᳓ भरा भो᳓जनानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -682,16 +684,16 @@ Supreme art thou, beneath thee are thy rivals, and all, O King, who were thine a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/022_amitraxayaNam/07_siMhapratIko_visho.md">
-<details open><summary><h3>०७ सिंहप्रतीको विशो ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ सिंहप्रतीको विशो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Of lion-aspect, do thou devour (*ad*) all the clans (*viś*); of  
 tiger-aspect, do thou beat down the foes; sole chief, having Indra as  
 companion, having conquered, seize thou on (*ā-khid*) the enjoyments of  
 them that play the foe.
 
-##### Notes
+###### Notes
 Ppp. has only the second half-verse, and reads for **d** *śatrūyatām  
 abhi tiṣṭhā mahāṅsi* (our vii. 73. 10 etc.: see under that verse). The  
 whole verse is wanting in TB. The comm., with one of SPP's mss., reads  
@@ -705,10 +707,10 @@ expression for the action of a ruler upon his subjects) very properly by
 Consume, with lion aspect, all their hamlets, with tiger aspect, drive away thy foemen. Sole lord and leader and allied with Indra, seize, conqueror, thine enemies' possessions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒हप्र॑तीको॒ विशो॑ अद्धि॒ सर्वा॑ व्या॒घ्रप्र॑ती॒कोऽव॑ बाधस्व॒ शत्रू॑न्।  
-ए॑कवृ॒ष इन्द्र॑सखा जिगी॒वां छ॑त्रूय॒तामा खि॑दा॒ भोज॑नानि ॥
+सिंह᳓प्रतीको वि᳓शो अद्धि स᳓र्वा व्याघ्र᳓प्रतीको᳓ ऽव बाधस्व श᳓त्रून् ।  
+एकवृष᳓ इ᳓न्द्रसखा जिगीवां᳓ छत्रूयता᳓म् आ᳓ खिदा भो᳓जनानि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

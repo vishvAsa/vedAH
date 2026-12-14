@@ -46,14 +46,14 @@ A prayer to Indra for riches
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/01_yasyedamA_rajo.md">
-<details open><summary><h3>०१ यस्येदमा रजो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यस्येदमा रजो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Of whom the welkin (*rájas*) here \[is\] the allies, \[who\] thrusts  
 (?) people, the wood, the heaven—great \[is\] Indra's gladness.
 
-##### Notes
+###### Notes
 This is a mechanical version, not pretending to sense; the verse appears  
 to be too corrupt for anything else. The other texts bring plenty of  
 variants, but no real improvements of reading. All agree in **c**; also  
@@ -72,10 +72,10 @@ prāptavyam*, etc.: all the purest nonsense.
 He who controls this air and men who aid his strength, and wood, and heaven, the lofty seat which Indra loves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ये॒दमा रजो॒ युज॑स्तु॒जे जना॒ वनं॒ स्वः॑᳡।  
-इन्द्र॑स्य॒ रन्त्यं॑ बृ॒हत् ॥
+य᳓स्येद᳓म् आ᳓ र᳓जो यु᳓जस् तुजे᳓ ज᳓ना न᳓वं स्वः᳙ ।  
+इ᳓न्द्रस्य र᳓न्त्यं बृह᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,15 +138,15 @@ He who controls this air and men who aid his strength, and wood, and heaven, the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/02_nAdhRSha_A.md">
-<details open><summary><h3>०२ नाधृष आ ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ नाधृष आ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. \[He is\] not to be dared against; \[his\] might, dared, dares daring  
 against \[others\]; as, of old, his fame \[was\] unwavering, Indra's  
 might \[is\] not to be dared against.
 
-##### Notes
+###### Notes
 The (provisional) translation given implies emendation of text, in **a,  
 d**, to *ādhṛ́ṣe*, in **b**, to *dhṛṣāṇáṁ dhṛṣitám*, and, in **c**, to  
 *’vyathí*. AA's version of the whole is *nā́ ”dhṛṣa ā́ dadharṣa dādhṛṣāṇáṁ  
@@ -163,10 +163,10 @@ The reading of Ppp. was given under vs. 1. The comm. has *vyathi* in
 The bold whose overpowering might the boldest never hath defied,-- As erst still, unassailable is Indra's wrath, and fame, and force.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाधृ॑ष॒ आ द॑धृषते धृषा॒णो धृ॑षि॒तः शवः॑।  
-पु॒रा यथा॑ व्य॒थिः श्रव॒ इन्द्र॑स्य॒ नाधृ॑षे॒ शवः॑ ॥
+ना᳓धृष आ᳓ दधृषते धृषाणो᳓ धृषितः᳓ श᳓वः ।  
+पुरा᳓ य᳓था व्यथिः᳓ श्र᳓व इ᳓न्द्रस्य ना᳓धृषे श᳓वः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -232,14 +232,14 @@ The bold whose overpowering might the boldest never hath defied,-- As erst still
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/033_indrastavaH/03_sa_no.md">
-<details open><summary><h3>०३ स नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ स नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Let him give us that wide wealth, of reddish (*piśán̄ga-*) aspect;  
 Indra \[is\] most powerful lord among the people.
 
-##### Notes
+###### Notes
 Ppp., also the comm., and one of our MSS. (H.) read *dadhātu* in **a**,  
 and AA. and śśS. and the comm. have *tám* for *tā́m;* Ppp. gives *no*  
 instead; instead of *urúm* in **b**, śśS. has *puru*, and AA. repeats  
@@ -255,10 +255,10 @@ be noted in the Anukr. ⌊śśS. omits **a** at the end.⌋
 May he bestow on us that wealth, far-spreading, bright with yellow hue. Indra is mightiest Lord among the folk.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नो॑ ददातु॒ तां र॒यिमु॒रुं पि॒शङ्ग॑संदृशम्।  
-इन्द्रः॒ पति॑स्तु॒विष्ट॑मो॒ जने॒ष्वा ॥
+स᳓ नो ददातु तां᳓ रयि᳓म् उरुं᳓ पिश᳓ङ्गसंदृशम् ।  
+इ᳓न्द्रः प᳓तिस् तुवि᳓ष्टमो ज᳓नेष्व् आ᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

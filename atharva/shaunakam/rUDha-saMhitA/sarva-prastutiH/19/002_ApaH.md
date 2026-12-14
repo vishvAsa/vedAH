@@ -46,15 +46,15 @@ A hymn to all waters
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/01_shaM_ta.md">
-<details open><summary><h3>०१ शं त ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ शं त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Weal to thee \[be\] the waters from the snowy mountains  
 (*hāimavatá*), and weal be to thee those from the fountains; weal to  
 thee the running waters, and weal to thee be those of the rain.
 
-##### Notes
+###### Notes
 Our *saniṣyadā́s* in **c** is an emendation, and called for ⌊see *Skt.  
 Gram.* § 1148. 4. k., near the end⌋; all the mss., and SPP., accent  
 *saniṣyádās*. Many of the mss. accent *té* in **d**. The comm. omits *u*  
@@ -67,10 +67,10 @@ makes the combinations *śaṁ tā ”po* and *-ṣyadā ”paś ś-*.
 Blest be the Streams from hills of snow, sweet be spring Waters unto thee. Sweet be swift-running Waters, sweet to thee be Water of the Rains.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं त॒ आपो॑ हैमव॒तीः शमु॑ ते सन्तू॒त्स्याः᳡।  
-शं ते॑ सनिष्य॒दा आपः॒ शमु॑ ते सन्तु व॒र्ष्याः᳡ ॥
+शं᳓ त आ᳓पो हैमवतीः᳓ श᳓म् उ ते सन्तूत्स्याः᳙ ।  
+शं᳓ ते सनिष्यदा᳓ आ᳓पः श᳓म् उ ते सन्तु वर्ष्याः᳙ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -85,7 +85,7 @@ Blest be the Streams from hills of snow, sweet be spring Waters unto thee. Sweet
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - हैम-वतीः᳓ (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - उत्स्याः᳙ (यत् तित्स्वरितम् पा॰ ६.१.१८५)
@@ -94,7 +94,7 @@ Blest be the Streams from hills of snow, sweet be spring Waters unto thee. Sweet
 - सनिस्य᳓दाः
 - आ᳓पः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - ते (अनुदात्तम्, पा॰ ८.१.२२)
 - सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - वर्ष्याः᳙ (ण्यत् तित्स्वरितम् पा॰ ६.१.१८५)
@@ -139,15 +139,15 @@ Blest be the Streams from hills of snow, sweet be spring Waters unto thee. Sweet
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/02_shaM_ta.md">
-<details open><summary><h3>०२ शं त ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ शं त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Weal to thee \[be\] the waters of the wastes, weal be to thee those  
 of the marshes; weal to thee the waters of the canals (*khanitríma*),  
 weal those brought with vessels.
 
-##### Notes
+###### Notes
 Ppp. has again *śaṁ tā ”po dh-*; ⌊also *-trimā ”paś ś-*⌋. TA. (in vi. 4.  
 1) has a verse and a half similar to these two, and in part accordant  
 with them (reading corruptly *anū́kyās*): ⌊Poona ed., p. 420, rightly  
@@ -159,10 +159,10 @@ with them (reading corruptly *anū́kyās*): ⌊Poona ed., p. 420, rightly
 Sweet unto thee be Waters of the waste and Waters of the pool. Sweet be the Waters dug from earth, to thee, and Waters brought in jars.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं त॒ आपो॑ धन्व॒न्याः॒᳡३॒॑ शं ते॑ सन्त्वनू॒प्याः॑।  
-शं ते॑ खनि॒त्रिमा॒ आपः॒ शं याः कु॒म्भेभि॒राभृ॑ताः ॥
+शं᳓ त आ᳓पो धन्वन्या᳙३ः शं᳓ ते सन्त्व् अनूप्याः᳙ ।  
+शं᳓ ते खनित्रि᳓मा आ᳓पः शं᳓ याः᳓ कुम्भे᳓भिर् आ᳓भृताः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -260,15 +260,15 @@ Sweet unto thee be Waters of the waste and Waters of the pool. Sweet be the Wate
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/03_anabhrayaH_khanamAnA.md">
-<details open><summary><h3>०३ अनभ्रयः खनमाना ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अनभ्रयः खनमाना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Digging for themselves without shovels, keen (*vípra*), working in  
 the deep (*gambhīrá*), more healing than the healers (*bhiṣáj*), the  
 waters we address.
 
-##### Notes
+###### Notes
 The mss. and SPP. with them, read in **b** *gambhīré apásaḥ*, which is  
 good enough to be exempt from emendation; the comm. seems to make a  
 compound, *gambhīreapasaḥ*. The mss. and SPP. also have in **d** *áchā  
@@ -283,10 +283,10 @@ reads the latter and not the former. Ppp. reads and combines
 To those who delve without a tool to dig, the wise, the deeply moved, To Waters better healers than physicians we address our prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑न॒भ्रयः॒ खन॑माना॒ विप्रा॑ गम्भी॒रे अ॒पसः॑।  
-भि॒षग्भ्यो॑ भि॒षक्त॑रा॒ आपो॒ अच्छा॑ वदामसि ॥
+अनभ्र᳓यः ख᳓नमाना वि᳓प्रा गम्भीरे᳓ अप᳓सः ।  
+भिष᳓ग्भ्यो भिष᳓क्तरा आ᳓पो अ᳓छा वदामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -347,15 +347,15 @@ To those who delve without a tool to dig, the wise, the deeply moved, To Waters 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/04_apAmaha_divyAnAmapAm.md">
-<details open><summary><h3>०४ अपामह दिव्यानामपाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ अपामह दिव्यानामपाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Of the waters indeed from the sky, of the waters from the streams  
 (*srotasyà*)—in the forth-washing indeed of the waters, ye become  
 vigorous (*vājín*) horses.
 
-##### Notes
+###### Notes
 The last pāda is very literally rendered; anything else would require  
 some alteration of the text; it is identical with i. 4. 4 **c**. SPP.  
 reads in **a** *divyā̀nām*, with very nearly all the mss.; the emendation  
@@ -368,10 +368,10 @@ made. ⌊Error due to *srotasyā̀nām?*⌋
 Bathed in the Waters verily divine, in water of the streams, Bathed in the Waters verily, O Horses, be ye fleet and strong.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामह॑ दि॒व्या᳡ना॑म॒पां स्रो॑त॒स्या᳡नाम्।  
-अ॒पामह॑ प्र॒णेज॒नेऽश्वा॑ भवथ वा॒जिनः॑ ॥
+अपा᳓म् अ᳓ह दिव्या᳓नाम् अपां᳓ स्रोतस्या᳙नाम् ।  
+अपा᳓म् अ᳓ह प्रणे᳓जने᳓ ऽश्वा भवथ वाजि᳓नः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -433,15 +433,15 @@ Bathed in the Waters verily divine, in water of the streams, Bathed in the Water
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/002_ApaH/05_tA_apaH.md">
-<details open><summary><h3>०५ ता अपः ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ता अपः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Weal \[be\] to thee the waters, propitious the waters, effecting  
 freedom from *yákṣma* the waters; just as joy to one who thirsts, \[be\]  
 they for thee healers of dislocation.
 
-##### Notes
+###### Notes
 The translation follows our text, which has numerous emendations. At the  
 beginning, the mss. and SPP. read *tā́s* for *śáṁ te* (*śāntā́s* might be  
 better); the latter was intended to fill up both sense and meter (the  
@@ -465,10 +465,10 @@ usual combinations, *tā ”paś śivā ”po ‘y-*, and reads for **d**
 Blest be the Waters unto thee, suspicious Waters, bringing. health. They cure the injured place for thee even as thy comfort craveth it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ता अ॒पः शि॒वा अ॒पोऽय॑क्ष्मं॒कर॑णीर॒पः।  
-यथै॒व तृ॑प्यते॒ मय॒स्तास्त॒ आ द॑त्त भेष॒जीः ॥
+ता᳓ अपः᳓ शिवा᳓ अपो᳓ ऽयक्ष्मंक᳓रणीर् अपः᳓ ।  
+य᳓थैव᳓ तृप्यते म᳓यस् ता᳓स् त आ᳓ दत्त भेसजीः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

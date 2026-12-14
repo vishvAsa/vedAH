@@ -41,7 +41,7 @@ Translated: Ludwig, p. 431; Zimmer, p. 321; Griffith, i. 305; Bloomfield, 109, 5
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
-<details open><summary><h3>०१ प्रत्नो हि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्रत्नो हि ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -141,10 +141,10 @@ yajasva ← √yaj- (root)
 स्वां चा॑ग्ने त॒न्वं॑ पि॒प्रय॑स्वा॒स्मभ्यं॑ च॒ सौभ॑ग॒मा य॑जस्व ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्नो हि कमीड्यो॑ अध्व॒रेषु॑ स॒नाच्च॒ होता॒ नव्य॑श्च॒ सत्सि॑।  
-स्वां चा॑ग्ने त॒न्वं᳡ पि॒प्राय॑स्वा॒स्मभ्यं॑ च॒ सौभ॑ग॒मा य॑जस्व ॥
+प्रत्नो᳓ हि᳓ कम् ई᳓ड्यो अध्वरे᳓षु सना᳓च् च हो᳓ता न᳓व्यश् च स᳓त्सि ।  
+स्वा᳓म् चाग्ने तन्वं᳙ पिप्रा᳓यस्वास्म᳓भ्यं च सौ᳓भगम् आ᳓ यजस्व ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -445,12 +445,12 @@ Denn als der ehemalige, bei den Opfern zu berufende Hotri, hast du seit alters d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. Since, an ancient one, to be praised at the sacrifices, thou sittest  
 as *hótar* both of old and recent—do thou, O Agni, both gratify thine  
 own self, and bestow (*ā-yaj*) good fortune on us.
 
-##### Notes
+**Notes**
 The verse is RV. viii. 11. 10 (also TA. x. 1⁶⁹). Our text has several  
 bad readings, which are corrected in the other version: *kám* in **a**  
 should be *kam*, *satsi* should be *sátsi*, and *piprā́yasva* should be  
@@ -542,15 +542,15 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/02_jyeShThaghnyAM_jAto.md">
-<details open><summary><h3>०२ ज्येष्ठघ्न्यां जातो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ज्येष्ठघ्न्यां जातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Born in *jyeṣṭhaghnī́*, in Yama's two Unfasteners (*vicṛ́t*)—do thou  
 protect him from the Uprooter (*mūlabárhaṇa*); may he conduct him across  
 all difficulties unto long life, of a hundred autumns.
 
-##### Notes
+###### Notes
 The consecutiveness of the verse is very defective, inasmuch as 'born'  
 (*jātás*, nom.) in **a** can hardly be understood otherwise than of the  
 child, while Agni is addressed in **b**, and spoken of in third person  
@@ -571,10 +571,10 @@ belonging to *mūlabarhaṇāt*. By a misprint, our text begins with *jyāi-*
 Neath Jyaishthaghni and Yama's Two Releasers this child was born: preserve him from uprooting. He shall conduct him safe past all misfortunes to lengthened life that lasts a hundred autumns.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ज्ये॑ष्ठ॒घ्न्यां जा॒तो वि॒चृतो॑र्य॒मस्य॑ मूल॒बर्ह॑णा॒त्परि॑ पाह्येनम्।  
-अत्ये॑नं नेषद्दुरि॒तानि॒ विश्वा॑ दीर्घायु॒त्वाय॑ श॒तशा॑रदाय ॥
+ज्येष्ठघ्न्यां᳓ जातो᳓ विचृ᳓तोर् यम᳓स्य मूलब᳓र्हणात् प᳓रि पाह्य् एनम् ।  
+अ᳓त्य् एनम् नेषद् दुरिता᳓नि वि᳓श्वा दीर्घायुत्वा᳓य शत᳓शारदाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -640,15 +640,15 @@ Neath Jyaishthaghni and Yama's Two Releasers this child was born: preserve him f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/110_dIrghAyuH_prAptiH/03_vyAghre-hnyajaniShTa_vIro.md">
-<details open><summary><h3>०३ व्याघ्रेऽह्न्यजनिष्ट वीरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ व्याघ्रेऽह्न्यजनिष्ट वीरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. On the tiger day hath been born the hero, asterism-born, being born  
 rich in heroes; let him not, increasing, slay his father; let him not  
 harm his mother that gave him birth.
 
-##### Notes
+###### Notes
 We should expect at the beginning *vyāghryé* or *vāíyāghre;* the comm.  
 paraphrases the word with *vyāghravat krūre*. ⌊In **d**, read *sá mā́  
 mātáram?*—As to *minīt*, see *Gram.* §726.⌋
@@ -659,10 +659,10 @@ mātáram?*—As to *minīt*, see *Gram.* §726.⌋
 Born on the Tiger's day was he, a hero, the Constellations' child, born brave and manly. Let him not wound, when grown in strength, his father, nor disregard his mother, her who bare him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्या॒घ्रेऽह्न्य॑जनिष्ट वी॒रो न॑क्षत्र॒जा जाय॑मानः सु॒वीरः॑।  
-स मा व॑धीत्पि॒तरं॒ वर्ध॑मानो॒ मा मा॒तरं॒ प्र मि॑नी॒ज्जनि॑त्रीम् ॥
+व्याघ्रे᳓ ऽह्न्य् अजनिष्ट वीरो᳓ नक्षत्रजा᳓ जा᳓यमानः सुवी᳓रः ।  
+स᳓ मा᳓ वधीत् पित᳓रं व᳓र्धमानो मा᳓ मात᳓रं प्र᳓ मिनीज् ज᳓नित्रीम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

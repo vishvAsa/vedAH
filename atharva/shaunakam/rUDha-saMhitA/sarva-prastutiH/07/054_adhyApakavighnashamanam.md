@@ -46,15 +46,15 @@ A charm to obtain knowledge of the Veda
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/01_RchaM_sAma.md">
-<details open><summary><h3>०१ ऋचं साम ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ऋचं साम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. To verse (*ṛ́c*), to chant (*sā́man*) we sacrifice, by (both) which  
 men perform rites (*kárman*); these bear rule at the seat (*sádas*);  
 they hand (*yam*) the offering to the gods.
 
-##### Notes
+###### Notes
 The verse is SV. i. 369, which, however, reads *yacāmahe* in **a**,  
 *kṛṇváte* in **b**, *ví té* for *eté* in **c**, and *vakṣataḥ* in **d**;  
 GGS. iii. 2. 48, giving the *pratīka*, has *yajāmahe*. Ppp. also has  
@@ -89,10 +89,10 @@ for *eṣa* or for *tasmāt* is not clear from R's note.⌋
 We worship holy Verse and Song, by which they carry out their acts, Shining in order's seat these twain present the sacrifice to Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋचं॒ साम॑ यजामहे॒ याभ्यां॒ कर्मा॑णि कु॒र्वते॑।  
-ए॒ते सद॑सि राजतो य॒ज्ञं दे॒वेषु॑ यच्छतः ॥
+ऋ᳓चं सा᳓म यजामहे या᳓भ्यां क᳓र्माणि कुर्व᳓ते ।  
+एते᳓ स᳓दसि राजतो यज्ञं᳓ देवे᳓षु यछतः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -182,7 +182,7 @@ We worship holy Verse and Song, by which they carry out their acts, Shining in o
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/054_adhyApakavighnashamanam/02_RchaM_sAma.md">
-<details open><summary><h3>०२ ऋचं साम ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ऋचं साम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
 ऋचं॒ साम॒ यदप्रा॑क्षं ह॒विरोजो॑ यजु॒र्बल॑म्।  
@@ -194,10 +194,10 @@ We worship holy Verse and Song, by which they carry out their acts, Shining in o
 As I have asked about Verse, Song, Sacrifice, strength, force,. Yajus-text, So never let this lore that I have sought forsake me, Lord of Might!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऋचं॒ साम॒ यदप्रा॑क्षं ह॒विरोजो॒ यजु॒र्बल॑म्।  
-ए॒ष मा॒ तस्मा॒न्मा हिं॑सी॒द्वेदः॑ पृ॒ष्टः श॑चीपते ॥
+ऋ᳓चं सा᳓म य᳓द् अ᳓प्राक्षं हवि᳓र् ओ᳓जो य᳓जुर् ब᳓लम् ।  
+एष᳓ मा त᳓स्मान् मा᳓ हिंसीद् वे᳓दः पृष्टः᳓ शचीपते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

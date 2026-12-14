@@ -46,14 +46,14 @@ A charm to remove a woman's sterility, and to assure the birth of boys
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/01_yena_vehadbabhUvitha.md">
-<details open><summary><h3>०१ येन वेहद्बभूविथ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ येन वेहद्बभूविथ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. By what thou hast become barren (*vehát*), that we make disappear  
 from thee; that now we set down elsewhere, far away from (*ápa*) thee.
 
-##### Notes
+###### Notes
 *Vehát* is perhaps more strictly 'liable to abort'; the comm. gives the  
 word here either sense. Ppp. is defective, giving only the initial words  
 of vss. 1 and 2.
@@ -64,10 +64,10 @@ of vss. 1 and 2.
 From thee we banish and expel the cause of thy sterility. This in another place we lay apart from thee and far removed.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॑ वे॒हद्ब॒भूवि॑थ ना॒शया॑मसि॒ तत्त्वत्।  
-इ॒दं तद॒न्यत्र॒ त्वदप॑ दू॒रे नि द॑ध्मसि ॥
+ये᳓न वेह᳓द् बभू᳓विथ नाश᳓यामसि त᳓त् त्व᳓त् ।  
+इदं᳓ त᳓द् अन्य᳓त्र त्व᳓द् अ᳓प दूरे᳓ नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -160,14 +160,14 @@ From thee we banish and expel the cause of thy sterility. This in another place 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/02_A_te.md">
-<details open><summary><h3>०२ आ ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आ ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Unto thy womb let a fœtus come, a male one, as an arrow to a quiver;  
 let a hero be born unto thee here, a ten-months' son.
 
-##### Notes
+###### Notes
 This verse and the two following occur in śGS. (i. 19. 6), and this one  
 without variant. Also this one in MP. ⌊i. 12. 9⌋ (Winternitz, p. 94),  
 and in an appendix to AGS. i. 13. 6 (Stenzler, p. 48), with *yonim*  
@@ -181,10 +181,10 @@ after *garbhas* in **a** (and AGS. reads *āitu*), and omitting *atra* in
 As arrow to the quiver, so let a male embryo enter thee. Then from thy side be born a babe, a ten-month child, thy hero son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॒ योनिं॒ गर्भ॑ एतु॒ पुमा॒न्बाण॑ इवेषु॒धिम्।  
-आ वी॒रोऽत्र॑ जायतां पु॒त्रस्ते॒ दश॑मास्यः ॥
+आ᳓ ते यो᳓निं ग᳓र्भ एतु पु᳓मान् बा᳓ण इवेषुधि᳓म् ।  
+आ᳓ वीरो᳓ ऽत्र जायतां पुत्र᳓स् ते द᳓शमास्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -250,14 +250,14 @@ As arrow to the quiver, so let a male embryo enter thee. Then from thy side be b
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/03_pumAMsaM_putram.md">
-<details open><summary><h3>०३ पुमांसं पुत्रम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ पुमांसं पुत्रम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Give birth to a male, a son; after him let a male be born; mayest  
 thou be mother of sons, of those born and whom thou shalt bear.
 
-##### Notes
+###### Notes
 All the mss. save one or two (including our E.) read at the end *yā́m;*  
 both editions make the necessary emendation to *yā́n*, which the comm.  
 also gives. At beginning of **b**, Ppp. reads *tvam*, as do also the  
@@ -274,10 +274,10 @@ in Ppp.⌋.
 Bring forth a male, bring forth a son. Another male shall follow him. The mother shalt thou be of sons born and hereafter to be born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पुमां॑सं पु॒त्रं ज॑नय॒ तं पुमा॒ननु॑ जायताम्।  
-भवा॑सि पु॒त्राणां॑ मा॒ता जा॒तानां॑ ज॒नया॑श्च॒ यान् ॥
+पु᳓मांसं पुत्रं᳓ जनय तं᳓ पु᳓मान् अ᳓नु जायताम् ।  
+भ᳓वासि पुत्रा᳓णां माता᳓ जाता᳓नां जन᳓याश् च या᳓न् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -342,14 +342,14 @@ Bring forth a male, bring forth a son. Another male shall follow him. The mother
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/04_yAni_bhadrANi.md">
-<details open><summary><h3>०४ यानि भद्राणि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यानि भद्राणि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. And what excellent seeds the bulls generate, with them do thou  
 acquire (*vid*) a son; become thou a productive milch-cow.
 
-##### Notes
+###### Notes
 śGS. (as above) has for **b** *puruṣā janayanti naḥ;* it rectifies the  
 meter of **c** by reading *tebhiṣ ṭ-* for *tāts t-* (and it has *janaya*  
 for *vindasva*); in **d**, it gives *suprasūs*, which is better than our  
@@ -368,10 +368,10 @@ makes the meter correct.
 With that auspicious general flow wherewith steers propagate their kind, Do thou obtain thyself a son: be thou a fruitfu! mother-cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यानि॑ भ॒द्राणि॒ बीजा॑न्यृष॒भा ज॒नय॑न्ति च।  
-तैस्त्वं पु॒त्रं वि॑न्दस्व॒ सा प्र॒सूर्धेनु॑का भव ॥
+या᳓नि बद्रा᳓णि बी᳓जान्य् ऋषभा᳓ जन᳓यन्ति च ।  
+तै᳓स् त्वं᳓ पुत्रं᳓ विन्दस्व सा᳓ प्रसू᳓र् धे᳓नुका भव ॥
 </details>
 
 <details><summary>मूलम् - एकाग्निकाण्डम्</summary>
@@ -494,15 +494,15 @@ With that auspicious general flow wherewith steers propagate their kind, Do thou
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/05_kRNomi_te.md">
-<details open><summary><h3>०५ कृणोमि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ कृणोमि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. I perform for thee the \[ceremony\] of Prajāpati; let a fœtus come to  
 thy womb; acquire thou a son, O woman, who shall be weal for thee; weal  
 also for him do thou become.
 
-##### Notes
+###### Notes
 The accent of *bháva* at the end is anomalous. HGS. (as above) has the  
 first half-verse ⌊and MP., at i. 13. i, concordantly⌋; it reads *karomi*  
 at the beginning, and in **b** puts *yonim* after *garbhas;* this latter  
@@ -517,10 +517,10 @@ other renderings are possible ("das Zeugungswerk," Weber;
 I give thee power to bear a child: within, thee pass the germ of life! Obtain a son, O woman, who shall be a blessing unto thee. Be thou a blessing unto him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कृ॒णोमि॑ ते प्राजाप॒त्यमा योनिं॒ गर्भ॑ एतु ते।  
-वि॒न्दस्व॒ त्वं पु॒त्रं ना॑रि॒ यस्तुभ्यं॒ शमस॒च्छमु॒ तस्मै॒ त्वं भव॑ ॥
+कृणो᳓मि ते प्राजापत्य᳓म् आ᳓ यो᳓निं ग᳓र्भ एतु ते ।  
+विन्द᳓स्व त्वं᳓ पुत्रं᳓ नारि य᳓स् तु᳓भ्यं श᳓म् अ᳓सच् छ᳓म् उ त᳓स्मै त्व᳓म् भ᳓व ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -556,7 +556,7 @@ I give thee power to bear a child: within, thee pass the germ of life! Obtain a 
 - श᳓म्
 - अ᳓सत् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - श᳓म्
-- ऊं᳓
+- ऊं
 - त᳓स्मै
 - त्व᳓म्
 - भ᳓व
@@ -628,15 +628,15 @@ I give thee power to bear a child: within, thee pass the germ of life! Obtain a 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/03/023_vIra-prasUtiH/06_yAsAM_dyauShpitA.md">
-<details open><summary><h3>०६ यासां द्यौष्पिता ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यासां द्यौष्पिता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. The plants of which heaven has been the father, earth the mother,  
 ocean the root—let those herbs of the gods (*dāíva*) favor thee, in  
 order to acquisition of a son.
 
-##### Notes
+###### Notes
 The first half-verse is found again later, as viii. 7. 2 **c, d**; in  
 both places, part of the mss. read *dyāúṣ p-* (here only our O., with  
 half of SPP's); and that appears to be required by Prāt. ii. 74,  
@@ -653,10 +653,10 @@ Anukr. means by its definition is obscure.
 May those celestial herbs whose sire was Heaven, the Earth their mother, and their root the ocean. May those celestial healing Plants assist thee to obtain a son.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यासां॒ द्यौष्पि॒ता पृ॑थि॒वी मा॒ता स॑मु॒द्रो मूलं॑ वी॒रुधां॑ ब॒भूव॑।  
-तास्त्वा॑ पुत्र॒विद्या॑य॒ दैवीः॒ प्राव॒न्त्वोष॑धयः ॥
+या᳓साम् द्यौः᳓ पिता᳓ पृथिवी᳓ माता᳓ समुद्रो᳓ मू᳓लं वीरु᳓धां बभू᳓व ।  
+ता᳓स् त्वा पुत्रवि᳓द्याय दै᳓वीः प्रा᳓वन्त्व् ओ᳓षधयः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

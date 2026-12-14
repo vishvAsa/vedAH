@@ -47,16 +47,16 @@ A priest's prayer for power and glory
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/01_yasho_havirvardhatAmindrajUtam.md">
-<details open><summary><h3>०१ यशो हविर्वर्धतामिन्द्रजूतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यशो हविर्वर्धतामिन्द्रजूतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. \[As\] glory (*yáśas*) let \[my\] oblation increase, quickened by  
 Indra, of thousand-fold might, well-brought, made with power; me,  
 proceeding mightily onward unto long sight, \[me\] with my oblation, do  
 thou increase unto chiefhood.
 
-##### Notes
+###### Notes
   
   
   
@@ -77,10 +77,10 @@ have the intensive of *sṛ* with *anu-pra*.⌋
 Let sacrifice, like fame, thrive sped by Indra, inspired, well- ordered, with a thousand powers. To highest rank raise me who bring oblation, me who move forth to far-extended vision.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यशो॑ ह॒विर्व॑र्धता॒मिन्द्र॑जूतं स॒हस्र॑वीर्यं॒ सुभृ॑तं॒ सह॑स्कृतम्।  
-प्र॒सर्स्रा॑ण॒मनु॑ दी॒र्घाय॒ चक्ष॑से ह॒विष्म॑न्तं मा वर्धय ज्ये॒ष्ठता॑तये ॥
+य᳓शो हवि᳓र् वर्धताम् इ᳓न्द्रजूतं सह᳓स्रवीर्यं सु᳓भृतं स᳓हस्कृतम् ।  
+प्रस᳓र्स्राणम् अ᳓नु दीर्घा᳓य च᳓क्षसे हवि᳓ष्मन्तं मा वर्धय ज्येष्ठ᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -146,15 +146,15 @@ Let sacrifice, like fame, thrive sped by Indra, inspired, well- ordered, with a 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/02_achChA_na.md">
-<details open><summary><h3>०२ अच्छा न ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अच्छा न ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Unto our glorious Indra, rich in glory, would we, rendering homage,  
 with glories pay worship; do thou bestow on us royalty quickened by  
 Indra; in thy bestowal here may we be glorious.
 
-##### Notes
+###### Notes
 This verse is found in Ppp. in a different connection, further on in the  
 same book, and with quite different readings: *vayam* for *nas* in  
 **a**; for **b**, *yaśasvino haviṣāi ’naṁ vidhema;* in **c**, *dadhad*  
@@ -166,10 +166,10 @@ for *rāsva;* for **d**, *tasya rātre adhivāke syāma*.
 We will pay sacrifice and serve with worship our glorious Indra, famous for his glories. Give thou us sway which Indra hath promoted, and in this boon of thine may we be famous.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अच्छा॑ न॒ इन्द्रं॑ य॒शसं॒ यशो॑भिर्यश॒स्विनं॑ नमसा॒ना वि॑धेम।  
-स नो॑ रास्व रा॒ष्ट्रमिन्द्र॑जूतं॒ तस्य॑ ते रा॒तौ य॒शसः॑ स्याम ॥
+अ᳓छा न इ᳓न्द्रं यश᳓सं य᳓शोभिर् यशस्वि᳓नं नमसाना᳓ विधेम ।  
+स᳓ नो रास्व राष्ट्र᳓म् इ᳓न्द्रजूतं त᳓स्य ते रातौ᳓ यश᳓सः स्याम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -238,14 +238,14 @@ We will pay sacrifice and serve with worship our glorious Indra, famous for his 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/039_varchasyam/03_yashA_indro.md">
-<details open><summary><h3>०३ यशा इन्द्रो ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यशा इन्द्रो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Glorious was Indra, glorious was Agni, glorious was Soma born;  
 glorious, of all existence am I most glorious.
 
-##### Notes
+###### Notes
 Ppp. combines *yaśā ’gnir* in **a**. This verse is repeated below, as  
 58. 3.
 </details>
@@ -255,10 +255,10 @@ Ppp. combines *yaśā ’gnir* in **a**. This verse is repeated below, as
 Indra was glorious at his birth; Agni, Soma were born renowned. And glorious am I, the most illustrious of all that is.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒शा इन्द्रो॑ य॒शा अ॒ग्निर्य॒शाः सोमो॑ अजायत।  
-य॒शा विश्व॑स्य भू॒त्स्या॒हम॑स्मि य॒शस्त॑मः ॥
+यशा᳓ इ᳓न्द्रो यशा᳓ अग्नि᳓र् यशाः᳓ सो᳓मो अजायत ।  
+यशा᳓ वि᳓श्वस्य भूत᳓स्य अह᳓म् अस्मि यश᳓स्तमः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

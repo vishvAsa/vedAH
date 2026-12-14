@@ -46,14 +46,14 @@ A prayer for sacred knowledge and its fruits
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/01_yadagne_tapasA.md">
-<details open><summary><h3>०१ यदग्ने तपसा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यदग्ने तपसा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. In that, O Agni, penance with penance, we perform additional (?)  
 penance, may we be dear to what is heard, long-lived, very wise.
 
-##### Notes
+###### Notes
 'What is heard' (*śrutá*), the inspired or revealed word. Nearly all the  
 mss. (all ours save Bp.¹ M.) read *priyā́* instead of *priyā́ḥ* at  
 beginning of **c**. Ppp. has for **b** *upa prekṣāmahe\* vayam*. The  
@@ -67,10 +67,10 @@ suggests that *pṛkṣāmahe* (root *pṛc*) may be intended.⌋
 Since, Agni, with our fervent zeal we undergo austerity, May we be dear to Sacred Lore, may we be wise and live long lives.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑ग्ने॒ तप॑सा॒ तप॑ उपत॒प्याम॑हे॒ तपः॑।  
-प्रि॒याः श्रु॒तस्य॑ भूया॒स्मायु॑ष्मन्तः सुमे॒धसः॑ ॥
+य᳓द् अग्ने त᳓पसा त᳓प उपतप्या᳓महे त᳓पः ।  
+प्रियाः᳓ श्रुत᳓स्य भूयास्मा᳓युष्मन्तः सुमेध᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -159,14 +159,14 @@ Since, Agni, with our fervent zeal we undergo austerity, May we be dear to Sacre
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/061_tapaH/02_agne_tapastapyAmaha.md">
-<details open><summary><h3>०२ अग्ने तपस्तप्यामह ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अग्ने तपस्तप्यामह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. O Agni, we perform penance, we perform additional penance—we, hearing  
 things heard, long-lived, very wise.
 
-##### Notes
+###### Notes
 It is questionable whether *upa-tapya* in both these verses has not a  
 more pregnant meaning ⌊as above: BR., simply, 'Kasteiung leiden'⌋: Henry  
 takes it as equivalent to simple *tapya.*
@@ -177,10 +177,10 @@ takes it as equivalent to simple *tapya.*
 Agni, we practise acts austere, we undergo austerity. So listening to Holy Lore may we grow wise and full of days.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॒ तप॑स्तप्यामह॒ उप॑ तप्यामहे॒ तपः॑।  
-श्रु॒तानि॑ शृ॒ण्वन्तो॑ व॒यमायु॑ष्मन्तः सुमे॒धसः॑ ॥
+अ᳓ग्ने त᳓पस् तप्यामह उ᳓प तप्यामहे त᳓पः ।  
+श्रुता᳓नि शृण्व᳓न्तः वय᳓म् आ᳓युष्मन्तः सुमेध᳓सः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

@@ -46,15 +46,15 @@ On the duty of giving cows to Brahmans, and the sin and danger of withholding th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/01_dadAmItyeva_brUyAdanu.md">
-<details open><summary><h3>०१ ददामीत्येव ब्रूयादनु ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ददामीत्येव ब्रूयादनु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. I give \[her\]—thus should he say, if they have noticed (?  
 *anu-budh*) her—\[I give\] the cow (*vaśā́*) to the priests (*brahmán*)  
 that ask for her; that brings progeny, descendants.
 
-##### Notes
+###### Notes
 Perhaps *ánu ábhutsata* is rather 'have recognized': i.e., have made her  
 out to be the kind of cow that is called *vaśā́;* or there may be in it  
 something of the meaning of *anu-jnā:* 'have approved, or taken a liking  
@@ -66,10 +66,10 @@ to.' ⌊Cf. MGS. i. 8. 6 and p. 150.⌋
 Give the gift, shall be his word: and straightway they have bound the Cow For Brahman priests who beg the boon. That bringeth sons and progeny.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ददा॒मीत्ये॒व ब्रू॑या॒दनु॑ चैना॒मभु॑त्सत।  
-व॒शां ब्र॒ह्मभ्यो॒ याच॑द्भ्य॒स्तत्प्र॒जाव॒दप॑त्यवत् ॥
+द᳓दामी᳓त्य् एव᳓ ब्रूयाद् अ᳓नु चैनाम् अ᳓भुत्सत ।  
+वशां᳓ ब्रह्म᳓भ्यो या᳓चद्भ्यस् त᳓त् प्रजा᳓वद् अ᳓पत्यवत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -134,15 +134,15 @@ Give the gift, shall be his word: and straightway they have bound the Cow For Br
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/02_prajayA_sa.md">
-<details open><summary><h3>०२ प्रजया स ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ प्रजया स ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. He bargains away his progeny and becomes exhausted of cattle who is  
 not willing to give the cow (*gó*) of the gods to the sons of seers that  
 ask for her.
 
-##### Notes
+###### Notes
 ⌊Pādas **c, d** recur as 12 **a, b**.⌋
 </details>
 
@@ -151,10 +151,10 @@ ask for her.
 He trades and traffics with his sons, and in his cattle suffers loss. Who will not give the Cow of Gods to Rishis children when they beg.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जया॒ स वि क्री॑णीते प॒शुभि॒श्चोप॑ दस्यति।  
-य आ॑र्षे॒येभ्यो॒ याच॑द्भ्यो दे॒वानां॒ गां न दित्स॑ति ॥
+प्रज᳓या स᳓ वि᳓ क्रीणीते पशु᳓भिश् चो᳓प दस्यति ।  
+य᳓ आर्षेये᳓भ्यो या᳓चद्भ्यो देवा᳓नां गां᳓ न᳓ दि᳓त्सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -220,15 +220,15 @@ He trades and traffics with his sons, and in his cattle suffers loss. Who will n
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/03_kUTayAsya_sam.md">
-<details open><summary><h3>०३ कूटयास्य सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ कूटयास्य सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. By a hornless one they are crushed for him; by a lame one he falls (?  
 *ard*) into a pit; by a crippled one his houses are burned; by a  
 one-eyed one his possessions are taken away (?).
 
-##### Notes
+###### Notes
 The adjectives are feminine, and the sense doubtless is that as the  
 result of giving such defective cows the thing threatened will happen.  
 In **a**, probably the subject to be understood is *gṛhā́s*, as in **c**;  
@@ -245,10 +245,10 @@ the difficulty. ⌊On *kūṭá*, see von Bradke, KZ. xxxiv. 157.⌋
 They perish through a hornless cow, a lame cow sinks them in a pit. Through a maimed cow his house is burnt: a one-eyed cow destroys his wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कू॒टया॑स्य॒ सं शी॑र्यन्ते श्लो॒णया॑ का॒टम॑र्दति।  
-ब॒ण्डया॑ दह्यन्ते गृ॒हाः का॒णया॑ दीयते॒ स्वम् ॥
+कूट᳓यास्य सं᳓ शीर्यन्ते श्लोण᳓या कात᳓म् अर्दति ।  
+बण्ड᳓या दह्यन्ते गृहाः᳓ काण᳓या दीयते स्व᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -339,15 +339,15 @@ They perish through a hornless cow, a lame cow sinks them in a pit. Through a ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/04_vilohito_adhiShThAnAchChakno.md">
-<details open><summary><h3>०४ विलोहितो अधिष्ठानाच्छक्नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ विलोहितो अधिष्ठानाच्छक्नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Anæmia (*vilohitá*) from the station of the dung visits (*vid*) the  
 master of kine; so is the agreement (?) of the cow; for door-damaging  
 (?) art thou called.
 
-##### Notes
+###### Notes
 Nearly everything in the second half-verse is doubtful. The majority of  
 our mss. read *sáṁvidyam* (p. *sám॰vidyam*), but *sā́ṁ-* instead is given  
 by M.s.m.O.s.m. and D.; and in R. *sā́ṁ-* is emended to *sāṁ-*.  
@@ -371,10 +371,10 @@ dung.'⌋ Ppp. reads, in **c, d**, *svāṁ vidyuṁ duritagrāhy uccase*.
 Fierce fever where her droppings fall attacks the master of the kine. So have they named her Vasa, for thou art called uncontrollable.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑लोहि॒तो अ॑धि॒ष्ठाना॑च्छ॒क्नो वि॑न्दति॒ गोप॑तिम्।  
-तथा॑ व॒शायाः॒ संवि॑द्यं दुरद॒भ्ना ह्यु१॒॑च्यसे॑ ॥
+विलोहितो᳓ अधिष्ठा᳓नाच् छक्नो᳓ विन्दति गो᳓पतिम् ।  
+त᳓था वशा᳓याः सं᳓विद्यं दुरदभ्ना᳓ ह्य् उ᳙च्य᳓से ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -461,15 +461,15 @@ Fierce fever where her droppings fall attacks the master of the kine. So have th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/05_padorasyA_adhiShThAnAdviklindurnAma.md">
-<details open><summary><h3>०५ पदोरस्या अधिष्ठानाद्विक्लिन्दुर्नाम ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ पदोरस्या अधिष्ठानाद्विक्लिन्दुर्नाम ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. From the station of the two feet of her, soaking (? *viklíndu*)  
 namely visits \[him\]; unexpectedly (?) are they crushed who snuff at  
 her with the mouth.
 
-##### Notes
+###### Notes
 Here, too, much is obscure and doubtful. The first part might be: 'From  
 the station of her ⌊or 'from standing on her,' as W. queries⌋, soaking  
 of the feet visits ⌊him⌋,' as it is hard to see what two feet have to do  
@@ -485,10 +485,10 @@ vikulaṁ dvin nāma*.
 The malady Viklindu springs on him from ground whereon she stands, And suddenly, from fell disease, perish the men on whom she sniffs.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒दोर॑स्या अधि॒ष्ठाना॑द्वि॒क्लिन्दु॒र्नाम॑ विन्दति।  
-अ॑नाम॒नात्सं शी॑र्यन्ते॒ या मुखे॑नोप॒जिघ्र॑ति ॥
+पदो᳓र् अस्या अधिष्ठा᳓नाद् विक्लि᳓न्दुर् ना᳓म विन्दति ।  
+अनामना᳓त् सं᳓ शीर्यन्ते या᳓ मु᳓खेनोपजि᳓घ्रति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -551,15 +551,15 @@ The malady Viklindu springs on him from ground whereon she stands, And suddenly,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/06_yo_asyAH.md">
-<details open><summary><h3>०६ यो अस्याः ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ यो अस्याः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Whoever punches (*ā-sku*) the two ears of her, he falls under the  
 wrath of the gods; if he thinks "I am making a mark," he makes his  
 possessions less.
 
-##### Notes
+###### Notes
 Ppp. begins *yo ‘syāṣ karṇāv āskanoty*, and reads in **c** *lakṣmīṣ  
 kurvīta*. ⌊Pāda **b** recurs as 12 **c**. For the construction, cf. 26  
 **d**, 47 **d**: and, *per contra*, 12 **d**, 34 **d**, and 51 **c**.⌋  
@@ -575,10 +575,10 @@ this vs. and the root *akṣ* are discussed by Delbrück,
 Whoever twitches up her ears is separated from the Gods. He deems he makes a mark, but he diminishes his wealth thereby.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्याः॒ कर्णा॑वास्कु॒नोत्या स दे॒वेषु॑ वृश्चते।  
-लक्ष्म॑ कुर्व॒ इति॒ मन्य॑ते॒ कनी॑यः कृणुते॒ स्वम् ॥
+यो᳓ अस्याः क᳓र्णाव् आस्कुनो᳓त्य् आ᳓ स᳓ देवे᳓षु वृश्चते ।  
+ल᳓क्ष्म कुर्व इ᳓ति म᳓न्यते क᳓नीयः कृणुते स्व᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -644,14 +644,14 @@ Whoever twitches up her ears is separated from the Gods. He deems he makes a mar
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/07_yadasyAH_kasmai.md">
-<details open><summary><h3>०७ यदस्याः कस्मै ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ यदस्याः कस्मै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. If, for any one's advantage, any one cuts off the tail-tuft of her,  
 then his colts die, and the wolf slays his calves.
 
-##### Notes
+###### Notes
 Or (in **a**), 'for any advantage *or* use.' Ppp. makes 7 **c, d** and 8  
 **c, d** change places. It reads also *vālān* in **b**.
 </details>
@@ -661,10 +661,10 @@ Or (in **a**), 'for any advantage *or* use.' Ppp. makes 7 **c, d** and 8
 If to his own advantage one applies the long hair of her tail, His colts, in consequence thereof. die, and the wolf destroys his calves.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्याः॒ कस्मै॑ चि॒द्भोगा॑य॒ बाला॒न्कश्चि॑त्प्रकृ॒न्तति॑।  
-ततः॑ किशो॒रा म्रि॑यन्ते व॒त्सांश्च॒ घातु॑को॒ वृकः॑ ॥
+य᳓द् अस्याः क᳓स्मै चिद् भो᳓गाय बा᳓लान् क᳓श् चित् प्रकृन्त᳓ति ।  
+त᳓तः किशोरा᳓ म्रियन्ते वत्सां᳓श् च घा᳓तुको वृ᳓कः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -731,15 +731,15 @@ If to his own advantage one applies the long hair of her tail, His colts, in con
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/08_yadasyA_gopatau.md">
-<details open><summary><h3>०८ यदस्या गोपतौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यदस्या गोपतौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. If of her, while being with her master, a crow hath vexed (*hīḍ*) the  
 hair, then his boys die, \[and\] the *yákṣma* visits him unexpectedly  
 (?).
 
-##### Notes
+###### Notes
 As to *anāmanā́t*, see note to vs. 5. The first pāda apparendy means 'in  
 presence of her master,' and so, 'without his interference for her  
 protection.' ⌊Ppp. combines *tataṣ k-* in **c**.⌋
@@ -750,10 +750,10 @@ protection.' ⌊Ppp. combines *tataṣ k-* in **c**.⌋
 If, while her master owneth her, a carrion crow hath harmed her hair, His young boys die thereof, Decline o'ertakes them after fell disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्या॒ गोप॑तौ स॒त्या लोम॒ ध्वाङ्क्षो॒ अजी॑हिडत्।  
-ततः॑ कुमा॒रा म्रि॑यन्ते॒ यक्ष्मो॑ विन्दत्यनाम॒नात् ॥
+य᳓द् अस्या गो᳓पतौ सत्या᳓ लो᳓म ध्वा᳓ङ्क्षो अ᳓जीहिडत् ।  
+त᳓तः कुमारा᳓ म्रियन्ते य᳓क्ष्मो विन्दत्य् अनामना᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -817,14 +817,14 @@ If, while her master owneth her, a carrion crow hath harmed her hair, His young 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/09_yadasyAH_palpUlanam.md">
-<details open><summary><h3>०९ यदस्याः पल्पूलनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यदस्याः पल्पूलनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. If the lye, the dung of her a barbarian woman flings together, then  
 is born what is deformed, what will not escape from that sin.
 
-##### Notes
+###### Notes
 All our mss. appear to read distinctly *palpūl-* in **a**, yet they are  
 never to be trusted to make the distinction between *lp* and *ly*.  
 Apparently the word is used here for 'urine,' and the meaning is 'if  
@@ -838,10 +838,10 @@ the meter of **a**.
 What time the Dasi woman throws lye on the droppings of the Cow, Misshapen birth arises thence, inseparable from that sin.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑स्याः॒ पल्पू॑लनं॒ शकृ॑द्दा॒सी स॒मस्य॑ति।  
-ततोऽप॑रूपं जायते॒ तस्मा॒दव्ये॑ष्य॒देन॑सः ॥
+य᳓द् अस्याः प᳓ल्पूलनं श᳓कृद् दासी᳓ सम᳓स्यति ।  
+त᳓तो᳓ ऽपरूपं जायते त᳓स्माद् अ᳓व्येष्यद् ए᳓नसः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -932,16 +932,16 @@ What time the Dasi woman throws lye on the droppings of the Cow, Misshapen birth
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/10_jAyamAnAbhi_jAyate.md">
-<details open><summary><h3>१० जायमानाभि जायते ...{Loading}...</h3></summary>
+<details open><summary><h6>१० जायमानाभि जायते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. When being born, the cow (*vaśā́*) is born for (*abhí*) the gods  
 together with the Brahmans; therefore she is to be given to the priests  
 (*brahmán*); that people call the guarding (*gópana*) of one's  
 possessions.
 
-##### Notes
+###### Notes
 The *pada*-text makes the extraordinary division *gó॰panam* ⌊for the  
 sake of the play upon go 'cow'?⌋, as if the word were not a simple  
 derivative from root *gup!* 'For' (*abhí*): more literally 'unto, into  
@@ -953,10 +953,10 @@ the possession of.'
 For Gods and Brahmans is the Cow produced when first she springs to life, Hence to the priests must she be given: this they call guarding private wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-जाय॑माना॒भि जा॑यते दे॒वान्त्सब्रा॑ह्मणान्व॒शा।  
-तस्मा॑द्ब्र॒ह्मभ्यो॒ देयै॒षा तदा॑हुः॒ स्वस्य॒ गोप॑नम् ॥
+जा᳓यमानाभि᳓ जायते देवा᳓न्त् स᳓ब्राह्मणान् वशा᳓ ।  
+त᳓स्माद् ब्रह्म᳓भ्यो दे᳓यैषा᳓ त᳓द् आहुः स्व᳓स्य गो᳓पनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1029,15 +1029,15 @@ For Gods and Brahmans is the Cow produced when first she springs to life, Hence 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/11_ya_enAm.md">
-<details open><summary><h3>११ य एनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>११ य एनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 11. They who come to the winning (*vaní*) of her, theirs is the god-made  
 cow ⌊*vaśā́*⌋; they called it *bráhman*-scathing, if anyone keeps her to  
 himself.
 
-##### Notes
+###### Notes
 Pāda **b** seems to mean virtually 'she is by the gods made theirs.'  
 Ppp. reads at the end (as also in vss. 21, 25) *nu priyāyate*, and  
 *nipr-* is certainly very questionable, since no *nipriya* nor even root  
@@ -1050,10 +1050,10 @@ different explanations, under *nipriyāy* and *priyāy* respectively.
 The God-created Cow belongs to those who come to ask for her. They call it outrage on the priests when one retains her as his own.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑नां व॒निमा॒यन्ति॒ तेषां॑ दे॒वकृ॑ता व॒शा।  
-ब्र॑ह्म॒ज्येयं॒ तद॑ब्रुव॒न्य ए॑नां निप्रिया॒यते॑ ॥
+य᳓ एनां वनि᳓म् आय᳓न्ति ते᳓षां देव᳓कृता वशा᳓ ।  
+ब्रह्मज्ये᳓यं त᳓द् अब्रुवन् य᳓ एनां निप्रियाय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1117,15 +1117,15 @@ The God-created Cow belongs to those who come to ask for her. They call it outra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/12_ya_ArSheyebhyo.md">
-<details open><summary><h3>१२ य आर्षेयेभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>१२ य आर्षेयेभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 12. Whoever is not willing to give the cow (*gó*) of the gods to the  
 sons of seers that ask for her, he falls under the wrath of the gods and  
 the fury of the Brahmans.
 
-##### Notes
+###### Notes
 Ppp. reads, for **a, b**, *ya enāṁ yācadbhya ārṣeyebhyo nirucchati*. ⌊We  
 had **a, b** above as 2 **c, d**, and **c** as 6 **b**.⌋
 </details>
@@ -1135,10 +1135,10 @@ had **a, b** above as 2 **c, d**, and **c** as 6 **b**.⌋
 He who withholds the Cow of Gods from Rishis' sons who ask the gift Is made an alien to the Gods, and subject to the Brahmans' wrath:
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑र्षे॒येभ्यो॒ याच॑द्भ्यो दे॒वानां॒ गां न दित्स॑ति।  
-आ स दे॒वेषु॑ वृश्चते ब्राह्म॒णानां॑ च म॒न्यवे॑ ॥
+य᳓ आर्षेये᳓भ्यो या᳓चद्भ्यो देवा᳓नां गां᳓ न᳓ दि᳓त्सति ।  
+आ᳓ स᳓ देवे᳓षु वृश्चते ब्राह्मणा᳓नां च मन्य᳓वे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1203,15 +1203,15 @@ He who withholds the Cow of Gods from Rishis' sons who ask the gift Is made an a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/13_yo_asya.md">
-<details open><summary><h3>१३ यो अस्य ...{Loading}...</h3></summary>
+<details open><summary><h6>१३ यो अस्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 13. Whatever may be his use for the cow (*vaśā́-*), he should then seek  
 another \[cow\]; she, ungiven, harms a man, if he is not willing to give  
 her when asked for.
 
-##### Notes
+###### Notes
   
   
   
@@ -1227,10 +1227,10 @@ expect *pū́ruṣam* at end of **c**, as elsewhere in such a position.
 Then let him seek another Cow, whate'er his profit be in this. The Cow, not given, harms a man when he denies her at their prayer.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्य॒ स्याद्व॑शाभो॒गो अ॒न्यामि॑च्छेत॒ तर्हि॒ सः।  
-हिंस्ते॒ अद॑त्ता॒ पुरु॑षं याचि॒तां च॒ न दित्स॑ति ॥
+यो᳓ अस्य स्या᳓द् वशाभोगो᳓ अन्या᳓म् इछेत त᳓र्हि सः᳓ ।  
+हिं᳓स्ते अ᳓दत्ता पु᳓रुषं याचितां᳓ च न᳓ दि᳓त्सति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1296,15 +1296,15 @@ Then let him seek another Cow, whate'er his profit be in this. The Cow, not give
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/14_yathA_shevadhirnihito.md">
-<details open><summary><h3>१४ यथा शेवधिर्निहितो ...{Loading}...</h3></summary>
+<details open><summary><h6>१४ यथा शेवधिर्निहितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 14. As a deposited treasure (*śevadhí*), so of the Brahmans is the cow  
 (*vaśā́*); accordingly ⌊*etát*⌋ they come unto her, in whosesoever  
 possession she is born.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1312,10 +1312,10 @@ possession she is born.
 Like a rich treasure stored away in safety is the Brahmans' Cow. Therefore men come to visit her, with whomsoever she is born.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथा॑ शेव॒धिर्निहि॑तो ब्राह्म॒णानां॒ तथा॑ व॒शा।  
-तामे॒तद॒च्छाय॑न्ति॒ यस्मि॒न्कस्मिं॑श्च॒ जाय॑ते ॥
+य᳓था शेवधि᳓र् नि᳓हितो ब्राह्मणा᳓नां त᳓था वशा᳓ ।  
+ता᳓म् एत᳓द् अछा᳓यन्ति य᳓स्मिन् क᳓स्मिंश् च जा᳓यते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1400,22 +1400,22 @@ Like a rich treasure stored away in safety is the Brahmans' Cow. Therefore men c
 
 ## १५ स्वमेतदच्छायन्ति यद्वशाम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/004_vashA_gauH/15_svametadachChAyanti_yadvashAm.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-स्व᳓मेत᳓दच्छायन्ति य᳓द्वशां᳓ ब्राह्मणा᳓ अभि᳓।  
+स्व᳓मेत᳓दच्छा᳓यन्ति य᳓द्वशां᳓ ब्राह्मणा᳓ अभि᳓।  
 य᳓थैनानन्य᳓स्मिञ्जिनीया᳓देवा᳓स्या निरो᳓धनम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/15_svametadachChAyanti_yadvashAm.md">
-<details open><summary><h3>१५ स्वमेतदच्छायन्ति यद्वशाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१५ स्वमेतदच्छायन्ति यद्वशाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 15. They come thus unto their own property, namely the Brahmans unto  
 the cow; as one might scathe them in any other respect (?), so is the  
 keeping back of her.
 
-##### Notes
+###### Notes
 The third pāda is unclear, and the bad meter makes the reading  
 suspicious; yet Ppp. has the same, and varies only in combining  
 *brāhmaṇā ’bhi* in **b**, and combining and reading *’syā ’dhirohaṇaṁ*  
@@ -1429,10 +1429,10 @@ of the redundant syllable in **c**.
 So when the Brahmans come unto the Cow they come unto their own. For this is her withholding, to oppress these in another life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वमे॒तद॑च्छायन्ति॒ यद्व॒शां ब्रा॑ह्म॒णा अ॒भि।  
-यथै॑नान॒न्यस्मि॑ञ्जिनी॒यादे॒वास्या॑ नि॒रोध॑नम् ॥
+स्व᳓म् एत᳓द् अछा᳓यन्ति य᳓द् वशां᳓ ब्राह्मणा᳓ अभि᳓ ।  
+य᳓थैनान् अन्य᳓स्मिन् जिनीया᳓द् एवा᳓स्या निरो᳓धनम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1526,15 +1526,15 @@ So when the Brahmans come unto the Cow they come unto their own. For this is her
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/16_charedevA_traihAyaNAdavijnAtagadA.md">
-<details open><summary><h3>१६ चरेदेवा त्रैहायणादविज्ञातगदा ...{Loading}...</h3></summary>
+<details open><summary><h6>१६ चरेदेवा त्रैहायणादविज्ञातगदा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 16. She may go about until ⌊*ā́*⌋ the space of three years, being of  
 unrecognized (*vi-jñā*) speech (*-gada*); should he know the cow, O  
 Nārada, then the Brahmans are to be sought.
 
-##### Notes
+###### Notes
 This is obscure, but appears to mean that the cow may not betray herself  
 as a *vaśā* for as much as three years; but, as soon as she is  
 recognized as such, she must be delivered over to the Brahmans. The  
@@ -1546,10 +1546,10 @@ recognized as such, she must be delivered over to the Brahmans. The
 Thus after three years may she go, speaking what is not under- stood. He, Narads! would know the Cow, then Brahmans must be sought unto.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-चरे॑दे॒वा त्रै॑हाय॒णादवि॑ज्ञातगदा स॒ती।  
-व॒शां च॑ वि॒द्यान्ना॑रद ब्राह्म॒णास्तर्ह्ये॒ष्याः᳡ ॥
+च᳓रेद् एवा᳓ त्रैहायणा᳓द् अ᳓विज्ञातगदा सती᳓ ।  
+वशां᳓ च विद्या᳓न् नारद ब्राह्मणा᳓स् त᳓र्ह्य् एष्याः᳙ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1639,14 +1639,14 @@ Thus after three years may she go, speaking what is not under- stood. He, Narads
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/17_ya_enAmavashAmAha.md">
-<details open><summary><h3>१७ य एनामवशामाह ...{Loading}...</h3></summary>
+<details open><summary><h6>१७ य एनामवशामाह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 17. Whoever declares her to be not the cow, the deposited deposit of the  
 gods, at him Bhava-and-śarva, both, striding about, hurl the arrow.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -1654,10 +1654,10 @@ gods, at him Bhava-and-śarva, both, striding about, hurl the arrow.
 Whoso calls her a worthless Cow, the stored-up treasure of the Gods, Bhava and Sarva, both of them, move round and shoot a shaft at him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॑ना॒मव॑शा॒माह॑ दे॒वानां॒ निहि॑तं नि॒धिम्।  
-उ॒भौ तस्मै॑ भवाश॒र्वौ प॑रि॒क्रम्येषु॑मस्यतः ॥
+य᳓ एनाम् अ᳓वशाम् आ᳓ह देवा᳓नां नि᳓हितं निधि᳓म् ।  
+उभौ᳓ त᳓स्मै भवाशर्वौ᳓ परिक्र᳓म्ये᳓षुम् अस्यतः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1721,14 +1721,14 @@ Whoso calls her a worthless Cow, the stored-up treasure of the Gods, Bhava and S
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/18_yo_asyA.md">
-<details open><summary><h3>१८ यो अस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>१८ यो अस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 18. Whoever knows not the udder of her, and likewise the teats of her,  
 to him she yields milk with both, if he has been able to give the cow.
 
-##### Notes
+###### Notes
 That is, probably, if her owner has sought no profit from her (cf.  
 Ludwig). The first pāda is quoted under Prāt. ii. 52, as an example of  
 *ūdho* (not *ūdhar*) before a sonant. A number of our mss. read *veda*,  
@@ -1740,10 +1740,10 @@ without accent.
 The man who hath no knowledge of her udder and the teats thereof, She yields him milk with these, if he hath purposed to bestow the Cow.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्या॒ ऊधो॒ न वे॒दाथो॑ अस्या॒ स्तना॑नु॒त।  
-उ॒भये॑नै॒वास्मै॑ दुहे॒ दातुं॒ चेदश॑कद्व॒शाम् ॥
+यो᳓ अस्या ऊ᳓धो न᳓ वेदा᳓थो अस्या स्त᳓नान् उत᳓ ।  
+उभ᳓येनैवा᳓स्मै दुहे दा᳓तुं चे᳓द् अ᳓शकद् वशा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1844,15 +1844,15 @@ The man who hath no knowledge of her udder and the teats thereof, She yields him
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/19_duradabhnainamA_shaye.md">
-<details open><summary><h3>१९ दुरदभ्नैनमा शये ...{Loading}...</h3></summary>
+<details open><summary><h6>१९ दुरदभ्नैनमा शये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 19. Door-damaging (?) lies she on him, if he is not willing to give her  
 when asked for; he does not succeed in the desires which, without having  
 given her, he would fain accomplish (*cikīrṣa-*).
 
-##### Notes
+###### Notes
 The translation implies the obviously necessary emendation of *yā́m* to  
 *yā́n* in **d** ⌊so Ludwig⌋. As to *duradabhnā́* at the beginning, see the  
 note to vs. 4. That the conjectural rendering is extremely  
@@ -1867,10 +1867,10 @@ ad-*, thus supporting our emendation. ⌊In Ppp. this verse precedes our
 If he withholds the Cow they beg, she lies rebellious in his stall. Vain are the wishes and the hopes which he, withholding her, would gain.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दु॑रद॒भ्नैन॒मा श॑ये याचि॒तां च॒ न दित्स॑ति।  
-नास्मै॒ कामाः॒ समृ॑ध्यन्ते॒ यामद॑त्त्वा॒ चिकी॑र्षति ॥
+दुरदभ्नै᳓नम् आ᳓ शये याचितां᳓ च न᳓ दि᳓त्सति ।  
+ना᳓स्मै का᳓माः स᳓म् ऋध्यन्ते या᳓म् अ᳓दत्त्वा चि᳓कीर्षति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1966,15 +1966,15 @@ If he withholds the Cow they beg, she lies rebellious in his stall. Vain are the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/20_devA_vashAmayAchanmukham.md">
-<details open><summary><h3>२० देवा वशामयाचन्मुखम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२० देवा वशामयाचन्मुखम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 20. The gods asked for the cow, having made the Brahman their mouth; the  
 wrath (*héḍa*) of them all incurs (*ni-i*) the man (*mā́nuṣa*) who gives  
 not.
 
-##### Notes
+###### Notes
 The translation implies emendation in **b** to *brāhmaṇám*. Ppp. reads  
 in **a** *yācanti*, which does not rectify the meter. ⌊Read *devā́so?*⌋
 </details>
@@ -1984,10 +1984,10 @@ in **a** *yācanti*, which does not rectify the meter. ⌊Read *devā́so?*⌋
 The Deities have begged the Cow, using the Brahman as their mouth: The man who gives her not incurs the enmity of all the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा व॒शाम॑याच॒न्मुखं॑ कृ॒त्वा ब्राह्म॑णम्।  
-तेषां॒ सर्वे॑षा॒मद॑द॒द्धेडं॒ न्ये᳡ति॒ मानु॑षः ॥
+देवा᳓ वशा᳓म् अयाचन् मु᳓खं कृत्वा᳓ ब्रा᳓ह्मणम् ।  
+ते᳓षां स᳓र्वेषाम् अ᳓ददद् धे᳓डं न्य् ए᳙ति मा᳓नुषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2016,7 +2016,7 @@ The Deities have begged the Cow, using the Brahman as their mouth: The man who g
 - अ᳓ददत्
 - हे᳓डम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - मा᳓नुषः
 </details>
 
@@ -2078,14 +2078,14 @@ The Deities have begged the Cow, using the Brahman as their mouth: The man who g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/21_heDaM_pashUnAm.md">
-<details open><summary><h3>२१ हेडं पशूनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२१ हेडं पशूनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 21. He incurs the wrath of cattle (*paśú*) who gives not the cow to the  
 Brahmans—if a mortal keeps to himself the deposited portion of the gods.
 
-##### Notes
+###### Notes
 The *saṁhitā*-mss. accent in **b** *brāhmaṇébhyo dadat*, and the *pada*  
 correspondingly *adadat* (instead of *ádadat*). Our text makes the  
 necessary emendation. Ppp. gives for **d** *ṛtāse nu priyāyate*. ⌊See  
@@ -2097,10 +2097,10 @@ note to 11, above.⌋
 Withholding her from Brahmans, he incurs the anger of the beasts, When mortal man appropriates the destined portion of the Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हेडं॑ पशू॒नां न्ये᳡ति ब्राह्म॒णेभ्योऽद॑दद्व॒शाम्।  
-दे॒वानां॒ निहि॑तं भा॒गं मर्त्य॒श्चेन्नि॑प्रिया॒यते॑ ॥
+हे᳓डं पशूनां᳓ न्य् ए᳙ति ब्राह्मणे᳓भ्यो᳓ ऽददद् वशा᳓म् ।  
+देवा᳓नां नि᳓हितं भागं᳓ म᳓र्त्यश् चे᳓न् निप्रियाय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2113,7 +2113,7 @@ Withholding her from Brahmans, he incurs the anger of the beasts, When mortal ma
 - हे᳓डम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - पशूना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - ब्राह्मणे᳓भ्यः
 - अ᳓ददत्
 - वशा᳓म्
@@ -2165,14 +2165,14 @@ Withholding her from Brahmans, he incurs the anger of the beasts, When mortal ma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/22_yadanye_shatam.md">
-<details open><summary><h3>२२ यदन्ये शतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२२ यदन्ये शतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 22. If a hundred other Brahmans should ask the cow of its master, yet  
 (*átha*) the gods said of her: the cow is his who knoweth thus.
 
-##### Notes
+###### Notes
 All our mss. save two (I. and \[?\] E.s.m.) read *etām* (without accent)  
 in **c**; our text follows the two.
 </details>
@@ -2182,10 +2182,10 @@ in **c**; our text follows the two.
 If hundred other Brahmans beg the Cow of him who owneth her, The Gods have said, She, verily, belongs to him who knows the truth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒न्ये श॒तं याचे॑युर्ब्राह्म॒णा गोप॑तिं व॒शाम्।  
-अथै॑नां दे॒वा अ॑ब्रुवन्ने॒वं ह॑ वि॒दुषो॑ व॒शा ॥
+य᳓द् अन्ये᳓ शतं᳓ या᳓चेयुर् ब्राह्मणा᳓ गो᳓पतिं वशा᳓म् ।  
+अ᳓थैनां देवा᳓ अब्रुवन्न् एवं᳓ ह विदु᳓षो वशा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2280,15 +2280,15 @@ If hundred other Brahmans beg the Cow of him who owneth her, The Gods have said,
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/23_ya_evam.md">
-<details open><summary><h3>२३ य एवम् ...{Loading}...</h3></summary>
+<details open><summary><h6>२३ य एवम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 23. Whoever, not having given her to one who knoweth thus, then shall  
 give the cow to others, hard to go upon for him in his station is the  
 earth with its deity.
 
-##### Notes
+###### Notes
 In **b** the *pada*-text has *anyébhyaḥ: adadat*, and the *saṁhitā*-mss.  
 correspondingly *-bhyo dadad v-;* this is emended in our text to *-bhyó  
 ‘d-* (as if *ádadat*, as in vs. 21); but a decidedly better emendation  
@@ -2302,10 +2302,10 @@ which favors this understanding of the pāda; it also combines *tasmā
 Whoso to others, not to him who hath this knowledge, gives the Cow, Earth, with the Deities, is hard for him to win and rest upon.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य ए॒वं वि॒दुषे॑ऽद॒त्त्वाथा॒न्येभ्यो॒ दद॑द्व॒शाम्।  
-दु॒र्गा तस्मा॑ अधि॒ष्ठाने॑ पृथि॒वी स॒हदे॑वता ॥
+य᳓ एवं᳓ विदु᳓षे ऽदत्त्वा᳓थान्ये᳓भ्यो द᳓दद् वशा᳓म् ।  
+दुर्गा᳓ त᳓स्मा अधिष्ठा᳓ने पृथिवी᳓ सह᳓देवता ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2395,15 +2395,15 @@ Whoso to others, not to him who hath this knowledge, gives the Cow, Earth, with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/24_devA_vashAmayAchanyasminnagre.md">
-<details open><summary><h3>२४ देवा वशामयाचन्यस्मिन्नग्रे ...{Loading}...</h3></summary>
+<details open><summary><h6>२४ देवा वशामयाचन्यस्मिन्नग्रे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 24. The gods asked the cow \[of him\] in whose possession she was first  
 (*ágre*) born; that same one may Nārada know; together with the gods he  
 drove her away.
 
-##### Notes
+###### Notes
 The connection of **c, d** is obscure, and tempts to conjectural  
 emendations; Ludwig suggests *vidvā́n* for *vidyāt:* 'knowing her to be  
 such, Nārada together with the gods drove her away (as theirs)'; this is  
@@ -2417,10 +2417,10 @@ of a syllable in **a**. ⌊Read *devā́so* as in 20?⌋
 The Deities begged the Cow from him with whom at first she was produced: Her, this one, Narada would know: with Deities he drove her forth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा व॒शाम॑याच॒न्यस्मि॒न्नग्रे॒ अजा॑यत।  
-तामे॒तां वि॑द्या॒न्नार॑दः स॒ह दे॒वैरुदा॑जत ॥
+देवा᳓ वशा᳓म् अयाचन् य᳓स्मिन्न् अ᳓ग्रे अ᳓जायत ।  
+ता᳓म् एतां᳓ विद्यान् ना᳓रदः सह᳓ देवै᳓र् उ᳓द् आजत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2485,15 +2485,15 @@ The Deities begged the Cow from him with whom at first she was produced: Her, th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/25_anapatyamalpapashuM_vashA.md">
-<details open><summary><h3>२५ अनपत्यमल्पपशुं वशा ...{Loading}...</h3></summary>
+<details open><summary><h6>२५ अनपत्यमल्पपशुं वशा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 25. The cow makes a man (*pū́ruṣa*) destitute of descendants, poor in  
 cattle, if, when she is asked for by the Brahmans, then he keeps her to  
 himself.
 
-##### Notes
+###### Notes
 Ppp. reads in **b** *pāuruṣam*, and in **d** *nu priyāyata*. The Anukr.  
 takes no notice of any deficiency in **c**; we may best resolve  
 *bṛ-āh-*. ⌊Read *brāhmaṇébhiś?*⌋
@@ -2504,10 +2504,10 @@ takes no notice of any deficiency in **c**; we may best resolve
 The Cow deprives of progeny and makes him poor in cattle who Retains in his possession her whom Brahmans have solicited.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नप॒त्यमल्प॑पशुं व॒शा कृ॑णोति॒ पूरु॑षम्।  
-ब्रा॑ह्म॒णैश्च॑ याचि॒तामथै॑नां निप्रिया॒यते॑ ॥
+अनपत्य᳓म् अ᳓ल्पपशुं वशा᳓ कृणोति पू᳓रुषम् ।  
+ब्राह्मणै᳓श् च याचिता᳓म् अ᳓थैनां निप्रियाय᳓ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2596,14 +2596,14 @@ The Cow deprives of progeny and makes him poor in cattle who Retains in his poss
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/26_agnIShomAbhyAM_kAmAya.md">
-<details open><summary><h3>२६ अग्नीषोमाभ्यां कामाय ...{Loading}...</h3></summary>
+<details open><summary><h6>२६ अग्नीषोमाभ्यां कामाय ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 26. For Agni-and-Soma, for Love (*kā́ma*), for Mitra and for Varuṇa—for  
 these the Brahmans ask her; under their wrath falls he who gives not.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -2611,10 +2611,10 @@ these the Brahmans ask her; under their wrath falls he who gives not.
 For Agni and for Soma, for Kama, Mitra and Varuna, For these the Brahmans ask: from these is he who giveth not estranged.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नीषो॑माभ्यां॒ कामा॑य मि॒त्राय॒ वरु॑णाय च।  
-तेभ्यो॑ याचन्ति ब्राह्म॒णास्तेष्वा वृ॑श्च॒तेऽद॑दत् ॥
+अग्नी᳓षोमाभ्यां का᳓माय मित्रा᳓य व᳓रुणाय च ।  
+ते᳓भ्यो याचन्ति ब्राह्मणा᳓स् ते᳓ष्व् आ᳓ वृश्चते᳓ ऽददत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2703,15 +2703,15 @@ For Agni and for Soma, for Kama, Mitra and Varuna, For these the Brahmans ask: f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/27_yAvadasyA_gopatirnopashRNuyAdRchaH.md">
-<details open><summary><h3>२७ यावदस्या गोपतिर्नोपशृणुयादृचः ...{Loading}...</h3></summary>
+<details open><summary><h6>२७ यावदस्या गोपतिर्नोपशृणुयादृचः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 27. So long as the master of her should not himself overhear the verses  
 (*ṛ́ś*), so long may she go about among his kine (*gó*); she may not  
 abide in his house after he has heard.
 
-##### Notes
+###### Notes
 The translation implies the evidently necessary emendation of *vaśet* at  
 the end to *vaset;* R., indeed, has the latter; ⌊and so have 8 of SPP's  
 authorities, against 7 with vaśet;⌋ Ppp. is corrupt: *nā ’sya śrutā gṛhe  
@@ -2726,10 +2726,10 @@ come to claim their rightful property.
 Long as her owner hath not heard, himself, the verses, let her move Among his kine: when he hath heard, let her not make her home with him;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-याव॑दस्या॒ गोप॑ति॒र्नोप॑शृणु॒यादृचः॑ स्व॒यम्।  
-चरे॑दस्य॒ ताव॒द्गोषु॒ नास्य॑ श्रु॒त्वा गृ॒हे व॑सेत् ॥
+या᳓वद् अस्या गो᳓पतिर् नो᳓पशृणुया᳓द् ऋ᳓चः स्वय᳓म् ।  
+च᳓रेद् अस्य ता᳓वद् गो᳓षु ना᳓स्य श्रुत्वा᳓ गृहे᳓ वसेत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2827,15 +2827,15 @@ Long as her owner hath not heard, himself, the verses, let her move Among his ki
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/28_yo_asyA.md">
-<details open><summary><h3>२८ यो अस्या ...{Loading}...</h3></summary>
+<details open><summary><h6>२८ यो अस्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 28. If any one, having overheard the verses of her, has then made her  
 go about among his kine (*gó*), both the life-time and the growth of him  
 do the gods, made wrathful, cut off (*vraśc*).
 
-##### Notes
+###### Notes
 Nearly all our mss. (E. has *ácī-*) ⌊and all of SPP's⌋ leave *acīcarat*  
 in **b** unaccented; and then, as if by way of compensation, they mostly  
 (except Bs.s.m.D.R.) accent *vṛ́ścanti*.
@@ -2846,10 +2846,10 @@ in **b** unaccented; and then, as if by way of compensation, they mostly
 He who hath heard her verses and still makes her roam among his kine. The Gods in anger rend away his life and his prosperity
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑स्या॒ ऋच॑ उप॒श्रुत्याथ॒ गोष्वची॑चरत्।  
-आयु॑श्च॒ तस्य॒ भूतिं॑ च दे॒वा वृ॑श्चन्ति हीडि॒ताः ॥
+यो᳓ अस्या ऋ᳓च उपश्रु᳓त्या᳓थ गो᳓ष्व् अ᳓चीचरत् ।  
+आ᳓युश् च त᳓स्य भू᳓तिं च देवा᳓ वृश्चन्ति हीडिताः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -2915,15 +2915,15 @@ He who hath heard her verses and still makes her roam among his kine. The Gods i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/29_vashA_charantI.md">
-<details open><summary><h3>२९ वशा चरन्ती ...{Loading}...</h3></summary>
+<details open><summary><h6>२९ वशा चरन्ती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 29. The cow, going about variously, the deposited deposit of the gods,  
 manifests her forms, when she desires to go (?) to her station  
 (*sthā́man*).
 
-##### Notes
+###### Notes
 That is, her rightful and appointed place. The translation implies in  
 **b** the reading *kṛnute* instead of *kṛṇuṣva*, although the former is  
 found only in O.p.m.D.T. (*-uti*). ⌊Three of SPP's *pada*-mss. have  
@@ -2940,10 +2940,10 @@ in the next verse; see the note to Prāt. i. 86. Ppp. reads in **d**
 Roaming in many a place the Cow is the stored treasure of the Gods, Make manifest thy shape and form when she would seek her dwelling-place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा चर॑न्ती बहु॒धा दे॒वानां॒ निहि॑तो नि॒धिः।  
-आ॒विष्कृ॑णुष्व रू॒पाणि॑ य॒दा स्थाम॒ जिघां॑सति ॥
+वशा᳓ च᳓रन्ती बहुधा᳓ देवा᳓नां नि᳓हितो निधिः᳓ ।  
+आवि᳓ष् कृणुष्व रूपा᳓णि यदा᳓ स्था᳓म जि᳓घांसति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3032,15 +3032,15 @@ Roaming in many a place the Cow is the stored treasure of the Gods, Make manifes
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/30_AvirAtmAnaM_kRNute.md">
-<details open><summary><h3>३० आविरात्मानं कृणुते ...{Loading}...</h3></summary>
+<details open><summary><h6>३० आविरात्मानं कृणुते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 30. She manifests herself when she desires to go to her station; then  
 the cow ⌊*vaśā́*⌋ makes up her mind for the asking of the priests  
 (*brahmán*).
 
-##### Notes
+###### Notes
 That is, prepares herself to be asked for by them; *brahmábhyas*, dat.  
 by attraction. ⌊Read again *jígāṅsati*: see note to vs. 29.⌋ Read in  
 **d** *yācñyā́ya*, though the mss. mostly have *-ñcy-*, as they often  
@@ -3053,10 +3053,10 @@ blunder over such an unusual consonant-group. Ppp. reads *uto* for
 Her shape and form she manifests when she would seek her dwelling-place; Then verily the Cow attends to Brahman priests and their request.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॒विरा॒त्मानं॑ कृणुते य॒दा स्थाम॒ जिघां॑सति।  
-अथो॑ ह ब्र॒ह्मभ्यो॑ व॒शा या॒च्ञाय॑ कृणुते॒ मनः॑ ॥
+आवि᳓र् आत्मा᳓नं कृणुते यदा᳓ स्था᳓म जि᳓घांसति ।  
+अ᳓थो ह ब्रह्म᳓भ्यो वशा᳓ याञ्च्या᳓य कृणुते म᳓नः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3147,14 +3147,14 @@ Her shape and form she manifests when she would seek her dwelling-place; Then ve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/31_manasA_sam.md">
-<details open><summary><h3>३१ मनसा सम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३१ मनसा सम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 31. She plans (*sam-kḷp*) \[it\] with her mind; then she goes unto the  
 gods; thence the priests (*brahmán*) go on to ask for the cow.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3162,10 +3162,10 @@ gods; thence the priests (*brahmán*) go on to ask for the cow.
 This thought he settles in his mind. This safely goeth to the Gods. Then verily the Brahman priests approach that they may beg the Cow
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मन॑सा॒ सं क॑ल्पयति॒ तद्दे॒वाँ अपि॑ गच्छति।  
-ततो॑ ह ब्र॒ह्माणो॑ व॒शामु॑प॒प्रय॑न्ति॒ याचि॑तुम् ॥
+म᳓नसा सं᳓ कल्पयति त᳓द् देवाँ᳓ अ᳓पि गछति ।  
+त᳓तो ह ब्रह्मा᳓णो वशा᳓म् उपप्र᳓यन्ति या᳓चितुम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3258,15 +3258,15 @@ This thought he settles in his mind. This safely goeth to the Gods. Then verily 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/32_svadhAkAreNa_pitRbhyo.md">
-<details open><summary><h3>३२ स्वधाकारेण पितृभ्यो ...{Loading}...</h3></summary>
+<details open><summary><h6>३२ स्वधाकारेण पितृभ्यो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 32. By offering of *svadhā́* to the Fathers, by sacrifice to the  
 deities, by giving of the cow, the noble (*rājanyà*) does not incur  
 (*gam*) the mother's wrath.
 
-##### Notes
+###### Notes
 Ppp. reads *devebhyaḥ* at end of **b**. The description of the Anukr.  
 very unnecessarily forbids us to resolve *-bhi-aḥ* in **b**.
 </details>
@@ -3276,10 +3276,10 @@ very unnecessarily forbids us to resolve *-bhi-aḥ* in **b**.
 By Svadha to the Fathers, by sacrifice to the Deities, By giving them the Cow, the Prince doth not incur the mother's. wrath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑धाका॒रेण॑ पि॒तृभ्यो॑ य॒ज्ञेन॑ दे॒वता॑भ्यः।  
-दाने॑न राज॒न्यो᳡ व॒शाया॑ मा॒तुर्हेडं॒ न ग॑च्छति ॥
+स्वधाकारे᳓ण पितृ᳓भ्यो यज्ञे᳓न देव᳓ताभ्यः ।  
+दा᳓नेन राजन्यो᳙ वशा᳓या मातु᳓र् हे᳓डम् न᳓ गछति ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3341,15 +3341,15 @@ By Svadha to the Fathers, by sacrifice to the Deities, By giving them the Cow, t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/33_vashA_mAtA.md">
-<details open><summary><h3>३३ वशा माता ...{Loading}...</h3></summary>
+<details open><summary><h6>३३ वशा माता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 33. The cow is mother of the noble; so came it (n.) into being in the  
 beginning; they call it a non-abandonment (? *ánarpaṇa*) of her that she  
 is presented to the priests (*brahmán*).
 
-##### Notes
+###### Notes
 The Pet. Lexx. render the difficult *ánarpaṇa* by 'a not giving away';  
 Ludwig, by 'no restitution.' Ppp. combines *tasyā ”hur* in **c**.
 </details>
@@ -3359,10 +3359,10 @@ Ludwig, by 'no restitution.' Ppp. combines *tasyā ”hur* in **c**.
 The Prince's mother is the Cow: so was it ordered from of old. She, when bestowed upon the priests, cannot be given back, they say.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒शा मा॒ता रा॑ज॒न्य᳡स्य॒ तथा॒ संभू॑तमग्र॒शः।  
-तस्या॑ आहु॒रन॑र्पणं॒ यद्ब्र॒ह्मभ्यः॑ प्रदी॒यते॑ ॥
+वशा᳓ माता᳓ राजन्य᳙स्य त᳓था सं᳓भूतम् अग्रशः᳓ ।  
+त᳓स्या आहुर् अ᳓नर्पणं य᳓द् ब्रह्म᳓भ्यः प्रदीय᳓ते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3425,15 +3425,15 @@ The Prince's mother is the Cow: so was it ordered from of old. She, when bestowe
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/34_yathAjyaM_pragRhItamAlumpetsrucho.md">
-<details open><summary><h3>३४ यथाज्यं प्रगृहीतमालुम्पेत्स्रुचो ...{Loading}...</h3></summary>
+<details open><summary><h6>३४ यथाज्यं प्रगृहीतमालुम्पेत्स्रुचो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 34. As one might snatch (? *ā-lup*) from the spoon sacrificial butter  
 held forth for the fire, so he who gives not the cow ⌊*vaśā́*⌋ ⌊to the  
 priests⌋ falls under the wrath of Agni.
 
-##### Notes
+###### Notes
 Perhaps, 'as \[the fire\] might snatch,' etc.—seizing on the butter  
 before it is duly offered. Ppp. reads for **a** *yad ājyaṁ  
 pratijāgrāha*, and in **d** omits **a**, thus rectifying the meter. The  
@@ -3448,10 +3448,10 @@ note to vs. 6 **b**.⌋
 As molten butter, held at length, drops down to Agni from the scoop, So falls away from Agni he who gives no Cow to Brahman priests.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यथाज्यं॒ प्रगृ॑हीतमालु॒म्पेत्स्रु॒चो अ॒ग्नये॑।  
-ए॒वा ह॑ ब्र॒ह्मभ्यो॑ व॒शाम॒ग्नय॒ आ वृ॑श्च॒तेऽद॑दत् ॥
+य᳓था᳓ज्यं प्र᳓गृहीतम् आलुम्पे᳓त् स्रुचो᳓ अग्न᳓ये ।  
+एवा᳓ ह ब्रह्म᳓भ्यो वशा᳓म् अग्न᳓य आ᳓ वृश्चते᳓ ऽददत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3544,15 +3544,15 @@ As molten butter, held at length, drops down to Agni from the scoop, So falls aw
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/35_puroDAshavatsA_sudughA.md">
-<details open><summary><h3>३५ पुरोडाशवत्सा सुदुघा ...{Loading}...</h3></summary>
+<details open><summary><h6>३५ पुरोडाशवत्सा सुदुघा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 35. With the sacrificial cake as calf, milking well, she draws near to  
 him in the world; she yields (*duh*) to him all his desires—\[namely,\]  
 the cow ⌊*vaśā́*⌋ to him who has presented her.
 
-##### Notes
+###### Notes
 Ppp. reads, in **b**, *loke ‘syo ’pa;* and, for **c**, *sahasmāi sarvān  
 kāmān mahe*. The Anukr. takes no notice of the irregular meter in pādas  
 **a** and **c**. All the *saṁhitā*-mss. accent *loké ‘smā* in **b**; our  
@@ -3564,10 +3564,10 @@ text emends to *lokè*.
 Good milker, with rice-cake as calf, she in the world comes nigh to him, To him who gave her as a gift the Cow grants every hope and. wish.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॑रो॒डाश॑वत्सा सु॒दुघा॑ लो॒केऽस्मा॒ उप॑ तिष्ठति।  
-सास्मै॒ सर्वा॒न्कामा॑न्व॒शा प्र॑द॒दुषे॑ दुहे ॥
+पुरोडा᳓शवत्सा सुदु᳓घा लोके᳓ ऽस्मा उ᳓प तिष्ठति ।  
+सा᳓स्मै स᳓र्वान् का᳓मान् वशा᳓ प्रददु᳓षे दुहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3659,15 +3659,15 @@ Good milker, with rice-cake as calf, she in the world comes nigh to him, To him 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/36_sarvAnkAmAnyamarAjye_vashA.md">
-<details open><summary><h3>३६ सर्वान्कामान्यमराज्ये वशा ...{Loading}...</h3></summary>
+<details open><summary><h6>३६ सर्वान्कामान्यमराज्ये वशा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 36. All his desires, in Yama's realm, does the cow ⌊*vaśā́*⌋ yield to him  
 who has presented her; likewise they call hell the world of him who  
 keeps her back when asked for.
 
-##### Notes
+###### Notes
 The *pada*-text reads *nárakam*, and the difference of the two texts is  
 noted in Prāt. iii. 21; iv. 90. Ppp. reads *tathā* for *atha* in **c**.
 </details>
@@ -3677,10 +3677,10 @@ noted in Prāt. iii. 21; iv. 90. Ppp. reads *tathā* for *atha* in **c**.
 In Yama's realm the Cow fulfils each wish for him who gave her up; But hell, they say, is for the man who, when they beg, bestow her not.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सर्वा॒न्कामा॑न्यम॒राज्ये॑ व॒शा प्र॑द॒दुषे॑ दुहे।  
-अथा॑हु॒र्नार॑कं लो॒कं नि॑रुन्धा॒नस्य॑ याचि॒ताम् ॥
+स᳓र्वान् का᳓मान् यमरा᳓ज्ये वशा᳓ प्रददु᳓षे दुहे ।  
+अ᳓थाहुर् ना᳓रकं लोकं᳓ निरुन्धान᳓स्य याचिता᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3743,14 +3743,14 @@ In Yama's realm the Cow fulfils each wish for him who gave her up; But hell, the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/37_pravIyamAnA_charati.md">
-<details open><summary><h3>३७ प्रवीयमाना चरति ...{Loading}...</h3></summary>
+<details open><summary><h6>३७ प्रवीयमाना चरति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 37. Being impregnated, the cow ⌊*vaśā́*⌋ goes about angry at her master:  
 thinking me barren, let him be bound in the fetters of death.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -3758,10 +3758,10 @@ thinking me barren, let him be bound in the fetters of death.
 Enraged against her owner roams the Cow when she hath been impregned. He deemed me fruitless is her thought; let him be bound in, snares of Death!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑वी॒यमा॑ना चरति क्रु॒द्धा गोप॑तये व॒शा।  
-वे॒हतं॑ मा॒ मन्य॑मानो मृ॒त्योः पाशे॑षु बध्यताम् ॥
+प्रवीय᳓माना चरति क्रुद्धा᳓ गो᳓पतये वशा᳓ ।  
+वेह᳓तं मा म᳓न्यमानो मृत्योः᳓ पा᳓शेषु बध्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -3823,15 +3823,15 @@ Enraged against her owner roams the Cow when she hath been impregned. He deemed 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/38_yo_vehatam.md">
-<details open><summary><h3>३८ यो वेहतम् ...{Loading}...</h3></summary>
+<details open><summary><h6>३८ यो वेहतम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 38. And he who, thinking her barren, cooks the cow ⌊*vaśā́*⌋ at home  
 (*amā́*)—his sons and sons' sons also does Brihaspati cause to be asked  
 for.}}
 
-##### Notes
+###### Notes
 Ppp. reads in **b**, for *amā ca*, the equivalent *gṛheṣu;* further, in  
 **c, d**, *asya svaputrān pāutrāś cātayate bṛh-*. ⌊Over "at home" W.  
 interlines "in private": see vs. 53.⌋
@@ -3842,10 +3842,10 @@ interlines "in private": see vs. 53.⌋
 Whoever looking on the Cow as fruitless, cooks her flesh at home, Brihaspati compels his sons and children of his sons to beg.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वे॒हतं॒ मन्य॑मानो॒ऽमा च॒ पच॑ते व॒शाम्।  
-अप्य॑स्य पु॒त्रान्पौत्रां॑श्च या॒चय॑ते॒ बृह॒स्पतिः॑ ॥
+यो᳓ वेह᳓तं म᳓न्यमानो ऽमा᳓ च प᳓चते वशा᳓म् ।  
+अ᳓प्य् अस्य पुत्रा᳓न् पौ᳓त्रांश् च याच᳓यते बृ᳓हस्प᳓तिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -3937,15 +3937,15 @@ Whoever looking on the Cow as fruitless, cooks her flesh at home, Brihaspati com
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/39_mahadeShAva_tapati.md">
-<details open><summary><h3>३९ महदेषाव तपति ...{Loading}...</h3></summary>
+<details open><summary><h6>३९ महदेषाव तपति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 39. She sends down great heat, going about a cow (*gó*) among kine;  
 further, to the master who has not given her the cow (*vaśā́*) milks  
 poison.
 
-##### Notes
+###### Notes
 In **b**, apparently, 'being treated as an ordinary cow.' The 'milks' in  
 **d** does not necessarily mean that she gives actual milk. Ppp. reads  
 *tato* in **c**, for *atho ha*, thus rectifying the meter; the Anukr.  
@@ -3958,10 +3958,10 @@ intrusive *ha*.
 Downward she sends a mighty heat, though amid kine a Cow she roams. Poison she yields for him who owns and hath not given her away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हदे॒षाव॑ तपति॒ चर॑न्ती॒ गोषु॒ गौरपि॑।  
-अथो॑ ह॒ गोप॑तये व॒शाद॑दुषे वि॒षं दु॑हे ॥
+मह᳓द् एषा᳓व तपति च᳓रन्ती गो᳓षु गौ᳓र् अ᳓पि ।  
+अ᳓थो ह गो᳓पतये वशा᳓ददुषे विषं᳓ दुहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4056,15 +4056,15 @@ Downward she sends a mighty heat, though amid kine a Cow she roams. Poison she y
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/40_priyaM_pashUnAm.md">
-<details open><summary><h3>४० प्रियं पशूनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४० प्रियं पशूनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 40. It is a thing dear to the cattle that she is presented to the  
 priests (*brahmán*); further, that is a thing dear to the cow ⌊*vaśā́*⌋,  
 that she be an oblation to the gods.
 
-##### Notes
+###### Notes
 Lit. 'among the gods' (p. *deva॰trā́*).
 </details>
 
@@ -4073,10 +4073,10 @@ Lit. 'among the gods' (p. *deva॰trā́*).
 The animal is happy when it is bestowed upon the priests: But happy is the Cow when she is made a sacrifice to Gods.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रि॒यं प॑शू॒नां भ॑वति॒ यद्ब्र॒ह्मभ्यः॑ प्रदी॒यते॑।  
-अथो॑ व॒शाया॒स्तत्प्रि॒यं यद्दे॑व॒त्रा ह॒विः स्यात् ॥
+प्रियं᳓ पशूनां᳓ भवति य᳓द् ब्रह्म᳓भ्यः प्रदीय᳓ते ।  
+अ᳓थो वशा᳓यास् त᳓त् प्रियं᳓ य᳓द् देवत्रा᳓ हविः᳓ स्या᳓त् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4170,14 +4170,14 @@ The animal is happy when it is bestowed upon the priests: But happy is the Cow w
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/41_yA_vashA.md">
-<details open><summary><h3>४१ या वशा ...{Loading}...</h3></summary>
+<details open><summary><h6>४१ या वशा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 41. What cows the gods shaped out (*ut-kḷp*), rising up from the  
 sacrifice, of them Nārada selected for himself the fearful *viliptī́*.
 
-##### Notes
+###### Notes
 The root *kḷp* (*kalpay-*) with *ud* occurs nowhere else. In **c**,  
 P.M.W.I.E.p.m.R. read *viliptī́m*, which would be the more normal accus.  
 of *-tī́*, but the meter is against it. But the accent *-tyám* is  
@@ -4192,10 +4192,10 @@ to signify 'smeared over') is altogether obscure. Ppp. reads instead
 Narada chose the terrible Vilipti out of all the cows Which the Gods formed and framed when they had risen up from sacri- fice
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या व॒शा उ॒दक॑ल्पयन्दे॒वा य॒ज्ञादु॒देत्य॑।  
-तासां॑ विलि॒प्त्यं भी॒मामु॒दाकु॑रुत नार॒दः ॥
+या᳓ वशा᳓ उद᳓कल्पयन् देवा᳓ यज्ञा᳓द् उदे᳓त्य ।  
+ता᳓सां विलिप्त्यं᳓ भीमा᳓म् उदा᳓कुरुत नारदः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4257,15 +4257,15 @@ Narada chose the terrible Vilipti out of all the cows Which the Gods formed and 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/42_tAM_devA.md">
-<details open><summary><h3>४२ तां देवा ...{Loading}...</h3></summary>
+<details open><summary><h6>४२ तां देवा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 42. The gods questioned (*mīmāṅs-*) about her: is this a cow ⌊*vaśā́*⌋,  
 or not a cow.' Of her Nārada said: she is of cows the most truly cow  
 (*vaśátama*).
 
-##### Notes
+###### Notes
 The more proper reading in **b** would seem to be *ávaśā́3íti;* but all  
 the *saṁhitā*-mss. read *ávaśé ’ti*, as in our text, although the pāda  
 gives the sign of protraction (*3*) also after *avaśā*, as it should be.  
@@ -4282,10 +4282,10 @@ the superlative in **d**, cf. the punning lampoon on the name of Gotama,
 The Gods considered her in doubt whether she were a Cow or not. Mirada spake of her and said, The veriest Cow of cows is she.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां दे॒वा अ॑मीमांसन्त व॒शेया३मव॒शेति॑।  
-ताम॑ब्रवीन्नार॒द ए॒षा व॒शानां॑ व॒शत॒मेति॑ ॥
+तां᳓ देवा᳓ अमीमांसन्त वशे᳓या᳓३म् अ᳓वशे᳓ति ।  
+ता᳓म् अब्रवीन् नारद᳓ एषा᳓ वशा᳓नां वश᳓तमे᳓ति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4371,22 +4371,22 @@ The Gods considered her in doubt whether she were a Cow or not. Mirada spake of 
 
 ## ४३ कति नु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/004_vashA_gauH/43_kati_nu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-क᳓ति नु᳓ वशा᳓ नारद या᳓स्त्वं᳓ वेत्थ मनुष्यजाः᳓।  
+क᳓ति नु᳓ वशा᳓ नारद या᳓स्त्वं᳓ वे᳓त्थ मनुष्यजाः᳓।  
 ता᳓स्त्वा पृच्छामि विद्वां᳓सं क᳓स्या ना᳓श्नीयाद᳓ब्राह्मणः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/43_kati_nu.md">
-<details open><summary><h3>४३ कति नु ...{Loading}...</h3></summary>
+<details open><summary><h6>४३ कति नु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 43. How many, pray (*nú*), Nārada, are the cows which thou knowest, born  
 among men (*manuṣyà-*)? those I ask of thee who knowest; of which may a  
 non-Brahman not partake (*aś*)?
 
-##### Notes
+###### Notes
 Ppp. reads, for **c**, *katimā ”sāṁ bhīmatamā* (like our vs. 45 **c**).
 </details>
 
@@ -4395,10 +4395,10 @@ Ppp. reads, for **c**, *katimā ”sāṁ bhīmatamā* (like our vs. 45 **c**).
 How many cows, O Narada, knowest thou, born among man- kind I ask thee who dost know, of which must none who is no Brahman eat?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कति॒ नु व॒शा ना॑रद॒ यास्त्वं वे॑त्थ मनुष्य॒जाः।  
-तास्त्वा॑ पृच्छामि वि॒द्वांसं॒ कस्या॒ नाश्नी॑या॒दब्रा॑ह्मणः ॥
+क᳓ति नु᳓ वशा᳓ नारद या᳓स् त्वं᳓ वे᳓त्थ मनुष्यजाः᳓ ।  
+ता᳓स् त्वा पृछामि विद्वां᳓सं क᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4465,15 +4465,15 @@ How many cows, O Narada, knowest thou, born among man- kind I ask thee who dost 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/44_viliptyA_bRhaspate.md">
-<details open><summary><h3>४४ विलिप्त्या बृहस्पते ...{Loading}...</h3></summary>
+<details open><summary><h6>४४ विलिप्त्या बृहस्पते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 44. The *viliptī́*, O Brihaspati, and the cow ⌊*vaśā́*⌋ that has given  
 birth to \[such\] a cow—of that one a non-Brahman who should hope for  
 prosperity (*bhū́ti*) may not partake.
 
-##### Notes
+###### Notes
 The translation implies at the beginning emendation to *viliptī́ yā́* (as  
 in vs. 46); the proper reading might also be *viliptyàs*, nom. pl.;  
 *-tyā́s* seems inadmissible; Ppp. reads *vilaptyā* (for *-ās?*). Ppp. has  
@@ -4491,10 +4491,10 @@ Anukr. heeds none of these cases.
 Vilipti, cow, and she who drops no second calf, Brihaspati! Of these none not a Brahmana should eat if he hope for emi- nence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑लि॒प्त्या बृ॑हस्पते॒ या च॑ सू॒तव॑शा व॒शा।  
-तस्या॒ नाश्नी॑या॒दब्रा॑ह्मणो॒ य आ॒शंसे॑त॒ भूत्या॑म् ॥
+विलिप्त्या᳓ बृहस्पते या᳓ च सूत᳓वशा वशा᳓ ।  
+त᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणो य᳓ आशं᳓सेत भू᳓त्याम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4587,15 +4587,15 @@ Vilipti, cow, and she who drops no second calf, Brihaspati! Of these none not a 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/45_namaste_astu.md">
-<details open><summary><h3>४५ नमस्ते अस्तु ...{Loading}...</h3></summary>
+<details open><summary><h6>४५ नमस्ते अस्तु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 45. Homage be to thee, O Nārada; \[be\] the cow to him who at once knows  
 it. Which one of them is the most fearful, not having given which, one  
 would perish?
 
-##### Notes
+###### Notes
 Ppp. reads in **a** *te ‘stu*, and in **b** *vaśām*, which is easier  
 (Ludwig translates ⌊as if the text were *vaśā́ḥ*⌋). In **d**, our text  
 might better read *ádattvā*.
@@ -4606,10 +4606,10 @@ might better read *ádattvā*.
 Homage, O Narada, to thee who hast quick knowledge of the cows. Which of these is the direst, whose withholding bringeth death to man?
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नम॑स्ते अस्तु नारदानु॒ष्ठु वि॒दुषे॑ व॒शा।  
-क॑त॒मासां॑ भी॒मत॑मा॒ यामद॑त्त्वा परा॒भवे॑त् ॥
+न᳓मस् ते अस्तु नारदानुष्ठु᳓ विदु᳓षे वशा᳓ ।  
+कतमा᳓सां भीम᳓तमा या᳓म् अ᳓दत्त्वा पराभ᳓वेत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4700,15 +4700,15 @@ Homage, O Narada, to thee who hast quick knowledge of the cows. Which of these i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/46_viliptI_yA.md">
-<details open><summary><h3>४६ विलिप्ती या ...{Loading}...</h3></summary>
+<details open><summary><h6>४६ विलिप्ती या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 46. She that is *viliptī́*, O Brihaspati, further the cow that has given  
 birth to \[such\] a cow—of that one a non-Brahman who should hope for  
 prosperity may not partake.
 
-##### Notes
+###### Notes
 Ppp. reads at the beginning *viluptiṁ bṛhaspataye yā ca sū-*, and in  
 **c** again (as in vs. 44) *tāsāṁ*.
 </details>
@@ -4718,10 +4718,10 @@ Ppp. reads at the beginning *viluptiṁ bṛhaspataye yā ca sū-*, and in
 Vilipti, O Brihaspati, cow, mother of no second calf--Of these none not a Brahman should eat if he hope for eminence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॑लि॒प्ती या बृ॑हस्प॒तेऽथो॑ सू॒तव॑शा व॒शा।  
-तस्या॒ नाश्नी॑या॒दब्रा॑ह्मणो॒ य आ॒शंसे॑त॒ भूत्या॑म् ॥
+विलिप्ती᳓ या᳓ बृहस्पते᳓ ऽथो सूत᳓वशा वशा᳓ ।  
+त᳓स्या ना᳓श्नीयाद् अ᳓ब्राह्मणो य᳓ आशं᳓सेत भू᳓त्याम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4785,16 +4785,16 @@ Vilipti, O Brihaspati, cow, mother of no second calf--Of these none not a Brahma
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/47_trINi_vai.md">
-<details open><summary><h3>४७ त्रीणि वै ...{Loading}...</h3></summary>
+<details open><summary><h6>४७ त्रीणि वै ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 47. Three verily are the kinds of cow: the vilipti, she that has given  
 birth to \[such\] a cow, the \[simple\] cow yagd; these one should  
 present to the priests (brahman), \[then\] he falls not under the wrath  
 of Prajapati.
 
-##### Notes
+###### Notes
 Ppp. once more reads *vilitptīs sū-* in **b**; it is easier to  
 conjecture a meaning for *viluptī* than for *viliptī*. Most of our  
 *saṁhitā*-mss. accent *só ‘nāv-* in **d**; our text makes the necessary  
@@ -4807,10 +4807,10 @@ in the Anukr.; ⌊or rather, it lets them balance each the other⌋.
 Threefold are kine, Vilipti, cow, the mother of no seeond calf: These one should give to priests, and he will not offend Praja- pati.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॒ वै व॑शाजा॒तानि॑ विलि॒प्ती सू॒तव॑शा व॒शा।  
-ताः प्र य॑च्छेद्ब्र॒ह्मभ्यः॒ सो᳡ना॑व्र॒स्कः प्र॒जाप॑तौ ॥
+त्री᳓णि वै᳓ वशाजाता᳓नि विलिप्ती᳓ सूत᳓वशा वशा᳓ ।  
+ताः᳓ प्र᳓ यछेद् ब्रह्म᳓भ्यः सो᳓ ऽनाव्रस्कः᳓ प्रजा᳓पतौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -4902,15 +4902,15 @@ Threefold are kine, Vilipti, cow, the mother of no seeond calf: These one should
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/48_etadvo_brAhmaNA.md">
-<details open><summary><h3>४८ एतद्वो ब्राह्मणा ...{Loading}...</h3></summary>
+<details open><summary><h6>४८ एतद्वो ब्राह्मणा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 48. This, O Brahmans, is your oblation—so, when asked ⌊therefor⌋, should  
 he think, if they should ask of him the cow, which in the house of him  
 who has not given her is fearful.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -4918,10 +4918,10 @@ who has not given her is fearful.
 This Brahmans! is your sacrifice: thus should one think when he is asked, What time they beg from him the Cow fearful in the with- holder's house.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तद्वो॑ ब्राह्मणा ह॒विरिति॑ मन्वीत याचि॒तः।  
-व॒शां चेदे॑नं॒ याचे॑यु॒र्या भी॒माद॑दुषो गृ॒हे ॥
+एत᳓द् वो ब्राह्मणा हवि᳓र् इ᳓ति मन्वीत याचितः᳓ ।  
+वशां᳓ चे᳓द् एनं या᳓चेयुर् या᳓ भीमा᳓ददुषो गृहे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -4988,15 +4988,15 @@ This Brahmans! is your sacrifice: thus should one think when he is asked, What t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/49_devA_vashAm.md">
-<details open><summary><h3>४९ देवा वशाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>४९ देवा वशाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 49. The gods talked about the cow in wrath, saying: he hath not given  
 it to us; with these verses (*ṛ́c*) \[they talked about\] Bheda;  
 therefore indeed he perished.
 
-##### Notes
+###### Notes
   
   
   
@@ -5012,10 +5012,10 @@ Anukr. does not heed the deficiency in our verse.
 He gave her not to us, so spake the Gods, in anger, of the Cow. With these same verses they addressed Bheda: this brought him to his death.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वा व॒शां पर्य॑वद॒न्न नो॑ऽदा॒दिति॑ हीडि॒ताः।  
-ए॒ताभि॑रृ॒ग्भिर्भे॒दं तस्मा॒द्वै स परा॑भवत् ॥
+देवा᳓ वशां᳓ प᳓र्य् अवदन् न᳓ नो ऽदाद् इ᳓ति हीडिताः᳓ ।  
+एता᳓भिर् ऋग्भि᳓र् भेदं᳓ त᳓स्माद् वै᳓ स᳓ प᳓राभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5114,14 +5114,14 @@ He gave her not to us, so spake the Gods, in anger, of the Cow. With these same 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/50_utainAM_bhedo.md">
-<details open><summary><h3>५० उतैनां भेदो ...{Loading}...</h3></summary>
+<details open><summary><h6>५० उतैनां भेदो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 50. And Bheda gave her not, when asked by Indra for the cow ⌊*vaśā́*⌋;  
 for that offense the gods cut him off in the contest for superiority.
 
-##### Notes
+###### Notes
 Some of our mss. (Bp.E.D.K.) read *etām* (unaccented) in **a**; nearly  
 all (not Bs.s.m.D.) accent *āgasó ‘vṛścan* in **d**. Ppp. has at the  
 beginning *utāi ’tāṁ bh-;* its second half-verse is corrupt.
@@ -5132,10 +5132,10 @@ beginning *utāi ’tāṁ bh-;* its second half-verse is corrupt.
 Solicited by Indra, still Bheda refused to give this Cow. In strife for victory the Gods destroyed him for that sin of his.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तैनां॑ भे॒दो नाद॑दाद्व॒शामिन्द्रे॑ण याचि॒तः।  
-तस्मा॒त्तं दे॒वा आग॒सोऽवृ॑श्चन्नहमुत्त॒रे ॥
+उतै᳓नां भेदो᳓ ना᳓ददाद् वशा᳓म् इ᳓न्द्रेण याचितः᳓ ।  
+त᳓स्मात् तं᳓ देवा᳓ आ᳓गसो᳓ ऽवृश्चन्न् अहमुत्तरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5227,14 +5227,14 @@ Solicited by Indra, still Bheda refused to give this Cow. In strife for victory 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/51_ye_vashAyA.md">
-<details open><summary><h3>५१ ये वशाया ...{Loading}...</h3></summary>
+<details open><summary><h6>५१ ये वशाया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 51. They who, wheedling, advise (*vad*) to the non-giving of the cow  
 ⌊*vaśā́*⌋, the villains fall under the fury of Indra through ignorance.
 
-##### Notes
+###### Notes
 Ppp. combines in **a** *vaśāyā ’dā-*, and in **c-d** *jālmā ”vṛś-*.
 </details>
 
@@ -5243,10 +5243,10 @@ Ppp. combines in **a** *vaśāyā ’dā-*, and in **c-d** *jālmā ”vṛś-*.
 The men of evil counsel who advise refusal of the Cow, Miscreants, through their foolishness, are subjected to Indra's wrath.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये व॒शाया॒ अदा॑नाय॒ वद॑न्ति परिरा॒पिणः॑।  
-इन्द्र॑स्य म॒न्यवे॑ जा॒ल्मा आ वृ॑श्चन्ते॒ अचि॑त्त्या ॥
+ये᳓ वशा᳓या अ᳓दानाय व᳓दन्ति परिरापि᳓णः ।  
+इ᳓न्द्रस्य मन्य᳓वे जाल्मा᳓ आ᳓ वृश्चन्ते अ᳓चित्त्या ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -5316,14 +5316,14 @@ The men of evil counsel who advise refusal of the Cow, Miscreants, through their
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/52_ye_gopatim.md">
-<details open><summary><h3>५२ ये गोपतिम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५२ ये गोपतिम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 52. They who, leading away her master, then say: do not give—they,  
 through ignorance, go to meet the hurled missile of Rudra.
 
-##### Notes
+###### Notes
 *Pari yanti* is rendered as if *prati y-*, for which it is perhaps a  
 misreading. Ppp. reads *cetasas* for *acittyā*. Part of our mss.  
 (Bp.R.K.) leave *āhus* unaccented, and all have *te* instead of *té* in  
@@ -5335,10 +5335,10 @@ misreading. Ppp. reads *cetasas* for *acittyā*. Part of our mss.
 They who seduce the owner of the Cow and say, Bestow her not. Encounter through their want of sense the missile shot by Rudra's hand.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये गोप॑तिं परा॒णीया॑था॒हुर्मा द॑दा॒ इति॑।  
-रु॒द्रस्या॑स्तां ते हे॒तिं परि॑ य॒न्त्यचि॑त्त्या ॥
+ये᳓ गो᳓पतिं पराणी᳓याथाहु᳓र् मा᳓ ददा इ᳓ति ।  
+रुद्र᳓स्यास्तां ते हेतीं᳓ प᳓रि यन्त्य् अ᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -5404,15 +5404,15 @@ They who seduce the owner of the Cow and say, Bestow her not. Encounter through 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/53_yadi_hutAm.md">
-<details open><summary><h3>५३ यदि हुताम् ...{Loading}...</h3></summary>
+<details open><summary><h6>५३ यदि हुताम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 53. If as offered (*hu*) and if as unoffered one cooks the cow ⌊*vaśā́*⌋  
 in private (*amā́*), coming into collision with the gods accompanied by  
 the Brahmans, he goes supine (*jihmá*) out of the world.
 
-##### Notes
+###### Notes
 All the *saṁhitā*-mss. curiously read in **c** *sábrāhmaṇānn* (O.  
 *-ṇāṁn*) *ṛtvā́;* the *pada*-text has *sá॰brāhmaṇān: ṛtvā́*. ⌊For *amā́*,  
 cf. vs. 38.⌋  
@@ -5432,10 +5432,10 @@ Anukr. says *saptabhir ūnā tu “vaśāḥ*," i.e. 'the cows\[-hymn\] is a
 If in his home one cooks the Cow, sacrificed or not sacrificed. Wronger of Gods and Brahmans' he departs, dishonest, from the world.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑ हु॒तां यद्यहु॑ताम॒मा च॒ पच॑ते व॒शाम्।  
-दे॒वान्त्सब्रा॑ह्मणानृ॒त्वा जि॒ह्मो लो॒कान्निरृ॑च्छति ॥
+य᳓दि हुतं᳓ य᳓द्य् अ᳓हुताम् अमा᳓ च प᳓चते वशा᳓म् ।  
+देवा᳓न्त् स᳓ब्राह्मणान् ऋत्वा᳓ जिह्मो᳓ लोका᳓न् नि᳓र् ऋछति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

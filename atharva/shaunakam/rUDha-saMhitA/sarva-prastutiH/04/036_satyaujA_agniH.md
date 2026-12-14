@@ -46,15 +46,15 @@ A charm against fiends, human enemies, and other pests
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/01_tAntsatyaujAH_pra.md">
-<details open><summary><h3>०१ तान्त्सत्यौजाः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तान्त्सत्यौजाः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Them let him of real force burn forth—Agni Vāiśvānara, the bull;  
 whoso shall abuse and seek to harm us, likewise whoso shall play the  
 niggard toward us.
 
-##### Notes
+###### Notes
 The comm. paraphrases *durasyāt* with *duṣṭān ivā ”caret: asmāsv  
 avidyamānaṁ doṣam udbhāvayet*. The Prāt. (iii. 18) allows both *i* and  
 *ī* in denominatives like *arātiy-*, and its comment quotes this word as  
@@ -66,10 +66,10 @@ example of the former.
 Endowed with true strength, let the Bull, Agni Vaisvanara, burn them up. Him who would pain and injure us, him who would treat us as a foe.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तान्त्स॒त्यौजाः॒ प्र द॑हत्व॒ग्निर्वै॑श्वान॒रो वृषा॑।  
-यो नो॑ दुर॒स्याद्दिप्सा॒च्चाथो॒ यो नो॑ अराति॒यात् ॥
+ता᳓न्त् सत्यौ᳓जाः प्र᳓ दहत्व् अग्नि᳓र् वैश्वानरो᳓ वृ᳓षा ।  
+यो᳓ नो दुरस्या᳓द् दि᳓प्साच् चा᳓थो यो᳓ नो अरातिया᳓त् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -129,22 +129,22 @@ Endowed with true strength, let the Bull, Agni Vaisvanara, burn them up. Him who
 
 ## ०२ यो नो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/036_satyaujA_agniH/02_yo_no.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यो᳓ नो दिप्स᳓द᳓दिप्सतो दि᳓प्सतो य᳓श्च दि᳓प्सति।  
+यो᳓ नो दि᳓प्सद᳓दिप्सतो दि᳓प्सतो य᳓श्च दि᳓प्सति।  
 वैश्वानर᳓स्य दं᳓ष्ट्रयोरग्ने᳓र᳓पि दधामि त᳓म् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/02_yo_no.md">
-<details open><summary><h3>०२ यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whoso shall seek to harm us not seeking to harm, and whoso seeks to  
 harm us seeking to harm—in the two tusks of Agni Vāiśvānara do I set  
 him.
 
-##### Notes
+###### Notes
 All the mss. read in **a** *dípsat*, which is accordingly retained by  
 SPP.; our edition emends to *dípsāt* to agree with vs. 1 **c**; the  
 comm. also has *dipsāt;* and it is favored by the *śápāt* of the  
@@ -157,10 +157,10 @@ xvi. 7. 3.
 Him who, unharmed, would injure us, and him who, harmed, would do us harm, I lay between the doubled fangs of Agni, of Vaisvanara.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ दि॒प्सददि॑प्सतो॒ दिप्स॑तो॒ यश्च॒ दिप्स॑ति।  
-वै॑श्वान॒रस्य॒ दंष्ट्र॑योर॒ग्नेरपि॑ दधामि॒ तम् ॥
+यो᳓ नो दि᳓प्साद् अ᳓दिप्सतो दि᳓प्सतो य᳓श् च दि᳓प्सति ।  
+वैश्वानर᳓स्य दं᳓ष्ट्रयोर् अग्ने᳓र् अ᳓पि दधामि त᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -225,15 +225,15 @@ Him who, unharmed, would injure us, and him who, harmed, would do us harm, I lay
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/03_ya_Agare.md">
-<details open><summary><h3>०३ य आगरे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ य आगरे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. They who hunt in assent (? *āgará*), in counter-clamor (?  
 *pratikrośá*), on new-moon \[day\], the flesh-eating ones, seeking to  
 harm others—all those I overpower with power.
 
-##### Notes
+###### Notes
 The obscure words *āgará* and *pratikrośá* are here translated  
 mechanically, according to their surface etymology. The comm. gets the  
 former from *gṛ* or *gir* 'swallow,' and defines it as *yuddharan̄ga*,  
@@ -251,10 +251,10 @@ of corrupt text. Most of the *pada-*mss. have the false accent
 Those who, what time the moon is dark, hunt with loud cry and answering shout, Flesh-eaters, others who would harm,--all these I overcome with might.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य आ॑ग॒रे मृ॒गय॑न्ते प्रतिक्रो॒शेऽमा॑वा॒स्ये॑।  
-क्र॒व्यादो॑ अ॒न्यान्दिप्स॑तः॒ सर्वां॒स्तान्त्सह॑सा सहे ॥
+य᳓ आगरे᳓ मृग᳓यन्ते प्रतिक्रोशे᳓ ऽमावास्ये᳙ ।  
+क्रव्या᳓दो अन्या᳓न् दि᳓प्सतः स᳓र्वांस् ता᳓न्त् स᳓हसा सहे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -317,14 +317,14 @@ Those who, what time the moon is dark, hunt with loud cry and answering shout, F
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/04_sahe_pishAchAntsahasaiShAm.md">
-<details open><summary><h3>०४ सहे पिशाचान्त्सहसैषाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सहे पिशाचान्त्सहसैषाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. I overpower the *piśācás* with power; I take to myself their  
 property; I slay all the abusers; let my design be successful.
 
-##### Notes
+###### Notes
 All the mss. read in **a-b** *sáhasāiṣām*, p. *sáhasā: eṣām*, instead of  
 the obviously correct *sáhasāíṣām*, p. *sáhasā: ā́: eṣām* ⌊cf. note to  
 iii. 14. 3⌋: it is one of the most striking blunders of the traditional  
@@ -340,10 +340,10 @@ little exact that the evidence is really of no value.
 I conquer the Pisachas with my power, and take their wealth away. All who would injure us I slay. Let mine intention have success.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सहे॑ पिशा॒चान्त्सह॒सैषां॒ द्रवि॑णं ददे।  
-सर्वा॑न्दुरस्य॒तो ह॑न्मि॒ सं म॒ आकू॑तिरृध्यताम् ॥
+स᳓हे पिशाचा᳓न्त् स᳓हसै᳓षां द्र᳓विणं ददे ।  
+स᳓र्वान् दुरस्यतो᳓ हन्मि सं᳓ म आ᳓कूतिर् ऋद्यताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -408,15 +408,15 @@ I conquer the Pisachas with my power, and take their wealth away. All who would 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/05_ye_devAstena.md">
-<details open><summary><h3>०५ ये देवास्तेन ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ ये देवास्तेन ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The gods that hasten (*hās*) with him—they measure speed with the  
 sun—with those cattle (*paśú*) that are in the streams, in the  
 mountains, I am in concord.
 
-##### Notes
+###### Notes
 Doubtless corrupt in text, and incapable of yielding sense. Grill  
 regards the verse as interpolated. ⌊As for *hās*, see Bergaigne, *Rel.  
 Véd.* i. 200 n.⌋ The comm. guesses two wholly discordant and equally  
@@ -434,10 +434,10 @@ corrupt text.
 With Gods who flee with him, and match their rapid motion with the Sun, I with those animals who dwell in rivers and on hills am found.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये दे॒वास्तेन॒ हास॑न्ते॒ सूर्ये॑ण मिमते ज॒वम्।  
-न॒दीषु॒ पर्व॑तेषु॒ ये सं तैः प॒शुभि॑र्विदे ॥
+ये᳓ देवा᳓स् ते᳓न हा᳓सन्ते सू᳓र्येण मिमते जव᳓म् ।  
+नदी᳓षु प᳓र्वतेषु ये᳓ सं᳓ तैः᳓ पशु᳓भिर् विदे ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -502,15 +502,15 @@ With Gods who flee with him, and match their rapid motion with the Sun, I with t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/06_tapano_asmi.md">
-<details open><summary><h3>०६ तपनो अस्मि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ तपनो अस्मि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. I am a vexer (*tápana*) of the *piśācás*, as a tiger of them that  
 have kine; like dogs on seeing a lion, they do not find a hiding-place  
 (*nyáñcana*).
 
-##### Notes
+###### Notes
 The comm. reads *anu* instead of *na* in **d**. The meter requires  
 *‘smi* in **a**.
 </details>
@@ -520,10 +520,10 @@ The comm. reads *anu* instead of *na* in **d**. The meter requires
 I trouble the Pisachas as the tiger plagues men rich in kine. They, even as dogs when they have seen a lion, find no hiding- place.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तप॑नो अस्मि पिशा॒चानां॑ व्या॒घ्रो गोम॑तामिव।  
-श्वानः॑ सिं॒हमि॑व दृ॒ष्ट्वा ते न वि॑न्दन्ते॒ न्यञ्च॑नम् ॥
+त᳓पनो अस्मि पिशाचा᳓नाम् व्याघ्रो᳓ गो᳓मताम् इव ।  
+श्वा᳓नः सिंह᳓म् इव दृष्ट्वा᳓ ते᳓ न᳓ विन्दन्ते न्य᳓ञ्चनम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -586,14 +586,14 @@ I trouble the Pisachas as the tiger plagues men rich in kine. They, even as dogs
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/07_na_pishAchaiH.md">
-<details open><summary><h3>०७ न पिशाचैः ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ न पिशाचैः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. I cannot \[bear\] with *piśācás*, nor with thieves, nor with savages  
 (? *vanargú*); the *piśācás* disappear from that village which I enter.
 
-##### Notes
+###### Notes
 Our P.M.W. read *-viveśá* for *-viśé* the end. The comm. has *naśyantu*  
 in **c**. He paraphrases *saṁ śaknomi* by *saṁśakto ‘nupraviṣṭo  
 bhavāmi*, or by *saṁgato bhavāmi;* and *vanargu* by *vanagāmin*.
@@ -604,10 +604,10 @@ bhavāmi*, or by *saṁgato bhavāmi;* and *vanargu* by *vanagāmin*.
 Naught with Pisachas can I do, with thieves, with roamers of the wood. Pisachas flee and vanish from each village as I enter it.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न पि॑शा॒चैः सं श॑क्नोमि॒ न स्ते॒नैर्न व॑न॒र्गुभिः॑।  
-पि॑शा॒चास्तस्मा॑न्नश्यन्ति॒ यम॒हं ग्राम॑मावि॒शे ॥
+न᳓ पिशाचैः᳓ सं᳓ शक्नोमि न᳓ स्तेनैः᳓ न᳓ वनर्गु᳓भिः ।  
+पिशाचा᳓स् त᳓स्मान् नश्यन्ति य᳓म् अहं᳓ ग्रा᳓मम् आविशे᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -673,14 +673,14 @@ Naught with Pisachas can I do, with thieves, with roamers of the wood. Pisachas 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/08_yaM_grAmamAvishata.md">
-<details open><summary><h3>०८ यं ग्राममाविशत ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ यं ग्राममाविशत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Whatever village this formidable power of mine enters, from that the  
 *piśācás* disappear; \[there\] they devise not evil.
 
-##### Notes
+###### Notes
 The first pāda lacks a syllable, unless we resolve *grā́-* into two  
 syllables ⌊or read *yáṁ-yaṁ*⌋.
 </details>
@@ -690,10 +690,10 @@ syllables ⌊or read *yáṁ-yaṁ*⌋.
 Into whatever village this mine awful power penetrates, Thence the Pisachas flee away, and plot no further mischief there.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यं ग्राम॑मावि॒शत॑ इ॒दमु॒ग्रं सहो॒ मम॑।  
-पि॑शा॒चास्तस्मा॑न्नश्यन्ति॒ न पा॒पमुप॑ जानते ॥
+यं᳓ ग्रा᳓मम् आविश᳓त इद᳓म् उग्रं᳓ स᳓हो म᳓म ।  
+पिशाचा᳓स् त᳓स्मान् नश्यन्ति न᳓ पाप᳓म् उ᳓प जानते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -758,14 +758,14 @@ Into whatever village this mine awful power penetrates, Thence the Pisachas flee
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/09_ye_mA.md">
-<details open><summary><h3>०९ ये मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ ये मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. They who anger me, making a noise, as flies an elephant—them I think  
 ill off, like mites (?) on a man (*jána*).
 
-##### Notes
+###### Notes
 The comm. (followed by a couple of SPP's authorities) has *lipitās* (=  
 *upadigdhāḥ saṁkrāntāḥ*) at end of **a**; the *pada*-mss. read *lapitā́*,  
 which SPP. in his *pada*-text emends to *-tā́ḥ*; but, as the participle  
@@ -784,10 +784,10 @@ of it the comm. has *durhatān*.
 Those who enrage me with their prate, as flies torment an elephant, I deem unhappy creatures, like small insects troublesome to man.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये मा॑ क्रो॒धय॑न्ति लपि॒ता ह॒स्तिनं॑ म॒शका॑ इव।  
-तान॒हं म॑न्ये॒ दुर्हि॑ता॒ञ्जने॒ अल्प॑शयूनिव ॥
+ये᳓ मा क्रोध᳓यन्ति लपिता᳓ हस्ति᳓नं मश᳓का इव ।  
+ता᳓न् अहं᳓ मन्ये दु᳓र्हितान् ज᳓ने अ᳓ल्पशयून् इव ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -850,15 +850,15 @@ Those who enrage me with their prate, as flies torment an elephant, I deem unhap
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/036_satyaujA_agniH/10_abhi_tam.md">
-<details open><summary><h3>१० अभि तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>१० अभि तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. Let perdition halter him, as a horse with a horse-halter  
 (*-abhi-dhā́nī*); the fool (*malvá*) that is angry at me, he is not  
 loosed from the fetter.
 
-##### Notes
+###### Notes
 The comm. (with one of SPP's mss.) has at the end *mucyase*, but  
 explains it as a 3d sing. impv.: *mukto na bhavatu;* an imperative would  
 be welcome, if honestly come by. *Malva* he glosses with *śatru*. ⌊As to  
@@ -870,10 +870,10 @@ be welcome, if honestly come by. *Malva* he glosses with *śatru*. ⌊As to
 Destruction seize upon the man, as with a cord they hold a horse, The fool who is enraged with me! He is not rescued from the noose.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि तं निरृ॑तिर्धत्ता॒मश्व॑मिवाश्वाभि॒धान्या॑।  
-म॒ल्वो यो मह्यं॒ क्रुध्य॑ति॒ स उ॒ पाशा॒न्न मु॑च्यते ॥
+अभि᳓ तं᳓ नि᳓रृतिर् धत्ताम् अ᳓श्वम् इव अश्वाभिधा᳓न्या ।  
+मल्वो᳓ यो᳓ म᳓ह्यं क्रु᳓ध्यति स᳓ उ पा᳓शान् न᳓ मुच्यते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -894,7 +894,7 @@ Destruction seize upon the man, as with a cord they hold a horse, The fool who i
 - म᳓ह्यम् (ङयि च पा॰ ६.१.२१२)
 - क्रु᳓ध्यति (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; दिवादिभ्यः श्यन् पा॰ ३.१.६९, पा॰ ६.१.१९७)
 - सः᳓
-- ऊं᳓
+- ऊं
 - पा᳓शात्
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - मुच्यते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)

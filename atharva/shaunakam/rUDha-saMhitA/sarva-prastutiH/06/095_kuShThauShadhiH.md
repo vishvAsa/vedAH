@@ -41,14 +41,14 @@ Translated: Griffith, i. 297.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/095_kuShThauShadhiH/01_ashvattho_devasadanastRtIyasyAmito.md">
-<details open><summary><h3>०१ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अश्वत्थो देवसदनस्तृतीयस्यामितो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The *aśvatthá*, seat of the gods, in the third heaven from here;  
 there the gods won the *kúṣṭha*, the sight of immortality.
 
-##### Notes
+###### Notes
 </details>
 
 <details><summary>Griffith</summary>
@@ -56,10 +56,10 @@ there the gods won the *kúṣṭha*, the sight of immortality.
 In the third heaven above us stands the Asvattha tree, the seat of Gods. There the Gods gained the Kushtha plant, embodiment of end- less life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑श्व॒त्थो दे॑व॒सद॑नस्तृ॒तीय॑स्यामि॒तो दि॒वि।  
-तत्रा॒मृत॑स्य॒ चक्ष॑णं दे॒वाः कुष्ठ॑मवन्वत ॥
+अश्वत्थो᳓ देवस᳓दनस् तृती᳓यस्याम् इतो᳓ दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य च᳓क्षणम् देवाः᳓ कु᳓ष्ठम् अवन्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -121,14 +121,14 @@ In the third heaven above us stands the Asvattha tree, the seat of Gods. There t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/095_kuShThauShadhiH/02_hiraNyayI_nauracharaddhiraNyabandhanA.md">
-<details open><summary><h3>०२ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ हिरण्ययी नौरचरद्धिरण्यबन्धना ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. A golden ship, of golden tackle, moved about in the sky; there the  
 gods won the *kúṣṭha*, the flower of immortality.
 
-##### Notes
+###### Notes
 SPP. reads in **c** *púṣpam*, with, as he claims, all his authorities  
 save one; as the verse is repeated from a book to which the comm. has  
 not been found, we do not know how he read. ⌊See W's note to v. 4. 4.  
@@ -141,10 +141,10 @@ But a note in his copy of the printed text here seems to prefer
 There moved through heaven a golden ship, a ship with cordage wrought of gold. There Gods obtained the Kushtha plant, the flower of immor- tality.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हि॑र॒ण्ययी॒ नौर॑चर॒द्धिर॑ण्यबन्धना दि॒वि।  
-तत्रा॒मृत॑स्य॒ पुष्पं॑ दे॒वाः कुष्ठ॑मवन्वत ॥
+हिरण्य᳓यी नौ᳓र् अचरद् धि᳓रण्यबन्धना दिवि᳓ ।  
+त᳓त्रामृ᳓तस्य पु᳓ष्पं देवाः᳓ कु᳓ष्ठम् अवन्वत ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -206,15 +206,15 @@ There moved through heaven a golden ship, a ship with cordage wrought of gold. T
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/095_kuShThauShadhiH/03_garbho_asyoShadhInAm.md">
-<details open><summary><h3>०३ गर्भो अस्योषधीनाम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ गर्भो अस्योषधीनाम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Thou art the young (*gárbha*) of herbs; the young also of the snowy  
 \[mountains\], the young of all existence; make thou this man free from  
 disease for me.
 
-##### Notes
+###### Notes
   
   
   
@@ -231,10 +231,10 @@ c** are nearly v. 25. 7 **a, b, c**; and **d** is nearly v. 4. 6 **c**.⌋
 Thou art the infant of the plants, the infant of the Snowy Hills: The germ of every thing that is: free this my friend from his disease.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गर्भो॑ अ॒स्योष॑धीनां॒ गर्भो॑ हि॒मव॑तामु॒त।  
-गर्भो॒ विश्व॑स्य भू॒तस्ये॒मं मे॑ अग॒दं कृ॑धि ॥
+ग᳓र्भो अस्य् ओ᳓षधीनां ग᳓र्भो हिम᳓वताम् उत᳓ ।  
+ग᳓र्भो वि᳓श्वस्य भूत᳓स्येमं᳓ मे अगदं᳓ कृधि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

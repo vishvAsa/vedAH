@@ -49,14 +49,14 @@ A charm accompanying investiture with an amulet of shell
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/01_vAtAjjAto_antarixAdvidyuto.md">
-<details open><summary><h3>०१ वाताज्जातो अन्तरिक्षाद्विद्युतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वाताज्जातो अन्तरिक्षाद्विद्युतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Born from the wind out of the atmosphere, out from the light of  
 lightning, let this gold-born shell, of pearl, protect us from distress.
 
-##### Notes
+###### Notes
 Of course, all the four nouns in the first half-verse may be coördinate  
 ablatives. The beauty and sheen of the material connect it traceably  
 with gold and lightning, but how even a Hindu *ṛṣi* can bring it into  
@@ -72,10 +72,10 @@ in this verse as *karśayitā śatrūṇāṁ tanūkartā*. Ppp. has in **c**
 Child of the wind firmament, sprung from the lightning and the light, May this the gold-born Shell that bears the pearl preserve us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाता॑ज्जा॒तो अ॒न्तरि॑क्षाद्वि॒द्युतो॒ ज्योति॑ष॒स्परि॑।  
-स नो॑ हिरण्य॒जाः श॒ङ्खः कृश॑नः पा॒त्वंह॑सः ॥
+वा᳓ताज् जातो᳓ अन्त᳓रिक्षाद् विद्यु᳓तो ज्यो᳓तिषस् प᳓रि ।  
+स᳓ नो हिरण्यजाः᳓ शङ्खः᳓ कृ᳓शनः पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ Child of the wind firmament, sprung from the lightning and the light, May this t
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/02_yo_agrato.md">
-<details open><summary><h3>०२ यो अग्रतो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो अग्रतो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Thou that wast born from the top of the shining spaces (*rocaná*),  
 out of the ocean—by the shell having slain the demons, we overpower the  
 devourers.
 
-##### Notes
+###### Notes
 Ppp. combines in **a** *yo ‘grato r-*. Grill takes *agratas* as "first";  
 and the comm. as = *agre*, and not qualifying *jajñiṣe:* "at the top or  
 front of shining things, such as stars."
@@ -158,10 +158,10 @@ front of shining things, such as stars."
 Shell that wast born from out the sea, set at the head of things that shine! With thee we slay the Rakshasas and overcome voracious fiends.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॑ग्र॒तो रो॑च॒नानां॑ समु॒द्रादधि॑ जज्ञि॒षे।  
-श॒ङ्खेन॑ ह॒त्वा रक्षां॑स्य॒त्त्रिणो॒ वि ष॑हामहे ॥
+यो᳓ अग्रतो᳓ रोचना᳓नां समुद्रा᳓द् अ᳓धि जज्ञिषे᳓ ।  
+शङ्खे᳓न हत्वा᳓ र᳓क्षांस्य् अत्त्रि᳓णो वि᳓ षहामहे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -251,15 +251,15 @@ Shell that wast born from out the sea, set at the head of things that shine! Wit
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/03_shankhenAmIvAmamatiM_shankhenota.md">
-<details open><summary><h3>०३ शङ्खेनामीवाममतिं शङ्खेनोत ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ शङ्खेनामीवाममतिं शङ्खेनोत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. By the shell \[we overpower\] disease, misery; by the shell also the  
 *sadā́nvās;* let the all-healing shell, of pearl, protect us from  
 distress.
 
-##### Notes
+###### Notes
 Ppp. has in **a** *avadyam* instead of *ámatim*. The comm. takes  
 *ámatim* from root *man* ⌊see BR's note, s.v. 3 *ámati*⌋: "ignorance,  
 the root of all mishap (*anartha*); and, forgetting his explanation of  
@@ -271,10 +271,10 @@ only two verses ago, he this time declares *kṛśana* a "name of gold."
 We stay disease and indigence, and chase Sadanvas with the Shell. May the all-healing Shell that bears the pearl preserve us from distress.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-श॒ङ्खेनामी॑वा॒मम॑तिं श॒ङ्खेनो॒त स॒दान्वाः॑।  
-श॒ङ्खो नो॑ वि॒श्वभे॑षजः॒ कृश॑नः पा॒त्वंह॑सः ॥
+शङ्खे᳓ना᳓मीवाम् अ᳓मतिं शङ्खे᳓नोत᳓ सदा᳓न्वाः ।  
+शङ्खो᳓ नो विश्व᳓भेषजः कृ᳓शनः पात्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -337,14 +337,14 @@ We stay disease and indigence, and chase Sadanvas with the Shell. May the all-he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/04_divi_jAtaH.md">
-<details open><summary><h3>०४ दिवि जातः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ दिवि जातः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Born in the sky, ocean-born, brought hither out of the river, this  
 gold-born shell \[is\] for us a life-prolonging amulet.
 
-##### Notes
+###### Notes
 Ppp. has *samudratas* at end of **a**, and in **c** again (as in 1  
 **c**) *hiraṇyadās*. Nearly all our mss. (except O.K.), and some of  
 SPP's, with the comm., read in **d** *āyuḥpr-* ⌊cf. Prāt, ii. 62 n.⌋;  
@@ -358,10 +358,10 @@ own course, regardless of rule, and both editions very properly give
 Born in the heaven, sprung from the sea, brought to us hither from the flood. This gold-born Shell shall be to us an amulet to lengthen life.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दि॒वि जा॒तः स॑मुद्र॒जः सि॑न्धु॒तस्पर्याभृ॑तः।  
-स नो॑ हिरण्य॒जाः श॒ङ्ख आ॑युष्प्र॒तर॑णो म॒णिः ॥
+दिवि᳓ जातः᳓ समुद्रजः᳓ सिन्धुत᳓स् प᳓र्य् आ᳓भृतः ।  
+स᳓ नो हिरण्यजाः᳓ शङ्ख᳓ आयुष्प्रत᳓रणो मणिः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -450,14 +450,14 @@ Born in the heaven, sprung from the sea, brought to us hither from the flood. Th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/05_samudrAjjAto_maNirvRtrAjjAto.md">
-<details open><summary><h3>०५ समुद्राज्जातो मणिर्वृत्राज्जातो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ समुद्राज्जातो मणिर्वृत्राज्जातो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. The amulet born from the ocean, born from Vṛtra, making day—let it  
 protect us on all sides from the missile of gods and Asuras.
 
-##### Notes
+###### Notes
 The comm. makes Vṛtra here signify either the demon Vṛtra or the cloud;  
 doubtless the latter is intended; then he explains *divākara* as the  
 sun, and *jāta* as "released," and renders "as brilliant as the sun  
@@ -474,10 +474,10 @@ syllables.
 From ocean sprang the Amulet, from Vritra sprang the Lord of Day: May this protect us round about from shaft of God and Asura.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मु॒द्राज्जा॒तो म॒णिर्वृ॒त्राज्जा॒तो दि॑वाक॒रः।  
-सो अ॒स्मान्त्स॒र्वतः॑ पातु हे॒त्या दे॑वासु॒रेभ्यः॑ ॥
+समुद्रा᳓ज् जातो᳓ मणि᳓र् वृत्रा᳓ज् जातो᳓ दिवाकरः᳓ ।  
+सो᳓ अस्मा᳓न्त् सर्व᳓तः पातु हेत्या᳓ देवासुरे᳓भ्यः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -540,15 +540,15 @@ From ocean sprang the Amulet, from Vritra sprang the Lord of Day: May this prote
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/06_hiraNyAnAmeko-si_somAttvamadhi.md">
-<details open><summary><h3>०६ हिरण्यानामेकोऽसि सोमात्त्वमधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ हिरण्यानामेकोऽसि सोमात्त्वमधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. One of the golds art thou; out of soma wast thou born; thou art  
 conspicuous on the chariot, lustrous (*rocaná*) on the quiver thou. May  
 it prolong our lives!
 
-##### Notes
+###### Notes
 The last pāda, which occurs in four other places (ii. 4. 6 etc.), looks  
 like a late addition here; as elsewhere, some of the mss. (five of  
 SPP's) read *tārṣat*. Except our Op., all the *pada*-mss. blunderingly  
@@ -567,10 +567,10 @@ darśatam*.
 Peerless 'mid golden ornaments art thou: from Soma wast thou born. Thou gleamest on the quiver, thou art beautiful upon the car: may it prolong our days of life!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-हिर॑ण्याना॒मेको॑ऽसि॒ सोमा॒त्त्वमधि॑ जज्ञिषे।  
-रथे॒ त्वम॑सि दर्श॒त इ॑षु॒धौ रो॑च॒नस्त्वं प्र ण॒ आयूं॑षि तारिषत् ॥
+हि᳓रण्यानाम् ए᳓को ऽसि सो᳓मात् त्व᳓म् अ᳓धि जज्ञिषे ।  
+र᳓थे त्व᳓म् असि दर्शत᳓ इषुधौ᳓ रोचन᳓स् त्वं᳓ प्र᳓ ण आ᳓यूंषि तारिषत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -638,16 +638,16 @@ Peerless 'mid golden ornaments art thou: from Soma wast thou born. Thou gleamest
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/010_shankhamaNiH/07_devAnAmasthi_kRshanam.md">
-<details open><summary><h3>०७ देवानामस्थि कृशनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ देवानामस्थि कृशनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. The gods' bone became pearl; that goes about within the waters,  
 possessing soul; that do I bind on thee in order to life-time, splendor,  
 strength, to length of life for a hundred autumns: let \[the amulet\] of  
 pearl defend thee.
 
-##### Notes
+###### Notes
 *Karśanás* in **e**, though read by all our mss. and nearly all of  
 SPP's, is hardly to be tolerated; we should have either *kṛ́śanas*, as  
 above, or *kārśanas*, which the comm. offers, with two or three mss.  
@@ -666,10 +666,10 @@ hymn, contains 5 hymns and 39 verses; the Anukr. quotation is *nava ca*.
 Bone of the Good became the pearl's shell-mother endowed with soul it moveth in the waters. I bind this on thee for life, strength, and vigour, for long life lasting through a hundred autumns. May the pearl's mother keep and guard thee safely!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वाना॒मस्थि॒ कृश॑नं बभूव॒ तदा॑त्म॒न्वच्च॑रत्य॒प्स्व१॒॑न्तः।  
-तत्ते॑ बध्ना॒म्यायु॑षे॒ वर्च॑से॒ बला॑य दीर्घायु॒त्वाय॑ श॒तशा॑रदाय कार्श॒नस्त्वा॒भि र॑क्षतु ॥
+देवा᳓नाम् अ᳓स्थि कृ᳓शनं बभूव त᳓द् आत्मन्व᳓च् चरत्य् अप्स्व् अ᳙१न्तः᳓ ।  
+त᳓त् ते बध्नाम्य् आ᳓युषे व᳓र्चसे ब᳓लाय दीर्घायुत्वा᳓य शत᳓शारदाय कार्शन᳓स् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>

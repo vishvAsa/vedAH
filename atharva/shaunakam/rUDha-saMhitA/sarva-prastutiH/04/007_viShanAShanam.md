@@ -46,15 +46,15 @@ A charm to make a poisonous plant innocuous
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/01_vAridamvArayAtai_varaNAvatyAmadhi.md">
-<details open><summary><h3>०१ वारिदम्वारयातै वरणावत्यामधि ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ वारिदम्वारयातै वरणावत्यामधि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This water (*vā́r*) shall ward off (*vāray-*) upon the Varaṇāvatī; an  
 on-pouring of ambrosia (*amṛ́ta*) is there; with it I ward off thy  
 poison.
 
-##### Notes
+###### Notes
 The significance of the verse lies in its punning upon *vār* and *var;*  
 the name *varaṇāvatī* is not found elsewhere, but has sufficient  
 analogies elsewhere; it is formed, as the comm. points out, from the  
@@ -69,10 +69,10 @@ different pun: *varuṇād ābhṛtam;* and for **d** it reads *tac cakārā
 So may this water guard us on the bank of Varanavati. Therein hath Amrit been infused: with that I ward thy poison off.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वारि॒दम्वा॑रयातै वर॒णाव॑त्या॒मधि॑।  
-तत्रा॒मृत॒स्यासि॑क्तं॒ तेना॑ ते वारये वि॒षम् ॥
+वा᳓र् इद᳓म् वारयातै वरणा᳓वत्याम् अ᳓धि ।  
+त᳓त्रामृ᳓तस्या᳓सिक्तं ते᳓ना ते वारये विष᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -135,14 +135,14 @@ So may this water guard us on the bank of Varanavati. Therein hath Amrit been in
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/02_arasaM_prAchyam.md">
-<details open><summary><h3>०२ अरसं प्राच्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अरसं प्राच्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Sapless is the poison of the east, sapless what is of the north;  
 also this that is of the south is exchangeable with gruel (*karambhá*).
 
-##### Notes
+###### Notes
 That is, is no stronger or more harmful than gruel. Except our Bp.,  
 which has *adharā́cyàm*, all the mss. accent *-rā́cyam*, and SPP. follows  
 them; our edition emends to *-rācyàm*, to accord with the two adjectives  
@@ -155,10 +155,10 @@ of like formation in **a, b**. Ppp. puts *arasam* after *viṣam* in
 Weak is the poison of the East, weak is the poison of the North, So too this poison of the South counts as a cake of curds and meal.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र॒सं प्रा॒च्यं॑ वि॒षम॑र॒सं यदु॑दी॒च्य॑म्।  
-अथे॒दम॑धरा॒च्यं॑ कर॒म्भेण॒ वि क॑ल्पते ॥
+अरसं᳓ प्राच्यं᳙ विष᳓म् अरसं᳓ य᳓द् उदीच्य᳙म् ।  
+अ᳓थेद᳓म् अधराच्यं᳙ करम्भे᳓ण वि᳓ कल्पते ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -221,15 +221,15 @@ Weak is the poison of the East, weak is the poison of the North, So too this poi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/03_karambhaM_kRtvA.md">
-<details open><summary><h3>०३ करम्भं कृत्वा ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ करम्भं कृत्वा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Having made gruel of sesame (?), teeming with fat, steaming (?), thou  
 dost not rack, O ill-bodied one, him that has eaten thee merely from  
 hunger.
 
-##### Notes
+###### Notes
 The verse is full of difficulties and doubtful points. The translation  
 implies in **d** emendation of *jakṣivā́nt sá* to *jakṣivā́ṅsam*, as  
 suggested by BR., s.v. *rup* (Grill rejects it, but unwisely); Ppp.  
@@ -273,10 +273,10 @@ easily confused in *nāgarī*.⌋
 When he hath made of thee a cake, broad, steaming, swelling up with fat, And even in hunger eaten thee, then gripe him not, thou hideous one!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॑र॒म्भं कृ॒त्वा ति॒र्यं॑ पीबस्पा॒कमु॑दार॒थिम्।  
-क्षु॒धा किल॑ त्वा दुष्टनो जक्षि॒वान्त्स न रू॑रुपः ॥
+करम्भं᳓ कृत्वा᳓ तिर्यं᳙ पीबस्पाक᳓म् उदारथि᳓म् ।  
+क्षुधा᳓ कि᳓ल त्वा दुष्टनो जक्षिवा᳓न्त् स᳓ न᳓ रूरुपः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -302,6 +302,7 @@ When he hath made of thee a cake, broad, steaming, swelling up with fat, And eve
 - क्षुधा᳓ (सावेकाचस्तृतीयादिर्विभक्तिः पा॰ ६.१.१६८)
 - कि᳓ल (निपाता आद्युदात्ताः फि॰ ४.१२)
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- दुः-तनो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - जक्षि-वा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - सः᳓
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
@@ -366,15 +367,15 @@ When he hath made of thee a cake, broad, steaming, swelling up with fat, And eve
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/04_vi_te.md">
-<details open><summary><h3>०४ वि ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ वि ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Away we make thine intoxication fly, like an arrow (*śará*), O  
 intoxicating one (f.); we make thee with our spell (*vácas*) to stand  
 forth, like a boiling pot.
 
-##### Notes
+###### Notes
 The comm. (with a pair of SPP's mss.) reads *śarúm* in **b**\*; it also  
 (alone) has *jeṣantam* (= *prayatamānam*) in **c**; one of our mss.  
 (Op.), with two or three of SPP's, give instead *péṣantam*. Ppp. has a  
@@ -391,10 +392,10 @@ to stop working. But see also Weber's note.⌋
 Intoxicater! like a shaft we make thy spirit fly away, Like a pot boiling on the fire, we with our word remove thee hence.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि ते॒ मदं॑ मदावति श॒रमि॑व पातयामसि।  
-प्र त्वा॑ च॒रुमि॑व॒ येष॑न्तं॒ वच॑सा स्थापयामसि ॥
+वि᳓ ते म᳓दं मदावति शर᳓म् इव पातयामसि ।  
+प्र᳓ त्वा चरु᳓म् इव ये᳓षन्तं व᳓चसा स्थापयामसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -485,15 +486,15 @@ Intoxicater! like a shaft we make thy spirit fly away, Like a pot boiling on the
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/05_pari_grAmamivAchitam.md">
-<details open><summary><h3>०५ परि ग्राममिवाचितम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ परि ग्राममिवाचितम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. With a spell we cause to stand about \[thee\] as it were a collected  
 troop (*grā́ma*); stand thou, like a tree in \[its\] station; spade-dug  
 one (f.), thou rackest not.
 
-##### Notes
+###### Notes
 The comm., here and in 6 **d**, reads *abhriṣāte* (*-ṣāte* = *-labdhe*),  
 which looks like a result of the common confusion of *kh* and *ṣ*. SPP.  
 reads in *pada*-text *rūrupaḥ*, and this time without any report as to  
@@ -507,10 +508,10 @@ of **c** is probably *vṛkṣé ’va sthā́-mn-i*.
 We set around thee with the spell as 'twere a gathered arma- ment. Stay quiet like a rooted tree. Dug up with mattocks, gripe not thou.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॒ ग्राम॑मि॒वाचि॑तं॒ वच॑सा स्थापयामसि।  
-तिष्ठा॑ वृ॒क्ष इ॑व॒ स्थाम्न्यभ्रि॑खाते॒ न रू॑रुपः ॥
+प᳓रि ग्रा᳓मम् इवा᳓चितं व᳓चसा स्थापयामसि ।  
+ति᳓ष्ठा वृक्ष᳓ इव स्था᳓म्न्य् अ᳓भ्रिखाते न᳓ रूरुपः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -598,15 +599,15 @@ We set around thee with the spell as 'twere a gathered arma- ment. Stay quiet li
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/06_pavastaistvA_paryakrINandUrshebhirajinairuta.md">
-<details open><summary><h3>०६ पवस्तैस्त्वा पर्यक्रीणन्दूर्शेभिरजिनैरुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ पवस्तैस्त्वा पर्यक्रीणन्दूर्शेभिरजिनैरुत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. For covers (? *pavásta*) they bought thee, also for garments (?  
 *dūrśá*), for goat-skins; purchasable (? *prakrī́*) art thou, O herb;  
 spade-dug one, thou rackest not.
 
-##### Notes
+###### Notes
 The comm. knows nothing of what *pavasta* and *dūrśa* mean, but  
 etymologizes the former out of *pavana* and *asta* (*pavanāyā ’stāiḥ  
 sammārjanītṛṇāiḥ*), and the other out of *dus* and *ṛśya*  
@@ -618,10 +619,10 @@ sammārjanītṛṇāiḥ*), and the other out of *dus* and *ṛśya*
 For coverings men have bartered thee, for skins of deer and woven cloths. Thou art a thing of sale, O Plant. Dug up with mattocks, gripe not thou!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒वस्तै॑स्त्वा॒ पर्य॑क्रीणन्दू॒र्शेभि॑र॒जिनै॑रु॒त।  
-प्र॒क्रीर॑सि॒ त्वमो॑ष॒धेऽभ्रि॑खाते॒ न रू॑रुपः ॥
+पव᳓स्तैस् त्वा प᳓र्य् अक्रीणन् दूर्शे᳓भिर् अजि᳓नैर् उत᳓ ।  
+प्रक्री᳓र् असि त्व᳓म् ओषधे᳓ ऽभ्रिखाते न᳓ रूरुपः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -686,14 +687,14 @@ For coverings men have bartered thee, for skins of deer and woven cloths. Thou a
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/007_viShanAShanam/07_anAptA_ye.md">
-<details open><summary><h3>०७ अनाप्ता ये ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अनाप्ता ये ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Who of you did what first unattained deeds—let them not harm our  
 heroes here; for that purpose I put you forward.
 
-##### Notes
+###### Notes
 This verse occurs again later, as v. 6. 2, and in Ppp. makes a part of  
 that hymn alone. Its sense is very questionable, and its connection  
 casts no light upon it, either here or there; and Grill is justified in  
@@ -712,10 +713,10 @@ qualifying *śatravas* understood, and *prathamā́* as qualifying
 None have attained to those of old, those who wrought holy acts for you. Let them not harm our heroes here. Therefore I set before you this.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अना॑प्ता॒ ये वः॑ प्रथ॒मा यानि॒ कर्मा॑णि चक्रि॒रे।  
-वी॒रान्नो॒ अत्र॒ मा द॑भ॒न्तद्व॑ ए॒तत्पु॒रो द॑धे ॥
+अ᳓नाप्ता ये᳓ वः प्रथमा᳓ या᳓नि क᳓र्माणि चक्रिरे᳓ ।  
+वीरा᳓न् नो अ᳓त्र मा᳓ दभन् त᳓द् व एत᳓त् पुरो᳓ दधे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

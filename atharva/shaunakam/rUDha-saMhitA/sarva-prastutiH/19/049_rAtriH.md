@@ -46,15 +46,15 @@ A hymn of Praise and prayer to Night
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/01_iShirA_yoShA.md">
-<details open><summary><h3>०१ इषिरा योषा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इषिरा योषा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The lively woman, household maiden, night, of god Savitar, of Bhaga,  
 all-expanded, of easy invocation, of assembled fortune (? *-śrī́*), hath  
 filled heaven-and-earth with greatness.
 
-##### Notes
+###### Notes
 In **a**, the *pada*-mss. read *dámūnā;* SPP. emends to *-náḥ*. In  
 **c**, all the mss., with the comm. and SPP., read *aśvakṣabhā́* (p.  
 *aśva॰kṣabhā́*), which, as being unintelligible, our edition emends at a  
@@ -74,10 +74,10 @@ them. Ppp. reads *saṁbhṛtaḥśīr ā*.
 Friend of the home, the strong and youthful maiden, Night, dear to Savitar the God, and Bhaga, All-compassing, all-glorious, prompt to listen, hath with her greatness filled the earth and heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑षि॒रा योषा॑ युव॒तिर्दमू॑ना॒ रात्री॑ दे॒वस्य॑ सवि॒तुर्भग॑स्य।  
-अ॑श्वक्ष॒भा सु॒हवा॒ संभृ॑तश्री॒रा प॑प्रौ॒ द्यावा॑पृथि॒वी म॑हि॒त्वा ॥
+इषिरा᳓ यो᳓षा युवति᳓र् द᳓मूना रा᳓त्री देव᳓स्य सवितु᳓र् भ᳓गस्य ।  
+अश्वक्षभा᳓ सुह᳓वा सं᳓भृतश्रीर् आ᳓ पप्रौ द्या᳓वापृथिवी᳓ महित्वा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -173,15 +173,15 @@ Friend of the home, the strong and youthful maiden, Night, dear to Savitar the G
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/02_ati_vishvAnyaruhadgambhIro.md">
-<details open><summary><h3>०२ अति विश्वान्यरुहद्गम्भीरो ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अति विश्वान्यरुहद्गम्भीरो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The profound one hath surmounted all things; the most mighty one hath  
 ascended to the loftiest sky; the eager night spreads toward me like a  
 friend with excellent *svadhā́s*.
 
-##### Notes
+###### Notes
 The translation follows our text of the verse, which, however, is full  
 of emendations, and by no means satisfactory. Nearly every ms. reads at  
 the beginning *ávi* (one *áviṁ*, and one authority ⌊SPP's reciter V.,  
@@ -256,10 +256,10 @@ iva svadhā́bhiḥ*.⌋
 Over all depths hath she gone up, and mounted, most mighty One, the sky's exalted summit. Over me now the loving Night is spreading with her auspicious. Godlike ways like Mitra.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अति॒ विश्वा॑न्यरुहद्गम्भी॒रो वर्षि॑ष्ठमरुहन्त॒ श्रवि॑ष्ठाः।  
-उ॑श॒ती रात्र्यनु॒ सा भ॑द्रा॒भि ति॑ष्ठते मि॒त्र इ॑व स्व॒धाभिः॑ ॥
+अ᳓ति वि᳓श्वान्य् अरुहद् गम्भिरो᳓ व᳓र्षिष्ठम् अरुहन्त श्र᳓विष्ठाः ।  
+उशती᳓ रा᳓त्र्य् अ᳓नु सा᳓ भद्राभि᳓ तिष्ठते मित्र᳓ इव स्वधा᳓भिः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -356,16 +356,16 @@ Over all depths hath she gone up, and mounted, most mighty One, the sky's exalte
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/03_varye_vande.md">
-<details open><summary><h3>०३ वर्ये वन्दे ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ वर्ये वन्दे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O desirable, welcome, well-portioned, well-born one! thou didst come,  
 O night; mayest thou be well-willing here; save thou for us the things  
 that are produced (*jātá*) for men, likewise what \[are\] for cattle, by  
 prosperity ⌊*puṣṭyā́*⌋.
 
-##### Notes
+###### Notes
 ⌊Or, '\[and\] prosperous,' if we read *puṣṭā́*.⌋ The mss. all read in  
 **a** *várye*, which we need not have altered to *vā́rye*, as *várya* is  
 found elsewhere as early as TB.; Ppp. has *niryāi*. Three of SPP's  
@@ -396,10 +396,10 @@ explanation⌋.
 Excellent, high-born, blissful, meet for worship, Night, thou hast come: stay here with friendly spirit. Guard us, the food for men that we have gotten, and all pro- sperity that comes of cattle.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वर्ये॒ वन्दे॒ सुभ॑गे॒ सुजा॑त॒ आज॑ग॒न्रात्रि॑ सु॒मना॑ इ॒ह स्या॑म्।  
-अ॒स्मांस्त्रा॑यस्व॒ नर्या॑णि जा॒ता अथो॒ यानि॒ गव्या॑नि पु॒ष्ठ्या ॥
+व᳓र्ये व᳓न्दे सु᳓भगे सु᳓जात आ᳓जगन् रा᳓त्रि सुम᳓ना इह᳓ स्याम् ।  
+अस्मां᳓स् त्रायस्व न᳓र्याणि जता᳓ अ᳓थो या᳓नि ग᳓व्यानि पुष्ठ्या᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -502,15 +502,15 @@ Excellent, high-born, blissful, meet for worship, Night, thou hast come: stay he
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/04_siMhasya_rAtryushatI.md">
-<details open><summary><h3>०४ सिंहस्य रात्र्युशती ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ सिंहस्य रात्र्युशती ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The eager night has taken to herself the splendor of the lion, of the  
 stag, of the tiger, of the leopard, the horse's bottom, man's (*púruṣa*)  
 roar (? *māyú*); many forms thou makest for thyself, shining out.
 
-##### Notes
+###### Notes
 The saṁhitā-mss. accent *rātry uśatī́* (p. *rātri: uśatī́*); SPP. emends,  
 with us, to *rā́try uśatī́;* the comm. also understands *rā́trī*. The mss.  
 all ⌊with trifling variations⌋ read *pīṣásya* or *pīṅsásya* (or  
@@ -534,10 +534,10 @@ authorities read *vibhātī́ḥ* at the end.⌋ \*⌊Cf. *áśvabudhna*, RV. x.
 With eager haste hath Night assumed the vigour of leopard,. tiger, or of tawny lion, The horse's neighing and the wild-man's bellow, Thou takest many a form when thou appearest.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सिं॒हस्य॒ रात्र्यु॑श॒ती पीं॒षस्य॑ व्या॒घ्रस्य॑ द्वी॒पिनो॒ वर्च॒ आ द॑दे।  
-अश्व॑स्य ब्र॒ध्नं पुरु॑षस्य मा॒युं पु॒रु रू॒पाणि॑ कृणुषे विभा॒ती ॥
+सिंह᳓स्य रा᳓त्र्य् उशती᳓ पींष᳓स्य व्याघ्र᳓स्य द्वीपि᳓नो व᳓र्च आ᳓ ददे ।  
+अ᳓श्वस्य ब्रध्नं᳓ पु᳓रुषस्य मायुं᳓ पुरु᳓ रूपा᳓णि कृणुषे विभाती᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -637,16 +637,16 @@ With eager haste hath Night assumed the vigour of leopard,. tiger, or of tawny l
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/05_shivAM_rAtrimanusUryam.md">
-<details open><summary><h3>०५ शिवां रात्रिमनुसूर्यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शिवां रात्रिमनुसूर्यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Propitious to me \[be\] night and \[the time\] after sunrise; be the  
 mother of cold (*himá*) easy of invocation for us; notice, O  
 well-portioned one, this song of praise, with which I greet thee in all  
 the quarters.
 
-##### Notes
+###### Notes
 The translation implies in a a new conjectural reading: *śivā́ me rā́try  
 anūsūryáṁ ca;* an accusative is opposed by the connection, and the meter  
 needs another syllable. *Anūtsūryá* is venturesome, but we had  
@@ -668,10 +668,10 @@ word; SPP. has *asyá*, with us. In **d**, a few mss. have *vándye* or
 Kind through the Night be absence of the sunshine: Mother of Frost, may she be swift to hear us. Take notice of the hymn, thou highly favoured, wherewith I worship thee in all the regions.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शि॒वां रात्रि॑मनु॒सूर्यं॑ च हि॒मस्य॑ मा॒ता सु॒हवा॑ नो अस्तु।  
-अ॒स्य स्तोम॑स्य सुभगे॒ नि बो॑ध॒ येन॑ त्वा॒ वन्दे॒ विश्वा॑सु दि॒क्षु ॥
+शिवां᳓ रा᳓त्रिम् अनुसू᳓र्यं च हिम᳓स्य माता᳓ सुह᳓वा नो अस्तु ।  
+अस्य᳓ स्तो᳓मस्य सुभगे नि᳓ बोध ये᳓न त्वा व᳓न्दे वि᳓श्वासु दिक्षु᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -775,15 +775,15 @@ Kind through the Night be absence of the sunshine: Mother of Frost, may she be s
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/06_stomasya_no.md">
-<details open><summary><h3>०६ स्तोमस्य नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ स्तोमस्य नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Our song of praise, O shining (*vibhā́van*) night, like a king thou  
 enjoyest; may we be having all heroes, may we become having all  
 possessions, through (*ánu*) the out-shining dawns.
 
-##### Notes
+###### Notes
 The mss. read at the end *anūṣásaḥ* (p. *anu॰uṣásaḥ*); SPP. emends as we  
 had done. Ppp., in **b, c, d**, has, *joṣasī yathā nas sarvavīrā bh-*.  
 The verse is very ill described by the Anukr.; it is a good *pan̄kti*  
@@ -795,10 +795,10 @@ with one syllable wanting in **c**.
 Even as a King, O splendid Night, thou takest pleasure in our hymn. May we through Mornings as they flush have all our good men, round us, and become possessors of all wealth.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तोम॑स्य नो विभावरि॒ रात्रि॒ राजे॑व जोषसे।  
-असा॑म॒ सर्व॑वीरा॒ भवा॑म॒ सर्व॑वेदसो व्यु॒च्छन्ती॒रनू॒षसः॑ ॥
+स्तो᳓मस्य नो विभावरि रा᳓त्रि रा᳓जेव जोषसे ।  
+अ᳓साम स᳓र्ववीरा भ᳓वाम स᳓र्ववेदसो व्युछ᳓न्तीर् अ᳓नूष᳓सः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -888,15 +888,15 @@ Even as a King, O splendid Night, thou takest pleasure in our hymn. May we throu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/07_shamyA_ha.md">
-<details open><summary><h3>०७ शम्या ह ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ शम्या ह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. Pleasant names thou assumest:—whoso desire to damage my riches, them,  
 O night, do thou burn continually, so that no thief be found, so that he  
 be not found again.
 
-##### Notes
+###### Notes
 The translation follows our text, which is considerably altered from  
 that of the mss. All of them, with the comm. and SPP., have at the  
 beginning *śámyā*, for which our *rāmyā́* is, so far as the written form  
@@ -927,10 +927,10 @@ steno* etc.⌋.
 Yes, Ramya is the name thou hast assumed. The men who fain. would spoil. My wealth do thou annoy, O Night, that not one robber may appear, none may a second time appear.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शम्या॑ ह॒ नाम॑ दधि॒षे मम॒ दिप्स॑न्ति॒ ये धना॑।  
-रात्री॒हि तान॑सुत॒पा य स्ते॒नो न वि॒द्यते॒ यत्पुन॒र्न वि॒द्यते॑ ॥
+श᳓म्या ह ना᳓म दधिषे᳓ म᳓म दि᳓प्सन्ति ये᳓ ध᳓ना ।  
+रा᳓त्रीहि᳓ ता᳓न् असुतपा᳓ य᳓ स्तेनो᳓ न᳓ विद्य᳓ते य᳓त् पु᳓नर् न᳓ विद्य᳓ते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1030,23 +1030,23 @@ Yes, Ramya is the name thou hast assumed. The men who fain. would spoil. My weal
 
 ## ०८ भद्रासि रात्रि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/049_rAtriH/08_bhadrAsi_rAtri.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 भद्रा᳓सि रात्रि चमसो᳓ न᳓ विष्टो᳓ वि᳓ष्वङ्गो᳓रूपं युवति᳓र्बिभर्षि।  
-च᳓क्षुष्मती मे उशती᳓ व᳓पूंषि प्र᳓ति त्वं᳓ दिव्या᳓ न᳓ क्षाममुक्थाः ॥
+च᳓क्षुष्मती मे उशती᳓ व᳓पूंषि प्र᳓ति त्वं᳓ दिव्या᳓ न᳓ क्षा᳓ममुक्थाः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/08_bhadrAsi_rAtri.md">
-<details open><summary><h3>०८ भद्रासि रात्रि ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ भद्रासि रात्रि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 8. Excellent art thou, O night, like a decorated bowl; thou bearest  
 \[as\] maiden the whole form of kine; full of eyes, eager, \[thou  
 showest\] me wondrous forms; thou hast put on (*prati-muc*) the stars of  
 heaven (*divyá*).
 
-##### Notes
+###### Notes
 Of this verse also the translation is a make-shift, following in part  
 the mss. and in part our conjectural emendations. In **a** the only  
 point of question is the last word, which the mss. read as *ṣiṣṭás* (so  
@@ -1085,10 +1085,10 @@ the reading is admitted.
 Thou like a well-wrought cup, O Night, art lovely: thou, a. young maid, art formed in perfect beauty. Thou lovingly, for me with eyes to se: them, hast bound on thee heaven's stars as thine adornment.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भ॒द्रासि॑ रात्रि चम॒सो न वि॒ष्टो विष्व॒ङ्गोरू॑पं युव॒तिर्बि॑भर्षि।  
-चक्षु॑ष्मती मे उश॒ती वपूं॑षि॒ प्रति॒ त्वं दि॒व्या न क्षा॑ममुक्थाः ॥
+भद्रा᳓सि रात्रि चमसो᳓ न᳓ विष्टो᳓ वि᳓ष्वङ् गो᳓रूपं युवति᳓र् बिभर्षि ।  
+च᳓क्षुष्मती मे उशती᳓ व᳓पूम्षि प्र᳓ति त्वं᳓ दिव्या᳓ न᳓ क्षा᳓म् अमुक्थाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1191,14 +1191,14 @@ Thou like a well-wrought cup, O Night, art lovely: thou, a. young maid, art form
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/09_yo_adya.md">
-<details open><summary><h3>०९ यो अद्य ...{Loading}...</h3></summary>
+<details open><summary><h6>०९ यो अद्य ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 9. What thief shall come today, \[what\] malicious mortal villain, may  
 night, going to meet him, smite away the neck, ⌊away⌋ the head of him;—
 
-##### Notes
+###### Notes
 The two following pādas ⌊10 **a, b**⌋ evidently belong to this verse  
 rather than to verse 10; but our division is that of the mss. and the  
 Anukr., and so is adopted also by SPP. The comm. inserts another line  
@@ -1217,10 +1217,10 @@ also as the fourth pāda of our vs. 10⌋.
 Whatever robber comes to-day, mischievous mortal enemy. Let Night go forth, encounter him, and smite away his neck and head;
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒द्य स्ते॒न आय॑त्यघा॒युर्मर्त्यो॑ रि॒पुः।  
-रात्री॒ तस्य॑ प्र॒तीत्य॒ प्र ग्री॒वाः प्र शिरो॑ हनत् ॥
+यो᳓ अद्य᳓ स्तेन᳓ आ᳓यत्य् अघायु᳓र् म᳓र्त्यो रिपुः᳓ ।  
+रा᳓त्री त᳓स्य प्रती᳓त्य प्र᳓ ग्रीवाः᳓ प्र᳓ शि᳓रो हनत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1308,22 +1308,22 @@ Whatever robber comes to-day, mischievous mortal enemy. Let Night go forth, enco
 
 ## १० प्र पादौ
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/049_rAtriH/10_pra_pAdau.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-प्र᳓ पादौ न᳓ य᳓था᳓यति प्र᳓ ह᳓स्तौ न᳓ य᳓था᳓शिषत्।  
+प्र᳓ पा᳓दौ न᳓ य᳓था᳓यति प्र᳓ ह᳓स्तौ न᳓ य᳓था᳓शिषत्।  
 यो᳓ मलिम्लु᳓रुपा᳓यति स᳓ सं᳓पिष्टो अ᳓पायति।  
 अ᳓पायति स्व᳓पायति शु᳓ष्के स्थाणा᳓व᳓पायति ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/049_rAtriH/10_pra_pAdau.md">
-<details open><summary><h3>१० प्र पादौ ...{Loading}...</h3></summary>
+<details open><summary><h6>१० प्र पादौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 10. ⌊Away⌋ his feet, that he may not go; ⌊away⌋ his hands, that he may  
 not harm.
 
-##### Notes
+###### Notes
 What marauder shall approach, may he go away all crushed; may he go  
 away, may he go well away; may he go away in a dry place (?).  
   
@@ -1356,11 +1356,11 @@ mulalaṁ sulapāyati sa saṁpiṣṭyo upāyati*. We had **d** above as iv. 3.
 His feet that he may walk no more, his hands that he may do no harm. The robber who comes hitherward goes crushed and mutilated hence, Goes hence, goes far away from us, goes hence and bears no spoil away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र पा॑दौ॒ न यथाय॑ति॒ प्र हस्तौ॒ न यथाशि॑षत्।  
-यो म॑लि॒म्लुरु॒पाय॑ति॒ स संपि॑ष्टो॒ अपा॑यति।  
-अपा॑यति॒ स्वपा॑यति॒ शुष्के॑ स्था॒णावपा॑यति ॥
+प्र᳓ पा᳓दौ न᳓ य᳓था᳓यति प्र᳓ ह᳓स्तौ न᳓ य᳓था᳓शिषत् ।  
+यो᳓ मलिम्लु᳓र् उपा᳓यति स᳓ सं᳓पिष्टो अ᳓पायति ।  
+अ᳓पायति स्व᳓पायति शु᳓ष्के स्थाणा᳓व् अ᳓पायति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

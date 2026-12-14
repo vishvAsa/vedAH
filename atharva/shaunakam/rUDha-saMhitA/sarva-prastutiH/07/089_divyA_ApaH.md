@@ -46,14 +46,14 @@ A prayer for purification and prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/01_apo_divyA.md">
-<details open><summary><h3>०१ अपो दिव्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अपो दिव्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The heavenly waters have I honored (*cāy*); with sap have we been  
 mingled; with milk, O Agni, have I come; me here unite with splendor.
 
-##### Notes
+###### Notes
 The verse is, with differences, RV. i. 23. 23, and is found also in VS.  
 (xx. 22), TS. (i. 4. 453), MS. (i. 3. 39), JB. (ii. 68), LśS. (ii. 12.  
 13). RV. has, for **a**, *ā́po adyā́ ’nv acārisam;* the others nearly the  
@@ -72,10 +72,10 @@ agrees in a with RV., and has *aganmahi* in **b**. The comm. glosses
 The heavenly Waters have I ranged: we have been sated with their dew. Here, Agni, bearing milk, am I. Endow me with the gift of strength.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो दि॒व्या अ॑चायिषं॒ रसे॑न॒ सम॑पृक्ष्महि।  
-पय॑स्वानग्न॒ आग॑मं॒ तं मा॒ सं सृ॑ज॒ वर्च॑सा ॥
+अपो᳓ दिव्या᳓ अचायिषम् र᳓सेन स᳓म् अपृक्ष्महि ।  
+प᳓यस्वान् अग्न आ᳓गमं त᳓म् मा सं᳓ सृज व᳓र्चसा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -141,7 +141,7 @@ The heavenly Waters have I ranged: we have been sated with their dew. Here, Agni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/023/24_saM_mAgne.md">
-<details open><summary><h3>०२ सं माग्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ सं माग्ने ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -229,10 +229,10 @@ vidyāt ← √vid- 2 (root)
 वि॒द्युर्मे॑ अस्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं मा॑ग्ने॒ वर्च॑सा सृज॒ सं प्र॒जया॒ समायु॑षा।  
-वि॒द्युर्मे॑ अ॒स्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
+सं᳓ माग्ने व᳓र्चसा सृज सं᳓ प्रज᳓या स᳓म् आ᳓युषा ।  
+विद्यु᳓र् मे अस्य देवा᳓ इ᳓न्द्रो विद्यात् सह᳓ ऋ᳓षिभिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -478,12 +478,12 @@ Begab mich, Agni, mit Ansehen, mit Nachkommenschaft und langem Leben! Die Götte
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers  
 (*ṛ́ṣi*).
 
-##### Notes
+**Notes**
 The verse is repeated below as ix. i. 15 and x. 5. 47. It is RV. i. 23.  
 24; RV. reads, in **c**, *asya* unaccented, as the comm. also defines  
 our word to be; and one or two of our mss. (Bp.K.R.s.m.) so give it. The  
@@ -491,17 +491,17 @@ comm. explains *me asya* by *enam mām* (supplying *pūtam*), or,
 alternatively, *etādṛśasya me* (supplying *abhimataphalaṁ sādhayitum*).  
 Ppp. reads, for **b**, *prajayā ca bahuṁ kṛdhi*, and combines in **d**  
 *saharṣ-*. ⌊Perhaps the Anukr. scans **c, d** as 7 + 9.⌋  
-##### Translation
+**Translation**
 15. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers.
 
-##### Notes
+**Notes**
 We had the verse above, as vii. 89. 2.  
-##### Translation
+**Translation**
 47. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers.
 
-##### Notes
+**Notes**
 These two verses we had above, as vii. 89. 1, 2. Neither they nor the  
 two that follow are found in Ppp. here.
 </details>
@@ -585,15 +585,15 @@ Benetze, Agni, mich mit Glanz, mit Alter und mit Kinderschar, Dess sei'n die Gö
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/03_idamApaH_pra.md">
-<details open><summary><h3>०३ इदमापः प्र ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इदमापः प्र ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. O waters, do ye carry forth both this reproach and what is foul  
 (*mála*), and what untruth I have uttered in hate, and what I have sworn  
 fearlessly (?).
 
-##### Notes
+###### Notes
 The majority of our mss. (all but R.T.) accent *ā́pas* in **a**, and SPP.  
 reports that three of his mss. also do the same: both texts emend to  
 *āpas*. Ppp. omits *abhi* in **c**, and combines in **d** *śepe ‘bhī-*.  
@@ -613,10 +613,10 @@ The comm. explains it as *abhi* and *ruṇa* for *ṛṇa* 'debt.'
 Ye Waters, wash away this stain and whatsoever taint be here, Each sinful wrong that I have done and every harmless curse of mine.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमा॑पः॒ प्र व॑हताव॒द्यं च॒ मलं॑ च॒ यत्।  
-यच्चा॑भिदु॒द्रोहानृ॑तं॒ यच्च॑ शे॒पे अ॒भीरु॑णम् ॥
+इद᳓म् आपः प्र᳓ वहतावद्यं᳓ च म᳓लं च य᳓त् ।  
+य᳓च् चाभिदुद्रो᳓हा᳓नृतं य᳓च् च शेपे᳓ अभी᳓रुणम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -715,15 +715,15 @@ Ye Waters, wash away this stain and whatsoever taint be here, Each sinful wrong 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/089_divyA_ApaH/04_edho-syedhiShIya_samidasi.md">
-<details open><summary><h3>०४ एधोऽस्येधिषीय समिदसि ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ एधोऽस्येधिषीय समिदसि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Fire-wood (*édhas*) art thou, may I be prosperous (*edh*); fuel  
 (*samidh*) art thou, may I altogether prosper (*sam-edh*); brightness  
 art thou, put thou brightness in me.
 
-##### Notes
+###### Notes
 ⌊Prose.⌋ This address to the pieces of kindling-wood or fuel piled on  
 the sacred fire, punning on the similarity of the roots *idh* 'burn' and  
 *edh* 'prosper,' is found also in VS. xxxviii. 25, K. ix. 7, xxxviii. 5,  
@@ -742,10 +742,10 @@ acāriṣam;* and *tejo ‘si* is at ii. 2. 11 (cf. p. 150).⌋ \*⌊And reading
 Thou art the wood, may I succeed! fuel, may I be glorified! splendour, give splendour unto me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एधो॑ऽस्येधिषी॒य स॒मिद॑सि॒ समे॑धिषीय।  
-तेजो॑ऽसि॒ तेजो॒ मयि॑ धेहि ॥
+ए᳓धो ऽस्य् एधिषीय᳓ समि᳓द् असि स᳓म् एधिषीय ।  
+ते᳓जो ऽसि ते᳓जो म᳓यि धेहि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

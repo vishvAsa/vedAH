@@ -49,7 +49,7 @@ A glorification of vak or speech
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/01_ahaM_rudrebhirvasubhishcharAmyahamAdityairuta.md">
-<details open><summary><h3>०१ अहं रुद्रेभिर्वसुभिश्चराम्यहमादित्यैरुत ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अहं रुद्रेभिर्वसुभिश्चराम्यहमादित्यैरुत ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -137,10 +137,10 @@ ubhā́ ← ubhá- (pronoun)
 अ॒हं मि॒त्रावरु॑णो॒भा बि॑भर्म्य॒हमि॑न्द्रा॒ग्नी अ॒हम॒श्विनो॒भा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं रु॒द्रेभि॒र्वसु॑भिश्चराम्य॒हमा॑दि॒त्यैरु॒त वि॒श्वदे॑वैः।  
-अ॒हं मि॒त्रावरु॑णो॒भा बि॑भर्म्य॒हमि॑न्द्रा॒ग्नी अ॒हम॒श्विनो॒भा ॥
+अहं᳓ रुद्रे᳓भिर् व᳓सुभिश् चराम्य् अह᳓म् आदित्यै᳓र् उत᳓ विश्व᳓देवैः ।  
+अहं᳓ मित्रा᳓व᳓रुनोभा᳓ बिभर्म्य् अह᳓म् इन्द्राग्नी᳓ अह᳓म् अश्वि᳓नोभा᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -362,11 +362,11 @@ Ich ziehe mit den Rudra´s, mit den Vasu´s, ich mit den Aditya´s und den Allg�
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 1. I go about with the Rudras, the Vasus, I with the Ādityas and the  
 All-gods; I bear Mitra-and-Varuṇa both, I Indra-and-Agni, I both Aśvins.
 
-##### Notes
+**Notes**
 There is in this verse no variant from the RV. text. The comm. says that  
 "I" is the daughter. Speech by name, of the great sage Ambhṛṇa, and that  
 she by her own nature knew the supreme *brahman*.
@@ -430,7 +430,7 @@ Ich wandre mit den Rudra's mit den Vasu's mit den Aditja's und mit allen Götter
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/03_ahaM_rAShTrI.md">
-<details open><summary><h3>०२ अहं राष्ट्री ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ अहं राष्ट्री ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -515,10 +515,10 @@ bhū́risthātrām ← bhū́risthātra- (nominal stem)
 तां मा॑ दे॒वा व्य॑दधुः पुरु॒त्रा भूरि॑स्थात्रां॒ भूर्या॑वे॒शय॑न्तीम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं राष्ट्री॑ सं॒गम॑नी॒ वसू॑नां चिकि॒तुषी॑ प्रथ॒मा य॒ज्ञिया॑नाम्।  
-तां मा॑ दे॒वा व्य॑दधुः पुरु॒त्रा भूरि॑स्थात्रां॒ भूर्या॑वे॒शय॑न्तः ॥
+अहं᳓ रा᳓ष्ट्री संग᳓मनी व᳓सूनां चिकितु᳓षी प्रथमा᳓ यज्ञि᳓यानाम् ।  
+तां᳓ मा देवा᳓ व्य् अ᳙दधुः पुरुत्रा᳓ भू᳓रिस्थात्रां भू᳓र्य् आवेश᳓यन्तः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -732,12 +732,12 @@ Ich bin die Gebieterin, die Schätze sammelt, die Kundige, die Erste unter den O
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. I am queen, gatherer of good things, the first that has understood  
 the matters of sacrifice; me here the gods distributed manifoldly,  
 making me of many stations enter into many.
 
-##### Notes
+**Notes**
 RV. (vs. 3) differs only by reading at the end *āveśáyantīm*. The comm.  
 makes *yajñíyānām* in **b** depend upon *prathamā́*, *cikitúī* being a  
 separate epithet: this is, of course, equally possible.
@@ -796,7 +796,7 @@ Ich bin die Fürstin, Sammlerin der Güter, zuerst hab' ich erkannt die heil'gen
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/05_ahameva_svayamidaM.md">
-<details open><summary><h3>०३ अहमेव स्वयमिदम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अहमेव स्वयमिदम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -893,10 +893,10 @@ tám ← sá- ~ tá- (pronoun)
 यं का॒मये॒ तन्त॑मु॒ग्रं कृ॑णोमि॒ तं ब्र॒ह्माणं॒ तमृषिं॒ तं सु॑मे॒धाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमे॒व स्व॒यमि॒दं व॑दामि॒ जुष्टं॑ दे॒वाना॑मु॒त मानु॑षाणाम्।  
-यं का॒मये॒ तन्त॑मु॒ग्रं कृ॑णोमि॒ तं ब्र॒ह्माणं॒ तमृषिं॒ तं सु॑मे॒धाम् ॥
+अह᳓म् एव᳓ स्वय᳓म् इदं᳓ वदामि जु᳓ष्टं देवा᳓नाम् उत᳓ मा᳓नुषाणाम् ।  
+यं᳓ काम᳓ये त᳓न्तम् उग्रं᳓ कृणोमि तं᳓ ब्रह्मा᳓णं त᳓म् ऋ᳓षिं तं᳓ सुमेधा᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1173,12 +1173,12 @@ Ich selbst verkünde dieses, was von Göttern und Menschen gut aufgenommen wird.
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. I my own self say this, \[which is\] enjoyable of gods and of men;  
 whomsoever I desire, him I make formidable, him priest (*brahmán*), him  
 seer, him very wise.
 
-##### Notes
+**Notes**
 RV. (vs. 5) has in **b** the equivalent *devébhis* and *mā́nuṣebhis*. The  
 comm. absurdly explains *brahmā́ṇam* by *sraṣṭāram*, or the god Brahman.+++(5)+++
 </details>
@@ -1231,7 +1231,7 @@ Ich bin es, die ich selber das verkünde, was angenehm bei Göttern ist und Mens
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/04_mayA_so.md">
-<details open><summary><h3>०४ मया सोऽन्नमत्ति ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ मया सोऽन्नमत्ति ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -1334,10 +1334,10 @@ vadāmi ← √vadⁱ- (root)
 अ॒म॒न्तवो॒ मां त उप॑ क्षियन्ति श्रु॒धि श्रु॑त श्रद्धि॒वं ते॑ वदामि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मया॒ सोऽन्न॑मत्ति॒ यो वि॒पश्य॑ति॒ यः प्रा॒णति॒ य ईं॑ शृ॒णोत्यु॒क्तम्।  
-अ॑म॒न्तवो॒ मां त उप॑ क्षियन्ति श्रु॒धि श्रु॑त श्रु॒द्धेयं॑ ते वदामि ॥
+म᳓या सो᳓ ऽन्नम् अत्ति यो᳓ विप᳓श्यति यः᳓ प्राण᳓ति य᳓ ईम् शृणो᳓त्य् उक्त᳓म् ।  
+अमन्त᳓वो मां᳓ त᳓ उ᳓प क्षियन्ति श्रुधि᳓ श्रुत श्रुद्धे᳓यं ते वदामि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1591,12 +1591,12 @@ Durch mich ißt man Speise; wer sieht, wer atmet, wer das Gesprochene hört, tut
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. By me doth he eat food who looks abroad, who breathes, who indeed  
 hears what is spoken; unknowing (? *amantú*) they dwell upon me; hear  
 thou, heard-of one; I say to thee what is to be credited.
 
-##### Notes
+**Notes**
   
   
   
@@ -1661,7 +1661,7 @@ Ich bin's, durch die man Speise isst und athmet, durch die man sieht und das ges
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/06_ahaM_rudrAya.md">
-<details open><summary><h3>०५ अहं रुद्राय ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ अहं रुद्राय ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -1749,10 +1749,10 @@ viveśa ← √viś- (root)
 अ॒हं जना॑य स॒मदं॑ कृणोम्य॒हं द्यावा॑पृथि॒वी आ वि॑वेश ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं रु॒द्राय॒ धनु॒रा त॑नोमि ब्रह्म॒द्विषे॒ शर॑वे॒ हन्त॒वा उ॑।  
-अ॒हं जना॑य स॒मदं॑ कृणोम्य॒हं द्यावा॑पृथि॒वी आ वि॑वेश ॥
+अहं᳓ रुद्रा᳓य ध᳓नुर् आ᳓ तनोमि ब्रह्मद्वि᳓षे श᳓रवे ह᳓न्तवा᳓ उ ।  
+अहं᳓ ज᳓नाय सम᳓दं कृणोमि अह᳓म् द्या᳓वापृथिवी᳓ आ᳓ विवेश ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1771,7 +1771,7 @@ viveśa ← √viś- (root)
 - ब्रह्म-द्वि᳓षे
 - श᳓रवे
 - ह᳓न्तवै᳓ (अन्तश्च तवै युगपत् पा॰ ६.१.२००)
-- ऊं᳓
+- ऊं
 - अह᳓म्
 - ज᳓नाय (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 - स-म᳓दम्
@@ -1785,11 +1785,6 @@ viveśa ← √viś- (root)
 <details><summary>पदपाठः - शौनकः</summary>
 
 अ॒हम्। रु॒द्राय॑। धनुः॑। आ। त॒नो॒मि॒। ब्र॒ह्म॒ऽद्विषे॑। शर॑वे। हन्त॒वै। ऊं॒ इति॑। अ॒हम्। जना॑य। स॒ऽमद॑म्। कृ॒णो॒मि॒। अ॒हम्। द्यावा॑पृथि॒वी इत‍ि॑। आ। वि॒वे॒श॒। ३०.५।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
-
-- द्या᳓वापृथिवी᳓ इ᳓ति
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1985,12 +1980,12 @@ Ich spanne für Rudra den Bogen, daß sein Geschoß den Feind der heiligen Rede 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. I stretch the bow for Rudra, for his shaft to slay the  
 *bráhman-*hater; I make strife (*samád*) for the people (*jána*); into  
 heaven-and-earth have I entered.
 
-##### Notes
+**Notes**
 RV. (vs. 6) has no variant. The comm. foolishly regards Rudra's affair  
 with Tripura as the subject of the first half-verse.
 </details>
@@ -2044,7 +2039,7 @@ Ich bin es, die des Rudra Bogen spannet, damit sein Pfeil den Gottesleugner tref
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/02_ahaM_somamAhanasaM.md">
-<details open><summary><h3>०६ अहं सोममाहनसम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ अहं सोममाहनसम् ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -2126,13 +2121,13 @@ yájamānāya ← √yaj- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अ॒हं सोम॑माह॒नसं॑ बिभर्म्य॒हं त्वष्टा॑रमु॒त पू॒षणं॒ भग॑म् ।  
-अ॒हं द॑धामि॒ द्रवि॑णं ह॒विष्म॑ते सुप्रा॒व्ये॒३॒॑ यज॑मानाय सुन्व॒ते ॥
+अ॒हं द॑धामि॒ द्रवि॑णं ह॒विष्म॑ते सुप्रा॒व्ये॒३॒॑ यज॑मानाय सुन्व॒ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं सोम॑माह॒नसं॑ बिभर्म्य॒हं त्वष्टा॑रमु॒त पू॒षणं॒ भग॑म्।  
-अ॒हं द॑धामि॒ द्रवि॑णा ह॒विष्म॑ते सुप्रा॒व्या॑३॒॑ यज॑मानाय सुन्व॒ते ॥
+अहं᳓ सो᳓मम् आहन᳓सं बिभर्म्य् अहं᳓ त्व᳓ष्टारम् उत᳓ पूष᳓णं भ᳓गम् ।  
+अहं᳓ दधामि द्र᳓विणा हवि᳓ष्मते सुप्राव्या᳙३ य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2341,12 +2336,12 @@ Ich trage den stürmischen Soma, ich den Tvastri und Pusan, Bhaga. Ich schaffe d
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 6. I bear the heady (? *āhanás*) soma, I Tvashṭar, also Pūshan, Bhaga; I  
 assign property to the giver of oblations, to the very zealous (?), the  
 sacrificer, the presser of soma.
 
-##### Notes
+**Notes**
 RV. (vs. 2) has in **c** the sing. *dráviṇam*, and in **d** the dative  
 *suprāvyè* (which is implied in the translation given); in both points  
 the comm. agrees with RV., and one of SPP's authorities supports him.  
@@ -2404,7 +2399,7 @@ Den Soma pfleg' ich, der von Säften strotzet, den Tvaschtar ich, den Puschan un
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/07_ahaM_suve.md">
-<details open><summary><h3>०७ अहं सुवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ अहं सुवे ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -2503,14 +2498,14 @@ varṣmáṇā ← varṣmán- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन्मम॒ योनि॑र॒प्स्व१॒॑न्तः स॑मु॒द्रे ।  
+अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन्मम॒ योनि॑र॒प्स्व१॒॑न्तः स॑मु॒द्रे ।  
 ततो॒ वि ति॑ष्ठे॒ भुव॒नानु॒ विश्वो॒तामूं द्यां व॒र्ष्मणोप॑ स्पृशामि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन्मम॒ योनि॑र॒प्स्व१॒॑न्तः स॑मु॒द्रे।  
-ततो॒ वि ति॑ष्ठे॒ भुव॑नानि॒ विश्वो॒तामूं द्यां व॒र्ष्मणोप॑ स्पृशामि ॥
+अहं᳓ सुवे पित᳓रम् अस्य मूर्ध᳓न् म᳓म यो᳓निर् अप्स्व् अ᳙१न्तः᳓ समुद्रे᳓ ।  
+त᳓तो वि᳓ तिष्ठे भु᳓वनानि वि᳓श्वोता᳓मूं᳓ द्यां᳓ वर्ष्म᳓णो᳓प स्पृशामि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2764,12 +2759,12 @@ Ich gebäre den Vater im Haupte dieser Welt; mein Ursprung ist im Wasser, im Mee
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. I quicken (give birth to?) the father in its (his?) head; my womb  
 (*yóni*) is within the waters, the ocean; thence I extend myself  
 (*vi-sthā*) to all beings; even yon sky I touch with my summit.
 
-##### Notes
+**Notes**
 RV. reads in **c** *bhúvanā́ ’nu* for *-nāni*. The comm., followed by one  
 of SPP's authorities, has the odd blunder *caṣṭe* for *tiṣṭhe* in **c**.  
 He further takes *asya* in **a** as meaning *dṛśyamānasya prapañcasya*,  
@@ -2824,7 +2819,7 @@ Ich zeug' des Weltalls Vater in der Höhe, mein Sitz ist in den Wassern, in dem 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/125/08_ahameva_vAta.md">
-<details open><summary><h3>०८ अहमेव वातइव ...{Loading}...</h3></summary>
+<details open><summary><h6>०८ अहमेव वातइव ...{Loading}...</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वागांभृणी
@@ -2915,10 +2910,10 @@ sám ← sám (invariable)
 प॒रो दि॒वा प॒र ए॒ना पृ॑थि॒व्यैताव॑ती महि॒ना सं ब॑भूव ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमे॒व वात॑इव॒ प्र वा॑म्या॒रभ॑माणा॒ भुव॑नानि॒ विश्वा॑।  
-प॒रो दि॒वा प॒र ए॒ना पृ॑थि॒व्यैताव॑ती महि॒म्ना सं ब॑भूव ॥
+अह᳓म् एव᳓ वा᳓तैव प्र᳓ वाम्य् आर᳓भमाणा भु᳓वनानि वि᳓श्वा ।  
+परो᳓ दिवा᳓ पर᳓ एना᳓ पृथिव्यै᳓ता᳓वती महिम्ना᳓ सं᳓ बभूव ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -3141,11 +3136,11 @@ Ich wehe wie der Wind, alle Wesen erfassend, weiter als der Himmel, weiter noch 
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 8. I myself blow forth like the wind, taking hold upon all beings;  
 beyond the sky, beyond the earth here—such have I become by greatness.
 
-##### Notes
+**Notes**
 RV. has *mahinā́* instead of *mahimnā́* in **d** ⌊cf. Bloomfield, JAOS.  
 xvi. p. clvi = PAOS. Dec. 1894⌋. In our edition, *divó* in **c** is a  
 misprint for *divā́*. ⌊*Enā́* is hardly for *enayā* (Weber): cf. JAOS. x.  

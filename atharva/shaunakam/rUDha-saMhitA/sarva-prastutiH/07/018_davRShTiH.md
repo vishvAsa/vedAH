@@ -42,14 +42,14 @@ A prayer for rain
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/01_pra_nabhasva.md">
-<details open><summary><h3>०१ प्र नभस्व ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ प्र नभस्व ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Burst forth, O earth; split this cloud of heaven; untie for us, O  
 Dhātar, that art master, the skin-bag of the water of heaven.
 
-##### Notes
+###### Notes
 Ppp. reads, for **a**, *un nambhaya pṛthivīm*, which is better; it reads  
 *bilam* for *dṛtim* at the end; also *udhno* at beginning of **c**; not  
 a single ms. has the right reading of this word, either here or in the  
@@ -76,10 +76,10 @@ cf. iv. 7. 1.⌋ ⌊Correct *ūdhnó* to *udnó*.⌋
 Burst open, Prithvi, and cleave asunder this celestial cloud. Untie, O Dhatar--for thou canst--the bottle of the breast of heaven.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र न॑भस्व पृथिवि भि॒न्द्धी॒३॒॑दं दि॒व्यं नभः॑।  
-उ॒द्नो दि॒व्यस्य॑ नो धात॒रीशा॑नो॒ वि ष्या॒ दृति॑म् ॥
+प्र᳓ नभस्व पृथिवि भिन्द्धी᳙३दं᳓ दिव्यं᳓ न᳓भः ।  
+उद्नो᳓ दिव्य᳓स्य नो धातर् ई᳓शानो वि᳓ ष्या दृ᳓तिम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -145,15 +145,15 @@ Burst open, Prithvi, and cleave asunder this celestial cloud. Untie, O Dhatar--f
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/018_davRShTiH/02_na_ghraMstatApa.md">
-<details open><summary><h3>०२ न घ्रंस्तताप ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ न घ्रंस्तताप ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Not heat burned, not cold smote; let the earth, of quick drops, burst  
 forth; waters verily flow ghee for him; where Soma is, there is it ever  
 excellent.
 
-##### Notes
+###### Notes
 In **b**, Ppp. reads *sadasyate* for *nabhatām;* in **c**, *sadam* for  
 *ghṛtam*. With **c** compare RV. i. 125. 5 **c**.
 </details>
@@ -163,10 +163,10 @@ In **b**, Ppp. reads *sadasyate* for *nabhatām;* in **c**, *sadam* for
 Let not the Sun's heat burn, nor cold destroy her. Let Earth with all her quickening drops burst open. Even for her the waters flow, and fatness: where Soma is even there is bliss for ever.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न घ्रंस्त॑ताप॒ न हि॒मो ज॑घान॒ प्र न॑भतां पृथि॒वी जी॒रदा॑नुः।  
-आप॑श्चिदस्मै घृ॒तमित्क्ष॑रन्ति॒ यत्र॒ सोमः॒ सद॒मित्तत्र॑ भ॒द्रम् ॥
+न᳓ घ्रं᳓स् तताप न᳓ हिमो᳓ जघान प्र᳓ नभतां पृथिवी᳓ जीर᳓दानुः ।  
+आ᳓पश् चिद् अस्मै घृत᳓म् इ᳓त् क्षरन्ति य᳓त्र सो᳓मः स᳓दम् इ᳓त् त᳓त्र भद्र᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

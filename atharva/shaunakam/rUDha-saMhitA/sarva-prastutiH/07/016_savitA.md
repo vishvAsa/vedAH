@@ -46,15 +46,15 @@ A prayer for prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/016_savitA/01_bRhaspate_savitarvardhayainam.md">
-<details open><summary><h3>०१ बृहस्पते सवितर्वर्धयैनम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ बृहस्पते सवितर्वर्धयैनम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. O Brihaspati, Savitar, increase thou him; enlighten him unto great  
 good-fortune; however sharpened, sharpen him further; let all the gods  
 revel after him.
 
-##### Notes
+###### Notes
 The other texts make **b** and **c** exchange places; in **a**, they  
 read *savitar* without accent (as does also the comm.; it suits better  
 with the singular verbs that follow), and *bodháya* for *vardháya;* in  
@@ -68,10 +68,10 @@ in (our) **c**, VS.TS. read *saṁtarā́m;* in **d**, MS. inserts *ca* after
 Increase this man Brihaspati! Illume him, O Savitar, for high and happy fortune. Sharpen him thoroughly though already sharpened: with glad acclaim let all the Gods receive him.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृह॑स्पते॒ सवि॑तर्व॒र्धयै॑नं ज्यो॒तयै॑नं मह॒ते सौभ॑गाय।  
-संशि॑तं चित्संत॒रं सं शि॑शाधि॒ विश्व॑ एन॒मनु॑ मदन्तु दे॒वाः ॥
+बृ᳓हस्पते स᳓वितर् वर्ध᳓यैनं ज्योत᳓यैनं महते᳓ सौ᳓भगाय ।  
+सं᳓शितं चित् संतरं᳓ सं᳓ शिशाधि वि᳓श्व एनम् अ᳓नु मदन्तु देवाः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

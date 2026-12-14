@@ -46,14 +46,14 @@ A prayer for purification
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/01_punantu_mA.md">
-<details open><summary><h3>०१ पुनन्तु मा ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ पुनन्तु मा ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Let the god-folk purify me; let men (*mánu*) purify me with prayer  
 (*dhī́*); let all beings purify me; let the purifying one purify me.
 
-##### Notes
+###### Notes
 Ppp. reads at the end *mām*. The verse is found in sundry other texts,  
 with considerable varieties of reading: the first pāda is the same in  
 all (only RV. has *mā́m*); in the second, RV. (ix. 67. 27) has *vásavas*  
@@ -72,10 +72,10 @@ either wind or soma.
 Let the Gods purify me, let men purify me with a prayer. Cleanse me all creatures that exist! may Pavamana make me pure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॒नन्तु॑ मा देवज॒नाः पु॒नन्तु॒ मन॑वो धि॒या।  
-पु॒नन्तु॒ विश्वा॑ भू॒तानि॒ पव॑मानः पुनातु मा ॥
+पुन᳓न्तु मा देवजनाः᳓ पुन᳓न्तु म᳓नवो धिया᳓ ।  
+पुन᳓न्तु वि᳓श्वा भूता᳓नि प᳓वमानः पुनातु मा ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -138,14 +138,14 @@ Let the Gods purify me, let men purify me with a prayer. Cleanse me all creature
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/02_pavamAnaH_punAtu.md">
-<details open><summary><h3>०२ पवमानः पुनातु ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ पवमानः पुनातु ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Let the purifying one purify me, in order to activity, dexterity,  
 life, likewise unharmedness.
 
-##### Notes
+###### Notes
 Ppp. arranges **a** as *punātu mā pavamānaḥ*. It gives, for **c**, *jyok  
 ca sūryaṁ dṛśe* (cf. our i. 6. 3 and xii. 2. 18), and this is also the  
 reading of MS. (ib.), which alone of all the other texts has a  
@@ -157,10 +157,10 @@ correspondent to this verse.
 May Pavamana make me pure for wisdom and for power and life, and unassailed security.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पव॑मानः पुनातु मा॒ क्रत्वे॒ दक्षा॑य जी॒वसे॑।  
-अथो॑ अरि॒ष्टता॑तये ॥
+प᳓वमानः पुनातु मा क्र᳓त्वे द᳓क्षाय जीव᳓से ।  
+अ᳓थो अरिष्ट᳓तातये ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -219,14 +219,14 @@ May Pavamana make me pure for wisdom and for power and life, and unassailed secu
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/019_pAvamAnam/03_ubhAbhyAM_deva.md">
-<details open><summary><h3>०३ उभाभ्यां देव ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ उभाभ्यां देव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. With both, O divine impeller (*savitár*), with purifier and with  
 impulse, do thou purify us in order to seeing.
 
-##### Notes
+###### Notes
 This verse is found in all the texts that have vs. i. RV. (ix. 67. 25)  
 VS. (xix. 43) have, for **c**, *mā́m punīhi viśvátaḥ*, and MS. (as above)  
 the same save *punāhi;* TB. (i. 4. 8²) gives instead *idám bráhma  
@@ -238,10 +238,10 @@ punīmahe*.
 God Savitar, byboth of these, filter and pressing out this juice, purify us that we may see.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒भाभ्यां॑ देव सवितः प॒वित्रे॑ण स॒वेन॑ च।  
-अ॒स्मान्पु॑नीहि॒ चक्ष॑से ॥
+उभा᳓भ्यां देव सवितः पवि᳓त्रेण सवे᳓न च ।  
+अस्मा᳓न् पुनीहि च᳓क्षसे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

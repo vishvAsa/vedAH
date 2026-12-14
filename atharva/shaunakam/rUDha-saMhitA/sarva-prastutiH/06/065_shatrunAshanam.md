@@ -46,15 +46,15 @@ A sacrificial charm against enemies
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/01_ava_manyuravAyatAva.md">
-<details open><summary><h3>०१ अव मन्युरवायताव ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ अव मन्युरवायताव ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Down (*áva*) \[be\] the fury, down the drawn \[arrow\], down the two  
 mind-yoked arms. O demolisher (*parāśará*), do thou vex (*ard*) away the  
 vehemence (*śúṣma*) of them; then get us wealth.
 
-##### Notes
+###### Notes
 One can hardly help emending *manyús* in **a** to *dhánus* 'bow.' For  
 *ā́yatā* used pregnantly of an arrow ready to be launched, cf. vi. 38. 4  
 and xi. 2. 1 and vi. 66. 2. The combined idea of crushing and removing  
@@ -68,10 +68,10 @@ as antithesis to *parāñcam;* the comm. has *atha* instead of *adha*.
 The angry spirit hath relaxed: loose are the arms that act with mind. Do thou, destroyer, overcome and drive these foemen's might away, and then bring opulence to us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अव॑ म॒न्युरवाय॒ताव॑ बा॒हू म॑नो॒युजा॑।  
-परा॑शर॒ त्वं तेषां॒ परा॑ञ्चं॒ शुष्म॑मर्द॒याधा॑ नो र॒यिमा कृ॑धि ॥
+अ᳓व मन्यु᳓र् अ᳓वा᳓यता᳓व बाहू᳓ मनोयु᳓जा ।  
+प᳓राशर त्वं᳓ ते᳓षाम् प᳓राञ्चं शु᳓ष्मम् अर्दया᳓धा नो रयि᳓म् आ᳓ कृधि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -171,14 +171,14 @@ The angry spirit hath relaxed: loose are the arms that act with mind. Do thou, d
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/02_nirhastebhyo_nairhastam.md">
-<details open><summary><h3>०२ निर्हस्तेभ्यो नैर्हस्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ निर्हस्तेभ्यो नैर्हस्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The handless shaft, O gods, which ye cast at the handless ones—I hew  
 \[off\] the arms of the foes with this oblation.
 
-##### Notes
+###### Notes
 Apparently the oblation itself is the "shaft," called 'handless'  
 (*nāirhastá*) because it makes 'handless' (*nírhasta*): so the comm.  
 Ppp. has for second half-verse our 3 **c, d**. Our second half-verse is  
@@ -190,10 +190,10 @@ identical with iii. 19, 2 **c, d**, above.
 The shaft for handless fiends which, Gods! ye cast against the handless ones, With this, in shape of sacrifice, I rend the arms of enemies.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ह॑स्तेभ्यो नैर्ह॒स्तं यं दे॑वाः॒ शरु॒मस्य॑थ।  
-वृ॒श्चामि॒ शत्रू॑णां बा॒हून॒नेन॑ ह॒विषा॒ऽहम् ॥
+नि᳓र्हस्तेभ्यो नैर्हस्त᳓म् यं᳓ देवाः श᳓रुम् अ᳓स्यथ ।  
+वृश्चा᳓मि श᳓त्रूणां बाहू᳓न् अने᳓न हवि᳓षा ऽह᳓म् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -256,14 +256,14 @@ The shaft for handless fiends which, Gods! ye cast against the handless ones, Wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/065_shatrunAshanam/03_indrashchakAra_prathamam.md">
-<details open><summary><h3>०३ इन्द्रश्चकार प्रथमम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ इन्द्रश्चकार प्रथमम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Indra made the handless one first for the Asuras. Let my warriors  
 conquer by means of stanch Indra as ally (*medín*).
 
-##### Notes
+###### Notes
 The last half-verse, as noted above, is found in Ppp. as 2 **c, d**.
 </details>
 
@@ -272,10 +272,10 @@ The last half-verse, as noted above, is found in Ppp. as 2 **c, d**.
 Indra made first for Asuras the shaft designed for handless foes: Victorious shall my heroes be with Indra as their constant friend.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑श्चकार प्रथ॒मं नै॑र्ह॒स्तमसु॑रेभ्यः।  
-जय॑न्तु॒ सत्वा॑नो॒ मम॑ स्थि॒रेणेन्द्रे॑ण मे॒दिना॑ ॥
+इ᳓न्द्रश् चकार प्रथमं᳓ नैर्हस्त᳓म् अ᳓सुरेभ्यः ।  
+ज᳓यन्तु स᳓त्वानो म᳓म स्थिरे᳓णे᳓न्द्रेण मेदि᳓ना ॥
 </details>
 
 <details><summary>पदपाठः</summary>

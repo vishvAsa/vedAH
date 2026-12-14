@@ -46,14 +46,14 @@ In praise of Indra
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/01_indrAya_somamRtvijaH.md">
-<details open><summary><h3>०१ इन्द्राय सोममृत्विजः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इन्द्राय सोममृत्विजः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. For Indra, O priests, press the soma, and add the water; \[Indra\]  
 who shall hear the praiser's words and my call.
 
-##### Notes
+###### Notes
 Or, 'the words and call of me the praiser.' With **b** compare RV. vii.  
 32. 6 **d**. Ppp. has, for **b, c**, *śṛṇotanā tu dhāvata: stotriyaṁ  
 havaṁ śṛṇavad dhavaṁ tu naḥ*. The comm. regards *ā́ dhāvata* as referring  
@@ -68,10 +68,10 @@ seem like secondary appendages.
 For Indra, ministering priests! run ye and press the Soma juice, That he may hear his praiser's word, and this my call.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य॒ सोम॑मृत्विजः सु॒नोता च॑ धावत।  
-स्तो॒तुर्यो वचः॑ शृ॒णव॒द्धवं॑ च मे ॥
+इ᳓न्द्राय सो᳓मम् ऋत्विजः सुनो᳓ता᳓ च धावत ।  
+स्तोतु᳓र् यो᳓ व᳓चः शृण᳓वद् ध᳓वं च मे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -164,14 +164,14 @@ For Indra, ministering priests! run ye and press the Soma juice, That he may hea
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/02_A_yam.md">
-<details open><summary><h3>०२ आ यम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ आ यम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Unto whom enter the drops of soma-plant (*ándhas*) as birds a tree;  
 thou exuberant one, drive away the demon-possessed scorners.
 
-##### Notes
+###### Notes
 Ppp. reads *tvā* for *yam* in **a**. The comm. takes *andhasas* as nom.  
 pl., explaining it by *annabhūtās*.
 </details>
@@ -181,10 +181,10 @@ pl., explaining it by *annabhūtās*.
 Thou into whom the drops find way as sap pours life into a tree, Drive off in thine abundant might our demon foes.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ यं वि॒शन्तीन्द॑वो॒ वयो॒ न वृ॒क्षमन्ध॑सः।  
-विर॑प्शि॒न्वि मृधो॑ जहि रक्ष॒स्विनीः॑ ॥
+आ᳓ यं᳓ विश᳓न्ती᳓न्दवो व᳓यो न᳓ वृक्ष᳓म् अ᳓न्धसः ।  
+वि᳓रप्शिन् वि᳓ मृ᳓धो जहि रक्षस्वि᳓नीः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -248,14 +248,14 @@ Thou into whom the drops find way as sap pours life into a tree, Drive off in th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/002_Atmagopanam/03_sunotA_somapAvne.md">
-<details open><summary><h3>०३ सुनोता सोमपाव्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ सुनोता सोमपाव्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Press ye the soma for the soma-drinker, for the thunderbolt-bearing  
 Indra; young, conqueror, lord \[is\] he, greatly praised.
 
-##### Notes
+###### Notes
 The first two pādas are RV. vii. 32. 8 **a, b**; SV. i. 285 **a, b**.  
 Ppp. reads in **a** *-pāvane*, humoring the meter.
 </details>
@@ -265,10 +265,10 @@ Ppp. reads in **a** *-pāvane*, humoring the meter.
 For Indra, thunder-armed, who drinks the Soma press the Soma out: He, youthful, conqueror, and Lord is praised by all.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒नोता॑ सोम॒पाव्ने॒ सोम॒मिन्द्रा॑य व॒ज्रिणे॑।  
-युवा॒ जेतेशा॑नः॒ स पु॑रुष्टु॒तः ॥
+सुनो᳓ता सोमपा᳓व्ने सो᳓मम् इ᳓न्द्राय वज्रि᳓णे ।  
+यु᳓वा जे᳓ते᳓शानः स᳓ पुरुष्टुतः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

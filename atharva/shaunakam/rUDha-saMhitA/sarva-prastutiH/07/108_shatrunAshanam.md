@@ -41,16 +41,16 @@ Translated: Ludwig, p. 517; Henry, 42, 118; Griffith, i. 380.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/01_yo_nastAyaddipsati.md">
-<details open><summary><h3>०१ यो नस्तायद्दिप्सति ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यो नस्तायद्दिप्सति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Whoever seeks to harm us in secret, whoever us openly—us, O Agni, one  
 of our people, knowingly, or a stranger—to meet them let the toothed  
 *áraṇī* go; let there be of them no abode (*vā́stu*), O Agni, nor  
 offspring.
 
-##### Notes
+###### Notes
   
   
   
@@ -73,10 +73,10 @@ all our *saṁhitā*-mss. have the latter; both editions give the former).
 Whoso by stealth or openly would harm us, a friend who knows us, or a stranger, Agni! May the strange she-fiend armed with teeth attack them: O Agni, theirs be neither home nor children!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो न॑स्ता॒यद्दिप्स॑ति॒ यो न॑ आ॒विः स्वो वि॒द्वानर॑णो वा नो अग्ने।  
-प्र॒तीच्ये॒त्वर॑णी द॒त्वती॒ तान्मैषा॑मग्ने॒ वास्तु॑ भू॒न्मो अप॑त्यम् ॥
+यो᳓ न स्ताय᳓द् दि᳓प्सति यो᳓ न आविः᳓ स्वो᳓ विद्वा᳓न् अ᳓रणो वा नो अग्ने ।  
+प्रती᳓च्य् एत्व् अ᳓रणी दत्व᳓ती ता᳓न् मै᳓षाम् अग्ने वा᳓स्तु भून् मो᳓ अ᳓पत्यम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -152,15 +152,15 @@ Whoso by stealth or openly would harm us, a friend who knows us, or a stranger, 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/108_shatrunAshanam/02_yo_naH.md">
-<details open><summary><h3>०२ यो नः ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ यो नः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Whoever shall assail us asleep or waking, standing or moving, O  
 Jātavedas, in accord with Vāiśvānara as ally, do thou meet and burn them  
 out, O Jātavedas.
 
-##### Notes
+###### Notes
 All SPP's *pada*-mss., and one of ours (D.), read *suptā́m* in **a**, by  
 a frequent error. Ludwig suggests *vāivasvatena* for *vāiśvānareṇa* in  
 **c**; it would certainly be an improvement to the sense.
@@ -171,10 +171,10 @@ a frequent error. Ludwig suggests *vāivasvatena* for *vāiśvānareṇa* in
 Whoso oppresseth us O Jatavedas, asleep or waking, standing still or moving. Accordant with Vaisvanara thy comrade, O Jatavedas, meet them and consume them.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नः॑ सु॒प्ताञ्जाग्र॑तो वाभि॒दासा॒त्तिष्ठ॑तो वा॒ चर॑तो जातवेदः।  
-वै॑श्वान॒रेण॑ स॒युजा॑ स॒जोषा॒स्तान्प्र॒तीचो॒ निर्द॑ह जातवेदः ॥
+यो᳓ नः सुप्ता᳓न् जा᳓ग्रतो वाभिदा᳓सात् ति᳓ष्ठतो वा च᳓रतो जातवेदः ।  
+वैश्वानरे᳓ण सयु᳓जा सजो᳓षास् ता᳓न् प्रती᳓चो नि᳓र् दह जातवेदः ॥
 </details>
 
 <details><summary>पदपाठः</summary>

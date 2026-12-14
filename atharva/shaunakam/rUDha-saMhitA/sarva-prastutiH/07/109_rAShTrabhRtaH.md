@@ -41,15 +41,15 @@ Translated: Muir, v. 429 (vss. 1-4); Ludwig, p. 456; Henry, 42, 118; Griffith, i
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/01_idamugrAya_babhrave.md">
-<details open><summary><h3>०१ इदमुग्राय बभ्रवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ इदमुग्राय बभ्रवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This homage to the formidable brown one, who among the dice is  
 self-controller; with ghee do I aid (?) Kali; may he be gracious to us  
 in such plight.
 
-##### Notes
+###### Notes
 ⌊In **a**, Henry would suppress either *idám* or else *námo*.⌋ Ppp.  
 combines *yo ‘kṣeṣu* in **b**, and reads *kalyam* in **c**. The comm.  
 explains *babhráve* as *babhruvarṇāyāi ’tatsaṁjñakāya dyūtajayakāriṇe  
@@ -63,10 +63,10 @@ devāya;* of Kali he says *parājayahetuḥ pañcasaṁkhyāyukto ‘kṣaviṣa
 My homage to the strong, the brown, the sovran lord among the dice! Butter on Kali I bestow: may he be kind to one like me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दमु॒ग्राय॑ ब॒भ्रवे॒ नमो॒ यो अ॒क्षेषु॑ तनूव॒शी।  
-घृ॒तेन॒ कलिं॑ शिक्षामि॒ स नो॑ मृडाती॒दृशे॑ ॥
+इद᳓म् उग्रा᳓य बभ्र᳓वे न᳓मो यो᳓ अक्षे᳓षु तनूवशी᳓ ।  
+घृते᳓न क᳓लिं शिक्षामि स᳓ नो मृडातीदृ᳓शे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -158,15 +158,15 @@ My homage to the strong, the brown, the sovran lord among the dice! Butter on Ka
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/02_ghRtamapsarAbhyo_vaha.md">
-<details open><summary><h3>०२ घृतमप्सराभ्यो वह ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ घृतमप्सराभ्यो वह ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Do thou, O Agni, carry ghee for the Apsarases, dust for the dice,  
 gravel and waters; enjoying in their respective shares the  
 oblation-giving, the gods revel in both kinds of oblations.
 
-##### Notes
+###### Notes
 Ppp. puts *agne* after *ghṛtam* in **a** ⌊a great improvement of the  
 meter⌋, reads *nakhebhyas* in **b**, makes **c** refer to Agni by giving  
 *yathābhāgas* and *juṣāṇas*, and has *madantu* in **d**. Some of the  
@@ -183,10 +183,10 @@ may be beaten.
 Bear butter to the Apsarases, O Agni, and to the Dice bear dust and sand and water. The Gods delight in both oblations, joying in sacrificial gifts apportioned duly.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-घृ॒तम॑प्स॒राभ्यो॑ वह॒ त्वम॑ग्ने पां॒सून॒क्षेभ्यः॒ सिक॑ता अ॒पश्च॑।  
-य॑थाभा॒गं ह॒व्यदा॑तिं जुषा॒णा मद॑न्ति दे॒वा उ॒भया॑नि ह॒व्या ॥
+घृत᳓म् अप्सरा᳓भ्यो वह त्व᳓म् अग्ने पांसू᳓न् अक्षे᳓भ्यः सि᳓कता अप᳓श् च ।  
+यथाभगं᳓ हव्य᳓दातिं जुषाणा᳓ म᳓दन्ति देवा᳓ उभ᳓यानि हव्या᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -254,15 +254,15 @@ Bear butter to the Apsarases, O Agni, and to the Dice bear dust and sand and wat
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/03_apsarasaH_sadhamAdam.md">
-<details open><summary><h3>०३ अप्सरसः सधमादम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अप्सरसः सधमादम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. The Apsarases revel a joint reveling, between the oblation-holder  
 (*havirdhā́na*) and the sun; let them unite my hands with ghee; let them  
 make the rival gambler subject to me.
 
-##### Notes
+###### Notes
 Ppp. begins *yā ’ps-* puts *antarā* first in **b**, reads in **c** *tā  
 nāu* ⌊intending *no*?⌋ *hastaṁ kṛtena* (this is a great improvement)  
 *saṁ sṛ-*, and has *naṛ kit-* in **d**. The comm. understands  
@@ -275,10 +275,10 @@ identical with xiv. 2. 34 **a, b**.
 The Apsarases take pleasure in the banquet between the Sun and. the libation-holder. With butter let them fill my hands, and give me, to be my prey, the man who plays against me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑प्स॒रसः॑ सध॒मादं॑ मदन्ति हवि॒र्धान॑मन्त॒रा सूर्यं॑ च।  
-ता मे॒ हस्तौ॒ सं सृ॑जन्तु घृ॒तेन॑ स॒पत्नं॑ मे कित॒वं र॑न्धयन्तु ॥
+अप्सर᳓सः सधमा᳓दं मदन्ति हविर्धा᳓नम् अन्तरा᳓ सू᳓र्यं च ।  
+ता᳓ मे ह᳓स्तौ सं᳓ सृजन्तु घृते᳓न सप᳓त्नं मे कितव᳓म् रन्धयन्तु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -346,14 +346,14 @@ The Apsarases take pleasure in the banquet between the Sun and. the libation-hol
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/04_AdinavaM_pratidIvne.md">
-<details open><summary><h3>०४ आदिनवं प्रतिदीव्ने ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ आदिनवं प्रतिदीव्ने ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Ill luck (?) to the opposing player; do thou shed upon us with ghee;  
 smite thou him who plays against us as a tree with a thunderbolt.
 
-##### Notes
+###### Notes
 Compare above, 50. 1. The obscure word at the beginning is divided  
 *ādi॰navám* by the *pada*-mss.; SPP., however, alters his *pada*-text to  
 *ādinavám*, simply to agree with the comm's grammatical explanation! as  
@@ -370,10 +370,10 @@ its text. \*⌊In the Corrections to vol. ii., p. 535⁵, SPP. suggests
 Evil be mine opponent's luck! Sprinkle thou butter over us. Strike, as a tree with lightning flash, mine adversary in the game.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ॑दिन॒वं प्र॑ति॒दीव्ने॑ घृ॒तेना॒स्माँ अ॒भि क्ष॑र।  
-वृ॒क्षमि॑वा॒शन्या॑ जहि॒ यो अ॒स्मान्प्र॑ति॒दीव्य॑ति ॥
+आदिनवं᳓ प्रतिदी᳓व्ने घृते᳓नास्माँ᳓ अभि᳓ क्षर ।  
+वृक्ष᳓म् इवाश᳓न्या जहि यो᳓ अस्मा᳓न् प्रतिदी᳓व्यति ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -464,15 +464,15 @@ Evil be mine opponent's luck! Sprinkle thou butter over us. Strike, as a tree wi
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/05_yo_no.md">
-<details open><summary><h3>०५ यो नो ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यो नो ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. He who made this riches for our playing, who the taking (?) and  
 leaving of the dice—that god, enjoying this libation of ours—may we  
 revel a joint reveling with the Gandharvas.
 
-##### Notes
+###### Notes
 The Ppp. version is quite different: *yo no devo dhanam idaṁ dideśa yo  
 ‘kṣāṇāṁ grahaṇaṁ śaṣaṇaṁ ca: sa no ’vatu havir* etc.; also *gandharvāis  
 sadh-* in **d**. The comm. explains *gláhanam* and *śéṣaṇam*  
@@ -485,10 +485,10 @@ respectively by *grahaṇa¿m svakīyāir akṣāir jitvā svīkaraṇam*, and
 The God who found for us this wealth for gambling, to cast the dice and count the winning number, May he accept the sacrifice we offer, and with Gandharvas revel in the banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो नो॑ द्यु॒वे धन॑मि॒दं च॒कार॒ यो अ॒क्षाणां॒ ग्लह॑नं॒ शेष॑णं च।  
-स नो॑ दे॒वो ह॒विरि॒दं जु॑षा॒णो ग॑न्ध॒र्वेभिः॑ सध॒मादं॑ मदेम ॥
+यो᳓ नो द्युवे᳓ ध᳓नम् इदं᳓ चका᳓र यो᳓ अक्षा᳓णां ग्ल᳓हनं शे᳓षणं च ।  
+स᳓ नो देवो᳓ हवि᳓र् इदं᳓ जुषाणो᳓ गन्धर्वे᳓भिः सधमा᳓दं मदेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -559,15 +559,15 @@ The God who found for us this wealth for gambling, to cast the dice and count th
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/06_saMvasava_iti.md">
-<details open><summary><h3>०६ संवसव इति ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ संवसव इति ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. Having good things in common (? *sáṁvasu*)—that is your appellation;  
 for stern-looking, realm-bearing \[are\] the dice; you as such, O drops,  
 would we worship with oblation; may we be lords of wealth.
 
-##### Notes
+###### Notes
 Ppp. begins **c** with *tasmāi ta indro hav-*. Emendation in **b** to  
 *akṣāḥ* (voc.) would be a welcome improvement; Henry so translates. The  
 minor Pet. Lex. conjectures that *indavas* in **c** means 'the marks or  
@@ -590,10 +590,10 @@ reading; but SPP. reports *idáṁ vaḥ* and *indaváḥ;* none give
 Fellow-inhabitants, such is your title, for Dice with looks of power support dominion. As such with offerings may we serve you, Indus! May we have riches in our own possession.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-संव॑सव॒ इति॑ वो नाम॒धेय॑मुग्रंप॒श्या रा॑ष्ट्र॒भृतो॒ ह्य१॒॑क्षाः।  
-तेभ्यो॑ व इन्दवो ह॒विषा॑ विधेम व॒यं स्या॑म॒ पत॑यो रयी॒णाम् ॥
+सं᳓वसव इ᳓ति वो नामधे᳓यम् उग्रंपश्या᳓ राष्ट्रभृ᳓तो ह्य् अ᳙क्षाः᳓ ।  
+ते᳓भ्यो व इन्दवो हवि᳓षा विधेम वयं᳓ स्याम प᳓तयो रयीणा᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -692,15 +692,15 @@ Fellow-inhabitants, such is your title, for Dice with looks of power support dom
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/109_rAShTrabhRtaH/07_devAnyannAthito_huve.md">
-<details open><summary><h3>०७ देवान्यन्नाथितो हुवे ...{Loading}...</h3></summary>
+<details open><summary><h6>०७ देवान्यन्नाथितो हुवे ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 7. If (*yát*) a suppliant I call on the gods, if we have dwelt in Vedic  
 studentship, if I take up the brown dice—let them be gracious to us in  
 such plight.
 
-##### Notes
+###### Notes
 Ppp. begins with *yad devān*, and reads *ūvima* in **b**. One would like  
 to emend to *ālebhé* in **c**.
 </details>
@@ -710,10 +710,10 @@ to emend to *ālebhé* in **c**.
 As I invoke the Gods at need, as I have lived in chastity, May these, when I have grasped the Dice, the brown, be kind to one like me.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॒वान्यन्ना॑थि॒तो हु॒वे ब्र॑ह्म॒चर्यं॒ यदू॑षि॒म।  
-अ॒क्षान्यद्ब॒भ्रूना॒लभे॒ ते नो॑ मृडन्त्वी॒दृशे॑ ॥
+देवा᳓न् य᳓न् नाथितो᳓ हुवे᳓ ब्रह्मच᳓र्यं य᳓द् ऊषिम᳓ ।  
+अक्षा᳓न् य᳓द् बभ्रू᳓न् आल᳓भे ते᳓ नो मृडन्त्व् ईदृ᳓शे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

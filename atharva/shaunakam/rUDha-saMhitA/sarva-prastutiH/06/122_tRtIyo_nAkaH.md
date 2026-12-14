@@ -41,15 +41,15 @@ Translated: Ludwig, p. 432; Griffith, i. 312.
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/01_etaM_bhAgam.md">
-<details open><summary><h3>०१ एतं भागम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ एतं भागम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This portion I, knowing, make over \[to thee\], O Viśvakarman,  
 first-born of right; by us \[is it\] given, beyond old age; along an  
 unbroken line may we pass (*tṛ*) together.
 
-##### Notes
+###### Notes
 The connection in this verse is obscure; *prathamajā́s* 'first-born' in  
 **b** can only qualify "I" grammatically; doubtless it should be  
 vocative, belonging to Viśvakarman. The comm. connects *dattam* directly  
@@ -68,10 +68,10 @@ verse had occurred earlier in the text; but it has not been found.
 This portion I who understand deliver to Visvakarman first-born son of Order. So may we follow to the end, unbroken, beyond old age, the thread which we have given.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒तं भा॒गं परि॑ ददामि वि॒द्वान्विश्व॑कर्मन्प्रथम॒जा ऋ॒तस्य॑।  
-अ॒स्माभि॑र्द॒त्तं ज॒रसः॑ प॒रस्ता॒दच्छि॑न्नं॒ तन्तु॒मनु॒ सं त॑रेम ॥
+एतं᳓ भागं᳓ प᳓रि ददामि विद्वा᳓न् वि᳓श्वकर्मन् प्रथमजा᳓ ऋत᳓स्य ।  
+अस्मा᳓भिर् दत्तं᳓ जर᳓सः पर᳓स्ताद् अ᳓छिन्नं त᳓न्तुम् अ᳓नु सं᳓ तरेम ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -139,15 +139,15 @@ This portion I who understand deliver to Visvakarman first-born son of Order. So
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/02_tataM_tantumanveke.md">
-<details open><summary><h3>०२ ततं तन्तुमन्वेके ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ ततं तन्तुमन्वेके ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Some pass along the extended line, of whom what is the Fathers'  
 \[was\] given in course (? *ā́yanena*); some, without relatives, giving,  
 bestowing—if they be able to give, that is very heaven.
 
-##### Notes
+###### Notes
   
   
   
@@ -170,10 +170,10 @@ also *te* for *cet* in **d**. \*⌊The Calc. ed. seems to have
 This long-drawn thread some follow who have offered in order- ed course oblation to the Fathers: Some, offering and giving to the friendless, if they can give: herein they find their heaven. 3, Stand on my side and range yourselves in order, ye two! The faithful reach this world of Svarga. When your dressed food hath been bestowed on Agni, to guard it, wife and husband, come together!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒तं तन्तु॒मन्वेके॑ तरन्ति॒ येषां॑ द॒त्तं पित्र्य॒माय॑नेन।  
-अ॑ब॒न्ध्वेके॒ दद॑तः प्र॒यच्छ॑न्तो॒ दातुं॒ चेच्छिक्षा॒न्त्स स्व॒र्ग ए॒व ॥
+ततं᳓ त᳓न्तुम् अ᳓न्व् ए᳓के तरन्ति ये᳓षां दत्तं᳓ पि᳓त्र्यम् आ᳓यनेन ।  
+अबन्ध्व् ए᳓के द᳓दतः प्रय᳓छन्तो दा᳓तुं चे᳓च् छि᳓क्षान्त् स᳓ स्वर्ग᳓ एव᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -278,16 +278,16 @@ This long-drawn thread some follow who have offered in order- ed course oblation
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/03_anvArabhethAmanusaMrabhethAmetaM_lokam.md">
-<details open><summary><h3>०३ अन्वारभेथामनुसंरभेथामेतं लोकम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ अन्वारभेथामनुसंरभेथामेतं लोकम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Take ye (both) hold after, take hold together after; to this world  
 they that have faith attach themselves (*sac*); what cooked \[offering\]  
 of yours is served up in the fire, combine ye, O husband and wife, in  
 order to the guarding of it.
 
-##### Notes
+###### Notes
 The verse is found in TA. (ii. 6. 2⁷), with great differences of text:  
 *anu-* is omitted at the beginning; *anu*, second time in **a**, is  
 accented, *ánu;* **b** is *samānám pánthām avatho ghṛténa; pūrtám* for  
@@ -307,10 +307,10 @@ beginning, as xii. 3. 7. It is too irregular to be called a simple
 यद् वां॑ प॒क्वं परि॑विष्टम॒ग्नौ तस्य॒ गुप्त॑ये दम्पती॒ सं श्र॑येथाम्॥३॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒न्वार॑भेथामनु॒संर॑भेथामे॒तं लो॒कं श्र॒द्दधा॑नाः सचन्ते।  
-यद्वां॑ प॒क्वं परि॑विष्टम॒ग्नौ तस्य॒ गुप्त॑ये दम्पती॒ सं श्र॑येथाम् ॥
+अन्वा᳓रभेथाम् अनुसं᳓रभेथाम् एतं᳓ लोकं᳓ श्रद्द᳓धानाः सचन्ते ।  
+य᳓द् वां पक्वं᳓ प᳓रिविष्टम् अग्नौ᳓ त᳓स्य गु᳓प्तये दम्पती सं᳓ श्रयेथाम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -341,6 +341,7 @@ beginning, as xii. 3. 7. It is too irregular to be called a simple
 - अग्नौ᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
 - त᳓स्य
 - गु᳓प्तये (क्तिन् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- दम्-पती
 - स᳓म् (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - श्रयेथाम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -410,15 +411,15 @@ beginning, as xii. 3. 7. It is too irregular to be called a simple
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/04_yajnaM_yantam.md">
-<details open><summary><h3>०४ यज्ञं यन्तम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ यज्ञं यन्तम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The great sacrifice, as it goes, with mind, I ascend after, with  
 fervor (? *tápas*), of like origin; being called upon, O Agni, may we,  
 beyond old age, revel in joint reveling in the third firmament.
 
-##### Notes
+###### Notes
 The connection of *mánasā*, in **a**, is probably with *anvā́rohāmi;*  
 that of *tápasā* is possibly with *sáyonis;* but the comm. understands  
 "connected with the sacrifice in virtue of penance"; he guesses two  
@@ -433,10 +434,10 @@ anything of a *jagatī* character.
 Dwelling with zeal I mount in spirit after the lofty sacrifice as it departeth. Agni, may we, beyond decay, invited, in the third heaven, feast and enjoy the banquet.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञं यन्तं॒ मन॑सा बृ॒हन्त॑म॒न्वारो॑हामि॒ तप॑सा॒ सयो॑निः।  
-उप॑हूता अग्ने ज॒रसः॑ प॒रस्ता॑त्तृ॒तीये॒ नाके॑ सध॒मादं॑ मदेम ॥
+यज्ञ᳓म् य᳓न्तं म᳓नसा बृह᳓न्तम् अन्वा᳓रोहामि त᳓पसा स᳓योनिः ।  
+उ᳓पहूता अग्ने जर᳓सः पर᳓स्तात् तृती᳓ये ना᳓के सधमा᳓दं मदेम ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -533,15 +534,15 @@ Dwelling with zeal I mount in spirit after the lofty sacrifice as it departeth. 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/122_tRtIyo_nAkaH/05_shuddhAH_pUtA.md">
-<details open><summary><h3>०५ शुद्धाः पूता ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ शुद्धाः पूता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. These cleansed, purified, worshipful maidens I seat in separate  
 succession in the hands of the priests (*brahmán*); with what desire I  
 now pour you on, let Indra here with the Maruts grant me that.
 
-##### Notes
+###### Notes
 The verse occurs again, with a slight variation at the end, as xi. 1.  
 27, and, with much more important differences, as x. 9. 27. In the  
 latter verse, instead of the figurative appellation "maidens," we have  
@@ -553,10 +554,10 @@ latter verse, instead of the figurative appellation "maidens," we have
 These women here, cleansed, purified, and holy, I place at rest singly, in hands of Brahmans. May Indra, Marut-girt, grant me the blessing I long for as I pour you this libation.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒द्धाः पू॒ता यो॒षितो॑ य॒ज्ञिया॑ इ॒मा ब्र॒ह्मणां॒ हस्ते॑षु प्रपृ॒थक्सा॑दयामि।  
-यत्का॑म इ॒दं अ॑भिषि॒ञ्चामि॑ वो॒ऽहमिन्द्रो॑ म॒रुत्वा॒न्त्स द॑दातु॒ तन्मे॑ ॥
+शुद्धाः᳓ पूता᳓ योषि᳓तो यज्ञि᳓या इमा᳓ ब्रह्म᳓णां ह᳓स्तेषु प्रपृथ᳓क् सादयामि ।  
+य᳓त्काम इदं᳓ अभिषिञ्चा᳓मि वो ऽहं᳓ इ᳓न्द्रो मरु᳓त्वान्त् स᳓ ददातु त᳓न् मे ॥
 </details>
 
 <details><summary>पदपाठः</summary>

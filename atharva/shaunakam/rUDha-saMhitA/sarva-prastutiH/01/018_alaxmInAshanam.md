@@ -46,15 +46,15 @@ A charm to avert evil spirits of misfortune and to secure prosperity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/01_nirlaxmyaM_lalAmyaM1.md">
-<details open><summary><h3>०१ निर्लक्ष्म्यं ललाम्यं१ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ निर्लक्ष्म्यं ललाम्यं१ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Out we drive (*nir-sū*) the pallid sign, out the niggard; then,  
 whatever things are excellent (*bhadrá*), those we lead together (?) for  
 our progeny.
 
-##### Notes
+###### Notes
 The translation implies in **d** the very venturesome emendation of  
 *árātim* to *sám;* the former appears wholly impracticable, and has  
 perhaps stumbled into **d** from **b**; Geldner conjectures instead  
@@ -72,10 +72,10 @@ R.). In our edition, dele the accent-mark under *tā-* of *tā́ni* in
 We drive away the Spotted Hag, Misfortune, and Malignity: All blessings to our children then! We chase Malignity away.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निर्ल॒क्ष्म्यं॑ लला॒म्यं॑१॒ निररा॑तिं सुवामसि।  
-अथ॒ या भ॒द्रा तानि॑ नः प्र॒जाया॒ अरा॑तिं नयामसि ॥
+नि᳓र् लक्ष्म्यं᳙ ललाम्य᳙१ं नि᳓र् अ᳓रातिं सुवामसि ।  
+अ᳓थ या᳓ भद्रा᳓ ता᳓नि नः प्रजा᳓या अ᳓रातिं नयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -140,16 +140,16 @@ We drive away the Spotted Hag, Misfortune, and Malignity: All blessings to our c
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/02_niraraNiM_savitA.md">
-<details open><summary><h3>०२ निररणिं सविता ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ निररणिं सविता ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. Savitar has driven out the trouble (? *draṇi*) in her feet; out have  
 Varuṇa, Mitra, Aryaman \[driven\] \[that\] in her hands; out hath  
 Anumati, bestowing (*rā*) upon us; the gods have driven this woman  
 forward unto good fortune.
 
-##### Notes
+###### Notes
 All the mss. give in **a** *sāviṣak*, which SPP. very properly retains,  
 though the comm. and Ppp. have *-ṣat* (see my Skt. Gr.², §151 a);  
 '*sāviṣak* (p. *as-*) would be an improvement, and may be understood.  
@@ -168,10 +168,10 @@ occurrence of a *triṣṭubh* pāda in a *jagatī* verse ⌊**d**, no less than
 Let Savitar, Mitra, Varuna, and Aryaman drive away Stinginess from both the hands and feet: May Favour, granting us her bounties, drive her off. The Gods created Favour for our happiness.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-निरर॑णिं सवि॒ता सा॑विषक्प॒दोर्निर्हस्त॑यो॒र्वरु॑णो मि॒त्रो अ॑र्य॒मा।  
-निर॒स्मभ्य॒मनु॑मती॒ ररा॑णा॒ प्रेमां दे॒वा अ॑साविषुः॒ सौभ॑गाय ॥
+नि᳓र् अ᳓रणिं सविता᳓ साविषक् पदो᳓र् नि᳓र् ह᳓स्तयोर् व᳓रुणो मित्रो᳓ अर्यमा᳓ ।  
+नि᳓र् अस्म᳓भ्यम् अ᳓नुमती र᳓राणा प्रे᳓मां᳓ देवा᳓ असाविषुः सौ᳓भगाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -241,15 +241,15 @@ Let Savitar, Mitra, Varuna, and Aryaman drive away Stinginess from both the hand
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/03_yatta_Atmani.md">
-<details open><summary><h3>०३ यत्त आत्मनि ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ यत्त आत्मनि ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. Whatever in thy self, in thy body, is frightful, or what in hair or  
 in mien—all that do we smite away with \[our\] words; let god Savitar  
 advance (*sūd*) thee.
 
-##### Notes
+###### Notes
 'God Savitar' or 'the heavenly impeller,' everywhere equivalent. Ppp.  
 begins *yat tā "tman tanvā ghoram*, and has for **c, d** *tat te vidvāṅ  
 upabādhayeṣāṁ pra tvā suvā savitā sāubhagāya*. The metrical description  
@@ -262,10 +262,10 @@ questionable.
 Each fearful sign upon thy body, in thyself, each inauspicious mark seen in thy hair, thy face, All this we drive away and banish with our speech. May Savitar the God graciously further thee.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्त॑ आ॒त्मनि॑ त॒न्वां॑ घो॒रमस्ति॒ यद्वा॒ केशे॑षु प्रति॒चक्ष॑णे वा।  
-सर्वं॒ तद्वा॒चाप॑ हन्मो व॒यं दे॒वस्त्वा॑ सवि॒ता सू॑दयतु ॥
+य᳓त् त आत्म᳓नि तन्वां᳙ घोर᳓म् अ᳓स्ति य᳓द् वा के᳓शेषु प्रतिच᳓क्षणे वा ।  
+स᳓र्वं त᳓द् वाचा᳓प हन्मो वयं᳓ देव᳓स् त्वा सविता᳓ सूदयतु ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -337,14 +337,14 @@ Each fearful sign upon thy body, in thyself, each inauspicious mark seen in thy 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/01/018_alaxmInAshanam/04_rishyapadIM_vRShadatIm.md">
-<details open><summary><h3>०४ रिश्यपदीं वृषदतीम् ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ रिश्यपदीं वृषदतीम् ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. The antelope-footed, the bull-toothed, the kine-repelling, the  
 out-blowing, the licked-out, the pallid—these we make disappear from us.
 
-##### Notes
+###### Notes
 Designations either of the unlucky signs or of the women marked with  
 them—probably the former. The comm. prefers the latter, except for the  
 two last, which he blunderingly takes from the stems *-ḍhya* and *-mya*,  
@@ -362,10 +362,10 @@ word. In part of our edition the *ṁ* is broken off from *vṛ́ṣadatiṁ.*
 Antelope-foot, and Bullock-tooth, Cow-terrifier, Vapour-form, The Licker, and the Spotted Hag, all these we drive away from us.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रिश्य॑पदीं॒ वृष॑दतीं गोषे॒धां वि॑ध॒मामु॒त।  
-वि॑ली॒ढ्यं॑ लला॒म्यं१॒॑ ता अ॒स्मन्ना॑शयामसि ॥
+रि᳓श्यपदीं वृ᳓षदतीं गोषेधां᳓ विधमा᳓म् उत᳓ ।  
+विलीढ्यं᳙ ललाम्य᳙१ं ता᳓ अस्म᳓न् नाशयामसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

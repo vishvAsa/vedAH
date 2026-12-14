@@ -41,14 +41,14 @@ Translated: Henry, 38, 109; Griffith, i. 375.—Cf. Oldenberg, Rigveda i. p. 249
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/094_sAMmanasyam/01_dhruvaM_dhruveNa.md">
-<details open><summary><h3>०१ ध्रुवं ध्रुवेण ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ ध्रुवं ध्रुवेण ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Fixed (*dhruvá*), with a fixed oblation, do we lead down Soma, that  
 Indra may make the clans (*víś*) like-minded, wholly ours.
 
-##### Notes
+###### Notes
 The verse is RV. x. 173. 6 and VS. vii. 25 **c**, and the first half is  
 found in MS. i. 3. 15; also in TS. iii. 2. 8⁶, followed at the interval  
 of two pādas by the second half. RV. has, for *áva...nayāmasi,  
@@ -66,10 +66,10 @@ VS. is quite different: *dh. dh. mánasā vācā́ sómam áva nayāmi: áthā n
 We laid the constant Soma on with constant sacrificial gift, That Indra may make all the tribes unanimous and only ours.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वं ध्रु॒वेण॑ ह॒विषाव॒ सोमं॑ नयामसि।  
-यथा॑ न॒ इन्द्रः॒ केव॑ली॒र्विशः॒ संम॑नस॒स्कर॑त् ॥
+ध्रुवं᳓ ध्रुवे᳓ण हवि᳓षा᳓व सो᳓मं नयामसि ।  
+य᳓था न इ᳓न्द्रः के᳓वलीर् वि᳓शः सं᳓मनसस् क᳓रत् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

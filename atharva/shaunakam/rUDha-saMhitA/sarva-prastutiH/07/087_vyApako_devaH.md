@@ -46,15 +46,15 @@ A prayer to Rudra as Agni
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/087_vyApako_devaH/01_yo_agnau.md">
-<details open><summary><h3>०१ यो अग्नौ ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यो अग्नौ ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. The Rudra that is in the fire (*agní*), that is within the waters,  
 that entered the herbs, the plants, that shaped (*kḷp*) all these  
 beings—to that Rudra, to Agni, be homage.
 
-##### Notes
+###### Notes
 TS., at V. 5. 9³, has a nearly corresponding address, but making no  
 pretense to a metrical character: it reads *yó rudró agnāú* (so far,  
 Ppp. agrees) *yó apsú yá óṣadīṣu* *yó rudró víśvā bhúvanā ”vivéśa  
@@ -70,10 +70,10 @@ a trisyllable⌋.
 To Rudra in the fire, to him who dwells in floods, to Rudra who hath entered into herbs and plants, To him who formed and fashioned all these worlds, to him this Rudra, yea, to Agni, reverence be paid!
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒ग्नौ रु॒द्रो यो अ॒प्स्व१॒॑न्तर्य ओष॑धीर्वी॒रुध॑ आवि॒वेश॑।  
-य इ॒मा विश्वा॒ भुव॑नानि चा॒क्लृ॒पे तस्मै॑ रु॒द्राय॒ नमो॑ अस्त्व॒ग्नये॑ ॥
+यो᳓ अग्नौ᳓ रुद्रो᳓ यो᳓ अप्स्व् अ᳙न्त᳓र् य᳓ ओ᳓षधीर् वीरु᳓ध आविवे᳓श ।  
+य᳓ इमा᳓वि᳓श्वा भु᳓वनानि चाक्ळ्पे᳓ त᳓स्मै रुद्रा᳓य न᳓मो अस्त्व् अग्न᳓ये ॥
 </details>
 
 <details><summary>पदपाठः</summary>

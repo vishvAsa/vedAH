@@ -42,16 +42,16 @@ A hymn to Sleep
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/01_yamasya_lokAdadhyA.md">
-<details open><summary><h3>०१ यमस्य लोकादध्या ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ यमस्य लोकादध्या ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. Out of Yama's world hast thou come hither (*ā-bhū*); with mirth (?)  
 dost thou, wise, make use of (*pra-yuj*) mortals; knowing, thou goest in  
 alliance (*sarátham*) with the solitary one, fashioning (*mā*) sleep in  
 the lair (*yóni*) of the Asura.
 
-##### Notes
+###### Notes
 If *prámadā* (p. *prá॰madā*) is to be rendered as above, it must have  
 its accent changed to *pramádā;* the comm., against the *pada*-text,  
 understands it as *pramadās* = *striyas*, joint object with *mártyān* of  
@@ -78,10 +78,10 @@ II. xvi. 682.⌋
 Thou art come hither from the world of Yama: thou, resolute, affectest men with rapture. Thou, Sleep, created in the Asura's dwelling, goest, well-know- ing, with the solitary.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒मस्य॑ लो॒कादध्या ब॑भूविथ॒ प्रम॑दा॒ मर्त्या॒न्प्र यु॑नक्षि॒ धीरः॑।  
-ए॑का॒किना॑ स॒रथं॑ यासि वि॒द्वान्त्स्वप्नं॒ मिमा॑नो॒ असु॑रस्य॒ योनौ॑ ॥
+यम᳓स्य लोका᳓द् अ᳓ध्य् आ᳓ बभूविथ प्र᳓मदा म᳓र्त्यान् प्र᳓ युनक्षि धी᳓रः ।  
+एकाकि᳓ना सर᳓थं यासि विद्वा᳓न्त् स्व᳓प्नं मि᳓मानो अ᳓सुरस्य यो᳓नौ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -183,15 +183,15 @@ Thou art come hither from the world of Yama: thou, resolute, affectest men with 
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/02_bandhastvAgre_vishvachayA.md">
-<details open><summary><h3>०२ बन्धस्त्वाग्रे विश्वचया ...{Loading}...</h3></summary>
+<details open><summary><h6>०२ बन्धस्त्वाग्रे विश्वचया ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 2. The all-vigorous bond saw thee in the beginning, in the one day  
 before the birth of night; from thence, O sleep, didst thou come  
 (*ā-bhū*) hither, hiding thy form from the physicians.
 
-##### Notes
+###### Notes
 In this verse also, for the reason given above, the translation follows  
 the mss. more closely than does our text. Nearly all authorities have at  
 the beginning *bandhás;* a couple ⌊the reciters, K. and V.⌋, with the  
@@ -227,10 +227,10 @@ that is possibly the real meaning.
 At first the all-containing, depth beheld thee, ere Night was born, when only Day existed. Thence hast thou come, thence, Sleep, hast thou come hither, concealing, deep within, all form and figure.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब॒न्धस्त्वाग्रे॑ वि॒श्वच॑या अपश्यत्पु॒रा रात्र्या॒ जनि॑तो॒रेके॒ अह्नि॑।  
-ततः॑ स्वप्ने॒दमध्या ब॑भूविथ भि॒षग्भ्यो॑ रू॒पम॑प॒गूह॑मानः ॥
+बन्ध᳓स् त्वा᳓ग्रे विश्व᳓चया अपश्यत् पुरा᳓ रा᳓त्र्या ज᳓नितोर् ए᳓के अ᳓ह्नि ।  
+त᳓तः स्वप्नेद᳓म् अ᳓ध्य् आ᳓ बभूविथ भिष᳓ग्भ्यो रूप᳓म् अपगू᳓हमानः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -334,15 +334,15 @@ At first the all-containing, depth beheld thee, ere Night was born, when only Da
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/03_bRhadgAvAsurebhyo-dhi_devAnupAvartata.md">
-<details open><summary><h3>०३ बृहद्गावासुरेभ्योऽधि देवानुपावर्तत ...{Loading}...</h3></summary>
+<details open><summary><h6>०३ बृहद्गावासुरेभ्योऽधि देवानुपावर्तत ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 3. He of great kine (?) turned unto the gods away from the Asuras,  
 seeking greatness; to that sleep the three-and-thirty ones, having  
 attained the sky, imparted over-lordship.
 
-##### Notes
+###### Notes
 At the beginning, the *saṁhitā*-mss. in general read *bṛhád gā́vā* (p.  
 *bṛhát: gā́vā* or *grā́vā*); Ppp. has *vṛhaṁgrāvā* ⌊combining  
 *-vāsurebhyo*⌋; the comm. gives *bṛhadgāvā*, as nom. of *-gāvan*,  
@@ -362,10 +362,10 @@ gives *trayastriṅśā́saḥ sv-*, as do we.
 Come from the Asuras in lofty, glory, he hath approached the Gods in search of greatness. Winners of heavenly light, the Three-and-Thirty endowed this Sleep with his supreme dominion.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-बृ॑ह॒द्गावासु॑रे॒भ्योऽधि॑ दे॒वानुपा॑वर्तत महि॒मान॑मि॒च्छन्।  
-तस्मै॒ स्वप्ना॑य दधु॒राधि॑पत्यं त्रयस्त्रिं॒शासः॒ स्व᳡रानशा॒नाः ॥
+बृहद्गा᳓वा᳓सुरेभ्यो᳓ ऽधि देवा᳓न् उ᳓पावर्तत महिमा᳓नम् इछ᳓न् ।  
+त᳓स्मै स्व᳓प्नाय दधुर् आ᳓धिपत्यं त्रयस्त्रिंशा᳓सः स्व᳙र् आनशानाः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -462,15 +462,15 @@ Come from the Asuras in lofty, glory, he hath approached the Gods in search of g
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/04_naitAM_viduH.md">
-<details open><summary><h3>०४ नैतां विदुः ...{Loading}...</h3></summary>
+<details open><summary><h6>०४ नैतां विदुः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 4. Not the Fathers, and not the gods, know it, whose (pl.) murmur goes  
 about within here; in Trita Āptya did the men (*nṛ́*), the Ādityas,  
 taught by Varuṇa, set sleep.
 
-##### Notes
+###### Notes
 The mss. read at the beginning *nāí ’tā́m* ⌊and so SPP.⌋, the *etā́m* 'it'  
 apparently being viewed as relating to *jálpis;* the comm. makes the  
 relation plainer by giving in **b** *yāi ’ṣām;* but this latter SPP.  
@@ -497,10 +497,10 @@ to fit the immediate case.
 Of him nor Fathers nor the Gods have knowledge, the Gods whose gentle talk is still about him. Urged by command of Varuna the Adityas, Heroes, transported Sleep to Trita Aptya.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नैतां वि॑दुः पि॒तरो॒ नोत दे॒वा येषां॒ जल्पि॒श्चर॑त्यन्त॒रेदम्।  
-त्रि॒ते स्वप्न॑मदधुरा॒प्त्ये नर॑ आदि॒त्यासो॒ वरु॑णे॒नानु॑शिष्टाः ॥
+नै᳓तां᳓ विदुः पित᳓रो नो᳓त᳓ देवा᳓ ये᳓षां ज᳓ल्पिश् च᳓रत्य् अन्तरे᳓द᳓म् ।  
+त्रिते᳓ स्व᳓प्नम् अदधुर् आप्त्ये᳓ न᳓र आदित्या᳓सो व᳓रुणेना᳓नुशिष्टाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -606,16 +606,16 @@ Of him nor Fathers nor the Gods have knowledge, the Gods whose gentle talk is st
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/05_yasya_krUramabhajanta.md">
-<details open><summary><h3>०५ यस्य क्रूरमभजन्त ...{Loading}...</h3></summary>
+<details open><summary><h6>०५ यस्य क्रूरमभजन्त ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 5. Of whom the evil-doers shared ⌊*bhaj*⌋ the cruelty, the well-doers,  
 by non-sleep, \[shared\] the pure (*púṇya*) life-time—thou revelest in  
 the sky (*svàr*) with the highest relative; thou wast born out of the  
 mind of one practising fervor.
 
-##### Notes
+###### Notes
 The translation is a merely literal rendering, and does not pretend to  
 be an intelligent one. It implies in **a**, with SPP., a majority of his  
 mss., and the comm., *ábhajanta* (the other readings are *apacanta,  
@@ -644,10 +644,10 @@ vidhātrā saha*.
 Thou whose severity hath reached ill-doers, and whose reward the good have gained in slumber, Delightest heaven with thy most lofty kinship, born from his spirit who was worn and weary.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ क्रू॒रमभ॑जन्त दु॒ष्कृतो॒ऽस्वप्ने॑न सु॒कृतः॒ पुण्य॒मायुः॑।  
-स्व᳡र्मदसि पर॒मेण॑ ब॒न्धुना॑ त॒प्यमा॑नस्य॒ मन॒सोऽधि॑ जज्ञिषे ॥
+य᳓स्य क्रूर᳓म् अ᳓भजन्त दुष्कृ᳓तो ऽस्व᳓प्नेन सुकृ᳓तः पु᳓ण्यम् आ᳓युः ।  
+स्व᳙र् मदसि परमे᳓ण बन्धु᳓ना तप्य᳓मानस्य म᳓नसो᳓ ऽधि जज्ञिषे ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -747,15 +747,15 @@ Thou whose severity hath reached ill-doers, and whose reward the good have gaine
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/056_duHShvapnanAshanam/06_vidma_te.md">
-<details open><summary><h3>०६ विद्म ते ...{Loading}...</h3></summary>
+<details open><summary><h6>०६ विद्म ते ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 6. We know all thine attendants (?) in front; we know, O sleep, who is  
 thine over-ruler here; protect us here with the glory of the glorious  
 one; go thou away far off with poisons.
 
-##### Notes
+###### Notes
 In **b**, the *pada*-mss. give blunderingly *svapna॰yáḥ*. Ppp. reads *yo  
 ‘dhipā hyo te*. Of course, *yaśasvinas* in **c** may be accus. pl., 'us  
 who are glorious'; the comm. takes it so, and explains that the glory  
@@ -776,10 +776,10 @@ places of origin."
 Of old we know all places whence thou comest. O Sleep, we know him who is here thy ruler. Protect us here illustrious with glory. Go, from afar, with poisons, into distance.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒द्म ते॒ सर्वाः॑ परि॒जाः पु॒रस्ता॑द्वि॒द्म स्व॑प्न॒यो अ॑धि॒पा इ॒हा ते॑।  
-य॑श॒स्विनो॑ नो॒ यश॑से॒ह पा॑ह्या॒राद्द्वि॒षेभि॒रप॑ याहि दू॒रम् ॥
+विद्म᳓ ते स᳓र्वाः परिजाः᳓ पुर᳓स्ताद् विद्म᳓ स्वप्न यो᳓ अधिपा᳓ इहा᳓ ते ।  
+यशश्वि᳓नो नो य᳓शसेह᳓ पाह्य् आरा᳓द् द्विषे᳓भिर् अ᳓प याहि दूर᳓म् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

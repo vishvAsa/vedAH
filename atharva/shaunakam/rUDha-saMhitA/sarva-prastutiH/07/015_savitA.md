@@ -46,15 +46,15 @@ A charm to win divine favour and felicity
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/015_savitA/01_tAM_savitaH.md">
-<details open><summary><h3>०१ तां सवितः ...{Loading}...</h3></summary>
+<details open><summary><h6>०१ तां सवितः ...{Loading}...</h6></summary>
 <details><summary>Whitney</summary>
 
-##### Translation
+###### Translation
 1. This favor, O Savitar, of true impulse, very wondrous, having all  
 choice things, do I choose for myself; which of him, full-fed,  
 thousand-streamed, Kaṇva the bull (*mahiṣā*) milked for Bhaga.
 
-##### Notes
+###### Notes
 Or (at the end) 'for a portion,' as the comm. understands it  
 (*bhāgyāya*). The reading (alike in all) of the other texts is very  
 different: for **a**, *tā́ṁ savitúr váreṇyasya citrā́m;* in **b**,  
@@ -69,10 +69,10 @@ prasave manāmahe;* and, in **c**, *prapīnāṁ*.
 I choose, O Savitar, that glorious favour, with fruitful energy and every blessing, Even this one's teeming cow, erst milked by Kanva, thousand- streamed, milked for happiness by the mighty.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तां स॑वितः स॒त्यस॑वां सुचि॒त्रामाहं वृ॑णे सुम॒तिं वि॒श्ववा॑राम्।  
-याम॑स्य॒ कण्वो॒ अदु॑ह॒त्प्रपी॑नां स॒हस्र॑धारां महि॒षो भगा॑य ॥
+तां᳓ सवितः सत्य᳓सवां सुचित्रा᳓म् आ᳓हं᳓ वृणे सुमतिं᳓ विश्व᳓वाराम् ।  
+या᳓म् अस्य क᳓ण्वो अ᳓दुहत् प्र᳓पीनां सह᳓स्रधारां महिषो᳓ भ᳓गाय ॥
 </details>
 
 <details><summary>पदपाठः</summary>
