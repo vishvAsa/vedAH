@@ -241,10 +241,10 @@ When men pierced Brihatsaman through, the Brahman, son of Angiras, The ram with 
 
 ## ०३ ये ब्राह्मणम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/05/019_brahmagavi/03_ye_brAhmaNam.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ये᳓ ब्राह्मणं᳓ प्रत्य᳓ष्ठीवन्ये᳓ वास्मिञ्छुल्क᳓मीषिरे᳓।  
-अस्न᳓स्ते म᳓ध्ये कुल्या᳓याः के᳓शान्खा᳓दन्त आसते ॥
+अस्न᳓स्ते᳓ म᳓ध्ये कुल्या᳓याः के᳓शान्खा᳓दन्त आसते ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/05/019_brahmagavi/03_ye_brAhmaNam.md">
@@ -268,7 +268,7 @@ If men have spat upon, or shot their rheum upon a Brahman, they. Sit in the midd
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓ ब्राह्मणं᳓ प्रत्य᳓ष्ठीवन् ये᳓ वास्मिञ् छुल्क᳓म् ईषिरे᳓ ।  
-अस्न᳓स् ते म᳓ध्ये कुल्या᳓याः के᳓शान् खा᳓दन्त आसते ॥
+अस्न᳓स् ते᳓ म᳓ध्ये कुल्या᳓याः के᳓शान् खा᳓दन्त आसते ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -134,10 +134,10 @@ When Manyu brought his consort home forth from Sankalpa's dwelling-place, Who we
 
 ## ०२ तपश्चैवास्तां कर्म
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/008_adhyAtmam/02_tapashchaivAstAM_karma.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 त᳓पश्चैवा᳓स्तां क᳓र्म चान्त᳓र्महत्य᳙र्णवे᳓।  
-त᳓ आसं ज᳓न्यास्ते वरा᳓ ब्र᳓ह्म ज्येष्ठवरो᳙भवत् ॥
+त᳓ आसं ज᳓न्यास्ते᳓ वरा᳓ ब्र᳓ह्म ज्येष्ठवरो᳙भवत् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/008_adhyAtmam/02_tapashchaivAstAM_karma.md">
@@ -163,7 +163,7 @@ Fervour and Action were the two, in depths of the great billowy sea? These were 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 त᳓पश् चैवा᳓स्तां क᳓र्म चान्त᳓र् महत्य् अ᳙र्णवे᳓ ।  
-त᳓ आसं ज᳓न्यास् ते वरा᳓ ब्र᳓ह्म ज्येष्ठवरो᳓ ऽभवत् ॥
+त᳓ आसं ज᳓न्यास् ते᳓ वरा᳓ ब्र᳓ह्म ज्येष्ठवरो᳓ ऽभवत् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

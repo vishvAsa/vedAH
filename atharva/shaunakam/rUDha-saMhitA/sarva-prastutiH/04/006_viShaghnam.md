@@ -641,10 +641,10 @@ Feeble, O Arrow, is thy shaft, thy poison, too, hath lost its strength. Made of 
 
 ## ०७ ये अपीषन्ये
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/04/006_viShaghnam/07_ye_apIShanye.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ये᳓ अ᳓पीषन्ये᳓ अ᳓दिहन्य᳓ आ᳓स्यन्ये᳓ अवा᳓सृजन्।  
-स᳓र्वे ते व᳓ध्रयः कृता᳓ व᳓ध्रिर्विषगिरिः᳓ कृतः᳓ ॥
+स᳓र्वे ते᳓ व᳓ध्रयः कृता᳓ व᳓ध्रिर्विषगिरिः᳓ कृतः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/04/006_viShaghnam/07_ye_apIShanye.md">
@@ -672,7 +672,7 @@ The men who brayed it, smeared it on, they who discharged it, sent it forth, All
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓ अ᳓पीषन् ये᳓ अ᳓दिहन् य᳓ आ᳓स्यन् ये᳓ अवा᳓सृजन् ।  
-स᳓र्वे ते व᳓ध्रयः कृता᳓ व᳓ध्रिर् विषगिरिः᳓ कृतः᳓ ॥
+स᳓र्वे ते᳓ व᳓ध्रयः कृता᳓ व᳓ध्रिर् विषगिरिः᳓ कृतः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

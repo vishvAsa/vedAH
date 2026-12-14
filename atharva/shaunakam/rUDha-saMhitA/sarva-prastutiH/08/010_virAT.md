@@ -4508,7 +4508,7 @@ The man who hath this knowledge pours its venom on his hated foe.
 
 <details><summary>पदपाठः</summary>
 
-तस्याः॑। कुबेरः॑। वै॒श्र॒व॒ण। व॒त्सः। आसी॑त्। आ॒म॒ऽपा॒त्रम्। पात्र॑म्। । १४.१०।
+तस्याः॑। कुबे॑रः। वै॒श्र॒व॒ण। व॒त्सः। आसी॑त्। आ॒म॒ऽपा॒त्रम्। पात्र॑म्। । १४.१०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

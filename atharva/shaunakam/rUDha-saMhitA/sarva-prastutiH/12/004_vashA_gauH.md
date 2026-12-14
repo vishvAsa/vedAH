@@ -5309,10 +5309,10 @@ The men of evil counsel who advise refusal of the Cow, Miscreants, through their
 
 ## ५२ ये गोपतिम्
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/12/004_vashA_gauH/52_ye_gopatim.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ये᳓ गो᳓पतिं पराणी᳓याथाहु᳓र्मा᳓ ददा इ᳓ति।  
-रुद्र᳓स्यास्तां ते हेतिं᳓ प᳓रि यन्त्य᳓चित्त्या ॥
+रुद्र᳓स्यास्तां ते᳓ हेतिं᳓ प᳓रि यन्त्य᳓चित्त्या ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/12/004_vashA_gauH/52_ye_gopatim.md">
@@ -5338,7 +5338,7 @@ They who seduce the owner of the Cow and say, Bestow her not. Encounter through 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 ये᳓ गो᳓पतिं पराणी᳓याथाहु᳓र् मा᳓ ददा इ᳓ति ।  
-रुद्र᳓स्यास्तां ते हेतीं᳓ प᳓रि यन्त्य् अ᳓चित्त्या ॥
+रुद्र᳓स्यास्तां ते᳓ हेतीं᳓ प᳓रि यन्त्य् अ᳓चित्त्या ॥
 </details>
 
 <details><summary>पदपाठः</summary>

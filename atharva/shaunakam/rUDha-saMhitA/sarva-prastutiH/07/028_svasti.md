@@ -42,7 +42,7 @@ Praise of the sacrificial utensils
 <details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 वेदः᳓ स्वस्ति᳓र्द्रुघणः᳓ स्वस्तिः᳓ परशु᳓र्वे᳓दिः परशु᳓र्नः स्वस्ति᳓।  
-हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास्ते देवा᳓सो यज्ञ᳓मिमं᳓ जुषन्ताम् ॥
+हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास्ते᳓ देवा᳓सो यज्ञ᳓मिमं᳓ जुषन्ताम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/028_svasti/01_vedaH_svastirdrughaNaH.md">
@@ -87,7 +87,7 @@ Blest be the Broom, may the Mace bring a blessing, and may the Altar and the Hat
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 वेदः᳓ स्वस्ति᳓र् द्रुघणः᳓ स्वस्तिः᳓ परशु᳓र् वे᳓दिः परशु᳓र् नः स्वस्ति᳓ ।  
-हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास् ते देवा᳓सो यज्ञ᳓म् इमं᳓ जुषन्ताम् ॥
+हविष्कृ᳓तो यज्ञि᳓या यज्ञ᳓कामास् ते᳓ देवा᳓सो यज्ञ᳓म् इमं᳓ जुषन्ताम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>

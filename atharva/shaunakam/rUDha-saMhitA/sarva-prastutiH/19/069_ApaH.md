@@ -138,7 +138,7 @@ Ye live dependent. I fain would live dependent. I fain would live my complete te
 
 <details><summary>पदपाठः</summary>
 
-उ॒प॒ऽजी॒वाः। स्थ॒। उप॑। जी॒व्या॒सम्। सर्व॑म्। आयुः॑। जी॒व्या॒स॒म्। ६९.२।
+उ॒प॒ऽजी॒वाः। स्थ॒। उप॑। जी॒व्या॒स॒म्। सर्व॑म्। आयुः॑। जी॒व्या॒स॒म्। ६९.२।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

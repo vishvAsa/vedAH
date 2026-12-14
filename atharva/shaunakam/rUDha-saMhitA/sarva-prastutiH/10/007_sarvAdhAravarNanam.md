@@ -403,7 +403,7 @@ Whitherward yearning blazeth Agni upward? Whitherward yearning bloweth Matarisva
 
 <details><summary>पदपाठः</summary>
 
-क्व᳡। प्र॒ऽईप्स॑न्। दी॒प्य॒ते॒। ऊ॒र्ध्वः। अ॒ग्निः। क्व᳡। प्र॒ऽईप्स॑न्। प॒व॒ते॒। मा॒त॒रि॒श्वा॑। यत्र॑। प्र॒ऽईप्स॑न्तीः। अ॒भि॒ऽयन्ति॑। आ॒ऽवृतः॑। स्क॒म्भम्। तम्। ब्रू॒हि॒। क॒त॒मः। स्वि॒त्। ए॒व। सः। ७.४।
+क्व᳡। प्र॒ऽईप्स॑न्। दी॒प्य॒ते॒। ऊ॒र्ध्वः। अ॒ग्निः। क्व᳡। प्र॒ऽईप्स॑न्। प॒व॒ते॒। मा॒त॒रिश्वा॑। यत्र॑। प्र॒ऽईप्स॑न्तीः। अ॒भि॒ऽयन्ति॑। आ॒ऽवृतः॑। स्क॒म्भम्। तम्। ब्रू॒हि॒। क॒त॒मः। स्वि॒त्। ए॒व। सः। ७.४।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -1745,11 +1745,11 @@ Who out of many, tell me, is that Skambha, He whose chief arteries stand there, 
 
 ## १७ ये पुरुषे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/007_sarvAdhAravarNanam/17_ye_puruShe.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 ये᳓ पु᳓रुषे ब्र᳓ह्म विदु᳓स्ते᳓ विदुः परमेष्ठि᳓नम्।  
 यो᳓ वे᳓द परमेष्ठि᳓नं य᳓श्च वे᳓द प्रजा᳓पतिम्।  
-ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स्ते स्कम्भ᳓मनुसं᳓विदुः ॥
+ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स्ते᳓ स्कम्भ᳓मनुसं᳓विदुः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/007_sarvAdhAravarNanam/17_ye_puruShe.md">
@@ -1776,7 +1776,7 @@ They who in Purusha understand Brahma know Him who is. Supreme. He who knows Him
 
 ये᳓ पु᳓रुषे ब्र᳓ह्म विदु᳓स् ते᳓ विदुः परमेष्ठि᳓नम् ।  
 यो᳓ वे᳓द परमेष्ठि᳓नं य᳓श् च वे᳓द प्रजा᳓पतिम् ।  
-ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स् ते स्कम्भ᳓म् अनुसं᳓विदुः ॥
+ज्येष्ठं᳓ ये᳓ ब्रा᳓ह्मणं विदु᳓स् ते᳓ स्कम्भ᳓म् अनुसं᳓विदुः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1913,7 +1913,7 @@ Who out of many, tell me, is that Skambha Of whom Vaisvanara became the head, th
 
 <details><summary>पदपाठः</summary>
 
-यस्य॑। शिरः॑। वै॒श्वा॒न॒रः। चक्षुः॑। अङ्गि॑रसः। अभ॑वन्। अङ्गा॑नि। यस्य॑। या॒तवः॑। स्क॒म्भम्। तम्। ब्रू॒हि॒। क॒त॒मः॒। स्वि॒त्। ए॒व। सः। ७.१८।
+यस्य॑। शिरः॑। वै॒श्वा॒न॒रः। चक्षुः॑। अङ्गि॑रसः। अभ॑वन्। अङ्गा॑नि। यस्य॑। या॒तवः॑। स्क॒म्भम्। तम्। ब्रू॒हि॒। क॒त॒मः। स्वि॒त्। ए॒व। सः। ७.१८।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -2007,7 +2007,7 @@ Who out of many, tell me, is that Skambha Whose mouth they say is Holy Lore, his
 
 <details><summary>पदपाठः</summary>
 
-यस्य॑। ब्रह्म॑। मुख॑म्। आ॒हुः। जि॒ह्वाम्। म॒धु॒ऽक॒शाम्। उ॒त। वि॒ऽराज॑म्। ऊधः॑। यस्य॑। आ॒हुः। स्क॒म्भ॒म्। तम्। ब्रू॒हि॒। क॒त॒मः॒। स्वि॒त्। ए॒व। सः। ७.१९।
+यस्य॑। ब्रह्म॑। मुख॑म्। आ॒हुः। जि॒ह्वाम्। म॒धु॒ऽक॒शाम्। उ॒त। वि॒ऽराज॑म्। ऊधः॑। यस्य॑। आ॒हुः। स्क॒म्भम्। तम्। ब्रू॒हि॒। क॒त॒मः। स्वि॒त्। ए॒व। सः। ७.१९।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

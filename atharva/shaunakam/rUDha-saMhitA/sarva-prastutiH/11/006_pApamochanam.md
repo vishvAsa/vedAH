@@ -320,10 +320,10 @@ We call on Savitar the God, on Pushan the establisher, Tvashtar the foremost we 
 
 ## ०४ गन्धर्वाप्सरसो ब्रूमो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/11/006_pApamochanam/04_gandharvApsaraso_brUmo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 गन्धर्वाप्सर᳓सो ब्रूमो अश्वि᳓ना ब्र᳓ह्मणस्प᳓तिम्।  
-अर्यमा᳓ ना᳓म यो᳓ देव᳓स्ते नो मुञ्चन्त्वं᳓हसः ॥
+अर्यमा᳓ ना᳓म यो᳓ देव᳓स्ते᳓ नो मुञ्चन्त्वं᳓हसः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/11/006_pApamochanam/04_gandharvApsaraso_brUmo.md">
@@ -346,7 +346,7 @@ Gandharvas and Apsarases; the Asvins, Brahmanaspati, Aryaman, God, by name we ca
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 गन्धर्वाप्सर᳓सो ब्रूमो अश्वि᳓ना ब्र᳓ह्मणस् प᳓तिम् ।  
-अर्यमा᳓ ना᳓म यो᳓ देव᳓स् ते नो मुञ्चन्त्व् अं᳓हसः ॥
+अर्यमा᳓ ना᳓म यो᳓ देव᳓स् ते᳓ नो मुञ्चन्त्व् अं᳓हसः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -516,7 +516,7 @@ Vata, Parjanya we address, the Quarters, and the Firmament, And all the Regions 
 
 <details><summary>पदपाठः</summary>
 
-वात॑म्। ब्रू॒मः॒। प॒र्जन्य॑म्। अ॒न्तरि॑क्षम्। अथो॒ इति॑। दिशः॑। आशाः॑। च। सर्वाः॑। ब्रू॒मः॒। ते। नः॒। मु॒ञ्च॒न्तु॒। अंह॑सः। ८.६।
+वात॑म्। ब्रू॒मः॒। प॒र्जन्य॑म्। अ॒न्तरि॑क्षम्। अथो॒ इति॑। दिशः॑। आशाः॑। च॒। सर्वाः॑। ब्रू॒मः॒। ते। नः॒। मु॒ञ्च॒न्तु॒। अंह॑सः। ८.६।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -2279,7 +2279,7 @@ The deathless balm that Matali knows, purchased at a chariot's price, Indra effu
 
 <details><summary>पदपाठः</summary>
 
-यत्। मात॑ली। र॒थ॒ऽक्री॒तम्। अ॒मृत॑म्। वेद॑। भे॒ष॒जम्। तत्। इन्द्रः॑। अ॒प्ऽसु। प्र। अ॒वे॒श॒य॒त्। तत्। आपः॑। द॒त्त॒। भे॒ष॒जम्। ८.२३।
+यत्। मात॑ली। र॒थ॒ऽक्री॒तम्। अ॒मृत॑म्। वेद॑। भे॒ष॒जम्। तत्। इन्द्रः॑। अ॒प्ऽसु। प्र। अ॒वे॒श॒य॒त्। तत्। आ॒पः॒। द॒त्त॒। भे॒ष॒जम्। ८.२३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -382,10 +382,10 @@ Hitherward we invite with prayer the Cow who pours a thou- sand streams, By whom
 
 ## ०५ शतं कंसाः
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/05_shataM_kaMsAH.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 शतं᳓ कंसाः᳓ शतं᳓ दोग्धा᳓रः शतं᳓ गोप्ता᳓रो अ᳓धि पृष्ठे᳓ अस्याः।  
-ये᳓ देवा᳓स्त᳓स्यां प्राण᳓न्ति ते वशां᳓ विदुरेकधा᳓ ॥
+ये᳓ देवा᳓स्त᳓स्यां प्राण᳓न्ति ते᳓ वशां᳓ विदुरेकधा᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/05_shataM_kaMsAH.md">
@@ -410,7 +410,7 @@ Upon her back there are a hundred keepers, a hundred metal bowls, a hundred milk
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 शतं᳓ कंसाः᳓ शतं᳓ दोग्धा᳓रः शतं᳓ गोप्ता᳓रो अ᳓धि पृष्ठे᳓ अस्याः ।  
-ये᳓ देवा᳓स् त᳓स्यां प्राण᳓न्ति ते वशां᳓ विदुर् एकधा᳓ ॥
+ये᳓ देवा᳓स् त᳓स्यां प्राण᳓न्ति ते᳓ वशां᳓ विदुर् एकधा᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -2575,7 +2575,7 @@ They call the Cow immortal life, pay homage to the Cow as Death. She hath become
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/27_ya_evam.md">
 <details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-य᳓ ए᳓वं विद्या᳓त्स᳓ वशां᳓ प्र᳓ति गृह्णीयात्।  
+य᳓ एवं᳓ विद्या᳓त्स᳓ वशां᳓ प्र᳓ति गृह्णीयात्।  
 त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद्दुहे᳓ दात्रे᳓ऽनपस्फुरन् ॥
 </details>
 </div>
@@ -2597,7 +2597,7 @@ The man who hath this knowledge may receive the Cow with. welcoming. So for the 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य᳓ ए᳓वं विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ।  
+य᳓ एवं᳓ विद्या᳓त् स᳓ वशां᳓ प्र᳓ति गृह्णीयात् ।  
 त᳓था हि᳓ यज्ञः᳓ स᳓र्वपाद् दुहे᳓ दात्रे᳓ ऽनपस्फुरन् ॥
 </details>
 
@@ -3057,10 +3057,10 @@ When these, Sadhyas and Vasus, have drunk the out-pourings of the Cow, They in t
 
 ## ३२ सोममेनामेके दुह्रे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/10/010_vashA_gauH/32_somamenAmeke_duhre.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 सो᳓ममेनामे᳓के दुह्रे घृत᳓मे᳓क उ᳓पासते।  
-य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स्ते गता᳓स्त्रिदिवं᳓ दिवः᳓ ॥
+य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स्ते᳓ गता᳓स्त्रिदिवं᳓ दिवः᳓ ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/10/010_vashA_gauH/32_somamenAmeke_duhre.md">
@@ -3086,7 +3086,7 @@ For Soma some have milked her: some worship the fatness she hath poured. They wh
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 सो᳓मम् एनाम् ए᳓के दुह्रे घृत᳓म् ए᳓क उ᳓पासते ।  
-य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स् ते गता᳓स् त्रिदिवं᳓ दिवः᳓ ॥
+य᳓ एवं᳓ विदु᳓षे वशां᳓ ददु᳓स् ते᳓ गता᳓स् त्रिदिवं᳓ दिवः᳓ ॥
 </details>
 
 <details><summary>पदपाठः</summary>

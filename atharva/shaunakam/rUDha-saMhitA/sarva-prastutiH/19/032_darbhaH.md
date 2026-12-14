@@ -233,9 +233,9 @@ They cut not off his hair, they strike blow upon the breast for' him. To whom on
 
 ## ०३ दिवि ते
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/032_darbhaH/03_divi_te.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-दिवि᳓ ते तू᳓लमोषधे पृथिव्यामसि नि᳓ष्ठितः।  
+दिवि᳓ ते तू᳓लमोषधे पृथिव्या᳓मसि नि᳓ष्ठितः।  
 त्व᳓या सह᳓स्रकाण्डेना᳓युः प्र᳓ वर्धयामहे ॥
 </details>
 </div>
@@ -262,7 +262,7 @@ O Plant, thy root is in the sky, and thou art stationed on the earth: With thee 
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दिवि᳓ ते तू᳓लम् ओषधे पृथिव्याम् असि नि᳓ष्ठितः ।  
+दिवि᳓ ते तू᳓लम् ओषधे पृथिव्या᳓म् असि नि᳓ष्ठितः ।  
 त्व᳓या सह᳓स्रकाण्डेना᳓युः प्र᳓ वर्धयामहे ॥
 </details>
 
@@ -346,9 +346,9 @@ O Plant, thy root is in the sky, and thou art stationed on the earth: With thee 
 
 ## ०४ तिस्रो दिवो
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/032_darbhaH/04_tisro_divo.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-तिस्रो᳓ दिवो᳓ अ᳓त्यतृणत्तिस्र᳓ इमाः पृथिवी᳓रुत᳓।  
+तिस्रो᳓ दिवो᳓ अ᳓त्यतृणत्तिस्र᳓ इमाः᳓ पृथिवी᳓रुत᳓।  
 त्व᳓याहं᳓ दुर्हा᳓र्दो जिह्वां᳓ नि᳓ तृणद्मि व᳓चांसि ॥
 </details>
 </div>
@@ -384,7 +384,7 @@ Through all three skies the plant hath pierced, and the three regions of the ear
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तिस्रो᳓ दिवो᳓ अ᳓त्य् अतृणत् तिस्र᳓ इमाः पृथिवी᳓र् उत᳓ ।  
+तिस्रो᳓ दिवो᳓ अ᳓त्य् अतृणत् तिस्र᳓ इमाः᳓ पृथिवी᳓र् उत᳓ ।  
 त्व᳓याहं᳓ दुर्हा᳓र्दो जिह्वां᳓ नि᳓ तृणद्मि व᳓चांसि ॥
 </details>
 
@@ -843,7 +843,7 @@ Do thou, O Darbha, make me dear to Brahman and Rajanya, dear to Sudra, and to Ar
 
 <details><summary>पदपाठः</summary>
 
-प्रि॒यम्। मा॒। द॒र्भ॒। कृ॒णु॒। ब्र॒ह्म॒ऽरा॒ज॒न्या᳡भ्याम्। शू॒द्राय॑। च॒। आर्या॑य। च॒। यस्मै॑। च॒। का॒मया॑महे। सर्व॑स्मै। च॒। वि॒ऽपश्यते॑। ३२.८।
+प्रि॒यम्। मा॒। द॒र्भ॒। कृ॒णु॒। ब्र॒ह्म॒ऽरा॒ज॒न्या᳡भ्याम्। शू॒द्राय॑। च॒। आर्या॑य। च॒। यस्मै॑। च॒। का॒मया॑महे। सर्व॑स्मै। च॒। वि॒ऽपश्य॑ते। ३२.८।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -971,7 +971,7 @@ He who first born fixed earth in her position, he who established heaven and air
 
 <details><summary>पदपाठः</summary>
 
-यः। जाय॑मानः। पृ॒थि॒वीम्। अदृं॑हत्। यः। अस्त॑भ्नात्। अ॒न्तरि॑क्षम्। दिव॑म्। च॒। यम्। बिभ्र॑तम्। ननु। पा॒प्मा। वि॒वे॒द॒। सः। नः॒। अ॒यम्। द॒र्भः। वरु॑णः। दि॒वा। कः॒। ३२.९।
+यः। जाय॑मानः। पृ॒थि॒वीम्। अदृं॑हत्। यः। अस्त॑भ्नात्। अ॒न्तरि॑क्षम्। दिव॑म्। च॒। यम्। बिभ्र॑तम्। न॒नु। पा॒प्मा। वि॒वे॒द॒। सः। नः॒। अ॒यम्। द॒र्भः। वरु॑णः। दि॒वा। कः॒। ३२.९।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -1098,7 +1098,7 @@ First of all plants it sprang into existence, victorious, hundred- stemmed, the 
 
 <details><summary>पदपाठः</summary>
 
-स॒प॒त्न॒ऽहा॒। श॒तऽका॑ण्डः। सह॑स्वान्। ओष॑धीनाम्। प्र॒थ॒मः। सम्। ब॒भू॒व॒। सः। नः॒। अ॒यम्। द॒र्भः। परि॑। पा॒तु॒। वि॒श्वतः॑। तेन॑। सा॒क्षी॒य॒। पृत॑नाः। पृ॒त॒न्य॒तः। ३२.१०।
+स॒प॒त्न॒ऽहा। श॒तऽका॑ण्डः। सह॑स्वान्। ओष॑धीनाम्। प्र॒थ॒मः। सम्। ब॒भू॒व॒। सः। नः॒। अ॒यम्। द॒र्भः। परि॑। पा॒तु॒। वि॒श्वतः॑। तेन॑। सा॒क्षी॒य॒। पृत॑नाः। पृ॒त॒न्य॒तः। ३२.१०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

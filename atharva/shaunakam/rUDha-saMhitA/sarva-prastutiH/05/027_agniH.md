@@ -1134,7 +1134,7 @@ Three Goddesses upon this grass, be seated, Ida, Sarasvati, Mahi, and Bharati ad
 
 <details><summary>पदपाठः</summary>
 
-तत्। नः॒। तु॒रीष॑म्। अत्ऽभु॑तम्। पु॒रु॒ऽक्षु। देव॑। त्व॒ष्टः॒। रा॒यः। पोष॑म्। वि। स्य॒। नाभि॑म्। अ॒स्य। २७.१०।
+तत्। नः॒। तु॒रीष॑म्। अत्ऽभु॑तम्। पु॒रु॒ऽक्षु। देव॑। त्व॒ष्टः॒। रा॒यः। पोष॑म्। वि। स्य॒। नाभि॑म्। अ॒स्य॒। २७.१०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

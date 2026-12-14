@@ -655,7 +655,7 @@ Devotion and princely sway, kingship and people, brilliance and honour, and sple
 
 <details><summary>पदपाठः</summary>
 
-ब्रह्म॑। च॒। क्ष॒त्रम्। रा॒ष्ट्रम्। च॒। विशः॑। च॒। त्विषिः॑। च॒। यशः॑। च॑। वर्चः॑। च॒। द्रवि॑णम्। च॒। ६.२।
+ब्रह्म॑। च॒। क्ष॒त्रम्। रा॒ष्ट्रम्। च॒। विशः॑। च॒। त्विषिः॑। च॒। यशः॑। च॒। वर्चः॑। च॒। द्रवि॑णम्। च॒। ६.२।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -2353,7 +2353,7 @@ Misery while being additionally acquired, contumely and abuse while being put in
 
 <details><summary>पदपाठः</summary>
 
-पा॒प्मा। अ॒धि॒ऽधी॒यमा॑ना। पारु॑ष्यम्। अ॒व॒ऽधीयमा॑ना। ९.३।
+पा॒प्मा। अ॒धि॒ऽधी॒यमा॑ना। पारु॑ष्यम्। अ॒व॒ऽधी॒यमा॑ना। ९.३।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

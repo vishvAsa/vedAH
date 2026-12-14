@@ -778,10 +778,10 @@ Fire they endow with vital breath, Wind is compact, with vital breath: With vita
 
 ## ०८ आयुषायुष्कृतां जीवायुष्माञ्जीव
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/027_suraxA/08_AyuShAyuShkRtAM_jIvAyuShmAnjIva.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 आ᳓युषायुष्कृ᳓तां जीवा᳓युष्माञ्जीव मा᳓ मृथाः।  
-प्राणे᳓नात्मन्व᳓तां जीव मा मृत्यो᳓रु᳓दगा व᳓शम् ॥
+प्राणे᳓नात्मन्व᳓तां जीव मा᳓ मृत्यो᳓रु᳓दगा व᳓शम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/08_AyuShAyuShkRtAM_jIvAyuShmAnjIva.md">
@@ -814,7 +814,7 @@ Live with the Life-Creators' life. Die not, live on to lengthened age. Live with
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 आ᳓युषायुःकृ᳓तां जीवा᳓युष्मान् जीव मा᳓ मृथाः ।  
-प्राणे᳓नात्मन्व᳓ताम् जीव मा मृत्यो᳓र् उ᳓द् अगा व᳓शम् ॥
+प्राणे᳓नात्मन्व᳓ताम् जीव मा᳓ मृत्यो᳓र् उ᳓द् अगा व᳓शम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1133,9 +1133,9 @@ With friendly thoughts the Deities, three-and thirty, and three great Powers pre
 
 ## ११ ये देवा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/027_suraxA/11_ye_devA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ये᳓ देवा दिव्ये᳓कादश स्थ᳓ ते देवासो हवि᳓रिदं᳓ जुषध्वम् ॥
+ये᳓ देवा दिव्ये᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓रिदं᳓ जुषध्वम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/11_ye_devA.md">
@@ -1156,7 +1156,7 @@ O ye eleven Gods who are in heaven, accept this sacrifice.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳓ देवा दिव्य् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
+ये᳓ देवा दिव्य् ए᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1210,9 +1210,9 @@ O ye eleven Gods who are in heaven, accept this sacrifice.
 
 ## १२ ये देवा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/027_suraxA/12_ye_devA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ये᳓ देवा अन्त᳓रिक्ष ए᳓कादश स्थ᳓ ते देवासो हवि᳓रिदं᳓ जुषध्वम् ॥
+ये᳓ देवा अन्त᳓रिक्ष ए᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓रिदं᳓ जुषध्वम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/12_ye_devA.md">
@@ -1233,7 +1233,7 @@ O ye eleven Gods who are in air, accept this sacrifice.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳓ देवा अन्त᳓रिक्ष ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
+ये᳓ देवा अन्त᳓रिक्ष ए᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -1287,9 +1287,9 @@ O ye eleven Gods who are in air, accept this sacrifice.
 
 ## १३ ये देवा
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/027_suraxA/13_ye_devA.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-ये᳓ देवा पृथिव्या᳓मे᳓कादश स्थ᳓ ते देवासो हवि᳓रिदं᳓ जुषध्वम् ॥
+ये᳓ देवा पृथिव्या᳓मे᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓रिदं᳓ जुषध्वम् ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/027_suraxA/13_ye_devA.md">
@@ -1316,7 +1316,7 @@ O ye eleven Gods who are on earth, accept this sacrifice.
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये᳓ देवा पृथिव्या᳓म् ए᳓कादश स्थ᳓ ते देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
+ये᳓ देवा पृथिव्या᳓म् ए᳓कादश स्थ᳓ ते᳓ देवासो हवि᳓र् इदं᳓ जुषध्वम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -1034,7 +1034,7 @@ May these embattled Gods, brilliant as Surya--All hail!--one- minded conquer tho
 
 <details><summary>पदपाठः</summary>
 
-ए॒ताः। दे॒व॒ऽसे॒नाः। सूर्य॑ऽकेतवः। सऽचे॑तसः। अ॒मित्रा॑न्। नः। ज॒य॒न्तु॒। स्वाहा॑। २१.१२।
+ए॒ताः। दे॒व॒ऽसे॒नाः। सूर्य॑ऽकेतवः। सऽचे॑तसः। अ॒मित्रा॑न्। नः॒। ज॒य॒न्तु॒। स्वाहा॑। २१.१२।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

@@ -593,10 +593,10 @@ Around thy limbs I place the mail of Indra who hath become the Gods' imperial So
 
 ## ०५ अस्मिन्मणावेकशतं वीर्याणि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/19/046_astRtamaNiH/05_asminmaNAvekashataM_vIryANi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अस्मि᳓न्मणा᳓वे᳓कशतं वीर्या᳙णि सह᳓स्रं प्राणा᳓ अस्मिन्न᳓स्तृते।  
-व्याघ्रः᳓ श᳓त्रूनभि᳓ तिष्ठ स᳓र्वान्य᳓स्त्वा पृतन्याद᳓धरः सो᳓ अस्त्व᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
+व्याघ्रः᳓ श᳓त्रूनभि᳓ तिष्ठ स᳓र्वान्य᳓स्त्वा पृतन्या᳓द᳓धरः सो᳓ अस्त्व᳓स्तृतस्त्वाभि᳓ रक्षतु ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/19/046_astRtamaNiH/05_asminmaNAvekashataM_vIryANi.md">
@@ -624,7 +624,7 @@ One and a hundred manly powers, a thousand lives hath this Amulet, unconquered e
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अस्मि᳓न् मणा᳓व् ए᳓कशतं वीर्या᳙णि सह᳓स्रं प्राणा᳓ अस्मिन्न् अ᳓स्तृते ।  
-व्याघ्रः᳓ श᳓त्रून् अभि᳓ तिष्ठ स᳓र्वान् य᳓स् त्वा पृतन्याद् अ᳓धरः सो᳓ अस्त्व् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
+व्याघ्रः᳓ श᳓त्रून् अभि᳓ तिष्ठ स᳓र्वान् य᳓स् त्वा पृतन्या᳓द् अ᳓धरः सो᳓ अस्त्व् अ᳓स्तृतस् त्वाभि᳓ रक्षतु ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -638,7 +638,7 @@ One and a hundred manly powers, a thousand lives hath this Amulet, unconquered e
 
 <details><summary>पदपाठः</summary>
 
-अस्मि॑न्। म॒णौ। एक॑ऽशतम्। वी॒र्या᳡णि। स॒हस्र॑म्। प्रा॒णाः। अ॒स्म‍ि॒न्। अस्तृ॑ते। व्या॒घ्रः। शत्रू॑न्। अ॒भि। ति॒ष्ठ॒। सर्वा॑न्। यः। त्वा॒। पृ॒त॒न्यात्। अध॑रः। सः। अ॒स्तु॒। अस्तृ॑तः। त्वा॒। अ॒भि। र॒क्ष॒तु॒। ४६.५।
+अ॒स्मिन्। म॒णौ। एक॑ऽशतम्। वी॒र्या᳡णि। स॒हस्र॑म्। प्रा॒णाः। अ॒स्म‍ि॒न्। अस्तृ॑ते। व्या॒घ्रः। शत्रू॑न्। अ॒भि। ति॒ष्ठ॒। सर्वा॑न्। यः। त्वा॒। पृ॒त॒न्यात्। अध॑रः। सः। अ॒स्तु॒। अस्तृ॑तः। त्वा॒। अ॒भि। र॒क्ष॒तु॒। ४६.५।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>

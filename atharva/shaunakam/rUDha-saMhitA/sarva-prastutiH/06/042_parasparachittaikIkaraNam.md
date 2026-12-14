@@ -243,10 +243,10 @@ Together let us walk as friends: thy wrathful feeling I remove. Beneath a heavy 
 
 ## ०३ अभि तिष्ठामि
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/06/042_parasparachittaikIkaraNam/03_abhi_tiShThAmi.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 अभि᳓ तिष्ठामि ते मन्युं᳓ पा᳓र्ष्ण्या प्र᳓पदेन च।  
-य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्तमुपा᳓यसि ॥
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्त᳓मुपा᳓यसि ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/042_parasparachittaikIkaraNam/03_abhi_tiShThAmi.md">
@@ -273,7 +273,7 @@ I trample on thine anger thus, I tread it down with heel and toe: So dost thou y
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 अभि᳓ तिष्ठामि ते मन्युं᳓ पा᳓र्ष्ण्या प्र᳓पदेन च ।  
-य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्तम् उपा᳓यसि ॥
+य᳓थावशो᳓ न᳓ वा᳓दिषो म᳓म चित्त᳓म् उपा᳓यसि ॥
 </details>
 
 <details><summary>पदपाठः</summary>

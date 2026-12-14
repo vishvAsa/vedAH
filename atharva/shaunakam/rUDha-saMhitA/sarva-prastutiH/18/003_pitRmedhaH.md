@@ -1738,7 +1738,7 @@ Rise up, advance, run forward: make thy dwelling in water that shall be thy plac
 
 <details><summary>पदपाठः</summary>
 
-उत्। ति॒ष्ठ॒। प्र। इ॒हि॒। प्र॒। द्र॒व॒। ओकः॑। कृ॒णु॒ष्व॒। स॒लि॒ले। स॒धऽस्थे॑। तत्र॑। त्वम्। प‍ि॒तृऽभिः॑। स॒म्ऽवि॒दा॒नः। सम्। सोमे॑न। मद॑स्व। सम्। स्व॒धाभिः॑। ३.८।
+उत्। ति॒ष्ठ॒। प्र। इ॒हि॒। प्र। द्र॒व॒। ओकः॑। कृ॒णु॒ष्व॒। स॒लि॒ले। स॒धऽस्थे॑। तत्र॑। त्वम्। प‍ि॒तृऽभिः॑। स॒म्ऽवि॒दा॒नः। सम्। सोमे॑न। मद॑स्व। सम्। स्व॒धाभिः॑। ३.८।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -3381,7 +3381,7 @@ Fathers, be glorious in yourselves, and follow all that is glad in you and meet 
 
 <details><summary>पदपाठः</summary>
 
-यत्। वः॒। मु॒द्रम्। पि॒त॒रः॒। सो॒म्यम्। च॒। ते॒नो॒ इति॑। स॒च॒ध्व॒म्। स्वऽय॑शसः। हि। भू॒त। ते। अ॒र्वा॒णः॒। क॒व॒यः॒। आ। शृ॒णो॒त॒। सु॒ऽवि॒द॒त्राः। वि॒दथे॑। हू॒यमा॑नाः। ३.१९।
+यत्। वः॒। मु॒द्रम्। पि॒त॒रः॒। सो॒म्यम्। च॒। ते॒नो॒ इति॑। स॒च॒ध्व॒म्। स्वऽय॑शसः। हि। भू॒त। ते। अ॒र्वा॒णः॒। क॒व॒यः॒। आ। शृ॒णो॒त॒। सु॒ऽवि॒दत्राः॑। वि॒दथे॑। हू॒यमा॑नाः। ३.१९।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -3497,7 +3497,7 @@ Atris, Angirases, Navagvas, givers of liberal gifts, continual sacrificers, Devo
 
 <details><summary>पदपाठः</summary>
 
-ये। अत्र॑यः। अङ्गि॑रसः। नव॑ऽग्वाः। इ॒ष्टऽव॑न्तः। रा॒ति॒ऽसाचः॑। दधा॑नाः। दक्षि॑णाऽवन्तः। सुऽकृतः॑। ये। ऊं॒ इति॑। स्थ। आ॒ऽसद्य॑। अ॒स्मिन्। ब॒र्हिषि॑। मा॒द॒य॒ध्व॒म्। ३.२०।
+ये। अत्र॑यः। अङ्गि॑रसः। नव॑ऽग्वाः। इ॒ष्टऽव॑न्तः। रा॒ति॒ऽसाचः॑। दधा॑नाः। दक्षि॑णाऽवन्तः। सु॒ऽकृतः॑। ये। ऊं॒ इति॑। स्थ। आ॒ऽसद्य॑। अ॒स्मिन्। ब॒र्हिषि॑। मा॒द॒य॒ध्व॒म्। ३.२०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -6022,7 +6022,7 @@ Toward the eastward region I supply thee before thou goest homeward, with oblati
 
 <details><summary>पदपाठः</summary>
 
-प्राच्या॑म्। त्वा॒। दि॒शि॒। पु॒रा। स॒म्ऽवृतः॑। स्व॒धाया॑म्। आ। द॒धा॒मि॒। बा॒हु॒ऽच्युता॑। पृ॒थि॒वी। द्याम्ऽइ॑व। उ॒परि॑। लो॒क॒ऽकृतः॑। प॒थि॒ऽकृतः॑। य॒जा॒म॒हे॒। ये। दे॒वाना॑म्। हु॒तऽभा॑गाः। इ॒ह। स्थ। ३.३०।
+प्राच्या॑म्। त्वा॒। दि॒शि। पु॒रा। स॒म्ऽवृतः॑। स्व॒धाया॑म्। आ। द॒धा॒मि॒। बा॒हु॒ऽच्युता॑। पृ॒थि॒वी। द्याम्ऽइ॑व। उ॒परि॑। लो॒क॒ऽकृतः॑। प॒थि॒ऽकृतः॑। य॒जा॒म॒हे॒। ये। दे॒वाना॑म्। हु॒तऽभा॑गाः। इ॒ह। स्थ। ३.३०।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -13608,7 +13608,7 @@ Our Father's Fathers and their sires before them, they who have entered into air
 
 <details><summary>पदपाठः</summary>
 
-ये। नः। पि॒तुः। पि॒तरः॑। ये। पि॒ता॒म॒हाः। ये। आ॒ऽवि॒वि॒शुः। उ॒रु। अ॒न्तरि॑क्षम्। तेभ्यः॑। स्व॒ऽराट्। असु॑ऽनीतिः। नः॒। अ॒द्य। य॒था॒ऽव॒शम्। त॒न्वः॑। क॒ल्प॒या॒ति॒। ३.५९।
+ये। नः॒। पि॒तुः। पि॒तरः॑। ये। पि॒ता॒म॒हाः। ये। आ॒ऽवि॒वि॒शुः। उ॒रु। अ॒न्तरि॑क्षम्। तेभ्यः॑। स्व॒ऽराट्। असु॑ऽनीतिः। नः॒। अ॒द्य। य॒था॒ऽव॒शम्। त॒न्वः॑। क॒ल्प॒या॒ति॒। ३.५९।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -13887,7 +13887,7 @@ Vivasvan make us free from fear and peril, good rescuer, quick- pouring, bounteo
 
 <details><summary>पदपाठः</summary>
 
-वि॒वस्वा॑न्। नः॒। अभय॑म्। कृ॒णो॒तु॒। यः। सु॒ऽत्रामा॑। जी॒रऽदा॑नुः। सु॒ऽदानुः॑। इ॒ह। इ॒मे। वी॒राः। ब॒हवः॑। भ॒व॒न्तु॒। गोऽम॑त्। अश्व॑ऽवत्। मयि॑। अ॒स्तु॒। पु॒ष्टम्। ३.६१।
+वि॒वस्वा॑न्। नः॒। अभ॑यम्। कृ॒णो॒तु॒। यः। सु॒ऽत्रामा॑। जी॒रऽदा॑नुः। सु॒ऽदानुः॑। इ॒ह। इ॒मे। वी॒राः। ब॒हवः॑। भ॒व॒न्तु॒। गोऽम॑त्। अश्व॑ऽवत्। मयि॑। अ॒स्तु॒। पु॒ष्टम्। ३.६१।
 </details>
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
@@ -13943,10 +13943,10 @@ Vivasvan make us free from fear and peril, good rescuer, quick- pouring, bounteo
 
 ## ६२ विवस्वान्नोअमृतत्वे दधातु
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/18/003_pitRmedhaH/62_vivasvAnnoamRtatve_dadhAtu.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 विव᳓स्वान्नोअमृतत्वे᳓ दधातु प᳓रैतु मृत्यु᳓रमृ᳓तं न ऐ᳓तु।  
-इमान्रक्षतु पु᳓रुषाना᳓जरिम्णो᳓ मो᳓ ष्वे᳙षाम᳓सवो यमं᳓ गुः ॥
+इमा᳓न्रक्षतु पु᳓रुषाना᳓जरिम्णो᳓ मो᳓ ष्वे᳙षाम᳓सवो यमं᳓ गुः ॥
 </details>
 </div>
 <div class="js_include" newlevelforh1="6" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/18/003_pitRmedhaH/62_vivasvAnnoamRtatve_dadhAtu.md">
@@ -13979,7 +13979,7 @@ In immortality Vivasvan set us! Go from us Death, come to us life eternal! To go
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
 विव᳓स्वान् नो अमृतत्वे᳓ दधातु प᳓रैतु मृत्यु᳓र् अमृ᳓तं न ऐ᳓तु ।  
-इमान् रक्षतु पु᳓रुषान् आ᳓ जरिम्णो᳓ मो᳓ स्व् ए᳙षाम् अ᳓सवो यमं᳓ गुः ॥
+इमा᳓न् रक्षतु पु᳓रुषान् आ᳓ जरिम्णो᳓ मो᳓ स्व् ए᳙षाम् अ᳓सवो यमं᳓ गुः ॥
 </details>
 
 <details><summary>पदपाठः</summary>
@@ -14045,9 +14045,9 @@ In immortality Vivasvan set us! Go from us Death, come to us life eternal! To go
 
 ## ६३ यो दध्रेअन्तरिक्षे
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/vishvAsa-prastutiH/18/003_pitRmedhaH/63_yo_dadhreantarixe.md">
-<details open><summary><h3>विश्वास-प्रस्तुतिः ...{Loading}...</h3></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः ...{Loading}...</h6></summary>
 
-यो᳓ दध्रे᳓अन्त᳓रिक्षे न᳓ मह्ना पितॄणां᳓ कविः᳓ प्र᳓मतिर्मतीना᳓म्।  
+यो᳓ दध्रे᳓अन्त᳓रिक्षे न᳓ मह्ना᳓ पितॄणां᳓ कविः᳓ प्र᳓मतिर्मतीना᳓म्।  
 त᳓मर्चतविश्व᳓मित्रा हवि᳓र्भिः स᳓ नो यमः᳓ प्रतरं᳓ जीव᳓से धात् ॥
 </details>
 </div>
@@ -14091,7 +14091,7 @@ The Sage of Fathers, guardian of devotions who holds thee up with might in air's
 
 <details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो᳓ दध्रे᳓ अन्त᳓रिक्षे न᳓ मह्ना पितॄणां᳓ कविः᳓ प्र᳓मतिर् मतीना᳓म् ।  
+यो᳓ दध्रे᳓ अन्त᳓रिक्षे न᳓ मह्ना᳓ पितॄणां᳓ कविः᳓ प्र᳓मतिर् मतीना᳓म् ।  
 त᳓म् अर्चत विश्व᳓मित्रा हवि᳓र्भिः स᳓ नो यमः᳓ प्रतरं᳓ जीव᳓से धात् ॥
 </details>
 
